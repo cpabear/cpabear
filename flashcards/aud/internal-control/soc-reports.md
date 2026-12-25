@@ -277,7 +277,7 @@ Inclusive vs. carve-out method
 
 ???
 
-- **Inclusive:** its relevant controls are **in** the description and the service auditor's testing.
+- **Inclusive:** the subservice organization's relevant controls are **in** the description and the service auditor's testing.
 - **Carve-out:** its services are described, but its controls are **excluded** from the description and testing.
 
 ## carve-out-response

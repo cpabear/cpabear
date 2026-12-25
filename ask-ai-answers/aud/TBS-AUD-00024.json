@@ -3,45 +3,45 @@
   "hash": "8e26dc9305cc",
   "answers": [
     {
-      "id": "TBS-AUD-00024.tbs-concept.v1",
+      "id": "TBS-AUD-00024.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Attribute sampling estimates how often a control fails, and the team relies on it only if the worst plausible rate is tolerable.\n\n- **Deviation.** Any failure of the control as described counts, including a missing document. An item the control never applied to is not one.\n- **Sample size.** One sample for several attributes must be as large as the biggest size any of them needs.\n- **Upper deviation rate.** This is the sample rate plus an allowance for sampling risk. Compare it, not the sample rate, with the tolerable rate.\n- **Nature of deviations.** Also consider why each happened, such as whether it could be intentional.\n\nLarkhaven's three controls are each judged separately against their own tolerable rate. See [Evaluating the Results](/aud/audit-sampling/sampling-for-tests-of-controls#evaluating-the-results).",
+      "text": "Attribute sampling estimates how often a control failed. The auditor relies on the control only if even the highest rate the population could plausibly have, at the chosen confidence level, is one the auditor can accept.\n\n- **What counts as a deviation.** The test asks whether the control was performed as described, not whether money was lost. A document that cannot be found is a deviation, because nothing shows that the control was performed. An item that the control never applied to is not one, and a properly voided document is replaced.\n- **One sample for several controls.** Each control has its own tolerable and expected deviation rates, so each may call for a different sample size. A shared sample has to give enough evidence for the most demanding of them. The results are still counted and judged control by control.\n- **Upper deviation rate.** The rate in the sample is only the best estimate, and the true rate could be higher. The upper rate adds an allowance for sampling risk. This is the rate to compare with the tolerable rate. If it is no higher, the auditor can rely on the control as planned.\n- **After a failure.** The auditor assesses control risk higher and expands substantive procedures. Testing more items is possible, but the old and new items must be evaluated as one sample.\n- **Nature of the deviations.** Passing the numerical test is not the end. The auditor asks whether a deviation was intentional, or points to fraud.\n\nFor Larkhaven, read the exact wording of each control before you count anything. Then ask of each exception whether the control applied to that invoice and whether the file shows it was performed. See [Evaluating the Results](/aud/audit-sampling/sampling-for-tests-of-controls#evaluating-the-results).",
       "followups": [
-        "Why compare the upper deviation rate, not the sample rate?",
-        "What happens when a control fails the test?",
-        "How should a voided invoice be handled?"
+        "What is discovery sampling used for?",
+        "How is a nonstatistical sample of controls evaluated?",
+        "Why are automated controls rarely tested by sampling?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00024.tbs-steps.v1",
+      "id": "TBS-AUD-00024.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Sample size (first table, B2).** The Sample Size Table gives 93 for A, 103 for B, and 66 for C. Take the largest, 103.\n2. **Credit approval (B2, C2, D2).** Invoice 41187 shipped on credit without approval. Invoice 45670 was paid in advance, and voided 43920 was properly replaced, so there is 1 deviation. The Evaluation Table gives 4.6%, within 5%: Rely on the control as planned.\n3. **Price (B3, C3, D3).** Invoices 44502, 49033, and 50214 differ from the list without approval, so there are 3 deviations. The upper rate is 7.4%, above 6%: Do not rely on the control as planned; assess control risk higher and expand substantive procedures.\n4. **Shipping documents (B4, C4, D4).** Invoice 47815 has no shipping document, and 52260 has the wrong one, so there are 2 deviations. The upper rate is 6.0%, within 7%. Both customers paid in full, which suggests real sales and lost paperwork: Rely on the control as planned.",
+      "text": "1. **Sample size (the first table, B2).** Match each attribute's rates in the Sampling Plan with the Sample Size Table.\n   - A: 1.0% expected and 5% tolerable gives 93.\n   - B: 1.5% expected and 6% tolerable gives 103.\n   - C: 0.5% expected and 7% tolerable gives 66.\n\n   One sample must satisfy all three, so take the largest: **103**. Every lookup in the Evaluation Table then uses the row for 103, not the size each attribute would need alone.\n2. **Credit approval, deviations (the second table, B2).** Invoice 41187 shipped on credit without approval, which is a deviation. Invoice 45670 has no approval either, but the customer paid before shipment, so the sale was not on credit and the control did not apply. Invoice 43920 was properly voided and replaced. That leaves **1**.\n3. **Credit approval, rate and conclusion (C2 and D2).** The row for 103 shows **4.6**% for one deviation. That is within the 5% tolerable rate, and nothing suggests that the deviation was intentional: **Rely on the control as planned**. Counting invoice 45670 would have given 6.0% and failed a control that works.\n4. **Price, deviations (B3).** Invoices 44502, 49033, and 50214 were billed at prices off the list, with no approved discount or change. A price below the list breaks the control as much as one above it. That makes **3**.\n5. **Price, rate and conclusion (C3 and D3).** Three deviations give **7.4**%, above the 6% tolerable rate. The sample rate, 3 ÷ 103 = 2.9%, looks safe, but it leaves out sampling risk. Choose **Do not rely on the control as planned; assess control risk higher and expand substantive procedures**. Added invoices could not be evaluated alone, and ordinary billing errors are not anomalies.\n6. **Shipping document, deviations (B4).** The document for invoice 47815 is missing. Invoice 52260 has one for a different order, so its own was never matched. That makes **2**. The customers' payments show that the sales were probably real, not that the control was performed.\n7. **Shipping document, rate and conclusion (C4 and D4).** Two deviations give **6.0**%, within the 7% tolerable rate. A missing shipping document can be a sign of a fictitious sale, so the nature of these two matters. Both customers paid in full, which points to lost paperwork: **Rely on the control as planned**.",
       "followups": [
-        "Why isn't a wire-paid sale a deviation?",
-        "Why is a price below list a deviation?",
-        "Could the team treat pricing errors as anomalies?"
+        "Does the failed pricing control have to be reported to anyone?",
+        "Could the team test another pricing control instead?",
+        "What if one deviation in credit approval had been intentional?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00024.tbs-exhibits.v1",
+      "id": "TBS-AUD-00024.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Sampling Plan.** Note each attribute's tolerable and expected deviation rates, and that one sample serves all three. The wording of each control tells you what counts as a failure. The population details change no response.\n\n**Sample Size Table.** Look up each attribute's expected and tolerable rates, then decide which size one combined sample needs.\n\n**Evaluation Table.** Use the row for your sample size and the column for each attribute's deviation count.\n\n**Test Results.** For each invoice, decide whether the control applied and whether it failed. Check for voided invoices, sales not made on credit, price differences, and missing or wrong shipping documents. Note any customer payments too.",
+      "text": "**Sampling Plan.** This defines what is being tested and how much failure the team can accept.\n\n- **Control wording.** Read each one closely, including its conditions. Attribute A covers sales on credit, attribute B allows an approved discount, and attribute C needs the document for the goods billed.\n- **Tolerable and expected rates.** Both are needed to look up a sample size. The tolerable rate comes back at the end, to compare with the upper deviation rate.\n- **Use of the sample.** One sample serves all three attributes, so decide which of the three sizes would be enough for every attribute.\n- **Population.** The number of invoices and their numbering change no answer.\n\n**Sample Size Table.** Find each attribute's row by its expected rate and its column by its tolerable rate. The figure in parentheses is the number of deviations planned for, not a limit on what you can accept.\n\n**Evaluation Table.** Use one row, the one for the number of invoices examined, for every attribute. The column is the count of deviations for that attribute. The result is already a percentage.\n\n**Test Results.** This lists eight exceptions, but an exception noted by the staff auditor is not always a deviation.\n\n- **First, sort them.** Decide which attribute each exception belongs to.\n- **Next, ask whether the control applied.** Look at when and how the customer paid, and at whether the invoice was ever issued.\n- **Then, ask whether it failed.** Look for an approval, and check that any document on file is the right one. Whether a billing error helped or hurt the customer changes no answer.\n- **Last, note the later payments.** Decide whether they bear on the count or on what the deviations mean.",
       "followups": [
-        "What makes something a deviation?",
-        "How does the tolerable rate affect sample size?",
-        "What is the risk of assessing control risk too low?"
+        "What is the allowance for sampling risk?",
+        "How does the population's size affect the sample size?",
+        "What if the pricing control had changed during the year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00024.tbs-concept": 1,
-    "TBS-AUD-00024.tbs-steps": 1,
-    "TBS-AUD-00024.tbs-exhibits": 1
+    "TBS-AUD-00024.tbs-concept": 2,
+    "TBS-AUD-00024.tbs-steps": 2,
+    "TBS-AUD-00024.tbs-exhibits": 2
   }
 }

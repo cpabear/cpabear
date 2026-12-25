@@ -3,16 +3,16 @@
   "hash": "5a058849f6e0",
   "answers": [
     {
-      "id": "MCQ-FAR-01012.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01012.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $83,000. Comprehensive income is net income plus other comprehensive income (OCI). Transactions with owners are left out.\n\n**$58,000.** This also subtracts the $25,000 of dividends: $83,000 - $25,000. Dividends are a distribution to owners, so they are not part of comprehensive income.\n\n**$83,000.** This is the answer. The AFS loss and the translation gain are both OCI items: $90,000 - $15,000 + $8,000.\n\n**$90,000.** This is net income alone. It misses OCI, which here is a net loss of $7,000.\n\n**$108,000.** This is the whole change in equity: $83,000 + $50,000 - $25,000. The stock issued and the dividends are owner transactions, so they are not included.",
+      "text": "The answer is $83,000. Comprehensive income is the change in equity from nonowner sources, so it equals net income plus other comprehensive income and leaves out every transaction with owners.\n\n**$58,000.** This subtracts the $25,000 of dividends from $83,000. Dividends are distributions to owners. They reduce equity, but outside comprehensive income.\n\n**$83,000.** This is the answer: $90,000 of net income, less the $15,000 unrealized loss on AFS debt securities, plus the $8,000 foreign currency translation gain. Both of those are other comprehensive income items, for a net OCI loss of $7,000.\n\n**$90,000.** This stops at net income. Comprehensive income is broader: it also picks up OCI items such as unrealized gains and losses on AFS debt securities and translation adjustments.\n\n**$108,000.** This is the total change in equity: $83,000 + $50,000 - $25,000. It wrongly includes the stock issued, an investment by owners, and the dividends, a distribution to owners.\n\n| Change in equity | Amount | In comprehensive income? |\n|---|---:|---|\n| Net income | $90,000 | Yes |\n| Unrealized loss on AFS debt securities | (15,000) | Yes, OCI |\n| Translation gain | 8,000 | Yes, OCI |\n| Stock issued | 50,000 | No, investment by owners |\n| Dividends declared | (25,000) | No, distribution to owners |\n| Total change in equity | $108,000 | |",
       "followups": [
         "What are other examples of OCI items?",
         "Is a treasury stock purchase part of comprehensive income?",
         "How does comprehensive income differ from net income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01012.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01012.mcq-steps.v1",
+      "id": "MCQ-FAR-01012.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with net income.** $90,000.\n2. **Find the OCI items.** The unrealized loss on AFS debt securities (-$15,000) and the translation gain (+$8,000): net OCI = -$7,000.\n3. **Add OCI to net income.** $90,000 - $7,000 = $83,000.\n4. **Exclude owner transactions.** The $50,000 of stock issued and the $25,000 of dividends change equity, but they come from owners, not from nonowner sources.\n\nComprehensive income is $83,000. Exam habit: sort each change in equity into owner or nonowner first, and put only the nonowner changes into comprehensive income.",
+      "text": "1. **Starting point.** Comprehensive income covers every change in equity from nonowner sources, and net income, $90,000, is the largest part of it.\n2. **Other comprehensive income.** Two items change equity without passing through net income: the $15,000 unrealized loss on AFS debt securities and the $8,000 translation gain. Together they are a net loss of $15,000 - $8,000 = $7,000.\n3. **Comprehensive income.** $90,000 - $7,000 = **$83,000**.\n4. **Stock issued.** The $50,000 stays out, because it is an investment by owners.\n5. **Dividends.** The $25,000 stays out too, because it is a distribution to owners. It reduces retained earnings directly and is not a cost of earning income.\n\nThe most common slip is to subtract the dividends, which gives $58,000. Another is to stop at net income and report $90,000, as if unrealized items did not count until they are realized. They do count, in OCI rather than net income.",
       "followups": [
         "What if Grizzly had also bought treasury stock?",
         "What is Grizzly's total change in equity for Year 2?",
         "Does it matter whether the dividends were paid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-01012.mcq-explain-choices": 2,
+    "MCQ-FAR-01012.mcq-explain-choices": 3,
     "MCQ-FAR-01012.mcq-concept": 1,
-    "MCQ-FAR-01012.mcq-steps": 1
+    "MCQ-FAR-01012.mcq-steps": 2
   }
 }

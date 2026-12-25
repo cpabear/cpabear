@@ -3,33 +3,33 @@
   "hash": "bf75c05a1c43",
   "answers": [
     {
-      "id": "MCQ-ISC-00634.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00634.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to list it as a CUEC, which the service auditor will not test. Bear Co.'s system assumes each employer reviews its register, and Bear Co. cannot catch a wrong pay rate.\n\n**List it as a CUEC, which the service auditor will not test.** This is the answer. The control operates at the employers, outside the examination, so it is disclosed, not tested.\n\n**List it as a CUEC, which the service auditor will test at a sample of employers.** The label is right, but the examination covers only Bear Co.'s system. Each employer's auditor considers the employer's review.\n\n**List it as a CSOC, since the employers perform it outside Bear Co.** A CSOC is a control assumed at a subservice organization, a vendor. The employers are customers, so this is a CUEC.\n\n**Leave it out, since the employers rather than Bear Co. perform it.** The objectives depend on the review, so employers and their auditors must be told.",
+      "text": "The answer is to list it as a CUEC, which the service auditor will not test. Bear Co. designed its system on the assumption that each employer reviews and approves its payroll register, and Bear Co.'s own controls cannot catch a wrong pay rate an employer enters. That makes the review a complementary user entity control.\n\n**List it as a CUEC, which the service auditor will not test.** This is the answer. A CUEC is a control that management, in designing the system, assumed user entities would perform, and that is needed together with the service organization's controls to achieve the control objectives. Bear Co.'s management identifies it and lists it in the description so employers and their auditors know what is expected of them. The service auditor does not test it, because it operates at the employers, outside the scope of the examination.\n\n**List it as a CUEC, which the service auditor will test at a sample of employers.** The label is right, but the testing is not. The examination covers Bear Co.'s system and controls. Whether a particular employer reviews its register is that employer's matter, and the employer's own auditor, if it relies on Bear Co.'s report, considers whether the employer does it.\n\n**List it as a CSOC, since the employers perform it outside Bear Co.** Being outside Bear Co. is not enough. Complementary subservice organization controls are controls assumed at a subservice organization, a vendor whose services are part of Bear Co.'s system. The employers are Bear Co.'s customers, the user entities, so their controls are CUECs.\n\n**Leave it out, since the employers rather than Bear Co. perform it.** This would hide a control the control objectives depend on. The reason for listing CUECs is that employers and their auditors learn what they must do for Bear Co.'s controls to work.\n\nThe fact that Bear Co. cannot detect a wrong pay rate is what makes the review necessary: without it, Bear Co.'s controls alone do not achieve accurate payroll.",
       "followups": [
         "What other controls are typical CUECs for a payroll processor?",
         "What if Bear Co. could detect wrong pay rates itself?",
         "Would the treatment differ in a SOC 2® description?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00634.mcq-concept.v2",
+      "id": "MCQ-ISC-00634.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Controls at a service organization rarely achieve the objectives alone. **Complementary user entity controls** (CUECs) are controls that management assumed, in designing the system, that user entities would perform, and that are needed together with its own.\n\nManagement identifies and discloses them. The service auditor does not test them. Each user entity must perform them, and its auditor considers whether it does.\n\nBear Co. releases the deposit file only after employer approval, so that review is a CUEC. See [Complementary User Entity Controls (CUECs)](/isc/soc-engagements/planning-and-performing-soc-engagements#complementary-user-entity-controls-cuecs).",
+      "text": "This question tests what a complementary user entity control is and how the description treats one.\n\nThe idea: a service organization's controls rarely achieve the objectives alone. Some steps only the customer can take, such as checking that the pay rates it entered are right. When management designs the system assuming customers will take those steps, it has to tell them so.\n\nThe rule: complementary user entity controls (CUECs) are controls that management, in designing the system, assumed user entities would implement, and that are necessary, along with the service organization's controls, to achieve the objectives. The chapter lists five features:\n\n| Feature | What it means |\n|---|---|\n| Identified by management | Management decides which user entity controls its system depends on |\n| Disclosed in the description | Listed so user entities and user auditors can see them |\n| Not tested by the service auditor | They operate at user entities, outside the examination |\n| The user entity's responsibility | Each user entity must actually perform them |\n| Relevant to the user auditor | A user auditor relying on the report considers whether its client performs them |\n\nApplied to Bear Co.: the system releases the direct deposit file only after the employer approves its register in the portal, and Bear Co.'s controls cannot detect a wrong pay rate the employer enters. The employer's review is a control the system was designed around and the control objectives depend on. So Bear Co. lists it in its SOC 1® Type 2 description as a CUEC, and the service auditor does not test it. See [Complementary User Entity Controls (CUECs)](/isc/soc-engagements/planning-and-performing-soc-engagements#complementary-user-entity-controls-cuecs).",
       "followups": [
         "Who decides which user entity controls are CUECs?",
         "How are CSOCs different from CUECs?",
         "What happens if an employer skips the register review?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00634.mcq-explain-choices": 2,
-    "MCQ-ISC-00634.mcq-concept": 2,
+    "MCQ-ISC-00634.mcq-explain-choices": 3,
+    "MCQ-ISC-00634.mcq-concept": 3,
     "MCQ-ISC-00634.mcq-remember": 1
   }
 }

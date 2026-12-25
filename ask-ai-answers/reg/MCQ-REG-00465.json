@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00465.mcq-steps.v1",
+      "id": "MCQ-REG-00465.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Measure the elevator's medical portion.** Cost less the increase in the home's value: $30,000 - $10,000 = $20,000.\n2. **Add the upkeep.** Operating and maintenance costs count in full: $400.\n3. **Add the other medical expenses.** $3,000.\n4. **Total.** $20,000 + $400 + $3,000 = $23,400.\n5. **Compute the floor.** $100,000 × 7.5% = $7,500.\n6. **Subtract.** $23,400 - $7,500 = $15,900.\n\nThe answer is $15,900. On the exam, an appraisal figure in a medical question is a signal: subtract the increase in value from the cost, then treat the result like any other medical bill.",
+      "text": "1. **Elevator.** An improvement made for medical care counts only to the extent it costs more than it adds to the home's value. Hugo still owns the added value, so that part is not a medical cost: $30,000 - $10,000 = $20,000.\n2. **Upkeep.** The $400 to operate and maintain the elevator counts in full, because running the equipment is part of the medical care.\n3. **Total medical expenses.** Add his other unreimbursed expenses: $20,000 + $400 + $3,000 = $23,400.\n4. **Floor.** Only the amount above 7.5% of AGI is deductible: $100,000 × 7.5% = $7,500.\n5. **Deduction.** $23,400 - $7,500 = **$15,900**.\n\nOne common slip is to leave out the upkeep, which gives $15,500. Another is to use 10% of AGI, the floor for personal casualty losses, which gives $13,400. Treating the elevator as an ordinary home improvement leaves only $3,400, which is under the floor, so the deduction would be $0.",
       "followups": [
-        "What if Hugo paid $1,000 for upkeep instead?",
+        "What if the elevator had added no value to the home?",
         "What if Hugo had $9,000 of other medical expenses?",
         "Can Hugo deduct the elevator with the standard deduction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00465.mcq-explain-choices": 1,
     "MCQ-REG-00465.mcq-concept": 1,
-    "MCQ-REG-00465.mcq-steps": 1
+    "MCQ-REG-00465.mcq-steps": 2
   }
 }

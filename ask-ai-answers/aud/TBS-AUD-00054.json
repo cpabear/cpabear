@@ -3,45 +3,45 @@
   "hash": "12393c76d31b",
   "answers": [
     {
-      "id": "TBS-AUD-00054.tbs-concept.v1",
+      "id": "TBS-AUD-00054.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Understanding the entity and its environment lets the auditor turn business risks into risks of material misstatement, stated by account and assertion.\n\n- **Economy and industry.** Income elasticity shows how demand moves with income. Price elasticity above 1 means a price rise lowers revenue.\n- **Internal factors.** Bonus targets, unusual sales terms, loan covenants, related parties, and weak governance can all raise risk.\n- **Response.** Each procedure should address the particular assertion at risk.\n\nHere, a weak boat market and management's targets affect the Year 2 statements, even through a Year 3 budget used to value inventory. See [Business Risks and Risks of Material Misstatement](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#business-risks-and-risks-of-material-misstatement).",
+      "text": "An auditor studies a client's market, its owners, and its pressures for one reason: to work out where the financial statements could be wrong. A fact about the business becomes useful once it is turned into an account, an assertion, and a procedure.\n\n- **Income elasticity.** It is the percentage change in quantity demanded divided by the percentage change in buyers' income. When it is above 1, sales swing more than income does.\n- **Price elasticity.** It compares the change in quantity with the change in price. When it is above 1, demand is elastic, and a price increase loses so many units that revenue falls. Below 1, revenue rises. To find the effect on revenue, multiply the new price by the new quantity rather than adding percentages.\n- **Budgets as evidence.** A forecast matters to this year's audit when it feeds an estimate in this year's statements. The auditor then has to judge whether its assumptions are plausible.\n- **Naming the assertion.** The same account can go wrong in several ways. Ask whether the item exists, whether the sale happened, whether it is in the right period, whether the amount can be recovered, or whether it is classified and disclosed properly.\n- **Matching the response.** A procedure answers a risk only if it tests the same assertion. Counting goods says nothing about what they will sell for.\n- **Pressure and governance.** Bonus targets and loan covenants give a reason to misstate. Weak oversight makes it easier.\n\nFor Rookwood, take each matter and ask what would be wrong in the statements if the worst reading of it were true. See [Business Risks and Risks of Material Misstatement](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#business-risks-and-risks-of-material-misstatement).",
       "followups": [
-        "What is price elasticity of demand?",
-        "How does a business risk become a misstatement risk?",
-        "Why does weak governance affect audit risk?"
+        "What does cross-price elasticity measure?",
+        "Which economic indicators lead the economy?",
+        "What are inferior goods?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00054.tbs-steps.v1",
+      "id": "TBS-AUD-00054.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Income effect (first table, B2).** Multiply income elasticity by the forecast income change: 2.5 × -4% = -10.0%. Enter -10.0.\n2. **Price effect (B3).** A 5% price rise times price elasticity 1.6 cuts units by 8%. New sales are 1.05 × 0.92 = 0.966 of the old, so enter -3.4.\n3. **Budget (second table, B2).** Demand is elastic, so the assumption is not reasonable. Challenge the budgeted prices, because management uses them to value year-end inventory.\n4. **Industry data (third table, B2, C2).** Sales are falling while stock rises, so inventory valuation is at risk. Compare carrying amounts with selling prices after year end, less costs to sell.\n5. **Dealer program (B3, C3).** Dealers pay only after retail sale and may return boats, so the occurrence of net sales is at risk. Read and confirm the terms, including side agreements.\n6. **Dealer credit (B4, C4).** Tighter credit and past-due dealers threaten receivable valuation. Evaluate the allowance using later cash receipts and current credit information.\n7. **Term loan (B5, C5).** The current ratio is near the 1.5 minimum, so debt classification is at risk. Recompute it at December 31, and read the agreement and any waiver.\n8. **Land purchase (B6, C6).** The CEO owns the seller and governance is weak, so related party disclosure is at risk. Identify the CEO's interests and evaluate the accounting and disclosure.",
+      "text": "1. **Income effect (the first table, B2).** The industry exhibit forecasts a 4% fall in real disposable income, and income elasticity is 2.5. Multiply them: 2.5 × -4% = **-10.0**.\n2. **Price effect (B3).** Price elasticity is 1.6, so a 5% increase cuts units by 1.6 × 5% = 8%. New net sales are 1.05 × 0.92 = 0.966 of the old, a change of **-3.4**. Subtracting 8% from 5% gives -3.0, which misses that the higher price applies to fewer boats.\n3. **Pricing assumption (the second table, B2).** The budget expects 5% more from flat units, but demand is elastic. Choose **Not reasonable: demand is elastic; challenge the budgeted prices used to value inventory**. The budget covers Year 3, but management uses its prices to value the boats on hand at December 31, Year 2.\n4. **Industry sales and dealer inventory (the third table, B2 and C2).** Industry units fell 12% (260,000 to 228,800), dealers hold 9 months of supply instead of 5, and Rookwood's finished boats rose 40% ($10,600,000 to $14,840,000). Boats may have to sell below cost: **Inventory: valuation**. **Compare carrying amounts with selling prices after year end, less costs to sell**. A count tests existence, which nothing here questions.\n5. **Dealer program (B3 and C3).** The board minutes let dealers pay only after a retail sale and return any unsold boat, so a shipment may not be a sale at all: **Net sales: occurrence**. **Read the dealer agreements and confirm their terms, including any side agreements, directly with dealers**. A cutoff test only puts a real sale in the right period. The bonus needs $84,000,000 of net sales, and ten months produced $62,400,000, so the pressure is real.\n6. **Interest rates, floor-plan credit, and past-due dealers (B4 and C4).** Dealers are short of cash, and two that owe 18% of receivables are over 90 days late: **Accounts receivable: valuation**. **Evaluate the allowance using cash received after year end and current credit information on the dealers**.\n7. **Term loan (B5 and C5).** The current ratio fell from 1.82 to 1.53, and the agreement requires 1.5 at December 31. A breach lets the lender demand payment, which could make the $18,000,000 current: **Long-term debt: classification**. **Recompute the current ratio at December 31, and read the loan agreement and any waiver from the lender**.\n8. **Land purchase (B6 and C6).** The CEO owns the seller and chairs the board, and one of the two audit committee members is the CEO's brother-in-law: **Related party transactions: disclosure**. **Identify the CEO's interests in other entities, and evaluate whether the transaction is properly accounted for and disclosed**. Inspecting the deed would test existence, which is not in doubt.",
       "followups": [
-        "How do occurrence and cutoff differ?",
-        "When must debt be classified as current?",
-        "Why don't test counts address inventory valuation?"
+        "What would inelastic demand do to the budgeted sales?",
+        "Could these conditions also raise going concern doubts?",
+        "How would a recession affect Rookwood's receivables?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00054.tbs-exhibits.v1",
+      "id": "TBS-AUD-00054.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Industry and Economic Data.** Use the income forecast and both elasticities for the first table. Industry sales, dealer months of supply, interest rates, and lender credit limits feed the third table. The unemployment rate changes little and answers nothing.\n\n**Board Minutes (Excerpts).** Note the bonus target, the terms of the dealer program, who owns the land seller, who sits on the audit committee, and the loan covenant. For each, decide which account and assertion is affected. The boat show sponsorship and logo can be skipped.\n\n**Preliminary Financial Information.** Compare the two years for inventory, the current ratio, and sales. Note the past-due dealers. The budget's flat units, price increase, and use in valuing inventory feed the second table.",
+      "text": "**Industry and Economic Data.** This gives the inputs for the calculations and the background for two of the matters.\n\n- **Income forecast and the two elasticities.** Match each elasticity with the right change, one for income and one for price. Watch the sign of the result.\n- **Industry sales and months of supply.** Compare the two years. Ask which of Rookwood's balances depends on that market.\n- **Interest rates and floor-plan credit.** Ask who borrows under these loans, and what tighter credit means for them.\n- **Unemployment rate.** It hardly moved and changes no answer.\n\n**Board Minutes (Excerpts).** Each item points to an account, a pressure, or nothing.\n\n- **Item 1.** Compare the sales target with sales to date.\n- **Item 2.** Read the payment and return terms together, and hold them up against the rules for recognizing revenue.\n- **Item 3.** Look at who is on each side of the land purchase, and who oversees it.\n- **Item 4.** Note the required ratio, the date it is tested, and the lender's right if it is missed.\n- **Item 5.** The sponsorship and the logo change no answer.\n\n**Preliminary Financial Information.** This shows how the pressures look in Rookwood's own numbers.\n\n- **The table.** Compare the change in finished boats with the change in net sales. Compare the current ratio with the loan agreement.\n- **Past-due dealers.** Use their share of receivables together with the credit conditions in the industry exhibit.\n- **The budget.** Take its price and volume assumptions into the second table, and test them against your own results.\n- **Net realizable value.** This line says where management gets its selling prices. It links the budget to the Year 2 statements.",
       "followups": [
-        "What assertions apply to inventory?",
-        "How do sales returns rights affect revenue recognition?",
-        "What procedures help identify related parties?"
+        "What is the difference between a business risk and a misstatement risk?",
+        "Which internal factors should the auditor understand?",
+        "How does falling demand affect long-lived assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00054.tbs-concept": 1,
-    "TBS-AUD-00054.tbs-steps": 1,
-    "TBS-AUD-00054.tbs-exhibits": 1
+    "TBS-AUD-00054.tbs-concept": 2,
+    "TBS-AUD-00054.tbs-steps": 2,
+    "TBS-AUD-00054.tbs-exhibits": 2
   }
 }

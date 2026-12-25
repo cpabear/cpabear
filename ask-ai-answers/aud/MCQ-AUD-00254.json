@@ -3,33 +3,33 @@
   "hash": "f6e9fe277c3f",
   "answers": [
     {
-      "id": "MCQ-AUD-00254.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00254.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that valuation is a relevant assertion, so patents are a significant account. An assertion with an identified risk is relevant, and one relevant assertion makes the account significant.\n\n**Valuation is a relevant assertion, so patents are a significant account.** This is the answer. The rival technology makes a material valuation misstatement reasonably possible.\n\n**Patents are not a significant account, since only one assertion is relevant.** An account does not need several relevant assertions. A single one is enough to make it significant.\n\n**Existence and rights are relevant too, since the patents are material.** Materiality does not make an assertion relevant. A remote possibility is not an identified risk.\n\n**Valuation is relevant only if the risk is also assessed as significant.** A relevant assertion needs only an identified risk. Significant risk is a narrower question.",
+      "text": "The answer is that valuation is a relevant assertion, so patents are a significant account. A risk of material misstatement is identified when a misstatement is reasonably possible and, if it occurs, reasonably possible to be material. An assertion with an identified risk is relevant, and one relevant assertion makes the account significant.\n\n**Valuation is a relevant assertion, so patents are a significant account.** This is the answer. The rival technology creates a reasonable possibility of a misstatement in the patents' valuation that could be material, so valuation has an identified risk and is a relevant assertion. An account with at least one relevant assertion is significant.\n\n**Patents are not a significant account, since only one assertion is relevant.** One relevant assertion is enough. An account does not need several relevant assertions to be significant.\n\n**Existence and rights are relevant too, since the patents are material.** An assertion is relevant only if it has an identified risk of material misstatement. The auditor sees only a remote possibility of misstatement in existence and rights, which does not meet the reasonable-possibility test, even for a material account.\n\n**Valuation is relevant only if the risk is also assessed as significant.** A relevant assertion needs only an identified risk. Whether that risk is significant, with inherent risk close to the upper end of the spectrum, is a separate and narrower question.\n\n\"Significant account\" and \"significant risk\" sound alike but answer different questions: whether an account has any identified risk, and whether a risk sits near the top of the spectrum.",
       "followups": [
         "Could the valuation risk also be a significant risk?",
         "Why doesn't a remote possibility count as an identified risk?",
         "What does the stand-back do with material accounts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00254.mcq-concept.v2",
+      "id": "MCQ-AUD-00254.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The chain runs like this:\n\n1. **Identified risk:** it is reasonably possible that a misstatement occurs and, if it does, reasonably possible that it is material.\n2. **Relevant assertion:** an assertion with an identified risk.\n3. **Significant account:** one with at least one relevant assertion.\n\nBeing material does not make an assertion relevant. A significant risk, with inherent risk close to the upper end of the spectrum, is a separate, narrower label.\n\nSo Polar's valuation risk alone makes patents significant, though existence and rights are not relevant.\n\nSee [Financial Statement Level and Assertion Level](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#financial-statement-level-and-assertion-level).",
+      "text": "This question tests the chain that links identified risks to significant accounts.\n\n1. **Identified risk.** A risk of material misstatement is identified when there is a reasonable possibility that a misstatement will occur and, if it does, a reasonable possibility that it will be material.\n2. **Relevant assertion.** An assertion with an identified risk of material misstatement is a relevant assertion.\n3. **Significant account.** An account, class of transactions, or disclosure with at least one relevant assertion is significant.\n\nThe chain works assertion by assertion, and one relevant assertion is enough to make the account significant. Being material does not make an assertion relevant: it needs an identified risk of its own.\n\nA separate, narrower label is the significant risk: an identified risk whose assessed inherent risk is close to the upper end of the spectrum. A relevant assertion does not have to carry a significant risk.\n\n| Polar's patents | Possibility of a material misstatement | Relevant assertion? |\n|---|---|---|\n| Valuation (rival technology) | Reasonable | Yes |\n| Existence | Remote | No |\n| Rights | Remote | No |\n\nValuation is relevant, so the patents are a significant account even though existence and rights are not relevant assertions. See [Financial Statement Level and Assertion Level](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#financial-statement-level-and-assertion-level).",
       "followups": [
         "What happens to material accounts that aren't significant?",
         "What would make the valuation risk a significant risk?",
         "Which inherent risk factor does a rival technology raise?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00254.mcq-explain-choices": 2,
-    "MCQ-AUD-00254.mcq-concept": 2,
+    "MCQ-AUD-00254.mcq-explain-choices": 3,
+    "MCQ-AUD-00254.mcq-concept": 3,
     "MCQ-AUD-00254.mcq-remember": 1
   }
 }

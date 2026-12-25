@@ -3,33 +3,33 @@
   "hash": "c205da3abf0e",
   "answers": [
     {
-      "id": "MCQ-AUD-00543.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00543.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is record counts and dollar totals from the ERP system. These control totals let the auditor compare the file received with what the system holds, which shows missing or added records.\n\n**The data type and maximum length of each field in the file.** These help load and read the data, but say nothing about missing records.\n\n**The name of the Polar employee who runs the extraction.** Knowing who ran it may bear on authenticity, but it does not show whether every transaction is there.\n\n**A list of the Polar users who can post sales transactions.** This concerns access controls, such as segregation of duties, not this extraction.\n\n**Record counts and dollar totals from the ERP system.** This is the answer. Matching counts and totals show nothing was dropped or added. Check them again after transforming the data.",
+      "text": "The answer is record counts and dollar totals from the ERP system. Those control totals let the auditor compare the number of records and the dollar total in the file it receives with what Polar's system holds, which reveals records dropped or added in the extraction.\n\n**The data type and maximum length of each field in the file.** Data types help the auditor load and interpret the data correctly, and a good request asks for them. But they say nothing about whether records are missing.\n\n**The name of the Polar employee who runs the extraction.** Knowing who ran the extraction may matter for whether the file is authentic. It does not show whether the file includes every transaction.\n\n**A list of the Polar users who can post sales transactions.** Posting access relates to controls over the ERP system, such as segregation of duties. It does not tell the auditor whether this extraction captured the full population.\n\n**Record counts and dollar totals from the ERP system.** This is the answer. If the file holds the same number of records and the same dollar total as the system reports, nothing was dropped or added along the way. The auditor checks the totals again after transforming the data, because cleaning can silently drop records.\n\nOne limit: agreement with the source system shows the file is complete relative to the system. It does not show that the system itself captured every sale.",
       "followups": [
         "What else should a data extraction request include?",
         "Why check control totals again after cleaning the data?",
         "Which ADA step uses the control totals?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00543.mcq-concept.v2",
+      "id": "MCQ-AUD-00543.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An ADA covers the whole population only if the file holds the whole population, so the request should allow proof of that. A good request identifies:\n\n- the source system and tables;\n- the fields needed and their data types;\n- the period;\n- the file format;\n- **control totals** (record counts and dollar totals) to check the extraction is complete.\n\nA data dictionary helps the auditor read the fields. Polar's request lacks only the control totals. Matching them shows the file is complete relative to the system, not that the system captured every sale.\n\nSee [Requesting Data](/aud/audit-evidence-and-procedures/audit-data-analytics#requesting-data).",
+      "text": "This question tests what makes a data extraction request useful. The idea: an ADA can only cover the whole population if the file really holds the whole population, so the request should come with a way to prove it.\n\nThe chapter lists what a good, specific request identifies:\n\n- The source system and tables\n- The fields (attributes) needed and their data types\n- The period covered\n- The file format\n- The **control totals**, record counts and dollar totals, that should accompany the file so the auditor can check that the extraction is complete\n\nA data dictionary describing each field helps the auditor interpret the data.\n\nPolar's request already covers most of that list: the tables and fields, the full year, a delimited text file, and a data dictionary template. What is missing is the one item whose job is completeness. With record counts and dollar totals from the ERP system, the auditor can agree the file to the source. A shortfall in either means records were lost; an excess means records were added or duplicated.\n\nThe other choices serve other purposes: data types help interpret the file, the extractor's name bears on authenticity, and a list of users with posting access is about controls. So the control totals best let the auditor confirm that the file contains every transaction. See [Requesting Data](/aud/audit-evidence-and-procedures/audit-data-analytics#requesting-data).",
       "followups": [
         "What does a data dictionary tell the auditor?",
         "What if the file's totals do not match the system's?",
         "What risks does each stage of ETL carry?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00543.mcq-explain-choices": 2,
-    "MCQ-AUD-00543.mcq-concept": 2,
+    "MCQ-AUD-00543.mcq-explain-choices": 3,
+    "MCQ-AUD-00543.mcq-concept": 3,
     "MCQ-AUD-00543.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "e2fed9d734de",
   "answers": [
     {
-      "id": "MCQ-AUD-00967.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00967.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to add a paragraph stating that it expresses no opinion on the response. The auditor may do this when management's written response is in the same document, as the sample letter does.\n\n**Add a paragraph stating that it expresses no opinion on the response.** This is the answer. It stops readers from assuming the auditor checked management's plans.\n\n**Audit the response and express an opinion on whether the plans will work.** The audit gives no basis for an opinion on future plans.\n\n**Refuse to allow any response to appear with the communication.** A response is common and permitted. The auditor disclaims an opinion on it rather than blocking it.\n\n**Revise the classification of the deficiencies to reflect management's plans.** Planned fixes do not change how severe a deficiency was.",
+      "text": "The answer is to add a paragraph stating that it expresses no opinion on the response. When management's written response appears in the same document as the auditor's communication, the auditor may add a paragraph saying the response was not subjected to the auditing procedures applied in the audit and that it expresses no opinion on it, as the sample letter does.\n\n**Add a paragraph stating that it expresses no opinion on the response.** This is the answer. Readers who find management's plans bound with the auditor's letter might assume the auditor checked them. The paragraph heads that off. It is optional, but it is the tool the standards give the auditor for this situation.\n\n**Audit the response and express an opinion on whether the plans will work.** The auditor does not audit management's response or give an opinion on whether its plans will remediate the deficiencies. The response describes future steps, and the audit of the financial statements gives no basis for an opinion on them.\n\n**Refuse to allow any response to appear with the communication.** A response from management is common and permitted. Management often answers the auditor's letter with its plans to fix the deficiencies, and the auditor deals with that by disclaiming an opinion on the response, not by blocking it.\n\n**Revise the classification of the deficiencies to reflect management's plans.** Plans to remediate do not change how severe a deficiency was. The material weakness is still a material weakness and the significant deficiency still a significant deficiency; the classification the auditor gave them stands.",
       "followups": [
         "What does the sample's no-opinion paragraph actually say?",
         "What makes the vendor file problem a significant deficiency?",
         "Who receives the letter with management's response?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00967.mcq-concept.v2",
+      "id": "MCQ-AUD-00967.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Management often answers the internal control letter with its plans to fix problems, sometimes bound into the same document. The risk is that readers think the auditor checked those plans.\n\nSo the auditor **may** add a paragraph saying the response was not subjected to the audit procedures and that it expresses no opinion on it. The paragraph is optional. The auditor does not audit the response, and the deficiencies keep their classification. See [Communication of Internal Control Deficiencies](/aud/completing-the-audit-and-reporting/sample-audit-letters#communication-of-internal-control-deficiencies).",
+      "text": "This question tests how the auditor handles management's written response to the internal control letter.\n\nWhen the auditor reports a material weakness or significant deficiency, management often answers in writing, describing how it plans to fix the problem. Management may want that answer bound into the same document as the auditor's letter, so the board sees both together. The risk is that a reader assumes the auditor checked management's plans, which it did not.\n\nThe rule in the chapter: when management's written response is included in a document with the auditor's communication, the auditor **may** add a paragraph disclaiming an opinion on it. The sample letter's version reads:\n\n\"The Company's written response to the material weakness and significant deficiency identified in our audit, which is attached, was not subjected to the auditing procedures applied in the audit of the financial statements and, accordingly, we express no opinion on it.\"\n\nThree points go with it:\n\n- The paragraph is optional.\n- The auditor does not audit the response or opine on whether the plans will work.\n- The deficiencies keep the classification the auditor gave them, whatever management plans.\n\nBear's management wants its response bound with Honeycomb & Hollow's letter reporting a material weakness and a significant deficiency. The firm may let it appear and add the no-opinion paragraph. It need not refuse the response, cannot give assurance on it, and does not reclassify the deficiencies. See [Communication of Internal Control Deficiencies](/aud/completing-the-audit-and-reporting/sample-audit-letters#communication-of-internal-control-deficiencies).",
       "followups": [
         "Is the no-opinion paragraph required whenever management responds?",
         "What other parts make up the internal control letter?",
         "When must the letter reach Bear's board?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00967.mcq-explain-choices": 2,
-    "MCQ-AUD-00967.mcq-concept": 2,
+    "MCQ-AUD-00967.mcq-explain-choices": 3,
+    "MCQ-AUD-00967.mcq-concept": 3,
     "MCQ-AUD-00967.mcq-remember": 1
   }
 }

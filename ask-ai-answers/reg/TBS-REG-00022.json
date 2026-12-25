@@ -3,45 +3,45 @@
   "hash": "f13bd916197e",
   "answers": [
     {
-      "id": "TBS-REG-00022.tbs-concept.v2",
+      "id": "TBS-REG-00022.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Tax basis is recovered over a period and method that depend on the type of asset.\n\n- **Buying a business.** Under the residual method, identifiable assets take their fair market values. The rest of the price is goodwill.\n- **Section 197 intangibles.** Goodwill, customer lists, trade names, and covenants made with a business purchase are amortized over 15 years, whatever their contract term or book treatment. Count from the month of acquisition.\n- **Buildings.** Use straight-line: 27.5 years for residential rental property, 39 years for nonresidential. A building is residential if dwelling units give at least 80% of its gross rent. The mid-month convention counts half of the month a building is placed in service or sold. Land is not depreciated.\n\nTallgrass bought a business and a mixed-use building and sold a store, so classify each asset first. See [Section 197 Intangibles](/reg/property-transactions/cost-recovery-depreciation-and-amortization#section-197-intangibles).",
+      "text": "A business recovers the cost of a long-lived asset over a number of years, and the tax law sets that number by the kind of asset. A contract term or the book treatment does not change it. The work is always the same: find the basis, classify the asset, and count the months.\n\n- **Basis in a business purchase.** The price is spread over the assets under the residual method. Each identifiable asset takes its fair market value, and whatever is left of the price is goodwill and going-concern value. The buyer starts fresh with what it paid.\n- **Section 197 intangibles.** Goodwill, customer lists, trade names, and covenants not to compete made in connection with buying a business are amortized straight-line over 15 years, or 180 months, beginning with the month of acquisition. Using one period for all of them avoids arguments about how long each will last.\n- **Class of a building.** A building is residential rental property, recovered over 27.5 years, if at least 80% of its gross rental income comes from dwelling units. Otherwise it is nonresidential, recovered over 39 years. The test looks at rent, not floor space, and the whole building goes into one class.\n- **Mid-month convention.** Real property counts as placed in service, or sold, in the middle of the month, so that month counts as half. An intangible gets the whole month it was acquired.\n- **Land.** It does not wear out, so its cost is taken out before anything is depreciated.\n\nFor Tallgrass, the closing date starts the count for everything bought from Hollis Creek, the rents decide the class of the Fenwick Street building, and the sale date ends the count for Ridge Road. See [Section 197 Intangibles](/reg/property-transactions/cost-recovery-depreciation-and-amortization#section-197-intangibles).",
       "followups": [
-        "Why is goodwill amortized for tax but not for books?",
+        "Which intangibles are not Section 197 intangibles?",
         "What if a Section 197 intangible becomes worthless early?",
-        "How does the mid-month convention differ from the half-year convention?"
+        "Why are buildings not eligible for bonus depreciation?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00022.tbs-steps.v1",
+      "id": "TBS-REG-00022.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Goodwill basis (B2).** The agreement's price is $3,000,000, and the appraised assets total $2,550,000. The excess is goodwill: $3,000,000 - $2,550,000 = $450,000.\n2. **Intangibles (B3 to B6).** Each is a Section 197 intangible, amortized over 180 months. April through December gives 9 months. The customer list is $270,000 ÷ 180 × 9 = $13,500. The covenant is $120,000 ÷ 180 × 9 = $6,000, despite its 4-year term. The trade name is $90,000 ÷ 180 × 9 = $4,500. Goodwill is $450,000 ÷ 180 × 9 = $22,500.\n3. **Acquired building (B7).** It is 39-year property. An April start gives 8.5 months under the mid-month convention: $1,170,000 ÷ 39 × 8.5 ÷ 12 = $21,250.\n4. **Fenwick Street building (B8).** The Controller's Memo shows apartment rent of $68,000 out of $80,000, or 85%. That passes the 80% test, so the whole building uses 27.5 years. Remove the land: $1,650,000 - $275,000 = $1,375,000. A July start gives 5.5 months: $1,375,000 ÷ 27.5 × 5.5 ÷ 12 = $22,917.\n5. **Ridge Road store (B9).** A September sale counts as mid-September, so 2026 gets 8.5 months. Use the building cost only: $702,000 ÷ 39 × 8.5 ÷ 12 = $12,750.",
+      "text": "1. **Goodwill (B2).** The purchase agreement gives the cash price, $3,000,000, and Tallgrass assumes no liabilities. The appraisal puts the identifiable assets at $2,550,000. The rest of the price is goodwill: $3,000,000 - $2,550,000 = **$450,000**. The seller's $1,045,000 of adjusted basis measures the seller's gain, not the buyer's cost.\n2. **Months for the intangibles (B3 to B6).** All four came with the business, so all four are Section 197 intangibles: 180 months, starting with the month of the April 14 closing. April through December is 9 months.\n3. **Customer list (B3).** $270,000 ÷ 180 × 9 = **$13,500**.\n4. **Covenant (B4).** $120,000 ÷ 180 × 9 = **$6,000**. The tempting mistake is to use its four-year term: $120,000 ÷ 48 × 9 = $22,500. A covenant made in connection with buying a business takes 15 years whatever its length.\n5. **Trade name (B5).** $90,000 ÷ 180 × 9 = **$4,500**.\n6. **Goodwill amortization (B6).** $450,000 ÷ 180 × 9 = **$22,500**. The controller's note about impairment testing is the book rule, and it does not carry over to the return.\n7. **Warehouse and showroom (B7).** Tallgrass uses the building as its own store and warehouse, so it is 39-year property. Its basis is the $1,170,000 in the appraisal, where the land has a line of its own. A full year is $1,170,000 ÷ 39 = $30,000. Under the mid-month convention, April counts as half and May through December as 8 months, for 8.5: $30,000 × 8.5 ÷ 12 = **$21,250**.\n8. **Fenwick Street (B8).** The controller's memo gives $68,000 of apartment rent and $12,000 from the café. The apartments bring in $68,000 ÷ $80,000 = 85% of the rent, at least 80%, so the whole building, café included, is 27.5-year property. Take out the land: $1,650,000 - $275,000 = $1,375,000. A full year is $1,375,000 ÷ 27.5 = $50,000, and a July start gives half of July plus 5 months: $50,000 × 5.5 ÷ 12 = **$22,917**.\n9. **Ridge Road (B9).** Use the building's $702,000 and leave out the land: $702,000 ÷ 39 = $18,000 a year. The convention also applies when a building is sold, so 2026 gets January through August plus half of September, 8.5 months: $18,000 × 8.5 ÷ 12 = **$12,750**. The $1,040,000 sale price affects the gain, not the depreciation.",
       "followups": [
-        "Why do the seller's bases not affect Tallgrass?",
-        "What if apartment rent were under 80%?",
-        "Does the Ridge Road sale price change its depreciation?"
+        "What if the café had paid $20,000 of rent?",
+        "How would a mid-month start in December work?",
+        "How does an owner-occupied apartment affect the 80% test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00022.tbs-exhibits.v1",
+      "id": "TBS-REG-00022.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Asset Purchase Agreement (Excerpt).** Take the closing date, which starts depreciation and amortization, and the cash price for the residual method. The covenant's term is in clause 4; decide whether it sets the amortization period.\n\n**Appraisal Summary.** Use the fair market values to find the goodwill and as the bases of the intangibles and building. Decide whether the seller's adjusted basis column matters to Tallgrass.\n\n**Controller's Memo on Real Property.** For Fenwick Street, use the purchase date, price, land allocation, and both rent figures to classify and depreciate the building. For Ridge Road, use the service date, building cost, and sale date. Decide what the land figure and sale price affect. Item 3 is book treatment only; check whether tax follows it.",
+      "text": "**Asset Purchase Agreement (Excerpt).** This sets the total cost and the starting date for everything bought from Hollis Creek.\n\n- **Clause 2.** The closing date, which is also when Tallgrass began using the assets. Count months from it, one way for intangibles and another for the building.\n- **Clause 3.** The cash price is the amount to allocate. No liabilities are assumed, so nothing is added to it.\n- **Clause 4.** The covenant's term. Decide whether the contract or the tax law sets its amortization period.\n- **Clause 5.** It tells you to allocate the price by the appraised fair market values. Filing Form 8594 changes no answer.\n\n**Appraisal Summary.** This gives the basis of each asset Tallgrass bought.\n\n- **Fair market value column.** Compare its total with the price, then use the lines for the customer list, covenant, trade name, and building. Land has its own line, so the building's figure needs no adjustment. The receivables and inventory matter only for the total.\n- **Seller's adjusted basis column.** Ask whose tax return this column is for.\n- **The note below the table.** It tells you that goodwill is still to be found, not that there is none.\n\n**Controller's Memo on Real Property.** This covers the last two rows, with one note about the books.\n\n- **Fenwick Street building.** The two rent figures decide the building's class. The price and the land allocation give its basis, and the July date gives its months. The number of apartments and stories changes no answer.\n- **Ridge Road store.** Use the building's cost and the sale date. The May 2017 date shows that the store was still within its recovery period. Consider which of the other amounts, the land and the sale price, belong in a depreciation computation.\n- **Book treatment.** This is the financial statement rule for goodwill. Check it against the tax rule before you use it for the goodwill row.",
       "followups": [
-        "What is the residual method of allocating a purchase price?",
-        "Which intangibles fall under Section 197?",
-        "How do I classify a building for depreciation?"
+        "How does the mid-month convention count the first month?",
+        "What counts as a dwelling unit in the 80% test?",
+        "When does the mid-quarter convention apply?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00022.tbs-concept": 2,
-    "TBS-REG-00022.tbs-steps": 1,
-    "TBS-REG-00022.tbs-exhibits": 1
+    "TBS-REG-00022.tbs-concept": 3,
+    "TBS-REG-00022.tbs-steps": 2,
+    "TBS-REG-00022.tbs-exhibits": 2
   }
 }

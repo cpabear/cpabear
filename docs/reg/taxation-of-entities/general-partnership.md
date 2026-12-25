@@ -534,7 +534,11 @@ A general partner's self-employment income comes from the partnership's trade or
 
 Losses count, too. A general partner's share of an ordinary business loss reduces self-employment income, so it offsets a guaranteed payment for services or the partner's profit from another business, such as a sole proprietorship. The net amount is then multiplied by 92.35%, as for a sole proprietor, to find net earnings from self-employment.
 
-> **Example:** Jordan, a general partner in Kodiak Partners, receives a \$70,000 guaranteed payment for services, and his share of Kodiak's ordinary business loss after deducting that payment is \$8,000. His K-1 also shows a \$5,000 share of net rental real estate income and a \$1,000 share of interest. His self-employment income is \$70,000 - \$8,000 = **\$62,000**, and his net earnings from self-employment are \$62,000 × 92.35% = \$57,257. The rent and interest are taxed to him but bear no self-employment tax.
+> **Example:** Jordan, a general partner in Kodiak Partners, receives a \$70,000 guaranteed payment for services. His share of Kodiak's ordinary business loss after deducting that payment is \$8,000. His K-1 also shows a \$5,000 share of net rental real estate income and a \$1,000 share of interest.
+>
+> - **Self-employment income:** \$70,000 - \$8,000 = **\$62,000**
+> - **Net earnings from self-employment:** \$62,000 × 92.35% = **\$57,257**
+> - **Rent and interest:** taxed to him, but they bear no self-employment tax
 
 <MultipleChoice id="MCQ-REG-00708">
 

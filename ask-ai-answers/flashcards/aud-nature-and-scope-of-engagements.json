@@ -6,46 +6,47 @@
       "hash": "804319f58bc5",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.purpose-of-an-audit.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A company writes its own report card. Its managers prepare the financial statements, and the same managers look better, and may be paid more, when the numbers are good. Outsiders have reason to wonder whether they can believe them.\n\nAn audit brings in someone independent to check the work and say in writing whether it holds up. The company's results are the same afterward. What changes is how much trust a reader can put in them, which is why the purpose is described as raising confidence rather than finding fraud or praising the business.",
+          "id": "aud-nature-and-scope-of-engagements.purpose-of-an-audit.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Managers prepare their company's financial statements, and the same managers are judged, and often paid, by the results. People outside the company cannot check the records themselves. An audit puts someone independent between the two, so that readers can trust the statements more than they could trust management's word alone.\n\nEach part of the purpose says something:\n\n- **Enhance confidence.** The audit adds credibility. It does not change the company's results, and it does not make weak results better.\n- **Intended users.** These are mainly people outside the company, such as lenders and investors, who rely on the statements to make decisions.\n- **An opinion.** The auditor's product is a professional conclusion, not a certificate that each number is exact.\n- **In all material respects.** Small errors may remain. The opinion covers misstatements large enough, or important enough, to matter to users.\n- **The framework.** Fairness is measured against a set of rules, such as U.S. GAAP, not against the auditor's own taste.\n\nThe audit also rests on a premise: management is responsible for the statements, for the internal control needed to prepare them, and for giving the auditor access to what is relevant.\n\nWrong choices may describe something the audit touches but does not exist for: finding all fraud, preparing the statements, guaranteeing accuracy, or judging whether the company is a good investment. An audit considers the risk of material fraud, but detecting fraud is not its stated purpose.",
           "followups": [
-            "Who is responsible for preparing the financial statements?",
-            "Does a clean opinion mean the company is a good investment?",
-            "What does \"in all material respects\" mean?"
+            "What level of assurance does the opinion give?",
+            "What must management accept before an audit begins?",
+            "Why can't an auditor guarantee that the statements are right?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.purpose-of-an-audit.card-example.v1",
+          "id": "aud-nature-and-scope-of-engagements.purpose-of-an-audit.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co., a private manufacturer, asks First Forest Bank for a $2 million loan and hands over statements showing net income of $400,000. The loan officer has never seen Bear's records and has only management's word for that figure.\n\nThe bank asks for audited statements. A CPA firm tests Bear's sales, inventory, and debts, then gives an opinion that the statements are presented fairly, in all material respects, in accordance with U.S. GAAP. The officer can now build the loan decision on the $400,000. The opinion does not say that Bear will repay or that lending to it is wise.",
+          "text": "Bear Co., a private manufacturer, asks First Forest Bank for a $2,000,000 loan and hands over statements that show net income of $400,000. The loan officer has only management's word for that figure.\n\n1. The bank asks for audited statements. Bear hires Honeycomb & Hollow LLP, which has no tie to Bear.\n2. The firm tests Bear's sales, inventory, and debts. It finds one material error, which Bear corrects, so net income becomes $370,000.\n3. The firm gives an opinion that the statements are presented fairly, in all material respects, in accordance with U.S. GAAP.\n4. The officer can now build the loan decision on the $370,000.\n\nThe opinion does not say that Bear will repay, or that the loan is wise. Those decisions remain with the bank.\n\nNow change one fact: the audited statements show a loss of $300,000, and they are fairly presented. The opinion is just as clean. It gives the bank confidence that the loss is real, and the bank may well refuse the loan on the strength of it.",
           "followups": [
             "Which standards apply to Bear Co.'s audit?",
-            "Could the bank accept a review instead?",
-            "What if the auditor found a material misstatement?"
+            "Would a review have given the bank enough comfort?",
+            "What happens if Bear refuses to correct a material error?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.purpose-of-an-audit.card-matters.v1",
+          "id": "aud-nature-and-scope-of-engagements.purpose-of-an-audit.card-matters.v2",
           "preset": "card-matters",
-          "text": "Lenders and investors who cannot trust a set of numbers protect themselves: they charge a higher rate, demand collateral, or stay away. An honest company then pays for the doubts that dishonest ones created. A credible opinion lets it borrow on the strength of its real results.\n\nMistaking the purpose does harm too. An investor who reads a clean opinion as \"this is a sound business\" may buy shares in a company whose statements fairly show that it is losing money. The opinion speaks to how the results are presented, never to whether they are good.",
+          "text": "A reader who cannot trust a set of numbers protects against being wrong. Lenders charge a higher rate, ask for collateral, or refuse. Honest companies then pay for doubts that dishonest ones created. An independent opinion lets a company with good results be believed.\n\nMisreading the purpose can be costly. Suppose an investor sees a clean opinion on Polar Inc.'s statements and takes it as a sign that Polar is a sound business. The statements themselves show falling sales, a large loss, and debt of $30,000,000 due next year. All of that is fairly presented, so the opinion is right. The investor, who read the opinion instead of the statements, buys the shares and loses most of the money.\n\nThe opposite misunderstanding hurts too. A small-business owner who believes that an audit exists to catch theft may drop other protections, such as separating duties, and feel covered. The audit is planned to find **material** misstatements, and an employee who steals small amounts may never appear in it.\n\nKnowing what the opinion speaks to, which is how the results are presented, tells each reader what is still left for them to judge.",
           "followups": [
-            "Does an audit look for fraud as well as error?",
-            "What is the auditor's opinion based on?",
-            "What must management accept before an audit begins?"
+            "Does an audit consider fraud as well as error?",
+            "What evidence supports the auditor's opinion?",
+            "How is an audit different from an examination?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.purpose-of-an-audit.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.purpose-of-an-audit.card-example": 1,
-        "aud-nature-and-scope-of-engagements.purpose-of-an-audit.card-matters": 1
+        "aud-nature-and-scope-of-engagements.purpose-of-an-audit.card-example": 2,
+        "aud-nature-and-scope-of-engagements.purpose-of-an-audit.card-matters": 2,
+        "aud-nature-and-scope-of-engagements.purpose-of-an-audit.card-detail": 2
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "be435a4a5bde",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.standards-by-engagement.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Different jobs come with different rule books. To find the right one, ask two questions: who is the client, and what does it want done?\n\nIf the client is a public company and wants an audit, the rule book is the PCAOB's. If it is private, the AICPA wrote the rules, and one of two groups inside it did the writing. The Auditing Standards Board covers audits and attestation work. The Accounting and Review Services Committee covers the lighter services on a private entity's financial statements: preparing, compiling, and reviewing them.",
-          "followups": [
-            "Where do Government Auditing Standards fit in?",
-            "Which standards cover a private company's quarterly review?",
-            "What do AU-C, AT-C, and AR-C stand for?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-nature-and-scope-of-engagements.standards-by-engagement.card-example.v1",
-          "preset": "card-example",
-          "text": "Honeycomb & Hollow LLP takes on four jobs in one spring:\n\n- the annual audit of Polar Inc., whose shares trade publicly: PCAOB standards\n- the annual audit of Bear Co., a family business: the AICPA's SASs\n- a compilation for Cub Co., a small private bakery: the SSARSs\n- an examination of whether Kodiak Co., also private, complied with a licensing contract: the SSAEs\n\nOne firm, four sets of standards. If Cub Co. later asks for an audit, the engagement moves from the SSARSs to the SASs, although the client is the same.",
-          "followups": [
-            "What if Cub Co. wanted a review instead?",
-            "What standards would a city's audit follow?",
-            "Which of these four jobs give assurance?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-nature-and-scope-of-engagements.standards-by-engagement.card-matters.v1",
-          "preset": "card-matters",
-          "text": "The report names the standards the CPA followed, and a reader relies on that sentence. A firm that audits a public company under the AICPA's standards alone has skipped work the PCAOB requires, and its report does not satisfy the SEC. The company may miss its filing deadline while the audit is redone.\n\nThe error runs the other way as well. Applying audit standards to a client that asked for a compilation bills it for testing it never wanted. For the CPA, picking the wrong rule book is itself a failure to follow professional standards, even if every number in the statements is right.",
+          "id": "aud-nature-and-scope-of-engagements.standards-by-engagement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two questions lead to the right standards: what kind of entity is the client, and what service does it want?\n\nFor an **audit**, the kind of entity decides. Congress gave the PCAOB authority over audits of public companies, so an issuer's audit follows the PCAOB's standards. For everyone else, the AICPA's Auditing Standards Board writes the rules.\n\nFor **other services**, look at the service:\n\n| Service | Rules | Codified as |\n|---|---|---|\n| Audit of a nonissuer | SASs | AU-C |\n| Attestation engagement | SSAEs | AT-C |\n| Preparation, compilation, or review of a nonissuer's statements | SSARSs | AR-C |\n\nThe two AICPA groups divide the work by depth and subject. The Auditing Standards Board covers audits and attestation. The Accounting and Review Services Committee covers the lighter services on a private entity's financial statements.\n\nThree points cause most of the trouble:\n\n- **\"Review\" does not always mean SSARSs.** A private company's interim review done by its own auditor follows a SAS, AU-C 930.\n- **Government money adds a layer.** The GAO's Government Auditing Standards (GAGAS) build on the SASs and SSAEs. They do not replace them.\n- **SAS, SSAE, and SSARS look alike.** Tie each to its section code: AU-C for audits, AT-C for attestation, AR-C for accounting and review.",
           "followups": [
             "What makes an entity an issuer?",
-            "Are attestation engagements ever done under GAGAS?",
-            "Who sets the standards for governmental audits?"
+            "Which standards apply to an issuer's interim review?",
+            "What does GAGAS add to an ordinary audit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-nature-and-scope-of-engagements.standards-by-engagement.card-example.v2",
+          "preset": "card-example",
+          "text": "Honeycomb & Hollow LLP takes on four jobs in one spring:\n\n- **Polar Inc.**, whose shares are registered with the SEC, needs its annual audit: PCAOB standards.\n- **Bear Co.**, a private family business, needs its annual audit: the SASs.\n- **Cub Co.**, a small private bakery, wants its statements compiled: the SSARSs.\n- **Kodiak Co.**, also private, wants an examination of whether it complied with a licensing contract: the SSAEs, because the subject is compliance and not financial statements.\n\nFor the first two, the service is the same and the client decides. For the last three, the client is always a nonissuer and the service decides.\n\nNow change one fact: Cub Co.'s bank rejects the compilation and asks for an audit. The client is the same bakery, but the engagement moves from the SSARSs to the SASs, and the firm has to test what it did not have to test before. If Cub also registered its shares with the SEC, the audit would move again, to the PCAOB's standards.",
+          "followups": [
+            "What if Cub Co. wanted a review instead of an audit?",
+            "Which standards would apply to a city's audit?",
+            "Which of these four engagements give assurance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-nature-and-scope-of-engagements.standards-by-engagement.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The report names the standards that the CPA followed, and readers rely on that sentence. Each set of standards requires different work, so the wrong set means that something the reader expects was never done.\n\nSuppose a firm audits Koala Co., a small company whose shares are registered with the SEC, and follows only the AICPA's standards because Koala feels like a private business. The testing is careful and the numbers are right. The report still cannot be used, because an issuer's audit has to follow the PCAOB's standards. Koala misses its filing deadline, its shareholders wait without audited figures, and a second audit has to be paid for. The firm has failed to follow professional standards, even though it found nothing wrong and missed nothing.\n\nThe error also runs toward too much work. A private company that asked only for a compilation, and is given audit procedures, pays for testing that nobody wanted.\n\nIn both cases the harm comes before any number is examined. That is why the choice of standards is made at the start, when the firm accepts the engagement, and why a change in the client's status, such as registering securities, has to be noticed at once.",
+          "followups": [
+            "Who sets the standards for audits involving federal awards?",
+            "Can one firm perform engagements under several sets of standards?",
+            "Where does a nonissuer's interim review fit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.standards-by-engagement.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.standards-by-engagement.card-example": 1,
-        "aud-nature-and-scope-of-engagements.standards-by-engagement.card-matters": 1
+        "aud-nature-and-scope-of-engagements.standards-by-engagement.card-example": 2,
+        "aud-nature-and-scope-of-engagements.standards-by-engagement.card-matters": 2,
+        "aud-nature-and-scope-of-engagements.standards-by-engagement.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "879164b4ed0b",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.issuer-definition.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The question is whether the entity has gone to the public for money in a way that brings in the SEC. A company that lists its shares on an exchange, or sells bonds to the public, normally has to register those securities and file regular reports. That makes it an issuer.\n\nEveryone else is a nonissuer. Size alone does not settle it: a private company can earn billions and still be a nonissuer, while a tiny company with registered shares is an issuer. A city also lands on the nonissuer side.",
+          "id": "aud-nature-and-scope-of-engagements.issuer-definition.card-detail.v2",
+          "preset": "card-detail",
+          "text": "What makes an entity an issuer is its connection with the SEC, not its size, its fame, or how many people own it.\n\nEither half of the definition is enough:\n\n- **Its securities are registered with the SEC.** Shares are the usual case, but registered bonds count as well. A company owned by one family is an issuer if it has sold registered debt to the public.\n- **It must file reports with the SEC.** Annual and quarterly reports are the common ones.\n\nEverything else is a **nonissuer**. That includes private companies, most not-for-profits, and governments. A city sells bonds to the public, but it is on the nonissuer side of this list.\n\nThe label decides several things at once. An issuer's audit follows the PCAOB's standards, and its quarterly reviews follow a PCAOB standard too. A nonissuer's audit follows the AICPA's SASs, with Government Auditing Standards added where they apply. Compilations and preparations under the SSARSs are services for nonissuers' financial statements.\n\nAn exam question may not say \"issuer.\" It gives a clue instead: \"publicly traded,\" \"registered with the SEC,\" \"privately held,\" \"a city.\" Find that clue first, since the rest of the question often depends on it.\n\nWatch for two traps: a very large private company, which is still a nonissuer, and a small company with registered securities, which is an issuer.",
           "followups": [
-            "Which standards apply to an issuer's audit?",
-            "Is a large private company ever an issuer?",
-            "Do governments follow yet another set of standards?"
+            "Which issuers must have an integrated audit?",
+            "Which standards cover an issuer's quarterly review?",
+            "What extra standards may apply to a city's audit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.issuer-definition.card-example.v1",
+          "id": "aud-nature-and-scope-of-engagements.issuer-definition.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. is owned by one family and has sales of $900 million. Koala Co. has sales of only $20 million, but its common stock is registered with the SEC and it files annual and quarterly reports.\n\nKoala is the issuer, so PCAOB standards govern its audit. Grizzly, 45 times larger, is a nonissuer audited under the AICPA's standards. If Grizzly later registers shares with the SEC to sell them to the public, it becomes an issuer too, and its auditor must move to PCAOB standards.",
+          "text": "Compare two companies:\n\n- **Grizzly Inc.** is owned by one family and has sales of $900,000,000.\n- **Koala Co.** has sales of $20,000,000. Its common stock is registered with the SEC, and it files annual and quarterly reports.\n\n1. Size does not count, although Grizzly's sales are $900,000,000 ÷ $20,000,000 = 45 times Koala's.\n2. Koala has registered securities and files with the SEC, so it is an **issuer**. Its audit follows PCAOB standards.\n3. Grizzly has neither, so it is a **nonissuer**. Its audit follows the AICPA's SASs.\n\nNow change one fact: Grizzly keeps all its shares in the family but sells $100,000,000 of bonds that are registered with the SEC. The registered bonds make it an issuer, although nobody outside the family owns a share. Its auditor has to move to the PCAOB's standards. A question that says \"all of its stock is privately held\" is checking whether you notice the bonds.",
           "followups": [
-            "Would Grizzly need an audit of internal control?",
-            "What if a company has registered bonds but no public stock?",
-            "Which standards cover Koala's quarterly reviews?"
+            "Would Grizzly also need an audit of its internal control?",
+            "Could Koala choose an audit under AICPA standards instead?",
+            "Is a large charity an issuer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.issuer-definition.card-matters.v1",
+          "id": "aud-nature-and-scope-of-engagements.issuer-definition.card-matters.v2",
           "preset": "card-matters",
-          "text": "This one classification settles who writes the audit rules, who inspects the auditor, and what the report must say. Get it wrong and the whole engagement starts on the wrong footing.\n\nSuppose a firm treats a small company as private and overlooks its registered bonds. The firm follows the AICPA's standards, and the SEC will not accept the resulting report. The company's filing is late, its bondholders are left without audited numbers, and it pays for a second audit. The firm answers to the regulators for issuing a report it was not in a position to give.",
+          "text": "The label is the first fact in the engagement, and most of the others follow from it: whose standards apply, what the report says, and which regulator inspects the auditor. If the label is wrong, all of that is wrong.\n\nSuppose a firm accepts the audit of Sloth Bear Co., a small manufacturer that it thinks of as private. Three years earlier, Sloth Bear sold bonds registered with the SEC. The partner knows about the bonds but does not connect them with the audit standards. The firm follows the SASs, and its report says so. When Sloth Bear files, the report is not acceptable. Its bondholders go without audited statements, the filing is late, and Sloth Bear pays for the work a second time. If a covenant in the bonds requires audited statements by a set date, it may have broken that promise too.\n\nThe harm can also fall on a private client. A firm that treats a large family business as an issuer applies requirements that were written for public markets, and the family pays for them without needing them.\n\nOne question at the start, about registration and SEC reports, avoids all of it.",
           "followups": [
             "Why do public companies have a separate standard-setter?",
             "Are most not-for-profits nonissuers?",
-            "What is a SAS?"
+            "What happens to the audit when a private company goes public?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.issuer-definition.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.issuer-definition.card-example": 1,
-        "aud-nature-and-scope-of-engagements.issuer-definition.card-matters": 1
+        "aud-nature-and-scope-of-engagements.issuer-definition.card-example": 2,
+        "aud-nature-and-scope-of-engagements.issuer-definition.card-matters": 2,
+        "aud-nature-and-scope-of-engagements.issuer-definition.card-detail": 2
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "e4c6b5080c68",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.nonissuer-interim-review.card-plain.v1",
-          "preset": "card-plain",
-          "text": "\"Review\" usually points to the SSARSs, the lighter rule book for private companies. This one is different because of who is doing it. The firm already audits the company's annual statements, so it knows the business, its controls, and where things tend to go wrong.\n\nThe auditing standards include a section written for that situation, in which an auditor looks at the quarters between annual audits and builds on what it already knows. An outside accountant with no audit behind them has no such base, so their quarterly review stays under the SSARSs. In both cases the reader gets limited assurance.",
+          "id": "aud-nature-and-scope-of-engagements.nonissuer-interim-review.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Most reviews of a private company's statements follow the SSARSs. This one is an exception, and the reason is **who does it**.\n\nA firm that audits the annual statements already knows the business, its internal control, and where errors tend to arise. AU-C 930 is written for that position. It has the auditor build on what the audit taught it when looking at the quarters between audits. An accountant who has never audited the company has no such base, so AR-C 90, the SSARSs' review standard, is the one that fits.\n\nThe conditions for AU-C 930 are these:\n\n- The entity is a **nonissuer**.\n- The accountant **audits its annual financial statements**.\n- What is reviewed is **interim financial information**, such as quarterly statements.\n- It is prepared under the **same framework** as the annual statements.\n\nIf the client is an issuer, neither one applies. The PCAOB's AS 4105 governs its interim reviews.\n\nWhichever standard applies, the review gives **limited assurance**. The work is mainly inquiry and analytical procedures, the conclusion is that the accountant is not aware of any material modifications that should be made, and the accountant must be independent.\n\nThe trap is the word \"review.\" It pulls people straight to the SSARSs. Before answering, look for a phrase such as \"which also audits the annual statements.\"",
           "followups": [
-            "What does limited assurance mean?",
-            "Which standard applies to a public company's quarterly review?",
-            "What procedures does an interim review involve?"
+            "What procedures does a review consist of?",
+            "What does limited assurance mean compared with an audit?",
+            "Would a review of Bear's annual statements follow AU-C 930?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.nonissuer-interim-review.card-example.v1",
+          "id": "aud-nature-and-scope-of-engagements.nonissuer-interim-review.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. is private, and its lender wants reviewed statements for the quarter ended June 30.\n\nHoneycomb & Hollow LLP audits Bear's annual statements. If it performs the June review, it follows AU-C 930, one of the auditing standards. If Bear instead hires a second CPA firm that does not audit it, that firm follows the SSARSs' review standard, AR-C 90.\n\nThe company, the quarter, and the statements are the same. The only fact that changed is whether the reviewer is also the auditor.",
+          "text": "Bear Co. is private. Its lender wants reviewed statements for the quarter ended June 30, prepared under U.S. GAAP like the annual ones.\n\n1. Is Bear an issuer? No, so the PCAOB's standard is out.\n2. Is this interim information? Yes, one quarter.\n3. Does the reviewer audit Bear's annual statements? Honeycomb & Hollow LLP does. If it performs the June review, it follows **AU-C 930**, one of the SASs.\n\nIn doing the work, the firm can use what it learned in the last audit, such as a weakness in how Bear cuts off sales at the end of a period.\n\nNow change one fact: Bear wants a lower fee and hires a second CPA firm that does not audit it. The company, the quarter, and the statements are the same, but that firm follows the SSARSs' review standard, **AR-C 90**. The lender receives limited assurance either way. What it loses is a reviewer who already knows Bear's weak spots.",
           "followups": [
-            "What if Bear Co. were a public company?",
-            "Do both reviews give the same assurance?",
-            "Would Bear's annual review also follow AU-C 930?"
+            "What if Bear Co. were an issuer?",
+            "Must both firms be independent of Bear?",
+            "What would each review report conclude?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.nonissuer-interim-review.card-matters.v1",
+          "id": "aud-nature-and-scope-of-engagements.nonissuer-interim-review.card-matters.v2",
           "preset": "card-matters",
-          "text": "The two rule books assume different starting points. AU-C 930 expects the reviewer to use what it learned in the annual audit, including its understanding of internal control. A review under the SSARSs does not require that understanding at all.\n\nAn auditor who picks up the SSARSs by habit may never ask how a control weakness found last winter affects this quarter's numbers. A lender could then receive quarterly profits that carry an error the auditor was well placed to notice. The report would also name the wrong standards, which is a violation by the firm even when the numbers turn out fine.",
+          "text": "The two standards assume that the reviewer starts from different places. AU-C 930 expects the auditor to use its knowledge of the entity, including its internal control. A review under the SSARSs does not require an understanding of internal control at all. An auditor who follows the wrong one can leave its most useful knowledge out of the work.\n\nSuppose the audit of Panda Industries showed that nobody checks the year-end count of goods held at outside warehouses. In June, the same firm reviews the second quarter and picks up its SSARS checklist out of habit. The checklist does not ask about controls, so nobody asks how the outside goods were counted this time. Inventory is overstated by $300,000, cost of goods sold is too low, and quarterly profit is too high. The lender raises Panda's credit limit on the reviewed figures.\n\nThe firm is in a poor position to explain. It knew of the weakness, and it issued a report that names a set of standards that did not apply to it. That is a failure to follow professional standards even in a quarter when the numbers turn out to be right.",
           "followups": [
-            "Does a SSARS review require testing the accounting records?",
-            "What does a review conclusion say?",
-            "Must the reviewer be independent?"
+            "Is testing the accounting records required in a review?",
+            "What does the review report say if nothing is found?",
+            "Which standards apply when an issuer's quarter is reviewed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.nonissuer-interim-review.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.nonissuer-interim-review.card-example": 1,
-        "aud-nature-and-scope-of-engagements.nonissuer-interim-review.card-matters": 1
+        "aud-nature-and-scope-of-engagements.nonissuer-interim-review.card-example": 2,
+        "aud-nature-and-scope-of-engagements.nonissuer-interim-review.card-matters": 2,
+        "aud-nature-and-scope-of-engagements.nonissuer-interim-review.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "8c9debf5ffa0",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.interpretive-vs-other-publications.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Below the standards themselves sit many books, guides, and articles about auditing, and they do not all deserve the same weight. The sorting question is who stands behind them.\n\nInterpretive publications come out under the authority of the board that writes the auditing standards, and they explain how to apply those standards. An auditor cannot ignore the ones that fit the job. Everything else, even a well-written textbook, is only somebody's advice. It can help, but the auditor has to decide whether the advice is sound and suits this audit before leaning on it.",
+          "id": "aud-nature-and-scope-of-engagements.interpretive-vs-other-publications.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Below the auditing standards sits a great deal of advice on auditing. What separates the two groups is who stands behind the advice.\n\n**Interpretive publications** are issued under the authority of the Auditing Standards Board. They recommend how to apply GAAS in specific circumstances, such as audits in a specialized industry. The group includes:\n\n- auditing interpretations of the SASs, and exhibits to the SASs;\n- the auditing guidance in AICPA Audit and Accounting Guides;\n- AICPA auditing Statements of Position.\n\nThey are not auditing standards, but the auditor **should consider** the ones that apply. An auditor who takes another route should document how it still met the requirements of GAAS in those circumstances.\n\n**Other auditing publications** have **no authoritative status**: Audit Risk Alerts, journal articles, continuing education materials, textbooks, audit programs, and checklists. They can help, but the auditor must first judge that the guidance is relevant and appropriate to this audit. Those that the AICPA publishes after review by its own audit standards staff are presumed to be appropriate.\n\nThe publisher's name does not settle the matter. An AICPA Audit Risk Alert sounds official, yet it belongs in the second group. An exam question may use that item as a trap. Another trap is a choice that says interpretive publications are mandatory like the standards. The duty is to consider them.",
           "followups": [
-            "What if an auditor does not follow an interpretive publication?",
-            "Are interpretive publications auditing standards?",
-            "Which AICPA publications have no authoritative status?"
+            "How do interpretive publications differ from the SASs themselves?",
+            "What does \"should\" mean in auditing standards?",
+            "When would an auditor depart from an industry guide?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.interpretive-vs-other-publications.card-example.v1",
+          "id": "aud-nature-and-scope-of-engagements.interpretive-vs-other-publications.card-example.v2",
           "preset": "card-example",
-          "text": "The auditor of Kodiak Co., a private company that runs casinos, has two sources on testing casino revenue: the auditing guidance in the AICPA's guide for the gaming industry, and a blog post by an experienced auditor.\n\nThe guide is interpretive, so the auditor should consider it. If the auditor decides on a different approach, the file should show how the audit still met GAAS. The blog post carries no authority. The auditor may borrow its idea only after judging that it is relevant and appropriate for Kodiak, and may set it aside without explanation.",
+          "text": "Honeycomb & Hollow LLP audits Kodiak Co., a private company that runs casinos. It has two sources on testing casino revenue.\n\n1. **The auditing guidance in the AICPA's guide for the gaming industry.** This is an interpretive publication, and it applies to the client, so the team **should consider** it. The team follows most of it, but tests the slot machine revenue in a different way. It writes in the file how its approach still met GAAS.\n2. **A blog post by an experienced auditor.** This has no authority. The team may use the idea only after judging that it is relevant and appropriate for Kodiak. It decides that the idea depends on a system Kodiak does not have, and sets it aside. No explanation is required.\n\nNow change one fact: the second source is an Audit Risk Alert that the AICPA published after review by its own audit standards staff. It is presumed to be appropriate, so the team can use it with more comfort. It still has no authoritative status, and it cannot replace a GAAS requirement.",
           "followups": [
-            "What are other examples of interpretive publications?",
-            "Is an Audit Risk Alert authoritative?",
-            "Who issues interpretive publications?"
+            "What would happen if the team ignored the industry guide?",
+            "Is an audit checklist an interpretive publication?",
+            "Must the audit still meet every relevant GAAS requirement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.interpretive-vs-other-publications.card-matters.v1",
+          "id": "aud-nature-and-scope-of-engagements.interpretive-vs-other-publications.card-matters.v2",
           "preset": "card-matters",
-          "text": "An auditor who treats every source alike goes wrong in one of two ways. The first is to skip an industry guide as optional reading. The guide may describe the very risk that makes contractors or casinos hard to audit, and the misstatement sits where it said to look.\n\nThe second is to defend a shortcut by pointing to an article. If a lender loses money and the work is questioned, \"I read it in a journal\" is no answer, because only the standards set the bar. The firm, not the author, bears the cost.",
+          "text": "An auditor who gives every source the same weight will either miss something important or lean on something weak.\n\nTake Polar Inc., a construction contractor. The AICPA's guide for contractors describes a common way that profit is overstated: estimates of the cost to finish a job are kept too low. A new audit senior sees the guide in the file, assumes that it is optional reading like the articles beside it, and never opens it. The team tests invoices and payroll, which are fine, and does not challenge the cost estimates. Revenue and profit on long contracts are overstated, a surety company backs Polar on larger jobs, and the losses come out when the jobs are finished. The warning had been written down for auditors in exactly this position.\n\nThe opposite mistake is to trust an article too much. A team that replaces a needed test with a shortcut from a magazine cannot defend it by naming the author. The audit is measured against the standards, and an article cannot lower them.\n\nThe tiers tell the auditor which sources need an answer and which need a judgment.",
           "followups": [
+            "What are examples of publications with no authoritative status?",
             "What must be documented when guidance is not applied?",
-            "Do checklists count as authoritative guidance?",
-            "How does an auditor judge whether an article is appropriate?"
+            "Which publications are presumed to be appropriate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.interpretive-vs-other-publications.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.interpretive-vs-other-publications.card-example": 1,
-        "aud-nature-and-scope-of-engagements.interpretive-vs-other-publications.card-matters": 1
+        "aud-nature-and-scope-of-engagements.interpretive-vs-other-publications.card-example": 2,
+        "aud-nature-and-scope-of-engagements.interpretive-vs-other-publications.card-matters": 2,
+        "aud-nature-and-scope-of-engagements.interpretive-vs-other-publications.card-detail": 2
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "99c3392688c0",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.reasonable-assurance.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Being very sure is not the same as being certain. An auditor collects enough evidence to be very sure that nothing big enough to change a reader's mind is wrong with the statements. Certainty would mean checking every transaction and reading every manager's mind, which nobody can do.\n\nTwo more words set the edges. **Material** means that small errors may remain, and the opinion does not deny it. **As a whole** means the auditor speaks about the complete set of statements and does not vouch for each separate number in them.",
+          "id": "aud-nature-and-scope-of-engagements.reasonable-assurance.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Reasonable assurance means that the auditor has gathered enough evidence to be highly confident in the opinion, while accepting that certainty is out of reach. Every phrase in the definition sets a limit.\n\n- **High.** The auditor keeps working until the risk of a wrong opinion is acceptably low. A few inquiries are not enough.\n- **Not absolute.** Some risk remains after any audit. Auditors test samples, estimates cannot be known precisely, and people can hide fraud with forged papers or a shared story.\n- **Material.** The opinion covers misstatements that would matter to users. Small ones may remain, and the report does not deny it.\n- **As a whole.** The opinion is about the complete set of statements. It does not vouch for each number separately.\n- **Error or fraud.** The level is the same for both. The auditor cannot plan only for honest mistakes.\n\nIt helps to place this level among the others. Audits and examinations give **reasonable** assurance, stated as an opinion. Reviews give **limited** assurance, stated as a conclusion that nothing came to the accountant's attention. Compilations, preparations, and agreed-upon procedures give **none**.\n\nWrong choices may put a stronger word in the place of \"reasonable,\" such as absolute assurance, a guarantee, or a certification of accuracy. Others weaken it to limited assurance, or drop fraud from the definition.",
           "followups": [
-            "Why can't an audit give absolute assurance?",
-            "How does limited assurance compare?",
-            "Which other engagement gives reasonable assurance?"
+            "What inherent limitations keep assurance from being absolute?",
+            "Is the auditor at fault if a misstatement surfaces later?",
+            "What evidence is enough for reasonable assurance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.reasonable-assurance.card-example.v1",
+          "id": "aud-nature-and-scope-of-engagements.reasonable-assurance.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. reports sales of $50 million from 80,000 invoices. The auditor tests controls over billing, examines a sample of invoices, confirms balances with customers, and looks into unusual trends. Everything points the same way, so the auditor gives a clean opinion.\n\nNobody looked at most of those 80,000 invoices. One of them could be wrong by $900, and the opinion would still be sound, because $900 changes no one's decision. What the auditor can say, with high confidence, is that sales are not wrong by an amount that matters to the users.",
+          "text": "Polar Inc. reports sales of $50,000,000 from 80,000 invoices. Materiality is $600,000.\n\n1. The auditor tests controls over billing, examines a sample of 150 invoices, confirms balances with customers, and follows up on unusual trends.\n2. Everything points the same way, so the auditor concludes that sales are not misstated by a material amount.\n3. It has not looked at 80,000 - 150 = 79,850 of the invoices. One of them could be wrong by $900, and the opinion would still be sound, because $900 changes no one's decision.\n\nWhat the auditor can say, with high confidence, is that errors large enough to matter are unlikely to remain.\n\nNow change one fact: 12 of the 150 invoices have no shipping document. High confidence is gone. The auditor cannot sign because \"assurance is not absolute anyway.\" It has to do more work until the risk is low again, or modify the opinion if it cannot.",
           "followups": [
-            "What evidence is enough for reasonable assurance?",
-            "Does reasonable assurance cover fraud?",
-            "What would a review of Polar's statements provide?"
+            "How would a review of Polar's sales differ from this?",
+            "Does reasonable assurance cover false invoices too?",
+            "What if the missing shipping documents cannot be replaced?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.reasonable-assurance.card-matters.v1",
+          "id": "aud-nature-and-scope-of-engagements.reasonable-assurance.card-matters.v2",
           "preset": "card-matters",
-          "text": "The phrase tells each side what it is getting. An investor who takes an opinion as a promise may put everything into one company and expect the auditor to repay any loss. An auditor who hears \"not absolute\" as permission to relax may stop testing too soon and miss an overstatement of income that a lender then lends against.\n\n\"High\" guards against the second mistake: the auditor must keep going until the remaining risk is low. \"Not absolute\" guards against the first. The auditor answers for the quality of the work, not for every loss.",
+          "text": "The two halves of the phrase protect different people. \"High\" protects readers from an auditor who does too little. \"Not absolute\" protects auditors, and warns readers, against expecting a guarantee.\n\nTake the first half away. The auditor of Sloth Bear Co. is short of time, tells the team that no audit is perfect, and stops after a small sample of receivables. The untested part includes $1,200,000 owed by customers who closed months ago. Receivables and income are overstated, the opinion is clean, and a bank lends against debts that no one will pay. An audit's limits explain what careful work may miss. They do not excuse careless work.\n\nTake the second half away. An investor reads a clean opinion as a promise that nothing is wrong, puts all of their savings into one company, and stops asking questions. A year later, a well-hidden fraud is discovered. The auditor did what the standards require, so the investor may have no one to recover from, and the loss is theirs.\n\nA reader who knows what the phrase means takes an opinion as strong evidence and still spreads the risk.",
           "followups": [
-            "Can a proper audit still miss a material misstatement?",
-            "What is audit risk?",
-            "How does the report describe the auditor's assurance?"
+            "What does it mean to perform an audit with due care?",
+            "Which other engagement gives reasonable assurance?",
+            "How does professional skepticism support this level of assurance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.reasonable-assurance.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.reasonable-assurance.card-example": 1,
-        "aud-nature-and-scope-of-engagements.reasonable-assurance.card-matters": 1
+        "aud-nature-and-scope-of-engagements.reasonable-assurance.card-example": 2,
+        "aud-nature-and-scope-of-engagements.reasonable-assurance.card-matters": 2,
+        "aud-nature-and-scope-of-engagements.reasonable-assurance.card-detail": 2
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "9049753694b4",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.inherent-limitations.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Some doubt remains after any audit, however good the auditor is, and it comes from three places.\n\nFirst, the statements themselves contain guesses. Nobody knows today exactly how many customers will never pay. Second, the auditor's tools have limits: a sample can miss the bad item, and people who want to hide something can forge papers or agree on a story. Third, the work has to end while the information is still useful, at a price the company can bear.\n\nThe third is an explanation, not an escape. If a procedure is needed, being busy or over budget does not excuse leaving it out.",
+          "id": "aud-nature-and-scope-of-engagements.inherent-limitations.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Some doubt remains after any audit, however good it is, and it has three separate sources. Together they explain why the opinion gives reasonable assurance and not a guarantee.\n\n1. **The nature of financial reporting.** Many amounts are estimates. No one knows today exactly how many customers will fail to pay or how long a machine will last. The auditor can judge whether an estimate is reasonable, not whether it is exact.\n2. **The nature of audit procedures.** The auditor tests samples, so a wrong item may not be picked. Management may withhold information. Fraud can be hidden by **collusion** (people agreeing on a false story), by forged documents, or by **management override** (managers bypassing controls that bind everyone else).\n3. **Time and cost.** Financial statements lose their value if they come out too late, and the work has to be done at a cost the company can bear.\n\nThe third is the one to handle with care. It explains why the auditor concentrates on the areas where misstatement is most likely, and does not check everything. It does **not** justify leaving out a procedure that is needed. \"It was difficult,\" \"it was late,\" and \"it was over budget\" are not inherent limitations.\n\nA question may ask which item is *not* an inherent limitation. Look for a failing of the auditor, such as poor planning, a lack of training, or a skipped step.",
           "followups": [
-            "How does collusion defeat an audit procedure?",
-            "What is management override of controls?",
-            "Why does the auditor focus on the riskiest areas?"
+            "How does collusion defeat a normal audit procedure?",
+            "Does an undetected fraud mean that the audit was deficient?",
+            "How do these limits affect the auditor's opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.inherent-limitations.card-example.v1",
+          "id": "aud-nature-and-scope-of-engagements.inherent-limitations.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s auditor meets all three limits in one engagement. Grizzly estimates warranty costs at $600,000, and the true figure will not be known for two years. The auditor tests 60 of 9,000 purchase invoices. The report is due March 15, so testing cannot go on forever.\n\nNow suppose the audit is over budget and the manager proposes skipping the observation of a warehouse that holds a third of Grizzly's inventory. That is no inherent limitation. The procedure is needed and possible, so cost is not a reason to omit it.",
+          "text": "Grizzly Inc.'s auditor meets all three limits in one engagement.\n\n- **Reporting:** Grizzly estimates its warranty cost at $600,000. The true figure will not be known for two years. The auditor concludes that the estimate is reasonable, not that it is right.\n- **Procedures:** the auditor tests 60 of 9,000 purchase invoices. A false invoice among the other 8,940 could be missed.\n- **Time and cost:** the lender needs the report by March 15. The auditor puts most of its hours into revenue and inventory, where the risk is highest.\n\nNow the audit runs over budget. The manager proposes to skip the observation of a warehouse that holds a third of Grizzly's inventory. That is not an inherent limitation. The procedure is needed, and it can be done, so cost is no reason to leave it out.\n\nChange one fact: the warehouse burned down before the count. Then the usual procedure is impossible, and the auditor looks for other evidence. If there is none, it considers modifying the opinion.",
           "followups": [
-            "Why is sampling acceptable at all?",
-            "What if the inventory could not be observed?",
-            "Does a clean opinion mean the estimate is exact?"
+            "Why is it acceptable to test only 60 invoices?",
+            "What does the auditor do when an objective cannot be achieved?",
+            "Who is responsible for preventing false invoices?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.inherent-limitations.card-matters.v1",
+          "id": "aud-nature-and-scope-of-engagements.inherent-limitations.card-matters.v2",
           "preset": "card-matters",
-          "text": "These limits explain why the opinion speaks of reasonable assurance. A reader who does not know them will be shocked when a forged contract surfaces and will assume that the auditor was careless or dishonest, which may be untrue.\n\nThe list also draws a line for the auditor. If \"time and cost\" could excuse a skipped test, a firm could cut any procedure on a cheap engagement, and investors would be relying on an audit that never took place. When a loss leads to a lawsuit, the firm can point to a hidden conspiracy. It cannot point to its budget.",
+          "text": "The list draws a line between what an audit cannot do and what an auditor failed to do. Both readers and auditors need that line.\n\nSuppose Kodiak Co.'s audit was sold at a low fee. To stay within it, the firm drops its test of sales recorded in the last week of the year and tells itself that every audit has limits. Kodiak had recorded $800,000 of January sales in December. Revenue, receivables, and income are overstated, and a buyer pays for the company on the basis of those profits. In the lawsuit that follows, the firm cannot point to an inherent limitation. The test was ordinary, it was possible, and it would have found the error. The buyer's loss traces to a choice, not to the nature of auditing.\n\nNow suppose instead that Kodiak's managers and a customer had agreed on forged shipping papers, and the auditor had done the test. The same loss could follow, but the limit would be real.\n\nWithout the list, every missed misstatement would look like negligence, or none would. With it, one can ask whether careful work would have caught the problem.",
           "followups": [
-            "When is an auditor responsible for a missed fraud?",
-            "Does skepticism reduce these limitations?",
-            "Can a larger sample remove all doubt?"
+            "What standard is the auditor's work judged by?",
+            "Which procedures help the auditor respond to management override?",
+            "Can a larger sample remove the inherent limitations?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.inherent-limitations.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.inherent-limitations.card-example": 1,
-        "aud-nature-and-scope-of-engagements.inherent-limitations.card-matters": 1
+        "aud-nature-and-scope-of-engagements.inherent-limitations.card-example": 2,
+        "aud-nature-and-scope-of-engagements.inherent-limitations.card-matters": 2,
+        "aud-nature-and-scope-of-engagements.inherent-limitations.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "8a9cce3ce8c5",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.misstatement-found-later.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A careful driver can still be hit by someone who runs a red light. We judge the driver by how they drove, not by whether a crash happened.\n\nAn audit is judged the same way. The question is what the auditor did at the time: were the risks assessed, was the evidence enough, were odd answers followed up? If so, the audit met the standards even though someone's forged documents fooled it. A later discovery is a good reason to look at the work again. It does not settle what that look will find.",
+          "id": "aud-nature-and-scope-of-engagements.misstatement-found-later.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An audit is judged by the work that was done, not by how things turned out. Finding a fraud later raises a question about the audit, but it does not answer it.\n\nThe reason lies in the level of assurance. A clean opinion gives high, not absolute, assurance. Fraud is the hardest thing to find because the people behind it are trying to prevent the auditor from finding it. They may forge papers, agree on a false story with a customer, or have the authority to bypass controls. Good procedures can fail against that.\n\nSo the test is **due care**. Looking back, one would ask:\n\n- Did the auditor assess the risks of material misstatement, including fraud, and respond to them?\n- Was the evidence sufficient and appropriate for the conclusion?\n- Were contradictions and odd answers followed up?\n- Does the documentation show it?\n\nIf the answers are yes, the audit met the standards even though its opinion proved to be wrong. If warning signs were ignored, the audit was deficient, and it would have been deficient even if no fraud had ever come to light.\n\nThe trap runs in both directions. One choice says that the auditor is liable because the statements were misstated. Another says that the auditor is never responsible for undetected fraud. Neither asks about the quality of the work, and that is the only thing that decides it.",
           "followups": [
-            "What does due care require of an auditor?",
-            "Why is fraud harder to detect than error?",
-            "What if the auditor ignored warning signs?"
+            "Which inherent limitations explain why fraud is missed?",
+            "Is management responsible for preventing fraud?",
+            "What does professional skepticism require when answers conflict?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.misstatement-found-later.card-example.v1",
+          "id": "aud-nature-and-scope-of-engagements.misstatement-found-later.card-example.v2",
           "preset": "card-example",
-          "text": "A year after a clean opinion on Panda Industries, it comes out that the controller and a customer's manager had worked together on $700,000 of false sales. The customer's manager had signed the auditor's confirmation requests, and the shipping papers were forged.\n\nIf the auditor assessed the fraud risk, sent the confirmations, and examined the documents with proper skepticism, the audit was not deficient. The scheme defeated reasonable procedures. If the file shows that two confirmations came back disputed and nobody followed up, the audit was deficient, for that reason and not because the fraud came to light.",
+          "text": "A year after a clean opinion on Panda Industries, it comes out that Panda's controller and a customer's manager had worked together on $700,000 of false sales. The customer's manager had signed the auditor's confirmation requests, and the shipping papers were forged.\n\n1. What did the auditor do? It assessed the risk of false revenue, sent confirmations directly to customers, and examined shipping documents.\n2. What did the evidence show? Each piece agreed with the others, and nothing looked altered.\n3. Would a careful auditor have done more? Nothing in the file pointed to a problem.\n\nThe audit was **not deficient**. Two people on opposite sides of the transaction defeated reasonable procedures.\n\nNow change one fact: two confirmations came back marked \"we do not owe this,\" and the team filed them without a follow-up. The audit **was deficient**. The reason is the ignored evidence, not the discovery of the fraud. It would be the same if the two disputes had turned out to be innocent mistakes.",
           "followups": [
-            "What does professional skepticism add here?",
-            "How would the auditor show the work was careful?",
-            "Is management responsible for preventing this fraud?"
+            "What should the team have done with the disputed confirmations?",
+            "Would a review have been expected to find these sales?",
+            "Who bears primary responsibility for Panda's statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.misstatement-found-later.card-matters.v1",
+          "id": "aud-nature-and-scope-of-engagements.misstatement-found-later.card-matters.v2",
           "preset": "card-matters",
-          "text": "If every later discovery counted as a failed audit, each auditor would be an insurer of its clients' honesty. Fees would have to cover that risk, and companies with any hint of trouble, whose investors most need an audit, could not find a firm to take them.\n\nJudging the work instead keeps the pressure where it helps. An auditor who waved through a strange year-end entry cannot hide behind \"fraud is hard to find\", and investors who lost money may be able to recover from it. One who followed up every sign and documented the work has a real defense.",
+          "text": "The way auditors are judged shapes how they behave. If any later discovery proved a bad audit, careful work and careless work would be treated alike, and there would be little reason to pay for the careful kind.\n\nConsider who would suffer. Firms would act as insurers of their clients' honesty and would stay away from any company with a hint of trouble. Those are the companies whose lenders and investors most need an audit. The firms that remained would charge for the risk.\n\nThe opposite rule would be just as harmful. Suppose auditors were never answerable for missed fraud. At Grizzly Inc., the auditor sees a $900,000 sale recorded on the last night of the year to a customer with no address. It asks nothing and signs. Revenue is false, a bank lends on it, and the loan is lost. A rule that excused this with \"fraud is hard to find\" would leave the bank with nothing and the auditor with no reason to do better next time.\n\nJudging the work puts the pressure where it helps. The auditor who follows up each sign, and writes down what it found, has a defense. The one who looked away does not.",
           "followups": [
-            "Which inherent limitation does concealed fraud fall under?",
-            "How does documentation protect the auditor?",
-            "Does the opinion guarantee there is no fraud?"
+            "What does the opinion say about fraud?",
+            "Why does documentation matter if a fraud surfaces later?",
+            "Can cost justify leaving out a needed procedure?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.misstatement-found-later.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.misstatement-found-later.card-example": 1,
-        "aud-nature-and-scope-of-engagements.misstatement-found-later.card-matters": 1
+        "aud-nature-and-scope-of-engagements.misstatement-found-later.card-example": 2,
+        "aud-nature-and-scope-of-engagements.misstatement-found-later.card-matters": 2,
+        "aud-nature-and-scope-of-engagements.misstatement-found-later.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "26f347df1389",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.gaas-general-requirements.card-plain.v1",
-          "preset": "card-plain",
-          "text": "These five cover the auditor's character, attitude, thinking, proof, and thoroughness.\n\nBe honest and independent of the client. Do not take what you are told at face value. Use your training to decide what this particular audit needs. Gather enough good evidence before you conclude. And follow every standard that applies, not only the convenient ones.\n\nThe last one has teeth. An auditor who followed nearly all the relevant standards cannot say the audit complied with GAAS. \"Mostly\" does not count.",
+          "id": "aud-nature-and-scope-of-engagements.gaas-general-requirements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The five requirements cover different parts of the auditor's work, from who the auditor is to what has to be finished before signing. None can stand in for another.\n\n1. **Ethical requirements.** The auditor must be independent and act with integrity. Without independence, the work has no value to readers, however good it is.\n2. **Professional skepticism.** This is an attitude: a questioning mind that looks for evidence against management's story as well as for it.\n3. **Professional judgment.** This is the use of training and experience to decide what the situation calls for: where to set materiality, which risks matter, how much to test.\n4. **Sufficient appropriate evidence.** *Sufficient* is about how much, and *appropriate* is about how relevant and reliable. The aim is to bring audit risk, the risk of a wrong opinion on misstated statements, down to an acceptably low level.\n5. **Every relevant AU-C section.** Relevant is the key word. An auditor does not apply a section whose subject does not arise in the audit. But it may not claim compliance with GAAS after leaving out a requirement that did apply.\n\nSkepticism and judgment are easily confused. Skepticism is how the auditor looks at evidence, and judgment is how the auditor decides.\n\nExpect a wrong choice that sounds noble but is not on the list, such as detecting all fraud, preparing the statements, or giving absolute assurance.",
           "followups": [
-            "What is the difference between skepticism and judgment?",
-            "What makes evidence sufficient and appropriate?",
-            "Do these requirements apply to public company audits?"
+            "What is the difference between \"must\" and \"should\" in GAAS?",
+            "What if a relevant requirement's objective cannot be achieved?",
+            "Do the same requirements apply to audits of issuers?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.gaas-general-requirements.card-example.v1",
+          "id": "aud-nature-and-scope-of-engagements.gaas-general-requirements.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co., a private toy maker, reports that its gross margin rose from 30% to 45% although toy prices fell. The controller says, \"We got more efficient.\"\n\nSkepticism keeps the auditor from accepting that sentence as an answer. Judgment decides what to do about it: extra testing of the year-end inventory count, for instance. Evidence settles it: the auditor finds $250,000 of inventory counted twice, which understated cost of goods sold.\n\nHad the audit partner owned shares in Cub, the first requirement would have failed, and careful work on the margin could not have cured it.",
+          "text": "Cub Co., a private toy maker, reports that its gross margin rose from 30% to 45%, although toy prices fell. The controller says, \"We got more efficient.\" Honeycomb & Hollow LLP is independent of Cub.\n\n1. **Skepticism** keeps the team from accepting the sentence. If prices fell, costs would have to fall much faster, and the team asks what shows that they did.\n2. **Judgment** decides what to do. Ending inventory affects cost of goods sold, so the team extends its work on the year-end count.\n3. **Evidence** settles it. One storage room, with $250,000 of inventory, was counted twice. That understated cost of goods sold by $250,000 and lifted the margin.\n4. **Relevant standards** then guide the rest: evaluating the misstatement, asking for a correction, and documenting the work.\n\nNow change one fact: the audit partner owns shares in Cub. The first requirement has failed, and the careful work on the margin cannot repair it. The firm could not claim that the audit complied with GAAS.",
           "followups": [
-            "What if the explanation had checked out?",
-            "Why does double-counted inventory raise the margin?",
-            "Can the auditor skip a relevant standard?"
+            "What if the evidence had supported the controller's explanation?",
+            "How does the auditor decide how much evidence is enough?",
+            "May the auditor skip a standard that seems unhelpful?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.gaas-general-requirements.card-matters.v1",
+          "id": "aud-nature-and-scope-of-engagements.gaas-general-requirements.card-matters.v3",
           "preset": "card-matters",
-          "text": "Each requirement covers a gap the others leave. An independent auditor with no skepticism believes a smooth story. A skeptical one who stops early suspects a problem and never finds it. A thorough one who owns the client's stock has done work that no lender should rely on.\n\nDrop any of the five and an overstatement can slip through while the report still says the audit followed GAAS. A bank then lends against profit that does not exist. When it asks what went wrong, these requirements are the yardstick the firm is measured against.",
+          "text": "The report tells the public that the audit was performed in accordance with GAAS. These five requirements are what that sentence promises, and each one covers a gap that the others leave.\n\nFollow one gap. The auditor of Bear Co. is independent, experienced, and thorough, but trusts the owner completely after ten years. The owner explains that $500,000 of slow-moving stock is about to be sold to a new customer. The auditor writes the explanation down and does not ask to see the order. There is no order. Inventory is worth far less than its cost, income is overstated by most of the $500,000, and a bank that takes the stock as security finds out when it tries to sell it. The auditor's independence and experience were not in doubt. The missing skepticism left the evidence thin, and that was enough to make the opinion wrong.\n\nThe same happens with any other gap. Doubts with no evidence behind them lead nowhere. Good evidence gathered by an auditor who owns the client's stock persuades nobody.\n\nWhen an audit is questioned, these requirements are what the firm's work is compared with. \"We did most of it\" is not an answer, because the report claimed all of it.",
           "followups": [
-            "Which ethical requirement matters most for an audit?",
+            "Which ethical requirement is most important for an audit?",
             "What is an acceptably low level of audit risk?",
-            "What does \"must\" mean in these standards?"
+            "How should the team have tested the owner's explanation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.gaas-general-requirements.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.gaas-general-requirements.card-example": 1,
-        "aud-nature-and-scope-of-engagements.gaas-general-requirements.card-matters": 1
+        "aud-nature-and-scope-of-engagements.gaas-general-requirements.card-example": 2,
+        "aud-nature-and-scope-of-engagements.gaas-general-requirements.card-matters": 3,
+        "aud-nature-and-scope-of-engagements.gaas-general-requirements.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "6513c55578c9",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.overall-objectives.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An audit has two jobs: find out, then tell.\n\nFinding out means doing enough work to be highly confident that the statements contain no error or fraud large enough to mislead a reader. Telling means putting the conclusion into a report that says what the standards require. Neither is worth much alone. Solid work with a misleading report leaves readers in the dark, and a polished report with thin work behind it is worse than none.\n\nEvery smaller goal in the auditing standards serves one of these two.",
+          "id": "aud-nature-and-scope-of-engagements.overall-objectives.card-detail.v2",
+          "preset": "card-detail",
+          "text": "The two objectives describe the whole audit: reach a conclusion that is well supported, then tell readers what it is in the form the standards require.\n\n**Obtain reasonable assurance.** The auditor does enough work to be highly confident about whether the statements as a whole are free from material misstatement, due to error or fraud. This objective is about evidence.\n\n**Report as GAAS require.** The auditor puts the conclusion in a report that fits the findings. If the statements are fair, the opinion is unmodified. If they are materially misstated, or evidence is missing, the report says so. This objective is about communication.\n\nNeither is enough alone. Good evidence is wasted if the report misstates what was found, and a well-written report means nothing if the evidence is thin.\n\nDo not mix these up with two similar lists:\n\n- **Objectives in individual AU-C sections.** Each section has its own aim, such as obtaining evidence about inventory. These serve the overall objectives. When one cannot be achieved, the auditor asks whether an overall objective is now out of reach.\n- **The five general requirements,** such as skepticism and independence. Those say how the auditor must work. The objectives say what the work is for.\n\nWrong choices may name something narrower or more ambitious, such as testing the effectiveness of internal control, finding all fraud, or helping management improve its operations.",
           "followups": [
-            "What happens when an overall objective cannot be met?",
-            "How do individual AU-C objectives relate to these two?",
-            "Can an auditor report without reasonable assurance?"
+            "What if the auditor cannot obtain reasonable assurance?",
+            "What are the general requirements that every audit must meet?",
+            "How does the auditor use the objectives in individual sections?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.overall-objectives.card-example.v1",
+          "id": "aud-nature-and-scope-of-engagements.overall-objectives.card-example.v2",
           "preset": "card-example",
-          "text": "The auditor of Bear Co., a private company, finds that inventory is overstated by $300,000, a material amount. Finding it serves the first objective: the auditor now knows what is wrong.\n\nManagement refuses to correct it. The second objective decides what comes next. The auditor cannot issue a clean opinion and mention the problem to the owner in private. GAAS require a report that fits the findings, so the opinion is modified and explains the misstatement to anyone who reads the statements.",
+          "text": "Honeycomb & Hollow LLP audits Bear Co., a private company.\n\n1. **First objective.** The team tests inventory and finds that it is overstated by $300,000, a material amount. Its work on the other accounts is complete and shows no other problem. The auditor now knows, with high confidence, what is right and what is wrong.\n2. Management refuses to correct the inventory.\n3. **Second objective.** The auditor cannot issue a clean opinion and mention the problem to the owner in private. GAAS require a report that fits the findings. The effect is confined to a few accounts, so the opinion is qualified, and the report describes the misstatement to everyone who reads the statements.\n\nNow change one fact: a computer failure has destroyed the inventory records, and no other evidence can be found. The first objective fails for inventory, since the auditor cannot say whether the balance is right. The second still has to be met. The report must tell readers that evidence was missing, which is a different message from saying that the inventory is wrong.",
           "followups": [
-            "What if management had corrected the inventory?",
-            "When would the auditor disclaim an opinion instead?",
-            "Are the objectives the same for a public company?"
+            "When would missing evidence lead to a disclaimer of opinion?",
+            "What if Bear corrects the inventory before the report is issued?",
+            "Must a failed objective be documented?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.overall-objectives.card-matters.v1",
+          "id": "aud-nature-and-scope-of-engagements.overall-objectives.card-matters.v2",
           "preset": "card-matters",
-          "text": "Auditing standards run to hundreds of requirements, and it is easy to finish a checklist without asking whether it worked. The overall objectives are the test at the end: do I really have reasonable assurance, and does my report say what it should?\n\nAn auditor who completes every step on receivables but still cannot tell whether they are collectible has not met the first one. Signing anyway hands a lender a clean opinion on an asset that may be worth far less, and the firm has claimed a confidence it did not have.",
+          "text": "An audit involves hundreds of steps, and it is easy to finish them all without asking whether they worked. The overall objectives are the question at the end: am I highly confident, and does my report say what I found?\n\nSuppose the team on Polar Inc.'s audit completes every step in its receivables program. Confirmations were mailed, and aging reports were read. But most of the large customers never replied, and the substitute work was thin. Each box is ticked. If the partner looks only at the boxes, the opinion is clean. In fact the auditor does not know whether $4,000,000 of receivables will be collected. If $1,500,000 is worthless, assets and income are overstated, and lenders have been told that the auditor was confident when it was not.\n\nA partner who asks the first question sees the gap and sends the team back.\n\nThe second question protects readers in another way. An auditor may know about a problem and be tempted to settle it quietly with the client. The report is the only thing that most readers see, so a finding that never reaches it might as well not exist.",
           "followups": [
-            "What counts as a significant finding or issue?",
-            "What does withdrawing from an audit mean?",
-            "How does materiality limit the first objective?"
+            "What level of confidence does the first objective call for?",
+            "What does the auditor do when a section's objective is not met?",
+            "Who relies on the auditor's report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.overall-objectives.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.overall-objectives.card-example": 1,
-        "aud-nature-and-scope-of-engagements.overall-objectives.card-matters": 1
+        "aud-nature-and-scope-of-engagements.overall-objectives.card-example": 2,
+        "aud-nature-and-scope-of-engagements.overall-objectives.card-matters": 2,
+        "aud-nature-and-scope-of-engagements.overall-objectives.card-detail": 2
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "5ba9b58f2972",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.must-vs-should.card-plain.v1",
-          "preset": "card-plain",
-          "text": "In everyday speech \"you should call your mother\" is advice. In auditing standards \"should\" is an instruction. Both words mean *do it*. They differ only in whether there is any way out.\n\n\"Must\" has none: if the situation applies, you comply. \"Should\" leaves a narrow door for the rare case in which the required step would not work. Even then, the auditor has to reach the same goal another way and write down why. Skipping the step and moving on is never one of the choices.",
+          "id": "aud-nature-and-scope-of-engagements.must-vs-should.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Both words are orders. They differ in whether there is any way to comply other than by doing exactly what the standard says.\n\n| Word | Kind of requirement | Way out |\n|---|---|---|\n| **Must** | Unconditional | None, whenever the requirement is relevant |\n| **Should** | Presumptively mandatory | Only in rare circumstances, with conditions |\n\n*Presumptively mandatory* means that the auditor is presumed to have to do it. To depart from a \"should\" requirement, three things have to be true:\n\n1. The circumstances are **rare**. Typically, the required step would not work in this particular audit.\n2. The auditor performs **alternative procedures** that achieve what the requirement was meant to achieve.\n3. The auditor **documents** why it departed and how the alternative met the intent.\n\nBeing short of time, over budget, or sure that the risk is low is not such a circumstance.\n\n\"Whenever it is relevant\" applies to both. If a client has no inventory, the requirements about observing inventory do not come up, and leaving them out is not a departure.\n\nEveryday English is what misleads people here. \"You should try this\" is a suggestion in conversation. In the auditing standards it is close to a command. A wrong choice may describe \"should\" as recommended, optional, or a matter of judgment, or may allow a departure from \"must\" if it is documented.",
           "followups": [
-            "How rare are departures from a \"should\" requirement?",
-            "What has to be documented for a departure?",
-            "What is another name for a \"must\" requirement?"
+            "What if no alternative procedure can achieve the intent?",
+            "How does \"should consider\" differ from \"should\" perform?",
+            "Can an auditor claim partial compliance with GAAS?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.must-vs-should.card-example.v1",
+          "id": "aud-nature-and-scope-of-engagements.must-vs-should.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co., a private company, is being audited. A standard says the auditor should perform a certain procedure on records at one site, but a storm has destroyed them.\n\nBecause the word is \"should\", the auditor may depart from it. The auditor obtains equivalent evidence from the bank and from customers, then documents why the usual step would not work and how the substitute achieved its intent.\n\nHad the auditor simply been short of time, there would be no departure to justify, only a violation. And had the standard said \"must\", no substitute would do.",
+          "text": "Kodiak Co., a private company, is being audited. A standard says that the auditor **should** perform a certain procedure on records kept at one site, but a storm has destroyed them.\n\n1. The requirement is relevant, so it cannot be ignored.\n2. The word is \"should,\" so a departure is possible in rare circumstances. Destroyed records are not an everyday event, and the step would not work here.\n3. The auditor obtains equivalent evidence directly from Kodiak's bank and its customers. That achieves what the procedure was for.\n4. It documents why the usual step was not possible and how the substitute met the intent.\n\nThe audit still complies with GAAS.\n\nNow change one fact: the records are intact, but the team is two days behind and skips the step. There is nothing to justify. That is a violation, even if the team writes \"insufficient time\" in the file. And if the standard had said **must**, no substitute would be allowed, whatever the reason.",
           "followups": [
-            "What if no substitute procedure could achieve the intent?",
-            "Does a cost overrun justify a departure?",
-            "Which word marks a presumptively mandatory requirement?"
+            "What if Kodiak's bank and customers refused to help?",
+            "Would a high cost count as a rare circumstance?",
+            "Does this distinction apply to interpretive publications?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.must-vs-should.card-matters.v1",
+          "id": "aud-nature-and-scope-of-engagements.must-vs-should.card-matters.v2",
           "preset": "card-matters",
-          "text": "Reading \"should\" as a suggestion is how a required procedure disappears from an audit. A junior auditor sees \"should confirm\", decides it is optional, and leaves it out. The receivables that the procedure would have shown to be fake stay on the balance sheet, and a lender relies on them.\n\nIt hurts the firm as well. An inspector who finds the step missing asks for the documented justification and the alternative work. With neither, the audit did not comply with GAAS, although the report said it did.",
+          "text": "A required step can disappear from an audit because of one misread word. The person who drops it usually thinks that they are using judgment.\n\nSuppose a junior auditor at Honeycomb & Hollow LLP reads that the auditor \"should\" perform a procedure on Koala Co.'s receivables. The balance looks normal and the customers are well known, so the junior treats the step as optional, leaves it out, and writes nothing down. Two of the customers are invented, with balances of $350,000. The procedure would have shown it. Receivables and sales are overstated, the opinion is clean, and Koala's lender advances money against debts that nobody owes.\n\nThe firm's position is weak in two ways. An inspector who finds the step missing asks for the alternative procedures and the reasons, and there are neither. And the report stated that the audit was conducted in accordance with GAAS, which was not true.\n\nThe small opening that \"should\" leaves is useful, because it lets an auditor reach the goal when the usual road is blocked. But the opening comes with a record of the reasons, so a departure can be checked. A silent omission cannot.",
           "followups": [
-            "What makes a circumstance rare enough to depart?",
-            "Can an auditor claim partial compliance with GAAS?",
-            "How does this differ from interpretive guidance?"
+            "What are the auditor's general requirements under GAAS?",
+            "What makes a circumstance rare enough for a departure?",
+            "Who might review the documented justification?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.must-vs-should.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.must-vs-should.card-example": 1,
-        "aud-nature-and-scope-of-engagements.must-vs-should.card-matters": 1
+        "aud-nature-and-scope-of-engagements.must-vs-should.card-example": 2,
+        "aud-nature-and-scope-of-engagements.must-vs-should.card-matters": 2,
+        "aud-nature-and-scope-of-engagements.must-vs-should.card-detail": 2
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "5ef16b58bfb4",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.objective-not-achieved.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Each auditing standard has a goal. Sometimes the auditor does everything possible and still falls short, perhaps because the records are gone.\n\nThe next question is how much that hurts the audit as a whole. A small hole may leave the auditor confident about the statements overall. A big one does not, and then the auditor must tell readers so through the opinion, or leave the engagement if the law allows it.\n\nSmall or big, the shortfall goes into the file as a significant matter, so anyone who reviews the audit can see what was missing and how it was handled.",
-          "followups": [
-            "When is a qualified opinion enough?",
-            "When must the auditor disclaim or withdraw?",
-            "What counts as a shortfall that prevents reasonable assurance?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-nature-and-scope-of-engagements.objective-not-achieved.card-example.v1",
-          "preset": "card-example",
-          "text": "A fire destroys the records of Koala Co., a private company, for equipment that makes up 20% of its total assets. The auditor tries bank files, tax returns, and inspection of the equipment, and still cannot support the amount.\n\nThe possible misstatement is material but confined to one account, so the auditor qualifies the opinion because of it and documents the matter as a significant finding.\n\nHad the fire taken the sales, inventory, and payables records too, a qualified opinion would tell readers too little. The auditor would disclaim an opinion or, where permitted, withdraw.",
-          "followups": [
-            "What if the missing records covered an immaterial account?",
-            "Why try other evidence before modifying the opinion?",
-            "What does a disclaimer of opinion say?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-nature-and-scope-of-engagements.objective-not-achieved.card-matters.v1",
-          "preset": "card-matters",
-          "text": "The danger is a quiet gap. An auditor runs out of ways to test an account, everyone is tired, and a clean opinion goes out with nothing said. A lender then treats an untested balance as checked, and if it proves to be worth half as much, the lender takes the loss.\n\nForcing the question \"does this hurt the overall conclusion?\" brings the gap into the open. Documenting it even when the answer is no lets the partner and any inspector see that the auditor made a judgment and did not simply overlook the hole.",
+          "id": "aud-nature-and-scope-of-engagements.objective-not-achieved.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Each AU-C section states what the auditor is trying to accomplish in that area. Sometimes the auditor does everything possible and still falls short, perhaps because the records no longer exist. The question is then how much the shortfall matters to the audit as a whole.\n\nWork through it in order:\n\n1. **Can more procedures close the gap?** The auditor first looks for other evidence that would meet the objective.\n2. **If not, is an overall objective out of reach?** Those are to obtain reasonable assurance about the statements as a whole, and to report as GAAS require.\n3. **If no,** the opinion is not affected, but the matter is still documented.\n4. **If yes,** the auditor modifies the opinion or withdraws, where law or regulation allows withdrawal.\n\nHow far the modification goes depends on the size of the gap. If the possible effects are material but confined, a **qualified** opinion is enough. If a qualified opinion would tell readers too little, the auditor must **disclaim** an opinion or withdraw.\n\nDocumentation does not depend on the answer. Failing to achieve an objective is a **significant finding or issue** in every case, even when the auditor decides that the opinion can stand.\n\nWatch for two traps. One goes straight to a disclaimer whenever any objective is missed. The other says that nothing needs to be written down if the opinion is not modified.",
           "followups": [
             "What are the auditor's two overall objectives?",
-            "Can law prevent an auditor from withdrawing?",
-            "How does materiality affect the type of modification?"
+            "When is a qualified opinion not enough?",
+            "What does a disclaimer of opinion tell readers?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-nature-and-scope-of-engagements.objective-not-achieved.card-example.v2",
+          "preset": "card-example",
+          "text": "A fire destroys the records of Koala Co., a private company, for equipment that makes up 20% of its total assets.\n\n1. The auditor tries bank files, tax returns, and an inspection of the machines. They show that the equipment exists, but not what it cost.\n2. The objective for that account is **not achieved**.\n3. Does it prevent reasonable assurance about the statements as a whole? For this account, yes: 20% of assets is material, and the amount could be wrong.\n4. The possible effects are confined to equipment and the related depreciation, so the auditor gives a **qualified opinion**.\n5. The matter is documented as a significant finding.\n\nNow change one fact: the fire also destroyed the records for sales, inventory, and payables. A single \"except for\" would leave readers thinking that the rest was checked. The auditor would **disclaim an opinion** or, where permitted, withdraw. If only the records for a $2,000 printer had burned, the opinion would not change at all.",
+          "followups": [
+            "Why try other evidence before modifying the opinion?",
+            "Can law or regulation prevent the auditor from withdrawing?",
+            "What if the equipment records can be rebuilt next month?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-nature-and-scope-of-engagements.objective-not-achieved.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A gap in an audit does the most harm when nobody mentions it. The team runs out of ways to test an account, the deadline is close, and a clean opinion goes out as if the work had been finished.\n\nSuppose Grizzly Inc. holds $4,000,000 of inventory in a warehouse abroad. The auditor cannot visit, the warehouse does not reply, and the shipping records are incomplete. The team notes \"unable to complete\" on a worksheet and moves on, and the partner never sees it. The opinion is unmodified. A lender takes the inventory as security and advances $2,500,000. When Grizzly fails, half of the stock turns out not to exist. The lender loses money that a qualified opinion would have led it to protect.\n\nThe rule prevents this in two ways. It makes the auditor ask whether the gap reaches the overall conclusion, which turns a line on a worksheet into a decision for the partner. And it requires a record even when the answer is no, so that a reviewer or inspector can see that someone judged the gap and did not simply overlook it.",
+          "followups": [
+            "What counts as a significant finding or issue?",
+            "How does the auditor decide between qualifying and disclaiming?",
+            "Do the same steps apply to a missed \"should\" requirement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.objective-not-achieved.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.objective-not-achieved.card-example": 1,
-        "aud-nature-and-scope-of-engagements.objective-not-achieved.card-matters": 1
+        "aud-nature-and-scope-of-engagements.objective-not-achieved.card-example": 2,
+        "aud-nature-and-scope-of-engagements.objective-not-achieved.card-matters": 2,
+        "aud-nature-and-scope-of-engagements.objective-not-achieved.card-detail": 2
       }
     },
     {
@@ -570,37 +582,37 @@
       "hash": "a7139c33520b",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.integrated-audit-required.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An ordinary audit looks at the finished product: are these financial statements right? An integrated audit also looks at the machinery that made them: do the company's controls over its accounting work? The auditor gives an opinion on each.\n\nChecking the machinery is expensive, so the law requires it only of larger public companies, the ones the SEC calls accelerated and large accelerated filers. A private company never has to buy it but may choose to, for example when it plans to go public or a lender asks for it.",
+          "id": "aud-nature-and-scope-of-engagements.integrated-audit-required.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An ordinary audit asks whether the financial statements are right. An integrated audit asks that and one thing more: does the company's **internal control over financial reporting** work? The auditor gives an opinion on each.\n\nWho has to have one:\n\n- **Large accelerated and accelerated filers: yes.** These are SEC filing categories for larger public companies. The requirement comes from Section 404(b) of the Sarbanes-Oxley Act, and the work follows PCAOB AS 2201.\n- **Emerging growth companies: no,** even when they would otherwise be accelerated filers. The law gives newer public companies time before they bear the cost.\n- **Other public companies: no.** Being an issuer is not enough by itself. The smaller filers still have a financial statement audit under PCAOB standards.\n- **Nonissuers: never required by this law,** but they may choose one. The AICPA's AU-C 940 then applies.\n\nThe two halves are planned together because they inform each other. Tests of controls affect how much the auditor tests balances, and errors found in balances say something about controls.\n\nWatch for a choice that says every issuer needs an integrated audit. Watch also for one that says a private company cannot have an audit of its internal control. The first forgets the smaller filers and the emerging growth companies. The second confuses \"not required\" with \"not allowed.\"",
+          "followups": [
+            "What makes an entity an issuer in the first place?",
+            "Can controls be ineffective while the statements are fair?",
+            "How does a compliance audit differ from an integrated audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-nature-and-scope-of-engagements.integrated-audit-required.card-example.v2",
+          "preset": "card-example",
+          "text": "Consider three companies:\n\n- **Polar Inc.** is a large accelerated filer. Its auditor gives two opinions for Year 1, one on the financial statements and one on internal control over financial reporting. Both are **required**, and PCAOB standards apply.\n- **Panda Industries** is an accelerated filer but still an emerging growth company. It needs an audit of its statements. An audit of its controls is **not required**.\n- **Bear Co.** is private and expects to sell shares to the public in two years. Nothing obliges it to have its controls audited. It engages its auditor for an integrated audit anyway, under the AICPA's AU-C 940, so that weaknesses show up while there is time to fix them. This one is **voluntary**.\n\nNow change one fact: Panda stops being an emerging growth company and remains an accelerated filer. The exemption has ended, so Section 404(b) applies, and its auditor has to report on internal control as well.",
           "followups": [
             "What does the opinion on internal control say?",
-            "Which standard governs an issuer's integrated audit?",
-            "Which standard covers a nonissuer's integrated audit?"
+            "What if Polar's controls fail but its statements are right?",
+            "Would Bear's auditor follow PCAOB standards for this work?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.integrated-audit-required.card-example.v1",
-          "preset": "card-example",
-          "text": "Polar Inc. is a large accelerated filer. Its auditor gives two opinions for Year 1: one on the financial statements and one on whether internal control over financial reporting was effective. Both are required.\n\nBear Co. is private and expects to sell shares to the public in about two years. Nothing obliges it to have its controls audited now. It hires its auditor for an integrated audit anyway, under the AICPA's standards, so that weaknesses show up while there is still time to fix them.",
-          "followups": [
-            "Could Polar's controls fail while its statements pass?",
-            "Would Bear's auditor use PCAOB standards?",
-            "What happens to Bear's requirement after going public?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-nature-and-scope-of-engagements.integrated-audit-required.card-matters.v2",
+          "id": "aud-nature-and-scope-of-engagements.integrated-audit-required.card-matters.v3",
           "preset": "card-matters",
-          "text": "A company can end the year with correct statements because its auditor caught the errors, while the controls that let them in stay broken. The next quarterly report, which nobody audits, may then be wrong. The opinion on controls warns investors about that risk.\n\nThe size limit exists because the work costs money that comes out of shareholders' returns. For a small company the bill could outweigh the benefit. Misreading the rule is costly either way: a large filer that omits the control audit has not met its legal duty, and a private company told it \"must\" have one pays for something optional.",
+          "text": "Correct annual statements do not prove that a company can produce correct figures. The auditor may have caught the errors that the company's own controls missed. The next report that nobody audits, such as the quarterly one, then rests on controls that do not work.\n\nSuppose Kodiak Co. is an accelerated filer, and its auditor corrects $6,000,000 of revenue errors before year-end. The audited statements are right. Without an opinion on controls, investors see a clean report and nothing else. Two quarters later, the same broken process overstates revenue again, the shares rise on the news, and investors who bought at the higher price lose when the figures are restated. An adverse opinion on internal control would have warned them.\n\nThe limits on who must comply matter as well. Auditing controls costs money that comes out of the owners' returns, and for a small company the bill could outweigh the benefit. So a mistake about the rule is costly in both directions. A large filer that leaves out the control audit has not met its legal duty. A private company told that it \"must\" have one pays for something it was free to refuse.",
           "followups": [
-            "What is internal control over financial reporting?",
+            "Which standard governs an issuer's integrated audit?",
             "Who is responsible for a company's internal control?",
-            "What does a non-accelerated filer report about internal control?"
+            "Why might a private company choose an integrated audit?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -608,8 +620,9 @@
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.integrated-audit-required.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.integrated-audit-required.card-example": 1,
-        "aud-nature-and-scope-of-engagements.integrated-audit-required.card-matters": 2
+        "aud-nature-and-scope-of-engagements.integrated-audit-required.card-example": 2,
+        "aud-nature-and-scope-of-engagements.integrated-audit-required.card-matters": 3,
+        "aud-nature-and-scope-of-engagements.integrated-audit-required.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "ea6f1550cec3",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.compliance-audit-opinion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two questions can be asked about the same money. Were the numbers reported properly? And was the money spent the way the rules said?\n\nA financial statement audit answers the first. A compliance audit answers the second. An organization might record every dollar of a grant perfectly and still have spent it on things the grant did not allow. Since the usual audit opinion would not mention that, whoever wrote the rules or gave the money sometimes requires a separate opinion on whether they were followed.",
+          "id": "aud-nature-and-scope-of-engagements.compliance-audit-opinion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two different questions can be asked about the same money. Was it reported properly? And was it spent the way the rules said? A financial statement audit answers the first, and a compliance audit answers the second.\n\nThe difference shows in each part of the engagement:\n\n| | Financial statement audit | Compliance audit |\n|---|---|---|\n| **Subject** | The financial statements | Compliance with stated requirements |\n| **Measured against** | A framework, such as GAAP | The law, regulation, or grant agreement |\n| **Opinion** | Presented fairly | Complied with the requirements |\n\nA compliance audit is not something every entity has. It is performed when a law, a regulation, or an award calls for one, and AU-C 935 is the standard. A common setting is a government or a charity that receives grants. The **single audit** is the best-known case. An entity that spends enough federal award money in a year needs one audit that covers both its financial statements and its compliance for major federal programs.\n\nAn entity can pass one test and fail the other. Money spent on the wrong thing can still be recorded in the right account.\n\nA financial statement auditor does consider laws that could materially affect the statements. That does not turn the work into a compliance audit, and a clean opinion on the statements is not an opinion that the entity followed the rules.",
           "followups": [
-            "When is a compliance audit required?",
-            "Which standard governs compliance audits?",
-            "How is a single audit related to this?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-nature-and-scope-of-engagements.compliance-audit-opinion.card-example.v1",
-          "preset": "card-example",
-          "text": "Bear County receives a $3 million state grant that may be used only to repair bridges. The grant agreement calls for a compliance audit.\n\nThe auditor compares the spending with the agreement and finds that $400,000 went to repaving a parking lot. The county recorded the $400,000 correctly, so its financial statements may still be presented fairly. The compliance opinion is another matter: the county broke a term of the grant, and an amount that size would probably lead to a modified opinion on compliance.",
-          "followups": [
-            "Can one auditor perform both audits?",
-            "What if the misuse were only $500?",
-            "Could a law, rather than a grant, require this audit?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-nature-and-scope-of-engagements.compliance-audit-opinion.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Taxpayers and grantors care about more than tidy books. If the only check were the financial statement audit, a shelter could spend food money on office furniture, report the furniture accurately, and receive a clean opinion. The people meant to be fed would lose, and the agency that gave the money would never hear of it.\n\nConfusing the two opinions leads to the same place. A grantor who reads \"present fairly\" as \"spent properly\" keeps sending money to a program that is breaking its terms.",
-          "followups": [
-            "What laws or contracts can trigger a compliance audit?",
+            "Which entities need a single audit?",
             "How does a compliance audit differ from a performance audit?",
-            "Which entities need a single audit?"
+            "Which standards apply when government money is involved?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-nature-and-scope-of-engagements.compliance-audit-opinion.card-example.v2",
+          "preset": "card-example",
+          "text": "Bear County receives a $3,000,000 state grant that may be used only to repair bridges. The grant agreement calls for a compliance audit.\n\n1. The auditor reads the agreement and lists its requirements: what the money may buy, the deadline, and the reports due to the state.\n2. It tests the spending against them. Of the $3,000,000, $400,000 went to repaving a parking lot.\n3. **Financial statements:** the county recorded the $400,000 as paving cost, which it was, so the statements may still be presented fairly.\n4. **Compliance:** the county broke a term of the grant for $400,000 ÷ $3,000,000, about 13% of the money. The auditor would probably modify its opinion on compliance.\n\nNow change one fact: the county repaired only bridges but recorded $400,000 of the cost in the wrong year. The answers trade places. The grant's spending rules were followed, and the financial statements contain a misstatement that may be material.",
+          "followups": [
+            "Could the same firm perform both audits?",
+            "What if only $500 had gone to the parking lot?",
+            "What would trigger a single audit of the county?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-nature-and-scope-of-engagements.compliance-audit-opinion.card-matters.v2",
+          "preset": "card-matters",
+          "text": "People who provide restricted money care about more than tidy books. They want to know that it did what they gave it for, and an ordinary audit opinion does not tell them.\n\nSuppose Honey Shelter receives $600,000 from a state agency to feed families. It spends $200,000 of that on new offices and reports the offices accurately as buildings. The financial statement auditor gives a clean opinion, and it deserves one, since every number is right. The agency's grant officer reads \"present fairly\" as \"spent properly\" and renews the grant. Families are turned away while the offices are finished, and the agency keeps paying for something it never approved.\n\nA compliance audit would have asked the question that nobody else did. Its report would have named the requirement that was broken, and the agency could have asked for the money back or changed the terms.\n\nThe shelter is at risk too. Broken grant terms can mean repaying money that has already been spent. An early finding, while the amount is small, is much easier to survive than one that comes after three years.",
+          "followups": [
+            "What kinds of requirements does a compliance audit test?",
+            "When is a compliance audit performed?",
+            "Does GAGAS include compliance work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.compliance-audit-opinion.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.compliance-audit-opinion.card-example": 1,
-        "aud-nature-and-scope-of-engagements.compliance-audit-opinion.card-matters": 1
+        "aud-nature-and-scope-of-engagements.compliance-audit-opinion.card-example": 2,
+        "aud-nature-and-scope-of-engagements.compliance-audit-opinion.card-matters": 2,
+        "aud-nature-and-scope-of-engagements.compliance-audit-opinion.card-detail": 1
       }
     },
     {
@@ -664,37 +678,37 @@
       "hash": "b70a7de64568",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.gagas-engagement-types.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Government Auditing Standards, often called the Yellow Book, cover work done where public money is involved. That work comes in three kinds.\n\nThe first is familiar: auditing financial statements. The second is checking other claims, such as whether an agency followed a regulation, or reviewing its statements. The third has no equivalent in an ordinary company audit. A performance audit asks whether a program does its job well: is the bus system reaching the people it was built for, and at a sensible cost? A company's profits hint at that answer. A government has no profits to look at, so somebody has to ask directly.",
+          "id": "aud-nature-and-scope-of-engagements.gagas-engagement-types.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Government Auditing Standards, known as GAGAS or the Yellow Book, are issued by the U.S. Government Accountability Office. They apply to audits of governments and of entities that receive government awards. They cover three kinds of work because public money raises more than one kind of question.\n\n1. **Financial audits.** Are the financial statements presented fairly? This is the familiar audit, with requirements added to those of GAAS.\n2. **Attestation engagements and reviews of financial statements.** An attestation engagement covers other subject matter, such as whether an agency met a contract or whether its controls work. A review of statements gives limited assurance. Both sit in one group.\n3. **Performance audits.** Does a program do its job, and at a sensible cost? This kind has no counterpart in an ordinary company audit.\n\nThe third exists because a government has no profit to look at. A company that serves its customers badly loses money, and its income statement shows it. A bus service or a clinic can report its spending perfectly while it helps almost no one. Someone has to ask directly.\n\nGAGAS do not replace the AICPA's standards. For financial audits and attestation work, they **build on** the SASs and SSAEs.\n\nOne trap is to put consulting work, tax work, or a compilation on the list. Another is to define a performance audit as an audit of the government's financial performance.",
+          "followups": [
+            "What do GAGAS add to a financial audit?",
+            "When does a recipient of federal awards need a single audit?",
+            "What is an attestation engagement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-nature-and-scope-of-engagements.gagas-engagement-types.card-example.v2",
+          "preset": "card-example",
+          "text": "Polar City spends $5,000,000 a year on job training. Three different engagements could touch the program:\n\n- A **financial audit** asks whether the city's statements report the $5,000,000 properly.\n- An **attestation engagement** might examine whether the city followed the enrollment rules in its agreement with the state.\n- A **performance audit** asks whether the trainees found jobs.\n\nThe auditors report that the spending is presented fairly and the enrollment rules were followed. The performance audit finds that 200 of 2,000 trainees found work, which is 10%, at a cost of $5,000,000 ÷ 200 = $25,000 for each job. The first two results are good, and the program is still doing badly.\n\nNow change one fact: the council asks only, \"Were the funds recorded in the right year?\" That is a question about the financial statements. A financial audit answers it, and a performance audit would be the wrong tool.",
+          "followups": [
+            "Does a performance audit include an opinion on statements?",
+            "Would Polar City's audit also follow the AICPA's standards?",
+            "What would make Polar City need a single audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-nature-and-scope-of-engagements.gagas-engagement-types.card-matters.v3",
+          "preset": "card-matters",
+          "text": "Shareholders who think that a company wastes money can sell their shares. Taxpayers cannot. They depend on someone looking into how public money was used and what it achieved, and a financial audit alone does not cover that.\n\nSuppose Bear County runs a clinic for $4,000,000 a year. Its financial statements are audited, and the opinion is clean. The council reads the opinion as good news about the clinic and renews the budget for three years. In fact the clinic sees 800 patients a year, $4,000,000 ÷ 800 = $5,000 for each, because it is open only on weekday mornings. No number was wrong. The council had simply never been given the one that mattered, and $12,000,000 is spent before anyone asks.\n\nThe categories also tell the auditor what to do. If a council asks whether a program works, and the auditor carries out a financial audit, the council gets an answer to a different question and still has to vote. If the engagement is classed correctly at the start, the auditor plans to measure results, gathers evidence about them, and reports findings that the council can use.",
           "followups": [
             "Who issues Government Auditing Standards?",
-            "Do GAGAS replace GAAS?",
-            "Which entities are audited under GAGAS?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-nature-and-scope-of-engagements.gagas-engagement-types.card-example.v1",
-          "preset": "card-example",
-          "text": "Polar City spends $5 million a year on job training. Three different engagements could touch the program:\n\n- a **financial audit** asks whether the city's statements report the $5 million properly\n- an **attestation engagement** might examine whether the city followed the enrollment rules in its agreement with the state\n- a **performance audit** asks whether the trainees found jobs\n\nThe city could do well on the first two and badly on the third: every dollar recorded and every rule followed, while only 1 trainee in 10 finds work.",
-          "followups": [
-            "Does a performance audit give an opinion on statements?",
-            "What does GAGAS add to a financial audit?",
-            "When would Polar City need a single audit?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-nature-and-scope-of-engagements.gagas-engagement-types.card-matters.v2",
-          "preset": "card-matters",
-          "text": "Citizens cannot sell their shares in a city that wastes money. They depend on someone looking at how it was used, and a financial audit alone does not do that. A city can present its spending fairly and still run a clinic that treats almost nobody.\n\nThe categories also tell the auditor which requirements to follow. An auditor who treats a performance audit like a financial one hands the council an opinion on numbers when it asked whether the program works, and the council votes on next year's funding without an answer.",
-          "followups": [
-            "Which standards do GAGAS build on?",
-            "What makes GAGAS apply to an engagement?",
-            "What is the Uniform Guidance?"
+            "How does a compliance audit differ from a performance audit?",
+            "Why don't companies need performance audits?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -702,8 +716,9 @@
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.gagas-engagement-types.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.gagas-engagement-types.card-example": 1,
-        "aud-nature-and-scope-of-engagements.gagas-engagement-types.card-matters": 2
+        "aud-nature-and-scope-of-engagements.gagas-engagement-types.card-example": 2,
+        "aud-nature-and-scope-of-engagements.gagas-engagement-types.card-matters": 3,
+        "aud-nature-and-scope-of-engagements.gagas-engagement-types.card-detail": 2
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "e1fa6c9258d1",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.erisa-certified-investments.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A company's retirement plan often keeps its investments at a bank or an insurance company. That institution holds the assets, keeps the records, and is regulated itself. If it certifies that its investment information is complete and accurate, the plan's management may tell the auditor not to audit that information.\n\nThe auditor does not walk away from it, though. Some procedures on the certified information are still required, and everything the certificate does not cover, such as contributions and benefit payments, is audited as usual.",
-          "followups": [
-            "Who makes the election, management or the auditor?",
-            "Which institutions can certify investment information?",
-            "Which standard covers employee benefit plan audits?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-nature-and-scope-of-engagements.erisa-certified-investments.card-example.v1",
-          "preset": "card-example",
-          "text": "Panda Industries sponsors a 401(k) plan with $40 million of investments. Den Trust Bank, a qualified institution, holds $38 million of them and certifies its information. The other $2 million is with a small broker that is neither a bank nor an insurance company.\n\nPlan management elects the ERISA section 103(a)(3)(C) audit. The auditor may leave the $38 million out of the usual audit procedures but performs the specified procedures on it. The $2 million gets no such treatment and is audited in full, as are employees' contributions.",
-          "followups": [
-            "Why can't the broker certify its $2 million?",
-            "What if management did not make the election?",
-            "What parts of the plan are still audited in full?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-nature-and-scope-of-engagements.erisa-certified-investments.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Auditing investments that a regulated bank already holds and reports on would cost the plan money, and that money can come out of employees' retirement accounts. The election avoids paying for it twice.\n\nThe risk lies in stretching it. If the auditor accepts a certificate from an institution that does not qualify, or stops looking at employee contributions as well, no one has checked them. An employer that held on to $50,000 of its workers' payroll deductions could go unnoticed, and the workers would learn of it when they came to retire.",
+          "id": "aud-nature-and-scope-of-engagements.erisa-certified-investments.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Many employee benefit plans keep their investments at a bank or an insurance company. That institution holds the assets, keeps the records, and is itself regulated. If it certifies its investment information, the law lets **plan management** elect to have the auditor exclude that information from the audit procedures.\n\nThe conditions are narrow:\n\n- **Who elects.** Plan management makes the election. The auditor does not decide on its own to skip the work.\n- **Who certifies.** It must be a **qualified** bank or insurance company. An ordinary broker's statement is not enough.\n- **What is covered.** Only the certified **investment information**. Contributions, benefit payments, participant data, and any investments that are not certified are audited in the usual way.\n- **What remains.** The auditor still performs specified procedures on the certified information, such as comparing it with the amounts in the plan's statements.\n\nThe standard for these audits is AU-C 703.\n\nThe engagement is still an audit. The election changes the scope of the work on one set of information, and the auditor's report explains it.\n\nWatch for three wrong statements: that the auditor does nothing with the certified information, that the election covers the whole plan, and that any custodian can certify. Each one drops a condition from the list above.",
           "followups": [
             "What does ERISA regulate?",
-            "Does the election reduce work on contributions?",
-            "What does \"qualified\" mean for the certifying institution?"
+            "How does this audit differ from a normal financial statement audit?",
+            "Who prepares the plan's financial statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-nature-and-scope-of-engagements.erisa-certified-investments.card-example.v2",
+          "preset": "card-example",
+          "text": "Panda Industries sponsors a 401(k) plan with $40,000,000 of investments. Den Trust Bank, a qualified institution, holds $38,000,000 of them and certifies its information. The other $2,000,000 is with a small broker that is neither a bank nor an insurance company. Plan management elects the ERISA section 103(a)(3)(C) audit.\n\n| Item | Treatment |\n|---|---|\n| $38,000,000 certified by the bank | Excluded from the usual procedures, with specified procedures still performed |\n| $2,000,000 at the broker | Audited in full |\n| Employee and employer contributions | Audited in full |\n| Benefit payments | Audited in full |\n\nThe election removes work on $38,000,000 ÷ $40,000,000 = 95% of the investments, but on nothing else in the plan.\n\nNow change one fact: Den Trust Bank sends a statement of the account without certifying it. The condition is not met, so the auditor has to audit all $40,000,000 in the usual way.",
+          "followups": [
+            "What if management did not make the election?",
+            "What specified procedures might the auditor perform?",
+            "Why can't the broker certify its $2,000,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-nature-and-scope-of-engagements.erisa-certified-investments.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The election saves plans the cost of having the same investments checked twice, once by the institution that holds them and once by the auditor. That cost can come out of employees' retirement accounts, so the saving is real.\n\nThe danger lies in stretching it. Suppose the auditor of Koala Co.'s plan sees the bank's certificate and treats most of the plan as covered. It does the specified procedures on the investments, looks briefly at the rest, and signs. Koala, short of cash, had withheld $50,000 from its workers' pay and never sent it to the plan. The bank's certificate says nothing about that, because the money never reached the bank. Contributions receivable are missing from the plan's statements, and the workers have less for retirement than their pay stubs show. They may not find out for years.\n\nA certificate from an institution that does not qualify leads to a similar loss. Nobody with the required standing has vouched for the investments, and the auditor has not tested them either.\n\nReading the election narrowly keeps the saving where the law put it, and keeps the auditor's attention on the parts that no one else checks.",
+          "followups": [
+            "Which parts of the plan are never covered by the election?",
+            "Who decides whether to make the election?",
+            "Which auditing standard covers benefit plan audits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.erisa-certified-investments.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.erisa-certified-investments.card-example": 1,
-        "aud-nature-and-scope-of-engagements.erisa-certified-investments.card-matters": 1
+        "aud-nature-and-scope-of-engagements.erisa-certified-investments.card-example": 2,
+        "aud-nature-and-scope-of-engagements.erisa-certified-investments.card-matters": 2,
+        "aud-nature-and-scope-of-engagements.erisa-certified-investments.card-detail": 2
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "9407251de0ca",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.assurance-levels.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Assurance is how sure the CPA is willing to sound in the report, and it depends on how much digging was done.\n\nAfter an audit or an examination, the CPA has dug deep and gives an opinion. After a review, which is mostly questions and comparisons, the CPA says only that nothing came to light. For the other three, the CPA gives no comfort. A compilation or a preparation puts the client's numbers into proper form, and agreed-upon procedures report what was found and leave the meaning to the reader.",
+          "id": "aud-nature-and-scope-of-engagements.assurance-levels.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Assurance is how much confidence the CPA's report gives to readers, and it depends on how much evidence the CPA gathered.\n\n- **Reasonable: audit and examination.** The CPA gathers enough evidence for an **opinion**. The two differ in subject. An audit covers financial statements, and an examination covers other subject matter, such as compliance with a contract.\n- **Limited: review.** The work is mostly inquiry and analytical procedures, so the CPA gives a **conclusion** that nothing came to their attention. This is true for financial statements and for attestation reviews.\n- **None: compilation, preparation, and agreed-upon procedures.** The reasons differ. In the first two, the CPA puts the client's numbers into proper form without verifying them. In agreed-upon procedures, the CPA does check things, but reports only the findings and leaves their meaning to the reader.\n\nAgreed-upon procedures are the one that people misplace. The CPA performs real tests, so it seems that some comfort must follow. But nobody has decided whether those tests are enough to support a conclusion, and none is given.\n\nDo not use assurance to answer a question about independence. The two lists do not match. Agreed-upon procedures give no assurance, yet they require independence.\n\nIt also helps to connect each level with its report: opinion, conclusion (\"not aware of any material modifications\"), or a statement that no assurance is provided.",
           "followups": [
-            "How do an audit and an examination differ?",
-            "Why do agreed-upon procedures give no assurance?",
-            "Which of these require independence?"
+            "Which of these engagements require independence?",
+            "What procedures does a review include?",
+            "Which standards govern each of these engagements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.assurance-levels.card-example.v1",
+          "id": "aud-nature-and-scope-of-engagements.assurance-levels.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co., a private company, really has $80,000 of sales that never happened. How likely is each service to catch them?\n\nIn an **audit**, the CPA tests sales against shipping documents and has a good chance of finding them. In a **review**, the CPA might notice that sales grew faster than usual and ask why, but could be satisfied by a believable answer. In a **compilation**, the CPA reads the statements for obvious errors and would probably see nothing odd.\n\nThat falling chance of detection is what reasonable, limited, and no assurance describe.",
+          "text": "Cub Co., a private company, has $80,000 of recorded sales that never happened. How likely is each service to bring them to light?\n\n1. **Audit, reasonable assurance.** The CPA compares recorded sales with shipping documents and confirms balances with customers. There is a good chance of finding them.\n2. **Review, limited assurance.** The CPA might notice that sales grew faster than usual and ask why. A believable answer could end the matter.\n3. **Compilation, no assurance.** The CPA reads the statements for obvious errors of form or amount, and would probably see nothing odd.\n\nThe falling chance of detection is what the three levels describe.\n\nNow change one fact: Cub's bank asks a CPA to compare the ten largest December sales with their shipping documents and list the differences. This is an agreed-upon procedures engagement. If the false sales are among the ten, the report will list them, yet it still gives no assurance about Cub's sales.",
           "followups": [
-            "What would the review report say here?",
-            "Does a compilation involve any checking at all?",
-            "What if the CPA spotted the false sales anyway?"
+            "What would the review report say in this case?",
+            "What does the CPA do in a compilation?",
+            "When would an examination be the right service?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.assurance-levels.card-matters.v1",
+          "id": "aud-nature-and-scope-of-engagements.assurance-levels.card-matters.v2",
           "preset": "card-matters",
-          "text": "A lender who sees a CPA firm's letterhead may assume that the numbers were checked. If the engagement was a compilation, nobody verified anything, and the lender has loaned money on management's word alone. The stated level of assurance is what prevents that mistake.\n\nThe CPA needs the line kept clear too. Wording that hints at more comfort than the work supports invites a claim from everyone who relied on it. And a client who buys a compilation when its bank requires reasonable assurance pays once now and again for the audit.",
+          "text": "Many readers see a CPA firm's name on a report and assume that the numbers were checked. The stated level of assurance is what corrects them.\n\nSuppose First Forest Bank receives Sloth Bear Co.'s statements with a compilation report attached. The loan officer notices the letterhead, not the sentence that says no assurance is provided. The officer lends $750,000 against receivables of $1,200,000. No one had verified them, and a third of the amount is owed by a customer that has closed. The bank's loss follows from reading \"no assurance\" as \"assurance.\"\n\nThe level matters to the client as well. A company that buys a compilation when its lender requires reasonable assurance has to pay again for an audit, and may lose the loan while it waits.\n\nIt matters to the CPA most of all. Words that suggest more comfort than the work supports invite claims from everyone who relied on them. A CPA who compiles statements and then tells the bank \"the numbers look right\" has given away the protection of the report.\n\nSo the level has to be chosen before the work starts, performed as chosen, and stated plainly at the end.",
           "followups": [
-            "What does a preparation legend say?",
-            "How does each report describe its assurance?",
-            "Which standards cover each of these engagements?"
+            "How does the wording of an audit report differ from a review's?",
+            "Why do agreed-upon procedures give no assurance?",
+            "Which engagement has no report at all?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.assurance-levels.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.assurance-levels.card-example": 1,
-        "aud-nature-and-scope-of-engagements.assurance-levels.card-matters": 1
+        "aud-nature-and-scope-of-engagements.assurance-levels.card-example": 2,
+        "aud-nature-and-scope-of-engagements.assurance-levels.card-matters": 2,
+        "aud-nature-and-scope-of-engagements.assurance-levels.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "1607a3a1889e",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.review-procedures.card-plain.v1",
-          "preset": "card-plain",
-          "text": "In a review, the accountant asks and compares but does not dig. They ask management how sales are recorded and whether anything unusual happened. They compare this year's numbers with last year's and with what they would expect, and ask again when something looks strange. Management also signs a letter standing behind its answers.\n\nWhat the accountant does not do is open the books to test them: no tracing of invoices, no confirming of balances, no study of the controls. That is why a review gives only limited assurance, and why it costs far less than an audit.",
+          "id": "aud-nature-and-scope-of-engagements.review-procedures.card-detail.v1",
+          "preset": "card-detail",
+          "text": "In a review, the accountant asks questions and makes comparisons, but does not go behind the answers to test the records. The short list of procedures explains both the lower cost and the lower level of assurance.\n\n**What is done:**\n\n- **Inquiry.** The accountant asks management how transactions are recorded, whether anything unusual happened, and why accounts moved as they did.\n- **Analytical procedures.** The accountant compares this year with last year, with budgets, or with expected relationships, and asks about anything that does not fit.\n- **Written representations.** Management confirms its responsibilities and its answers in a letter.\n\n**What is not required:**\n\n- an understanding of internal control;\n- an assessment of fraud risk;\n- tests of the accounting records, such as confirming balances or tracing invoices.\n\n\"Not required\" does not mean forbidden. If an answer makes no sense, or the comparison suggests that something is wrong, the accountant has to do more until the matter is resolved.\n\nIndependence is still required, because the report gives **limited assurance**. The conclusion is that the accountant is not aware of any material modifications that should be made.\n\nOne trap is a list of review procedures that includes observing inventory or confirming receivables. Those belong to an audit. Another is to mix up a review and a compilation: a compilation requires neither inquiry of this kind nor analytical procedures.",
           "followups": [
-            "What conclusion does a review report express?",
-            "What are analytical procedures?",
-            "What if an answer from management makes no sense?"
+            "What if management refuses to sign the representation letter?",
+            "How does an interim review by the auditor differ?",
+            "What does the review report say?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.review-procedures.card-example.v1",
+          "id": "aud-nature-and-scope-of-engagements.review-procedures.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co., a private company, hires a CPA to review its annual statements. The CPA compares ratios and sees that customers now take 75 days to pay, up from 45. Asked why, the controller says one large customer was given longer terms in October. That fits what the CPA knows of the business, so the CPA accepts it and includes the point in the representation letter.\n\nAn auditor would go further, reading the customer's agreement, confirming the balance, and looking for later payments. The reviewer had no duty to do any of that.",
+          "text": "Kodiak Co., a private company, hires a CPA to review its annual statements.\n\n1. **Analytical procedure.** The CPA computes that customers now take 75 days to pay, up from 45 last year.\n2. **Inquiry.** Asked why, the controller says that one large customer was given longer terms in October.\n3. **Does it fit?** That customer buys about 40% of Kodiak's output, so longer terms could explain the change. It agrees with what the CPA knows of the business.\n4. **Representation.** Management confirms the point in its letter.\n\nThe CPA accepts the explanation. An auditor would go further, reading the customer's agreement, confirming the balance, and looking for later payments.\n\nNow change one fact: the controller says that the longer terms went to a customer that makes up 2% of sales. That cannot explain a change of 30 days. The answer and the numbers do not agree, so the CPA has to ask more and may need to look at the records before reaching a conclusion.",
           "followups": [
-            "What if the explanation had not made sense?",
-            "Can the reviewer choose to test records anyway?",
-            "Which standards govern Kodiak's review?"
+            "What if the explanation still made no sense afterward?",
+            "Which standards govern Kodiak's review?",
+            "Must the CPA be independent of Kodiak?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.review-procedures.card-matters.v1",
+          "id": "aud-nature-and-scope-of-engagements.review-procedures.card-matters.v2",
           "preset": "card-matters",
-          "text": "A review can miss what an audit would find. If a controller is stealing and gives calm, believable answers, inquiry and ratios may show nothing, and the accountant was never required to test the records. An owner who bought a review thinking it would expose theft learns too late what it left out.\n\nThe short list also protects the price. A small company whose bank is content with limited assurance does not have to pay for control testing. The bank sets the terms of its loan knowing that no one looked behind management's answers.",
+          "text": "A review can miss what an audit would be likely to find, and the people who rely on it need to know that before something goes wrong.\n\nSuppose the owner of Panda Industries pays for a yearly review and believes that it would expose theft. The controller has been recording personal purchases as supplies, about $6,000 a month. Supplies expense rises, the CPA asks why, and the controller says that prices went up. The answer is believable, and the comparison supports it. The CPA is not required to look at invoices or to study who approves payments. Over three years, $6,000 × 36 = $216,000 is gone. Net income was right in total, but the \"supplies\" were not supplies, and the owner never had a warning.\n\nThe CPA may have done everything that a review requires. The mistake was in expecting an audit's work for a review's price.\n\nThe short list has a real benefit when everyone understands it. A small company whose bank accepts limited assurance does not have to pay for tests of controls and records. The bank sets its terms knowing that no one looked behind management's answers.",
           "followups": [
-            "What level of assurance does a review provide?",
-            "Does a review require independence?",
-            "How does a compilation compare with a review?"
+            "What level of assurance does the owner actually receive?",
+            "Which service would test the accounting records?",
+            "What is a compilation, compared with a review?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.review-procedures.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.review-procedures.card-example": 1,
-        "aud-nature-and-scope-of-engagements.review-procedures.card-matters": 1
+        "aud-nature-and-scope-of-engagements.review-procedures.card-example": 2,
+        "aud-nature-and-scope-of-engagements.review-procedures.card-matters": 2,
+        "aud-nature-and-scope-of-engagements.review-procedures.card-detail": 1
       }
     },
     {
@@ -852,46 +870,47 @@
       "hash": "b73b1d083911",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.review-conclusion-wording.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Compare two answers to \"Is the house safe?\" One person says, \"Yes, I went through it, and it is safe.\" Another says, \"I walked around, asked the owner some questions, and saw nothing that needs fixing.\" Both sound favorable, but they claim very different things.\n\nThe audit report makes the first kind of statement, a direct opinion. The review report makes the second. It says what the accountant did not notice, because the work behind it was not deep enough to support anything more positive.",
+          "id": "aud-nature-and-scope-of-engagements.review-conclusion-wording.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two phrases make different kinds of claims, because the work behind them is different.\n\n- **\"Present fairly, in all material respects\"** is a direct, positive statement about the financial statements. The auditor tested enough to say that they are fair. This is reasonable assurance, and the statement is called an **opinion**.\n- **\"Not aware of any material modifications that should be made\"** is a statement about what the accountant noticed. The accountant asked questions, compared figures, and saw nothing that needed changing. This is limited assurance, and the statement is called a **conclusion**.\n\nThe second phrase is a careful one. It does not say that no modifications are needed. It says that none came to light in the work that was done, and that work did not include testing the records.\n\nThe same pairing runs through the other engagements. An examination ends with an opinion, like an audit. Interim reviews and attestation reviews end with a conclusion of the review kind. Compilations, preparations, and agreed-upon procedures express neither.\n\nOn the exam, the phrase may be the only clue to the engagement. \"Present fairly\" points to an audit, and \"not aware of\" points to a review. A choice that mixes them, such as a review report that gives \"an opinion of limited assurance,\" is wrong. So is a review report that says the statements are fairly presented based on the review.",
           "followups": [
-            "Why is the review wording called limited assurance?",
-            "What does a compilation report say?",
-            "What does \"material modifications\" mean?"
+            "What if the reviewer does find a needed modification?",
+            "What does a compilation report say instead?",
+            "What procedures support the review conclusion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.review-conclusion-wording.card-example.v1",
+          "id": "aud-nature-and-scope-of-engagements.review-conclusion-wording.card-example.v2",
           "preset": "card-example",
-          "text": "Two private companies hand First Forest Bank their CPA reports. Bear Co.'s says that the financial statements \"present fairly, in all material respects\" its financial position. Panda Industries' says that the accountant is \"not aware of any material modifications that should be made\" to the statements.\n\nThe loan officer now knows that Bear was audited and Panda was only reviewed, even without reading the titles. If the bank's policy calls for reasonable assurance on loans over $1 million, Bear's statements meet it and Panda's do not.",
+          "text": "Two private companies hand First Forest Bank a CPA's report.\n\n- **Bear Co.'s** says that the statements \"present fairly, in all material respects,\" its financial position. Bear was **audited**.\n- **Panda Industries'** says that the accountant is \"not aware of any material modifications that should be made.\" Panda was **reviewed**.\n\nThe loan officer can tell the two apart without reading the titles. The bank requires reasonable assurance for loans over $1,000,000.\n\n1. Bear asks for $1,500,000. Its report gives reasonable assurance, so it meets the policy.\n2. Panda also asks for $1,500,000. Its report gives limited assurance, so it does not.\n\nNow change one fact: Panda asks its accountant to reword the report to say \"present fairly.\" The accountant has to refuse, since the evidence for an opinion was never gathered. If Panda needs those words, it needs an audit. If it asks for $800,000 instead, the policy does not apply, and the reviewed statements may be enough.",
           "followups": [
-            "Could Panda's accountant use the audit wording?",
-            "What if the reviewer found a needed modification?",
-            "Do interim reviews use the same phrase?"
+            "What extra work would an audit of Panda involve?",
+            "Which phrase would an examination report use?",
+            "Would Panda's accountant need to be independent?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.review-conclusion-wording.card-matters.v1",
+          "id": "aud-nature-and-scope-of-engagements.review-conclusion-wording.card-matters.v2",
           "preset": "card-matters",
-          "text": "The wording is the only part of the work that a reader sees. An accountant who performs a review and then writes \"present fairly\" has promised an audit that never happened. A lender who relies on it and loses money has a strong case, and the accountant has no tests in the file to defend the claim.\n\nReaders can go wrong as well. \"Not aware of any material modifications\" sounds reassuring, and an investor who takes it for a clean audit opinion believes the inventory was counted and the receivables confirmed when neither was.",
+          "text": "The report is the only part of the engagement that most readers ever see. If its words claim more than the work supports, readers are misled even when nobody intended it.\n\nSuppose a CPA reviews Grizzly Inc.'s statements and, from habit, writes that they \"present fairly, in all material respects.\" An investor reads it, assumes that the inventory was counted and the receivables confirmed, and puts in $600,000. Neither was done. Inventory is overstated by $500,000, because a storage room holds goods that were scrapped long ago. The investor paid for assets that are not there. The CPA has no tests in the file to support the sentence, so there is little to say in reply when the investor asks for the money back.\n\nThe harm can also come from the reader's side. \"Not aware of any material modifications\" sounds comforting, and a reader in a hurry may treat it like a clean audit opinion. A lender that knows the difference can ask for more, such as an audit or a right to inspect the inventory, before the money goes out.\n\nFixed wording protects both sides. It lets a reader see at a glance how much checking was done.",
           "followups": [
-            "Which phrase would an examination report use?",
-            "What work supports the review conclusion?",
-            "Which engagements express no conclusion at all?"
+            "Why is a review's assurance called limited?",
+            "Which engagements express no conclusion at all?",
+            "What is the difference between an opinion and a conclusion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.review-conclusion-wording.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.review-conclusion-wording.card-example": 1,
-        "aud-nature-and-scope-of-engagements.review-conclusion-wording.card-matters": 1
+        "aud-nature-and-scope-of-engagements.review-conclusion-wording.card-example": 2,
+        "aud-nature-and-scope-of-engagements.review-conclusion-wording.card-matters": 2,
+        "aud-nature-and-scope-of-engagements.review-conclusion-wording.card-detail": 1
       }
     },
     {
@@ -899,37 +918,37 @@
       "hash": "555b2021990f",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.compilation-vs-preparation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "In both, the CPA turns the client's records into proper financial statements without checking them. The difference is whether the CPA steps forward and signs something.\n\nIn a compilation, the CPA attaches a report that says, in effect, \"I helped put these together, and I did not check them.\" Because a named CPA is now speaking to readers, those readers must be told if the CPA is not independent. In a preparation, there is no report and no CPA speaking, only a line on each page warning that no assurance is provided.",
+          "id": "aud-nature-and-scope-of-engagements.compilation-vs-preparation.card-detail.v2",
+          "preset": "card-detail",
+          "text": "In both services, the CPA puts management's information into the form of financial statements without verifying it, and neither gives assurance. They differ in whether the CPA **reports** on the statements.\n\n| | Compilation | Preparation |\n|---|---|---|\n| **Standard** | AR-C 80 | AR-C 70 |\n| **Report** | Yes | No |\n| **Warning to readers** | In the report | A legend on each page |\n| **Independence** | Not required, but its lack is disclosed | Not required, no disclosure |\n\nThe disclosure rule follows from the report. In a compilation, a named CPA speaks to readers, and they might give weight to that name. They are told if the CPA is not independent, so that they can judge. In a preparation, no CPA speaks, so there is nothing to attach a disclosure to. The legend does the work of warning anyone who picks up a page.\n\nA compilation also asks for a little more attention. The accountant **reads** the statements to consider whether they are in appropriate form and free from **obvious** material misstatements. That is not testing.\n\nThe preparation standard does not apply when the statements are a by-product of a consulting engagement whose main purpose is something else.\n\nOne trap swaps the independence rules, or says that a CPA who is not independent must decline a compilation. The CPA may accept it and disclose.",
           "followups": [
-            "Does either engagement require independence?",
-            "Does the CPA read the statements in a compilation?",
-            "Which standards cover both engagements?"
+            "Why do both services give no assurance?",
+            "How does a review go further than a compilation?",
+            "Which engagements must a nonindependent CPA decline?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.compilation-vs-preparation.card-example.v1",
+          "id": "aud-nature-and-scope-of-engagements.compilation-vs-preparation.card-example.v2",
           "preset": "card-example",
-          "text": "Rosa, a CPA, helps two private companies, and she owns 5% of each.\n\nCub Co. needs statements for a supplier that wants to see a CPA's report. Rosa compiles them. Her report says that she did not audit or review the statements and gives no assurance, and it also states that she is not independent.\n\nKoala Co.'s owner wants statements for his own use. Rosa prepares them with \"No assurance is provided\" on each page. She writes no report and does not have to mention her 5%.",
+          "text": "Rosa, a CPA, owns 5% of each of two private companies, so she is not independent of either.\n\n**Cub Co.** needs statements for a supplier that wants to see a CPA's report. Rosa **compiles** them. She reads the draft and notices that total assets do not equal liabilities plus equity, an obvious error, so she has it corrected. Her report says that she did not audit or review the statements and gives no assurance. It also says that she is not independent.\n\n**Koala Co.'s** owner wants monthly statements for his own use. Rosa **prepares** them with \"No assurance is provided\" on each page. She writes no report and does not have to mention her 5%.\n\nNow change one fact: Cub's supplier wants limited assurance as well as a report. That is a review. Disclosing the 5% does not help here, because a review requires independence. Rosa must decline, and Cub needs another CPA.",
           "followups": [
-            "Could Rosa review either company's statements?",
-            "What if Rosa left the legend off a page?",
-            "What if Koala's statements later go to a bank?"
+            "What if Koala's owner later gives the statements to a bank?",
+            "Could Rosa perform agreed-upon procedures for Cub?",
+            "Does a compilation require any testing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.compilation-vs-preparation.card-matters.v2",
+          "id": "aud-nature-and-scope-of-engagements.compilation-vs-preparation.card-matters.v3",
           "preset": "card-matters",
-          "text": "A CPA's name carries weight even beside the words \"no assurance\". That is why a compilation report must reveal that the CPA owns part of the client or is related to its owner. A supplier deciding whether to ship $50,000 of goods on credit may read the numbers differently once it knows.\n\nThe legend does the same job where there is no report. Prepared statements get copied and passed along, and without the line on each page a stranger could take them for audited. The CPA could then face a claim from someone they never dealt with.",
+          "text": "A CPA's name carries weight even beside the words \"no assurance,\" and a page of numbers with no warning can pass for audited figures. Each rule on the card deals with one of those risks.\n\nSuppose Rosa compiles statements for Sloth Bear Co., where her brother is the main owner, and leaves the lack of independence out of her report. A supplier reads the numbers, sees a CPA's report, and ships $50,000 of goods on credit. Receivables were overstated, and nobody had verified them. The supplier is never paid. Had the report disclosed that Rosa was not independent, the supplier might have asked for a deposit. The disclosure is what lets readers discount the report for themselves.\n\nThe legend protects people in the other service. Prepared statements get copied, sent by email, and passed to strangers. Take the legend off, and a lender who receives page two has no sign that nobody checked it. The CPA may then face a claim from someone they never dealt with.\n\nBoth rules cost almost nothing to follow, and both have to be followed every time, since the CPA cannot know who will read the pages.",
           "followups": [
+            "What does an accountant look for when reading compiled statements?",
             "When does the preparation standard not apply?",
-            "What does the accountant do in a compilation?",
-            "How does a review go further than a compilation?"
+            "Which report would a lender want instead of a compilation?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -937,8 +956,9 @@
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.compilation-vs-preparation.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.compilation-vs-preparation.card-example": 1,
-        "aud-nature-and-scope-of-engagements.compilation-vs-preparation.card-matters": 2
+        "aud-nature-and-scope-of-engagements.compilation-vs-preparation.card-example": 2,
+        "aud-nature-and-scope-of-engagements.compilation-vs-preparation.card-matters": 3,
+        "aud-nature-and-scope-of-engagements.compilation-vs-preparation.card-detail": 2
       }
     },
     {
@@ -946,37 +966,37 @@
       "hash": "cf28a1551663",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.independence-required.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Independence matters when readers rely on the CPA's own findings. In an examination, a review, or agreed-upon procedures, the CPA reports on work done to check something, and a CPA with a stake in the client might shade it.\n\nA compilation or a preparation claims no checking at all. The CPA only arranges the client's numbers, so the job can be done without independence. The surprise is agreed-upon procedures: they give no assurance either. But the report still tells an outsider what the CPA found, and it is worthless if the CPA had a reason to find something else.",
+          "id": "aud-nature-and-scope-of-engagements.independence-required.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Independence is required when readers rely on the CPA's own findings. A CPA with a stake in the client might shade what they report, or readers might reasonably fear it. That covers every engagement in which the CPA checks something and reports on it.\n\n| Engagement | Assurance | Independence |\n|---|---|---|\n| Audit, examination | Reasonable | Required |\n| Review | Limited | Required |\n| Agreed-upon procedures | None | **Required** |\n| Compilation | None | Not required, but its lack is disclosed |\n| Preparation | None | Not required, no disclosure |\n\nCompilations and preparations claim no checking. The CPA arranges management's numbers into statements, so the work can be done by someone with an interest in the client. A compilation comes with a report under the CPA's name, so readers must be told. A preparation has no report to put it in.\n\n**Agreed-upon procedures** break the pattern that people expect. They give no assurance, but they are an attestation engagement, and the report lists what the CPA found. A bank reading \"we agreed the balance to the statement without exception\" is trusting the person who says so.\n\nSo \"no assurance means no independence needed\" is a false shortcut, and an exam question may rely on it. The safe version is short: independence is needed for everything except the two services in which the CPA only compiles or prepares the statements.",
           "followups": [
-            "Must a preparation disclose a lack of independence?",
-            "What impairs a CPA's independence?",
-            "Does an audit always require independence?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-nature-and-scope-of-engagements.independence-required.card-example.v1",
-          "preset": "card-example",
-          "text": "Lee, a CPA, has lent $60,000 to Grizzly Inc., a private company, so Lee is not independent of it. Grizzly asks for three things.\n\n- **Compile its annual statements:** Lee may accept, and the report must say that Lee is not independent.\n- **Prepare monthly statements for the owner:** Lee may accept, with no disclosure needed.\n- **Recalculate a loan covenant for the bank as agreed-upon procedures:** Lee must decline. The report would give no assurance, but the bank would be trusting the findings of someone who wants Grizzly's loan to go well.",
-          "followups": [
-            "Could Lee perform an examination for Grizzly?",
-            "Could Lee review Grizzly's statements?",
+            "What kinds of relationships impair a CPA's independence?",
+            "Is an attestation review treated like a review of statements?",
             "What does the compilation report say about independence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.independence-required.card-matters.v2",
-          "preset": "card-matters",
-          "text": "A firm that is not independent and accepts the wrong job has wasted everyone's time. The bank or agency can reject the report, the client pays another firm to start again, and the CPA faces discipline.\n\nAgreed-upon procedures are where this happens most easily, because \"no assurance\" sounds like \"no independence needed\". A bank could receive findings on a covenant from a CPA who is the borrower's business partner. If that CPA shaded the findings, the bank could keep lending to a company that had already broken its promise.",
+          "id": "aud-nature-and-scope-of-engagements.independence-required.card-example.v2",
+          "preset": "card-example",
+          "text": "Lee, a CPA, has lent $60,000 to Grizzly Inc., a private company. The loan gives Lee a financial interest in Grizzly's success, so Lee is not independent of it. Grizzly asks for three things.\n\n1. **Compile the annual statements.** Lee may accept. The report must say that Lee is not independent.\n2. **Prepare monthly statements for the owner.** Lee may accept, with a \"no assurance\" legend on each page and no disclosure of the loan.\n3. **Recalculate a loan covenant for the bank as agreed-upon procedures.** Lee must decline. The bank would be trusting the findings of someone whose own $60,000 depends on Grizzly keeping its bank loan.\n\nNow change one fact: Grizzly also wants a review of its annual statements. Lee must decline that as well, and offering to disclose the loan would not fix it. Disclosure is a remedy only for the compilation.",
           "followups": [
-            "Why must a compilation disclose the lack of independence?",
-            "Which standards cover agreed-upon procedures?",
-            "Is an attestation review treated the same way?"
+            "Could Lee perform an examination for Grizzly?",
+            "What if Grizzly repaid the loan before the engagement?",
+            "Which standards cover agreed-upon procedures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-nature-and-scope-of-engagements.independence-required.card-matters.v4",
+          "preset": "card-matters",
+          "text": "A report from someone with a stake in the result is worth little, whatever the work behind it. If a CPA learns this after the job is done, the job has to be done again.\n\nAgreed-upon procedures are where it goes wrong most easily, because \"no assurance\" sounds like \"no independence needed.\" Suppose a CPA who is a partner in Kodiak Co.'s main supplier agrees to recalculate Kodiak's covenant for its bank. The ratio comes out just above the required minimum, partly because the CPA left out a loan that seemed to need more discussion. The bank relies on the findings and advances another $300,000. When Kodiak fails, the bank learns who did the calculation. It has lost money by trusting a figure from a person who needed Kodiak to stay in business.\n\nThe CPA faces discipline, and the client has no usable report. Honest work would have fared little better. Once the interest comes to light, the bank has no reason to believe the findings and will ask for new ones.\n\nChecking independence before accepting an engagement takes a few minutes. The answer also tells the CPA which services they can still offer: a compilation with disclosure, or a preparation.",
+          "followups": [
+            "Why are compilations treated differently?",
+            "Does an audit ever permit a lack of independence?",
+            "Must a preparation mention that the CPA is not independent?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -984,8 +1004,9 @@
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.independence-required.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.independence-required.card-example": 1,
-        "aud-nature-and-scope-of-engagements.independence-required.card-matters": 2
+        "aud-nature-and-scope-of-engagements.independence-required.card-example": 2,
+        "aud-nature-and-scope-of-engagements.independence-required.card-matters": 4,
+        "aud-nature-and-scope-of-engagements.independence-required.card-detail": 1
       }
     },
     {
@@ -993,46 +1014,47 @@
       "hash": "073517717a06",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.choosing-an-engagement.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Listen for what the person wants to end up holding. Someone who wants a CPA to say the statements look all right, without paying for a full audit, wants a review. Someone who only wants the statements themselves, neatly drafted, wants a preparation. Someone who says \"check these three things and tell me what you find\" wants agreed-upon procedures.\n\nTwo clues usually settle it: how much comfort the user needs, and whether a report is wanted at all. The best fit is the smallest service that meets the need, since every step up costs the client more.",
+          "id": "aud-nature-and-scope-of-engagements.choosing-an-engagement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Start from what the user wants to end up with. Two questions settle most cases: how much assurance does the user need, and is a report wanted at all?\n\n- **Limited assurance on the statements: review.** The user wants a CPA to say something about the numbers, but does not need an audit. Inquiry and analytical procedures support that conclusion.\n- **Statements with no report: preparation.** The owner wants a well-drafted set of statements, usually for their own use. Each page says that no assurance is provided.\n- **Set procedures and findings: agreed-upon procedures.** The user wants particular things checked and will judge the results. The report lists what was done and what was found.\n\nThe neighbors help with cases that nearly fit. If the user wants a CPA's report but no assurance, that is a **compilation**. If the user wants an opinion on the financial statements, that is an **audit**. If the user wants an opinion on something else, such as whether a covenant was met, that is an **examination**.\n\nThe best fit is the smallest service that meets the need, since each step up costs the client more.\n\nWatch the verbs in a question. \"Recalculate\" and \"list the differences\" point to agreed-upon procedures. \"Express an opinion on compliance\" points to an examination, although the subject may be the same covenant. The subject does not decide the engagement. The kind of answer that the user wants does.",
           "followups": [
-            "When would a compilation fit best?",
-            "When does someone need an examination?",
-            "Which of these three require independence?"
+            "Which of these engagements require independence?",
+            "Which standards does each of these three follow?",
+            "How does an examination report differ from agreed-upon procedures?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.choosing-an-engagement.card-example.v1",
+          "id": "aud-nature-and-scope-of-engagements.choosing-an-engagement.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co., a private company, gets three requests in one week.\n\n- An investor buying a 40% stake wants the highest assurance available on the annual statements: **audit**.\n- A supplier wants statements that come with a CPA's report but asks for no assurance: **compilation**.\n- A franchisor wants a CPA to agree Bear's reported sales to its deposits for March and list any differences: **agreed-upon procedures**.\n\nIf the franchisor wanted the CPA's opinion on whether the reported sales comply with the franchise contract, the listing would not be enough. That calls for an examination.",
+          "text": "Bear Co., a private company, gets three requests in one week.\n\n1. An investor who is buying a 40% stake wants the highest assurance available on the annual statements. That is reasonable assurance on financial statements: an **audit**.\n2. A supplier wants statements that come with a CPA's report but asks for no assurance: a **compilation**. A preparation would not do, since it has no report.\n3. A franchisor wants a CPA to compare Bear's reported March sales with its bank deposits and list any differences. It will decide what they mean: **agreed-upon procedures**.\n\nNow change one fact: the franchisor wants the CPA's opinion on whether the reported sales comply with the franchise contract. A list of differences would leave that question open. The subject is compliance with a contract, not financial statements, and the user wants an opinion, so this becomes an **examination** under the attestation standards. It takes more evidence and costs Bear more.",
           "followups": [
-            "Would a review satisfy the investor?",
-            "Could the supplier accept a preparation instead?",
-            "Which standards would each engagement follow?"
+            "Would a review be enough for the investor?",
+            "What must the CPA disclose in the compilation if not independent?",
+            "What does the agreed-upon procedures report leave out?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.choosing-an-engagement.card-matters.v1",
+          "id": "aud-nature-and-scope-of-engagements.choosing-an-engagement.card-matters.v2",
           "preset": "card-matters",
-          "text": "The wrong choice shows up when the client delivers the report. A company spends $15,000 on a review, the lender wanted an audit, and the loan is held up for months while the real work starts from the beginning. The opposite mistake buys an audit for an owner who needed only monthly statements to run the shop.\n\nThe CPA is the one who knows the menu. Clients say \"audit\" loosely when they mean \"look at the books\", so a CPA who does not ask who will use the report, and for what, sets up the disappointment.",
+          "text": "The wrong service usually comes to light when the client hands over the report, and by then the money and the time have been spent.\n\nSuppose Polar Boats tells its CPA that the bank wants \"an audit or something like it.\" The CPA does not ask to see the bank's letter, performs a review, and bills $15,000. The bank's policy requires reasonable assurance, so it rejects the report. The audit has to start from the beginning, the loan closes four months late, and Polar loses the building it meant to buy with the money. Nothing in the financial statements was wrong.\n\nThe opposite mistake is quieter. An owner who wants monthly statements to run the shop is sold an audit. The opinion sits in a drawer, and money that could have paid for new equipment has paid for evidence that nobody needed.\n\nClients often say \"audit\" when they mean \"look at the books.\" The CPA is the one who knows the options, so the CPA has to ask who will use the report, for what decision, and how much assurance that person requires. The answers take ten minutes to get, and they decide everything that follows.",
           "followups": [
-            "What work does a review involve?",
-            "Can an engagement be changed to a lower level?",
-            "What questions reveal which service a client needs?"
+            "What does a review report say to a lender?",
+            "When is a compilation the best choice?",
+            "What assurance does an examination give?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.choosing-an-engagement.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.choosing-an-engagement.card-example": 1,
-        "aud-nature-and-scope-of-engagements.choosing-an-engagement.card-matters": 1
+        "aud-nature-and-scope-of-engagements.choosing-an-engagement.card-example": 2,
+        "aud-nature-and-scope-of-engagements.choosing-an-engagement.card-matters": 2,
+        "aud-nature-and-scope-of-engagements.choosing-an-engagement.card-detail": 1
       }
     },
     {
@@ -1040,37 +1062,37 @@
       "hash": "b54e510ca59d",
       "answers": [
         {
-          "id": "aud-nature-and-scope-of-engagements.agreed-upon-procedures-conclusion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The CPA is hired to do a list of tasks and report the results, much as a lab runs the tests a doctor orders and sends back the readings. The lab does not tell you whether you are healthy.\n\nHere the CPA recalculates the ratio and says what it came to. Whether that satisfies the loan agreement is for the lender to decide, since the lender wrote the agreement and knows what it will accept. The CPA was hired to find facts, not to judge what they mean, so a sentence such as \"the covenant was met\" would go beyond the job.",
+          "id": "aud-nature-and-scope-of-engagements.agreed-upon-procedures-conclusion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "In an agreed-upon procedures engagement, the CPA finds facts and the user judges them. The report lists each procedure and its result, and it stops there.\n\nWhether the covenant was met is a judgment about the loan agreement. The lender wrote the agreement, knows how its terms are meant, and may choose to waive a breach. The CPA recalculated some figures and did not study the whole agreement or gather enough evidence for an opinion. A sentence such as \"the covenant was met\" would claim more than the work supports.\n\nWhat the engagement involves:\n\n- **Who sets the procedures.** The engaging party agrees that they are appropriate for its purpose. The CPA does not decide what would be enough evidence.\n- **What the report says.** Specific procedures, and specific findings, including any exceptions.\n- **What it leaves out.** No opinion, no conclusion, and no assurance.\n- **Standards.** The attestation standards (SSAEs, AT-C 215), and the CPA must be independent.\n\nCompare it with an **examination** of the same covenant. There, the CPA would gather enough evidence and give an opinion on compliance. If the lender wants the CPA's own answer, that is the engagement to ask for.\n\nThe trap is a report sentence that sounds harmless, such as \"based on these procedures, the borrower appears to comply.\" Soft wording does not help. It is still a conclusion.",
           "followups": [
-            "Who decides which procedures are performed?",
-            "Is an agreed-upon procedures report a form of assurance?",
-            "What if the lender wants the CPA's opinion instead?"
+            "What assurance does an agreed-upon procedures report give?",
+            "Why must the CPA be independent if no assurance is given?",
+            "What if the procedures reveal an exception?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.agreed-upon-procedures-conclusion.card-example.v1",
+          "id": "aud-nature-and-scope-of-engagements.agreed-upon-procedures-conclusion.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co.'s loan requires a current ratio of at least 1.5. Its CPA is engaged to recalculate the ratio from the balance sheet and agree cash to the bank statements.\n\nThe report reads: \"We recalculated the current ratio as $900,000 ÷ $625,000 = 1.44. We agreed cash of $210,000 to the December 31 bank statement without exception.\"\n\nIt stops there. It does not say that Kodiak failed the covenant, although any reader can compare 1.44 with 1.5. The lender does the comparing and decides whether to waive the breach, renegotiate, or call the loan.",
+          "text": "Kodiak Co.'s loan requires a current ratio of at least 1.5. Its CPA is engaged to recalculate the ratio from the balance sheet and agree cash to the bank statement.\n\nThe report reads: \"We recalculated the current ratio as $900,000 ÷ $625,000 = 1.44. We agreed cash of $210,000 to the December 31 bank statement without exception.\"\n\n1. Each sentence names a procedure and its result.\n2. Nothing says that Kodiak failed the covenant, although any reader can compare 1.44 with 1.5.\n3. The lender makes the comparison. It then decides whether to waive the breach, change the terms, or call the loan.\n\nNow change one fact: the bank statement shows $195,000. The CPA reports the exception: cash per the books was $210,000, and per the statement $195,000, a difference of $15,000. It still does not say what the difference means for the ratio or the loan, unless recalculating the ratio with it was one of the agreed procedures.",
           "followups": [
-            "What if the cash balance did not agree?",
+            "What engagement would give an opinion on the covenant?",
             "Must the CPA be independent of Kodiak?",
-            "What engagement would give an opinion on compliance?"
+            "Who agrees that the procedures are appropriate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.agreed-upon-procedures-conclusion.card-matters.v2",
+          "id": "aud-nature-and-scope-of-engagements.agreed-upon-procedures-conclusion.card-matters.v3",
           "preset": "card-matters",
-          "text": "A CPA who writes \"the covenant was met\" has given an opinion after doing a few narrow steps. The lender may stop asking questions, and if a side agreement changed how debt is defined, the CPA's sentence is what it blames when the loan goes bad.\n\nLeaving the conclusion out also reminds the lender that its own judgment is needed. The CPA did only what was on the list. If the list left out something important, such as looking for unrecorded debt, the lender is the one who has to notice, before it relies on the ratio.",
+          "text": "A conclusion in the report would lead the lender to stop thinking at the moment when its own judgment is needed.\n\nSuppose Panda Industries' loan agreement counts equipment leases as debt. The CPA is asked to recalculate the debt-to-equity ratio from the balance sheet, gets 1.8 against a limit of 2.0, and adds, \"The covenant was met.\" The lender files the report and extends the loan. Nobody mentions that the balance sheet shows the leases on a separate line that the calculation left out. With them, the ratio is 2.3. The lender has put more money into a company that had already broken its promise, and it points to the CPA's sentence when the loan goes bad.\n\nWithout the sentence, the lender would have had to compare 1.8 with its own agreement, and would have had a reason to check what \"debt\" includes.\n\nThe limit protects the CPA as well. The work covered a few narrow steps chosen for someone else's purpose. If the steps left out something important, a list of facts makes that visible. A conclusion hides it and makes it the CPA's responsibility.",
           "followups": [
-            "Which standards govern agreed-upon procedures?",
-            "How does this differ from an examination?",
-            "Must the CPA be independent for this engagement?"
+            "Which other engagements give no assurance?",
+            "How does the report describe the work performed?",
+            "What should the lender check before relying on the ratio?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -1078,8 +1100,9 @@
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.agreed-upon-procedures-conclusion.card-plain": 1,
-        "aud-nature-and-scope-of-engagements.agreed-upon-procedures-conclusion.card-example": 1,
-        "aud-nature-and-scope-of-engagements.agreed-upon-procedures-conclusion.card-matters": 2
+        "aud-nature-and-scope-of-engagements.agreed-upon-procedures-conclusion.card-example": 2,
+        "aud-nature-and-scope-of-engagements.agreed-upon-procedures-conclusion.card-matters": 3,
+        "aud-nature-and-scope-of-engagements.agreed-upon-procedures-conclusion.card-detail": 1
       }
     }
   ]

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00072.mcq-concept.v2",
+      "id": "MCQ-TCP-00072.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **qualified charitable distribution (QCD)** sends money straight from a traditional IRA to charity. It is left out of income instead of deducted, counts toward the required minimum distribution, and helps even non-itemizers.\n\nIt requires:\n\n1. **Age** 70½ or older on the distribution date.\n2. **Direct transfer** from the IRA trustee to the charity.\n3. **Eligible charity:** a public charity, but not a donor-advised fund, supporting organization, or most private foundations.\n4. An amount within the annual limit.\n\nSee [Qualified Charitable Distributions](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#qualified-charitable-distributions).",
+      "text": "This question tests what makes an IRA distribution a **qualified charitable distribution (QCD)**. A QCD lets an older IRA owner give straight from a traditional IRA: the amount is excluded from gross income rather than deducted, up to an annual limit per owner, and it counts toward the required minimum distribution. Because it is an exclusion, it helps even a client who takes the standard deduction, and it lowers AGI.\n\nThe tests are strict:\n\n1. **Age**: the owner is at least 70½ on the date of the distribution.\n2. **Direct transfer**: the IRA trustee pays the charity. Cash withdrawn and then given is a taxable distribution followed by an ordinary gift.\n3. **Eligible recipient**: a public charity, but not a donor-advised fund, a supporting organization, or most private foundations.\n4. **Limit**: within the annual cap.\n\n| Distribution | Age | Trustee pays the charity? | Recipient | QCD? |\n|---|---|---|---|---|\n| 69-year-old, to a church | Too young | Yes | Eligible | No |\n| 71-year-old, to a university | 70½ or older | Yes | Eligible | Yes |\n| 72-year-old, to a DAF | 70½ or older | Yes | Excluded | No |\n| 75-year-old, withdrawn and given | 70½ or older | No | Eligible | No |\n\nOnly the 71-year-old's transfer passes all of them. See [Qualified Charitable Distributions](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#qualified-charitable-distributions).",
       "followups": [
         "How can a QCD protect the senior deduction?",
         "What is the QCD limit per IRA owner?",
         "Must the QCD come before the RMD is taken in cash?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00072.mcq-explain-choices": 1,
-    "MCQ-TCP-00072.mcq-concept": 2,
+    "MCQ-TCP-00072.mcq-concept": 3,
     "MCQ-TCP-00072.mcq-remember": 1
   }
 }

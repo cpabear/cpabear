@@ -3,33 +3,33 @@
   "hash": "14321724c885",
   "answers": [
     {
-      "id": "MCQ-BAR-00724.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00724.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Payment tied to Polar's EBITDA for Year 2.\" A contract not traded on an exchange, based on one party's own operations, is outside ASC 815.\n\n**Payment tied to SOFR rising above 5%.** SOFR is a market rate, and the exception does not cover market rates.\n\n**Payment tied to the price of copper on a set date.** Copper's price is set in the market, not by Polar's operations, so this is a derivative.\n\n**Payment tied to the price of a bond Polar holds.** The exception does not cover the price of a party's own financial asset.\n\n**Payment tied to Polar's EBITDA for Year 2.** This is the answer. EBITDA measures Polar's own operations.",
+      "text": "The answer is \"Payment tied to Polar's EBITDA for Year 2.\" A contract that is not exchange-traded and whose underlying is based on the operations or activities of one of the parties is excluded from ASC 815, and Polar's EBITDA comes from its own operations.\n\n**Payment tied to SOFR rising above 5%.** SOFR is a market interest rate. The exception does not cover underlyings based on a market rate, price, or index, so this contract is a derivative.\n\n**Payment tied to the price of copper on a set date.** Copper's price is set in the market, not by either party's operations. Market prices are outside the exception.\n\n**Payment tied to the price of a bond Polar holds.** The bond is Polar's own asset, which makes this look specific to Polar. But the exception expressly does not cover underlyings based on the price or performance of a party's financial asset or liability, so this contract is a derivative.\n\n**Payment tied to Polar's EBITDA for Year 2.** This is the answer. EBITDA measures Polar's own operations, like the exception's other examples: net income, obtaining regulatory approval, reaching a product development milestone, or meeting a greenhouse gas emissions target.\n\nAll four contracts meet the definition of a derivative, as the stem says; the exception is what takes one of them out. The other three are measured at fair value, with changes in earnings unless they are designated as hedges.",
       "followups": [
         "Does the exception apply if the contract is exchange-traded?",
         "Is a payment tied to Polar's stock price excluded?",
         "How would Polar account for the SOFR contract?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00724.mcq-concept.v2",
+      "id": "MCQ-BAR-00724.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under ASU 2025-07, a contract is excluded from ASC 815 if it is **not exchange-traded** and its underlying is based on **operations or activities specific to one of the parties**. Examples are EBITDA, net income, regulatory approval, a development milestone, or an emissions target.\n\nThe exception does **not** cover underlyings based on:\n\n- a market rate, price, or index;\n- the price or performance of a party's financial asset or liability;\n- the entity's own equity; or\n- call and put options on debt.\n\nSo only the EBITDA contract escapes derivative accounting. See [What Is a Derivative?](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#what-is-a-derivative).",
+      "text": "This question tests a scope exception added by ASU 2025-07, eligible for testing from January 1, 2027.\n\nA contract can have all three characteristics of a derivative (an underlying and a notional amount, no or little initial net investment, and net settlement) and still be excluded from ASC 815 by a scope exception. Polar's four contracts all meet the definition, so the question turns on the exception.\n\nThe rule: a contract is excluded if it is **not exchange-traded** and its underlying is based on **operations or activities specific to one of the parties**. Examples are payments tied to a party's EBITDA or net income, or to an event such as obtaining regulatory approval, reaching a product development milestone, or meeting a greenhouse gas emissions target.\n\nThe exception does **not** cover underlyings based on:\n\n- a market rate, price, or index;\n- the price or performance of a party's financial asset or liability;\n- the entity's own equity; or\n- call and put options on debt.\n\n| Contract | Underlying based on | Excluded? |\n|---|---|---|\n| SOFR above 5% | A market interest rate | No |\n| Copper price | A market price | No |\n| Price of a bond Polar holds | A party's financial asset | No |\n| Polar's EBITDA | Polar's own operations | Yes |\n\nOnly the EBITDA contract is excluded. The other three are derivatives, carried at fair value. See [What Is a Derivative?](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#what-is-a-derivative).",
       "followups": [
         "How does this exception affect embedded derivatives?",
         "What if the EBITDA contract were exchange-traded?",
         "How is the normal purchases exception different?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00724.mcq-explain-choices": 2,
-    "MCQ-BAR-00724.mcq-concept": 2,
+    "MCQ-BAR-00724.mcq-explain-choices": 3,
+    "MCQ-BAR-00724.mcq-concept": 3,
     "MCQ-BAR-00724.mcq-remember": 1
   }
 }

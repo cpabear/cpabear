@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00382.mcq-concept.v2",
+      "id": "MCQ-REG-00382.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A vehicle's gross vehicle weight rating decides whether caps apply.\n\n| Gross vehicle weight rating | Treatment |\n|---|---|\n| 6,000 pounds or less | Passenger automobile: annual caps apply, times business use ($20,300 first year with bonus, $12,300 without, for 2026) |\n| Over 6,000 pounds | No caps. For a sport utility vehicle, only Section 179 is limited, to $32,000 for 2026 |\n\nEither way, it is listed property, needing over 50% business use for bonus, Section 179, or regular MACRS.\n\nGrizzly's SUV, at 6,500 pounds, has no cap: $70,000 × 80% = $56,000 of bonus. Grizzly makes no Section 179 election.\n\nSee [Solution](/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
+      "text": "This question tests the weight line that decides whether a vehicle's depreciation is capped, and the difference between the caps and the heavy-SUV Section 179 limit.\n\n| Gross vehicle weight rating | Treatment |\n|---|---|\n| 6,000 pounds or less | A passenger automobile: the annual depreciation caps apply, multiplied by business use ($20,300 in the first year with bonus depreciation, $12,300 without it, for 2026) |\n| Over 6,000 pounds | Not a passenger automobile: no caps. For a sport utility vehicle, only the Section 179 deduction is limited, to $32,000 for 2026 |\n\nEither way, the vehicle is listed property, so it must be used more than 50% for business to get bonus depreciation, Section 179, or regular MACRS, and the deduction is figured on the business-use portion.\n\nGrizzly's SUV is rated at 6,500 pounds, so no cap applies. Business use is 80%, and Grizzly did not elect out of bonus depreciation, so it deducts 100% of the business-use basis: $70,000 × 80% = $56,000. It makes no Section 179 election, so the $32,000 limit never comes into play. Had the rating been 6,000 pounds or less, the cap would have held the deduction to $20,300 × 80% = $16,240. See [Solution](/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
       "followups": [
         "Why was Kodiak's crossover capped at $14,210?",
         "How does Section 179 work on a heavy SUV?",
         "What if Grizzly had elected out for 5-year property?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00382.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00382.mcq-explain-choices": 1,
-    "MCQ-REG-00382.mcq-concept": 2,
+    "MCQ-REG-00382.mcq-concept": 3,
     "MCQ-REG-00382.mcq-steps": 1
   }
 }

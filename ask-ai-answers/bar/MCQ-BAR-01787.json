@@ -3,16 +3,16 @@
   "hash": "1b32b8fe8754",
   "answers": [
     {
-      "id": "MCQ-BAR-01787.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01787.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $0; $1,170,000. Grizzly spends the restricted grant first. With no policy for the rest, it spends committed, assigned, then unassigned.\n\n**$0; $1,120,000.** This spends the $50,000 grant last. Grizzly's policy spends restricted amounts first.\n\n**$0; $1,170,000.** This is the answer. The grant and set-asides cover $170,000, so $30,000 comes from the $1,200,000 of unassigned.\n\n**$40,000; $1,000,000.** This charges all $200,000 to unassigned. Money set aside for roads is used first.\n\n**$40,000; $1,130,000.** This spends unassigned before assigned. The default spends assigned amounts first.",
+      "text": "The answer is $0; $1,170,000. Grizzly spends restricted amounts first under its policy, and because it has no policy for unrestricted amounts, the GASB 54 default applies to them: committed, then assigned, then unassigned.\n\n**$0; $1,120,000.** This spends the grant last. If the committed and assigned amounts went first ($80,000 + $40,000 = $120,000), another $80,000 would come from unassigned, leaving $1,120,000 and the $50,000 grant unspent. Grizzly's policy uses restricted amounts first, so the grant is spent before any unrestricted amount.\n\n**$0; $1,170,000.** This is the answer. The $200,000 uses the $50,000 grant, the $80,000 committed, and the $40,000 assigned, a total of $170,000. The remaining $30,000 comes from unassigned: $1,200,000 - $30,000 = $1,170,000.\n\n**$40,000; $1,000,000.** This charges the whole $200,000 to unassigned fund balance and leaves every amount set aside for roads untouched. Spending for a purpose uses the resources restricted, committed, and assigned to that purpose before general resources.\n\n**$40,000; $1,130,000.** This spends unassigned before assigned: $50,000 restricted, $80,000 committed, then $70,000 from unassigned, with the $40,000 assigned left over. The GASB 54 default spends assigned amounts before unassigned ones.\n\n| Step | Source | Used | Left to cover |\n|---|---|---:|---:|\n| 1 | Restricted grant | $50,000 | $150,000 |\n| 2 | Committed | 80,000 | 70,000 |\n| 3 | Assigned | 40,000 | 30,000 |\n| 4 | Unassigned | 30,000 | 0 |",
       "followups": [
         "What if Grizzly's policy spent unassigned before assigned?",
         "Where does Grizzly disclose its spending order?",
         "What year-end entry removes the spent committed amount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01787.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01787.mcq-steps.v1",
+      "id": "MCQ-BAR-01787.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the policy.** Restricted first; no policy for unrestricted amounts, so use the GASB 54 default: committed, assigned, unassigned.\n2. **Spend the restricted grant.** $200,000 - $50,000 = $150,000 left to cover.\n3. **Spend committed.** $150,000 - $80,000 = $70,000 left.\n4. **Spend assigned.** $70,000 - $40,000 = $30,000 left. Assigned is now $0.\n5. **Charge the rest to unassigned.** $1,200,000 - $30,000 = $1,170,000.\n\nAssigned and unassigned fund balance are $0 and $1,170,000. On the exam, write the order down first, then work the spending down the list until nothing is left.",
+      "text": "1. **Spending order.** The county's policy covers only the first choice, restricted before unrestricted. For the unrestricted amounts it has no policy, so the GASB 54 default fills the gap: committed, assigned, unassigned. The most constrained money goes first.\n2. **Restricted grant.** $200,000 - $50,000 = $150,000 still to cover.\n3. **Committed.** The ordinance set this aside for roads, and all of it is used: $150,000 - $80,000 = $70,000 still to cover.\n4. **Assigned.** All $40,000 is used, so assigned fund balance is $0: $70,000 - $40,000 = $30,000 still to cover.\n5. **Unassigned.** General resources pay only for what the road money could not: $1,200,000 - $30,000 = $1,170,000.\n\nThe answer is **$0; $1,170,000**. The most common slip is to charge general money before the assigned amount, which gives $40,000; $1,130,000. Leaving the grant unspent takes $80,000 from unassigned instead of $30,000 and gives $0; $1,120,000.",
       "followups": [
         "What if the spending were only $150,000?",
         "How would assigned-before-committed change the answer?",
         "What entries adjust the classifications at year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01787.mcq-explain-choices": 2,
+    "MCQ-BAR-01787.mcq-explain-choices": 3,
     "MCQ-BAR-01787.mcq-concept": 1,
-    "MCQ-BAR-01787.mcq-steps": 1
+    "MCQ-BAR-01787.mcq-steps": 2
   }
 }

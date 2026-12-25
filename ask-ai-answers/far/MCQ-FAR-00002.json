@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00002.mcq-concept.v2",
+      "id": "MCQ-FAR-00002.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each financial statement answers its own question:\n\n| Statement | Question it answers |\n|---|---|\n| Balance sheet | What does the entity own and owe at the reporting date? |\n| Income statement | How much did it earn during the period? |\n| Statement of comprehensive income | Which nonowner changes in equity bypassed net income? |\n| Statement of cash flows | Where did cash come from, and where did it go? |\n| Statement of changes in stockholders' equity | How did each equity account change during the period? |\n\nGrizzly's reader wants the last one. It covers both transactions with owners (stock, treasury stock, dividends) and comprehensive income.\n\nSee [A Complete Set of Financial Statements](/far/introduction-and-conceptual-framework/introduction#a-complete-set-of-financial-statements).",
+      "text": "This question tests what each financial statement is for. A complete set of GAAP statements has five statements plus the notes, and each answers its own question:\n\n| Statement | Question it answers |\n|---|---|\n| Balance sheet | What does the entity own and owe at the reporting date? |\n| Income statement | How much did it earn during the period? |\n| Statement of comprehensive income | Which nonowner changes in equity bypassed net income? |\n| Statement of cash flows | Where did cash come from, and where did it go? |\n| Statement of changes in stockholders' equity | How did each equity account change during the period? |\n\nThe question asks how each of Grizzly's equity accounts changed during the year, which is the last row almost word for word. That statement brings together two kinds of change: transactions with owners (Grizzly's stock issuance, treasury stock purchase, and dividend declared) and comprehensive income (net income into retained earnings, and the unrealized loss into AOCI).\n\nEach of the other statements catches only a piece. The balance sheet has the year-end balances, the statement of comprehensive income has only the nonowner changes, and the statement of cash flows has only the cash side, which leaves out the dividend Grizzly does not pay until Year 3. See [A Complete Set of Financial Statements](/far/introduction-and-conceptual-framework/introduction#a-complete-set-of-financial-statements).",
       "followups": [
         "Can the income statement and comprehensive income be combined?",
         "Are the notes part of the financial statements?",
         "What's the difference between OCI and AOCI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00002.mcq-explain-choices": 1,
-    "MCQ-FAR-00002.mcq-concept": 2,
+    "MCQ-FAR-00002.mcq-concept": 3,
     "MCQ-FAR-00002.mcq-remember": 1
   }
 }

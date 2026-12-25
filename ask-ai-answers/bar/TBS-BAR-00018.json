@@ -3,45 +3,45 @@
   "hash": "5caee9ce3841",
   "answers": [
     {
-      "id": "TBS-BAR-00018.tbs-concept.v1",
+      "id": "TBS-BAR-00018.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The cash conversion cycle is the days cash is tied up: days inventory outstanding plus days sales outstanding minus days payables outstanding. Shortening it frees cash.\n\n- **Value of a day.** A day of receivables is worth a day of sales. A day of inventory or payables is worth a day of cost of goods sold.\n- **Net benefit.** Interest saved on the freed cash must be weighed against the cost of getting it, such as discounts, fees, or higher prices.\n- **Ratios.** Paying a current liability with cash raises a ratio above 1.0 and lowers one below 1.0.\n\nFairhaven's proposals each shorten one part of the cycle at a cost. See [The Cash Conversion Cycle](/bar/business-analysis-prospective/working-capital-management#the-cash-conversion-cycle).",
+      "text": "A distributor pays for goods before its customers pay it. The cash conversion cycle counts how many days its own money is tied up in between: days in inventory, plus days to collect, less the days that suppliers wait to be paid. A shorter cycle frees cash, but nearly every way to shorten it has a price.\n\n- **Turning balances into days.** Divide each balance by a day's worth of the matching flow. Receivables go with sales. Inventory and payables go with cost of goods sold.\n- **What a day is worth.** The same pairing works in reverse. Receivables are carried at selling price, so one day is worth a day of sales. Inventory and payables are carried at cost, so one day is worth a day of cost of goods sold. Never convert a change in the whole cycle at a single daily amount.\n- **Whether a proposal pays.** Freeing cash is not the same as earning income. The yearly gain is the interest saved on the cash released. Set against it the yearly cost: discounts given, fees paid, or higher prices.\n- **Paying a current liability with cash.** Both parts of the ratio fall by the same amount. That raises a ratio that is above 1.0 and lowers one that is below 1.0, while working capital stays the same. The current ratio counts every current asset. The quick ratio leaves out inventory and prepaid expenses.\n\nFor Fairhaven, note which part of the cycle each proposal changes and what base its cost is figured on. For the bonuses, work out where each ratio stands before the payment. See [What Each Day Is Worth](/bar/business-analysis-prospective/working-capital-management#what-each-day-is-worth).",
       "followups": [
-        "Why does paying suppliers later shorten the cycle?",
-        "What does the quick ratio leave out?",
-        "When is an early-payment discount worth offering?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00018.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Year 2 cycle (B2).** Using Financial Data, sales are $43,800,000 ÷ 365 = $120,000 a day and cost of goods sold $29,200,000 ÷ 365 = $80,000. Inventory is $6,400,000 ÷ $80,000 = 80 days, receivables are $6,000,000 ÷ $120,000 = 50, and payables are $2,800,000 ÷ $80,000 = 35. The cycle is 80 + 50 - 35 = 95.\n2. **All proposals (B3).** Put the three proposed days from the Memo from Treasurer into the same formula: 65 + 38 - 45 = 58.\n3. **Discount cash (second table, B2).** Receivable days fall from 50 to 38, and each is worth a day of sales: (50 - 38) × $120,000 = $1,440,000.\n4. **Discount effect (C2).** Interest saved is $1,440,000 × 7% = $100,800, and discounts cost 1% × 40% × $43,800,000 = $175,200, a net of -$74,400.\n5. **Vendor-managed inventory (B3, C3).** Inventory days fall from 80 to 65, which frees (80 - 65) × $80,000 = $1,200,000. That saves $1,200,000 × 7% = $84,000 of interest. Less the $60,000 fee, the effect is $24,000.\n6. **Supplier terms (B4, C4).** Payable days rise from 35 to 45, which frees (45 - 35) × $80,000 = $800,000. That saves $800,000 × 7% = $56,000 of interest. Less the price increase of 0.1% × $29,200,000 = $29,200, the effect is $26,800.\n7. **Current ratio (third table, B2).** It is now $14,000,000 ÷ $8,000,000 = 1.75, which is above 1.0, so paying a current liability with cash makes it increase.\n8. **Quick ratio (C2).** It is now ($1,200,000 + $6,000,000) ÷ $8,000,000 = 0.90, which is below 1.0, so the same payment makes it decrease.",
-      "followups": [
-        "Why value receivable days at sales, not cost?",
-        "How would a higher line rate change these results?",
-        "Why does working capital stay the same after the bonuses?"
+        "How does sales growth affect the cash a company needs?",
+        "Can a cash conversion cycle be negative?",
+        "How do conservative and aggressive working capital strategies differ?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00018.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Financial Data.** Use sales, cost of goods sold, and the receivable, inventory, and payable balances for the cycle. The note below gives the day-count basis. For the bonus question, sort the current assets into those that are quick and those that are not, and use total current liabilities.\n\n**Memo from Treasurer.** Each proposal gives the new days and its cost, and the opening line says Year 3 volume equals Year 2's. Use the 7% line rate to value freed cash and ignore taxes. The last paragraph gives the bonus payment for the third table.",
+      "id": "TBS-BAR-00018.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Year 2 cycle (first table, B2).** From the Financial Data, one day of sales is $43,800,000 ÷ 365 = $120,000, and one day of cost of goods sold is $29,200,000 ÷ 365 = $80,000.\n   - Receivables: $6,000,000 ÷ $120,000 = 50 days.\n   - Inventory: $6,400,000 ÷ $80,000 = 80 days.\n   - Payables: $2,800,000 ÷ $80,000 = 35 days.\n   - Cycle: 80 + 50 - 35 = **95** days.\n2. **With all three proposals (B3).** Take the new days from the memo: 65 + 38 - 45 = **58** days. The 45 is subtracted, because waiting longer to pay suppliers shortens the cycle.\n3. **Early-payment discount, cash (second table, B2).** Collection falls from 50 to 38 days, and a day of receivables is a day of sales: (50 - 38) × $120,000 = **$1,440,000**. Using $80,000 a day would give only $960,000.\n4. **Early-payment discount, income (C2).** Interest saved is $1,440,000 × 7% = $100,800. Customers who buy 40% of sales take 1% off: 1% × 40% × $43,800,000 = $175,200. The net effect is $100,800 - $175,200 = **-$74,400**. This proposal frees the most cash and still loses money.\n5. **Vendor-managed inventory, cash (B3).** Inventory falls from 80 to 65 days, valued at cost: (80 - 65) × $80,000 = **$1,200,000**.\n6. **Vendor-managed inventory, income (C3).** Interest saved is $1,200,000 × 7% = $84,000. After the fee, $84,000 - $60,000 = **$24,000**.\n7. **Longer supplier terms, cash (B4).** Payment moves from 35 to 45 days: (45 - 35) × $80,000 = **$800,000**.\n8. **Longer supplier terms, income (C4).** Interest saved is $800,000 × 7% = $56,000. The higher prices cost 0.1% × $29,200,000 = $29,200. The net effect is $56,000 - $29,200 = **$26,800**.\n9. **Current ratio (third table, B2).** It is $14,000,000 ÷ $8,000,000 = 1.75 before the payment and $13,000,000 ÷ $7,000,000 = 1.86 after it. Choose **Increase**. \"No effect\" is right for working capital, which stays at $6,000,000, but not for the ratio.\n10. **Quick ratio (C2).** Only cash and receivables count: $1,200,000 + $6,000,000 = $7,200,000. The ratio goes from $7,200,000 ÷ $8,000,000 = 0.90 to $6,200,000 ÷ $7,000,000 = 0.89. Choose **Decrease**.",
       "followups": [
-        "How do I turn a balance into days?",
-        "Which assets count as quick assets?",
-        "What is the cost of freeing working capital?"
+        "At what interest rate would the discount pay for itself?",
+        "How would buying inventory with cash change both ratios?",
+        "What could go wrong if Fairhaven holds less inventory?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00018.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Financial Data.** This gives everything for the Year 2 cycle and for the two ratios.\n\n- **Sales and cost of goods sold.** Turn each into a daily amount with the 365-day year. You need both throughout the first two tables.\n- **Receivables, inventory, and payables.** Match each to the right daily amount. The sentence under the table says which goes with which, and that year-end balances may stand for the whole year.\n- **Current assets.** For the bonus question, sort the four into those that turn into cash quickly and those that do not. The total serves one ratio, and the quick part serves the other.\n- **Current liabilities.** The total is for both ratios. The accrued liabilities include the bonuses. The line of credit is not one of the payables that suppliers finance, so leave it out of the cycle.\n\n**Memo from Treasurer.** This gives the three proposals, and the payment for the last table.\n\n- **The opening sentence.** Each proposal is judged by itself, at Year 2's sales and cost of goods sold. Only the second row of the first table puts them together.\n- **Proposal 1.** Take the discount rate, the share of sales it applies to, and the new collection days. The net 30 term changes no answer.\n- **Proposal 2.** Take the yearly fee and the new inventory days.\n- **Proposal 3.** Take the new payment days and the price increase, and note what the increase is figured on. The memo tells you not to let it change the days.\n- **The 7% rate.** Use it to value the cash released by each one. Ignore taxes.\n- **The bonuses.** Work out which totals the payment changes, and compare each ratio before and after. The payment comes before the proposals, so keep the two apart.",
+      "followups": [
+        "How do I turn a balance into days?",
+        "Which current assets count as quick assets?",
+        "What does the current ratio tell a lender?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00018.tbs-concept": 1,
-    "TBS-BAR-00018.tbs-steps": 2,
-    "TBS-BAR-00018.tbs-exhibits": 1
+    "TBS-BAR-00018.tbs-concept": 2,
+    "TBS-BAR-00018.tbs-steps": 3,
+    "TBS-BAR-00018.tbs-exhibits": 2
   }
 }

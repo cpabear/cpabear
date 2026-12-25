@@ -3,28 +3,28 @@
   "hash": "bd45a2ba510f",
   "answers": [
     {
-      "id": "MCQ-TCP-00760.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00760.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $24,000. Under the half-year convention, an asset from an earlier year gets half a year's depreciation in the year of sale, whatever the month.\n\n**$14,000.** This is the draft, with no 2026 depreciation: a basis of $100,000 - $50,000 = $50,000, and a gain of $64,000 - $50,000 = $14,000.\n\n**$24,000.** This is the answer. 2026 depreciation is half of $20,000, so the total is $60,000 and basis is $40,000. The gain is $64,000 - $40,000 = $24,000, all recapture.\n\n**$34,000.** This takes a full $20,000 for 2026, but the year of sale allows only half.\n\n**$60,000.** This recaptures all the depreciation. Recapture cannot exceed the gain.\n\nSkipping the deduction would not help: basis falls by the allowable amount whether or not it is claimed.",
+      "text": "The answer is $24,000. A machine placed in service in an earlier year gets half a year's depreciation in the year of sale under the half-year convention, whatever the month, and that depreciation reduces basis before the gain is computed.\n\n**$14,000.** This is the draft's figure, with no depreciation for 2026: basis $100,000 - $50,000 = $50,000, and $64,000 - $50,000 = $14,000. Under the half-year convention, the year of sale gets half a year's depreciation even for a sale in March.\n\n**$24,000.** This is the answer. Half of the $20,000 full-year amount is $10,000, so depreciation totals $10,000 + $20,000 + $20,000 + $10,000 = $60,000, and the adjusted basis is $40,000. The gain is $64,000 - $40,000 = $24,000, less than the $60,000 of depreciation, so all of it is §1245 ordinary income.\n\n**$34,000.** This claims a full year's $20,000 for 2026: depreciation of $70,000, a basis of $30,000, and a $34,000 gain. In the year of sale, the half-year convention allows only half of the full-year amount.\n\n**$60,000.** This recaptures all of the depreciation. Recapture is limited to the gain on the sale.\n\nLeaving the 2026 deduction off would only hurt Cub. Basis falls by the depreciation allowable whether or not it is claimed, so the gain would still be $24,000, and the $10,000 deduction would simply be lost.",
       "followups": [
         "Would a December sale change the 2026 depreciation?",
         "How does the draft's error affect taxable income overall?",
         "What if the machine had been bought in January 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00760.mcq-concept.v3",
+      "id": "MCQ-TCP-00760.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "An asset sold during the year still gets depreciation for that year, under the convention used when it was placed in service. Under the half-year convention, that is half of a full year, whenever it is sold. This lowers basis before the gain is computed.\n\nZero depreciation applies only to property placed in service and sold in the same year. Here the machine was bought in 2023, so 2026 gets $10,000, leaving a $40,000 basis and a $24,000 gain, all §1245 recapture. See [Depreciation in the Year of Sale](/tcp/property-transactions/how-to-review-asset-disposition-schedules#depreciation-in-the-year-of-sale).",
+      "text": "This question tests depreciation in the year of sale under the half-year convention, and how it feeds the gain.\n\nAn asset sold during the year still gets depreciation for the part of the year the client held it, under the convention that applied when it was placed in service. Under the half-year convention, an asset gets half of a full year's depreciation in the year of disposition, whether it is sold in February or November. That depreciation reduces basis before the gain is computed.\n\n| Cub's machine | Depreciation |\n|---|---:|\n| 2023 (half-year) | $10,000 |\n| 2024 | 20,000 |\n| 2025 | 20,000 |\n| 2026, year of sale (half of $20,000) | 10,000 |\n| Total | $60,000 |\n\nAdjusted basis is $100,000 - $60,000 = $40,000, and the gain is $64,000 - $40,000 = $24,000. Section 1245 recaptures the lesser of the gain or the depreciation, so all $24,000 is ordinary income, computed in Form 4797, Part III.\n\nThe draft reasoned that an early sale earns no depreciation. That is the rule for property placed in service and disposed of in the same year, not for a machine bought in 2023. And skipping the deduction gains nothing, because basis falls by the depreciation allowable whether or not it is claimed. The answer is $24,000. See [Depreciation in the Year of Sale](/tcp/property-transactions/how-to-review-asset-disposition-schedules#depreciation-in-the-year-of-sale).",
       "followups": [
         "How does the mid-month convention differ for a building?",
         "What does \"allowed or allowable\" mean for basis?",
         "Can Cub recover depreciation it missed in earlier years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00760.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00760.mcq-explain-choices": 3,
-    "MCQ-TCP-00760.mcq-concept": 3,
+    "MCQ-TCP-00760.mcq-explain-choices": 4,
+    "MCQ-TCP-00760.mcq-concept": 4,
     "MCQ-TCP-00760.mcq-steps": 2
   }
 }

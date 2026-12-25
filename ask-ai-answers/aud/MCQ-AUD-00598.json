@@ -1,35 +1,35 @@
 {
   "question": "MCQ-AUD-00598",
-  "hash": "12feedc81767",
+  "hash": "d7fb48dafaf7",
   "answers": [
     {
-      "id": "MCQ-AUD-00598.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00598.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a geologist whom Honeycomb engages to evaluate Grizzly's reserve estimates. An auditor's specialist has expertise outside accounting and auditing and is hired by the auditor to help get evidence.\n\n**A Honeycomb partner who is an expert in revenue recognition for energy contracts.** Revenue recognition is accounting, so this is an engagement team member, not a specialist.\n\n**A petroleum engineer whom Grizzly hires to estimate its proved reserves.** Grizzly hired the engineer, so this is a management's specialist.\n\n**A geologist whom Honeycomb engages.** This is the answer. Geology is outside accounting and auditing, and Honeycomb hired the geologist to get evidence.\n\n**A Grizzly internal auditor who tests the controls over reserve reporting.** Auditing is the internal auditor's field, so they are not a specialist. AU-C 610 applies.",
+      "text": "The answer is a geologist whom Honeycomb engages to evaluate Grizzly's reserve estimates. A specialist has expertise in a field other than accounting or auditing, and an auditor's specialist is one the auditor employs or engages to help it obtain evidence. The geologist meets both tests.\n\n**A Honeycomb partner who is an expert in revenue recognition for energy contracts.** Revenue recognition is accounting. However specialized, expertise in accounting or auditing does not make someone a specialist, so this partner is a member of the engagement team with specialized accounting expertise.\n\n**A petroleum engineer whom Grizzly hires to estimate its proved reserves.** The engineer has the right kind of expertise, but Grizzly engaged the engineer, and Grizzly uses the work to prepare its statements. That makes the engineer a management's specialist, whose work Honeycomb evaluates under AU-C 501.\n\n**A geologist whom Honeycomb engages.** This is the answer. Geology is a field other than accounting or auditing, and Honeycomb engaged the geologist to help it obtain evidence about Grizzly's reserve estimates. That is an auditor's specialist under AU-C 620.\n\n**A Grizzly internal auditor who tests the controls over reserve reporting.** Internal auditors are evaluated under AU-C 610 and may provide direct assistance, but auditing is their field, so they are not specialists.\n\nTwo questions sort every choice: is the expertise outside accounting and auditing, and who engaged the person?",
       "followups": [
         "What must Honeycomb agree on with the geologist?",
         "How does Honeycomb evaluate the engineer Grizzly hired?",
         "Would a geologist employed by Honeycomb also be an auditor's specialist?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00598.mcq-concept.v2",
+      "id": "MCQ-AUD-00598.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A specialist has expertise in a field other than accounting or auditing, such as valuation, engineering, or geology. Two questions sort people:\n\n1. **Is the field outside accounting and auditing?** A revenue expert or an internal auditor does not qualify.\n2. **Who engaged the specialist?** If the auditor did, to get evidence, it is an auditor's specialist (AU-C 620). If the company uses the work to prepare its statements, it is a management's specialist (AU-C 500).\n\nOnly the geologist passes both tests for an auditor's specialist. See [Using the Work of Specialists](/aud/audit-evidence-and-procedures/using-the-work-of-others#using-the-work-of-specialists).",
+      "text": "This question tests what a specialist is, and how to tell an auditor's specialist from everyone else whose work the auditor uses.\n\nA specialist is an individual or organization with expertise in a field other than accounting or auditing, such as valuation, actuarial science, engineering, or geology. Two parts of that idea do the sorting:\n\n1. **The field.** Expertise in accounting or auditing, however deep, does not count. A partner who is an expert in revenue recognition, or an internal auditor, is not a specialist.\n2. **Who engaged the specialist.** One employed or engaged by the auditor to help it obtain evidence is an auditor's specialist, under AU-C 620. One whose work the entity uses to prepare its statements is a management's specialist, under AU-C 501.\n\n| Person in Grizzly's audit | Field outside accounting and auditing? | Engaged by | Classification |\n|---|---|---|---|\n| Honeycomb revenue recognition partner | No | Honeycomb | Engagement team member |\n| Petroleum engineer estimating reserves | Yes | Grizzly | Management's specialist |\n| Geologist evaluating the reserve estimates | Yes | Honeycomb | Auditor's specialist |\n| Grizzly internal auditor testing controls | No | Grizzly | Internal audit, under AU-C 610 |\n\nApplied to Grizzly: only the geologist has expertise outside accounting and auditing and was engaged by Honeycomb to help it obtain evidence, so only the geologist is an auditor's specialist. See [Using the Work of Specialists](/aud/audit-evidence-and-procedures/using-the-work-of-others#using-the-work-of-specialists).",
       "followups": [
         "What does Honeycomb evaluate about the geologist's work?",
         "Would Honeycomb mention the geologist in its report?",
         "What other fields do auditor's specialists commonly cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00598.mcq-explain-choices": 2,
-    "MCQ-AUD-00598.mcq-concept": 2,
+    "MCQ-AUD-00598.mcq-explain-choices": 4,
+    "MCQ-AUD-00598.mcq-concept": 4,
     "MCQ-AUD-00598.mcq-remember": 1
   }
 }

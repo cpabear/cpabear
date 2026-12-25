@@ -3,16 +3,16 @@
   "hash": "a8b7627430bc",
   "answers": [
     {
-      "id": "MCQ-BAR-00643.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00643.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $200,000. Consolidated net income is $400,000 - $250,000 = $150,000. Add back the NCI's share of Sloth's loss, 20% × $250,000 = $50,000.\n\n**$150,000.** This is consolidated net income, for the whole group. Bear's share is higher, because the NCI absorbs $50,000 of the loss.\n\n**$180,000.** This stops giving losses to the NCI once its $30,000 balance hits zero. Losses still go to the NCI, even if its balance turns negative.\n\n**$200,000.** This is the answer: $400,000 - (80% × $250,000) = $200,000.\n\n**$350,000.** This charges Bear with only 20% of the loss. Bear owns 80%, so it bears 80%.",
+      "text": "The answer is $200,000. Consolidated net income is $400,000 - $250,000 = $150,000. The NCI's 20% share of Sloth's loss, 20% × $250,000 = $50,000, is attributed to the NCI, so net income attributable to Bear is $150,000 + $50,000 = $200,000.\n\n**$150,000.** This is consolidated net income, the total for the whole group. Bear's share is what remains after the NCI's portion is attributed to it, and because that portion is a $50,000 loss, Bear's share is higher than the total.\n\n**$180,000.** This stops attributing losses to the NCI once its $30,000 balance reaches zero and charges Bear with the other $50,000 - $30,000 = $20,000: $400,000 - ($200,000 + $20,000) = $180,000. Losses are attributed to the NCI even when that drives its balance below zero.\n\n**$200,000.** This is the answer. Worked from Bear's side, it is Bear's own $400,000 less its 80% share of Sloth's loss, 80% × $250,000 = $200,000: $400,000 - $200,000 = $200,000.\n\n**$350,000.** This charges Bear with only 20% of Sloth's loss: $400,000 - $50,000 = $350,000. The percentages are reversed. Bear owns 80%, so it bears 80% of the loss, and the NCI bears 20%.\n\nThe $30,000 opening NCI balance is there to tempt the $180,000 choice. It does not cap the NCI's share: the balance simply falls to $30,000 - $50,000, a $20,000 deficit reported in equity.",
       "followups": [
         "Where is the NCI's $20,000 deficit reported?",
         "How does the income statement show these amounts?",
         "What if Sloth had earned $250,000 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00643.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00643.mcq-steps.v2",
+      "id": "MCQ-BAR-00643.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find consolidated net income.** $400,000 - $250,000 = $150,000.\n2. **Find the NCI's share of the loss.** 20% × $250,000 = $50,000.\n3. **Find Bear's share.** $150,000 + $50,000 = **$200,000**.\n\nThe $30,000 NCI balance does not cap the NCI's share. It falls to $30,000 - $50,000 = -$20,000.",
+      "text": "1. **Compute consolidated net income.** Combine 100% of both results: $400,000 - $250,000 = $150,000.\n2. **Compute the NCI's share of Sloth's result.** 20% × $250,000 = a $50,000 loss attributed to the NCI.\n3. **Attribute the rest to Bear.** $150,000 + $50,000 = $200,000.\n4. **Check from Bear's side.** Bear's $400,000 less its 80% share of the loss, 80% × $250,000 = $200,000, also gives $400,000 - $200,000 = $200,000.\n5. **Ignore the opening NCI balance.** The $30,000 does not cap the NCI's share. The balance falls to $30,000 - $50,000 = -$20,000, a deficit in equity.\n\nThe answer is $200,000.\n\nOn the exam, work the parent's share directly (the parent's own income plus its percentage of the subsidiary's result) and use consolidated net income less the NCI's share as a check. When the two agree, the sign of the loss is right.",
       "followups": [
         "What is the NCI's balance at the end of Year 2?",
         "What if Bear owned 60% of Sloth?",
         "Does consolidated net income include all of Sloth's loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00643.mcq-explain-choices": 2,
+    "MCQ-BAR-00643.mcq-explain-choices": 3,
     "MCQ-BAR-00643.mcq-concept": 1,
-    "MCQ-BAR-00643.mcq-steps": 2
+    "MCQ-BAR-00643.mcq-steps": 3
   }
 }

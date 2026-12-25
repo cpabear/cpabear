@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00611.mcq-concept.v2",
+      "id": "MCQ-BAR-00611.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Goodwill is the price paid beyond the fair value of the identifiable net assets. With all the shares bought at once, that is $2,000,000 - $1,520,000 = $480,000. Book values play no role.\n\nGoodwill generally is not amortized; it is tested for impairment at least annually by reporting unit. Private companies and not-for-profits may elect to amortize it over 10 years or less.\n\nSo Kodiak, a private company that elected, records $48,000 a year:\n\n```journal\nDec 31, Year 2\nDr. Amortization expense[x] 48,000\nCr. Goodwill[a] 48,000\n```\n\nAfter two years, goodwill is $384,000.\n\nSee [Goodwill](/bar/technical-accounting-combinations-and-reporting/business-combinations#goodwill).",
+      "text": "This question tests how goodwill is measured and the private company alternative for it afterward.\n\n**Measuring goodwill.** Goodwill is the residual: what the acquirer paid for the business as a whole beyond its identifiable net assets at fair value. With 100% bought in one transaction, there is no NCI or previously held interest, so goodwill is the consideration transferred less the fair value of the identifiable net assets: $2,000,000 - $1,520,000 = $480,000. The acquiree's book values play no role.\n\n**After the acquisition.** Goodwill generally is not amortized; it is tested for impairment at least annually at the reporting unit level. Private companies and not-for-profit entities may elect an alternative that amortizes goodwill over 10 years or less.\n\n| | Without the election | Private company with the election |\n|---|---|---|\n| Amortized? | No; tested for impairment at least annually | Yes, over 10 years or less |\n| Kodiak's goodwill, December 31, Year 2 | $480,000 | $480,000 - 2 × $48,000 = $384,000 |\n\nKodiak elected the alternative with a 10-year life, so it amortizes $480,000 / 10 = $48,000 a year:\n\n```journal\nDec 31, Year 2\nDr. Amortization expense[x] 48,000\nCr. Goodwill[a] 48,000\n```\n\nAfter the same entry in Year 1, goodwill is $384,000. See [Goodwill](/bar/technical-accounting-combinations-and-reporting/business-combinations#goodwill).",
       "followups": [
         "What does goodwill represent beyond the identifiable net assets?",
         "Is internally generated goodwill ever recorded?",
         "At what level is goodwill tested for impairment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00611.mcq-steps.v1",
+      "id": "MCQ-BAR-00611.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute goodwill.** $2,000,000 - $1,520,000 = $480,000. Use fair value, not the $1,100,000 book value.\n2. **Compute annual amortization.** $480,000 / 10 = $48,000.\n3. **Count the years.** January 1, Year 1, to December 31, Year 2: two years.\n4. **Compute accumulated amortization.** 2 × $48,000 = $96,000.\n5. **Find the carrying amount.** $480,000 - $96,000 = $384,000.\n\nThe answer is $384,000.\n\nOn the exam, check the entity type first. A private company that elected the alternative amortizes goodwill; a public business entity never does.",
+      "text": "1. **Goodwill at acquisition.** Goodwill is the price paid above the fair value of the identifiable net assets: $2,000,000 - $1,520,000 = $480,000. The $1,100,000 book value stays out, because the acquirer records Cub's net assets at fair value.\n2. **Amortize or not.** Goodwill is normally tested for impairment and never amortized. Kodiak is a private company that elected the alternative, so it spreads goodwill over 10 years: $480,000 ÷ 10 = $48,000 a year.\n3. **Years so far.** January 1, Year 1, to December 31, Year 2, is two full years: 2 × $48,000 = $96,000.\n4. **Carrying amount.** $480,000 - $96,000 = **$384,000**. There is no impairment to deduct.\n\nThe most common slip is to count only one year of amortization, which gives $432,000. Another is to treat Kodiak like a public business entity and leave goodwill at $480,000. Check the type of entity, and what it elected, before the arithmetic.",
       "followups": [
         "What if the acquisition happened on July 1, Year 1?",
         "Would unrecorded intangibles change the goodwill amount?",
         "Does this election also let Kodiak subsume intangibles?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00611.mcq-explain-choices": 1,
-    "MCQ-BAR-00611.mcq-concept": 2,
-    "MCQ-BAR-00611.mcq-steps": 1
+    "MCQ-BAR-00611.mcq-concept": 3,
+    "MCQ-BAR-00611.mcq-steps": 2
   }
 }

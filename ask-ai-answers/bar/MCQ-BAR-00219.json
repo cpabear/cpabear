@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00219.mcq-concept.v2",
+      "id": "MCQ-BAR-00219.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "If units, prices, and costs are on budget and income still falls short, the sales mix changed. Selling more of the low-margin product and less of the high-margin one lowers income.\n\nVariance analysis splits the sales volume variance into two parts:\n\n| Variance | Measures | Moon Bear |\n|---|---|---|\n| Sales quantity | Total units above or below budget, at the budgeted mix | Zero: 8,000 tents as planned |\n| Sales mix | A shift in the proportion of products, at the actual total units | $84,000 unfavorable |\n\nFor Moon Bear, $84,000 ÷ ($110 - $40) = 1,200 tents moved from the Summit to the Scout.\n\nSee [When the Mix Shifts](/bar/business-analysis-prospective/planning-techniques#when-the-mix-shifts).",
+      "text": "This question tests what it means when a company hits its unit target but misses its profit target.\n\nThe idea: a budget's operating income depends on units sold, prices, costs, and the mix of products. If units, prices, and costs all come in on budget and income still falls short, the mix must have changed. With two products, selling more of the low-margin product and less of the high-margin one lowers the weighted-average contribution margin, and with it, income.\n\nThe rule: the chapter says that when a company sells as many units as planned and still misses its profit target, look at the mix. Variance analysis measures the effect after the fact, splitting the sales volume variance into two parts:\n\n| Variance | Measures | Moon Bear |\n|---|---|---|\n| Sales quantity | Total units above or below budget, at the budgeted mix | Zero: 8,000 tents as planned |\n| Sales mix | A shift in the proportion of products, at the actual total units | $84,000 unfavorable |\n\nEach Summit replaced by a Scout costs $110 - $40 = $70 of contribution margin, so an $84,000 shortfall means $84,000 ÷ $70 = 1,200 tents, 15 percentage points of the mix, moved from the Summit to the Scout. With prices and costs also on budget, nothing else can explain it, so the answer is an unfavorable sales mix variance. See [When the Mix Shifts](/bar/business-analysis-prospective/planning-techniques#when-the-mix-shifts).",
       "followups": [
         "How is the sales mix variance computed?",
         "Does the mix shift also change Moon Bear's breakeven?",
         "What would cause a favorable mix variance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00219.mcq-explain-choices": 1,
-    "MCQ-BAR-00219.mcq-concept": 2,
+    "MCQ-BAR-00219.mcq-concept": 3,
     "MCQ-BAR-00219.mcq-remember": 1
   }
 }

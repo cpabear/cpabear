@@ -3,33 +3,33 @@
   "hash": "6923b6c4a8d3",
   "answers": [
     {
-      "id": "MCQ-ISC-00035.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00035.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is comparing the daily count of orders received with the count customers sent. A lost order leaves no record at Bear, so only the sender's count can reveal it.\n\n**Encrypting each transmission between Bear and its trading partners.** Encryption keeps orders private and protects against tampering. It does not show that one never arrived.\n\n**Comparing the daily count of orders received with the count customers sent.** This is the answer. If 50 were sent and 49 arrived, someone looks for the missing one.\n\n**Checking each incoming order against the customer master file and approved price list.** This validity check works only on orders that arrive.\n\n**Signing a trading partner agreement that sets out each party's duties.** It assigns responsibilities but detects no particular lost order.",
+      "text": "The answer is comparing the daily count of orders received with the count customers sent. A lost order leaves no record on Bear's side, so the only way to notice it is to compare what arrived with what the sender says it sent.\n\n**Encrypting each transmission between Bear and its trading partners.** Encryption keeps an order confidential and protects it from tampering in transit. It does nothing to reveal an order that never arrives: an encrypted order can go missing as easily as any other.\n\n**Comparing the daily count of orders received with the count customers sent.** This is the answer. If a customer sent 50 orders and Bear received 49, the counts disagree and someone goes looking for the missing one. This is a completeness control over the transmission. Acknowledgments, which confirm that each transmission arrived, serve the same purpose.\n\n**Checking each incoming order against the customer master file and approved price list.** This is a validity check. It catches orders from unknown customers or at unapproved prices, but it works only on orders that arrive. An order lost on the way is never checked, so it is never flagged.\n\n**Signing a trading partner agreement that sets out each party's duties.** The agreement assigns responsibilities, which supports the other controls. But it is a contract, not a check, and it does not detect any particular lost transmission.\n\nThe value-added network in the stem describes how the orders travel. It does not change which control detects a loss.",
       "followups": [
         "How do acknowledgments help detect a lost EDI order?",
         "What does a value-added network do?",
         "Which EDI control would catch an order processed twice?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00035.mcq-concept.v2",
+      "id": "MCQ-ISC-00035.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Electronic data interchange (EDI) is computer-to-computer exchange of business documents in a standard format. It removes rekeying, but also the paper trail and most human review.\n\nDifferent controls answer different questions. Authentication asks who sent a document. Encryption protects it in transit. Edit checks ask whether it is acceptable. Acknowledgments and counts compared with the sender ask whether everything arrived.\n\nA lost order is a completeness problem. No control that examines incoming orders can find it, only a comparison with the sender's side. See [Electronic Data Interchange (EDI)](/isc/information-systems/enterprise-and-accounting-information-systems#electronic-data-interchange-edi).",
+      "text": "This question tests completeness controls over an EDI exchange.\n\nEDI is the computer-to-computer exchange of business documents in a standard format, so Bear's ERP system turns each customer's purchase order into a sales order without anyone rekeying it. That removes keying errors, but it also removes the paper trail and most human review. The chapter names the resulting risks as unauthorized or fictitious transactions, transmission errors, and duplicate processing, and each EDI control answers a different question:\n\n| Control | Question it answers |\n|---|---|\n| Trading partner agreement | Who is responsible for what? |\n| Authentication of each partner | Did the document come from the partner it claims to? |\n| Encryption in transit | Was it kept confidential and unaltered on the way? |\n| Acknowledgments, and counts compared with the sender | Did everything sent actually arrive? |\n| Edit checks on incoming documents | Is what arrived acceptable? |\n| Logs of documents sent and received | What happened, for later review? |\n\nA lost order is a completeness problem. Nothing about it exists in Bear's system, so no control that examines incoming orders can find it. Only a comparison with the sender's side can: if the customer's count of orders sent exceeds Bear's count received, an order went missing. The chapter's example has Bear do exactly this, comparing each day's count of orders received with the count Polar reports sending.\n\nThat is why comparing the daily count of orders received with the count customers sent is the control that detects a lost order. See [Electronic Data Interchange (EDI)](/isc/information-systems/enterprise-and-accounting-information-systems#electronic-data-interchange-edi).",
       "followups": [
         "Which EDI risk does authentication address?",
         "What belongs in a trading partner agreement?",
         "Why does EDI remove the paper trail?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00035.mcq-explain-choices": 2,
-    "MCQ-ISC-00035.mcq-concept": 2,
+    "MCQ-ISC-00035.mcq-explain-choices": 3,
+    "MCQ-ISC-00035.mcq-concept": 3,
     "MCQ-ISC-00035.mcq-remember": 1
   }
 }

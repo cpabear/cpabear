@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00677.mcq-steps.v1",
+      "id": "MCQ-REG-00677.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total each client's gifts.** $60 basket + $30 gift card = $90, over the $25 limit.\n2. **Apply the per-recipient limit.** $25 a client.\n3. **Add the incidental cost.** Shipping is outside the limit: $25 + $8 = $33 a client.\n4. **Multiply by the clients.** 10 × $33 = $330.\n5. **Calendars.** $3 each, imprinted with Bear Co.'s name, handed out widely: not gifts. 300 × $3 = $900.\n6. **Total.** $330 + $900 = $1,230.\n\nOn the exam, work the $25 limit one recipient at a time, and pull shipping and similar costs out before you apply it.",
+      "text": "1. **Gifts to each client.** The limit looks at everything one recipient gets during the year, so add the two gifts: $60 + $30 = $90.\n2. **Limit.** Only $25 of that is deductible. The gift card does not bring a second $25, because the limit goes by recipient, not by gift.\n3. **Shipping.** Costs incidental to a gift do not count toward the $25, so they come on top: $25 + $8 = $33 a client.\n4. **All 10 clients.** 10 × $33 = $330.\n5. **Calendars.** They cost $4 or less, carry Bear Co.'s name, and were handed out widely. Items like that are not treated as gifts, so no limit applies: 300 × $3 = $900.\n6. **Total.** $330 + $900 = **$1,230**.\n\nThe most common slip is to put the shipping under the $25 limit, which gives $1,150. Applying one $25 limit to all the clients together gives $1,005.",
       "followups": [
-        "What if Jamie had 20 clients instead of 10?",
         "What if each basket cost $20 with $5 shipping?",
-        "What if the calendars were given only to the 10 clients?"
+        "What if the calendars were given only to the 10 clients?",
+        "What records must Jamie keep for the gifts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00677.mcq-explain-choices": 1,
     "MCQ-REG-00677.mcq-concept": 1,
-    "MCQ-REG-00677.mcq-steps": 1
+    "MCQ-REG-00677.mcq-steps": 2
   }
 }

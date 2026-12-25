@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00362.mcq-concept.v2",
+      "id": "MCQ-REG-00362.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An idle asset and an abandoned one are treated in opposite ways.\n\n| | Temporarily idle | Abandoned |\n|---|---|---|\n| Example | A machine shut down for a slow season or while waiting for orders | An asset permanently retired by scrapping or junking it, with nothing received |\n| Still in service? | Yes | No, it has been disposed of |\n| Depreciation for the year | A full year | Part of a year, under its convention |\n| Remaining basis | Keeps being depreciated | Deducted as an ordinary loss |\n\nAn idle asset is still ready and available for use, so it stays in service. Skipping depreciation saves nothing, since basis falls by the allowable amount anyway.\n\nPolar maintains the line and expects to restart it in 2027. It is idle, so claim the full year.\n\nSee [Idle and Abandoned Assets](/reg/property-transactions/how-to-review-a-depreciation-schedule#idle-and-abandoned-assets).",
+      "text": "This question tests the difference between an idle asset and an abandoned one, two kinds of unused assets that a schedule treats in opposite ways.\n\n| | Temporarily idle | Abandoned |\n|---|---|---|\n| Example | A machine shut down for a slow season or while waiting for orders | An asset permanently retired by scrapping or junking it, with nothing received |\n| Still in service? | Yes | No, it has been disposed of |\n| Depreciation for the year | A full year | Part of a year, under its convention |\n| Remaining basis | Keeps being depreciated | Deducted as an ordinary loss |\n\nThe idle rule follows from what placed in service means: an asset that is ready and available for its function is in service whether or not it is running. And skipping depreciation on an idle asset saves nothing, because basis is reduced by the depreciation allowable either way.\n\nThe reviewer needs evidence of which it is. Polar kept the packaging line maintained and expects to restart it when a new contract begins in 2027, so it is temporarily idle. The schedule should show the line's full 2026 depreciation, not the draft's zero. See [Idle and Abandoned Assets](/reg/property-transactions/how-to-review-a-depreciation-schedule#idle-and-abandoned-assets).",
       "followups": [
         "How is depreciation for an abandoned asset figured?",
         "Why is an abandonment loss ordinary?",
         "What if the draft's zero had run for two years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00362.mcq-explain-choices": 1,
-    "MCQ-REG-00362.mcq-concept": 2,
+    "MCQ-REG-00362.mcq-concept": 3,
     "MCQ-REG-00362.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "4d9f4b6413cb",
   "answers": [
     {
-      "id": "MCQ-TCP-00757.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00757.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a loss on a machine used in the business for eight months. Business property held one year or less is not §1231 property, so its loss is ordinary and goes straight to Part II.\n\n**A loss on a machine used for eight months.** This is the answer. It goes directly in Part II, line 11.\n\n**A gain on land used as a parking lot for six years.** This is §1231 property, reported in Part I, line 2.\n\n**A gain on equipment held three years, less than its depreciation.** It goes to Part III to compute recapture. The total reaches Part II only as a carryover.\n\n**A loss on investment stock held two years.** A capital asset goes on Form 8949 and Schedule D, not Form 4797.",
+      "text": "The answer is a loss on a machine used in the business for eight months. Business property held one year or less is not §1231 property, so its gain or loss is ordinary and goes straight to Part II.\n\n**A loss on a machine used for eight months.** This is the answer. The §1231 holding period is more than one year, so this machine is not §1231 property. Its loss is ordinary, entered directly in Part II, line 11.\n\n**A gain on land used as a parking lot for six years.** Land used in a business for more than one year is §1231 property, reported in Part I, line 2, where it enters the §1231 netting.\n\n**A gain on equipment held three years, less than its depreciation.** Depreciable property held more than one year and sold at a gain goes in Part III, which computes the recapture. Here the whole gain is recapture, and it does reach Part II, but as a total carried from Part III, not as an entry made there directly.\n\n**A loss on investment stock held two years.** Stock held as an investment is a capital asset, reported on Form 8949 and Schedule D, not on Form 4797 at all.\n\nThe question turns on the word \"directly.\" Part II also collects recapture and lookback amounts carried from the other parts, but only items such as property held one year or less, an individual's §1244 loss, an abandonment loss, and §1239 gain are entered there in the first place.",
       "followups": [
         "Where would the machine go if held 13 months?",
         "Where does Part III's recapture total go?",
         "Where does a §1239 gain go on Form 4797?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00757.mcq-concept.v2",
+      "id": "MCQ-TCP-00757.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Form 4797 sorts dispositions by holding period and character:\n\n| Where | What goes there |\n|---|---|\n| Part I | §1231 property held more than one year: land, and depreciable property sold at a loss |\n| Part II | Ordinary gains and losses entered directly: property held one year or less, an individual's §1244 loss, an abandonment loss, §1239 gain; plus amounts carried in from the other parts |\n| Part III | Depreciable property held more than one year and sold at a gain, so the recapture can be computed |\n| Form 8949 and Schedule D | Capital assets, such as investment stock |\n\nThe first sort is holding period: §1231 property must be held more than one year, so the eight-month machine goes directly to Part II. See [Reference: Where Each Disposition Goes](/tcp/property-transactions/how-to-review-asset-disposition-schedules#reference-where-each-disposition-goes).",
+      "text": "This question tests how Form 4797 sorts dispositions by holding period and character.\n\nEach disposition belongs in one part of Form 4797, or on Form 8949 if it is a capital asset:\n\n| Where | What goes there |\n|---|---|\n| Part I | §1231 property held more than one year: land, and depreciable property sold at a loss |\n| Part II | Ordinary gains and losses entered directly: property held one year or less, an individual's §1244 loss, an abandonment loss, §1239 gain; plus amounts carried in from the other parts |\n| Part III | Depreciable property held more than one year and sold at a gain, so the recapture can be computed |\n| Form 8949 and Schedule D | Capital assets, such as investment stock |\n\nThe first sort is the holding period. Business property must be held more than one year to be §1231 property; anything held one year or less is ordinary, whatever kind of asset it is. So the machine used for eight months skips Parts I and III and goes directly to Part II.\n\nThe other three were held more than a year. The land is §1231 property in Part I. The equipment's gain goes through Part III, which sends its recapture to Part II as a carried total. The investment stock is a capital asset and never touches Form 4797.\n\nThe answer is the loss on the machine used for eight months. See [Reference: Where Each Disposition Goes](/tcp/property-transactions/how-to-review-asset-disposition-schedules#reference-where-each-disposition-goes).",
       "followups": [
         "Where does a casualty loss on business property go?",
         "Where does an installment sale's §1231 gain go?",
         "What happens to Part II's total on Form 1120?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00757.mcq-explain-choices": 2,
-    "MCQ-TCP-00757.mcq-concept": 2,
+    "MCQ-TCP-00757.mcq-explain-choices": 3,
+    "MCQ-TCP-00757.mcq-concept": 3,
     "MCQ-TCP-00757.mcq-remember": 1
   }
 }

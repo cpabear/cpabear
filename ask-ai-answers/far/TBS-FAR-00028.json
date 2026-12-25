@@ -3,45 +3,45 @@
   "hash": "e46d69cac87e",
   "answers": [
     {
-      "id": "TBS-FAR-00028.tbs-concept.v2",
+      "id": "TBS-FAR-00028.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Depreciation spreads an asset's cost, less salvage value, over its useful life. The method decides the pattern.\n\n- **Straight-line.** Divide cost minus salvage by the life.\n- **Declining balance.** Apply the rate to book value without deducting salvage, but never go below salvage.\n- **Units of production.** Multiply the depreciable cost per unit by the units used.\n- **Partial years.** Follow the company's policy, here to the nearest month.\n- **Changes in estimate.** Apply them prospectively, spreading the remaining book value over the remaining life, with no catch-up.\n\nHere, test each draft line against these rules. See [Depreciation](/far/assets/property-plant-and-equipment#depreciation).",
+      "text": "Depreciation spreads an asset's cost over the years that use it. It is an allocation, not a way to track what the asset would sell for, so market values stay out of it. So do tax methods, which follow rules of their own.\n\n- **Straight-line.** Divide cost less salvage value by the useful life. Each full year gets the same amount.\n- **Declining balance.** Multiply book value at the start of the year by a fixed rate. For double-declining balance, the rate is twice the straight-line rate. Salvage value plays no part in the yearly amount. It is only a floor that book value may not go below.\n- **Units of production.** Divide cost less salvage value by the total units expected, then multiply by the units used in the year.\n- **Partial years.** An asset in service for part of a year gets part of a year's depreciation, under the company's policy.\n- **Changes in estimate.** Lives and salvage values are estimates, and new information can change them. The change applies from now on: take book value at the start of the year, subtract the new salvage value, and spread the rest over the remaining life. Earlier years stand as reported.\n- **Errors.** A mistake made with facts that were known at the time is different, and it is corrected by restating those years.\n\nFor each asset on Holloway's schedule, start with the method shown. Then check how salvage value, the date placed in service, and any new information were used. See [Depreciation](/far/assets/property-plant-and-equipment#depreciation).",
       "followups": [
-        "How is the double-declining balance rate found?",
-        "What is a change in accounting estimate?",
-        "Why isn't fair value used in depreciation?"
+        "How does sum-of-the-years'-digits depreciation work?",
+        "When does depreciation stop on an asset held for sale?",
+        "How is an impaired asset depreciated afterward?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00028.tbs-steps.v2",
+      "id": "TBS-FAR-00028.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Digital press (B2, C2).** The draft ignores salvage, so choose Salvage value not deducted. Spread cost less salvage over 10 years: ($480,000 - $30,000) ÷ 10 = $45,000.\n2. **Bindery equipment (B3, C3).** The draft subtracted salvage before applying the rate, so choose Salvage value deducted in computing declining-balance depreciation. The rate is double the straight-line rate, 2 × 1/5 = 40%. Apply it to book value: ($200,000 - $60,000) × 40% = $56,000. Ending book value of $84,000 is above salvage.\n3. **Delivery trucks (B4, C4).** The draft is right, so choose No error. The rate is ($150,000 - $10,000) ÷ 400,000 = $0.35 a mile, and 72,000 × $0.35 = $25,200.\n4. **Warehouse racking (B5, C5).** The new life comes from new loads, so it is a change in estimate. The draft also charged Year 3 with extra depreciation for Years 1 and 2, so choose Change in estimate applied with a catch-up for prior years. Book value is $96,000 - $16,000 = $80,000. Subtract the $5,000 salvage and spread the rest over the five remaining years: $75,000 ÷ 5 = $15,000.\n5. **Folding machine (B6, C6).** It started October 1, so choose Partial year not computed to the nearest month. Three months of $12,000 a year is $3,000.",
+      "text": "1. **Digital press (B2 and C2).** The Draft Depreciation Schedule charges $480,000 ÷ 10 = $48,000, which spreads the whole cost. Straight-line leaves out the $30,000 that Holloway expects to get back. Choose **Salvage value not deducted**. The right amount is $480,000 - $30,000 = $450,000, and $450,000 ÷ 10 = **$45,000**. The $455,000 appraisal plays no part.\n2. **Bindery equipment (B3 and C3).** The preparer's note subtracts $20,000 of salvage before applying the rate. Under the Depreciation Policies and Data, the rate applies to book value. Choose **Salvage value deducted in computing declining-balance depreciation**. The rate is 2 × 1/5 = 40%. Book value on January 1 is $200,000 - $60,000 = $140,000, so depreciation is $140,000 × 40% = **$56,000**. That leaves $140,000 - $56,000 = $84,000, well above salvage value, so the floor does not matter yet. Year 3 is a full year, so the April start needs no adjustment.\n3. **Delivery trucks (B4 and C4).** The rate for each mile is $140,000 ÷ 400,000 = $0.35, after taking $10,000 of salvage from the $150,000 cost. The trucks drove 72,000 miles in Year 3: 72,000 × $0.35 = **$25,200**. The draft agrees, so choose **No error**.\n4. **Warehouse racking (B5 and C5).** The memo says that heavier loads, not a mistake, shortened the life. That is a change in estimate, which looks only forward. The preparer's note works out three years at the new $13,000 and subtracts the $16,000 recorded, so Year 3 also bears $10,000 for Years 1 and 2. Choose **Change in estimate applied with a catch-up for prior years**. Instead, take book value of $96,000 - $16,000 = $80,000 and subtract the new salvage value: $80,000 - $5,000 = $75,000. Two of the seven years have passed, so $75,000 ÷ 5 = **$15,000**.\n5. **Folding machine (B6 and C6).** The draft charges a full year, $60,000 ÷ 5 = $12,000, but the machine went into service on October 1. Choose **Partial year not computed to the nearest month**. Three months is $12,000 × 3/12 = **$3,000**.",
       "followups": [
-        "Why is there no catch-up for the racking?",
-        "What would the racking's depreciation be without the change?",
-        "When does declining-balance depreciation stop?"
+        "What will the bindery equipment's depreciation be in Year 4?",
+        "What if the racking were sold during Year 4?",
+        "What if the folding machine sat idle for a month?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00028.tbs-exhibits.v2",
+      "id": "TBS-FAR-00028.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Draft Depreciation Schedule.** Check each asset's method, cost, salvage value, life, start date, and opening accumulated depreciation. Test the preparer's notes against the rule for each method rather than assuming they are right.\n\n**Memo on Warehouse Racking.** Use the new total life, ending date, and scrap value. Decide whether the change reflects an earlier mistake or new information, since that sets how to apply it.\n\n**Depreciation Policies and Data.** The policies cover partial years and the declining-balance method. The Year 3 miles and total miles are for the trucks. You can skip the tax method and the press's appraised value, since neither changes book depreciation.",
+      "text": "**Draft Depreciation Schedule.** This is what you are checking. Recompute each line from its own inputs instead of looking for a mistake in the total.\n\n- **Method.** It tells you whether salvage value enters the yearly amount or serves only as a floor.\n- **Placed in service.** Find the assets that started partway through a year. Then ask whether that year is Year 3 or an earlier one.\n- **Accumulated depreciation.** The task says that this column is correct. Use it to get book value on January 1, Year 3, where a method or a change calls for it.\n- **Preparer's notes.** They show how two of the amounts were reached. Follow each step and ask whether the rule for that method allows it.\n\n**Memo on Warehouse Racking.** Three facts matter here.\n\n- **Why the life changed.** Decide whether the memo describes a mistake in the old estimate or something new. That decides which years are affected.\n- **The new life.** Seven years is counted from the start. Work out how many are left at the beginning of Year 3.\n- **The new salvage value.** The first estimate had none, so check that you use the new one.\n\n**Depreciation Policies and Data.** This gives the company's rules and one set of measurements.\n\n- **Partial years.** The policy sets the fraction for an asset's first year.\n- **Declining balance.** The policy says what the rate applies to and when to stop. Compare it with the first preparer's note.\n- **Miles.** Use only Year 3's miles for Year 3, with the total estimate. The Year 2 miles explain the opening balance.\n- **MACRS and the appraised value.** Neither affects depreciation in the financial statements, so they change no answer.",
       "followups": [
-        "How is straight-line depreciation computed?",
-        "How is units-of-production depreciation computed?",
-        "What does nearest-month depreciation mean?"
+        "When must an asset be tested for impairment?",
+        "How does composite depreciation work?",
+        "How do you roll forward accumulated depreciation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00028.tbs-concept": 2,
-    "TBS-FAR-00028.tbs-steps": 2,
-    "TBS-FAR-00028.tbs-exhibits": 2
+    "TBS-FAR-00028.tbs-concept": 3,
+    "TBS-FAR-00028.tbs-steps": 3,
+    "TBS-FAR-00028.tbs-exhibits": 3
   }
 }

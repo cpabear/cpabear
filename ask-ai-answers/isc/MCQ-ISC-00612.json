@@ -3,33 +3,33 @@
   "hash": "e9d1c0053a75",
   "answers": [
     {
-      "id": "MCQ-ISC-00612.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00612.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is yes, because the criteria can address a single function of an entity. Accounts payable is one function, and confidentiality is one of the categories.\n\n**No, because the criteria apply only to a service organization's system.** The criteria are best known from SOC 2® reports, but they can also measure controls within an entity's own operations.\n\n**No, because the criteria can be applied only to an entity as a whole.** They can also apply to a division, a single function, or a type of information.\n\n**Yes, but only within an examination of its cybersecurity risk management program.** That program is one possible subject, not the only one.\n\n**Yes, because the criteria can address a single function of an entity.** This is the answer. Accounts payable and vendors' banking details fit within that reach.",
+      "text": "The answer is yes, because the Trust Services Criteria can address a single function of an entity. Grizzly's accounts payable department is a single function, and confidentiality is one of the categories the criteria cover.\n\n**No, because the criteria apply only to a service organization's system.** The criteria are best known from SOC 2® reports, but they are not limited to service organizations. A practitioner can use them for controls within an entity's own operations, so the fact that Grizzly provides no services to other entities does not stand in the way.\n\n**No, because the criteria can be applied only to an entity as a whole.** Controls across a whole entity are one possible subject matter. The criteria can also be applied to a division or unit, a single function, or a particular type of information.\n\n**Yes, but only within an examination of its cybersecurity risk management program.** A cybersecurity risk management program is one subject matter the criteria can address, not the only one. They can also be used on their own, for controls at a single function.\n\n**Yes, because the criteria can address a single function of an entity.** This is the answer. The Trust Services Criteria can be applied to controls at any level of an entity, including a single function such as accounts payable and a particular type of information such as vendors' banking details. The audit committee's question, whether those controls met the confidentiality criteria throughout Year 2, fits within that reach.\n\nThe opening fact, that Grizzly provides no services to other entities, is what makes the first choice tempting. It rules out a SOC 2® report on a system for user entities, but it does not rule out the criteria.",
       "followups": [
         "Which criteria make up the confidentiality category?",
         "What other subject matters can the criteria address?",
         "Could the criteria cover a product distribution system?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00612.mcq-concept.v2",
+      "id": "MCQ-ISC-00612.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The Trust Services Criteria are a measuring stick for controls over security, availability, processing integrity, confidentiality, and privacy. They are not a type of report. A practitioner can use them to report on:\n\n- Controls within a service organization's system.\n- An entity's cybersecurity risk management program.\n- A system that produces, manufactures, or distributes products.\n- Controls at any level of an entity: the whole entity, a division or unit, a single function, or a particular type of information.\n\nGrizzly serves no other entities, so there is no SOC 2® report. But one department and one type of information are on this list. See [The Trust Services Criteria](/isc/soc-engagements/planning-and-performing-soc-engagements#the-trust-services-criteria).",
+      "text": "This question tests the reach of the Trust Services Criteria: they are a set of criteria, not a type of report.\n\nThe AICPA's Assurance Services Executive Committee issued the criteria for evaluating controls over security, availability, processing integrity, confidentiality, and privacy. They are the measuring stick in SOC 2® and SOC 3® engagements, which is why they are often linked only with service organizations. But a measuring stick can be used on many subjects. A practitioner can be engaged to report, using the criteria, on:\n\n- Controls within a service organization's system.\n- An entity's cybersecurity risk management program.\n- A system that produces, manufactures, or distributes products.\n- Controls at any level of an entity: the whole entity, a division or unit, a single function, or a particular type of information.\n\nGrizzly provides no services to other entities, so it has no system for user entities and no SOC 2® report. That does not matter here. Its audit committee wants an examination of the controls in one department, accounts payable, over one type of information, vendors' confidential banking details, against the confidentiality criteria. A single function and a particular type of information are both on the list, so the CPA can use the Trust Services Criteria. See [The Trust Services Criteria](/isc/soc-engagements/planning-and-performing-soc-engagements#the-trust-services-criteria).",
       "followups": [
         "How does confidentiality differ from privacy?",
         "Can the criteria serve as SOC for Cybersecurity control criteria?",
         "Who issues the Trust Services Criteria?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00612.mcq-explain-choices": 2,
-    "MCQ-ISC-00612.mcq-concept": 2,
+    "MCQ-ISC-00612.mcq-explain-choices": 3,
+    "MCQ-ISC-00612.mcq-concept": 3,
     "MCQ-ISC-00612.mcq-remember": 1
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00316.mcq-concept.v2",
+      "id": "MCQ-BAR-00316.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Leasing commits a company to fixed payments, much like borrowing. So compare leasing with borrowing to buy, using the present value of each one's after-tax cost. Choose the lower.\n\nFor the lease:\n\n- **Use after-tax payments.** When they are deductible, each costs payment × (1 - tax rate).\n- **Discount at the after-tax cost of debt.** Interest is deductible, so 8% borrowing really costs 6%.\n\nMaintenance terms and the risk of obsolescence can also affect the decision. See [Lease or Buy Decisions](/bar/business-analysis-prospective/investment-alternatives#lease-or-buy-decisions).",
+      "text": "This question tests how to measure the cost of leasing in a **lease-or-buy** decision.\n\nThe idea: a company that leases equipment commits to fixed payments, much like a borrower does. So leasing is compared with buying the asset with borrowed money, and both alternatives are measured as a present value of after-tax cost. The lower one wins.\n\nTwo adjustments make the comparison fair:\n\n- **After-tax cash flows.** Lease payments are deductible (for a true lease for tax purposes), so each payment costs the lessee only payment × (1 - T).\n- **The after-tax cost of debt as the discount rate.** Because leasing substitutes for borrowing, its cash flows are discounted at what borrowing really costs after the interest deduction: 8% × (1 - 25%) = 6%.\n\n| Piece | Computation | Amount |\n|---|---|---:|\n| After-tax payment | $50,000 × 75% | $37,500 a year |\n| Discount rate | 8% × 75% | 6% |\n| Annuity factor, 4 periods at 6% | Given | 3.465106 |\n| PV of after-tax cost of leasing | $37,500 × 3.465106 | $129,941 |\n\nThe buy side is measured the same way: the price, less the present value of the depreciation tax savings, at the same 6%. Beyond the numbers, maintenance terms and the risk of obsolescence, which a lessor usually bears, can tip the decision. See [Lease or Buy Decisions](/bar/business-analysis-prospective/investment-alternatives#lease-or-buy-decisions).",
       "followups": [
         "Who keeps the residual value in a lease?",
         "Why do the loan payments drop out of the buy side?",
         "What qualitative factors favor leasing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00316.mcq-steps.v1",
+      "id": "MCQ-BAR-00316.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the after-tax payment.** $50,000 × (1 - 25%) = $37,500 a year.\n2. **Find the discount rate.** After-tax cost of debt: 8% × (1 - 25%) = 6%.\n3. **Pick the factor.** Ordinary annuity, four periods, 6%: 3.465106. The payments come at the end of each year, so no annuity due adjustment.\n4. **Discount.** $37,500 × 3.465106 = $129,941.\n\nThe answer is $129,941.\n\nOn the exam, a lease-or-buy question often gives factors at both the pretax and after-tax rates. Taxing the payments but not the rate, or the reverse, lands on a distractor. Adjust both.",
+      "text": "1. **After-tax payment.** Lease payments are deductible, so each one also saves tax: $50,000 × (1 - 25%) = $37,500.\n2. **Discount rate.** A lease takes the place of a loan, so compare it with what a loan costs. Interest is deductible too, which makes the after-tax cost of debt 8% × (1 - 25%) = 6%.\n3. **Factor.** Four equal payments at the end of each year make an ordinary annuity: 3.465106 at 6%.\n4. **Present value of leasing.** $37,500 × 3.465106 = **$129,941**.\n\nThe most common slip is to adjust the payment for tax but not the rate. The factor at 8% then gives $37,500 × 3.312127 = $124,205, which makes leasing look cheaper than it is. The reverse, adjusting the rate but not the payment, gives $173,255. Ignoring tax in both places gives $165,606. When a question gives factors at a pretax rate and at a lower one, check whether the lower is the after-tax rate.",
       "followups": [
-        "Why must both the payment and the rate be after tax?",
         "What if the lease payments were $45,000 a year?",
-        "Why aren't the lease payments discounted at Sloth's WACC?"
+        "What if payments were due at the start of each year?",
+        "How would I find the after-tax cost of buying?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00316.mcq-explain-choices": 1,
-    "MCQ-BAR-00316.mcq-concept": 2,
-    "MCQ-BAR-00316.mcq-steps": 1
+    "MCQ-BAR-00316.mcq-concept": 3,
+    "MCQ-BAR-00316.mcq-steps": 2
   }
 }

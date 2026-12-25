@@ -3,33 +3,33 @@
   "hash": "ecd4c6512ac6",
   "answers": [
     {
-      "id": "MCQ-FAR-00965.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00965.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Overstated; overstated.\" The check was a payment when Grizzly mailed it on December 30. Recording it in January left $12,000 in both cash and accounts payable at year-end.\n\n**Overstated; no effect.** A payment on account debits accounts payable and credits cash. Leaving it out overstates both, not just cash.\n\n**No effect; overstated.** The bank balance still included the $12,000, but the balance sheet reports cash per the books. The books should have recorded the check when it was mailed.\n\n**Overstated; overstated.** This is the answer. The correction is:\n\n```journal\nDec 31, Year 2\nDr. Accounts payable[l] 12,000\nCr. Cash[a] 12,000\n```\n\n**Understated; understated.** This is the opposite error: a check recorded in December but held until January.",
+      "text": "The answer is \"Overstated; overstated.\" A check is a payment when it leaves the company's control, here when it was mailed on December 30. Grizzly paid the supplier in Year 2, but by recording the check in January it kept $12,000 in both cash and accounts payable at year-end.\n\n**Overstated; no effect.** This sees that the payment is missing from cash but not that it also never reduced the payable. A payment on account is a debit to accounts payable and a credit to cash, so leaving it out overstates both.\n\n**No effect; overstated.** This takes cash as the bank's balance, which still included the $12,000 at year-end because the check had not cleared. The balance sheet reports cash per the books, which should have recorded the check when it was mailed. At the bank, it is an outstanding check.\n\n**Overstated; overstated.** This is the answer. Without the December entry, cash and accounts payable are each $12,000 too high at December 31. The correction:\n\n```journal\nDec 31, Year 2\nDr. Accounts payable[l] 12,000\nCr. Cash[a] 12,000\n```\n\n**Understated; understated.** This is the effect of the opposite error, a check recorded in December but held in the office until January. This check was mailed in December and recorded late.\n\nOnce corrected, the check appears on the December bank reconciliation as an outstanding check, because it cleared in January.",
       "followups": [
         "How does this error affect working capital?",
         "What if the check had been mailed January 2?",
         "How does the check appear on the vendor reconciliation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00965.mcq-concept.v2",
+      "id": "MCQ-FAR-00965.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A check pays the supplier when it leaves the company's control, usually when it is mailed. Grizzly mailed this one on December 30, so recording it on January 4 left cash and accounts payable $12,000 too high.\n\nThe balance sheet reports cash per the books, not per the bank. The bank had not paid the check by year-end, but that is only a timing difference. Once recorded in December, it is an outstanding check on the bank reconciliation.\n\n| Error | Cash | Accounts payable |\n|---|---|---|\n| Check mailed in December, recorded in January | Overstated | Overstated |\n| Check recorded in December, held until January | Understated | Understated |\n\nSee [Common Traps](/far/accounting-basics/reconciling-inventory-ppe-and-payables#common-traps).",
+      "text": "This question tests cutoff for payments, and the difference between cash per the books and cash per the bank.\n\n**When a check is a payment.** A check pays the supplier when it leaves the company's control, usually when it is mailed. Grizzly mailed this one on December 30, so it settled $12,000 of accounts payable in Year 2. Recording it on January 4 put the payment in the wrong period, leaving both cash and accounts payable $12,000 too high at year-end.\n\n**Books versus bank.** The balance sheet reports cash per the books. The bank had not paid the check by December 31, so the bank's balance still included the $12,000, but that is a timing difference: once Grizzly records the check in December, it appears on the bank reconciliation as an outstanding check.\n\nThe two directions of payment cutoff error mirror each other:\n\n| Error | Cash | Accounts payable |\n|---|---|---|\n| Check mailed in December, recorded in January | Overstated | Overstated |\n| Check recorded in December, held until January | Understated | Understated |\n\nBoth errors leave working capital unchanged, because current assets and current liabilities move together, but each one distorts the current ratio. See [Common Traps](/far/accounting-basics/reconciling-inventory-ppe-and-payables#common-traps).",
       "followups": [
         "What is an outstanding check on the bank reconciliation?",
         "How do held checks flatter the current ratio?",
         "What if the check were mailed and recorded January 4?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00965.mcq-explain-choices": 2,
-    "MCQ-FAR-00965.mcq-concept": 2,
+    "MCQ-FAR-00965.mcq-explain-choices": 3,
+    "MCQ-FAR-00965.mcq-concept": 3,
     "MCQ-FAR-00965.mcq-remember": 1
   }
 }

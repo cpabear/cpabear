@@ -3,33 +3,33 @@
   "hash": "5e95938b34df",
   "answers": [
     {
-      "id": "MCQ-AUD-00832.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00832.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the conditions that raised the doubt and the plans that alleviated it. Under ASC 205-40, disclosure is required once conditions raise substantial doubt, even if plans alleviate it.\n\n**A statement that substantial doubt exists about Cub's ability to continue.** That is required only when plans do not alleviate the doubt. The equity investment alleviates it.\n\n**The auditor's conclusion about whether substantial doubt exists.** Notes are management's disclosures. The auditor's conclusion belongs in the auditor's report, if anywhere.\n\n**No going concern disclosure, because management's plans alleviated the doubt.** Users still need to know what raised the doubt and what resolved it.\n\n**The conditions that raised the doubt and the plans that alleviated it.** This is the answer: the losses and maturing loan, management's evaluation, and the $5,000,000 investment.",
+      "text": "The answer is the conditions that raised the doubt and the plans that alleviated it. Under ASC 205-40, disclosure is required once conditions raise substantial doubt, whether or not management's plans alleviate it. What changes is the content.\n\n**A statement that substantial doubt exists about Cub's ability to continue.** That statement is required only when management's plans do not alleviate the doubt. Cub's new equity does alleviate it, so after the plans substantial doubt no longer exists, and the notes do not say that it does.\n\n**The auditor's conclusion about whether substantial doubt exists.** The notes are management's disclosures. The auditor's conclusion appears in the auditor's report, if anywhere, and here there would be no going concern section because the doubt was alleviated.\n\n**No going concern disclosure, because management's plans alleviated the doubt.** Alleviating the doubt does not end the disclosure requirement. Users still need to know that the recurring losses and the $4,000,000 loan maturing in six months raised substantial doubt, and what resolved it.\n\n**The conditions that raised the doubt and the plans that alleviated it.** This is the answer. The notes describe the principal conditions that raised substantial doubt (the recurring losses and the maturing loan), management's evaluation of their significance, and the plans that alleviated the doubt (the owner's $5,000,000 equity investment under a signed agreement).\n\nCub's 3% revenue growth is there to distract; it does not affect what the notes must say.",
       "followups": [
         "What would the notes add if the doubt remained?",
         "Would the auditor's report mention the conditions?",
         "Why does the signed agreement matter for alleviating doubt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00832.mcq-concept.v2",
+      "id": "MCQ-AUD-00832.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under ASC 205-40, disclosure is triggered once conditions raise substantial doubt, before considering management's plans. The notes always give the principal conditions, management's evaluation of their significance, and its plans. If plans do not alleviate the doubt, the notes also state that substantial doubt exists.\n\nThe auditor evaluates these disclosures, because inadequate disclosure departs from GAAP.\n\nCub's owner's investment alleviates the doubt, so the notes describe the conditions and the investment, without stating that substantial doubt exists.\n\nSee [What Management Must Disclose](/aud/completing-the-audit-and-reporting/going-concern#what-management-must-disclose).",
+      "text": "This question tests what management must disclose once conditions raise substantial doubt, and how alleviating the doubt changes it.\n\nUnder ASC 205-40, the trigger for disclosure is that conditions raise substantial doubt, before considering management's plans. In every case, the notes give users enough to understand three things: the principal conditions or events that raised substantial doubt, management's evaluation of their significance to the entity's ability to meet its obligations, and management's plans. Then the content splits:\n\n| Management's plans | The notes also include |\n|---|---|\n| Alleviate the doubt | The plans that alleviated it; no statement that substantial doubt exists, because after the plans it does not |\n| Do not alleviate the doubt | A statement that there is substantial doubt about the entity's ability to continue as a going concern within one year after the date the statements are issued (or available to be issued), and the plans intended to mitigate the conditions |\n\nThe auditor evaluates these disclosures either way, because inadequate disclosure is a departure from GAAP.\n\nCub's recurring losses and its $4,000,000 loan maturing in six months raised substantial doubt. The owner's $5,000,000 equity investment under a signed agreement alleviates it. So Cub's notes describe the conditions, management's evaluation of their significance, and the investment, and they do not state that substantial doubt exists. See [What Management Must Disclose](/aud/completing-the-audit-and-reporting/going-concern#what-management-must-disclose).",
       "followups": [
         "Is an alleviated-doubt disclosure a departure if it's missing?",
         "Could the auditor add an emphasis-of-matter paragraph here?",
         "What makes a plan alleviate substantial doubt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00832.mcq-explain-choices": 2,
-    "MCQ-AUD-00832.mcq-concept": 2,
+    "MCQ-AUD-00832.mcq-explain-choices": 3,
+    "MCQ-AUD-00832.mcq-concept": 3,
     "MCQ-AUD-00832.mcq-remember": 1
   }
 }

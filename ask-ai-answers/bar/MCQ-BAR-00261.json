@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00261.mcq-concept.v2",
+      "id": "MCQ-BAR-00261.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Breakeven volume = fixed costs ÷ contribution margin per unit. A fixed cost must be covered before the company earns anything. A variable cost is paid only on units sold.\n\nMoving the contract from fixed to per-unit changes both parts of the formula: fixed costs fall from $500,000 to $400,000, and the margin falls from $50 to $45. Breakeven drops.\n\nThe trade-off is that Grizzly takes on less risk at low volume but earns $5 less on each unit above 20,000, where the two prices cost the same.\n\nSee [Integrated Case: Bear Co.'s Recommendation](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#integrated-case-bear-cos-recommendation).",
+      "text": "This question tests how a change in cost structure, turning a fixed cost into a variable one, moves breakeven and operating leverage.\n\nThe idea: a fixed cost must be covered before the company earns anything, so it raises breakeven. A variable cost is paid only on units actually sold. Pricing the service contract per unit means Grizzly pays for it only as it sells, which lowers the volume needed to cover its costs.\n\nThe rule: breakeven volume = fixed costs ÷ contribution margin per unit. Moving the contract changes both parts.\n\n| | Fixed price | Per-unit price |\n|---|---:|---:|\n| Fixed costs | $500,000 | $400,000 |\n| Contribution margin per unit | $50 | $45 |\n| Breakeven | 10,000 units | 8,889 units |\n| Operating income at 20,000 units | $500,000 | $500,000 |\n| Degree of operating leverage at 20,000 units | 2.0 | 1.8 |\n\nThe two prices cost the same at 20,000 units, so income there is the same. But breakeven falls to 8,889 units, and operating leverage falls from 2.0 ($1,000,000 ÷ $500,000) to 1.8 ($900,000 ÷ $500,000). Grizzly gives up $5 of income on each unit above 20,000 for less risk below it. The chapter's integrated case reaches the same conclusion for Bear Co.'s $9-a-cooler contract, which lowers operating leverage and moves its NPV flip point down from 8,701 to 8,145 coolers. See [Integrated Case: Bear Co.'s Recommendation](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#integrated-case-bear-cos-recommendation).",
       "followups": [
         "Why does a per-unit contract lower operating leverage?",
         "When would the fixed price be the better deal?",
         "How did Bear Co.'s per-cooler price change its recession NPV?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00261.mcq-steps.v2",
+      "id": "MCQ-BAR-00261.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Remove the contract from fixed costs.** $500,000 - $100,000 = $400,000.\n2. **Lower the contribution margin.** $50 - $5 = $45.\n3. **Divide.** $400,000 ÷ $45 = 8,888.9, or about **8,889 units**.\n\nWhen a cost moves from fixed to variable, change both the top and the bottom of the breakeven formula.",
+      "text": "1. **Remove the contract from fixed costs.** $500,000 - $100,000 = $400,000.\n2. **Add it to variable cost.** The contract now costs $5 a unit, so the contribution margin falls from $50 to $50 - $5 = $45.\n3. **Divide.** $400,000 ÷ $45 = 8,888.9, or about 8,889 units.\n4. **Compare with the fixed price.** $500,000 ÷ $50 = 10,000 units, so breakeven falls by about 1,111 units.\n5. **Check the budget.** At 20,000 units, 20,000 × $45 - $400,000 = $500,000, the same as 20,000 × $50 - $500,000 = $500,000, which confirms that the two prices cost the same there.\n\nThe answer is 8,889 units.\n\nOn the exam, when a cost moves from fixed to variable, change both the numerator and the denominator. The wrong choices here change only one of them, or neither.",
       "followups": [
         "What is the degree of operating leverage under each price?",
         "What if the vendor charged $6 a unit instead?",
         "How much would Grizzly earn at 25,000 units under each price?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00261.mcq-explain-choices": 1,
-    "MCQ-BAR-00261.mcq-concept": 2,
-    "MCQ-BAR-00261.mcq-steps": 2
+    "MCQ-BAR-00261.mcq-concept": 3,
+    "MCQ-BAR-00261.mcq-steps": 3
   }
 }

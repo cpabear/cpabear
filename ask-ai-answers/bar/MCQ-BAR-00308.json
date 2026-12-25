@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00308.mcq-concept.v2",
+      "id": "MCQ-BAR-00308.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Capital rationing** means a company has more positive-NPV projects than it can fund. The goal is the largest total NPV the budget can buy.\n\nThe **profitability index** measures value per dollar invested:\n\n$$PI = \\frac{\\text{PV of future cash flows}}{\\text{Initial investment}}$$\n\nRank projects by PI and fund them in that order. When projects cannot be split, the ranking is only a starting point. Skip a project that does not fit, look further down, and compare other combinations.\n\nHere Birch does not fit after Cedar and Alder, but Dogwood does. See [Profitability Index (PI)](/bar/business-analysis-prospective/investment-alternatives#profitability-index-pi).",
+      "text": "This question tests how to choose projects under **capital rationing**, when a company has more positive-NPV projects than it can fund.\n\nWithout a budget limit, Polar would take all four, since each has a positive NPV. With $500,000, it has to make the money go as far as possible. The **profitability index** helps by measuring value per dollar invested:\n\n$$PI = \\frac{\\text{PV of future cash flows}}{\\text{Initial investment}}$$\n\n| Project | Investment | NPV | PI |\n|---|---:|---:|---:|\n| Cedar | $100,000 | $40,000 | 1.40 |\n| Alder | 200,000 | 60,000 | 1.30 |\n| Birch | 300,000 | 75,000 | 1.25 |\n| Dogwood | 200,000 | 40,000 | 1.20 |\n\nThe rule is to rank by PI and fund in that order until the budget runs out. When projects cannot be split, the ranking is only a starting point: if the next project does not fit, skip it and look for one that does, then check other combinations. The goal is the largest total NPV the budget can buy, not the highest ratio.\n\nCedar and Alder use $300,000. Birch does not fit in the $200,000 left, but Dogwood does. That set's NPV, $140,000, beats the other full-budget choices, such as Alder and Birch ($135,000) or Birch and Dogwood ($115,000). See [Profitability Index (PI)](/bar/business-analysis-prospective/investment-alternatives#profitability-index-pi).",
       "followups": [
         "How is the PI related to NPV?",
         "When is PI more useful than NPV?",
         "Could a lower-PI project ever beat a higher one?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00308.mcq-steps.v2",
+      "id": "MCQ-BAR-00308.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find each NPV.** Alder $260,000 - $200,000 = $60,000. Birch $375,000 - $300,000 = $75,000. Cedar $140,000 - $100,000 = $40,000. Dogwood $240,000 - $200,000 = $40,000.\n2. **Find each PI.** Cedar 1.40, Alder 1.30, Birch 1.25, Dogwood 1.20.\n3. **Fund in PI order.** Cedar and Alder use $300,000. Skip Birch, which needs $300,000. Dogwood fits.\n4. **Check the main alternative.** Alder and Birch give $60,000 + $75,000 = $135,000.\n5. **Pick the larger total.** $40,000 + $60,000 + $40,000 = **$140,000**.",
+      "text": "1. **Find each NPV.** Alder: $260,000 - $200,000 = $60,000. Birch: $375,000 - $300,000 = $75,000. Cedar: $140,000 - $100,000 = $40,000. Dogwood: $240,000 - $200,000 = $40,000.\n2. **Find each PI.** Alder: $260,000 ÷ $200,000 = 1.30. Birch: $375,000 ÷ $300,000 = 1.25. Cedar: $140,000 ÷ $100,000 = 1.40. Dogwood: $240,000 ÷ $200,000 = 1.20.\n3. **Fund in PI order.** Cedar ($100,000), then Alder ($200,000): $300,000 used, $200,000 left.\n4. **Skip what does not fit.** Birch needs $300,000, so skip it. Dogwood needs $200,000 and fits. Budget used: $500,000.\n5. **Check the main alternative.** Alder and Birch also use $500,000, for $60,000 + $75,000 = $135,000.\n6. **Pick the largest total.** Cedar, Alder, and Dogwood: $40,000 + $60,000 + $40,000 = $140,000.\n\nThe answer is $140,000.\n\nOn the exam, with indivisible projects, always test the combination that uses the full budget. Leftover money adds nothing.",
       "followups": [
         "What is the PI of the chosen set as a whole?",
         "Why doesn't Polar simply take Birch, the largest NPV?",
         "What would $100,000 more of budget add?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00308.mcq-explain-choices": 1,
-    "MCQ-BAR-00308.mcq-concept": 2,
-    "MCQ-BAR-00308.mcq-steps": 2
+    "MCQ-BAR-00308.mcq-concept": 3,
+    "MCQ-BAR-00308.mcq-steps": 3
   }
 }

@@ -3,33 +3,33 @@
   "hash": "09df63be8a2f",
   "answers": [
     {
-      "id": "MCQ-ISC-00470.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00470.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is disabling services and ports the server does not use. Hardening removes what a system does not need, shrinking its attack surface.\n\n**Disabling services and ports the server does not use.** This is the answer. File sharing, remote desktop, and the open ports are ways in the portal does not need.\n\n**Installing an intrusion detection system on the server's segment.** An IDS watches and alerts. The unused services would still run.\n\n**Adding a second server so the website stays available during outages.** Redundancy supports availability, but it removes nothing from this server, so its unused services stay exposed.\n\n**Encrypting the backups the server writes each night.** This protects stored backups, not what the running server exposes.",
+      "text": "The answer is disabling services and ports the server does not use. System hardening shrinks a system's attack surface by removing everything it does not need, and the vendor left file sharing, remote desktop, and unused ports open that the portal never uses.\n\n**Disabling services and ports the server does not use.** This is the answer. Every running service and open port is a possible way in. The portal does not need file sharing, remote desktop, or the extra ports, so turning them off removes those ways in without affecting what the server is for.\n\n**Installing an intrusion detection system on the server's segment.** An IDS watches traffic and raises alerts about suspicious activity. It is a sound detective control, but it watches the attack surface rather than shrinking it. The unused services would still be running.\n\n**Adding a second server so the website stays available during outages.** Redundancy keeps the portal running if one server fails, which supports availability. It does not remove anything from this server, and it gives an attacker a second server to target.\n\n**Encrypting the backups the server writes each night.** Encrypting backups protects the data in them if the backups are stolen. It does not change what the running server exposes to an attacker over the network.\n\nAll four are reasonable controls. The question asks which one is hardening, and only one of them takes something away from the server.",
       "followups": [
         "What are the CIS Benchmarks used for?",
         "Why should default accounts be removed before go-live?",
         "Is hardening a preventive or a detective control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00470.mcq-concept.v2",
+      "id": "MCQ-ISC-00470.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An attacker can only use what is there. Software often arrives with extra services, open ports, default accounts, and sample programs. These make up the **attack surface**, which **hardening** shrinks. The usual steps are:\n\n- Disable unused services and ports.\n- Remove default accounts and change default passwords.\n- Uninstall unneeded software.\n- Restrict administrator rights.\n- Turn on logging.\n- Apply a secure configuration baseline, such as the CIS Benchmarks.\n\nHardening is preventive, acting before any attack. Grizzly's server should have its file sharing, remote desktop, and unused ports turned off before going live.\n\nSee [System Hardening](/isc/security/mitigation#system-hardening).",
+      "text": "This question tests system hardening.\n\nThe idea is simple: an attacker can only use what is there. Software usually arrives with more turned on than any one use needs, such as extra services, open ports, default accounts with well-known passwords, and sample programs. Each is a possible way in, and together they make up the system's attack surface. Hardening shrinks that surface by removing everything the system does not need.\n\nThe chapter lists the usual steps:\n\n- Disable unused services and ports.\n- Remove default accounts and change default passwords.\n- Uninstall unneeded software.\n- Restrict administrator rights.\n- Turn on logging.\n- Apply a secure configuration baseline, such as the CIS Benchmarks.\n\nThe chapter's example is Polar Inc., which builds every new server from a hardened image and applies current patches before connecting it to the production network.\n\nGrizzly's server arrived with file sharing, remote desktop, and unused ports open, none of which the portal needs. Disabling them before the server goes live is hardening. The other steps are good controls of other kinds: an IDS detects, a second server supports availability, and encrypted backups protect data at rest. In the chapter's classification, hardening is a preventive control, because it acts before any attack. So the step that is system hardening is disabling services and ports the server does not use. See [System Hardening](/isc/security/mitigation#system-hardening).",
       "followups": [
         "Why turn on logging as part of hardening?",
         "What is a hardened image, exactly?",
         "How does hardening fit into defense in depth?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00470.mcq-explain-choices": 2,
-    "MCQ-ISC-00470.mcq-concept": 2,
+    "MCQ-ISC-00470.mcq-explain-choices": 3,
+    "MCQ-ISC-00470.mcq-concept": 3,
     "MCQ-ISC-00470.mcq-remember": 1
   }
 }

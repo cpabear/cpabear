@@ -3,45 +3,45 @@
   "hash": "c392d52f9258",
   "answers": [
     {
-      "id": "TBS-REG-00072.tbs-concept.v1",
+      "id": "TBS-REG-00072.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Under Article 2 of the UCC, the delivery term usually decides who bears a loss, and the kind of breach decides what the other side may do and recover.\n\n- **Risk of loss.** It passes at the carrier under a shipment contract and on tender at the destination under a destination contract. With no carrier, a merchant seller keeps it until the buyer receives the goods. Goods the buyer could reject stay at the seller's risk.\n- **Buyer's rights.** One delivery must conform exactly, though the seller may cure in time. Installments and revoked acceptances need a substantial impairment.\n- **Warranties.** Each kind arises from different facts and has its own rules for disclaimers.\n- **Damages.** They put the injured party where performance would have.\n\nDunmorrow is the seller in some disputes and the buyer in others. See [Risk of Loss](/reg/business-law/sales-article-of-the-ucc#risk-of-loss).",
+      "text": "Article 2 of the UCC supplies the rules for a sale of goods that goes wrong. It fills in what the contract leaves unsaid: who bears a loss when goods are destroyed, what a buyer may do with goods that fall short, and how much the injured party recovers.\n\n- **Risk of loss.** In a shipment contract, risk passes when the seller gives the goods to the carrier. In a destination contract, it passes when the goods are offered to the buyer there. With no carrier, a merchant seller keeps the risk until the buyer has the goods, and any other seller only until it makes them available. All of this assumes goods that meet the contract. If the buyer could reject them, the seller keeps the risk.\n- **Rejection and cure.** In a single delivery, any defect allows rejection, but a seller with time left may give notice and deliver correct goods. When goods come in separate lots, a buyer may reject a lot only for a defect that substantially impairs its value and cannot be cured.\n- **Goods already accepted.** The buyer may revoke acceptance only for a serious defect that was hard to find, or that it expected the seller to fix.\n- **Warranties.** A description of the goods is a promise. A merchant also warrants ordinary quality. A seller who knows the buyer's special need, and that the buyer is relying on its choice, warrants that the goods suit it. Each has its own disclaimer rules.\n- **Damages.** They put the injured party where performance would have. The measure depends on what became of the goods.\n\nIn each dispute, first settle whether Dunmorrow is the seller or the buyer. See [Risk of Loss](/reg/business-law/sales-article-of-the-ucc#risk-of-loss).",
       "followups": [
-        "How does a sale on approval change the risk of loss?",
-        "What does FAS mean in a delivery term?",
-        "When does title pass if the contract is silent?"
+        "When does risk pass for goods stored in a warehouse?",
+        "How does a sale on approval affect the risk of loss?",
+        "Who besides the buyer can sue for breach of warranty?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00072.tbs-steps.v1",
+      "id": "TBS-REG-00072.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Tarn (first table, B2).** \"FOB Dunmorrow's plant\" is a shipment contract, so the risk passed to the buyer when the carrier took the conforming bicycles.\n2. **Northlap (B3).** \"FOB Northlap's depot\" is a destination contract. The bicycles were never tendered there, so Dunmorrow bears the loss.\n3. **Prothero (B4).** No carrier was involved and Dunmorrow is a merchant, so the risk passes only on the buyer's receipt. Dunmorrow bears the loss.\n4. **Bellhanger (B5).** The frames were the wrong size. Goods that the buyer may reject stay at Dunmorrow's risk.\n5. **Skerrow (second table, B2).** Any defect in a single delivery allows rejection, but Skerrow gave notice and may still cure by June 30.\n6. **Winterset (B3).** This is an installment contract. A few scuffed covers with an assured cure mean that Dunmorrow must accept the lot.\n7. **Fairwold (B4).** The hidden crack substantially impairs the oven, so Dunmorrow may revoke its acceptance.\n8. **Warranties (third table, B2, B3).** Ormsgill chose the grease for a known use, so it breached the warranty of fitness, which its form never disclaimed. Ostrey's description of the steel is an express warranty, which \"as is\" does not remove.\n9. **Tarn's price (fourth table, B2).** The goods were lost after the risk passed, so Tarn owes the price: 60 × $640 = $38,400.\n10. **Brightsea (B3).** Contract price minus market price at tender is 30 × ($900 - $780) = $3,600. Add $350 of storage and subtract the $500 saved: $3,450.\n11. **Kelderby (B4).** Use the market price when Dunmorrow learned of the breach: 1,000 × ($20 - $18) = $2,000.\n12. **Brindlow (B5).** Dunmorrow kept and used the rims, so it recovers their value as warranted minus their value as delivered: $41,000 - $33,500 = $7,500.",
+      "text": "1. **Tarn (first table, B2).** In the Damaged Shipments exhibit, \"FOB Dunmorrow's plant\" makes a shipment contract, and the bicycles met it. Choose **The buyer: risk passed on delivery to the carrier**, on June 3, before the fire.\n2. **Northlap (B3).** \"FOB Northlap's depot\" makes a destination contract. The trucker's yard is in the right city, but nothing had been offered at the depot. Choose **Dunmorrow: risk passes only on tender at the destination**.\n3. **Prothero (B4).** There was no carrier, and Dunmorrow is a merchant, so the notice that the bicycle was ready did not pass the risk. Choose **Dunmorrow: risk passes only when the buyer receives the goods**.\n4. **Bellhanger (B5).** The term is again FOB the plant, but 16-inch frames do not meet a contract for 22-inch frames. Choose **Dunmorrow: goods that the buyer may reject stay at its risk**.\n5. **Skerrow (second table, B2).** From Supplier Disputes, 20 wrong wheelsets are enough to reject a single delivery. But Skerrow gave notice and has until June 30. Choose **It may reject the goods, but the supplier may still cure in time**.\n6. **Winterset (B3).** Monthly lots make this an installment contract. Twelve scuffed covers in 400 do not substantially impair the lot, and replacements are promised and in stock. Choose **It must accept the goods, because the supplier has assured a cure**.\n7. **Fairwold (B4).** The oven is almost useless, and the crack was sealed inside the wall. Choose **It may revoke its acceptance, because the defect was hidden**. Acceptance in February does not limit Dunmorrow to damages.\n8. **Ormsgill (third table, B2).** Its engineer knew the use and chose the grease. The form disclaims only merchantability, which QL-20 would meet anyway. Choose **Implied warranty of fitness for a particular purpose**.\n9. **Ostrey (B3).** \"Chromoly alloy steel\" describes the goods. \"As is\" removes implied warranties of quality, not this one. Choose **Express warranty**.\n10. **Tarn's price (fourth table, B2).** Conforming goods lost after the risk passed must be paid for: 60 × $640 = **$38,400**.\n11. **Brightsea (B3).** From the Order Claims File, Dunmorrow kept the bicycles, so use contract price less market price at tender, May 4: 30 × ($900 - $780) = $3,600. Add storage and subtract the cost saved: $3,600 + $350 - $500 = **$3,450**. The $920 price is from the wrong date.\n12. **Kelderby (B4).** Dunmorrow bought no substitutes, so use the market price when it learned of the breach, May 11: 1,000 × ($20 - $18) = **$2,000**. The $22 price came later.\n13. **Brindlow (B5).** Dunmorrow used the rims, so it recovers their value as warranted less their value as delivered: $41,000 - $33,500 = **$7,500**. The $40,000 price is not part of the measure.",
       "followups": [
-        "What if Dunmorrow had bought substitute chains?",
-        "Would Prothero bear the loss if the seller were not a merchant?",
-        "Which words would have disclaimed Ormsgill's fitness warranty?"
+        "What if Dunmorrow had bought substitute chains at $21?",
+        "What if Dunmorrow had resold Brightsea's bicycles?",
+        "What if Ormsgill's form had said \"as is\"?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00072.tbs-exhibits.v1",
+      "id": "TBS-REG-00072.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Damaged Shipments.** This supports the first table. For each customer, read the quoted delivery term, then ask whether the goods met the contract and where they were when they were lost. For Prothero, notice that no carrier was used. The quantity and price for Tarn Outfitters are needed again in the last table.\n\n**Supplier Disputes.** The first three items support the second table. Look at whether the goods came in one delivery or in lots, when performance was due, how serious the defect is, and when it could have been found. The last two support the warranty table: compare what the supplier said or knew with the exact words of the form.\n\n**Order Claims File.** This supports the last table. Each party's facts give more than one market price or value, so match the date and the measure to the kind of breach. Decide which price at which date applies, and whether Dunmorrow kept, never got, or used the goods. The price paid to Brindlow and the prices when the contracts were signed are not needed.",
+      "text": "**Damaged Shipments.** Dunmorrow is the seller here. This exhibit decides the first table and gives one amount for the last.\n\n- **The delivery term.** Decide whether each one describes a shipment contract, a destination contract, or neither.\n- **What happened.** Find where the goods were when they were lost, and whether they had been handed over or offered to the buyer by then.\n- **Whether the goods met the contract.** Compare what was ordered with what was sent, because the usual rule assumes goods that conform.\n- **Quantity and price.** You need these only for Tarn, in the last table.\n\n**Supplier Disputes.** Dunmorrow is now the buyer.\n\n- **Items 1 to 3.** These go with the second table. For each, ask four things: one delivery or several lots, how serious the defect is, whether the goods were already accepted, and whether the supplier can still put things right. The dates in items 1 and 3 matter.\n- **Items 4 and 5.** These go with the third table. For each, work out how a warranty could have arisen, from the talk with the engineer or from the quotation. Then read the exact words of the form and decide which warranties they reach.\n\n**Order Claims File.** This supplies the rest of the last table. Each row has more figures than you need.\n\n- **Brightsea and Kelderby.** Several market prices appear. Pick the date that fits the kind of breach, and note that one party refused goods while the other failed to deliver them.\n- **Costs and savings.** For Brightsea, decide which way the storage cost and the saved tuning cost move the claim.\n- **Brindlow.** Three values appear. Choose the two that measure what Dunmorrow lost by keeping and using the rims.",
       "followups": [
-        "When is market price measured for a buyer's damages?",
-        "What must a written fitness disclaimer look like?",
-        "When does a buyer lose the right to reject?"
+        "When can a seller recover the full contract price?",
+        "What must a disclaimer of merchantability say?",
+        "What is the difference between tender and receipt?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00072.tbs-concept": 1,
-    "TBS-REG-00072.tbs-steps": 1,
-    "TBS-REG-00072.tbs-exhibits": 1
+    "TBS-REG-00072.tbs-concept": 2,
+    "TBS-REG-00072.tbs-steps": 2,
+    "TBS-REG-00072.tbs-exhibits": 2
   }
 }

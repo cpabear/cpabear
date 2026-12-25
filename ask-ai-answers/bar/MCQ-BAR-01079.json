@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01079.mcq-concept.v2",
+      "id": "MCQ-BAR-01079.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The two sets of statements measure different things. Governmental funds, such as the general fund, show current financial resources on the modified accrual basis. They leave out capital assets and long-term liabilities. The government-wide statements use the economic resources focus and accrual basis, so they report both.\n\nUnrestricted net position is what is left after the other components, so a long-term liability with no related asset lands there. A large pension liability can create a deficit while the general fund looks healthy. That alone does not mean the city is in trouble. See [Unrestricted Net Position](/bar/governmental-transactions-and-items/net-position-and-components#unrestricted-net-position).",
+      "text": "This question tests why fund balance and unrestricted net position can point in opposite directions.\n\nThe idea: the general fund and the government-wide statements measure different things. The general fund asks what current financial resources are available to spend now. The government-wide statements ask what the government owns and owes in total, including obligations that will be paid decades from now.\n\nThe rule: governmental funds use the current financial resources measurement focus and the modified accrual basis, so they do not report capital assets or long-term liabilities. The government-wide statements use the economic resources focus and the accrual basis, and they report both. Unrestricted net position is the residual after net investment in capital assets and restricted net position, so any long-term liability with no related asset lands there.\n\n| Cause | Why it reduces unrestricted net position |\n|---|---|\n| Net pension and OPEB liabilities | Large obligations with no offsetting asset |\n| Debt for assets the government does not own | Not capital-related, so it falls into unrestricted |\n| Compensated absences, claims, and landfill obligations | Liabilities funded from future revenues |\n\nA large net pension liability is the classic case: it never reaches the general fund's balance sheet, but it can push the government-wide residual below zero. That is how Bear City can show a large unassigned fund balance and a deficit in unrestricted net position at the same time. The deficit does not by itself mean the city is in trouble; it has taxing power and ongoing revenues to meet obligations over time. See [Unrestricted Net Position](/bar/governmental-transactions-and-items/net-position-and-components#unrestricted-net-position).",
       "followups": [
         "How would debt for another government's schools cause this?",
         "Where does depreciation show up instead?",
         "Why do unspent bond proceeds not reduce unrestricted net position?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01079.mcq-explain-choices": 1,
-    "MCQ-BAR-01079.mcq-concept": 2,
+    "MCQ-BAR-01079.mcq-concept": 3,
     "MCQ-BAR-01079.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00013.mcq-concept.v2",
+      "id": "MCQ-TCP-00013.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The AMT exemption protects moderate incomes, so it shrinks as AMTI rises. From 2026, the One Big Beautiful Bill Act (OBBBA) cuts it by 50 cents, not 25, for each dollar of AMTI over the threshold. For a single filer in 2026:\n\nExemption = $90,100 - 50% × (AMTI - $500,000), but not below zero.\n\nAMTI adds back state and local taxes and the ISO bargain element. Charitable contributions stay deducted because AMT allows them. Morgan's AMTI of $560,000 cuts the exemption by $30,000.\n\nSee [Common Adjustments and Preferences](/tcp/individual-compliance-and-tax-planning/#common-adjustments-and-preferences).",
+      "text": "This question tests the AMT exemption phase-out after OBBBA, and why a large ISO exercise makes it bite.\n\nThe idea: the AMT exemption is meant to keep moderate incomes out of the AMT, so it shrinks as AMTI rises. Starting in 2026, OBBBA made it shrink twice as fast: 50 cents for each dollar of AMTI above the threshold, instead of 25 cents.\n\nThe rule for a single filer for 2026: exemption = $90,100 - 50% × (AMTI - $500,000), but not below zero.\n\n| Morgan's figures | Amount |\n|---|---:|\n| Regular taxable income | $420,000 |\n| Add back state and local taxes | 40,000 |\n| Add the ISO bargain element | 100,000 |\n| AMTI | $560,000 |\n| Excess over $500,000 | $60,000 |\n| Reduction, 50% × $60,000 | $30,000 |\n| Exemption, $90,100 - $30,000 | $60,100 |\n\nThe $15,000 of charitable contributions stays deducted, because it is allowed for AMT. The ISO exercise does double duty: it adds $100,000 to AMTI and, by pushing AMTI over $500,000, takes $30,000 off the exemption. That is why the answer is $60,100, and why the faster phase-out makes AMT more likely after a big exercise. See [Common Adjustments and Preferences](/tcp/individual-compliance-and-tax-planning/#common-adjustments-and-preferences).",
       "followups": [
         "Why are state and local taxes added back for AMT?",
         "Does the phase-out work the same for joint filers?",
         "How is the minimum tax credit figured for Morgan?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00013.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00013.mcq-explain-choices": 1,
-    "MCQ-TCP-00013.mcq-concept": 2,
+    "MCQ-TCP-00013.mcq-concept": 3,
     "MCQ-TCP-00013.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "2f4d25a9bee2",
   "answers": [
     {
-      "id": "MCQ-AUD-01198.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01198.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is performance audit; GAGAS only. Evaluating efficiency and economy and recommending improvements is a performance audit, and the AICPA has no standards for those.\n\n**Financial audit; GAAS plus GAGAS.** A financial audit gives an opinion on financial statements. The outside firm's annual audit is separate.\n\n**Attestation engagement; SSAEs plus GAGAS.** Attestation engagements examine, review, or apply procedures to a subject matter against criteria. Here the office evaluates the program itself.\n\n**Performance audit; GAAS plus GAGAS.** GAAS governs financial statement audits, so there is no AICPA base here.\n\n**Performance audit; GAGAS only.** This is the answer. The report covers objectives, scope, methodology, findings, and recommendations.",
+      "text": "The answer is performance audit; GAGAS only. Evaluating whether a program uses its resources efficiently and economically, and recommending improvements, is a performance audit, and because the AICPA has no standards for performance audits, GAGAS alone governs them.\n\n**Financial audit; GAAS plus GAGAS.** A financial audit gives an opinion on financial statements. The legislature wants an evaluation of how well the road maintenance program uses its resources, which is not a financial statement audit. The outside firm's annual audit of the county's statements is a separate engagement.\n\n**Attestation engagement; SSAEs plus GAGAS.** Attestation engagements examine, review, or apply agreed-upon procedures to a subject matter measured against criteria, such as reported performance measures. Here the audit office is not reporting on someone else's presentation; it is evaluating the program's efficiency and economy itself and recommending improvements, which is a performance audit.\n\n**Performance audit; GAAS plus GAGAS.** The engagement type is right, but the standards are not. GAAS governs audits of financial statements. Performance audits have no counterpart in the AICPA standards, so there is no AICPA base for GAGAS to build on.\n\n**Performance audit; GAGAS only.** This is the answer. A performance audit asks whether a government program is effective, efficient, and economical, whether it complies with requirements, or how its internal control works. Its report describes the audit objectives, scope, and methodology, then presents findings and recommendations, which is what the legislature asked for.\n\nThe yearly financial statement audit by the outside firm is there to distract. It does not change what this engagement is.",
       "followups": [
         "What does a performance audit report contain?",
         "Could a performance audit look at a program's compliance?",
         "Which standards govern a GAGAS review of financial statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01198.mcq-concept.v2",
+      "id": "MCQ-AUD-01198.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "GAGAS borrows AICPA standards where they exist and writes its own where they do not.\n\n| Engagement | What it covers | Standards followed |\n|---|---|---|\n| Financial audit | Opinions on financial statements, plus reports on internal control and compliance | GAAS plus GAGAS |\n| Attestation engagement or review of financial statements | Examinations, reviews, and agreed-upon procedures on subject matter such as internal control, compliance, or performance measures; reviews of financial statements | AICPA attestation or SSARS standards plus GAGAS |\n| Performance audit | Whether a government program is effective, efficient, and economical, whether it complies with requirements, or how its internal control works | GAGAS only |\n\nPerformance audits have no AICPA counterpart. The county legislature asks whether road maintenance uses resources efficiently and economically and wants recommendations, which is a performance audit. See [Types of GAGAS Engagements](/aud/attestation-and-review-engagements/governmental-auditing#types-of-gagas-engagements).",
+      "text": "This question tests the three kinds of GAGAS engagements and the standards behind each. GAGAS borrows the AICPA's standards where the AICPA has them and writes its own where it does not.\n\n| Engagement | What it covers | Standards followed |\n|---|---|---|\n| Financial audit | Opinions on financial statements, plus reports on internal control and compliance | GAAS plus GAGAS |\n| Attestation engagement or review of financial statements | Examinations, reviews, and agreed-upon procedures on subject matter such as internal control, compliance, or performance measures; reviews of financial statements | AICPA attestation or SSARS standards plus GAGAS |\n| Performance audit | Whether a government program is effective, efficient, and economical, whether it complies with requirements, or how its internal control works | GAGAS only |\n\nPerformance audits are the government's own kind of engagement. They have no counterpart in the AICPA standards, so the Yellow Book alone governs them. Their reports describe the audit objectives, scope, and methodology, then present findings and recommendations.\n\nGrizzly County's legislature asks its audit office to evaluate whether the road maintenance program uses its resources efficiently and economically and to recommend improvements. That is the definition of a performance audit, and its standards are GAGAS only. See [Types of GAGAS Engagements](/aud/attestation-and-review-engagements/governmental-auditing#types-of-gagas-engagements).",
       "followups": [
         "What subject matters can a GAGAS attestation engagement cover?",
         "Does a performance audit give an opinion?",
         "Why does GAAS not apply to performance audits?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01198.mcq-explain-choices": 2,
-    "MCQ-AUD-01198.mcq-concept": 2,
+    "MCQ-AUD-01198.mcq-explain-choices": 3,
+    "MCQ-AUD-01198.mcq-concept": 3,
     "MCQ-AUD-01198.mcq-remember": 1
   }
 }

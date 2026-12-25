@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00885.mcq-steps.v1",
+      "id": "MCQ-TCP-00885.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Figure MAGI.** AGI before passive losses: $126,000 + $4,000 = $130,000.\n2. **Find the excess over $100,000.** $130,000 - $100,000 = $30,000.\n3. **Compute the reduction.** 50% × $30,000 = $15,000.\n4. **Compute the allowance.** $25,000 - $15,000 = $10,000.\n5. **Compare with the loss.** Jesse has no passive income, so the lesser of the $22,000 loss and the $10,000 allowance is deducted: $10,000. The other $12,000 is suspended.\n\nThe answer is $10,000. On the exam, compute MAGI before subtracting the rental loss, then halve the excess over $100,000.",
+      "text": "1. **The allowance.** A rental loss is passive, but an owner who actively participates can deduct up to $25,000 of it against other income. The allowance phases out once MAGI passes $100,000.\n2. **MAGI.** It is AGI figured before any passive loss, so the interest counts and the rental loss does not: $126,000 + $4,000 = $130,000.\n3. **Reduction.** The allowance falls by 50 cents for each dollar over $100,000: ($130,000 - $100,000) × 50% = $15,000.\n4. **Allowance left.** $25,000 - $15,000 = $10,000.\n5. **Deduction.** Jesse has no passive income, so the deduction is the smaller of the $22,000 loss and the allowance: **$10,000**. The other $12,000 is suspended.\n\nThe most common slip is to subtract the rental loss before figuring MAGI. That lowers MAGI to $108,000 and gives $21,000. Leaving out the interest gives $12,000, and ignoring the phase-out gives $22,000.",
       "followups": [
         "How much would Jesse deduct with MAGI of $150,000?",
         "What if Jesse also had $5,000 of passive income?",
         "Could Jesse deduct more as a real estate professional?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00885.mcq-explain-choices": 1,
     "MCQ-TCP-00885.mcq-concept": 1,
-    "MCQ-TCP-00885.mcq-steps": 1
+    "MCQ-TCP-00885.mcq-steps": 2
   }
 }

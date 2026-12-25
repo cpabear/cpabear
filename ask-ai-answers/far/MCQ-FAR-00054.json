@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00054.mcq-concept.v2",
+      "id": "MCQ-FAR-00054.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A component held for sale is measured at the lower of carrying amount or fair value less costs to sell, updated at each reporting date.\n\nA fall is an impairment loss. A later rise is a gain, **only up to the cumulative losses already recognized**. So it can never go above its carrying amount before the impairment.\n\nHere the value rose by $160,000, but the gain is $120,000, returning the net assets to $900,000.\n\nSee [Measuring and Presenting the Results](/far/financial-statement-presentation/income-statement#measuring-and-presenting-the-results).",
+      "text": "This question tests how a component held for sale is remeasured after an impairment.\n\nA component held for sale is measured at the lower of its carrying amount or fair value less costs to sell, and that measurement is updated at each reporting date. If the value falls, the company recognizes an impairment loss. If it later rises, the company recognizes a gain, but **only up to the cumulative losses previously recognized**. Because of the limit, the component can never be written up above its carrying amount before the impairment. Held for sale is \"lower of,\" never \"higher of.\"\n\nGrizzly's quarters:\n\n| Date | Fair value less costs to sell | Carrying amount | Gain (loss) |\n|---|---:|---:|---:|\n| Before impairment | | $900,000 | |\n| September 30, Year 2 | $780,000 | 780,000 | (120,000) |\n| December 31, Year 2 | 940,000 | 900,000 | 120,000 |\n\nFair value less costs to sell rose $160,000, but only $120,000 of losses have been recognized, so the fourth-quarter gain is $120,000. Both the loss and the gain are reported in discontinued operations. After the gain, the net assets are back at $900,000, the lower of their carrying amount before the impairment and their fair value less costs to sell. See [Measuring and Presenting the Results](/far/financial-statement-presentation/income-statement#measuring-and-presenting-the-results).",
       "followups": [
         "Is the gain reported net of tax?",
         "What carrying amount does the division have after the gain?",
         "Why is the gain limited to the earlier losses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00054.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00054.mcq-explain-choices": 1,
-    "MCQ-FAR-00054.mcq-concept": 2,
+    "MCQ-FAR-00054.mcq-concept": 3,
     "MCQ-FAR-00054.mcq-steps": 1
   }
 }

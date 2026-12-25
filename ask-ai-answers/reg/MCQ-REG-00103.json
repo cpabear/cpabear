@@ -3,33 +3,33 @@
   "hash": "ed97e6c37261",
   "answers": [
     {
-      "id": "MCQ-REG-00103.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00103.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the agent must pay over the $5,000, because it is a secret profit. An agent is a fiduciary, so what she receives from the agency belongs to the principal.\n\n**The agent may keep the $5,000, because Grizzly received more than its minimum price.** The $40,000 minimum limits how low she may sell. It does not cap what Grizzly gets: all $48,000 is Grizzly's.\n\n**The agent must pay over the $5,000, because it is a secret profit.** This is the answer. She kept money for herself, hid the real offer, and failed to account for it. Her pay was the $1,000 fee only.\n\n**The agent must pay over the $5,000, but only if Grizzly shows it was harmed.** No proof of separate loss is needed to recover a secret profit.\n\n**Grizzly may cancel the sale and recover the equipment from the buyer.** The $48,000 sale was authorized, so Grizzly's remedy is against the agent.",
+      "text": "The answer is that the agent must pay over the $5,000, because it is a secret profit. An agent is a fiduciary, and everything she receives from the agency belongs to the principal.\n\n**The agent may keep the $5,000, because Grizzly received more than its minimum price.** This misreads the $40,000 minimum. It limits the agent's authority to sell, telling her the lowest price she may accept. It does not cap what Grizzly is entitled to receive. Every dollar the buyer paid, all $48,000, belongs to Grizzly.\n\n**The agent must pay over the $5,000, because it is a secret profit.** This is the answer. The agent breached three duties at once. Loyalty forbids secret profits. Notification required her to tell Grizzly about the real $48,000 offer, a material fact. Accounting required her to account for all money received for Grizzly. Her compensation was the agreed $1,000 fee, nothing more.\n\n**The agent must pay over the $5,000, but only if Grizzly shows it was harmed.** A principal recovers an agent's secret profit without proving a separate loss; the profit belongs to the principal because it was made in the agency. And in any case Grizzly was harmed: it received $5,000 less than the buyer paid.\n\n**Grizzly may cancel the sale and recover the equipment from the buyer.** The sale was within the agent's actual authority, because $48,000 exceeds the $40,000 minimum, so it binds Grizzly. The buyer paid full price and knew nothing of the agent's scheme. Grizzly's remedy is against the agent, not the buyer.",
       "followups": [
         "What if the agent had disclosed the $48,000 offer?",
         "Could the agent have bought the equipment herself?",
         "How does the duty of care differ from loyalty?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00103.mcq-concept.v2",
+      "id": "MCQ-REG-00103.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An agent is a fiduciary: she must act for the principal, not herself. Money she gets in the course of the agency is the principal's. Her only reward is the agreed pay.\n\n| Duty | What it requires | How the agent breached it |\n|---|---|---|\n| Loyalty | Act solely in the principal's interest; no secret profits | She kept $5,000 of the sale price |\n| Notification | Tell the principal all material facts relating to the agency | She reported $43,000 as the best offer, hiding the $48,000 offer |\n| Accounting | Account for all money and property received | She remitted $43,000 of the $48,000 she received |\n\nThe $40,000 minimum set her authority to sell. It gave her no right to keep anything above it, so she must pay Grizzly the $5,000.\n\nSee [The Agent's Duties](/reg/business-law/agency#the-agents-duties).",
+      "text": "This question tests the agent's fiduciary duties, especially the duty of loyalty.\n\nAn agent is a fiduciary: she must act for the principal, not for herself. Whatever she earns or learns in the course of the agency, she earns and learns for the principal. Her own reward is the compensation the principal agreed to pay. The chapter lists five duties, and three of them apply here:\n\n| Duty | What it requires | How the agent breached it |\n|---|---|---|\n| Loyalty | Act solely in the principal's interest; no secret profits | She kept $5,000 of the sale price |\n| Notification | Tell the principal all material facts relating to the agency | She reported $43,000 as the best offer, hiding the $48,000 offer |\n| Accounting | Account for all money and property received | She remitted $43,000 of the $48,000 she received |\n\nThe chapter's Grizzly example is the same wrong in a purchase: an agent who learns the seller will take less must tell the principal and may not pocket the difference.\n\nThe $40,000 minimum defined the agent's authority, so the $48,000 sale was authorized and the buyer keeps the equipment. But the authority to sell did not give her a right to keep anything above the minimum. She must pay Grizzly the $5,000, whether or not Grizzly can show any other loss. See [The Agent's Duties](/reg/business-law/agency#the-agents-duties).",
       "followups": [
         "What does the duty of obedience require?",
         "Can an agent ever compete with her principal?",
         "What duties does Grizzly owe the agent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00103.mcq-explain-choices": 2,
-    "MCQ-REG-00103.mcq-concept": 2,
+    "MCQ-REG-00103.mcq-explain-choices": 3,
+    "MCQ-REG-00103.mcq-concept": 3,
     "MCQ-REG-00103.mcq-remember": 1
   }
 }

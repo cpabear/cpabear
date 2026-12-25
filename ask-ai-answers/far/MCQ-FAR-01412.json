@@ -3,16 +3,16 @@
   "hash": "53ad86b4c723",
   "answers": [
     {
-      "id": "MCQ-FAR-01412.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01412.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $154,000. Start with cash-basis income, adjust for each balance change, add back the equipment purchase, and subtract depreciation. Receivables rose $9,000, inventory fell $6,000, payables rose $4,000, and yearly depreciation is $5,000.\n\n**$114,000.** This subtracts depreciation but does not add back the $40,000 purchase, so the equipment is charged twice.\n\n**$139,000.** This subtracts the $15,000 of dividends. Dividends reduce equity, not net income.\n\n**$154,000.** This is the answer: $120,000 + $9,000 - $6,000 - $4,000 + $40,000 - $5,000 = $154,000.\n\n**$159,000.** This adds back the purchase but forgets depreciation of $40,000 ÷ 8 = $5,000.",
+      "text": "The answer is $154,000. To convert cash-basis net income to the accrual basis, apply each balance change once, and when starting from pure cash-basis income, add back equipment purchases and subtract depreciation.\n\n**$114,000.** This subtracts the $5,000 of depreciation but never adds back the $40,000 equipment purchase that the pure cash basis deducted. The equipment's cost is then charged twice in Year 2: once in full and once as depreciation.\n\n**$139,000.** This subtracts the $15,000 of dividends. Dividends are distributions to owners, not expenses, so they reduce equity but never net income, on either basis.\n\n**$154,000.** This is the answer: $120,000 + $9,000 increase in receivables - $6,000 decrease in inventory - $4,000 increase in payables + $40,000 equipment purchase - $5,000 depreciation.\n\n**$159,000.** This adds back the equipment purchase but forgets depreciation. On the accrual basis the equipment's cost is spread over its eight-year life, $40,000 ÷ 8 = $5,000 a year.\n\n| Item | Why | Effect |\n|---|---|---|\n| Receivables up $9,000 | Revenue earned, not collected | +$9,000 |\n| Inventory down $6,000 | Goods sold were paid for in Year 1 | -$6,000 |\n| Payables up $4,000 | Goods bought, not yet paid for | -$4,000 |\n| Equipment purchase | Deducted by the cash basis | +$40,000 |\n| Depreciation | Not deducted by the cash basis | -$5,000 |\n\nInventory and payables belong in the conversion because the pure cash basis deducted purchases as they were paid.",
       "followups": [
         "How would Polar convert its year-end equity?",
         "What if the equipment had been bought on July 1?",
         "Would the answer change starting from modified cash basis income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01412.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01412.mcq-steps.v1",
+      "id": "MCQ-FAR-01412.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with cash-basis net income.** $120,000.\n2. **Receivables rose $9,000.** Add: $120,000 + $9,000 = $129,000.\n3. **Inventory fell $6,000.** Subtract: $129,000 - $6,000 = $123,000.\n4. **Payables to suppliers rose $4,000.** Subtract: $123,000 - $4,000 = $119,000.\n5. **Add back the equipment purchase.** $119,000 + $40,000 = $159,000.\n6. **Subtract depreciation.** $40,000 ÷ 8 = $5,000; $159,000 - $5,000 = $154,000.\n7. **Leave out dividends.** They are not an expense.\n\nThe answer is $154,000. On the exam, label each balance \"asset up, add; liability up, subtract\" before touching the numbers.",
+      "text": "1. **Receivables.** They rose by $39,000 - $30,000 = $9,000, revenue that was earned but not yet collected. Add it.\n2. **Inventory.** It fell by $52,000 - $46,000 = $6,000. Polar sold goods it had paid for earlier, so more cost belongs in Year 2. Subtract it.\n3. **Payables.** They rose by $25,000 - $21,000 = $4,000, goods bought but not yet paid for. Subtract it.\n4. **Equipment.** The cash basis deducted all $40,000 at once, but the equipment will serve eight years. Add it back.\n5. **Depreciation.** Charge Year 2 with its share: $40,000 ÷ 8 = $5,000. Subtract it.\n6. **Accrual net income.** $120,000 + $9,000 - $6,000 - $4,000 + $40,000 - $5,000 = **$154,000**.\n7. **Dividends.** The $15,000 stays out, because dividends are paid to owners and are not an expense.\n\nThe most common slip is to subtract depreciation without adding back the purchase, which charges the equipment twice and gives $114,000. Adding it back but forgetting the depreciation gives $159,000, and subtracting the dividends gives $139,000.",
       "followups": [
         "What if inventory had risen by $6,000?",
         "How would a change in prepaid insurance enter the computation?",
         "What if the equipment were bought on July 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-01412.mcq-explain-choices": 2,
+    "MCQ-FAR-01412.mcq-explain-choices": 3,
     "MCQ-FAR-01412.mcq-concept": 1,
-    "MCQ-FAR-01412.mcq-steps": 1
+    "MCQ-FAR-01412.mcq-steps": 2
   }
 }

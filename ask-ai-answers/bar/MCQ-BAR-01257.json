@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01257.mcq-concept.v2",
+      "id": "MCQ-BAR-01257.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**EBITDA = Net income + Interest + Income taxes + Depreciation + Amortization**\n\nIt removes the effects of financing, taxes, and noncash cost allocations, which makes companies easier to compare.\n\nDepreciation and amortization often sit inside other lines, such as cost of goods sold. Add them back wherever they are. Dividends are not an expense, so they never enter.\n\nEBITDA is not a GAAP measure and not a substitute for cash flow.\n\nSee [EBITDA](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#ebitda).",
+      "text": "The question tests how EBITDA is built. EBITDA (earnings before interest, taxes, depreciation, and amortization) strips out the effects of financing decisions (interest), tax jurisdictions (taxes), and noncash cost allocations (depreciation and amortization). What is left is a rough measure of operating earning power that compares more easily across companies with different capital structures.\n\nThe rule is a formula: EBITDA = net income + interest expense + income tax expense + depreciation + amortization.\n\nThe trap in this question is where depreciation and amortization sit. Many income statements do not show them on lines of their own. A manufacturer usually includes depreciation of its plant in cost of goods sold, and amortization of intangibles often sits in selling and administrative expenses. EBITDA adds them back whatever the caption.\n\nFor Polar, net income of $390,000 plus $80,000 of interest, $130,000 of income taxes, $100,000 of depreciation, and $40,000 of amortization is $740,000. As a check, operating income (EBIT) is $600,000, and adding the $140,000 of depreciation and amortization gives the same $740,000. Dividends are not an expense, so they do not enter.\n\nKeep in mind that EBITDA is not a GAAP measure and not a substitute for operating cash flow: it ignores working capital, capital expenditures, and debt repayments. The chapter's [EBITDA](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#ebitda) section works through Bear Co.'s calculation.",
       "followups": [
         "What does EBITDA leave out that operating cash flow includes?",
         "How does EBIT differ from EBITDA?",
         "Why is EBITDA easier to compare across capital structures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01257.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01257.mcq-explain-choices": 1,
-    "MCQ-BAR-01257.mcq-concept": 2,
+    "MCQ-BAR-01257.mcq-concept": 3,
     "MCQ-BAR-01257.mcq-steps": 1
   }
 }

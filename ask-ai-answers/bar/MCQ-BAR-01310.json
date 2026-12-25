@@ -3,28 +3,28 @@
   "hash": "a083a84e20d7",
   "answers": [
     {
-      "id": "MCQ-BAR-01310.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01310.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $1,500 unfavorable. Materials go in at the start, so June's output for materials is the 4,200 units started and finished plus the 800 in ending inventory. Those 5,000 units allow 20,000 pounds.\n\n**$1,500 unfavorable.** This is the answer. 600 extra pounds × $2.50 is $1,500.\n\n**$3,500 unfavorable.** This uses the 4,800 units completed. It counts materials added in May and misses the ending units.\n\n**$4,500 favorable.** This uses weighted average units, 5,600, which include materials added in May.\n\n**$5,700 unfavorable.** This uses conversion units, 4,580. Materials are added at the start, not evenly.",
+      "text": "The answer is $1,500 unfavorable. The standard quantity allowed is based on the equivalent units of work done this period, counted separately for each input, and an input added at the start counts in full for every unit started.\n\n**$1,500 unfavorable.** This is the answer. June's materials work covers the 4,200 units started and completed and the 800 units in ending inventory: 5,000 equivalent units, which allow 20,000 pounds. The department used 20,600, so 600 extra pounds × $2.50 = $1,500.\n\n**$3,500 unfavorable.** This uses the 4,800 units completed, which allow 19,200 pounds. That allows materials again for the 600 beginning units, which received theirs in May, and allows nothing for the 800 units in ending inventory, which received all of theirs in June.\n\n**$4,500 favorable.** This uses weighted-average equivalent units: 4,800 completed + 800 in ending inventory = 5,600, which allow 22,400 pounds. The weighted-average count includes the materials added to beginning inventory last month, which May's variances already covered.\n\n**$5,700 unfavorable.** This uses conversion equivalent units: 180 to finish beginning inventory (600 × 30%), 4,200 started and completed, and 200 for ending inventory (800 × 25%), 4,580 in all. Conversion happens evenly, but materials go in at the start, so the percentages of completion do not apply to them.\n\n| Work in June | Materials | Conversion |\n|---|---:|---:|\n| Finish beginning inventory | 0 | 180 |\n| Start and complete | 4,200 | 4,200 |\n| Start ending inventory | 800 | 200 |\n| **Total** | **5,000** | **4,580** |",
       "followups": [
         "Which equivalent units would a labor efficiency variance use?",
-        "Why does FIFO, not weighted average, set the standard quantity?",
-        "What if materials were added evenly instead?"
+        "What if materials were added evenly instead?",
+        "Which manager usually answers for an unfavorable materials quantity variance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01310.mcq-concept.v2",
+      "id": "MCQ-BAR-01310.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "With work in process, output is not just units completed. Use **equivalent units of work done this period** (the FIFO figure), counted separately for each input.\n\nFor a material added at the start, every unit started this month counts in full. Beginning inventory counts zero, because it got its materials last month. Conversion, added evenly, uses completion percentages, which matter for labor and overhead variances, not this one.\n\nSee [Output Measured in Equivalent Units](/bar/business-analysis-historical/variance-analysis#output-measured-in-equivalent-units).",
+      "text": "The question tests how to measure output when a department has work in process. Variances compare actual inputs with the standard quantity allowed for the actual output, and when units are partly done at the start or end of the month, output is not simply the units completed. It is the equivalent units of work done this period, the figure the FIFO method uses, and the count can differ by input.\n\nThe rule: count only the work done this period. Work done on beginning inventory last month does not count, because last month's variances covered it. For an input added at the start of the process, every unit started this month counts in full, and beginning inventory counts zero. For conversion, which happens evenly, use the percentages of completion.\n\nApplied to Grizzly's mixing department: materials go in at the start, so the 600 units in beginning inventory received none in June. The 4,200 units started and completed (4,800 - 600) and the 800 units in ending inventory each received their full materials, 5,000 equivalent units. At 4 pounds each, June's output allows 20,000 pounds. The department used 20,600 pounds, so the materials quantity variance is 600 × $2.50 = $1,500 unfavorable. The 70% and 25% conversion figures would matter for the labor and overhead variances, not this one.\n\nSee [Output Measured in Equivalent Units](/bar/business-analysis-historical/variance-analysis#output-measured-in-equivalent-units).",
       "followups": [
         "What are June's conversion equivalent units?",
         "Why is work done on beginning inventory last month excluded?",
         "Does the materials price variance depend on equivalent units?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01310.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01310.mcq-explain-choices": 2,
-    "MCQ-BAR-01310.mcq-concept": 2,
+    "MCQ-BAR-01310.mcq-explain-choices": 4,
+    "MCQ-BAR-01310.mcq-concept": 3,
     "MCQ-BAR-01310.mcq-steps": 1
   }
 }

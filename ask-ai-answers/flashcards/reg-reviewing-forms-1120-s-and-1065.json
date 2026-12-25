@@ -6,46 +6,47 @@
       "hash": "5a4d38133b1a",
       "answers": [
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.clearing-a-validation-check.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The software is saying that two numbers that must agree do not. The total for the whole business is on Schedule K, and each owner's slice is on a K-1, so the slices have to add up to the whole. The software cannot say which number is wrong or why.\n\nForcing them to agree is like taking the battery out of a smoke alarm while something is burning. The reviewer's job is to walk back to where the number came from, such as the ownership percentages or an account posted to the wrong line, and fix it there. Then the totals agree by themselves.",
+          "id": "reg-reviewing-forms-1120-s-and-1065.clearing-a-validation-check.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A validation check tests whether the return agrees with itself. Schedule K holds the total for the business, and each K-1 holds one owner's share, so the shares have to add up to the total. When they do not, something that was entered is wrong. The software can say how large the difference is. It cannot say which number is wrong or why.\n\nThe work follows four steps:\n\n- **Read the message and find the amount.** The size is evidence. A difference of exactly 10% of the total points to percentages, and one that equals a single account points to that account.\n- **Trace it to the source.** Look at the partnership agreement, the stock ledger, the trial balance, or an invoice.\n- **Decide what the item should be.** For K-1s, that means each owner's correct share.\n- **Correct the input and rerun.** The computed amounts then agree by themselves.\n\nOverriding, plugging, and suppressing all do the same thing. They remove the message and leave the cause. The return now agrees with itself and disagrees with the facts, which is worse, because nobody will look again.\n\nA *diagnostic* is a different kind of message. It flags something that looks unusual, and it may be right as reported. The answer then is a short note, not a change. A failed validation check always means that something needs correcting.\n\nOn the exam, reject any choice that adjusts the *result* instead of the *input*.",
           "followups": [
-            "What usually makes K-1s disagree with Schedule K?",
-            "What if the flagged item turns out to be right?",
-            "How does a diagnostic differ from a validation check?"
+            "What documents prove an owner's percentage?",
+            "Can K-1s add up correctly and still be wrong?",
+            "What are common causes of a Schedule M-1 difference?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.clearing-a-validation-check.card-example.v1",
+          "id": "reg-reviewing-forms-1120-s-and-1065.clearing-a-validation-check.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries, an S corporation, has $300,000 of ordinary business income on Schedule K, but its K-1s add up to $330,000.\n\nThe $30,000 difference is exactly 10% of the total, which points to the percentages. The stock ledger shows Ava at 50%, Ben at 30%, and Kai at 20%. The preparer had typed 30% for Kai, so the software gave out 110% of everything.\n\nEntering 20% for Kai corrects every line of every K-1, and the message clears. Overriding one K-1 to take $30,000 off would also silence it, but Kai's share of every other item would still be wrong.",
+          "text": "Panda Industries, an S corporation, has $300,000 of ordinary business income on Schedule K, but its K-1s add up to $330,000.\n\n1. **Size the difference.** $330,000 - $300,000 = $30,000, exactly 10% of the total. That suggests percentages that add to 110%.\n2. **Go to the source.** The stock ledger shows Ava at 50%, Ben at 30%, and Kai at 20%. The preparer typed 30% for Kai.\n3. **Correct the input.** Enter 20%. Kai's share becomes $60,000 instead of $90,000, and every other line of the K-1s is corrected too.\n4. **Rerun.** The K-1s total $300,000, and the message clears.\n\n**Change one fact.** The percentages are right, but someone typed $120,000 over the computed $90,000 on Ben's K-1. The difference is again $30,000, and the message is the same. The fix is not. Here the reviewer removes the override, so that Ben's share is computed from the 30%. The same symptom can have two causes, and only the source shows which.",
           "followups": [
-            "Which source document proves ownership percentages?",
-            "What if the shares had totaled 100% but were wrong?",
-            "Should the reviewer document the fix?"
+            "What if the wrong percentages had added to 100%?",
+            "Should the reviewer document this correction?",
+            "How do ownership changes during the year affect K-1s?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.clearing-a-validation-check.card-matters.v1",
+          "id": "reg-reviewing-forms-1120-s-and-1065.clearing-a-validation-check.card-matters.v2",
           "preset": "card-matters",
-          "text": "A forced number moves the error out of sight and onto the owners' returns. If K-1s overstate income, owners pay tax on money the business never earned. If they understate it, the IRS can match the K-1s to the entity's return and send notices to people who did nothing wrong.\n\nThe preparer is the one left explaining. A plugged amount has no invoice, ledger, or agreement behind it, so there is no answer when an examiner or the client asks where it came from. And because the message no longer appears, next year's preparer rolls the same mistake forward.",
+          "text": "The checks exist because the entity's return feeds other people's returns. An error that is forced out of sight does not stay with the entity. It goes to the owners.\n\nSuppose Grizzly Partners' Schedule M-1 is off by $8,000. The preparer is busy, adds a line called \"other\" for $8,000, and the message goes away. The real cause was a penalty of $8,000 deducted on page 1.\n\n- **The partners** together report $8,000 too little income. At 24%, that is $1,920 of tax they owe with interest when it is found.\n- **The preparer** has a number with no invoice, ledger, or agreement behind it. When an examiner asks what \"other\" is, there is no answer.\n- **Next year** the file is rolled forward. The penalty account is still mapped to a deductible line, and the plug is copied as if it were normal.\n\nA reviewer who traced the $8,000 would have found an account with that exact balance in a few minutes.\n\nThe harm can also fall the other way. If the forced number raises a K-1, an owner pays tax on income the business never earned, and nobody writes to that owner. The message was the last warning that anyone would get.",
           "followups": [
-            "What does a plugged Schedule M-1 hide?",
-            "Can a return be e-filed with a failed check?",
-            "What are the steps for working a message?"
+            "How does a diagnostic differ from a validation check?",
+            "When is a flagged item right as reported?",
+            "Can a return be filed electronically with a failed check?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-reviewing-forms-1120-s-and-1065.clearing-a-validation-check.card-plain": 1,
-        "reg-reviewing-forms-1120-s-and-1065.clearing-a-validation-check.card-example": 1,
-        "reg-reviewing-forms-1120-s-and-1065.clearing-a-validation-check.card-matters": 1
+        "reg-reviewing-forms-1120-s-and-1065.clearing-a-validation-check.card-example": 2,
+        "reg-reviewing-forms-1120-s-and-1065.clearing-a-validation-check.card-matters": 2,
+        "reg-reviewing-forms-1120-s-and-1065.clearing-a-validation-check.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "bb578b182f1e",
       "answers": [
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.section-179-vs-bonus.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Both rules let a business write off equipment right away, but only one of them comes with a personal cap. Each owner may claim only so much Section 179 expense a year, counting every business they own, and no more than their business income.\n\nSo the corporation cannot settle the amount for its owners. It hands each one their share on a separate line and lets them test it. Bonus and regular depreciation have no cap of that kind, so everyone gets the same treatment, and they can be netted into the main profit figure.",
+          "id": "reg-reviewing-forms-1120-s-and-1065.section-179-vs-bonus.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both rules let a business write off equipment at once. They part ways on one question: does the *owner* face a limit?\n\n**Section 179: yes.** Its dollar limit and its business income limit apply twice. The corporation applies them to its own purchases. Then each shareholder applies them again, after adding §179 expense from every other business. The corporation cannot see those other businesses, so it hands over each share on a separate line of Schedule K.\n\n**Bonus depreciation: no.** It has no dollar limit and no income limit for anybody. The amount is final once the corporation computes it. So it stays with regular depreciation in ordinary business income.\n\nThat gives $30,000 + $10,000 = $40,000 on page 1 and $50,000 on Schedule K.\n\nThe total deduction reaching the shareholders is the same $90,000. Schedule K's reconciliation total does not change when §179 moves, because it includes both places. So Schedule M-1 will agree whether or not the preparer got this right.\n\nThe same split applies on Form 1065. In both cases the *election* is made by the entity, not by the owners.\n\nOn the exam, expect both halves of the trap. One wrong answer leaves all $90,000 on page 1. The other pulls out the bonus depreciation too, because it looks like a special deduction. A software message that says \"bonus depreciation is in ordinary income, confirm treatment\" needs only a note.",
           "followups": [
-            "Does the corporation apply the Section 179 limits too?",
             "What are the Section 179 limits for 2026?",
-            "Is the rule the same on Form 1065?"
+            "Does Section 179 expense reduce the owners' QBI?",
+            "Which other deductions are separately stated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.section-179-vs-bonus.card-steps.v1",
+          "id": "reg-reviewing-forms-1120-s-and-1065.section-179-vs-bonus.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Sort each amount by whether owners face their own limit.** Bonus and regular depreciation have none. Section 179 expense does.\n2. **Add the amounts that stay on page 1.** $30,000 + $10,000 = **$40,000**.\n3. **Move the Section 179 expense.** The $50,000 goes on its own line of Schedule K, and each shareholder's K-1 shows a share of it.\n\nThe usual slip is to deduct the whole $90,000 as depreciation on page 1, because one depreciation form shows all three amounts. That understates ordinary business income by $50,000 and lets every shareholder skip their own limit.",
+          "text": "1. **Ask whether owners face their own limit.** For §179 they do. For bonus and regular depreciation they do not.\n2. **Add what stays on page 1.** $30,000 bonus + $10,000 regular = **$40,000** in ordinary business income.\n3. **Separate the rest.** The **$50,000** of §179 expense goes on its own line of Schedule K, and each shareholder's K-1 shows a pro rata share.\n4. **Check the total.** $40,000 + $50,000 = $90,000, all of the depreciation on Form 4562. Nothing is lost.\n\nA 40% shareholder would see $16,000 of the $40,000 inside ordinary income and $20,000 of §179 expense on a separate line.\n\nAn easy mistake is to deduct all **$90,000** on page 1, because one form shows the three amounts together. That understates ordinary business income by $50,000. The opposite mistake keeps only the **$10,000** of regular depreciation there and states the bonus separately, which overstates it by $30,000.",
           "followups": [
-            "Does moving it change the Schedule K total?",
-            "Does Section 179 expense reduce shareholder basis?",
+            "Does moving Section 179 change the Schedule M-1 result?",
+            "What does the shareholder do with the $20,000?",
             "Where is depreciation on rental property reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.section-179-vs-bonus.card-matters.v1",
+          "id": "reg-reviewing-forms-1120-s-and-1065.section-179-vs-bonus.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppose a shareholder has almost no business income of their own this year. If the $50,000 is buried in ordinary income, that owner deducts their whole share at once. The business income limit would have made them carry part of it forward, so tax is underpaid and an examiner can disallow it.\n\nThe opposite mistake costs too. A preparer who pulls the $30,000 of bonus depreciation out along with the $50,000 makes owners test an amount that has no limit, and perhaps postpone a deduction they were entitled to now.",
+          "text": "Separate statement lets a limit work that only the owner's return can apply. If the item is buried in ordinary income, the limit is never tested.\n\nSuppose Dana owns 40% of this corporation. Dana's share of the §179 expense is $20,000, and Dana's business income limit this year is only $8,000.\n\n- **Reported separately:** Dana deducts $8,000 and carries $12,000 forward.\n- **Buried in ordinary income:** Dana deducts all $20,000 now. That is $12,000 too much. At 24%, the tax is short by $2,880, and Dana owes it with interest though the mistake was the corporation's.\n\nThe K-1 gave Dana no hint, because the §179 line was blank.\n\nThe other mistake also has a price. Suppose a careful preparer lists the $30,000 of bonus depreciation beside the §179 expense. Dana's $12,000 share is then tested against a limit that does not apply to it, and Dana may postpone a deduction that was fully allowed this year.\n\nBoth returns would pass the reconciliation with Schedule M-1. The reviewer has to open Form 4562, read the §179 line, and check that exactly that amount appears on Schedule K.",
           "followups": [
-            "Why does software flag bonus depreciation in ordinary income?",
             "Who decides whether to elect Section 179?",
-            "Does Section 179 expense reduce QBI?"
+            "Why might software flag bonus depreciation?",
+            "Does Section 179 expense reduce stock basis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-reviewing-forms-1120-s-and-1065.section-179-vs-bonus.card-plain": 1,
-        "reg-reviewing-forms-1120-s-and-1065.section-179-vs-bonus.card-steps": 1,
-        "reg-reviewing-forms-1120-s-and-1065.section-179-vs-bonus.card-matters": 1
+        "reg-reviewing-forms-1120-s-and-1065.section-179-vs-bonus.card-steps": 3,
+        "reg-reviewing-forms-1120-s-and-1065.section-179-vs-bonus.card-matters": 2,
+        "reg-reviewing-forms-1120-s-and-1065.section-179-vs-bonus.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "17798001b256",
       "answers": [
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.rental-on-page-1.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Page 1 is for the business the company actually runs. Renting out a spare floor of its building is a side activity, and the tax law treats real estate rentals as their own kind: generally passive, with special limits on losses for each owner.\n\nSo the rent moves to a separate form, and it brings its costs along. Taking out the $36,000 lowers the main profit, but taking out the $20,000 of related costs raises it again. The main profit falls only by the difference.",
+          "id": "reg-reviewing-forms-1120-s-and-1065.rental-on-page-1.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Page 1 measures the business the corporation actually runs. Renting out part of a building is a separate activity, and the tax law treats rental real estate as generally passive. Each shareholder has to apply the passive activity rules to it, so it must be shown apart from ordinary business income.\n\n**What moves.** The rent and every expense that belongs to it: depreciation on the rented space, property taxes, insurance, and repairs. They go on Form 8825, and the net of $36,000 - $20,000 = $16,000 goes to Schedule K, line 2.\n\n**Effect on ordinary business income.** Removing the rent lowers it by $36,000. Removing the expenses raises it by $20,000. The net effect is a decrease of $16,000.\n\n**Effect on the total.** None. The Schedule K total includes both ordinary business income and net rental income, so Schedule M-1 agrees before and after. The reviewer has to find this by reading what is in \"other income.\"\n\nThe expenses are the harder half to find. The rent is one line with a clear name. The costs are mixed into the building's total depreciation, taxes, and insurance, and have to be divided, usually by floor space.\n\nRent from equipment is separately stated as well, but on a different line. Form 8825 is for real estate.\n\nOn the exam, a choice of $36,000 is there for people who move the rent and leave the expenses. A choice of $0 is there for people who think of the Schedule K total.",
           "followups": [
-            "Which expenses belong to the rental?",
-            "Where does rent from equipment go?",
-            "Does the Schedule K total change?"
+            "What if the rental showed a loss?",
+            "Where does equipment rent go on Schedule K?",
+            "Is the correction the same on Form 1065?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.rental-on-page-1.card-steps.v1",
+          "id": "reg-reviewing-forms-1120-s-and-1065.rental-on-page-1.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the rent out of other income.** Ordinary business income falls by $36,000.\n2. **Take the rental's expenses out of the page 1 deductions.** Ordinary business income rises by $20,000.\n3. **Net the two.** $36,000 - $20,000 = **$16,000** decrease.\n4. **Report the rental.** Form 8825 shows the $36,000 and the $20,000, and its $16,000 net goes to Schedule K as net rental real estate income.\n\nThe usual slip is to move only the rent. Ordinary income would then fall by $36,000, with $20,000 of rental costs still deducted against the main business. The Schedule K total does not change, because it includes both places.",
+          "text": "1. **Remove the rent from other income.** Ordinary business income falls by **$36,000**.\n2. **Remove the rental's expenses from page 1 deductions.** Ordinary business income rises by **$20,000**.\n3. **Net the two.** $36,000 - $20,000 = a **$16,000 decrease**.\n4. **Report the rental.** Form 8825 shows $36,000 of rent and $20,000 of expenses. The $16,000 goes to Schedule K, line 2.\n5. **Check the total.** Ordinary income is down $16,000 and rental income is up $16,000, so the Schedule K total does not change.\n\nIf the draft showed ordinary business income of $150,000, the corrected figure is $150,000 - $16,000 = $134,000.\n\nAn easy mistake is to move only the rent. Ordinary business income would then fall by the full **$36,000**, to $114,000. The $20,000 of rental costs would still be deducted against the main business, and the rental would look $20,000 more profitable than it is.",
           "followups": [
-            "What if the rental had a loss?",
-            "Who applies the passive activity limits?",
-            "How would the building's depreciation be divided?"
+            "How are the building's costs divided between the two?",
+            "What if the tenant were one of the shareholders?",
+            "Does this correction change the shareholders' stock basis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.rental-on-page-1.card-matters.v1",
+          "id": "reg-reviewing-forms-1120-s-and-1065.rental-on-page-1.card-matters.v2",
           "preset": "card-matters",
-          "text": "The label decides what each owner can do with the number. An owner with unused passive losses from another property could set them against their share of this $16,000 and owe nothing on it. Buried in ordinary business income, it looks like active business profit, and that owner pays tax they did not owe.\n\nA rental loss does the reverse damage. Left on page 1, it would quietly offset the owners' business income, when the passive activity rules might have made them wait. That is the version an IRS examiner is looking for.",
+          "text": "Passive and active income are kept apart because losses from one generally cannot be used against the other. An owner can apply that rule only if the K-1 says which is which.\n\nSuppose Kai owns 50% of this corporation and works there full time. Kai also has $10,000 of suspended passive losses from another rental.\n\n- **Reported correctly:** Kai's K-1 shows $8,000 of net rental income. It is passive, so $8,000 of the suspended losses can offset it. Kai pays no tax on it.\n- **Left on page 1:** the $8,000 looks like active business income. Kai has nothing to set against it and pays 24% × $8,000 = $1,920 that was not owed.\n\nNow suppose the rental lost $16,000 instead. On page 1, Kai's $8,000 share would quietly reduce business income. Reported on Form 8825, it is a passive loss, and Kai might have to hold it. This time the tax is underpaid.\n\nMoving the rent without its costs creates a third problem. Kai's K-1 would show $18,000 of rental income instead of $8,000.\n\nAll three returns reconcile with the books. A reviewer finds the rental only by reading the names of the accounts in other income and asking which costs go with them.",
           "followups": [
-            "Where does a rental loss go?",
+            "When is a real estate rental not passive?",
             "What does Form 8825 report?",
-            "Does rental income count toward AAA?"
+            "Which other items hide in other income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-reviewing-forms-1120-s-and-1065.rental-on-page-1.card-plain": 1,
-        "reg-reviewing-forms-1120-s-and-1065.rental-on-page-1.card-steps": 1,
-        "reg-reviewing-forms-1120-s-and-1065.rental-on-page-1.card-matters": 1
+        "reg-reviewing-forms-1120-s-and-1065.rental-on-page-1.card-steps": 3,
+        "reg-reviewing-forms-1120-s-and-1065.rental-on-page-1.card-matters": 2,
+        "reg-reviewing-forms-1120-s-and-1065.rental-on-page-1.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "738175657e1e",
       "answers": [
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.interest-tracing.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The tax law asks what the borrowed money bought, not what the bank could seize. Three-fourths of this loan bought inventory, so three-fourths of the interest is a cost of running the business. The rest bought stock to hold as an investment, so its interest is a cost of investing.\n\nThat second part goes to the partners separately, because each of them may deduct investment interest only up to their own investment income. The partnership does not know those figures, so it cannot apply the limit for them.",
+          "id": "reg-reviewing-forms-1120-s-and-1065.interest-tracing.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Interest is the cost of having the borrowed money, so its character comes from what the money did. This is the tracing rule. The bank cares about the building, because it can seize it. The tax law does not.\n\n**The business part.** $150,000 of the $200,000 bought inventory. Three-fourths of the interest, $9,000, is an ordinary business expense and is deducted on page 1.\n\n**The investment part.** $50,000 bought stock held for investment. The other $3,000 is investment interest expense. It is separately stated on Schedule K, line 13c of Form 1065 or line 12c of Form 1120-S.\n\nThe second part is stated separately because each partner may deduct investment interest only up to that partner's own net investment income. One partner may have plenty, and another none. The partnership cannot know.\n\nTracing can also give a surprising result the other way. A loan secured by an investment portfolio but spent on payroll produces *business* interest.\n\nMoving the $3,000 raises ordinary business income by $3,000. The Analysis of Net Income (Loss) does not change, because it subtracts both kinds. So no validation message will point to this.\n\nIn practice, the bookkeeper posts all interest to one account, and the software follows the account. The reviewer needs the loan documents and the bank statements that show where the money went.\n\nOn the exam, cross out the collateral as soon as you read it. Then find each use and its share of the loan.",
           "followups": [
-            "How does a reviewer find out how proceeds were spent?",
-            "What limit does each partner apply?",
-            "What if stock secured a loan used for payroll?"
+            "Is business interest limited as well?",
+            "What records show how a loan was spent?",
+            "Is the rule the same for an S corporation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.interest-tracing.card-steps.v1",
+          "id": "reg-reviewing-forms-1120-s-and-1065.interest-tracing.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the total loan.** $150,000 + $50,000 = $200,000.\n2. **Find the share used in the business.** $150,000 ÷ $200,000 = three-fourths.\n3. **Apply it to the interest.** $12,000 × 3/4 = **$9,000**, business interest on page 1.\n4. **The rest follows the stock.** $12,000 - $9,000 = **$3,000**, investment interest expense, on its own line of Schedule K.\n\nThe usual slip is to deduct all $12,000 on page 1, because the business's building secures the whole loan. That understates ordinary business income by $3,000. The Schedule K total comes out the same either way, so the reconciliation will not catch it.",
+          "text": "1. **Find the whole loan.** $150,000 + $50,000 = **$200,000**.\n2. **Find the business share.** $150,000 ÷ $200,000 = **75%**.\n3. **Apply it to the interest.** 75% × $12,000 = **$9,000**, deducted on page 1.\n4. **Assign the rest to the stock.** $12,000 - $9,000 = **$3,000**, investment interest expense, on its own line of Schedule K.\n5. **Divide it among the partners.** A 40% partner's K-1 shows 40% × $3,000 = $1,200, to be tested against that partner's own net investment income.\n\nAn easy mistake is to follow the collateral. The building is business property, so all **$12,000** is deducted on page 1, and ordinary business income is $3,000 too low. A second mistake is to divide the interest equally because there are two uses, $6,000 each. The split follows dollars borrowed, not the number of purchases.",
           "followups": [
             "What if half of the loan had bought bonds?",
-            "Which line reports investment interest on Form 1065?",
-            "Would the split change if equipment were bought instead?"
+            "What if the loan had bought equipment instead of inventory?",
+            "Does this change the Analysis of Net Income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.interest-tracing.card-matters.v1",
+          "id": "reg-reviewing-forms-1120-s-and-1065.interest-tracing.card-matters.v2",
           "preset": "card-matters",
-          "text": "A partner with no investment income cannot deduct their share of the $3,000 this year. If it sits on page 1, they deduct it anyway, and that is a deduction an examiner can take back with interest.\n\nJudging by collateral can also hurt the partners. A loan backed by the partnership's stock portfolio but spent on payroll is fully business interest. Posted as investment interest because of the collateral, it might sit unused on a partner's return for years. The bank's loan file and the first few withdrawals usually settle the question.",
+          "text": "The limit on investment interest keeps people from borrowing to invest and using the interest against their other income. It works only if the K-1 shows the interest separately.\n\nSuppose Riley is a 50% partner here with no investment income this year.\n\n- **Stated separately:** Riley's K-1 shows $1,500 of investment interest. None is deductible now, and it carries forward.\n- **Left on page 1:** Riley's share of business income is $1,500 too low. Riley deducts the interest without knowing it. At 24%, that is $360 of tax to repay with interest.\n\nJudging by collateral hurts in the other direction too. Suppose the partnership borrows $200,000 against its stock portfolio to cover payroll, and pays $12,000 of interest. Someone posts it as investment interest because stock secures the loan. Riley's $6,000 share now waits for investment income that may never come, though it was an ordinary business cost all along. At 24%, Riley pays $1,440 too much this year.\n\nThe first error may bring a letter years later. The second will not. Neither shows up in the reconciliation, so the reviewer has to ask one question about every loan on the balance sheet: \"What did the money buy?\"",
           "followups": [
-            "Is business interest limited too?",
-            "Does this rule apply to S corporations?",
-            "What records prove the use of proceeds?"
+            "How much investment interest can a partner deduct?",
+            "Which other items does each partner limit personally?",
+            "What happens if a loan is used for several purposes?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-reviewing-forms-1120-s-and-1065.interest-tracing.card-plain": 1,
-        "reg-reviewing-forms-1120-s-and-1065.interest-tracing.card-steps": 1,
-        "reg-reviewing-forms-1120-s-and-1065.interest-tracing.card-matters": 1
+        "reg-reviewing-forms-1120-s-and-1065.interest-tracing.card-steps": 3,
+        "reg-reviewing-forms-1120-s-and-1065.interest-tracing.card-matters": 2,
+        "reg-reviewing-forms-1120-s-and-1065.interest-tracing.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "804dd7c8de5a",
       "answers": [
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.tax-capital-vs-outside-basis.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Tax capital answers \"how much has this partner put in and left in?\" Outside basis answers \"how much can this partner lose or take out before tax rules step in?\" The second figure is usually larger, because the law treats a partner as also standing behind a share of what the partnership borrowed.\n\nIf the partnership spends borrowed money and deducts it, the partner's own investment can be used up and go below zero on paper. The debt still props up outside basis, so the deductions were allowed.",
+          "id": "reg-reviewing-forms-1120-s-and-1065.tax-capital-vs-outside-basis.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both figures start with what the partner contributed and move with the partner's share of income, losses, and distributions. They answer different questions, and one item separates them.\n\n**Tax capital: how much of the partner's own money is still in the partnership?** It is reported on the K-1, item L. It counts cash and the adjusted basis of property contributed, adds income, and subtracts losses and distributions. Borrowed money is not the partner's own, so it does not count.\n\n**Outside basis: how much can the partner deduct or take out without tax?** Partners stand behind what the partnership borrows, or are treated as if they did. So a share of the partnership's liabilities is included.\n\nThe formula for most partners is short: outside basis = tax capital + share of liabilities.\n\nThis explains the negative capital account. Suppose the partnership borrows, spends the money, and deducts the cost. The losses reduce both figures. Tax capital can fall below zero. Outside basis was raised by the debt, so it is still positive and the losses are allowed. Outside basis itself stops at zero, and any further loss is suspended.\n\nFair market value appears in neither figure. Contributed property goes in at its basis, not at its value.\n\nOn the exam, a K-1 with a negative capital account is not an error by itself. The trap is to say that the partner has no basis left and cannot deduct the loss. Look for the partner's share of liabilities before answering.",
           "followups": [
-            "Where does the K-1 show each figure?",
             "What happens to outside basis when debt is repaid?",
-            "Does fair value ever enter tax capital?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-reviewing-forms-1120-s-and-1065.tax-capital-vs-outside-basis.card-example.v1",
-          "preset": "card-example",
-          "text": "Sarah puts $20,000 of cash into Grizzly Partners for a 50% interest. The partnership borrows $100,000, of which Sarah's share is $50,000, and spends it on equipment. Over the next years, Sarah is allocated $45,000 of losses and receives no distributions, and the debt stays at $100,000.\n\n- **Tax capital:** $20,000 - $45,000 = ($25,000)\n- **Outside basis:** $20,000 + $50,000 - $45,000 = $25,000\n\nThe gap between the two is $50,000, exactly Sarah's share of the debt. The negative capital account does not mean that Sarah deducted too much.",
-          "followups": [
-            "What if the partnership repaid the loan?",
-            "Could Sarah deduct another $30,000 loss?",
-            "What gain would Sarah have on a sale?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-reviewing-forms-1120-s-and-1065.tax-capital-vs-outside-basis.card-matters.v1",
-          "preset": "card-matters",
-          "text": "A partner or preparer who takes the capital account on the K-1 for basis will see a negative number and refuse a loss that was deductible, or report a gain on a distribution that was tax free. For a partner with a $50,000 share of debt, that is a $50,000 error in what they may deduct.\n\nA negative capital account is also a warning. The partner has deducted more than they invested, on the strength of borrowed money. When the interest is sold, relief from that debt counts as money received, so the partner can owe tax even while walking away with no cash.",
-          "followups": [
-            "How does a drop in liabilities affect a partner?",
             "Which items change tax capital each year?",
-            "Does an S corporation shareholder get basis from company debt?"
+            "Does S corporation debt add to a shareholder's basis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.tax-capital-vs-outside-basis.card-example.v2",
+          "preset": "card-example",
+          "text": "Sarah puts $20,000 of cash into Grizzly Partners for a 50% interest. The partnership borrows $100,000 and spends it on equipment. Sarah's share of the debt is $50,000. Over the next years, Sarah is allocated $45,000 of losses and takes no distributions.\n\n1. **Tax capital:** $20,000 is less than the $45,000 of losses, so it ends at **-$25,000**.\n2. **Outside basis:** $20,000 + $50,000 - $45,000 = **$25,000**.\n3. **The gap:** from -$25,000 to $25,000 is $50,000, exactly Sarah's share of the debt.\n\nAll $45,000 of losses were within basis. The negative capital account does not mean that Sarah deducted too much.\n\n**Change one fact.** The partnership pays off $40,000 of the loan. Sarah's share of the debt falls by $20,000, which is treated as cash distributed. Outside basis drops to $25,000 - $20,000 = $5,000. Tax capital is still -$25,000. The gap is now $30,000, half of the remaining $60,000 of debt.",
+          "followups": [
+            "What if the whole loan were paid off?",
+            "Could Sarah deduct another $30,000 loss?",
+            "What would Sarah's gain be on a sale of the interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.tax-capital-vs-outside-basis.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The capital account is printed on the K-1, and outside basis usually is not. So it is tempting to use the first as if it were the second.\n\nSuppose Jordan's K-1 shows tax capital of -$10,000 and a $50,000 share of the partnership's debt. Jordan's outside basis is $40,000. This year Jordan's share of the loss is $15,000.\n\n- **Using the capital account:** the preparer says that Jordan has no basis and suspends the whole loss. At 24%, Jordan pays $3,600 too much.\n- **Using outside basis:** the $15,000 passes the basis test. The at-risk and passive tests come next.\n\nThe same mistake turns a tax-free distribution into a reported gain. If Jordan receives $5,000 of cash, basis covers it, though the capital account seems to say otherwise.\n\nThe negative number does carry a real warning. Jordan has deducted more than Jordan put in, on the strength of borrowed money. After this year's loss, basis is $25,000. If Jordan then gave up the interest for no cash at all, relief from the $50,000 of debt would still count as money received, and Jordan would have a $25,000 gain with nothing to pay the tax from. A preparer who keeps both figures can say so in time.",
+          "followups": [
+            "How does each partner's share of debt get reported?",
+            "What limits apply after basis?",
+            "Can outside basis ever be negative?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-reviewing-forms-1120-s-and-1065.tax-capital-vs-outside-basis.card-plain": 1,
-        "reg-reviewing-forms-1120-s-and-1065.tax-capital-vs-outside-basis.card-example": 1,
-        "reg-reviewing-forms-1120-s-and-1065.tax-capital-vs-outside-basis.card-matters": 1
+        "reg-reviewing-forms-1120-s-and-1065.tax-capital-vs-outside-basis.card-example": 2,
+        "reg-reviewing-forms-1120-s-and-1065.tax-capital-vs-outside-basis.card-matters": 2,
+        "reg-reviewing-forms-1120-s-and-1065.tax-capital-vs-outside-basis.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "b7964511b99e",
       "answers": [
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.accrued-bonus-to-owner.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The corporation keeps its books by when costs are incurred, and the shareholder reports income only when cash arrives. Without a special rule, the corporation could deduct the bonus in Year 1 while the owner reported it in Year 2, and an owner on both sides of the deal could arrange that gap on purpose every December.\n\nSo when the money is owed to an owner on the cash method, the deduction waits for the income. In an S corporation or a partnership, even a tiny owner counts, because all of the business's income flows to its owners.",
+          "id": "reg-reviewing-forms-1120-s-and-1065.accrued-bonus-to-owner.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The corporation uses the accrual method, so it would normally deduct the bonus in Year 1, when the work was done and the amount was owed. The shareholder uses the cash method and reports it in Year 2, when it is paid. The government would see the deduction a year before the income.\n\nSection 267(a)(2) closes that gap when the two sides are *related*. The payer waits and deducts the amount on the day the payee includes it in income. Here that is February 1, Year 2.\n\nWho counts as related depends on the entity:\n\n- **S corporation or partnership:** every owner, even at 1% or 2%.\n- **Most C corporations:** only a shareholder who owns more than 50% of the stock.\n\nThe rule reaches any deductible amount owed to an owner: bonuses, interest, and rent.\n\n**The exception.** Guaranteed payments to partners are deducted when accrued. No gap is possible, because the partner must report them for the same partnership year.\n\n**Employees who own nothing** have a different rule. Their year-end bonus is deductible when accrued if it is paid within 2½ months after year-end. February 1 would meet that test. An exam question may put both people side by side, paid on the same day, with different answers.\n\nSo the date of payment is only half of the question. Look first at whether the person owns any stock, then at which kind of entity it is.",
           "followups": [
             "What if the shareholder used the accrual method?",
-            "When is an unrelated employee's bonus deductible?",
-            "Which other payments does this rule cover?"
+            "How does this difference appear on Schedule M-1?",
+            "Does the rule cover interest on a shareholder's loan?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.accrued-bonus-to-owner.card-example.v1",
+          "id": "reg-reviewing-forms-1120-s-and-1065.accrued-bonus-to-owner.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc., an accrual-method, calendar-year S corporation, rents a storage lot from Kai, a cash-method individual who owns 1% of its stock. Polar owes Kai $8,000 for December, Year 1, and pays it on January 20, Year 2.\n\nPolar deducts the $8,000 in **Year 2**, the year Kai reports the rent. The 1% interest is enough to make Kai a related person.\n\nIf Polar were a C corporation, Kai would be related only by owning more than 50% of the stock. At 1%, the deduction would stay in Year 1.",
+          "text": "Polar Inc., an accrual-method, calendar-year S corporation, rents a storage lot from Kai, a cash-method individual who owns 1% of its stock. Polar owes Kai $8,000 for December of Year 1 and pays it on January 20, Year 2.\n\n1. **Is Kai related?** Polar is an S corporation, so any shareholder is, even at 1%.\n2. **When does Kai report the rent?** On January 20, Year 2, when it is received.\n3. **When does Polar deduct it?** In **Year 2**, to match.\n\nOn the books, the $8,000 is a Year 1 expense. The return adds it back in Year 1 and deducts it in Year 2.\n\n**Change one fact.** Polar is a C corporation. Kai would now be related only by owning more than 50% of the stock. At 1%, Kai is treated like any other landlord. Polar deducts the $8,000 in Year 1, when it was incurred, though Kai still reports it in Year 2. The mismatch is allowed, because Kai cannot control what Polar does.",
           "followups": [
             "What if Polar had paid Kai on December 31?",
-            "What if Kai owned no stock at all?",
-            "Would a partnership's guaranteed payment be treated the same?"
+            "What if Polar were a partnership and Kai a partner?",
+            "How would an employee's accrued bonus differ?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.accrued-bonus-to-owner.card-matters.v1",
+          "id": "reg-reviewing-forms-1120-s-and-1065.accrued-bonus-to-owner.card-matters.v2",
           "preset": "card-matters",
-          "text": "A year-end accrual to an owner is easy to miss, because on the books it looks just like everyone else's. Deduct a $30,000 owner bonus a year early, and Year 1 income is understated by $30,000 on the owners' returns, which an examiner can correct with interest.\n\nIt also upsets planning. Owners who accrue a large bonus in December to bring down the year's profit find that nothing moves until the cash does. A reviewer who sets the list of accrued liabilities beside the list of owners catches it in minutes, while the return can still be fixed.",
+          "text": "Without the rule, an owner could accrue a large bonus every December and always have the deduction a year ahead of the income. The rule makes the deduction wait for the money.\n\nSuppose Bear Co., an S corporation, accrues $30,000 to Dana, a 2% shareholder, on December 31, Year 1, and pays it in February. The bookkeeper lists it with everyone else's bonuses.\n\n- **Year 1 is wrong.** Ordinary business income is $30,000 too low. All of the shareholders report too little, and at 24% they are short $7,200 of tax in total.\n- **Year 2 is wrong too.** The deduction belongs there and is missing. If Year 1 is examined later, the shareholders pay interest on tax that was only a year early.\n\nIt also spoils planning. The owners approve the bonus in late December to bring down the year's profit, and it does nothing for Year 1 unless Dana is paid by December 31. If they learn this in March, it is too late.\n\nA reviewer needs two lists: the liabilities accrued at year-end and the stock ledger. Any name on both is a question. It takes minutes, and no software message may appear, because the account is simply called \"accrued bonuses.\"",
           "followups": [
-            "How does Schedule M-1 show the difference?",
             "Why are guaranteed payments excepted?",
-            "Does the rule cover accrued interest on owner loans?"
+            "Does the rule apply to a more-than-50% C corporation owner?",
+            "When is an unrelated employee's bonus deductible?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-reviewing-forms-1120-s-and-1065.accrued-bonus-to-owner.card-plain": 1,
-        "reg-reviewing-forms-1120-s-and-1065.accrued-bonus-to-owner.card-example": 1,
-        "reg-reviewing-forms-1120-s-and-1065.accrued-bonus-to-owner.card-matters": 1
+        "reg-reviewing-forms-1120-s-and-1065.accrued-bonus-to-owner.card-example": 2,
+        "reg-reviewing-forms-1120-s-and-1065.accrued-bonus-to-owner.card-matters": 2,
+        "reg-reviewing-forms-1120-s-and-1065.accrued-bonus-to-owner.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "3ceb35c3e1c6",
       "answers": [
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.partner-on-payroll.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A partner is one of the business's owners, and the tax law does not let anyone be their own employee. So a fixed payment for the partner's work is not wages, even if the bookkeeper ran it through payroll. It is a guaranteed payment.\n\nBoth kinds of pay are costs on page 1, so profit does not move when the amount changes lines. What changes is the partner's side. Nobody withholds payroll taxes for a partner, so the partner reports the amount and pays self-employment tax on it.",
+          "id": "reg-reviewing-forms-1120-s-and-1065.partner-on-payroll.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A partner is treated as self-employed, not as the partnership's employee. So the partnership cannot pay a partner wages, whatever the payroll system says. A fixed payment for a partner's work, set without regard to the partnership's income, is a **guaranteed payment**.\n\nThe correction has three parts:\n\n- **Page 1.** The $45,000 leaves salaries and wages, which is for people other than partners, and goes to guaranteed payments. Both lines are deductions, so ordinary business income does not change.\n- **Schedule K and one K-1.** It is reported as a guaranteed payment for services, all to the partner who received it, not divided by profit shares.\n- **Self-employment earnings.** It is added to that partner's net earnings from self-employment, because no payroll taxes should have been withheld.\n\nThe client also has work to do: take the partner off the payroll and stop issuing a Form W-2.\n\nCompare the S corporation. A shareholder who works for the corporation *is* an employee and *must* be paid reasonable wages on a W-2. The two entities have opposite rules, and an exam question may swap them.\n\nBecause the profit does not move, no total on the return shows a problem. The clue is in the documents: a name that appears both on the partnership agreement and on a W-2. A question that asks for the effect on ordinary business income wants $0. A question about the partner wants $45,000 more self-employment income.",
           "followups": [
-            "Should the partner still get a Form W-2?",
-            "Is an S corporation shareholder treated the same way?",
-            "Does a limited partner pay self-employment tax?"
+            "What about health premiums paid for a partner?",
+            "Does a limited partner owe self-employment tax on this?",
+            "Which lines of Form 1065 show guaranteed payments?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.partner-on-payroll.card-example.v1",
+          "id": "reg-reviewing-forms-1120-s-and-1065.partner-on-payroll.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Partners shows $200,000 of salaries and wages on its draft Form 1065. Of that, $60,000 went to Ben, a general partner, on a Form W-2.\n\nThe reviewer lowers salaries and wages to $140,000 and enters $60,000 as guaranteed payments. Total deductions are still $140,000 + $60,000 = $200,000, so ordinary business income is the same.\n\nWhat is new is Ben's K-1. It now shows $60,000 of guaranteed payments, all of it to Ben, and Ben's net earnings from self-employment go up by $60,000. Kodiak should also take Ben off the payroll.",
+          "text": "Kodiak Partners shows $200,000 of salaries and wages on its draft Form 1065. Of that, $60,000 went to Ben, a general partner, on a Form W-2.\n\n1. **Salaries and wages:** $200,000 - $60,000 = **$140,000**.\n2. **Guaranteed payments:** **$60,000**.\n3. **Total deductions:** $140,000 + $60,000 = $200,000, the same as before. Ordinary business income does not change.\n4. **Ben's K-1:** $60,000 of guaranteed payments, all to Ben, and $60,000 more in net earnings from self-employment.\n\nKodiak should also take Ben off the payroll.\n\n**Change one fact.** Kodiak is an S corporation, and Ben is a shareholder who works there. Now the W-2 is right. The $60,000 stays a wage, with payroll taxes withheld. The reviewer only checks that it is on the line for compensation of officers if Ben is an officer. Ben's K-1 shows no guaranteed payment and no self-employment earnings.",
           "followups": [
             "What else goes into Ben's self-employment earnings?",
-            "Which line do guaranteed payments go on?",
-            "Does the payment reduce the other partners' income?"
+            "What if Ben's payment had depended on profits?",
+            "Do Kodiak's W-2 wages for QBI change?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.partner-on-payroll.card-matters.v1",
+          "id": "reg-reviewing-forms-1120-s-and-1065.partner-on-payroll.card-matters.v2",
           "preset": "card-matters",
-          "text": "Because profit does not change, no total on the return looks wrong, and the error can run for years. Meanwhile, the partnership has been paying the employer's half of payroll taxes for someone who is not an employee, and all the partners share that cost. The partner should have been paying the full self-employment tax.\n\nIt also inflates another figure. The partnership reports W-2 wages to its owners for the QBI deduction, and pay to partners does not belong there. Counting it can support a larger deduction on every partner's return than the law allows.",
+          "text": "The rule reflects what a partner is: an owner, taxed on the business's income directly. The payroll system does not know that, and it will run a partner's pay like anyone else's.\n\nSuppose Mira is this partner, paid $45,000 through payroll. Because total deductions are right, nothing on the return looks odd, and it may go on for years.\n\n- **The partnership overpays.** It pays the employer's half of payroll tax, 7.65% × $45,000 = $3,442.50, for someone who is not an employee. All of the partners bear that cost.\n- **Mira's return is wrong.** The $45,000 should be on Schedule E and Schedule SE, not on the wage line. Self-employment tax on it is $45,000 × 92.35% × 15.3% = $6,358, half of it deductible.\n- **The QBI figures are wrong.** The partnership reports W-2 wages to its partners, and those wages can support a larger QBI deduction. Mira's pay does not belong in them. At $45,000, the wages are overstated for everyone.\n\nUndoing it means corrected payroll reports and a corrected W-2, and perhaps amended returns for Mira. A reviewer who compares the list of W-2s with the list of partners can stop it in the first year.",
           "followups": [
-            "Are guaranteed payments QBI to the partner?",
-            "Which line reports self-employment earnings?",
-            "What about health premiums paid for a partner?"
+            "Is a guaranteed payment QBI to the partner?",
+            "How are S corporation owner-employees paid?",
+            "Does the payment lower the other partners' income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-reviewing-forms-1120-s-and-1065.partner-on-payroll.card-plain": 1,
-        "reg-reviewing-forms-1120-s-and-1065.partner-on-payroll.card-example": 1,
-        "reg-reviewing-forms-1120-s-and-1065.partner-on-payroll.card-matters": 1
+        "reg-reviewing-forms-1120-s-and-1065.partner-on-payroll.card-example": 2,
+        "reg-reviewing-forms-1120-s-and-1065.partner-on-payroll.card-matters": 2,
+        "reg-reviewing-forms-1120-s-and-1065.partner-on-payroll.card-detail": 1
       }
     },
     {
@@ -335,37 +342,37 @@
       "hash": "c3c1cadec675",
       "answers": [
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.owner-level-election.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A partnership works out one set of numbers and shares them among its partners. That only works if every choice about how to compute income is made once, for everyone. If each partner could pick a different depreciation method, there would be as many versions of the profit as partners.\n\nThe foreign tax choice is different, because it has nothing to do with computing the partnership's income. The partnership just reports how much foreign tax was paid, and each partner decides whether a deduction or a credit suits their own return.",
+          "id": "reg-reviewing-forms-1120-s-and-1065.owner-level-election.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The partnership computes one set of numbers and divides them among the partners. That works only if each choice about *how to compute income* is made once. If every partner could choose a depreciation method, there would be as many versions of the profit as partners, and the K-1s could never add up to Schedule K.\n\n**Made by the partnership, binding on all:** the §179 election, electing out of bonus depreciation, depreciation methods, the accounting method, and amortizing start-up and organizational costs.\n\n**Made by each partner:** whether to deduct foreign income taxes or take a credit for them. This choice does not touch the partnership's income. The partnership reports the tax paid, and each partner decides what suits that partner's return. The Code leaves only a few such choices to owners.\n\nAn S corporation and its shareholders divide the choices in the same way.\n\n*Limits* are a separate question from *elections*. The partnership elects §179, but the dollar and income limits apply to the partnership and again to each partner. A partner cannot reject the election and still has to test the amount.\n\nAn exam question may describe a partner who wishes the partnership had chosen differently. The sympathetic answer, that the partner may recompute on a personal return, is wrong. What the partner can do is ask before the return is filed. Look for the words \"foreign taxes\" as the signal that the choice belongs to the owner.",
           "followups": [
-            "Do S corporations follow the same split?",
-            "Which limits apply at the owner level?",
-            "Who elects to amortize start-up costs?"
+            "Which limits apply only on the owner's return?",
+            "Who elects to amortize organizational costs?",
+            "How are foreign taxes shown to the partners?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.owner-level-election.card-example.v1",
+          "id": "reg-reviewing-forms-1120-s-and-1065.owner-level-election.card-example.v2",
           "preset": "card-example",
-          "text": "Dana owns 25% of Koala Partners, which elects to expense $100,000 of equipment under Section 179 and pays $6,000 of foreign income tax.\n\nDana has little business income this year and would rather have spread the cost over several years. That is not Dana's choice to make: the K-1 shows $25,000 of Section 179 expense, and Dana applies the limits to it.\n\nThe K-1 also shows $1,500 of foreign tax. Here Dana does choose, and may claim a credit even if every other partner takes the deduction.",
+          "text": "Dana owns 25% of Koala Partners. The partnership elects to expense $100,000 of equipment under Section 179 and pays $6,000 of foreign income tax.\n\n1. **Section 179.** Dana has little business income this year and would rather spread the cost over several years. That is not Dana's choice. The K-1 shows 25% × $100,000 = **$25,000**, and Dana applies the owner-level limits to it. What does not fit is carried forward.\n2. **Foreign tax.** The K-1 shows 25% × $6,000 = **$1,500**. Dana may claim a credit, even if every other partner takes the deduction.\n\n**Change one fact.** Koala makes no Section 179 election, and the equipment qualifies for 100% bonus depreciation. The $100,000 now comes off in ordinary business income, and Dana's share of it is again $25,000. Dana still cannot refuse it. Only Koala could have elected out, for that whole class of property. And this time there is no owner-level Section 179 limit to test.",
           "followups": [
-            "Which limits does Dana apply to the $25,000?",
-            "Which other elections belong to the partnership?",
+            "Could Koala elect Section 179 for only some assets?",
+            "What if Dana disagreed after the return was filed?",
             "Who chooses the partnership's accounting method?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.owner-level-election.card-matters.v2",
+          "id": "reg-reviewing-forms-1120-s-and-1065.owner-level-election.card-matters.v3",
           "preset": "card-matters",
-          "text": "A partner who dislikes the partnership's choice has to speak up before its return is filed. Afterward, recomputing depreciation on their own return simply makes it disagree with the K-1, which invites an IRS notice and a correction.\n\nPartners often want different things. One in a high bracket wants the write-off now, while one with no income wants it later. The election is made once, so somebody loses out, and a good CPA raises it at the planning meeting. For the foreign tax, no such meeting is needed, but a partner who never makes the choice may leave a credit unused.",
+          "text": "One choice for everyone keeps the partners' returns consistent. It also means that some partners will get a result they would not have picked, and the time to say so is short.\n\nSuppose Alex is in the top bracket and Ben has almost no income this year. The partnership buys $200,000 of equipment. Each owns half. Alex wants the write-off now, and Ben would rather have it later.\n\n- **If the partnership takes 100% bonus depreciation,** Alex saves tax at 37% on $100,000, or $37,000. Ben's $100,000 share may do little good this year.\n- **If Ben recomputes depreciation** on a personal return, it no longer matches the K-1. The IRS compares the two and changes it back, with a notice and perhaps interest.\n\nBen's real chance was before the return was filed, when the partners could have discussed electing out. A CPA who knows both situations should raise it.\n\nThe foreign tax choice fails in the opposite way: nobody mentions it. If Alex's K-1 shows $1,000 of foreign tax, deducting it saves at most $370, while a credit could cut tax by up to $1,000. The partnership will not make that choice for Alex.",
           "followups": [
-            "How are foreign taxes shown on the K-1?",
-            "Which limits apply on each partner's own return?",
-            "Which limits does the partnership apply itself?"
+            "Does an S corporation follow the same division?",
+            "Which limits does the partnership apply itself?",
+            "Can a partner carry forward excess Section 179?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -373,8 +380,9 @@
       ],
       "versions": {
         "reg-reviewing-forms-1120-s-and-1065.owner-level-election.card-plain": 1,
-        "reg-reviewing-forms-1120-s-and-1065.owner-level-election.card-example": 1,
-        "reg-reviewing-forms-1120-s-and-1065.owner-level-election.card-matters": 2
+        "reg-reviewing-forms-1120-s-and-1065.owner-level-election.card-example": 2,
+        "reg-reviewing-forms-1120-s-and-1065.owner-level-election.card-matters": 3,
+        "reg-reviewing-forms-1120-s-and-1065.owner-level-election.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "271dff3dbbf5",
       "answers": [
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.reclassify-vs-disallow.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The two mistakes look alike, since each is a deduction sitting on page 1 where it should not be, but they are different kinds of wrong.\n\nThe donation is in the wrong place. Owners may still deduct it, so it moves to its own line, like money moved from one pocket to another: the total in your pockets is the same. The penalty should not be deducted by anyone. Taking it out really does raise the income that the owners must report.",
+          "id": "reg-reviewing-forms-1120-s-and-1065.reclassify-vs-disallow.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both amounts are deductions on page 1 that do not belong there, but they are wrong in different ways.\n\n**The donation is in the wrong place.** An S corporation does not deduct charitable gifts. Each shareholder does, under that shareholder's own limits. So the $10,000 moves from page 1 to its own line of Schedule K. Ordinary business income rises by $10,000. The Schedule K total starts with ordinary business income and then subtracts the donation, so it does not change.\n\n**The penalty is not deductible by anyone.** The $4,000 comes off page 1 and is listed as a nondeductible expense. That line is not part of the total. So ordinary business income rises by $4,000, and so does the total.\n\nTogether, ordinary business income is up $14,000 and the total is up $4,000.\n\nThis tells you what Schedule M-1 can catch. It reconciles book income to the Schedule K *total*. A misplaced item leaves the total alone, so M-1 agrees and nothing is flagged. A nondeductible item that was deducted creates a difference of exactly its own amount.\n\nBoth items still reduce the shareholders' stock basis, wherever they appear.\n\nFor the exam, sort each correction into one of two groups before calculating: *moves to Schedule K* or *disappears as a deduction*. Capital gains, §1231 gains, §179 expense, and rental income are in the first group. Penalties, entertainment, and the disallowed part of meals are in the second.",
           "followups": [
-            "Which other items only change places?",
             "What does Schedule M-1 compare?",
-            "Does the penalty still reduce shareholder basis?"
+            "How would half-deductible meals affect each figure?",
+            "What finds an item that is only misplaced?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.reclassify-vs-disallow.card-steps.v1",
+          "id": "reg-reviewing-forms-1120-s-and-1065.reclassify-vs-disallow.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Move the donation.** Taking it off page 1 raises ordinary business income by $10,000. Putting it on its own Schedule K line lowers the total by $10,000. Effect on the total: $0.\n2. **Disallow the penalty.** Taking it off page 1 raises ordinary business income by $4,000. It is then listed as a nondeductible expense, which does not enter the total. Effect on the total: up $4,000.\n3. **Add each column.** Ordinary business income: $10,000 + $4,000 = **$14,000** up. Schedule K total: $0 + $4,000 = **$4,000** up.\n\nThe usual slip is to raise both by $14,000, forgetting that the donation is still subtracted, only somewhere else.",
+          "text": "1. **Move the donation.** Off page 1, ordinary business income rises by $10,000. On its own Schedule K line, it lowers the total by $10,000. Effect on the total: **$0**.\n2. **Disallow the penalty.** Off page 1, ordinary business income rises by $4,000. As a nondeductible expense, it is outside the total. Effect on the total: **up $4,000**.\n3. **Add up ordinary business income.** $10,000 + $4,000 = **up $14,000**.\n4. **Add up the Schedule K total.** $0 + $4,000 = **up $4,000**.\n5. **Compare with Schedule M-1.** Before the fix, it would have been off by exactly $4,000. That points to the penalty and says nothing about the donation.\n\nAn easy mistake is to raise both figures by **$14,000**, forgetting that the donation is still subtracted, only on another line. The reverse is to say that ordinary business income rises by just **$4,000**, because \"the donation is still deductible.\" It is, but not by the corporation.",
           "followups": [
-            "What would moving a capital gain do?",
-            "What if the donation had been on both lines?",
-            "How would half-deductible meals affect each figure?"
+            "What if the donation had been deducted in both places?",
+            "What would moving a capital gain do to each figure?",
+            "How do these corrections affect AAA?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.reclassify-vs-disallow.card-matters.v1",
+          "id": "reg-reviewing-forms-1120-s-and-1065.reclassify-vs-disallow.card-matters.v2",
           "preset": "card-matters",
-          "text": "A reviewer who stops once Schedule M-1 agrees will catch the penalty and miss the donation. The return then goes out with $10,000 deducted in a form that skips every shareholder's own limits on charitable gifts. Some deduct more than they may, and nobody's K-1 shows that a gift was made at all.\n\nThe size of a mismatch helps in the other direction. If the reconciliation is off by exactly $4,000, the reviewer can look for a nondeductible item of that size rather than for a misplaced one, since a misplaced item never creates a difference.",
+          "text": "A return that reconciles gives a reviewer confidence, and here that confidence would be misplaced. Schedule M-1 proves only that the total is right.\n\nSuppose Taylor reviews this return. M-1 is off by $4,000. Taylor finds the penalty, corrects it, sees that everything agrees, and signs off. The $10,000 donation is still on page 1.\n\n- **A shareholder who takes the standard deduction** gets the full benefit of the gift, when only a small amount of cash gifts is deductible without itemizing. A 50% owner's share is $5,000, worth $1,200 at 24%.\n- **A shareholder who itemizes** skips the individual limits, including the floor of 0.5% of AGI.\n- **The K-1s** do not mention a gift at all, so no shareholder can tell that anything is wrong.\n\nIf the return is examined, each shareholder's return has to be changed, though the total on Schedule K was right from the start.\n\nThe mismatch is useful evidence as far as it goes. An error of exactly $4,000 says to look for a nondeductible item of that size. But no difference will ever point to a misplaced one. For those, the reviewer has to read the statement behind \"other deductions,\" account by account, and ask where each one belongs.",
           "followups": [
-            "How does a reviewer find misplaced items?",
+            "Which accounts are most often misplaced?",
             "Where are nondeductible expenses reported?",
-            "What does a plugged M-1 hide?"
+            "Can a plug on Schedule M-1 hide this?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-reviewing-forms-1120-s-and-1065.reclassify-vs-disallow.card-plain": 1,
-        "reg-reviewing-forms-1120-s-and-1065.reclassify-vs-disallow.card-steps": 1,
-        "reg-reviewing-forms-1120-s-and-1065.reclassify-vs-disallow.card-matters": 1
+        "reg-reviewing-forms-1120-s-and-1065.reclassify-vs-disallow.card-steps": 3,
+        "reg-reviewing-forms-1120-s-and-1065.reclassify-vs-disallow.card-matters": 2,
+        "reg-reviewing-forms-1120-s-and-1065.reclassify-vs-disallow.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "234e812f2656",
       "answers": [
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.guaranteed-payment-three-places.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A guaranteed payment is a partner's pay for work, whatever the business earns. Like any pay, it is a cost to the one who pays and income to the one who receives.\n\nIn a partnership, both sides of that show up on the same return, so it looks like double counting. It is not. The deduction lowers the profit that all the partners share. The income goes to the one partner who was paid. And since it was earned by working, it also counts for that partner's self-employment tax.",
+          "id": "reg-reviewing-forms-1120-s-and-1065.guaranteed-payment-three-places.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A guaranteed payment is pay for a partner's work that is owed whatever the partnership earns. Like any pay, it is a cost to the payer and income to the person paid. In a partnership, both sides appear on the same return, and that gives three entries.\n\n- **Page 1, a deduction.** The payment lowers ordinary business income, which all of the partners share. In effect, they all pay for it.\n- **Schedule K and one K-1, income.** The partner who was paid reports the full amount. It is not split by profit shares, because only one partner received it.\n- **Net earnings from self-employment.** The payment is for services, so self-employment tax applies. A payment for the use of *capital* would appear in the first two places only.\n\nIt is not double counting. At the partnership level, the deduction and the income cancel. What remains is that income has moved from the group to one partner. The Schedule K total is the same as if no payment had been made.\n\nA **draw** looks similar in the bank records and is treated differently. It is an advance of the partner's share of profit. It is never deducted and is not income. It is reported as a distribution and reduces basis.\n\nOn the exam, a message that the page 1 amount does not equal Schedule K means that one of the three entries is missing. The fix is to add the missing entry, never to remove the one that is there.",
           "followups": [
-            "Is it owed even if the partnership earns nothing?",
-            "How does a draw differ from a guaranteed payment?",
-            "Is a guaranteed payment QBI?"
+            "How does Schedule M-1 treat the payment?",
+            "Is the payment qualified business income?",
+            "When does the partner report it?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.guaranteed-payment-three-places.card-example.v1",
+          "id": "reg-reviewing-forms-1120-s-and-1065.guaranteed-payment-three-places.card-example.v2",
           "preset": "card-example",
-          "text": "Mira and Kai are equal general partners in Cub Partners. The partnership earns $200,000 from its business before a $50,000 guaranteed payment to Mira for managing it.\n\n1. **Page 1** deducts the payment: ordinary business income is $200,000 - $50,000 = $150,000, or $75,000 for each partner.\n2. **Mira's K-1** reports the $50,000 as well, so Mira's income is $75,000 + $50,000 = $125,000. Kai's is $75,000.\n3. **Self-employment earnings** are $125,000 for Mira and $75,000 for Kai.\n\nThe two partners together report $200,000, exactly what the business earned.",
+          "text": "Mira and Kai are equal general partners in Cub Partners. The partnership earns $200,000 before a $50,000 guaranteed payment to Mira for managing it.\n\n1. **Page 1.** The payment is deducted: $200,000 - $50,000 = **$150,000** of ordinary business income, or $75,000 for each partner.\n2. **Schedule K and the K-1s.** Mira's shows the $50,000 as well. Mira's income is $75,000 + $50,000 = **$125,000**. Kai's is **$75,000**.\n3. **Self-employment earnings.** $125,000 for Mira and $75,000 for Kai.\n\nThe two partners report $125,000 + $75,000 = $200,000, exactly what the business earned.\n\n**Change one fact.** The $50,000 was a draw by Mira, not a guaranteed payment. Nothing is deducted. Ordinary business income is $200,000, or $100,000 for each partner. The $50,000 appears on Mira's K-1 as a distribution, which lowers basis and is not income. Mira and Kai now pay tax on equal amounts.",
           "followups": [
             "What if the partnership had earned only $30,000?",
-            "How would a $50,000 draw change these figures?",
-            "Who pays the self-employment tax?"
+            "What if the payment were for the use of capital?",
+            "How do the partners decide which kind it is?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.guaranteed-payment-three-places.card-matters.v1",
+          "id": "reg-reviewing-forms-1120-s-and-1065.guaranteed-payment-three-places.card-matters.v2",
           "preset": "card-matters",
-          "text": "Miss the second place, and the income disappears: the partnership deducts $50,000, and nobody reports receiving it. The IRS treats that as unreported income of the partner who was paid.\n\nSplit it by profit shares instead, and the other partners pay tax on money that went to someone else. In a two-person, 50/50 partnership, the partner who got nothing would be taxed on $25,000. Miss the third place, and the working partner underpays self-employment tax, which also means less earnings credited toward their Social Security benefits.",
+          "text": "The three entries together make sure that the income is taxed once, to the right person, with the right taxes. Leaving out any one of them breaks something different.\n\nSuppose Cub Partners pays Mira $50,000, and Mira and Kai share profits equally.\n\n- **Only the deduction is entered.** Ordinary business income falls by $50,000, and nobody reports the payment. $50,000 of income disappears. At 24%, that is $12,000 of income tax, plus about $7,065 of self-employment tax.\n- **The income is split by profit shares.** Each K-1 shows $25,000. Kai pays $6,000 of tax on money that went to Mira.\n- **The self-employment line is missed.** Income tax is right, but Mira's $7,065 is unpaid. Mira's Social Security record also shows less than was earned.\n\nThe first one shows up in the software, because page 1 and Schedule K disagree. The second passes every check, since the K-1s still add up. Only the partnership agreement shows that the payment belongs to Mira.\n\nSo clearing the message is not enough. After entering the amount on Schedule K, the reviewer should open Mira's K-1 and Kai's and confirm that one shows $50,000 and the other shows nothing on that line.",
           "followups": [
-            "Which software message flags a missing payment?",
-            "How does it affect Schedule M-1?",
-            "When does the partner report the payment?"
+            "How is a draw reported instead?",
+            "Does the payment reduce Kai's share of profit?",
+            "Which line reports self-employment earnings?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-reviewing-forms-1120-s-and-1065.guaranteed-payment-three-places.card-plain": 1,
-        "reg-reviewing-forms-1120-s-and-1065.guaranteed-payment-three-places.card-example": 1,
-        "reg-reviewing-forms-1120-s-and-1065.guaranteed-payment-three-places.card-matters": 1
+        "reg-reviewing-forms-1120-s-and-1065.guaranteed-payment-three-places.card-example": 2,
+        "reg-reviewing-forms-1120-s-and-1065.guaranteed-payment-three-places.card-matters": 2,
+        "reg-reviewing-forms-1120-s-and-1065.guaranteed-payment-three-places.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "ff1726055f3c",
       "answers": [
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.wrong-profit-shares.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The software can check arithmetic: do the slices add up to the whole pie? It cannot check whether each person got the slice they were promised. That promise is in the partnership agreement, which the software has never read.\n\nSo a return can pass every automatic test and still tax the wrong people. Someone has to open the agreement, or the stock ledger for an S corporation, and compare the percentages line by line, along with the dates on which anyone bought in or sold out.",
+          "id": "reg-reviewing-forms-1120-s-and-1065.wrong-profit-shares.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The software can test arithmetic. Do the percentages total 100%? Do the K-1s add up to Schedule K? It cannot test whether each partner got the share that was promised, because it has never read the agreement. Percentages of 33⅓% each pass both tests, even when the agreement says 50/30/20.\n\nSo the reviewer goes outside the software:\n\n- **Partnership.** Compare each percentage with the partnership agreement, including any amendments. Shares of profit, loss, and capital may differ, and special allocations or guaranteed payments may go to one partner alone.\n- **S corporation.** Compare with the stock ledger. Income is allocated per share, per day, so the number of shares *and* the days held both matter. The seller counts the day of the sale.\n- **Changes during the year.** Anyone who joined, left, bought, or sold needs a date. Giving a new owner a full year's share is a common error.\n\nWhen the percentages *do* fail a check, the size of the error helps. Shares that total 110% allocate 110% of every item, so the K-1s exceed Schedule K by 10%. An error that totals 100% gives no such help. It moves income from one owner to another and leaves every total alone.\n\nOn the exam, a clean validation report is offered as proof that the K-1s are right. It proves only that they agree with each other. The best answer names a document from outside the return.",
           "followups": [
-            "What happens when a partner joins midyear?",
-            "How are shares allocated when S stock is sold?",
-            "Do guaranteed payments follow profit shares?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-reviewing-forms-1120-s-and-1065.wrong-profit-shares.card-example.v1",
-          "preset": "card-example",
-          "text": "Bear Partners has $200,000 of ordinary business income. Its agreement shares everything 60% to Ava, 25% to Ben, and 15% to Dana. Last year's preparer entered 40%, 30%, and 30%.\n\nThe draft K-1s show $80,000, $60,000, and $60,000. They add up to $200,000 and tie to Schedule K, so no message appears.\n\nThe right figures are $120,000, $50,000, and $30,000. Ava would underreport by $40,000, Ben would overreport by $10,000, and Dana would overreport by $30,000, twice the correct amount.",
-          "followups": [
-            "Would other Schedule K items be wrong too?",
-            "How do capital accounts get affected?",
-            "What would 110% in total have triggered?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-reviewing-forms-1120-s-and-1065.wrong-profit-shares.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Every dollar of error helps one owner and hurts another. A partner whose share is 10 points too high on $200,000 of income pays tax on $20,000 they will never receive, while somebody else owes tax they do not know about.\n\nThe damage grows with time. Each year's K-1 feeds the partner's capital account and basis, so a wrong percentage carried forward distorts later losses, distributions, and the gain on a sale. Undoing it means amended returns for the partnership and for each partner, and an awkward talk among people who own a business together.",
-          "followups": [
-            "Which other documents should a reviewer compare?",
-            "What if the agreement was amended during the year?",
+            "How is income divided when a partner joins midyear?",
+            "What if S corporation stock is sold during the year?",
             "Do distributions follow the profit percentages?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.wrong-profit-shares.card-example.v2",
+          "preset": "card-example",
+          "text": "Bear Partners has $200,000 of ordinary business income. Its agreement shares everything 60% to Ava, 25% to Ben, and 15% to Dana. The preparer entered 40%, 30%, and 30%.\n\n| Partner | Draft K-1 | Correct K-1 | Error |\n|---|---:|---:|---:|\n| Ava | $80,000 | $120,000 | $40,000 too low |\n| Ben | $60,000 | $50,000 | $10,000 too high |\n| Dana | $60,000 | $30,000 | $30,000 too high |\n| Total | $200,000 | $200,000 | $0 |\n\nThe draft totals 100% and ties to Schedule K, so no message appears. Every other item allocated by these percentages is wrong too.\n\n**Change one fact.** The preparer entered 60%, 25%, and 30%. Only Dana's share is wrong, but the total is 115%. The K-1s now add up to $230,000, and two messages appear. The smaller mistake is the one that gets caught. The larger one is found only by someone who reads the agreement.",
+          "followups": [
+            "Which other K-1 items would be wrong?",
+            "How would the wrong shares affect capital accounts?",
+            "What if the agreement had been amended in July?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.wrong-profit-shares.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A wrong percentage does not change the partnership's return at all. It changes who pays the tax, and that makes it a dispute among people who own a business together.\n\nSuppose Kai and Riley share $200,000 of income. The agreement says 60% to Kai and 40% to Riley, and the return used 50% each.\n\n- **Kai** reported $100,000 instead of $120,000 and owes tax on $20,000 more: $4,800 at 24%, with interest.\n- **Riley** paid $4,800 on income that belongs to Kai and has to amend to get it back. That is possible only for a limited time.\n\nIf the percentages were rolled forward for five years, the amounts are five times as large, and Riley's earliest refund claims may already be too late.\n\nThe error also builds up in the records. Each year's share changes tax capital and basis. Kai's basis is too low by $20,000 a year, so a loss may be suspended or a distribution taxed for no reason. Riley's is too high, which will hide gain when the interest is sold.\n\nReading one page of the agreement at the first review would have prevented all of it. It has to be read again whenever a partner joins, leaves, or changes roles.",
+          "followups": [
+            "Which other documents should be compared with the K-1s?",
+            "Do guaranteed payments follow profit shares?",
+            "What would 110% in total have triggered?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-reviewing-forms-1120-s-and-1065.wrong-profit-shares.card-plain": 1,
-        "reg-reviewing-forms-1120-s-and-1065.wrong-profit-shares.card-example": 1,
-        "reg-reviewing-forms-1120-s-and-1065.wrong-profit-shares.card-matters": 1
+        "reg-reviewing-forms-1120-s-and-1065.wrong-profit-shares.card-example": 2,
+        "reg-reviewing-forms-1120-s-and-1065.wrong-profit-shares.card-matters": 2,
+        "reg-reviewing-forms-1120-s-and-1065.wrong-profit-shares.card-detail": 1
       }
     }
   ]

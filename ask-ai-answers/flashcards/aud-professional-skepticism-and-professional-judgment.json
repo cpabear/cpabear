@@ -6,46 +6,47 @@
       "hash": "5cee65965870",
       "answers": [
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.professional-skepticism-elements.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Think of buying a used car from someone you like. You do not call them a liar, but you still look under the hood, notice the fresh paint on one door, and ask yourself whether the service records add up.\n\nThose are the three parts. Wanting to look is the **questioning mind**. Noticing the paint is **alertness**. Deciding what the records are really worth is the **critical assessment**. An auditor needs all three, because it is possible to ask good questions and then accept any answer, or to notice something odd and never follow it up.",
+          "id": "aud-professional-skepticism-and-professional-judgment.professional-skepticism-elements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Professional skepticism is an attitude, not a procedure. It shapes how the auditor treats every piece of evidence, from the first planning meeting to the final review. The three elements build on one another.\n\n1. **Questioning mind.** The auditor asks whether things are really as they are presented. What else could explain this number? What would show that the explanation is wrong? This means looking for evidence that contradicts management, not only evidence that supports it.\n2. **Alertness.** While doing the planned work, the auditor watches for signs that something does not fit: a document that looks altered, two answers that conflict, or a result far from what was expected. The signs may point to an error or to fraud, and fraud is harder to see because someone is hiding it.\n3. **Critical assessment.** Before relying on evidence, the auditor weighs what it is worth. Is it relevant, reliable, and authentic? The question applies to reports from the client's system as much as to what people say.\n\nSkepticism is neutral. The auditor does not assume that management is dishonest, and does not assume that it is unquestionably honest. A clean record in past audits is no reason to accept a representation without evidence.\n\nOn the exam, wrong choices may miss on one side or the other. Either the auditor doubts everything, or the auditor accepts something because management, or the system, said so.",
           "followups": [
-            "Does skepticism mean assuming management is lying?",
-            "At which stages of an audit does it apply?",
-            "What gets in the way of skepticism?"
+            "What gets in the way of professional skepticism?",
+            "How does skepticism differ from professional judgment?",
+            "Which standards require professional skepticism?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.professional-skepticism-elements.card-example.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.professional-skepticism-elements.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries reports that repair costs fell by half this year, although its machines are older and ran more hours.\n\n- **Questioning mind:** the auditor wonders how that could be, instead of welcoming a lower expense.\n- **Alertness:** while testing equipment additions, the auditor notices several small invoices from Panda's usual repair company.\n- **Critical assessment:** management says they were upgrades. The auditor reads the invoices, which describe routine maintenance, and gives them more weight than the explanation.\n\nThe repairs had been recorded as assets, which overstated profit. Any one of the three missing, and the auditor would likely have moved on.",
+          "text": "Panda Industries reports that repair costs fell by half this year, from $400,000 to $200,000, although its machines are older and ran more hours.\n\n1. **Questioning mind.** The auditor asks how older machines could need less repair, instead of welcoming a lower expense.\n2. **Alertness.** While testing equipment additions, the auditor notices several small invoices from Panda's usual repair company.\n3. **Critical assessment.** Management says that they were upgrades. The auditor reads the invoices, which describe routine maintenance, and gives them more weight than the explanation.\n\nThe invoices come to $180,000. They were repairs recorded as assets, so expense was understated and profit overstated.\n\nNow change one fact: the invoices describe new motors that let the machines run 30% faster, and the plant's production records show the higher speed. The evidence now supports management, and the auditor accepts the treatment. The questions were the same in both cases. Skepticism decides how the evidence is examined, not what it will show.",
           "followups": [
-            "What if the invoices had supported management?",
-            "How does judgment take over from here?",
-            "Where else might the auditor look for evidence?"
+            "Which step here required professional judgment?",
+            "What if no invoices could be found?",
+            "Does skepticism apply to reports from Panda's own system?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.professional-skepticism-elements.card-matters.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.professional-skepticism-elements.card-matters.v2",
           "preset": "card-matters",
-          "text": "Most misstatements are not hidden very well. They sit in plain sight, with an explanation attached, and the explanation is usually reasonable. An auditor who collects documents without this attitude ends up with a thick file and a wrong opinion.\n\nTake a jump in December sales that management puts down to a new product. If nobody asks to see January's returns, sales that were really shipments to a friendly distributor stay in revenue. A bank then lends against growth that reverses in the spring, and the auditor has to explain why the question was never asked.",
+          "text": "Much of the evidence in an audit comes from the people being audited. Management prepares the records, answers the questions, and chooses what to volunteer. If the auditor takes all of that at face value, the audit only confirms what management already says.\n\nEach element closes a different gap:\n\n- Without a **questioning mind**, the auditor never asks what else could explain a number.\n- Without **alertness**, a warning sign goes into the file unnoticed.\n- Without **critical assessment**, a weak explanation counts as much as a signed contract.\n\nTake a jump in December sales that management puts down to a new product. The explanation is reasonable, so it is tempting to stop there. A skeptical auditor also looks at January's returns and finds that many of the units came back. They had been shipped to a friendly distributor to lift the year's revenue.\n\nIf nobody looks, revenue and receivables are overstated, a bank lends against growth that did not happen, and the auditor has given a clean opinion on misstated statements. That is why the standards call for skepticism throughout the audit, not only once something looks wrong.",
           "followups": [
-            "What are signs of revenue recorded too early?",
-            "Which standards require professional skepticism?",
-            "How do biases weaken a questioning mind?"
+            "What other signs suggest revenue recorded too early?",
+            "How do unconscious biases weaken a questioning mind?",
+            "What should the auditor do with contradictory evidence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-professional-skepticism-and-professional-judgment.professional-skepticism-elements.card-plain": 1,
-        "aud-professional-skepticism-and-professional-judgment.professional-skepticism-elements.card-example": 1,
-        "aud-professional-skepticism-and-professional-judgment.professional-skepticism-elements.card-matters": 1
+        "aud-professional-skepticism-and-professional-judgment.professional-skepticism-elements.card-example": 2,
+        "aud-professional-skepticism-and-professional-judgment.professional-skepticism-elements.card-matters": 2,
+        "aud-professional-skepticism-and-professional-judgment.professional-skepticism-elements.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "02371c2ba092",
       "answers": [
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.management-honesty-stance.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A good referee does not walk onto the field believing one team cheats, or that one team never would. The referee watches the play and calls what happened.\n\nAn auditor treats management the same way. Starting from \"they are crooks\" wastes time and sours every conversation. Starting from \"they have always been straight with us\" is worse, because it quietly replaces checking with trust. People who were honest for ten years can come under pressure in the eleventh, and honest people also make mistakes. So the auditor asks the same questions of everyone and believes what the evidence shows.",
+          "id": "aud-professional-skepticism-and-professional-judgment.management-honesty-stance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor starts from a neutral position and lets the evidence move it. Both of the other starting points decide the answer before the evidence is in.\n\n- **Assuming dishonesty** goes too far. It is not what the standards ask for, it wastes effort on accounts that carry little risk, and it makes people stop talking openly to the auditor.\n- **Assuming honesty** does not go far enough. It replaces evidence with trust. A representation is one piece of evidence, and an unsupported one is weak however likable the person is.\n\nTwo facts explain why the middle is right. People who were honest for years can come under new pressure, such as a covenant, a bonus, or a sale of the business. And honest people make mistakes. Asking for support does not accuse anyone of lying, since the record may be wrong even if the person believes it.\n\nThe stance is also the same for everyone. The auditor does not need a reason for suspicion before asking for evidence, and does not need less evidence from a manager with a good record.\n\nIf evidence later shows that management did lie, the auditor's position changes. It then has to reconsider the risks and the reliability of other representations.\n\nAnswer choices usually lean one way. \"Should assume that management may be dishonest\" leans too far one way. \"May rely on representations because of past experience\" leans too far the other.",
           "followups": [
-            "Can the auditor ever rely on what management says?",
-            "What if evidence contradicts management?",
-            "Which bias comes from knowing a client for years?"
+            "How much can the auditor rely on management's representations?",
+            "Which threat comes from knowing a client for many years?",
+            "What does it mean to look for contradictory evidence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.management-honesty-stance.card-example.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.management-honesty-stance.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co.'s CFO tells the auditor that a $250,000 receivable is good, and adds that the customer is simply slow. In eight years, the CFO has never misled the team.\n\nThe auditor does not accuse anyone. She also does not write \"per CFO, collectible\" and close the file. She looks for payments received after year-end, reads the letters between Kodiak and the customer, and checks the customer's credit.\n\nIf money has come in, the CFO was right and the file shows why. If the customer has closed its doors, the CFO may simply not have known. In both cases, the evidence settles it, not the CFO's record.",
+          "text": "Kodiak Co.'s chief financial officer (CFO) tells the auditor that a $250,000 receivable is good and that the customer is simply slow. In eight years, the CFO has never misled the team.\n\n1. The auditor does not accuse anyone, and does not write \"per CFO, collectible\" and close the file either.\n2. The auditor looks for payments received after year-end, reads the letters between Kodiak and the customer, and checks the customer's credit.\n3. The bank statements show that $240,000 arrived in February. The CFO was right, and now the **evidence** says so.\n\nNow change one fact: nothing has arrived, and the customer closed its doors in January. The receivable is overstated, although the CFO may honestly not have known. The auditor asks Kodiak to write it down and considers why its own staff missed the news.\n\nThe procedures were identical in both versions. The CFO's good record did not reduce them, and the bad result does not prove that the CFO lied.",
           "followups": [
-            "What if no payments came in after year-end?",
-            "Would a dishonest CFO change the procedures?",
-            "Is a familiarity threat present here?"
+            "What if the CFO refused to write the receivable down?",
+            "Would the auditor trust the CFO's other answers less now?",
+            "How would this work be documented?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.management-honesty-stance.card-matters.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.management-honesty-stance.card-matters.v2",
           "preset": "card-matters",
-          "text": "Frauds are usually carried out by people the auditor had learned to trust, since nobody else gets the chance. If a clean history could stand in for evidence, the best-liked CFO would also be the least examined, and lenders would be relying on a reputation.\n\nSuspicion as a starting point does its own harm. Managers who feel accused stop offering information, and the auditor loses the early warnings that come from an open conversation. A neutral stance keeps people talking while still checking what they say.",
+          "text": "The people best placed to misstate accounts are often the ones the auditor has come to trust, because they have the access and the authority. If a clean history could stand in for evidence, the best-liked manager would also be the least examined.\n\nSuppose the controller of Bear Co. has worked with the same auditors for eleven years. This year, the controller's bonus depends on income, and sales are slow. The controller adds $300,000 to ending inventory by raising the counts of a few items. When the team asks about the increase, the controller says that Bear bought ahead of a price rise. The senior has never known the controller to be wrong and does not ask for the purchase invoices. Inventory and income are overstated by $300,000. The owners pay a bonus on profit that did not exist, and the bank renews a loan on it.\n\nThe opposite stance harms the audit too. A team that treats every manager as a suspect soon gets short answers and late documents. An employee who might have mentioned a worry keeps quiet.\n\nA neutral stance avoids both. It keeps people talking, and it still asks for the invoice.",
           "followups": [
-            "How does undue influence affect an auditor's stance?",
-            "What does looking for contradictory evidence involve?",
-            "Is this stance the same for private and public companies?"
+            "What kinds of pressure can change an honest manager's behavior?",
+            "What happens if the auditor finds that management lied?",
+            "Does this stance apply to issuers and nonissuers alike?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-professional-skepticism-and-professional-judgment.management-honesty-stance.card-plain": 1,
-        "aud-professional-skepticism-and-professional-judgment.management-honesty-stance.card-example": 1,
-        "aud-professional-skepticism-and-professional-judgment.management-honesty-stance.card-matters": 1
+        "aud-professional-skepticism-and-professional-judgment.management-honesty-stance.card-example": 2,
+        "aud-professional-skepticism-and-professional-judgment.management-honesty-stance.card-matters": 2,
+        "aud-professional-skepticism-and-professional-judgment.management-honesty-stance.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "86dca7b881c5",
       "answers": [
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.skepticism-and-system-output.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A neat report feels true. Columns line up, totals are exact to the cent, and no one is nervous when you ask it a question. But a computer will total the wrong list just as neatly as the right one.\n\nSo the auditor asks two things of any output. Is everything in it that should be? And is what is in it right? \"The system produced it\" answers neither. Nor does \"the AI tool said so,\" since some of those tools can state something false with complete confidence.",
+          "id": "aud-professional-skepticism-and-professional-judgment.skepticism-and-system-output.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A report that a system or an artificial intelligence (AI) tool produces is evidence, and like other evidence it has to be weighed before it is used. Its neat appearance says nothing about whether it is right. A computer adds up the wrong list as precisely as the right one.\n\nThe two halves of the question need different checks:\n\n- **Complete:** is everything in it that should be? The auditor compares totals or record counts with an independent source, such as the general ledger, and asks what period and which locations the report covers.\n- **Accurate:** is what is in it right? The auditor traces some items to source documents and recalculates some of the figures.\n\n\"And how do I know?\" is the skeptical part. \"It came from the system\" is not an answer.\n\nThree more words come from the blueprint. Information should be **relevant** to the assertion, **reliable** in its source and preparation, and **authentic**, meaning that it is what it claims to be and has not been altered.\n\nAI output adds a problem of its own. Some tools state something false in confident, fluent language, and it may not be possible to see how they reached it.\n\nA wrong choice may say that computer output needs no testing because it is objective, or that AI output may never be used. The first is automation bias. The second goes further than the standards do.",
           "followups": [
             "What is automation bias?",
-            "How can an auditor test whether a report is complete?",
-            "What does authenticity mean for audit evidence?"
+            "How can the auditor test whether a report is complete?",
+            "Does the same question apply to the auditor's own analytics?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.skepticism-and-system-output.card-example.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.skepticism-and-system-output.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. gives the auditor an aging report from its accounting system, showing $900,000 of receivables and very little overdue. It looks perfect.\n\nBefore using it, the auditor compares the total with the general ledger, which shows $960,000. The report left out a branch added in October, and that branch's customers owe the missing $60,000, most of it long overdue.\n\nNext the auditor picks a few invoices and checks that their dates put them in the right column. Only then is the report fit for judging whether the allowance is large enough. The original version would have made the allowance look generous.",
+          "text": "Koala Co. gives the auditor an aging report from its accounting system. It shows $900,000 of receivables, with very little overdue.\n\n1. **Complete?** The auditor compares the total with the general ledger, which shows $960,000. The report is short by $960,000 - $900,000 = $60,000. It left out a branch that was added in October. Most of that branch's balances are long overdue.\n2. **Accurate?** The auditor picks ten invoices and checks that their dates put them in the right columns. They do.\n3. Koala runs the report again with the branch included. Only then does the auditor use it to judge the allowance for credit losses.\n\nThe first version would have made the allowance look large enough when it was not.\n\nNow change one fact: the report came from an AI tool, and its total agrees with the ledger. The first check is passed, but the auditor still tests the dates. A tool can keep the right total and place invoices in the wrong columns.",
           "followups": [
-            "What if the totals had agreed?",
-            "Would an AI-made aging report need the same tests?",
-            "Who is responsible for fixing the report?"
+            "What if Koala could not explain the $60,000 difference?",
+            "How would the auditor test an AI tool's reconciliation?",
+            "How would missing overdue balances affect income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.skepticism-and-system-output.card-matters.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.skepticism-and-system-output.card-matters.v2",
           "preset": "card-matters",
-          "text": "One bad report can spoil many tests at once. If a list of sales leaves out a warehouse, every sample drawn from it leaves out the warehouse too, and the auditor can do careful work on the wrong population without knowing.\n\nThe auditor cannot pass the blame to the software. Investors were told that evidence supported the opinion, and a printout nobody checked is weak evidence. The risk grows as more of the numbers come from tools whose workings the auditor cannot see, because a confident wrong answer looks exactly like a confident right one.",
+          "text": "One bad report can spoil many tests at once, because later work is built on it. If the list is wrong, a careful sample from the list is wrong too, and nothing in the sample shows it.\n\nSuppose the team at Honeycomb & Hollow LLP asks Polar Inc. for a list of the year's sales, to choose items for a test of cutoff and occurrence. The system exports 48,000 lines. No one compares the total with the ledger. The export left out one warehouse, whose manager had recorded $1,800,000 of early sales in the last week of the year. The team picks 80 sales, finds no errors, and concludes that revenue is fairly stated. Revenue and receivables are overstated by $1,800,000, investors buy on a strong fourth quarter, and the price falls when the sales reverse.\n\nThe auditors were careful with the wrong population. One comparison of two totals would have shown the gap.\n\nThe risk grows as more of an audit comes from tools whose workings are hard to see. The auditor still answers for the opinion, and cannot pass the blame to a program. A confident wrong answer looks exactly like a confident right one until someone checks.",
           "followups": [
-            "What makes information reliable as evidence?",
-            "How do biases make people trust technology too much?",
-            "Does skepticism apply to the auditor's own analytics?"
+            "What makes information reliable as audit evidence?",
+            "How could the firm reduce this kind of mistake?",
+            "What does authenticity mean for a document?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-professional-skepticism-and-professional-judgment.skepticism-and-system-output.card-plain": 1,
-        "aud-professional-skepticism-and-professional-judgment.skepticism-and-system-output.card-example": 1,
-        "aud-professional-skepticism-and-professional-judgment.skepticism-and-system-output.card-matters": 1
+        "aud-professional-skepticism-and-professional-judgment.skepticism-and-system-output.card-example": 2,
+        "aud-professional-skepticism-and-professional-judgment.skepticism-and-system-output.card-matters": 2,
+        "aud-professional-skepticism-and-professional-judgment.skepticism-and-system-output.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "32763bd71385",
       "answers": [
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.unbiased-risk-assessment.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Someone who has already decided on a restaurant reads the five-star reviews and skips the rest. They did research, but it could only ever agree with them.\n\nAn auditor deciding where the risks lie can fall into the same habit: talk to the CFO, hear that all is well, and gather whatever fits that story. The standard asks for a fair search. Do not go hunting only for support, and do not set aside what disagrees. Asking people who have no reason to polish the story, such as a sales rep or a trade magazine, is the simplest way to get one.",
+          "id": "aud-professional-skepticism-and-professional-judgment.unbiased-risk-assessment.card-detail.v1",
+          "preset": "card-detail",
+          "text": "AU-C 315 asks for a fair search. The auditor has to design and perform risk assessment procedures so that they do not lean toward agreement. The two parts of the rule describe two ways to lean.\n\n- **Toward corroborative evidence.** *Corroborative* means supporting. The team looks mainly in places that are likely to agree with what management said, or with what it already believes.\n- **Away from contradictory evidence.** The team comes across something that disagrees and leaves it out, or explains it away without following it up.\n\nThe requirement is about design as well as attitude. It affects **whom** the auditor asks and **where** it looks. If all the information comes from management, the risk assessment can only repeat management's view of the business. So the auditor adds:\n\n- people inside the entity but outside accounting, such as sales staff, in-house counsel, or internal auditors;\n- sources outside the entity, such as industry data, regulators' reports, analysts' reports, and news.\n\nThis does not mean that the auditor must look only for bad news, or must believe an outside source over management. Supporting evidence is welcome. It simply may not be the only kind that the procedures could find.\n\nWatch for a choice that has the auditor design procedures to **confirm** management's explanation, and for one that treats contradictory information as a problem to resolve after the audit. It is often the first sign of a risk.",
           "followups": [
-            "Which AU-C section sets this requirement?",
-            "What should the auditor do with contradictory information?",
-            "Who inside the company is worth asking?"
+            "How does confirmation bias relate to this rule?",
+            "What does the auditor do when outside information contradicts management?",
+            "Does the requirement matter after planning is finished?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.unbiased-risk-assessment.card-example.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.unbiased-risk-assessment.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc.'s controller tells the audit team that its largest customer relationship is as strong as ever. A biased search would add last year's sales to that customer to the file and stop.\n\nInstead, the team asks a sales manager, who mentions that the customer has been \"trying out\" another supplier. Polar's in-house lawyer says the contract was not renewed. A trade publication reports that the customer is closing two plants.\n\nNone of this proves a misstatement, but it changes the plan. The team now identifies a risk that receivables from the customer may not be collected, and that some inventory made for it may not sell.",
+          "text": "Polar Inc.'s controller tells the audit team that its relationship with its largest customer is as strong as ever. That customer owes $1,400,000.\n\nA biased search would add last year's sales to the file as support and stop there. This team designs a wider one:\n\n1. It asks a sales manager, who mentions that the customer has been \"trying out\" another supplier.\n2. It asks Polar's in-house lawyer, who says that the contract was not renewed.\n3. It reads a trade publication, which reports that the customer is closing two plants.\n\nNone of this proves a misstatement. It does change the plan. The team identifies a risk that the $1,400,000 may not be collected in full, and that inventory made for this customer may not sell.\n\nNow change one fact: all three sources agree with the controller, and the contract was renewed in June. The team did not waste its time. It can assess the risk as lower, and its reasons no longer rest on the controller's word alone.",
           "followups": [
-            "What if the outside sources had agreed with the controller?",
-            "Was the controller necessarily dishonest?",
-            "How do skepticism and judgment each show up here?"
+            "What further procedures would address the collection risk?",
+            "Was the controller necessarily being dishonest?",
+            "Which other people inside Polar could the team ask?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.unbiased-risk-assessment.card-matters.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.unbiased-risk-assessment.card-matters.v2",
           "preset": "card-matters",
-          "text": "Risk assessment decides where the audit looks. A risk missed at this stage does not get tested later, however careful the later work is.\n\nIf the team hears only management's version, it will plan an audit of the company management describes. Suppose a new rival has forced deep price cuts. If nobody outside accounting is asked, inventory that can no longer be sold at a profit stays on the books at full cost. The bank that lends against that inventory finds out when it tries to sell it, and the warning had been available for the price of one conversation.",
+          "text": "Risk assessment decides where the rest of the audit looks. A risk that is missed here is not tested later, however careful the later work is.\n\nSuppose the chief financial officer of Grizzly Industries tells the team that a new competitor has had no effect. The team asks for the budget and last year's results, both of which agree, and writes that market conditions are stable. It has asked only for things that management prepared. The sales managers could have told it that prices were cut by 30% in the fall. A trade magazine had reported the same. Inventory with a cost of $5,000,000 can now be sold for about $4,000,000, but no one plans a test of net realizable value, because no one recorded a risk. Inventory and income are overstated by about $1,000,000. A bank takes the inventory as security for a loan and finds out what it is worth when it tries to sell it.\n\nThe warning was available for the price of one conversation outside the accounting department.\n\nThe rule is placed at the planning stage because a one-sided search is cheap to correct then. By February, it has already shaped every test in the file.",
           "followups": [
-            "Which outside sources can the auditor use?",
-            "What is confirmation bias?",
-            "Does this apply after planning too?"
+            "What outside sources can show a change in the industry?",
+            "How does the auditor test net realizable value?",
+            "What measures help a team notice its own bias?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-professional-skepticism-and-professional-judgment.unbiased-risk-assessment.card-plain": 1,
-        "aud-professional-skepticism-and-professional-judgment.unbiased-risk-assessment.card-example": 1,
-        "aud-professional-skepticism-and-professional-judgment.unbiased-risk-assessment.card-matters": 1
+        "aud-professional-skepticism-and-professional-judgment.unbiased-risk-assessment.card-example": 2,
+        "aud-professional-skepticism-and-professional-judgment.unbiased-risk-assessment.card-matters": 2,
+        "aud-professional-skepticism-and-professional-judgment.unbiased-risk-assessment.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "1293a1b385e9",
       "answers": [
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.professional-judgment-definition.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Audit standards tell you what you must achieve, but seldom how many invoices to look at in this company, this year. Somebody has to decide, and professional judgment is how a trained person decides well.\n\nIt has three ingredients: what you know, what the standards say, and what is going on at this client. Leave out the first and it is a guess. Leave out the second and it is personal preference. Leave out the third and it is a habit copied from another job. With all three, you can give reasons for your choice, which is what separates judgment from a hunch.",
+          "id": "aud-professional-skepticism-and-professional-judgment.professional-judgment-definition.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditing standards say what an auditor has to achieve, but they seldom say how many items to test in this company, this year. Someone has to decide. Professional judgment is the way a trained person decides, and each part of the definition sets a condition.\n\n- **Training, knowledge, and experience.** The person has the background to understand the choice. Without it, the decision is a guess.\n- **Within the standards.** Auditing, accounting, and ethical standards set the boundaries. Without them, the decision is a personal preference.\n- **Informed.** The decision rests on relevant facts.\n- **In the circumstances.** The facts are those of *this* engagement. A choice copied from another client is a habit, not a judgment.\n\nThe largest judgments shape the whole audit: materiality, the assessment of risks, the nature, timing, and extent of procedures, whether management's estimates are reasonable, whether the evidence is sufficient, and the opinion itself.\n\nTwo auditors may weigh the same facts and choose differently, and both may be right. That does not make every choice acceptable. A judgment has to be supported by the facts and the standards, and documented.\n\nOne trap is to treat judgment as a reason not to follow a requirement. Another confuses it with **skepticism**. Skepticism is the attitude that raises questions, and judgment is the decision about what to do with them.",
           "followups": [
-            "Which audit areas call for the most judgment?",
-            "How is a judgment supported?",
-            "How does judgment differ from skepticism?"
+            "How does an auditor support a professional judgment?",
+            "How is a past judgment evaluated later?",
+            "Which decisions in an audit need the most judgment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.professional-judgment-definition.card-example.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.professional-judgment-definition.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. has a warehouse with 4,000 kinds of parts, and the auditor must decide how much of it to count.\n\nHer **training and experience** tell her that a few expensive items usually hold most of the value. The **standards** require sufficient appropriate evidence about whether the inventory exists. The **circumstances** are that Cub's own counts were badly off last year.\n\nShe decides to count all of the most expensive parts and a larger sample of the rest than she would at a client with good counts, and she writes down why. Another auditor might pick a slightly different number and be just as right.",
+          "text": "Cub Co. has a warehouse with 4,000 kinds of parts, worth $6,000,000 in all. The auditor has to decide how many to count.\n\n1. **Training and experience** say that a few expensive items usually hold most of the value. Here, 200 parts make up $4,200,000, or 70%.\n2. **The standards** require sufficient appropriate evidence that the inventory exists.\n3. **The circumstances:** Cub's own counts were badly off last year.\n\nThe auditor decides to count all 200 expensive parts and a sample of 150 from the other 3,800, more than at a client with a good record. The reasons go in the file. Another auditor might choose 130 or 170 and be just as right.\n\nNow change one fact: Cub's counts have been accurate for five years, and tests this year show that its counting procedures work. The auditor could reasonably take a much smaller sample of the 3,800. The training and the standards are the same, and different circumstances lead to a different decision.",
           "followups": [
-            "Can two auditors reach different judgments on the same facts?",
-            "What should she write in the workpapers?",
-            "How would someone later evaluate her decision?"
+            "What should the auditor write down about this choice?",
+            "Would counting ten parts have been a judgment too?",
+            "What role does skepticism play during the count?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.professional-judgment-definition.card-matters.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.professional-judgment-definition.card-matters.v2",
           "preset": "card-matters",
-          "text": "The biggest decisions in an audit have no formula: how large an error matters, which risks deserve the most work, whether management's estimate is reasonable, whether there is enough evidence to sign. If the person making them lacks the training, or ignores what is unusual about the client, the whole audit is aimed badly even when every step is performed neatly.\n\nA definition with limits also stops \"professional judgment\" from being used as a magic phrase. An auditor who skipped a test and calls it judgment, without reasons tied to the facts and standards, has a deficiency, and investors have less protection than the report suggests.",
+          "text": "The decisions with the greatest effect on an audit have no formula. If they are made badly, the audit is aimed at the wrong target, even if each step is carried out neatly.\n\nSuppose an auditor sets materiality for Sloth Bear Co. at $900,000 because that was the figure at another client of about the same size. The other client earned $18,000,000 a year. Sloth Bear earns $2,000,000 and is about to be sold. The decision used no facts about Sloth Bear and none of its circumstances. Tests are planned around $900,000, so errors of $700,000 are waved through. Income is overstated by more than a third, and the buyer pays for profits that are not there. Nothing in the procedures was done wrongly. The one judgment at the start was.\n\nThe definition also keeps the phrase from being used as a shield. An auditor who skipped a test may say that it was \"a matter of professional judgment.\" With the definition in hand, a reviewer can ask which facts and which standards it rested on. If there are none, it was not a judgment but a deficiency, and the readers of the report had less protection than they were told.",
           "followups": [
-            "What makes a judgment a deficiency instead?",
-            "Is setting materiality a professional judgment?",
-            "Who reviews an auditor's judgments?"
+            "Who reviews an auditor's judgments?",
+            "What facts should go into setting materiality?",
+            "Can cost be part of a professional judgment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-professional-skepticism-and-professional-judgment.professional-judgment-definition.card-plain": 1,
-        "aud-professional-skepticism-and-professional-judgment.professional-judgment-definition.card-example": 1,
-        "aud-professional-skepticism-and-professional-judgment.professional-judgment-definition.card-matters": 1
+        "aud-professional-skepticism-and-professional-judgment.professional-judgment-definition.card-example": 2,
+        "aud-professional-skepticism-and-professional-judgment.professional-judgment-definition.card-matters": 2,
+        "aud-professional-skepticism-and-professional-judgment.professional-judgment-definition.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "69db9d7a8925",
       "answers": [
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.supported-judgment.card-plain.v1",
-          "preset": "card-plain",
-          "text": "\"Trust me, I have done this for years\" is not support. A judgment holds up when someone who was not there could follow how you got to it.\n\nSo it needs real facts about this client, a path that stays inside the standards, and a written trail. The imagined reader is the clever part: an experienced auditor who knows the profession but nothing about this engagement. If that person would have to call you to learn why you did what you did, the file is not finished. It should answer the question without you in the room.",
+          "id": "aud-professional-skepticism-and-professional-judgment.supported-judgment.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A supported judgment is one that somebody else could follow and check. All three requirements have to be met, because each one guards against a different weakness.\n\n1. **Grounded in the facts.** The decision uses information about this engagement: this client's history, systems, and results. \"Most companies like this are fine\" is not a fact about this one.\n2. **Consistent with the standards.** Good facts cannot justify a choice that the standards do not allow. An auditor may not decide, as a judgment, to leave out a required procedure that applies.\n3. **Documented.** The test is a particular reader: an **experienced auditor with no connection to the engagement**. That person knows auditing but nothing about the client, and should understand the basis for the decision from the file alone.\n\nThe reader has to **understand**, not agree. Two competent auditors can reach different conclusions from the same facts.\n\nIf a requirement is not met, the decision is a **deficiency**, whatever the auditor calls it. A sound decision with no record is a problem as well, since nobody can later see why it was sound.\n\nExam choices may name the wrong reader, such as a new staff member or a user of the financial statements. Others name the wrong test, such as the approval of management or a favorable outcome. Seniority does not count either. A partner's judgment needs the same support as a senior's.",
           "followups": [
-            "What facts belong in the documentation?",
-            "Must the experienced auditor agree with my conclusion?",
-            "Who might read the file later?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-professional-skepticism-and-professional-judgment.supported-judgment.card-example.v1",
-          "preset": "card-example",
-          "text": "Bear Co. estimates $400,000 of warranty claims, and the auditor accepts it. Compare two notes in the file.\n\n**First:** \"Reserve appears reasonable based on professional judgment.\" This gives no facts and no reasoning. It is not supported.\n\n**Second:** \"We compared the last three years' estimates with the claims later paid, and the largest difference was 4%. We agreed this year's units sold to the sales records and asked the engineers about new defects. No contradictory evidence was found, so testing management's model was enough.\"\n\nAn outsider could follow the second note, check it, and even disagree with it. That is the standard to meet.",
-          "followups": [
-            "What if contradictory evidence had been found?",
-            "When would the auditor use a specialist instead?",
-            "What happens if a judgment is not documented?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-professional-skepticism-and-professional-judgment.supported-judgment.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Audits are questioned years later, when the partner has forgotten the details and the senior works somewhere else. All that remains is the file. If it holds a conclusion with no reasons, an inspector will treat the decision as unsupported, and a court may as well, even if the thinking at the time was sound.\n\nWriting the reasons down also improves the decision itself. An auditor who has to explain why a reserve is reasonable will notice when the best available explanation is \"management said so.\" That moment catches misstatements before a lender relies on them.",
-          "followups": [
+            "Which judgments most need to be documented?",
             "How are judgments evaluated after something goes wrong?",
-            "Which judgments most need documenting?",
-            "How should inconsistent evidence be documented?"
+            "What should the file say about evidence that conflicts?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-professional-skepticism-and-professional-judgment.supported-judgment.card-example.v2",
+          "preset": "card-example",
+          "text": "Bear Co. estimates $400,000 of warranty claims, and the auditor accepts it. Compare two notes that could be in the file.\n\n**Note 1:** \"The reserve appears reasonable based on professional judgment.\"\n\n**Note 2:** \"We compared the last three years' estimates with the claims later paid. The largest difference was 4%. We agreed units sold this year to the sales records and asked the engineers about new defects. We found no contradictory evidence, so testing management's model was enough.\"\n\n1. Note 1 has no facts and no reasoning. It is not supported, although the conclusion may be right.\n2. Note 2 gives the facts, names the approach, and explains the choice. An outside auditor could follow it, check it, and even disagree with it.\n\nNow change one fact: the engineers mentioned a new defect in one model, and note 2 leaves that out. The note still reads well, but it is no longer grounded in all the facts that the auditor had. The defect, and how the auditor dealt with it, has to be there.",
+          "followups": [
+            "How would the auditor respond to the new defect?",
+            "When would the auditor use a specialist for the estimate?",
+            "What if the note is written after the report is released?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-professional-skepticism-and-professional-judgment.supported-judgment.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Audits are questioned years later. By then the partner has forgotten the details, and the senior works somewhere else. The file is what remains, and it has to answer for the decision.\n\nSuppose the auditor of Panda Industries concluded that a $2,000,000 legal liability was large enough. The team had read the lawyers' letters, compared similar cases, and discussed the matter for days. The file says only, \"Legal reserve considered adequate.\" Three years later, Panda loses the case and pays $7,000,000. Investors sue. An inspector asks what the auditor knew and how it was weighed. No one can show it. The decision may have been sound, but it is treated as unsupported, and the firm pays for work that it really did.\n\nWriting down the reasons also improves the decision while it is being made. An auditor who has to explain why a reserve is reasonable will notice when the best available sentence is \"management said so.\" That is the moment to do more work, before the report is issued and before a lender relies on it.\n\nSo the record protects two groups: readers now, because the thinking is better, and the auditor later, because the thinking can be seen.",
+          "followups": [
+            "Is the auditor judged on the $7,000,000 outcome?",
+            "How long must the firm keep this documentation?",
+            "What makes a decision consistent with the standards?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-professional-skepticism-and-professional-judgment.supported-judgment.card-plain": 1,
-        "aud-professional-skepticism-and-professional-judgment.supported-judgment.card-example": 1,
-        "aud-professional-skepticism-and-professional-judgment.supported-judgment.card-matters": 1
+        "aud-professional-skepticism-and-professional-judgment.supported-judgment.card-example": 2,
+        "aud-professional-skepticism-and-professional-judgment.supported-judgment.card-matters": 2,
+        "aud-professional-skepticism-and-professional-judgment.supported-judgment.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "cbe9b62c2f77",
       "answers": [
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.judging-with-hindsight.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You drive to work on a clear morning without an umbrella, having checked the forecast. It pours at noon. You were unlucky, not careless.\n\nAn audit judgment is graded the same way: by what the auditor knew when the report was dated, and whether the auditor used it competently. A defect that nobody could have seen in March does not turn a careful decision into a bad one in August. It works the other way too. An auditor who ignored a warning sitting in the file in February gets no credit because things happened to turn out well.",
+          "id": "aud-professional-skepticism-and-professional-judgment.judging-with-hindsight.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A judgment is evaluated by what the auditor knew when the report was dated, and by how competently the auditor used it. The defect was unknown on March 1, so it cannot count against the decision.\n\nGAAS set two conditions:\n\n- The judgment reflects a **competent application of auditing and accounting principles**.\n- It is **appropriate in light of the facts and circumstances known to the auditor up to the date of the report**.\n\nTwo things that people often bring in are left out. The first is **hindsight**. An estimate may turn out to be wrong because of something that no one could have known, and that alone does not make it unsound. The second is **disagreement**. An evaluator may say, \"I would have chosen differently.\" That is not the test, since competent auditors can reach different conclusions that are both supportable.\n\nThe rule is not a free pass. If a warning was in the auditor's hands before March 1 and was ignored, it counts, even if nothing bad had followed. A good outcome does not rescue a careless decision, just as a bad one does not condemn a careful decision.\n\nHow does anyone know what the auditor knew? From the **documentation**. The evaluator looks there for the facts and how they were weighed.\n\nThe trap is a date. Choices offer the balance sheet date, the date the defect was found, or the date of the inspection. The right one is the date of the auditor's **report**.",
           "followups": [
-            "How does an evaluator learn what the auditor knew?",
-            "Who evaluates an auditor's judgments?",
-            "What if a warning was available but overlooked?"
+            "Who evaluates an auditor's past judgments?",
+            "What if a warning was available but nobody followed it up?",
+            "What should the file show about a significant judgment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.judging-with-hindsight.card-example.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.judging-with-hindsight.card-example.v2",
           "preset": "card-example",
-          "text": "An auditor dates the report on Grizzly Inc.'s Year 1 statements February 20, Year 2, having concluded that a $600,000 customer balance was collectible. The customer had paid on time for years, and its latest statements were healthy.\n\nIn May, a flood destroys the customer's only plant and it goes out of business. The judgment **stands**. The flood was unknown and unknowable on February 20.\n\nNow suppose the file holds a letter from January in which the customer asks for more time because it cannot pay its bills. The auditor had that fact before the report date and did nothing with it. The judgment **does not stand**, flood or no flood.",
+          "text": "The auditor's report on Grizzly Inc.'s Year 1 statements is dated February 20, Year 2. The auditor concluded that a $600,000 customer balance was collectible. The customer had paid on time for years, and its latest statements were healthy.\n\n1. In May, a flood destroys the customer's only plant, and it goes out of business. Grizzly collects nothing.\n2. What was known on February 20? A good payment record and healthy statements. No one could have known about the flood.\n3. Was the conclusion a competent use of those facts? Yes. The judgment **stands**, although the $600,000 is lost.\n\nNow change one fact: the file holds a letter from January in which the customer asks for more time because it cannot pay its bills. The auditor had that before the report date and did nothing with it. The judgment **does not stand**. It would not stand even if there had been no flood and the customer had somehow paid in full.",
           "followups": [
-            "What if the auditor had asked about the letter?",
-            "Would a second auditor's different view matter?",
-            "What should the workpapers have said?"
+            "What should the auditor have done about the January letter?",
+            "Would another auditor's different conclusion matter?",
+            "What if the letter arrived on February 25?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.judging-with-hindsight.card-matters.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.judging-with-hindsight.card-matters.v2",
           "preset": "card-matters",
-          "text": "After a loss, everything looks obvious. If auditors were judged on how things turned out, every business failure would count as an audit failure, and firms would refuse the riskier clients, whose lenders most need an audit.\n\nThe limit cuts both ways, which is what makes it fair to investors as well. It does not excuse an auditor who had the bad news in hand and looked past it. That is why the file matters so much: an auditor who made a sound call but recorded nothing has no way to show, once the trouble starts, what was known on the day.",
+          "text": "After a loss, everything looks obvious. A fair test has to ignore what people learned later, or no one could ever pass it.\n\nSuppose auditors were judged by results. Honeycomb & Hollow LLP accepts Polar Inc.'s estimate of its warranty costs after careful work. Six months later, a supplier admits that a part was faulty, and the claims triple. If the firm is held to have failed, the message to every auditor is to avoid companies whose estimates might turn out wrong. New businesses and troubled ones, whose lenders most need an audit, would find it hard to hire anyone. The firms that stayed would demand huge reserves, and income would be understated to protect the auditor.\n\nThe test protects investors as well, because it reaches the other kind of case. If an auditor had an engineer's memo about the faulty part in February and filed it without comment, the later surprise is no excuse. Investors who lost money can point to the memo.\n\nThis is also why a sound judgment with no record is risky. When the trouble starts, the auditor has to show what was known on the day. If the file is silent, the claim that \"nobody could have known\" cannot be proved.",
           "followups": [
-            "What does \"competent application\" of principles mean?",
-            "Can two different conclusions both be supportable?",
-            "Why does documentation matter so much here?"
+            "What does \"competent application\" of the principles involve?",
+            "How does documentation protect a sound judgment?",
+            "Can two different conclusions both be supportable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-professional-skepticism-and-professional-judgment.judging-with-hindsight.card-plain": 1,
-        "aud-professional-skepticism-and-professional-judgment.judging-with-hindsight.card-example": 1,
-        "aud-professional-skepticism-and-professional-judgment.judging-with-hindsight.card-matters": 1
+        "aud-professional-skepticism-and-professional-judgment.judging-with-hindsight.card-example": 2,
+        "aud-professional-skepticism-and-professional-judgment.judging-with-hindsight.card-matters": 2,
+        "aud-professional-skepticism-and-professional-judgment.judging-with-hindsight.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "c604875d8278",
       "answers": [
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.skepticism-vs-judgment.card-plain.v1",
-          "preset": "card-plain",
-          "text": "One of them asks, and the other decides. They take turns.\n\nA smoke detector and a firefighter are a fair comparison. The detector notices that something is wrong. The firefighter works out what to do about it. Then you check again whether there is still smoke, and somebody decides whether it is safe to go back in.\n\nYou need both. A detector with no firefighter makes noise while the house burns, and a skilled firefighter whom nobody calls stays at the station. In an audit, each step uses the one that fits.",
+          "id": "aud-professional-skepticism-and-professional-judgment.skepticism-vs-judgment.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Skepticism asks, and judgment decides. In an audit they take turns, and each step uses the one that fits it.\n\n1. **Identify the issue: skepticism.** A questioning mind notices something that does not fit, such as an account that moved for no clear reason.\n2. **Design the response: judgment.** The auditor chooses what to do: which documents to read, whom to ask, how many items to test. This draws on training and experience.\n3. **Evaluate the results: skepticism.** The auditor asks whether the evidence is really enough and whether the explanation holds up.\n4. **Form the conclusion: judgment.** The auditor decides whether there is a misstatement and whether it is material.\n\nStep 3 is where candidates slip. \"Evaluate\" sounds like a decision, so it seems to belong with judgment. But the work there is to **challenge** what came back, not yet to settle the matter.\n\nThe difference in kind helps too. Skepticism is an **attitude**. Judgment is the **application** of knowledge to a choice. Setting materiality is judgment. Doubting a convenient explanation is skepticism.\n\nEach fails without the other. Skepticism alone raises questions that never get resolved. Judgment alone resolves questions efficiently, but they may be the wrong ones, because nothing prompted the auditor to look elsewhere.\n\nThe steps form a cycle. If the conclusion raises a new doubt, the auditor starts again at the first one.",
           "followups": [
-            "What happens when an auditor has only one of them?",
-            "Is materiality a matter of skepticism or judgment?",
-            "Which standards require both?"
+            "Which impediments weaken skepticism and judgment?",
+            "Is setting materiality a matter of judgment or skepticism?",
+            "How are the two qualities defined in the standards?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.skepticism-vs-judgment.card-example.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.skepticism-vs-judgment.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co.'s travel expense dropped 40% while its sales team grew.\n\n1. **Skepticism:** the auditor finds that odd and does not let it go.\n2. **Judgment:** she decides to examine expense reports paid in January, because December trips recorded in the wrong year would explain the drop.\n3. **Skepticism:** she finds $90,000 of December trips paid in January. Kodiak says they were accrued. She asks to see the entry, and there is none.\n4. **Judgment:** she concludes that expenses are understated by $90,000 and decides whether that is material.\n\nNotice step 3. The auditor had already done good work, and still did not accept the first answer.",
+          "text": "Kodiak Co.'s travel expense dropped 40%, from $500,000 to $300,000, while its sales team grew.\n\n1. **Skepticism.** The auditor finds that odd and does not let it go.\n2. **Judgment.** The auditor decides to examine expense reports paid in January, because December trips recorded in the wrong year would explain part of the drop.\n3. **Skepticism.** The January reports include $90,000 of December trips. Kodiak says that they were accrued. The auditor asks to see the entry, and there is none.\n4. **Judgment.** The auditor concludes that expenses and liabilities are understated by $90,000, and decides whether that is material.\n\nIn step 3, the auditor had already done good work and still did not accept the first answer.\n\nNow change one fact: Kodiak produces the accrual entry, dated December 31, for exactly $90,000. The doubt is resolved, and the $90,000 is not a misstatement. But the 40% drop is still unexplained, so skepticism starts the cycle again: what else could account for it?",
           "followups": [
-            "What if Kodiak had shown her the accrual entry?",
+            "What procedure might the auditor design next?",
             "What would skepticism without judgment look like here?",
-            "How would she document her conclusion?"
+            "How would the auditor document the conclusion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.skepticism-vs-judgment.card-matters.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.skepticism-vs-judgment.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each one fails alone, and in a recognizable way. The auditor with only skepticism fills the file with open questions, delays the report, and never settles whether the statements are wrong. The one with only judgment does efficient, well-documented work on the accounts that were never in trouble.\n\nThe step most often lost is the third. After choosing a sensible procedure and performing it, people relax and accept what comes back. That is where a weak explanation slips through, and an understated expense goes to investors with a clean opinion on top.",
+          "text": "An auditor who has only one of the two fails in a way that can be hard to see from outside.\n\nTake the more common case, judgment without enough skepticism. The team on Bear Co.'s audit notices a large land sale just before year-end, with a gain of $1,500,000. It makes a sensible decision to read the contract and trace the cash. Both are fine. The buyer's name is new to the team, but nobody asks who owns it. A board member does. The price was twice what the land was worth, and Bear had promised to buy it back. The team did the right procedure and stopped before the third step. Income includes a gain that is not real, the related party is not disclosed, and investors value Bear on its best year ever.\n\nThe other failure is less harmful to readers but still costly. A team that doubts everything and decides nothing fills the file with open questions. The report is late, the client's bank grows impatient, and in the final rush the questions are closed without answers.\n\nKnowing which quality each step calls for lets a reviewer ask the useful question: did someone challenge this result, or only record it?",
           "followups": [
-            "Which biases strike when evaluating results?",
-            "How can a team keep its skepticism until the end?",
-            "What evidence should the auditor look for at step three?"
+            "Which biases are most dangerous when evaluating results?",
+            "What evidence would show the land's fair value?",
+            "What can a team do to stay skeptical to the end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-professional-skepticism-and-professional-judgment.skepticism-vs-judgment.card-plain": 1,
-        "aud-professional-skepticism-and-professional-judgment.skepticism-vs-judgment.card-example": 1,
-        "aud-professional-skepticism-and-professional-judgment.skepticism-vs-judgment.card-matters": 1
+        "aud-professional-skepticism-and-professional-judgment.skepticism-vs-judgment.card-example": 2,
+        "aud-professional-skepticism-and-professional-judgment.skepticism-vs-judgment.card-matters": 2,
+        "aud-professional-skepticism-and-professional-judgment.skepticism-vs-judgment.card-detail": 1
       }
     },
     {
@@ -382,37 +390,37 @@
       "hash": "e6bb37d08106",
       "answers": [
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.four-impediments.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Four different things can dull a good auditor. Two are inside the head and two come from the situation.\n\nInside are **biases**, the tilts in thinking you do not notice, and **shortcuts**, the quick answers you reach for when tired or rushed. From outside come **threats**, meaning relationships or pressures tied to this client, and **incentives**, meaning the way the job rewards you for finishing early or keeping the client happy.\n\nNone of them needs a dishonest auditor. They work best on decent, busy people, which is why the remedy is to arrange the work differently rather than to try harder.",
+          "id": "aud-professional-skepticism-and-professional-judgment.four-impediments.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The four differ in where they come from, and that decides who can do something about them.\n\n- **Unconscious biases** come from the way people think. They are systematic errors that the auditor usually does not notice, such as favoring evidence that agrees with an earlier belief. Structure helps: brainstorming, someone to argue the other side, outside review.\n- **Threats** come from the relationship with the client. The same threats that weaken independence also weaken skepticism: self-interest, familiarity, undue influence, and self-review. The answer may be to change the people on the job.\n- **Incentives and pressures** come from the way audits are run and rewarded: tight fees, deadlines, and the wish to keep a profitable client. Much of the responsibility here belongs to the firm.\n- **Shortcuts** come from fatigue and time pressure. The auditor accepts the first explanation, or copies last year's work without asking what changed.\n\nBiases and shortcuts are the easiest to confuse. A bias pulls the auditor's thinking without being noticed. A shortcut is a step that the auditor leaves out to save effort.\n\nNone of the four requires a dishonest auditor. They work on capable people who mean well.\n\nAn exam question may describe a situation and ask for the category. Look for the source. A long friendship is a threat. A bonus for keeping clients is an incentive. An old estimate that is adjusted too little is a bias.",
           "followups": [
-            "What are the five common biases?",
-            "Which threats weaken skepticism?",
-            "What is the firm's part in fixing incentives?"
+            "What are the five common unconscious biases?",
+            "Which threats weaken an auditor's skepticism?",
+            "How can a firm change its incentives?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.four-impediments.card-example.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.four-impediments.card-example.v2",
           "preset": "card-example",
-          "text": "It is the last week of the Polar Inc. audit. The senior is 30 hours over budget (**incentive**). The partner and Polar's CFO have been friends for years (**threat**). The team expects inventory to be clean, because it always has been (**bias**).\n\nAn unusual credit memo turns up. The CFO explains it in one sentence, and the senior writes the sentence down and moves on (**shortcut**).\n\nNobody decided to do a poor audit. Each impediment made the next one easier. An outside reviewer who had none of these pressures would probably have asked for the customer's paperwork.",
+          "text": "It is the last week of the Polar Inc. audit, and all four impediments are at work.\n\n- The senior is 30 hours over budget, and the report is due on Friday: **incentives and pressures**.\n- The partner and Polar's chief financial officer (CFO) have been friends for years: a **threat** (familiarity).\n- The team expects inventory to be clean, because it always has been: a **bias** (confirmation).\n- An unusual credit memo for $180,000 turns up. The CFO explains it in one sentence. The senior writes the sentence down and moves on: a **shortcut**.\n\nNobody decided to do a poor audit. Each impediment made the next one easier.\n\nNow change one fact: the credit memo goes to an engagement quality reviewer who has no tie to Polar and no part in the budget. The reviewer asks for the customer's paperwork. It shows that goods returned in November were still counted as sold in December. The facts were there all along. What was missing was someone free of the pressures.",
           "followups": [
             "What could the firm have done about the budget?",
-            "Which bias made the team expect clean inventory?",
-            "What should the senior have done with the memo?"
+            "What should the senior have done with the CFO's sentence?",
+            "Which measures counter a familiarity threat?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.four-impediments.card-matters.v2",
+          "id": "aud-professional-skepticism-and-professional-judgment.four-impediments.card-matters.v3",
           "preset": "card-matters",
-          "text": "Sorting the causes shows who has to act. A single auditor can catch a shortcut. A bias usually needs another person to see it. A threat may need a new partner on the job. Incentives belong to the firm, since no staff member can fix a budget that was too small from the start.\n\nLump them together as \"be more skeptical\" and nothing changes. The team attends a training session, the budget stays the same, and next year another warning sign is explained away. The misstatement it pointed to then reaches the shareholders under the firm's signature.",
+          "text": "If the causes of weak skepticism are not separated, the usual remedy is to tell people to be more skeptical. That changes very little.\n\nSuppose Honeycomb & Hollow LLP misses a $2,000,000 overstatement of revenue at Grizzly Inc. Its response is a two-hour training course on skepticism. The real causes were different. The hours had been set 20% below what the work needed, which is an incentive that only the firm can change. The partner had handled the client for years and disliked raising hard questions with its president, which is a threat. The staff copied last year's sales tests, although Grizzly had changed its contracts, which is a shortcut. The next year, everyone has attended the course. The budget, the partner, and the tests are the same. Another misstatement passes, and shareholders rely on revenue that is wrong for the second time.\n\nSorting the causes shows who has to act. The firm changes the budget. Someone reassigns the partner. The team rewrites the tests. A reviewer from outside looks for the bias that the team itself cannot see.\n\nNaming the source is what turns a general wish to do better into a change that someone can make.",
           "followups": [
-            "How does pay affect audit quality?",
-            "Which measures counter unconscious bias?",
-            "What does the firm's quality management system require?"
+            "What does SQMS No. 1 say about a firm's incentives?",
+            "Why doesn't training alone remove unconscious bias?",
+            "How does the documentation rule counter shortcuts?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -420,8 +428,9 @@
       ],
       "versions": {
         "aud-professional-skepticism-and-professional-judgment.four-impediments.card-plain": 1,
-        "aud-professional-skepticism-and-professional-judgment.four-impediments.card-example": 1,
-        "aud-professional-skepticism-and-professional-judgment.four-impediments.card-matters": 2
+        "aud-professional-skepticism-and-professional-judgment.four-impediments.card-example": 2,
+        "aud-professional-skepticism-and-professional-judgment.four-impediments.card-matters": 3,
+        "aud-professional-skepticism-and-professional-judgment.four-impediments.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "bba2484f7fbf",
       "answers": [
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.confirmation-vs-anchoring-bias.card-plain.v1",
-          "preset": "card-plain",
-          "text": "**Confirmation bias** is about what you let in. You have a belief, and you welcome the facts that suit it and make excuses for the others.\n\n**Anchoring bias** is about where you start. Someone mentions a number, and although you know it needs changing, you never move far enough from it. A house listed at $500,000 \"feels\" like it is worth about that, even to a buyer who has seen the leaking roof.\n\nSo a belief drives the first, and a starting figure drives the second. In the second, you accept that things have changed. You just do not follow the change all the way.",
+          "id": "aud-professional-skepticism-and-professional-judgment.confirmation-vs-anchoring-bias.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both biases keep an auditor close to where they started, but the starting point is different. For confirmation bias it is a **belief**. For anchoring bias it is a **number** or other reference point.\n\n| | Confirmation bias | Anchoring bias |\n|---|---|---|\n| **What pulls** | \"I expect this to be fine\" | \"Last year it was $100,000\" |\n| **What goes wrong** | Contrary evidence is discounted | The figure is adjusted too little |\n| **Attitude to the bad news** | Explains it away | Accepts it, but only in part |\n\nThe last row is the best way to tell them apart. An auditor with confirmation bias does not really take in the warning. An auditor with anchoring bias agrees that things have changed and still ends up near the old amount.\n\nThe remedies differ as well. For confirmation bias, someone has to look for evidence that the belief is **wrong**, and a colleague may be asked to argue the opposite case. For anchoring, the auditor builds an expectation from this year's facts **before** looking at last year's figure or management's.\n\nAn anchor does not have to come from last year. Management's first estimate can serve as one, and so can a budget.\n\nThe trap on the exam is an example with last year's figure in it. If the auditor ignores a problem because last year was clean, that is confirmation bias. If the auditor starts from last year's amount and moves it too little, that is anchoring.",
           "followups": [
             "What are the other three common biases?",
-            "How can a team guard against anchoring?",
-            "Why do people not notice these biases?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-professional-skepticism-and-professional-judgment.confirmation-vs-anchoring-bias.card-example.v1",
-          "preset": "card-example",
-          "text": "Two auditors work on Panda Industries' receivables.\n\nThe first is sure they are in good shape. When three customers do not answer their confirmations, he decides they must be busy, and he makes a point of noting the 40 that did reply. **Confirmation bias.**\n\nThe second starts from last year's allowance of $100,000. Two large customers have gone bankrupt, so she raises her expectation to $115,000 and is content when Panda records that. Working from this year's balances alone, she would have expected about $300,000. **Anchoring bias.**\n\nThe first dismissed the bad news. The second heard it and still barely moved.",
-          "followups": [
-            "What should be done about the customers who did not reply?",
-            "How could she avoid starting from last year?",
-            "Could one auditor show both biases at once?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-professional-skepticism-and-professional-judgment.confirmation-vs-anchoring-bias.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Each bias hides a different misstatement, so each needs a different defense.\n\nSomeone with confirmation bias has the warning in the file, explained away. It takes a colleague assigned to argue the other side to bring it back. Anchoring leaves an estimate that looks sensible because it is close to last year's, which is exactly what makes it dangerous when the business has changed. The cure is to build an expectation from current facts first and look at the old number afterward. Miss either one, and lenders see receivables that will not turn into cash.",
-          "followups": [
-            "What does assigning a devil's advocate do?",
-            "Which accounts are most exposed to anchoring?",
+            "Why are people unable to notice these biases themselves?",
             "How should contradictory evidence be documented?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-professional-skepticism-and-professional-judgment.confirmation-vs-anchoring-bias.card-example.v2",
+          "preset": "card-example",
+          "text": "Two auditors work on Panda Industries' receivables.\n\n**The first** is sure that they are in good shape. Three customers do not answer their confirmations. The auditor decides that they must be busy, and makes a point of noting the 40 that did reply. The belief came first, and the evidence that did not fit was explained away: **confirmation bias**.\n\n**The second** starts from last year's allowance of $100,000. Two large customers have gone bankrupt this year, so this auditor raises the expected allowance to $115,000 and is content when Panda records that. Working from this year's balances alone, the expected amount is about $300,000. The change was accepted, and the figure barely moved: **anchoring bias**.\n\nNow change one fact: the second auditor says, \"Two bankruptcies are nothing unusual, and Panda's customers always pay in the end.\" The figure of $100,000 no longer does the pulling. A belief does, and the news is dismissed. That is confirmation bias, although the account and the old allowance are the same.",
+          "followups": [
+            "What should be done about the three customers who did not reply?",
+            "How could the second auditor avoid starting from last year?",
+            "Can one auditor show both biases on the same account?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-professional-skepticism-and-professional-judgment.confirmation-vs-anchoring-bias.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The two biases hide misstatements in different places, so a firm that knows about only one leaves the other open.\n\nFollow the anchoring case. Kodiak Co.'s allowance for credit losses was $200,000 last year. This year, its main market is in trouble, and customers are paying twice as slowly. The auditor knows this and raises the expected allowance to $240,000. Management records $230,000, and the difference looks trivial. An estimate built from this year's aging would have been $900,000. Net receivables and income are overstated by about $670,000. The error looks safe because it is close to last year, and that is exactly what makes it dangerous when conditions have changed. A bank lends against receivables that will not turn into cash.\n\nA confirmation case leaves a different trace. The warning is in the file, with an excuse beside it. A reviewer who reads carefully can find it. With anchoring, there may be nothing to find, because everyone agreed that the number had been \"adjusted.\"\n\nSo a reviewer needs two questions. What did you set aside, and why? And how did you get this figure without using last year's?",
+          "followups": [
+            "What does arguing the opposite view do for a team?",
+            "Which accounts are most exposed to anchoring?",
+            "How do explicit criteria reduce these biases?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-professional-skepticism-and-professional-judgment.confirmation-vs-anchoring-bias.card-plain": 1,
-        "aud-professional-skepticism-and-professional-judgment.confirmation-vs-anchoring-bias.card-example": 1,
-        "aud-professional-skepticism-and-professional-judgment.confirmation-vs-anchoring-bias.card-matters": 1
+        "aud-professional-skepticism-and-professional-judgment.confirmation-vs-anchoring-bias.card-example": 2,
+        "aud-professional-skepticism-and-professional-judgment.confirmation-vs-anchoring-bias.card-matters": 2,
+        "aud-professional-skepticism-and-professional-judgment.confirmation-vs-anchoring-bias.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "8a99efa09ba9",
       "answers": [
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.overconfidence-vs-automation-bias.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Both are misplaced trust. In one you trust yourself too much, and in the other you trust the machine too much.\n\nA driver who has made the same trip for years stops checking the road signs. That is **overconfidence**. A driver who follows the navigation app into a lake has **automation bias**. In both cases the information that would have helped was right there in the windshield.\n\nFor an auditor, the sign of the first is \"I know this client.\" The sign of the second is \"the system says so.\" Each phrase ends the checking too early.",
+          "id": "aud-professional-skepticism-and-professional-judgment.overconfidence-vs-automation-bias.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both biases are misplaced trust that ends the checking too early. What differs is whom, or what, the auditor trusts.\n\n- **Overconfidence bias: trust in oneself.** The auditor overestimates their own knowledge or accuracy. Long experience with a client is a common source, because so much of what one remembers is still true. The typical sign is a planned step that is skipped, or a question that is not asked, with the reason \"I know this client.\"\n- **Automation bias: trust in a tool.** The auditor gives too much weight to what a system, an analytic, or an AI tool reports. The typical sign is output that goes into the file with no test of its inputs, and the reason is \"the system shows no exceptions.\"\n\nExperience and technology are both valuable, and the biases do not mean that an auditor should avoid either. Experience can be a good reason to choose one procedure over another. It cannot show that nothing has changed since last year. A tool can be a good way to examine a whole population. It cannot show that it received the whole population.\n\nQuestions sometimes combine the two by describing an experienced auditor who uses a tool. Look at what the auditor relied on in the end. If the output was accepted because it came from the tool, it is automation bias. If the output was ignored because the auditor \"knew better,\" it is overconfidence.",
           "followups": [
-            "Can experience ever justify skipping a procedure?",
-            "How should an auditor check an AI tool's output?",
-            "What are the other three biases?"
+            "What does a walkthrough show the auditor?",
+            "How should an auditor test an AI tool's output?",
+            "What structural measures reduce overconfidence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.overconfidence-vs-automation-bias.card-example.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.overconfidence-vs-automation-bias.card-example.v2",
           "preset": "card-example",
-          "text": "A senior has worked on the Bear Co. audit for five years. The plan calls for a walkthrough of how purchases are approved, but she knows the process by heart and skips it. In June, Bear had replaced its purchasing system, and the approval step no longer exists. **Overconfidence bias.**\n\nA staff member asks an AI tool to match 10,000 payments to invoices. It reports no exceptions, and he files the result. The tool had read only the first 6,000 lines. **Automation bias.**\n\nFive minutes would have caught either one: a question to the purchasing clerk, or a count of the lines processed.",
+          "text": "Two people on the Bear Co. audit each skip something.\n\n1. **The senior** has worked on Bear for five years. The plan calls for a walkthrough of how purchases are approved, but the senior knows the process by heart and leaves it out. Bear replaced its purchasing system in June, and the approval step no longer exists. **Overconfidence bias.**\n2. **A staff member** asks an AI tool to match 10,000 payments to invoices. The tool reports no exceptions, and the result goes in the file. It had read only the first 6,000 lines, so 40% of the payments were never matched. **Automation bias.**\n\nA few minutes would have caught either one: a question to the purchasing clerk, or a comparison of the lines processed with the 10,000 in the ledger.\n\nNow change one fact in the second case: the tool lists 25 exceptions, and the staff member deletes them because \"these suppliers are always fine.\" The tool was not trusted too much this time. The staff member's own knowledge was, so it is overconfidence.",
           "followups": [
-            "What is the purpose of a walkthrough?",
-            "What makes a population complete?",
-            "How would a reviewer catch these two mistakes?"
+            "What should the team do about the missing approval step?",
+            "How would a reviewer catch these two mistakes?",
+            "What makes a population complete?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.overconfidence-vs-automation-bias.card-matters.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.overconfidence-vs-automation-bias.card-matters.v2",
           "preset": "card-matters",
-          "text": "Experience and technology are the two things that make audits faster, so nobody is on guard against them. That is what makes these biases costly: they strike at the point where the team feels safest.\n\nAn experienced auditor who skips a step can miss that a control disappeared, and a year of unapproved payments goes unnoticed. A tool that read part of the data can report \"no exceptions\" on the part it never saw. Either way, the file looks complete, the client keeps losing money, and the partner signs with confidence that was never earned.",
+          "text": "Experience and technology are what make audits faster, so people are least on guard where they rely on them. These two biases strike at the point where the team feels safest.\n\nSuppose Koala Co. brings in a new payment system in March. The audit manager has known Koala for nine years and tells the team not to spend time on the payment process, since \"it has never been a problem.\" In the new system, one clerk can set up a vendor and pay it. The clerk creates two false vendors and pays them $15,000 a month for nine months: $15,000 × 9 = $135,000. An analytic run by the audit team shows that every payment has a matching invoice, because the clerk made the invoices as well. The file looks complete. Expenses include $135,000 of theft, the owner learns nothing from the audit, and the clerk continues the next year.\n\nTwo kinds of trust combined here. The manager's knowledge was out of date, and the clean report from the tool seemed to confirm it.\n\nOne walkthrough of the new process would have shown that a single person controlled every step. That is why a planned step should not be dropped on the ground that someone already knows the answer.",
           "followups": [
-            "Which measures reduce overconfidence on a team?",
-            "Why is output from a system not proof by itself?",
-            "What threats come from long service to one client?"
+            "Which control would have stopped the false vendors?",
+            "How does long service to one client create a threat?",
+            "When may the auditor rely on a system's output?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-professional-skepticism-and-professional-judgment.overconfidence-vs-automation-bias.card-plain": 1,
-        "aud-professional-skepticism-and-professional-judgment.overconfidence-vs-automation-bias.card-example": 1,
-        "aud-professional-skepticism-and-professional-judgment.overconfidence-vs-automation-bias.card-matters": 1
+        "aud-professional-skepticism-and-professional-judgment.overconfidence-vs-automation-bias.card-example": 2,
+        "aud-professional-skepticism-and-professional-judgment.overconfidence-vs-automation-bias.card-matters": 2,
+        "aud-professional-skepticism-and-professional-judgment.overconfidence-vs-automation-bias.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "586a368a2f53",
       "answers": [
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.name-the-bias.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Three auditors, three ways of being misled. The trick is to ask what each one leaned on.\n\nThe first leaned on **a story**. A dramatic fraud was fresh in the memory, so it felt likely everywhere, even at a utility with nothing in common with a retailer. The second leaned on **an old number** and could not let go of it. The third leaned on **a tool** and never asked whether it had the right data.\n\nA vivid story, a starting figure, a machine: once you know which one did the pulling, the name of the bias follows.",
+          "id": "aud-professional-skepticism-and-professional-judgment.name-the-bias.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Ask what each auditor leaned on. The answer names the bias.\n\n1. **A vivid story: availability bias.** A fraud at a retailer is in the news, so fraud comes to mind easily and seems likely everywhere. A utility has different customers, systems, and pressures. The auditor's risk assessment rests on how memorable an event is, not on whether it is relevant to this client.\n2. **An old number: anchoring bias.** Last year's reserve is the starting point. The auditor knows that it needs to change and moves it too little.\n3. **A machine: automation bias.** The report came from a data tool, so it was accepted. No one asked whether the tool had the right data or did the right calculation.\n\nThe other two in the group of five are worth holding beside them. **Confirmation bias** leans on a belief: contrary evidence is explained away. **Overconfidence bias** leans on oneself: \"I know this client.\"\n\nAvailability is often confused with anchoring, because something earlier influences the auditor in both cases. An anchor is a specific figure or reference point for the item being judged. An available memory is about something else that happened to be fresh or dramatic.\n\nThe direction of the error varies too. Availability bias often makes a risk seem **larger** than it is. It can also make a risk seem smaller, when nothing like it has happened recently.",
           "followups": [
-            "What is confirmation bias?",
-            "Does availability bias always raise the assessed risk?",
-            "What counters these biases?"
+            "Why doesn't telling auditors to be careful remove a bias?",
+            "How should an auditor test the data tool's report?",
+            "What measures help a team set an unbiased expectation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.name-the-bias.card-example.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.name-the-bias.card-example.v2",
           "preset": "card-example",
-          "text": "Try the same sorting on three moments from the Grizzly Inc. audit:\n\n- The team spends days on cybersecurity because of a famous breach last month, although Grizzly keeps almost no customer data. **Availability bias.**\n- Management opens with \"we think the lawsuit will cost $200,000.\" The auditor settles on $220,000, though the lawyer's letter points to about $700,000. **Anchoring bias.**\n- An analytics tool flags no unusual journal entries, and nobody checks whether it was given the entries for all 12 months. **Automation bias.**\n\nIn the first, the harm is wasted effort: hours went to a small risk, and a larger one got less attention.",
+          "text": "Three moments from the audit of Grizzly Inc.:\n\n1. The team spends six days on cybersecurity because of a famous breach last month, although Grizzly keeps almost no customer data. It leaned on a vivid event: **availability bias**.\n2. Management opens a meeting with, \"We think the lawsuit will cost $200,000.\" The auditor settles on $220,000, though the lawyer's letter points to about $700,000. It leaned on a starting figure: **anchoring bias**.\n3. An analytic tool flags no unusual journal entries. Nobody checks whether it was given the entries for all 12 months. It leaned on a tool: **automation bias**.\n\nThe harm differs. In the first, hours go to a small risk. In the second, a liability may be understated by about $700,000 - $220,000 = $480,000. In the third, no one knows.\n\nNow change one fact in the first: Grizzly holds the payment details of 2,000,000 customers. The breach in the news is now relevant to its risks, so attention to cybersecurity is a sound response and not a bias.",
           "followups": [
             "Which bias would \"I know Grizzly well\" suggest?",
-            "How should the auditor set an expectation for the lawsuit?",
-            "What if the analytics tool belonged to the audit firm?"
+            "How should the auditor form an expectation for the lawsuit?",
+            "What if the tool belonged to the audit firm?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.name-the-bias.card-matters.v2",
+          "id": "aud-professional-skepticism-and-professional-judgment.name-the-bias.card-matters.v3",
           "preset": "card-matters",
-          "text": "The biases push in different directions, so each needs its own fix. Availability bias can make the auditor see too much risk and waste hours. Anchoring and automation bias can hide misstatements, so recalculate from this year's data and check the tool's inputs. \"Be careful\" fixes none of them.",
+          "text": "A bias has to be recognized before it can be countered, and each of these needs a different remedy. The right cure for one does nothing for the others.\n\nSuppose a firm finds that its audit of Panda Industries went wrong. The warranty reserve was $300,000, last year's was $280,000, and claims this year supported about $1,000,000. The firm decides that the team relied too much on software and orders extra testing of its data tools. But no tool was involved. The team had started from $280,000 and moved it a little. The next year, the tools are tested carefully, the reserve goes to $330,000, and claims are still running near $1,000,000. Liabilities are understated and income is overstated again, and a buyer of the company inherits the claims.\n\nHad the firm named it as anchoring, it would have asked the team to build an estimate from this year's sales and claims before anyone looked at the old amount.\n\nA wrong name costs something in the other cases too. If a fear raised by the news is mistaken for good skepticism, the firm praises the hours that were wasted on a small risk, while a larger one gets less attention.",
           "followups": [
-            "What structural measures reduce bias?",
-            "Can a bias make an audit inefficient but still correct?",
-            "What questions should be asked about a tool's data?"
+            "Which bias makes an auditor discount contrary evidence?",
+            "What are explicit criteria, and how do they help?",
+            "Can a biased audit still reach the right opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-professional-skepticism-and-professional-judgment.name-the-bias.card-plain": 1,
-        "aud-professional-skepticism-and-professional-judgment.name-the-bias.card-example": 1,
-        "aud-professional-skepticism-and-professional-judgment.name-the-bias.card-matters": 2
+        "aud-professional-skepticism-and-professional-judgment.name-the-bias.card-example": 2,
+        "aud-professional-skepticism-and-professional-judgment.name-the-bias.card-matters": 3,
+        "aud-professional-skepticism-and-professional-judgment.name-the-bias.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "8b7ecb0058de",
       "answers": [
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.countering-biases.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You cannot see your own blind spot by staring harder. Drivers use mirrors, and auditors need something similar.\n\nEvery measure on this list puts a mirror somewhere. Brainstorming and the devil's advocate bring in views the team did not start with. Criteria written down in advance stop you from moving the goalposts once you like an answer. Consultation and outside review borrow the eyes of someone who has nothing invested in the conclusion. What they share is that they work even when the auditor feels sure, which is the moment a bias does its best work.",
+          "id": "aud-professional-skepticism-and-professional-judgment.countering-biases.card-detail.v1",
+          "preset": "card-detail",
+          "text": "People do not notice their own biases, so an instruction to be objective has nothing to act on. These measures work because they change **how the work is done**, whatever the auditor happens to feel.\n\n1. **Brainstorming with alternative explanations.** The team asks early, before it has settled on a story, what else could be true.\n2. **Arguing the opposite view.** One person has the task of making the case against the team's belief. Because it is assigned, no one has to seem disloyal to do it.\n3. **Explicit criteria.** The team decides in advance what will trigger more work, such as \"over six months' stock on hand.\" That stops people from moving the line once they like the answer.\n4. **Consultation.** On a difficult matter, someone with more knowledge and no stake in the conclusion looks at it.\n5. **Review from outside the team.** An engagement quality reviewer did not do the work and has less reason to defend it.\n\nThe first three work inside the team. The last two bring in people from outside it. An audit needs some of each, since a team can share the same blind spot.\n\nWrong answers on the exam rely on willpower: reminding staff to be skeptical, asking them to sign a statement of objectivity, or choosing people who say that they are unbiased. Another kind removes a check, such as giving the whole area to the person who knows the client best.",
           "followups": [
-            "Why doesn't telling auditors to be less biased work?",
+            "Which bias does arguing the opposite view address best?",
             "What does an engagement quality reviewer do?",
-            "Which bias does a devil's advocate address best?"
+            "When does a team need to consult others?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.countering-biases.card-example.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.countering-biases.card-example.v2",
           "preset": "card-example",
-          "text": "The Koala Co. team believes its client's new product is a success and that the related inventory is worth its full cost. The partner asks one senior to spend an hour arguing that it is a failure.\n\nThe senior comes back with three facts: online reviews are poor, a large store has cut its order, and unsold units have doubled since September. All of it was available before. Nobody had gone looking.\n\nThe team had also agreed in advance that more than six months' stock would trigger extra testing. Koala holds nine months' worth, so the testing happens, whatever anyone feels about the product.",
+          "text": "The team auditing Koala Co. believes that its new product is a success and that $1,200,000 of related inventory is worth its full cost.\n\n1. **Arguing the opposite view.** The partner asks a senior to spend an hour making the case that the product is a failure. The senior finds that online reviews are poor, a large store has cut its order, and unsold units have doubled since September.\n2. **Explicit criteria.** The team had agreed in advance that more than six months' stock would trigger extra testing. Koala sells $100,000 of this inventory a month at cost, so it holds $1,200,000 ÷ $100,000 = 12 months' worth. The testing happens, whatever anyone feels about the product.\n\nAll of the facts were available before. Nobody had gone looking.\n\nNow change one fact: the senior searches and finds strong reviews, growing orders, and four months' stock. The team's belief was right, and it now has better support. The measure does not assume that the team is wrong. It only makes sure that someone checked.",
           "followups": [
-            "Which two measures did the team use here?",
-            "Which bias had the team fallen into?",
-            "When should the team consult someone else?"
+            "Which bias had the team fallen into at first?",
+            "What extra testing would the inventory need?",
+            "When should the team consult someone else about this?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.countering-biases.card-matters.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.countering-biases.card-matters.v2",
           "preset": "card-matters",
-          "text": "A partner can order the team to be objective, and everyone will sincerely believe that they are. A bias does not announce itself, so good intentions leave it in place.\n\nBuilt-in steps catch what sincerity misses. Without them, a team that liked the client's story in October still likes it in February, and has collected four months of evidence that agrees. The investors who rely on the report have no way of knowing that nobody on the team was ever asked to make the case against it. One dissenting hour is cheap beside restated financial statements.",
+          "text": "A biased team feels exactly like a careful one from the inside. That is why good intentions leave the problem in place, and why the check has to be built into the work.\n\nSuppose the team on Sloth Bear Co.'s audit likes the client's explanation that a large contract will be profitable. Every meeting begins with that assumption. For four months, the team collects evidence that agrees: the signed contract, the budget, the engineer's optimism. A letter about missed deadlines is filed with the note \"being resolved.\" The partner reminds everyone to stay objective, and everyone believes that they are. The contract loses $3,000,000. The loss should have been recorded in the year under audit, so income was overstated, and a surety company had backed Sloth Bear on two more jobs because of it.\n\nAt no point was anyone given the job of saying what might be wrong. One hour spent on that would have brought the letter back to the table.\n\nThese measures cost little beside a restatement. They also spread the burden. A junior who has been asked to argue the other side can say things that would be hard to say without being asked.",
           "followups": [
-            "When in the audit does brainstorming take place?",
+            "When in the audit should brainstorming take place?",
             "How do explicit criteria reduce anchoring?",
-            "Can a small firm use these measures too?"
+            "Can a small firm use these measures as well?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-professional-skepticism-and-professional-judgment.countering-biases.card-plain": 1,
-        "aud-professional-skepticism-and-professional-judgment.countering-biases.card-example": 1,
-        "aud-professional-skepticism-and-professional-judgment.countering-biases.card-matters": 1
+        "aud-professional-skepticism-and-professional-judgment.countering-biases.card-example": 2,
+        "aud-professional-skepticism-and-professional-judgment.countering-biases.card-matters": 2,
+        "aud-professional-skepticism-and-professional-judgment.countering-biases.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "c73a2ec04fdd",
       "answers": [
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.budget-pressure.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The budget is the firm's guess about how long the work will take. It says nothing about how much proof the reader of the report deserves.\n\nIf a surgeon has booked an hour and the operation needs two, the patient is not sent home half finished. In the same way, an auditor who runs out of hours still has to finish gathering the evidence. The firm may earn less on the job, ask the client for a higher fee, or plan better next year. What it may not do is let the clock decide when there is enough evidence.",
+          "id": "aud-professional-skepticism-and-professional-judgment.budget-pressure.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The budget is the firm's forecast of its own hours. The amount of evidence needed depends on something else: the risk that the statements are misstated. When the hours run out, that risk has not changed, so the requirement has not changed either.\n\nThe auditor has to obtain **sufficient appropriate evidence**. If it is not there yet, the choices are to:\n\n- keep working and accept the overrun;\n- ask for more time or a higher fee, or move people from low-risk areas;\n- if the evidence cannot be obtained, modify the opinion.\n\nSigning with less is not on the list. Neither is lowering the assessed risk so that less work seems to be needed.\n\nCost is not irrelevant to auditing. An audit is done at a reasonable cost, and the auditor may choose the cheaper of two procedures that give equally good evidence. But difficulty, time, or expense is no reason to leave out a necessary procedure for which there is no alternative.\n\nThe other pressures on the card work in the same way. A deadline can encourage a hurried conclusion. The wish to keep a profitable client can discourage a hard position. They explain why an auditor might go wrong, but do not justify it.\n\nExam choices may sound practical: reduce the sample, rely on last year's results, or accept management's representation and note the overrun. Each trades evidence for time.",
           "followups": [
-            "Which impediment is budget pressure?",
             "What should the firm do about unrealistic budgets?",
-            "What if the client will not pay for more hours?"
+            "How does deadline pressure affect an auditor's conclusions?",
+            "Which of the four impediments is budget pressure?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.budget-pressure.card-example.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.budget-pressure.card-example.v2",
           "preset": "card-example",
-          "text": "The Cub Co. audit was budgeted at 200 hours, and all 200 are gone. Inventory testing has turned up errors in 6 of the 40 items checked, and the plan calls for a larger sample when errors appear.\n\nThe senior is tempted to write that the errors were isolated. The right move is to extend the sample, tell the partner, and record the overrun. It takes another 25 hours, and the errors turn out to run through one whole warehouse.\n\nThe firm loses money on Cub this year. Next year's budget should start from what the client's risks require, not from the hours it wished it had spent.",
+          "text": "The Cub Co. audit was budgeted at 200 hours, and all 200 are gone. Inventory testing has turned up errors in 6 of the 40 items checked, which is 15%. The plan calls for a larger sample when errors appear.\n\n1. The senior is tempted to write that the errors were isolated. Nothing in the evidence shows that.\n2. The senior tells the partner, extends the sample by 60 items, and records the overrun.\n3. The extra work takes 25 hours, so the audit takes 225. The errors turn out to run through one whole warehouse, and Cub corrects a $140,000 overstatement.\n\nThe firm earns less on Cub this year. Next year's budget should start from what the risks require.\n\nNow change one fact: the first 40 items contained no errors, the risk was assessed as low, and the plan was complete. The auditor may stop at 200 hours. The reason is that the evidence is sufficient, not that the hours are used up.",
           "followups": [
-            "What if the deadline could not be moved?",
-            "How should partners be rewarded for quality?",
-            "Is telling the partner enough?"
+            "What if the report deadline could not be moved?",
+            "How should partners be rewarded for work like this?",
+            "What if Cub refuses to pay for the extra hours?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.budget-pressure.card-matters.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.budget-pressure.card-matters.v2",
           "preset": "card-matters",
-          "text": "Nobody sees a skipped test. The report reads the same whether the auditor examined 60 invoices or stopped at 20 because the hours ran out, so the lender takes on a risk it was never told about. That silence makes budget pressure more dangerous than an open argument with the client.\n\nThe auditor gains nothing from the shortcut either. If a misstatement surfaces, \"we were over budget\" will not help in front of a regulator or a court. The hours saved belonged to the firm, and the loss lands on someone who trusted the report.",
+          "text": "A reader cannot see a skipped test. The report uses the same words whether the auditor examined 60 invoices or stopped at 20 because the hours ran out.\n\nSuppose the audit of Polar Boats is priced below cost to win the client. By late January, the hours are spent, and payables have not been tested. The team decides to rely on last year's good result and signs on time. Polar had left $600,000 of supplier invoices out of its December records. Liabilities are understated, income is overstated, and a bank that would have asked for security lends without it. The bank took on a risk that it was never told about. An open disagreement with the client would at least have reached the report. This reached nobody.\n\nThe firm does not gain in the end. It saved perhaps 30 hours. When the bank asks what was done to test payables, \"we were over budget\" is an admission, not a defense.\n\nThe saving belonged to the firm, and the loss fell on someone who trusted it. That is why the requirement is written in terms of evidence and leaves the cost to the firm, which chose the price.",
           "followups": [
-            "How does deadline pressure affect conclusions?",
-            "What does SQMS No. 1 say about resources?",
-            "Can keeping a profitable client weaken an audit?"
+            "What does SQMS No. 1 say about a firm's priorities?",
+            "Why does keeping a profitable client weaken skepticism?",
+            "What can the auditor do if evidence cannot be obtained?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-professional-skepticism-and-professional-judgment.budget-pressure.card-plain": 1,
-        "aud-professional-skepticism-and-professional-judgment.budget-pressure.card-example": 1,
-        "aud-professional-skepticism-and-professional-judgment.budget-pressure.card-matters": 1
+        "aud-professional-skepticism-and-professional-judgment.budget-pressure.card-example": 2,
+        "aud-professional-skepticism-and-professional-judgment.budget-pressure.card-matters": 2,
+        "aud-professional-skepticism-and-professional-judgment.budget-pressure.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "c8beab1907ba",
       "answers": [
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.judgment-shortcuts.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When people are tired and short of time, the brain offers an answer that is easy and *probably* right. These are the three it offers auditors most.\n\nThe first saves you from checking what someone said. The second saves you from asking what changed since last year. The third saves you from asking what is different about this client. Each one replaces a question with an assumption, and each works often enough to become a habit. The trouble is that a misstatement tends to live in the exception: the odd explanation, the new process, the unusual client.",
-          "followups": [
-            "How do shortcuts differ from biases?",
-            "How do the standards push back against shortcuts?",
-            "Is it wrong to use last year's workpapers at all?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-professional-skepticism-and-professional-judgment.judgment-shortcuts.card-example.v1",
-          "preset": "card-example",
-          "text": "Polar Inc.'s gross margin rose from 30% to 38%. The controller says a supplier cut its prices, and the auditor writes that down. That is the **first explanation** shortcut.\n\nA better auditor asks for the supplier's new price list. It shows a cut of 2%, far too small to explain the change. More digging finds that a delivery received on December 28 was counted in inventory, while its invoice was never recorded.\n\nThe controller had not lied, since prices did fall. The answer was true and did not explain the number, which is why an explanation needs corroboration even when it comes from someone honest.",
-          "followups": [
-            "Which misstatement does the unrecorded invoice cause?",
-            "What would rolling forward workpapers have missed?",
-            "How should the inconsistent price list be documented?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-professional-skepticism-and-professional-judgment.judgment-shortcuts.card-matters.v1",
-          "preset": "card-matters",
-          "text": "A shortcut leaves tidy evidence behind. The workpaper is filled in, the explanation is noted, the conclusion is signed, and a reviewer in a hurry sees nothing missing. Meanwhile a client that changed its revenue system in July is audited as if it were still last year.\n\nThat is why the standards make the auditor write down how any information that conflicts with a final conclusion on a significant matter was dealt with. It is hard to coast past a contradiction you have to explain in writing. When auditors coast anyway, shareholders learn of the change in the business from a restatement.",
+          "id": "aud-professional-skepticism-and-professional-judgment.judgment-shortcuts.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each shortcut replaces a question with an assumption. They are tempting because the assumption is usually right, and they are risky because a misstatement tends to sit in the case where it is not.\n\n1. **The first explanation.** Management gives a reason, it sounds plausible, and the auditor writes it down. The question that was skipped is, \"What evidence supports this, and does it fully explain the number?\" Support for an explanation is called **corroboration**.\n2. **Rolling forward.** Last year's workpapers are copied with new dates. The skipped question is, \"What has changed since then?\" Starting from last year's file is fine. Not asking the question is the shortcut.\n3. **\"Just like\" another one.** The auditor treats this client as a copy of a similar one. The skipped question is, \"What is different here?\"\n\nThe standards push back with a documentation rule. If the auditor finds information that is **inconsistent with its final conclusion** on a significant matter, it must document how the inconsistency was addressed. Contrary evidence cannot simply be left out of the file.\n\nShortcuts are related to biases but are not the same. A bias distorts how evidence is weighed. A shortcut means that some evidence was never gathered.\n\nAn answer choice may defend a shortcut with a good reason, such as management's honest record or a clean audit last year. The reason does not replace the missing question.",
           "followups": [
             "What counts as corroboration of an explanation?",
-            "Which pressures lead auditors to take shortcuts?",
-            "What makes one engagement different from another?"
+            "What pressures lead auditors to take shortcuts?",
+            "How should contradictory information be documented?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-professional-skepticism-and-professional-judgment.judgment-shortcuts.card-example.v2",
+          "preset": "card-example",
+          "text": "Polar Inc.'s gross margin rose from 30% to 38%. The controller says that a supplier cut its prices, and a tired auditor writes that down. That is the **first explanation** shortcut.\n\nA better auditor tests it:\n\n1. The supplier's new price list shows a cut of 2%.\n2. On sales of $10,000,000, cost of sales was 70%, or $7,000,000. A 2% cut saves $140,000, which is 1.4 points of margin. The margin rose by 8 points.\n3. So the explanation is true and far too small. The auditor keeps looking and finds that a $650,000 delivery on December 28 was counted in inventory, while its invoice was never recorded.\n\nThe controller had not lied. The answer simply did not explain the number.\n\nNow change one fact: the price list shows a cut of about 11%. That would lower cost by about $770,000, or 7.7 points of margin. The explanation now accounts for nearly all of the change, and the auditor has evidence for it.",
+          "followups": [
+            "How does the unrecorded invoice affect the balance sheet?",
+            "What would rolling forward last year's work have missed?",
+            "What must the file say about the price list?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-professional-skepticism-and-professional-judgment.judgment-shortcuts.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A shortcut leaves tidy evidence behind. The workpaper is filled in, the explanation is noted, and the conclusion is signed. A reviewer in a hurry sees nothing missing.\n\nSuppose Kodiak Co. changed its sales contracts in July, so that customers can return goods for 120 days. The audit senior copies last year's revenue program, which has no step about returns, and changes the dates. All 30 sales in the sample were shipped and invoiced, so the paper says that revenue is fairly stated. In March, customers send back $1,700,000 of goods sold in the last quarter. Kodiak had recorded nothing for expected returns. Revenue and income were overstated by a material amount, and shareholders who bought in February learn of it from a restatement.\n\nThe new contract terms were in the file. Someone had put a copy there and had not connected it with the test.\n\nThe documentation rule is aimed at exactly this. If the senior had been made to write how the 120-day return right fits with the conclusion that revenue is fairly stated, there would have been no sentence to write. It is hard to coast past a contradiction that has to be explained in words.",
+          "followups": [
+            "Is it wrong to start from last year's workpapers?",
+            "How does a shortcut differ from an unconscious bias?",
+            "What makes one engagement different from a similar one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-professional-skepticism-and-professional-judgment.judgment-shortcuts.card-plain": 1,
-        "aud-professional-skepticism-and-professional-judgment.judgment-shortcuts.card-example": 1,
-        "aud-professional-skepticism-and-professional-judgment.judgment-shortcuts.card-matters": 1
+        "aud-professional-skepticism-and-professional-judgment.judgment-shortcuts.card-example": 2,
+        "aud-professional-skepticism-and-professional-judgment.judgment-shortcuts.card-matters": 2,
+        "aud-professional-skepticism-and-professional-judgment.judgment-shortcuts.card-detail": 1
       }
     }
   ]

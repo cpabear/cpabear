@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01175.mcq-concept.v2",
+      "id": "MCQ-BAR-01175.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The excess of revenues over expenditures excludes other financing sources and uses. So classify each interfund item first:\n\n- **Payment in lieu of taxes** reasonably equivalent to the value of services: revenue. If set without regard to services, it would be a transfer.\n- **Reimbursement:** reduces expenditures.\n- **Transfer:** an other financing use, below the excess. It changes only the net change in fund balance.",
+      "text": "This question combines three of the chapter's rules to build one subtotal of the governmental funds operating statement.\n\nThe excess of revenues over expenditures compares a fund's revenues with its expenditures, before other financing sources and uses. Each interfund item has to be classified first, because its kind decides its line:\n\n| Item | Kind | Where it goes |\n|---|---|---|\n| Payment in lieu of taxes, $200,000, about equal to the value of services | Interfund service | Revenue |\n| Transfer to the debt service fund, $500,000 | Interfund transfer | Other financing use, below the excess |\n| Repayment from the special revenue fund, $30,000 | Interfund reimbursement | Reduction of expenditures |\n\nTwo of the three change the excess. A payment in lieu of taxes that is reasonably equivalent in value to the services the utility receives is a sale of services, so it is revenue; one set without regard to services would be a transfer instead. A reimbursement moves a cost back to the fund that owes it, so the general fund's expenditures fall. The transfer out changes only the net change in fund balance.\n\nRevenues are $9,000,000 + $200,000 = $9,200,000. Expenditures are $8,600,000 - $30,000 = $8,570,000. The excess of revenues over expenditures is $9,200,000 - $8,570,000 = $630,000, and after the $500,000 transfer out, the net change in fund balance is $130,000.",
       "followups": [
         "Why does the name \"payment in lieu of taxes\" not matter?",
         "Does the debt service fund report the $500,000 as revenue?",
         "How does the special revenue fund record its repayment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01175.mcq-steps.v2",
+      "id": "MCQ-BAR-01175.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Add the service payment to revenues.** The payment in lieu of taxes matches the value of services: $9,000,000 + $200,000 = $9,200,000.\n2. **Apply the reimbursement.** It lowers expenditures: $8,600,000 - $30,000 = $8,570,000.\n3. **Set aside the transfer.** The $500,000 is below this subtotal.\n4. **Subtract.** $9,200,000 - $8,570,000 = **$630,000**.",
+      "text": "1. **Classify the payment in lieu of taxes.** It is approximately equal to the value of the services the utility receives, so it is an interfund service: revenue.\n2. **Classify the repayment.** It repays supplies bought for the special revenue fund and charged to the general fund's expenditures: a reimbursement, which reduces expenditures.\n3. **Classify the transfer.** The $500,000 to the debt service fund is an other financing use, below the excess.\n4. **Compute revenues.** $9,000,000 + $200,000 = $9,200,000.\n5. **Compute expenditures.** $8,600,000 - $30,000 = $8,570,000.\n6. **Compute the excess.** $9,200,000 - $8,570,000 = $630,000.\n\nThe answer is $630,000. The net change in fund balance, after the transfer out, would be $630,000 - $500,000 = $130,000.\n\nOn the exam, classify every item before doing any arithmetic. Each wrong choice here comes from misclassifying exactly one item.",
       "followups": [
         "What if the repayment had come from an enterprise fund?",
         "Where would the $500,000 appear in the statement?",
         "How would a loan to another fund affect the excess?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01175.mcq-explain-choices": 1,
-    "MCQ-BAR-01175.mcq-concept": 2,
-    "MCQ-BAR-01175.mcq-steps": 2
+    "MCQ-BAR-01175.mcq-concept": 3,
+    "MCQ-BAR-01175.mcq-steps": 3
   }
 }

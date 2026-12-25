@@ -3,45 +3,45 @@
   "hash": "d0d519664330",
   "answers": [
     {
-      "id": "TBS-BAR-00045.tbs-concept.v1",
+      "id": "TBS-BAR-00045.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A proprietary fund's operating statement uses full accrual accounting, and GASB 103 fixes where each flow goes.\n\n- **Nonoperating categories.** Subsidies, financing, disposals of capital assets and inventory, investment income and expense, and contributions to endowments. Everything else is operating.\n- **Noncapital subsidies.** They follow operating income. They include noncapital grants that keep fees lower, from parties that get nothing back, and transfers not restricted for capital.\n- **Other nonoperating items.** Capital contributions, financing costs and investment income come after that subtotal.\n- **Unusual or infrequent items.** These are shown separately, last before the change in fund net position.\n\nEach utility item here must be classified before any subtotal is computed. See [Operating and Nonoperating Items Under GASB 103](/bar/governmental-financial-statements/proprietary-funds-financial-statements#operating-and-nonoperating-items-under-gasb-103).",
+      "text": "A proprietary fund runs like a business, so its operating statement uses the economic resources focus and full accrual. It reports what the fund earned and used up during the year, not what it collected and paid. GASB 103 then fixes where each flow goes, so that readers can compare one utility with another and see whether its own customers cover its costs.\n\n- **Nonoperating is a closed list.** It covers subsidies, contributions to endowments, financing, disposals of capital assets and inventory, and investment income and expenses. Everything else is operating. The one exception is an item that belongs to the fund's principal ongoing operations, such as interest earned by a fund whose business is lending.\n- **Subsidies.** These are resources received from a party that gets no goods or services in return and that keep fees lower than they would otherwise be. The definition also covers resources provided on similar terms, and all other transfers. Subsidies for operations are noncapital subsidies and come right after operating income, with their own subtotal.\n- **Capital money.** Grants, contributions, and transfers restricted for capital assets skip that subtotal. They appear below it, with financing and investment items.\n- **Unusual or infrequent items.** An event qualifies if it is unusual in nature or infrequent in occurrence. One of the two is enough. Each is shown on its own line, last before the change in fund net position. The old extraordinary and special categories are gone.\n- **Balance sheet movements.** Buying an asset or paying down debt changes assets and liabilities, not net position.\n\nFor Stonebridge, ask two questions of each inflow: did the payer get something for it, and what may the money be spent on? For each outflow, ask whether it is a cost at all. See [Operating and Nonoperating Items Under GASB 103](/bar/governmental-financial-statements/proprietary-funds-financial-statements#operating-and-nonoperating-items-under-gasb-103).",
       "followups": [
-        "How does a subsidy differ from operating revenue?",
-        "What happened to extraordinary items under GASB 103?",
-        "Where do capital contributions appear?"
+        "When must a government use an enterprise fund?",
+        "How are a proprietary fund's cash flows classified?",
+        "How would a housing loan fund report interest on its loans?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00045.tbs-steps.v1",
+      "id": "TBS-BAR-00045.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Connection fees and interest (first table, B2, B3).** The Notes from the Utility Controller say the fees only recover connection costs, so choose Operating revenue. Interest is a financing cost, so choose Other nonoperating revenue or expense.\n2. **State grant and transfer (B4, B5).** The state gets nothing back, and the grant keeps rates low. The transfer is not restricted for capital. Choose Noncapital subsidy for both.\n3. **Federal grant (B6).** It is restricted to a capital upgrade, so choose Other nonoperating revenue or expense.\n4. **Tornado and principal (B7, B8).** The first tornado in over 40 years is infrequent, so choose Unusual or infrequent item. Repaying principal only reduces a liability, so choose Not reported in this statement.\n5. **Operating income (second table, B2).** From the Trial Balance Excerpt, revenues are $18,400,000 + $260,000 = $18,660,000. Power, personnel, depreciation and repairs total $16,450,000. The difference is $2,210,000.\n6. **After subsidies (B3).** Add the state grant and subtract the transfer: $2,210,000 + $500,000 - $750,000 = $1,960,000.\n7. **Change in net position (B4).** Net the investment income, interest, truck gain and capital grant: $240,000 - $1,150,000 + $70,000 + $1,200,000 = $360,000. Add that to the last subtotal and deduct the tornado loss: $1,960,000 + $360,000 - $600,000 = $1,720,000.",
+      "text": "1. **Connection fees (first table, B2).** The controller's notes say that the fees recover only the cost of connecting new customers. That is on none of the nonoperating lists, so choose **Operating revenue**.\n2. **Interest expense (B3).** Financing is a nonoperating category, even though the bonds paid for the plant. Interest is not a subsidy, so choose **Other nonoperating revenue or expense**.\n3. **State energy assistance grant (B4).** The state gets nothing in return, and the grant keeps low-income customers' rates down. It supports operations, so choose **Noncapital subsidy**.\n4. **Transfer out (B5).** Every transfer that is not restricted for capital is a subsidy, whichever way it goes. Choose **Noncapital subsidy**, shown as a deduction. The label \"in lieu of property taxes\" makes it look like an operating expense, but no goods or services were bought.\n5. **Federal substation grant (B6).** It could be spent only on the substation upgrade, so it is a capital contribution: **Other nonoperating revenue or expense**.\n6. **Tornado damage (B7).** No tornado had struck in more than 40 years, so the event is infrequent. Choose **Unusual or infrequent item**. \"Extraordinary item\" belongs to the superseded format.\n7. **Bond principal (B8).** Repaying $1,400,000 lowers cash and the bond liability together, so net position does not change. Choose **Not reported in this statement**.\n8. **Operating income (second table, B2).** From the trial balance, revenues are $18,400,000 + $260,000 = $18,660,000. Expenses are power, personnel, depreciation, and repairs: $9,800,000 + $3,600,000 + $2,100,000 + $950,000 = $16,450,000. The difference is $18,660,000 - $16,450,000 = **$2,210,000**.\n9. **After noncapital subsidies (B3).** Add the state grant and subtract the transfer: $2,210,000 + $500,000 - $750,000 = **$1,960,000**. Adding the federal grant here is the usual slip.\n10. **Increase in net position (B4).** The other nonoperating items are investment income, interest, the gain on the trucks, and the federal grant: $240,000 - $1,150,000 + $70,000 + $1,200,000 = $360,000. Then deduct the tornado loss: $1,960,000 + $360,000 - $600,000 = **$1,720,000**. The $2,300,000 of transformers was capitalized, so it reaches this statement only through depreciation.",
       "followups": [
-        "When would connection fees be capital contributions?",
-        "Why is the transfer not an operating expense?",
-        "Where does principal repayment appear in the cash flows?"
+        "Where would the principal payment appear in the cash flow statement?",
+        "What if the connection fees also paid for system capacity?",
+        "What must the notes say about the tornado loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00045.tbs-exhibits.v1",
+      "id": "TBS-BAR-00045.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Trial Balance Excerpt.** Take each amount for the subtotals from here, after deciding which section each account belongs in. The January 1 net position is not needed, because the last row asks only for the change.\n\n**Notes from the Utility Controller.** Each bullet supplies the fact that classifies an item. Check what the connection fees cover, what each grant is for and what the grantor gets back, why the transfer is paid and how rare the tornado was. For the principal repayment and transformer purchase, decide whether either belongs on this statement.",
+      "text": "**Trial Balance Excerpt.** This gives every amount for the three subtotals. The trial balance lists accounts in no statement order, so decide where each one goes before you add anything.\n\n- **Revenues from customers and the power, personnel, depreciation, and repairs accounts.** Compare each with the closed list of nonoperating categories to see what belongs in the first subtotal.\n- **Investment income, the gain on the trucks, and interest.** The first two are not in the first table, but you must still place them, because they affect one of the subtotals.\n- **The two grants and the transfer.** These decide the difference between the first and second subtotals. Settle their classes in the first table, then carry each to the right level.\n- **Net position at January 1.** The last row asks for the change during the year, not the ending balance, so this figure changes no answer.\n\n**Notes from the Utility Controller.** This gives the facts that classify each item. Read each note for one thing.\n\n- **Connection fees.** What do they pay for: hooking up a customer, or building system capacity?\n- **Idle cash.** The note says that lending is not part of the business. Use it to test the exception for principal ongoing operations.\n- **State grant.** What does the state get back, and what does the grant do to customers' rates?\n- **Federal grant.** What may the money be spent on? Compare the answer with the state grant's.\n- **Transfer.** Look at whether it is restricted for capital, not at what the city calls it.\n- **Tornado.** Test how often such an event happens. The missing insurance only tells you that no recovery reduces the loss.\n- **Bond principal and transformers.** Neither is in the trial balance excerpt. Ask whether each one changes net position or only trades one balance for another.",
       "followups": [
-        "What are the nonoperating categories under GASB 103?",
-        "When is a grant a noncapital subsidy?",
-        "What makes an event unusual or infrequent?"
+        "What are the five nonoperating categories?",
+        "Why must the statement of net position be classified?",
+        "What disclosures does a segment of an enterprise fund need?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00045.tbs-concept": 1,
-    "TBS-BAR-00045.tbs-steps": 1,
-    "TBS-BAR-00045.tbs-exhibits": 1
+    "TBS-BAR-00045.tbs-concept": 2,
+    "TBS-BAR-00045.tbs-steps": 2,
+    "TBS-BAR-00045.tbs-exhibits": 2
   }
 }

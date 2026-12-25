@@ -3,33 +3,33 @@
   "hash": "52711cec5186",
   "answers": [
     {
-      "id": "MCQ-AUD-00674.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00674.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to compare a sample of the prices with a second pricing source. Prices from trades of similar bonds make this a Level 2 measurement.\n\n**Agree the prices to closing exchange prices.** That is for Level 1 securities. These infrequently traded bonds have none.\n\n**Read the investment committee minutes.** They show that the purchase was authorized, not what the bonds were worth at December 31.\n\n**Compare a sample of the prices with a second pricing source.** This is the answer. The auditor also evaluates the service and its method.\n\n**Engage a valuation specialist to build a DCF model.** That suits Level 3 measurements. Observable prices for similar bonds make it unnecessary here.",
+      "text": "The answer is to compare a sample of the prices with a second pricing source. The bonds are a Level 2 measurement: their prices come from observable inputs, trades of similar bonds, rather than quoted prices for the identical security. For Level 2 securities priced by a pricing service, the auditor evaluates the service and often compares a sample of its prices with a second independent source.\n\n**Agree the prices to closing exchange prices.** This is the procedure for Level 1 securities with quoted prices in an active market. Panda's bonds trade infrequently and have no closing exchange price to agree to.\n\n**Read the investment committee minutes.** The minutes show that the purchase was authorized and bear on management's intent, which drives classification. They say nothing about what the bonds were worth at December 31.\n\n**Compare a sample of the prices with a second pricing source.** This is the answer. Along with evaluating the service's experience with this type of bond and how it develops its prices, a second source tests whether the prices are reasonable.\n\n**Engage a valuation specialist to build a DCF model.** A specialist and a model are typical for Level 3 measurements, such as a private company stake, where observable inputs are lacking. Observable prices for similar bonds make that unnecessary here.\n\nThe broker holding the bonds and the committee's approval are there to distract: they point to confirmation for existence and to the minutes for authorization, not to a test of value.",
       "followups": [
         "How does the auditor evaluate the pricing service itself?",
         "What if several pricing services agree on the price?",
         "How would the auditor confirm the bonds' existence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00674.mcq-concept.v2",
+      "id": "MCQ-AUD-00674.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The less observable the inputs, the more the auditor must examine how the price was set.\n\n- **Level 1,** such as listed equities: agree closing prices.\n- **Level 2,** such as bonds priced by a service: evaluate the service and compare a sample with a second source.\n- **Level 3,** such as a private company stake: test method, assumptions, and data, often with a specialist.\n\nFor a pricing service, the auditor judges its experience, whether its method fits the fair value framework, and whether management could influence it. Trades of identical securities are stronger evidence than trades of similar ones.\n\nPanda's bonds are Level 2. See [Example: Grizzly Industries' Portfolio](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#example-grizzly-industries-portfolio).",
+      "text": "This question tests matching the fair value procedure to the level of the hierarchy. The less observable the inputs, the more the auditor has to dig into how the price was set.\n\n| Level | Example | Main procedure |\n|---|---|---|\n| 1 | Listed equity securities | Agree prices to closing exchange prices; recalculate quantity times price |\n| 2 | Corporate bonds priced by a pricing service | Evaluate the service and compare a sample of prices with a second source |\n| 3 | A private company stake valued by a model | Test method, assumptions, and data, often with a valuation specialist |\n\nThe chapter's Grizzly Industries example follows exactly this pattern: closing prices for its listed equities, an understanding of the pricing service and a second pricing source for its corporate bonds, and a specialist for its private company stake.\n\nFor a pricing service, the auditor judges reliability by the service's experience with the type of security, whether its method fits the fair value framework, and whether management could influence the price. Relevance depends on what the price is based on: trades of the identical security in an active market are the strongest evidence, and trades of similar securities are weaker, so the auditor asks how the service chose them.\n\nPanda's bonds trade infrequently and are priced from trades of similar bonds, so they are Level 2. The procedure that fits is comparing a sample of the prices with a second pricing source. See [Example: Grizzly Industries' Portfolio](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#example-grizzly-industries-portfolio).",
       "followups": [
         "How did Grizzly's auditor test the private company stake?",
         "Why are trades of similar bonds weaker evidence?",
         "What disclosures does the auditor review for Level 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00674.mcq-explain-choices": 2,
-    "MCQ-AUD-00674.mcq-concept": 2,
+    "MCQ-AUD-00674.mcq-explain-choices": 3,
+    "MCQ-AUD-00674.mcq-concept": 3,
     "MCQ-AUD-00674.mcq-remember": 1
   }
 }

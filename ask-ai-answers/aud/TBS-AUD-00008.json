@@ -3,45 +3,45 @@
   "hash": "e9e6b7e8d5ba",
   "answers": [
     {
-      "id": "TBS-AUD-00008.tbs-concept.v2",
+      "id": "TBS-AUD-00008.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "For each identified control, the auditor asks whether it is designed effectively and whether it has been implemented.\n\n- **COSO.** Internal control has five components and 17 principles. Match an entity-level control to the principle that its purpose fits best.\n- **Design.** A control that cannot prevent or detect what it aims at is not designed effectively.\n- **Implementation.** It means the control is in use. Inquiry alone does not show that.\n- **Scope.** General IT controls matter only for applications subject to risks from IT that bear on identified controls.\n\nOperating effectiveness is a separate question, which Brannock's team does not plan to test for entity-level controls. See [Why the Auditor Obtains an Understanding of Internal Control](/aud/internal-control/coso-framework#why-the-auditor-obtains-an-understanding-of-internal-control).",
+      "text": "The auditor evaluates controls in every audit to find out where the statements could go wrong. It takes three separate judgments.\n\n**What is the control for?** COSO divides internal control into five components and 17 principles. Match a control to a principle by its purpose, not by the words in its name or by how well it works. Two pairs are easy to mix up:\n\n- **Principle 7** covers risks in general. **Principle 8** is about the potential for fraud.\n- **Principle 16** covers the evaluations that look for control problems. **Principle 17** covers what happens to the problems once they are found.\n\n**Does it need evaluating?** General IT controls matter when the auditor relies on an application, or on reports from it, and that application is exposed to risks from IT. A system that no identified control depends on can be left alone.\n\n**Could it work, and is it in use?**\n\n- **Design comes first.** Ask whether the control, done exactly as described, would prevent or detect what it is meant to. If it would not, nothing is gained by asking whether it is performed.\n- **Implementation comes second.** The control must exist and be in use. The auditor needs inquiry plus observation, inspection, or a walkthrough. A policy shows what should happen. It does not show what does.\n- **Evidence can point three ways.** It can show that the control is in use, show that it is not, or show too little to say.\n- **Operating effectiveness is separate.** It is tested when the auditor plans to rely on a control, and it is not needed for a conclusion on design and implementation.\n\nFor Brannock, judge each description, then the evidence. See [Why the Auditor Obtains an Understanding of Internal Control](/aud/internal-control/coso-framework#why-the-auditor-obtains-an-understanding-of-internal-control).",
       "followups": [
-        "What are the five COSO components?",
-        "How does design differ from implementation?",
-        "Why isn't inquiry enough to show implementation?"
+        "Which principles make up the control environment?",
+        "What must be true for internal control to be effective?",
+        "What is a major deficiency under COSO?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00008.tbs-steps.v1",
+      "id": "TBS-AUD-00008.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Ethics (B2).** The signed code and the CEO's ethics cases show commitment to integrity, which is control environment, Principle 1.\n2. **Fraud workshop (B3).** The workshop looks at how fraud could happen, which is risk assessment, Principle 8: considers the potential for fraud.\n3. **Deficiency log (B4).** Logging and reviewing deficiencies until they are fixed is monitoring activities, Principle 17: evaluates and communicates deficiencies.\n4. **E1 design (second table, B2).** The only procedure was asking the HR director. That does not show the control is in use, so it is not yet determined.\n5. **Audit committee (B3).** The minutes and questionnaires show independent directors doing real oversight. It is designed effectively and implemented.\n6. **Workshop design (B4).** It leaves out fraudulent financial reporting and management override. That is a control deficiency: the control is not designed effectively.\n7. **Log review (B5).** No review is recorded after March. The design is sound, but the control is not implemented, which is a control deficiency.\n8. **G1 users (third table, B2).** The user report and the refused test show the restriction is designed effectively and implemented.\n9. **G2 passwords (B3).** The system is set to 6 characters with no lockout. The policy is sound but not implemented, which is a control deficiency.\n10. **G3 changes (B4).** The IT manager writes, approves and moves changes with no other review. The control is not designed effectively.\n11. **G4 backups (B5).** A written policy and an inquiry do not show that backups happen. Implementation is not yet determined.\n12. **G5 website (B6).** The website has no link to the ERP or the network, so no evaluation is needed; it is not relevant to the financial statements.",
+      "text": "All the facts below come from the second exhibit, unless the Planning Memo is named.\n\n1. **Principle for E1 (first table, B2).** Signing the code and hearing the CEO discuss ethics sets the tone at the top: **Control environment, Principle 1: commitment to integrity and ethical values**.\n2. **Principle for E3 (B3).** The workshop is about fraud risks in particular, not risks in general: **Risk assessment, Principle 8: considers the potential for fraud**.\n3. **Principle for E4 (B4).** The log tracks known deficiencies until they are corrected: **Monitoring activities, Principle 17: evaluates and communicates deficiencies**. Principle 16 is about the evaluations that find them.\n4. **E1, code of conduct (second table, B2).** The team only asked the HR director. Inquiry alone does not show that a control is in use, and it does not show a failure either: **Not yet determined: the procedures do not show it is in use**.\n5. **E2, audit committee (B3).** Its members are independent, meet privately with the internal auditor and with the firm, and question management. Minutes of all four meetings and the directors' questionnaires support this: **Designed effectively and implemented; no deficiency found**. The Planning Memo plans no test of operating effectiveness, and this conclusion needs none.\n6. **E3, fraud workshop (B4).** The workshop was held, but it excludes fraudulent financial reporting and management override, the fraud risks that matter most to the statements. It cannot find what it leaves out: **Control deficiency: the control is not designed effectively**.\n7. **E4, deficiency log (B5).** The design is sound. But no review is recorded after March, and six later deficiencies have no owner or date: **Control deficiency: designed effectively but not implemented**.\n8. **G1, user access (third table, B2).** The team saw the rights report run, and the system refused the controller's attempt: **Designed effectively and implemented; no deficiency found**.\n9. **G2, passwords (B3).** The policy of 12 characters and a lockout is sound, but the ERP is set to 6 characters with no lockout: **Control deficiency: designed effectively but not implemented**.\n10. **G3, program changes (B4).** The IT manager can write, approve, and move the same change, and nobody else looks. The walkthrough showed the control working as described, but that is the trouble: **Control deficiency: the control is not designed effectively**.\n11. **G4, backups (B5).** The team has a policy manual and the IT manager's word. Neither shows that a backup or a restore test was done: **Not yet determined: the procedures do not show it is in use**. Backup logs and a restore record would.\n12. **G5, website (B6).** The Planning Memo says that the site takes no orders and has no connection to the ERP or the network. No control that the team identified depends on it: **No evaluation needed: not relevant to the financial statements**.",
       "followups": [
-        "What evidence would show E1 is implemented?",
-        "Why would testing the fraud workshop add nothing?",
-        "Which IT applications need general IT controls evaluated?"
+        "What should the team inspect to finish E1?",
+        "What if the website took orders and fed the ERP?",
+        "How could Brannock fix G3 with only two IT staff?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00008.tbs-exhibits.v1",
+      "id": "TBS-AUD-00008.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Planning Memo.** For the second and third tables, note which systems the team relies on and why the ERP is subject to IT risks. Note that operating effectiveness of entity-level controls will not be tested. Check what the website can and cannot do, and whether it connects to anything, for G5. You can skip Brannock's size and revenue.\n\n**Risk Assessment Procedures and Results.** Each row's description feeds the first table: match it to a principle by its purpose. For the other tables, read the description for design, then the results for use. Ask whether the procedures went beyond inquiry, and whether the control as described would prevent or detect what it aims at. Compare settings, dates and scope with what the control requires.",
+      "text": "**Planning Memo.** This tells you what the team relies on and how far it plans to go.\n\n- **The ERP and who changes its programs.** Note how small the IT department is, and keep that in mind when you read who does what.\n- **What the team will rely on.** The automated match and the aging report explain why the general IT controls over the ERP matter to this audit.\n- **What is planned for the entity-level controls.** Read exactly which question the team wants answered now and which it is leaving out this year. That affects which options can apply.\n- **The website.** Compare it with the ERP: what does it process, and what is it connected to?\n- **Employees, distribution centers, and revenue.** They describe the company and change no answer.\n\n**Risk Assessment Procedures and Results.** Read each row in two passes.\n\n- **The description in the second column.** For the first table, ask what the control is trying to achieve. For the other two, imagine it done perfectly and ask what could still go wrong.\n- **The verbs in the third column.** \"Inquired\", \"inspected\", \"observed\", and \"walked through\" are not equal evidence. Where something was inspected, ask whether it records that the control was performed or only that it was required.\n- **Anything that does not match.** Compare settings, dates, and scope with what the description promises.\n- **Rows with little or no work.** Decide whether more work is needed or whether none is called for. Those are different conclusions.\n\nA result that says the control works as described answers only the second question, so do not skip the first.",
       "followups": [
-        "What makes a control designed effectively?",
-        "What procedures show a control has been implemented?",
-        "What are the principles of the control environment?"
+        "Why must the auditor understand controls in every audit?",
+        "What duties should be kept apart in any process?",
+        "What makes monitoring ongoing rather than separate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00008.tbs-concept": 2,
-    "TBS-AUD-00008.tbs-steps": 1,
-    "TBS-AUD-00008.tbs-exhibits": 1
+    "TBS-AUD-00008.tbs-concept": 3,
+    "TBS-AUD-00008.tbs-steps": 2,
+    "TBS-AUD-00008.tbs-exhibits": 2
   }
 }

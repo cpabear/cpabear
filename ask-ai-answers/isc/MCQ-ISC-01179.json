@@ -3,16 +3,16 @@
   "hash": "3ef0849e4475",
   "answers": [
     {
-      "id": "MCQ-ISC-01179.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-01179.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is reperforming a sample of comparisons from across the period. Inquiry alone is not enough to show a control operated throughout.\n\n**Obtaining the analyst's written statement that she did it daily.** Putting her account in writing does not show that she performed the comparison.\n\n**Inspecting Polar's written procedure for the daily comparison.** A procedure shows how the control should work, which is evidence about design.\n\n**Reperforming a sample of comparisons from across the period.** This is the answer. The auditor redoes selected days' comparisons from the bank files and ledger postings and checks them against her signed work and follow-ups.\n\n**Observing the analyst perform the comparison during fieldwork.** Observation shows only how it worked while the auditor watched.",
+      "text": "The answer is reperforming a sample of comparisons from across the period. Operating effectiveness asks whether the control worked as described throughout the period, and inquiry must always be combined with inspection, observation, or reperformance.\n\n**Obtaining the analyst's written statement that she did it daily.** A written statement is still the analyst's own account of what she did. Putting inquiry in writing does not turn it into evidence that the comparison was performed, so it cannot stand in for inspection, observation, or reperformance.\n\n**Inspecting Polar's written procedure for the daily comparison.** A procedure document shows how the control is supposed to work. That is evidence about design. It says nothing about whether the analyst actually compared the counts on any given day.\n\n**Reperforming a sample of comparisons from across the period.** This is the answer. For days selected from the whole period, the service auditor takes that day's bank files and ledger postings, redoes the comparison, and checks it against the analyst's signed comparison and any follow-up on differences. That shows directly whether the control was performed and whether it worked, across the period.\n\n**Observing the analyst perform the comparison during fieldwork.** Observation is one of the accepted procedures, but it shows only how the control worked while the service auditor was watching. One day of fieldwork cannot show that the comparison was performed throughout the period.\n\nThe 40 partner banks are background: the number of banks does not change which procedure gives evidence of operation.",
       "followups": [
         "How many days should the service auditor sample for a daily control?",
         "What if one signed comparison has no follow-up on a difference?",
         "When is observation enough to test a control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-ISC-01179.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-01179.mcq-explain-choices": 2,
+    "MCQ-ISC-01179.mcq-explain-choices": 3,
     "MCQ-ISC-01179.mcq-concept": 1
   }
 }

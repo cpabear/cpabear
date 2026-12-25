@@ -3,45 +3,45 @@
   "hash": "ba3b52bed068",
   "answers": [
     {
-      "id": "TBS-TCP-00041.tbs-concept.v1",
+      "id": "TBS-TCP-00041.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "When a partner contributes appreciated property, §704(c) keeps the built-in gain with that partner. Built-in gain is the excess of value over basis at contribution.\n\n- **Sale by the partnership.** The contributor is taxed on the built-in gain. Only later changes in value are shared.\n- **Ceiling rule.** Under the traditional method, partners can be allocated only the tax gain or loss that actually exists. The remedial method cures this with notional items.\n- **Distribution to another partner.** Within 7 years of the contribution, the contributor recognizes the gain a sale would have allocated to her.\n- **Distributee.** A property distribution gives the recipient the partnership's basis, limited to outside basis, and reduces outside basis.\n\nHere Parcel 9 came in with built-in gain, so each proposal starts from that figure. See [Appreciated Property and §704(c)](/tcp/entity-tax-planning/tax-planning-for-partnerships#appreciated-property-and-704c).",
+      "text": "A partner can put appreciated property into a partnership without tax, but the gain that existed on that day stays attached to that partner. Without this rule, partners could pass a tax bill to one another by contributing property. Section 704(c) keeps track of the gain, and it works by comparing two sets of numbers: book value, which starts at fair value on the day of contribution, and tax basis, which carries over from the contributor.\n\n- **Sale by the partnership.** The built-in gain, book value less tax basis, goes to the contributor. Only the change in value after the contribution is shared under the agreement.\n- **Ceiling rule.** If the property has lost value since the contribution, there may be less tax gain than built-in gain. Under the traditional method, partners can be allocated only tax items that really exist, so a partner may bear an economic loss with no tax loss to match. The remedial method repairs this by creating equal and opposite notional items.\n- **Distribution to another partner.** Handing the property to someone else would be an easy way around the rule. So for 7 years after the contribution, such a distribution makes the contributor recognize the built-in gain that a sale at fair value would have allocated to that partner. The partnership's basis in the property rises by the same amount.\n- **The partner who receives it.** A distribution of property is not taxed to the recipient. The recipient takes the partnership's basis, but not more than the basis of the partnership interest, which then falls by the same amount.\n\nFor Saltgrass, find the built-in gain in Parcel 9 first, because every proposal starts from it. Then ask whether each price is above or below book value. See [Appreciated Property and §704(c)](/tcp/entity-tax-planning/tax-planning-for-partnerships#appreciated-property-and-704c).",
       "followups": [
-        "What is the difference between book gain and tax gain?",
-        "Why does the ceiling rule distort allocations?",
-        "What is a disguised sale?"
+        "How do the three methods treat depreciation on contributed equipment?",
+        "What happens when contributed property has a built-in loss?",
+        "When is a contribution followed by cash a disguised sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00041.tbs-steps.v1",
+      "id": "TBS-TCP-00041.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Sale at $460,000 (first table, B2, B3).** The built-in gain is the agreed value minus Celia's basis: $400,000 - $150,000 = $250,000, all hers. The later appreciation, $460,000 - $400,000 = $60,000, is split equally. Celia gets $250,000 + $30,000 = $280,000 and Dev gets $30,000.\n2. **Celia's distribution gain (B4).** Parcel 9 would go to Dev within 7 years of March 15, 2022. So Celia recognizes the $250,000 a sale would have given her, excluding later appreciation, even though she receives nothing.\n3. **Dev's land basis (B5).** Celia's gain first raises the Company's basis: $150,000 + $250,000 = $400,000. Dev takes that basis, because it is below his $440,000 outside basis. Enter 400,000.\n4. **Dev's interest basis (B6).** Receiving the land uses up part of Dev's outside basis. So subtract the land's basis from it: $440,000 - $400,000 = $40,000.\n5. **Sale at $350,000 (B7, B8).** The tax gain is $350,000 - $150,000 = $200,000. This is less than the $250,000 built-in gain, so the ceiling rule gives all $200,000 to Celia. Dev gets 0.\n6. **Remedial method (B9).** The book loss is $400,000 - $350,000 = $50,000. The method gives Dev a notional loss for his half, so enter -25,000. Celia gets matching notional gain.\n7. **Celia's waiting period (second table, B2).** The distribution rule lasts 7 years from the contribution. Choose after March 15, 2029.",
+      "text": "1. **Sale for $460,000, Celia and Dev (first table, B2 and B3).** Section 3.1 of the agreement gives an agreed value of $400,000 and Celia's basis of $150,000, so the built-in gain is $250,000, all hers. The rise since then, $460,000 - $400,000 = $60,000, is split equally. Celia has $250,000 + $30,000 = **$280,000**, and Dev has **$30,000**. Together that is the $310,000 tax gain. Splitting it evenly, $155,000 each, would shift Celia's gain to Dev.\n2. **Distribution to Dev, Celia's gain (B4).** December 18, 2026, is less than 7 years after March 15, 2022. Celia recognizes the built-in gain that a sale at $460,000 would have given her, **$250,000**. The later appreciation is left out. She owes the tax even though she receives nothing.\n3. **Dev's basis in Parcel 9 (B5).** Celia's gain raises the Company's basis just before the distribution: $150,000 + $250,000 = $400,000. Dev takes that amount, because it is less than the $440,000 tax basis of his interest shown in the basis schedule: **$400,000**. The $460,000 value does not set his basis.\n4. **Dev's basis in his interest (B6).** The land's basis comes out of it: $440,000 - $400,000 = **$40,000**. No cash is paid to him, so he has no gain.\n5. **Sale for $350,000, traditional method (B7 and B8).** Section 4.4 of the agreement names this method. The tax gain is $350,000 - $150,000 = $200,000, less than the $250,000 built in. All of it goes to Celia: **$200,000**. The book loss is $400,000 - $350,000 = $50,000, and Dev bears half of it, but there is no tax loss to allocate. The ceiling rule leaves him with **$0**.\n6. **The same sale, remedial method (B9).** Dev gets a notional tax loss equal to his half of the book loss: 50% × $50,000 = $25,000, entered as **-$25,000**. Celia gets $25,000 of notional gain to balance it.\n7. **Celia's question (second table, B2).** Count 7 years from the contribution, not from the end of a tax year: **After March 15, 2029 (7 years after the contribution)**. The 2-year choice belongs to disguised sales, and the 5-year choice to an S corporation's built-in gains tax. The rule does end, so \"never\" is wrong.",
       "followups": [
-        "How is Celia's gain total under the remedial method found?",
-        "Does Celia's outside basis rise when she recognizes this gain?",
-        "Would a distribution back to Celia trigger this rule?"
+        "How does Celia's gain change the basis of her interest?",
+        "What if Parcel 9 were distributed back to Celia instead?",
+        "What if Celia received other property while Parcel 9 stayed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00041.tbs-exhibits.v2",
+      "id": "TBS-TCP-00041.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Operating Agreement Excerpts.** Use the March 15, 2022 contribution date for Celia's waiting period and the distribution in Proposal 2. Parcel 9's $400,000 agreed value and $150,000 basis drive every gain figure. Section 4.1 gives the sharing ratio, and 4.4 says which §704(c) method applies to the sales.\n\n**Member Capital and Basis Schedule.** Dev's tax basis on December 1, 2026, is the limit for his basis in the land and the starting point for his remaining interest basis. The note below gives the Company's tax basis and book value in Parcel 9. You can skip the rent and the money market balance.\n\n**Email from Managing Member.** Each proposal sets its own price or transfer date. Check the $460,000 appraisal and offer for Proposals 1 and 2, and the $350,000 price for Proposal 3. Note that Celia would receive nothing in the distribution, and that the attorney wants the remedial method too.",
+      "text": "**Operating Agreement Excerpts.** This tells you who carries the built-in gain and how everything else is shared.\n\n- **Section 3.1.** Compare the agreed value of Parcel 9 with Celia's basis on the same day. The contribution date is needed twice: for the distribution in Proposal 2 and for Celia's question about waiting.\n- **Section 4.1.** Use the sharing ratio only for the change in value after the contribution.\n- **Section 4.4.** It names the §704(c) method, which decides what happens when there is less tax gain than built-in gain. Only one row asks you to replace it.\n- **Sections 2.1, 5.2, and 6.1.** The formation facts, the consent, and the managing member change no answer.\n\n**Member Capital and Basis Schedule.** This is mainly for Proposal 2.\n\n- **Tax basis of interest, December 1, 2026.** Dev's figure is the limit on the basis he can take in the land and the starting point for what is left in his interest. Do not use his book capital account, even where the two numbers match.\n- **The note below the table.** It gives the Company's basis and book value in Parcel 9. Before you use that basis for the distribution, ask whether anything changes it first. The absence of liabilities and of receivables or inventory keeps other rules out. The rent changes no answer.\n\n**Email from Managing Member.** Each proposal stands alone.\n\n- **Proposal 1.** Compare the price with book value and with tax basis separately.\n- **Proposal 2.** Use the date to test the time limit and the appraisal for the land's value. Decide whether receiving nothing protects Celia from tax.\n- **Proposal 3.** Check whether the price is above or below book value and tax basis. Solve it once under the agreement's method and once under the method the attorney asks about.",
       "followups": [
-        "How does §704(c) use the agreed value of property?",
-        "What is a partner's outside basis?",
-        "When does distributing contributed property tax the contributor?"
+        "Can ordinary income property become capital gain property by contribution?",
+        "When can a partner take a reduced basis in distributed property?",
+        "Why might a contributor sell depreciated property before contributing cash?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00041.tbs-concept": 1,
-    "TBS-TCP-00041.tbs-steps": 1,
-    "TBS-TCP-00041.tbs-exhibits": 2
+    "TBS-TCP-00041.tbs-concept": 2,
+    "TBS-TCP-00041.tbs-steps": 2,
+    "TBS-TCP-00041.tbs-exhibits": 3
   }
 }

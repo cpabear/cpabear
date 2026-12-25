@@ -3,33 +3,33 @@
   "hash": "1bcd56009cb5",
   "answers": [
     {
-      "id": "MCQ-TCP-00709.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00709.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is investment land, sold at a gain to his adult daughter. A family sale can use the installment method. A related party rule applies only if she resells within 2 years.\n\n**Shares of a publicly traded company.** Traded stock is readily marketable, so the whole gain is recognized in the year of sale.\n\n**Investment land, sold at a loss.** The method spreads only gain. A loss is recognized at once.\n\n**Business equipment, sold to a corporation he owns entirely.** This is depreciable property sold to a controlled entity. All payments are treated as received in the year of sale, unless tax avoidance was not a principal purpose. Under §1239, the gain is also ordinary.\n\n**Investment land, sold at a gain to his adult daughter.** This is the answer. If she resells within 2 years, Derek is treated as receiving the resale proceeds, up to the contract price.",
+      "text": "The answer is investment land, sold at a gain to his adult daughter. A sale to a family member can use the installment method; the related party rule steps in only if the daughter resells within 2 years.\n\n**Shares of a publicly traded company.** Stock or securities traded on an established market are readily marketable, so the installment method is not available, and the whole gain is recognized in the year of sale even though Derek takes a note.\n\n**Investment land, sold at a loss.** The installment method spreads gain only. A loss is recognized in the year of sale, so there is nothing for the method to defer.\n\n**Business equipment, sold to a corporation he owns entirely.** This is depreciable property sold to a controlled entity, a related person under §1239. All payments are treated as received in the year of sale, unless Derek shows that avoiding tax was not a principal purpose. The gain would also be entirely ordinary under §1239.\n\n**Investment land, sold at a gain to his adult daughter.** This is the answer. Land held for investment and sold at a gain, with payments after the year of sale, qualifies. Being related does not by itself block the method. Under the second disposition rule, though, if the daughter resells the land within 2 years, Derek is treated as receiving the resale proceeds, up to the contract price, at that time.",
       "followups": [
         "What if the daughter resells the land next year?",
         "Why can't publicly traded stock use the installment method?",
         "What if Derek sold the equipment to an unrelated buyer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00709.mcq-concept.v2",
+      "id": "MCQ-TCP-00709.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The installment method matches tax to cash for a seller who must wait to be paid. It applies automatically to a sale of property at a gain with at least one payment after the year of sale, except:\n\n| Excluded | Why |\n|---|---|\n| Inventory and dealer sales | Taxed in full at sale |\n| Publicly traded stock or securities | Readily marketable |\n| Losses | Only gains are spread |\n| Recapture part of a gain | Taxed in the year of sale |\n| Depreciable property sold to a controlled entity | All payments treated as received, unless tax avoidance was not a principal purpose |\n\nA sale to a family member is not excluded, though a resale within 2 years triggers the second disposition rule. See [When the Installment Method Is Not Available](/tcp/property-transactions/gains-and-losses-on-asset-disposition#when-the-installment-method-is-not-available).",
+      "text": "This question tests which sales can use the installment method.\n\nIn plain English, the installment method exists to match tax to cash for a seller who has to wait to be paid. Where that reason does not hold, the method is not available: the seller could easily sell the property for cash anyway, there is no gain to defer, or the deferral would let related parties shift income for tax reasons.\n\nThe rule: the installment method applies automatically to a sale of property at a gain in which at least one payment is received after the year of sale, except:\n\n| Transaction | Reason |\n|---|---|\n| Inventory and other dealer dispositions | Gain recognized in full at sale |\n| Publicly traded stock or securities | Readily marketable |\n| Sales at a loss | The method applies only to gains |\n| The recapture part of a gain | Recognized in full in the year of sale |\n| Depreciable property sold to a controlled entity | All payments treated as received in the year of sale, unless tax avoidance was not a principal purpose |\n\nA sale to a family member is not on the list. It can use the method, subject to the second disposition rule if the related buyer resells within 2 years.\n\nDerek's four sales fall on the list three times: the traded shares, the loss, and the equipment sold to his wholly owned corporation. Only the land sold at a gain to his daughter remains. See [When the Installment Method Is Not Available](/tcp/property-transactions/gains-and-losses-on-asset-disposition#when-the-installment-method-is-not-available).",
       "followups": [
         "Can a dealer ever use the installment method?",
         "How does §1239 change the gain on the equipment?",
         "Is the recapture part of a gain ever deferred?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00709.mcq-explain-choices": 2,
-    "MCQ-TCP-00709.mcq-concept": 2,
+    "MCQ-TCP-00709.mcq-explain-choices": 3,
+    "MCQ-TCP-00709.mcq-concept": 3,
     "MCQ-TCP-00709.mcq-remember": 1
   }
 }

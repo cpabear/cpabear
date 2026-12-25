@@ -3,45 +3,45 @@
   "hash": "592483e221b2",
   "answers": [
     {
-      "id": "TBS-ISC-00014.tbs-concept.v2",
+      "id": "TBS-ISC-00014.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A combined data set can be relied on only after it reconciles to independent totals from each source and its records are matched correctly.\n\n- **Completeness.** An inner join silently drops records with no match, and an early extract misses later activity.\n- **Matching.** A crosswalk links one vendor's codes across systems. A wrong row moves money to the wrong vendor, so test it against a reliable key such as a Tax ID.\n- **Integration challenges.** Sources may differ in format, record the same thing twice, hold missing or stale values, be captured at different times, or define a code differently.\n\nHere, Calloway and Ashgrove payments must be checked before the director picks suppliers over $2 million. See [Data Integration](/isc/data-management/#data-integration).",
+      "text": "Data combined from two systems can be relied on only if two things are true: it agrees with totals that come from outside the extracts, and every payment sits under the right supplier. Neither can be seen by looking at the combined file.\n\n- **Completeness.** Compare the combined total with an independent total from each source. Two common causes make it fall short. An inner join keeps only the rows that have a match and drops the rest without a warning. An extract taken before the period ends misses whatever is recorded afterward.\n- **Matching.** A crosswalk links one system's vendor codes to the other's. A missing row loses a vendor's payments. A wrong row is harder to notice, because the total still agrees while the money sits under another vendor's name. Test each row against a key that both systems hold, such as the Tax ID. Names are weaker, since they may be spelled differently.\n- **Kinds of difference.** Naming the challenge points to the fix. **Format** means the same data is stored in different ways. **Duplicate records** means one real vendor appears under several IDs. **Data quality** means values are missing, wrong, or out of date. **Timing** means the sources were captured at different moments. **Meaning** means the same term or code is defined differently.\n\nThe purpose sets how careful to be. The director will ask suppliers paid more than $2 million for a rebate, so an amount left out or put under the wrong vendor can take a supplier off the list. For Calloway and Ashgrove, the amounts turn on the check registers, the extract dates, the crosswalk, and the Tax IDs. See [Data Integration](/isc/data-management/#data-integration).",
       "followups": [
-        "Why reconcile to the check registers?",
-        "Which join would show payments with no crosswalk row?",
-        "Which integration method carries the highest risk of error?"
+        "Which join keeps payments that have no match?",
+        "Which integration method carries the highest risk of error?",
+        "How does data virtualization combine two systems?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00014.tbs-steps.v1",
+      "id": "TBS-ISC-00014.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Total shortfall (first table, B2).** The Extract Control Summary shows registers of $41,250,000 + $9,870,000 = $51,120,000. Subtract the combined total: $51,120,000 - $50,694,500 = $425,500.\n2. **Missing crosswalk rows (B3).** The inner join dropped A-093 and A-097, which have no row. Their payments total $158,000 + $87,500 = $245,500.\n3. **Pinecrest (B4).** Add both extracts and the $40,000 paid to A-077 on December 28: $2,340,000 + $610,000 + $40,000 = $2,990,000.\n4. **Juniper (B5).** The crosswalk wrongly maps A-091 to Velden. Its Tax ID matches Juniper, so add it there: $1,780,000 + $296,000 = $2,076,000.\n5. **Dates (second table, B2).** The same date is stored in two layouts: Format differences.\n6. **Pinecrest records (B3).** One supplier has two numbers and spellings: Duplicate records.\n7. **Blank Tax ID (B4).** Some Ashgrove vendor records lack a value needed for matching. That is a problem of Data quality.\n8. **Old address (B5).** Ashgrove still holds an address that Ostrow has left. An out-of-date record is also Data quality.\n9. **Extract dates (B6).** The sources were captured at different moments, so this is Timing.\n10. **Class \"S\" (B7).** One code has two definitions, a difference of Meaning.",
+      "text": "1. **Total shortfall (first table, B2).** The Extract Control Summary gives the check registers: $41,250,000 + $9,870,000 = $51,120,000. The combined data set holds $50,694,500, so it falls short by $51,120,000 - $50,694,500 = **$425,500**. Use the registers, not the extract totals, because Ashgrove's extract was itself incomplete.\n2. **Vendors with no crosswalk row (B3).** Compare the Ashgrove codes in Payments by Vendor with the crosswalk. A-093 and A-097 are missing, so the inner join dropped their payments: $158,000 + $87,500 = **$245,500**. The record counts confirm it. 8,412 + 2,061 - 10,450 = 23 records lost, which are their 14 + 9 payments. The rest of the shortfall, $425,500 - $245,500 = $180,000, is the December 28 payment run.\n3. **Pinecrest (B4).** C-1001 and A-077 share Tax ID 41-7720183, so they are one supplier. The extracts hold $2,340,000 + $610,000 = $2,950,000. The December 28 run paid A-077 another $40,000, which the extract missed: $2,950,000 + $40,000 = **$2,990,000**.\n4. **Juniper (B5).** The crosswalk sends A-091 to C-1005, Velden Equipment Service. But A-091's Tax ID, 52-6610978, belongs to C-1004, Juniper Freight Lines. Corrected, the total is $1,780,000 + $296,000 = **$2,076,000**. None of the December 28 run went to Juniper. Left uncorrected, Juniper would show $1,780,000 and miss the director's $2 million list.\n5. **Payment dates (second table, B2).** The same fact is stored in two layouts: **Format differences**. Left alone, 03/04 could be read as March 4 instead of 3 April.\n6. **Pinecrest's two records (B3).** One real supplier has two numbers and two spellings: **Duplicate records**.\n7. **Blank Tax IDs (B4).** A value needed for matching is missing: **Data quality**.\n8. **Ostrow's old address (B5).** The record is out of date in the source itself: **Data quality** again. \"Timing\" is tempting, but that is about when the two sources were captured, not about a record nobody corrected.\n9. **Extract dates (B6).** Ashgrove's extract was taken on December 21, before the year ended, and Calloway's on January 6, after it. They cannot agree for the full year, which is **Timing**.\n10. **Vendor class \"S\" (B7).** One code stands for services in one system and supplies in the other: **Meaning**. The two look identical, so no format check would find the difference.",
       "followups": [
-        "Why does the wrong crosswalk row matter for the rebate?",
-        "How is the December 28 payment run found?",
-        "What fixes the two meanings of class \"S\"?"
+        "Would a left join have kept the two missing vendors?",
+        "What if the two companies paid in different currencies?",
+        "How would profiling each source first have helped?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00014.tbs-exhibits.v2",
+      "id": "TBS-ISC-00014.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Email from Procurement Director.** It gives the purpose: one total for each supplier across both companies, compared with the $2 million threshold. You can skip the meeting dates and the rebate rate.\n\n**Extract Control Summary.** Use it for the first table. Compare the combined total with the check registers. Note how the join was done, when each extract was taken, and what was paid afterward and to whom.\n\n**Payments by Vendor.** Take the Pinecrest and Juniper amounts from here, and the payments to any Ashgrove vendor that has no row in the crosswalk. Compare vendor names and Tax IDs across the two systems.\n\n**Crosswalk and Profiling Notes.** Check each crosswalk row against the Tax IDs, and check whether every listed Ashgrove code has a row. Notes 1 to 5 are the differences to classify in the second table.",
+      "text": "**Email from Procurement Director.** This gives the purpose: one Year 2 total for each supplier across both companies, compared with $2 million. Use it to judge which errors matter. The rebate rate and the meeting dates change no answer.\n\n**Extract Control Summary.** This is the starting point for the first table.\n\n- **The table.** Set the combined total against the check registers named below it, and decide which source figures are independent. The record counts let you test your explanation of what was lost.\n- **Method.** Note the kind of join, and recall what it does with a payment whose code has no match.\n- **Extract dates.** Compare each one with the end of Year 2. One row of the second table is about them.\n- **The payment run after the extract.** Read who was paid, and check whether it affects the suppliers you are asked about.\n\n**Payments by Vendor.** This supplies the amounts.\n\n- **Vendor codes.** List the Ashgrove codes and look for each one in the crosswalk.\n- **Tax IDs.** Use them, not the names, to pair Pinecrest and Juniper across the two systems.\n- **Other vendors' amounts.** You need them only for a vendor with a crosswalk problem.\n\n**Crosswalk and Profiling Notes.** This serves both tables.\n\n- **The crosswalk.** Test it in two ways: does every listed Ashgrove code have a row, and does each row join two vendors with the same Tax ID? The sentence below it settles the vendors that are not listed.\n- **Notes 1 to 5.** Each is one row of the second table. Ask whether the values are stored differently, repeated, missing or stale, or defined differently.",
       "followups": [
-        "What makes an integrated data set complete?",
-        "Why are Tax IDs useful for matching vendors?",
-        "What are common data integration challenges?"
+        "What does profiling a source look for?",
+        "How does a left join reveal unmatched records?",
+        "What is an API integration?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00014.tbs-concept": 2,
-    "TBS-ISC-00014.tbs-steps": 1,
-    "TBS-ISC-00014.tbs-exhibits": 2
+    "TBS-ISC-00014.tbs-concept": 3,
+    "TBS-ISC-00014.tbs-steps": 2,
+    "TBS-ISC-00014.tbs-exhibits": 3
   }
 }

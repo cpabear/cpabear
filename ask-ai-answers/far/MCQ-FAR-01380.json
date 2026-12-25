@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01380.mcq-steps.v1",
+      "id": "MCQ-FAR-01380.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the measure.** NFPs report debt securities and equity securities with readily determinable fair values at fair value.\n2. **Bonds.** Fair value, $455,000. Intent to hold to maturity does not matter for an NFP.\n3. **Shares.** Traded on a national exchange, so fair value is readily determinable: $130,000.\n4. **Total.** $455,000 + $130,000 = $585,000.\n5. **Gains and losses.** Bonds -$25,000, shares +$30,000: a net $5,000 unrealized gain in the statement of activities, without donor restrictions.\n\nInvestments are reported at $585,000. On the exam, set aside business categories such as held-to-maturity: an NFP's debt securities are at fair value.",
+      "text": "1. **The measure.** Not-for-profits report debt securities at fair value, and also equity securities whose fair value is readily determinable.\n2. **Bonds.** $455,000. A business that intends to hold bonds to maturity may carry them at amortized cost, but a not-for-profit may not, so Bruin's intent changes nothing.\n3. **Shares.** They trade on a national exchange, so their fair value is readily determinable: $130,000.\n4. **Total.** $455,000 + $130,000 = **$585,000**.\n5. **The changes in value.** The bonds are $25,000 below cost and the shares $30,000 above it. Not-for-profits have no other comprehensive income, so the net $5,000 gain goes in the statement of activities. No donor restricted the investments, so it is without donor restrictions.\n\nThe most common slip is to keep the bonds at amortized cost, as a business would, which gives $610,000. Taking the lower of cost and fair value for each investment gives $555,000.",
       "followups": [
         "How would a realized gain on selling the shares be reported?",
         "What if a donor had restricted the investments' return?",
         "Where do investment sale proceeds appear in the cash flow statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01380.mcq-explain-choices": 1,
     "MCQ-FAR-01380.mcq-concept": 1,
-    "MCQ-FAR-01380.mcq-steps": 1
+    "MCQ-FAR-01380.mcq-steps": 2
   }
 }

@@ -3,45 +3,45 @@
   "hash": "89e3e0b83d56",
   "answers": [
     {
-      "id": "TBS-ISC-00060.tbs-concept.v2",
+      "id": "TBS-ISC-00060.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "What a service auditor does with a matter depends on when it happened, when it was learned, and whether it affects the period covered.\n\n- **Changes during the period.** A Type 2 description must give significant changes, with the date and the controls before and after.\n- **Subsequent events.** News learned before the report date about conditions during the period may affect the description and the opinions. A condition that arose after the period does not affect the opinions, but it is disclosed if users would otherwise be misled.\n- **Facts learned after the report date.** The service auditor asks management about them and decides whether the issued report would have been different.\n- **Representations.** They are dated as of the report date. Refusing to give one is a scope limitation.\n\nHere, place each matter on the timeline first. See [Subsequent Events and Subsequently Discovered Facts](/isc/soc-engagements/planning-and-performing-soc-engagements#subsequent-events-and-subsequently-discovered-facts).",
+      "text": "What a service auditor does about a matter depends on when it happened, when it became known, and whether it bears on the period in the report. Three windows matter.\n\n- **During the period.** A Type 2 description must include significant changes, with the date and how things worked before and after. If management leaves one out, the description is misstated. An omission that is material but limited to one area leads to a qualified opinion, and one that is material and pervasive leads to an adverse opinion. Routine activity that follows a described control is not a significant change.\n- **After the period, before the report date.** These are subsequent events, of two kinds. One gives evidence about conditions that existed during the period, so it can affect the description and the opinions. The other is a new condition. It leaves the opinions alone, but it is disclosed if users would be misled without it. If management will not disclose it, the service auditor does so in the report.\n- **After the report date.** The service auditor has no duty to look for such facts, but may not ignore them. The question becomes whether the report would have been different.\n\n**Written representations** support all of this. They come from everyone whose controls the report covers, and they run to the date of the report. If management refuses one, the auditor lacks evidence that it asked for. That is a limit on scope, not proof that something is wrong.\n\nFor Verrill, put each matter on a timeline and note both dates: when it happened and when someone learned of it. See [Subsequent Events and Subsequently Discovered Facts](/isc/soc-engagements/planning-and-performing-soc-engagements#subsequent-events-and-subsequently-discovered-facts).",
       "followups": [
-        "What makes a change to a system significant?",
-        "How are users told that an issued report was wrong?",
-        "How does the inclusive method work?"
+        "What if management refuses to tell users about discovered facts?",
+        "When does refusing a representation lead to a disclaimer?",
+        "What makes a system incident worth disclosing?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00060.tbs-steps.v1",
+      "id": "TBS-ISC-00060.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Matter A (first table, B2).** The description gives the date and both processes, and tests found no exceptions. So it is described, with no modification.\n2. **Matter B (B3).** Leaving out the earlier process is material but confined to change management. The description opinion is qualified.\n3. **Matter C (B4).** The attack happened in the period and was learned before the report date. Evaluate it for the description, as a system incident, and for the control opinions.\n4. **Matter D (B5).** The move came after the period, but users would be misled without it. Disclose it, with opinions unaffected.\n5. **Matter E (B6).** Routine patching is the described control working, so it has no effect.\n6. **Matter F (B7).** It surfaced after the report date, so discuss with management whether the issued report must be revised.\n7. **Representations (second table, B2).** Cumberline is included, so get them from both Verrill's and Cumberline's management.\n8. **Date (B3).** They must cover events through the report date, March 6, Year 2.\n9. **Refusal (B4).** Refusing a requested representation is a scope limitation that generally rules out an unmodified opinion.",
+      "text": "1. **A, identity governance tool (first table, B2): Described in the description with its date and the controls before and after it; the opinion is not modified.** The change came on June 15, inside the period. The revised description covers both processes, and both passed the tests.\n2. **B, change approval pipeline (B3): The opinion on the description is qualified for the omission.** The advisory board worked from January through August, and the description leaves it out. The team calls the omission material but confined to change management. Adverse is for an effect that is pervasive.\n3. **C, stolen administrator account (B4): Evaluated for its effect on the description, as a system incident, and on the opinions on the controls.** Verrill learned of it on January 20, after year-end, but the sign-ins ran from November 3 to December 12, Year 1. It is evidence about the period.\n4. **D, new colocation provider (B5): Disclosed as an event after the period, by management or else in the service auditor's report; the opinions are not affected.** The move on February 9 says nothing about how controls worked in Year 1. Users would still be misled without it, so management's refusal passes the disclosure to the auditor.\n5. **E, security patches (B6): No effect on the description or the report.** Monthly patching is a described control doing its job, and it passed.\n6. **F, fabricated restore tests (B7): Discussed with management to decide whether the report already issued must be revised.** The news comes on April 14, after the March 6 report date, so it is a subsequently discovered fact. The firm does not assume that the claim is true. It finds out first, because the report needs revising only if the facts would have changed it.\n7. **Who gives representations (second table, B2): Verrill's management and Cumberline's management.** The Engagement Summary says that Cumberline is presented by the inclusive method, so its controls are part of what is examined.\n8. **Through what date (B3): March 6, Year 2, the date of the service auditor's report.** Matter D shows why December 31 would be too early. March 9 is only the delivery date.\n9. **The refusal (B4): A scope limitation that generally rules out an unmodified opinion.** The general counsel will not state that all known incidents were disclosed, while a report from an employee is still being looked into. \"We do not expect anything\" is not the representation. An adverse opinion would need evidence of a misstatement, and here the evidence is missing.",
       "followups": [
-        "Why can't an emphasis paragraph fix an omission?",
-        "Who discloses an event if management declines?",
-        "When would an opinion be adverse instead of qualified?"
+        "What if Verrill added the advisory board to its description?",
+        "Could waiting for the security team's findings solve the refusal?",
+        "How would users of an issued report learn it was wrong?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00060.tbs-exhibits.v1",
+      "id": "TBS-ISC-00060.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Engagement Summary.** Use the period, the planned report date, and the date tests ended to place each matter on a timeline. Note how Cumberline is presented, for the question about who gives representations.\n\n**Matters for the Engagement Partner.** For each matter, note when it happened, when it was learned, whether the description mentions it, and what testing found. Matter F is in the task itself, not this table. Read its dates there, and compare them with the planned report date.\n\n**Email from Verrill's General Counsel.** This is for the last question. Note exactly which statement management will not make, and why, and consider what that leaves the auditor unable to confirm.",
+      "text": "**Engagement Summary.** This gives the timeline and the way Cumberline is presented.\n\n- **Period and report date.** Draw a line with the end of the period and the planned report date on it. They separate the three windows for the first table.\n- **The other dates in the table.** Several appear among the choices for the second table. Decide which one the representations must reach.\n- **Subservice organization.** The method tells you whether Cumberline's management has a part in the representations.\n- **The number of employers.** It changes no answer.\n\n**Matters for the Engagement Partner.** Each matter is a row of the first table. Ask the same questions of each.\n\n- When did it happen, and when did anyone learn of it? For one matter these dates fall on different sides of year-end.\n- Does the description cover it, and is management willing to add it?\n- What did the tests find, and what has the team concluded about how far the effect reaches? Those conclusions are given to you, so use them.\n- Was it a change to the system, or the ordinary running of a control?\n- **Matter F** is in the task, not in this exhibit. Compare its date with the date on which the report was issued.\n\n**Email from Verrill's General Counsel.** This is for the last question.\n\n- Read exactly which statement management will not make. Then ask what the auditor can no longer confirm because of it.\n- Decide whether the refusal shows that something is misstated or only that evidence is missing.\n- Give little weight to the reassurance in the last sentence, since it is not a representation.",
       "followups": [
-        "What must management represent in a SOC 2 engagement?",
-        "How are representations dated?",
-        "What is a subservice organization?"
+        "How does an inclusive-method assertion differ from a carve-out one?",
+        "What procedures uncover subsequent events?",
+        "How does a deviation differ from a system incident?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00060.tbs-concept": 2,
-    "TBS-ISC-00060.tbs-steps": 1,
-    "TBS-ISC-00060.tbs-exhibits": 1
+    "TBS-ISC-00060.tbs-concept": 3,
+    "TBS-ISC-00060.tbs-steps": 2,
+    "TBS-ISC-00060.tbs-exhibits": 2
   }
 }

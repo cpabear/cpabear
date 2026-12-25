@@ -3,33 +3,33 @@
   "hash": "2fe5518bcebe",
   "answers": [
     {
-      "id": "MCQ-AUD-00827.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00827.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is qualified, because a required disclosure is omitted. The acquisition is a nonrecognized event, so Year 1 amounts are unchanged, but a material one must be disclosed. The omission is material but not pervasive.\n\n**Unmodified, because the acquisition occurred after year-end.** The timing means no Year 1 amount changes, but a material event must still be disclosed.\n\n**Unmodified, with an emphasis-of-matter paragraph on the acquisition.** Such a paragraph only points to something already disclosed. It cannot replace a missing note.\n\n**Qualified, because a required disclosure is omitted.** This is the answer. An uncorrected material, not pervasive omission calls for a qualified opinion.\n\n**Adverse, because the year-end balances must be adjusted.** Both halves are wrong. The event is nonrecognized, so nothing is adjusted, and the effect is not pervasive.",
+      "text": "The answer is qualified, because a required disclosure is omitted. The acquisition is a nonrecognized subsequent event, so Bear does not adjust its Year 1 amounts, but a material one must be disclosed. Leaving it out misstates the statements, and because the effect is material but not pervasive, the opinion is qualified.\n\n**Unmodified, because the acquisition occurred after year-end.** This is management's argument, and it is half right. The timing means no Year 1 amount changes. But nonrecognized does not mean ignored: a material event after year-end must be disclosed so that the statements are not misleading. Without the note, the statements are misstated by the omission.\n\n**Unmodified, with an emphasis-of-matter paragraph on the acquisition.** An emphasis-of-matter paragraph can only draw attention to a matter that is already disclosed in the statements. It cannot take the place of a disclosure that management left out, so the statements would still be misstated and the opinion could not be unmodified.\n\n**Qualified, because a required disclosure is omitted.** This is the answer. When management will not include a required disclosure, the auditor responds as it would to any uncorrected misstatement: a qualified opinion if the effect is material but not pervasive, as the auditor concluded here.\n\n**Adverse, because the year-end balances must be adjusted.** Both halves are wrong. A business combination completed after year-end is a nonrecognized event, so the December 31 balances are not adjusted. And an adverse opinion is for a misstatement whose effect is pervasive, which this is not.",
       "followups": [
         "What would make the omission pervasive?",
         "What must Bear's note on the acquisition say?",
         "How would the auditor have found the acquisition?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00827.mcq-concept.v2",
+      "id": "MCQ-AUD-00827.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "First, classify the event. A business combination completed after year-end is a condition arising after the balance sheet date: no adjustment, but disclosure if material, with its nature and an estimate of its effect, or a statement that none can be made.\n\nSecond, if management refuses a required disclosure, the statements are misstated by the omission: qualified if material but not pervasive, adverse if pervasive. An emphasis-of-matter paragraph cannot substitute.\n\nManagement's reasoning explains why there is no adjustment, not why the note can be missing.\n\nSee [Disclosing Nonrecognized Events](/aud/completing-the-audit-and-reporting/subsequent-events#disclosing-nonrecognized-events).",
+      "text": "This question combines two rules from the chapter: how a business combination after year-end is treated, and how the auditor reports when management refuses a required disclosure.\n\n**First, classify the event.** The test is whether the condition existed at the balance sheet date. Bear completed its acquisition of Polar on February 3, Year 2, so the condition arose after December 31, Year 1. A business combination completed after year-end is one of the chapter's standard nonrecognized events: no adjustment, but disclosure if material, with the nature of the event and an estimate of its financial effect, or a statement that one cannot be made.\n\n**Second, respond to the refusal.** If management will not include a required disclosure, the statements are misstated by the omission, and the auditor treats it like any uncorrected misstatement:\n\n| Effect of the omission | Opinion |\n|---|---|\n| Material but not pervasive | Qualified |\n| Material and pervasive | Adverse |\n\nAn emphasis-of-matter paragraph is no substitute, because it can only point to a matter that is already disclosed.\n\nManagement's reasoning, that the acquisition happened after year-end and changes no Year 1 amount, explains why Bear does not adjust. It does not excuse the missing note. The auditor judged the omission of the $30,000,000 acquisition material but not pervasive, so the opinion is qualified. See [Disclosing Nonrecognized Events](/aud/completing-the-audit-and-reporting/subsequent-events#disclosing-nonrecognized-events).",
       "followups": [
         "Is a business combination ever a recognized event?",
         "What if the acquisition had closed after the report date?",
         "When would pro forma data be presented?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00827.mcq-explain-choices": 2,
-    "MCQ-AUD-00827.mcq-concept": 2,
+    "MCQ-AUD-00827.mcq-explain-choices": 3,
+    "MCQ-AUD-00827.mcq-concept": 3,
     "MCQ-AUD-00827.mcq-remember": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00530.mcq-concept.v2",
+      "id": "MCQ-ISC-00530.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The common criteria classify a control by what it does, not by the topic it teaches. A training program tells people things: it communicates security knowledge and expected behavior to personnel.\n\nCC2, communication and information, covers quality information and internal and external communication. CC5 covers the policies themselves, CC6 the access controls, and CC7 detecting and responding. The program only teaches about those, so it falls primarily under CC2. See [Security Awareness Training Programs](/isc/security/security-testing#security-awareness-training-programs).",
+      "text": "This question tests where a security awareness training program fits among the common criteria.\n\nThe idea: a training program touches many security topics: passwords, badges, phishing, incident reporting. It is tempting to file it under whatever topic it teaches. But the criteria classify a control by what it does, and what a training program does is tell people things. It is a channel for communicating security knowledge and expected behavior to personnel.\n\nThe rule: in SOC 2 terms, a security awareness training program is part of how the entity communicates information to support internal control. CC2, communication and information, covers quality information, internal communication, including how to report problems, and external communication.\n\n| Series | What it covers | Why the program does or does not belong |\n|---|---|---|\n| CC2 | Communication and information | The program communicates security knowledge and expected behavior internally |\n| CC5 | Control activities and policies | Covers the policies themselves; the program tells people about them |\n| CC6 | Logical and physical access | Covers access controls; the program only teaches about them |\n| CC7 | System operations | Covers detecting and responding; the program only prepares people to report |\n\nGrizzly's program explains its security policies to personnel and models the behavior it expects. Those are acts of internal communication, so the program falls primarily under CC2. See [Security Awareness Training Programs](/isc/security/security-testing#security-awareness-training-programs).",
       "followups": [
         "Do CC1 through CC5 come from COSO's principles?",
         "What elements make an awareness program effective?",
         "How would a CPA evaluate whether the program works?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00530.mcq-explain-choices": 1,
-    "MCQ-ISC-00530.mcq-concept": 2,
+    "MCQ-ISC-00530.mcq-concept": 3,
     "MCQ-ISC-00530.mcq-remember": 1
   }
 }

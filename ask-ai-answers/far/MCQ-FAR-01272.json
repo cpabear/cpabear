@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01272.mcq-steps.v1",
+      "id": "MCQ-FAR-01272.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute estimated total costs.** $1,200,000 + $1,800,000 = $3,000,000.\n2. **Measure progress.** $1,200,000 ÷ $3,000,000 = 40%.\n3. **Compute revenue to date.** 40% × $4,000,000 = $1,600,000.\n4. **Compute the receivable.** Billings - collections: $1,900,000 - $1,500,000 = $400,000.\n5. **Compute the contract balance.** Billings - revenue: $1,900,000 - $1,600,000 = $300,000. Billings are higher, so it is a contract liability.\n\nThe answer is $400,000; $300,000. On the exam, use collections only for the receivable, and billings against revenue for the contract balance.",
+      "text": "1. **Progress.** Cost-to-cost compares the costs so far with the costs of the whole job: $1,200,000 ÷ ($1,200,000 + $1,800,000) = 40%.\n2. **Revenue to date.** 40% × $4,000,000 = $1,600,000. This is what Polar has earned by doing the work.\n3. **Accounts receivable.** Amounts billed and due are an unconditional right to cash, whatever the progress. What has not been collected is a receivable: $1,900,000 - $1,500,000 = $400,000.\n4. **Contract balance.** Compare billings with revenue: $1,900,000 - $1,600,000 = $300,000. Polar has billed for more work than it has done, so it owes the customer that work, a contract liability.\n\nPolar reports **$400,000; $300,000**.\n\nThe most common slip is to mix the two comparisons, which reverses the amounts or nets everything into one balance: $1,600,000 of revenue less $1,500,000 collected, $100,000. Collections go only with the receivable. Revenue goes only with the contract balance.",
       "followups": [
         "What if collections equaled billings at year-end?",
         "How would Year 2 revenue be computed on this contract?",
         "What if the estimated costs to complete rose to $2,800,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01272.mcq-explain-choices": 1,
     "MCQ-FAR-01272.mcq-concept": 1,
-    "MCQ-FAR-01272.mcq-steps": 1
+    "MCQ-FAR-01272.mcq-steps": 2
   }
 }

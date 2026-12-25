@@ -3,33 +3,33 @@
   "hash": "385576ae9fb8",
   "answers": [
     {
-      "id": "MCQ-FAR-00884.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00884.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Selling its own tow truck for more than its book value.\" The tow truck is equipment, not inventory, so selling it is outside Grizzly's main business.\n\n**Selling its own tow truck for more than its book value.** This is the answer. Gains come from peripheral transactions.\n\n**Selling a truck from its sales lot for more than its cost.** That truck is inventory. The full price is revenue, and its cost is cost of goods sold.\n\n**Charging customers for repairs to their trucks.** Repairs are a main operation, so the fees are revenue.\n\n**Charging customers to deliver purchased trucks to them.** Delivery of trucks sold is part of central operations, so it is revenue.",
+      "text": "The answer is \"Selling its own tow truck for more than its book value.\" Grizzly used the tow truck to move vehicles around its lot, so it was equipment, not inventory. Selling equipment is peripheral to Grizzly's business, so the excess of the price over book value is a gain, reported net.\n\n**Selling its own tow truck for more than its book value.** This is the answer. Revenue comes from an entity's ongoing major or central operations; a gain comes from peripheral or incidental transactions. Grizzly is not in the business of selling its own equipment.\n\n**Selling a truck from its sales lot for more than its cost.** Selling trucks is Grizzly's central business, and a truck on the sales lot is inventory. The sale is revenue at the full selling price, and the truck's cost goes to cost of goods sold. Both are shown, gross.\n\n**Charging customers for repairs to their trucks.** Repairs are one of Grizzly's ongoing major operations, so the fees are service revenue.\n\n**Charging customers to deliver purchased trucks to them.** Delivering the trucks it sells is part of Grizzly's central operations, so the charges are revenue too.\n\nThe difference shows on the income statement. If the tow truck had a book value of $6,000 and sold for $8,000, Grizzly reports only the $2,000 gain. A truck from the lot sold for $8,000 is reported as $8,000 of revenue, with its cost shown separately in cost of goods sold.",
       "followups": [
         "Would a loss on the tow truck be an expense?",
         "What if Grizzly sold its used equipment regularly as a business?",
         "Where does a gain appear on the income statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00884.mcq-concept.v2",
+      "id": "MCQ-FAR-00884.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Revenue and gains differ by the entity's business, not by the item sold.\n\n- **Revenue** comes from ongoing major or central operations. It is reported **gross**, with the related cost shown separately.\n- **Gains** come from peripheral or incidental transactions. They are reported **net**: proceeds less carrying amount.\n\nA truck from Grizzly's sales lot produces revenue. Its own tow truck, a tool it used, produces a gain.\n\nSee [Gains and Losses](/far/accounting-basics/types-of-accounts#gains-and-losses).",
+      "text": "This question tests the line between revenue and gains, which is drawn by the entity's business, not by the kind of item sold.\n\n- **Revenue** comes from an entity's ongoing major or central operations, such as selling goods or performing services. It is reported **gross**: the full selling price as revenue, and the related cost separately, as cost of goods sold or an expense.\n- **Gains** are increases in equity from peripheral or incidental transactions, outside the entity's primary business. They are reported **net**: only the excess of the proceeds over the carrying amount.\n\nThe same kind of item can fall on either side. Grizzly buys, sells, and repairs used trucks:\n\n| Transaction | Central or peripheral? | Reported as |\n|---|---|---|\n| Sale of a truck from the sales lot (inventory) | Central | Revenue, with cost of goods sold |\n| Repair fees | Central | Service revenue |\n| Delivery charges for trucks sold | Central | Revenue |\n| Sale of its own tow truck (equipment) | Peripheral | Gain, net of book value |\n\nThe tow truck is the only one outside Grizzly's ordinary business. It was a tool Grizzly used, not a product it sells, so selling it for more than book value gives a gain. See [Gains and Losses](/far/accounting-basics/types-of-accounts#gains-and-losses).",
       "followups": [
         "Is interest income revenue or a gain for Grizzly?",
         "How are losses different from expenses?",
         "What other events produce gains or losses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00884.mcq-explain-choices": 2,
-    "MCQ-FAR-00884.mcq-concept": 2,
+    "MCQ-FAR-00884.mcq-explain-choices": 3,
+    "MCQ-FAR-00884.mcq-concept": 3,
     "MCQ-FAR-00884.mcq-remember": 1
   }
 }

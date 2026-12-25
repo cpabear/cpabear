@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00421.mcq-concept.v2",
+      "id": "MCQ-BAR-00421.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "To compare just-in-time with a loan, find its cost per dollar: annual cost ÷ cash provided.\n\nIts cost is the net expense of running with less inventory: higher prices, extra deliveries, and more stockouts, less the storage, insurance, and shrinkage saved.\n\nLeave out the **cost of the money** tied up in inventory. The loan's 8% is itself a cost of money, so just-in-time's figure must hold only the other costs. At 4.20%, it beats the loan, and it is a permanent source for a permanent need. See [Integrated Case: Funding Panda's New Product Line](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#integrated-case-funding-pandas-new-product-line).",
+      "text": "This question tests how to put an internal source of cash, such as just-in-time inventory, on the same footing as a loan.\n\nA loan's cost is its interest. Just-in-time provides cash by cutting inventory, and its cost is what running that way costs: higher prices, more frequent deliveries, and more stockouts, less the storage, insurance, and shrinkage it no longer pays. The one saving left out is the cost of the money tied up in the inventory. That saving is the cost of capital itself, which is what the comparison measures: the loan's 8% is a cost of money, so just-in-time's figure must be the cost of everything else. Cost per dollar is the annual cost of the source itself divided by the cash it provides.\n\n| Item | Annual amount |\n|---|---:|\n| Higher prices (0.3% × $20,000,000) | $60,000 |\n| More frequent deliveries | 25,000 |\n| Added stockouts | 30,000 |\n| Storage, insurance, and shrinkage saved (5% × $1,250,000) | (62,500) |\n| Annual cost | $52,500 |\n| Cash provided | $1,250,000 |\n| Cost per dollar | 4.20% |\n\nAt 4.20%, just-in-time is cheaper than the 8% term loan, and it is a permanent source for a permanent need, as the matching principle asks. The chapter's integrated case measures Panda's just-in-time the same way, at $77,750 ÷ $2,100,000 = 3.70%. See [Integrated Case: Funding Panda's New Product Line](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#integrated-case-funding-pandas-new-product-line).",
       "followups": [
         "How does the matching principle treat just-in-time?",
         "Should Kodiak keep the term loan as a fallback?",
         "How far could just-in-time's costs rise before the loan wins?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00421.mcq-steps.v1",
+      "id": "MCQ-BAR-00421.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Higher prices.** 0.3% × $20,000,000 = $60,000.\n2. **Add the other costs.** $60,000 + $25,000 + $30,000 = $115,000.\n3. **Subtract the storage savings.** 5% × $1,250,000 = $62,500, and $115,000 - $62,500 = $52,500.\n4. **Leave out the cost of money.** The 9% cost of capital on the $1,250,000 is what the comparison measures, so it is not subtracted.\n5. **Divide by cash provided.** $52,500 ÷ $1,250,000 = 4.20%.\n6. **Compare.** 4.20% is below the 8% term loan.\n\nThe answer is 4.20%.\n\nOn the exam, divide by the cash the source provides, not the amount the company needs; the two often differ on purpose.",
+      "text": "1. **Higher prices.** They apply to everything Kodiak buys: 0.3% × $20,000,000 = $60,000.\n2. **Total added costs.** Add the deliveries and the stockouts: $60,000 + $25,000 + $30,000 = $115,000.\n3. **Storage saved.** Less inventory costs less to store and insure: 5% × $1,250,000 = $62,500.\n4. **Net annual cost.** $115,000 - $62,500 = $52,500.\n5. **Cost of capital.** The 9% stays out. The result will be compared with the rate on other sources, so counting the cost of money here would count it twice.\n6. **Cost per dollar.** Divide by the cash the change provides: $52,500 ÷ $1,250,000 = **4.20%**, well below the 8% term loan.\n\nThe most common slip is to subtract the $112,500 cost of money (9% × $1,250,000) as another saving, which gives (4.80%). Another is to divide by the $1,200,000 Kodiak needs instead of the cash the source provides, which gives 4.38%.",
       "followups": [
         "What if storage costs were 8% of inventory?",
-        "How would a bank line compare with these sources?",
+        "What is the net annual benefit of just-in-time here?",
         "What risks could make just-in-time costlier than estimated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00421.mcq-explain-choices": 1,
-    "MCQ-BAR-00421.mcq-concept": 2,
-    "MCQ-BAR-00421.mcq-steps": 1
+    "MCQ-BAR-00421.mcq-concept": 3,
+    "MCQ-BAR-00421.mcq-steps": 2
   }
 }

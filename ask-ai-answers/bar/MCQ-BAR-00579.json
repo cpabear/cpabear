@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00579.mcq-concept.v2",
+      "id": "MCQ-BAR-00579.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "R&D creates new knowledge, or a new or significantly improved product or process. Keeping a product line running, refining it routinely, or adding capacity is operations.\n\nASC 730 counts designing tools, jigs, molds, and dies that involve **new technology**. It excludes routine tool design, production facilities (other than pilot plants and single-project R&D facilities), seasonal design changes, and troubleshooting in production.\n\nFor Kodiak, only the molds apply a new technology. See [Costs That Are Not R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#costs-that-are-not-rd).",
+      "text": "This question tests the boundary of ASC 730: which activities count as R&D and which only look like it.\n\nThe idea: R&D creates something new, either new knowledge or a design for a new product or process, or a significant improvement to an existing one. Work that keeps an existing product line running, refines it routinely, or expands capacity to make it is part of operations, however technical it is.\n\nThe rule: ASC 730 lists designing tools, jigs, molds, and dies that involve **new technology** as a typical R&D activity. It excludes the routine design of such tools, and also:\n\n| Activity | Why it is not R&D |\n|---|---|\n| Designing or building production facilities (other than pilot plants and single-project R&D facilities) | Builds production capacity, not new knowledge |\n| Seasonal or periodic design changes to an existing product | Sustaining engineering |\n| Troubleshooting breakdowns during commercial production | Operations and maintenance |\n\nFor Kodiak, the molds are the one activity that applies a new technology. The factory is for a model already approved, the design change refines an existing pump, and the troubleshooting keeps the line running. So designing molds that involve a new casting technology is the answer. See [Costs That Are Not R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#costs-that-are-not-rd).",
       "followups": [
         "Is engineering follow-through after production starts R&D?",
         "What makes a tool design routine rather than new?",
         "Is a facility used for one R&D project R&D?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00579.mcq-explain-choices": 1,
-    "MCQ-BAR-00579.mcq-concept": 2,
+    "MCQ-BAR-00579.mcq-concept": 3,
     "MCQ-BAR-00579.mcq-remember": 1
   }
 }

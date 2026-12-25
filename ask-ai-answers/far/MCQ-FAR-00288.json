@@ -3,33 +3,33 @@
   "hash": "a3c1c6c5e259",
   "answers": [
     {
-      "id": "MCQ-FAR-00288.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00288.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Legal and filing fees to obtain a patent on a process Panda developed.\" Costs of internally developed intangibles are generally expensed, but the direct costs of securing the legal right are capitalized.\n\n**Salaries of engineers who designed a new product in Panda's laboratory.** This is research and development, expensed even if it leads to a patent.\n\n**Costs of a campaign to build a customer list for Panda's new product line.** A list built internally is never capitalized under U.S. GAAP. A bought one can be.\n\n**Legal and filing fees to obtain a patent on a process Panda developed.** This is the answer. These fees are the direct cost of legal protection. Panda amortizes the patent over the shorter of its useful life and legal life.\n\n**Costs of opening a new sales office in another state.** These are start-up costs. ASC 720 expenses them as incurred, even if tax rules let them be amortized.",
+      "text": "The answer is \"Legal and filing fees to obtain a patent on a process Panda developed.\" Intangibles a company develops itself are generally expensed as incurred, and the exception is the direct cost of securing the legal right itself.\n\n**Salaries of engineers who designed a new product in Panda's laboratory.** This is research and development. R&D is expensed as incurred, even when the work produces a valuable product or later leads to a patent. The engineers' salaries are not part of the patent's cost.\n\n**Costs of a campaign to build a customer list for Panda's new product line.** A customer list Panda builds itself is an internally developed intangible, and those are never capitalized under U.S. GAAP. A customer list is recognized only when it is bought from a third party or acquired in a business combination.\n\n**Legal and filing fees to obtain a patent on a process Panda developed.** This is the answer. The fees are the direct cost of obtaining legal protection for an internally developed intangible, so Panda capitalizes them as the cost of the patent. It then amortizes the patent over the shorter of its useful life and its legal life.\n\n**Costs of opening a new sales office in another state.** These are start-up costs, which are expensed as incurred for financial reporting under ASC 720. Tax law lets part of them be amortized, but that does not make them an asset on the books.\n\nNotice what the patent's cost leaves out: the research that produced the process. The asset carries only the legal and filing fees, which is why an internally developed patent can sit on the balance sheet at a small fraction of its value.",
       "followups": [
         "How is a patent bought from an inventor recorded differently?",
         "What if Panda later successfully defends the patent in court?",
         "Why are internally developed brands never capitalized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00288.mcq-concept.v2",
+      "id": "MCQ-FAR-00288.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When a company develops an intangible itself, there is no reliable way to tell how much of its spending created an asset. So U.S. GAAP generally expenses it.\n\n| Source | Treatment |\n|---|---|\n| Purchased from a third party | Capitalize at cost |\n| Acquired in a business combination | Recognize at fair value, apart from goodwill |\n| Internally developed | Generally expense as incurred |\n\nOne exception for internally developed intangibles: direct costs of obtaining legal protection, such as patent legal and registration fees, are capitalized. So are legal costs of successfully defending a patent. That is why only Panda's patent fees become an asset.\n\nSee [Recognizing Intangible Assets](/far/assets/intangible-assets#recognizing-intangible-assets).",
+      "text": "This question tests why most intangibles a company builds for itself never reach the balance sheet, and the one kind of cost that does.\n\nThe idea: when a company develops an intangible internally, its costs are mixed in with the cost of running the business. Engineers' salaries, marketing, and training all help build something valuable, but there is no reliable way to say how much of each dollar created an asset. So U.S. GAAP expenses them.\n\nThe rule depends on how the intangible was obtained:\n\n| Source | Treatment |\n|---|---|\n| Purchased from a third party | Capitalize at cost |\n| Acquired in a business combination | Recognize at fair value, apart from goodwill |\n| Internally developed | Generally expense as incurred |\n\nWithin the internally developed group there is one exception: the direct costs of obtaining legal protection, such as the legal and registration fees for a patent, are capitalized. Those costs are tied to one identifiable right. The legal costs of successfully defending a patent are capitalized too.\n\nApplied to Panda:\n\n- The engineers' salaries are R&D, expensed as incurred.\n- The customer list campaign builds an internally developed customer list, which is never capitalized.\n- The new sales office is a start-up cost, expensed as incurred.\n- The patent legal and filing fees are the direct cost of a legal right, so they are capitalized.\n\nThat is why the patent fees are the answer. See [Recognizing Intangible Assets](/far/assets/intangible-assets#recognizing-intangible-assets).",
       "followups": [
         "Over what period does Panda amortize the patent fees?",
         "Would a customer list bought from a competitor be capitalized?",
         "Are the costs of an unsuccessful patent defense capitalized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00288.mcq-explain-choices": 2,
-    "MCQ-FAR-00288.mcq-concept": 2,
+    "MCQ-FAR-00288.mcq-explain-choices": 3,
+    "MCQ-FAR-00288.mcq-concept": 3,
     "MCQ-FAR-00288.mcq-remember": 1
   }
 }

@@ -3,45 +3,45 @@
   "hash": "19dbd8b9a1ea",
   "answers": [
     {
-      "id": "TBS-REG-00046.tbs-concept.v1",
+      "id": "TBS-REG-00046.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An S corporation with old C corporation earnings and profits taxes a distribution in layers. The accumulated adjustments account (AAA) tracks S income that was already taxed to shareholders.\n\n- **First layer.** AAA comes out first. It is a tax-free return of basis, and any excess over basis is capital gain. A distribution cannot push AAA below zero.\n- **Second layer.** Accumulated E&P comes next. It is a dividend and does not reduce stock basis.\n- **Rest.** What remains reduces stock basis, and any excess over basis is capital gain.\n- **Tax-exempt income.** It raises basis but goes to the other adjustments account, not AAA.\n\nHere, build AAA first, then split the December distribution by share ownership. See [Distribution ordering when accumulated E&P exists](/reg/taxation-of-entities/s-corporation#distribution-ordering-when-accumulated-ep-exists).",
+      "text": "An S corporation that used to be a C corporation can hold two kinds of undistributed profit. Its S corporation income has already been taxed to the shareholders. Its old C corporation earnings have been taxed only once, to the corporation, and the law still wants the shareholder-level tax on them. When cash goes out, a set order decides which profit it came from.\n\n- **Accumulated adjustments account (AAA).** This tracks the S income already taxed to shareholders and not yet paid out. It rises with taxable income, separately stated items included, and falls with deductions and nondeductible expenses. Tax-exempt income stays out and goes to the other adjustments account.\n- **First layer: AAA.** It is tax free up to stock basis and reduces that basis. A distribution can take AAA down to zero but not below.\n- **Second layer: accumulated E&P.** This part is a dividend, whatever the shareholder's basis, and it does not reduce basis.\n- **Third layer: what is left.** It returns stock basis first. Anything beyond basis is capital gain.\n- **Stock basis.** Each shareholder adds all income for the year, tax-exempt income included, before the distribution is tested. Distributions come next, then nondeductible expenses, then losses and deductions. Basis never goes below zero.\n\nAAA belongs to the corporation, and basis belongs to each shareholder. So the same distribution can be taxed differently to two owners who receive it in proportion to their shares.\n\nFor Thistledown, build AAA first, divide the distribution into layers, and then test each owner's part against that owner's own basis. See [Distribution ordering when accumulated E&P exists](/reg/taxation-of-entities/s-corporation#distribution-ordering-when-accumulated-ep-exists).",
       "followups": [
-        "Why is tax-exempt income kept out of AAA?",
-        "What does electing to distribute E&P first do?",
-        "When do nondeductible expenses reduce basis?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-REG-00046.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **AAA before the distribution (first table, B2).** The Equity Accounts Workpaper gives $20,000. From the Schedule K Summary, add $70,000 of income and $3,000 of interest, then subtract the $10,000 section 179 deduction and $1,000 of penalties: $82,000. Leave out tax-exempt interest, which goes to the other adjustments account.\n2. **Year-end AAA (B3).** AAA comes out first, and the $120,000 distribution is more than the $82,000 in it, so enter 0.\n3. **Year-end E&P (B4).** The Board Resolution distributes $120,000. After AAA, the next $30,000 uses all the E&P, so enter 0. The last $8,000 of the distribution is applied to stock basis.\n4. **Gwen's dividend (second table, B2).** The E&P layer is a dividend, and Gwen owns 750 of the 1,000 shares: 75% × $30,000 = $22,500.\n5. **Gwen's capital gain (C2).** All income raises basis, even tax-exempt interest: $70,000 + $3,000 + $6,000 = $79,000. Gwen's basis is $40,000 + 75% × $79,000 = $99,250. Gwen's 75% of the AAA layer, $61,500, and of the last $8,000, $6,000, fit within it, so the gain is 0.\n6. **Gwen's stock basis (D2).** Subtract those two layers, then Gwen's $750 of penalties and $7,500 of section 179: $99,250 - $61,500 - $6,000 - $750 - $7,500 = $23,500.\n7. **Rafael's dividend (B3).** Rafael owns the other 250 shares, so Rafael's dividend from the E&P layer is 25% × $30,000 = $7,500.\n8. **Rafael's capital gain (C3).** Basis is $1,000 + 25% × $79,000 = $20,750. Rafael's 25% of the AAA layer is $20,500, which leaves $250 of basis. Rafael's 25% of the last $8,000 is $2,000, so the gain is $2,000 - $250 = $1,750.\n9. **Rafael's stock basis (D3).** The distribution takes it to 0. Basis cannot go lower, so the section 179 share waits until there is basis.",
-      "followups": [
-        "What happens to Rafael's share of the penalties?",
-        "Why does a dividend leave stock basis unchanged?",
-        "What would bypassing AAA do to these shareholders?"
+        "Can AAA ever be negative?",
+        "How are distributions taxed if there is no accumulated E&P?",
+        "How do distributions work in a year with a loss?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00046.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Schedule K Summary.** These lines move AAA and both shareholders' basis. For each line, decide whether it changes AAA, another account, or only basis, and how the section 179 deduction passes through. The salary is already deducted in ordinary business income, so do not subtract it again. You can skip gross receipts.\n\n**Equity Accounts Workpaper.** Take the opening AAA and E&P balances for the first table. Take each shareholder's shares and January 1 basis for the second. The note on lending tells you there is no debt basis to consider.\n\n**Board Resolution.** Use the total distributed and each shareholder's amount. Check whether the board elected to change the usual order of the layers.",
+      "id": "TBS-REG-00046.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **AAA before the distribution (first table, B2).** Start with $20,000 from the Equity Accounts Workpaper. From the Schedule K Summary, add ordinary income and taxable interest, and subtract the Section 179 deduction and the penalties: $20,000 + $70,000 + $3,000 - $10,000 - $1,000 = **$82,000**. The $6,000 of tax-exempt interest goes to the other adjustments account. The $64,000 salary is already inside ordinary income.\n2. **AAA at year end (B3).** The board distributed $120,000 and elected no other order, so AAA goes first. All $82,000 is used, and a distribution cannot take AAA below zero: **$0**.\n3. **Accumulated E&P at year end (B4).** What remains is $120,000 - $82,000 = $38,000. The next $30,000 uses up the E&P: **$0**. The last $8,000 is tested against stock basis.\n4. **Gwen's dividend (second table, B2).** Gwen holds 750 of 1,000 shares, or 75% of each layer. The E&P layer is the dividend: $30,000 × 75% = **$22,500**.\n5. **Gwen's capital gain (C2).** All income raises basis first, even the exempt interest: $70,000 + $3,000 + $6,000 = $79,000. Basis is $40,000 + 75% × $79,000 = $99,250. Gwen's parts of the other two layers are $82,000 × 75% = $61,500 and $8,000 × 75% = $6,000. Both fit within basis, so the gain is **$0**.\n6. **Gwen's ending basis (D2).** Subtract those two layers, but not the dividend, then 75% of the penalties ($750) and of the Section 179 deduction ($7,500): $99,250 - $61,500 - $6,000 - $750 - $7,500 = **$23,500**.\n7. **Rafael's dividend (B3).** Rafael's 25% of the E&P layer is $30,000 × 25% = **$7,500**. Low stock basis does not matter to a dividend.\n8. **Rafael's capital gain (C3).** Basis is $1,000 + 25% × $79,000 = $20,750. The AAA layer is $82,000 × 25% = $20,500, which leaves $250. The last layer is $8,000 × 25% = $2,000, so the gain is $2,000 - $250 = **$1,750**.\n9. **Rafael's ending basis (D3).** The distribution has used all of it: **$0**. The penalties and the Section 179 deduction come after distributions and cannot take basis below zero. Rafael's $2,500 share of the Section 179 deduction is suspended until there is basis.",
       "followups": [
-        "What is the accumulated adjustments account?",
-        "How is a distribution taxed when E&P exists?",
-        "What goes into the other adjustments account?"
+        "What if Thistledown had always been an S corporation?",
+        "What if Rafael had lent Thistledown $5,000?",
+        "What if the distribution had been only $80,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-REG-00046.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Schedule K Summary.** This moves both AAA and each shareholder's stock basis, but not in the same way.\n\n- **Lines 1 and 4.** Both are taxable income. Decide which accounts they raise.\n- **Line 11.** The Section 179 deduction is separately stated. Decide whether that keeps it out of AAA, and where it falls in the order for basis.\n- **Line 16a.** Treat tax-exempt interest with care, because AAA and stock basis do not handle it alike.\n- **Line 16c.** The note says that the penalties are unrelated to the tax-exempt income, which settles whether they reduce AAA.\n- **The note under the table.** Gwen's salary is already deducted, so do not subtract it again. Gross receipts change no answer.\n\n**Equity Accounts Workpaper.** These are the opening balances for both tables.\n\n- **AAA and accumulated E&P.** They set the size of the first two layers. The other adjustments account changes no answer you are asked for.\n- **Shares and stock basis.** Turn the shares into percentages, then apply them to income and to each layer of the distribution. The opening bases are far apart, so work each shareholder separately.\n- **The paragraph under the table.** The C corporation years explain why there is E&P. The last sentence tells you whether there is any debt basis to consider.\n\n**Board Resolution.** This gives the distribution and the order.\n\n- **First paragraph.** Compare the total with AAA, then with AAA and E&P together, to see how many layers it reaches.\n- **Second paragraph.** The law allows an election that changes the order of the layers. See whether this board made it.",
+      "followups": [
+        "What increases and decreases AAA each year?",
+        "Which comes off stock basis first, distributions or losses?",
+        "Can C corporation E&P ever cost a corporation its election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00046.tbs-concept": 1,
-    "TBS-REG-00046.tbs-steps": 2,
-    "TBS-REG-00046.tbs-exhibits": 1
+    "TBS-REG-00046.tbs-concept": 2,
+    "TBS-REG-00046.tbs-steps": 3,
+    "TBS-REG-00046.tbs-exhibits": 2
   }
 }

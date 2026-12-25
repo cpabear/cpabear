@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00841.mcq-concept.v3",
+      "id": "MCQ-REG-00841.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Tax capital tracks a partner's equity at tax amounts, not market values:\n\n- **Add** cash, the adjusted basis of property contributed (less liabilities assumed), and income, including tax-exempt income.\n- **Subtract** losses and deductions (including nondeductible expenses), cash distributed, and the partnership's basis in property distributed.\n\nSo the §179 deduction reduces capital although it is separately stated, and the land comes out at $15,000, not $25,000. See [Partners' capital accounts](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#partners-capital-accounts).",
+      "text": "This question tests how a partner's tax capital account, reported in item L of the K-1, treats deductions and property distributions.\n\nIn plain English, the tax capital account tracks the partner's equity in tax dollars. Everything goes in or out at its tax amount: contributed property at its adjusted basis, and distributed property at the partnership's adjusted basis. Market value is a book concept and stays out.\n\nThe rule: beginning capital, plus cash and the adjusted basis of property contributed (less liabilities assumed), plus the partner's share of income, including tax-exempt income, minus the partner's share of losses and deductions, including nondeductible expenses, minus cash distributed and the partnership's basis in any property distributed.\n\n| Item | Effect | Ben |\n|---|---|---:|\n| Beginning capital | | $60,000 |\n| Share of ordinary business income | Increase | 20,000 |\n| Share of §179 deduction | Decrease | (4,000) |\n| Cash distributed | Decrease | (10,000) |\n| Land distributed, at Polar's adjusted basis | Decrease | (15,000) |\n| Ending capital | | $51,000 |\n\nThe two places the question tests are the §179 deduction, which is separately stated but still reduces capital, and the land, which comes out at $15,000, not its $25,000 value. So item L reports $51,000. See [Partners' capital accounts](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#partners-capital-accounts).",
       "followups": [
         "How would a book capital account treat the land?",
         "Can Ben's tax capital account go below zero?",
         "Does Ben's share of partnership debt affect item L?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00841.mcq-steps.v2",
+      "id": "MCQ-REG-00841.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with beginning capital.** $60,000.\n2. **Add his share of income.** $60,000 + $20,000 = $80,000.\n3. **Subtract his share of deductions, separately stated included.** $80,000 - $4,000 = $76,000.\n4. **Subtract the cash distributed.** $76,000 - $10,000 = $66,000.\n5. **Subtract the land at Polar's adjusted basis.** $66,000 - $15,000 = $51,000. The $25,000 fair market value does not enter.\n\nThe answer is $51,000. On the exam, whenever property moves into or out of a partnership, ask which number the tax capital account uses: adjusted basis, never fair market value.",
+      "text": "1. **What the account measures.** Item L tracks Ben's capital on the tax basis, so property enters and leaves at Polar's adjusted basis, never at market value.\n2. **Share of income.** It adds to capital whether or not it is paid out: $60,000 + $20,000 = $80,000.\n3. **Section 179 deduction.** It is stated separately so that Ben can apply his own limits, but Polar still spent the money, so it reduces capital: $80,000 - $4,000 = $76,000.\n4. **Cash distributed.** $76,000 - $10,000 = $66,000.\n5. **Land distributed.** What left the partnership's tax books was its $15,000 basis: $66,000 - $15,000 = **$51,000**.\n\nThe most common slip is to subtract the land's $25,000 fair market value, which gives $41,000. Leaving out the Section 179 deduction, because it is not part of ordinary income, gives $55,000. Leaving out the land, because no cash was paid, gives $66,000.",
       "followups": [
         "What if the land's basis to Polar were $30,000?",
         "What if Ben's share of income included $3,000 tax-exempt?",
-        "What if Polar had distributed only the cash?"
+        "How does the land distribution affect Ben's outside basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00841.mcq-explain-choices": 2,
-    "MCQ-REG-00841.mcq-concept": 3,
-    "MCQ-REG-00841.mcq-steps": 2
+    "MCQ-REG-00841.mcq-concept": 4,
+    "MCQ-REG-00841.mcq-steps": 3
   }
 }

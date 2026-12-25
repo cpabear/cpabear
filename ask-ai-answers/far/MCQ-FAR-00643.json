@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00643.mcq-concept.v2",
+      "id": "MCQ-FAR-00643.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The group has not earned a gain on a sale inside it, so consolidation treats the sale as if it never happened.\n\nFirst, it eliminates the unrealized gain and restores the seller's cost of $150,000 and accumulated depreciation of $60,000. Second, each year it removes the excess depreciation the buyer records on the higher price.\n\nRemoving that excess, $6,000 a year, also realizes Bear's $30,000 gain over five years. The sale is downstream, so this affects only Bear's share of income.\n\nSee [Intercompany Land and Depreciable Assets](/far/special-topics-and-transactions/consolidated-financial-statements#intercompany-land-and-depreciable-assets).",
+      "text": "When one affiliate sells a depreciable asset to another at a gain, the group has not earned that gain. The asset is still in use inside the group, so consolidation treats the sale as if it never happened.\n\nThat takes two steps. First, eliminate the unrealized gain and restore the asset and accumulated depreciation to the seller's original amounts: here, $150,000 of cost and $60,000 of accumulated depreciation, a book value of $90,000. Second, eliminate the excess depreciation each year, because the buyer depreciates the higher price it paid.\n\n| Item | Polar's books | Consolidated |\n|---|---:|---:|\n| Basis being depreciated | $120,000 | $90,000 |\n| Depreciation per year (÷ 5) | $24,000 | $18,000 |\n\nThe $6,000 difference is eliminated every year of the remaining life:\n\n```journal\nDec 31, Year 2\nDr. Accumulated depreciation[ca] 6,000\nCr. Depreciation expense[x] 6,000\n```\n\nConsolidated depreciation expense for Year 2 is $200,000 + $90,000 - $6,000 = $284,000.\n\nThe elimination also does something else: each year, the lower consolidated depreciation realizes $6,000 of Bear's $30,000 gain, so after five years the whole gain has been earned through use of the asset. Because the sale was downstream, the gain and its realization affect only Bear's share of income. See [Intercompany Land and Depreciable Assets](/far/special-topics-and-transactions/consolidated-financial-statements#intercompany-land-and-depreciable-assets).",
       "followups": [
         "How would an upstream sale change the noncontrolling interest's share?",
         "Why is excess depreciation called realization of the gain?",
         "How does Year 1's excess depreciation affect Year 2's worksheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00643.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00643.mcq-explain-choices": 1,
-    "MCQ-FAR-00643.mcq-concept": 2,
+    "MCQ-FAR-00643.mcq-concept": 3,
     "MCQ-FAR-00643.mcq-steps": 1
   }
 }

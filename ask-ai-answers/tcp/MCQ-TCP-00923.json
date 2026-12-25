@@ -3,16 +3,16 @@
   "hash": "6c7c44fc4611",
   "answers": [
     {
-      "id": "MCQ-TCP-00923.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00923.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $0. Disability benefits are taxable only to the extent the employer paid the premiums and left them out of the employee's income. Sam was taxed on every premium dollar.\n\n**$0.** This is the answer. Sam's 20% was after-tax, and Panda's 80% was reported as Sam's wages, so it counts as Sam's payment too.\n\n**$6,000.** This taxes Sam's own 20% share. After-tax premiums are the ones that make benefits tax-free.\n\n**$24,000.** This taxes Panda's 80% share. That would be right without the election.\n\n**$30,000.** This taxes everything because the plan is the employer's. What matters is who bore tax on the premiums.",
+      "text": "The answer is $0. Disability benefits are taxable only to the extent they come from premiums the employer paid and excluded from the employee's income. Sam paid tax on every dollar of premium, his own 20% with after-tax dollars and Panda's 80% as taxable wages, so none of the benefits is taxable.\n\n**$0.** This is the answer. Because Panda reported its share of the premiums as Sam's taxable wages, those premiums count as paid by Sam with after-tax dollars. All of the premiums were then after-tax, so all $30,000 of benefits is tax-free.\n\n**$6,000.** This taxes the 20% share Sam paid himself, $30,000 × 20%, and excludes Panda's share. That is the reverse of the rule: after-tax premiums are the ones that make benefits tax-free.\n\n**$24,000.** This taxes the 80% share that comes from Panda's premiums, $30,000 × 80%. That would be right without the election, but Panda reported its premiums as Sam's wages, so they were not excluded from his income.\n\n**$30,000.** This taxes every benefit from an employer's group plan. Who sponsors the plan does not matter; what matters is who paid the premiums and whether they were paid with after-tax dollars.\n\nThe election is the planning choice the chapter describes: Sam paid a little more tax each year on Panda's premiums in exchange for tax-free benefits when he became disabled.",
       "followups": [
         "What if Sam paid his 20% through a cafeteria plan?",
         "Can Sam deduct the premiums he paid himself?",
         "How do own-occupation and any-occupation policies differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00923.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00923.mcq-explain-choices": 2,
+    "MCQ-TCP-00923.mcq-explain-choices": 3,
     "MCQ-TCP-00923.mcq-concept": 1,
     "MCQ-TCP-00923.mcq-steps": 1
   }

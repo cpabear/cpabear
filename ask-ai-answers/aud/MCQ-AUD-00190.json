@@ -3,33 +3,33 @@
   "hash": "f42f2aa4da3e",
   "answers": [
     {
-      "id": "MCQ-AUD-00190.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00190.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is rights and obligations. The procedure checks whether Polar's listing includes accounts it no longer owns. Sold without recourse, they belong to the finance company.\n\n**Completeness.** This asks if receivables are missing. Here the concern is items that should not be there.\n\n**Existence.** A sold account still exists because the customer still owes. The issue is who it is owed to.\n\n**Rights and obligations.** This is the answer. Sale agreements show which accounts were transferred.\n\n**Accuracy, valuation, and allocation.** This concerns the amount expected to be collected, not ownership.",
+      "text": "The answer is rights and obligations. The assertion is that the entity holds the rights to its recorded assets and that its recorded liabilities are its obligations. Comparing the accounts sold with the year-end listing tests whether Polar reports only receivables it still owns, because accounts sold without recourse belong to the finance company.\n\n**Completeness.** Completeness asks whether every receivable Polar is owed has been recorded. This procedure looks for the opposite problem: items on the listing that should not be there.\n\n**Existence.** This is the trap. A sold account still exists, because the customer still owes the money. The question the procedure answers is to whom the money is owed, and once the account is sold, it is the finance company's asset, not Polar's.\n\n**Rights and obligations.** This is the answer. Reading the sale agreements tells the auditor which accounts were transferred, and comparing them with the listing finds any that Polar still reports as its own. A sold account left on the listing would overstate Polar's receivables even though the customer and the debt are real.\n\n**Accuracy, valuation, and allocation.** Valuation concerns whether receivables are stated at the amount expected to be collected, after the allowance for credit losses. Whether Polar owns an account at all is a separate question that comes before its measurement.\n\n\"Without recourse\" matters here: it means the finance company bears the risk of collection, which confirms that the sold accounts are no longer Polar's.",
       "followups": [
         "How would the auditor test receivables for existence instead?",
         "What if Polar had pledged the receivables rather than sold them?",
         "Does rights and obligations apply to liabilities too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00190.mcq-concept.v2",
+      "id": "MCQ-AUD-00190.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Two assertions about receivables are easy to blur:\n\n| Assertion | Question |\n|---|---|\n| Existence | Does a real customer owe this? |\n| Rights and obligations | Does the entity have the right to collect it? |\n\nA sale without recourse separates them. The customers still owe, so the accounts exist, but the right to collect passed to the finance company, which bears the collection risk. So reading the agreements and checking the listing tests rights. See [Financial Statement Assertions](/aud/audit-planning-and-risk-assessment/planning-the-audit#financial-statement-assertions).",
+      "text": "This question tests the difference between whether an asset exists and whether the entity owns it. A balance sheet line for accounts receivable carries several assertions at once: that the receivables exist, that all of them are included, that the entity owns them, and that they are stated at the right amount. Each is a different way the balance can be wrong.\n\nFor account balances, two of those assertions are easy to blur:\n\n| Assertion | Question it asks about a receivable |\n|---|---|\n| Existence | Is a real customer really obligated to pay this amount? |\n| Rights and obligations | Does the entity hold the right to collect it? |\n\nUsually the answers match, which is why the two blur. A sale of receivables pulls them apart. When Polar sold customer accounts to a finance company without recourse, the customers still owed the money, so the receivables still exist. But the right to collect passed to the buyer. The book's Sloth Security example asks exactly this under rights and obligations: does the company own the receivables, or were some sold or pledged?\n\nPolar's auditor reads the sale agreements and checks whether any sold accounts remain on the year-end listing. That procedure tests whether Polar holds the rights to the receivables it reports, so it primarily addresses rights and obligations. Completeness looks for missing receivables, and valuation looks at collectibility, neither of which is the concern here. See [Financial Statement Assertions](/aud/audit-planning-and-risk-assessment/planning-the-audit#financial-statement-assertions).",
       "followups": [
         "How does the PCAOB group rights and obligations?",
         "What procedure would test valuation of Polar's receivables?",
         "Which assertion does confirming receivables mainly test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00190.mcq-explain-choices": 2,
-    "MCQ-AUD-00190.mcq-concept": 2,
+    "MCQ-AUD-00190.mcq-explain-choices": 3,
+    "MCQ-AUD-00190.mcq-concept": 3,
     "MCQ-AUD-00190.mcq-remember": 1
   }
 }

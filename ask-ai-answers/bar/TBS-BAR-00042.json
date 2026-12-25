@@ -3,45 +3,45 @@
   "hash": "b36397673ec1",
   "answers": [
     {
-      "id": "TBS-BAR-00042.tbs-concept.v1",
+      "id": "TBS-BAR-00042.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An indefinite-lived intangible is not amortized. Instead, it is tested for impairment at least once a year.\n\n- **Qualitative screen.** This is optional. If impairment is not more likely than not, no further test is needed. A company may skip it and measure fair value directly.\n- **Quantitative test.** It has one step: compare carrying amount with fair value. The excess is the loss. Undiscounted cash flows play no part.\n- **No write-ups.** An impairment loss is never reversed.\n- **End of indefinite life.** Test the asset as indefinite-lived first. Then amortize the new carrying amount over its remaining life.\n\nBrightwater has four assets in different situations, so apply these to each one separately. See [Impairment of Other Indefinite-Lived Intangibles](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-other-indefinite-lived-intangibles).",
+      "text": "An intangible asset has an indefinite life when nothing foreseeable limits how long it will bring in cash. With no life to spread its cost over, it is not amortized. It is tested for impairment at least once a year instead, so that a fall in value is still recognized.\n\n- **Qualitative assessment.** This step is optional for each asset each year. Weigh the events of the year and how large the cushion was at the last measurement. If impairment is not more likely than not, testing stops. If it is, or if the company skips this step, measure fair value.\n- **Quantitative test.** There is one step: carrying amount less fair value, if positive, is the loss. Undiscounted cash flows belong to the test for finite-lived assets. They play no part here, because an asset with no foreseeable end could nearly always recover its cost that way.\n- **One asset at a time.** The test is made on the individual asset, not on the reporting unit, as it is for goodwill.\n- **No recovery.** After a write-down, fair value becomes the new basis. A later increase is not recorded.\n- **When the life becomes finite.** First test the asset as indefinite-lived. Then amortize what is left over the remaining life, from that date forward. The order matters, because a loss would otherwise be hidden in later amortization.\n\nBrightwater's four assets are at different points in these rules. Look for what changed for each one in Year 3, whether its life still has no limit, and whether it was written down before. See [Impairment of Other Indefinite-Lived Intangibles](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-other-indefinite-lived-intangibles).",
       "followups": [
-        "How does this test differ from the goodwill test?",
-        "What events suggest an intangible may be impaired?",
-        "When is an intangible's life considered indefinite?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00042.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Saltmarsh conclusion (first table, B2).** The Impairment Assessment Notes show a lost major licensee, falling sales, and a new competitor. At the last test, fair value was only 8% above the carrying amount. Impairment is more likely than not, so measure fair value and compare it with the carrying amount.\n2. **Broadcast license (B3, second table, B3).** Advertising revenue rose, the license was renewed for a nominal fee, and discount rates are stable. At the last quantitative test, fair value was 45% above the carrying amount. Impairment is not more likely than not, so no further testing is needed. The license stays at $2,750,000, and it is not amortized because its life is still indefinite.\n3. **Saltmarsh amount (second table, B2, and entry 1).** Compare carrying amount with fair value: $3,600,000 - $2,880,000 = $720,000. The asset is carried at $2,880,000. Debit Impairment loss and credit Trade name for $720,000.\n4. **Kestrel (entry 2).** Fair value of $715,000 exceeds the $640,000 carrying amount. An earlier write-down is never reversed, so No Entry Required.\n5. **Harborline (second table, B4, and entry 3).** Its indefinite life ended, so test it first: $1,400,000 - $1,160,000 = $240,000 of loss. Amortize the new amount over four years: $1,160,000 ÷ 4 = $290,000, leaving $870,000. Debit Amortization expense and credit Accumulated amortization for $290,000.\n6. **Total loss (B5).** The loss for the year adds the Saltmarsh and Harborline write-downs, the only two impairments: $720,000 + $240,000 = $960,000.",
-      "followups": [
-        "Why are Saltmarsh's undiscounted cash flows ignored?",
-        "Why is Harborline tested before it is amortized?",
-        "How is Harborline tested for impairment after Year 3?"
+        "When does renewal make an intangible's life indefinite?",
+        "What happens when a finite life becomes indefinite?",
+        "How are defensive intangible assets accounted for?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00042.tbs-exhibits.v2",
-      "preset": "tbs-exhibits",
-      "text": "**Intangible Asset Register.** Use the carrying amounts at January 1, Year 3, as your starting figures. Note how each life is described, then check the notes for anything that changed it in Year 3. You can skip the goodwill figure, because this analysis excludes it.\n\n**Impairment Assessment Notes.** For Saltmarsh and the broadcast license, weigh each event, and how far fair value stood above the carrying amount at the last test, against the more likely than not threshold. For each asset needing a fair value, find Pellham's figure. Decide what each forecast and spending amount is relevant to. For Kestrel, compare its new value with the register and consider its earlier write-down. For Harborline, note the announcement date, the years left and the January 1 valuation.",
+      "id": "TBS-BAR-00042.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Saltmarsh assessment (first table, B2).** The notes give four bad signs: the loss of the licensee behind 40% of royalty income, a 35% fall in sales, a new low-priced rival, and a cushion of only 8% at the last test. Together they make impairment more likely than not, so choose **More likely than not impaired: measure fair value and compare it with the carrying amount**. The choice about undiscounted cash flows describes the test for finite-lived assets.\n2. **Broadcast license assessment (B3).** Here the evidence points the other way. Market revenue rose 4%, the regulator renewed the license at a nominal fee, the last cushion was 45%, and discount rates and multiples have not changed significantly. Choose **Not more likely than not impaired: no further testing is required this year**.\n3. **Saltmarsh carrying amount (second table, B2) and entry 1.** Compare the register's $3,600,000 with Pellham's $2,880,000: the loss is $720,000, and the trade name is carried at **$2,880,000**. The $4,100,000 forecast is above the carrying amount, but it is undiscounted and does not count. The $310,000 of advertising is an expense, not part of the asset.\n\n```journal\nDr. Impairment loss[lo] 720,000\nCr. Trade name[a] 720,000\n```\n\n4. **Broadcast license carrying amount (B3).** Testing stopped at the assessment, and routine renewal keeps the life indefinite, so there is no loss and no amortization. It stays at **$2,750,000**.\n5. **Kestrel trademark (entry 2).** Fair value of $715,000 is above the $640,000 carrying amount, so there is no impairment. The Year 2 write-down is never reversed, and the asset is not raised to fair value. Check **No Entry Required**.\n6. **Harborline franchise (B4) and entry 3.** On January 1, the end of renewals gave the franchise a life of four years. Test it first: $1,400,000 - $1,160,000 = $240,000 of loss. Then amortize the new amount: $1,160,000 ÷ 4 = $290,000. At year-end it is carried at $1,160,000 - $290,000 = **$870,000**. Amortizing the old balance ($1,400,000 ÷ 4 = $350,000) would skip the test that comes first.\n\n```journal\nDr. Amortization expense[x] 290,000\nCr. Accumulated amortization[ca] 290,000\n```\n\n7. **Total impairment loss (B5).** Only two assets were impaired: $720,000 for Saltmarsh + $240,000 for Harborline = **$960,000**. Harborline's $290,000 of amortization is a separate expense, so it stays out.",
       "followups": [
-        "What does more likely than not mean here?",
+        "How will Harborline be tested for impairment after Year 3?",
+        "What if Saltmarsh's fair value recovers in Year 4?",
+        "Must Brightwater assess the broadcast license again next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00042.tbs-exhibits.v3",
+      "preset": "tbs-exhibits",
+      "text": "**Intangible Asset Register.** This gives the starting amount for every asset in the second table and in the entries.\n\n- **Carrying amounts.** They are as of January 1, Year 3. Compare each with its fair value, where one is needed.\n- **The useful life column.** It says \"indefinite\" for all four. That was true when the register was drawn up, so check the notes for anything in Year 3 that sets a limit.\n- **How the Kestrel trademark got to its present amount.** The earlier write-down matters when you decide what, if anything, to record this year. Its original price and legal fees change no answer.\n- **The text below the table.** The amortization policy is for the third entry. Goodwill is outside this analysis, so it changes no answer.\n\n**Impairment Assessment Notes.** This supplies the evidence and the fair values. Take the assets one at a time.\n\n- **Saltmarsh trade name.** Weigh the events of the year together with how close fair value was to carrying amount last time. Of the last three amounts in the paragraph (advertising, a fair value, and a cash flow forecast), decide which one the test for an indefinite-lived asset uses.\n- **Broadcast license.** Weigh the same kinds of evidence: market revenue, the renewal and its cost, the last cushion, and changes in rates and multiples. The terms of renewal also bear on whether its life is still indefinite.\n- **Kestrel trademark.** Compare Pellham's figure with the register, then ask what the rules allow when an asset that was written down gains value.\n- **Harborline franchise.** Note the date of the announcement, the years left, and the date of the valuation. Work out which comes first, the test or the amortization, and which amount the amortization starts from. The last sentence tells you whether a second test is needed at year-end.",
+      "followups": [
+        "What does more likely than not mean in this assessment?",
         "Can a company skip the qualitative assessment?",
-        "How is advertising spent on a brand accounted for?"
+        "What events suggest that a trade name may be impaired?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00042.tbs-concept": 1,
-    "TBS-BAR-00042.tbs-steps": 2,
-    "TBS-BAR-00042.tbs-exhibits": 2
+    "TBS-BAR-00042.tbs-concept": 2,
+    "TBS-BAR-00042.tbs-steps": 3,
+    "TBS-BAR-00042.tbs-exhibits": 3
   }
 }

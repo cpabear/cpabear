@@ -3,45 +3,45 @@
   "hash": "d86fdba90572",
   "answers": [
     {
-      "id": "TBS-REG-00066.tbs-concept.v2",
+      "id": "TBS-REG-00066.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Filing status and child credits turn on marital status, who keeps up the home, and each child's age and identification number.\n\n- **Head of household.** You must be unmarried, pay more than half the home's cost, and have a qualifying person living there.\n- **Qualifying surviving spouse.** It lasts only for the two years after the year of death, with a dependent child.\n- **Child tax credit.** The child must be under 17 and have a Social Security number. On a joint return, at least one spouse needs one.\n- **Other dependents.** A dependent who fails those tests may still earn the $500 credit.\n\nHere, each household's notes supply the facts for these tests. See [3. Head of Household (HOH)](/reg/taxation-of-individuals/filing-status#3-head-of-household-hoh).",
+      "text": "Living together does not make people one tax household. Each adult gets a filing status from his or her own marital status and from who paid for the home. Each child then brings one credit or another, depending on age and identification number.\n\n- **Head of household.** The taxpayer must be unmarried, pay more than half the cost of the home, and have a qualifying person living there more than half the year. When two generations share a house, only the one who paid more than half can meet the cost test.\n- **Claiming a grandchild.** A parent comes first. If the parent does not claim the child, another eligible person may, but only one whose adjusted gross income (AGI) is higher than the parent's.\n- **Qualifying surviving spouse.** This status lasts for the two years after the year of death, and it needs a dependent child in the home.\n- **Child tax credit.** The child must be under 17 at year-end and have a Social Security number valid for employment, issued by the return's due date. The taxpayer needs one too, but on a joint return one spouse's number is enough.\n- **Credit for other dependents.** A dependent who misses the child tax credit because of age or the type of number can still bring $500.\n- **Phase-out.** The two credits are added together, then reduced by $50 for each $1,000 of modified AGI over the limit. A fraction of $1,000 counts as a whole one.\n\nFor the Farrows, look at who paid for the house and compare the two incomes. For the Quinteros, check each child's age and number. For Hester, count the years since the death. See [Head of Household](/reg/taxation-of-individuals/filing-status#3-head-of-household-hoh).",
       "followups": [
-        "When can a grandparent claim a grandchild?",
         "Can a married person ever file as head of household?",
-        "How does the credit phase-out work?"
+        "How much of the child tax credit can be refunded?",
+        "What does Form 8332 let the other parent claim?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00066.tbs-steps.v2",
+      "id": "TBS-REG-00066.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Barnaby (first table, B2).** He is unmarried, pays the home's costs, and his grandchildren live there: head of household. Lucinda agrees he claims them, and a grandparent may do so only with a higher AGI than the parent's. His $96,000 exceeds her $41,000.\n2. **Lucinda (B3).** She paid none of the home's costs, so she files as single.\n3. **Hester (B4).** Surviving spouse status covered only 2024 and 2025. With Jude in her home in 2026, she files as head of household.\n4. **Nico (second table, B2).** He is under 17 with a Social Security number, and Marco has one: child tax credit, $2,200.\n5. **Sofia (B3).** She has only an ITIN, so she gets the credit for other dependents, $500.\n6. **Luca (B4).** At 17 he is too old for the child credit, so take the credit for other dependents, $500.\n7. **Barnaby's credit (third table, B2).** Both children qualify, and his income is too low for a phase-out, so his credit is 2 × $2,200 = $4,400.\n8. **Quinteros' total (B3).** Before phase-out the credits are $2,200 + $500 + $500 = $3,200. Income exceeds $400,000 by $12,500. A fraction of $1,000 counts as a whole one, so that is 13 steps: 13 × $50 = $650. The credit is $3,200 - $650 = $2,550.",
+      "text": "1. **Barnaby (first table, B2).** The Farrow notes say he is unmarried and paid all the costs of the house. His grandchildren lived there all year, and descendants can be qualifying children. Lucinda, their parent, has agreed not to claim them, so he may, because his AGI is higher than hers: $96,000 against $41,000. He is **Head of household**. His wife died in 2019, too long ago for surviving spouse status.\n2. **Lucinda (B3).** She is unmarried and her children lived with her, but she paid none of the home's costs. Without the cost test there is no head of household status: **Single**.\n3. **Hester (B4).** Her husband died in 2023, so surviving spouse status covered 2024 and 2025 only. In 2026 she is unmarried, pays for the home, and has Jude, her dependent son, living with her: **Head of household**.\n4. **Nico (second table, B2).** The Quintero notes show that he is 4 and has a Social Security number valid for employment. Marco has one as well, and one spouse is enough on a joint return, so Beatriz's ITIN does no harm: **Child tax credit, $2,200**.\n5. **Sofia (B3).** At 9 she is young enough, but the child tax credit requires the child to have a Social Security number, and she has an ITIN. She is a dependent and a U.S. resident: **Credit for other dependents, $500**.\n6. **Luca (B4).** He has the right number but is 17, and the child must be under 17 at year-end: **Credit for other dependents, $500**. The $1,700 choice is wrong for all three children, because the refundable amount is part of the child tax credit, not a separate one.\n7. **Barnaby's credit (third table, B2).** Rafe is 6 and Posy is 12, both with valid Social Security numbers, and Barnaby has one too: 2 × $2,200 = **$4,400**. His income is below $200,000, so nothing is phased out.\n8. **The Quinteros' total (B3).** Add the three credits: $2,200 + $500 + $500 = $3,200. Their modified AGI is over the joint limit by $412,500 - $400,000 = $12,500. A fraction of $1,000 counts as a whole one, so that is 13 steps: 13 × $50 = $650. The credit is $3,200 - $650 = **$2,550**. Using 12 steps, or 12.5, gives $2,600 or $2,575, both too high.",
       "followups": [
-        "Why doesn't Beatriz's ITIN block Nico's credit?",
-        "Why can't Barnaby file as a qualifying surviving spouse?",
-        "At what income would the Quinteros' credits reach zero?"
+        "What if Lucinda had claimed the children herself?",
+        "At what income would the Quinteros' credits reach zero?",
+        "What if both Marco and Beatriz had only ITINs?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00066.tbs-exhibits.v1",
+      "id": "TBS-REG-00066.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Farrow Household Notes.** These are for Barnaby's and Lucinda's statuses and Barnaby's credit. Look at who paid the home's costs, each adult's age, marital status and income, the children's ages and numbers, and Lucinda's agreement. You can skip her car.\n\n**Quintero Household Notes.** These drive the second table and the total. For each child, check age and identification number, and note the parents' numbers. Use the modified adjusted gross income for the phase-out. The dependent care contribution changes no response.\n\n**Oyelowo Household Notes.** These are for Hester's status. Use the date of the husband's death, whether Hester has remarried, who pays for the home, and Jude's living arrangement. Note which status Hester's earlier returns used.",
+      "text": "**Farrow Household Notes.** This is for two of the filing statuses and for Barnaby's credit.\n\n- **Who paid.** Find who bore the costs of the house, and apply the more-than-half test to each adult separately.\n- **Marital history.** Neither Barnaby nor Lucinda is married. The year Barnaby's wife died tells you whether one more status is open to him.\n- **The two incomes and Lucinda's agreement.** Use them together to decide whether a grandparent may claim the children. Then compare Barnaby's income with the $200,000 limit given in the task.\n- **The children.** Their ages and Social Security numbers decide which credit each one brings.\n- **The car.** It changes no answer.\n\n**Quintero Household Notes.** This supplies the whole second table and the last amount.\n\n- **The table of ages and numbers.** Each child must pass two tests, so read both columns. For Marco and Beatriz, ask how many of the two need a Social Security number on a joint return.\n- **The first two notes.** They confirm that the children are resident dependents and that every number was issued in time.\n- **Modified adjusted gross income.** Find how far it is over the joint limit, and take care with the fraction of $1,000.\n- **The dependent care account.** It belongs to a different credit and changes no answer.\n\n**Oyelowo Household Notes.** This is for Hester's status alone. Count the years from her husband's death to 2026, and compare that with how long surviving spouse status lasts. The statuses on her earlier returns help you check the count. Then use what the notes say about her marriage, Jude, and the cost of the home to test every status that is still open to her in 2026.",
       "followups": [
-        "Who counts as a qualifying person for head of household?",
-        "What identification number does a child credit require?",
-        "What does it mean to keep up a home?"
+        "Which costs count toward keeping up a home?",
+        "How does employer-provided care affect the dependent care credit?",
+        "When is a married child still a qualifying person?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00066.tbs-concept": 2,
-    "TBS-REG-00066.tbs-steps": 2,
-    "TBS-REG-00066.tbs-exhibits": 1
+    "TBS-REG-00066.tbs-concept": 3,
+    "TBS-REG-00066.tbs-steps": 3,
+    "TBS-REG-00066.tbs-exhibits": 2
   }
 }

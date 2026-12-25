@@ -3,33 +3,33 @@
   "hash": "1b7ec3a49c33",
   "answers": [
     {
-      "id": "MCQ-AUD-00205.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00205.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to disclose that it has no financial expert, and explain why not. SOX Section 407 requires disclosure, not an appointment.\n\n**Appoint a financial expert to the committee before its next filing.** The Act does not require one, though Bear may choose to add one.\n\n**Disclose that it has no financial expert, and explain why not.** This is the answer. Investors can then judge the committee for themselves.\n\n**Have its auditor attest to the committee members' qualifications.** The auditor's Section 404(b) attestation covers internal control, not qualifications.\n\n**Have the CEO and CFO certify the committee's membership.** Section 302 certifications cover reports and controls, not committee membership.",
+      "text": "The answer is to disclose that it has no financial expert, and explain why not. Section 407 of the Sarbanes-Oxley Act is a disclosure requirement: the company discloses whether its audit committee includes at least one financial expert, and if not, why not.\n\n**Appoint a financial expert to the committee before its next filing.** The Act does not require a financial expert on the committee. It requires the company to say whether it has one. Bear may choose to add one, but SOX does not make it do so.\n\n**Disclose that it has no financial expert, and explain why not.** This is the answer. Bear's committee has no member who qualifies, so Bear discloses that fact and its reasons. Investors can then weigh the committee's makeup for themselves.\n\n**Have its auditor attest to the committee members' qualifications.** The auditor's attestation under Section 404(b) covers internal control over financial reporting for larger public companies. It says nothing about the qualifications of audit committee members.\n\n**Have the CEO and CFO certify the committee's membership.** Section 302 certifications cover the annual and quarterly reports and the officers' responsibility for disclosure controls and internal control. The committee's membership is not part of them.\n\nThe fact that Bear's three directors are independent is there to show that Bear already meets Section 301, which does require an audit committee of independent directors. The only gap is the financial expert, and Section 407 asks only for disclosure.",
       "followups": [
         "Does Section 406 work the same way for ethics codes?",
         "What else does Section 301 require of the audit committee?",
         "Is Section 402 a disclosure rule or a ban?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00205.mcq-concept.v2",
+      "id": "MCQ-AUD-00205.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Some SOX governance provisions impose requirements. Others only require the company to tell investors what it chose and, if the answer is no, why.\n\n| Section | Type | What it requires |\n|---|---|---|\n| 301 | Requirement | An audit committee of independent directors that appoints, compensates, and oversees the auditor |\n| 402 | Prohibition | Generally no personal loans to directors and executive officers |\n| 406 | Disclosure | Whether there is a code of ethics for senior financial officers, and if not, why not |\n| 407 | Disclosure | Whether the audit committee has at least one financial expert, and if not, why not |\n\nBear meets Section 301 with three independent directors. For the missing expert, it only needs to disclose and explain. See [Corporate Governance Under the Sarbanes-Oxley Act](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#corporate-governance-under-the-sarbanes-oxley-act).",
+      "text": "This question tests the difference between SOX provisions that require something and those that require only disclosure. Some governance provisions of the Sarbanes-Oxley Act set firm rules. Others leave the choice to the company and require it to tell investors what it chose.\n\n| Section | Type | What it requires |\n|---|---|---|\n| 301 | Requirement | The audit committee consists of independent directors and appoints, compensates, and oversees the auditor |\n| 402 | Prohibition | Personal loans to directors and executive officers are generally prohibited |\n| 406 | Disclosure | Whether the company has a code of ethics for its senior financial officers, and if not, why not |\n| 407 | Disclosure | Whether the audit committee includes at least one financial expert, and if not, why not |\n\nThe disclosure provisions work by transparency rather than command. A company that lacks a financial expert, or a code of ethics for senior financial officers, is not in violation; it must say so and explain why, and investors judge the explanation.\n\nBear's audit committee has three independent directors, which satisfies Section 301. None qualifies as a financial expert. Section 407 does not require Bear to appoint one, have the auditor attest to anyone's qualifications, or have the officers certify membership. It requires Bear to disclose that it has no financial expert and explain why not. See [Corporate Governance Under the Sarbanes-Oxley Act](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#corporate-governance-under-the-sarbanes-oxley-act).",
       "followups": [
         "What does Section 404 require of management and the auditor?",
         "Who certifies Bear's quarterly reports under Section 302?",
         "Does SOX apply to nonissuers like private companies?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00205.mcq-explain-choices": 2,
-    "MCQ-AUD-00205.mcq-concept": 2,
+    "MCQ-AUD-00205.mcq-explain-choices": 3,
+    "MCQ-AUD-00205.mcq-concept": 3,
     "MCQ-AUD-00205.mcq-remember": 1
   }
 }

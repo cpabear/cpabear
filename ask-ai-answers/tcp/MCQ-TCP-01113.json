@@ -3,16 +3,16 @@
   "hash": "c0e1b73b3081",
   "answers": [
     {
-      "id": "MCQ-TCP-01113.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01113.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $30,000; $30,000. With AE&P, a distribution comes out in order: AAA (tax-free up to basis), AE&P (dividend), remaining basis (tax-free), then capital gain.\n\n**$0; $60,000.** This ignores AE&P, treating $120,000 as a $60,000 return of basis and $60,000 of gain. The $30,000 AE&P layer is a dividend.\n\n**$30,000; $0.** This applies the full $60,000 basis to the last $50,000. The AAA layer already cut basis to $20,000.\n\n**$30,000; $30,000.** This is the answer. The $40,000 from AAA leaves $20,000 of basis. Then $30,000 is a dividend. Of the last $50,000, $20,000 recovers basis and $30,000 is capital gain.\n\n**$80,000; $0.** This treats everything after AAA as a dividend. The dividend layer stops at $30,000 of AE&P.",
+      "text": "The answer is $30,000 of dividend income and $30,000 of capital gain. For an S corporation with AE&P, a distribution comes out in four layers: AAA (tax-free up to basis), AE&P (dividend), remaining basis (tax-free), and capital gain.\n\n**$0; $60,000.** This treats Cub as if it had no AE&P: the whole $120,000 is a return of Morgan's $60,000 basis and then $60,000 of capital gain. Cub does have $30,000 of AE&P, and the layer that comes from it is a dividend.\n\n**$30,000; $0.** This gets the dividend right but applies Morgan's full $60,000 basis to the last $50,000. The $40,000 from AAA already reduced her basis to $20,000, so only $20,000 of the last $50,000 is a return of basis.\n\n**$30,000; $30,000.** This is the answer. The $40,000 from AAA is tax-free and reduces basis to $20,000. The next $30,000 is a dividend out of AE&P and does not reduce basis. Of the last $50,000, $20,000 recovers the remaining basis and $30,000 is capital gain.\n\n**$80,000; $0.** This treats everything after AAA as a dividend, the C corporation rule. The dividend layer stops at the $30,000 of AE&P; anything beyond it goes against basis and then becomes capital gain.\n\n| Layer | Amount | Tax result | Basis after |\n|---|---:|---|---:|\n| AAA | $40,000 | Tax-free | $20,000 |\n| AE&P | 30,000 | Dividend | 20,000 |\n| Remaining basis | 20,000 | Tax-free | 0 |\n| Excess | 30,000 | Capital gain | 0 |\n| Total | $120,000 | | |\n\nA §1368(e)(3) election would have put AE&P first, but because this distribution uses up both AAA and AE&P, the totals would come out the same.",
       "followups": [
         "Why doesn't the dividend reduce Morgan's stock basis?",
         "What if Morgan's stock basis were $100,000?",
         "How would the election change Cub's AAA?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01113.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-01113.mcq-steps.v1",
+      "id": "MCQ-TCP-01113.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Take AAA first.** $40,000 from AAA, covered by Morgan's $60,000 basis: tax-free. Basis: $60,000 - $40,000 = $20,000.\n2. **Take AE&P next.** $30,000 is a dividend. Basis stays at $20,000.\n3. **Recover the remaining basis.** Distribution left: $120,000 - $40,000 - $30,000 = $50,000. The first $20,000 is tax-free. Basis: $0.\n4. **Treat the rest as capital gain.** $50,000 - $20,000 = $30,000.\n\nMorgan reports a $30,000 dividend and $30,000 of capital gain. On the exam, track stock basis down each layer, and remember that the dividend layer does not reduce it.",
+      "text": "1. **AAA layer.** With no election, AAA goes first. It holds S corporation income already taxed to Morgan, so the first $40,000 is tax-free and reduces her basis: $60,000 - $40,000 = $20,000.\n2. **AE&P layer.** Next come the C corporation earnings, which no shareholder has been taxed on: $30,000 of dividend income. A dividend does not reduce basis, so $20,000 remains.\n3. **What is left.** $120,000 - $40,000 - $30,000 = $50,000.\n4. **Return of basis.** The next $20,000 is a tax-free return of her remaining basis.\n5. **Capital gain.** With no basis left, the rest is taxed as if she had sold stock: $50,000 - $20,000 = $30,000.\n6. **Answer in the order asked.** **$30,000; $30,000**.\n\nThe most common slip is to apply her full $60,000 of basis to the last layer, which gives $30,000; $0. The AAA layer already used $40,000 of it. Treating everything after AAA as a dividend gives $80,000; $0.",
       "followups": [
         "What if the distribution were only $60,000?",
         "Would the election change Morgan's total income here?",
         "What if Cub's AAA were $80,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-01113.mcq-explain-choices": 2,
+    "MCQ-TCP-01113.mcq-explain-choices": 3,
     "MCQ-TCP-01113.mcq-concept": 1,
-    "MCQ-TCP-01113.mcq-steps": 1
+    "MCQ-TCP-01113.mcq-steps": 2
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01108.mcq-concept.v2",
+      "id": "MCQ-AUD-01108.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Two rules apply here, and one wins.\n\n- **Departure from the framework.** If it is material and management will not correct it, the auditor modifies the report with an exception.\n- **Incomplete review.** If the review cannot be finished, such as when management will not give written representations, the auditor issues no report and tells management and those charged with governance why.\n\nThe order matters: even a modified report needs a completed review. So first ask whether the review can be finished. Panda's CFO refuses to sign, so there is no report, even though the impairment alone would have meant an exception. The auditor also considers what both matters mean for the annual audit. See [An Incomplete Review](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#an-incomplete-review).",
+      "text": "This question combines two rules about modifying a review report and asks which one wins when both apply.\n\n**A departure from the framework.** If the interim information is materially affected by a departure from the applicable framework and management will not correct it, the auditor modifies the report: a separate paragraph describes the departure, and the conclusion excepts it.\n\n**An incomplete review.** If the auditor cannot complete the review, for example because management will not answer key inquiries or provide written representations, the auditor does not issue a review report. It communicates the reasons to management and those charged with governance.\n\nThe order matters. A modified report is still a review report, and any review report, clean or modified, needs a completed review behind it. So the first question is whether the review can be finished, and only then what the report says.\n\n| Panda's problem | On its own, it would lead to | Effect here |\n|---|---|---|\n| Material impairment not recorded | A modified report with an exception | Superseded |\n| CFO refuses to sign written representations | No report | Controls |\n\nSo the auditor issues no report and tells management and those charged with governance why, including the unrecorded impairment. It also considers what both matters mean for the annual audit. See [An Incomplete Review](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#an-incomplete-review).",
       "followups": [
         "What makes a review incomplete besides missing representations?",
         "What if Panda recorded the impairment but still refused?",
         "Does a review report ever describe a scope limitation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01108.mcq-explain-choices": 1,
-    "MCQ-AUD-01108.mcq-concept": 2,
+    "MCQ-AUD-01108.mcq-concept": 3,
     "MCQ-AUD-01108.mcq-remember": 1
   }
 }

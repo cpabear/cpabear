@@ -3,45 +3,45 @@
   "hash": "4081fd59fcca",
   "answers": [
     {
-      "id": "TBS-TCP-00005.tbs-concept.v1",
+      "id": "TBS-TCP-00005.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "To avoid the underpayment penalty, a taxpayer must pay a required annual amount in four installments, on time.\n\n- **Required amount.** The lesser of 90% of this year's tax or 100% of last year's tax, raised to 110% if last year's AGI exceeded $150,000.\n- **Withholding.** It is treated as paid evenly across the four dates, whenever it was actually taken.\n- **Estimates.** They count only from the date paid.\n- **Taxes counted.** The tax includes income, self-employment, Additional Medicare, and net investment income taxes, not the employee's payroll taxes.\n\nBecause of the timing rule, how the Fairbairns pay late in the year matters. See [Estimated Tax Payments](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#estimated-tax-payments).",
+      "text": "Income tax is due as income is earned, not only in April. When too little is paid during the year, the underpayment penalty works like interest on each late installment, so both the amount and the timing matter.\n\n- **How much.** The required annual payment is the lesser of 90% of this year's tax or 100% of last year's. The second figure becomes 110% if last year's AGI was more than $150,000. It is useful because it is known in January, however well the year goes. It is not available if last year was shorter than 12 months or no return was filed.\n- **Which taxes count.** Use the total tax on the return, not only income tax. Self-employment tax, Additional Medicare Tax, and net investment income tax are in it. A tax that is settled through payroll and never reaches the return is left out on both sides.\n- **When.** One quarter of the required payment is due on each of four dates: April 15, June 15, September 15, and January 15.\n- **Estimated payments.** They count from the day they are paid, so a late one stops the penalty but does not erase it.\n- **Withholding.** It is treated as paid evenly over the four dates, even if it was all taken in December, unless the taxpayer shows the actual dates.\n- **What the safe harbor does.** It prevents the penalty. Any tax still owed is due in April as usual.\n\nThe Fairbairns ask in December, when three of the four dates have passed. Compare what each way of paying can still do for those dates, and check the result one installment at a time. See [Estimated Tax Payments](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#estimated-tax-payments).",
       "followups": [
-        "Why is withholding treated as paid evenly?",
-        "When does the 110% test apply?",
-        "Is a balance due in April penalized?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-TCP-00005.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Current-year tax (B2).** The projection's total of $100,600 includes all four taxes that count.\n2. **Required annual payment (B3).** Ninety percent of this year's tax is 90% × $100,600 = $90,540. Since 2025 AGI exceeded $150,000, the prior-year figure is 110% × $76,000 = $83,600. Use the smaller, $83,600.\n3. **Installment (B4).** Each of the four installments is one quarter of the required payment: $83,600 × 25% = $20,900.\n4. **December withholding (B5).** Projected withholding is $46,010 income tax plus $990 Additional Medicare Tax, or $47,000. With $15,000 of estimates, the shortfall is $83,600 - $47,000 - $15,000 = $21,600. Extra withholding spreads evenly, so no installment is short.\n5. **April balance (B6).** Subtract the withholding, estimates, and extra withholding from the total tax: $100,600 - $47,000 - $15,000 - $21,600 = $17,000.\n6. **2027 payment (B7).** The 2026 AGI of $476,875 exceeds $150,000, so the prior-year test uses 110% of this year's tax: 110% × $100,600 = $110,660.\n7. **Medicare withholding (second table, B2).** The $990 is withholding, treated as paid in equal parts.\n8. **June estimate (B3).** An estimate counts on the date it is paid.\n9. **Social Security (B4).** It is neither part of the tax nor a payment of it.\n10. **January payment instead (B5).** Without the extra withholding, each of the first three dates has only $47,000 ÷ 4 + $5,000 = $16,750 paid, against $20,900 required. Those installments stay short until January 15, so they are penalized until then. The January payment covers the fourth on time. Choose a penalty on the first three only.",
-      "followups": [
-        "Why doesn't a January payment cure earlier shortfalls?",
-        "Would extra withholding in January 2027 count for 2026?",
-        "What if 2026 tax ends higher than projected?"
+        "When does the annualized income installment method help?",
+        "Is there a penalty when only a small amount is owed?",
+        "What happens when a payment date falls on a weekend?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00005.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**2026 Tax Projection.** Use the total tax and its separate lines to decide which taxes count in the current-year test. Use AGI to pick the percentage for the 2027 test. You can skip the dividend and gain detail.\n\n**Payments Record.** Separate federal payments that count from those that do not, including each withholding line and Simone's three estimates with their dates. The 2025 AGI and total tax feed the prior-year test. You can skip the state estimates.\n\n**Email from Client.** This states the choice between extra December withholding and a January payment, which the last question of the task asks about. It also asks for no penalty at all, even with an April balance, and for a 2027 plan.",
+      "id": "TBS-TCP-00005.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **2026 tax for the 90% test (first table, B2).** The projection adds four taxes, and all count: $80,575 + $16,249 + $1,496 + $2,280 = **$100,600**.\n2. **Required annual payment for 2026 (B3).** Ninety percent of this year's tax is 90% × $100,600 = $90,540. The payments record gives 2025 AGI of $402,000, more than $150,000, so the other figure is 110% × $76,000 = $83,600. The lesser is **$83,600**. Using 100%, or $76,000, would leave them short.\n3. **Each installment (B4).** $83,600 ÷ 4 = **$20,900**.\n4. **Extra December withholding (B5).** Withholding that counts is $46,010 + $990 = $47,000, and the federal estimates total $15,000. The rest is $83,600 - $47,000 - $15,000 = **$21,600**. Now test the dates. Withholding is spread evenly: ($47,000 + $21,600) ÷ 4 = $17,150 each. With $5,000 of estimates, the first three dates have $22,150. The fourth has $17,150 plus the 3 × $1,250 = $3,750 left over from those, exactly $20,900.\n5. **Balance due in April (B6).** $100,600 - $47,000 - $15,000 - $21,600 = **$17,000**. It carries no penalty if it is paid on time.\n6. **Required payment for 2027 (B7).** The 2026 AGI of $476,875 is also over $150,000: 110% × $100,600 = **$110,660**.\n7. **The $990 withheld (second table, B2).** It is credited on the return like income tax withholding, so choose the payment **treated as made in equal parts** on the installment dates.\n8. **The June 15 estimate (B3).** Choose the payment **made on the date it is paid**. Only withholding is spread.\n9. **Social Security tax withheld (B4).** Choose **neither**. The $11,439 is Hadley's share of a payroll tax that is not on the return.\n10. **Paying in January instead (B5).** Each of the first three dates would have $47,000 ÷ 4 + $5,000 = $16,750, less than $20,900. A payment on January 15 cannot reach back to them, but it brings the total to $83,600 in time for the fourth. Choose a penalty on **the first three installments only**.",
       "followups": [
-        "Which withholding counts toward estimated tax?",
-        "How is the prior-year test figured?",
-        "How are installment dates used for penalties?"
+        "What if the couple's 2025 AGI had been $140,000?",
+        "What if most of Simone's profit had come in December?",
+        "How would you spread the 2027 payments over the year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00005.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**2026 Tax Projection.** This is for the current year's test, the April balance, and the 2027 plan.\n\n- **The tax lines.** Decide for each of the four whether it belongs in the tax that the 90% test uses.\n- **Adjusted gross income.** It has no part in the 2026 test. Compare it with the threshold when you plan for 2027.\n- **The income lines.** Wages, profit, and gains are already built into the tax, so you do not need them.\n- **The note below the table.** With no refundable credits or alternative minimum tax, no other adjustment is needed.\n\n**Payments Record.** This tells you what has been paid, in what form, and when.\n\n- **Withholding lines.** Take each box separately, and ask whether it is a payment of a tax that appears on the return. The Medicare line holds two different taxes, so split it.\n- **Simone's federal estimates.** Note the three dates as well as the total. No January payment is listed.\n- **State estimates.** These do not pay any federal tax.\n- **The 2025 figures.** Total tax gives the prior-year test, and AGI tells you which percentage to use.\n\n**Email from Client.** This sets out the choice to compare and the goal.\n\n- **Two ways to pay.** One is more withholding in December, and the other is a check in January. For each, work out how much would count on each of the four dates.\n- **\"No penalty at all.\"** This means that every installment must be covered, not only the total for the year.\n- **The balance in April.** The couple do not mind owing one, so you may aim for the smallest amount that is safe.\n- **The question about 2027.** It leads to the last row of the first table.",
+      "followups": [
+        "What if last year's return covered less than 12 months?",
+        "Which months of income does each annualized installment use?",
+        "How does the penalty resemble interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00005.tbs-concept": 1,
-    "TBS-TCP-00005.tbs-steps": 2,
-    "TBS-TCP-00005.tbs-exhibits": 1
+    "TBS-TCP-00005.tbs-concept": 2,
+    "TBS-TCP-00005.tbs-steps": 3,
+    "TBS-TCP-00005.tbs-exhibits": 2
   }
 }

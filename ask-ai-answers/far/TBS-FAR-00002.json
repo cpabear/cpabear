@@ -3,45 +3,45 @@
   "hash": "2141fd0f193c",
   "answers": [
     {
-      "id": "TBS-FAR-00002.tbs-concept.v1",
+      "id": "TBS-FAR-00002.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The statement of cash flows sorts each cash flow by the kind of activity behind it, and leaves noncash deals out of the statement.\n\n- **Investing.** Buying and selling long-term assets and investments, and making loans and collecting their principal.\n- **Financing.** Borrowing and repaying principal, issuing or buying back stock, and paying dividends.\n- **Operating.** Under U.S. GAAP, this includes interest paid and interest received.\n- **Noncash investing and financing.** These are disclosed separately, not reported as cash flows.\n- **Cash equivalents.** Moving money between cash and an equivalent is not a cash flow.\n\nHalden's table asks you to place each item, then total only the cash that actually moved. See [The Three Sections](/far/financial-statement-presentation/statement-of-cash-flows#the-three-sections).",
+      "text": "The statement of cash flows explains one number: the change in cash and cash equivalents during the year. It sorts every movement by the reason behind it, so a reader can see whether cash came from running the business, from its assets, or from lenders and owners.\n\n- **Investing.** Buying and selling long-term assets and securities, and lending to others. Lending counts because a loan to someone else is an asset, like any other investment.\n- **Financing.** Raising money from owners and lenders and returning it: issuing stock, borrowing, repaying principal, buying back stock, and paying dividends.\n- **Operating.** Everything else. Under U.S. GAAP that includes interest paid and interest received, even though the loans themselves belong in other sections. Each loan payment is therefore split between principal and interest.\n- **Noncash investing and financing activities.** Some large deals change a company's assets, debts, or stock without moving any cash. Readers still need to know about them, so they are disclosed separately and left out of the statement.\n- **Cash equivalents.** Investments with an original maturity of three months or less count as cash already. Moving money into them is not a cash flow.\n\nTwo amounts need care. Dividends are reported when paid, not when declared, so the change in dividends payable matters. Sales of assets are reported at the cash received, and the gain is dealt with in the operating section.\n\nFor Halden, ask of each transaction whether cash moved, how much, and why. A single event can belong in more than one place. See [The Three Sections](/far/financial-statement-presentation/statement-of-cash-flows#the-three-sections).",
       "followups": [
-        "What makes an investment a cash equivalent?",
-        "Why is interest paid an operating cash flow?",
-        "How are noncash activities disclosed?"
+        "How is a finance lease payment classified?",
+        "Are trading securities operating or investing?",
+        "When may borrowings and repayments be reported net?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00002.tbs-steps.v1",
+      "id": "TBS-FAR-00002.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Warehouse (B2, B3).** The $180,000 paid at closing is cash spent on property, so B2 is Investing activities. The $720,000 note to the seller moved no cash, so B3 is Noncash investing and financing activity (disclosed).\n2. **Mortgage payments (B4, B5).** Paying principal later repays borrowed money, so B4 is Financing activities. U.S. GAAP treats interest paid as an operating cash flow, so B5 is Operating activities.\n3. **Brackwater loan (B6).** A loan to a supplier is an investment that Halden made. Collecting its principal is therefore reported in Investing activities.\n4. **Treasury bills (B7).** The bills mature in 60 days, so they are cash equivalents. Swapping cash for them does not change the total being explained, so B7 is Not reported or disclosed.\n5. **Conversion and dividends (B8, B9).** Turning bonds into stock uses no cash, so B8 is Noncash investing and financing activity (disclosed). Cash dividends go to owners, so B9 is Financing activities.\n6. **Investing total (second table, B2).** Use the Summary of Year 2 Transactions. Add the equipment proceeds and the loan collection. Then subtract the cash paid for the warehouse, forklifts, and bonds: $85,000 + $30,000 - $180,000 - $210,000 - $140,000 = -415,000.\n7. **Financing total (second table, B3).** Issuing stock brought in 10,000 × $32 = $320,000. Dividends payable rose $10,000, so only $150,000 - $10,000 = $140,000 of the declared dividends was paid. Subtract that, the mortgage principal, and the treasury stock purchase: $320,000 - $24,000 - $140,000 - $75,000 = 81,000.",
+      "text": "1. **Warehouse (first table, B2 and B3).** The March 1 purchase has two parts. The $180,000 paid at closing bought property: **Investing activities**. The seller lent Halden the other $720,000 and no cash moved: **Noncash investing and financing activity (disclosed)**. Showing $900,000 as an outflow would report cash that never left.\n2. **Mortgage payments (B4 and B5).** The $60,000 also has two parts. Paying back $24,000 of principal is **Financing activities**, although the debt was for a building. The $36,000 of interest is **Operating activities** under U.S. GAAP.\n3. **Brackwater loan (B6).** Halden lent money to a supplier. The loan did not come from a sale to a customer, so collecting the $30,000 of principal is **Investing activities**. The $2,400 of interest is operating, so keep it out of the investing total.\n4. **Treasury bills (B7).** They mature in 60 days, and Halden's policy treats three months or less as cash equivalents. Cash became a cash equivalent, and the total did not change: **Not reported or disclosed**.\n5. **Bond conversion (B8).** A $400,000 liability became stock, and no cash moved: **Noncash investing and financing activity (disclosed)**.\n6. **Dividends (B9).** They are distributions to owners: **Financing activities**.\n7. **Investing total (second table, B2).** Add what came in from the equipment sale and the loan. Subtract what was paid for the warehouse, the forklifts, and the corporate bonds: $85,000 + $30,000 - $180,000 - $210,000 - $140,000 = **-$415,000**. Use the $85,000 of proceeds, not the $25,000 gain or the $60,000 book value.\n8. **Financing total (second table, B3).** The stock issue brought in 10,000 × $32 = $320,000. Halden declared $150,000 of dividends, but the account balances show that dividends payable rose by $45,000 - $35,000 = $10,000, so it paid $150,000 - $10,000 = $140,000. Take off that amount, the mortgage principal, and the treasury stock: $320,000 - $24,000 - $140,000 - $75,000 = **$81,000**. The conversion adds nothing.",
       "followups": [
-        "Why is the gain on the equipment left out of investing?",
-        "How is depreciation shown under the indirect method?",
-        "What would change if the Treasury bills matured in 180 days?"
+        "What if the Treasury bills had matured in six months?",
+        "What if the Brackwater note had come from selling it goods?",
+        "How are the gain and depreciation shown in operating activities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00002.tbs-exhibits.v1",
+      "id": "TBS-FAR-00002.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Summary of Year 2 Transactions.** This drives both tables. For each event, decide whether cash moved and what kind of activity it was. Watch who financed the warehouse, how the mortgage payments split, and the Treasury bills' maturity against Halden's cash equivalent policy.\n\n**Selected Account Balances.** Use the dividends payable balances with the dividends declared to find the cash paid. The other balances confirm the transactions in the summary. In the note under the table, net income, the gain, and depreciation belong to operating activities, which neither total asks for.",
+      "text": "**Summary of Year 2 Transactions.** Both tables rest on this list. For each line, ask three questions: did cash move, how much, and what kind of activity caused it?\n\n- **March 1 warehouse.** Separate what was paid at closing from what the seller financed. The first table has a row for each part.\n- **Mortgage payments.** The line gives principal and interest separately. Treat them as two cash flows.\n- **Common stock and treasury stock.** One brings cash in and the other sends it out. Multiply shares by price for the first.\n- **Equipment sale.** Three figures are given, but only one of them is cash.\n- **Brackwater loan.** Ask whether this began as a sale to a customer or as money lent. Then separate principal from interest.\n- **Corporate bonds and Treasury bills.** Both are investments, but compare each one's maturity with Halden's policy on cash equivalents.\n- **Bond conversion.** Look for any cash in the description.\n- **Dividends.** The date is when they were declared. You need another exhibit to find what was paid.\n\n**Selected Account Balances.** This is mainly for the financing total.\n\n- **Dividends payable.** Use the change with the amount declared to find the cash paid.\n- **Loan, mortgage, bonds payable, and treasury stock.** Each change agrees with a transaction in the summary, so they check your amounts and add nothing new.\n- **The note under the table.** Net income, the gain, and depreciation are for the operating section, and no response asks for its total. Think about why the gain must not be added to the investing total as well.",
       "followups": [
-        "How are dividends paid computed from dividends declared?",
-        "Which cash flows count as investing?",
-        "Which cash flows count as financing?"
+        "How are insurance proceeds for a destroyed asset classified?",
+        "Where do costs of paying off debt early go?",
+        "How is cash from selling receivables to a factor classified?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00002.tbs-concept": 1,
-    "TBS-FAR-00002.tbs-steps": 1,
-    "TBS-FAR-00002.tbs-exhibits": 1
+    "TBS-FAR-00002.tbs-concept": 2,
+    "TBS-FAR-00002.tbs-steps": 2,
+    "TBS-FAR-00002.tbs-exhibits": 2
   }
 }

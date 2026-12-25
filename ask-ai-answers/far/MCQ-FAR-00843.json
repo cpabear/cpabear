@@ -3,16 +3,16 @@
   "hash": "7139e5c64455",
   "answers": [
     {
-      "id": "MCQ-FAR-00843.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00843.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $3.27. The options are dilutive. The convertible preferred would raise EPS, so it is antidilutive and left out.\n\n**$3.21.** This adds back the preferred dividends net of tax, $67,500. They are not deductible, so the add-back is the full $90,000.\n\n**$3.27.** This is the answer. The options add 30,000 - ($600,000 ÷ $25) = 6,000 shares. Income to common is $600,000 - $90,000 = $510,000, over 156,000 shares.\n\n**$3.33.** This includes the preferred too: income of $600,000 over 180,000 shares. That is higher than $3.27, so exclude it.\n\n**$3.40.** This is basic EPS. It leaves out the in-the-money options.",
+      "text": "The answer is $3.27. The options are dilutive and lower EPS to $3.27. The convertible preferred, at $3.75 per incremental share, would raise EPS, so it is antidilutive and left out.\n\n**$3.21.** This adds back the preferred dividends net of tax: $90,000 × (1 - 0.25) = $67,500, an incremental $67,500 ÷ 24,000 = $2.81 per share, which makes the preferred look dilutive. Including it gives ($510,000 + $67,500) ÷ (156,000 + 24,000) = $577,500 ÷ 180,000 = $3.21. Preferred dividends are not tax-deductible, so the add-back is the full $90,000.\n\n**$3.27.** This is the answer. Basic EPS is ($600,000 - $90,000) ÷ 150,000 = $3.40. The options' $600,000 of proceeds (30,000 × $20) buy back $600,000 ÷ $25 = 24,000 shares, adding 6,000: $510,000 ÷ 156,000 = $3.27. The preferred would add $90,000 and 12,000 × 2 = 24,000 shares, $3.75 per share, which is above $3.27, so it is excluded.\n\n**$3.33.** This includes the convertible preferred along with the options: ($510,000 + $90,000) ÷ (156,000 + 24,000) = $600,000 ÷ 180,000 = $3.33. That is higher than $3.27, so including the preferred raises EPS. Antidilutive securities are left out.\n\n**$3.40.** This is basic EPS, which leaves out the options too. The $20 exercise price is below the $25 average market price, so the options are in the money and dilutive.\n\nThe 25% tax rate is there to distract. Neither security needs it: options have no income effect, and preferred dividends are not tax-affected.",
       "followups": [
         "Why aren't preferred dividends added back net of tax?",
         "What if the preferred converted into 4 common shares each?",
         "Must Panda disclose the excluded preferred stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00843.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00843.mcq-steps.v2",
+      "id": "MCQ-FAR-00843.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Basic EPS:** ($600,000 - $90,000) ÷ 150,000 = $3.40.\n2. **Options:** proceeds of 30,000 × $20 buy back 24,000 shares at $25, so 6,000 net shares with no effect on income.\n3. **Preferred:** 12,000 × 2 shares, at $90,000 of dividends, is $3.75 per share.\n4. **Add options:** income of $510,000 over 156,000 shares is $3.27.\n5. **Test preferred:** $3.75 is above $3.27, so exclude it. Diluted EPS is **$3.27**.",
+      "text": "1. **Compute basic EPS.** ($600,000 - $90,000) ÷ 150,000 = $510,000 ÷ 150,000 = $3.40.\n2. **Options, treasury stock method.** $20 is below the $25 average, so in the money. Proceeds: 30,000 × $20 = $600,000. Buyback: $600,000 ÷ $25 = 24,000. Net shares: 6,000. Incremental EPS: $0.\n3. **Convertible preferred, if-converted method.** Add back the full $90,000 dividend (no tax effect) and 12,000 × 2 = 24,000 shares. Incremental EPS: $90,000 ÷ 24,000 = $3.75.\n4. **Add the most dilutive first.** Options: $510,000 ÷ 156,000 = $3.27.\n5. **Test the next one.** $3.75 is above $3.27, so the preferred would raise EPS. Check: $600,000 ÷ 180,000 = $3.33. Exclude it.\n6. **Answer.** Diluted EPS is $3.27.\n\nOn the exam, compare each security's incremental EPS with the running EPS after the securities already added, not only with basic EPS.",
       "followups": [
         "What if the average market price were $30?",
         "What if Panda also had convertible bonds outstanding?",
         "What if the options' exercise price were $26?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00843.mcq-explain-choices": 2,
+    "MCQ-FAR-00843.mcq-explain-choices": 3,
     "MCQ-FAR-00843.mcq-concept": 1,
-    "MCQ-FAR-00843.mcq-steps": 2
+    "MCQ-FAR-00843.mcq-steps": 3
   }
 }

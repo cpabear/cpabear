@@ -3,28 +3,28 @@
   "hash": "737a0c5cfefa",
   "answers": [
     {
-      "id": "MCQ-REG-01143.mcq-explain-choices.v3",
+      "id": "MCQ-REG-01143.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $130,000. Ordinary business income nets only the items treated the same way for every partner. Items that can affect partners differently are separately stated on the K-1.\n\n**$80,000.** This subtracts the $50,000 of distributions. A distribution is not an expense; it reduces the partner's basis.\n\n**$115,000.** This deducts the $5,000 charitable contribution and the $10,000 §179 deduction. Both are separately stated, because limits apply at the partner level.\n\n**$130,000.** This is the answer: $400,000 of sales - $150,000 of cost of goods sold - $80,000 of salaries - $24,000 of rent - $16,000 of depreciation = $130,000.\n\n**$148,000.** This adds the $6,000 of interest and the $12,000 capital gain. Both are separately stated: interest is investment income, and each partner nets capital gains with other capital losses.",
+      "text": "The answer is $130,000. Ordinary business income nets only the items that are treated the same way for every partner; anything that can affect partners differently is separately stated on the K-1.\n\n**$80,000.** This subtracts the $50,000 of distributions as if they were an expense. A distribution is a withdrawal, not a deduction: it reduces the receiving partner's basis, and the partners are taxed on their shares of income whether or not cash is distributed.\n\n**$115,000.** This deducts the $5,000 of charitable contributions and the $10,000 §179 deduction in figuring ordinary business income. Both are separately stated. A charitable deduction depends on each partner's AGI and whether the partner itemizes, and the §179 deduction is subject to limits applied at the partner level.\n\n**$130,000.** This is the answer: $400,000 of sales less $150,000 of cost of goods sold, $80,000 of salaries, $24,000 of rent, and $16,000 of regular depreciation. Every partner treats these items the same way.\n\n**$148,000.** This adds the $6,000 of interest and the $12,000 capital gain. Interest is investment income that goes on Schedule B, and a long-term capital gain is taxed at preferential rates and netted against each partner's own capital losses, so both are separately stated.\n\n| Item | Treatment |\n|---|---|\n| Sales, cost of goods sold, salaries, rent, regular depreciation | Ordinary business income |\n| Interest, capital gain, charitable contributions, §179 deduction | Separately stated |\n| Distributions | Neither; they reduce basis |",
       "followups": [
         "Why is §179 separately stated but regular depreciation is not?",
         "Where does each partner report the capital gain?",
         "How do the distributions affect a partner's basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01143.mcq-concept.v3",
+      "id": "MCQ-REG-01143.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A partnership generally passes its income through to its partners. Most items are netted into one figure, ordinary business income. Items whose tax effect depends on the partner are stated separately on Schedule K-1.\n\n- **Ordinary business income:** items such as sales, cost of goods sold, salaries, rent, and regular depreciation.\n- **Separately stated:** interest, dividends, capital gains and losses, §1231 items, charitable contributions, the §179 deduction, tax-exempt income, foreign taxes, and guaranteed payments.\n- **Neither:** distributions, which reduce basis.\n\nSo Grizzly nets only sales and its four operating costs. See [Why Items Are Separately Stated](/reg/taxation-of-individuals/pass-through-entity-reporting#why-items-are-separately-stated).",
+      "text": "The question tests the split between ordinary business income and separately stated items. A partnership generally pays no tax on its income; it passes the income to its partners on Schedule K-1. Most items are lumped together into one number, but some have to travel to the partners one by one because they can change each partner's tax differently.\n\nThe rule (§702(a) for partnerships, §1366(a) for S corporations): ordinary business income is the net of everything treated the same way for every owner, such as sales, cost of goods sold, salaries, rent, and regular depreciation. Items whose tax effect depends on the owner are separately stated: interest, dividends, capital gains and losses, §1231 items, charitable contributions, the §179 deduction, tax-exempt income, foreign taxes paid, and, for partnerships, guaranteed payments. Distributions also appear on the K-1, but they are not income or deductions at all.\n\nApplied to Grizzly: $400,000 of sales less $270,000 of ordinary costs ($150,000 + $80,000 + $24,000 + $16,000) leaves $130,000 of ordinary business income. The interest and capital gain are separately stated because of how each partner is taxed on them, the charitable contributions because they depend on each partner's AGI, and the §179 deduction because of its partner-level limits. The $50,000 of distributions reduces the partners' bases.\n\nSee [Why Items Are Separately Stated](/reg/taxation-of-individuals/pass-through-entity-reporting#why-items-are-separately-stated).",
       "followups": [
         "Are guaranteed payments deducted before ordinary business income?",
         "Why is tax-exempt interest reported if it is not taxed?",
         "How would an S corporation report these same items?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01143.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01143.mcq-explain-choices": 3,
-    "MCQ-REG-01143.mcq-concept": 3,
+    "MCQ-REG-01143.mcq-explain-choices": 4,
+    "MCQ-REG-01143.mcq-concept": 4,
     "MCQ-REG-01143.mcq-steps": 2
   }
 }

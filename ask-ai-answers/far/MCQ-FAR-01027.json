@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01027.mcq-concept.v2",
+      "id": "MCQ-FAR-01027.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A discontinued operation's results have two parts, each net of tax: operating income or loss for the period, and gain or loss on disposal (including impairment).\n\nA component held for sale is carried at the lower of carrying amount or fair value less costs to sell. After a write-down, the new amount is the starting point. The later sale records only the difference from it.\n\nSo Polar measures the Year 3 sale against $750,000. See [Measuring and Presenting the Results](/far/financial-statement-presentation/income-statement#measuring-and-presenting-the-results).",
+      "text": "The question tests the two parts of discontinued operations and how a write-down in one year affects the gain or loss on disposal the next.\n\nThe idea: once a component held for sale has been written down, its new carrying amount is the starting point for everything that follows. The impairment loss is reported once, in the year it is recognized, and the eventual sale produces only the difference between the proceeds and that written-down amount.\n\nThe rules:\n\n- The results of a discontinued operation have two parts, each reported net of tax: the income or loss from operations for the period, and the gain or loss on disposal, which includes any impairment loss recognized when the component is classified as held for sale.\n- A component held for sale is measured at the lower of its carrying amount or fair value less costs to sell.\n- The disposal gain or loss may be shown on the face of the income statement or disclosed in the notes.\n\nApplied to Polar: the Year 2 impairment of $150,000 brought the net assets to $750,000. In Year 3, the sale for $730,000 net of costs to sell produces a $20,000 loss. With the $40,000 operating loss, the pretax loss is $60,000, or $45,000 after the 25% tax benefit.\n\nSee [Measuring and Presenting the Results](/far/financial-statement-presentation/income-statement#measuring-and-presenting-the-results).",
       "followups": [
         "How would Year 2 look in Polar's comparative statements?",
         "What if fair value rose before the sale?",
         "Is depreciation recorded on the division in Year 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01027.mcq-steps.v1",
+      "id": "MCQ-FAR-01027.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start from the written-down carrying amount.** After the Year 2 impairment, the net assets were carried at $750,000.\n2. **Compute the loss on the sale.** $750,000 - $730,000 = $20,000.\n3. **Add the operating loss for Year 3.** $20,000 + $40,000 = $60,000 pretax.\n4. **Apply the tax benefit.** $60,000 × 25% = $15,000.\n5. **Net it.** $60,000 - $15,000 = $45,000.\n\nThe loss from discontinued operations, net of tax, is $45,000. On the exam, measure a disposal against the carrying amount on the date of sale, not the amount before earlier write-downs.",
+      "text": "1. **Carrying amount at the sale.** The Year 2 write-down of $900,000 - $750,000 = $150,000 is already in Year 2 income. It lowered the carrying amount to $750,000, and Year 3 starts from there.\n2. **Loss on the sale.** $750,000 - $730,000 = $20,000. The $730,000 is already net of costs to sell, so subtract nothing more.\n3. **Operating loss.** The division ran until March 31, and its results until then are also part of discontinued operations: $20,000 + $40,000 = $60,000 before tax.\n4. **Tax benefit.** The loss lowers Polar's taxes: $60,000 × 25% = $15,000.\n5. **Loss net of tax.** $60,000 - $15,000 = **$45,000**.\n\nThe most serious slip is to measure the sale against the original $900,000, which counts the Year 2 write-down twice and gives $157,500. Leaving out the loss on the sale gives $30,000, and stopping before tax gives $60,000.",
       "followups": [
         "What was Polar's Year 2 impairment loss net of tax?",
         "What if Polar had sold the division for $760,000?",
         "Where would the $45,000 appear on the income statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01027.mcq-explain-choices": 1,
-    "MCQ-FAR-01027.mcq-concept": 2,
-    "MCQ-FAR-01027.mcq-steps": 1
+    "MCQ-FAR-01027.mcq-concept": 3,
+    "MCQ-FAR-01027.mcq-steps": 2
   }
 }

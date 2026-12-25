@@ -3,33 +3,33 @@
   "hash": "df4ec4addb1b",
   "answers": [
     {
-      "id": "MCQ-ISC-00670.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00670.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that management states them in its assertion, which is part of the report. In SOC 1®, management selects the criteria, so putting them in its assertion shows them to every reader.\n\n**Management states them in its assertion, which is part of the report.** This is the answer. The opinion says the description is fairly presented based on the criteria described in that assertion.\n\n**The AICPA publishes them for every service organization to use.** That is how the SOC 2® criteria in DC section 200 are made available. SOC 1® criteria are management's own, built on the minimum in AT-C 320.15.\n\n**The service auditor sends them to user auditors who request them.** Readers need not ask anyone, and the service auditor does not distribute criteria.\n\n**The engagement letter lists them, and Bear Co. provides it on request.** The engagement letter is an agreement between Bear Co. and its service auditor. User entities do not see it.",
+      "text": "The answer is that management states them in its assertion, which is part of the report. In SOC 1®, management selects the criteria, so it makes them available by writing them into its assertion, and every reader of the report sees them there.\n\n**Management states them in its assertion, which is part of the report.** This is the answer. Management's written assertion appears in the report and describes the criteria, and the service auditor's opinion says the description is fairly presented \"based on the criteria described in\" that assertion. Each user entity and user auditor reading Bear Co.'s report has the criteria in front of them.\n\n**The AICPA publishes them for every service organization to use.** That is how the SOC 2® description criteria in DC section 200 are made available. SOC 1® criteria are management's own, built on the minimum in AT-C 320.15, so there is no AICPA publication for Bear Co.'s readers to consult.\n\n**The service auditor sends them to user auditors who request them.** Readers do not have to ask anyone. Criteria are available only if the intended users can get them, and putting them in the report does that for everyone at once. The service auditor does not distribute criteria; management states them.\n\n**The engagement letter lists them, and Bear Co. provides it on request.** The engagement letter is an agreement between Bear Co. and its service auditor. It is not part of the report, and user entities do not see it. Readers find the criteria in the assertion.",
       "followups": [
         "Why must criteria be available to the intended users?",
         "What must Bear Co.'s SOC 1® criteria include at minimum?",
         "How does the SOC 2® opinion refer to its criteria?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00670.mcq-concept.v2",
+      "id": "MCQ-ISC-00670.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Criteria must be suitable and also **available** to intended users, since an opinion means little to a reader who cannot see them.\n\n| | SOC 1® | SOC 2® |\n|---|---|---|\n| Who sets the criteria | Management, with at least the elements in AT-C 320.15 | The AICPA's Assurance Services Executive Committee, in DC section 200 |\n| How they are made available | Stated in management's written assertion, which appears in the report | Published, so anyone reading the report can get them |\n| Opinion wording | Fairly presented based on the criteria described in management's assertion | Presented in accordance with the description criteria |\n\nSOC 1® management selects its own criteria, so it states them in its written assertion. The assertion is part of the report, so readers see the criteria with the opinion.\n\nSee [Suitable and Available Criteria](/isc/soc-engagements/the-system-description#suitable-and-available-criteria).",
+      "text": "This question tests the second half of the criteria test: criteria must be **suitable** and also **available** to the intended users.\n\nThe idea: an opinion that a description meets its criteria means little to a reader who cannot see the criteria. So the standards require that the people relying on the report be able to find out what the description was measured against. How that happens depends on who wrote the criteria.\n\n| | SOC 1® | SOC 2® |\n|---|---|---|\n| Who sets the criteria | Management, with at least the elements in AT-C 320.15 | The AICPA's Assurance Services Executive Committee, in DC section 200 |\n| How they are made available | Stated in management's written assertion, which appears in the report | Published, so anyone reading the report can get them |\n| Opinion wording | Fairly presented based on the criteria described in management's assertion | Presented in accordance with the description criteria |\n\nThe rule for SOC 1®, then: because management selects its own criteria, it must state them, and it does so in its written assertion. The assertion is part of the report, so every user entity and user auditor reading Bear Co.'s SOC 1® Type 2 report sees the criteria at the same time they see the opinion.\n\nThat is why the answer is that management states them in its assertion, which is part of the report. See [Suitable and Available Criteria](/isc/soc-engagements/the-system-description#suitable-and-available-criteria).",
       "followups": [
         "What are the four traits of suitable criteria?",
         "Can Bear Co. choose criteria that skip a minimum element?",
         "What if the criteria in the assertion skip an element?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00670.mcq-explain-choices": 2,
-    "MCQ-ISC-00670.mcq-concept": 2,
+    "MCQ-ISC-00670.mcq-explain-choices": 3,
+    "MCQ-ISC-00670.mcq-concept": 3,
     "MCQ-ISC-00670.mcq-remember": 1
   }
 }

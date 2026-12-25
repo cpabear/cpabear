@@ -15,20 +15,20 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01017.mcq-concept.v2",
+      "id": "MCQ-REG-01017.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An express warranty arises from any of these, if part of the basis of the bargain:\n\n- an affirmation of fact or promise about the goods,\n- a description, or\n- a sample or model.\n\nThe buyer need not prove reliance, and the seller need not say \"warrant.\" Sales talk, or puffery, creates none.\n\nGrizzly ordered bolts \"matching the sample,\" so Panda's sample set the standard. Bolts that look alike but break under half the load fail it. See [Express Warranties](/reg/business-law/sales-article-of-the-ucc#express-warranties).",
+      "text": "This question tests how express warranties arise, and in particular warranties created by a sample.\n\n**The idea.** When a seller tells the buyer what the goods are, or shows the buyer what they will be like, and the buyer buys on that basis, the seller is held to it. Showing a sample is one of the plainest ways of saying \"this is what you will get.\"\n\n**The rule.** An express warranty arises from:\n\n- an affirmation of fact or promise about the goods,\n- a description of the goods, or\n- a sample or model,\n\nif it is part of the basis of the bargain. The buyer does not have to prove reliance, and the seller need not use the words \"warrant\" or \"guarantee.\" Opinion and sales talk, or puffery, create no warranty. A sample creates a warranty that the whole of the goods will conform to it.\n\n**Applied here.** Panda showed a sample bolt, and Grizzly ordered 10,000 bolts \"matching the sample,\" so the sample was part of the bargain. That Panda said nothing about strength, and that Grizzly never tested the sample, does not matter. The delivered bolts look the same but carry half the load, so they do not conform, and Panda breached the express warranty.\n\nSee [Express Warranties](/reg/business-law/sales-article-of-the-ucc#express-warranties).",
       "followups": [
         "Can fine print disclaim an express warranty?",
         "How long does Grizzly have to sue for this breach?",
         "Would Panda also breach the warranty of merchantability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01017.mcq-explain-choices": 1,
-    "MCQ-REG-01017.mcq-concept": 2
+    "MCQ-REG-01017.mcq-concept": 3
   }
 }

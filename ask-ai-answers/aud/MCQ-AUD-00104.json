@@ -3,33 +3,33 @@
   "hash": "63772429b440",
   "answers": [
     {
-      "id": "MCQ-AUD-00104.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00104.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the conditions are acceptable, because the predecessor controls access and may ask for the letters. It may request a client consent letter and a successor letter on how the documentation will be used.\n\n**As improper, because the predecessor must make all of its documentation available.** The documentation is the predecessor's. It uses judgment on what to show and copy, though it ordinarily shows matters of continuing significance.\n\n**As acceptable, because the predecessor controls access and may ask for the letters.** This is the answer. Honeycomb should provide its letter and proceed.\n\n**As a reason to reconsider acceptance, since the conditions limit the required inquiry.** The required inquiry came before acceptance. This optional review comes after, and these conditions are normal.\n\n**As unnecessary, because Honeycomb may rely on the predecessor's report instead.** The successor may not base its opinion, even partly, on the predecessor's work. It must get its own evidence.",
+      "text": "The answer is that the conditions are acceptable, because the predecessor controls access and may ask for the letters. Before permitting a review of its documentation, the predecessor may request a consent and acknowledgment letter from the client and a letter from the successor on how the documentation will be used, and it decides what may be copied.\n\n**As improper, because the predecessor must make all of its documentation available.** The documentation is the predecessor's. It decides, as a matter of judgment, which documentation to make available and which, if any, may be copied. It ordinarily lets the successor see documentation of matters of continuing significance, such as balance sheet analyses and contingencies, but it is not required to open everything.\n\n**As acceptable, because the predecessor controls access and may ask for the letters.** This is the answer. Polar's predecessor is following ordinary practice: client consent first, a use letter from Honeycomb, and its own judgment on copying. Honeycomb should provide the letter and proceed with the review.\n\n**As a reason to reconsider acceptance, since the conditions limit the required inquiry.** This mixes up two steps. The required inquiry came before acceptance and is separate. The documentation review is optional and comes after acceptance, and these are normal conditions for allowing it, not a limit on anything required.\n\n**As unnecessary, because Honeycomb may rely on the predecessor's report instead.** The successor may not base its opinion, even in part, on the predecessor's report or work. It must obtain its own evidence about the opening balances, and the review only helps it plan that work.",
       "followups": [
         "Which predecessor workpapers are ordinarily made available?",
         "How can the review affect Honeycomb's own procedures?",
         "Which standard covers the review of predecessor documentation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00104.mcq-concept.v2",
+      "id": "MCQ-AUD-00104.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "After accepting, the successor usually asks to review the predecessor's prior-year documentation. This optional step helps with opening balances, consistency of accounting policies, and planning. Under AU-C 510, the successor asks management to authorize it.\n\nThe documentation belongs to the predecessor, so it sets the terms:\n\n- It decides which documentation to show and which, if any, may be copied.\n- It ordinarily shows matters of continuing significance, such as balance sheet account analyses and contingencies.\n- Before access, it may ask the client for a **consent and acknowledgment letter** and the successor for a letter on how the documentation will be used.\n\nSo all three conditions here are ordinary.\n\nSee [Reviewing the Predecessor's Audit Documentation](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#reviewing-the-predecessors-audit-documentation).",
+      "text": "This question tests the review of a predecessor's audit documentation, the optional step that follows the required inquiry.\n\nOnce the engagement is accepted, the successor usually wants a look at the predecessor's documentation for the prior year. It helps with the opening balances, the consistency of accounting policies, and planning the first audit. Under AU-C 510, the successor asks management to authorize the predecessor to allow the review.\n\nThe predecessor sets the terms, because the documentation is its own:\n\n- It decides, as a matter of judgment, which documentation to make available and which, if any, may be copied.\n- It ordinarily allows access to matters of continuing significance, such as analyses of balance sheet accounts and work on contingencies.\n- Before granting access, it may ask the client for a **consent and acknowledgment letter** and ask the successor for a letter acknowledging how the documentation will be used.\n\n| | Predecessor inquiry | Documentation review |\n|---|---|---|\n| When | Before acceptance | After acceptance |\n| Required? | Yes | No |\n| Who sets the terms of access | The client's consent governs what the predecessor may discuss | The predecessor, after the client's authorization |\n\nPolar has authorized the review, and the predecessor asks for both letters and keeps control of copying. All three conditions are ordinary, so Honeycomb treats them as acceptable. See [Reviewing the Predecessor's Audit Documentation](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#reviewing-the-predecessors-audit-documentation).",
       "followups": [
         "Who is responsible for conclusions on the opening balances?",
         "What must the successor ask the predecessor before acceptance?",
         "Can the successor's report mention the predecessor's work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00104.mcq-explain-choices": 2,
-    "MCQ-AUD-00104.mcq-concept": 2,
+    "MCQ-AUD-00104.mcq-explain-choices": 3,
+    "MCQ-AUD-00104.mcq-concept": 3,
     "MCQ-AUD-00104.mcq-remember": 1
   }
 }

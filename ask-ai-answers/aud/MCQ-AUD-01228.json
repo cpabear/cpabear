@@ -3,33 +3,33 @@
   "hash": "ca8afbf8093e",
   "answers": [
     {
-      "id": "MCQ-AUD-01228.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01228.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a disclaimer of opinion on the program's compliance. The auditor could not obtain sufficient appropriate evidence about eligibility and judged the possible effects material and pervasive.\n\n**An adverse opinion, because eligibility could not be shown.** An adverse opinion is for noncompliance the auditor has found. Missing evidence is not proof of noncompliance.\n\n**A qualified opinion, because only one requirement is affected.** A qualified opinion fits possible effects that are material but not pervasive. The auditor judged these pervasive.\n\n**An unmodified opinion, with the lost files reported as a finding.** An unmodified opinion requires sufficient evidence, and a finding does not replace it.\n\n**A disclaimer of opinion on the program's compliance.** This is the answer. Other major programs are reported on separately.",
+      "text": "The answer is a disclaimer of opinion on the program's compliance. The auditor could not obtain sufficient appropriate evidence about eligibility, and it judged the possible effects material and pervasive to the program, which calls for a disclaimer.\n\n**An adverse opinion, because eligibility could not be shown.** An adverse opinion answers noncompliance the auditor has found and judged material and pervasive. Here the auditor found no noncompliance; it could not obtain the evidence to know either way. Treating missing evidence as proof of noncompliance is the mistake.\n\n**A qualified opinion, because only one requirement is affected.** A qualified opinion fits a scope limitation whose possible effects are material but not pervasive. Affecting one requirement does not make the effects small: the auditor judged them pervasive to the program, and that judgment is what separates a qualified opinion from a disclaimer.\n\n**An unmodified opinion, with the lost files reported as a finding.** An unmodified opinion requires sufficient appropriate evidence about compliance, which the auditor could not obtain. Reporting the lost files does not make up for the missing evidence.\n\n**A disclaimer of opinion on the program's compliance.** This is the answer. A scope limitation whose possible effects are material and pervasive to the program leads to a disclaimer on that program. Because each major program gets its own opinion, any other major programs are reported on separately.",
       "followups": [
         "When would a scope limitation lead to a qualified opinion?",
         "Does the disclaimer affect the financial statement opinion?",
         "How could a disclaimer affect low-risk status next year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01228.mcq-concept.v2",
+      "id": "MCQ-AUD-01228.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In a single audit, each major program gets its own compliance opinion. The type of modification depends on the kind of problem and whether its effects are pervasive to the program.\n\n| Cause | Material, not pervasive | Material and pervasive |\n|---|---|---|\n| Noncompliance with a direct and material requirement | Qualified | Adverse |\n| Inability to obtain sufficient appropriate evidence | Qualified | Disclaimer |\n\nThe flood left no way to test eligibility. That is a scope limitation, not noncompliance the auditor found, and its possible effects are pervasive. So the answer is a disclaimer. See [Materiality and Modified Compliance Opinions](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#materiality-and-modified-compliance-opinions).",
+      "text": "This question tests how the cause of a problem decides the type of modified compliance opinion. In a single audit, each major program gets its own compliance opinion, and modifications follow the same logic as an audit report. Two questions decide the opinion: what kind of problem is it, and are its effects pervasive to the program?\n\n| Cause | Material, not pervasive to the program | Material and pervasive to the program |\n|---|---|---|\n| Noncompliance with a direct and material requirement | Qualified | Adverse |\n| Inability to obtain sufficient appropriate evidence | Qualified | Disclaimer |\n\nThe flood destroyed the participant files, and no other records show who was eligible. That is not noncompliance the auditor found. It is an inability to obtain sufficient appropriate evidence, a scope limitation. The auditor judged the possible effects material and pervasive to the program, so the answer sits in the bottom-right cell: a disclaimer of opinion on that program's compliance.\n\nThe adverse opinion is the tempting wrong turn. It sits in the same column, but it requires noncompliance the auditor has found. When the auditor simply cannot tell, the response is to decline to give an opinion. See [Materiality and Modified Compliance Opinions](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#materiality-and-modified-compliance-opinions).",
       "followups": [
         "Would losing only some files change the opinion?",
         "Do the other major programs get disclaimers too?",
         "What if the auditor found ineligible participants instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01228.mcq-explain-choices": 2,
-    "MCQ-AUD-01228.mcq-concept": 2,
+    "MCQ-AUD-01228.mcq-explain-choices": 3,
+    "MCQ-AUD-01228.mcq-concept": 3,
     "MCQ-AUD-01228.mcq-remember": 1
   }
 }

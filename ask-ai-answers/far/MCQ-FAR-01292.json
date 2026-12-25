@@ -3,16 +3,16 @@
   "hash": "ec474d1d7316",
   "answers": [
     {
-      "id": "MCQ-FAR-01292.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01292.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"No effect; increases.\" A fine is never deductible, so it creates no deferred tax. It does raise the effective rate.\n\n**Deferred tax asset; no effect.** This treats the fine as temporary. It will never be deducted.\n\n**No effect; decreases.** Nontaxable income lowers the rate. A nondeductible expense raises it.\n\n**No effect; no effect.** This would hold for a temporary difference, not a permanent one.\n\n**No effect; increases.** This is the answer. Tax is ($400,000 + $25,000) × 21% = $89,250. That is about 22.3% of $400,000.",
+      "text": "The answer is no effect on deferred taxes and an increase in the effective tax rate. A fine is a permanent difference: it reduces book income but will never be deducted, so nothing reverses and no deferred tax arises, while the tax is higher relative to book income.\n\n**Deferred tax asset; no effect.** This treats the fine as a temporary difference, like a warranty accrual that will be deducted when paid. A fine is never deductible, so there is no future deductible amount and no deferred tax asset. Temporary differences do leave the effective rate unchanged, but the fine is not one.\n\n**No effect; decreases.** The first part is right, but the direction of the rate is backward. Nontaxable income, such as municipal bond interest, lowers the effective rate. A nondeductible expense does the opposite: book income falls while the tax does not.\n\n**No effect; no effect.** This assumes income tax expense is always the statutory rate times book income. That holds when the only differences are temporary, because they just shift tax between years. A permanent difference changes total tax expense relative to book income.\n\n**No effect; increases.** This is the answer. Taxable income is $400,000 + $25,000 = $425,000, and income tax expense, all of it current, is $425,000 × 21% = $89,250. As a share of $400,000 of pretax financial income, that is about 22.3%, above the 21% statutory rate.\n\n| Item | Deferred taxes | Effective rate |\n|---|---|---|\n| Nondeductible fine | None | Increases |\n| Municipal bond interest | None | Decreases |\n| Warranty accrual (temporary) | Deferred tax asset | No effect |",
       "followups": [
         "What if the fine were deductible when paid?",
         "How does municipal bond interest change the effective rate?",
         "Are officer life insurance premiums treated the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01292.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01292.mcq-explain-choices": 2,
+    "MCQ-FAR-01292.mcq-explain-choices": 3,
     "MCQ-FAR-01292.mcq-concept": 1,
     "MCQ-FAR-01292.mcq-remember": 1
   }

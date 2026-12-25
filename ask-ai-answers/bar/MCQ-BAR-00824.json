@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00824.mcq-concept.v2",
+      "id": "MCQ-BAR-00824.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A contribution is an addition in the year it becomes due under a legal or contractual requirement or a formal commitment, such as a board approval, even if paid later.\n\nContributions = cash received - opening receivable + closing receivable\n\nThe $150,000 was counted in Year 1. The $200,000 was approved in Year 2, so it counts now. The sponsor's pension cost measures neither.\n\nSee [Contributions Receivable](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#contributions-receivable).",
+      "text": "This question tests the accrual basis applied to employer contributions.\n\nThe idea: a plan's statement of changes reports the contributions that became due to the plan during the year, not just the cash that arrived. A contribution is an addition in the year it becomes due under a legal or contractual requirement or a formal commitment, such as a board resolution approving it. The cash may come later, and a receivable bridges the gap.\n\nThe rule works like any conversion from cash to accrual:\n\nContributions for the year = cash received - opening receivable + closing receivable\n\n| Grizzly Inc. Pension Plan, Year 2 | Amount |\n|---|---:|\n| Cash received from Grizzly | $1,000,000 |\n| Less: receivable at December 31, Year 1, collected in Year 2 | (150,000) |\n| Add: receivable at December 31, Year 2 | 200,000 |\n| Employer contributions | $1,050,000 |\n\nThe $150,000 was a Year 1 addition, recognized when the board approved it before the end of Year 1, so counting it again in Year 2 would count it twice. The $200,000 was approved before the end of Year 2, so it is a Year 2 addition, though unpaid.\n\nGrizzly's $1,300,000 of net periodic pension cost is the sponsor's expense under ASC 715. It measures neither the cash paid nor an amount committed to the plan. See [Contributions Receivable](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#contributions-receivable).",
       "followups": [
         "What if the board had approved the $200,000 in January?",
         "Do participant contributions follow the same accrual rule?",
         "Where does the receivable appear on the statement of net assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00824.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00824.mcq-explain-choices": 1,
-    "MCQ-BAR-00824.mcq-concept": 2,
+    "MCQ-BAR-00824.mcq-concept": 3,
     "MCQ-BAR-00824.mcq-steps": 1
   }
 }

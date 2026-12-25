@@ -3,16 +3,16 @@
   "hash": "2915710fec9f",
   "answers": [
     {
-      "id": "MCQ-REG-00779.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00779.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the election does not end. A revocation needs holders of more than 50% of all shares, voting and nonvoting. This group holds 450 ÷ 1,000 = 45%.\n\n**The election ends on January 1, 2027.** This counts only voting shares, 450 ÷ 700, about 64%. All shares count.\n\n**The election ends on February 10, 2027.** That is how a disqualifying event works. By default, a revocation does not take effect on filing, and this one is invalid.\n\n**The election ends on January 1, 2028.** That applies to revocations filed after March 15. This was filed in time; it lacked enough shares.\n\n**The election does not end.** This is the answer. More than 500 shares are needed, so Grizzly stays an S corporation.",
+      "text": "The answer is that the election does not end. A revocation needs the consent of shareholders holding more than 50% of all outstanding shares, voting and nonvoting, and the group holds 450 ÷ 1,000 = 45%.\n\n**The election ends on January 1, 2027.** This counts only the voting shares, of which the group holds 450 ÷ 700 = about 64%. The test counts every outstanding share, nonvoting included. The date would be right for a valid revocation filed by March 15 that names no date, but this one is not valid.\n\n**The election ends on February 10, 2027.** This treats the filing like a disqualifying event, such as a sale to an ineligible shareholder, which ends the election on the day it occurs. A valid revocation takes effect at the start of a tax year or on a date it names, never on the filing date by default, and this revocation is not valid anyway.\n\n**The election ends on January 1, 2028.** This applies the rule for a revocation filed after the 15th day of the 3rd month. February 10 is before March 15, so timing is not the problem. Too few shares consented.\n\n**The election does not end.** This is the answer. The consenting shareholders own 450 of 1,000 outstanding shares. Without consent from holders of more than 500 shares, the revocation has no effect, and Grizzly remains an S corporation.\n\nThe split between 700 voting and 300 nonvoting shares is the point of the question: it makes the group look like a majority when votes are counted instead of shares.",
       "followups": [
         "What if the group also owned 100 nonvoting shares?",
         "Does a revocation need any consent from nonvoting holders?",
         "Can a revocation name a future effective date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00779.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00779.mcq-explain-choices": 2,
+    "MCQ-REG-00779.mcq-explain-choices": 3,
     "MCQ-REG-00779.mcq-concept": 1,
     "MCQ-REG-00779.mcq-remember": 1
   }

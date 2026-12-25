@@ -3,45 +3,45 @@
   "hash": "13c915d53272",
   "answers": [
     {
-      "id": "TBS-AUD-00033.tbs-concept.v1",
+      "id": "TBS-AUD-00033.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Written representations are necessary evidence from management, but they support other audit procedures and never replace them.\n\n- **Form.** They come from the managers responsible for the statements. They are dated as of the report date and cover every period the report covers.\n- **Materiality.** It may limit many representations, but not those on fraud by management or by employees with significant internal control roles.\n- **Refusal or doubt.** If representations about management's responsibilities are withheld or unreliable, the auditor disclaims or withdraws. Other refusals are judged for their effect.\n\nFor Fenwick, check the draft against these rules, then size the effect of each problem. See [When Representations Are Doubtful or Refused](/aud/completing-the-audit-and-reporting/written-representations#when-representations-are-doubtful-or-refused).",
+      "text": "A representation letter puts management on record. It confirms who is responsible for the statements and backs up evidence on matters that only management knows, such as its intentions. It is necessary evidence, but it is never enough alone.\n\n- **Who signs.** The people responsible for the statements sign, usually the CEO and CFO. They may ask others for help, but they cannot pass the letter to them.\n- **What it covers.** The letter covers every period in the auditor's report and is dated as of the report date, because the search for subsequent events runs to that day.\n- **Limits on size.** Management and the auditor may agree on a dollar limit for many representations. It does not fit those that are not tied to amounts, or those about fraud by management or by employees with significant roles in internal control.\n- **Disputed misstatements.** The auditor decides what counts as a misstatement. Management may state its disagreement, but the list stays complete.\n- **Refused or doubtful representations.** Some are the foundation of the audit, and no other evidence can replace them. Others concern one matter, so the auditor asks how far its possible effect reaches. Evidence that management has been dishonest puts all of its representations in question.\n- **Known or possible misstatement.** A known error is described by its effects. Missing evidence is described by its possible effects.\n\nFor Fenwick, compare each marked passage with the facts in the partner's email. For each situation, ask first whether the problem is the statements, the evidence, management's honesty, or only the timing. See [When Representations Are Doubtful or Refused](/aud/completing-the-audit-and-reporting/written-representations#when-representations-are-doubtful-or-refused).",
       "followups": [
-        "What representations must the auditor always request?",
-        "Why is the letter dated as of the report date?",
-        "Who should sign the representation letter?"
+        "Which representations are required on every audit?",
+        "What does an integrated audit add to the letter?",
+        "Do compilations need a representation letter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00033.tbs-steps.v2",
+      "id": "TBS-AUD-00033.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **\"which comprise the balance sheet\" (periods).** The Email From Engagement Partner shows two audited years, so name balance sheets for Year 2 and Year 1 and statements for the years then ended.\n2. **\"to the best of our knowledge\" and \"Dana Whitcombe\" (wording and signers).** Keep both original texts. Management may give representations to the best of its knowledge and belief, having made the inquiries it considers necessary. The chief executive and chief financial officers, who are responsible, sign.\n3. **\"We have no knowledge of any fraud\" (fraud).** Pick the wording with no $50,000 limit that covers management, employees with significant internal control roles, and others whose fraud could be material. Omit any claim that the audit detects it.\n4. **\"The attached summary\" (misstatements).** Keep item 3 on the summary, state that the effects are immaterial individually and in aggregate, and record management's disagreement.\n5. **\"Because of this representation\" (legal letter).** Delete it, because representations cannot replace the letter of audit inquiry.\n6. **Situations 1 and 2 (B2, B3).** Disclaim or withdraw. Missing responsibility representations, or a CFO who faked documents, undermine the whole audit.\n7. **Bonds (B4; B2 of the second table).** Qualify for inability to obtain evidence. The $380,000 gap between cost and fair value exceeds $310,000 materiality, but only one investment is affected. Use \"except for the possible effects.\"\n8. **Inventory (B5).** Management's exception describes a departure from GAAP. Give a qualified opinion for misstatement, because $420,000 is material but confined to inventory and cost of sales.\n9. **Wrong date (B6).** The representations must cover events up to the report date, and a December 31 letter does not. Get a letter dated as of the report date; then the opinion is unmodified.\n10. **Travel (B7; B3 of the second table).** Date the report March 16, Year 3, when management signs, extending subsequent events work to then. The opinion is unmodified.",
+      "text": "1. **\"which comprise the balance sheet...\"** The firm's report covers Year 2 and Year 1. Choose the version with **the balance sheets as of December 31, Year 2 and Year 1** and the statements for the years then ended. Nobody is reporting on an interim period.\n2. **\"to the best of our knowledge and belief...\"** Keep it: **[Original text]**. The wording is acceptable from the officers responsible. Relying on the controller instead would hand off their own representations.\n3. **\"We have no knowledge of any fraud...\"** Choose the version with no $50,000 limit that covers **management, employees who have significant roles in internal control, or others where the fraud could have a material effect**. Reject the one that says the audit is designed to detect fraud.\n4. **\"The attached summary of uncorrected misstatements...\"** Item 3 stays on the summary. Choose the version that says the effects are **immaterial, individually and in the aggregate**, and then gives management's reason for disagreeing about the $38,000.\n5. **\"Because of this representation...\"** Choose **[Delete Text]**. A representation does not replace the inquiry to Kerr Abbott, and the lawyers should answer the auditor directly.\n6. **\"Dana Whitcombe... and Ravi Okafor...\"** Keep it: **[Original text]**. They are responsible for the statements. The controller only drafted the letter.\n7. **Situation 1 (the first table, B2).** Without the representations on management's responsibilities, the audit has no foundation: **Disclaimer of opinion, or withdrawal from the engagement**.\n8. **Situation 2 (B3).** The CFO made false documents for the auditor, and the board will not act. The amount, $180,000, is below the $310,000 materiality, but nothing the CFO signs can be relied on: **Disclaimer of opinion, or withdrawal from the engagement**.\n9. **Situation 3 (B4; the second table, B2).** Without evidence of intent, the bonds might belong at fair value: $1,240,000 - $860,000 = $380,000, over $310,000 but limited to one investment. **Qualified opinion, because of an inability to obtain evidence**. Nobody knows that the bonds are misstated, so the paragraph says **\"except for the possible effects of the matter...\"**\n10. **Situation 4 (B5).** The exception describes a known departure from GAAP. $420,000 is over $310,000 but confined to inventory and cost of sales: **Qualified opinion, because the statements are materially misstated**.\n11. **Situation 5 (B6).** A letter dated December 31 leaves out more than two months. The officers are in the office until March 13 and can sign a new one: **Unmodified opinion, with the letter dated as of the report date**.\n12. **Situation 6 (B7; the second table, B3).** The report cannot come before the letter, so it is dated **March 16, Year 3**, after more subsequent events work. A late signature is not a refusal: **Unmodified opinion, with the letter dated as of the report date**.",
       "followups": [
-        "Why does doubt about integrity outweigh a small amount?",
-        "When is a qualified opinion not enough?",
-        "What happens to subsequent events procedures if signing is delayed?"
+        "What if the board had dismissed the CFO?",
+        "What if management had explained its refusal on the bonds?",
+        "What if current management had not been there in Year 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00033.tbs-exhibits.v2",
+      "id": "TBS-AUD-00033.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Email From Engagement Partner.** Check the periods in the letter against the years audited, and the signers against who is responsible. Test the materiality threshold against each representation that uses it. The notes on litigation and misstatements show what those passages must square with. The bond and date facts help with Part 2 and Part 3. You can skip the lease with the chief executive officer's partnership.\n\n**Summary of Uncorrected Misstatements.** Use it to check what the letter says about misstatements, including management's disagreement on item 3. The materiality figure is the yardstick for judging the bonds and inventory situations. The individual effects matter less, since management's refusal to correct is already stated.",
+      "text": "**Email From Engagement Partner.** Each point answers one marked passage or one later question.\n\n- **Periods and dates.** Compare the years the firm reports on with the years named in the draft. Keep the four dates apart: the end of fieldwork, the planned report date, the release date, and the day the officers can sign, which is in the task.\n- **Dana Whitcombe and Ravi Okafor.** Compare their role with the signature line and with who prepared the draft.\n- **The $50,000 limit.** Find each place where the draft uses it, and ask whether that representation depends on an amount.\n- **The three misstatements.** Compare what management believes about item 3 with what the firm decided.\n- **The corporate bonds.** Work out the gap between amortized cost and fair value. You need it for one of the situations.\n- **The laboratory lease.** It is disclosed and changes no answer.\n- **The letter to outside counsel.** Compare it with what the draft says about litigation.\n\n**Summary of Uncorrected Misstatements.** This is for one marked passage and for sizing the situations.\n\n- **Materiality.** Compare it with each amount in the situations. Then ask whether the amount is really what decides that situation.\n- **The three items.** Use them to check what the draft says about the summary.\n- **Type and net effect.** They change no answer. The net effect does show how far the total is from materiality.",
       "followups": [
-        "When may management say \"to the best of our knowledge\"?",
-        "How are uncorrected misstatements reported in the letter?",
-        "Which representations can materiality limit?"
+        "Why does management's intent need a written representation?",
+        "What if a representation contradicts other evidence?",
+        "Who hears about uncorrected misstatements besides management?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00033.tbs-concept": 1,
-    "TBS-AUD-00033.tbs-steps": 2,
-    "TBS-AUD-00033.tbs-exhibits": 2
+    "TBS-AUD-00033.tbs-concept": 2,
+    "TBS-AUD-00033.tbs-steps": 3,
+    "TBS-AUD-00033.tbs-exhibits": 3
   }
 }

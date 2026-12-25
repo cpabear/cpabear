@@ -3,33 +3,33 @@
   "hash": "ca85e492980e",
   "answers": [
     {
-      "id": "MCQ-REG-00053.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00053.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is April 15, 2033. The period is 6 years because the omission exceeds 25% of the gross income reported. An early return counts as filed on its due date, so the 6 years start April 15, 2027.\n\n**March 10, 2030.** This uses the general 3-year period and counts from the day Polar actually filed. Both are wrong.\n\n**April 15, 2030.** The start date is right, but the period is not. Polar left out $240,000 against $800,000 reported: $240,000 ÷ $800,000 = 30%, more than 25%, so it is 6 years.\n\n**March 10, 2033.** Six years is right, but filing early does not start the period early. It starts on April 15, 2027.\n\n**April 15, 2033.** This is the answer: 6 years from the April 15, 2027, due date. There was no fraud (which would remove any time limit) and no agreement to extend.",
+      "text": "The answer is April 15, 2033. Two rules combine: the omission is more than 25% of the gross income reported, so the period is 6 years, and a return filed early is treated as filed on its due date, so the 6 years run from April 15, 2027.\n\n**March 10, 2030.** This makes both mistakes at once. It uses the general 3-year period, and it counts from the actual filing date. An early return is treated as filed on the due date, and the size of the omission brings in the 6-year period.\n\n**April 15, 2030.** This measures from the right date, the April 15, 2027, due date, but uses the general 3-year period. Polar left out $240,000 against $800,000 reported: $240,000 ÷ $800,000 = 30%, which is more than 25%, so the period is 6 years.\n\n**March 10, 2033.** This uses the right 6-year period but starts it on the day Polar filed. Filing early does not start the clock early; the return is treated as filed on April 15, 2027.\n\n**April 15, 2033.** This is the answer. The omission exceeds 25% of the gross income stated on the return, so the IRS has 6 years, and those 6 years run from April 15, 2027, the date the early return is treated as filed.\n\nThe facts that the omission was not fraudulent and that Polar did not agree to an extension rule out the other two possibilities: no time limit for a fraudulent return, and a longer period by written agreement.",
       "followups": [
         "What if Polar had filed in June 2027 instead?",
         "What counts as gross income for the 25% test?",
         "How long does the IRS have to collect once assessed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00053.mcq-concept.v2",
+      "id": "MCQ-REG-00053.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The statute of limitations on assessment is the time the IRS has to assess more tax for a year.\n\n| Situation | Assessment period |\n|---|---|\n| General rule | 3 years after the later of the due date or the filing date |\n| Omission of more than 25% of gross income | 6 years |\n| Fraudulent return, or no return filed | No limit |\n| Written agreement to extend | As agreed |\n\nA return filed early is treated as filed on its due date. The 25% test compares the amount left out with the gross income **stated in the return**, not the correct total.\n\nPolar filed early and omitted 30% of its stated income, so it gets 6 years from April 15, 2027. See [Statute of Limitations](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#statute-of-limitations).",
+      "text": "This question tests the assessment statute of limitations, the time the IRS has to assess additional tax for a year.\n\nIn plain English, the IRS gets a fixed window to come back to a return, and the window is longer when the taxpayer left out a lot of income. The rules:\n\n| Situation | Assessment period |\n|---|---|\n| General rule | 3 years after the later of the due date or the filing date |\n| Omission of more than 25% of gross income | 6 years |\n| Fraudulent return, or no return filed | No limit |\n| Written agreement to extend | As agreed |\n\nTwo details decide most questions. First, a return filed early is treated as filed on its due date, so the clock never starts before the due date. Second, the 25% test compares the amount omitted with the gross income **stated in the return**, not with the correct total.\n\nApply them to Polar. The return was due April 15, 2027, and filed March 10, 2027, so the period runs from April 15, 2027. Polar omitted $240,000 against $800,000 stated: $240,000 ÷ $800,000 = 30%, more than 25%. The period is 6 years, ending April 15, 2033. Nothing suggests fraud, and there was no agreement to extend. See [Statute of Limitations](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#statute-of-limitations).",
       "followups": [
         "Does disclosing an omitted item keep the 3-year period?",
         "What if Polar had filed no return at all?",
         "How long does Polar have to claim a refund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00053.mcq-explain-choices": 2,
-    "MCQ-REG-00053.mcq-concept": 2,
+    "MCQ-REG-00053.mcq-explain-choices": 3,
+    "MCQ-REG-00053.mcq-concept": 3,
     "MCQ-REG-00053.mcq-remember": 1
   }
 }

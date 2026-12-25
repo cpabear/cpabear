@@ -6,46 +6,47 @@
       "hash": "c1198d028fe6",
       "answers": [
         {
-          "id": "far-nfp-statement-of-financial-position.liquidity-disclosures.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A charity can look rich on paper and still struggle to pay its staff, because much of what it owns may be locked up in an endowment or promised to a project. So readers get two answers.\n\nThe first is in words: how does the organization make sure it can pay its bills? It might keep a cushion of cash or have a bank line ready. The second is a number: of the cash, receivables, and investments it holds today, how much could it use for everyday spending over the next year?",
+          "id": "far-nfp-statement-of-financial-position.liquidity-disclosures.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A charity can look rich on paper and still struggle to pay its staff, because much of what it owns may be locked up in an endowment or promised to a project. So the notes give readers two answers.\n\n**In words: how does it make sure that it can pay its bills?** This part describes the policy. The organization might aim to hold a certain number of months of expenses, invest any excess in liquid securities, or keep a bank line of credit. It can also say that the board could release a reserve by a vote.\n\n**In numbers: how much could it use?** This part starts with **financial assets**, such as cash, receivables, pledges, and investments. Prepaid expenses and buildings never enter. It then subtracts what cannot be used for general expenditures within one year:\n\n- amounts that donors have limited to a purpose, a later time, or an endowment,\n- amounts that the board has set aside, and\n- amounts that will not turn into cash within the year.\n\n**Where the year is measured from.** The balance sheet date, not the date on which the statements are issued.\n\n**What an exam question may test.** An unused line of credit belongs in the words and never in the number, because it is a promise to lend, not an asset. A second trap is to think that only organizations with donor restrictions need the note. Every NFP gives both parts.",
           "followups": [
-            "Which assets count as financial assets?",
-            "What gets subtracted to reach the number?",
-            "Is a pledge for a building part of the number?"
+            "How does the order of assets show liquidity?",
+            "Why is a board reserve subtracted?",
+            "Which two classes of net assets are reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.liquidity-disclosures.card-example.v1",
+          "id": "far-nfp-statement-of-financial-position.liquidity-disclosures.card-example.v2",
           "preset": "card-example",
-          "text": "Bruin Community Foundation, an NFP, has $900,000 of financial assets at year-end. That includes a $300,000 permanent endowment and a $100,000 pledge that will not be collected for two years.\n\n**Quantitative:** $900,000 - $300,000 - $100,000 = **$500,000** available for general expenditures within one year.\n\n**Qualitative:** Bruin explains that it aims to hold enough cash for four months of expenses and has an unused $200,000 bank line of credit.\n\nThe line of credit is described but not added to the $500,000. It is only the bank's commitment to lend, not an asset Bruin owns.",
+          "text": "Bruin Community Foundation, an NFP, has $900,000 of financial assets at year-end. That includes a $300,000 permanent endowment and a $100,000 pledge for general operations that will not be collected for two years.\n\n1. **Quantitative.** Take out what cannot be used within the year: $900,000 - $300,000 - $100,000 = **$500,000** available for general expenditures.\n2. **Qualitative.** Bruin explains that it aims to hold enough cash for four months of expenses and has an unused $200,000 bank line of credit.\n\nThe line of credit is described but not added to the $500,000. It is only the bank's commitment to lend.\n\n**Change one fact.** The $100,000 pledge is due in six months. Bruin will have the cash within the year and can spend it on operations, so the pledge is no longer subtracted. The number becomes $900,000 - $300,000 = **$600,000**. If the donor had limited the pledge to a new building, it would still come out, however soon it was due.",
           "followups": [
-            "What if the pledge were due in six months?",
             "Would a board reserve be subtracted too?",
-            "What happens if Bruin draws on the credit line?"
+            "What happens if Bruin draws on the credit line?",
+            "How is a two-year pledge measured?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.liquidity-disclosures.card-matters.v1",
+          "id": "far-nfp-statement-of-financial-position.liquidity-disclosures.card-matters.v2",
           "preset": "card-matters",
-          "text": "Total net assets can badly mislead a donor or a bank. A museum with $10 million of net assets sounds safe, but if $9.8 million of that is its building and an endowment it cannot spend, it may be weeks from missing payroll.\n\nThe number shows how much cushion there really is, and the words explain what management would do in a lean month. A lender setting terms, or a donor deciding whether a gift is needed now, can see the difference between a wealthy organization and one that can pay its bills.",
+          "text": "Total net assets can badly mislead anyone who wants to know whether an organization can pay its bills.\n\nSuppose a museum reports $10,000,000 of net assets. Its building accounts for $6,500,000, and a permanent endowment for $3,300,000. That leaves $200,000. The museum spends $150,000 a month.\n\n- **A donor** who sees $10,000,000 gives to someone who seems to need it more.\n- **A bank** offers a loan without asking for security.\n- **The board** approves a new exhibit.\n\nFive or six weeks later, the museum cannot meet its payroll, and all three are surprised.\n\nWith the disclosures, they would have read that $200,000 was available for the coming year, against yearly spending of $1,800,000. The words would have told them what management planned to do about it: draw on a credit line, raise money, or cut costs. If the note had no convincing plan, that would have been worth knowing too.\n\nThe two parts need each other. A number with no explanation can cause alarm at an organization whose donors give every December. An explanation with no number lets a weak one sound careful.",
           "followups": [
             "Where in the statements do these disclosures appear?",
-            "How does the order of assets show liquidity?",
-            "What is a reasonable cushion for an NFP?"
+            "Can endowment returns be used for general expenditures?",
+            "Does the note replace a current and noncurrent split?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-nfp-statement-of-financial-position.liquidity-disclosures.card-plain": 1,
-        "far-nfp-statement-of-financial-position.liquidity-disclosures.card-example": 1,
-        "far-nfp-statement-of-financial-position.liquidity-disclosures.card-matters": 1
+        "far-nfp-statement-of-financial-position.liquidity-disclosures.card-example": 2,
+        "far-nfp-statement-of-financial-position.liquidity-disclosures.card-matters": 2,
+        "far-nfp-statement-of-financial-position.liquidity-disclosures.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "06250b0d4373",
       "answers": [
         {
-          "id": "far-nfp-statement-of-financial-position.multi-year-pledge.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two things make this pledge worth less than the $250,000 the donor promised. Some of it may never arrive: the organization expects to collect only 80 cents of each dollar. And the money comes later, and a dollar next year is worth less than a dollar today.\n\nSo it first counts only the $100,000 a year it expects, then works out what those two payments are worth now. That gives $185,941. The rest will show up as contribution revenue bit by bit as the payment dates get closer.",
+          "id": "far-nfp-statement-of-financial-position.multi-year-pledge.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two things make this pledge worth less than the $250,000 the donor promised. Some of it may never arrive, and the rest arrives later.\n\n**Collection.** The organization expects 80 cents of each dollar, so it counts on $100,000 a year. The other $50,000 goes into an allowance for uncollectible pledges.\n\n**Time.** A dollar next year is worth less than a dollar today. The two expected payments of $100,000 are worth $185,941 now. The difference from $200,000 is the discount, $14,059.\n\n**The order matters.** Reduce for collection first, then discount what is left. The discount applies only to cash that the organization expects to receive.\n\n**When it is recognized.** On the day the promise becomes unconditional, all at once. The organization does not wait for the payments, because it already has a right to them.\n\n**Which class.** The cash comes in later years, so the pledge carries an implied time restriction, even if the donor named no purpose. The contribution is **with donor restrictions**.\n\n**What happens next.** As the payment dates come closer, the discount shrinks, and the increase is reported as more contribution revenue, not interest.\n\nExam questions may include the same facts with the word \"conditional\". In that case nothing is recorded, whatever the present value, until the condition is met. Another variation has the whole pledge due within one year, when the allowance still applies and the discount can be dropped.",
           "followups": [
-            "Which class of net assets does the pledge go in?",
-            "How does the pledge appear on the statement?",
-            "What if the pledge were conditional?"
+            "What makes a pledge conditional?",
+            "How is the pledge shown on the statement?",
+            "What if a payment is due after five years?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.multi-year-pledge.card-steps.v1",
+          "id": "far-nfp-statement-of-financial-position.multi-year-pledge.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cash expected each year:** $125,000 × 80% = $100,000.\n2. **Discount each payment.** Year 1: $100,000 × 0.952381 = $95,238. Year 2: $100,000 × 0.907029 = $90,703.\n3. **Add them:** $95,238 + $90,703 = **$185,941**.\n\nOn the books, the pledge stays at its $250,000 face amount, less a $50,000 allowance and a $14,059 discount: $250,000 - $50,000 - $14,059 = $185,941.\n\nDiscounting the full $125,000 payments gives $232,426, a common mistake. It counts cash the organization does not expect to receive.",
+          "text": "1. **Find the cash expected each year.** Only collectible amounts count: $125,000 × 80% = $100,000.\n2. **Discount each payment.** Year 1: $100,000 × 0.952381 = $95,238. Year 2: $100,000 × 0.907029 = $90,703.\n3. **Add them:** $95,238 + $90,703 = **$185,941**.\n4. **Tie it to the books.** The receivable stays at its face amount, less two deductions. The allowance is 20% × $250,000 = $50,000. The discount is $200,000 - $185,941 = $14,059. Then $250,000 - $50,000 - $14,059 = $185,941.\n\nAn easy mistake is to discount the full promise: $125,000 × (0.952381 + 0.907029) = $232,426. It counts cash that the organization does not expect to receive. Stopping after the allowance gives $200,000, which ignores the wait. Using one factor for both payments, $200,000 × 0.907029 = $181,406, treats the first payment as if it came a year later than it does.",
           "followups": [
             "What entry records this pledge?",
             "How much accretion is recognized in the first year?",
             "What if 90% were collectible?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.multi-year-pledge.card-matters.v1",
+          "id": "far-nfp-statement-of-financial-position.multi-year-pledge.card-matters.v2",
           "preset": "card-matters",
-          "text": "Booking the full $250,000 would overstate the receivable, this year's contributions, and net assets by $64,059. A board that saw that figure might commit to a project costing $250,000, then find that only part of the money arrives, spread over two years.\n\nDonors read the statement too. An organization whose promised gifts look larger than they are may seem to need less help. And when pledges later went bad, the write-offs would make a good fundraising year look like a failure after the fact.",
+          "text": "Booking the full $250,000 tells the board that it has money it will never see.\n\nSuppose Bruin Community Foundation records the pledge at face value. Its pledges receivable, this year's contributions, and its net assets are all $250,000 - $185,941 = $64,059 too high. The board is planning a playground that costs $250,000 and thinks that this one gift will pay for it. It signs a contract. Then:\n\n- Year 1 brings $100,000, not $125,000.\n- Year 2 brings another $100,000.\n- The builder still wants $50,000 more, and most of the money was needed a year or two earlier.\n\nThe shortfall has to come from programs that people rely on.\n\nThe reports are distorted later too. When the donor's payments fall short, the write-offs are charged to years that had nothing to do with the pledge, and a good fundraising team looks as if it failed.\n\nDonors and lenders read the same statement. If promised gifts look larger than they are, a donor may think that the playground is paid for and give elsewhere. At $185,941, everyone sees what the promise is worth today, and the allowance and discount shown beside it explain why that is less than the donor's announcement.",
           "followups": [
             "When does the discount turn into revenue?",
             "Is a pledge due next month discounted as well?",
             "How does this pledge affect the liquidity note?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-nfp-statement-of-financial-position.multi-year-pledge.card-plain": 1,
-        "far-nfp-statement-of-financial-position.multi-year-pledge.card-steps": 1,
-        "far-nfp-statement-of-financial-position.multi-year-pledge.card-matters": 1
+        "far-nfp-statement-of-financial-position.multi-year-pledge.card-steps": 3,
+        "far-nfp-statement-of-financial-position.multi-year-pledge.card-matters": 2,
+        "far-nfp-statement-of-financial-position.multi-year-pledge.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "7826d5d05e22",
       "answers": [
         {
-          "id": "far-nfp-statement-of-financial-position.pledge-within-one-year.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A promise to pay in a few months is almost as good as cash today, so there is little point in working out what waiting costs. The organization can skip the present value math.\n\nWhat it cannot skip is the chance that some donors will not pay. If it expects to collect 95 cents of every dollar promised, it reports 95 cents. The short wait makes the discount too small to matter, but it does nothing to make people more reliable.",
+          "id": "far-nfp-statement-of-financial-position.pledge-within-one-year.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A promise to pay in a few months is almost as good as cash today, so there is little point in working out what waiting costs. The organization can skip the present value math.\n\nWhat it cannot skip is the chance that some donors will not pay. If it expects to collect 95 cents of every dollar promised, it reports 95 cents. A short wait makes the discount too small to matter, but it does nothing to make people more reliable.\n\n**Why this counts as fair value.** Contributions are measured at fair value. For so short a period, the amount the organization expects to collect is a reasonable estimate of it, and that is why the simpler measure is allowed.\n\n**The pledge still has to be unconditional.** If the donor can walk away until some event happens, nothing is recorded, even if payment would come next week.\n\n**The class can surprise you.** Suppose the pledge is made in December and paid in March. The cash arrives in a later period, so there is an implied time restriction. The revenue is with donor restrictions until the cash comes in, although the donor asked for nothing.\n\n**How questions are built.** They usually give a face amount, a collection rate, and a present value factor. For a pledge due within a year, the factor is the distractor. For one collected over several years, you need all three.",
           "followups": [
-            "Why is a short pledge still donor-restricted?",
             "What if the pledge is paid over three years?",
-            "What entry records the allowance?"
+            "When is the restriction on such a pledge released?",
+            "Where does the allowance appear on the statement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.pledge-within-one-year.card-example.v1",
+          "id": "far-nfp-statement-of-financial-position.pledge-within-one-year.card-example.v2",
           "preset": "card-example",
-          "text": "In November, Year 1, a donor makes an unconditional pledge of $50,000 to Bruin Community Foundation, payable in February, Year 2, for general operations. Bruin expects to collect 90% of it.\n\n```journal\nDr. Pledges receivable[a] 50,000\nCr. Allowance for uncollectible pledges[ca] 5,000\nCr. Contributions with donor restrictions[r] 45,000\n```\n\nBruin reports the pledge at **$45,000**, with no discount. The revenue is with donor restrictions because the cash arrives in a later period, although the donor named no purpose.",
+          "text": "In November, Year 1, a donor makes an unconditional pledge of $50,000 to Bruin Community Foundation, payable in February, Year 2, for general operations. Bruin expects to collect 90% of it.\n\n```journal\nDr. Pledges receivable[a] 50,000\nCr. Allowance for uncollectible pledges[ca] 5,000\nCr. Contributions with donor restrictions[r] 45,000\n```\n\n1. **Collection:** $50,000 × 90% = **$45,000**.\n2. **Discount:** none, because the cash is due in three months.\n3. **Class:** with donor restrictions, because the cash arrives in a later period.\n\n**Change one fact.** The pledge is payable in November, Year 3, two years later. Now time matters. At 5%, the factor for two years is 0.907029, so the pledge is worth $45,000 × 0.907029 = **$40,816**. The allowance is still $5,000, and a discount of $45,000 - $40,816 = $4,184 is added. The class is the same, because the cash still arrives in a later period.",
           "followups": [
             "What happens to the restriction in February?",
             "What if the donor had attached a condition?",
-            "What if Bruin collects the full $50,000?"
+            "What becomes of the $4,184 over the two years?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.pledge-within-one-year.card-matters.v1",
+          "id": "far-nfp-statement-of-financial-position.pledge-within-one-year.card-matters.v2",
           "preset": "card-matters",
-          "text": "Think of an annual fund drive that brings in $400,000 of pledges, of which 10% never gets paid. Leaving out the allowance would overstate contributions and net assets by $40,000, and the board might hire someone on money that will not come.\n\nDropping the discount is a kindness to small organizations. Discounting thousands of modest pledges that will be paid within months would take hours and change the total by very little. The rule spends effort where the error could be large, on donors who do not pay, and saves it where the error is tiny.",
+          "text": "The rule puts the effort where a mistake would be large and saves it where the mistake would be tiny.\n\nTake an annual fund drive that brings in $400,000 of pledges, all due within four months, of which 10% is never paid.\n\n- **Leaving out the allowance** overstates contributions and net assets by $40,000. The board may hire a counselor on the strength of it, then let the counselor go in spring when the money does not come. The people who had appointments are the ones who lose.\n- **Leaving out the discount** changes very little. At 5% a year for four months, on $360,000, it is about $6,000, and it would come back as revenue within the same few months.\n\nWorking out that $6,000 would mean discounting hundreds of small pledges with different due dates. For a charity with one bookkeeper, that is days of work for a figure that no donor or lender would act on.\n\nSo a reader can rely on the $360,000 as what the drive will bring in. A reader should still check the class. The money is with donor restrictions at year-end if it arrives in the next year, and it cannot pay for December's bills.",
           "followups": [
-            "How does an NFP estimate uncollectible pledges?",
             "Is the shortcut required or allowed?",
-            "Does this pledge count in the liquidity note?"
+            "Does this pledge count in the liquidity note?",
+            "When does an NFP record a pledge at all?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-nfp-statement-of-financial-position.pledge-within-one-year.card-plain": 1,
-        "far-nfp-statement-of-financial-position.pledge-within-one-year.card-example": 1,
-        "far-nfp-statement-of-financial-position.pledge-within-one-year.card-matters": 1
+        "far-nfp-statement-of-financial-position.pledge-within-one-year.card-example": 2,
+        "far-nfp-statement-of-financial-position.pledge-within-one-year.card-matters": 2,
+        "far-nfp-statement-of-financial-position.pledge-within-one-year.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "182660df67e3",
       "answers": [
         {
-          "id": "far-nfp-statement-of-financial-position.donated-land-entry.card-plain.v1",
-          "preset": "card-plain",
-          "text": "What the donor paid years ago says nothing about the gift. The organization now has land worth $120,000, so that is how much it has received, and that is what it records. If someone gives you a painting they bought for $50 that is now worth $5,000, you have been given $5,000.\n\nThe donor set no terms, so the land goes in net assets without donor restrictions. It gets a line of its own because land cannot pay salaries, and readers should not mistake it for cash.",
+          "id": "far-nfp-statement-of-financial-position.donated-land-entry.card-detail.v1",
+          "preset": "card-detail",
+          "text": "What the donor paid years ago says nothing about the size of the gift. The organization now has land worth $120,000, so that is what it received and what it records. If someone gives you a painting that they bought for $50 and that is now worth $5,000, you have been given $5,000.\n\n**The date.** Fair value is measured on the day of the gift. If the land rises in value later, the organization does not write it up.\n\n**The class.** The donor set no terms, so the gift is **without donor restrictions**. This is true even though land is meant to last. For a long-lived asset, the donor has to say how long it must be used before the gift is restricted.\n\n**The separate line.** The statement of activities reports it as a contribution of a nonfinancial asset, apart from gifts of cash and other financial assets. Land cannot pay salaries, and readers should not mistake it for money.\n\n**Why such gifts get missed.** No cash moves, so nothing in the bank records shows that a gift arrived. In a simulation, look for a deed or an appraisal among the documents and check whether the land is in the trial balance.\n\nThe donor's $45,000 cost is there as a distractor. It may matter for the donor's own records, and it has no place in the organization's statements.",
           "followups": [
-            "What if the donor said how the land must be used?",
-            "How is the fair value supported?",
-            "What if the donor gave cash to buy land?"
+            "How do you support the fair value?",
+            "What if the donor gave cash to buy land?",
+            "Does donated land count in the liquidity note?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.donated-land-entry.card-example.v1",
+          "id": "far-nfp-statement-of-financial-position.donated-land-entry.card-example.v2",
           "preset": "card-example",
-          "text": "A retired dentist gives Bruin Community Foundation a small building with no strings attached. The dentist paid $60,000 for it long ago, and an appraiser values it at $210,000 on the day of the gift.\n\n```journal\nDr. Buildings and equipment[a] 210,000\nCr. Contributions of nonfinancial assets[r] 210,000\n```\n\nThe $60,000 appears nowhere. The gift is **without donor restrictions**.\n\nIf the dentist had required Bruin to use the building as a shelter for 20 years, the gift would be with donor restrictions and released over those 20 years.",
+          "text": "A retired dentist gives Bruin Community Foundation a small building with no strings attached. The dentist paid $60,000 for it long ago, and an appraiser values it at $210,000 on the day of the gift.\n\n```journal\nDr. Buildings and equipment[a] 210,000\nCr. Contributions of nonfinancial assets[r] 210,000\n```\n\n1. **Amount:** fair value on the date of the gift, **$210,000**. The $60,000 appears nowhere.\n2. **Class:** without donor restrictions, because the dentist asked for nothing.\n3. **Presentation:** on its own line, apart from cash gifts.\n\n**Change one fact.** The dentist requires Bruin to use the building as a shelter for 20 years. The amount and the debit are the same, but the contribution is now **with donor restrictions**. Bruin releases it over the 20 years, $210,000 ÷ 20 = $10,500 a year, to net assets without donor restrictions. The gift is still revenue in full on the first day. Only the class and the later releases differ.",
           "followups": [
-            "What if Bruin never recorded the building?",
             "Does Bruin depreciate the building?",
-            "Would donated cash go on the same line?"
+            "What if Bruin never recorded the building?",
+            "What if the donor named only a purpose?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.donated-land-entry.card-matters.v1",
+          "id": "far-nfp-statement-of-financial-position.donated-land-entry.card-matters.v2",
           "preset": "card-matters",
-          "text": "Recording the land at the donor's $45,000 would understate assets, contributions, and net assets by $75,000. Leaving it out, which happens when no cash changes hands, would understate them by the full $120,000. A lender considering a mortgage would not know that the organization owned a valuable property.\n\nThe separate line guards against the opposite impression. Without it, a year with one big gift of land would look like a great year for cash fundraising, and donors might think that the food pantry or clinic had money to spend.",
+          "text": "A gift with no cash in it can be recorded at the wrong amount or missed completely, and either way the organization looks poorer than it is.\n\n- **At the donor's cost:** assets, contributions, and net assets are $120,000 - $45,000 = $75,000 too low.\n- **Not recorded at all:** they are $120,000 too low.\n\nSuppose Grizzly Wildlife Fund applies for a mortgage to build a clinic and has left the land out. The bank sees no property to lend against and says no. The clinic is not built, although the organization owned good security all along. The donor may be upset as well, on finding no trace of the gift in the annual report.\n\nThe separate line protects readers from the opposite impression. Suppose Grizzly raised $80,000 in cash this year, down from $150,000, and received this land. If everything were on one line, contributions would read $200,000, and a donor would think that fundraising had improved. In fact cash gifts fell by almost half, and the animals cannot be fed with an acre of ground.\n\nShown separately, the land adds to what Grizzly owns, and the drop in cash stays in view for the people who could do something about it.",
           "followups": [
             "Which entry fixes land that was never recorded?",
-            "Does donated land count in the liquidity note?",
-            "What if fair value rises after the gift?"
+            "What if the land's value rises after the gift?",
+            "Would donated securities go on the same line?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-nfp-statement-of-financial-position.donated-land-entry.card-plain": 1,
-        "far-nfp-statement-of-financial-position.donated-land-entry.card-example": 1,
-        "far-nfp-statement-of-financial-position.donated-land-entry.card-matters": 1
+        "far-nfp-statement-of-financial-position.donated-land-entry.card-example": 2,
+        "far-nfp-statement-of-financial-position.donated-land-entry.card-matters": 2,
+        "far-nfp-statement-of-financial-position.donated-land-entry.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "333f4f9d3474",
       "answers": [
         {
-          "id": "far-nfp-statement-of-financial-position.condition-met-entry.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Until the condition was met, the $40,000 in the bank was not really the organization's. The donor could have asked for it back, so it sat among the liabilities.\n\nMeeting the condition changes everything in one day. The $40,000 no longer has to be returned, and the donor now owes the other $50,000. So the whole $90,000 is earned at once, even though part of the cash will arrive next month. It is like winning a bet: you are owed the full amount as soon as the result is in, not as the money is handed over.",
+          "id": "far-nfp-statement-of-financial-position.condition-met-entry.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Until the condition was met, the $40,000 in the bank was not really the organization's. The donor could have asked for it back, so it was a liability. And the $50,000 not yet paid was not recorded at all.\n\nMeeting the condition changes both on the same day. The $40,000 no longer has to be returned, and the donor now owes the other $50,000. So the whole $90,000 is earned at once, although part of the cash will come next month.\n\n**What the entry does to the statement.** Liabilities fall by $40,000, assets rise by $50,000, and net assets rise by $90,000.\n\n**Two separate questions.** People often mix them up:\n\n- **Has the condition been met?** This decides **when** there is revenue.\n- **Is there a restriction?** This decides **which class** it goes in.\n\nAn operating grant names no special purpose, so the revenue is without donor restrictions. A grant for a new clinic would become revenue on the same day, but with donor restrictions until the money was spent on the clinic.\n\n**A restriction can come from timing.** If the $50,000 were due in the next fiscal year, that part would carry an implied time restriction until it was collected. \"Next month\" matters when the condition is met in December.\n\n**What makes it a condition at all** is a barrier to overcome together with the donor's right to get the money back or be released from the promise.",
           "followups": [
-            "What makes a promise conditional?",
             "How was the $40,000 recorded when it arrived?",
+            "How is an unmet condition disclosed?",
             "What if the grant were only for a new clinic?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.condition-met-entry.card-steps.v2",
+          "id": "far-nfp-statement-of-financial-position.condition-met-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Clear the advance:** debit refundable advance $40,000.\n2. **Record the receivable:** $90,000 - $40,000 = **$50,000**.\n3. **Recognize revenue:** $40,000 + $50,000 = **$90,000**.\n4. **Choose the class:** an operating grant has no purpose restriction. The rest is due next month, and if that is in the same year, there is no time restriction either.\n\nDo not record just the cash received or just the amount still due.",
+          "text": "1. **Clear the advance.** The money no longer has to go back, so debit refundable advance for $40,000.\n2. **Record what the donor now owes.** $90,000 - $40,000 = **$50,000**, a debit to grants receivable.\n3. **Recognize the revenue.** The whole promise is now unconditional: $40,000 + $50,000 = **$90,000**.\n4. **Choose the class.** An operating grant has no purpose restriction. If next month is in the same fiscal year, there is no time restriction either, so the credit is without donor restrictions.\n\nTwo slips give wrong revenue. Recording only the cash already received gives $40,000 and leaves the donor's debt off the books. Waiting for the last payment to record anything gives $0 this month. A third slip gets the revenue right but debits cash for the $50,000, which reports money in the bank that has not arrived.",
           "followups": [
             "What if the rest were due the following year?",
             "What entry is made when the $50,000 arrives?",
             "What if the condition had been missed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.condition-met-entry.card-matters.v1",
+          "id": "far-nfp-statement-of-financial-position.condition-met-entry.card-matters.v2",
           "preset": "card-matters",
-          "text": "Leave the entry out, and the statement shows a $40,000 debt the organization does not have, while revenue is $90,000 too low. Donors would see a weaker year than it had, and a lender would see a liability that has disappeared.\n\nMaking the entry too early is more dangerous. Before the condition is met, the money may have to go back. An organization that reported it as revenue could spend it on salaries, miss the condition, and owe $40,000 it no longer has. The timing of this one entry marks the point at which the money is safe to count.",
+          "text": "This entry marks the point at which the money is safe to count, so making it too early or too late hurts someone.\n\n**Too early.** Suppose Bruin Community Foundation must enroll 200 children in a program by June to keep the grant. In March it has 120, but it records the $90,000 as revenue. The board sees a surplus and spends the $40,000 advance on salaries for a different program. June comes with 170 children enrolled. Bruin owes the donor $40,000 that it no longer has, and it will never receive the other $50,000. Net assets had been overstated by $90,000.\n\n**Too late.** Suppose Bruin reaches 200 children in May, before its June year-end, and nobody tells the bookkeeper. The statement shows a $40,000 debt that no longer exists, and revenue is $90,000 too low. A lender sees more liabilities and a weaker year than Bruin had. A donor may think that the program failed.\n\nThe second case is common, because reaching a goal does not produce an invoice or a deposit. Someone has to compare the grant letters with the results at year-end and ask, for each one, whether the barrier has been passed.",
           "followups": [
-            "How is an unmet condition disclosed?",
             "How does a condition differ from a restriction?",
-            "How did the statement look before the condition was met?"
+            "Where does a refundable advance appear on the statement?",
+            "Can part of a conditional grant be recognized early?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-nfp-statement-of-financial-position.condition-met-entry.card-plain": 1,
-        "far-nfp-statement-of-financial-position.condition-met-entry.card-steps": 2,
-        "far-nfp-statement-of-financial-position.condition-met-entry.card-matters": 1
+        "far-nfp-statement-of-financial-position.condition-met-entry.card-steps": 3,
+        "far-nfp-statement-of-financial-position.condition-met-entry.card-matters": 2,
+        "far-nfp-statement-of-financial-position.condition-met-entry.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "6df6bd8827e5",
       "answers": [
         {
-          "id": "far-nfp-statement-of-financial-position.dues-received-in-advance.card-plain.v1",
-          "preset": "card-plain",
-          "text": "These members did not make a gift. They bought something: a year of admissions, magazines, or discounts worth about what they paid. In December, none of that has been provided, so the organization is holding their money and owes them a year of benefits.\n\nIt is the same as a magazine publisher that has been paid for next year's issues. The money becomes revenue month by month as the benefits are delivered, and until then it is a liability.",
+          "id": "far-nfp-statement-of-financial-position.dues-received-in-advance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "These members did not make a gift. They bought something: a year of admissions, magazines, or discounts worth about what they paid. In December none of that has been provided, so the organization is holding their money and owes them a year of benefits.\n\n**Exchange or contribution?** Compare what members pay with what they get. If the two are about equal, it is an exchange, and the ordinary revenue rules apply. If they get little or nothing, it is a contribution. If they pay well above the value of the benefits, it is some of each, and the amount is split.\n\n**When it becomes revenue.** Over the membership year. $24,000 ÷ 12 = $2,000 is earned in each month of Year 2, whether or not the member visits.\n\n**Why it is not donor-restricted.** A restriction is a limit that a donor places on a gift. Here there is no gift and no donor. The organization has a customer who is waiting. The word \"advance\" makes people think of a time restriction, and that is the trap.\n\n**How it differs from a refundable advance.** Both are liabilities. A refundable advance is a contribution whose condition has not been met, and it may have to be paid back. Dues received in advance are settled by providing benefits.\n\nIf a member paid $1,000 for a card whose benefits are worth $100, most of that would be a contribution, recognized on the day it was received.",
           "followups": [
-            "What if the dues were worth more than the benefits?",
-            "When does the $24,000 become revenue?",
-            "How do I tell an exchange from a contribution?"
+            "What entry corrects dues booked as revenue?",
+            "When is a contribution restricted by time?",
+            "How are dues above the value of benefits split?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.dues-received-in-advance.card-example.v1",
+          "id": "far-nfp-statement-of-financial-position.dues-received-in-advance.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Science Museum, an NFP, collects $60,000 of Year 2 dues in November, Year 1. Members get free admission and a magazine worth about what they pay.\n\nAt December 31, Year 1, the museum has $60,000 more cash and a **$60,000 liability**, dues received in advance. Net assets have not changed.\n\nDuring Year 2, it moves $5,000 a month from the liability to membership dues revenue, without donor restrictions. By June 30, Year 2, it has earned $30,000 and still owes members $30,000 of benefits.",
+          "text": "Polar Science Museum, an NFP, collects $60,000 of Year 2 dues in November, Year 1. Members get free admission and a magazine worth about what they pay.\n\n1. **At December 31, Year 1:** the museum has $60,000 more cash and a **$60,000 liability**, dues received in advance. Net assets have not changed.\n2. **During Year 2:** it moves $60,000 ÷ 12 = $5,000 a month from the liability to membership dues revenue, without donor restrictions.\n3. **At June 30, Year 2:** it has earned 6 × $5,000 = $30,000 and still owes members $30,000 of benefits.\n\n**Change one fact.** The members join on July 1, Year 1, for the twelve months that start that day. By December 31, half of the membership year has passed. The museum reports $30,000 of Year 1 revenue and a **$30,000 liability**. The cash is the same. What matters is how much of the membership year has gone by, not when the money came in.",
           "followups": [
             "What entry records the dues in November?",
-            "What if a member had paid for two years?",
-            "What if the dues bought almost no benefits?"
+            "What if the dues bought almost no benefits?",
+            "Does this liability change the liquidity note?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.dues-received-in-advance.card-matters.v1",
+          "id": "far-nfp-statement-of-financial-position.dues-received-in-advance.card-matters.v2",
           "preset": "card-matters",
-          "text": "Counting the $24,000 as Year 1 revenue would overstate that year's results and net assets, and then leave Year 2 with the cost of serving members and none of the money they paid for it. A board looking at December's cash could easily think it had a surplus to spend.\n\nPutting it in net assets with donor restrictions looks careful but tells readers something untrue. They would believe a donor had made a gift for a later period, when members are waiting for something they bought. The liability shows who the money is really owed to.",
+          "text": "December dues make a year look better just as it ends, and the next year has to serve members with money that has already been counted.\n\nSuppose Grizzly Wildlife Fund ends Year 1 with a true deficit of $10,000. It has also collected this $24,000 of Year 2 dues and recorded them as revenue.\n\n- **Year 1** shows a surplus of $14,000 in place of the $10,000 deficit. The board approves a new exhibit.\n- **Year 2** has the cost of magazines and staff for these members and none of the $24,000. It looks like a bad year, and the director is asked to explain a problem that began the year before.\n\nCrediting net assets with donor restrictions looks more careful, and it still misleads. Total net assets are $24,000 too high. Readers believe that a donor gave money for a later period, and a grantor who sees that support may decide that Grizzly needs less help.\n\nAs a liability, the $24,000 shows the truth: members have paid and are owed something. If Grizzly closed its gates in January, those members would have a claim for benefits they never received. A creditor deciding whether to lend would want to know that they are there.",
           "followups": [
-            "Which entry corrects dues booked as revenue?",
-            "Is this liability like unearned revenue in a business?",
-            "Does this affect the liquidity note?"
+            "When does the $24,000 become revenue?",
+            "Is this like unearned revenue in a business?",
+            "Which error in net assets affects only the classes?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-nfp-statement-of-financial-position.dues-received-in-advance.card-plain": 1,
-        "far-nfp-statement-of-financial-position.dues-received-in-advance.card-example": 1,
-        "far-nfp-statement-of-financial-position.dues-received-in-advance.card-matters": 1
+        "far-nfp-statement-of-financial-position.dues-received-in-advance.card-example": 2,
+        "far-nfp-statement-of-financial-position.dues-received-in-advance.card-matters": 2,
+        "far-nfp-statement-of-financial-position.dues-received-in-advance.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "f7479a1bc3f2",
       "answers": [
         {
-          "id": "far-nfp-statement-of-financial-position.dues-above-benefits.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A member who pays $300 for benefits worth $120 is doing two things: buying $120 of benefits and giving $180. The two parts are treated differently.\n\nThe gift is the organization's at once, so 50 members' worth, $9,000, is revenue on October 1. The purchase is earned as the year of membership passes. By December 31, only three of the twelve months are gone, so a quarter of the $6,000 is revenue, and the rest is still owed to members.",
+          "id": "far-nfp-statement-of-financial-position.dues-above-benefits.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A member who pays $300 for benefits worth $120 is doing two things: buying $120 of benefits and giving $180. The two parts follow different rules, so they have to be separated before anything is recorded.\n\n**The gift.** The organization owes nothing in return for it, so the $180 is revenue on the day it arrives. For 50 members, that is $9,000. It is without donor restrictions, unless a member limits it. The membership runs into the next year, but the gift does not have to wait for it.\n\n**The purchase.** The $120 is earned as the membership year passes. By December 31, October, November, and December are gone, 3 of 12 months. So $1,500 of the $6,000 is revenue, and $4,500 is a liability.\n\n**Which value to use.** The **fair value** of the benefits, not what they cost the organization. If the magazines and tickets cost it $70 to provide, that figure is a distractor.\n\n**How the two lines are labeled.** Contributions and membership dues are reported separately, because one is generosity and the other is a sale.\n\n**Compare the simpler cases.** If the benefits were worth about $300, all of it would be an exchange, and only $3,750 would be earned by year-end. If they were worth almost nothing, all $15,000 would be a contribution on October 1.",
           "followups": [
-            "What if the benefits were worth the full $300?",
-            "Is the $9,000 restricted for next year?",
-            "How is the value of the benefits decided?"
+            "What if a member restricts the extra amount?",
+            "How is the year-end liability labeled?",
+            "What if the dues were for next calendar year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.dues-above-benefits.card-steps.v1",
+          "id": "far-nfp-statement-of-financial-position.dues-above-benefits.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Split each payment:** $120 buys benefits, and $300 - $120 = $180 is a gift.\n2. **Contribution revenue:** 50 × $180 = **$9,000**, recognized when received.\n3. **Exchange part:** 50 × $120 = $6,000, earned over twelve months.\n4. **Earned by December 31:** $6,000 × 3/12 = **$1,500** of membership dues revenue.\n5. **Still owed:** $6,000 - $1,500 = **$4,500**, a liability.\n\nThe three parts add up to the cash: $9,000 + $1,500 + $4,500 = $15,000, which is 50 × $300.\n\nSpreading the whole $15,000 over the year, a common mistake, gives only $3,750 of revenue.",
+          "text": "1. **Split each payment.** $120 buys benefits, and $300 - $120 = $180 is a gift.\n2. **Contribution revenue.** The gift is recognized when received: 50 × $180 = **$9,000**.\n3. **Exchange part.** 50 × $120 = $6,000, earned over twelve months.\n4. **Earned by December 31.** Three months have passed since October 1: $6,000 × 3/12 = **$1,500** of membership dues revenue.\n5. **Still owed.** $6,000 - $1,500 = **$4,500**, a liability.\n6. **Check the total.** $9,000 + $1,500 + $4,500 = $15,000, which is 50 × $300.\n\nAn easy mistake is to spread the whole $15,000 over the year: $15,000 × 3/12 = $3,750 of revenue, when the right total is $9,000 + $1,500 = $10,500. The opposite mistake is to recognize all $15,000 on October 1, as if members had been promised nothing.",
           "followups": [
             "What entry records the cash on October 1?",
             "How much revenue is recognized in Year 2?",
             "What if members joined on July 1 instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.dues-above-benefits.card-matters.v1",
+          "id": "far-nfp-statement-of-financial-position.dues-above-benefits.card-matters.v2",
           "preset": "card-matters",
-          "text": "Treat everything as a gift, and Year 1 revenue is $4,500 too high, with no sign that 50 members are still owed nine months of benefits. Treat everything as a purchase, and Year 1 revenue is $6,750 too low, because the $9,000 gift is spread out as if it had to be earned.\n\nThe split also tells the board something it needs to know. If most of the price is generosity, members may stay even if a benefit is cut. If most of it is for benefits, the organization is running a small business and should watch what those benefits cost.",
+          "text": "Without the split, the statements get the year wrong and the board learns nothing about why people join.\n\n- **All treated as a gift:** Year 1 revenue is $15,000 instead of $10,500, $4,500 too high. There is no sign that 50 members are still owed nine months of benefits.\n- **All treated as a purchase:** Year 1 revenue is $3,750, $6,750 too low, because the gift is spread out as if it had to be earned. A donor reading the report sees weak support for an organization that people are giving to freely.\n\nNow suppose the board wants to save money by dropping the members' magazine. If it believes that members are paying $300 for benefits, it will expect them to leave, and it may keep a magazine that it cannot afford. The split says that $180 of every $300 is generosity, so many members would probably stay.\n\nThe reverse is just as useful to know. If the benefits were worth $290, the organization would be running a small shop with a thin margin, and it should watch what those benefits cost.\n\nMembers have an interest too. The $4,500 liability is the organization's record that it still owes them something, even after most of their money has been counted as a gift.",
           "followups": [
             "Which class of net assets does the $9,000 go in?",
-            "What if a member restricts the extra amount?",
-            "How does this differ from ordinary dues paid early?"
+            "How does this differ from ordinary dues paid early?",
+            "What does the liability become in Year 2?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-nfp-statement-of-financial-position.dues-above-benefits.card-plain": 1,
-        "far-nfp-statement-of-financial-position.dues-above-benefits.card-steps": 1,
-        "far-nfp-statement-of-financial-position.dues-above-benefits.card-matters": 1
+        "far-nfp-statement-of-financial-position.dues-above-benefits.card-steps": 3,
+        "far-nfp-statement-of-financial-position.dues-above-benefits.card-matters": 2,
+        "far-nfp-statement-of-financial-position.dues-above-benefits.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "cfb5726b4a36",
       "answers": [
         {
-          "id": "far-nfp-statement-of-financial-position.endowment-return.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An endowment is like a fruit tree given on the condition that it never be cut down. The tree is the gift. The fruit is the return: dividends, interest, and gains.\n\nThe organization may use the fruit, but not simply because it has grown. The board has to decide, within the limits of state law, how much to pick this year. Until it does, the return stays in the restricted class with the gift. Once the board appropriates an amount for spending, that amount is released. If the donor also named a purpose, the money must be spent on it too.",
+          "id": "far-nfp-statement-of-financial-position.endowment-return.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An endowment is like a fruit tree given on the condition that it never be cut down. The tree is the gift. The fruit is the return: dividends, interest, and gains.\n\nThe organization may use the fruit, but not simply because it has grown. The board has to decide, within the limits of state law, how much to pick this year. That decision is the **appropriation**, and until it is made, the return stays in the restricted class with the gift.\n\n**What does not release it:**\n\n- earning the return,\n- receiving it in cash, or\n- selling the investments at a gain.\n\n**When the donor also named a purpose.** Then there are two steps. The board appropriates the amount, and the organization spends it on that purpose. Only then is it released.\n\n**The gift itself is different.** An appropriation applies to the return. It does not turn a permanent gift into spendable money. A term endowment's principal is released when its term ends, and its return still waits for the board.\n\n**Compare a board's own fund.** If the board sets aside unrestricted money and calls it an endowment, the money and its return are without donor restrictions from the start, because no donor was involved. The same word, \"endowment\", leads to the other class.\n\nOn the exam, look for the amount **appropriated**. The amount earned is there to tempt you.",
           "followups": [
-            "Is a board vote enough to spend the original gift?",
             "Where does the original gift appear on the statement?",
-            "Does a term endowment's return work the same way?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-nfp-statement-of-financial-position.endowment-return.card-example.v1",
-          "preset": "card-example",
-          "text": "Bruin Community Foundation holds a $1,000,000 permanent endowment, whose return may be used for any purpose. In Year 1 it earns $60,000, and the board appropriates $40,000 for the year's operations.\n\n- All $60,000 of return is first reported **with donor restrictions**.\n- The appropriated **$40,000** is released to net assets without donor restrictions.\n- The other $20,000 stays restricted until a later appropriation.\n\nAt year-end, the endowment's net assets with donor restrictions are $1,000,000 + $60,000 - $40,000 = $1,020,000.",
-          "followups": [
-            "What if the investments had lost money?",
-            "What if the donor limited the return to scholarships?",
-            "What if the board appropriated nothing?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-nfp-statement-of-financial-position.endowment-return.card-matters.v1",
-          "preset": "card-matters",
-          "text": "If returns became unrestricted as soon as they were earned, a strong year in the stock market would make a university or museum look flush with spendable money. Suppose an endowment earned $5 million and the board had approved $2 million. Net assets without donor restrictions would be $3 million too high, and staff might press for programs that the board never agreed to fund.\n\nThe rule also protects the donor's wish that the gift last. Returns kept back in good years are what carry the endowment through bad ones, and the statement shows them as still set aside.",
-          "followups": [
-            "How does appropriation affect the liquidity note?",
-            "Can a board designate its own funds as an endowment?",
+            "How is endowment cash kept apart from other cash?",
             "Is the return available for general expenditures?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-nfp-statement-of-financial-position.endowment-return.card-example.v2",
+          "preset": "card-example",
+          "text": "Bruin Community Foundation holds a $1,000,000 permanent endowment, whose return may be used for any purpose. In Year 1 it earns $60,000, and the board appropriates $40,000 for the year's operations.\n\n1. **The return.** All $60,000 is first reported with donor restrictions.\n2. **The release.** The appropriated **$40,000** moves to net assets without donor restrictions.\n3. **What is left.** The other $20,000 stays restricted until a later appropriation.\n\nAt year-end, the endowment's net assets with donor restrictions are $1,000,000 + $60,000 - $40,000 = $1,020,000.\n\n**Change one fact.** The donor limited the return to scholarships. The board appropriates the same $40,000, but by year-end Bruin has awarded only $25,000. Just the **$25,000** is released, because the purpose has been met only for that amount. The endowment's restricted net assets are $1,000,000 + $60,000 - $25,000 = $1,035,000, and the unspent $15,000 waits until it is used for scholarships.",
+          "followups": [
+            "What if the investments had lost money?",
+            "What entry records the release?",
+            "What if the board appropriated nothing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-nfp-statement-of-financial-position.endowment-return.card-matters.v2",
+          "preset": "card-matters",
+          "text": "If returns became unrestricted as soon as they were earned, a strong year in the stock market would make an organization look flush with money it has not been allowed to spend.\n\nSuppose a children's museum has a $40,000,000 endowment that earns $5,000,000 in a very good year. Its board appropriates $2,000,000.\n\n- **Correct:** $2,000,000 is released, and $3,000,000 stays with donor restrictions.\n- **By mistake:** all $5,000,000 goes into the class without restrictions, which is $3,000,000 too high.\n\nStaff see the larger number and ask for new programs. A donor sees it and decides that the museum does not need this year's gift. The next year the market falls and the endowment loses $2,000,000. The programs that were started have to be cut, and the return that should have carried the museum through has already been spent.\n\nThe donor who gave the endowment is protected as well. That donor wanted the gift to last, and keeping back part of the good years is how it does.\n\nThe rule also shows who made the decision. Money moves to the spendable class because the board voted, not because prices rose, so readers can hold the board to it.",
+          "followups": [
+            "How does appropriation affect the liquidity note?",
+            "Can a board designate its own funds as an endowment?",
+            "What does a term endowment do differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-nfp-statement-of-financial-position.endowment-return.card-plain": 1,
-        "far-nfp-statement-of-financial-position.endowment-return.card-example": 1,
-        "far-nfp-statement-of-financial-position.endowment-return.card-matters": 1
+        "far-nfp-statement-of-financial-position.endowment-return.card-example": 2,
+        "far-nfp-statement-of-financial-position.endowment-return.card-matters": 2,
+        "far-nfp-statement-of-financial-position.endowment-return.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "acd881e65ca2",
       "answers": [
         {
-          "id": "far-nfp-statement-of-financial-position.term-endowment.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The donor has given the money for good but has said, \"Not yet. Invest it for three years first.\" The gift is real on the first day, so it is revenue in Year 1. It just cannot be spent, so it goes in the restricted class.\n\nWhen the three years are over, the lock opens by itself. On that day the $200,000 moves to the unrestricted class, and the organization can use it as it likes. The move does not create new revenue, since the gift was already counted.",
+          "id": "far-nfp-statement-of-financial-position.term-endowment.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The donor has given the money for good but has said, \"Not yet. Invest it for three years first.\" The gift is real on the first day, so it is revenue in Year 1. It cannot be spent yet, so it goes in the restricted class.\n\nWhen the three years are over, the restriction ends by itself. No vote or new agreement is needed. The $200,000 moves to net assets without donor restrictions, and the organization can use it as it likes.\n\n**The release is not new revenue.** The gift was counted in Year 1. In Year 4 one class goes down and the other goes up by the same amount, and total net assets do not change.\n\n**What the term does not cover.** The return earned over the three years follows its own rule. It stays with donor restrictions until the board appropriates it for spending.\n\n**How it looks until then.** The invested gift is kept apart from cash available for current use, and it is left out of the financial assets available for general expenditures.\n\n**Compared with a permanent endowment,** the first-day entry is the same, and the principal of a permanent one is never released.\n\n**Two wrong answers to expect.** One spreads the $200,000 over three years, as if it were being earned. The other holds it as a liability until Year 4. There is no condition here: the money will never go back to the donor.",
           "followups": [
-            "What happens to the income earned in those three years?",
-            "What if the donor had named a purpose too?",
-            "How does this differ from a permanent endowment?"
+            "What if the donor could take the money back?",
+            "What entry records the release?",
+            "How is a gift for a building released?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.term-endowment.card-example.v1",
+          "id": "far-nfp-statement-of-financial-position.term-endowment.card-example.v2",
           "preset": "card-example",
-          "text": "On July 1, Year 1, a donor gives a food bank $150,000 to invest for two years and then spend on a new kitchen.\n\n- **Year 1:** a $150,000 contribution with donor restrictions.\n- **July 1, Year 3:** the term ends, but nothing is released yet. The donor also named a purpose, so the money stays restricted.\n- **Year 4:** the food bank completes the $150,000 kitchen and puts it into use. Now the restriction has been met, and the $150,000 is released.\n\nHad the donor left the later use open, the release would have come on July 1, Year 3.",
+          "text": "On July 1, Year 1, a donor gives a food bank $150,000 to invest for two years and then spend on a new kitchen.\n\n1. **Year 1.** The food bank reports a $150,000 contribution with donor restrictions.\n2. **July 1, Year 3.** The term ends, but nothing is released yet. The donor also named a purpose, so the money stays restricted.\n3. **Year 4.** The food bank completes the $150,000 kitchen and puts it into use. Now the purpose has been met, and the **$150,000 is released**.\n\n**Change one fact.** The donor asks for the two years of investing but leaves the later use open. The Year 1 entry is the same. The whole $150,000 is then released on **July 1, Year 3**, when the term ends, whether or not the food bank has any plan for it. Each limit that the donor sets has to be satisfied. With one limit, there is one date to watch, and with two, the later one decides.",
           "followups": [
             "When is the investment return released?",
             "Is the $150,000 in the liquidity number?",
             "What if the kitchen cost only $130,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.term-endowment.card-matters.v1",
+          "id": "far-nfp-statement-of-financial-position.term-endowment.card-matters.v2",
           "preset": "card-matters",
-          "text": "Reported as unrestricted in Year 1, the $200,000 would look like money for next month's bills. A board could commit it, then find that it must stay invested for three years.\n\nHolding the gift back as a liability until Year 4 would be wrong the other way. Net assets would be $200,000 too low for three years, and a gift the donor will never take back would look like a debt. The restricted class shows both facts at once: the organization has the money, and it cannot use it yet.",
+          "text": "The restricted class lets a reader see two facts at once: the organization has the money, and it cannot use it yet. The wrong entries lose one or the other.\n\n**Reported as unrestricted in Year 1.** Suppose Bruin Community Foundation's board sees $200,000 of new spendable money and signs a lease for a second office. Then it learns that the gift must stay invested for three years. It has to cut other spending to pay the rent, or break its word to a donor who is then unlikely to give again.\n\n**Held as a liability until Year 4.** Net assets are $200,000 too low for three years. A bank sees a debt that will never be repaid and offers worse terms. The donor sees a generous gift reported as if it were a loan.\n\n**Spread over three years.** Contributions show $66,667 a year. A reader takes it for a donor who gives every year and expects another payment in Year 4, and none is coming.\n\nWith the right entry, Year 1 shows the gift, the note says when it can be used, and the release in Year 4 tells everyone that $200,000 is now free to spend.",
           "followups": [
             "Where is the invested cash shown on the statement?",
             "What does the note say about this restriction?",
             "Does the release change total net assets?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-nfp-statement-of-financial-position.term-endowment.card-plain": 1,
-        "far-nfp-statement-of-financial-position.term-endowment.card-example": 1,
-        "far-nfp-statement-of-financial-position.term-endowment.card-matters": 1
+        "far-nfp-statement-of-financial-position.term-endowment.card-example": 2,
+        "far-nfp-statement-of-financial-position.term-endowment.card-matters": 2,
+        "far-nfp-statement-of-financial-position.term-endowment.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "0ad6f9d4448d",
       "answers": [
         {
-          "id": "far-nfp-statement-of-financial-position.stipulated-use-period.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Usually a gift to buy equipment has done its job once the equipment is in use, and the whole restriction goes away. This donor asked for more: the van must serve the organization for its full eight years.\n\nSo the promise to the donor is kept a year at a time. After one year of use, an eighth of it has been kept, and an eighth of the $80,000 is released. The rest stays restricted, because seven more years of the promise are still ahead.",
+          "id": "far-nfp-statement-of-financial-position.stipulated-use-period.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Usually a gift to buy equipment has done its job once the equipment is in use, and the whole restriction goes away. This donor asked for more: the van must serve the organization for its full eight years.\n\nSo the promise to the donor is kept a year at a time. After one year of use, an eighth of it has been kept, and an eighth of the $80,000 is released. The rest stays restricted, because seven more years are still ahead.\n\n**What to look for in the facts.** One question decides the answer: did the donor say **how long** the asset must be used?\n\n- **Silent on time:** all of it is released when the asset is placed in service.\n- **A stated period:** it is released over that period.\n\n**The period is the donor's.** Here it equals the van's life, so each release matches the depreciation on the gift. If the donor had asked for five years of use, the release would be $80,000 ÷ 5 = $16,000 a year, whatever life the organization used for depreciation.\n\n**It covers only the gift.** If the van had cost $96,000, the other $16,000 would have come from the organization's own money, and nothing on it would be restricted or released.\n\nThe contribution itself was revenue with donor restrictions when the gift was received. Buying the van and driving it do not create more revenue. They only move the gift from one class to the other.",
           "followups": [
-            "What if the donor had said nothing about how long?",
-            "How does the release compare with depreciation?",
-            "Where is the restricted part shown each year?"
+            "How much is still restricted after five years?",
+            "Does the same rule apply to a donated van?",
+            "What entry is made when the donor is silent?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.stipulated-use-period.card-steps.v1",
+          "id": "far-nfp-statement-of-financial-position.stipulated-use-period.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the period the donor set:** eight years, starting January 1, Year 2.\n2. **Divide the gift over it:** $80,000 ÷ 8 = **$10,000** a year.\n3. **Count the time in Year 2.** The van was used all year, so a full $10,000 is released:\n\n```journal\nDr. Net assets with donor restrictions[e] 10,000\nCr. Net assets without donor restrictions[e] 10,000\n```\n\n4. **See what is left:** $80,000 - $10,000 = $70,000, still restricted at the end of Year 2.\n\nThe usual slip is to release all $80,000 when the van goes into service. That is the rule when the donor says nothing about how long the asset must be used.",
+          "text": "1. **Find the period the donor set:** eight years, starting January 1, Year 2.\n2. **Divide the gift over it:** $80,000 ÷ 8 = **$10,000** a year.\n3. **Count the time in Year 2.** The van was used all year, so a full $10,000 is released:\n\n```journal\nDr. Net assets with donor restrictions[e] 10,000\nCr. Net assets without donor restrictions[e] 10,000\n```\n\n4. **See what is left.** $80,000 - $10,000 = $70,000 is still restricted at the end of Year 2.\n\nAn easy slip is to release all $80,000 when the van goes into service. That is the rule when the donor says nothing about how long the asset must be used, and here it overstates the release by $70,000. Another slip is to release nothing until the eight years are over, which gives $0 for Year 2 and leaves seven more years of depreciation with nothing to match it.",
           "followups": [
             "What if the van went into service on July 1?",
             "What if the van cost $96,000 in total?",
             "Does the release count as revenue?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.stipulated-use-period.card-matters.v1",
+          "id": "far-nfp-statement-of-financial-position.stipulated-use-period.card-matters.v2",
           "preset": "card-matters",
-          "text": "Releasing the full $80,000 in Year 2 would make unrestricted net assets $70,000 too high, and the year would seem to end with a large surplus. For the next seven years the reverse would hold: depreciation on the van would drag down results with nothing to offset it.\n\nThe yearly release matches the $10,000 of depreciation, so the van has no net effect on the unrestricted class. The donor, meanwhile, can see that the organization still treats seven years of use as an obligation it must honor.",
+          "text": "The yearly release keeps the van from making one year look wonderful and the next seven look poor.\n\nSuppose a senior center buys the van for exactly $80,000 and depreciates it by $10,000 a year.\n\n| Effect on net assets without donor restrictions | Year 2 | Each later year |\n|---|--:|--:|\n| Released yearly | $0 | $0 |\n| All released at once | $70,000 | ($10,000) |\n\nWith everything released at once, Year 2 seems to end with a $70,000 surplus. The board may raise salaries. From Year 3 on, depreciation pulls results down by $10,000 a year with nothing to offset it. A new director is blamed for losses that come from an entry made before they arrived.\n\nThe donor has something at stake as well. The $70,000 still shown as restricted at the end of Year 2 says that the center owes seven more years of rides to the people the donor wanted to help. If the restriction disappears from the statement on the first day, so does the reminder. The center might sell the van in Year 4 and spend the money, without anyone noticing that a promise had been broken.",
           "followups": [
             "Which class does the depreciation expense fall in?",
             "Where is the remaining $70,000 disclosed?",
-            "What entry is made when the donor is silent?"
+            "How would a five-year use period change the release?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-nfp-statement-of-financial-position.stipulated-use-period.card-plain": 1,
-        "far-nfp-statement-of-financial-position.stipulated-use-period.card-steps": 1,
-        "far-nfp-statement-of-financial-position.stipulated-use-period.card-matters": 1
+        "far-nfp-statement-of-financial-position.stipulated-use-period.card-steps": 3,
+        "far-nfp-statement-of-financial-position.stipulated-use-period.card-matters": 2,
+        "far-nfp-statement-of-financial-position.stipulated-use-period.card-detail": 1
       }
     },
     {
@@ -476,37 +486,37 @@
       "hash": "a70ecf62ea27",
       "answers": [
         {
-          "id": "far-nfp-statement-of-financial-position.board-designation-correction.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Putting $50 of your own money in an envelope marked \"vacation\" does not stop you from spending it on groceries. It is your envelope, and you can change your mind.\n\nA board that sets aside $100,000 has done the same thing on a larger scale. It can vote tomorrow to use the money for something else. Only a donor or a law can take that choice away. So the $100,000 goes back to the class without donor restrictions, where the statement or a note can still say that the board has plans for it.",
+          "id": "far-nfp-statement-of-financial-position.board-designation-correction.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Putting $50 of your own money in an envelope marked \"vacation\" does not stop you from spending it on groceries. It is your envelope, and you can change your mind.\n\nA board that sets aside $100,000 has done the same thing on a larger scale. It can vote tomorrow to use the money for something else. Only a donor or a law can take that choice away, so the $100,000 goes back to the class without donor restrictions.\n\n**What a quasi-endowment is.** Money that the board has decided to invest and keep, as if it were an endowment. The name sounds permanent, and that is why it ends up in the wrong class. \"Quasi\" means that no donor stands behind it.\n\n**Is any entry needed for the vote itself?** Not between the two classes. The organization may show the designation on the face of the statement, as a separate line within net assets without donor restrictions, or describe it in the notes.\n\n**What the correction changes.** One class goes up by $100,000 and the other goes down. Assets, liabilities, and total net assets stay the same.\n\n**How strong the vote was does not matter.** A unanimous resolution, a written policy, or a separate bank account is still the board's own decision.\n\nOn the exam, underline who set the limit. \"The board designated\" and \"the donor stipulated\" can come in the same sentence, and they lead to different classes.",
           "followups": [
-            "What is a quasi-endowment?",
-            "How is the designation shown on the statement?",
-            "Does the correction change total net assets?"
+            "Is a designation subtracted in the liquidity note?",
+            "What if a donor adds to the board's fund?",
+            "How is a true endowment recorded?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.board-designation-correction.card-example.v1",
+          "id": "far-nfp-statement-of-financial-position.board-designation-correction.card-example.v2",
           "preset": "card-example",
-          "text": "Bruin Community Foundation has $600,000 of net assets without donor restrictions. Its board votes to set aside $250,000 of that for a new roof.\n\nThe statement shows the class like this:\n\n| Without donor restrictions | Amount |\n|---|---:|\n| Undesignated | $350,000 |\n| Board-designated for the roof | $250,000 |\n| Total | $600,000 |\n\nThe total does not move. A year later, the board can cancel the plan with another vote. If a donor had given the $250,000 for the roof, the money would be with donor restrictions, and no board vote could change that.",
+          "text": "Bruin Community Foundation has $600,000 of net assets without donor restrictions. Its board votes to set aside $250,000 of that for a new roof. The statement shows the class like this:\n\n| Without donor restrictions | Amount |\n|---|--:|\n| Undesignated | $350,000 |\n| Board-designated for the roof | 250,000 |\n| Total | $600,000 |\n\nThe total does not move. A year later, the board can cancel the plan with another vote, and only the two lines inside the class would change.\n\n**Change one fact.** A donor gives Bruin the $250,000 and says that it must be used for a roof. Now the money is **with donor restrictions**. The $600,000 is not touched, and total net assets rise by $250,000, because a gift has come in. No board vote can move this money to another use. It is released when the roof is finished and in service. The roof is the same, and the difference is who set the limit.",
           "followups": [
-            "What if a donor adds to the board's roof fund?",
+            "What entry records the board's vote?",
             "Is the $250,000 subtracted in the liquidity note?",
-            "What entry records the board's vote?"
+            "What if the board had credited the restricted class?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.board-designation-correction.card-matters.v2",
+          "id": "far-nfp-statement-of-financial-position.board-designation-correction.card-matters.v3",
           "preset": "card-matters",
-          "text": "Left uncorrected, the error understates net assets without donor restrictions by $100,000. Total net assets are right and the statement balances, so nothing calls attention to it.\n\nA lender would think that $100,000 was out of reach in an emergency, when the board could free it with a vote. Donors would be misled as well: they would believe that someone gave $100,000 with strings attached. There is a temptation here too, since a board that wants to look needier could hide its savings in the restricted class.",
+          "text": "The statement balances with this error in it, and total net assets are right, so nothing calls attention to it.\n\nSuppose the organization has $180,000 of net assets without donor restrictions, and the mistake leaves $80,000 showing.\n\n- **A lender** looks at what could be used in an emergency. It sees $80,000 and turns down a loan, though the board could free the other $100,000 with a vote.\n- **Donors** read that someone gave $100,000 with strings attached. No one did. If they ask who, there is no answer.\n- **The board itself** may forget over the years. New members see a restricted fund, assume that a donor's wishes are behind it, and let a program close rather than use money that was theirs to use.\n\nThere is also a temptation. A board that wants to look needier could vote to set its savings aside, record them as restricted, and ask for more help than it needs. The rule closes that door, because a limit counts as a restriction only when it comes from outside.\n\nFinding the error takes a look at the source. The board's minutes and the donors' letters say who set each limit, and the trial balance does not.",
           "followups": [
-            "Can a law create a donor-type restriction?",
-            "How would I spot this error in a trial balance?",
-            "What if a donor's endowment gift were booked as unrestricted?"
+            "Can a law create a restriction?",
+            "What if a donor's endowment were booked as unrestricted?",
+            "How is the designation shown on the statement?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -514,8 +524,9 @@
       ],
       "versions": {
         "far-nfp-statement-of-financial-position.board-designation-correction.card-plain": 1,
-        "far-nfp-statement-of-financial-position.board-designation-correction.card-example": 1,
-        "far-nfp-statement-of-financial-position.board-designation-correction.card-matters": 2
+        "far-nfp-statement-of-financial-position.board-designation-correction.card-example": 2,
+        "far-nfp-statement-of-financial-position.board-designation-correction.card-matters": 3,
+        "far-nfp-statement-of-financial-position.board-designation-correction.card-detail": 1
       }
     },
     {
@@ -523,33 +534,33 @@
       "hash": "9c464d574233",
       "answers": [
         {
-          "id": "far-nfp-statement-of-financial-position.errors-by-class.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Both amounts were called spendable gifts, and neither one is. But they are wrong in different ways.\n\nThe $50,000 advance might have to be returned, so it is a debt. It should not be in net assets at all. The $30,000 endowment gift does belong to the organization, only on the restricted side. So the unrestricted class is too high by both amounts, while the overall total is too high only by the money that may have to go back.",
+          "id": "far-nfp-statement-of-financial-position.errors-by-class.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both amounts were recorded as spendable gifts, and neither one is. But they are wrong in different ways.\n\n**The $50,000 advance is not a gift yet.** The condition has not been met, so the money may have to go back. It is a refundable advance, a liability. It should not be in net assets at all, in either class.\n\n**The $30,000 endowment gift is a gift, in the wrong place.** It belongs to the organization, and it must be kept forever. It should be with donor restrictions.\n\nSo the class without donor restrictions is too high by both amounts, and the total is too high only by the money that is really owed.\n\n**The rest of the statement.** Liabilities are $50,000 too low. Net assets with donor restrictions are $30,000 too low. Total assets are right, because the cash did come in.\n\n**A test for any error.** Ask whether fixing it touches an asset or a liability. If it does, total net assets change. If it only moves money between the two classes, they cannot. Forgetting to accrue a bill, missing a pledge, or booking a grant too early all change the total. A missed release or a board designation in the wrong class does not.\n\nThere is also a presentation error to fix here. Cash that must be held as an endowment may not be reported with cash available for current use, so the $30,000 needs its own line among the assets.",
           "followups": [
-            "Is the restricted class wrong as well?",
-            "What entries correct the two errors?",
-            "When will the advance become revenue?"
+            "When will the advance become revenue?",
+            "How would a missed release affect each class?",
+            "Where is endowment cash reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.errors-by-class.card-steps.v1",
+          "id": "far-nfp-statement-of-financial-position.errors-by-class.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **The advance.** With the condition unmet, it is a liability. Without donor restrictions: $50,000 too high. Total net assets: $50,000 too high.\n2. **The endowment gift.** It should be with donor restrictions. Without donor restrictions: $30,000 too high. With donor restrictions: $30,000 too low. Total: no effect.\n3. **Add the effects.** The class is overstated by $50,000 + $30,000 = **$80,000**, and the total by $50,000 + $0 = **$50,000**.\n\nThe trap is to say that the total is off by $80,000 too. Ask whether each error touches an asset or a liability. If it only moves money between the two classes, the total cannot change.",
+          "text": "1. **The advance.** With the condition unmet, it is a liability. Without donor restrictions: $50,000 too high. Total net assets: $50,000 too high.\n2. **The endowment gift.** It should be with donor restrictions. Without donor restrictions: $30,000 too high. With donor restrictions: $30,000 too low. Total: no effect.\n3. **Add the effects on the class.** $50,000 + $30,000 = **$80,000** too high.\n4. **Add the effects on the total.** $50,000 + $0 = **$50,000** too high.\n5. **Check with the classes.** The total should be off by the sum of the two: $80,000 - $30,000 = $50,000.\n\nThe trap is to say that the total is off by $80,000 too, as if both amounts had to leave net assets. The opposite slip is to call both of them reclassifications and answer $0, which treats a donor's refundable money as if it were restricted.",
           "followups": [
             "By how much are liabilities understated?",
             "What if the board had designated the $30,000 instead?",
             "What if the condition had been met?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.errors-by-class.card-matters.v2",
+          "id": "far-nfp-statement-of-financial-position.errors-by-class.card-matters.v3",
           "preset": "card-matters",
-          "text": "The board would believe it had $80,000 more to spend than it does. If it spent the advance and then missed the condition, it would owe the grantor $50,000. If it spent the endowment gift, it would break its word to a donor who wanted the money kept forever.\n\nKnowing which total each error reaches also helps in finding them. The $30,000 mistake leaves total net assets correct, so a check of that figure against the assets and liabilities will never reveal it. Only the gift agreement will.",
+          "text": "The board believes that it has $80,000 more to spend than it does, and each part of that is dangerous for its own reason.\n\nSuppose Grizzly Wildlife Fund hires two keepers with the money.\n\n- **If the $50,000 was spent** and the condition is then missed, Grizzly owes the grantor cash that it no longer has. It may have to let the keepers go and borrow to pay it back.\n- **If the $30,000 was spent,** Grizzly has broken its word to a donor who wanted the money kept forever. It must find a way to restore the fund, and other donors may hear about it.\n\nA lender sees $50,000 less debt than there is.\n\nKnowing which figure each error reaches also decides how you find it. The $50,000 error makes liabilities and total net assets wrong, so comparing them with the grant letters may bring it out. The $30,000 error leaves every total correct. Assets, liabilities, and total net assets all agree with a statement that has it right. No amount of adding will show it. Someone has to read the gift agreement and see the word \"permanent\".\n\nThat is why the check at year-end begins with the documents and not with the trial balance.",
           "followups": [
             "What entry corrects each error?",
             "Do these errors affect the liquidity note?",
@@ -561,8 +572,9 @@
       ],
       "versions": {
         "far-nfp-statement-of-financial-position.errors-by-class.card-plain": 1,
-        "far-nfp-statement-of-financial-position.errors-by-class.card-steps": 1,
-        "far-nfp-statement-of-financial-position.errors-by-class.card-matters": 2
+        "far-nfp-statement-of-financial-position.errors-by-class.card-steps": 2,
+        "far-nfp-statement-of-financial-position.errors-by-class.card-matters": 3,
+        "far-nfp-statement-of-financial-position.errors-by-class.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "f383cf5ca764",
       "answers": [
         {
-          "id": "far-nfp-statement-of-financial-position.board-reserve-in-liquidity-note.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two different questions are being asked here. The net asset classes ask, \"Has a donor tied this money up?\" For a board reserve, the answer is no, so it stays unrestricted.\n\nThe liquidity note asks, \"How much could be used for everyday costs this year?\" The board has said that this $150,000 is for something else, so it is left out of the number. The note can add that the board could change its mind and release the money, which lets readers weigh it for themselves.",
+          "id": "far-nfp-statement-of-financial-position.board-reserve-in-liquidity-note.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two different questions are being asked, and the same money gets a different answer to each.\n\n**The net asset classes ask:** has a donor or a law tied this money up? For a board reserve the answer is no, so it stays without donor restrictions.\n\n**The liquidity note asks:** how much is available for everyday costs in the next year? The board has said that this $150,000 is for something else, so it is left out of the number.\n\n**What the note adds in words.** The board could release the reserve by a vote. That belongs in the qualitative part, where readers can weigh it for themselves. It is not added back to the number.\n\n**Other amounts that come out:**\n\n- endowments and gifts limited to a purpose or a later time,\n- pledges that will not be collected within the year, and\n- investments that cannot be turned into cash within the year, in whatever class they are.\n\n**Why the two lists do not match.** An amount can be unrestricted and unavailable, like this reserve. So the number in the note is not the same as net assets without donor restrictions, and one cannot be found from the other. Net assets also include buildings and are reduced by debts, and the note counts only financial assets.\n\nOn the exam, a tempting answer keeps the reserve in the number \"because it is not donor-restricted\". The reason is true, and the conclusion is wrong.",
           "followups": [
-            "What else is subtracted in the note?",
-            "Where does the note mention the board's power to release?",
-            "What if the board has already released the reserve?"
+            "How is the reserve labeled on the statement?",
+            "Does the note start from total assets?",
+            "How is an unused credit line treated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.board-reserve-in-liquidity-note.card-example.v1",
+          "id": "far-nfp-statement-of-financial-position.board-reserve-in-liquidity-note.card-example.v2",
           "preset": "card-example",
-          "text": "A food bank has $700,000 of financial assets. Donors have limited $90,000 of that to buying a truck in two years, and the board has set aside $200,000 for a new warehouse.\n\nAvailable for general expenditures within one year: $700,000 - $90,000 - $200,000 = **$410,000**\n\nOn the statement of financial position, only the $90,000 is with donor restrictions. The $200,000 is without donor restrictions, shown as board-designated. In the words of the note, the food bank adds that its board could release the $200,000 by a vote if it were needed.",
+          "text": "A food bank has $700,000 of financial assets. Donors have limited $90,000 of that to buying a truck in two years, and the board has set aside $200,000 for a new warehouse.\n\n1. **The number.** Take out both: $700,000 - $90,000 - $200,000 = **$410,000** available for general expenditures within one year.\n2. **The classes.** Only the $90,000 is with donor restrictions. The $200,000 is without donor restrictions, shown as board-designated.\n3. **The words.** The note adds that the board could release the $200,000 by a vote if it were needed.\n\n**Change one fact.** Before year-end, the board votes to cancel the warehouse plan. The $200,000 is no longer set aside, so the number rises to $700,000 - $90,000 = **$610,000**. The classes do not change, because the money was without donor restrictions all along. The board cannot do the same with the truck money. That limit belongs to the donors.",
           "followups": [
-            "What if the board canceled the warehouse plan?",
-            "What if the truck money could be spent next month?",
+            "What if the truck could be bought next month?",
+            "What if the board voted after year-end?",
             "Would an unused credit line change the $410,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.board-reserve-in-liquidity-note.card-matters.v1",
+          "id": "far-nfp-statement-of-financial-position.board-reserve-in-liquidity-note.card-matters.v2",
           "preset": "card-matters",
-          "text": "If the reserve were left in, a donor or a bank would think that $150,000 more was on hand for rent and wages than the board intends to use. An organization could look comfortable for the year while its own plans leave it short.\n\nThe reverse confusion does harm too. Someone who sees the $150,000 subtracted here may decide it must be donor-restricted and move it into the wrong class on the statement. The same money can be unrestricted and still not be counted as available, and a reader needs both facts to judge how safe the organization is.",
+          "text": "Leaving the reserve in the number counts money on which the board has other plans.\n\nSuppose a shelter reports $430,000 available and spends $480,000 a year. A bank thinks that it has enough for almost eleven months and lends without conditions. But the $430,000 includes a $150,000 reserve for a new furnace, and the furnace is ordered in March. What was really there for wages and food was $280,000, about seven months. The shelter runs short in the summer, when few people give.\n\nThe opposite confusion does harm in another part of the statements. Someone sees the $150,000 subtracted in the note, concludes that it must be donor-restricted, and moves it to that class. Net assets without donor restrictions are then $150,000 too low. Donors think that the money came with strings, and a lender thinks that the board could not touch it even in an emergency.\n\nBoth facts are needed to judge how safe the shelter is. It has $280,000 for ordinary costs, and behind that a reserve that the board could release if things went badly. That is a stronger position than $280,000 alone and a weaker one than $430,000.",
           "followups": [
-            "Is a reserve that can be released a sign of strength?",
-            "Does the note start from total assets?",
-            "Are pledges due in later years subtracted too?"
+            "Which other amounts are subtracted in the note?",
+            "Are pledges due in later years subtracted too?",
+            "Who can remove a donor's restriction?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-nfp-statement-of-financial-position.board-reserve-in-liquidity-note.card-plain": 1,
-        "far-nfp-statement-of-financial-position.board-reserve-in-liquidity-note.card-example": 1,
-        "far-nfp-statement-of-financial-position.board-reserve-in-liquidity-note.card-matters": 1
+        "far-nfp-statement-of-financial-position.board-reserve-in-liquidity-note.card-example": 2,
+        "far-nfp-statement-of-financial-position.board-reserve-in-liquidity-note.card-matters": 2,
+        "far-nfp-statement-of-financial-position.board-reserve-in-liquidity-note.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "f2535b4d0cb1",
       "answers": [
         {
-          "id": "far-nfp-statement-of-financial-position.liquidity-note-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The question is how much of what the organization owns could pay ordinary bills in the coming year.\n\nPrepaid expenses cannot: that money has already been spent on things like insurance. Of the $500,000 of investments, $120,000 belongs to an endowment that must be kept, and the board has set $80,000 aside. That leaves $300,000 of investments, and with the $200,000 of cash, $500,000 is available.",
+          "id": "far-nfp-statement-of-financial-position.liquidity-note-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The question is how much of what the organization owns could pay ordinary bills in the coming year.\n\n**Prepaid expenses cannot.** That money has already been spent on things like insurance. It will save a payment later, but it cannot be used to make one. Financial assets are cash and things that will bring in cash: receivables, pledges, and investments.\n\n**Part of the investments cannot either.** Of the $500,000, $120,000 is an endowment that must be kept, and the board has set $80,000 aside. That leaves $300,000.\n\n**Together with the cash,** $300,000 + $200,000 = $500,000 is available.\n\n**Donor and board limits are treated alike here.** On the face of the statement they lead to different classes. In this note both come out, because neither amount is meant for everyday costs.\n\n**It is a coincidence** that the answer equals the investment total. Do not read it as \"investments count and cash does not\".\n\n**What else a longer question might include:**\n\n- **Accounts receivable** due soon: included.\n- **A pledge due in two years:** a financial asset, but subtracted.\n- **Land, buildings, and equipment:** never on the list.\n- **An unused credit line:** described in words only.\n- **Cash limited by donors to a program:** subtracted, although it is cash.\n\nThe safest order is to write the full list of financial assets first and then subtract. Trying to pick out the \"good\" assets directly makes it easy to miss one.",
           "followups": [
-            "What counts as a financial asset?",
-            "Would accounts receivable be included?",
-            "What would the words in the note explain?"
+            "What would the words in the note explain?",
+            "Which class holds the board reserve?",
+            "Can an endowment's return be included?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.liquidity-note-computation.card-steps.v1",
+          "id": "far-nfp-statement-of-financial-position.liquidity-note-computation.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **List the financial assets:** cash of $200,000 and investments of $500,000, for $700,000. Prepaid expenses are not a financial asset, so they never enter the list.\n2. **Subtract what donors have put out of reach:** $700,000 - $120,000 = $580,000.\n3. **Subtract what the board has set aside:** $580,000 - $80,000 = **$500,000**.\n\nTwo slips are common. Including the prepaids gives $510,000. Leaving the board reserve in, because it is not donor-restricted, gives $580,000. In this note, a board's limit counts as well as a donor's.",
+          "text": "1. **List the financial assets.** Cash of $200,000 and investments of $500,000: $200,000 + $500,000 = $700,000. Prepaid expenses are not a financial asset, so they never enter the list.\n2. **Subtract what donors have put out of reach.** The endowment: $700,000 - $120,000 = $580,000.\n3. **Subtract what the board has set aside.** The reserve: $580,000 - $80,000 = **$500,000**.\n4. **Check from the other side.** Investments free of any limit are $500,000 - $120,000 - $80,000 = $300,000, and with $200,000 of cash that makes $500,000.\n\nTwo slips are common. Including the prepaids gives $510,000. Leaving the board reserve in, because it is not donor-restricted, gives $580,000. In this note, a board's limit counts as well as a donor's. Making both mistakes gives $590,000, so expect to see that among the choices too.",
           "followups": [
             "What if $30,000 of the cash were donor-restricted?",
             "What if there were also a pledge due in Year 3?",
             "What if investments could not be sold for two years?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.liquidity-note-computation.card-matters.v1",
+          "id": "far-nfp-statement-of-financial-position.liquidity-note-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Someone who added up everything on this list would see $710,000 and think the organization had plenty. The usable amount is $500,000, almost a third less. If it spends $600,000 a year, the first number says it is safe for a year, and the second says it will need new money before the year is out.\n\nThat gap decides real things: whether a bank asks for security, whether a donor gives now or later, and whether the board starts a program. Leaving the endowment in would be the worst error, since that $120,000 may never be spent.",
+          "text": "Two readers of the same statement can reach opposite conclusions, depending on whether they add everything up or read this note.\n\nSuppose this organization runs a clinic that spends $600,000 a year.\n\n- **Adding up the list** gives $710,000, more than a year of costs. A donor decides that the clinic is safe and gives elsewhere. The board opens a second location.\n- **Reading the note** gives $500,000, or ten months. The clinic will need new money before the year is out. The donor gives now, and the board waits.\n\nThe gap of $210,000 is almost a third of the first number.\n\nThe mistakes are not all equally bad. Prepaids are $10,000 and would mislead no one very far. The reserve is $80,000, and in a crisis the board could release it. The endowment is the one that matters most. That $120,000 may never be spent, however bad things get, and a clinic that counts on it will find itself choosing between closing its doors and breaking a donor's trust.\n\nBy subtracting it on the face of the note, the organization tells its donors, its bank, and its own board the same thing before any of them makes a plan.",
           "followups": [
-            "How much cushion do NFPs usually aim for?",
-            "How can an NFP improve this number?",
-            "Does a line of credit raise the total?"
+            "How much cushion might an NFP aim for?",
+            "Does a line of credit raise the total?",
+            "What does the statement itself show about liquidity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-nfp-statement-of-financial-position.liquidity-note-computation.card-plain": 1,
-        "far-nfp-statement-of-financial-position.liquidity-note-computation.card-steps": 1,
-        "far-nfp-statement-of-financial-position.liquidity-note-computation.card-matters": 1
+        "far-nfp-statement-of-financial-position.liquidity-note-computation.card-steps": 2,
+        "far-nfp-statement-of-financial-position.liquidity-note-computation.card-matters": 2,
+        "far-nfp-statement-of-financial-position.liquidity-note-computation.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "949ba2809c4e",
       "answers": [
         {
-          "id": "far-nfp-statement-of-financial-position.discount-accretion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A dollar promised for years from now was recorded at less than a dollar. As the payment date comes closer, the promise is worth more, and the books catch up a little each year. This year the catch-up is $10,000.\n\nIt looks like interest, but the donor did not borrow anything and is not paying for the use of money. Every dollar that will arrive is part of the gift. So the increase is more contribution revenue, in the same class as the original pledge.",
+          "id": "far-nfp-statement-of-financial-position.discount-accretion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A dollar promised for years from now was recorded at less than a dollar. As the payment date comes closer, the promise is worth more, and the books catch up a little each year. This year the catch-up is $10,000.\n\n**Why it is not interest.** Interest is what a borrower pays for the use of money. The donor did not borrow anything. Every dollar that will arrive is part of the gift, including the part that was left out at first because of the wait. So the increase is more contribution revenue.\n\n**Why it stays in the original class.** The pledge was with donor restrictions, and nothing has been collected or spent, so the added revenue carries the same restrictions.\n\n**What it does to the statement.** The discount goes down, the pledge goes up to $210,000, and net assets with donor restrictions rise by $10,000. No cash moves.\n\n**Which rate.** The one used when the pledge was first recorded. If market rates change, the 5% does not.\n\n**Which base.** The carrying amount after the allowance and the discount. It changes every year, so the accretion does too. Payments reduce it, and earlier accretion increases it.\n\n**The comparison to remember.** A business that holds a discounted note reports interest income. An NFP with a discounted **pledge** reports contributions. The arithmetic is the same, and the label is what the question tests.",
           "followups": [
-            "Why was the pledge discounted in the first place?",
+            "How is a multi-year pledge first measured?",
             "When does the accretion stop?",
             "What is the entry when the donor pays?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.discount-accretion.card-steps.v1",
+          "id": "far-nfp-statement-of-financial-position.discount-accretion.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Start with the carrying amount,** the pledge after its allowance and discount: $200,000.\n2. **Apply the original discount rate:** $200,000 × 5% = **$10,000**.\n3. **Reduce the discount by that amount.** Debiting it raises the pledge's carrying amount to $210,000, before any payment.\n4. **Credit contribution revenue,** with donor restrictions, the pledge's original class.\n\nOne slip is to credit interest income, as a business would on a discounted note. Another is to apply 5% to the pledge's face amount, which is larger than $200,000 and would record too much.",
+          "text": "1. **Start with the carrying amount,** the pledge after its allowance and discount: $200,000.\n2. **Apply the original discount rate.** One year has passed, so take one year of growth: $200,000 × 5% = **$10,000**.\n3. **Reduce the discount.** Debit it for $10,000. A smaller discount means a larger pledge: $200,000 + $10,000 = $210,000, before any payment.\n4. **Credit contribution revenue,** with donor restrictions, the pledge's original class.\n\nThe slip in the label is to credit interest income, as a business would on a discounted note. The slip in the amount is to apply 5% to the face of the pledge. If the face were $240,000, that would give $240,000 × 5% = $12,000, which is $2,000 too much. The face already includes the growth that has not happened yet, and any part that is not expected to be collected.",
           "followups": [
             "What would next year's accretion be with no payments?",
             "What if the donor pays $50,000 at year-end?",
             "Does the allowance change at the same time?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.discount-accretion.card-matters.v1",
+          "id": "far-nfp-statement-of-financial-position.discount-accretion.card-matters.v2",
           "preset": "card-matters",
-          "text": "Calling the $10,000 interest would credit the organization's investments with money that came from a donor. Contributions would be $10,000 too low and investment income $10,000 too high, so a board comparing its investment managers or its fundraisers would judge both on the wrong numbers.\n\nForgetting the entry is worse over time. The pledge would stay at $200,000 while the donor's payments came closer, understating assets and net assets a little more each year. When the cash finally arrived, it would be more than the books said was owed.",
+          "text": "The wrong label sends praise and blame to the wrong people, and a missing entry makes a gift look like a surprise.\n\n**Called interest.** Suppose an animal shelter has $90,000 of real investment return and records this $10,000 beside it. Return reads $100,000, 11% better than it was. The board renews its investment manager's contract. Contributions read $10,000 too low, and the fundraiser who won the pledge is told that giving is down. Both decisions rest on one line in the wrong place.\n\n**Called unrestricted.** Interest earned on ordinary savings can usually be spent, so the wrong label can lead to the wrong class. The shelter may budget $10,000 for operations, when the money is tied to the donor's purpose and has not even arrived.\n\n**Not recorded at all.** The pledge stays at $200,000 while the payments come closer. Assets and net assets are too low by $10,000 this year and by more each year after that. When the donor finally pays, the cash is more than the books say was owed, and the difference lands in a single year. It looks like an unexpected success, although nobody did anything new.\n\nRecorded properly, the pledge grows to the amount the shelter expects by the day it is due.",
           "followups": [
             "Which statement shows this revenue?",
             "Is the accretion available to spend?",
             "Do pledges due within a year have accretion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-nfp-statement-of-financial-position.discount-accretion.card-plain": 1,
-        "far-nfp-statement-of-financial-position.discount-accretion.card-steps": 1,
-        "far-nfp-statement-of-financial-position.discount-accretion.card-matters": 1
+        "far-nfp-statement-of-financial-position.discount-accretion.card-steps": 2,
+        "far-nfp-statement-of-financial-position.discount-accretion.card-matters": 2,
+        "far-nfp-statement-of-financial-position.discount-accretion.card-detail": 1
       }
     }
   ]

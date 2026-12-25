@@ -15,20 +15,20 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01020.mcq-concept.v2",
+      "id": "MCQ-REG-01020.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A party with reasonable grounds to doubt the other's performance may demand adequate assurance in writing. It may suspend its own performance until assurance comes. If none comes within a reasonable time, not more than 30 days, the contract is repudiated, and the demanding party may use its remedies.\n\nPolar's missed deliveries to others gave the grounds, and Grizzly demanded in writing on May 1. By June 5, 35 days had passed, so Grizzly may cancel and buy elsewhere. See [Anticipatory Repudiation and Adequate Assurance](/reg/business-law/sales-article-of-the-ucc#anticipatory-repudiation-and-adequate-assurance).",
+      "text": "This question tests the right to demand adequate assurance of performance, the UCC's tool for a party who fears, but does not know, that the other side will not perform.\n\n**The idea.** A buyer who hears its seller is in trouble should not have to keep paying and wait for a delivery that may never come. Nor should it be able to walk away on a rumor. The UCC lets it ask for reassurance, pause while it waits, and treat silence as a refusal.\n\n**The rule.** When reasonable grounds for insecurity arise about the other party's performance, a party may demand adequate assurance in writing and suspend its own performance until it receives it. Failure to provide adequate assurance within a reasonable time, not more than 30 days, is a repudiation. Once there is a repudiation, the other party may treat the contract as breached and pursue any remedy.\n\n**Applied here.**\n\n- Polar's missed deliveries to other customers gave Grizzly reasonable grounds for insecurity.\n- Grizzly demanded assurance in writing on May 1, so it could suspend its own performance, including the June 1 deposit.\n- By June 5, 35 days had passed with no reply, more than the 30-day limit.\n\nPolar's silence is a repudiation, and Grizzly may cancel and buy the salmon elsewhere.\n\nSee [Anticipatory Repudiation and Adequate Assurance](/reg/business-law/sales-article-of-the-ucc#anticipatory-repudiation-and-adequate-assurance).",
       "followups": [
         "What can a party do after an express repudiation?",
         "When can a repudiation no longer be retracted?",
         "How would Grizzly's cover damages be measured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01020.mcq-explain-choices": 1,
-    "MCQ-REG-01020.mcq-concept": 2
+    "MCQ-REG-01020.mcq-concept": 3
   }
 }

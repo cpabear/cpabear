@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00740.mcq-concept.v2",
+      "id": "MCQ-FAR-00740.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "NFPs have two classes of net assets, and only donors create restrictions.\n\n- **With donor restrictions:** donor purpose, time, or perpetual limits.\n- **Without donor restrictions:** everything else, including board-designated funds.\n\nA quasi-endowment looks like an endowment, but the board can reverse its own decision. So it is unrestricted. The permanent endowment, the unspent literacy money, and the Year 3 gift are restricted.\n\nSee [Net Assets Without Donor Restrictions](/far/specialized-reporting/not-for-profit-accounting#net-assets-without-donor-restrictions).",
+      "text": "This question tests the two classes of net assets and the rule that sorts them: only donors create restrictions.\n\n| Class | What goes in it | Bruin's items |\n|---|---|---|\n| Without donor restrictions | Resources with no donor stipulations, including amounts the board designates | Undesignated, $500,000; quasi-endowment, $300,000 |\n| With donor restrictions | Purpose, time, and perpetual restrictions imposed by donors | Permanent endowment, $1,000,000; literacy gift, $80,000; Year 3 gift, $40,000 |\n\nA **board-designated** fund, such as a quasi-endowment, looks like an endowment, but the board created it from unrestricted gifts and can reverse its own decision at any time. So it stays without donor restrictions. Bruin may show it separately within that class or disclose it in the notes.\n\nDonor restrictions come in more than one form. A **purpose** restriction (the literacy program) lasts until the money is spent for that purpose. A **time** restriction (spend only in Year 3) lasts until the time arrives. A **perpetual** restriction (the endowment) requires the principal to be maintained permanently.\n\nNet assets without donor restrictions: $500,000 + $300,000 = $800,000. Net assets with donor restrictions: $1,000,000 + $80,000 + $40,000 = $1,120,000. See [Net Assets Without Donor Restrictions](/far/specialized-reporting/not-for-profit-accounting#net-assets-without-donor-restrictions).",
       "followups": [
         "Can the board undo the quasi-endowment later?",
         "What liquidity information must Bruin disclose?",
         "How does the literacy gift get released?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00740.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00740.mcq-explain-choices": 1,
-    "MCQ-FAR-00740.mcq-concept": 2,
+    "MCQ-FAR-00740.mcq-concept": 3,
     "MCQ-FAR-00740.mcq-steps": 1
   }
 }

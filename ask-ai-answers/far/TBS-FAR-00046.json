@@ -3,45 +3,45 @@
   "hash": "05784971ec18",
   "answers": [
     {
-      "id": "TBS-FAR-00046.tbs-concept.v2",
+      "id": "TBS-FAR-00046.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Income tax expense has two parts: current tax on this year's return and deferred tax on temporary differences.\n\n- **Permanent differences.** Items that are never taxed or never deductible change taxable income only.\n- **Temporary differences.** These reverse later. Future taxable amounts create a liability, and future deductions create an asset.\n- **Rate.** Current tax uses this year's rate. Deferred balances use the enacted rate for the years of reversal, not a proposed one.\n- **Rate changes.** Remeasuring old balances goes to tax expense in the period of enactment.\n\nCalloway's current tax and deferred balances therefore use different rates. See [DTL and DTA Calculations](/far/special-topics-and-transactions/accounting-for-income-taxes#dtl-and-dta-calculations).",
+      "text": "Income tax expense is the tax caused by this year's income, whether it is paid now or later. It has two parts because the tax return and the books often count the same item in different years. Current tax is what this year's return shows. Deferred tax is the change in the future tax effects that the company carries on its balance sheet.\n\n- **Permanent differences.** Some items count in one income and never in the other. Adjust taxable income for them, and stop there. They create no deferred tax.\n- **Temporary differences.** These reverse. If the reversal will raise future taxable income, there is a deferred tax liability. If it will lower future taxable income, there is a deferred tax asset. Deferred tax is measured on the cumulative difference at year-end, not on this year's movement alone.\n- **Two rates.** Current tax uses the rate for this year's return. Deferred balances use the enacted rate for the years in which the differences will reverse. A rate that has only been proposed does not count.\n- **A change in the enacted rate.** Balances carried from earlier years are remeasured, and the whole effect goes into income tax expense in the period of enactment.\n- **Valuation allowance.** A deferred tax asset is reduced only if it is more likely than not that some of it will not be realized.\n\nDeferred tax expense then follows from the balances: the increase in the liability less the increase in the asset.\n\nFor Calloway, sort each workpaper item as permanent or temporary and note which way it moves taxable income. Then check which rate has been enacted for which years, and what the estimated payments do to the payable, which is not the same as the expense. See [Computing Tax Expense](/far/special-topics-and-transactions/accounting-for-income-taxes#computing-tax-expense).",
       "followups": [
-        "What are common examples of permanent differences?",
-        "When is a valuation allowance needed?",
-        "Why are proposed tax rates ignored?"
+        "How are deferred taxes presented on the balance sheet?",
+        "What if enacted rates differ among the years of reversal?",
+        "What evidence points toward a valuation allowance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00046.tbs-steps.v1",
+      "id": "TBS-FAR-00046.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Taxable income (B2).** Use the Tax Provision Workpaper. Remove exempt interest and add back fines. Deduct extra tax depreciation. Add warranty expense over claims paid, and the advance rent: $1,200,000 - $40,000 + $15,000 - $120,000 + $30,000 + $50,000 = $1,135,000.\n2. **Current tax and payable (B3, B4).** Apply this year's 21% rate: $1,135,000 × 21% = $238,350. Subtract estimated payments of $220,000, leaving $18,350 payable.\n3. **Deferred liability (B5).** The depreciation difference grows to $300,000 + $120,000 = $420,000. It reverses at the enacted 25%: $420,000 × 25% = $105,000.\n4. **Deferred asset (B6).** The warranty difference is $80,000 + $30,000 = $110,000. Add the $50,000 rent, then apply 25%: $160,000 × 25% = $40,000. No allowance is needed.\n5. **Deferred expense (B7).** The liability rose $105,000 - $63,000 = $42,000, and the asset rose $40,000 - $16,800 = $23,200. The net expense is $18,800.\n6. **Rate change (B8).** Apply the 4-point increase to the opening net difference: ($300,000 - $80,000) × 4% = $8,800.\n7. **Entry (entry 1).** Total expense is $238,350 + $18,800 = $257,150. Payable is credited for the full current tax, since payments were debited there.\n\n```journal\nDr. Income tax expense[x] 257,150\nDr. Deferred tax asset[a] 23,200\nCr. Deferred tax liability[l] 42,000\nCr. Income taxes payable[l] 238,350\n```",
+      "text": "1. **Taxable income (B2).** Start from the workpaper's $1,200,000 and take the items in turn. Subtract the exempt interest, $40,000. Add back the fines, $15,000. Subtract the extra tax depreciation, $380,000 - $260,000 = $120,000. Add the warranty expense not yet deductible, $90,000 - $60,000 = $30,000. Add the rent, $50,000, which is taxed when received. The total is $1,200,000 - $40,000 + $15,000 - $120,000 + $30,000 + $50,000 = **$1,135,000**.\n2. **Current tax (B3).** The tax director's email says that Year 2 is still taxed at 21%: $1,135,000 × 21% = **$238,350**. The 25% rate starts with Year 3.\n3. **Income taxes payable (B4).** Subtract the estimated payments already made: $238,350 - $220,000 = **$18,350**.\n4. **Deferred tax liability (B5).** Add this year's depreciation difference to the opening one: $300,000 + $120,000 = $420,000. It reverses in Year 3 or later, when the enacted rate is 25%: $420,000 × 25% = **$105,000**. The 18% bill is not law, so ignore it.\n5. **Deferred tax asset (B6).** The warranty liability is $80,000 + $90,000 - $60,000 = $110,000. The $50,000 of rent has been taxed but not yet earned, so it is a deductible difference too. ($110,000 + $50,000) × 25% = **$40,000**. Taxable income is expected to be ample, so there is no allowance.\n6. **Deferred tax expense (B7).** The liability rose by $105,000 - $63,000 = $42,000, and the asset rose by $40,000 - $16,800 = $23,200. The net is $42,000 - $23,200 = **$18,800**, an expense.\n7. **Part caused by the rate change (B8).** Remeasure only the opening differences, which had been carried at 21%: ($300,000 - $80,000) × (25% - 21%) = **$8,800**. This year's new differences were never carried at 21%, so they are not part of it.\n8. **Journal entry (entry 1).** Total expense is $238,350 + $18,800 = $257,150. Each deferred account changes by its movement, not to its ending balance. The payable is credited for the full current tax, because the estimated payments were debited to that account during the year. Crediting only $18,350 would count the payments twice.\n\n```journal\nDr. Income tax expense[x] 257,150\nDr. Deferred tax asset[a] 23,200\nCr. Deferred tax liability[l] 42,000\nCr. Income taxes payable[l] 238,350\n```",
       "followups": [
-        "Why does advance rent create a deferred tax asset?",
-        "Why does the rate change affect only deferred balances now?",
-        "How do estimated payments affect the payable?"
+        "What if estimated payments had exceeded current tax?",
+        "How would these deferred balances appear on the balance sheet?",
+        "What entry would record a valuation allowance here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00046.tbs-exhibits.v2",
+      "id": "TBS-FAR-00046.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Tax Provision Workpaper.** This drives the taxable income and current tax rows, and gives the year's change in each temporary difference. For each item, decide whether it is permanent or temporary and which way it moves taxable income. Start from income before taxes. The estimated payments matter for the payable row and the entry.\n\n**Deferred Tax Balances.** These are the opening balances for the deferred rows and the entry. Note the cumulative differences, since the rate change applies to them.\n\n**Email from Tax Director.** Use the enactment date and the rates to choose the rate for current and deferred amounts. Decide whether the separate bill counts. The note on future taxable income bears on any valuation allowance. Check which tax years each rate covers.",
+      "text": "**Tax Provision Workpaper.** This drives the taxable income and current tax rows and gives each temporary difference's movement for the year.\n\n- **Income before income taxes.** This is where the computation starts.\n- **Interest and fines.** The notes column gives the tax treatment of each. Decide which way each one moves taxable income, and whether it will ever reverse.\n- **Depreciation and warranty.** Each comes as a pair of figures, one for the books and one for the return. The difference between the two is what moves taxable income, and it also adds to an opening balance in the next exhibit.\n- **Rent received in advance.** Compare when it is taxed with when it is earned, and decide whether that leaves a difference at year-end. Nothing was carried forward for it from Year 1.\n- **Estimated tax payments.** Use them for the payable, not for the expense. The note on how they were booked matters for the journal entry.\n\n**Deferred Tax Balances.** This gives the Year 1 closing position.\n\n- **Cumulative differences.** Add the year's movements to these before you apply a rate. They are also the base for the rate change row.\n- **Deferred tax column.** You need these amounts to turn ending balances into the year's change.\n- **The 21% rate.** It shows how the opening balances were measured, not how the closing ones should be.\n- **The valuation allowance note.** There was none to carry forward.\n\n**Email from Tax Director.** This tells you which rate goes where.\n\n- **The November law.** Take two things from it: the date it was enacted and the first tax year it covers. Match the rates to the current and the deferred rows.\n- **When the differences reverse.** This settles which years' rate applies to the deferred balances.\n- **The separate bill.** Ask how far it has gone, and whether that is far enough to count.\n- **The income projections.** They bear on whether a deferred tax asset needs an allowance.",
       "followups": [
-        "What is the difference between current and deferred tax?",
-        "How does an enacted rate change affect deferred balances?",
-        "Which differences reverse in later years?"
+        "What makes a difference permanent rather than temporary?",
+        "Where does the effect of a tax rate change go?",
+        "Which future income can support a deferred tax asset?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00046.tbs-concept": 2,
-    "TBS-FAR-00046.tbs-steps": 1,
-    "TBS-FAR-00046.tbs-exhibits": 2
+    "TBS-FAR-00046.tbs-concept": 3,
+    "TBS-FAR-00046.tbs-steps": 2,
+    "TBS-FAR-00046.tbs-exhibits": 3
   }
 }

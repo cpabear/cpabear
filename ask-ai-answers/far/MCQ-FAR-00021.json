@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00021.mcq-concept.v2",
+      "id": "MCQ-FAR-00021.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "| Element | Definition |\n|---|---|\n| Asset | A present right of an entity to an economic benefit |\n| Liability | A present obligation of an entity to transfer an economic benefit |\n| Equity (net assets) | The residual interest in assets after deducting liabilities |\n\nFor an asset:\n\n- **Present:** the right exists at the balance sheet date.\n- **Right:** ownership is not needed.\n- **Economic benefit:** a right to nothing of value is no asset.\n\nThe old \"probable future economic benefits\" wording is gone. Likelihood now affects recognition and measurement.\n\nSee [Balance Sheet Elements](/far/introduction-and-conceptual-framework/conceptual-framework#balance-sheet-elements).",
+      "text": "This question tests the current definition of an asset, from Chapter 4 of SFAC No. 8 (December 2021). The three balance sheet elements now read:\n\n| Element | Definition |\n|---|---|\n| Assets | A present right of an entity to an economic benefit |\n| Liabilities | A present obligation of an entity to transfer an economic benefit |\n| Equity (net assets) | The residual interest in the assets of an entity after deducting its liabilities |\n\nThree parts of the asset definition do the work:\n\n- **Present:** the right exists at the balance sheet date. Hoping that a new advertising campaign will bring in sales is not a present right to an economic benefit.\n- **Right:** what matters is the entity's right to the benefit, not ownership. A lessee's right to use leased property is an asset even though the lessor holds title.\n- **Economic benefit:** the right has to give the entity access to something of economic benefit. Title to something with no benefit is not an asset.\n\nWhat the definition no longer says is \"probable.\" SFAC No. 6 described assets as probable future economic benefits obtained or controlled as a result of past events, and that wording still circulates. Under Chapter 4, how likely the benefit is affects recognition and measurement, not whether the item is an asset. That is why the answer is \"a present right of an entity to an economic benefit.\" See [Balance Sheet Elements](/far/introduction-and-conceptual-framework/conceptual-framework#balance-sheet-elements).",
       "followups": [
         "Can a planned advertising campaign ever be an asset?",
         "How does equity relate to assets and liabilities?",
         "When was SFAC No. 6 replaced?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00021.mcq-explain-choices": 1,
-    "MCQ-FAR-00021.mcq-concept": 2,
+    "MCQ-FAR-00021.mcq-concept": 3,
     "MCQ-FAR-00021.mcq-remember": 1
   }
 }

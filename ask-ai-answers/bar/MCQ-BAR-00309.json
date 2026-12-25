@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00309.mcq-concept.v2",
+      "id": "MCQ-BAR-00309.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Accounting profit charges for debt through interest but not for shareholders' money. **Economic value added** (EVA) charges for both.\n\n$$EVA = NOPAT - (WACC \\times \\text{Invested Capital})$$\n\n- **NOPAT** is operating income after tax, before interest, because the capital charge already covers lenders.\n- **Invested capital** is the debt and equity investors supply, not total assets.\n- **WACC** is used because that capital mixes debt and equity.\n\nA positive EVA, like this division's $240,000, means value is being created. See [Economic Value Added (EVA)](/bar/business-analysis-prospective/investment-alternatives#economic-value-added-eva).",
+      "text": "This question tests **economic value added**, a measure of whether a business earns more than the cost of the capital it uses.\n\nThe idea: accounting profit charges for debt through interest, but it charges nothing for the shareholders' money. EVA charges for all of the capital, debt and equity alike, at the rate investors require. What is left is residual income, the profit beyond what investors expect.\n\n$$EVA = NOPAT - (WACC \\times \\text{Invested Capital})$$\n\nEach piece has a precise meaning:\n\n| Piece | Meaning | Northern division |\n|---|---|---:|\n| NOPAT | Operating income × (1 - tax rate), before interest | $1,200,000 × 75% = $900,000 |\n| Invested capital | Debt plus equity supplied by investors | $6,000,000 |\n| WACC | Blended required return of lenders and shareholders | 11% |\n| Capital charge | WACC × invested capital | $660,000 |\n| EVA | NOPAT less the capital charge | $240,000 |\n\nNOPAT is before interest because the capital charge already includes the lenders' required return. The charge uses the WACC because invested capital mixes debt and equity. And it applies to invested capital, not total assets, because only investors' money carries that required return.\n\nA positive EVA means the division creates value. EVA is used mainly to judge existing operations like this one, while NPV is used to choose new projects. See [Economic Value Added (EVA)](/bar/business-analysis-prospective/investment-alternatives#economic-value-added-eva).",
       "followups": [
         "Why does EVA use WACC instead of the cost of equity?",
         "Can a division with positive net income have negative EVA?",
         "What makes EVA a form of residual income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00309.mcq-steps.v1",
+      "id": "MCQ-BAR-00309.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute NOPAT.** Operating income after tax, before interest: $1,200,000 × (1 - 25%) = $900,000. The $200,000 of interest is ignored.\n2. **Identify invested capital.** Debt plus equity: $6,000,000. Total assets of $7,000,000 are not the base.\n3. **Pick the rate.** The weighted average cost of capital, 11%, not the 12.5% cost of equity.\n4. **Compute the capital charge.** 11% × $6,000,000 = $660,000.\n5. **Subtract.** $900,000 - $660,000 = $240,000.\n\nThe answer is $240,000.\n\nOn the exam, EVA questions pack in extra figures. Pick out four: operating income, the tax rate, invested capital, and the WACC. Everything else is noise.",
+      "text": "1. **NOPAT.** Start with operating income after tax but before interest: $1,200,000 × (1 - 25%) = $900,000. Interest is what lenders earn, and the capital charge below already covers lenders.\n2. **Capital base.** Lenders and shareholders supplied $6,000,000, and that is the money that needs a return. Total assets of $7,000,000 also include amounts financed by others, such as suppliers.\n3. **Rate.** The base mixes debt and equity, so use the rate that mixes them too, the 11% WACC. The 12.5% cost of equity fits only the shareholders' part.\n4. **Capital charge.** $6,000,000 × 11% = $660,000.\n5. **Economic value added.** $900,000 - $660,000 = **$240,000**. The division earned more than its capital costs.\n\nThe most common slip is to subtract the $200,000 of interest before tax. Starting from net income of $750,000 charges for the lenders twice and gives $90,000. Using total assets as the base gives $130,000, and using the cost of equity gives $150,000.",
       "followups": [
         "What EBIT would give the division zero EVA?",
-        "What if invested capital were $7,000,000?",
+        "How does EVA differ from return on investment?",
         "How would a lower WACC change the EVA?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00309.mcq-explain-choices": 1,
-    "MCQ-BAR-00309.mcq-concept": 2,
-    "MCQ-BAR-00309.mcq-steps": 1
+    "MCQ-BAR-00309.mcq-concept": 3,
+    "MCQ-BAR-00309.mcq-steps": 2
   }
 }

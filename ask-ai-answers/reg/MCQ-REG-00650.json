@@ -3,33 +3,33 @@
   "hash": "a87caabeb262",
   "answers": [
     {
-      "id": "MCQ-REG-00650.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00650.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is interest on a loan used to buy tax-exempt municipal bonds. It is the only item that is both a permanent difference and added to net income per books.\n\n**Interest on a loan used to buy tax-exempt municipal bonds.** This is the answer. The books expense the interest, but §265 bars the deduction. Bear adds it back, and it never reverses.\n\n**Accrued warranty expense in excess of warranty claims paid.** This is added back, but it is temporary. The excess becomes deductible when the claims are paid in a later year.\n\n**Life insurance proceeds received on the death of an officer.** This is permanent, because §101 excludes the proceeds. But they are book income, so Bear subtracts them.\n\n**State income tax expense accrued and paid during the year.** It is deductible in the same year the books expense it, so there is no difference. Only federal income tax expense is added back.",
+      "text": "The answer is interest on a loan used to buy tax-exempt municipal bonds. The question sets two tests at once: the item must be a permanent difference, and it must be added to net income per books. Only this one passes both.\n\n**Interest on a loan used to buy tax-exempt municipal bonds.** This is the answer. The books deduct the interest as an expense, but §265 disallows interest on debt incurred to buy or carry tax-exempt bonds. The return will never deduct it, so Bear adds it back on Schedule M-1, and the difference never reverses.\n\n**Accrued warranty expense in excess of warranty claims paid.** This passes the direction test but fails the kind test. The excess is added back, but it is temporary: warranty costs are deductible when paid, so the accrued amount becomes deductible in a later year and the difference reverses.\n\n**Life insurance proceeds received on the death of an officer.** This passes the kind test but fails the direction test. The proceeds are a permanent difference, because §101 excludes them from taxable income, but they are income on the books, so Bear subtracts them.\n\n**State income tax expense accrued and paid during the year.** This confuses state income tax with federal. State income tax is deductible for federal purposes in the same year the books expense it, so it creates no book-tax difference at all. Only federal income tax expense is added back.",
       "followups": [
         "Why are officer life insurance premiums added back?",
         "Does a permanent difference create deferred tax?",
         "Is the dividends-received deduction a permanent difference?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00650.mcq-concept.v2",
+      "id": "MCQ-REG-00650.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Judge every book-tax difference twice.\n\n**Kind.** A permanent difference is counted by the books or the return but never by both, so it never reverses and creates no deferred tax. A temporary difference is counted in different years. It reverses later and creates a deferred tax asset or liability.\n\n**Direction.** Schedule M-1 starts with net income per books. Add back an expense the books deduct but the return does not. Subtract income the books report but the return excludes.\n\nOnly the interest is both permanent and added back: §265 bars deducting interest paid to carry tax-exempt bonds. See [Permanent Differences](/reg/taxation-of-entities/book-tax-differences#permanent-differences).",
+      "text": "This question tests two separate judgments about every book-tax difference: its kind and its direction.\n\n**Kind.** A permanent difference is an item the books count and the return never will, or the reverse, so it never reverses. It changes the effective tax rate but creates no deferred tax. A temporary difference is an item counted in different years, so it reverses later and creates a deferred tax asset or liability.\n\n**Direction.** Schedule M-1 starts with net income per books. An expense the books deduct but the return does not is added back. Income the books report but the return excludes is subtracted.\n\n| Item | Kind | Schedule M-1 |\n|---|---|---|\n| Interest on debt to buy tax-exempt bonds | Permanent (§265) | Add |\n| Warranty accrual over claims paid | Temporary | Add |\n| Life insurance proceeds | Permanent (§101) | Subtract |\n| State income tax accrued and paid | No difference | None |\n\nOnly the interest is both permanent and added back. Section 265 keeps a corporation from deducting interest that carries investments producing tax-free income. Bear's books expense the interest and its return never will, so Bear adds it back, and nothing in a later year undoes it. See [Permanent Differences](/reg/taxation-of-entities/book-tax-differences#permanent-differences).",
       "followups": [
         "What other expenses are permanent add-backs?",
         "How do warranty accruals reverse in later years?",
         "Does interest over the §163(j) limit work the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00650.mcq-explain-choices": 2,
-    "MCQ-REG-00650.mcq-concept": 2,
+    "MCQ-REG-00650.mcq-explain-choices": 3,
+    "MCQ-REG-00650.mcq-concept": 3,
     "MCQ-REG-00650.mcq-remember": 1
   }
 }

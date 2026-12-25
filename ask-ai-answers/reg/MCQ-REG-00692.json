@@ -3,33 +3,33 @@
   "hash": "ae88a44a0881",
   "answers": [
     {
-      "id": "MCQ-REG-00692.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00692.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Jordan, who receives his interest for services. §721 makes contributions of money or property tax free, but services are not property.\n\n**Jamie, who contributes land that has appreciated by $50,000.** §721 defers the gain. Kodiak takes the land at Jamie's $30,000 basis, and Jamie's interest starts with that basis too.\n\n**Pat, who contributes equipment subject to a $20,000 loan.** Net debt relief gives gain only if it exceeds basis. Pat takes back a 30% share, $6,000, so net relief is $14,000, below the $60,000 basis.\n\n**Sarah, who contributes $80,000 of cash.** A cash contribution gives no gain or loss. It simply becomes Sarah's starting basis.\n\n**Jordan, who receives his interest for services.** This is the answer. A fully vested capital interest for services is ordinary income at its fair market value, $24,000.",
+      "text": "The answer is Jordan, who receives his interest for services. Section 721 makes a contribution of money or property for a partnership interest tax free, but services are not property. Jordan's fully vested 10% capital interest is pay for his services, so he has $24,000 of ordinary income.\n\n**Jamie, who contributes land that has appreciated by $50,000.** The land is worth $80,000 against a $30,000 basis, but §721 lets a partner contribute property for an interest without recognizing gain, however much it has appreciated. The $50,000 of built-in gain is deferred, not erased: Kodiak takes the land at Jamie's $30,000 carryover basis, and her outside basis starts at $30,000.\n\n**Pat, who contributes equipment subject to a $20,000 loan.** Debt relief can produce gain, but only when the net decrease in a partner's liabilities exceeds her basis. Pat is relieved of the $20,000 loan and takes on a 30% share of it as a partner, $6,000, a net deemed cash distribution of $20,000 - $6,000 = $14,000. That is less than her $60,000 basis in the equipment, so she recognizes no gain, and her outside basis becomes $60,000 - $14,000 = $46,000.\n\n**Sarah, who contributes $80,000 of cash.** A cash contribution produces no gain or loss. Sarah's basis starts at the $80,000 she puts in.\n\n**Jordan, who receives his interest for services.** This is the answer. A partner who receives a capital interest for services recognizes ordinary income equal to its fair market value once it is fully vested, as if the partnership had paid him in cash. Jordan's interest is fully vested and worth $24,000, so he has $24,000 of ordinary income. That amount, plus his share of Kodiak's liabilities, is his outside basis.",
       "followups": [
         "What is Kodiak's basis in the land Jamie contributed?",
         "What if Pat's equipment carried a $90,000 loan?",
         "What if Jordan received only a profits interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00692.mcq-concept.v3",
+      "id": "MCQ-REG-00692.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Under §721, putting money or property into a partnership for an interest is not a sale. No gain is recognized, even on appreciated property. The gain is deferred because basis carries over.\n\nTwo limits apply. When the partnership assumes a partner's debt, gain arises only if the net debt relief, a deemed cash distribution, exceeds the partner's basis. And services are not property, so a fully vested capital interest received for them is ordinary income at its value.\n\nSo only Jordan has income. A profits interest would generally not be taxed on receipt.\n\nSee [Contributions to the partnership](/reg/taxation-of-entities/general-partnership#contributions-to-the-partnership).",
+      "text": "This question tests the reach of §721, the rule that makes forming a partnership tax free.\n\nIn plain English, putting money or property into a partnership in exchange for an interest is treated as a change in the form of an investment, not a sale, so no gain or loss is recognized, even on appreciated property. The gain is deferred through carryover basis: the partnership takes the property at the partner's basis, and the partner's outside basis starts there too.\n\nThe rule has limits, and this question tests two of them:\n\n| Contribution | Result on formation |\n|---|---|\n| Cash or property, even appreciated | No gain or loss (§721) |\n| Property subject to debt the partnership assumes | Gain only if the net debt relief, a deemed cash distribution, exceeds the partner's basis |\n| Services for a fully vested capital interest | Ordinary income equal to the interest's fair market value |\n\nApplied to Kodiak:\n\n- Jamie's land carries $50,000 of built-in gain, which §721 defers.\n- Pat's net deemed distribution is $20,000 - 30% × $20,000 = $14,000, below her $60,000 basis, so no gain.\n- Sarah's cash never produces gain.\n- Jordan contributes only services, which are not property. His fully vested 10% capital interest is compensation, taxed as $24,000 of ordinary income.\n\nSo Jordan is the only partner who recognizes income on formation. A profits interest, a share only of future profits, would generally not have been taxed when he received it. See [Contributions to the partnership](/reg/taxation-of-entities/general-partnership#contributions-to-the-partnership).",
       "followups": [
         "What is Sarah's outside basis after the contribution?",
         "Does Jamie's holding period for the land carry over?",
         "Why is Pat's share of the loan counted at 30%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00692.mcq-explain-choices": 3,
-    "MCQ-REG-00692.mcq-concept": 3,
+    "MCQ-REG-00692.mcq-explain-choices": 4,
+    "MCQ-REG-00692.mcq-concept": 4,
     "MCQ-REG-00692.mcq-remember": 2
   }
 }

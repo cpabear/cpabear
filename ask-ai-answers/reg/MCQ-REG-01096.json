@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01096.mcq-steps.v1",
+      "id": "MCQ-REG-01096.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Date the divorce instrument.** Lou's decree was executed in 2017. Alimony under an instrument executed before 2019 is income to the recipient: include $18,000.\n2. **Value the prize.** A prize is taxable at fair market value, $25,000, not the $28,000 sticker price: include $25,000.\n3. **Test the canceled debt.** It was discharged in a Title 11 bankruptcy case, which excludes it in full: include $0.\n4. **Add.** $18,000 + $25,000 + $0 = $43,000.\n\nThe answer is $43,000. On the exam, check the date of any divorce instrument before anything else, because it decides whether alimony is income at all.",
+      "text": "1. **Alimony.** The date of the divorce instrument decides. Lou's decree was executed in 2017, before 2019, so the recipient still reports the payments: $18,000. The date of the payments does not matter.\n2. **Car.** A prize is income at its fair market value, because that is how much better off Lou is: $25,000. The $28,000 sticker price is only what a dealer asks.\n3. **Canceled debt.** Forgiven debt is normally income, since Lou no longer has to repay it. A discharge in a Title 11 case is excluded in full, so that bankruptcy does not end in a tax bill: $0. In return, Lou reduces tax attributes such as NOLs.\n4. **Gross income.** $18,000 + $25,000 = **$43,000**.\n\nThe most common slip is to apply the rule for newer divorces to this old decree, which leaves out the alimony and gives $25,000. Using the sticker price gives $46,000, and including the canceled debt gives $83,000.",
       "followups": [
-        "What if Lou had won $25,000 in cash instead?",
+        "Can Lou's former wife deduct the alimony?",
         "What if the debt were canceled outside bankruptcy?",
         "Would damages for a broken leg be included?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01096.mcq-explain-choices": 1,
     "MCQ-REG-01096.mcq-concept": 1,
-    "MCQ-REG-01096.mcq-steps": 1
+    "MCQ-REG-01096.mcq-steps": 2
   }
 }

@@ -3,16 +3,16 @@
   "hash": "7cfbf8b9a343",
   "answers": [
     {
-      "id": "MCQ-BAR-01639.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01639.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is its status as a major customer, the amount, and the segment, but not its name. Kodiak provides $9,000,000 ÷ $60,000,000 = 15% of revenue, above the 10% threshold.\n\n**Status and segment, but not the amount or name.** The amount is required, so readers can see how much depends on this customer.\n\n**Status, amount, and segment, but not the name.** This is the answer. Panda discloses the $9,000,000 and that Frozen Foods reports it.\n\n**Status, amount, and name, but not the segment.** This has it backwards. The segment is required, and the name is not.\n\n**Status, amount, segment, and name.** Panda may name Kodiak, but ASC 280 does not require it.",
+      "text": "The answer is its status as a major customer, the amount, and the segment, but not its name. When one external customer provides 10% or more of revenue, the company discloses that fact, the revenue from that customer, and the segment or segments reporting it, but it need not identify the customer.\n\nKodiak provides $9,000,000 ÷ $60,000,000 = 15% of Panda's revenue, so it is a major customer.\n\n**Status and segment, but not the amount or name.** This drops the amount. The revenue from each major customer is required, here $9,000,000, so readers can gauge how much depends on that customer. Only the name may be left out.\n\n**Status, amount, and segment, but not the name.** This is the answer. Panda discloses that a single customer provided 15% of revenue, the $9,000,000, and that the Frozen Foods segment reports it. It need not say the customer is Kodiak.\n\n**Status, amount, and name, but not the segment.** This reverses what is required and what is optional. The segment reporting the revenue must be disclosed; the customer's name need not be.\n\n**Status, amount, segment, and name.** This adds the name as a requirement. Panda may name Kodiak if it chooses, but ASC 280 does not require it.\n\n| Item | Required? |\n|---|---|\n| That Kodiak is a major customer | Yes |\n| Revenue from Kodiak, $9,000,000 | Yes |\n| Segment reporting it, Frozen Foods | Yes |\n| Kodiak's name | No |",
       "followups": [
         "How are customers under common control counted?",
         "Is the federal government one customer or many?",
         "What other entity-wide disclosures are required?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01639.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01639.mcq-explain-choices": 2,
+    "MCQ-BAR-01639.mcq-explain-choices": 3,
     "MCQ-BAR-01639.mcq-concept": 1
   }
 }

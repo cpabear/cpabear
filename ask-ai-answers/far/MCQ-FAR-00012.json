@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00012.mcq-steps.v1",
+      "id": "MCQ-FAR-00012.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with beginning equity.** $900,000.\n2. **Add net income.** +$240,000. The $25,000 equipment gain is already included, so do not add it again.\n3. **Add OCI.** The unrealized loss on AFS debt securities, net of tax, is OCI: -$18,000.\n4. **Add investments by owners.** Stock issued for cash: +$60,000.\n5. **Subtract distributions to owners.** Dividends declared and paid: -$50,000.\n6. **Total it.** $900,000 + $240,000 - $18,000 + $60,000 - $50,000 = $1,132,000.\n\nA structure that works for any question like this: beginning equity + comprehensive income + investments by owners - distributions to owners = ending equity.",
+      "text": "1. **What changes equity.** Only two things do: comprehensive income, and dealings with the owners. Sort each item into one of them.\n2. **Comprehensive income.** Net income adds $240,000. The unrealized loss on AFS debt securities is not in net income, but it lowers accumulated other comprehensive income, which is part of equity: $240,000 - $18,000 = $222,000.\n3. **Gain on the equipment.** The $25,000 stays out, because net income already includes it.\n4. **Dealings with owners.** Issuing stock brings in $60,000, and dividends pay out $50,000: $60,000 - $50,000 = $10,000.\n5. **Ending equity.** $900,000 + $222,000 + $10,000 = **$1,132,000**.\n\nThe most common slip is to leave out the unrealized loss because it is not on the income statement, which gives $1,150,000. Adding it as if it were a gain gives $1,168,000. Counting the equipment gain a second time gives $1,157,000.",
       "followups": [
         "How would a treasury stock purchase change the total?",
         "What if the AFS securities had a gain instead?",
-        "What is Bear's comprehensive income for the year?"
+        "What if the dividends were declared but not yet paid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00012.mcq-explain-choices": 1,
     "MCQ-FAR-00012.mcq-concept": 1,
-    "MCQ-FAR-00012.mcq-steps": 1
+    "MCQ-FAR-00012.mcq-steps": 2
   }
 }

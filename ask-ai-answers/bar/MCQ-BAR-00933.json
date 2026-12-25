@@ -3,33 +3,33 @@
   "hash": "c1bb8aaefe44",
   "answers": [
     {
-      "id": "MCQ-BAR-00933.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00933.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Not at all, because the city does not control the assets.\" The state retirement system holds the plan's assets and directs their use.\n\n**In a pension trust fund, for its own employees' share.** The plan is in a qualifying trust, but that is not enough. The city must also control the assets, and it only pays contributions.\n\n**Not at all, because the city does not control the assets.** This is the answer. Having an $85,000,000 proportionate share does not give the city control.\n\n**In a custodial fund, because the plan is outside the city.** This treats being outside the city as the test. A custodial fund also requires that the city control the assets.\n\n**In an investment trust fund, as a participant in a pooled plan.** That fund reports the external share of an investment pool the government itself operates. The city operates none here.",
+      "text": "The answer is \"Not at all, because the city does not control the assets.\" Control is the first test of a fiduciary activity, and the state retirement system, not Bear City, holds and directs the plan's assets.\n\n**In a pension trust fund, for its own employees' share.** A qualifying trust is not enough by itself. A government reports plan assets in a pension trust fund only when it controls them, by holding them or directing their use. Bear City only pays contributions.\n\n**Not at all, because the city does not control the assets.** This is the answer. Bear City neither holds the assets nor can direct how they are used, so they are not a fiduciary activity of the city, whatever its proportionate share. The state retirement system reports the plan.\n\n**In a custodial fund, because the plan is outside the city.** A custodial fund also requires control of the assets. The city never holds or directs the plan's resources.\n\n**In an investment trust fund, as a participant in a pooled plan.** Investment trust funds report the external portion of an investment pool that the government itself operates. Bear City does not operate this plan.\n\nThe $85,000,000 proportionate share is there to distract. It matters to Bear City as employer, not as a fiduciary: the city reports its proportionate share of the plan's net pension liability in its government-wide statements, and the contributions it pays as expenditures in its governmental funds.",
       "followups": [
         "Who reports this plan's fiduciary statements?",
         "How does Bear City report its pension contributions?",
         "What would give Bear City control of the assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00933.mcq-concept.v2",
+      "id": "MCQ-BAR-00933.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under GASB 84, an activity is fiduciary only if:\n\n1. the government **controls** the assets (holds them or can direct their use), and\n2. they are **held for others** (for pensions and OPEB, through a qualifying trust).\n\nControl comes first. Paying into someone else's plan gives none, so the trust does not matter here.\n\nThe city still reports, as employer, its proportionate share of the net pension liability in government-wide statements and its contributions as expenditures in governmental funds. The $85,000,000 share of plan assets appears in none of the city's fiduciary statements.\n\nSee [Identifying a Fiduciary Activity](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#identifying-a-fiduciary-activity).",
+      "text": "This question tests the first step of GASB 84's fiduciary activity test: control.\n\nThe idea: a government can be a fiduciary only for assets it actually holds or can direct. Paying into someone else's plan does not make the plan's assets the government's to report, however large its share.\n\nThe rule: an activity is fiduciary only if\n\n1. the government **controls** the assets: it holds them or has the ability to direct how they are used, and\n2. the assets are **held for others**: for pension and OPEB plans, the plan is administered through a qualifying trust.\n\nBoth must be met, and control comes first.\n\n| Test | Bear City |\n|---|---|\n| Holds the assets? | No: the state retirement system holds them |\n| Can direct their use? | No |\n| Qualifying trust? | Yes, but it matters only once control is met |\n\nSo the plan's assets are not a fiduciary activity of Bear City, and the city reports nothing about them in its fiduciary fund statements. The state retirement system reports the plan. As a participating employer, Bear City reports its proportionate share of the net pension liability in its government-wide statements and its contributions as expenditures in its governmental funds. See [Identifying a Fiduciary Activity](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#identifying-a-fiduciary-activity).",
       "followups": [
         "What if Bear City administered the plan itself?",
         "Does control alone make an activity fiduciary?",
         "Which fund would hold a plan the city controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00933.mcq-explain-choices": 2,
-    "MCQ-BAR-00933.mcq-concept": 2,
+    "MCQ-BAR-00933.mcq-explain-choices": 3,
+    "MCQ-BAR-00933.mcq-concept": 3,
     "MCQ-BAR-00933.mcq-remember": 1
   }
 }

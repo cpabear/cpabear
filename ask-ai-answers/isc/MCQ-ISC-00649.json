@@ -3,33 +3,33 @@
   "hash": "158d793c5dd8",
   "answers": [
     {
-      "id": "MCQ-ISC-00649.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00649.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to weigh its nature, which can make it material despite the rate. In SOC 2®, qualitative factors carry great weight, and this deviation involves a very sensitive account.\n\n**Treat it as immaterial, since the rate is within the tolerable rate.** The rate, 1 ÷ 40 = 2.5%, is within the tolerance of 2 in 40, or 5%. But that is only the quantitative factor.\n\n**Omit it from the results, since the deviation rate is acceptable.** Every deviation is reported in the description of tests and results, whatever the conclusion.\n\n**Weigh its nature, which can make it material despite the rate.** This is the answer. An administrator account with access to every customer's confidential data stayed active 5 weeks against a 24-hour standard.\n\n**Disregard it, since no misuse of the account has been found.** A deviation is a control failing to operate as designed, whether or not harm followed.",
+      "text": "The answer is to weigh its nature, which can make it material despite the rate. One deviation in 40 is within the plan's tolerance of 2, but in a SOC 2® engagement qualitative factors carry great weight, and this deviation involves the most sensitive kind of account.\n\n**Treat it as immaterial, since the rate is within the tolerable rate.** The rate is 1 ÷ 40 = 2.5%, below the planned tolerance of 2 ÷ 40 = 5%. But the tolerable rate is only the quantitative factor. The qualitative factors for SOC 2®, such as the nature of the criterion, the sensitivity of the data, and the effect on users, can outweigh a count, and here they point the other way.\n\n**Omit it from the results, since the deviation rate is acceptable.** Whatever the service auditor concludes about the control, every deviation is reported in the description of tests and results, with the number of items tested and the number and nature of the deviations. An acceptable rate never takes a deviation out of the report.\n\n**Weigh its nature, which can make it material despite the rate.** This is the answer. A departed database administrator's account, with access to every customer's confidential data, stayed active for 5 weeks against a 24-hour standard. As the chapter notes, a single administrator account left active after its owner left might be material in a SOC 2® engagement even though no dollar amount is involved. The service auditor investigates the cause and judges whether the access and confidentiality criteria were still met.\n\n**Disregard it, since no misuse of the account has been found.** A deviation is an instance in which a control did not operate as designed, whether or not harm followed. The exposure, 5 weeks of open access to all customers' confidential data, is what the service auditor weighs.\n\nThe rate is where the evaluation starts, not where it ends.",
       "followups": [
         "What if the account had belonged to a junior clerk?",
         "How would the service auditor investigate the deviation's cause?",
         "Would extending the sample settle the question here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00649.mcq-concept.v2",
+      "id": "MCQ-ISC-00649.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A deviation rate counts how often a control failed, not how badly. The service auditor investigates the nature and cause of every deviation and reports each one.\n\nIn a SOC 2® engagement, qualitative factors carry great weight:\n\n- The nature of the criterion.\n- The sensitivity of the data.\n- The effect on users.\n- Whether the deviation was intentional.\n\nHere the count passes, but a privileged account with access to every customer's confidential data stayed open. That can be material even with no dollar amount. See [Materiality](/isc/soc-engagements/planning-and-performing-soc-engagements#materiality).",
+      "text": "This question joins two parts of the chapter: how deviations are evaluated and reported, and why materiality in SOC 2® is heavily qualitative.\n\nThe idea: a deviation rate counts how often a control failed, not how badly. Most of a SOC 2® subject matter has no dollars to measure, so what a failure exposed can matter more than how many failures there were.\n\nThe rules:\n\n- **Testing.** The service auditor investigates the nature and cause of every deviation and decides whether the deviations are within the expected rate and acceptable, whether more testing is needed, or whether the control did not operate effectively. Every deviation is reported in the description of tests, whatever the conclusion.\n- **Materiality.** In a SOC 2® engagement, materiality relates to the description and the controls, and qualitative factors carry great weight.\n\n| Factor | Polar's deviation |\n|---|---|\n| Quantitative: deviations against the tolerable rate | 1 of 40 = 2.5%, within the planned 2 of 40 = 5% |\n| Qualitative: nature of the criterion | Logical access, in an examination covering confidentiality |\n| Qualitative: sensitivity of the data | Every customer's confidential data |\n| Qualitative: effect on users | A privileged account open for 5 weeks after its owner left |\n\nApplied to Polar: the count alone would pass, but the qualitative factors point the other way. A single administrator account left active after its owner left might be material in a SOC 2® engagement even though no dollar amount is involved. So the service auditor weighs the deviation's nature, which can make it material despite the rate, and reports it in the results either way. See [Materiality](/isc/soc-engagements/planning-and-performing-soc-engagements#materiality).",
       "followups": [
         "Which qualitative factors apply in a SOC 1® engagement instead?",
         "How are deviations presented in the description of tests?",
         "Which criteria cover removing departing employees' access?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00649.mcq-explain-choices": 2,
-    "MCQ-ISC-00649.mcq-concept": 2,
+    "MCQ-ISC-00649.mcq-explain-choices": 3,
+    "MCQ-ISC-00649.mcq-concept": 3,
     "MCQ-ISC-00649.mcq-remember": 1
   }
 }

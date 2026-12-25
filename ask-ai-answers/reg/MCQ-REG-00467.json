@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00467.mcq-concept.v2",
+      "id": "MCQ-REG-00467.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Individuals may deduct state and local income taxes (or general sales taxes instead), real property taxes, and personal property taxes based on value. Federal taxes and estate, inheritance, and gift taxes are not deductible.\n\nFor Ivy:\n\n- **Deductible:** $6,000 income tax (larger than the sales tax), $5,000 real property tax, and the $400 value-based car fee.\n- **Not deductible:** the sales tax, the Social Security and Medicare taxes, and the inheritance tax.\n\nThat is $11,400, well under the $40,400 SALT cap. See [State and Local Taxes (SALT)](/reg/taxation-of-individuals/adjustments-and-deductions#state-and-local-taxes-salt).",
+      "text": "This question tests which taxes an individual may deduct as itemized deductions.\n\nThe deductible taxes are state and local taxes on income (or general sales, instead), real property, and personal property based on value, plus foreign income taxes not claimed as a credit. Federal taxes; estate, inheritance, and gift taxes; and fines and penalties are not deductible.\n\n| Ivy's tax | Amount | Deductible? |\n|---|---:|---|\n| State income tax withheld | $6,000 | Yes, chosen over sales tax |\n| State general sales tax | 2,500 | No, only one of the two, and income tax is larger |\n| Real property tax on her home | 5,000 | Yes |\n| Value-based part of the car registration fee | 400 | Yes, a personal property tax based on value |\n| Social Security and Medicare taxes | 7,650 | No, federal taxes |\n| State inheritance tax | 1,000 | No, inheritance taxes are not deductible |\n\nHer deductible taxes total $6,000 + $5,000 + $400 = $11,400. The combined deduction for these taxes is capped ($40,400 for 2026, phasing down only above $505,000 of MAGI), but at $11,400 of taxes and $90,000 of MAGI, Ivy is nowhere near it. See [State and Local Taxes (SALT)](/reg/taxation-of-individuals/adjustments-and-deductions#state-and-local-taxes-salt).",
       "followups": [
         "What if the whole registration fee were a flat charge?",
         "How does the SALT cap phase down at high income?",
         "Are property taxes on a rental house capped too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00467.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00467.mcq-explain-choices": 1,
-    "MCQ-REG-00467.mcq-concept": 2,
+    "MCQ-REG-00467.mcq-concept": 3,
     "MCQ-REG-00467.mcq-steps": 1
   }
 }

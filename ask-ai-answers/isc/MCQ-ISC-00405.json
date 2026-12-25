@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00405.mcq-concept.v2",
+      "id": "MCQ-ISC-00405.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "COBIT 2019 separates governance from management. **Governance** evaluates stakeholder needs, directs by setting priorities, and monitors performance. It has one domain, **Evaluate, Direct and Monitor (EDM)**.\n\n**Management** plans, builds, runs, and monitors in line with that direction, in four domains: APO, BAI, DSS, and MEA.\n\nThe board sets direction and checks results, so it is in EDM. The IT compliance team monitoring controls and reporting to management is MEA. Both involve monitoring, which is the trap. See [COBIT 2019](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#cobit-2019).",
+      "text": "This question tests COBIT 2019's starting point: governance and management are different activities, and its five domains are built on that split.\n\nThe idea: the board and management both look at technology, but they do different jobs. The board decides where the enterprise should go and checks whether it got there. Management does the work of getting there.\n\nThe rule:\n\n- **Governance** evaluates stakeholder needs, directs the enterprise by setting priorities, and monitors performance. Its objectives sit in one domain, **Evaluate, Direct and Monitor (EDM)**.\n- **Management** plans, builds, runs, and monitors activities in line with that direction, in four domains: **Align, Plan and Organize (APO)**, **Build, Acquire and Implement (BAI)**, **Deliver, Service and Support (DSS)**, and **Monitor, Evaluate and Assess (MEA)**.\n\nTogether the five domains hold COBIT's 40 governance and management objectives.\n\n| Who at Polar | Activity | Domain |\n|---|---|---|\n| Board | Reviews options, sets priorities and risk appetite, checks results against its direction | EDM |\n| IT compliance team | Monitors IT controls against policy and reports to management | MEA |\n\nBoth rows include monitoring, which is the trap. The board's monitoring of results against the direction it set is governance, so it belongs to EDM. The answer is Evaluate, Direct and Monitor. See [COBIT 2019](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#cobit-2019).",
       "followups": [
         "What work falls in the BAI domain?",
         "Is setting risk appetite governance or management?",
         "Where does COBIT meet the NIST CSF?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00405.mcq-explain-choices": 1,
-    "MCQ-ISC-00405.mcq-concept": 2,
+    "MCQ-ISC-00405.mcq-concept": 3,
     "MCQ-ISC-00405.mcq-remember": 1
   }
 }

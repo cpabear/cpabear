@@ -30,11 +30,12 @@ import styles from "./study.module.css";
  * of the window. A click on the card turns it over, and another turns it
  * back. Dragging it aside, with the mouse or a finger, from the card or
  * anywhere around it, goes to the card before or after, and so do a click to
- * its left or right and the buttons in the dock under it. The dock also holds the progress bar (Scrubber.tsx), a
- * link to the card's place in the book, the shuffle button, and the one that
- * shows or hides the sidebar, the outline of every card (Outline.tsx). On
- * phones the outline is a bottom sheet. Ask AI opens from the dock too, and
- * reads the card on screen (useAskAi.ts).
+ * its left or right and the buttons in the dock under it. The dock also holds
+ * the progress bar (Scrubber.tsx) and, at its left, the button that shows or
+ * hides the sidebar, the outline of every card (Outline.tsx), the shuffle
+ * button, and a link to the card's place in the book. On phones the outline is
+ * a bottom sheet. Ask AI opens from the right end of the dock, on that side of
+ * the window, and reads the card on screen (useAskAi.ts).
  *
  * Every card has its own address (session.ts), but a session is one step in
  * the browser's history: moving to a card replaces the address. So Back
@@ -301,7 +302,18 @@ export default function Study({
               >
                 <Shuffle size={18} aria-hidden />
               </button>
-              <AskButton />
+              <p className={styles.place}>
+                <Link
+                  to={place ? `${card.chapter.url}#${place}` : card.chapter.url}
+                  className={styles.placeName}
+                  title={`Read ${heading ?? card.chapter.title} in the book`}
+                >
+                  {card.chapter.title}
+                </Link>
+                <span className={styles.placeCount}>
+                  {number(index + 1)} of {number(order.length)}
+                </span>
+              </p>
             </div>
 
             <div className={styles.moves}>
@@ -332,18 +344,7 @@ export default function Study({
               )}
             </div>
 
-            <p className={styles.place}>
-              <Link
-                to={place ? `${card.chapter.url}#${place}` : card.chapter.url}
-                className={styles.placeName}
-                title={`Read ${heading ?? card.chapter.title} in the book`}
-              >
-                {card.chapter.title}
-              </Link>
-              <span className={styles.placeCount}>
-                {number(index + 1)} of {number(order.length)}
-              </span>
-            </p>
+            <AskButton />
           </div>
         </main>
       </div>

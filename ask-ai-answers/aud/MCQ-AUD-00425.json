@@ -3,33 +3,33 @@
   "hash": "ac78074bc27a",
   "answers": [
     {
-      "id": "MCQ-AUD-00425.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00425.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an investment manager that trades securities for Polar at its own discretion. Polar has little way to control those transactions itself.\n\n**A payroll processor pays employees using hours and rates that Polar approves.** Polar controls the inputs and can review the results.\n\n**A payment processor pays the vendor invoices that Polar approves each week.** Polar authorizes every payment, so its own controls cover much of the risk.\n\n**An investment manager trades securities for Polar at its own discretion.** This is the answer. The manager initiates, executes, and records trades without Polar's prior approval. Polar's auditor will likely need the manager's SOC 1 report.\n\n**A tax preparer drafts returns from Polar's data for Polar to review and sign.** Polar supplies the data and reviews the return before signing, so it can check the result itself.",
+      "text": "The answer is the investment manager that trades securities for Polar at its own discretion. The question turns on the degree of interaction: how far Polar can, and chooses to, implement effective controls of its own over the processing. When interaction is low, the controls that matter sit at the provider, and the auditor needs evidence about them.\n\n**A payroll processor pays employees using hours and rates that Polar approves.** Interaction is high. Polar authorizes every input, the hours and the rates, and can review what the processor produces, such as the payroll register before payment. Polar's own controls can address much of the risk.\n\n**A payment processor pays the vendor invoices that Polar approves each week.** Also high. Polar approves every payment before the processor makes it, so its own approvals and reconciliations can address much of the risk.\n\n**An investment manager trades securities for Polar at its own discretion.** This is the answer. The manager decides what to buy and sell, executes the trades, and records them. Polar does not authorize each transaction in advance and may have no practical way to check the processing. That is low interaction, so Polar's auditor will most likely need the manager's SOC 1 report or other evidence about its controls.\n\n**A tax preparer drafts returns from Polar's data for Polar to review and sign.** Polar supplies the data and reviews the returns before signing them, so it can control the result itself.\n\nThe pattern: in the three wrong choices, Polar either authorizes each transaction or reviews the output before it counts. In the right one, the provider initiates the transactions.",
       "followups": [
         "What makes interaction high instead of low?",
         "Would a broker executing Polar's own orders count?",
         "What if the manager has no SOC 1 report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00425.mcq-concept.v2",
+      "id": "MCQ-AUD-00425.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The **degree of interaction** is how far the user entity can, and chooses to, put its own effective controls over the provider's processing.\n\n| Interaction | What happens | Where key controls sit |\n|---|---|---|\n| High | Entity authorizes transactions and checks results | Largely at the entity |\n| Low | Provider initiates or first records, processes, and accounts for them | Mostly at the provider |\n\nLow interaction means the auditor likely needs evidence about the provider's controls. Polar's investment manager is that case.\n\nSee [Degree of Interaction](/aud/internal-control/soc-reports#degree-of-interaction).",
+      "text": "This question tests the degree of interaction between a user entity and its service organization, which decides how much the user auditor depends on the service organization's controls.\n\nIn plain English: an entity that hands a provider instructions and checks the work when it comes back is protected by its own controls. An entity that hands a provider discretion and gets back only a statement of what was done is relying on the provider's controls.\n\nThe chapter defines the degree of interaction as the extent to which the user entity can, and chooses to, implement effective controls of its own over the processing.\n\n| Degree of interaction | What it looks like | Where the controls that matter sit |\n|---|---|---|\n| High | The user entity authorizes each transaction, the service organization processes it, and the user entity checks what comes back | Largely at the user entity |\n| Low | The service organization initiates or initially records, processes, and accounts for the transactions itself | Mostly at the service organization |\n\nPolar approves the payroll inputs and each vendor payment, and reviews the tax returns before signing, so in those three arrangements its own controls can address much of the risk. The investment manager trades at its own discretion: it initiates, executes, and records the transactions, and Polar may have no practical way to check them. That is the classic low-interaction case, so the auditor most likely needs evidence about controls at the manager, such as its SOC 1 report. See [Degree of Interaction](/aud/internal-control/soc-reports#degree-of-interaction).",
       "followups": [
         "Why doesn't a bank clearing Polar's checks need a SOC report?",
         "Is the payroll processor still a service organization?",
         "What evidence could replace the manager's SOC 1 report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00425.mcq-explain-choices": 2,
-    "MCQ-AUD-00425.mcq-concept": 2,
+    "MCQ-AUD-00425.mcq-explain-choices": 3,
+    "MCQ-AUD-00425.mcq-concept": 3,
     "MCQ-AUD-00425.mcq-remember": 1
   }
 }

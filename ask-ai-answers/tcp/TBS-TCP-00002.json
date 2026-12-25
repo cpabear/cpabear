@@ -3,45 +3,45 @@
   "hash": "f9e2f1b964af",
   "answers": [
     {
-      "id": "TBS-TCP-00002.tbs-concept.v1",
+      "id": "TBS-TCP-00002.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The amount you may contribute to an IRA and the amount you may deduct or put in a Roth are tested separately.\n\n- **Contribution limit.** One limit covers all of a person's traditional and Roth IRAs, with a catch-up at 50. It cannot exceed taxable compensation, and joint filers may combine compensation.\n- **Traditional deduction.** It phases out only if the person or a spouse is covered by a workplace plan. The range depends on who is covered.\n- **Roth contribution.** It phases out by modified AGI and filing status, whatever plans exist.\n- **Nondeductible amount.** Contributing within the limit but beyond the deductible amount gives basis.\n\nEach family member here needs a separate test of coverage and income. See [Traditional IRA](/tcp/personal-financial-planning/#traditional-ira).",
+      "text": "Putting money into an IRA and deducting it are two separate questions, and each has its own limit. The deduction is aimed at people who have no retirement plan at work. So the law asks about plan coverage first, and about income only when someone is covered.\n\n- **The contribution limit.** One limit covers all of a person's traditional and Roth IRAs together, with a catch-up amount for the year a person turns 50 and later years. It cannot be more than taxable compensation. Spouses who file jointly may count their combined pay, so a spouse who earns little can still contribute.\n- **The traditional IRA deduction.** Income reduces it only when the person, or the person's spouse, is covered by a plan at work. The phase-out range is lower for someone who is covered than for someone whose spouse is the covered one. If neither is covered, there is no phase-out.\n- **The Roth contribution.** Roth money is never deducted, so plan coverage plays no part. Modified AGI and filing status limit the contribution itself.\n- **Inside a range.** The limit shrinks in proportion to how far modified AGI has gone into the range.\n- **More than you can deduct.** A contribution can be within the contribution limit and still be more than the person can deduct. Work out which limit it goes over before you decide how the extra is treated.\n- **Timing.** A contribution for a year does not have to be made during that year. Ask whether the last day follows the calendar, the return's due date, or the day the return is filed.\n\nFor each Lindgard, settle age, filing status, whose job has a plan, and modified AGI. Only then pick a row from the research note. See [Traditional IRA](/tcp/personal-financial-planning/#traditional-ira).",
       "followups": [
-        "What makes someone an active participant?",
-        "Can a spouse with little pay contribute to an IRA?",
-        "How is IRA basis recovered later?"
+        "Can someone with a high income convert to a Roth IRA?",
+        "When are Roth IRA earnings tax-free?",
+        "When must traditional IRA distributions begin?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00002.tbs-steps.v1",
+      "id": "TBS-TCP-00002.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Callum (first table, B2).** Form W-2 shows Callum is covered. The limit at 52 is $7,500 + $1,100 = $8,600. Joint income of $137,000 is $8,000 into the $20,000 range, so the reduction is $8,600 × $8,000 ÷ $20,000 = $3,440. Enter $5,160.\n2. **Marisa (B3).** She is not covered, but Callum is, so her range starts at $242,000. At $137,000 she deducts the full $7,500, using the couple's combined pay.\n3. **Jasper (B4).** His 403(b) makes him covered. His $85,000 is $4,000 into the $10,000 single range: $7,500 × $4,000 ÷ $10,000 = $3,000 reduction. Enter $4,500.\n4. **Noor (B5).** She has no workplace plan and is single, so no income limit applies. Enter $7,500.\n5. **Callum's Roth (second table, B2).** The two IRA types share his limit: $8,600 - $5,160 = $3,440. Joint income is below the Roth phase-out.\n6. **Noor's Roth (second table, B3).** Her $160,000 is $7,000 into the $15,000 single range: $7,500 × $7,000 ÷ $15,000 = $3,500 reduction. Enter $4,000.\n7. **Jasper's excess over the deduction (third table, B2).** His $7,500 is within the limit, so the undeducted $3,000 is a nondeductible contribution that gives him basis. It is not an excess contribution.\n8. **Deadline (third table, B3).** Choose April 15, 2027, the return due date. An extension does not move it.",
+      "text": "1. **Callum (first table, B2).** Box 13 of his Form W-2 is checked, so he is covered, and the range for a covered joint filer is $129,000 to $149,000. At 52 he gets the catch-up, so his limit is $7,500 + $1,100 = $8,600. The email's $137,000 of modified AGI is $8,000 into the $20,000 range. The reduction is $8,600 × $8,000 ÷ $20,000 = $3,440, which leaves **$5,160**.\n2. **Marisa (B3).** Her box 13 is not checked, but Callum is covered, so her range is $242,000 to $252,000. The couple's $137,000 is well below it. At 47 she has no catch-up, so she deducts **$7,500**. Her $2,800 of wages does not hold her back, because joint filers count their combined pay.\n3. **Jasper (B4).** His 403(b) is a workplace plan, and box 13 is checked. The single range is $81,000 to $91,000, and his $85,000 is $4,000 into it. The reduction is $7,500 × $4,000 ÷ $10,000 = $3,000, which leaves **$4,500**.\n4. **Noor (B5).** The email says that she is single, self-employed, and has never set up a plan. No one is covered, so no phase-out applies and she could deduct the full **$7,500**. Her $160,000 matters only for a Roth IRA.\n5. **Callum's Roth IRA (second table, B2).** One limit covers both kinds of IRA, so $8,600 - $5,160 = **$3,440** is left. The couple's $137,000 is below the $242,000 where the joint Roth range starts, so he can contribute all of it.\n6. **Noor's Roth IRA (second table, B3).** The single Roth range is $153,000 to $168,000. She is $7,000 into its $15,000: $7,500 × $7,000 ÷ $15,000 = $3,500 of reduction, which leaves **$4,000**. She could still put the other $3,500 into a traditional IRA and deduct it.\n7. **The part Jasper cannot deduct (third table, B2).** He contributes $7,500 and deducts $4,500, so $3,000 is left over. The full $7,500 is within his contribution limit, so nothing is an excess contribution and the 6% tax does not apply. Choose **A nondeductible contribution that gives him basis in the IRA**. He reports it on Form 8606, and it comes back tax-free later.\n8. **Callum's deadline (third table, B3).** Contributions for 2026 may be made until the due date of the 2026 return, not counting extensions. Choose **April 15, 2027**. An extension gives more time to file, not more time to contribute.",
       "followups": [
-        "What is Form 8606 used for?",
-        "When does the 6% excise tax apply?",
-        "Could Noor use both a Roth and traditional IRA?"
+        "How is Jasper's basis recovered when he takes a distribution?",
+        "What if Jasper converted his traditional IRA to a Roth IRA?",
+        "Could Noor set up a SEP for her business?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00002.tbs-exhibits.v2",
+      "id": "TBS-TCP-00002.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Email from Client.** Note each person's age, filing status, modified AGI, and planned IRA type. Ages decide the catch-up amount. Remember that no one has contributed yet for 2026.\n\n**Form W-2 Summaries.** Use the box 13 column to decide who is covered by a workplace plan. Noor has no form, so rely on the email for her. Marisa earned little, so check her wages against the compensation rule in the research note. The deferral amounts in box 12 do not change any answer.\n\n**IRA Limits for 2026.** Use the limit and rounding rules for every amount. Match each person to the right phase-out row, using the traditional table for deductions and the Roth table for Roth contributions.",
+      "text": "**Email from Client.** This gives the personal facts that decide which rule each person falls under.\n\n- **Ages.** Compare each with 50 to see who gets the catch-up amount.\n- **Filing status and modified AGI.** You need both to pick a phase-out range and to see how far into it a person is. Callum and Marisa share one joint figure.\n- **Work and plans.** The email is your only source for Noor, who has no Form W-2. Check what it says about any plan of her own.\n- **Jasper's planned $7,500.** Compare it with his contribution limit, and then with what he can deduct. The first question in the last table turns on those two comparisons.\n- **No contributions so far.** Everyone starts 2026 with the whole limit still available.\n\n**Form W-2 Summaries.** Use this to settle who is covered by a plan at work.\n\n- **Box 13.** This column decides coverage. For a married person, look at the spouse's box as well.\n- **Box 1.** Contributions cannot exceed taxable compensation. Marisa's wages are small, so read the research note on whose compensation counts on a joint return.\n- **Box 12.** The deferral amounts change no answer. A 401(k) or 403(b) deferral does not use up the IRA limit.\n\n**IRA Limits for 2026.** Every computation comes from here.\n\n- **The first bullet.** It gives the limit and the catch-up, and it says that one limit covers both kinds of IRA. You need that for Callum's second contribution.\n- **The second bullet.** It explains the proportional reduction and the rounding. Check whether each reduced limit is already a multiple of $10.\n- **The traditional IRA table.** It limits the deduction. Match the row to who is covered, not only to filing status.\n- **The Roth IRA table.** It limits the contribution, and it has no rows for coverage. Use it only for the two Roth questions.\n\nThe note does not give the last day to contribute for 2026, so that answer comes from the rules, not from an exhibit.",
       "followups": [
-        "Which phase-out applies when only one spouse is covered?",
-        "How is a reduced limit rounded?",
-        "Does a 401(k) deferral reduce the IRA limit?"
+        "Which IRA withdrawals escape the 10% additional tax?",
+        "How does a Roth 401(k) differ from a Roth IRA?",
+        "What is a backdoor Roth contribution?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00002.tbs-concept": 1,
-    "TBS-TCP-00002.tbs-steps": 1,
-    "TBS-TCP-00002.tbs-exhibits": 2
+    "TBS-TCP-00002.tbs-concept": 2,
+    "TBS-TCP-00002.tbs-steps": 2,
+    "TBS-TCP-00002.tbs-exhibits": 3
   }
 }

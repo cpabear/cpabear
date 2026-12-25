@@ -3,16 +3,16 @@
   "hash": "82be5f6c0170",
   "answers": [
     {
-      "id": "MCQ-BAR-01809.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01809.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $3,651,000. It is the bonds still outstanding plus the premium not yet amortized.\n\n**$3,651,000.** This is the answer. The premium is $4,060,000 - $4,000,000 = $60,000, or $3,000 per period. Three periods leave $51,000. Add the $3,600,000 of bonds left after the July 1, Year 2, installment.\n\n**$3,654,000.** This amortizes only two periods. Three have ended since issue: December 31, Year 1, July 1, Year 2, and December 31, Year 2.\n\n**$3,660,000.** This adds the whole $60,000 premium with no amortization.\n\n**$4,051,000.** This misses the $400,000 installment paid July 1, Year 2.",
+      "text": "The answer is $3,651,000. Net general long-term debt for the issue, as the question defines it, is the bonds still outstanding plus the premium not yet amortized.\n\n**$3,651,000.** This is the answer: $3,600,000 of bonds after the July 1, Year 2, installment, plus $60,000 - (3 × $3,000) = $51,000 of unamortized premium.\n\n**$3,654,000.** This amortizes the premium for only the two periods that end in Year 2. Because the bonds were issued on July 1, Year 1, the first six-month period ended on December 31, Year 1, when the county accrued interest and amortized $3,000 of premium. Count three periods, not two.\n\n**$3,660,000.** This adds the whole $60,000 premium, as if none had been amortized. Each period's amortization reduces both the premium and interest expense, so the carrying amount falls toward face over the life of the bonds.\n\n**$4,051,000.** This counts the amortization correctly but forgets the $400,000 principal installment paid on July 1, Year 2. After that payment, $3,600,000 of bonds is outstanding.\n\nThe $108,000 in the debt service fund is the next interest payment, $3,600,000 × 6% × 6/12. It does not reduce the measure the question asks for. Some older questions use \"net\" in a different sense, general bonded debt less the resources set aside in debt service funds, so read each question for the meaning it intends; this one defines it as bonds plus unamortized premium.",
       "followups": [
         "What would Year 2 interest expense be for this issue?",
         "Which reconciling items does this issue create in Year 2?",
         "How would a discount change the calculation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01809.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01809.mcq-steps.v1",
+      "id": "MCQ-BAR-01809.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the premium.** $4,000,000 × 1.5% = $60,000.\n2. **Find the amortization per period.** $60,000 ÷ 20 = $3,000.\n3. **Count the periods amortized by December 31, Year 2.** December 31, Year 1; July 1, Year 2; December 31, Year 2: three periods, $9,000.\n4. **Unamortized premium.** $60,000 - $9,000 = $51,000.\n5. **Bonds outstanding.** $4,000,000 - $400,000 = $3,600,000.\n6. **Add.** $3,600,000 + $51,000 = $3,651,000.\n\nThe answer is $3,651,000. On the exam, list the period-end dates from the issue date to the statement date before you multiply.",
+      "text": "1. **Premium.** At 101.5, investors paid 1.5% over face: $4,000,000 × 1.5% = $60,000.\n2. **Amortization per period.** Straight-line over 20 six-month periods: $60,000 ÷ 20 = $3,000.\n3. **Periods so far.** Count from July 1, Year 1. Periods end on December 31, Year 1, July 1, Year 2, and December 31, Year 2, which makes three: 3 × $3,000 = $9,000. Interest is paid on January 1, but it is accrued at December 31, so the third period counts.\n4. **Unamortized premium.** $60,000 - $9,000 = $51,000.\n5. **Bonds outstanding.** One installment has been paid, on July 1, Year 2: $4,000,000 - $400,000 = $3,600,000.\n6. **Net long-term debt.** $3,600,000 + $51,000 = **$3,651,000**. The $108,000 in the debt service fund stays out, because it is for interest and the question defines the measure.\n\nThe most common slip is to count only the two periods that end in Year 2, which gives $3,654,000. Forgetting the installment gives $4,051,000.",
       "followups": [
         "What would the amount be at December 31, Year 3?",
         "How much interest expense is reported for Year 2?",
         "What if the bonds had been issued on January 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01809.mcq-explain-choices": 2,
+    "MCQ-BAR-01809.mcq-explain-choices": 3,
     "MCQ-BAR-01809.mcq-concept": 1,
-    "MCQ-BAR-01809.mcq-steps": 1
+    "MCQ-BAR-01809.mcq-steps": 2
   }
 }

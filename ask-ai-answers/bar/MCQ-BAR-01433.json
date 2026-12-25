@@ -3,16 +3,16 @@
   "hash": "51f4c0bb92a4",
   "answers": [
     {
-      "id": "MCQ-BAR-01433.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01433.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $12,750. The agency saves $18,000 of carrying cost and $54,750 of bad debts, and it costs a $60,000 fee.\n\n**($5,250).** This counts the $54,750 of bad debt savings against the fee but leaves out the carrying cost saved. Collecting 10 days sooner frees money that earns 10%.\n\n**$12,750.** This is the answer: $18,000 + $54,750 - $60,000.\n\n**$24,750.** This applies 10% to the whole $300,000 drop in receivables, giving $30,000. Polar's investment is only the 60% variable cost, $180,000, so the saving is $18,000.\n\n**$72,750.** This adds the two savings but forgets the $60,000 fee.",
+      "text": "The answer is $12,750. A tighter collection policy is a credit policy change like any other: weigh the carrying cost and bad debts it saves against what it costs, here the agency's fee.\n\n**($5,250).** This sets the $54,750 of bad debts saved against the $60,000 fee but leaves out the carrying cost saved. Collecting 10 days sooner cuts receivables by $300,000 and Polar's investment in them by $180,000, which is worth $18,000 a year at 10%.\n\n**$12,750.** This is the answer: $18,000 of carrying cost saved plus $54,750 of bad debts saved, less the $60,000 fee.\n\n**$24,750.** This applies the 10% return to the full $300,000 drop in receivables, $30,000. Polar's investment in receivables is only the variable cost of the goods sold on credit, 60% of the balance, so the saving is $180,000 × 10% = $18,000.\n\n**$72,750.** This adds up the savings and forgets the cost that buys them. The agency's $60,000 fee belongs on the \"other costs\" line of the analysis.\n\n| Item | Amount |\n|---|---:|\n| Carrying cost saved | $18,000 |\n| Bad debts saved | 54,750 |\n| Collection agency fee | (60,000) |\n| Change in pretax income | $12,750 |\n\nSales do not change, so there is no contribution margin line. The margin is thin: if the bad debt saving fell more than $12,750 short of the estimate, the agency would not pay.",
       "followups": [
         "What if the agency also drove away some customers?",
         "Why is the investment only 60% of the receivables?",
         "What would the result be at a 12% required return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01433.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01433.mcq-steps.v1",
+      "id": "MCQ-BAR-01433.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Daily sales.** $10,950,000 ÷ 365 = $30,000.\n2. **Change in receivables.** (50 - 40) × $30,000 = $300,000 decrease.\n3. **Change in investment.** $300,000 × 60% = $180,000.\n4. **Carrying cost saved.** $180,000 × 10% = $18,000.\n5. **Bad debts saved.** 2% × $10,950,000 = $219,000; 1.5% × $10,950,000 = $164,250; saving $54,750.\n6. **Subtract the fee.** $18,000 + $54,750 - $60,000 = $12,750.\n\nThe answer is a $12,750 increase. On the exam, list every line that changes, savings and costs alike, before netting them.",
+      "text": "1. **Daily sales.** $10,950,000 ÷ 365 = $30,000.\n2. **Drop in receivables.** Customers will owe 10 fewer days of sales: 10 × $30,000 = $300,000.\n3. **Drop in the investment.** Polar has tied up only the variable cost of the goods it sold: $300,000 × 60% = $180,000.\n4. **Carrying cost saved.** That money can earn its 10% return elsewhere: $180,000 × 10% = $18,000.\n5. **Bad debts saved.** The rate falls by half a point on all sales: 2% × $10,950,000 = $219,000 now and 1.5% × $10,950,000 = $164,250 after, a saving of $54,750.\n6. **Net increase.** Subtract the agency's fee: $18,000 + $54,750 - $60,000 = **$12,750**.\n7. **Contribution margin.** It stays out, because sales do not change.\n\nThe most common slip is to apply 10% to the full $300,000, which gives $24,750. Another is to leave out the carrying cost saved, which makes the agency look like a loss of $5,250.",
       "followups": [
         "What fee would make the agency break even?",
-        "How would a 360-day year change the result?",
+        "What if the agency's calls cost Polar some sales?",
         "What if bad debts fell only to 1.8%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01433.mcq-explain-choices": 2,
+    "MCQ-BAR-01433.mcq-explain-choices": 3,
     "MCQ-BAR-01433.mcq-concept": 1,
-    "MCQ-BAR-01433.mcq-steps": 1
+    "MCQ-BAR-01433.mcq-steps": 2
   }
 }

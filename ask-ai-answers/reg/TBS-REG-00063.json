@@ -3,45 +3,45 @@
   "hash": "144468ee7539",
   "answers": [
     {
-      "id": "TBS-REG-00063.tbs-concept.v2",
+      "id": "TBS-REG-00063.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Under Article 9, first ask when an interest attached, then how it was perfected, and only then who has priority.\n\n- **Attachment.** It needs value, the debtor's rights in the collateral, and a signed security agreement or the secured party's possession.\n- **Perfection.** It usually takes filing, but possession can work, and it cannot come before attachment. A purchase money security interest (PMSI), which secures the price of the goods, is perfected automatically in consumer goods.\n- **Priority.** The first to file or perfect usually wins. A PMSI in equipment jumps ahead if it is perfected within 20 days after delivery. A PMSI in inventory jumps ahead only if it is perfected, and the earlier secured party is notified, before delivery.\n- **Buyers.** A buyer in the ordinary course takes free of a security interest the seller created.\n\nHere, sort each item of collateral by how Lowmoor or the buyer uses it. See [Priority](/reg/business-law/debtor-creditor-relationships#priority).",
+      "text": "A lender's position under Article 9 comes from three separate questions, asked in order: has the interest attached, has it been perfected, and does it come first? Attachment makes it good against the debtor. Perfection makes it good against most outsiders, such as other creditors and a bankruptcy trustee. Priority ranks those who have both.\n\n- **Attachment.** Three things must all be true: the secured party has given value (a binding commitment to lend counts), the debtor has rights in the collateral, and the debtor has signed a security agreement or the secured party has possession of the collateral. The interest attaches when the last one falls into place.\n- **Perfection.** Filing is the usual way. Possession works for goods and for instruments such as negotiable notes. A purchase money security interest (PMSI), which secures the price of the goods, is perfected automatically in consumer goods only. A creditor may file before its interest attaches, but perfection waits for attachment.\n- **Priority.** Between perfected interests, the first to file or perfect wins, so an early filing holds a place in line. A PMSI can jump that line. For equipment, it must be perfected within 20 days after the debtor receives the goods. For inventory, it must be perfected, and the earlier secured party notified, before the debtor receives them.\n- **Buyers in the ordinary course.** They take free of an interest the seller created, because a store could not sell its goods otherwise. The seller must be in the business of selling goods of that kind.\n\nFor Lowmoor, put the dates of filing, signing, lending, delivery, and notice in order for each creditor, and class each item by how its owner uses it. See [Priority](/reg/business-law/debtor-creditor-relationships#priority).",
       "followups": [
-        "What is an after-acquired property clause?",
-        "Why does filing early matter?",
-        "Who is a buyer in the ordinary course?"
+        "When does control perfect a security interest?",
+        "What if neither of two interests is perfected?",
+        "What does an after-acquired property clause cover?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00063.tbs-steps.v1",
+      "id": "TBS-REG-00063.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Attachment (first table, B2).** In the Secured Financing Record, Lowmoor signed on March 9, but Westerly gave value only on March 16, 2026. Attachment waits for that date.\n2. **Perfection (B3).** Westerly filed on January 8, but perfection cannot precede attachment. It was perfected on March 16, 2026.\n3. **Note (second table, B2).** Cove Point holds the negotiable note, so it is perfected by possession of the collateral.\n4. **Kayak (B3).** It is a family purchase financed by the seller, a PMSI in consumer goods: automatic on attachment.\n5. **Diagnostic system (B4).** It is equipment, so automatic perfection does not apply. Norrland perfected by filing a financing statement.\n6. **Lifts and forklift (third table, B2).** Westerly Bank wins, because it filed January 8, before Yamada filed and perfected on January 20.\n7. **Fitch boats (B3).** Westerly Bank wins. Inventory PMSI priority needs notice before delivery, but Westerly got it April 10, after the April 1 delivery.\n8. **Diagnostic system priority (B4).** Norrland Instruments wins, because an equipment PMSI filed within 20 days of delivery takes priority. Norrland filed 17 days after May 4.\n9. **Dr. Basu's boat (B5).** Dr. Basu, the buyer, takes free as a buyer in the ordinary course, even knowing Westerly financed the inventory.",
+      "text": "1. **Attachment (first table, B2).** The financing record gives the three parts. Lowmoor has owned the lifts and forklift since 2023, it signed Westerly's agreement on March 9, and Westerly gave value on March 16, when it first committed to lend. The last date decides: **March 16, 2026**.\n2. **Perfection (B3).** Westerly filed on January 8, but an interest cannot be perfected before it attaches. Both parts were in place on **March 16, 2026**. Choosing January 8 confuses the filing date with the date of perfection.\n3. **The promissory note (second table, B2).** Lowmoor handed Cove Point the note as collateral. Possession stands in for a signed agreement, and it also perfects an interest in an instrument: **Possession of the collateral**.\n4. **The kayak (B3).** Liesel bought it for her family, so it is consumer goods, and Inglenook's interest secures the price. A PMSI in consumer goods is perfected as **Automatic on attachment**, without a filing.\n5. **The diagnostic system (B4).** It is used in the service shop, so it is equipment, and automatic perfection does not reach it. Norrland perfected on May 21 by **Filing a financing statement**.\n6. **Lifts and forklift (third table, B2).** Neither lender financed the purchase, so the first to file or perfect wins. Westerly filed on January 8, and Yamada filed and perfected on January 20: **Westerly Bank**. Yamada was perfected first, but Westerly's early filing holds its place.\n7. **Seven Fitch boats (B3).** They are inventory. Fitch filed on March 30, before the April 1 delivery, but Westerly received the notice on April 10, which is too late. Fitch loses its special priority, and Westerly's earlier filing wins: **Westerly Bank**.\n8. **Diagnostic system (B4).** A PMSI in equipment needs no notice, only perfection within 20 days. Delivery was May 4 and filing May 21, 17 days later: **Norrland Instruments**.\n9. **The boat sold on June 15 (B5).** Dr. Basu bought it from the showroom of a boat dealer, in the ordinary course of business. Having read the sign about Westerly does not matter, because knowing of a security interest is not knowing that the sale violates it: **Dr. Basu, the buyer**.",
       "followups": [
-        "What if Westerly had received Fitch's notice before April 1?",
-        "What happens to the $52,000 check Dr. Basu paid?",
-        "Why is no notice needed for equipment?"
+        "What if Westerly had received Fitch's notice on March 31?",
+        "What if Lowmoor had signed Westerly's agreement after the advance?",
+        "What if Norrland had filed on May 28?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00063.tbs-exhibits.v1",
+      "id": "TBS-REG-00063.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Secured Financing Record.** This drives the dates, perfection methods, and priority. For Westerly's equipment interest, look for when it filed, signed, and gave value. For Fitch, compare delivery with when Westerly got notice. For Norrland, compare delivery with filing. For Cove Point, note what it holds.\n\n**Notes from Collateral Review.** These say how Lowmoor uses each item, which decides inventory versus equipment. Look at Dr. Basu's purchase from the showroom and what she knew. For the kayak, note who bought it, why, and whether Inglenook filed. You can skip Lowmoor's 2025 sales and the line's balance.",
+      "text": "**Secured Financing Record.** Nearly every response rests on the dates here, so take one creditor at a time.\n\n- **Westerly Bank.** Three dates matter: the filing, the signed agreement, and the advance. Match each part of attachment to its date, then decide what the early filing does and does not do. The words \"now owned or later acquired\" tell you which goods its agreement reaches.\n- **Yamada Equipment Finance.** Note when Lowmoor got the lifts and the forklift. That tells you whether Yamada's loan paid for them, and so which priority rule applies. Compare its filing date with Westerly's.\n- **Fitch Boatworks.** Set the filing, the delivery, and the date Westerly received the notice side by side, and check each condition of the inventory exception.\n- **Norrland Instruments.** Count the days from delivery to filing.\n- **Cove Point Credit Union.** Ask what kind of collateral it took and where the collateral is now. The $25,000 and $30,000 amounts change no answer.\n\n**Notes from Collateral Review.** This tells you how each item is used and who else has a claim.\n\n- **The first point.** It separates goods held for sale from goods used in the shop, which decides the class of each.\n- **Dr. Basu.** Note where she bought the boat, what for, and what the sign told her. Then ask whether that knowledge is the kind that defeats a buyer.\n- **The kayak.** Note who bought it, for what use, and who financed the price, before you decide whether the missing filing matters.\n- **The September 1 default.** This fixes the date for the priority table.\n- **Lowmoor's sales and the balance it owes.** They change no answer, because nothing in the task asks how much a creditor collects.",
       "followups": [
-        "How does the collateral's use classify it?",
-        "What gives value for attachment?",
-        "How does a financing statement differ from a security agreement?"
+        "What is the difference between a financing statement and a security agreement?",
+        "How are goods classed when a family buys them?",
+        "Why does Article 9 require notice for inventory?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00063.tbs-concept": 2,
-    "TBS-REG-00063.tbs-steps": 1,
-    "TBS-REG-00063.tbs-exhibits": 1
+    "TBS-REG-00063.tbs-concept": 3,
+    "TBS-REG-00063.tbs-steps": 2,
+    "TBS-REG-00063.tbs-exhibits": 2
   }
 }

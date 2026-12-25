@@ -3,45 +3,45 @@
   "hash": "37ee4772f952",
   "answers": [
     {
-      "id": "TBS-ISC-00030.tbs-concept.v2",
+      "id": "TBS-ISC-00030.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A security assessment finding should report only what testing showed, in parts that fit together, with a fix aimed at the root cause.\n\n- **Condition.** What was found, stated for the items actually tested.\n- **Criteria.** The requirement the condition departs from.\n- **Cause and effect.** Why it happened and what risk it creates.\n- **Rating.** Apply the company's scoring method as written.\n- **Recommendation and follow-up.** Fix the cause, and close only when evidence shows the fix works.\n\nIn Calloway's draft, check each marked passage against the work papers, and reject any claim the testing cannot support. See [Security Assessment Reports](/isc/security/security-testing#security-assessment-reports).",
+      "text": "A finding in a security assessment report is an argument built in steps, and each step has to rest on the work papers. The report tells the audit committee what testing showed, what it means, and what to fix. It must not claim more than the tests can support.\n\n- **Condition.** What the testing found, stated for the items actually tested. A result from a sample is not a count for the whole population.\n- **Criteria.** The rule the condition departs from. It must be the policy that governs the control tested, not a neighboring one.\n- **Cause.** Why it happened, as the evidence shows. A guess about people's motives is not a cause.\n- **Effect.** The risk the condition creates, even if no harm has happened yet.\n- **Rating.** Likelihood times impact, placed in the company's own bands. The scores come from the work papers and are not adjusted to reach a rating.\n- **Recommendation.** It should fix the cause. Correcting only the items found clears the sample, and the same finding comes back at the next test. A step the system enforces is stronger than one that depends on memory.\n- **Follow-up.** A finding stays open until evidence shows that the fix works. Management's word starts the follow-up and does not end it. A control that operates quarterly needs at least one quarter under the new process before it can be retested.\n\nThe same limit applies to any broad statement in the report. An assessment covers selected controls over a stated period, and it speaks for nothing beyond them.\n\nFor Calloway, compare the draft with the number of changes selected, the exact timing each policy requires, the bands in the rating method, and what would prove that a control is working again. See [Security Assessment Reports](/isc/security/security-testing#security-assessment-reports).",
       "followups": [
-        "What does management's response to a finding say?",
-        "Why can't an assessment report certify security?",
-        "What makes a recommendation address the root cause?"
+        "How does a compensating control affect the likelihood score?",
+        "What should management's response to a finding include?",
+        "What happens when a finding appears again next year?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00030.tbs-steps.v2",
+      "id": "TBS-ISC-00030.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **\"Because our testing found no exceptions\".** Testing shows only how the controls tested worked, so it cannot certify that a whole network is secure. Choose Delete the text.\n2. **\"Of the 64 firewall rule changes\".** Only 20 changes were tested. Choose the sentence saying 5 of those 20 had no approval recorded before they were made.\n3. **\"Policy NS-9 requires\".** The finding concerns approval of each change, so choose the NS-4 sentence requiring approval before the change.\n4. **\"Firewall administrators can change rules\".** The Test Results Summary shows this cause, so keep the original text.\n5. **\"Because all five changes were made\".** Authorized people can still make risky changes. Choose the sentence about exposing systems, blocking traffic, and unnoticed changes.\n6. **\"Critical (likelihood 3\".** The product 3 × 5 = 15 is in the 12-16 band. Choose High (likelihood 3 × impact 5 = 15).\n7. **\"Obtain the network team lead's approval\".** That leaves the cause in place. Choose requiring an approved ticket number in the console and comparing the log with tickets weekly.\n8. **\"Medium (likelihood 2\".** The product 2 × 4 = 8 is in the 6-10 band, so keep the original text.\n9. **\"We will close this finding when\".** Management's word that someone was assigned does not show that the review is being done. Choose closing after inspecting a new quarterly review with evidence that unneeded access was removed.",
+      "text": "1. **\"Because our testing found no exceptions\".** The Test Results Summary shows that T-3 looked only at signature updates. A clean result there says nothing about controls nobody tested, and no assessment can certify that a network is secure. Delete the text. Both alternatives overstate in the same way.\n2. **\"Of the 64 firewall rule changes\".** The team selected 20 of the 64, and 5 of those 20 had no approval before they were made. Choose the version that says so. Counting only the 3 never approved leaves out the 2 approved late, and policy requires approval first. The figure of 16 comes from projecting the sample (5 ÷ 20 × 64 = 16), which is an estimate, not a finding.\n3. **\"Policy NS-9 requires\".** NS-9 is the yearly review of the whole rule set. The finding is about approval of each change, which the Policy Excerpts put in NS-4: approval in the ticketing system **before the change is made**. Choose that version, not the one that allows 30 days afterward.\n4. **\"Firewall administrators can change rules\".** The test results give this cause almost word for word: no ticket number is needed, and no one compares the log with tickets. Keep the original text. Nothing in the work papers says that administrators did not know the policy or that the team lead was too busy.\n5. **\"Because all five changes were made\".** An authorized person can still make a mistaken or harmful change, and approval exists to catch it. Choose the version about exposing internal systems, blocking traffic, and unnoticed changes. Late approval does not undo the time an unreviewed rule was in force.\n6. **\"Critical (likelihood 3\".** The scores are 3 and 5, and 3 × 5 = 15. In the Risk Rating Method, 15 falls in the 12-16 band, so choose **High (likelihood 3 × impact 5 = 15)**. Critical starts at 20, and raising likelihood to 4 would change the manager's score.\n7. **\"Obtain the network team lead's approval\".** That clears five changes and leaves the console open to the next one. Choose the version that requires an approved ticket number and has the security team compare the log with tickets weekly. The first part prevents, and the second detects.\n8. **\"Medium (likelihood 2\".** Here 2 × 4 = 8, in the 6-10 band. Keep the original text.\n9. **\"We will close this finding when\".** Naming a new owner does not show that the review is being done. Choose the version that closes the finding after inspecting a quarterly review under the new assignment, with evidence that access no longer needed was removed. Filling the manager's position proves no more than the written confirmation does.",
       "followups": [
-        "Why does late approval still count as an exception?",
-        "How soon should a High finding be fixed?",
-        "Why is reminding administrators of the policy not enough?"
+        "Which of the two findings should be fixed first?",
+        "How many new firewall changes should a retest look at?",
+        "Can management accept the firewall risk instead of fixing it?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00030.tbs-exhibits.v2",
+      "id": "TBS-ISC-00030.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Test Results Summary.** Use it for the Condition, Cause, and Effect passages, the scores behind both ratings, and the opening claim. Note how many changes were selected from how many, when approvals happened, and what T-3 actually inspected. Also note how changes can be made in the console, and what T-2 found about the privileged access review for the follow-up.\n\n**Policy Excerpts.** Check the Criteria passage, and Finding 2's text, against the policy that governs the control tested. Read each policy's timing requirement closely.\n\n**Risk Rating Method.** Use it for both Rating passages. Multiply each finding's two scores, then find the band. The last column shows how soon remediation is expected, which changes no passage.",
+      "text": "**Test Results Summary.** This holds the facts behind most passages.\n\n- **T-1, the counts.** Keep three numbers apart: how many changes were made, how many were selected, and how many of those lacked approval. Then split the last group by when approval came, and decide which of them the policy counts.\n- **T-1, the last two sentences.** They describe how changes can be made and who checks them. Use them for the Cause passage and again for the Recommendation.\n- **T-2.** Read what happened to the review and why. It helps you judge what evidence would show that the control is working again. The first-quarter review changes no answer.\n- **T-3.** Note exactly what was inspected, and compare that with how far the opening claim reaches.\n- **The scores.** Each finding has its own pair, set by the engagement manager. Use them as given.\n\n**Policy Excerpts.** This is for the Criteria passage. For each policy, ask who acts, on what, and when. Two of them concern the firewall, so match the one that governs the control tested in T-1. Then read its timing requirement word by word, because a choice may name the right policy and misstate it. AC-12 supports the text of Finding 2, and its schedule matters for the follow-up. MON-3 goes with T-3.\n\n**Risk Rating Method.** This is for both Rating passages.\n\n- Multiply each finding's two scores, find the band that holds the product, and compare the name of the band with the draft.\n- Check that the draft uses the same scores as the work papers, not only that its arithmetic is right.\n- The last column gives the time allowed for the fix. No passage asks for it.",
       "followups": [
         "How does a finding's cause differ from its condition?",
-        "What should a finding's condition describe?",
-        "What evidence shows a fix is working?"
+        "What goes in the executive summary of an assessment report?",
+        "Why might the same weakness get different ratings?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00030.tbs-concept": 2,
-    "TBS-ISC-00030.tbs-steps": 2,
-    "TBS-ISC-00030.tbs-exhibits": 2
+    "TBS-ISC-00030.tbs-concept": 3,
+    "TBS-ISC-00030.tbs-steps": 3,
+    "TBS-ISC-00030.tbs-exhibits": 3
   }
 }

@@ -3,45 +3,45 @@
   "hash": "a46aec87cc3d",
   "answers": [
     {
-      "id": "TBS-TCP-00042.tbs-concept.v2",
+      "id": "TBS-TCP-00042.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A C corporation's asset sale is taxed twice, but a stock sale is taxed only once, to the shareholders.\n\n- **Stock sale.** Each shareholder's gain is the price received minus stock basis. The corporation recognizes nothing, and its assets keep their old basis under the new owner.\n- **Asset sale and liquidation.** The corporation pays tax on its gain. Shareholders then treat the liquidating cash as payment for their stock and are taxed again.\n- **Buyer's side.** A buyer of assets gets a cost basis to depreciate and amortize, so it may pay more.\n- **S corporation.** With no C corporation history, gain passes through once, keeping its character.\n\nHere you compare the after-tax cash from each offer, not the headline prices. See [Selling the Business: Stock or Assets](/tcp/entity-tax-planning/formation-and-liquidation#selling-the-business-stock-or-assets).",
+      "text": "A business can be sold in two ways. The owners can sell their stock, or the corporation can sell its assets and pass the cash on. The buyer ends up running the same business either way, but the sellers' tax can be very different, so compare what the owners keep and not the price.\n\n- **Stock sale.** The sale is between the shareholders and the buyer. Each shareholder has gain equal to the price received less stock basis. The corporation has sold nothing, so it owes no tax, and its assets keep their old basis under the new owner.\n- **Asset sale by a C corporation.** The corporation is taxed on the price less the basis of its assets. All of the gain bears the same 21% rate, whatever its character. When the cash left after that tax is distributed in liquidation, each shareholder treats it as payment for the stock and is taxed on it again.\n- **The buyer's side.** A buyer of assets starts with a cost basis, so the price can be recovered through depreciation and amortization. A buyer of stock gets no new basis inside the company. That difference has a value, and it often shows up in the price.\n- **An S corporation.** Its gain on an asset sale passes through to the shareholders with its character, and raises their stock basis before the liquidation. A corporation with no C corporation history owes no built-in gains tax.\n\nFor Thistledown, follow the cash from the buyer to the shareholders under each offer, taking off each tax where it falls. The shareholders' rate and stock basis are the same both ways, which makes a break-even price easy to find. See [Selling the Business: Stock or Assets](/tcp/entity-tax-planning/formation-and-liquidation#selling-the-business-stock-or-assets).",
       "followups": [
-        "Why might a buyer avoid taking over the stock?",
-        "What is a liquidating distribution?",
-        "What if the S corporation had once been a C corporation?"
+        "How is a partnership's sale of its assets taxed?",
+        "What if Thistledown distributed the assets instead of selling them?",
+        "What if the S corporation had converted from a C corporation recently?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00042.tbs-steps.v2",
+      "id": "TBS-TCP-00042.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Stock sale gains (first table, B2, B3).** Each holder's share of the $4,000,000 price, less basis from the Shareholder Register, is the gain. Mara owns 70% and receives $2,800,000, so her gain is $2,800,000 - $210,000 = $2,590,000. Rafael owns 30% and receives $1,200,000, so his is $1,200,000 - $540,000 = $660,000.\n2. **Corporate tax (B4).** The asset price minus total asset basis is $4,600,000 - $1,800,000 = $2,800,000. At 21% the tax is $588,000.\n3. **Cash distributed (B5).** Thistledown pays that tax and distributes the rest: $4,600,000 - $588,000 = $4,012,000.\n4. **Mara's liquidation gain (B6).** Mara owns 70% of the shares, so she receives 70% × $4,012,000 = $2,808,400. Her gain is that amount minus her $210,000 basis, or $2,598,400.\n5. **Break-even stock price (B7).** Bases are the same under both offers, so equal pretax cash leaves equal after-tax cash. The price is $4,012,000.\n6. **Better offer (second table, B2).** Total stock basis is $210,000 + $540,000 = $750,000, and the shareholders pay 23.8% on the cash above it. Offer 1 nets $4,000,000 - 23.8% × ($4,000,000 - $750,000) = $3,226,500. Offer 2 nets $4,012,000 - 23.8% × ($4,012,000 - $750,000) = $3,235,644. Offer 2 wins by $9,144.\n7. **Buyer's extra price (B3).** Choose the cost basis answer: Corvane can recover the price through depreciation and amortization, including 15 years for goodwill.\n8. **S corporation (B4).** Choose taxed once, to the shareholders. Gain passes through and raises stock basis, and equipment recapture stays ordinary income.",
+      "text": "1. **Mara's gain, stock sale (first table, B2).** The Shareholder Register shows that Mara holds 700 of 1,000 shares, or 70%, with a basis of $210,000. The gain is 70% × $4,000,000 = $2,800,000, less $210,000 = **$2,590,000**.\n2. **Rafael's gain, stock sale (B3).** Rafael holds 30%, with a basis of $540,000: 30% × $4,000,000 = $1,200,000, less $540,000 = **$660,000**.\n3. **Thistledown's tax, asset sale (B4).** From the asset schedule, the gain is $4,600,000 - $1,800,000 = $2,800,000, and the tax is 21% × $2,800,000 = **$588,000**. You need not sort out depreciation recapture: a C corporation has no lower rate for capital gain.\n4. **Cash distributed (B5).** Liabilities are paid before closing, so only the tax comes off: $4,600,000 - $588,000 = **$4,012,000**.\n5. **Mara's gain, liquidation (B6).** The distribution is treated as payment for the stock: 70% × $4,012,000 = $2,808,400, less $210,000 = **$2,598,400**.\n6. **Break-even stock price (B7).** Each shareholder's tax depends only on cash received and basis, and the basis is the same under both offers. Equal cash before tax therefore means equal cash after tax, so the price is **$4,012,000**. The $4,600,000 is not the figure to match, because the shareholders never see $588,000 of it.\n7. **Better offer (second table, B2).** Stock basis is $210,000 + $540,000 = $750,000 in total, and the email gives a 23.8% rate. Offer 1 leaves $4,000,000 - 23.8% × ($4,000,000 - $750,000) = $3,226,500. Offer 2 leaves $4,012,000 - 23.8% × ($4,012,000 - $750,000) = $3,235,644. The difference is **Offer 2, by $9,144**. The $12,000 choice stops before the shareholders' tax, and the $457,200 choice forgets the corporation's.\n8. **Why Corvane pays more for assets (B3).** Choose the cost basis answer. Corvane can depreciate the equipment and building and amortize the goodwill over 15 years. Buying the stock would leave it with the old $1,800,000 basis. It could not deduct the whole price in 2026, because land, the building, and goodwill do not qualify for bonus depreciation.\n9. **If Thistledown had been an S corporation (B4).** Choose one tax, to the shareholders, with recapture passing through. The gain raises stock basis, so the liquidation is not taxed all over again. The part of the equipment gain that is recapture stays ordinary income. This is why the friend's experience does not carry over to a C corporation.",
       "followups": [
-        "Why doesn't recapture change a C corporation's tax rate?",
-        "Why is Offer 2's advantage so much smaller than $600,000?",
-        "Would a built-in gains tax apply to this S corporation?"
+        "What if Corvane raised its stock offer to $4,100,000?",
+        "How would a net operating loss carryover change the comparison?",
+        "How would the §1202 exclusion change the choice?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00042.tbs-exhibits.v1",
+      "id": "TBS-TCP-00042.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Letter of Intent Summary.** Take each offer's price and what is bought. The $4,000,000 is for the stock and the $4,600,000 is paid to Thistledown for assets. The liabilities row tells you nothing is left to subtract from the price. Skip the consulting fees.\n\n**Thistledown Asset Schedule.** For Thistledown's tax, you need the total tax basis and total value. The goodwill line helps explain why a buyer would pay more, and the equipment's accumulated depreciation matters for the S corporation question.\n\n**Shareholder Register.** Use each holder's share count and basis for both offers. Rafael's purchase date tells you whether his gain is long-term.\n\n**Email from Mara Ellison.** Apply the 21% corporate rate and the 23.8% shareholder rate. Ignore state taxes, consulting fees, and 2026 operating income. Note that Thistledown is a C corporation, while the friend's company was an S corporation.",
+      "text": "**Letter of Intent Summary.** This sets out the two transactions. Start by naming the seller in each, because that is who is taxed first.\n\n- **Price.** One price goes to the shareholders and the other to Thistledown. Follow each to the shareholders' hands before you compare them.\n- **Liabilities.** Thistledown pays them before closing in both offers, so nothing has to be subtracted for them.\n- **After closing.** Use this row for the liquidation. It says what Thistledown pays before it distributes the rest.\n- **Consulting.** The fees are the same in both offers, and Mara's email says to ignore them.\n\n**Thistledown Asset Schedule.** This is for the corporation's tax, and it helps with two of the questions.\n\n- **Totals.** Compare total basis with the total price. The tax does not need an asset-by-asset split, because one rate applies to all of the gain.\n- **Accumulated depreciation on the machinery.** It matters for the S corporation question. Ask what kind of gain it produces.\n- **Goodwill and similar items.** Compare their basis with their value, then ask what a buyer could do with a new basis. The sentence about loss carryovers means that nothing shelters the corporation's gain.\n\n**Shareholder Register.** This is for each shareholder's gain under either offer.\n\n- **Shares and basis.** Turn the shares into percentages. Keep each basis with its owner for the individual gains, and add them for the combined comparison.\n- **Acquired.** Check the holding periods. The email already tells you to treat every gain as long-term.\n\n**Email from Mara Ellison.** This gives the rates and what to leave out.\n\n- **Rates.** Use one for Thistledown and the other for the shareholders. Decide which cash each applies to.\n- **The friend's sale.** Notice what kind of corporation it was before you give the advice any weight.\n- **State taxes and 2026 operating income.** Leave them out, as Mara asks.",
       "followups": [
-        "What makes a gain long-term?",
-        "How does a buyer recover the cost of goodwill?",
-        "What is depreciation recapture?"
+        "When does a buyer of stock recover the price it paid?",
+        "How do levels of tax differ among the three entity types?",
+        "When might a seller prefer an asset sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00042.tbs-concept": 2,
-    "TBS-TCP-00042.tbs-steps": 2,
-    "TBS-TCP-00042.tbs-exhibits": 1
+    "TBS-TCP-00042.tbs-concept": 3,
+    "TBS-TCP-00042.tbs-steps": 3,
+    "TBS-TCP-00042.tbs-exhibits": 2
   }
 }

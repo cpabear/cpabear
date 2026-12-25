@@ -3,45 +3,45 @@
   "hash": "5f2551cf8ecc",
   "answers": [
     {
-      "id": "TBS-BAR-00055.tbs-concept.v1",
+      "id": "TBS-BAR-00055.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A contract is a derivative only if it has three features, and even then an exception may remove it.\n\n- **Features.** An underlying with a notional amount or payment provision, little or no initial net investment, and net settlement, which includes delivering an asset readily convertible to cash.\n- **Normal purchases and sales.** Contracts for items the entity expects to use or sell, documented that way, are excluded.\n- **Embedded features.** Separate one only if it is not clearly and closely related to its host, the whole contract is not at fair value through earnings, and a standalone version would be a derivative.\n\nHere, you run the contracts and debt instruments through these tests, then account for the aluminum feature. See [Freestanding and Embedded Derivatives](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#freestanding-and-embedded-derivatives).",
+      "text": "A derivative lets a company gain or lose on a price or rate without paying for the asset itself. Its value can swing while almost nothing shows on the books, so ASC 815 puts it on the balance sheet at fair value. The first task is to decide which contracts, or parts of contracts, qualify.\n\n- **Three characteristics, all required.** The contract has an underlying (a price, rate, or index) applied to a notional amount or a payment provision. It takes little or no initial net investment compared with buying the asset outright. It can be settled net: in cash, through a market mechanism, or by delivering something readily convertible to cash.\n- **Scope exceptions.** A contract with all three can still be left out. One exception covers normal purchases and sales of items the company will actually receive or deliver in its business, documented that way. Another covers contracts that are not exchange-traded and depend on one party's own operations.\n- **Embedded features.** A feature inside a larger contract, the host, is separated only if three things are true. It is not clearly and closely related to the host, the whole contract is not already at fair value through earnings, and a separate contract with the same terms would be a derivative. One \"no\" ends the test, and the scope exceptions count in the third.\n- **Measuring the parts.** The embedded derivative is measured first, at fair value, and the host takes the rest of the proceeds. Later changes in the derivative go to earnings unless it is designated as a hedge. A debt host stays at amortized cost.\n\nFor Dunmere, look at what was paid, how each contract settles, what each variable payment depends on, and how each instrument is carried. See [Freestanding and Embedded Derivatives](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#freestanding-and-embedded-derivatives).",
       "followups": [
-        "What counts as net settlement?",
-        "What makes a feature clearly and closely related?",
-        "How are undesignated derivatives reported?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00055.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Aluminum sheet (B2).** It meets the derivative definition, but Dunmere will use the metal and documented a normal purchase. Choose the normal purchases exclusion.\n2. **Euro forward and futures (B3, B6).** Both have an underlying, a notional amount, little investment, and net settlement. Both are derivatives at fair value. The trading desk never takes delivery, so the normal purchases exception cannot cover the futures.\n3. **Shares and hangar (B4, B5).** Dunmere paid the full price of the shares, so they fail the test of little or no initial net investment. The hangar contract can be settled only by building the hangar, and there is no market for one of this design, so it cannot be settled net.\n4. **SOFR note (second table, B2).** A market interest rate is clearly and closely related to debt, so do not bifurcate (separate) the feature.\n5. **Aluminum note (B3).** Aluminum is unrelated to debt, the note is at amortized cost, and a standalone feature would be a derivative. Bifurcate it.\n6. **Index bond (B4).** The whole bond is already at fair value through earnings, so nothing is separated.\n7. **Sales step-up (B5).** A separate contract would not be exchange-traded and depends on Dunmere's own sales. A scope exception means it is not a derivative.\n8. **Issuance (entry 1).** Measure the feature first at $600,000; the note gets the rest, $9,400,000.\n\n```journal\nDr. Cash[a] 10,000,000\nCr. Note payable[l] 9,400,000\nCr. Embedded derivative liability[l] 600,000\n```\n\n9. **Year-end (entry 2).** The liability rises from $600,000 to $750,000, and an undesignated change goes to earnings.\n\n```journal\nDr. Loss on embedded derivative[lo] 150,000\nCr. Embedded derivative liability[l] 150,000\n```\n\n10. **Host note (third table, B2).** The host is carried at amortized cost, so add the $110,000 of Year 2 amortization to the initial $9,400,000, giving $9,510,000.",
-      "followups": [
-        "Why isn't the $9,250,000 value used for the host?",
-        "When would the hangar contract be a derivative?",
-        "Where would a cash flow hedge's change be reported?"
+        "Which underlyings does the ASU 2025-07 exception leave out?",
+        "How is an embedded feature that is not an option valued?",
+        "Can a company elect fair value instead of bifurcating?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00055.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Contract Summary.** For each contract, note whether there is a price or rate and a quantity, what was paid at signing, and how it can be settled. Also note whether Dunmere expects delivery and how it documented the contract.\n\n**Debt Instruments.** Look for what drives each extra or variable payment: a market rate, a commodity, a stock index, or the company's own results. Check how each instrument is measured, and whether it is exchange-traded.\n\n**Valuation Memo for Note N-2.** The two fair values of the aluminum feature serve the journal entries. The amortization figure is for the host note's year-end balance, and is already recorded. Decide what role the value of a similar note without the feature plays. The hedge designation point affects where the change in value goes.",
+      "id": "TBS-BAR-00055.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Aluminum sheet (first table, B2).** The Contract Summary shows an underlying (the sheet price), a notional amount (2,000 tonnes), no payment at signing, and metal that is readily convertible to cash. So the contract meets the definition. But Dunmere will take delivery, use the sheet in its panels, and has documented a normal purchase: **Excluded: normal purchases and normal sales**.\n2. **Euro forward (B3).** It has an exchange rate, 6,000,000 euros, no premium, and net settlement in dollars: **Derivative: recognize at fair value**. Protecting a receivable is a reason to hold it, not an exception.\n3. **Supplier's shares (B4).** Dunmere paid the full $1,800,000 market price: **Not a derivative: requires a full initial net investment**. The own-equity exception does not fit, because the shares are the supplier's.\n4. **Hangar (B5).** It can be settled only by finishing the building, and a hangar of this design has no market: **Not a derivative: cannot be settled net**.\n5. **Aluminum futures (B6).** They need only a 6% margin deposit and are closed out in cash: **Derivative: recognize at fair value**. The metal is the same as in C-1, but the desk never takes delivery, so this is not a normal purchase.\n6. **SOFR note (second table, B2).** A market interest rate is what drives the value of debt: **Do not bifurcate: clearly and closely related to the host**. The choice that says interest features are never separated is too broad.\n7. **Aluminum-linked note (B3).** Aluminum prices are unrelated to debt, the note is at amortized cost, and a separate aluminum contract would be a derivative. All three conditions hold: **Bifurcate: account for the feature as a separate derivative**.\n8. **S&P 500 bond (B4).** The index is unrelated to debt, but Dunmere elected the fair value option, so every change already reaches earnings: **Do not bifurcate: the hybrid is carried at fair value through earnings**.\n9. **Sales-based step-up (B5).** The rate depends on Dunmere's own sales, and the note is not exchange-traded. A separate contract on those terms falls under a scope exception: **Do not bifurcate: a separate instrument with the same terms would not be a derivative**.\n10. **Issuance (entry 1).** From the Valuation Memo, measure the feature first at $600,000. The host takes the rest: $10,000,000 - $600,000 = $9,400,000. The $9,250,000 value of a plain note is not used. The feature is a liability because Dunmere owes holders more if aluminum rises.\n\n```journal\nDr. Cash[a] 10,000,000\nCr. Note payable[l] 9,400,000\nCr. Embedded derivative liability[l] 600,000\n```\n\n11. **Year-end (entry 2).** The liability grew by $750,000 - $600,000 = $150,000. It is not designated as a hedge, so the loss goes to earnings, not to other comprehensive income.\n\n```journal\nDr. Loss on embedded derivative[lo] 150,000\nCr. Embedded derivative liability[l] 150,000\n```\n\n12. **Host note (third table, B2).** At amortized cost, the discount amortized in Year 2 is added: $9,400,000 + $110,000 = **$9,510,000**. The $750,000 feature is reported separately.",
       "followups": [
-        "What are the three characteristics of a derivative?",
-        "When can a company use the normal purchases exception?",
-        "How is a bifurcated embedded derivative measured at first?"
+        "What if Dunmere had elected fair value for note N-2?",
+        "What if aluminum prices fell in Year 3?",
+        "What if the euro forward were designated as a hedge?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00055.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Contract Summary.** This settles the first table. Test every contract for the three characteristics, then ask whether an exception applies.\n\n- **C-1 and C-5.** Both concern aluminum, so compare them. Look at what Dunmere will do when delivery comes due and how it has documented the contract. The quoted daily prices for the sheet help you judge whether delivery counts as net settlement.\n- **C-2.** Check the premium, the quantity, and the way it settles. Ask whether the purpose of a contract matters to the definition.\n- **C-3.** Compare what Dunmere paid with what the shares were worth. Note whose shares they are.\n- **C-4.** Read the sentence on how the contract can be settled, and the one on the market for such a hangar.\n\n**Debt Instruments.** This is for the second table. For each instrument, find what its variable payment depends on, then see how the whole instrument is carried.\n\n- **N-1.** Ask whether SOFR is the kind of thing that moves the value of a loan. The 1.6% spread changes no answer.\n- **N-2.** Take all three conditions in turn. The 4% fixed interest belongs to the host.\n- **N-3.** Give the sentence on how the bond is measured as much weight as the one on the index.\n- **N-4.** Whose results set the interest rate, and does the note trade on an exchange? Both facts bear on whether a separate contract like it would be in scope.\n\n**Valuation Memo for Note N-2.** This is for the two entries and the last amount. The issue price of N-2 is in the Debt Instruments exhibit.\n\n- **The aluminum feature.** One fair value belongs to the issuance and one to year-end. That it is an option written to the holders tells you which side of the balance sheet it is on.\n- **The note without the feature.** Decide whether the host is measured by its own fair value or by what is left of the proceeds.\n- **The amortization.** It is already recorded, so keep it out of the second entry. Decide what it does to the host's balance.\n- **The hedge statement.** It decides where the change in the feature's value is reported.",
+      "followups": [
+        "What does readily convertible to cash mean?",
+        "What kinds of contracts count as freestanding derivatives?",
+        "How is the discount created by bifurcation treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00055.tbs-concept": 1,
-    "TBS-BAR-00055.tbs-steps": 2,
-    "TBS-BAR-00055.tbs-exhibits": 1
+    "TBS-BAR-00055.tbs-concept": 2,
+    "TBS-BAR-00055.tbs-steps": 3,
+    "TBS-BAR-00055.tbs-exhibits": 2
   }
 }

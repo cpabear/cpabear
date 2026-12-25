@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00859.mcq-concept.v2",
+      "id": "MCQ-AUD-00859.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Written representations follow assurance. When a CPA gives assurance, it relies on management to take responsibility for the subject matter and confirm it provided everything relevant.\n\n| Engagement | Assurance | Written representations? |\n|---|---|---|\n| Audit or attestation examination | Reasonable | Yes |\n| Review (financial statements, interim information, or attestation) | Limited | Yes |\n| Compilation or preparation | None | Not required |\n\nIn attestation engagements they come from the responsible party. Only the compilation of Panda's monthly statements gives no assurance. The bank's use of the reports changes nothing. See [Other Engagements](/aud/completing-the-audit-and-reporting/written-representations#other-engagements).",
+      "text": "This question tests which engagements other than audits require written representations.\n\nThe logic carries over from the audit. When a CPA expresses assurance, it relies on management taking responsibility for the subject matter and confirming that it provided everything relevant. So written representations follow assurance:\n\n| Engagement | Assurance | Written representations? |\n|---|---|---|\n| Audit | Reasonable | Yes |\n| Attestation examination | Reasonable | Yes, from the responsible party |\n| Review of financial statements (SSARSs) or of interim financial information | Limited | Yes |\n| Attestation review | Limited | Yes, from the responsible party |\n| Compilation or preparation engagement | None | Not required |\n\nIn each assurance engagement the content follows the same pattern: management takes responsibility for the subject matter and confirms that it has provided all relevant information.\n\nPanda's four engagements line up against that table. The annual review, the greenhouse gas examination, and the covenant compliance review all provide assurance, so each needs written representations. The compilation of the monthly statements provides no assurance, so the firm may issue its report without them. The bank's use of the reports does not move any engagement from one row to another. See [Other Engagements](/aud/completing-the-audit-and-reporting/written-representations#other-engagements).",
       "followups": [
         "Who is the responsible party in an attestation engagement?",
         "Is a review letter dated like an audit letter?",
         "Why does assurance call for written representations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00859.mcq-explain-choices": 1,
-    "MCQ-AUD-00859.mcq-concept": 2,
+    "MCQ-AUD-00859.mcq-concept": 3,
     "MCQ-AUD-00859.mcq-remember": 1
   }
 }

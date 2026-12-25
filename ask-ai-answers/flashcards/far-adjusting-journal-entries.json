@@ -6,46 +6,47 @@
       "hash": "37ca9bbc467e",
       "answers": [
         {
-          "id": "far-adjusting-journal-entries.accrual-vs-deferral.card-plain.v1",
-          "preset": "card-plain",
-          "text": "In most deals two things happen: someone does the work, and someone pays. They rarely happen on the same day.\n\nIf the work comes first, the books have to catch up before any money moves. That is an **accrual**: you write down what you have earned or what you owe. If the money comes first, it sits in a waiting room on the balance sheet, as something you owe a customer or something you have paid for and not yet used. A **deferral** moves it out as the work gets done.",
+          "id": "far-adjusting-journal-entries.accrual-vs-deferral.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Every sale or purchase has two dates that matter: when the work is done and when the cash moves. An adjusting entry is needed when the end of the year falls between them.\n\n**Performance first: accrue.** Something has been earned or used up, and the books say nothing about it yet. The entry adds a revenue or an expense, together with the claim or the debt that goes with it.\n\n**Cash first: defer.** The books already hold the amount, but it is waiting on the balance sheet. The entry moves the part that has been earned or used to the income statement.\n\nEach kind has a revenue side and an expense side:\n\n| | Revenue | Expense |\n|---|---|---|\n| Accrual | Receivable goes up | Payable goes up |\n| Deferral | Unearned revenue goes down | Prepaid asset goes down |\n\nAll four **increase** a revenue or an expense. What differs is the balance sheet account and the direction in which it moves. An accrual builds a new balance, and a deferral uses up an old one.\n\n**Two checks.** Every adjusting entry has one income statement account and one balance sheet account, and none of them touches cash. If your entry has cash in it, it records a payment and not an adjustment.\n\nThe table assumes that the first entry went to the balance sheet, as is usual. If a prepayment was first posted to expense, or an advance to revenue, the year-end entry runs the other way.",
           "followups": [
-            "What are the four types of adjusting entries?",
             "Is depreciation an accrual or a deferral?",
-            "Do adjusting entries ever involve cash?"
+            "How is a correcting entry different?",
+            "What happens if an adjustment is missed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.accrual-vs-deferral.card-example.v1",
+          "id": "far-adjusting-journal-entries.accrual-vs-deferral.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. closes its books on December 31 with two loose ends:\n\n- It repaired a client's equipment in December for $4,000 and will be paid in January. Work came first, so this is an **accrual**: Bear records $4,000 of revenue and a receivable now.\n- In December a client paid $6,000 for training that takes place in January. Cash came first, so this is a **deferral**: the $6,000 stays in unearned revenue, and none of it is December's revenue.\n\nBy cash alone, December earned $6,000. By work done, it earned $4,000.",
+          "text": "Grizzly Inc. closes its books on December 31. Two **costs** need attention.\n\n1. **Electricity.** Grizzly used $700 of power in December and will pay the bill in January. Use came first, so this is an accrual. Debit utilities expense $700, and credit a payable.\n2. **Software.** On December 1, Grizzly paid $2,400 for 12 months of a program and recorded a prepaid asset. Cash came first, so this is a deferral. One month is used: $2,400 × 1/12 = $200. Debit software expense $200, and credit the prepaid asset.\n\nDecember bears $700 + $200 = **$900** of cost. The cash paid in December was $2,400, and it does not measure anything that happened in the month.\n\n**Change one fact.** Grizzly will pay for the software in January, although it started using it on December 1. Now use comes before cash, so the same $200 is an **accrual**. The expense is the same, but the credit goes to a payable, because there is no prepaid asset to use up.",
           "followups": [
-            "What happens to the $6,000 in January?",
-            "What would the entry for the $4,000 look like?",
-            "How does this work for expenses?"
+            "What entry is made when the electricity bill is paid?",
+            "How much prepaid software is left at year-end?",
+            "What would these look like for the supplier?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.accrual-vs-deferral.card-matters.v1",
+          "id": "far-adjusting-journal-entries.accrual-vs-deferral.card-matters.v2",
           "preset": "card-matters",
-          "text": "Mix the two up, and the entry goes to the wrong account. A clerk who treats a customer's advance as earned revenue removes a real obligation: income is **overstated**, and the balance sheet no longer says that the company owes a service. Treat finished work as if nothing had happened because no one has paid, and income is **understated**.\n\nTogether these entries keep profit from depending on which week the checks clear. Without them, a landlord who collects a year's rent in advance would seem to earn everything in one month and nothing in the other eleven.",
+          "text": "Without these entries, profit would follow the bank account, and a company could change its results by choosing when to pay.\n\nSuppose Sloth Bear Co. is about to miss its profit target for the year.\n\n- It asks a customer to pay $30,000 in December for work to be done in January. If the cash counted as revenue, profit would rise by $30,000 at once.\n- It holds back $20,000 of December's bills until January. If only payments counted, those costs would disappear from the year.\n\nOn a cash view, the year looks $50,000 better, although Sloth Bear did no extra work and used just as much. A bank that renews a loan on that profit has been shown a calendar trick.\n\nDeferral stops the first move: the $30,000 stays in unearned revenue. Accrual stops the second: the $20,000 is an expense and a payable on December 31.\n\nThe two kinds protect different lines. A missing accrual leaves out a receivable or a payable. A missing deferral leaves a balance that is too large. When a year's results look wrong, knowing which kind was missed tells you which accounts to open first.",
           "followups": [
-            "What if the cash and the work fall in the same month?",
-            "Which misstatements reverse the next year?",
-            "How do I decide which one a problem describes?"
+            "Which missed adjustments make income too high?",
+            "Do these errors correct themselves?",
+            "What if an advance was first recorded as revenue?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-adjusting-journal-entries.accrual-vs-deferral.card-plain": 1,
-        "far-adjusting-journal-entries.accrual-vs-deferral.card-example": 1,
-        "far-adjusting-journal-entries.accrual-vs-deferral.card-matters": 1
+        "far-adjusting-journal-entries.accrual-vs-deferral.card-example": 2,
+        "far-adjusting-journal-entries.accrual-vs-deferral.card-matters": 2,
+        "far-adjusting-journal-entries.accrual-vs-deferral.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "3445a22449a6",
       "answers": [
         {
-          "id": "far-adjusting-journal-entries.accrued-revenue-entry.card-plain.v1",
-          "preset": "card-plain",
-          "text": "If you mow a neighbor's lawn on Saturday, you have earned your money on Saturday, even if you ask for it on Tuesday. Sending the bill does not earn anything. Doing the work does.\n\nThe company finished $5,000 of work in December, so December gets the credit. The client now owes the money whether or not a bill has been printed, and that is what the receivable says. January will bring the bill and the cash, but no new revenue for this job.",
+          "id": "far-adjusting-journal-entries.accrued-revenue-entry.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The company did the work in December, so December gets the revenue. The bill and the cash are only paperwork and payment for something that has already been earned.\n\n**Why debit a receivable.** The client owes the $5,000 as soon as the service has been performed. The receivable records that claim. It does not depend on whether an invoice has been sent.\n\n**Why credit revenue.** Accrual accounting puts revenue in the period in which it is earned. The staff time and supplies used on the job are December costs, so the revenue belongs beside them.\n\n**What January brings.** The company sends the bill and later collects. Collecting swaps one asset for another: debit cash, credit accounts receivable. No revenue is recorded for the job in January. If the payment were credited to revenue again, the same $5,000 would be counted twice.\n\n**What the entry changes at December 31:**\n\n- Assets are $5,000 higher.\n- Revenue and pretax income are $5,000 higher.\n- Cash does not change.\n\n**The conditions.** The service has to have been performed. If only $3,000 of a $5,000 job were finished by year-end, only $3,000 could be accrued. A signed contract for work that has not started gives no revenue at all.\n\nOn the exam, watch for a question that gives the date of the bill and the date of the payment. Neither decides the period.",
           "followups": [
-            "What entry is made when the client pays?",
-            "What if only part of the work is finished?",
-            "How is this different from deferred revenue?"
+            "What if the client had paid before the work?",
+            "What does the client record at year-end?",
+            "What if this entry is left out?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.accrued-revenue-entry.card-example.v1",
+          "id": "far-adjusting-journal-entries.accrued-revenue-entry.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. cleans a client's offices for $1,800 a month. It bills December's work on January 5 and is paid on January 28.\n\nAt December 31:\n\n```journal\nDr. Accounts receivable[a] 1,800\nCr. Service revenue[r] 1,800\n```\n\nOn January 28 the cash settles the receivable:\n\n```journal\nDr. Cash[a] 1,800\nCr. Accounts receivable[a] 1,800\n```\n\nJanuary shows no revenue from December's cleaning. If Grizzly had waited for the bill, December would show no revenue for a month of work, and January would show two months' worth.",
+          "text": "Polar Inc. installs a security system for a client between December 10 and December 20. The price is $7,500. Polar sends the bill on January 8 and is paid on February 6.\n\n1. **December 31.** The work is finished, so Polar has earned all of it:\n\n```journal\nDr. Accounts receivable[a] 7,500\nCr. Service revenue[r] 7,500\n```\n\n2. **January 8.** The bill goes out. No entry is needed, because the receivable is already on the books.\n3. **February 6.** Debit cash and credit accounts receivable for $7,500.\n\nThe whole $7,500 is Year 1 revenue. None of it belongs to Year 2.\n\n**Change one fact.** The job has two equal parts, each worth $3,750, and only the first is finished on December 31. Polar accrues **$3,750**. The second part becomes revenue in January, when Polar does that work. The bill in January is still for $7,500, but it now covers revenue of two years.",
           "followups": [
-            "What does Grizzly record when it sends the bill?",
-            "What if the client pays only half?",
-            "What if the client had paid in November?"
+            "What if the client had paid $2,000 in advance?",
+            "Which accounts are wrong if Polar skips step 1?",
+            "Is this a correcting entry or an adjusting entry?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.accrued-revenue-entry.card-matters.v1",
+          "id": "far-adjusting-journal-entries.accrued-revenue-entry.card-matters.v2",
           "preset": "card-matters",
-          "text": "The costs of the December work, such as staff wages, are already in December. Leave the $5,000 out, and the month shows the cost of the job without the income from it. Pretax income and receivables are both **understated** by $5,000, and January looks $5,000 better than it was.\n\nAn owner who judges the business by its December results could think the job lost money. A lender looking at year-end receivables would not see an amount that a client already owes.",
+          "text": "Work that has been done but not billed is easy to lose, because no document leaves a trace in the accounts. The harm lands on whoever judges the year.\n\nSuppose Kodiak Co. is for sale, and the price is five times its annual pretax income. Its accountant forgets this $5,000.\n\n- **Pretax income** is $5,000 too low.\n- **The price** is 5 × $5,000 = $25,000 too low.\n- **The buyer** also collects the $5,000 in January, for work that the old owners paid their staff to do.\n\nThe sellers lose $25,000 because one bill was sent a week late.\n\nThe opposite error is just as serious. If Kodiak accrues $5,000 for a job that has not been done, the buyer pays $25,000 for income that does not exist, and the receivable has no client behind it.\n\nThat is why an auditor compares December's work records with January's bills. A bill in January for work in December should have been accrued. A receivable at year-end with no finished work behind it should not be there.",
           "followups": [
-            "Does this error reverse in January?",
-            "Which statements does the missed entry affect?",
-            "What does the client record on December 31?"
+            "What happens to next year's income after this error?",
+            "How are interest and rent accrued by the receiver?",
+            "Can revenue be earned before a contract is finished?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-adjusting-journal-entries.accrued-revenue-entry.card-plain": 1,
-        "far-adjusting-journal-entries.accrued-revenue-entry.card-example": 1,
-        "far-adjusting-journal-entries.accrued-revenue-entry.card-matters": 1
+        "far-adjusting-journal-entries.accrued-revenue-entry.card-example": 2,
+        "far-adjusting-journal-entries.accrued-revenue-entry.card-matters": 2,
+        "far-adjusting-journal-entries.accrued-revenue-entry.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "7b1c4b9bc1cf",
       "answers": [
         {
-          "id": "far-adjusting-journal-entries.accrued-wages-partial-week.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Payday is Friday, but the year ends on Wednesday. By then the staff have given the company three days of work and have not been paid for them. The company owes them for Monday, Tuesday, and Wednesday.\n\nThose three days helped to run the business in the old year, so their cost belongs there. Thursday and Friday belong to the new year. When Friday's $10,000 goes out, part of it pays an old debt, and the rest is the cost of the new year's first two days.",
+          "id": "far-adjusting-journal-entries.accrued-wages-partial-week.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Wages become an expense on the day the work is done, not on the day the staff are paid. By Wednesday evening, the employees have worked three of the five days, so three-fifths of the weekly payroll belongs to the old year.\n\n**Why the entry has a liability.** The company has used the labor and has not paid for it. The $6,000 is a debt that exists at December 31, and it goes in wages payable, a current liability.\n\n**What happens on Friday.** The $10,000 payment covers two years:\n\n```journal\nDr. Wages payable[l] 6,000\nDr. Wages expense[x] 4,000\nCr. Cash[a] 10,000\n```\n\nThe payable is cleared, and the new year is charged for Thursday and Friday only.\n\n**How the count changes.** Count the days worked since the last payday, up to and including December 31. If the year ended on a Monday, one day would be accrued, or $2,000. If it ended on a Friday, the staff would have been paid that same day, and nothing would be owed.\n\n**What to look for in a question.** Check the length of the workweek, since a six-day week changes the fraction. Check too whether the staff are paid for the current week or a week behind. If they are always paid one week late, a full extra week is owed as well.\n\nThe entry has no cash in it, which marks it as an adjusting entry.",
           "followups": [
-            "What entry is made on Friday?",
-            "What if December 31 were a Friday?",
-            "Does this entry involve cash?"
+            "What if the accrual is forgotten?",
+            "What if payday were every second Friday?",
+            "How is interest accrued in a similar way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.accrued-wages-partial-week.card-steps.v1",
+          "id": "far-adjusting-journal-entries.accrued-wages-partial-week.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cost of a day.** $10,000 ÷ 5 = $2,000.\n2. **Count the days worked and not yet paid.** The last payday was Friday, so they are Monday, Tuesday, and Wednesday, December 31: 3 days.\n3. **Multiply.** 3 × $2,000 = **$6,000**. Debit wages expense and credit wages payable.\n\nOn Friday the $10,000 payment clears the $6,000 payable, and the other $4,000 is expense of the new year.\n\nThe usual slip is to accrue $4,000, the two days still to come, or the whole $10,000. Only work done by December 31 is owed at December 31.",
+          "text": "1. **Find the last payday.** It was Friday of the week before, so the count starts on Monday.\n2. **Count the days worked through December 31.** Monday, Tuesday, and Wednesday: 3 of the 5 days.\n3. **Take that share of the weekly payroll.** $10,000 × 3/5 = **$6,000**.\n4. **Record it.** Debit wages expense, because the labor was used this year. Credit wages payable, because nobody has been paid.\n5. **Check with the other days.** Thursday and Friday cost $10,000 × 2/5 = $4,000, and $6,000 + $4,000 = $10,000.\n\nAn easy mistake is to accrue $4,000, the days still to be worked. The company owes nothing for them on December 31.\n\nAnother is to leave out Wednesday, because it is the last day of the year. That gives $10,000 × 2/5 = $4,000 as well. The staff worked that day, so it counts. Accruing the full $10,000 charges the old year for two days that belong to the new one.",
           "followups": [
-            "What if December 31 were a Tuesday?",
-            "How much of Friday's payment is next year's expense?",
-            "What entry would fix a missed accrual?"
+            "What if the company had a six-day workweek?",
+            "What is the entry on Friday?",
+            "What if December 31 were a Thursday?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.accrued-wages-partial-week.card-matters.v1",
+          "id": "far-adjusting-journal-entries.accrued-wages-partial-week.card-matters.v3",
           "preset": "card-matters",
-          "text": "Skip the entry, and wages expense and liabilities are both **understated** by $6,000, so the old year's income is $6,000 too high. The new year then carries all $10,000 of Friday's payroll and looks $6,000 worse than it was.\n\nIt is easy to miss because nothing arrives to remind you: no bill, no payment, just a calendar. A bonus based on the year's profit would be a little too large, and a lender would not see that the company began the year already owing its staff.",
+          "text": "Payroll is often a company's largest cost, and most years do not end exactly on a payday. So the missing days are a mistake that can repeat every year.\n\nSuppose Panda Industries earns $80,000 before tax each year and pays its manager a bonus of 10% of pretax income. In Year 1, it forgets the $6,000.\n\n- **Year 1 income** is reported as $86,000, and the bonus is $600 too high.\n- **The balance sheet** leaves out $6,000 owed to the staff. If current liabilities should be $30,000, they show as $24,000. A supplier who compares them with $36,000 of current assets sees a ratio of 1.5 instead of 1.2.\n- **Year 2** pays for three days of Year 1's work. Its income is reported as $74,000, and the manager's bonus is $600 too low, if Year 2's own accrual is made correctly.\n\nThe two bonuses add up to the right total. But if the manager leaves after Year 1, a new manager takes the cut for someone else's mistake. The employees are the only people who are sure that the $6,000 was owed, and they are the ones least likely to read the balance sheet.",
           "followups": [
-            "How does this error affect retained earnings each year?",
-            "Which other expenses build up without a bill?",
-            "How is accrued interest computed?"
+            "Why does this error cancel after two years?",
+            "How is the error corrected if found in Year 2?",
+            "What other costs build up without a bill?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-adjusting-journal-entries.accrued-wages-partial-week.card-plain": 1,
-        "far-adjusting-journal-entries.accrued-wages-partial-week.card-steps": 1,
-        "far-adjusting-journal-entries.accrued-wages-partial-week.card-matters": 1
+        "far-adjusting-journal-entries.accrued-wages-partial-week.card-steps": 3,
+        "far-adjusting-journal-entries.accrued-wages-partial-week.card-matters": 3,
+        "far-adjusting-journal-entries.accrued-wages-partial-week.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "9ce0b78c90ec",
       "answers": [
         {
-          "id": "far-adjusting-journal-entries.deferred-revenue-entry.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The customer paid for twelve months up front. On September 1 the company had $24,000 of the customer's money and had delivered nothing, so it owed a year of service.\n\nEach month that passes pays off one-twelfth of that debt, not with cash but with service. By December 31 four months have been delivered. Those are earned. The other eight months are still a promise, so $16,000 stays on the balance sheet as something the company owes. If it closed tomorrow, the customer would want that part back.",
+          "id": "far-adjusting-journal-entries.deferred-revenue-entry.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Collecting the cash earned nothing. The company earns the $24,000 by providing the subscription, one month at a time, and by December 31 it has provided four.\n\n**Why a liability in the first place.** On September 1, the company had the customer's money and owed twelve months of service. That is an obligation, so the credit went to unearned revenue, not to revenue.\n\n**What the entry does.** It moves the earned part, $8,000, out of the liability and into revenue. The debit shrinks the obligation, because four months of it have been met. No cash is involved. The cash was recorded in September.\n\n**What is left.** $16,000 for the eight months from January through August. As those months are all within a year, the balance is a current liability. In the second year, the company earns it at $2,000 a month.\n\n**The fraction.** The months **provided** go over the months **paid for**. The subscription began on September 1, so September counts in full. If it had begun on October 1, only three months would have been earned, even though the cash came in September.\n\n**If the cash had been credited to revenue at the start,** the year-end entry would move the unearned $16,000 the other way: debit subscription revenue, credit unearned revenue. Both routes end with $8,000 of revenue and a $16,000 liability.\n\nSo check the first entry before you write the second. The amount in the adjusting entry depends on it.",
           "followups": [
-            "Why is unearned revenue a liability?",
-            "How much is earned in the second year?",
-            "What if the cash had been credited to revenue?"
+            "What does the subscriber record at December 31?",
+            "What if this adjustment is missed?",
+            "How is this different from accrued revenue?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.deferred-revenue-entry.card-steps.v1",
+          "id": "far-adjusting-journal-entries.deferred-revenue-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Count the months delivered.** September, October, November, and December: 4 of the 12.\n2. **Find what they are worth.** $24,000 × 4/12 = **$8,000**, or 4 months at $2,000.\n3. **Move it.** Debit Unearned revenue to shrink the debt, and credit Subscription revenue.\n4. **Check what is left.** $24,000 - $8,000 = $16,000, which should equal the 8 months still owed: 8 × $2,000 = $16,000.\n\nThe easy mistake is to count three months by subtracting 9 from 12. The subscription began on September 1, so all of September counts. The other is to post the $16,000 that has not been earned.",
+          "text": "1. **Find the monthly amount.** $24,000 ÷ 12 months = $2,000.\n2. **Count the months provided by December 31.** September, October, November, and December: 4.\n3. **Compute the revenue earned.** 4 × $2,000 = **$8,000**.\n4. **Record it.** Debit unearned revenue, since less is owed to the customer. Credit subscription revenue.\n5. **Check the liability.** $24,000 - $8,000 = $16,000. The 8 months still to come are worth 8 × $2,000 = $16,000, so it agrees.\n\nAn easy mistake is to post $16,000, the part that has **not** been earned. That reports eight months of revenue after only four months of service, and it leaves $8,000 in a liability that should be $16,000.\n\nCounting from September to December as three months gives $6,000. List the months instead of subtracting, and the slip disappears.\n\nA third mistake is to credit cash or debit it again. The cash moved once, on September 1.",
           "followups": [
-            "What if the subscription had started on September 15?",
-            "When does the $16,000 become revenue?",
-            "What is the entry on September 1?"
+            "What if the subscription started on November 1?",
+            "What if the plan ran for 24 months?",
+            "How much revenue falls in the next year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.deferred-revenue-entry.card-matters.v1",
+          "id": "far-adjusting-journal-entries.deferred-revenue-entry.card-matters.v2",
           "preset": "card-matters",
-          "text": "Leave the entry out, and the company reports none of the $8,000 it earned: revenue and pretax income are **understated**, and the balance sheet shows a $24,000 debt when only $16,000 is still owed.\n\nThe temptation usually runs the other way. A company that sells yearly plans and counts all the cash as revenue in the month of sale seems to grow as long as new customers keep coming. The service it still owes them is invisible, and when sales slow, the revenue disappears while the work goes on.",
+          "text": "A business that is paid in advance can run out of money while its bank balance looks healthy. The liability is the warning, but only if it is kept up to date.\n\nSuppose Koala Co. sells yearly subscriptions and collects $240,000 on September 1. At year-end, it has provided four months, so $80,000 is earned and $160,000 is still owed in service.\n\n- **If Koala counts it all as revenue,** income is $160,000 too high, and no obligation appears. The owners pay themselves a dividend from it. From January to August, Koala has to serve the same customers with little new cash coming in.\n- **If Koala forgets the entry,** income is $80,000 too low, and the balance sheet shows $240,000 owed. A bank may refuse a loan that Koala could easily repay.\n\nThe first error is the more dangerous one. When customers ask for refunds, or a supplier wants to be paid, the money has already gone. A reader of the balance sheet would have had no hint that eight months of work were still to be done.\n\nThe adjusted figure of $160,000 tells the owners exactly how much of the cash is not theirs yet.",
           "followups": [
-            "What happens to income if all $24,000 is recognized now?",
-            "How would I correct the missed entry?",
-            "Does this error reverse in the next year?"
+            "Is unearned revenue a current or noncurrent liability?",
+            "What if some customers cancel?",
+            "Which misstatement reverses in the next year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-adjusting-journal-entries.deferred-revenue-entry.card-plain": 1,
-        "far-adjusting-journal-entries.deferred-revenue-entry.card-steps": 1,
-        "far-adjusting-journal-entries.deferred-revenue-entry.card-matters": 1
+        "far-adjusting-journal-entries.deferred-revenue-entry.card-steps": 3,
+        "far-adjusting-journal-entries.deferred-revenue-entry.card-matters": 2,
+        "far-adjusting-journal-entries.deferred-revenue-entry.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "8391c6d48a3c",
       "answers": [
         {
-          "id": "far-adjusting-journal-entries.deferred-expense-entry.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Paying for a year of insurance on May 1 is like buying a book of twelve tickets. On that day you have not used anything up. You have swapped cash for twelve months of protection, and that is an asset.\n\nEach month uses one ticket. By December 31 eight are gone, so their cost becomes expense. Four are left, and they are still worth something to the company, because January through April are already covered. That is the $2,000 left in Prepaid insurance.",
+          "id": "far-adjusting-journal-entries.deferred-expense-entry.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Paying the premium bought twelve months of protection, and by December 31 the company has used eight of them. The entry charges those eight to this year and leaves four on the balance sheet.\n\n**Why an asset at first.** On May 1, the company gave up $6,000 and received a year of coverage in return. Coverage that still lies ahead will benefit later months, so it is an asset. The entry was a debit to prepaid insurance and a credit to cash.\n\n**Why it turns into expense.** Coverage is used up by the passing of time. Nobody sends a notice, and it does not matter whether the company made a claim. Each month costs $6,000 ÷ 12 = $500, and eight have passed.\n\n**Why the credit goes to prepaid insurance.** The asset has become smaller. No payable is involved, since the insurer has already been paid.\n\n**What is left** is $2,000, for January through April. It is a current asset, and it becomes next year's expense.\n\n**How to avoid the two traps.** First, count the months from the date the coverage **starts**, not from the date of payment, if the two differ. Second, read which account took the payment. If it had been debited to insurance expense, the year-end entry would move the unused $2,000 back: debit prepaid insurance, credit insurance expense.\n\nPrepaid rent, supplies, and software work in the same way, and so does equipment, on a larger scale, through depreciation.",
           "followups": [
-            "What is the entry on May 1?",
-            "How much expense falls in the next year?",
-            "How is depreciation similar to this?"
+            "What happens if this entry is missed?",
+            "Why does depreciation use a contra-asset instead?",
+            "How would the insurer treat the same $6,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.deferred-expense-entry.card-steps.v1",
+          "id": "far-adjusting-journal-entries.deferred-expense-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cost of a month.** $6,000 ÷ 12 = $500.\n2. **Count the months used.** May through December is 8.\n3. **Compute the expense.** 8 × $500 = **$4,000**. Debit Insurance expense and credit Prepaid insurance.\n4. **Check what is left.** $6,000 - $4,000 = $2,000, which is 4 months at $500: January through April.\n\nThe usual slip is to post the $2,000 that remains instead of the $4,000 that was used. Ask what the account should say after the entry. It should show only the months still to come.",
+          "text": "1. **List the months covered this year.** May, June, July, August, September, October, November, and December: 8.\n2. **Take that share of the cost.** $6,000 × 8/12 = **$4,000**. This is the expense.\n3. **Record it.** Debit insurance expense, because the coverage has been used. Credit prepaid insurance, because less of it is left.\n4. **Work out what should remain.** January through April is 4 months: $6,000 × 4/12 = $2,000.\n5. **Check.** $6,000 - $4,000 = $2,000, so the asset ends at the right amount.\n\nAn easy mistake is to expense the $2,000 that is **left**. The asset would then show $4,000, which is eight months of coverage at a date when only four remain.\n\nSubtracting 5 from 12 gives 7 months and $3,500. May counts in full, because the policy began on May 1.",
           "followups": [
-            "What if the policy had covered two years?",
-            "What if the payment had been debited to expense?",
-            "What if the policy began on May 15?"
+            "What if the policy ran for three years?",
+            "What is the insurance expense in the next year?",
+            "What if coverage began on June 1 instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.deferred-expense-entry.card-matters.v1",
+          "id": "far-adjusting-journal-entries.deferred-expense-entry.card-matters.v2",
           "preset": "card-matters",
-          "text": "Skip it, and the balance sheet says the company still owns a full year of coverage when eight months are gone. Prepaid insurance is **overstated** by $4,000, and so is pretax income.\n\nExpensing the whole $6,000 in May is wrong in the other direction. That month looks dreadful, the rest of the year looks better than it was, and the $2,000 of coverage that the company really has goes unreported. A manager who compares months would see a problem in May that is only a payment date.",
+          "text": "The payment date is a matter of convenience. The cost of being insured is the same every month, and a manager needs to see it that way.\n\nSuppose Bear Co. plans its prices from its monthly costs and expenses the full $6,000 in May.\n\n- **May** shows $5,500 more insurance cost than it used.\n- **June through December** show no insurance cost at all, so each looks $500 cheaper than it was.\n- **The year** bears $6,000 instead of $4,000, and pretax income is $2,000 too low.\n\nIf Bear sets the price of a new product from the June figures, it leaves insurance out and sells too cheaply. If it uses the May figures, it asks too much and loses the order.\n\nLeaving the $6,000 in the asset is worse for outsiders. The balance sheet then lists $4,000 of coverage that has expired. If Bear fails, a lender finds that this asset is worth nothing. Coverage that is still ahead might at least bring a refund from the insurer. Months that have passed never will.\n\nThe entry takes a minute at year-end, and it is what lets one month be compared with another.",
           "followups": [
-            "What happens to this error in the next year?",
-            "What entry corrects a prepayment recorded as expense?",
-            "What other costs are paid in advance?"
+            "How is a missed prepaid adjustment corrected?",
+            "What if the premium was first debited to expense?",
+            "Does this error reverse in the next year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-adjusting-journal-entries.deferred-expense-entry.card-plain": 1,
-        "far-adjusting-journal-entries.deferred-expense-entry.card-steps": 1,
-        "far-adjusting-journal-entries.deferred-expense-entry.card-matters": 1
+        "far-adjusting-journal-entries.deferred-expense-entry.card-steps": 3,
+        "far-adjusting-journal-entries.deferred-expense-entry.card-matters": 2,
+        "far-adjusting-journal-entries.deferred-expense-entry.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "3d1c4b66ce79",
       "answers": [
         {
-          "id": "far-adjusting-journal-entries.missed-prepaid-adjustment.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company paid ahead for something, used $5,000 of it, and never told the books. So the books still list $5,000 of value that has been used up. It is like listing a full tank of gas after a long drive.\n\nBecause the used part never became a cost, the year looks cheaper than it was, and profit looks $5,000 higher. One forgotten entry, two wrong statements: too much on the balance sheet, and too little cost on the income statement.",
+          "id": "far-adjusting-journal-entries.missed-prepaid-adjustment.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The missing entry was a debit to expense and a credit to the prepaid asset, for $5,000. To see what is wrong, ask what each half would have done.\n\n- **The debit would have raised expense.** Without it, expense is $5,000 too low, so pretax income is $5,000 too high.\n- **The credit would have lowered the asset.** Without it, prepaid assets are $5,000 too high.\n\n**The rest follows.** Too much income means too much retained earnings, so equity is overstated by $5,000, before tax. Assets and equity are wrong by the same amount, so the balance sheet still balances, and nothing in the totals reveals the error.\n\n**What is not affected.** Cash is right, because the payment was recorded. Liabilities are right too, because nothing is owed.\n\n**What happens next year.** The $5,000 usually reaches expense when the prepaid item runs out. Next year's income is then $5,000 too low, and retained earnings is correct again at the end of that year. This is a counterbalancing error.\n\n**The condition behind the answer.** It assumes that the payment was first recorded as an **asset**. If it had been debited to expense, forgetting the year-end entry would leave the unused part in expense. Then expense would be too high, and the asset and income too low.\n\nA quick way to answer such questions is to write the missing entry down first. Every account in it is wrong by that amount, in the opposite direction.",
           "followups": [
-            "What entry would correct this?",
-            "What if the payment was first recorded as expense?",
-            "Does the mistake fix itself next year?"
+            "What if a payable was forgotten instead?",
+            "Does a missed depreciation entry reverse by itself?",
+            "How is the error fixed after statements are issued?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.missed-prepaid-adjustment.card-example.v1",
+          "id": "far-adjusting-journal-entries.missed-prepaid-adjustment.card-example.v2",
           "preset": "card-example",
-          "text": "On October 1, Cub Co. pays $9,000 for six months of rent and debits Prepaid rent. At December 31 it forgets to adjust.\n\n| | As reported | Correct |\n|---|---:|---:|\n| Prepaid rent | $9,000 | $4,500 |\n| Rent expense, October to December | $0 | $4,500 |\n| Pretax income | $50,000 | $45,500 |\n\nThree of the six months are used, so $9,000 × 3/6 = $4,500 should have moved to expense. Cub's assets and its income are both $4,500 too high, and its liabilities are not affected.",
+          "text": "On September 1, Sloth Bear Co. pays $9,600 for a year of cleaning services and debits prepaid cleaning. On December 31, nobody makes an entry. Reported pretax income is $70,000.\n\n1. **Find the used part.** Four months: $9,600 × 4/12 = $3,200.\n2. **Find the entry that is missing.** Debit cleaning expense $3,200, and credit prepaid cleaning $3,200.\n3. **Correct the figures.** Prepaid cleaning should be $6,400, not $9,600. Pretax income should be $70,000 - $3,200 = **$66,800**.\n\nBoth are $3,200 too high in the books. Liabilities are right, because the cleaners have been paid.\n\n**Change one fact.** On September 1, Sloth Bear debited the $9,600 to **cleaning expense**. Again, nobody adjusts. Now the unused eight months, $6,400, are stuck in expense. Prepaid cleaning is $6,400 too low, and so is pretax income. The same missing step gives a different amount and the opposite direction.",
           "followups": [
-            "What happens to Cub's rent expense next year?",
-            "What is the effect on retained earnings?",
-            "What if Cub had paid for a whole year?"
+            "What is Sloth Bear's cleaning expense next year?",
+            "What entry fixes the first version in December?",
+            "What is the effect on retained earnings?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.missed-prepaid-adjustment.card-matters.v1",
+          "id": "far-adjusting-journal-entries.missed-prepaid-adjustment.card-matters.v2",
           "preset": "card-matters",
-          "text": "The error flatters both statements at once: more assets and more profit. Nobody who is hoping for good results has a reason to question it, and the trial balance still balances.\n\nSomeone deciding whether the company can afford a dividend, or whether it met a profit target, starts from income that is $5,000 **too high**. The cost does not go away either. It lands in the next year, when the asset is finally used up, and that year's managers have to explain an expense that was never theirs.",
+          "text": "This error pleases everyone who could catch it. The manager sees a better profit, the owner sees more assets, and no supplier calls to complain.\n\nSuppose Grizzly Inc. has a loan that requires pretax income of at least $100,000. Its books show $103,000, with the $5,000 still sitting in the prepaid asset.\n\n- **Reported:** $103,000, so the loan condition is met.\n- **Correct:** $98,000, so it is not.\n\nThe bank does not learn that Grizzly has fallen short, so it does not ask questions or change the terms. A year later, the $5,000 finally reaches expense, along with that year's own costs. Income drops, the condition is broken by a wide margin, and the bank finds out at the worst time.\n\nAn auditor therefore tests a prepaid balance from the other end. Instead of asking whether the payment was real, the auditor asks how many months are **left** and computes what they should be worth. A prepaid account that never changes from one month to the next is a sign that nobody is making the entry.",
           "followups": [
-            "Are liabilities affected by this error?",
-            "How is this different from a missed accrual?",
-            "Which missed adjustments understate income instead?"
+            "Which missed adjustments make liabilities wrong?",
+            "How long does this error stay in the balance sheet?",
+            "What if the payment was first debited to expense?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-adjusting-journal-entries.missed-prepaid-adjustment.card-plain": 1,
-        "far-adjusting-journal-entries.missed-prepaid-adjustment.card-example": 1,
-        "far-adjusting-journal-entries.missed-prepaid-adjustment.card-matters": 1
+        "far-adjusting-journal-entries.missed-prepaid-adjustment.card-example": 2,
+        "far-adjusting-journal-entries.missed-prepaid-adjustment.card-matters": 2,
+        "far-adjusting-journal-entries.missed-prepaid-adjustment.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "474420e70e2b",
       "answers": [
         {
-          "id": "far-adjusting-journal-entries.missed-unearned-revenue-adjustment.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A customer paid in advance, and the company has since done $7,000 of the work. But the books still say, \"We owe this customer $7,000 of work.\" They do not know that the promise was kept.\n\nSo the company looks as if it owes more than it does and as if it earned less than it did. This is an unusual kind of mistake: it makes a company look worse, not better. The fix moves the $7,000 from the \"owed\" column to the \"earned\" one.",
+          "id": "far-adjusting-journal-entries.missed-unearned-revenue-adjustment.card-detail.v2",
+          "preset": "card-detail",
+          "text": "The missing entry was a debit to unearned revenue and a credit to revenue, for $7,000. Each half leaves its own mark.\n\n- **The debit would have lowered the liability.** Without it, unearned revenue is $7,000 too high.\n- **The credit would have raised revenue.** Without it, revenue is $7,000 too low, and so is pretax income.\n\nRetained earnings is also too low, by $7,000 before tax. A liability that is too high and equity that is too low offset each other, so the balance sheet balances.\n\n**What is right.** Cash and total assets are not affected. The cash was recorded when the customer paid.\n\n**Why the company looks worse.** A missed expense, accrued or prepaid, flatters the company. Here a finished job still shows as a debt, and its revenue is missing.\n\n**What happens next year.** When the contract ends, the $7,000 is usually moved to revenue with the rest. Next year's income is then $7,000 too high, and retained earnings is right again at the end of that year.\n\n**The condition behind the answer.** The card says that the amount was **left in unearned revenue**, so the cash was first credited to the liability. If the advance had been credited to revenue instead, a missed adjustment would leave the **unearned** part in revenue. Liabilities would then be too low, and income too high.\n\nRead how the cash was first recorded before you choose a direction.",
           "followups": [
-            "What is the correcting entry?",
-            "Is cash misstated too?",
-            "What happens to income in the next year?"
+            "How is the error corrected in the next year?",
+            "Which other missed adjustments understate income?",
+            "What entry should have been made at year-end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.missed-unearned-revenue-adjustment.card-example.v1",
+          "id": "far-adjusting-journal-entries.missed-unearned-revenue-adjustment.card-example.v2",
           "preset": "card-example",
-          "text": "On August 1, Panda Industries collects $12,000 for a 12-month maintenance contract and credits Unearned revenue. At December 31 nobody adjusts it.\n\nFive months are done, August through December: $12,000 × 5/12 = $5,000.\n\n| | As reported | Correct |\n|---|---:|---:|\n| Unearned revenue | $12,000 | $7,000 |\n| Maintenance revenue | $0 | $5,000 |\n\nPanda's liabilities are $5,000 too high and its pretax income is $5,000 too low. Cash is right, because the full $12,000 was recorded in August.",
+          "text": "On October 1, Bear Co. collects $18,000 for a six-month training program and credits unearned revenue. On December 31, nobody adjusts the account. Reported pretax income is $40,000.\n\n1. **Find the part earned.** October, November, and December are 3 of the 6 months: $18,000 × 3/6 = $9,000.\n2. **Find the missing entry.** Debit unearned revenue $9,000, and credit training revenue $9,000.\n3. **Correct the figures.** Unearned revenue should be $9,000, not $18,000. Pretax income should be $40,000 + $9,000 = **$49,000**.\n\nBear looks as if it owes more and earns less than it really does. Its cash is right.\n\n**Change one fact.** On October 1, Bear credited the $18,000 to **training revenue**. Again, there is no year-end entry. Now the three months still to come, $9,000, sit in revenue. Unearned revenue is $9,000 too low, and pretax income is $9,000 too high. This time the error flatters Bear.",
           "followups": [
-            "What if Panda had credited revenue in August?",
-            "What would next year's revenue be if nobody notices?",
-            "How are Panda's assets affected?"
+            "What will Bear's revenue be in the next year?",
+            "What is the right entry in the second version?",
+            "What does the customer record at December 31?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.missed-unearned-revenue-adjustment.card-matters.v1",
+          "id": "far-adjusting-journal-entries.missed-unearned-revenue-adjustment.card-matters.v2",
           "preset": "card-matters",
-          "text": "Looking worse than you are has a cost. A company with $7,000 too much in liabilities and $7,000 too little income may miss a loan covenant it has really met, or be offered less by a buyer.\n\nIt can also be done on purpose. A company having a very good year may leave earned revenue in the liability and release it in a poor one. Investors then see smooth results where the business had a boom and a slump, and they pay too much just as things are getting worse.",
+          "text": "An error that makes a company look worse seems harmless, so people take less care over it. It costs the owners real money all the same.\n\nSuppose Panda Industries wants to sell half of its shares to a new investor. The investor offers six times annual pretax income for the whole company.\n\n- **Reported income** is $93,000, because $7,000 is still in unearned revenue. The company is valued at $558,000.\n- **Correct income** is $100,000, which gives $600,000.\n\nThe owners give up half of the $42,000 difference, or $21,000, because of one missing entry.\n\nThere is a second effect that is easy to overlook. The investor also sees $7,000 of work that Panda seems to owe customers and may ask for a lower price on that account too, although the work has been done.\n\nAuditors do not treat understated income as good news either. Next year, the $7,000 will come out of the liability and lift profit in a year that did not earn it. A company that learns how easy that is has found a way to save income for a bad year.",
           "followups": [
-            "What is the effect on retained earnings?",
-            "Which missed adjustments overstate income instead?",
-            "Does the error reverse by itself?"
+            "How would an auditor test unearned revenue?",
+            "Is the error cancelled at the end of next year?",
+            "Are total assets misstated by this error?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-adjusting-journal-entries.missed-unearned-revenue-adjustment.card-plain": 1,
-        "far-adjusting-journal-entries.missed-unearned-revenue-adjustment.card-example": 1,
-        "far-adjusting-journal-entries.missed-unearned-revenue-adjustment.card-matters": 1
+        "far-adjusting-journal-entries.missed-unearned-revenue-adjustment.card-example": 2,
+        "far-adjusting-journal-entries.missed-unearned-revenue-adjustment.card-matters": 2,
+        "far-adjusting-journal-entries.missed-unearned-revenue-adjustment.card-detail": 2
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "e624cfab8d01",
       "answers": [
         {
-          "id": "far-adjusting-journal-entries.prepayment-recorded-as-expense.card-plain.v1",
-          "preset": "card-plain",
-          "text": "On November 1 the company wrote off the whole $12,000 as if the insurance were already used up. By December 31 only two months had been. Ten months of protection are still ahead, and they belong to the company.\n\nSo this adjustment goes backward compared with the usual one. It does not move the used part into expense, since that part is already there, along with too much else. It pulls the unused part out of expense and puts it on the balance sheet, where unused things belong.",
+          "id": "far-adjusting-journal-entries.prepayment-recorded-as-expense.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The question for any adjusting entry is what the accounts say now and what they should say. Here the expense account already holds the whole $12,000, so it holds too much.\n\n**What it should say.** Two months of coverage are used, November and December, and they cost $2,000. The other ten months, $10,000, are still to come and are an asset.\n\n**So the entry takes the excess out of expense.** The debit creates prepaid insurance of $10,000. The credit brings insurance expense down to $2,000. This is the only common prepaid adjustment that **reduces** an expense.\n\n**Why the direction is unusual.** The normal method starts with an asset and moves the **used** part to expense. This one starts with an expense and moves the **unused** part to an asset. The two methods meet at the same balances:\n\n| | First debit to asset | First debit to expense |\n|---|--:|--:|\n| Year-end entry | $2,000 | $10,000 |\n| Insurance expense | $2,000 | $2,000 |\n| Prepaid insurance | $10,000 | $10,000 |\n\n**Is the first entry an error?** No. Some companies post every payment to expense during the year and sort it out at year-end. It is a bookkeeping habit, and it is harmless as long as the year-end entry is made.\n\nA customer's advance can work the same way. If it was credited to revenue, the year-end entry debits revenue and credits unearned revenue for the part not yet earned.",
           "followups": [
-            "What if the $12,000 had been debited to Prepaid insurance?",
-            "Why would a company record it as expense first?",
-            "What happens if this entry is missed?"
+            "What is misstated if this entry is missed?",
+            "What entry moves the $10,000 to expense next year?",
+            "Is this an adjusting or a correcting entry?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.prepayment-recorded-as-expense.card-steps.v1",
+          "id": "far-adjusting-journal-entries.prepayment-recorded-as-expense.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **See where the money is now.** All $12,000 is in Insurance expense, and Prepaid insurance is zero.\n2. **Work out where it should be.** November and December are used: $12,000 × 2/12 = $2,000 of expense. Ten months are unused: $12,000 × 10/12 = **$10,000** of prepaid insurance.\n3. **Make the entry that gets there.** Debit Prepaid insurance and credit Insurance expense for $10,000, which leaves $12,000 - $10,000 = $2,000 in expense.\n\nThe slip to watch for is to debit expense for $2,000 out of habit. That would leave $14,000 of expense on a $12,000 policy. Always check first which account took the payment.",
+          "text": "1. **Find the monthly cost.** $12,000 ÷ 12 = $1,000.\n2. **Count the months still to come.** The policy covers November through October. Two months are gone, so 10 are left.\n3. **Compute the unused part.** 10 × $1,000 = **$10,000**. This has to appear as an asset.\n4. **Look at the asset account.** It is empty, because the payment went to expense. So the entry has to supply the full $10,000: debit prepaid insurance, credit insurance expense.\n5. **Check the expense.** $12,000 - $10,000 = $2,000, which is 2 months at $1,000.\n\nAn easy mistake is to use the usual entry: debit insurance expense $2,000, credit prepaid insurance $2,000. That leaves expense at $14,000, more than the policy cost, and gives the asset a **negative** balance of $2,000.\n\nThe other is the right direction with the wrong part. Moving $2,000 to the asset leaves $10,000 in expense, exactly the reverse of what it should be.",
           "followups": [
-            "How would the entry differ with a prepaid asset?",
-            "What happens to the $10,000 next year?",
-            "Does this work for customer advances too?"
+            "What if the policy had started on December 1?",
+            "What if the payment had gone to an asset?",
+            "What would insurance expense be in the next year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.prepayment-recorded-as-expense.card-matters.v1",
+          "id": "far-adjusting-journal-entries.prepayment-recorded-as-expense.card-matters.v2",
           "preset": "card-matters",
-          "text": "Miss this one, and the error runs the opposite way from most missed prepaid entries. Expense is **overstated** by $10,000, the asset is missing, and income is too low. The next year then gets ten months of insurance for nothing and looks $10,000 too good.\n\nSomeone who only remembers that \"a missed prepaid adjustment overstates income\" would correct in the wrong direction and double the damage. The payment's first entry decides which way the error goes, so that is the first thing to look up.",
+          "text": "The payment went out late in the year, so nearly all of it belongs to the next one. That makes this missed entry a large one.\n\nSuppose Kodiak Co. has pretax income of $25,000 before the insurance and forgets the adjustment.\n\n- **Reported:** $25,000 - $12,000 = $13,000.\n- **Correct:** $25,000 - $2,000 = $23,000.\n\nIncome is cut almost in half. A bank looking at $13,000 may turn down a loan, and the owners may let someone go to save money that was never lost.\n\nThe next year, Kodiak has ten months of coverage and no cost for them. Income is $10,000 too high, and whoever decided on the cuts gets the credit for a recovery.\n\nThe habit of posting payments to expense also makes the mistake harder to see. When a payment goes to an asset, the asset stays on the balance sheet until someone deals with it, so there is a reminder. When it goes to expense, the account looks finished. The only way to find it is to go through the late payments of the year and ask which of them bought something for the months ahead.",
           "followups": [
-            "How do I tell how a prepayment was first recorded?",
-            "Is retained earnings right after the second year?",
-            "What if the payment was first debited to an asset?"
+            "Which way does the error run if an asset was debited?",
+            "Does retained earnings correct itself in the end?",
+            "How would a customer's advance be handled this way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-adjusting-journal-entries.prepayment-recorded-as-expense.card-plain": 1,
-        "far-adjusting-journal-entries.prepayment-recorded-as-expense.card-steps": 1,
-        "far-adjusting-journal-entries.prepayment-recorded-as-expense.card-matters": 1
+        "far-adjusting-journal-entries.prepayment-recorded-as-expense.card-steps": 3,
+        "far-adjusting-journal-entries.prepayment-recorded-as-expense.card-matters": 2,
+        "far-adjusting-journal-entries.prepayment-recorded-as-expense.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "21f54d383ebc",
       "answers": [
         {
-          "id": "far-adjusting-journal-entries.missed-wage-accrual-two-years.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company forgot $9,000 of Year 1's wages and paid them in Year 2, calling them Year 2's cost. Year 1 got a discount it did not deserve, and Year 2 paid the bill.\n\nAdd the two years together, and nothing is missing: all the wages were counted once. That is why retained earnings, which is the running total of every year's profit, is wrong after Year 1 and right after Year 2. The mistake cancels itself, but each year's own story stays wrong.",
+          "id": "far-adjusting-journal-entries.missed-wage-accrual-two-years.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The $9,000 was recorded once, as it should be, but in the wrong year. That one shift explains every cell of the table.\n\n**Year 1.** Wages expense is $9,000 too low, so net income is $9,000 too high. Net income flows into retained earnings, so that is $9,000 too high as well. Wages payable is $9,000 too low, because the debt was never recorded.\n\n**Year 2.** The company pays the wages. There is no payable to clear, so the whole amount is debited to Year 2 expense. Year 2 net income is $9,000 too low.\n\n**Why retained earnings is right at the end.** It adds up the income of all years. It starts Year 2 $9,000 too high, and Year 2 adds $9,000 too little: $9,000 - $9,000 = $0. This is what **counterbalancing** means. The Year 2 **balance sheet** is right, but neither year's **income statement** is.\n\n**The conditions.** The table ignores income tax. It also assumes that Year 2's own accrual was made correctly. If the company forgot $5,000 of wages at the end of Year 2 as well, Year 2 ending retained earnings would be $5,000 too high.\n\n**Not every error works this way.** A missed depreciation entry does not cancel in the next year, because no later payment brings it back.\n\nExam questions may ask about three things in one: Year 1 income, Year 2 income, and ending retained earnings. Take them in that order.",
           "followups": [
-            "Why is this called a counterbalancing error?",
-            "What if Year 2's accrual is missed as well?",
-            "Which errors never cancel by themselves?"
+            "What entry fixes the error during Year 2?",
+            "How would a missed prepaid adjustment compare?",
+            "Is Year 2's opening retained earnings wrong?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.missed-wage-accrual-two-years.card-example.v1",
+          "id": "far-adjusting-journal-entries.missed-wage-accrual-two-years.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. forgets to accrue $6,000 of wages at the end of Year 1. Ignoring taxes:\n\n| Net income | As reported | Correct |\n|---|---:|---:|\n| Year 1 | $100,000 | $94,000 |\n| Year 2 | $100,000 | $106,000 |\n| **Two years** | **$200,000** | **$200,000** |\n\nThe report shows a business standing still. In truth income grew by $12,000, from $94,000 to $106,000. The $6,000 error counts twice in the comparison, because it raises one year and lowers the next.\n\nRetained earnings is $6,000 too high at the end of Year 1 and right at the end of Year 2.",
+          "text": "Polar Inc. forgets $4,000 of wages at the end of Year 1. Its accrual at the end of Year 2 is correct. Reported net income is $50,000 in Year 1 and $60,000 in Year 2. Ignore taxes.\n\n1. **Correct Year 1.** The missing expense lowers it: $50,000 - $4,000 = **$46,000**.\n2. **Correct Year 2.** It carried $4,000 of Year 1's cost: $60,000 + $4,000 = **$64,000**.\n3. **Compare the totals.** $50,000 + $60,000 = $110,000, and $46,000 + $64,000 = $110,000. Retained earnings is right at the end of Year 2.\n\n**Change one fact.** Polar also forgets $6,500 of wages at the end of Year 2. Year 2 now has two errors. It bears $4,000 that is not its own and leaves out $6,500 that is: $60,000 + $4,000 - $6,500 = $57,500. Retained earnings at the end of Year 2 is $6,500 too high. The first error has cancelled, and the second has not yet.",
           "followups": [
-            "What if Kodiak finds the error during Year 2?",
-            "What is misstated on the Year 1 balance sheet?",
-            "How would a missed depreciation entry differ?"
+            "What is wages payable at the end of Year 2?",
+            "What if the $6,500 is never found?",
+            "What if Polar had missed depreciation instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.missed-wage-accrual-two-years.card-matters.v1",
+          "id": "far-adjusting-journal-entries.missed-wage-accrual-two-years.card-matters.v2",
           "preset": "card-matters",
-          "text": "\"It comes out in the end\" is a poor defense. Someone who bought shares after Year 1 paid for $9,000 of income that did not exist, and Year 2's readers saw a drop in profit that never happened. At the end of Year 1, a lender also saw $9,000 less in liabilities than the company owed.\n\nThe timing of the discovery matters too. Found before Year 2's books are closed, it can still be corrected in both years. Once Year 2 is closed, the balance sheet is right without any entry, but the comparative income statements shown to investors are still wrong.",
+          "text": "The final total is right, but people make their decisions along the way.\n\nSuppose Koala Co. has two equal owners, and one of them leaves at the end of Year 1. The departing owner is paid half of the company's equity. The $9,000 of unpaid wages is missing from the books.\n\n- **Equity is $9,000 too high,** so the departing owner receives $4,500 too much.\n- **In Year 2,** Koala pays the wages. The owner who stayed bears all of the $9,000, although half of that cost belonged to the one who left.\n- **At the end of Year 2,** the wage error itself has cancelled, and nothing on the balance sheet points back to it. The $4,500 is still gone.\n\nA trend is misread too. Suppose true income was $90,000 in both years. The books show $99,000 and then $81,000, a fall of 18%. The remaining owner may cut costs or borrow because of a decline that never took place.\n\nSo an auditor looks at the first payroll of the new year and asks which days it covers. Finding the $9,000 then costs a few minutes. Finding it two years later helps nobody who has already acted.",
           "followups": [
-            "How are errors in issued statements corrected?",
-            "Why is the Year 2 balance sheet correct?",
-            "Does the error affect cash in either year?"
+            "How are issued statements corrected for this error?",
+            "Which errors do not cancel by themselves?",
+            "What is misstated on the Year 1 balance sheet?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-adjusting-journal-entries.missed-wage-accrual-two-years.card-plain": 1,
-        "far-adjusting-journal-entries.missed-wage-accrual-two-years.card-example": 1,
-        "far-adjusting-journal-entries.missed-wage-accrual-two-years.card-matters": 1
+        "far-adjusting-journal-entries.missed-wage-accrual-two-years.card-example": 2,
+        "far-adjusting-journal-entries.missed-wage-accrual-two-years.card-matters": 2,
+        "far-adjusting-journal-entries.missed-wage-accrual-two-years.card-detail": 1
       }
     }
   ]

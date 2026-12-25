@@ -3,33 +3,33 @@
   "hash": "ef157b641b11",
   "answers": [
     {
-      "id": "MCQ-REG-00156.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00156.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the criminal prosecution of Ava for writing bad checks. The automatic stay halts most collection efforts when a petition is filed, but not criminal proceedings.\n\n**A supplier's lawsuit to collect an unpaid invoice from Ava.** A suit to collect a debt is exactly what the stay halts.\n\n**A criminal prosecution of Ava for writing bad checks.** This is the answer. Bankruptcy protects Ava from creditors' collection, not from the criminal law, even if the same checks also created debts.\n\n**A bank's repossession of Ava's car for missed loan payments.** The stay covers secured creditors too. The bank must ask the court for relief first.\n\n**A wage garnishment by a creditor that won a judgment before the filing.** An earlier judgment gives no exemption. The garnishment must stop.",
+      "text": "The answer is the criminal prosecution of Ava for writing bad checks. The automatic stay halts most collection efforts the moment a petition is filed, but it does not stop criminal proceedings or the collection of domestic support obligations.\n\n**A supplier's lawsuit to collect an unpaid invoice from Ava.** A lawsuit to collect a debt is the most basic action the stay halts. The supplier's suit stops on March 1.\n\n**A criminal prosecution of Ava for writing bad checks.** This is the answer. Criminal proceedings are outside the stay, even when the conduct charged also gave rise to a debt. Bankruptcy protects Ava from her creditors' collection efforts, not from the criminal law.\n\n**A bank's repossession of Ava's car for missed loan payments.** The stay halts repossessions, and it applies to secured creditors as well as unsecured ones. A secured creditor that wants its collateral must ask the bankruptcy court for relief from the stay.\n\n**A wage garnishment by a creditor that won a judgment before the filing.** A judgment does not exempt a creditor from the stay. Garnishments are among the collection efforts the stay halts, so the creditor must stop collecting from Ava's wages.\n\nThe stay takes effect immediately on filing, without any court order, which is why only the matter outside its reach may go on without the court's permission.",
       "followups": [
         "Does the stay stop collection of child support?",
         "Does the stay stop collection calls and letters?",
         "Does the stay apply in Chapter 13 too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00156.mcq-concept.v2",
+      "id": "MCQ-REG-00156.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Filing a bankruptcy petition triggers the **automatic stay**. It freezes collection at once, with no court order, so creditors cannot race to grab property.\n\n| The stay halts | The stay does not halt |\n|---|---|\n| Lawsuits to collect debts | Criminal proceedings |\n| Foreclosures and repossessions | Collection of domestic support obligations (alimony and child support) |\n| Wage garnishments | |\n| Collection calls and letters | |\n\nIt binds secured and unsecured creditors, including those who already have judgments. A creditor that wants to proceed must ask the bankruptcy court for relief.\n\nAva's supplier, bank, and judgment creditor are all collecting, so they must stop. A prosecution is not collection, so it goes on. See [The Automatic Stay](/reg/business-law/debtor-creditor-relationships#the-automatic-stay).",
+      "text": "This question tests the automatic stay, the first protection a debtor gets in bankruptcy.\n\nIn plain English, filing a bankruptcy petition freezes the creditors in place. Instead of each creditor racing to grab what it can, collection stops, and the debtor's property is dealt with in the bankruptcy case. The stay arises automatically on filing, with no court order.\n\nThe rule has a long reach and two exceptions:\n\n| The stay halts | The stay does not halt |\n|---|---|\n| Lawsuits to collect debts | Criminal proceedings |\n| Foreclosures and repossessions | Collection of domestic support obligations (alimony and child support) |\n| Wage garnishments | |\n| Collection calls and letters | |\n\nThe stay applies to secured and unsecured creditors alike, and to creditors that already hold judgments. A creditor that wants to go ahead must ask the bankruptcy court for relief.\n\nApply it to Ava's matters. The supplier's lawsuit, the bank's repossession of her car, and the judgment creditor's wage garnishment are all collection efforts, so each stops on March 1. The prosecution for writing bad checks is a criminal proceeding, so it continues, even though the same checks may also have created debts. That is why the prosecution is the one matter that may go on without the court's permission. See [The Automatic Stay](/reg/business-law/debtor-creditor-relationships#the-automatic-stay).",
       "followups": [
         "Does the stay protect a corporation's property too?",
         "Which debts survive a Chapter 7 discharge?",
         "When does the stay take effect?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00156.mcq-explain-choices": 2,
-    "MCQ-REG-00156.mcq-concept": 2,
+    "MCQ-REG-00156.mcq-explain-choices": 3,
+    "MCQ-REG-00156.mcq-concept": 3,
     "MCQ-REG-00156.mcq-remember": 1
   }
 }

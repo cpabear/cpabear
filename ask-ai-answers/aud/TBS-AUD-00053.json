@@ -3,45 +3,45 @@
   "hash": "cbfc92a888b4",
   "answers": [
     {
-      "id": "TBS-AUD-00053.tbs-concept.v1",
+      "id": "TBS-AUD-00053.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Professional skepticism means questioning the evidence without assuming that management is either honest or dishonest.\n\n- **Management bias.** A change in an estimate's method without improved circumstances is a warning sign. It is not by itself a misstatement.\n- **All evidence counts.** Weigh evidence that contradicts management, including relevant events after year end, and document how you resolved it.\n- **Traps.** Long relationships, trust in an approved tool, and looking only for support weaken judgment.\n- **Evaluation.** A judgment is assessed on the facts known up to the report date.\n\nHere, management halved a reserve percentage while signs of weak demand grew. See [Professional Skepticism](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#professional-skepticism).",
+      "text": "Professional skepticism means letting the evidence decide. The auditor does not assume that management is dishonest, and does not assume that it is unquestionably honest. Professional judgment is what the auditor then does with the evidence.\n\n- **Estimates and bias.** Management chooses the method and the assumptions, so its wishes can shape the answer, even without intent. When a method changes, ask whether circumstances changed too, and who gains. An indicator of bias raises the risk, but whether the estimate is misstated has to be measured.\n- **Evidence on both sides.** The auditor looks for evidence that contradicts management as well as evidence that supports it, and asks people outside accounting. When information on a significant matter does not fit the final conclusion, the file must say how the auditor dealt with it.\n- **Events after year end.** Evidence that arrives before the report date can show what an amount was worth at year end, if the condition behind it already existed then.\n- **Quality of evidence.** Ask what a document commits anyone to, and who prepared it. A tool's output is only as good as the data it was given.\n- **What gets in the way.** Familiarity with a client, trust in technology, and the comfort of confirming what you expect all weaken judgment.\n- **How judgments are evaluated.** The test is whether the standards were applied competently to the facts known up to the report date.\n\nFor Glasswing, compare each statement in the memo with the CFO's email and the evidence table. Then ask whether it trusts too much, doubts too much, or draws a conclusion that the evidence does not support. See [Professional Skepticism](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#professional-skepticism).",
       "followups": [
-        "What are common signs of management bias?",
-        "What is automation bias?",
-        "How does familiarity threaten skepticism?"
+        "How does skepticism differ from professional judgment?",
+        "What helps a team counter unconscious bias?",
+        "Can two auditors reach different but acceptable conclusions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00053.tbs-steps.v1",
+      "id": "TBS-AUD-00053.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Six prior audits.** Replace it with the indicator-of-bias wording. Past honesty is not evidence, and presuming the CFO lied goes too far.\n2. **Sales manager interviews.** Keep the original text, because people outside accounting can reveal what management's explanation omits.\n3. **Ridgeline letter.** Say it gives little evidence: the Evidence exhibit shows it is unsigned, not binding, and lists no quantities or prices.\n4. **January and February sales.** Say they are evidence about value at December 31. Demand had already fallen in Year 2, so the low prices reflect a year-end condition.\n5. **Trade report and managers' comments.** Keep the original text, since contradictory information on a significant matter must be addressed in the documentation.\n6. **CFO's bonus.** Say the change creates a bias risk. The old method adds $620,000 of reserve, so EBITDA is $9,240,000 - $620,000 = $8,620,000, under the $9,000,000 threshold.\n7. **Tool output.** Agree the emailed file to the perpetual records and test last-sale dates, because an approved tool is only as good as its data.\n8. **Uncorrected misstatements.** Indicators of bias are not misstatements, so develop your own estimate or range using the selling prices after year end.\n9. **CFO's twelve years.** Delete the text, because a friendly history is a familiarity threat and no evidence about the reserve.\n10. **Year 3 results.** Say the judgment is evaluated on facts known up to the report date, so document the evidence and its weighing.",
+      "text": "The facts come from the CFO's email and the evidence table.\n\n1. **\"Because Glasswing's management has been honest...\"** Choose the version that treats the change as an indicator of possible management bias. The new method halves the reserve while demand is weakening. Past honesty is not evidence about this change. Presuming that the CFO's explanation is false goes too far the other way.\n2. **\"In addition to inquiring of the CFO...\"** Keep the original text. The sales managers revealed that the two largest hospital customers had switched products, which the CFO did not mention.\n3. **\"The Ridgeline letter of intent supports...\"** Choose the version that says it provides little evidence. The CFO says that Ridgeline \"has agreed\", but the letter is unsigned, not binding, and has no quantities or prices. Confirming that Ridgeline sent it would not change its terms.\n4. **\"Sales of Series R sets in January...\"** Choose the version that treats the sales as evidence about net realizable value at December 31. They brought $210,000 ÷ $350,000 = 60% of cost. The condition is not new: customers switched in the fourth quarter, and demand fell 18% in Year 2.\n5. **\"The trade association's report...\"** Keep the original text. Contradictory information on a significant matter must be addressed in the file, not removed from it.\n6. **\"The CFO's bonus...\"** Choose the version with $8,620,000. The old method needs $1,240,000 - $620,000 = $620,000 more reserve, so EBITDA would be $9,240,000 - $620,000 = **$8,620,000**. That is below the $9,000,000 threshold, so the change earns the bonus. The $9,860,000 comes from adding instead of subtracting.\n7. **\"Because the tool is approved...\"** Choose the version that agrees the file to the perpetual records and tests last-sale dates. The controller emailed the file and no one has checked it. The controller's written word is not a test.\n8. **\"Because the indicators of possible...\"** Choose the version that develops the team's own estimate or range. The $620,000 is only the gap between two of management's methods. A written representation cannot outweigh sales below cost.\n9. **\"We also note that the CFO...\"** Delete the text. Twelve years of cooperation says nothing about the reserve, and every version relies on it.\n10. **\"If the Series R sets sell...\"** Choose the version about facts known up to the date of the report, expected March 20, Year 3. Later results are hindsight. But a judgment can be questioned, so the file must support it.",
       "followups": [
-        "How does an auditor develop a point estimate or range?",
-        "Which events after year end affect an estimate?",
-        "Are written representations enough to support an estimate?"
+        "Which threat does a long friendship with the CFO create?",
+        "Which other biases could creep into this evaluation?",
+        "How could the firm reward skepticism in its staff?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00053.tbs-exhibits.v1",
+      "id": "TBS-AUD-00053.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Email from the Chief Financial Officer.** Check the passages about the change in method, the CFO's explanation, and past trust against it. Note the old and new reserve percentages, the reserve under each method, and the reason given for the change.\n\n**Evidence Obtained by the Engagement Team.** Check the Ridgeline passage against the letter's terms. Check the sales and contradiction passages against the sales register, interviews, and trade report. Use the bonus minutes, with preliminary EBITDA, for the CFO's bonus, and the analytics tool row for the data passage, including where its file came from. The count observation and overall materiality change none of the choices.",
+      "text": "**Email from the Chief Financial Officer.** This is management's side, so treat each statement as a claim to test.\n\n- **The two methods.** Note the old and new percentages, and the reserve under each. You need the difference for the passage about the bonus.\n- **The reason.** The CFO gives one reason for the change. Find the document behind it in the other exhibit, and compare the wording.\n- **The closing line.** Ask whether it is evidence about the reserve. Two passages in the memo depend on this kind of statement.\n\n**Evidence Obtained by the Engagement Team.** Take one row at a time, and match it to a passage.\n\n- **Ridgeline letter.** Note who provided it, whether anyone is bound by it, and what it leaves out.\n- **Sales register.** Compare selling prices with cost. Then ask when the condition behind those prices began. The next two rows help you date it.\n- **Sales managers and trade report.** One source is inside the company and one is outside. Compare both with the CFO's reason, and think about what the file must say.\n- **Compensation committee minutes.** Find the bonus threshold. Recompute EBITDA under the former method, taking care over whether a larger reserve raises or lowers it, and compare the two results with the threshold.\n- **Analytics tool.** Note where the file came from, and what the team has not done with it yet.\n- **Physical count and materiality.** The count shows that the goods exist, not what they are worth. Neither fact decides a passage.\n\nFor each passage, watch for choices that go to an extreme, either accepting management's word or assuming the worst. Consider deleting a passage only if no version of it helps the conclusion.",
       "followups": [
-        "What makes audit evidence reliable?",
-        "Why does an incentive matter when evaluating estimates?",
-        "What must the auditor document about contradictory information?"
+        "What is anchoring bias?",
+        "Why ask people outside the accounting department?",
+        "Which parts of an audit call for the most judgment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00053.tbs-concept": 1,
-    "TBS-AUD-00053.tbs-steps": 1,
-    "TBS-AUD-00053.tbs-exhibits": 1
+    "TBS-AUD-00053.tbs-concept": 2,
+    "TBS-AUD-00053.tbs-steps": 2,
+    "TBS-AUD-00053.tbs-exhibits": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "e1433587983c",
   "answers": [
     {
-      "id": "MCQ-ISC-00023.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00023.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is patching and securing the operating system and the application. Under SaaS the provider runs both, which Grizzly ran itself under IaaS.\n\n**Physical security of the data centers that house the servers.** The IaaS provider already secured its data centers, so this does not move from Grizzly.\n\n**Patching and securing the operating system and the application.** This is the answer. A SaaS provider runs its application and everything beneath it, including the operating system.\n\n**Deciding which employees may sign in to the payroll application.** Identity and access management stays with the customer under every service model.\n\n**Classifying and protecting the payroll data the application holds.** The payroll data is still Grizzly's, so classifying and protecting it remains Grizzly's job under every model.",
+      "text": "The answer is patching and securing the operating system and the application. Under IaaS Grizzly ran everything above the virtualization layer. Under SaaS the provider runs the operating system and the application too, so those duties move to it.\n\n**Physical security of the data centers that house the servers.** This does not move, because it was never Grizzly's in the cloud. The IaaS provider secures its data centers, and the SaaS provider will secure its own.\n\n**Patching and securing the operating system and the application.** This is the answer. Grizzly installed and maintained the operating system and the payroll application on its rented virtual servers. A SaaS provider runs its own application and everything beneath it, including the operating system, so it patches and secures both.\n\n**Deciding which employees may sign in to the payroll application.** Identity and access management stays with the customer under every service model, including SaaS. Grizzly will still decide which employees get access and set up their rights.\n\n**Classifying and protecting the payroll data the application holds.** Data classification and protection always remain the customer's job, whatever the model. The payroll data is Grizzly's before and after the switch.\n\nThe change of provider is a detail that does not affect the answer. The question turns on how far up the stack each service model reaches, not on which company runs it.",
       "followups": [
         "What would move if Grizzly chose PaaS instead?",
         "What assurance should Grizzly get from the SaaS provider?",
         "What controls does Grizzly still perform under SaaS?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00023.mcq-concept.v2",
+      "id": "MCQ-ISC-00023.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Changing service models moves the line between provider and customer. Under IaaS the provider's duty stops at the virtualization layer. Under SaaS it reaches the application.\n\nSo two duties move from the customer: operating system patching and application security. Data classification, data protection, and access management stay with the customer. Physical security was the provider's already.\n\nGrizzly still needs assurance over what the provider runs, usually from SOC reports (for payroll, usually a SOC 1), and must perform the user entity controls they list. See [The Shared Responsibility Model](/isc/information-systems/it-infrastructure#the-shared-responsibility-model).",
+      "text": "This question tests how the shared responsibility line moves when a customer changes service models.\n\nThe service models differ in how far up the technology stack the provider's responsibility reaches. Under IaaS it stops at the virtualization layer; under SaaS it reaches the application. The chapter's table shows which duties cross the line between the two:\n\n| Responsibility | IaaS | SaaS | Moves? |\n|---|---|---|---|\n| Physical security of data centers | Provider | Provider | No |\n| Physical network and virtualization layer | Provider | Provider | No |\n| Operating system patching | Customer | Provider | Yes |\n| Application security | Customer | Provider | Yes |\n| Data classification and protection | Customer | Customer | No |\n| Identity and access management | Customer | Customer | No |\n\nOnly the middle two rows change. That is the answer: patching and securing the operating system and the application move from Grizzly to the provider.\n\nThe top and bottom rows teach the chapter's two lessons. First, moving to the cloud never transfers all of the responsibility: even under SaaS, Grizzly decides who gets access and how its data is classified. Second, the customer still needs assurance over the controls the provider now runs, usually from the provider's SOC reports, and must perform the complementary user entity controls those reports list. For a payroll application, whose controls bear on financial reporting, that would usually be a SOC 1 report. See [The Shared Responsibility Model](/isc/information-systems/it-infrastructure#the-shared-responsibility-model).",
       "followups": [
         "Who configures the SaaS payroll application's settings?",
         "Why does data protection never move to the provider?",
         "Would Grizzly need a bridge letter from the new provider?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00023.mcq-explain-choices": 2,
-    "MCQ-ISC-00023.mcq-concept": 2,
+    "MCQ-ISC-00023.mcq-explain-choices": 3,
+    "MCQ-ISC-00023.mcq-concept": 3,
     "MCQ-ISC-00023.mcq-remember": 1
   }
 }

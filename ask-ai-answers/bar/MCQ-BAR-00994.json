@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00994.mcq-concept.v2",
+      "id": "MCQ-BAR-00994.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A budget can depart from GAAP in four ways, and each calls for its own reconciliation adjustment:\n\n| Type | Question | Example |\n|---|---|---|\n| Basis | How are amounts measured? | Cash budgeting; encumbrances charged as expenditures |\n| Timing | What period do appropriations cover? | Biennial or project-length budgets |\n| Perspective | How is the budget organized? | By program, across funds |\n| Entity | Which organizations are included? | An outside organization in the budget |\n\nThe commission is in the budget but not the reporting entity. See [Types of Budget-to-GAAP Differences](/bar/governmental-financial-statements/budgetary-comparison-reporting#types-of-budget-to-gaap-differences).",
+      "text": "This question tests the four kinds of difference between budgetary reporting and GAAP reporting.\n\nThe idea: a budget can depart from GAAP in four ways, and each way calls for a different adjustment in the reconciliation. Naming the kind first tells you what to adjust.\n\n| Type | Question it answers | Examples |\n|---|---|---|\n| Basis | How are amounts measured? | Cash or near-cash budgeting; encumbrances charged as expenditures |\n| Timing | What period do appropriations cover? | Biennial budgets; project-length or automatically re-appropriated appropriations |\n| Perspective | How is the budget organized? | A budget adopted by program or organizational unit, with programs that cut across funds |\n| Entity | Which organizations and activities are included? | A budget that leaves out a blended component unit, or includes an organization outside the reporting entity |\n\nThe stem rules out three of the four. Bear City's budget uses modified accrual and does not charge encumbrances, so there is no basis difference. It covers the city's fiscal year, so there is no timing difference. Nothing says it is organized differently from the funds. What remains is the Housing Commission, a legally separate organization that is neither a component unit nor part of the city's reporting entity, yet sits inside the general fund budget. Its activity must be removed from the budgetary amounts to reach the GAAP amounts. That is why the answer is an entity difference. See [Types of Budget-to-GAAP Differences](/bar/governmental-financial-statements/budgetary-comparison-reporting#types-of-budget-to-gaap-differences).",
       "followups": [
         "Which kind of difference does a biennial budget create?",
         "What happens if perspective differences prevent fund comparisons?",
         "Are encumbrances a basis or a timing difference?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00994.mcq-explain-choices": 1,
-    "MCQ-BAR-00994.mcq-concept": 2,
+    "MCQ-BAR-00994.mcq-concept": 3,
     "MCQ-BAR-00994.mcq-remember": 1
   }
 }

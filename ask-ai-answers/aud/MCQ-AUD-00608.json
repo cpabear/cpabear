@@ -3,33 +3,33 @@
   "hash": "55d0e4b3c68f",
   "answers": [
     {
-      "id": "MCQ-AUD-00608.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00608.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that every day selected falls on the same day of the week. Systematic selection takes every nth item after a random start. Its weakness is a pattern that matches the interval, and 7 days matches Sloth's weekly cycle.\n\n**Systematic selection only in nonstatistical sampling.** With a random start it is random-based, so statistical sampling can use it.\n\n**Every day selected falls on the same day of the week.** This is the answer. The sample is either all Mondays, the riskiest days, or no Mondays at all. Neither represents the year.\n\n**The random start makes it haphazard.** The random start is what makes it random-based. Haphazard selection uses no structured method.\n\n**Days with larger receipts more likely to be chosen.** That is monetary unit selection. Here each day has the same chance.",
+      "text": "The answer is that every day selected falls on the same day of the week. Systematic selection picks every nth item after a random start, and its weakness is a pattern in the population that lines up with the interval. An interval of 7 days lines up exactly with Sloth's weekly cycle.\n\n**Systematic selection only in nonstatistical sampling.** Not so. With a random start, systematic selection is random-based and can be used in statistical sampling. The method is fine; the interval is the problem.\n\n**Every day selected falls on the same day of the week.** This is the answer. A start between day 1 and day 7, with 7 added each time, lands on the same weekday all year, roughly 365 / 7 ≈ 52 days. If the start is a Monday, the sample holds only the largest, most error-prone days; if it is any other day, the sample never tests a Monday. Either way it does not represent the year. The auditor should choose an interval that does not match the weekly cycle or use random selection.\n\n**The random start makes it haphazard.** This has it backward. The random start is what makes systematic selection random-based. Haphazard selection uses no structured technique at all; the auditor simply picks items while avoiding conscious bias.\n\n**Days with larger receipts more likely to be chosen.** That describes monetary unit selection, which picks every nth dollar so that larger items have a better chance. Systematic selection by day gives each day the same chance, whatever the size of its receipts.",
       "followups": [
         "What interval would avoid the weekly pattern?",
         "Can systematic selection support a statistical sample?",
         "How does monetary unit selection pick items?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00608.mcq-concept.v2",
+      "id": "MCQ-AUD-00608.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In **systematic selection**, the auditor picks a random start and then every nth item. It is random-based, so statistical sampling can use it.\n\nThe catch: the population must have no pattern that lines up with the interval. If it does, every pick lands on the same point of the cycle, and the sample represents only that point.\n\nSloth's risky receipts arrive on Mondays, and an interval of 7 matches that weekly cycle. A different interval or random selection fixes it. See [Selection Methods](/aud/audit-sampling/audit-sampling-concepts#selection-methods).",
+      "text": "This question tests systematic selection, one of the five selection methods the chapter describes. Instead of drawing every item with a random number generator, the auditor picks a random starting point and then takes every nth item. Because the start is random, the selection is random-based, so the method can be used in statistical sampling.\n\nThe rule that comes with it: the auditor must make sure the population has no pattern that lines up with the interval. If the items repeat in a cycle and the interval matches the cycle, every selection lands on the same point in the cycle, and the sample represents only that point.\n\nSloth's cash receipts follow a weekly cycle: the largest and most error-prone receipts arrive on Mondays. An interval of 7 days matches that cycle exactly, so every one of the roughly 52 days chosen falls on the same weekday. A Monday start gives a sample of only the riskiest days; any other start gives a sample with no Mondays at all, which never tests the days that matter most. Neither represents Year 1.\n\nThe fix is an interval that does not match the weekly cycle, or random selection. The method itself is sound, which is why the answer is that every day selected falls on the same day of the week, not anything about systematic selection in general. See [Selection Methods](/aud/audit-sampling/audit-sampling-concepts#selection-methods).",
       "followups": [
         "Why is block selection rarely appropriate on its own?",
         "Can haphazard selection be used in statistical sampling?",
         "What if the random start fell on a Wednesday?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00608.mcq-explain-choices": 2,
-    "MCQ-AUD-00608.mcq-concept": 2,
+    "MCQ-AUD-00608.mcq-explain-choices": 3,
+    "MCQ-AUD-00608.mcq-concept": 3,
     "MCQ-AUD-00608.mcq-remember": 1
   }
 }

@@ -3,45 +3,45 @@
   "hash": "ad8d02e14198",
   "answers": [
     {
-      "id": "MCQ-TCP-00872.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00872.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $74,000. A cash-method business counts income when collected and expenses when paid, so follow the cash.\n\n**$70,000.** This deducts the $4,000 supplier bill. Lark pays it in January 2027, so it is a 2027 deduction.\n\n**$74,000.** This is the answer: $50,000 + $30,000 collected - $6,000 paid.\n\n**$82,000.** This is accrual accounting. It adds the $12,000 of work and deducts the $4,000 bill before any cash moves.\n\n**$86,000.** This adds the $12,000 of work Lark has not billed. Finishing work is not income until payment arrives.",
+      "text": "The answer is $74,000. A cash-method business reports income when it collects it and deducts expenses when it pays them, so a projection follows the cash.\n\n**$70,000.** This deducts the $4,000 supplier bill as well. The bill arrives in December, but Lark will pay it in January 2027, so under the cash method it is a 2027 deduction.\n\n**$74,000.** This is the answer: $50,000 of profit through November, plus $30,000 collected in December, less $6,000 paid in December.\n\n**$82,000.** This is the accrual-method profit, counting the $12,000 of work when it is done and the $4,000 bill when it is incurred: $50,000 + $30,000 + $12,000 - $6,000 - $4,000. Lark uses the cash method.\n\n**$86,000.** This adds the $12,000 of work finished in December but not yet billed. Under the cash method, finishing the work does not create income; collecting the payment does, and Lark will not even invoice until January.\n\n| Item | Cash method, 2026 | When it counts |\n|---|---:|---|\n| Profit through November | $50,000 | 2026 |\n| December collections | $30,000 | 2026 |\n| December work, invoiced in January | $0 | When collected |\n| December expenses paid | ($6,000) | 2026 |\n| Supplier bill paid in January | $0 | 2027 |\n| **Projected profit** | **$74,000** | |\n\nThe same timing is what lets a cash-method owner defer income: waiting to invoice moves the work into 2027, as long as no payment is accepted in December.",
       "followups": [
         "What if a customer pays for the December work early?",
         "Should Lark pay the supplier bill in December instead?",
         "How does deferring profit change self-employment tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00872.mcq-concept.v2",
+      "id": "MCQ-TCP-00872.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A year-end projection estimates the whole year, including December. For a cash-method sole proprietor, ask when the cash will move, not when the work is done or the bill arrives.\n\nIncome counts when received, and expenses count when paid. That is why waiting to invoice defers income, as long as no payment is accepted in December.\n\nSo Lark's unbilled $12,000 and the unpaid $4,000 bill belong to 2027. See [The Facts](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-facts).",
+      "text": "The question tests how a cash-method business's profit is projected, the starting point for the year-end planning in the Bruins' case.\n\n**The idea.** A year-end projection estimates the client's income for the full year, including what will happen in December. For a cash-method sole proprietor, the question for each item is not when the work was done or the bill arrived, but when the cash will move.\n\n**The rule.** A cash-method business reports income when it receives payment and deducts expenses when it pays them. Work finished but not yet collected is not income yet, and a bill received but not paid is not yet a deduction. This is what makes deferral possible: a cash-method owner who waits to invoice moves the income into the next year, but cannot accept payment in December without being taxed on it.\n\n**Applied here.** Lark's profit through November is $50,000. December adds the $30,000 Lark will collect and subtracts the $6,000 Lark will pay, for $74,000. The $12,000 of unbilled work and the $4,000 bill paid in January both land in 2027. In the Bruins' case, Den Cabinetry's 2026 profit is built the same way, and its $40,000 of uninvoiced kitchens is the income the team's deferral moves into 2027.\n\nSee [The Facts](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-facts).",
       "followups": [
         "Would accepting a December deposit make it 2026 income?",
         "What risks does delaying the invoices carry?",
         "How does the profit flow into self-employment tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00872.mcq-steps.v1",
+      "id": "MCQ-TCP-00872.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with profit to date.** $50,000 through November 30.\n2. **Add December collections.** $50,000 + $30,000 = $80,000.\n3. **Skip unbilled work.** The $12,000 will be collected in 2027, so it adds nothing for 2026.\n4. **Subtract December payments.** $80,000 - $6,000 = $74,000.\n5. **Skip unpaid bills.** The $4,000 bill is paid in 2027, so it is a 2027 deduction.\n\nThe projection shows $74,000. On the exam, ask one question of each cash-method item: when does the cash move?",
+      "text": "1. **What the method asks.** A cash-method business reports income when it collects and deducts expenses when it pays. For each item, ask in which year the cash moves.\n2. **Profit to date.** $50,000 through November.\n3. **December collections.** The $30,000 was billed earlier, but the cash arrives in 2026: $50,000 + $30,000 = $80,000.\n4. **December payments.** The $6,000 is paid in 2026: $80,000 - $6,000 = **$74,000**.\n5. **December work.** The $12,000 is earned in 2026 but not billed until January, so it is 2027 income.\n6. **The supplier's bill.** Receiving a bill is not paying it, so the $4,000 is a 2027 deduction.\n\nThe most common slip is to count the finished work, which gives $86,000. Counting the unpaid bill as well gives $82,000, the profit on the accrual method. Deducting the bill but leaving out the work gives $70,000, a mix of the two methods.",
       "followups": [
-        "What would the profit be on the accrual method?",
         "How much self-employment tax does $74,000 of profit bring?",
-        "Could Lark deduct the bill by paying it December 31?"
+        "Could Lark deduct the bill by paying it December 31?",
+        "What if a customer paid for the $12,000 in December?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00872.mcq-explain-choices": 2,
-    "MCQ-TCP-00872.mcq-concept": 2,
-    "MCQ-TCP-00872.mcq-steps": 1
+    "MCQ-TCP-00872.mcq-explain-choices": 3,
+    "MCQ-TCP-00872.mcq-concept": 3,
+    "MCQ-TCP-00872.mcq-steps": 2
   }
 }

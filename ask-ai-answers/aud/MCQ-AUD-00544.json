@@ -3,33 +3,33 @@
   "hash": "898e1de0198f",
   "answers": [
     {
-      "id": "MCQ-AUD-00544.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00544.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to reconcile the cleaned file to the source and explain the gap. Cleaning dropped 250 payments and $600,000, so the prepared data no longer match the source.\n\n**Reconcile the cleaned file to the source and explain the gap.** This is the answer. The auditor finds why the rows were removed, such as extraction repeats or real duplicate payments, and documents it before analyzing.\n\n**Run the analysis, since $600,000 is below tolerable misstatement.** The gap is not a misstatement; it is a hole in the population. The removed rows might be real duplicate payments.\n\n**Request a new extract, since any cleaning makes data unreliable.** Cleaning is normal. The problem is that it has not been reconciled, and a new extract would need it too.\n\n**Analyze the raw file instead and drop the cleaning steps.** Text dates and inconsistent names would distort the results.",
+      "text": "The answer is to reconcile the cleaned file to the source and explain the gap. Prepared data should still reconcile to the source totals, and Bear's do not: 18,400 - 18,150 = 250 payments and $62.5 million - $61.9 million = $600,000 dropped out during cleaning.\n\n**Reconcile the cleaned file to the source and explain the gap.** This is the answer. The auditor finds out why the 250 payments were removed, for example whether the rows were duplicated in the extraction or were real duplicate payments that belong in the population, and documents the result before running the analysis. Cleaning that silently drops records is a common way for an analysis to go wrong.\n\n**Run the analysis, since $600,000 is below tolerable misstatement.** The gap is not a misstatement to compare with tolerable misstatement; it is a hole in the population. The removed rows might even be real duplicate payments, exactly what an analysis of vendor payments may be looking for. The $900,000 of tolerable misstatement is there to tempt this comparison.\n\n**Request a new extract, since any cleaning makes data unreliable.** Transforming data is a normal part of preparing it. The problem is not that the data were cleaned but that the cleaning has not been reconciled and documented. A new extract would need the same cleaning.\n\n**Analyze the raw file instead and drop the cleaning steps.** Skipping the transformation would leave dates stored as text and inconsistent vendor names, which would distort the analysis. The auditor keeps the cleaning and reconciles its effect.",
       "followups": [
         "What if the removed rows turn out to be real duplicate payments?",
         "How should each cleaning step be documented?",
         "What other transformations are common in the ETL stage?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00544.mcq-concept.v2",
+      "id": "MCQ-AUD-00544.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Raw data rarely arrive ready to analyze. Preparation is often called ETL:\n\n| Stage | Key activities | Risk if done poorly |\n|---|---|---|\n| Extract | Pull data from the source system | Missing records or periods |\n| Transform | Clean the data: remove duplicates, standardize dates and names, handle blanks, convert data types, join tables | Analysis distorted by data quality problems or by errors introduced during cleaning |\n| Load | Import the prepared data into the analysis tool | Truncated or corrupted records |\n\nEvery transformation should be documented, and prepared data should still reconcile to the source totals. Rows that look like duplicates may be extraction errors, or a vendor paid twice, which the auditor hopes to catch.\n\nBear's cleaned file is short of the source, so the auditor explains the gap first.\n\nSee [Transforming Data](/aud/audit-evidence-and-procedures/audit-data-analytics#transforming-data).",
+      "text": "This question tests the transform stage of data preparation. Raw data rarely arrive ready to analyze, and auditors often describe preparation as ETL: extract, transform, load.\n\n| Stage | Key activities | Risk if done poorly |\n|---|---|---|\n| Extract | Pull data from the source system | Missing records or periods |\n| Transform | Clean the data: remove duplicates, standardize dates and names, handle blanks, convert data types, join tables | Analysis distorted by data quality problems or by errors introduced during cleaning |\n| Load | Import the prepared data into the analysis tool | Truncated or corrupted records |\n\nThe rule for the transform stage has two parts: every transformation should be documented, and the auditor should confirm that the prepared data still reconcile to the source totals.\n\nThe reason is that cleaning is itself a change to the population. Removing \"duplicates\" is the clearest example. Rows that look alike may be extraction errors, but they may also be the very thing the auditor is hunting for, such as a vendor paid twice for the same invoice. If they vanish without explanation, the analysis can no longer find them.\n\nBear's staff member did sensible things: removing apparent duplicates, converting text dates, and standardizing names. But the file now holds 250 fewer payments and $600,000 less than the source. Before the analysis, the auditor reconciles that gap, finds out what the removed rows were, and documents the result. See [Transforming Data](/aud/audit-evidence-and-procedures/audit-data-analytics#transforming-data).",
       "followups": [
         "Why are text dates a problem for analysis?",
         "What control totals should come with the original extract?",
         "How does a loading error show up in the data?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00544.mcq-explain-choices": 2,
-    "MCQ-AUD-00544.mcq-concept": 2,
+    "MCQ-AUD-00544.mcq-explain-choices": 3,
+    "MCQ-AUD-00544.mcq-concept": 3,
     "MCQ-AUD-00544.mcq-remember": 1
   }
 }

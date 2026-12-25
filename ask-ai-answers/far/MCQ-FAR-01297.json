@@ -3,16 +3,16 @@
   "hash": "a4ce22de5973",
   "answers": [
     {
-      "id": "MCQ-FAR-01297.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01297.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $6,300. The benefit is the year's increase in the deferred tax asset, which follows the warranty liability.\n\n**$6,300.** This is the answer. The liability ends at $40,000 + $90,000 - $60,000 = $70,000, so the asset is $70,000 × 21% = $14,700. It began at $8,400, so the increase is $6,300.\n\n**$12,600.** This is the tax on the payments, $60,000 × 21%. The benefit is the net change in the asset.\n\n**$14,700.** This is the year-end asset, not the change during the year.\n\n**$18,900.** This taxes all $90,000 of expense and ignores the $60,000 paid, which was already deducted.",
+      "text": "The answer is $6,300. The deferred tax asset rests on the year-end warranty liability, and the deferred tax benefit for the year is the increase in the asset.\n\n**$6,300.** This is the answer. The liability ends Year 2 at $40,000 + $90,000 - $60,000 = $70,000, so the deferred tax asset is $70,000 × 21% = $14,700. It began at $8,400, and the increase of $6,300 is the benefit.\n\n**$12,600.** This is $60,000 × 21%, the tax effect of the warranty costs Polar paid and deducted in Year 2. Those payments are reversals: they use up part of the future deduction. The benefit comes from the net growth in the liability, expense less payments.\n\n**$14,700.** This is the deferred tax asset at December 31, Year 2. The deferred tax benefit is the change during the year, and $8,400 of the balance was already there on January 1.\n\n**$18,900.** This applies the rate to the $90,000 of warranty expense and stops. The $60,000 paid during the year has been deducted and no longer creates a future deduction, so it comes off before the rate is applied.\n\n| Date or change | Liability | Deferred tax asset at 21% |\n|---|--:|--:|\n| January 1, Year 2 | $40,000 | $8,400 |\n| Expense accrued | 90,000 | |\n| Costs paid | (60,000) | |\n| December 31, Year 2 | $70,000 | $14,700 |\n| Increase (benefit) | $30,000 | $6,300 |\n\nPolar's $500,000 of taxable income gives current tax and has no bearing on the deferred balance.",
       "followups": [
         "What journal entry records the deferred tax benefit?",
         "What if warranty payments exceeded the expense?",
         "When would Polar need a valuation allowance here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01297.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01297.mcq-steps.v1",
+      "id": "MCQ-FAR-01297.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Roll the liability forward.** $40,000 + $90,000 of expense - $60,000 paid = $70,000.\n2. **Measure the year-end asset.** $70,000 × 21% = $14,700.\n3. **Find the beginning asset.** Given: $8,400 ($40,000 × 21%).\n4. **Take the change.** $14,700 - $8,400 = $6,300 increase.\n5. **Name it.** An increase in a deferred tax asset is a deferred tax benefit, which reduces income tax expense.\n\nThe deferred tax benefit is $6,300. On the exam, roll the balance forward first, then compare the year-end amount with the beginning one.",
+      "text": "1. **Year-end warranty liability.** The deferred tax asset rests on costs in the books but not yet deducted, which is the liability's balance. Expense raises it and payments lower it: $40,000 + $90,000 - $60,000 = $70,000.\n2. **Year-end deferred tax asset.** Polar will deduct that $70,000 when it pays the claims: $70,000 × 21% = $14,700.\n3. **Beginning deferred tax asset.** Given: $8,400, or $40,000 × 21%.\n4. **Deferred tax benefit.** Income tax expense takes the change in the asset, not its balance: $14,700 - $8,400 = **$6,300**. The asset grew, so the change is a benefit that reduces expense.\n5. **Check.** The liability grew by $90,000 - $60,000 = $30,000, and $30,000 × 21% = $6,300.\n6. **Taxable income.** The $500,000 stays out, because it affects only current tax.\n\nThe most common slip is to report the whole year-end asset, $14,700, although $8,400 of it was recorded earlier. Another is to apply the rate to the expense alone, which ignores the payments and gives $18,900.",
       "followups": [
         "What is Polar's current tax expense for Year 2?",
         "How does the asset reverse as warranty costs are paid?",
         "What if the enacted rate for later years were 25%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-01297.mcq-explain-choices": 2,
+    "MCQ-FAR-01297.mcq-explain-choices": 3,
     "MCQ-FAR-01297.mcq-concept": 1,
-    "MCQ-FAR-01297.mcq-steps": 1
+    "MCQ-FAR-01297.mcq-steps": 2
   }
 }

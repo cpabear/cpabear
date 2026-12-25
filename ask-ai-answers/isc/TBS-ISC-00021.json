@@ -3,45 +3,45 @@
   "hash": "06aad30ee832",
   "answers": [
     {
-      "id": "TBS-ISC-00021.tbs-concept.v2",
+      "id": "TBS-ISC-00021.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Each rule set assigns roles by what a party does with the data, and each limits how much data is kept or seen.\n\n- **HIPAA.** A vendor that handles patient information for a covered entity is a business associate. Uses of the information are limited to the minimum necessary, but disclosures to a provider for treatment are not. An \"addressable\" safeguard is not optional: it must be used if it is reasonable and appropriate.\n- **GDPR.** The controller decides why and how data is processed, and a processor acts on its instructions. Keep only data that is needed, and only as long as needed.\n- **PCI DSS.** The merchant stays responsible for its service providers. The security code may never be kept after authorization.\n\nWrenfield's open items each test one of these limits against how the practice uses the data. See [Controls Over Confidential and Personal Data](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#controls-over-confidential-and-personal-data).",
+      "text": "Three rule sets can apply to one organization at once, because each follows a different kind of data: health information, personal data of people in the EU, and card data. For any item, first ask which data it is, and then what that rule set asks of the party holding it.\n\n- **Roles.** Under HIPAA, a provider that bills electronically is a covered entity, and a vendor that creates, receives, maintains, or transmits its patient information for it is a business associate. Under the GDPR, the controller decides why and how data is processed, and a processor acts on its instructions. Under PCI DSS, the merchant accepts cards, and a service provider handles card data for it. Hiring a vendor never hands over the responsibility.\n- **Keep less.** Data that is not collected or stored cannot leak. The GDPR limits collection to what the purpose needs and storage to as long as the purpose lasts. PCI DSS limits stored card data to a business need and forbids keeping the security code after authorization, even encrypted.\n- **Erase and pass on.** A controller answers for the copies its processors hold. A processor needs the controller's authorization to bring in another processor.\n- **See less.** HIPAA's minimum necessary standard limits each use to what the job needs. Disclosures to a provider for treatment are an exception.\n- **Addressable is not optional.** A HIPAA safeguard marked addressable must be used if it is reasonable and appropriate.\n\nFor Wrenfield, ask of each item what the data is still needed for, who needs to see it, and whether the same job could be done with less. See [Controls Over Confidential and Personal Data](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#controls-over-confidential-and-personal-data).",
       "followups": [
-        "When must a controller erase personal data?",
-        "When may an addressable safeguard be replaced with an alternative?",
-        "How does tokenization reduce PCI DSS scope?"
+        "How soon must a controller answer an erasure request?",
+        "When does the GDPR reach a company outside the EU?",
+        "Which vendors that touch patient data are not business associates?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00021.tbs-steps.v2",
+      "id": "TBS-ISC-00021.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Roles (first table, C2 to C4).** The Vendor and Data Inventory shows what each party does. Strata Vault holds patient records for Wrenfield, so it is a business associate, even without a key. Medilink acts only on Wrenfield's instructions, so it is a processor. Paywell handles card data for the merchant, so it is a third-party service provider.\n2. **Phone forms (second table, B2).** The security code cannot be kept after authorization, and Paywell's transaction number handles refunds without the card number. Cross-cut shred each form once the payment is authorized.\n3. **Cards on file (B3).** Wrenfield must still charge these cards, and the virtual terminal accepts a token in place of the number. Replace each stored card number with a Paywell token.\n4. **Passport scans (B4).** A one-time code already identifies patients, so the scans serve no purpose. Stop collecting passport scans and delete those already held.\n5. **Recordings (B5).** Their only purpose ends when the notes are signed. Have Medilink delete each recording then.\n6. **Erasure request (B6).** No legal exception requires keeping her data. Erase her data at Wrenfield and have Medilink erase its copy.\n7. **Ostia Cloud (B7).** A new sub-processor needs written authorization and the same duties. Authorize it in writing if Medilink binds Ostia to the same terms.\n8. **Front desk (B8).** Their duties do not need clinical detail. Assign a front desk role limited to the data their duties need.\n9. **Laptops (B9).** An addressable safeguard must be used when it is reasonable and appropriate. Here the risk is high and encryption costs nothing extra. Turn on the built-in full-disk encryption on each laptop.\n10. **Requisitions (B10).** Ordinary email exposes patient information, and Corbel offers secure options. Send requisitions only by encrypted email or Corbel's portal.",
+      "text": "1. **Strata Vault (first table, C2).** Wrenfield is a provider that bills electronically, so it is a covered entity. The Vendor and Data Inventory shows that Strata Vault maintains its patient records: **Business associate**. Having no key does not change this, because the host still affects whether the records are intact and available.\n2. **Medilink (C3).** It works on Wrenfield's documented instructions and for no other purpose: **Processor**. Wrenfield is the controller.\n3. **Paywell (C4).** It handles card data for Wrenfield, which is the merchant: **Third-party service provider**.\n4. **Phone payment forms (second table, B2).** The forms hold the security code, which may not be kept after authorization, locked up or encrypted. Blacking it out would still leave card numbers that nobody needs, since Paywell can refund from its transaction number. Choose **Cross-cut shred each form once the payment is authorized**.\n5. **Cards on file (B3).** Wrenfield still has to charge these cards. A hash or a shortened number cannot be charged, and masking the screen leaves the full number stored. The virtual terminal accepts a token: **Replace each stored card number with a Paywell token**.\n6. **Passport scans (B4).** A one-time code identifies patients, and nobody uses the scans. Consent and encryption do not make unneeded data needed, and the 300 scans already held have no purpose either: **Stop collecting passport scans and delete those already held**.\n7. **Recordings (B5).** Their only purpose ends when the physician signs the notes, and counsel says they are not part of the medical record: **Have Medilink delete each recording once the notes are signed**. A 12-month limit is still longer than the purpose.\n8. **Erasure request (B6).** There was no visit, fee, or medical record, so no legal duty keeps the data. Medilink holds a copy as Wrenfield's processor, so Wrenfield must have it erased, not send her there: **Erase her data at Wrenfield and have Medilink erase its copy**.\n9. **Ostia Cloud (B7).** A processor may use another one only with the controller's written authorization, and the contract gives none in general. The same duties must bind Ostia: **Authorize it in writing if Medilink binds Ostia to the same terms**. A SOC 2 report gives neither.\n10. **Front desk (B8).** Scheduling, check-in, and insurance checks need no visit notes or photographs: **Assign a front desk role limited to the data their duties need**. Logging would only record access that should not exist.\n11. **Laptops (B9).** Encryption costs nothing extra, and the risk analysis rates theft as high, so it is reasonable and appropriate: **Turn on the built-in full-disk encryption on each laptop**. Writing down a reason to skip it works only when it is not.\n12. **Requisitions (B10).** The weak point is ordinary email: **Send requisitions only by encrypted email or Corbel's portal**. Corbel treats the patient, so it needs no business associate agreement or authorization, and it may receive the clinical history.",
       "followups": [
-        "Why is a hashed card number not enough here?",
-        "Why does Corbel need no business associate agreement?",
-        "Why is pseudonymizing data not the same as erasing it?"
+        "What if the canceled patient had been charged a fee?",
+        "What must a processor's contract with a controller cover?",
+        "What if one of the unencrypted laptops were stolen?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00021.tbs-exhibits.v1",
+      "id": "TBS-ISC-00021.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Email from Practice Administrator.** Use it for the roles. Note how Wrenfield bills, that the GDPR applies to the Dutch patients, and how card payments reach Paywell.\n\n**Vendor and Data Inventory.** The rows for Strata Vault, Medilink, and Paywell answer the first table. Check whose behalf each works on and what data it touches. Medilink's row also matters for the recordings, erasure, and hosting items. Corbel's row is for the requisitions. You can skip Northgate Fiber and Ledgerwood & Pike.\n\n**Data Handling Review.** Each row drives one choice in the second table. For each, ask what the data is still needed for and who needs to see it. Watch for facts that show another way to do the job, or a legal duty to keep something.",
+      "text": "**Email from Practice Administrator.** This sets out which rule sets apply, and why.\n\n- **How Wrenfield bills.** This decides its own status under HIPAA, and so the status of vendors that hold its records.\n- **The Netherlands service.** Counsel has settled that the GDPR applies, so you do not need to argue it.\n- **Card payments.** Note who hosts the checkout page and the virtual terminal, and where card numbers go.\n\n**Vendor and Data Inventory.** This is for the first table, and it helps with several items in the second.\n\n- **Strata Vault, Medilink, and Paywell.** For each, ask what it does with the data, on whose behalf, and whether it has a purpose of its own. Then use the words of the source named in the task.\n- **Corbel.** Ask why it receives patient data. You need this for the requisitions.\n- **Northgate Fiber and Ledgerwood & Pike.** No row asks about them, so they change no answer.\n\n**Data Handling Review.** This is for the second table, one item for each row. Watch for the one fact in each that decides it.\n\n- **Items 1 and 2 (card data).** List what is stored, whether it may be stored at all, and what else could do the same job. Check that Wrenfield could still charge or refund.\n- **Items 3 to 6 (GDPR).** Find the purpose and when it ends. Look for a legal duty to keep something, see who holds copies, and read what the contract says about other processors.\n- **Items 7 to 9 (HIPAA).** Compare what each job needs with what it can see. For the laptops, weigh the risk against the cost. For the requisitions, decide whether the trouble is who receives them, what they say, or how they travel.",
       "followups": [
-        "What counts as sensitive authentication data?",
-        "What does data minimization require?",
-        "When is a hosting vendor a business associate?"
+        "Which card data may a merchant store?",
+        "What are the HIPAA Security Rule's three kinds of safeguards?",
+        "What must a merchant do to manage a service provider?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00021.tbs-concept": 2,
-    "TBS-ISC-00021.tbs-steps": 2,
-    "TBS-ISC-00021.tbs-exhibits": 1
+    "TBS-ISC-00021.tbs-concept": 3,
+    "TBS-ISC-00021.tbs-steps": 3,
+    "TBS-ISC-00021.tbs-exhibits": 2
   }
 }

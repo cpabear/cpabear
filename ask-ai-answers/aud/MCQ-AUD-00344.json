@@ -3,33 +3,33 @@
   "hash": "4faa69f19d0f",
   "answers": [
     {
-      "id": "MCQ-AUD-00344.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00344.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the programmer who wrote a change also moves it into production, the live system. The person who writes a change should not be the one who releases it.\n\n**Changes are tested in a separate environment.** This is a strength. Changes can be tried without affecting real transactions.\n\n**The programmer who wrote a change also moves it into production.** This is the answer. The programmer could move code that differs from what was tested and approved, and nobody would know.\n\n**The controller approves changes along with IT.** This is a strength. The business owner confirms the change does what billing needs.\n\n**Programmers have no other access to the live system.** This is also a strength. It keeps development separate from production. The gap is the one step where programmers still get in.",
+      "text": "The answer is the programmer who wrote a change also moves it into production. Ursa's process has every key element of change management but one: the rule that the person who wrote a change is not the person who moves it into the live system.\n\n**Changes are tested in a separate environment.** This is a strength, not a weakness. Testing in an environment separate from the live system is one of the key elements of change management, so a change can be tried without affecting real transactions.\n\n**The programmer who wrote a change also moves it into production.** This is the answer. Testing and approval prove only that the version that was tested and approved works. If the author then carries the change into production, she could move code other than what was tested and approved, by mistake or on purpose, and nobody would know. The tested, approved change and the change that runs would no longer be the same thing.\n\n**The controller approves changes along with IT.** This is also a key element. Approval by both IT and the business owner means someone who knows billing confirms that the change does what the business needs, while IT confirms that it is sound technically.\n\n**Programmers have no other access to the live system.** Restricting programmers' access to production supports the separation of the development, testing, and production environments. It is a strength. The gap is the one step, migration, where programmers still reach production.\n\nNotice how the stem is built: three strong features, one weak one, and a choice that praises the restriction on access right next to the step that breaks it.",
       "followups": [
         "Who should move approved changes into production instead?",
         "What should the auditor do about this gap?",
         "Why does the business owner need to approve changes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00344.mcq-concept.v2",
+      "id": "MCQ-AUD-00344.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Change management makes sure changes are authorized, tested, approved, and documented before they reach the live, or production, system. Its key elements are:\n\n1. a formal change request;\n2. testing in a separate environment;\n3. approval by both IT and the business owner;\n4. separate development, testing, and production environments; and\n5. someone other than the author moving the change into production.\n\nThe last one protects the others: testing and approval cover one version of the code, and only an independent move helps ensure that version goes live. Ursa lacks it. See [Managing Program and Other Changes](/aud/internal-control/information-technology-controls#managing-program-and-other-changes).",
+      "text": "This question tests change management, one of the three IT processes that general IT controls address. Change management controls make sure that changes to applications, databases, and infrastructure are authorized, tested, approved, and documented before they reach the live, or production, environment.\n\nThe key elements are:\n\n1. A formal change request.\n2. Testing in a separate environment.\n3. Approval by both IT and the business owner.\n4. Separation of the development, testing, and production environments.\n5. A rule that the person who wrote a change is not the person who moves it into production.\n\nThe last element ties the others together. Testing and approval are performed on a particular version of the code. If the author also controls migration, nothing ensures that the code that reaches production is the code that was tested and approved. A different person moving the change, with each step recorded in a change log, closes that gap.\n\nThe same discipline applies when an entity develops or acquires a new system and when it converts data from an old system to a new one.\n\nUrsa's process has a written request, testing in a separate environment, approval by the IT manager and the controller, and no general programmer access to production. It fails only the last element: the programmer who wrote each change moves it into the live system herself. So the code running Ursa's billing may not be the code that was approved, and that is what should concern the auditor most. See [Managing Program and Other Changes](/aud/internal-control/information-technology-controls#managing-program-and-other-changes).",
       "followups": [
         "How do emergency changes fit into change management?",
         "Why does a program change weakness affect automated controls?",
         "Does change management apply to converting data too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00344.mcq-explain-choices": 2,
-    "MCQ-AUD-00344.mcq-concept": 2,
+    "MCQ-AUD-00344.mcq-explain-choices": 3,
+    "MCQ-AUD-00344.mcq-concept": 3,
     "MCQ-AUD-00344.mcq-remember": 1
   }
 }

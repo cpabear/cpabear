@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00912.mcq-steps.v1",
+      "id": "MCQ-TCP-00912.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with net profit.** $100,000.\n2. **Subtract the deduction for half of self-employment tax.** $100,000 - $7,065 = $92,935.\n3. **Apply the self-employed rate.** 25% of compensation works out to 20% of this base: 20% × $92,935 = $18,587.\n4. **Check the dollar limit.** The question says it is well above this amount, so it does not bind.\n5. **Verify.** $92,935 - $18,587 = $74,348, and 25% × $74,348 = $18,587.\n\nThe answer is $18,587. On the exam, subtract half of self-employment tax first, then use 20% for a self-employed owner and 25% for employees' wages.",
+      "text": "1. **Net earnings.** Lee is self-employed, so the base is net profit after the deduction for half of self-employment tax: $100,000 - $7,065 = $92,935.\n2. **Why the rate is 20%.** The SEP limit is 25% of compensation, but an owner's compensation is also reduced by the contribution itself. Taking 25% of what is left after the contribution works out to 0.25 ÷ 1.25 = 20% of the amount before it.\n3. **Contribution.** $92,935 × 20% = **$18,587**.\n4. **Check.** $92,935 - $18,587 = $74,348, and $74,348 × 25% = $18,587, so the 25% limit is met exactly.\n5. **Dollar limit.** The question says it is well above this amount, so it does not matter here.\n\nThe most common slip is to apply 25% to the $92,935, as if Lee were an employee, which gives $23,234. Skipping the self-employment tax deduction gives $20,000. Making both mistakes gives $25,000.",
       "followups": [
         "What would Lee contribute for an employee earning $50,000?",
         "What if Lee's net profit were $150,000?",
         "Must Lee use the same percentage for employees?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00912.mcq-explain-choices": 1,
     "MCQ-TCP-00912.mcq-concept": 1,
-    "MCQ-TCP-00912.mcq-steps": 1
+    "MCQ-TCP-00912.mcq-steps": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "fdb2cdce4896",
   "answers": [
     {
-      "id": "MCQ-AUD-00314.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00314.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to evaluate its design and determine whether it is implemented. Every audit requires this for identified controls that address risks of material misstatement.\n\n**Nothing further, because no controls will be relied on.** A substantive approach skips testing effectiveness, not understanding controls.\n\n**Evaluate its design and determine whether it is implemented.** This is the answer. The auditor uses inquiry plus observation, inspection, or a walkthrough.\n\n**Ask the controller how the review works and document her answer.** Inquiry alone is not enough. The auditor also needs observation, inspection, or a walkthrough to see that the review exists and is used.\n\n**Test whether it operated effectively throughout the year.** This is needed only when relying on the control, when substantive procedures are not enough, or in an integrated audit.",
+      "text": "The answer is to evaluate its design and determine whether it is implemented. On every audit, the auditor identifies the controls that address risks of material misstatement at the assertion level, including controls over journal entries, and for each one evaluates its design and determines whether it has been implemented, using inquiry together with observation, inspection, or a walkthrough.\n\n**Nothing further, because no controls will be relied on.** A fully substantive approach removes the need to test operating effectiveness, not the need to understand internal control. Evaluating the design and implementation of identified controls is part of that understanding on every audit.\n\n**Evaluate its design and determine whether it is implemented.** This is the answer. The auditor considers whether the controller's review is designed to address the risk, and confirms that it exists and is being used, for example by inspecting evidence of the reviews or walking an entry through the process. Older standards, and the blueprint, call an implemented control one that has been placed in operation.\n\n**Ask the controller how the review works and document her answer.** Inquiry alone is not enough to evaluate design and implementation. The auditor adds observation, inspection, or a walkthrough.\n\n**Test whether it operated effectively throughout the year.** Tests of operating effectiveness are needed only when the auditor relies on the control, when substantive procedures alone are not enough, or in an integrated audit. None of those is described for Kodiak.",
       "followups": [
         "What if the review turned out not to be implemented?",
         "When would Kodiak's auditor need to test operating effectiveness?",
         "What other controls must the auditor identify on every audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00314.mcq-concept.v2",
+      "id": "MCQ-AUD-00314.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Understanding a control differs from testing it. On every audit, the auditor identifies controls that address risks at the assertion level, including journal entry controls. For each, it:\n\n- **Evaluates design:** can the control address the risk?\n- **Determines implementation:** does it exist and is it used?\n\nThis takes inquiry plus observation, inspection, or a walkthrough. Testing whether it worked all year is separate, and Kodiak's substantive approach does not need it. See [Why the Auditor Obtains an Understanding of Internal Control](/aud/internal-control/coso-framework#why-the-auditor-obtains-an-understanding-of-internal-control).",
+      "text": "This question tests the line between understanding a control and testing it.\n\nOn every audit, under both AU-C 315 and AS 2110, the auditor obtains an understanding of all five components of internal control. Within control activities, it identifies the specific controls that address risks of material misstatement at the assertion level, such as controls over significant risks, controls over journal entries, and controls it plans to test. For each identified control, the auditor:\n\n- **Evaluates its design:** whether the control is designed to address the risk.\n- **Determines whether it has been implemented:** that it exists and is being used.\n\nIt does both with inquiry together with observation, inspection, or a walkthrough. Inquiry alone is not enough.\n\nTesting operating effectiveness, whether the control worked throughout the period, is a separate step:\n\n| Step | For Kodiak's auditor |\n|---|---|\n| Design and implementation of identified controls | Required: part of understanding internal control on every audit |\n| Operating effectiveness | Not required here: the auditor does not plan to rely on the control, and nothing suggests substantive procedures alone fall short |\n\nThe controller's review of nonstandard journal entries is an identified control that addresses a risk of material misstatement. A fully substantive approach lets Kodiak's auditor skip testing it for operating effectiveness, but not skip evaluating it. So the auditor evaluates its design and determines whether it is implemented. See [Why the Auditor Obtains an Understanding of Internal Control](/aud/internal-control/coso-framework#why-the-auditor-obtains-an-understanding-of-internal-control).",
       "followups": [
         "Do \"implemented\" and \"placed in operation\" mean the same thing?",
         "How does evaluating design help a substantive audit?",
         "Must the auditor also understand the IT applications involved?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00314.mcq-explain-choices": 2,
-    "MCQ-AUD-00314.mcq-concept": 2,
+    "MCQ-AUD-00314.mcq-explain-choices": 3,
+    "MCQ-AUD-00314.mcq-concept": 3,
     "MCQ-AUD-00314.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "89401e29da7f",
   "answers": [
     {
-      "id": "MCQ-AUD-00328.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00328.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to include them as other adjustments made in preparing the statements. AU-C 240 covers these as well as general ledger entries.\n\n**Exclude them, because the test covers only general ledger entries.** Consolidating entries and reclassifications in a spreadsheet are in scope.\n\n**Include them as other adjustments made in preparing the statements.** This is the answer. They were made late, by the CFO, outside the ledgers.\n\n**Include only the reclassification, since it is the only one over $1 million.** No dollar threshold removes an adjustment from the population. The auditor gathers everything first, then applies selection criteria.\n\n**Exclude them, unless the engagement is an integrated audit.** The requirement applies to every audit under AU-C 240.",
+      "text": "The answer is to include them as other adjustments made in preparing the statements. AU-C 240 requires the auditor to test journal entries recorded in the general ledger and other adjustments made in preparing the financial statements, including entries posted directly to financial statement drafts.\n\n**Exclude them, because the test covers only general ledger entries.** The population is wider than the general ledger. Consolidating entries, eliminations, reclassifications, and top-side adjustments recorded in a spreadsheet are other adjustments, and they are in scope.\n\n**Include them as other adjustments made in preparing the statements.** This is the answer. The CFO's $1.1 million reclassification and two consolidating adjustments were made after the subsidiaries' ledgers closed, directly in the consolidation spreadsheet. That is exactly the kind of adjustment the requirement covers, and it fits the profile of the entries override produces: made late, by senior people, with little review.\n\n**Include only the reclassification, since it is the only one over $1 million.** No dollar threshold keeps an adjustment out of the population. The auditor gathers every entry and adjustment, then applies its selection criteria.\n\n**Exclude them, unless the engagement is an integrated audit.** The requirement applies to every audit under AU-C 240, including Kodiak's audit as a nonissuer. It is not limited to integrated audits.\n\nBecause none of these adjustments appears in any general ledger, a listing exported from the ledgers would miss all three. The auditor has to gather them separately and add them to the population before selecting.",
       "followups": [
         "Why are top-side adjustments a common tool of override?",
         "Are eliminations also part of the population?",
         "How does the auditor make sure it has every adjustment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00328.mcq-concept.v2",
+      "id": "MCQ-AUD-00328.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Override need not happen in the general ledger. Statements are often assembled in a spreadsheet after the ledgers close.\n\nSo AU-C 240 requires testing ledger entries **and** other adjustments made in preparing the statements: consolidating entries, eliminations, reclassifications, and top-side adjustments. No dollar threshold limits the population, and every audit requires this.\n\nKodiak's three spreadsheet adjustments would be missing from a ledger listing, so the auditor adds them. See [Finding Every Entry and Adjustment](/aud/internal-control/limitations-of-controls-and-management-override#finding-every-entry-and-adjustment).",
+      "text": "This question tests the scope of the population for journal entry testing.\n\nThe idea: override does not have to happen in the general ledger. Financial statements are often assembled in a spreadsheet or consolidation system after the ledgers close, and an adjustment made there changes the statements just as surely as a ledger entry does.\n\nThe rule: AU-C 240 requires the auditor to test journal entries recorded in the general ledger and other adjustments made in preparing the financial statements, including entries posted directly to financial statement drafts. The chapter names the kinds that often live outside the ledger: consolidating entries, eliminations, reclassifications, and top-side adjustments. They are made late, by senior people, with little review, which is the profile of the entries that override produces.\n\nTwo more points the choices test:\n\n- No dollar threshold limits the population. The auditor gathers every entry and adjustment, then applies its selection criteria.\n- The requirement applies to every audit under AU-C 240, not just integrated audits.\n\nKodiak's CFO recorded a $1.1 million reclassification and two consolidating adjustments directly in the consolidation spreadsheet after the subsidiaries' ledgers closed. None is in any ledger, so a ledger listing would miss all three. They are other adjustments made in preparing the financial statements, so the auditor includes all of them in the population before applying its selection criteria. See [Finding Every Entry and Adjustment](/aud/internal-control/limitations-of-controls-and-management-override#finding-every-entry-and-adjustment).",
       "followups": [
         "Would the roll-forward test catch these spreadsheet entries?",
         "What characteristics would these adjustments show in testing?",
         "Why does a late adjustment by a CFO raise concern?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00328.mcq-explain-choices": 2,
-    "MCQ-AUD-00328.mcq-concept": 2,
+    "MCQ-AUD-00328.mcq-explain-choices": 3,
+    "MCQ-AUD-00328.mcq-concept": 3,
     "MCQ-AUD-00328.mcq-remember": 1
   }
 }

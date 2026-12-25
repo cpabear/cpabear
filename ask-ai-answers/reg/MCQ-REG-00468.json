@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00468.mcq-steps.v1",
+      "id": "MCQ-REG-00468.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the deductible taxes.** Income tax or sales tax, not both: take the $32,000 income tax. Add the $14,000 real property tax: $32,000 + $14,000 = $46,000.\n2. **Find the excess MAGI.** $545,000 - $505,000 = $40,000.\n3. **Compute the reduction.** 30% × $40,000 = $12,000.\n4. **Reduce the cap.** $40,400 - $12,000 = $28,400.\n5. **Check the floor.** $28,400 is above $10,000, so the floor does not apply.\n6. **Take the lesser.** The lesser of $46,000 or $28,400: $28,400.\n\nThe answer is $28,400. On the exam, compute the reduced cap before comparing it with the taxes, and only then check the $10,000 floor.",
+      "text": "1. **Taxes before the cap.** A taxpayer may deduct state income tax or general sales tax, not both. Lena takes the larger income tax, so the $2,000 of sales tax drops out: $32,000 + $14,000 = $46,000.\n2. **MAGI over the threshold.** The cap shrinks for high-income taxpayers, so measure how far over she is: $545,000 - $505,000 = $40,000.\n3. **Reduction.** 30% × $40,000 = $12,000.\n4. **Reduced cap.** $40,400 - $12,000 = $28,400.\n5. **Floor.** The cap can never fall below $10,000. At $28,400 it is well above that, so the floor changes nothing.\n6. **Deduction.** Lena deducts the lesser of her $46,000 of taxes or the reduced cap: **$28,400**.\n\nThe most common slip is to skip the phase-down and use the full cap, $40,400. Another is to treat the $10,000 floor as the cap for anyone over the threshold. The floor applies only when the phase-down would cut the cap below it.",
       "followups": [
         "What if Lena's MAGI were $500,000?",
         "What if her taxes totaled only $25,000?",
         "At what MAGI does the $10,000 floor take over?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00468.mcq-explain-choices": 1,
     "MCQ-REG-00468.mcq-concept": 1,
-    "MCQ-REG-00468.mcq-steps": 1
+    "MCQ-REG-00468.mcq-steps": 2
   }
 }

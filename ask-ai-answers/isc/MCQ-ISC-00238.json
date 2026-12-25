@@ -3,33 +3,33 @@
   "hash": "a661def7cd9e",
   "answers": [
     {
-      "id": "MCQ-ISC-00238.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00238.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is one row: customer 102. `WHERE` keeps open invoices, then `HAVING` keeps only customers with more than one.\n\n**One row: customer 102.** This is the answer. It has two open invoices, $45,000 and $30,000, for a total of $75,000.\n\n**Two rows: customers 102 and 103.** This counts disputed invoice 5004 as open. Customer 103 has only one open invoice.\n\n**Three rows: customers 101, 102, and 103.** Each has two invoices in the whole table, but `WHERE` removes paid and disputed ones first.\n\n**Five rows: customers 101, 102, 103, 104, and 199.** This ignores `HAVING`, which drops groups with a single invoice.",
+      "text": "The answer is one row: customer 102. `WHERE` keeps the open invoices, `GROUP BY` counts them by customer, and `HAVING` keeps only the customer with more than one: 102, with 2 invoices and $75,000.\n\n**One row: customer 102.** This is the answer. The six open invoices are 5002 and 5005 (customer 102), 5003 (101), 5006 (104), 5007 (199), and 5008 (103). Customer 102 is the only one with two, totaling $45,000 + $30,000 = $75,000.\n\n**Two rows: customers 102 and 103.** This counts Panda's disputed invoice 5004 as open. `WHERE Status = 'Open'` keeps only invoices whose status is exactly Open, so customer 103 has one open invoice, 5008.\n\n**Three rows: customers 101, 102, and 103.** These three customers each have two invoices in the whole table. But `WHERE` removes the paid and disputed invoices before the groups are counted, so customer 101 has only invoice 5003 left and customer 103 only invoice 5008.\n\n**Five rows: customers 101, 102, 103, 104, and 199.** This lists every customer with an open invoice, the result of the query without `HAVING`. `HAVING COUNT(*) > 1` drops the groups that have only one row.\n\nThe clauses run in a fixed order: `WHERE` filters rows, `GROUP BY` forms groups from the rows that remain, and `HAVING` filters the groups. Each step works only on what the one before it left.",
       "followups": [
         "What would the query return without the WHERE clause?",
         "Could HAVING SUM(Amount) > 20000 replace the count test here?",
         "Why can't the count test go in WHERE?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00238.mcq-concept.v2",
+      "id": "MCQ-ISC-00238.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A grouped query can filter twice. `WHERE` filters **rows** before grouping. `HAVING` filters **groups** afterward, using counts or totals.\n\n| Step | Result |\n|---|---|\n| `WHERE Status = 'Open'` | Six invoices remain |\n| `GROUP BY CustomerID` | Customer 102 has 2; the others 1 |\n| `HAVING COUNT(*) > 1` | Only 102 remains |\n\nSo `HAVING` counts only open invoices. Moving or dropping either condition changes who is included. See [GROUP BY and HAVING](/isc/data-management/sql-queries#group-by-and-having).",
+      "text": "This question tests how `WHERE`, `GROUP BY`, and `HAVING` work together, and why their order changes the answer.\n\nThe idea: a grouped query can filter twice, at two different levels. `WHERE` looks at individual rows, before there are any groups. `HAVING` looks at whole groups, after they have been formed and counted or totaled. The chapter's rule of thumb is that `WHERE` filters rows and `HAVING` filters totals.\n\nHere is the query step by step:\n\n| Step | Clause | Result |\n|---:|---|---|\n| 2 | `WHERE Status = 'Open'` | Six invoices remain; paid 5001 and disputed 5004 are removed |\n| 3 | `GROUP BY CustomerID` | 102: 2 invoices; 101, 103, 104, and 199: 1 each |\n| 4 | `HAVING COUNT(*) > 1` | Only customer 102 remains |\n| 5 | `SELECT` | Customer 102, 2 invoices, $75,000 |\n\nThe answer is one row, customer 102, because the count in `HAVING` is a count of open invoices: `WHERE` removed the others before the groups were formed. In the whole table, customers 101 and 103 each have two invoices, so the same `HAVING` test without the `WHERE` would keep them too. Moving a condition between `WHERE` and `HAVING`, or leaving one out, changes the population, so read both clauses together. See [GROUP BY and HAVING](/isc/data-management/sql-queries#group-by-and-having).",
       "followups": [
         "What does the chapter's HAVING SUM(Amount) > 20000 example return?",
         "Must every SELECT column be in the GROUP BY?",
         "What would HAVING COUNT(*) = 1 return here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00238.mcq-explain-choices": 2,
-    "MCQ-ISC-00238.mcq-concept": 2,
+    "MCQ-ISC-00238.mcq-explain-choices": 3,
+    "MCQ-ISC-00238.mcq-concept": 3,
     "MCQ-ISC-00238.mcq-remember": 1
   }
 }

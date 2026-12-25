@@ -3,33 +3,33 @@
   "hash": "b562d003d7f1",
   "answers": [
     {
-      "id": "MCQ-AUD-00319.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00319.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the risk remains, because override goes around such controls. Controls can work for everything except what management pushes around them.\n\n**The risk is removed, because the relevant controls operated effectively.** This confuses override with a control deficiency, which testing can find.\n\n**The risk remains, because override goes around such controls.** This is the answer. A CEO with authority over accounting can have a control bypassed for one transaction.\n\n**The risk is addressed by retesting the same controls at year-end.** Retesting shows ordinary transactions work, not whether management bypassed them.\n\n**The risk applies only to revenue, the area of presumed fraud risk.** The revenue presumption is a separate rule. Management can override controls over any account, through entries, estimates, or unusual transactions.",
+      "text": "The answer is that the risk remains, because override goes around such controls. Management override is management's ability to manipulate records by overriding controls that otherwise appear to be operating effectively, so clean test results are exactly what override can live alongside.\n\n**The risk is removed, because the relevant controls operated effectively.** This confuses override with a control deficiency. A deficiency means a control is poorly designed or not operating, and testing can find it. Override means the control works for everyone else and management deliberately goes around it. Effective controls do not remove the risk.\n\n**The risk remains, because override goes around such controls.** This is the answer. Management sits above the control system, controls it, and knows its weaknesses. A CEO with broad authority over the accounting staff can have someone bypass a control for one transaction while the control works for every other.\n\n**The risk is addressed by retesting the same controls at year-end.** Retesting shows again that the controls work for ordinary transactions. It cannot show whether management went around them for an unusual one.\n\n**The risk applies only to revenue, the area of presumed fraud risk.** The presumed fraud risk in revenue recognition is a separate presumption. Override can affect any account, through journal entries, estimates, or unusual transactions.\n\nSo the auditor still treats override as a significant risk and performs the required procedures: testing journal entries, reviewing estimates for bias, and evaluating the business rationale for significant unusual transactions.",
       "followups": [
         "Why can't the control system prevent override?",
         "Why is the CEO's broad authority relevant here?",
         "Which procedures test for override directly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00319.mcq-concept.v2",
+      "id": "MCQ-AUD-00319.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A test of controls shows whether a control works on transactions that go through it. Override concerns transactions management pushes around it.\n\n| Question | Control deficiency | Management override |\n|---|---|---|\n| What is wrong? | The control is poorly designed or not operating | The control works, and management goes around it |\n| Do tests of controls reveal it? | Often | No, the controls test clean |\n\nManagement override means manipulating records by overriding controls that otherwise appear effective. So clean results do not remove the risk. The auditor still tests journal entries, reviews estimates for bias, and evaluates significant unusual transactions. See [Management Override: A Risk in Every Audit](/aud/internal-control/limitations-of-controls-and-management-override#management-override-a-risk-in-every-audit).",
+      "text": "This question tests the difference between a control that fails and a control that is bypassed.\n\nIn plain English: a test of controls tells you whether a control works on the transactions that go through it. Override concerns the transactions management pushes around it. So a clean test of controls answers a different question from the one override raises.\n\n| Question | Control deficiency | Management override |\n|---|---|---|\n| What is wrong? | The control is poorly designed or not operating | The control works, and management goes around it |\n| Do tests of controls reveal it? | Often | No, the controls test clean |\n\nThe chapter defines management override as management's ability to manipulate accounting records and prepare fraudulent financial statements by overriding controls that otherwise appear to be operating effectively. It cannot be prevented by the control system, because management sits above the system. In the chapter's Honey Entertainment example, the CEO has the controller record a fictitious year-end sale, while revenue controls work properly for every other transaction.\n\nUrsa's auditor found no exceptions in the controls over revenue and journal entries, and Ursa's CEO has broad authority over the accounting staff. The clean results show that the controls work for ordinary transactions; they say nothing about whether the CEO went around them. So the risk remains, and the auditor still tests journal entries, reviews estimates for bias, and evaluates significant unusual transactions. See [Management Override: A Risk in Every Audit](/aud/internal-control/limitations-of-controls-and-management-override#management-override-a-risk-in-every-audit).",
       "followups": [
         "Is management override ever a control deficiency?",
         "How does override affect accounts other than revenue?",
         "What does the auditor look for in journal entries?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00319.mcq-explain-choices": 2,
-    "MCQ-AUD-00319.mcq-concept": 2,
+    "MCQ-AUD-00319.mcq-explain-choices": 3,
+    "MCQ-AUD-00319.mcq-concept": 3,
     "MCQ-AUD-00319.mcq-remember": 1
   }
 }

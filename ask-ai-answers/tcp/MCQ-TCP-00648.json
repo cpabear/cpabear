@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00648.mcq-concept.v2",
+      "id": "MCQ-TCP-00648.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Exchange expenses, such as commissions and closing costs, are never deducted. They reduce the amount realized, and they are applied first against any cash or other boot received. Whatever is left over is added to the basis of the new property, like boot given, because it is part of your investment in what you received.\n\nKodiak received no boot, so all $14,000 is added to its basis: $260,000 + $14,000 = $274,000. To check, the building's $400,000 FMV less the $126,000 deferred gain is also $274,000. That gain is the $400,000 FMV less $14,000 of expenses and the $260,000 basis. See [Exchange Expenses](/tcp/property-transactions/nontaxable-disposition-of-assets#exchange-expenses).",
+      "text": "This question tests where exchange expenses go when the taxpayer receives no boot.\n\nExchange expenses, such as commissions and closing costs, are never deducted. They reduce the amount realized, like selling expenses on a sale. Then they are applied in a set order: first against any cash or other boot received, and whatever is left over is added to the basis of the new property, just like boot given. The idea is that money spent to complete the exchange is part of the taxpayer's investment in what it received.\n\nKodiak received nothing but the building, so the first step has nothing to work on, and all $14,000 goes to basis:\n\n| Kodiak | Amount |\n|---|---:|\n| Building received | $400,000 |\n| Less exchange expenses | (14,000) |\n| Amount realized | $386,000 |\n| Adjusted basis of land | (260,000) |\n| Realized gain, all deferred | $126,000 |\n| Basis: $260,000 + $14,000 | $274,000 |\n\nThe usual check confirms it: the building's $400,000 FMV less the $126,000 deferred gain is $274,000. The chapter's Bear Co. example makes the same point: with no cash received, its $10,000 of expenses raised the new land's basis from $200,000 to $210,000. See [Exchange Expenses](/tcp/property-transactions/nontaxable-disposition-of-assets#exchange-expenses).",
       "followups": [
         "Why do leftover expenses act like boot given?",
         "Would a qualified intermediary's fee be treated the same?",
         "Are commissions on a cash sale handled the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00648.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00648.mcq-explain-choices": 1,
-    "MCQ-TCP-00648.mcq-concept": 2,
+    "MCQ-TCP-00648.mcq-concept": 3,
     "MCQ-TCP-00648.mcq-steps": 1
   }
 }

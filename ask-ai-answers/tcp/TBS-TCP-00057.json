@@ -3,45 +3,45 @@
   "hash": "346aac3d1042",
   "answers": [
     {
-      "id": "TBS-TCP-00057.tbs-concept.v2",
+      "id": "TBS-TCP-00057.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Two penalty taxes target earnings a C corporation keeps instead of paying out: the accumulated earnings tax and the personal holding company tax.\n\n- **Accumulated earnings tax.** It is 20% of accumulated taxable income. A credit protects amounts kept for specific, feasible business needs, but only the part of those needs that earnings kept from earlier years do not already cover.\n- **Personal holding company.** Five or fewer individuals own over 50% in value at some time in the last half of the year, and at least 60% of adjusted ordinary gross income is passive-type income. The tax is 20% of undistributed income.\n- **No overlap.** A personal holding company is not subject to the accumulated earnings tax.\n\nKestner Ridge operates a business, while Holdings must be tested for personal holding company status. See [Penalty taxes](/reg/taxation-of-entities/c-corporation#penalty-taxes) in the REG chapter on C corporations.",
+      "text": "A C corporation's profit is taxed at 21% when earned and again when shareholders receive it as dividends. Owners can put off the second tax by leaving the money inside. Two penalty taxes, each 20%, take away the reward for doing that without a business reason.\n\n- **Accumulated earnings tax.** This is aimed at a company that keeps more than its business needs. The base starts with taxable income and is adjusted toward what could have been paid out: add back the dividends received deduction, then subtract income tax and dividends paid.\n- **Accumulated earnings credit.** The credit protects what the business needs. Plans must be specific, definite, and feasible, and they must serve the company, not its owners personally. Earnings kept from earlier years are assumed to meet those needs first, so only the part they do not cover counts. The credit also cannot exceed this year's earnings and profits less dividends paid.\n- **Personal holding company tax.** This is aimed at a closely held company that mostly holds investments. Purpose does not matter. The company is caught if it meets two mechanical tests: five or fewer individuals together own more than 50% of the value at some time in the last half of the year, and at least 60% of adjusted ordinary gross income is passive income such as dividends and interest. Capital gains stay out of that percentage, and out of the tax base after their own tax.\n- **No overlap.** A personal holding company does not also owe the accumulated earnings tax.\n\nMartin's two companies call for different questions. For the fabricator, ask what each dollar is being kept for. For the investment company, ask who owns it and where its income comes from. See [Penalty taxes](/reg/taxation-of-entities/c-corporation#penalty-taxes).",
       "followups": [
-        "What makes a business need reasonable?",
-        "How do dividends reduce these taxes?",
-        "What counts as personal holding company income?"
+        "When can keeping profits in a C corporation pay off?",
+        "How is a cash dividend taxed to an individual shareholder?",
+        "What is a constructive dividend?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00057.tbs-steps.v2",
+      "id": "TBS-TCP-00057.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Suits and equipment loan (first table, B2, B3).** The Research Notes list both expected product liability losses and repaying business debt as reasonable needs, so both count.\n2. **Other uses (B4, B5, B6).** The loan to Martin is personal, the utility stocks are unrelated to the business, and the acquisition fund has no plan. None of these counts.\n3. **Credit (second table, B2).** Reasonable needs are the building, working capital, loan, and reserve: $900,000 + $650,000 + $250,000 + $260,000 = $2,060,000. Subtract prior earnings and profits of $1,900,000, leaving a credit of $160,000. The limit is current earnings and profits less dividends, $636,200 - $120,000 = $516,200, so it does not bind.\n4. **Accumulated taxable income (B3).** Add back the deduction and subtract tax, dividends, and credit: $780,000 + $20,000 - $163,800 - $120,000 - $160,000 = $356,200.\n5. **Accumulated earnings tax (B4).** Apply the 20% tax rate to the accumulated taxable income: 20% × $356,200 = $71,240.\n6. **Ownership (third table, B2).** Martin, Paul, and three 5% holders own 75%, so five or fewer individuals own more than half.\n7. **Income test (B3).** Ordinary gross income leaves out the capital gain: $180,000 + $60,000 + $90,000 = $330,000. Dividends and interest are $240,000, and $240,000 ÷ $330,000 = 72.73%.\n8. **Undistributed income (B4).** Without the gain, the tax would be 21% × $200,000 = $42,000, so the tax on the gain is $56,700 - $42,000 = $14,700. Subtract the gain net of that tax, $70,000 - $14,700 = $55,300. Then add back the dividends received deduction and subtract tax, the net gain, and dividends paid: $270,000 + $90,000 - $56,700 - $55,300 - $30,000 = $218,000.\n9. **Personal holding company tax (B5).** Apply the 20% tax rate to the undistributed income: 20% × $218,000 = $43,600.",
+      "text": "1. **Product liability reserve (first table, B2).** The suits are pending and the $260,000 is counsel's estimate, so the loss is reasonably anticipated. It **counts**.\n2. **Equipment loan (B3).** Paying off real business debt is a recognized need, and this loan matures in June 2027. It **counts**.\n3. **Vacation home loan, utility stocks, and competitor fund (B4, B5, B6).** The loan benefits Martin, not the business. The stocks have nothing to do with fabrication. The fund has no target and no plan, so it is not specific, definite, or feasible. All three **do not count**.\n4. **Accumulated earnings credit (second table, B2).** Add the needs that count, including two the first table does not ask about, the building under a signed agreement and the working capital: $900,000 + $650,000 + $250,000 + $260,000 = $2,060,000. Earnings kept from earlier years cover $1,900,000, so $160,000 remains. The cap is $636,200 - $120,000 = $516,200, which does not bind. The $250,000 minimum gives nothing, because prior earnings already exceed it. The credit is **$160,000**.\n5. **Accumulated taxable income (B3).** Start with taxable income, add back the dividends received deduction, and subtract tax, dividends paid, and the credit: $780,000 + $20,000 - $163,800 - $120,000 - $160,000 = **$356,200**.\n6. **Accumulated earnings tax (B4).** 20% × $356,200 = **$71,240**, on top of the regular tax.\n7. **Ownership test for Holdings (third table, B2).** Martin's 40% and Paul's 20% already make 60%, and three of the 5% holders bring five individuals to 75%. Choose **Met: five or fewer individuals own more than 50% of the stock in value**. Having ten shareholders does not matter, and neither does the lack of a single majority owner.\n8. **Income percentage (B3).** Leave the $70,000 capital gain out of the denominator: $180,000 + $60,000 + $90,000 = $330,000. The store's gross profit is not passive, so the numerator is $180,000 + $60,000 = $240,000. $240,000 ÷ $330,000 × 100 = **72.73**, above 60. Leaving the gain in would give exactly 60.\n9. **Undistributed income (B4).** Find the tax on the gain first. Without the gain, tax would be 21% × $200,000 = $42,000, so the gain's share is $56,700 - $42,000 = $14,700, and the gain after tax is $70,000 - $14,700 = $55,300. Then $270,000 + $90,000 - $56,700 - $55,300 - $30,000 = **$218,000**.\n10. **Personal holding company tax (B5).** 20% × $218,000 = **$43,600**. Holdings owes no accumulated earnings tax as well.",
       "followups": [
-        "Why doesn't the $250,000 minimum credit help Kestner Ridge?",
-        "Why is the capital gain removed from the income test?",
-        "Could a dividend remove Holdings' tax?"
+        "What if Kestner Ridge had paid larger dividends in 2026?",
+        "What if the hardware store's gross profit had doubled?",
+        "What if the loan to Martin carried no interest?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00057.tbs-exhibits.v1",
+      "id": "TBS-TCP-00057.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Kestner Ridge Fabrication: 2026.** Test each use of earnings in the first table against the need for a specific business plan. The income, tax, earnings and profits, and dividends figures feed the second table. The first table skips the building and working capital rows, but decide whether they matter for the credit.\n\n**Kestner Investment Holdings: 2026.** Use the ownership percentages for the ownership test. The income lines feed the percentage, and taxable income, tax, the deduction, and dividends feed the undistributed income.\n\n**Research Notes.** These give both formulas, the examples of needs that do and don't count, and the income definitions. Apply each note to its own company.",
+      "text": "**Kestner Ridge Fabrication: 2026.** This is for the first two tables.\n\n- **The first table of amounts.** Taxable income, the dividends received deduction, the tax, and the dividends paid all go into accumulated taxable income. Current earnings and profits is only for the cap on the credit. Accumulated earnings and profits is compared with the needs, so take care not to swap the two.\n- **Uses of retained earnings.** Take the seven one at a time. Ask who benefits, whether the plan is definite, and whether it belongs to the steel fabrication business. The response table lists only five, but the credit needs a decision on all seven, so do not skip the building and the working capital. A signed agreement, a maturity date, and counsel's estimate are the kind of evidence to look for.\n- **Who owns the company.** Martin's and Ruth's percentages change no answer.\n\n**Kestner Investment Holdings: 2026.** This is for the third table.\n\n- **Shareholders.** Pick the largest individual holdings, up to the number the test allows, and add them. Whether father and son are related changes no answer.\n- **Income lines.** For the percentage, sort the first four into passive income, other ordinary income, and capital gain, and check which of them the denominator includes.\n- **Tax, deductions, and dividends.** These go into undistributed income. The gain has its own share of the tax, which you have to work out with the 21% rate.\n- **The sentence below the table.** It rules out rents, royalties, and consent or deficiency dividends, so no further adjustments are needed.\n\n**Research Notes.** This has both formulas and the definitions.\n\n- **First two notes.** Use them for Kestner Ridge. The credit has two versions and a cap, so check all three. The $150,000 figure is for service companies.\n- **Third note.** Use it for Holdings. Mark what is added, what is subtracted, and how it defines the tax on a net capital gain.",
       "followups": [
-        "What is the accumulated earnings credit?",
-        "How is the stock ownership test applied?",
-        "What is a mere holding company?"
+        "How do earnings and profits differ from taxable income?",
+        "Why is the dividends received deduction added back?",
+        "Which payments to owners count as constructive dividends?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00057.tbs-concept": 2,
-    "TBS-TCP-00057.tbs-steps": 2,
-    "TBS-TCP-00057.tbs-exhibits": 1
+    "TBS-TCP-00057.tbs-concept": 3,
+    "TBS-TCP-00057.tbs-steps": 3,
+    "TBS-TCP-00057.tbs-exhibits": 2
   }
 }

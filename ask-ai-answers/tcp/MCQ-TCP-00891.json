@@ -3,28 +3,28 @@
   "hash": "7ecde4410b05",
   "answers": [
     {
-      "id": "MCQ-TCP-00891.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00891.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $30,000. Selling an entire passive interest in a fully taxable sale to an unrelated buyer releases that activity's suspended losses. They offset the gain first. Any gain left is passive income that can absorb other passive losses.\n\n**$0.** This assumes the sale helps only Kodiak's losses. Grizzly's losses are not released, but passive income left from the gain can still offset them.\n\n**$15,000.** This is the part of Grizzly's losses still suspended, $45,000 - $30,000, not the part deducted.\n\n**$30,000.** This is the answer. Kodiak's $20,000 of losses uses part of the $50,000 gain. The remaining $30,000 absorbs $30,000 of Grizzly's losses.\n\n**$45,000.** This gives the whole $50,000 gain to Grizzly. Kodiak's own losses come first, leaving only $30,000.",
+      "text": "The answer is $30,000. A fully taxable sale of an entire passive interest to an unrelated buyer releases that activity's suspended losses, which first offset the gain on the sale. Any gain left is passive income, and like any passive income it absorbs other passive losses.\n\n**$0.** This assumes a disposition frees only the losses of the activity sold, so Grizzly's losses stay locked up. Grizzly's losses are not released, but they are passive losses, and the $30,000 of Kodiak gain left after Kodiak's own losses is passive income that they can offset.\n\n**$15,000.** This is the part of the Grizzly losses that stays suspended, $45,000 - $30,000, not the part deducted.\n\n**$30,000.** This is the answer. Kodiak's $20,000 of suspended losses offsets the $50,000 gain first, leaving $30,000 of passive income. That income absorbs $30,000 of Grizzly's $45,000 of suspended losses.\n\n**$45,000.** This lets the whole $50,000 gain absorb Grizzly's losses, as though Kodiak's own suspended losses came last. The released losses of the activity sold offset its own gain first, so only $30,000 of gain is left for Grizzly.\n\n| Item | Amount |\n|---|---|\n| Gain on the Kodiak sale | $50,000 |\n| Kodiak suspended losses | (20,000) |\n| Passive income left | $30,000 |\n| Grizzly losses absorbed | (30,000) |\n| Grizzly losses still suspended | $15,000 |",
       "followups": [
         "What if the Kodiak sale were to Sutton's brother?",
         "When will the last $15,000 of Grizzly losses be freed?",
         "What if Kodiak's suspended losses exceeded the gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00891.mcq-concept.v2",
+      "id": "MCQ-TCP-00891.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Suspended passive losses wait for passive income or for the end of the investment.\n\nA fully taxable sale of the **entire** interest to an unrelated party releases all of that activity's suspended losses. They first offset the gain on the sale and other passive income. Any excess is nonpassive. Losses of activities the taxpayer keeps are not released.\n\nThe gain on the sale is itself passive income. So what Kodiak's losses leave of it can absorb some of Grizzly's losses, and the rest of Grizzly's stay suspended.\n\nSee [Disposition of a Passive Activity](/tcp/passive-activity-and-at-risk-loss-limitations#disposition-of-a-passive-activity).",
+      "text": "The question tests how suspended losses are released on a disposition and how a gain on the sale fits into the passive netting.\n\nThe idea: suspended passive losses wait for passive income or for the end of the investment. A fully taxable sale ends the investment, so the activity's losses come free. At the same time, the gain on the sale is itself passive income, so it can help other passive activities too.\n\nThe rule: when a taxpayer makes a fully taxable disposition of the entire interest in a passive activity to an unrelated party, all suspended losses from that activity are released. They first offset any gain on the sale and other passive income; the rest is treated as a nonpassive loss. Losses of activities the taxpayer still owns are not released, but they still offset passive income in the year's netting.\n\nApplied to Sutton: Kodiak's $20,000 of released losses offsets the $50,000 gain first, so nothing is left to treat as nonpassive, and $30,000 of passive gain remains. Grizzly's $45,000 of suspended losses joins the netting, and $30,000 of it is absorbed by that gain. The other $15,000 stays suspended with Grizzly until Sutton has more passive income or disposes of Grizzly.\n\nSee [Disposition of a Passive Activity](/tcp/passive-activity-and-at-risk-loss-limitations#disposition-of-a-passive-activity).",
       "followups": [
         "How would an installment sale of Kodiak change this?",
         "What happens to suspended losses on a gift?",
         "What happens to suspended losses when the owner dies?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00891.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00891.mcq-explain-choices": 2,
-    "MCQ-TCP-00891.mcq-concept": 2,
+    "MCQ-TCP-00891.mcq-explain-choices": 3,
+    "MCQ-TCP-00891.mcq-concept": 3,
     "MCQ-TCP-00891.mcq-steps": 1
   }
 }

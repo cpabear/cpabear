@@ -6,46 +6,47 @@
       "hash": "8e17492d861a",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.unmodified-opinion-meaning.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The auditor is saying: \"You can rely on these. If there are mistakes left in them, we do not believe they are big enough to change your mind.\"\n\n\"Present fairly\" means that the statements give a true picture under the rules the company follows. \"In all material respects\" admits that they are not perfect to the dollar. The opinion also stops there. It does not say that the company is a good investment, that it is well run, or that it will be around next year.",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.unmodified-opinion-meaning.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An unmodified opinion says that a reader can rely on the statements, taken as a whole, within limits that the wording spells out. Each phrase does a job.\n\n- **\"Present fairly\"** means that the statements give a true picture of the company under the rules it follows. It does not mean \"exactly right\".\n- **\"In all material respects\"** admits that small errors may remain. What the opinion rules out is errors large enough to change a reader's decision.\n- **\"In accordance with the applicable financial reporting framework\"** names the yardstick, usually U.S. GAAP. Fair is judged against that, not against what a reader might like to see.\n\n**How sure is the auditor?** The opinion rests on *reasonable assurance*. That is a high level, but not a guarantee, because the auditor tests and does not examine everything.\n\n**What it does not say.** It does not say that the company is a good investment, is well run, or will survive. A company that loses money every year can report those losses perfectly well.\n\n**Two names for one thing.** The AICPA says \"unmodified\", and the PCAOB says \"unqualified\". Both mean a clean opinion.\n\nOn the exam, wrong choices use words that promise too much: \"accurate\", \"correct\", \"free of error\", \"guarantee\". The right one keeps both parts: *present fairly* and *in all material respects*.",
           "followups": [
-            "Is \"unqualified\" the same thing?",
             "What does reasonable assurance mean?",
-            "Can a company with a clean opinion still fail?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.unmodified-opinion-meaning.card-example.v1",
-          "preset": "card-example",
-          "text": "The auditor of Bear Co., a private company, sets materiality at $500,000. At the end, $60,000 of small errors remain that Bear decided not to fix. The auditor judges them immaterial and issues an unmodified opinion.\n\nBear's owner tells a supplier, \"Our auditors certified that the books are exactly right.\" That claims too much. The auditor knows of $60,000 of errors, and there may be others that testing did not find.\n\nWhat the opinion does tell the supplier is that Bear's assets, debts, income, and cash flows are fairly presented under U.S. GAAP, close enough to base a credit decision on.",
-          "followups": [
-            "How does the auditor decide that $60,000 is immaterial?",
-            "What opinion would follow if the errors were material?",
-            "Which financial statements does the opinion cover?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.unmodified-opinion-meaning.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Readers who take a clean opinion as a guarantee stop asking questions. They may buy shares in a company whose own notes describe a shrinking market and heavy debts, and feel cheated by the auditor when it struggles. The opinion covered the picture, not the prospects.\n\nThe careful wording protects the auditor for the same reason. A firm that wrote \"the statements are correct\" would be answerable for each small error anyone found later. \"Fairly, in all material respects\" promises what an audit can deliver, and no more.",
-          "followups": [
-            "What are an audit's inherent limitations?",
-            "What does \"applicable financial reporting framework\" cover?",
+            "Can a company with a clean opinion still fail?",
             "When can the auditor not give this opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.unmodified-opinion-meaning.card-example.v2",
+          "preset": "card-example",
+          "text": "The auditor of Bear Co., a private company, sets materiality at $500,000. At the end, $60,000 of small errors remain that Bear decided not to fix.\n\n1. **Compare.** $60,000 is far below $500,000, and nothing about the errors makes them matter more than their size.\n2. **Conclude.** The statements present fairly, in all material respects. The auditor issues an unmodified opinion.\n3. **Listen to how it gets used.** Bear's owner tells a supplier, \"Our auditors certified that the books are exactly right.\" That claims too much. The auditor *knows* of $60,000 of errors, and there may be others that testing did not find.\n4. **What the supplier can take from it.** Bear's assets, debts, income, and cash flows are fairly presented under U.S. GAAP, closely enough to base a credit decision on.\n\n**Change one fact.** The uncorrected errors come to $900,000, and Bear still will not fix them. They are material. The auditor can no longer say that the statements present fairly in all material respects, and the opinion has to be modified.",
+          "followups": [
+            "Which modified opinion would follow the $900,000 of errors?",
+            "Which financial statements does the opinion cover?",
+            "What makes a small error matter more than its size?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.unmodified-opinion-meaning.card-matters.v2",
+          "preset": "card-matters",
+          "text": "People act on these few words, and trouble starts when they read more into them than is there.\n\nSuppose that an investor sees Cub Co.'s clean opinion and puts $400,000 into it. Cub's own notes describe a shrinking market, falling prices, and a loan due next year. The investor skips them, because \"the auditors approved it\". Cub's business fades, and most of the money is lost.\n\nNothing in the statements was wrong. They showed the falling sales and the debt, in the right amounts and on the right lines. The opinion covered that picture. It said nothing about whether the business was worth buying.\n\nThe wording exists to draw that line on both sides.\n\n- **For readers,** it says how far to lean on the numbers, and leaves the judgment about the business to them.\n- **For auditors,** it promises what an audit can deliver. A firm that wrote \"the statements are correct\" would be answerable for every small error that anyone found later. To keep that promise, it would have to check everything, and hardly any company could afford the audit.",
+          "followups": [
+            "Why can't an audit give absolute assurance?",
+            "What does the report say about the company's survival?",
+            "Do issuers' reports use the same phrase?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.unmodified-opinion-meaning.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.unmodified-opinion-meaning.card-example": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.unmodified-opinion-meaning.card-matters": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.unmodified-opinion-meaning.card-example": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.unmodified-opinion-meaning.card-matters": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.unmodified-opinion-meaning.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "96d611f937f4",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-report-order.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The order follows the reader's questions. What is the answer? (Opinion.) Why should I believe it? (Basis for Opinion.) Whose statements are these? (Management's responsibilities.) And what did the auditor actually do? (Auditor's responsibilities.)\n\nThe answer comes first because many readers go no further. The two sections on responsibility stand next to each other so that the line between them is easy to see: the company makes the statements, and the auditor checks them.",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-report-order.card-detail.v2",
+          "preset": "card-detail",
+          "text": "The order follows the questions a reader would ask, starting with the answer.\n\n1. **Opinion: what is the answer?** It names the company, each statement audited, and the dates, then gives the opinion and the framework.\n2. **Basis for Opinion: why should I believe it?** The audit followed GAAS, the auditor must be independent, and the evidence is believed to be sufficient and appropriate.\n3. **Management's responsibilities: whose statements are these?** Management prepares them, keeps up the internal control behind them, and evaluates going concern when the framework requires it.\n4. **Auditor's responsibilities: what did the auditor do?** It obtained reasonable assurance, used judgment and skepticism, and considered internal control without giving an opinion on it.\n\n**Around the four.** The title comes first, with the word \"independent\" in it, and then the addressee. The signature, the city and state, and the date come last.\n\n**When something extra applies.** Going concern and key audit matters go between sections 2 and 3. Supplementary information and other information go after section 4.\n\n**How to keep it straight on the exam.** Opinion before basis, and management before auditor. Wrong choices may put management's responsibilities at the top, or place the opinion at the end, \"after the reasoning\". An issuer's report also opens with the opinion, but it has no separate section for management's responsibilities.",
           "followups": [
-            "Where do going concern sections fit in?",
-            "What comes after the auditor's responsibilities?",
-            "How is an issuer's report arranged?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-report-order.card-example.v1",
-          "preset": "card-example",
-          "text": "A new associate drafts the report on Koala Co., a private company, and starts with management's responsibilities, then the auditor's, then the opinion, \"building up to the conclusion.\"\n\nThe partner rearranges it: **Opinion** first, then **Basis for Opinion**, then management's responsibilities, then the auditor's. Koala's banker, who opens forty reports a month, looks at the top of the page for the conclusion. Finding two paragraphs about responsibilities there, the banker might wonder whether something was wrong.\n\nAfter the four sections come the firm's signature, its city and state, and the date.",
-          "followups": [
-            "What does the Opinion section identify?",
-            "To whom is the report addressed?",
-            "What if Koala's opinion were qualified?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-report-order.card-matters.v1",
-          "preset": "card-matters",
-          "text": "A standard order turns the report into something readers can scan. A credit analyst who has seen hundreds of them notices at once when there is an extra section or when the first heading says \"Qualified Opinion.\" If every firm arranged its report as it liked, a warning could sit in the middle of page two and look like routine text.\n\nKeeping management's section apart from the auditor's matters when things go wrong. Shareholders who believe that the auditor wrote the statements will sue the wrong party first, and management may be content to let them think so.",
-          "followups": [
-            "What does management's section say about internal control?",
-            "Does the auditor's section mention fraud?",
+            "How is an issuer's report arranged?",
+            "What does the management section say about internal control?",
             "Which parts change in a disclaimer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-report-order.card-example.v2",
+          "preset": "card-example",
+          "text": "A new associate drafts the report on Koala Co., a private company. The draft starts with management's responsibilities, then the auditor's, then the basis, and ends with the opinion, \"building up to the conclusion\".\n\nThe partner rearranges it:\n\n1. **Opinion.** Koala's balance sheet and the related statements present fairly, in all material respects.\n2. **Basis for Opinion.** GAAS, independence, and the evidence.\n3. **Responsibilities of Management for the Financial Statements.**\n4. **Auditor's Responsibilities for the Audit of the Financial Statements.**\n5. Then the firm's signature, its city and state, and the date.\n\nKoala's banker opens forty reports a month and looks at the top for the conclusion. Finding two paragraphs about responsibilities there, the banker might wonder whether something was wrong.\n\n**Change one fact.** Koala's opinion is qualified. The order stays the same, but the first two headings become \"Qualified Opinion\" and \"Basis for Qualified Opinion\". The reader sees from the first line that this report is different.",
+          "followups": [
+            "To whom is Koala's report addressed?",
+            "Where would a going concern section go?",
+            "What would change if Koala became a public company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-report-order.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A fixed order lets a reader see at a glance that something is unusual, because every ordinary report looks the same.\n\nSuppose that each firm arranged its report as it liked. Grizzly Inc.'s auditor qualifies its opinion because inventory is overstated by $1,200,000. The report opens with a full page on responsibilities. The qualification comes on page two, in the middle of a paragraph. A loan officer who reads thirty reports a week sees familiar text, stops at the end of page one, and approves a loan secured by the inventory.\n\nThe auditor did say it. The reader never got there. The bank has lent against $1,200,000 of value that is not real, and finds the sentence later, when the loan goes bad.\n\nWith the standard order, the first heading on the page is \"Qualified Opinion\", and the reason follows directly.\n\nThe third and fourth sections prevent another misunderstanding. When a company's numbers turn out to be wrong, many people assume that the auditor wrote them. Two sections side by side say who prepared the statements and who examined them.",
+          "followups": [
+            "Does the auditor's section mention fraud?",
+            "What goes after the auditor's responsibilities section?",
+            "What does the word \"independent\" in the title add?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-report-order.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-report-order.card-example": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-report-order.card-matters": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-report-order.card-example": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-report-order.card-matters": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-report-order.card-detail": 2
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "4356541cabe8",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.conditional-sections-placement.card-plain.v1",
-          "preset": "card-plain",
-          "text": "These sections tell the reader something particular about **this** company: that its survival is in doubt, or which parts of the audit were hardest. The two sections on responsibilities are nearly the same in every report.\n\nSo the specific news goes ahead of the routine text, right after the auditor has given its opinion and the reasons for it. A reader who gives up once the text turns standard will already have seen what matters.",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.conditional-sections-placement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both sections tell the reader something particular about *this* company, so they go ahead of the text that is nearly the same in every report.\n\n**The place.** The reader has just seen the opinion and the grounds for it. Next comes the news about this company: that its survival is in doubt, or which parts of the audit mattered most. The two sections on responsibilities follow.\n\n**\"Only when they apply.\"**\n\n- **Going concern** appears when there is substantial doubt about the company's ability to continue.\n- **Key audit matters** appear only if the auditor is *engaged* to report them, or a law requires it.\n\nMost nonissuer reports have neither, and then Basis for Opinion runs straight into management's responsibilities.\n\n**Not everything extra goes here.** Sections on supplementary information, required supplementary information, and other information come *after* the auditor's responsibilities. Emphasis-of-matter and other-matter paragraphs are placed according to what they are about.\n\n**If both apply,** the going concern doubt is described in its own section. The key audit matters section only refers to it, so that the same story is not told twice.\n\n**What placement does not mean.** Neither section modifies the opinion. A company with a properly disclosed going concern doubt can still have a clean opinion above it. An exam choice that calls such a report \"qualified\" is wrong.",
           "followups": [
-            "Are these sections in every report?",
-            "Where do emphasis-of-matter paragraphs go?",
-            "Where does an issuer's going concern paragraph go?"
+            "What does the going concern section say?",
+            "Where does an issuer report critical audit matters?",
+            "Does adequate disclosure of the doubt affect the opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.conditional-sections-placement.card-example.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.conditional-sections-placement.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. is private. There is substantial doubt that it can continue, properly disclosed, and its owners have engaged the auditor to report key audit matters. The report runs:\n\n1. Opinion\n2. Basis for Opinion\n3. Substantial Doubt About the Company's Ability to Continue as a Going Concern\n4. Key Audit Matters\n5. Responsibilities of Management for the Financial Statements\n6. Auditor's Responsibilities for the Audit of the Financial Statements\n\nNext year, if the doubt is gone and the owners no longer want key audit matters, items 3 and 4 disappear, and the report goes back to its four usual sections.",
+          "text": "Grizzly Inc. is private. There is substantial doubt that it can continue, and its notes disclose this properly. Its owners have also engaged the auditor to report key audit matters. The report runs:\n\n1. Opinion\n2. Basis for Opinion\n3. **Substantial Doubt About the Company's Ability to Continue as a Going Concern**\n4. **Key Audit Matters**\n5. Responsibilities of Management for the Financial Statements\n6. Auditor's Responsibilities for the Audit of the Financial Statements\n\nThe opinion in item 1 is still unmodified, because the notes tell readers what they need to know. Item 4 covers other matters, such as a hard inventory estimate, and points back to item 3 for the doubt.\n\n**Change one fact.** A year later, Grizzly has new financing and the doubt is gone. The owners no longer want key audit matters. Items 3 and 4 disappear, and the report goes back to its four usual sections. Nobody has to explain their absence, because neither section is a standing part of the report.",
           "followups": [
-            "Does Grizzly's going concern section modify the opinion?",
-            "What does the Key Audit Matters section say?",
-            "Is the going concern doubt also a key audit matter?"
+            "What if Grizzly had not disclosed the doubt?",
+            "What does the auditor write about each key audit matter?",
+            "What if the auditor found no key audit matters?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.conditional-sections-placement.card-matters.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.conditional-sections-placement.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppose the going concern section came last, after a full page on what auditors do. A supplier deciding whether to ship $200,000 of goods on credit reads the clean opinion at the top, skims the familiar text, and ships. The one paragraph that would have changed the decision was on the next page.\n\nFixed placement also takes away an opening for pressure. Management may ask for the bad news to go \"somewhere less prominent.\" With a set place for it, the auditor has a simple answer.",
+          "text": "Bad news has to come where a busy reader will still see it, and a fixed place keeps anyone from moving it.\n\nSuppose that Polar Outfitters, a private company, is running out of cash. Its auditor adds a going concern section, but puts it last, after a full page on what auditors do. A supplier deciding whether to ship $200,000 of goods on credit reads the clean opinion at the top, skims the familiar text, and ships. Polar Outfitters closes two months later. The supplier recovers $15,000.\n\nThe warning was in the report, one page further on. All the statements were right, and the opinion was right. Only the position failed the reader.\n\nA set place also takes away an opening for pressure. Management may ask for the paragraph to go \"somewhere less prominent\", and that can sound like a small favor. If the placement were up to the auditor, each request would become a negotiation. With a set place, the answer is short, and readers of any company's report know where to look.",
           "followups": [
-            "Which sections come after the auditor's responsibilities?",
-            "What if no key audit matters exist?",
-            "Can the auditor choose a different heading?"
+            "What raises substantial doubt about going concern?",
+            "Who asks for key audit matters to be reported?",
+            "Which sections go after the auditor's responsibilities?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.conditional-sections-placement.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.conditional-sections-placement.card-example": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.conditional-sections-placement.card-matters": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.conditional-sections-placement.card-example": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.conditional-sections-placement.card-matters": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.conditional-sections-placement.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "00487ed8ab8e",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-basis-section.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Right after the opinion, a careful reader thinks, \"Says who, and on what grounds?\" This section answers. We followed the recognized rules for auditing. Here is where to read what that involves. We have to be independent of the company and act ethically. And we believe that we gathered enough good evidence.\n\nIn short, it gives the auditor's credentials for this one job. The opinion is only as good as the method, the independence, and the evidence behind it.",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-basis-section.card-detail.v2",
+          "preset": "card-detail",
+          "text": "A careful reader who has just seen the opinion will ask, \"On what grounds?\" The four statements answer.\n\n1. **GAAS: which rules were followed.** The AICPA's auditing standards, not the PCAOB's. GAAS is about how the *audit* was done. GAAP is about how the *statements* were prepared, and it is named in the Opinion section.\n2. **A pointer to the auditor's responsibilities.** The details of what an audit involves come later in the report, so this section only says where.\n3. **Independence and other ethical responsibilities.** An opinion from someone with a stake in the company is worth little. The sentence covers both: independence *and* the other ethical requirements.\n4. **The evidence.** The auditor believes that it is sufficient (enough) and appropriate (relevant and reliable) to provide a basis for the opinion.\n\n**What is not here.** Management's responsibilities have their own section in a nonissuer's report. An issuer's report puts them in Basis for Opinion, along with PCAOB registration and a brief description of the procedures. An exam question may mix the two reports on purpose.\n\n**When the opinion is modified,** the heading changes, for example to \"Basis for Qualified Opinion\", and the section also explains the reason. In a disclaimer, GAAS and independence move to the section on the auditor's responsibilities, and the fourth statement is left out, because the auditor did *not* get enough evidence.",
           "followups": [
-            "What does an issuer's Basis for Opinion add?",
-            "What changes here if the opinion is qualified?",
-            "What does \"sufficient and appropriate\" mean?"
+            "Where are the auditor's responsibilities described?",
+            "What does \"sufficient and appropriate\" mean?",
+            "What does a qualified report's basis section add?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-basis-section.card-example.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-basis-section.card-example.v2",
           "preset": "card-example",
-          "text": "The draft Basis for Opinion for Cub Co., a private company, reads: \"We conducted our audit in accordance with the standards of the PCAOB. We are independent of the Company. Our responsibilities are described later in this report.\"\n\nThe reviewer finds two problems. Cub is a nonissuer and its audit followed **GAAS**, so the standards named are wrong. And the draft never says that the auditor believes the **evidence** is sufficient and appropriate to provide a basis for the opinion.\n\nThe references to independence and to the auditor's responsibilities are there, though the independence sentence should also mention the other ethical responsibilities.",
+          "text": "The draft Basis for Opinion for Cub Co., a private company, reads: \"We conducted our audit in accordance with the standards of the PCAOB. We are independent of the Company. Our responsibilities are described later in this report.\"\n\nCheck it against the four statements.\n\n1. **GAAS?** No. Cub is a nonissuer and its audit followed GAAS, so the draft names the wrong standards.\n2. **Reference to responsibilities?** Yes.\n3. **Independence and ethics?** Half. It mentions independence but not the other ethical responsibilities.\n4. **Evidence?** Missing. The draft never says that the auditor believes the evidence is sufficient and appropriate to provide a basis for the opinion.\n\nThe reviewer sends it back with two corrections and one addition.\n\n**Change one fact.** Most of Cub's records were lost in a flood, and the auditor is going to disclaim an opinion. The fourth statement is now left out on purpose. Adding it would tell readers that the auditor had what it needed, when the reason for the disclaimer is that it did not.",
           "followups": [
-            "Can a nonissuer's audit follow PCAOB standards?",
-            "Which statement is dropped in a disclaimer?",
-            "Where are the auditor's responsibilities described?"
+            "How would the opinion paragraph read in the disclaimer?",
+            "What would the section say about the flood?",
+            "Which framework does the Opinion section name?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-basis-section.card-matters.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-basis-section.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each sentence here is a claim that someone can hold the auditor to. If it turns out that the audit partner's spouse owned shares in the client, the statement about independence was false, and the lender who relied on the report has a clear complaint.\n\nThe evidence sentence matters most when it is missing. In a disclaimer, the auditor cannot say it, and it is left out. A firm that prints it from habit after failing to get evidence tells the reader that the opinion rests on something solid when the auditor knows it does not.",
+          "text": "The opinion is worth only as much as the method, the independence, and the evidence behind it, so the auditor has to state each one in writing.\n\nSuppose that a small firm audits Kodiak Co. It could not get support for a $700,000 receivable from a company that belongs to Kodiak's owner. The firm prints its usual Basis for Opinion, which says that the evidence is sufficient and appropriate, and gives a clean opinion. It planned to \"sort it out next year\".\n\nThe receivable is never collected. Receivables and equity were overstated by $700,000, and a bank had lent on them. The bank's lawyers do not need to argue about auditing technique. They put two pages side by side: a working paper that says \"no support obtained\", and a report that says that enough was obtained.\n\nA standard sentence that is untrue does harm twice. It misleads the lender, and it turns a gap in the work into a false statement by the auditor. Reading the four statements as claims, not as boilerplate, is what makes a firm stop before it signs.",
           "followups": [
-            "Does this section describe the audit procedures?",
-            "How does a disclaimer's basis section differ?",
-            "Why does the report mention ethics at all?"
+            "What should the auditor have reported about the receivable?",
+            "Why does the report mention ethics at all?",
+            "Does this section describe the audit procedures?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-basis-section.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-basis-section.card-example": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-basis-section.card-matters": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-basis-section.card-example": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-basis-section.card-matters": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-basis-section.card-detail": 2
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "c38958e36f1c",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.report-title-by-standard.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The title tells you two things before you read a word of the report: that the writer is independent of the company, and which rule book was used.\n\nA public company's auditor has to be registered with the PCAOB, and the title says so. A private company's auditor need not be, so its title says only that the auditor is independent. That one word appears in both, because a report from someone tied to the company would be worth very little.",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.report-title-by-standard.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The title tells the reader two things before the first sentence: the writer is independent of the company, and which set of standards governed the audit.\n\n**Issuer.** An issuer's securities are registered with the SEC, and its audit follows PCAOB standards. The firm has to be registered with the PCAOB, and the title says so. This title is fixed: \"Report of Independent Registered Public Accounting Firm\".\n\n**Nonissuer.** The audit follows the AICPA's standards (GAAS). The firm need not be registered with the PCAOB, so the title does not mention it. \"Independent Auditor's Report\" is the *usual* title, not the only one allowed. What the standard insists on is the word \"independent\".\n\n**What decides it.** The *client*, not the firm. A firm that is registered with the PCAOB still uses the nonissuer title when it audits a family business.\n\n**What stays the same.** Both titles have \"independent\" in them. A report from someone tied to the company would be worth very little.\n\n**What does not change it.** The kind of opinion. A qualified report on an issuer still has the issuer title.\n\nAn exam question may hide the answer in the facts: \"whose shares are registered with the SEC\", or \"a privately held company\". Settle issuer or nonissuer first. The title, the standards cited, and the tenure statement all follow from that.",
           "followups": [
             "To whom is each report addressed?",
             "What else differs between the two reports?",
-            "Where is PCAOB registration mentioned again?"
+            "Where else does an issuer's report mention registration?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.report-title-by-standard.card-example.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.report-title-by-standard.card-example.v2",
           "preset": "card-example",
-          "text": "Honeycomb & Hollow LLP is registered with the PCAOB and audits two companies.\n\n- **Polar Inc.** trades on a stock exchange. Its report is titled \"Report of Independent Registered Public Accounting Firm.\"\n- **Bear Co.** is owned by one family. Its report is titled \"Independent Auditor's Report.\"\n\nThe same firm, and even the same partner, signs both. The firm's registration does not decide the title. What decides it is whose audit it is and which standards were followed. A draft for Bear headed simply \"Auditor's Report\" would be sent back, since the word \"independent\" is missing.",
+          "text": "Honeycomb & Hollow LLP is registered with the PCAOB. This spring it audits two companies.\n\n1. **Polar Inc.** trades on a stock exchange, and its shares are registered with the SEC. It is an **issuer**. Title: \"Report of Independent Registered Public Accounting Firm.\"\n2. **Bear Co.** belongs to one family. It is a **nonissuer**. Title: \"Independent Auditor's Report.\"\n\nThe same firm signs both, and even the same partner may lead them. The firm's registration does not decide the title. Whose audit it is does.\n\nA draft for Bear headed \"Auditor's Report\" comes back from review. The word \"independent\" is missing.\n\n**Change one fact.** Bear registers its shares with the SEC and sells them to the public the next year. It is now an issuer. Its audit follows PCAOB standards, and its report takes the same title as Polar's. The rest of the report changes too, with a statement of the firm's tenure near the signature, for example.",
           "followups": [
-            "Which standards does each report cite?",
-            "Does Bear's report mention PCAOB registration?",
-            "What if Bear sold shares to the public next year?"
+            "Would Bear's report need critical audit matters then?",
+            "From which year would Bear's auditor tenure count?",
+            "Which standards does each report cite?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.report-title-by-standard.card-matters.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.report-title-by-standard.card-matters.v2",
           "preset": "card-matters",
-          "text": "A bank or an investor compares reports from many companies and needs to know what stands behind each. A public company's title tells them that the firm is registered with a regulator that inspects its work. Put that title on a private company's report, and a reader would credit the audit with rules that did not govern it.\n\nLeaving out \"independent\" causes a different confusion. A company's own accountant can also write a report about its numbers. The word separates the outside check from the inside one, which is the whole reason anyone pays for an audit.",
+          "text": "A reader compares reports from many companies and needs to know what stands behind each one before reading the details.\n\nSuppose that a firm audits Koala Co., a private company, and uses the issuer title by mistake. Koala is looking for a buyer. The buyer sees \"Registered Public Accounting Firm\" and thinks that Koala's audit was held to PCAOB rules, as public companies' audits are. On that basis, the buyer skips part of its own review.\n\nThe numbers may be right. But the buyer has given credit for rules that did not govern this audit. If inventory later proves to be $500,000 too high, the buyer has overpaid and will say, with reason, that the report misdescribed itself.\n\nLeaving out \"independent\" causes a different confusion. A company's own accountant can write a report about its numbers too. The word separates the outside check from the inside one, and that outside check is what lenders and owners pay for. One word on the title line tells them which of the two they are holding.",
           "followups": [
-            "Who inspects firms that audit public companies?",
+            "What are the differences between GAAS and PCAOB reports?",
             "Can a firm that is not independent issue a report?",
-            "Do modified reports keep the same title?"
+            "What does an issuer's report say about tenure?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.report-title-by-standard.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.report-title-by-standard.card-example": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.report-title-by-standard.card-matters": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.report-title-by-standard.card-example": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.report-title-by-standard.card-matters": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.report-title-by-standard.card-detail": 1
       }
     },
     {
@@ -241,37 +246,37 @@
       "hash": "b36af45efac6",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.auditor-tenure.card-plain.v1",
-          "preset": "card-plain",
-          "text": "It is one line that tells shareholders how long this firm has been auditing this company without a break. \"We have served as the Company's auditor since Year 4.\"\n\nIt does not say whether that is good or bad. Some people think a long relationship makes an auditor too comfortable. Others think that it takes years to understand a complicated business, and that a new auditor misses things. The rule gives investors the fact and lets them draw their own conclusion.",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.auditor-tenure.card-detail.v1",
+          "preset": "card-detail",
+          "text": "One line tells shareholders how long this firm has audited this company without a break: \"We have served as the Company's auditor since Year 4.\"\n\n**\"Consecutively\" is the key word.** If the firm left and came back, the count starts at the return. The earlier years are not added.\n\n**It is about the firm, not the partner.** A new engagement partner does not restart the count.\n\n**It gives a year, not a judgment.** The report does not say whether the length is good or bad. Some people think that a long relationship makes an auditor too comfortable. Others think that it takes years to understand a complicated business. Investors get the fact and draw their own conclusion.\n\n**Where it goes.** At the end of the report, with the firm's signature, the city and state, and the date.\n\n**Who needs it.** Issuers, under PCAOB AS 3101. A nonissuer's report does not require it, however long the firm has served.\n\n**What it is not.** It is not a statement about independence, which is covered in Basis for Opinion. A firm can be independent in its first year and in its fortieth.\n\nAn exam question may test it as a *difference* between the two reports, in a list with PCAOB registration and critical audit matters. If the company is private, a choice that calls the tenure statement required is wrong.",
           "followups": [
-            "Where in the report does this statement appear?",
-            "What if the firm left and came back?",
-            "Does long tenure affect the opinion?"
+            "What else is found only in an issuer's report?",
+            "Who does an issuer's auditor address the report to?",
+            "Could a nonissuer's auditor include tenure anyway?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.auditor-tenure.card-example.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.auditor-tenure.card-example.v2",
           "preset": "card-example",
-          "text": "A firm audited Polar Inc., a public company, for Years 1 to 4. Another firm took over for Years 5 and 6. The first firm returned for Year 7 and is now signing the report on Year 9.\n\nThe report says, \"We have served as the Company's auditor since **Year 7**.\" The earlier four years do not count, because the service has to be consecutive.\n\nThe same firm has audited Bear Co., which is private, for twenty years without a gap. Bear's report says nothing about it, since AICPA standards do not require a statement of tenure.",
+          "text": "One firm has two long-standing clients, and it is signing both reports for Year 9.\n\n**Polar Inc., a public company.**\n\n1. The firm audited Polar for Years 1 to 4.\n2. Another firm took over for Years 5 and 6.\n3. The first firm came back for Year 7 and has stayed.\n\nThe report says, \"We have served as the Company's auditor since **Year 7**.\" Years 1 to 4 do not count, because the service was broken.\n\n**Bear Co., a private company.** The firm has audited it for twenty years without a gap. Bear's report says nothing about that, since a nonissuer's report does not require it.\n\n**Change one fact.** Polar never changed firms. In Year 5, only the engagement partner changed. The firm's service was not interrupted, so the report says \"since **Year 1**\". The statement follows the firm, not the person who leads the audit.",
           "followups": [
-            "What if Polar changed engagement partners, not firms?",
-            "Why must the years of service be consecutive?",
-            "Could Bear's auditor include tenure anyway?"
+            "Where in Polar's report does this line appear?",
+            "Which standard requires this statement?",
+            "Does long service affect the opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.auditor-tenure.card-matters.v2",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.auditor-tenure.card-matters.v3",
           "preset": "card-matters",
-          "text": "Shareholders of a public company are often asked to vote on keeping its auditor, usually with little to go on. Tenure is one fact that bears on the question. If a firm has signed the report for forty years and a scandal follows, investors can at least see that the relationship was long.\n\nGetting the year wrong does harm in a small but public way. If the firm left and was rehired, counting from its first year would make the relationship look too long, and investors would weigh the auditor's familiarity on a false number.",
+          "text": "Shareholders of a public company are often asked to vote on keeping its auditor, usually with little to go on. Tenure is one fact that bears on the question, and it has to be right.\n\nSuppose that a firm audited Panda Industries for Years 1 to 10, was replaced, and returned in Year 13. In its Year 14 report, it writes \"since Year 1\". Some investors have a rule: they vote against an auditor after ten years, because they worry about too much familiarity. They count fourteen years and vote no.\n\nIn fact, the firm has been back for two years, after an outsider had looked at everything in between. The investors acted on a false number. The opposite mistake is worse. If a firm that has served for thirty years writes a recent date, shareholders lose the one hint that would have made them ask how fresh its eyes still are.\n\nNo line of the financial statements is misstated in either case. The statement is for a different decision, about who should check those lines next year.",
           "followups": [
             "Which standard requires the tenure statement?",
-            "What else goes near the signature?",
-            "Is tenure the same as independence?"
+            "Is tenure the same as independence?",
+            "What does the report say about the firm's registration?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -279,8 +284,9 @@
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.auditor-tenure.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.auditor-tenure.card-example": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.auditor-tenure.card-matters": 2
+        "aud-audit-reports-unmodified-and-modified-opinions.auditor-tenure.card-example": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.auditor-tenure.card-matters": 3,
+        "aud-audit-reports-unmodified-and-modified-opinions.auditor-tenure.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "6857b6414490",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.issuer-basis-section.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A public company's report is more compact. Where a private company's report gives whole sections to who does what, this one folds it into a few sentences under Basis for Opinion: the statements are management's responsibility, our job is to give an opinion, we are registered with the PCAOB and independent, and here in brief is what we did.\n\nSo if you are looking for the \"Responsibilities of Management\" heading in a public company's report, you will not find it. The content is there. It has just moved.",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.issuer-basis-section.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An issuer's report is more compact. What a nonissuer's report spreads over separate sections, this one puts into a few sentences under Basis for Opinion.\n\n**What the section says:**\n\n- The financial statements are the **responsibility of management**, and the auditor's responsibility is to express an opinion on them.\n- The firm is **registered with the PCAOB** and must be independent under the federal securities laws and the rules of the SEC and the PCAOB.\n- The audit followed **PCAOB standards**, to obtain *reasonable assurance* about whether the statements are free of material misstatement, whether due to error or fraud.\n- A **brief description** of what an audit's procedures are.\n\n**What comes before and after.** The opinion is first, as in a nonissuer's report. Critical audit matters follow, and then the signature, tenure, city and state, and date.\n\n**What to watch for.** A question may list headings and ask which one does *not* appear in an issuer's report. \"Responsibilities of Management for the Financial Statements\" is the usual answer. The *content* is there. Only the heading is not.\n\n**A second trap** is registration. It shows up in the title and again in this section, but never in a nonissuer's report. \"Conducted in accordance with GAAS\" under an issuer's title is a mismatch, because the standards cited have to be the PCAOB's.",
           "followups": [
             "What does a nonissuer's management section say?",
-            "What follows Basis for Opinion in an issuer's report?",
-            "Which independence rules are mentioned?"
+            "Does this section promise that fraud will be found?",
+            "How does the procedures description differ from CAMs?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.issuer-basis-section.card-example.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.issuer-basis-section.card-example.v2",
           "preset": "card-example",
-          "text": "A firm that mostly audits private companies wins its first public client, Polar Inc. A senior drafts Polar's report by editing last week's private company report and leaves in the heading \"Responsibilities of Management for the Financial Statements.\"\n\nThe partner removes the section. A sentence in **Basis for Opinion** says that the financial statements are the responsibility of Polar's management. The partner also adds what the old report never had: that the firm is registered with the PCAOB, that the audit was conducted under PCAOB standards, and a short description of the procedures.",
+          "text": "A firm that mostly audits private companies wins its first public client, Polar Inc. A senior drafts the report by editing last week's private company report. The partner goes through it.\n\n1. **The heading \"Responsibilities of Management for the Financial Statements\" is still there.** The partner deletes the section. One sentence in Basis for Opinion says that the statements are the responsibility of Polar's management.\n2. **\"In accordance with GAAS.\"** It becomes the standards of the PCAOB.\n3. **Nothing about registration.** The partner adds that the firm is registered with the PCAOB and must be independent under the securities laws and the SEC's and PCAOB's rules.\n4. **No description of the work.** The partner adds a short one.\n\n**Change one fact.** The client is Bear Co., which is private. Now the draft was right in the first place: a separate section for management's responsibilities, GAAS as the standards, and no mention of registration. The content that moves around is much the same. Whose audit it is decides where it goes.",
           "followups": [
             "What title goes on Polar's report?",
-            "What else would the senior have to add?",
-            "Is the opinion still the first section?"
+            "What else must the senior add near the signature?",
+            "Does Polar's report need critical audit matters?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.issuer-basis-section.card-matters.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.issuer-basis-section.card-matters.v2",
           "preset": "card-matters",
-          "text": "Registration is the part of this section that investors in public companies can check. The PCAOB inspects registered firms and can discipline them, so the sentence tells a shareholder who is watching the watcher. If a firm that was not registered signed such a report, the company's filing would not meet the rules, and its investors would be the ones left without a proper audit.\n\nThe sentence about management matters after bad news. It reminds shareholders that the numbers came from the company's officers and that the auditor's part was to give an opinion on them.",
+          "text": "A few sentences here tell public investors who made the numbers, who checked them, and who watches the checker.\n\nSuppose that Grizzly Inc., a public company, reports $6,000,000 of false revenue. The share price falls when it comes out, and investors lose money. Some of them say, \"The auditor's numbers were wrong.\"\n\nThey were never the auditor's numbers. Grizzly's officers prepared them, and the sentence on management's responsibility says so. The auditor answers for something else: whether its audit gave a proper basis for its opinion. Investors who mix up the two go after the wrong party first, and the officers may be happy to let them.\n\n**Registration** matters to the same readers. A thousand shareholders cannot visit the audit firm. They can know that the firm is registered with a body that sets the rules for its audits. If a report on an issuer left that out, or named the wrong standards, readers could not tell which rules the audit had followed, and the report would fall short of what a public company has to give them.",
           "followups": [
-            "Does the section promise that fraud will be found?",
-            "How does the procedures description differ from CAMs?",
-            "Does this section change in a qualified report?"
+            "What assurance about fraud does the auditor give?",
+            "Does this section change in a qualified report?",
+            "Where are the hardest audit judgments described?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.issuer-basis-section.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.issuer-basis-section.card-example": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.issuer-basis-section.card-matters": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.issuer-basis-section.card-example": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.issuer-basis-section.card-matters": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.issuer-basis-section.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "e467d5ceee9b",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.earliest-report-date.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The date on the report means \"this is when we had what we needed.\" It is not a mailing date. If the evidence was complete on February 20, the auditor knew enough to sign then, and the report may carry that date even if the board does not see it until March.\n\nIt could not carry February 15, because on that day the auditor was still missing something. And dating it March 2 just because it was handed over that day would suggest that the auditor had kept looking for news for ten more days.",
-          "followups": [
-            "What has to be complete before the report is dated?",
-            "What if news arrives between February 20 and March 2?",
-            "Can the auditor choose a later date?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.earliest-report-date.card-example.v1",
-          "preset": "card-example",
-          "text": "The auditor of Cub Co., a private company, finishes testing on March 4. On March 7, the partner reviews the last of the working papers. On March 9, Cub completes its notes, and its officers sign the letter taking responsibility for the statements. The board receives the report on March 15.\n\nThe earliest date is **March 9**. Finishing the tests was not enough. The evidence also has to show that the documentation was reviewed, that the statements and notes were complete, and that management had taken responsibility for them. The board meeting on March 15 has no effect.",
-          "followups": [
-            "When is the representation letter dated?",
-            "What if the notes were changed on March 12?",
-            "What does the auditor do between March 9 and 15?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.earliest-report-date.card-matters.v1",
-          "preset": "card-matters",
-          "text": "The date tells the world where the auditor's search for later events ended. Date the report too early, and it claims support the auditor did not have yet: if the last confirmation came back wrong on February 18, a report dated February 15 looks careless or worse.\n\nDate it at delivery, and the auditor has promised something else. If a customer went bankrupt on February 26, a reader would expect a report dated March 2 to have dealt with it. The auditor, who stopped looking on February 20, would have to explain why it did not.",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.earliest-report-date.card-detail.v2",
+          "preset": "card-detail",
+          "text": "The date on the report means \"by this day, we had what we needed\". On February 20 that was true. It was not true on February 19, so no earlier date will do.\n\n**What has to be complete by then.** More than the tests. Under AICPA standards, the evidence includes evidence that:\n\n- the audit documentation has been **reviewed**;\n- all the statements, **including the notes**, have been prepared;\n- **management has taken responsibility** for them.\n\nIf a question says that testing ended on one day and one of these came later, the later day is the answer.\n\n**Why the delivery date does not count.** Handing over a finished report adds no evidence. The report may be delivered days or weeks after its date.\n\n**\"No earlier than\" is a floor.** A later date is not forbidden, but it has a cost. The date marks the end of the auditor's search for later events. A report dated March 2 claims that the search went on until March 2.\n\n**News in between.** If something happens after February 20 that needs disclosure, and the report has not been released, the auditor may use two dates: the original for the report, and a later one for the new note alone.\n\nThe wrong answers to watch for are the balance sheet date, the last day of testing, and the date of delivery.",
           "followups": [
             "What is a dual-dated report?",
-            "Is the balance sheet date ever the report date?",
-            "Does the auditor have duties after the report date?"
+            "When is the representation letter dated?",
+            "What must the auditor do after the report date?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.earliest-report-date.card-example.v2",
+          "preset": "card-example",
+          "text": "Cub Co. is a private company with a December 31 year-end. Its audit ends in steps.\n\n1. **March 4:** the auditor finishes testing.\n2. **March 7:** the partner reviews the last of the working papers.\n3. **March 9:** Cub completes its notes, and its officers sign the letter taking responsibility for the statements.\n4. **March 15:** the board receives the report.\n\nThe earliest date is **March 9**. On March 4, the documentation had not been reviewed. On March 7, the notes were unfinished, and nobody had taken responsibility for them. March 15 adds nothing.\n\n**Change one fact.** On March 12, a fire destroys one of Cub's plants. The report has not been released, and Cub adds a note about the fire. The auditor may date the report \"March 9, except for Note 11, as to which the date is March 12\". That extends its responsibility for later events to the fire only. Moving the whole report to March 12 would extend it to everything up to that day.",
+          "followups": [
+            "What procedures cover events up to March 9?",
+            "Would the fire change the December 31 amounts?",
+            "What if the auditor learned of it after release?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.earliest-report-date.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The date tells readers where the auditor's search for later events ended, so a wrong date makes a promise that the auditor did not keep.\n\n**Too early.** Suppose that Sloth Bear Co.'s auditor dates its report February 15, although the last bank reply is still missing. It arrives on February 18 and shows a loan of $800,000 that is not on the books. If the report went out as it was, liabilities would be understated by $800,000, over the signature of someone who claimed to have enough evidence before it came.\n\n**Too late.** Now suppose that the evidence was complete on February 20, but the report is dated March 2, the day of the board meeting. A major customer went bankrupt on February 26, owing $600,000. The notes say nothing. A lender reads \"March 2\" and assumes that the auditor had looked for news up to then and found none. It had stopped on February 20.\n\nThe rule ties the date to a fact, the day the evidence was complete. Neither the client's calendar nor the auditor's convenience can move it earlier.",
+          "followups": [
+            "How should the auditor handle the February 26 bankruptcy?",
+            "Does the auditor have duties after the report date?",
+            "Why isn't the balance sheet date used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.earliest-report-date.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.earliest-report-date.card-example": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.earliest-report-date.card-matters": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.earliest-report-date.card-example": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.earliest-report-date.card-matters": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.earliest-report-date.card-detail": 2
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "67cb6a354a2c",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-definition.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Every audit has a few parts that kept the team up at night. For public companies, the report tells investors which ones they were.\n\nBeing big is not enough, and neither is being hard. A huge cash balance is easy to check: ask the bank. A tricky calculation for a tiny amount does not matter to anyone. A critical audit matter is both, **something that counts and that was hard to judge**. The candidates are the matters that the auditor told the audit committee about, or should have.",
-          "followups": [
-            "What factors make auditor judgment especially challenging?",
-            "Does a CAM mean something is wrong?",
-            "Which matters must the auditor document?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-definition.card-example.v1",
-          "preset": "card-example",
-          "text": "Polar Inc. is public. The auditor discussed three matters with its audit committee:\n\n- **Cash of $900 million.** Material, but bank confirmations settle it with little judgment. Not a CAM.\n- **A complicated swap worth $50,000.** Hard to value, but immaterial to Polar. Not a CAM.\n- **Goodwill of $400 million.** Material, and whether it is impaired depends on management's sales forecasts for ten years. The auditor needed a valuation specialist and a great deal of judgment. **A CAM.**\n\nNow suppose that the auditor had forgotten to discuss goodwill with the committee. It would still qualify, because the matter was required to be communicated.",
-          "followups": [
-            "What would the report say about the goodwill?",
-            "What if no matter meets both tests?",
-            "Is goodwill always a CAM?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-definition.card-matters.v1",
-          "preset": "card-matters",
-          "text": "A clean opinion is the same few words for nearly every company, so it says nothing about where the difficult judgments were. An investor who learns that the audit turned on a ten-year forecast knows which note to read twice and what to ask on the next earnings call.\n\nTwo mistakes would spoil this. Listing every large account would bury the hard ones under routine matters. Leaving out a hard one because the auditor never raised it with the audit committee would let one failure hide another, which is why matters that should have been communicated count as well.",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-definition.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A critical audit matter is something that counts *and* that was hard to judge. One without the other is not enough.\n\n**Where the candidates come from.** Matters that were communicated to the audit committee, or *should have been*. The second half closes a loophole: an auditor cannot keep a matter out of the report by failing to raise it.\n\n**Test 1: material.** The matter relates to accounts or disclosures that are material. A tricky calculation for a tiny amount fails here.\n\n**Test 2: especially challenging, subjective, or complex judgment.** The auditor considers things such as the risk involved, how subjective the judgment was, how much effort or specialized skill it took, what kind of evidence there was, and whether unusual transactions were involved. A huge cash balance fails here, because a bank's reply settles it.\n\n**What a CAM is not.**\n\n- Not a sign that something is wrong. The amount may be perfectly fair.\n- Not a modified opinion, and not a replacement for one.\n- Not a second opinion on that one account.\n\n**The traps in exam questions.** One choice leaves out materiality. Another says \"communicated to *management*\", when it is the audit committee. A third calls every significant risk a CAM automatically. A significant risk is a factor to consider. It does not decide the matter by itself.",
           "followups": [
             "How does the auditor describe a CAM in the report?",
-            "Do CAMs change the opinion?",
+            "Which matters must the auditor document?",
             "What is the equivalent for private companies?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-definition.card-example.v2",
+          "preset": "card-example",
+          "text": "Polar Inc. is public. Its auditor discussed three matters with the audit committee.\n\n1. **Cash of $900 million.** Material, yes. Hard to judge, no: bank confirmations settle it. **Not a CAM.**\n2. **A complicated swap worth $50,000.** Hard to value, yes. Material to Polar, no. **Not a CAM.**\n3. **Goodwill of $400 million.** Material. Whether it is impaired depends on management's sales forecasts for ten years, and the auditor needed a valuation specialist and a great deal of judgment. Yes to both. **A CAM.**\n\nSuppose that the auditor had forgotten to discuss goodwill with the committee. It would still qualify, because it was *required* to be communicated.\n\n**Change one fact.** Polar bought the business behind the goodwill last month, at a price set by competing bidders, and nothing has changed since. The balance is still $400 million, but judging it took little effort. It may no longer meet the second test. Goodwill is not always a CAM. The difficulty in *this* audit decides.",
+          "followups": [
+            "What would the report say about the goodwill?",
+            "What if no matter meets both tests?",
+            "What does the auditor document about the cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-definition.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A clean opinion reads the same for nearly every company, so it cannot tell investors where the hard judgments were. This section does.\n\nSuppose that Kodiak Co., a public company, carries $90,000,000 of film rights. Their value depends on whether audiences will still pay for old films in eight years. The auditor struggled with it, brought in a specialist, and accepted management's figure at the edge of a reasonable range. It writes no CAM, because it never raised the matter with the audit committee.\n\nAn investor sees a clean opinion and an ordinary report, and buys. A year later, the rights are written down by $50,000,000, and the shares fall. The estimate may have been fair when it was made. But the investor never knew that so much hung on one guess about the future, and would have read that note twice, or bought less.\n\nThe committee did not know either. That is why a matter that *should have been* communicated still counts. Otherwise, one omission would hide another, and the hardest judgment of the audit would leave no trace anywhere outside the file.",
+          "followups": [
+            "Do CAMs change the opinion?",
+            "Does a CAM mean the amount is misstated?",
+            "Which audits don't have to report CAMs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.cam-definition.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.cam-definition.card-example": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.cam-definition.card-matters": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.cam-definition.card-example": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.cam-definition.card-matters": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.cam-definition.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "e07249da60d5",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-exempt-audits.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Critical audit matters are meant for investors who study the financial statements of established public companies. Writing them takes time and money, so the rule leaves out cases where the cost seems too high or the readers would gain less: young companies new to the public market, brokers and dealers, most investment funds, and employee benefit plans.\n\n\"Exempt\" means only that the auditor does not have to. If it wants to report them, it may.",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-exempt-audits.card-detail.v2",
+          "preset": "card-detail",
+          "text": "CAMs are meant for people who invest in established public companies. The four exemptions cover cases where the rule asks for less, though the audits still follow PCAOB standards.\n\n1. **Emerging growth companies.** Newer public companies, which get lighter rules in several areas. The exemption ends when the status does.\n2. **Brokers and dealers.**\n3. **Investment companies,** such as mutual funds, *other than* business development companies.\n4. **Employee stock purchase, savings, and similar plans.** The plan has a report of its own, separate from the employer's.\n\n**The exception inside the exception.** A business development company is a kind of investment company, but it is carved out. Its auditor *must* report CAMs. This is the detail that questions use most.\n\n**The exemption belongs to the audit, not to the sponsor.** A large company's savings plan is exempt, while the audit of the company itself is not.\n\n**Exempt means \"not required\".** The auditor may include CAMs voluntarily. If it does, they should say what any CAM has to say.\n\n**Exempt is different from \"none\".** A covered auditor that finds no CAMs has to *state* that there are none. An exempt report may simply say nothing.\n\nAudits under AICPA standards are not on this list, because the CAM rules never reached them. They have key audit matters, which are optional from the start.",
           "followups": [
-            "What is an emerging growth company?",
-            "Are business development companies exempt?",
-            "Are private companies covered by the CAM rules?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-exempt-audits.card-example.v1",
-          "preset": "card-example",
-          "text": "A firm audits four entities under PCAOB standards:\n\n- **Polar Inc.**, a large public manufacturer: CAMs **required**.\n- **Cub Co.**, which went public last year and qualifies as an emerging growth company: not required.\n- A business development company that lends to small firms: **required**. It is a type of investment company, but it is carved out of the exemption.\n- Polar's employee savings plan: not required, even though Polar's own audit is covered.\n\nIn a few years, when Cub is no longer an emerging growth company, its auditor will have to start reporting CAMs.",
-          "followups": [
-            "Could Cub's auditor include CAMs voluntarily?",
-            "What if Polar's auditor finds no CAMs?",
-            "Does the exemption change other parts of the report?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-exempt-audits.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Someone who reads a report with no mention of critical audit matters may conclude that the audit held no hard judgments. For an exempt company, the silence means nothing of the sort. A young company's revenue may be the hardest thing the firm looked at all year. An investor has to know that the section is missing because it was never required.\n\nFor the auditor, applying the exemption too broadly is the costly error. Leaving CAMs out of a business development company's report because \"it is a fund\" makes the report deficient.",
-          "followups": [
-            "Why are most investment companies exempt?",
             "What does the report say if there are no CAMs?",
+            "What must be said about each CAM?",
+            "When are key audit matters reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-exempt-audits.card-example.v2",
+          "preset": "card-example",
+          "text": "A firm audits four entities under PCAOB standards. Which reports need CAMs?\n\n1. **Polar Inc.,** a large public manufacturer. No exemption fits: **required**.\n2. **Cub Co.,** which went public last year and qualifies as an emerging growth company: **not required**.\n3. **Koala Capital,** a business development company that lends to small firms. It is an investment company, but it is carved out of the exemption: **required**.\n4. **Polar's employee savings plan.** Polar is covered, but the plan's own audit is exempt: **not required**.\n\nIf the auditor finds no CAMs at Koala Capital, its report still has to say so. Cub's report can leave the subject out altogether.\n\n**Change one fact.** Cub grows and is no longer an emerging growth company. Its next report needs a CAM section. The auditor may plan for that a year early and include CAMs voluntarily, so that Cub's investors and audit committee are used to them.",
+          "followups": [
+            "What are the two tests for a CAM?",
+            "Would a mutual fund's report need CAMs?",
+            "Does the exemption change other parts of Cub's report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-exempt-audits.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A missing section can mean two very different things, and only someone who knows the exemptions can tell which.\n\nSuppose that an investor compares two public companies. Polar Inc.'s report describes two critical audit matters. Cub Co.'s has none. \"Cub's audit was easier,\" the investor concludes, and buys Cub.\n\nCub is an emerging growth company, so its auditor was never required to report any. In fact, its revenue contracts were the hardest thing the firm looked at all year. When $3,000,000 of that revenue has to be restated, Cub's shares fall by half. The silence had said nothing, and the investor took it for good news.\n\nFor the auditor, the costly mistake is to stretch the exemption. A firm that leaves CAMs out of a business development company's report, because \"it's a fund\", has issued a report that falls short of PCAOB standards. The investors in that company lend to small, risky businesses through it. The valuation of those loans is just what they would most want explained, and the rule was written to give it to them.",
+          "followups": [
+            "Do CAMs mean that a company is riskier?",
+            "May an exempt company's auditor report CAMs anyway?",
             "Do KAM rules have exemptions like these?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.cam-exempt-audits.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.cam-exempt-audits.card-example": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.cam-exempt-audits.card-matters": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.cam-exempt-audits.card-example": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.cam-exempt-audits.card-matters": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.cam-exempt-audits.card-detail": 2
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "6f3e49c0f920",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-plain.v1",
-          "preset": "card-plain",
-          "text": "For each hard part of the audit, investors get a short story with four beats: **what** it was, **why** it was hard, **what we did** about it, and **where** to read more in the statements.\n\nThe middle two are the useful ones. \"Goodwill was a critical audit matter\" tells you little. \"It depended on sales forecasts ten years out, so we compared past forecasts with what happened and had a specialist test the discount rate\" lets you see the problem and judge how it was handled.",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-detail.v1",
+          "preset": "card-detail",
+          "text": "For each critical audit matter, the report tells a short story: *what* it was, *why* it was hard, *what the auditor did*, and *where* to read more.\n\n1. **Identify it.** Name the matter precisely, such as \"revenue on long-term construction contracts\", not \"revenue\".\n2. **Principal considerations.** Why did *this* matter call for especially challenging, subjective, or complex judgment? For example, the estimate rests on costs that will not be known for three years.\n3. **How it was addressed.** What did the auditor do about it? Tested past estimates against results, say, or used a specialist.\n4. **The accounts or disclosures.** Point to the line or the note, so that the reader can find the company's own explanation.\n\n**The two that carry the value** are the second and the third. A draft that has only the first and the fourth is a list of topics.\n\n**What the description must not do.** It must not sound like a separate opinion on that account. The section opens with standard language saying that CAMs do not alter the opinion on the statements as a whole.\n\n**What is not required.** The auditor does not have to state a conclusion on each CAM, or the dollar amount of materiality.\n\nExam choices may slip in a fifth item, such as \"management's response\" or \"a statement that the matter was resolved\". Neither is on the list.",
           "followups": [
             "What standard language opens the CAM section?",
-            "Does the auditor give a conclusion on each CAM?",
-            "What if the matter led to a qualified opinion?"
+            "What if the matter led to a qualified opinion?",
+            "What makes a matter a CAM in the first place?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-example.v2",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-example.v4",
           "preset": "card-example",
-          "text": "Polar Inc.'s first draft says only that warranty liability is a complex estimate, see Note 7. It barely says why and never how. The revision adds:\n\n- **Why:** a new product has only eight months of claims, so the estimate is especially subjective.\n- **How:** the auditor tested claims data, compared older products, and built its own range.",
+          "text": "Polar Inc.'s first draft says: \"Warranty liability is a complex estimate. See Note 7.\" Check it against the four requirements.\n\n1. **Identified?** Yes, the warranty liability.\n2. **Why it was a CAM?** Hardly. \"Complex\" is a label, not a reason.\n3. **How it was addressed?** Missing.\n4. **Reference?** Yes, Note 7.\n\nThe revision adds the two that count.\n\n- **Why:** a new heat pump has only eight months of claims behind it, so the expected failure rate rests on management's judgment. A small change in the rate moves the liability by millions.\n- **How:** the auditor tested the claims data, compared the failure rates of older pumps at the same age, and developed its own range for the liability.\n\n**Change one fact.** The auditor concludes that the liability is $4,000,000 too low, and Polar refuses to correct it. If that is material, a CAM is no longer the place for it. The opinion is modified, and a paragraph right after it explains the matter.",
           "followups": [
-            "Why was the short draft not good enough?",
-            "Would \"complex estimate\" count as a principal consideration?",
-            "Can the report reveal facts Polar has not disclosed?"
+            "Can the report reveal facts Polar has not disclosed?",
+            "Who at Polar hears about the matter first?",
+            "Would other matters still be reported as CAMs?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-matters.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-matters.v2",
           "preset": "card-matters",
-          "text": "A list of topics with no reasons soon becomes wallpaper. If every company's report said \"revenue is complex; see Note 2,\" investors would learn to skip the section, and the cost of preparing it would buy them nothing.\n\nThe \"how\" is where the auditor is held to account. Having to describe its procedures in public pushes a firm to do enough of them: it is uncomfortable to write that the main response to a $400 million judgment was a conversation with management. The audit committee reads the description too, and can ask whether it was enough.",
+          "text": "A list of topics with no reasons soon becomes wallpaper. The four requirements are there to make each description say something about *this* company.\n\nSuppose that Panda Industries values a chain of mines at $400,000,000, and its auditor writes, \"Impairment of mines was a critical audit matter because it was complex. See Note 9.\" An investor reads the same sentence in five other reports, learns nothing, and moves on.\n\nWith the \"why\", the investor would have learned that the value depends on copper prices staying above a certain level for twelve years. That is a question an investor can have a view on. When prices fall and $150,000,000 is written off, those who read a real description had a chance to think about it. Those who read the label did not.\n\nThe \"how\" works on the auditor. It is uncomfortable to write, in public, that the main response to a judgment of $400,000,000 was a talk with management. Knowing that the sentence has to be written pushes a firm to do work that is worth describing.",
           "followups": [
             "Is a CAM a warning about the company?",
-            "How many CAMs does a report usually have?",
-            "Who reviews the wording before it is published?"
+            "What factors make judgment especially challenging?",
+            "What do key audit matters have to describe?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-example": 2,
-        "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-matters": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-example": 4,
+        "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-matters": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "30be0e99502b",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.cams-vs-kams.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Both are the auditor's answer to \"what were the big things in this audit?\" The difference is who asked.\n\nFor most public companies, the rules ask, so the auditor has to answer every year. For a private company, nobody has asked unless the client hires the auditor to report them or a law requires it. Without that, the report simply has no such section, and its absence tells you nothing. Private company owners can usually pick up the phone and ask; thousands of public shareholders cannot.",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.cams-vs-kams.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both sections tell readers what the big things in the audit were. They differ in who has to report them and in how the matters are chosen.\n\n| | CAMs | KAMs |\n|---|---|---|\n| Client | Issuer | Nonissuer |\n| Standard | PCAOB AS 3101 | AU-C 701 |\n| Reported | Required for most audits | Only if engaged, or if law requires |\n| Chosen from | Matters for the audit committee | Matters communicated to governance |\n| Test | Material, and especially hard judgment | Most significance in the audit |\n\n**\"Engaged to report\" is the point.** An auditor of a private company does not add the section because it seems useful. The client asks for it, and it becomes part of the engagement.\n\n**The tests are not the same.** A CAM has to pass two set tests, and any matter that passes both is reported. KAMs are picked by comparison: which matters mattered *most* in this audit?\n\n**What they share.** Neither changes the opinion. Both sections describe why the matter was chosen, what the auditor did, and where the statements cover it. And if a covered auditor finds none, the report says so.\n\n**The trap.** An exam choice may say that KAMs are \"required when the matter is material\", or that CAMs are \"optional at the audit committee's request\". Each one borrows its rule from the other side.",
           "followups": [
-            "How is each one defined?",
-            "Which public company audits are exempt?",
-            "What if the auditor is engaged and finds no KAMs?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.cams-vs-kams.card-example.v1",
-          "preset": "card-example",
-          "text": "Polar Inc. is a listed company. Its report has a Critical Audit Matters section, because PCAOB standards require it.\n\nBear Co. is private, and its report has nothing similar. Then Bear's largest lender asks to see where the auditor's judgment was heaviest. Bear **engages** the auditor to report key audit matters. From the matters discussed with Bear's board, the auditor picks the two of most significance: a contract with uncertain costs and the collectibility of one large receivable.\n\nBear's auditor would not have added the section on its own. Someone had to ask for it.",
-          "followups": [
-            "What does the auditor write about each KAM?",
-            "Could Bear stop reporting KAMs next year?",
-            "Can one matter be a CAM and a KAM?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.cams-vs-kams.card-matters.v1",
-          "preset": "card-matters",
-          "text": "An auditor who assumes that private company reports always need this section does work that nobody ordered and publishes details about the client that it never agreed to share. An auditor who assumes that a public company's section is optional leaves shareholders without information they are entitled to, and its report falls short of the standards.\n\nReaders can go wrong as well. A lender comparing a public borrower's report with a private one's might think that the private company had the easier audit. All it knows is that no one engaged the auditor to say.",
-          "followups": [
-            "Which standards govern CAMs and KAMs?",
+            "Which public company audits are exempt from CAMs?",
             "Where does each section go in the report?",
             "Are KAMs reported with a qualified opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.cams-vs-kams.card-example.v2",
+          "preset": "card-example",
+          "text": "Polar Inc. is listed on a stock exchange. Bear Co. is private.\n\n1. **Polar.** Its report has a Critical Audit Matters section because PCAOB standards require it. Nobody at Polar had to ask.\n2. **Bear, Year 1.** Its report has nothing similar. That is normal. Bear's auditor also had hard judgments to make, but no one engaged it to report them.\n3. **Bear, Year 2.** Bear's largest lender wants to see where the auditor's judgment was heaviest. Bear **engages** the auditor to report key audit matters. Out of nine matters discussed with Bear's board, the auditor picks the two of most significance: a contract with uncertain costs and the collectibility of one large receivable.\n\n**Change one fact.** In Year 2, the auditor thinks that the contract is so interesting that readers ought to know, although Bear has not engaged it to report KAMs and no law requires it. It may not simply add the section. It can suggest the idea to Bear, and Bear decides.",
+          "followups": [
+            "What does the auditor write about each KAM?",
+            "Could Bear stop reporting KAMs in Year 3?",
+            "What if the auditor found no KAMs in Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.cams-vs-kams.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The rules differ because the readers do. Thousands of public shareholders cannot call the auditor. The few owners and the bank of a private company can usually ask, or can have the section added.\n\nSuppose that a firm mixes up the two. For Kodiak Co., a private company, it adds a section describing a dispute with a large customer over $1,300,000. Kodiak never engaged the firm to report such matters. The report goes to a dozen suppliers. The customer hears about it, and the talks that were close to a settlement break off. The firm has published details that its client had not agreed to share.\n\nFor its public client, Grizzly Inc., the same firm treats the section as optional and leaves it out to save time. Shareholders never learn that the largest asset on the balance sheet rests on a ten-year forecast, and the report falls short of PCAOB standards.\n\nReaders can go wrong as well. A private company's report with no such section does not mean an easy audit. It means that nobody asked.",
+          "followups": [
+            "How is a critical audit matter defined?",
+            "What if a KAM concerns something not disclosed?",
+            "Do CAMs or KAMs change the opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.cams-vs-kams.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.cams-vs-kams.card-example": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.cams-vs-kams.card-matters": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.cams-vs-kams.card-example": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.cams-vs-kams.card-matters": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.cams-vs-kams.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "6711ce46dfc0",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A qualified opinion says that most of the statements can still be relied on, so readers can still use a guide to where the hard judgments were. The section stays.\n\nAn adverse opinion or a disclaimer tells readers not to rely on the statements at all. Going on to explain how carefully one part was audited would pull in the opposite direction. After a disclaimer, it could even suggest that the auditor gathered more evidence than it did. So the section goes, unless a law calls for key audit matters.",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-detail.v2",
+          "preset": "card-detail",
+          "text": "The section stays while most of the statements can still be relied on, and goes when they cannot.\n\n**Qualified: it stays.** \"Except for\" one matter, the statements are fair. Readers still use the rest, so a guide to the hard judgments still helps them.\n\n**Adverse: it goes.** The message is \"do not rely on these statements\". A page on how carefully goodwill was tested would pull the other way.\n\n**Disclaimer: it goes.** The auditor could not get enough evidence. Describing work on single matters might suggest that it had more than it did.\n\n**CAMs and KAMs are worded differently.** For CAMs, the *requirements do not apply* to an adverse opinion or a disclaimer. For KAMs, the auditor *does not report them* unless law or regulation requires it.\n\n**Where the problem itself goes.** A nonissuer's report explains the matter that causes the qualification in \"Basis for Qualified Opinion\", and an issuer's explains it right after the opinion. The key audit matters section refers to it and does not describe it again. A CAM is never a gentler place to put a known misstatement.\n\n**The two traps.** One choice says that any modified opinion removes the section. That is wrong for a qualified opinion. Another says that a CAM can take the place of a qualification. It cannot: a CAM leaves the opinion as it was.",
           "followups": [
-            "Where is the matter that caused the qualification described?",
             "Why might a law require KAMs?",
-            "Does the CAM section ever change an opinion?"
+            "What replaces the section in an adverse report?",
+            "Is going concern doubt described as a KAM?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-example.v2",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-example.v4",
           "preset": "card-example",
-          "text": "Polar Inc., a public company, has goodwill planned as a CAM.\n\n- A missing lease liability leads to a **qualified** opinion. The report explains it and still includes the goodwill CAM.\n- Pervasive errors lead to an **adverse** opinion. CAM requirements no longer apply.\n\nA private company with KAMs would follow the same pattern, unless law required them.",
+          "text": "Polar Inc. is a public company. Its auditor plans to report one CAM, on goodwill of $300 million. Then other problems turn up.\n\n1. **A missing lease liability.** Polar leaves out one $20 million lease and will not correct it. The error is material but confined. The opinion is **qualified**. A paragraph right after the opinion describes the lease, and the goodwill CAM stays in the report.\n2. **Pervasive errors.** Suppose instead that Polar leaves out two large subsidiaries and records sales that never happened. The opinion is **adverse**. The CAM requirements no longer apply, and the report does not have to include goodwill.\n3. **Destroyed records.** If most of Polar's records are gone, the auditor **disclaims** an opinion, and again the CAM requirements do not apply.\n\n**Change one fact.** Polar is private, and its auditor was engaged to report *key* audit matters. The pattern is the same: the goodwill KAM stays in case 1 and is left out in cases 2 and 3, unless law or regulation requires it.",
           "followups": [
             "Could the lease itself be described as a CAM?",
-            "What does the KAM section say about a qualification?",
-            "Is goodwill still audited in Case 2?"
+            "What does the KAM section say about the qualification?",
+            "What makes the errors in case 2 pervasive?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-matters.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-matters.v2",
           "preset": "card-matters",
-          "text": "When an opinion is adverse, readers need to come away with one message: do not use these statements. A page describing how the auditor tested goodwill, with specialists and forecasts, would sound reassuring, and some investors would hold on to it and keep relying on numbers the auditor had just rejected.\n\nDropping the section from a qualified report would be a loss of the other kind. One account is wrong, the rest are usable, and shareholders still have decisions to make about a company whose hardest judgments deserve explaining.",
+          "text": "When an opinion is adverse, readers need to leave with one message: do not use these statements.\n\nSuppose that Grizzly Inc., a private company, omits most of its debts, and the auditor's opinion is adverse. The report also has a page of key audit matters. It tells how a specialist tested the value of Grizzly's land, step by step, and it sounds thorough and calm. A lender turns to that page, finds the land \"carefully tested\", and lends $5,000,000 against it.\n\nThe land value may be right. But other lenders, whose loans were left off the balance sheet, already have claims on it. Liabilities are understated by $11,000,000, and the new lender is far down the line when Grizzly fails. The reassuring page had worked against the warning above it.\n\nDropping the section from a *qualified* report would be a loss of the other kind. One item is wrong, the rest can be used, and readers still have decisions to make. If the hardest judgments vanished just because one lease was recorded wrongly, they would know less about a company that they can still evaluate.",
           "followups": [
-            "What replaces these sections in an adverse report?",
             "Can a CAM be used in place of a qualification?",
-            "Do going concern matters appear as KAMs?"
+            "Where is the reason for an adverse opinion explained?",
+            "Why do KAMs in a disclaimer mislead readers?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-example": 2,
-        "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-matters": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-example": 4,
+        "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-matters": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-detail": 2
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "235be347d4d4",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.modified-opinion-grid.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Start with what the auditor knows. If it **knows something is wrong**, you are in the first row. If it **could not find out**, you are in the second.\n\nThen ask how far the problem spreads. When it stays in one corner, both rows give the same answer: \"fine, except for this.\" When it reaches everywhere, the rows part. An auditor who knows that the whole picture is false says so (adverse). An auditor who could not see the picture says that it has no opinion (disclaimer).",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.modified-opinion-grid.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two questions, in this order, place any case in one box.\n\n**First: what is the problem?**\n\n- The auditor **knows** that something is wrong. The statements depart from the framework, and management will not fix them. Top row.\n- The auditor **could not find out.** Evidence is missing, and nothing else can replace it. Bottom row.\n\n**Second: how far does it reach?**\n\n- **Material, not pervasive.** It matters, but it can be fenced off. Both rows give the same answer: *qualified*, \"except for\".\n- **Material and pervasive.** It runs through the statements, or takes up most of them. Now the rows part. Known to be wrong: *adverse*. Not known: *disclaimer*.\n\n**Why the rows part.** An adverse opinion makes a claim: these statements are not fair. The auditor needs evidence to say so. With the evidence missing, it can only say that it has no opinion.\n\n**Two results that never fit.** An adverse opinion for missing evidence, and a disclaimer for a known misstatement. Check wrong choices on the exam against these.\n\n**If the effect is not material,** no modification is needed. The grid starts only where materiality has been reached.\n\nThe word \"refuses\" does not settle the row. If management refuses to *correct* an error, it is the top row. If management refuses *access*, it is the bottom one.",
           "followups": [
             "What makes an effect pervasive?",
-            "Why is the qualified opinion used for both problems?",
-            "What if both problems exist at once?"
+            "What if both problems exist at once?",
+            "Can the auditor withdraw instead of disclaiming?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.modified-opinion-grid.card-example.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.modified-opinion-grid.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. is private. Its auditor finds $700,000 of outdated goods still carried at cost, and Kodiak will not write them down.\n\n**Problem?** The statements are misstated, and the auditor knows by how much. First row. **Size?** Material, but it touches only inventory and the accounts tied to it. **Qualified.**\n\nChange one fact. The goods cannot be examined because the warehouse is closed by a legal dispute, and nothing else about them can be checked. The auditor no longer knows whether anything is wrong, so this is the second row. It is still one area, so the answer is still **qualified**, but the report now explains missing evidence, not a known error.",
+          "text": "Kodiak Co. is private. Its auditor finds $700,000 of outdated goods still carried at cost, and Kodiak will not write them down.\n\n1. **What is the problem?** The statements are misstated, and the auditor knows by how much. Top row.\n2. **How far does it reach?** It is material, but it touches only inventory and the accounts tied to it.\n3. **Opinion: qualified,** \"except for the effects\" of the matter.\n\nNow suppose that the goods cannot be examined because a legal dispute has closed the warehouse, and nothing else about them can be checked. The auditor no longer knows whether anything is wrong. That is the bottom row. It is still one area, so the opinion is still **qualified**, but the reason is now missing evidence: \"except for the *possible* effects\".\n\n**Change one fact.** The closed warehouse holds nearly everything that Kodiak owns. The gap is now pervasive, and the opinion is a **disclaimer**. It would be adverse only if the auditor *knew* that the statements were wrong.",
           "followups": [
-            "What would push Kodiak to an adverse opinion?",
             "How would the two basis sections differ?",
-            "What if the warehouse held most of Kodiak's assets?"
+            "What would push Kodiak to an adverse opinion?",
+            "What should the auditor try before modifying the opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.modified-opinion-grid.card-matters.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.modified-opinion-grid.card-matters.v2",
           "preset": "card-matters",
-          "text": "The wrong row accuses the wrong person of the wrong thing. An adverse opinion when evidence was merely missing declares a company's statements false without knowing it, and could ruin an honest business that lost its records. A disclaimer when the auditor knows the statements are false lets management off: \"They just couldn't finish the audit.\"\n\nThe wrong column does damage by degree. A qualified opinion on statements that mislead throughout tells a lender that only one item needs care, and the lender goes on to rely on all the others.",
+          "text": "Picking the wrong box makes the auditor say something it does not know, or hide something it does.\n\n**Wrong row.** Suppose that Koala Co. loses most of its records in a flood, and the auditor gives an *adverse* opinion. The report now says that Koala's statements are false. Nobody knows that. Its bank calls the loan, and customers leave. An honest business is ruined by a sentence that had no evidence behind it.\n\nThe reverse is as bad. Panda Industries inflates revenue across all its divisions, the auditor knows it, and the report is a *disclaimer*. Management tells everyone, \"They just couldn't finish.\" Investors keep their shares in a company whose income is overstated by $20,000,000, and the person who knew did not tell them.\n\n**Wrong column.** A *qualified* opinion on statements that mislead throughout tells a lender that one item needs care. The lender adjusts for it and relies on everything else, all of which is wrong too.\n\nEach phrase leads readers to do something different: adjust one number, throw the statements away, or go and find out for themselves.",
           "followups": [
-            "Can the auditor withdraw instead of disclaiming?",
-            "Which opinion follows a client's refusal to correct?",
-            "What does each opinion say in the report?"
+            "Which words in the report mark each opinion?",
+            "How do readers use a qualified opinion?",
+            "Does an uncertainty lead to a modified opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.modified-opinion-grid.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.modified-opinion-grid.card-example": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.modified-opinion-grid.card-matters": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.modified-opinion-grid.card-example": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.modified-opinion-grid.card-matters": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.modified-opinion-grid.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "39e4d3985338",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.pervasive-definition.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Think of a stain. On one sleeve, you can point to it and wear the shirt under a jacket. If it has spread all over, or if it is in one place but covers half the shirt, the shirt is ruined.\n\nA problem in the statements works the same way. It is pervasive if it has spread through many accounts, or if it sits in one account that makes up most of the statements. For a missing disclosure there is nothing to measure, so the test is whether readers could still understand the company without it.",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.pervasive-definition.card-detail.v2",
+          "preset": "card-detail",
+          "text": "\"Pervasive\" means that a warning about one item would not be enough. There are three ways to get there.\n\n1. **It has spread.** The problem touches many accounts, so no single line can be fenced off. A company that uses the wrong basis of accounting throughout is an example.\n2. **It is in one place, but the place is most of the statements.** An error in a single account is pervasive if that account *is* the company, such as the one building of a company that owns nothing else.\n3. **It is a disclosure that readers cannot do without.** There is no amount to measure. Ask whether someone could still understand the statements if they did not know this.\n\n**Material is not the same as pervasive.** Material means big enough to matter. Pervasive is a step beyond. Every pervasive problem is material, but most material problems are not pervasive.\n\n**What it decides.** Material only leads to a qualified opinion. Material *and* pervasive leads to an adverse opinion or a disclaimer, depending on whether the statements are known to be wrong.\n\n**An easy mistake** is to think that \"one account\" always means \"not pervasive\". That forgets the second meaning. The opposite mistake is to call a problem pervasive because the amount is large. A large error in one account out of many is still confined.",
           "followups": [
-            "Which opinions go with a pervasive effect?",
             "Is there a percentage that makes an item substantial?",
-            "Can a missing note be pervasive?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.pervasive-definition.card-example.v1",
-          "preset": "card-example",
-          "text": "The auditor finds one error at each of three private companies.\n\n- **Bear Co.** left a $300,000 loan off its $10,000,000 balance sheet. Material, but confined to a single item. Not pervasive.\n- **Koala Co.** exists to hold one building, worth 85% of its total assets, and valued it wrongly. The error is confined to one account, yet that account **is a substantial portion** of the statements. Pervasive.\n- **Cub Co.** got its numbers right but left out that a court has ordered it to stop selling its only product. Readers **cannot understand** the statements without that. Pervasive.",
-          "followups": [
-            "Which opinion would each company receive?",
-            "What if Bear had left out ten different loans?",
-            "What if Koala's building could not be valued at all?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.pervasive-definition.card-matters.v1",
-          "preset": "card-matters",
-          "text": "This judgment decides whether a reader hears \"careful with this item\" or \"do not rely on any of this.\" Management will argue for the milder message, often by pointing out that only one account is affected. That sounds convincing until you notice that the account is most of the company.\n\nAn auditor who goes along gives a lender a qualified opinion, and the lender makes a mental adjustment for one line. If that line is 85% of the assets securing its loan, no adjustment is good enough, and the loan was made on statements that meant almost nothing.",
-          "followups": [
             "Who decides whether an effect is pervasive?",
-            "Does \"material\" always come before \"pervasive\"?",
-            "How does the auditor explain this judgment to management?"
+            "What opinion fits a pervasive lack of evidence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.pervasive-definition.card-example.v2",
+          "preset": "card-example",
+          "text": "The auditor finds one error at each of three private companies.\n\n1. **Bear Co.** left a $300,000 loan off its $10,000,000 balance sheet. It is material but confined to one item, 3% of the total. **Not pervasive.**\n2. **Koala Co.** exists to hold one building, which makes up 85% of its total assets, and valued it wrongly by a large amount. The error is confined to one account, yet that account **is a substantial portion** of the statements. **Pervasive.**\n3. **Cub Co.** got its numbers right but left out that a court has ordered it to stop selling its only product. Readers **cannot understand** the statements without that. **Pervasive.**\n\nSince all three are known misstatements, Bear gets a qualified opinion, and Koala and Cub get adverse opinions.\n\n**Change one fact.** Koala owns forty buildings of similar size and valued one of them wrongly. The error may be the same number of dollars as before. It is now confined to a small part of the statements, so it is no longer pervasive, and a qualified opinion fits.",
+          "followups": [
+            "What if Koala's building could not be valued at all?",
+            "What if Bear had left out ten different loans?",
+            "What does Cub's basis section have to say?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.pervasive-definition.card-matters.v2",
+          "preset": "card-matters",
+          "text": "This judgment decides whether a reader hears \"careful with this item\" or \"do not rely on any of this\". Management will argue for the milder message, often by pointing out that only one account is affected.\n\nSuppose that Sloth Bear Co. owns one asset of any size, a mine, on the books at $40,000,000 out of $44,000,000 of total assets. The mine is worth about $15,000,000, and Sloth Bear will not write it down. The auditor agrees that \"it's only one line\" and gives a qualified opinion.\n\nA lender reads \"except for the mine\" and takes comfort in the rest. The rest is $4,000,000. Assets, equity, and income are overstated by $25,000,000, and the lender's $18,000,000 loan is secured by a mine that will not cover it. A mental adjustment to one line does not help when the line is nine tenths of the company.\n\nAn adverse opinion would have said what the auditor knew: these statements do not present fairly, taken as a whole. One account was enough to make that true.",
+          "followups": [
+            "Which opinion says \"do not present fairly\"?",
+            "Can a missing note be pervasive?",
+            "Does material always come before pervasive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.pervasive-definition.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.pervasive-definition.card-example": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.pervasive-definition.card-matters": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.pervasive-definition.card-example": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.pervasive-definition.card-matters": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.pervasive-definition.card-detail": 2
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "38ecaafd0cd9",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Take each case and ask, \"Is something wrong, or could we just not check? And can we put a fence around it?\"\n\nThe leases are wrong, and you can name the accounts they affect, so fence them off: qualified. The inventory could not be checked, but it is one area and everything else could, so fence that off too. In the third case, most of the balances could not be checked. There is nothing left outside the fence to give an opinion on, so the auditor gives none.",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Ask two questions of each case: is something *known* to be wrong, or could it just not be checked? And can it be fenced off?\n\n**Leases wrongly expensed.** The company left out right-of-use assets and lease liabilities. That is a known departure from GAAP. The accounts affected can be named: the assets, the liabilities, and the lease expense. Known and confined: **qualified**.\n\n**Inventory alone cannot be verified.** Nobody knows whether it is wrong. Everything else has been tested. Unknown and confined: **qualified**.\n\n**Most balances cannot be verified.** Nobody knows whether they are wrong, and there is too little left to have an opinion about. Unknown and pervasive: **disclaimer**.\n\n**Same word, different reason.** The first two reports both say \"except for\". The lease report describes *the effects* of an error and gives the amounts if practicable. The inventory report speaks of the *possible* effects and explains why evidence was missing.\n\n**Where is the adverse opinion?** None of the three. It would need a *known* misstatement that is pervasive, such as leaving out major subsidiaries. Seeing \"most balances\" and choosing adverse is a slip to watch for. The third case is about missing evidence, however large the gap.\n\nBefore settling on the second or third result, assume that the auditor tried other procedures and that they failed.",
           "followups": [
-            "Which of these facts would lead to an adverse opinion?",
-            "Would the first two reports read the same way?",
-            "What if inventory were most of the assets?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-example.v2",
-          "preset": "card-example",
-          "text": "Three private companies:\n\n- **Grizzly Inc.** omits a $400,000 warranty liability, an error confined to the liability and its expense: **qualified**.\n- **Panda Industries** has a branch with 8% of its assets whose records cannot be reached, a contained gap: **qualified**.\n- **Cub Co.** carries most assets at the owner's guess and records sales when customers only ask for a quote: **adverse**, since it is known to be misstated.",
-          "followups": [
-            "What if Panda's branch held 80% of its assets?",
-            "Would Grizzly's opinion change if it recorded the liability?",
-            "What does Cub's basis section have to describe?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-matters.v1",
-          "preset": "card-matters",
-          "text": "The facts in these cases sound alike under pressure. \"We couldn't check the inventory\" and \"we couldn't check most of it\" can be said in the same meeting, and a client with a loan at stake will press for the milder reading. If the auditor qualifies when nearly everything is unverified, the bank believes that most of the statements passed.\n\nOverreacting hurts too. A disclaimer because of leases that were simply booked the wrong way would deny a sound company the financing it could have had with an honest qualified opinion that told readers exactly which figures to adjust.",
-          "followups": [
-            "How do readers use a qualified opinion?",
-            "Can alternative procedures rescue the inventory case?",
+            "What alternative procedures could rescue the inventory case?",
+            "What makes an effect pervasive?",
             "When may the auditor withdraw in the third case?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-example.v3",
+          "preset": "card-example",
+          "text": "Three private companies, three answers.\n\n1. **Grizzly Inc.** omits a $400,000 warranty liability and will not record it. *Known* to be wrong. Confined to the liability and its expense. **Qualified.**\n2. **Panda Industries** has a branch with 8% of its assets, and the branch's records cannot be reached. *Not known* whether anything is wrong. Contained in one branch. **Qualified.**\n3. **Cub Co.** carries most of its assets at the owner's guess and records sales when customers only ask for a quote. *Known* to be wrong, and it runs through the balance sheet and the income statement. **Adverse.**\n\nThe third one looks a little like missing evidence, since the guesses have no support. But the auditor knows that guesses and quotes are not what GAAP allows. That is a misstatement.\n\n**Change one fact.** Panda's branch holds 80% of its assets. Still not known, but no longer contained. The answer becomes a **disclaimer**, or, where practicable, withdrawal.",
+          "followups": [
+            "What does Cub's basis section have to describe?",
+            "What if Grizzly recorded the liability after all?",
+            "What if Grizzly's omitted liability were immaterial?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The facts in these cases can sound alike under pressure, and the choice among them decides what a lender does next.\n\nSuppose that the auditor of Koala Co. could not check inventory, receivables, or fixed assets, which together make up 90% of its assets. The client has a loan application pending. \"You couldn't check a few areas,\" the CFO says, \"so qualify it.\" The auditor gives in.\n\nThe bank reads \"except for the possible effects\" of three items and assumes that the rest was solid. The rest was cash and a few prepaid bills. It lends $6,000,000. If the receivables turn out to be overstated by $3,000,000, the bank will learn that nobody had ever claimed otherwise, and that the opinion it relied on covered almost nothing.\n\nOverreacting does harm too. Had the auditor *disclaimed* because a sound company booked its leases the wrong way, the company would have lost its financing over an error that a reader could adjust for with two numbers. A qualified opinion gives readers those numbers and leaves the rest of the statements in use.",
+          "followups": [
+            "How do readers use the amounts in a qualified report?",
+            "What should the auditor tell the board beforehand?",
+            "Would an emphasis paragraph have been enough here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-example": 2,
-        "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-matters": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-example": 3,
+        "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-matters": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-detail": 2
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "e97278a6cd8a",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.lost-records-opinion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "If a student's exam paper burns before it is marked, the teacher cannot give an F. Nobody knows what was on it. The honest answer is \"no grade.\"\n\nThe auditor is in the same position. The company's numbers may be perfectly right, but the records that would show it are gone, and they covered so much that nothing meaningful is left to judge. Saying \"these statements are wrong\" would be a guess. So the auditor says that it was not able to form an opinion and explains why.",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.lost-records-opinion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor does not know whether the statements are right or wrong, and the gap is too large to fence off. \"We do not express an opinion\" is the only thing it can honestly say.\n\n**Why not adverse.** An adverse opinion is a claim that the statements are *not* fair. That takes evidence of a misstatement. Lost records are the absence of evidence. The numbers may be perfectly right.\n\n**Why not qualified.** \"Except for\" works when the rest of the statements have been checked. Here, the possible effects are pervasive, so there is not enough left to stand behind.\n\n**Why not unmodified,** even if the loss was nobody's fault. The reason for a limitation does not change what the auditor knows. Circumstances such as a fire and a refusal by management both leave the evidence missing.\n\n**Before getting there,** the auditor looks for other ways: replies from banks, customers, and suppliers, or copies held by outsiders. If they fill the gap, there is no limitation. If they fill most of it and only one area is left, the answer may be qualified.\n\n**What the word \"pervasive\" does in the question.** It is the signal. \"Records destroyed\" alone does not tell you which opinion to choose. If one department's records burned and the effect is material but confined, the answer is a qualified opinion.",
           "followups": [
-            "What if only one department's records were lost?",
-            "Could the auditor rebuild evidence from outside sources?",
-            "What does the disclaimer leave out of the report?"
+            "What does the disclaimer leave out of the report?",
+            "Could the auditor withdraw instead?",
+            "Are key audit matters reported with a disclaimer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.lost-records-opinion.card-example.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.lost-records-opinion.card-example.v2",
           "preset": "card-example",
-          "text": "In January, an attack on Panda Industries' computers wipes out its ledgers, invoices, and backups for the year. The auditor tries other routes. Banks confirm cash and loans, but there is no list of customers to confirm receivables with, no support for sales, and no inventory records.\n\nTogether those areas are most of the statements, so the possible effects are pervasive. The auditor issues a **disclaimer of opinion**.\n\nA board member asks whether the report will say that Panda's numbers are false. It will not. It will say that the auditor was unable to obtain sufficient appropriate evidence, and why.",
+          "text": "In January, an attack on Panda Industries' computers wipes out its ledgers, invoices, and backups for the year.\n\n1. **Look for other evidence.** Banks confirm cash and loans. But there is no list of customers to confirm receivables with, no support for sales, and no inventory records.\n2. **What is the problem?** Missing evidence. Nobody has found a misstatement.\n3. **How far does it reach?** Receivables, inventory, and sales are most of the statements. The possible effects are pervasive.\n4. **Opinion: disclaimer.** The report says that the auditor was engaged to audit the statements, that it does not express an opinion, and why.\n\nA board member asks whether the report will call Panda's numbers false. It will not. It will say that the auditor could not find out.\n\n**Change one fact.** Only the records of one small plant are lost. Its inventory is material, but everything else has been tested. The gap is contained, so the opinion is **qualified**, \"except for the possible effects\" of the matter.",
           "followups": [
             "What if Panda recovers its records in March?",
             "Was this limitation imposed by management?",
-            "Would a qualified opinion ever fit here?"
+            "What goes in the Basis for Disclaimer section?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.lost-records-opinion.card-matters.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.lost-records-opinion.card-matters.v2",
           "preset": "card-matters",
-          "text": "An adverse opinion here would be an accusation without evidence. It could trigger loan defaults, scare off customers, and do lasting harm to a company whose only fault was a fire. The auditor could be sued for it, and rightly.\n\nA clean or qualified opinion would be unfair to the other side. A lender would believe that someone had checked the sales and inventory when no one could. The disclaimer protects both: it makes no claim against the company, and it gives the lender no false comfort.",
+          "text": "A disclaimer keeps the auditor from accusing a company of something it does not know, and from reassuring a lender about something it did not check.\n\nSuppose that a fire destroys the records of Bear Co., an honest business.\n\n**If the auditor gave an adverse opinion,** the report would say that the statements are not fairly presented. Bear's loan agreement treats that as a default. The bank demands $4,000,000, customers place their orders elsewhere, and 60 people lose their jobs. Perhaps every number was right. The auditor made an accusation with nothing to support it.\n\n**If the auditor gave a clean opinion** out of sympathy, a new lender would believe that sales and inventory had been checked. If receivables were in fact overstated by $1,500,000, through an error that Bear itself had not noticed, the lender would find out only when the cash did not come in.\n\nThe disclaimer avoids both. It tells the lender to get its own comfort, for example by asking for collateral or waiting for next year's audit, and it does not call Bear's numbers false.",
           "followups": [
             "Does a disclaimer satisfy a lender that requires an audit?",
-            "How does the report explain the lost records?",
-            "Can the auditor withdraw instead?"
+            "What if the statements are also known to be misstated?",
+            "How does the report explain the lost records?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.lost-records-opinion.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.lost-records-opinion.card-example": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.lost-records-opinion.card-matters": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.lost-records-opinion.card-example": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.lost-records-opinion.card-matters": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.lost-records-opinion.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "6899cc7b71ff",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.management-imposed-limitation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When a client blocks part of the audit, the auditor does not jump straight to a modified opinion. First, ask again, because the refusal may come from a misunderstanding. If the answer is still no, go over management's head to the people who oversee it, since they may not know. Meanwhile, look for another way to get the same evidence.\n\nOnly when all of that has failed does the question of the opinion come up. If the hole is then big enough to undermine everything, the auditor gives no opinion or leaves.",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.management-imposed-limitation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A refusal is not yet a scope limitation that changes the opinion. The auditor first gives it three chances to go away.\n\n1. **Ask management to remove it.** The reason may be a misunderstanding, or a worry that can be solved, such as the wording of the letter. The auditor also thinks about the reason itself. A weak one may point to fraud.\n2. **Tell those charged with governance.** The board oversees management and may not know. It can also overrule the refusal.\n3. **Try alternative procedures.** For receivables, look at cash received after year-end, signed delivery documents, and customer orders. If they give enough evidence, the matter ends here, with an **unmodified** opinion.\n\n**Only then the opinion.** If evidence is still missing:\n\n- possible effects material but **not pervasive**: qualified;\n- **material and pervasive**: disclaimer, or withdrawal where practicable.\n\n**What \"where practicable\" means.** Leaving is an option when the law allows it and the audit is not nearly done. Otherwise, the auditor stays and disclaims.\n\n**A different situation.** If management announces the limitation *before* the engagement and it would force a disclaimer, the auditor should generally not accept the job as an audit.\n\nOn the exam, \"disclaim an opinion immediately\" is the tempting wrong answer. The question asks what comes *first*.",
           "followups": [
-            "What are alternatives to confirming receivables?",
-            "What if the limitation is announced before the engagement begins?",
-            "What does the refusal suggest about fraud risk?"
+            "What does a refusal suggest about fraud risk?",
+            "Does a limitation from circumstances follow the same steps?",
+            "When does the law require accepting such an engagement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.management-imposed-limitation.card-example.v2",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.management-imposed-limitation.card-example.v3",
           "preset": "card-example",
-          "text": "Bear Co.'s CEO bars a confirmation to a customer owing $800,000. The auditor asks again, is refused, and tells the board.\n\nThen it finds signed delivery papers, the purchase order, and a bank statement showing full payment in January. That is enough evidence, so the opinion is not modified, though the auditor still wonders why the CEO objected.",
+          "text": "Bear Co.'s CEO bars a confirmation to a customer that owes $800,000. \"They're touchy,\" the CEO says.\n\n1. **Ask again.** The auditor offers to change the wording of the letter. The CEO still refuses.\n2. **Tell the board.** The directors did not know about it. They ask the CEO for reasons but leave the decision alone.\n3. **Try alternatives.** The auditor finds the purchase order, delivery papers signed by the customer, and full payment of $800,000 in January on a statement that the bank sent directly to it.\n4. **Conclude.** That is enough evidence. The opinion is not modified. The auditor still wonders why the CEO objected and stays alert elsewhere.\n\n**Change one fact.** There is no January payment, and the delivery papers are missing. The alternatives have failed. The $800,000 is material but confined to receivables and sales, so the opinion is **qualified**. If the CEO had barred confirmations to *all* customers and nothing else worked, the auditor would be looking at a disclaimer.",
           "followups": [
-            "What if the customer had not paid in January?",
-            "What if management barred all confirmations?",
-            "How does the auditor weigh the CEO's reason?"
+            "How does the auditor weigh the CEO's reason?",
+            "When would the auditor withdraw instead?",
+            "What would the basis section say about the refusal?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.management-imposed-limitation.card-matters.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.management-imposed-limitation.card-matters.v2",
           "preset": "card-matters",
-          "text": "A manager who bars a confirmation may be protecting a negotiation or a fake customer. Going to the board brings in people who can overrule the manager, and sometimes they learn about the problem for the first time. An auditor who quietly qualifies the opinion never gives them the chance.\n\nThe third step protects the company. If other evidence settles the question, its lenders get a clean opinion that is properly supported. Skipping straight to a disclaimer would punish shareholders for one officer's stubbornness.",
+          "text": "A manager who bars a confirmation may be protecting a delicate negotiation or a customer who does not exist. The three steps help to find out which.\n\nSuppose that Grizzly Inc.'s sales director will not let the auditor write to a customer owing $2,400,000. The auditor shrugs, writes a qualified opinion, and leaves. The board reads the report in April and asks why nobody told it.\n\nThe customer was invented. Receivables, revenue, and income are overstated by $2,400,000, and the sales director has already been paid a bonus on them. Had the auditor gone to the board in February, one phone call would have settled it. The board would have learned of a fraud in its own company two months sooner, and the statements could have been corrected and not just qualified.\n\nThe steps protect an innocent company too. If the customer is real and paid in January, the alternative procedures will show it. The company keeps its clean opinion, and its lenders do not make it pay for the stubbornness of one officer. Going straight to a modified report would have cost shareholders a higher interest rate for nothing.",
           "followups": [
             "When is withdrawal practicable?",
-            "Does a limitation from circumstances follow the same steps?",
-            "When would a qualified opinion be the result?"
+            "What if the limitation was announced before the audit began?",
+            "What evidence replaces a barred confirmation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.management-imposed-limitation.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.management-imposed-limitation.card-example": 2,
-        "aud-audit-reports-unmodified-and-modified-opinions.management-imposed-limitation.card-matters": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.management-imposed-limitation.card-example": 3,
+        "aud-audit-reports-unmodified-and-modified-opinions.management-imposed-limitation.card-matters": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.management-imposed-limitation.card-detail": 1
       }
     },
     {
@@ -852,46 +870,47 @@
       "hash": "83b1aef9be34",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Each opinion has a phrase that works like a traffic sign. \"Except for\" means go ahead, but watch out for this. \"Do not present fairly\" means stop, these are wrong. \"We do not express an opinion\" means that the auditor cannot tell you either way.\n\nThe wording is fixed so that no one has to guess how unhappy the auditor is. A section right after it gives the reason. For an adverse opinion, for example, the heading is \"Basis for Adverse Opinion.\"",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Each opinion has a phrase that a reader can recognize at once.\n\n- **\"Except for\" = qualified.** The statements are fair apart from one matter. For missing evidence, the phrase is \"except for the *possible* effects\", because the auditor does not know whether there are any.\n- **\"Do not present fairly\" = adverse.** The statements as a whole cannot be relied on. Note where the \"not\" is. The *statements* fail.\n- **\"Do not express an opinion\" = disclaimer.** Here the \"not\" belongs to the *auditor*. It has nothing to say about whether the statements are right.\n\n**In a nonissuer's report, the headings change to match.** \"Qualified Opinion\", \"Adverse Opinion\", or \"Disclaimer of Opinion\", each followed by its own basis section that gives the reason.\n\n**A disclaimer changes more.** It says \"We were *engaged to audit*\", not \"We have audited\", because the audit could not be completed. It leaves out the statement that the evidence is sufficient and appropriate, and it revises the section on the auditor's responsibilities.\n\n**Phrases that are not allowed to do this job.** \"Subject to\" is not the wording of a qualified opinion. Neither is \"with the foregoing explanation\".\n\nOn the exam, a quoted sentence may be the whole question. Find the phrase first. Then check that the basis section named with it matches.",
           "followups": [
-            "What are the headings of the three opinion sections?",
-            "Why does a disclaimer say \"engaged to audit\"?",
-            "Does \"except for\" cover missing evidence as well?"
+            "What must the basis section include?",
+            "Does an unmodified opinion have a set phrase too?",
+            "When is \"except for the possible effects\" used?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-example.v2",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-example.v3",
           "preset": "card-example",
-          "text": "Private Koala Co.:\n\n- Will not write down $300,000 of spoiled goods: \"**except for**\" the matter, they **present fairly**.\n- Omits its two biggest subsidiaries: they **do not present fairly**.\n- Loses most records: \"we **do not express an opinion**.\"\n\n\"Fair, but note the spoiled goods\" would not do, since it sounds like a clean opinion.",
+          "text": "Koala Co. is private. Three things could happen in its audit, and each has its own words.\n\n1. **Koala will not write down $300,000 of spoiled goods.** A known error, confined. \"In our opinion, **except for** the effects of the matter described in the Basis for Qualified Opinion section, the financial statements **present fairly** ...\"\n2. **Koala leaves its two largest subsidiaries out of the statements.** A known error, pervasive. \"... the financial statements **do not present fairly** ...\"\n3. **Koala loses most of its records.** Missing evidence, pervasive. \"We **were engaged to audit** ... we **do not express an opinion** ...\"\n\nA draft of the first one says, \"The statements are fair, but readers should note the spoiled goods.\" It sounds like a clean opinion with a comment. The partner puts back \"except for\".\n\n**Change one fact.** The goods are locked in a closed warehouse and cannot be checked. The first sentence becomes \"except for the **possible** effects\". One added word tells the reader that no error has been found.",
           "followups": [
             "What would the basis section say about the spoiled goods?",
-            "How do a public company's reports word these?",
-            "What is omitted from the disclaimer?"
+            "What is omitted from the disclaimer?",
+            "How do public companies' reports explain a modification?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-matters.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-matters.v2",
           "preset": "card-matters",
-          "text": "Loan agreements, regulators, and stock exchanges act on these words. A bank's contract may say that anything other than an unmodified opinion is a default, and the bank's lawyer will look for \"except for.\" If an auditor softened it to \"subject to certain matters,\" the two sides could argue for months about what kind of report it was.\n\nSet phrases also resist bargaining. Management may accept the substance of a qualification and then fight over the tone. When the words are given, there is nothing to soften, and investors hear the message at full strength.",
+          "text": "Contracts and people act on these exact words, so an auditor who softens them changes what happens next.\n\nSuppose that Polar Inc.'s bank agreement says that anything other than an unmodified opinion is a default. Polar has overstated receivables by $1,000,000 and will not correct them. The CFO asks for gentler words, and the auditor writes, \"The statements are fair, subject to certain matters in Note 4.\"\n\nThe bank's analyst sees \"fair\" and files the report as clean. The bank renews an $8,000,000 loan on receivables and income that are $1,000,000 too high. A year later, when Polar cannot pay, two sets of lawyers argue about what \"subject to certain matters\" meant. The auditor had known about the error. The report never quite said so.\n\nWith \"except for\", the analyst would have stopped at the word, turned to the Basis for Qualified Opinion section, and found the amount.\n\nSet phrases also help the auditor to hold its ground. A client may accept the substance and then fight over the tone. When the words are given, there is nothing left to bargain about.",
           "followups": [
-            "What does the basis section have to include?",
-            "Which other parts of the report change in a disclaimer?",
-            "Does an unmodified opinion have a set phrase too?"
+            "What if the misstatement were pervasive?",
+            "Who should hear the proposed wording before release?",
+            "Which other parts of the report change in a disclaimer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-example": 2,
-        "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-matters": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-example": 3,
+        "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-matters": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-detail": 2
       }
     },
     {
@@ -899,46 +918,47 @@
       "hash": "65c0041d50f5",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.quantifying-write-down.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The goods will bring in $200,000 less than the books say, and the company will not admit it. The auditor's report does the correction for the reader: here is what the statements would show if this were fixed.\n\nThe loss would not cost the company the full $200,000, because a bigger expense means a smaller tax bill. At a 25% rate, a quarter of the loss comes back as lower tax. What is left is what the owners really lose, so income and equity are both too high by that smaller amount.",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.quantifying-write-down.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The report makes, on paper, the correction that the client refused to make in the books. Readers can then see what the statements would look like.\n\n**Three lines move, in different directions.**\n\n- **Cost of sales goes up by $200,000.** Writing inventory down to net realizable value is a cost of the period.\n- **Tax expense goes down.** A larger expense means less income to tax, so 25% of the loss comes back as lower tax: $50,000.\n- **Net income and equity go down by what is left,** $150,000.\n\n**The balance sheet moves too.** Inventory is overstated by the full $200,000. Equity is overstated by only $150,000, and the $50,000 between them is the tax effect.\n\n**\"Would increase\", \"would decrease\".** The section describes the effect of *correcting* the error. The statements as issued show the opposite: cost of sales is too low, and net income is too high. Questions switch between the two views, so read the verb.\n\n**When amounts are not given.** If it is impracticable to work out the effects, the section says so. It does not guess, and it does not leave the matter out.\n\n**Other kinds of problem have other rules.** For a narrative note that is wrong, the auditor explains *how* it is wrong. For missing evidence, it gives the reasons why the evidence could not be obtained.",
           "followups": [
-            "By how much is inventory overstated?",
-            "When is quantifying the effects impracticable?",
-            "Which opinion would the auditor give here?"
+            "Which opinion would the auditor give here?",
+            "What does the section say about omitted information?",
+            "Does an adverse opinion also quantify misstatements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.quantifying-write-down.card-steps.v2",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.quantifying-write-down.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Missing expense:** cost of sales rises by **$200,000**.\n2. **Tax effect:** $200,000 × 25% = **$50,000** less tax expense.\n3. **Net effect:** $200,000 - $50,000 = **$150,000** less net income, and equity too.\n\nDo not say net income is overstated by $200,000. Only inventory is.",
+          "text": "1. **Start with the missing expense.** Writing inventory down adds the full amount to cost of sales: **$200,000** more.\n2. **Find the tax effect.** Income before tax would be $200,000 lower, so tax expense falls: $200,000 × 25% = **$50,000** less.\n3. **Subtract to get net income.** $200,000 - $50,000 = **$150,000** less.\n4. **Carry it to equity.** Net income flows into retained earnings, so equity is also **$150,000** less.\n5. **Check.** Working directly after tax gives the same figure: $200,000 × (1 - 25%) = $150,000.\n\nThe mistake that costs the most points is to forget the tax and report that net income would decrease by $200,000. Only *inventory* and income *before* tax change by that much. Net income and equity change by $150,000.\n\nA second mistake is to add the tax effect: $200,000 + $50,000 = $250,000. The lower tax makes the damage smaller, never larger. If your answer for net income is bigger than the write-down, the tax went the wrong way.",
           "followups": [
             "What would the answer be with a 30% tax rate?",
             "Which journal entry would correct the statements?",
-            "What if the company later sells the goods?"
+            "Is the $200,000 effect material or pervasive?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.quantifying-write-down.card-matters.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.quantifying-write-down.card-matters.v2",
           "preset": "card-matters",
-          "text": "\"Inventory is overstated\" gives a lender a worry but no number. With $200,000, $50,000, and $150,000 on the page, the lender can correct the statements itself, recompute the profit and the debt ratio, and see whether the borrower still meets its loan terms.\n\nForgetting the tax effect would exaggerate the damage: income would look $50,000 worse than it should, and the company could be judged to have broken a covenant that it met. The auditor's figures stand in for the correction that management refused to make, so they have to be right.",
+          "text": "\"Inventory is overstated\" gives a lender a worry but no number. With the amounts on the page, the lender can correct the statements itself.\n\nSuppose that Sloth Bear Co. reports net income of $900,000, and its loan requires at least $700,000. Its inventory should be written down by $200,000, and it refuses.\n\n- **With the effects in the report,** the lender subtracts $150,000 and gets $750,000. Sloth Bear still meets the requirement. The loan goes on, and everyone knows where things stand.\n- **Without them,** the lender has to assume the worst. It may call the loan, or raise the rate.\n- **With the tax forgotten,** the lender subtracts $200,000 and gets $700,000, right at the limit. A slightly larger write-down would make a company that kept its promise look as if it had broken it.\n\nThe auditor's figures stand in for the correction that management would not make, so they have to be worked out as carefully as the correction would have been. And if they cannot be, readers need to be told that, so that nobody takes the silence to mean that the effect is small.",
           "followups": [
             "What if the misstatement is in a note, not an amount?",
-            "Does an adverse opinion also quantify misstatements?",
-            "Must other known problems be described too?"
+            "Must other known problems be described too?",
+            "What if Sloth Bear corrects the inventory before release?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.quantifying-write-down.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.quantifying-write-down.card-steps": 2,
-        "aud-audit-reports-unmodified-and-modified-opinions.quantifying-write-down.card-matters": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.quantifying-write-down.card-steps": 3,
+        "aud-audit-reports-unmodified-and-modified-opinions.quantifying-write-down.card-matters": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.quantifying-write-down.card-detail": 1
       }
     },
     {
@@ -946,46 +966,47 @@
       "hash": "0dc64a0cb31a",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.expected-modification-communication.card-plain.v1",
-          "preset": "card-plain",
-          "text": "No board should learn from the finished report that its company did not get a clean opinion. So the auditor goes to the people in charge first, explains what went wrong, and shows them the words it plans to use.\n\nThis is a heads-up, not a request for permission. They can bring new facts, or they can tell management to fix the error, and either one may make the problem go away. But if they simply do not like the wording, the report goes out as the auditor wrote it.",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.expected-modification-communication.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Those who oversee the company should hear about a modified opinion from the auditor, and before anyone else reads it.\n\n**What is communicated.** Two things: the *circumstances* that led to the expected modification, and the *proposed wording*. A general remark that \"there may be an issue with the report\" is not enough.\n\n**When.** Before the report is issued, while something can still change.\n\n**What the talk is for.**\n\n- **Notice.** The board learns what the report will say, and why.\n- **Facts.** The auditor confirms that they agree about what happened, or that management disagrees.\n- **A chance to answer.** They may have information that the auditor never saw, or may direct management to correct the error.\n\n**What it is not.** It is not a request for approval. If nothing changes, the auditor issues the modified report as planned.\n\n**The result can be an unmodified opinion.** If the misstatement is corrected, or new evidence fills the gap, the reason for the modification is gone.\n\n**Both kinds of company.** AU-C 705 covers nonissuers. For issuers, PCAOB AS 1301 requires the auditor to tell the audit committee the reasons and the wording.\n\nWrong answers on the exam give those charged with governance too much power (\"obtain their approval\") or too little (\"notify them when the report is issued\").",
           "followups": [
             "What if the board disagrees with the facts?",
-            "Does the same duty apply to public companies?",
-            "What happens if the misstatement gets corrected?"
+            "Who counts as \"those charged with governance\"?",
+            "What if management corrects only part of the misstatement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.expected-modification-communication.card-example.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.expected-modification-communication.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. is private. Its auditor could not reach a remote site holding $600,000 of ore and expects to qualify the opinion. Before issuing the report, it meets with the board and shows the draft Basis for Qualified Opinion.\n\nA director says that an independent engineer measured the site at year-end for the insurer. The auditor did not know. It obtains the engineer's report, evaluates the work, and finds that it supports the balance. The qualification is no longer needed.\n\nHad the director said only, \"Please leave that section out, our bank won't like it,\" the auditor would have issued the report as drafted.",
+          "text": "Koala Co. is private. Its auditor could not reach a remote site that holds $600,000 of ore and expects to qualify the opinion.\n\n1. **Meet before issuing.** The auditor explains the circumstances to the board and shows the draft Basis for Qualified Opinion.\n2. **Listen.** A director says that an independent engineer measured the site at year-end for the insurer. The auditor did not know.\n3. **Follow up.** It obtains the engineer's report, evaluates the work, and finds that it supports the balance.\n4. **Conclude again.** The evidence is no longer missing. The opinion is **unmodified**.\n\nIf the auditor had simply sent out the qualified report, Koala's bank would have read about a gap that did not have to exist.\n\n**Change one fact.** There is no engineer. The director says only, \"Please leave that section out. Our bank won't like it.\" That is not information, and the board has no veto. The auditor issues the qualified report in the words that it proposed.",
           "followups": [
             "How would the auditor evaluate the engineer's work?",
             "What if the engineer's report showed less ore?",
-            "Who counts as \"those charged with governance\"?"
+            "What would the draft basis section have said?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.expected-modification-communication.card-matters.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.expected-modification-communication.card-matters.v2",
           "preset": "card-matters",
-          "text": "Management does not always pass on bad news. A CFO who refused a write-down may tell the board that the audit \"went fine,\" and the directors then approve a dividend or assure the bank without knowing that a qualified opinion is on its way.\n\nSpeaking up beforehand gives the directors time to act while it still helps. They can order the correction, and lenders and shareholders end up with better statements, which beats a well-worded explanation of bad ones. It also catches the auditor's own mistakes, if it has misunderstood a fact.",
+          "text": "Management does not always pass on bad news, so the auditor has to speak to the people above it.\n\nSuppose that Kodiak Co.'s CFO refuses to write off $1,100,000 of receivables from a bankrupt customer. The auditor decides on a qualified opinion and tells only the CFO. The CFO tells the board that the audit \"went fine\".\n\nThe directors approve a dividend of $800,000, based on income that is overstated by the missing write-off. They tell the bank that a clean report is coming. Then the report arrives, with \"except for\" at the top. The bank wants an explanation, the dividend has already been paid, and cash is short.\n\nIf the auditor had met with the board first, the directors could have ordered the write-off that week. The statements would have been right, the opinion clean, and the dividend smaller.\n\nThat is the better result for every reader. A well-worded explanation of wrong statements is worth less than right statements. The meeting also protects the auditor. If it has misunderstood a fact, the time to learn that is before the report is out.",
           "followups": [
             "Must the communication be in writing?",
-            "What else does the auditor tell those charged with governance?",
-            "What if governance and management are the same people?"
+            "What if governance and management are the same people?",
+            "Does the same duty apply to public companies?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.expected-modification-communication.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.expected-modification-communication.card-example": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.expected-modification-communication.card-matters": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.expected-modification-communication.card-example": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.expected-modification-communication.card-matters": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.expected-modification-communication.card-detail": 1
       }
     },
     {
@@ -993,37 +1014,37 @@
       "hash": "6db69a29f407",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.uncertainty-opinion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Nobody knows how the lawsuit will end, and the statements say just that. That is not a flaw. The accounting rules do not ask companies to know the future, only to record and describe what is known today. A company that has done so has followed the rules, and its opinion is clean.\n\nIt would be different if the company were hiding the case or had recorded an amount that did not fit the facts. Then the problem would be the reporting, not the uncertainty.",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.uncertainty-opinion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Nobody knows how the lawsuit will end, and the statements say just that. That is what the framework asks for, so there is nothing to modify.\n\n**An uncertainty is not a misstatement.** Accounting rules do not require a company to know the future. They require it to record and describe what is known today.\n\n**It is not a scope limitation either.** The auditor can get evidence about what is known: the lawyer's letter, the claim, management's estimate. The *outcome* does not exist yet, so there is no evidence that someone is keeping back.\n\n**The emphasis paragraph is a choice.** The auditor *may* add one to point readers to the note. It does not modify the opinion, and leaving it out is not an error.\n\n**What does lead to a modified opinion.**\n\n- **The accounting is wrong.** A loss is probable and can be estimated, and nothing was accrued.\n- **The disclosure is missing or misleading.** The note leaves out the case, or calls it minor.\n\nThese are departures from the framework: *qualified* if material, *adverse* if also pervasive.\n\nAn exam question may give a frightening amount and an open outcome, and offer a qualified opinion or a disclaimer. Ignore the size at first. Ask whether the company has reported the matter properly. If yes, the opinion is unmodified, however large the claim.",
           "followups": [
-            "What does an emphasis-of-matter paragraph do?",
-            "What if the auditor cannot get evidence about the case?",
-            "Does an uncertainty ever lead to a disclaimer?"
+            "How is going concern doubt treated in the report?",
+            "What if the auditor can't get evidence about the case?",
+            "What does an emphasis-of-matter paragraph say?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.uncertainty-opinion.card-example.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.uncertainty-opinion.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. is private and is being sued for $2,000,000 over a patent. Its lawyer says that a loss is reasonably possible but cannot be estimated. Note 6 describes the case, the claim, and the fact that no estimate can be made. No amount is accrued, which fits the facts.\n\nThe opinion is **unmodified**. The auditor thinks readers should not miss Note 6 and adds an emphasis-of-matter paragraph that refers to it.\n\nSuppose that Cub had removed Note 6 because \"it would help the other side.\" The lawsuit would be just as uncertain, but now a material disclosure would be missing, and the opinion would be **qualified or adverse**.",
+          "text": "Cub Co. is private and is being sued for $2,000,000 over a patent.\n\n1. **What is known?** Cub's lawyer says that a loss is reasonably possible but cannot be estimated.\n2. **What did Cub do?** It accrued nothing. Note 6 describes the case, the claim, and the fact that no estimate can be made.\n3. **Is that what the framework asks for?** Yes. The accounting and the disclosure both fit the facts.\n4. **Opinion: unmodified.** The auditor thinks that readers should not miss Note 6 and adds an emphasis-of-matter paragraph that refers to it. It would have been free not to.\n\n**Change one fact.** Cub removes Note 6 because \"it would help the other side\". The lawsuit is just as uncertain as before. But now a material disclosure is missing, which is a departure from the framework. The opinion is **qualified**, or **adverse** if the effect is pervasive. An emphasis paragraph would not fix it, since there is no note left to point to.",
           "followups": [
             "When would Cub have to accrue a loss?",
             "How does the auditor get evidence about the lawsuit?",
-            "Does the emphasis paragraph mention the opinion?"
+            "What if the claim threatened Cub's survival?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.uncertainty-opinion.card-matters.v2",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.uncertainty-opinion.card-matters.v3",
           "preset": "card-matters",
-          "text": "Almost every company faces something unresolved: a claim, a tax dispute, a contract that may fall through. If uncertainty by itself spoiled the opinion, hardly anyone would have a clean one, and lenders could not tell a company with an ordinary lawsuit from one with false statements.\n\nThe real danger is treating \"it's uncertain\" as an excuse. Management may use the word to avoid accruing a loss that is already probable. The auditor's question is not whether the outcome is known, but whether today's accounting and note say everything they should.",
+          "text": "Almost every company has something unresolved: a claim, a tax dispute, a contract that may fall through. If uncertainty alone spoiled the opinion, hardly any company would have a clean one, and the warning would lose its meaning.\n\nThe real danger lies in the other direction. Suppose that Panda Industries is being sued over a defective heater. Its lawyers think that it will lose and pay about $3,000,000. Management accrues nothing and says, \"It's uncertain. Nobody knows what a jury will do.\" The auditor nods, gives a clean opinion, and adds an emphasis paragraph pointing to a vague note.\n\nThe loss was probable, and it could be estimated. Liabilities are understated by $3,000,000, and income is overstated. Shareholders read about \"legal proceedings in the ordinary course of business\" and buy more shares. The payment comes seven months later.\n\nThe paragraph did not help, because it pointed to a note that was wrong. The auditor's question is not \"Do we know how this ends?\" It is \"Do today's accounting and today's note say everything they should?\"",
           "followups": [
-            "How is going concern doubt treated in the report?",
             "What if management's accrual is too low?",
-            "Can an emphasis paragraph make up for a missing disclosure?"
+            "Which opinion fits Panda's missing accrual?",
+            "Can an emphasis paragraph make up for missing disclosure?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -1031,8 +1052,9 @@
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.uncertainty-opinion.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.uncertainty-opinion.card-example": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.uncertainty-opinion.card-matters": 2
+        "aud-audit-reports-unmodified-and-modified-opinions.uncertainty-opinion.card-example": 2,
+        "aud-audit-reports-unmodified-and-modified-opinions.uncertainty-opinion.card-matters": 3,
+        "aud-audit-reports-unmodified-and-modified-opinions.uncertainty-opinion.card-detail": 1
       }
     }
   ]

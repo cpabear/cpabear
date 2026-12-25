@@ -181,13 +181,13 @@ If the shareholder also receives **boot** (cash or other property), gain is reco
 |---|---|
 | **Shareholder's stock basis** | Basis of property transferred - boot received - liabilities assumed by the corporation + gain recognized |
 | **Corporation's basis in the property** | Shareholder's basis + gain the shareholder recognized |
-| **Loss property** | If the corporation's total basis in the transferred property (the shareholder's basis plus any gain recognized) would exceed the property's total FMV, the corporation's basis is generally limited to FMV (§362(e)(2)), unless the shareholder elects to reduce stock basis instead |
+| **Loss property** | If the corporation's total basis in the transferred property (the shareholder's basis plus any gain recognized) would exceed the property's total FMV, the corporation's basis is generally limited to FMV (§362(e)(2)), unless the shareholder and the corporation both elect to reduce the stock basis instead |
 
 > **Example:** Jordan transfers equipment (FMV \$100,000, adjusted basis \$60,000) to Grizzly Inc. for all of its stock (worth \$85,000) plus \$15,000 cash. Jordan's realized gain is \$100,000 - \$60,000 = \$40,000. Jordan recognizes gain equal to the \$15,000 of boot. Jordan's stock basis is \$60,000 - \$15,000 + \$15,000 = **\$60,000**, and Grizzly's basis in the equipment is \$60,000 + \$15,000 = **\$75,000**.
 
 **Liabilities.** A corporation's assumption of the shareholder's debt is not boot, with two exceptions. Under **§357(c)**, if the total liabilities assumed exceed the total basis of the property transferred, the excess is gain. Under **§357(b)**, if the assumption has no business purpose or is aimed at avoiding tax, the **entire** liability is treated as boot. Either way, the liabilities reduce the shareholder's stock basis.
 
-**Services.** Services are not property. A person who receives stock for services has ordinary income equal to the stock's FMV, and stock issued for services does not count toward control. So if a person who contributes only services ends up with more than 20% of the stock, the property transferors are left without control: §351 does not apply to anyone, and they recognize their entire realized gains or losses.
+**Services.** Services are not property. A person who receives stock for services has ordinary income equal to the stock's FMV, and stock issued for services does not count toward control. So if a person who contributes only services ends up with more than 20% of the stock, the property transferors are left without control: §351 does not apply to anyone, and they recognize their realized gains in full. They recognize losses too, unless a transferor owns more than 50% of the stock: the related-party rule (§267) disallows that shareholder's loss.
 
 <MultipleChoice id="MCQ-TCP-00224">
 
@@ -491,7 +491,14 @@ For the corporation, §336(b) treats the FMV of distributed property as no less 
 
 For the shareholder, a liability assumed or taken subject to is part of the price of what the shareholder receives, so it reduces the amount realized: the cash plus the FMV of the property received, minus the liabilities assumed. The shareholder's basis in the property is still its full FMV (§334(a)).
 
-> **Example:** Polar Inc. liquidates. After paying its taxes, it distributes \$50,000 of cash and a building (FMV \$400,000, adjusted basis \$150,000, subject to a \$100,000 mortgage that the shareholder assumes) to its sole shareholder, Casey, whose stock basis is \$120,000. Polar recognizes a \$250,000 gain on the building. Casey's amount realized is \$50,000 + \$400,000 - \$100,000 = \$350,000, so she recognizes a **\$230,000** capital gain, and her basis in the building is **\$400,000**. If the mortgage had been \$450,000, more than the building's value, Polar's gain would have been \$450,000 - \$150,000 = \$300,000.
+> **Example:** Polar Inc. liquidates. After paying its taxes, it distributes \$50,000 of cash and a building to its sole shareholder, Casey, whose stock basis is \$120,000. The building has an FMV of \$400,000, an adjusted basis of \$150,000, and a \$100,000 mortgage that Casey assumes.
+>
+> - **Polar's gain on the building:** \$400,000 - \$150,000 = **\$250,000**
+> - **Casey's amount realized:** \$50,000 + \$400,000 - \$100,000 = \$350,000
+> - **Casey's capital gain:** \$350,000 - \$120,000 = **\$230,000**
+> - **Casey's basis in the building:** its FMV, **\$400,000**
+>
+> If the mortgage had been \$450,000, more than the building's value, Polar's gain would have been \$450,000 - \$150,000 = \$300,000.
 
 <MultipleChoice id="MCQ-TCP-00235">
 
@@ -606,6 +613,8 @@ The **source** of income decides which country has the first claim to tax it. A 
 | **Purchased inventory** | Where **title passes** |
 | **Inventory the seller produces** | Where the **production** takes place |
 | **Other personal property** | Generally the **residence** of the seller |
+
+One exception applies only to the foreign tax credit limitation. For tax years beginning after 2025, a U.S. company that sells goods it produces in the United States through an **office in another country** may treat the income that belongs to that office as foreign-source, up to **50%** of the income from those sales (§904(b)(6)). The goods must be sold for use outside the United States. Without a foreign office, all of the income stays U.S.-source.
 
 <MultipleChoice id="MCQ-TCP-00239">
 

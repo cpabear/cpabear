@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00774.mcq-concept.v2",
+      "id": "MCQ-FAR-00774.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A liability is something the NFP owes: money back, goods, or services. A restriction only limits how the NFP may use resources it keeps, so it never creates a liability.\n\n- A **conditional** grant advance (a barrier, plus a refund if it is not met) is a liability until the barrier is overcome.\n- Dues paid ahead for benefits worth about what members pay are an exchange not yet earned, so they are a liability.\n- The endowment gift and the literacy pledge are contributions with donor restrictions, not liabilities.\n\nConditional is not the same as restricted. See [Checks and Common Traps](/far/specialized-reporting/nfp-statement-of-financial-position#checks-and-common-traps).",
+      "text": "This question tests the difference between an obligation and a restriction, the line between liabilities and net assets with donor restrictions.\n\nIn plain English, a liability is something the NFP owes: money back, goods, or services. A restriction is a limit on how the NFP may use resources it keeps. Restricted resources are still the NFP's net assets, so a restriction never makes a liability, and a liability is never \"restricted net assets.\"\n\n| Item | What it is | Liability? |\n|---|---|---|\n| Accounts payable, $45,000 | Owed to vendors | Yes |\n| Grant advance, $40,000 | Refundable advance under a conditional promise (barrier plus right of return) | Yes |\n| Dues for Year 2, $25,000 | Contract liability: exchange revenue not yet earned | Yes |\n| Endowment cash, $100,000 | Contribution with donor restrictions | No |\n| Literacy pledge, $30,000 | Receivable; contribution with donor restrictions | No |\n\nTotal liabilities are $45,000 + $40,000 + $25,000 = $110,000.\n\nThe chapter's traps make the same two points: dues paid in advance are a liability, not a restriction, because no donor has restricted anything and the members are owed a year of benefits; and conditional is not the same as restricted. See [Checks and Common Traps](/far/specialized-reporting/nfp-statement-of-financial-position#checks-and-common-traps).",
       "followups": [
         "What makes the grant conditional rather than restricted?",
         "How did Grizzly's liabilities change after its adjustments?",
         "What if the dues bought much less than members paid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00774.mcq-steps.v2",
+      "id": "MCQ-FAR-00774.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Accounts payable** are owed to vendors: $45,000.\n2. **The grant advance** is conditional and refundable, so it is owed: $40,000.\n3. **Year 2 dues** are not yet earned: $25,000.\n4. **The endowment cash and literacy pledge** are contributions, not debts: $0.\n5. **Add the liabilities:** $45,000 + $40,000 + $25,000 = **$110,000**.",
+      "text": "1. **Accounts payable.** Owed to vendors: $45,000.\n2. **Grant advance.** The grant has a barrier and a right of return, so it is conditional. The $40,000 received is a refundable advance: $40,000.\n3. **Dues for Year 2.** Benefits worth about what members pay make the dues an exchange. None of Year 2 has passed, so the $25,000 is a contract liability: $25,000.\n4. **Endowment cash.** An unconditional gift with a donor restriction is a contribution, not a liability: $0.\n5. **Literacy pledge.** An unconditional pledge is a receivable and revenue with donor restrictions: $0.\n6. **Add the liabilities.** $45,000 + $40,000 + $25,000 = $110,000.\n\nTotal liabilities are $110,000.\n\nOn the exam, for each item ask, \"Does Bruin owe someone cash, goods, or services?\" If the answer is no, a restriction alone cannot make it a liability.",
       "followups": [
         "What entry records the grant advance?",
         "What happens to the dues liability during Year 2?",
         "What would net assets with donor restrictions include here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00774.mcq-explain-choices": 1,
-    "MCQ-FAR-00774.mcq-concept": 2,
-    "MCQ-FAR-00774.mcq-steps": 2
+    "MCQ-FAR-00774.mcq-concept": 3,
+    "MCQ-FAR-00774.mcq-steps": 3
   }
 }

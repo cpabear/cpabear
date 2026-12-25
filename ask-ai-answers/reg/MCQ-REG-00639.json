@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00639.mcq-concept.v2",
+      "id": "MCQ-REG-00639.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A traditional IRA contribution is fully deductible if neither spouse has a workplace plan. If one does, the deduction phases out with MAGI, at a much higher range for the spouse not covered:\n\n| Who contributes | 2026 joint MAGI phase-out (given in the question) |\n|---|---|\n| An active participant | $129,000 to $149,000 |\n| Not an active participant, but the spouse is | $242,000 to $252,000 |\n| Neither spouse is an active participant | No phase-out |\n\nWithin a range: contribution × (top - MAGI) ÷ width.\n\nLia is not covered but Max is, so she uses the middle row. The draft used the covered spouse's range. Any nondeductible part gives basis on Form 8606. Exercise 1 applies the same range to another spouse in Lia's position.",
+      "text": "This question tests how active participant status sets the IRA deduction for a married couple.\n\nIn plain English, a traditional IRA contribution is fully deductible when neither spouse has a retirement plan at work. Once either spouse is covered, the deduction shrinks as the couple's income rises. The phase-out starts much higher for a spouse who is not covered herself.\n\n| Who contributes | 2026 joint MAGI phase-out (given in the question) |\n|---|---|\n| An active participant | $129,000 to $149,000 |\n| Not an active participant, but the spouse is | $242,000 to $252,000 |\n| Neither spouse is an active participant | No phase-out |\n\nWithin a range, the deduction falls evenly: contribution × (top of range - MAGI) ÷ width of range.\n\nLia is not covered, but Max is, so she uses the middle row: $7,500 × ($252,000 - $245,000) ÷ $10,000 = $7,500 × 70% = $5,250. That is her deduction, on Schedule 1. The other $2,250 stays nondeductible on Form 8606, where it gives her basis so it is not taxed again when withdrawn.\n\nThe draft applied the active participant range to the wrong spouse. The chapter's Exercise 1 runs the same test: Nina, whose husband Owen is the active participant, also uses the $242,000 to $252,000 range, but the couple's MAGI of $638,437 is above it, so her whole contribution is correctly nondeductible.",
       "followups": [
         "What if both Lia and Max were active participants?",
         "How does Form W-2 show that Max is an active participant?",
         "Which deductions change when AGI falls by $5,250?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00639.mcq-steps.v2",
+      "id": "MCQ-REG-00639.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Pick the range.** Lia is not covered, Max is: $242,000 to $252,000.\n2. **Place MAGI.** $245,000 - $242,000 = $3,000, which is 30% of $10,000.\n3. **Reduce.** $7,500 × 30% = $2,250.\n4. **Deduct.** $7,500 - $2,250 = **$5,250**, on Schedule 1.\n\nThe $2,250 rest is nondeductible basis on Form 8606.",
+      "text": "1. **Decide which range applies.** Start with the contributor's own coverage. Lia is not an active participant, but her spouse Max is, so she uses the $242,000 to $252,000 range, not the $129,000 to $149,000 range.\n2. **Place MAGI in the range.** $245,000 - $242,000 = $3,000 into a range $252,000 - $242,000 = $10,000 wide, or 30% of the way through.\n3. **Compute the reduction.** $7,500 × 30% = $2,250.\n4. **Compute the deduction.** $7,500 - $2,250 = $5,250. As a check: $7,500 × ($252,000 - $245,000) ÷ $10,000 = $7,500 × 70% = $5,250.\n5. **Sort the contribution.** $5,250 is an adjustment on Schedule 1. The other $2,250 stays on Form 8606 as a nondeductible contribution, which gives Lia basis.\n\nThe answer is $5,250.\n\nWhen a question gives two phase-out ranges, it is usually testing which one applies. Settle that before computing anything, and make sure the answer is what remains, not what is lost.",
       "followups": [
         "What if their MAGI had been $240,000?",
         "Is Max's own IRA deduction phased out too?",
         "Does the IRA deduction affect the medical expense floor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00639.mcq-explain-choices": 1,
-    "MCQ-REG-00639.mcq-concept": 2,
-    "MCQ-REG-00639.mcq-steps": 2
+    "MCQ-REG-00639.mcq-concept": 3,
+    "MCQ-REG-00639.mcq-steps": 3
   }
 }

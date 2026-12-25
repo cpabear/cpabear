@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00541.mcq-concept.v2",
+      "id": "MCQ-AUD-00541.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Bear's data sit in related tables. The order number is a foreign key in the invoices table, a field that points to the primary key of another table. Joining tables through keys can list records in one with no match in the other.\n\nWhich table you start from decides what you test:\n\n| Start from | Look for | Unmatched items suggest | Assertion |\n|---|---|---|---|\n| Recorded invoices | Supporting shipments | Sales that never happened | Occurrence |\n| Shipments | Recorded invoices | Sales never billed or recorded | Completeness |\n\nStarting from the accounting records is vouching. Starting from the underlying activity is tracing. Bear's auditor starts from recorded invoices, and the shipments file runs well past year-end, so an unmatched invoice points to a sale that did not occur.\n\nSee [Relational Databases](/aud/audit-evidence-and-procedures/audit-data-analytics#relational-databases).",
+      "text": "This question tests how a database query maps to an assertion. Two ideas combine.\n\n**Relational databases.** Bear's data sit in related tables. The order number links them, and in the invoices table it is a foreign key, a field that refers to the primary key of another table. Because a normalized database stores each fact once, answering an audit question usually means joining tables through their keys, and a join can list the records in one table that have no match in the other.\n\n**Direction.** Which table the query starts from decides what it tests:\n\n| Start from | Look for | Unmatched items suggest | Assertion |\n|---|---|---|---|\n| Recorded invoices | Supporting shipments | Sales that never happened | Occurrence |\n| Shipments | Recorded invoices | Sales never billed or recorded | Completeness |\n\nStarting from the accounting records and looking for support is vouching. Starting from the underlying activity and looking for the record is tracing.\n\nBear's auditor starts from invoices recorded as Year 2 revenue and lists those whose order number has no match in the shipments table. Because the shipments table runs through February, Year 3, a Year 2 invoice that is still unmatched is not a timing difference; it has no shipment at all, which may mean the sale never occurred. So the query most directly tests occurrence. See [Relational Databases](/aud/audit-evidence-and-procedures/audit-data-analytics#relational-databases).",
       "followups": [
         "What is the difference between a primary and a foreign key?",
         "Why does normalization mean auditors must join tables?",
         "Could one query test both occurrence and completeness?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00541.mcq-explain-choices": 1,
-    "MCQ-AUD-00541.mcq-concept": 2,
+    "MCQ-AUD-00541.mcq-concept": 3,
     "MCQ-AUD-00541.mcq-remember": 1
   }
 }

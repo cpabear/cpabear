@@ -3,45 +3,45 @@
   "hash": "8c1e32ef050f",
   "answers": [
     {
-      "id": "TBS-AUD-00055.tbs-concept.v1",
+      "id": "TBS-AUD-00055.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An auditor's duty depends on how a law affects the financial statements.\n\n- **Direct effect.** Laws that determine material amounts or disclosures, such as tax and pension laws, call for sufficient appropriate evidence about compliance.\n- **Other laws.** Laws that govern operations call for inquiry, inspection of regulator correspondence, and staying alert. Their fines can still be material.\n- **Noncompliance.** It means acts by or for the entity. Matters that are not clearly inconsequential go to those charged with governance.\n- **Fines.** A probable loss that can be estimated is accrued. With no best amount in a range, accrue the minimum.\n\nPenmarric faces both kinds of law and a likely environmental fine. See [Two Categories of Laws and Regulations](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#two-categories-of-laws-and-regulations).",
+      "text": "An auditor is not a lawyer, so the standards ask for more work on some laws than on others. The dividing line is how a law reaches the financial statements.\n\n- **Laws with a direct effect.** They determine how much to record or what to disclose. Getting the law wrong makes the amount wrong, so the auditor obtains sufficient appropriate evidence about compliance, just as for any other material amount.\n- **Other laws.** They govern how the business operates and reach the statements only when they are broken. The auditor inquires of management and those charged with governance, inspects correspondence with regulators, and stays alert. Nothing requires procedures to find every violation, and a law can be vital to the business and still be in this group.\n- **What counts as noncompliance.** It means acts by the entity or on its behalf. A person's private conduct, unrelated to the business, is outside the definition.\n- **Whom to tell.** Those charged with governance hear about every matter that is not clearly inconsequential. If it looks intentional and material, they hear as soon as practicable. If management may be involved, the auditor goes to the level above.\n- **Fines.** A possible fine is a loss contingency. When it is probable and can be estimated, the company accrues the best estimate in the range, or the minimum if no amount is better than another. A reasonably possible loss above the accrual is disclosed.\n- **The opinion.** A material misstatement that management will not correct leads to a qualified opinion, or an adverse one if it is pervasive. A disclaimer is for missing evidence.\n\nFor Penmarric, ask what each law decides, who acted in each matter, and what counsel says about likelihood and amount. See [Two Categories of Laws and Regulations](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#two-categories-of-laws-and-regulations).",
       "followups": [
-        "What are indicators of possible noncompliance?",
-        "What makes a matter clearly inconsequential?",
-        "When can an auditor report noncompliance outside the entity?"
+        "What does Section 10A require in an issuer's audit?",
+        "When does confidentiality allow reporting outside the entity?",
+        "How does NOCLAR affect accepting a new client?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00055.tbs-steps.v1",
+      "id": "TBS-AUD-00055.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Direct-effect laws (first table, B2 to B4).** Income tax, ERISA funding, and school lunch pricing rules determine amounts. Because of that direct effect, obtain sufficient appropriate evidence about compliance.\n2. **Other laws (B5 to B7).** The water permit, food inspection, and the Foreign Corrupt Practices Act govern conduct and set no amounts in the statements. So inquire, inspect regulator correspondence, and remain alert.\n3. **Export agent (second table, B2).** The 12% fee, no described services, and CEO approval point to intentional, material noncompliance. Tell the audit committee directly, as soon as practicable.\n4. **Wastewater and the small items (B3 to B5).** The likely fine is not inconsequential, so tell those charged with governance. The supervisor's weekend arrest is personal misconduct, not the entity's. The $180 penalty is clearly inconsequential.\n5. **Adjusting entry (entry 1).** Counsel's letter makes the fine probable, with a range of $600,000 to $1,500,000 and no best amount. So accrue the minimum of the range:\n\n```journal\nDr. Environmental fine expense[x] 600,000\nCr. Accrued environmental fine[l] 600,000\n```\n\n6. **Additional loss (third table, B2).** Disclose the reasonably possible amount above the accrual: $1,500,000 - $600,000 = $900,000.\n7. **Opinion (B3).** If management refuses, a material but not pervasive misstatement stays in the statements. The evidence is sufficient, so the opinion is qualified.",
+      "text": "1. **Income tax, ERISA funding, and school lunch pricing (first table, B2, B3, and B4).** The framework exhibit shows that each one decides an amount: tax expense, required pension contributions, and the prices behind $14,000,000 of revenue. All three are **Direct effect: obtain sufficient appropriate evidence about compliance, as for other material amounts and disclosures**. Relying on management's representation is not enough for a material amount.\n2. **Water permit, food inspection, and the Foreign Corrupt Practices Act (B5, B6, and B7).** These govern conduct and set no amount. The plant cannot run without inspection, but being vital to operations does not give a law a direct effect. All three are **Other law: inquire of management and those charged with governance, inspect correspondence with regulators, and remain alert**. The auditor does not have to detect all noncompliance.\n3. **Export agent (second table, B2).** The agent gets 12%, four times the usual 3%. The invoices describe no services, and the CEO approved the payments outside the normal process. That suggests bribery, and $880,000 is above materiality of $400,000. Going through management would mean telling the person involved: **Communicate directly to the audit committee as soon as practicable, because the noncompliance appears intentional and material and the CEO appears to be involved**.\n4. **Wastewater (B3).** A fine of at least $600,000 is probable. A pump failure is no sign of intent, and management does not appear to be involved: **Communicate to those charged with governance, because the matter is not clearly inconsequential**. Reporting to the regulator or the SEC does not apply, because Penmarric is a nonissuer and the auditor owes it confidentiality.\n5. **Shift supervisor (B4).** He was driving his own car on a weekend, not acting for Penmarric: **No communication required: personal misconduct unrelated to the entity's business is not noncompliance by the entity**.\n6. **Annual report (B5).** This was the company's own noncompliance, but a $180 penalty already paid is trifling: **No communication required: the matter is clearly inconsequential**.\n7. **Adjusting entry (entry 1).** Counsel says that the fine is probable, between $600,000 and $1,500,000, with no better estimate in the range. Accrue the minimum, not the $1,050,000 midpoint. The discharges happened in October, Year 2, so the cost belongs to Year 2 even though the letter came in February:\n\n```journal\nDr. Environmental fine expense[x] 600,000\nCr. Accrued environmental fine[l] 600,000\n```\n\n8. **Loss to disclose (third table, B2).** The rest of the range is still possible: $1,500,000 - $600,000 = **$900,000**.\n9. **Opinion (B3).** Without the entry and the note, the statements are misstated, and the team judges the effect material but not pervasive: **Qualified opinion**. The evidence is sufficient, so a disclaimer does not fit, and an emphasis-of-matter paragraph cannot cure a misstatement.",
       "followups": [
-        "Why accrue the minimum rather than the midpoint?",
-        "Why does the CEO's involvement change the communication?",
-        "When would the opinion be adverse instead?"
+        "What if counsel had called the fine only reasonably possible?",
+        "What if the auditor could not get evidence about the agent?",
+        "How does the CEO's involvement affect other representations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00055.tbs-exhibits.v1",
+      "id": "TBS-AUD-00055.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Legal and Regulatory Framework.** This is for the first table. For each law, ask whether it determines amounts or disclosures, or only governs how Penmarric operates. The descriptions in the second column hold the clues.\n\n**Audit Senior's Notes on Compliance Matters.** Use these for the second table. For each, consider who acted and for whom, any sign of intent, the dollar size, and whether management is involved. Note materiality. The workplace safety note is not in the task's table.\n\n**Letter from Outside Counsel.** This drives the entry and third table. Note the likelihood wording, both ends of the fine range, whether any amount is a better estimate, and when the discharges happened.",
+      "text": "**Legal and Regulatory Framework.** This is for the first table. Read the second column for its verbs.\n\n- **What each law decides.** Ask whether it tells Penmarric how much to record or disclose, or how to run its business.\n- **Importance to the business.** One entry says that the plant could not operate without compliance. Decide whether that is the test.\n- **The mention of fines.** Ask whether a fine means that the law measures an amount, or only that breaking it costs money.\n\n**Audit Senior's Notes on Compliance Matters.** This is for the second table. For each matter, ask who acted, for whom, whether it looks intentional, and how large it is.\n\n- **Export agent payments.** Compare the rate with what other agents receive. Look at the invoices and at who approved the payments, and ask who should hear about it first.\n- **Wastewater discharge.** Note the cause, the notice from the agency, and what the company has recorded.\n- **Shift supervisor.** Decide whether the act was done on the company's behalf.\n- **Annual report filing.** Weigh the amount.\n- **Workplace safety.** It is not in the table and changes no answer.\n- **The closing figures.** Materiality helps you judge size. You need no computation with pretax income or total assets, because the task tells you how pervasive the effect is.\n\n**Letter from Outside Counsel.** This is for the entry and the third table.\n\n- **Likelihood.** Match counsel's word with the accounting it calls for.\n- **The range.** You need both ends, and the sentence that compares the amounts within it.\n- **Dates.** Separate when the discharges happened from when the letter was written, then decide which year bears the cost.\n- **No other claims.** So this is the only environmental matter to record.",
       "followups": [
-        "What makes a law have a direct effect?",
-        "When is a loss contingency accrued?",
-        "What procedures does an auditor perform for other laws?"
+        "What information may indicate possible noncompliance?",
+        "Why might an audit miss material noncompliance?",
+        "What does the auditor do first after spotting possible noncompliance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00055.tbs-concept": 1,
-    "TBS-AUD-00055.tbs-steps": 1,
-    "TBS-AUD-00055.tbs-exhibits": 1
+    "TBS-AUD-00055.tbs-concept": 2,
+    "TBS-AUD-00055.tbs-steps": 2,
+    "TBS-AUD-00055.tbs-exhibits": 2
   }
 }

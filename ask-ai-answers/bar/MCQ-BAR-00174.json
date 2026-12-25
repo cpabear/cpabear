@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00174.mcq-concept.v2",
+      "id": "MCQ-BAR-00174.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A cheaper but slower crew affects several variances, so judge them together.\n\n- The lower wage gives a favorable labor rate variance.\n- The extra hours give an unfavorable labor efficiency variance.\n- When overhead is applied on labor hours, they also give an unfavorable variable overhead efficiency variance.\n\nPayroll alone is misleading. It was only $1,200 over standard, but the 400 extra hours also drove $3,200 of overhead.\n\nSee [Case 2: A New, Untrained Crew](/bar/business-analysis-historical/mix-yield-and-sales-variances#case-2-a-new-untrained-crew).",
+      "text": "This question tests how to judge a decision whose effects spread across interrelated variances, here a cheaper but slower crew.\n\nA lower wage shows up as a favorable labor rate variance, and the saving is real. But if the crew is slower, the extra hours show up as an unfavorable labor efficiency variance, and when overhead is applied on labor hours, as an unfavorable variable overhead efficiency variance too. The decision is judged on all of them together, never on the rate variance alone, and never on payroll alone.\n\n| Variance | Computation | Amount |\n|---|---|---:|\n| Labor rate | 3,400 × ($18 - $20) | $6,800 F |\n| Labor efficiency | (3,400 - 3,000) × $20 | $8,000 U |\n| Variable overhead efficiency | (3,400 - 3,000) × $8 | $3,200 U |\n| Net effect of the crew decision | | $4,400 U |\n\nThe 3,000 standard hours come from 2,000 units × 1.5 hours. Payroll was only $1,200 over standard ($61,200 against $60,000), which makes the crew look nearly free, but the 400 extra hours also drove $3,200 of overhead. The cheaper crew cost Grizzly $4,400 more than standard. See [Case 2: A New, Untrained Crew](/bar/business-analysis-historical/mix-yield-and-sales-variances#case-2-a-new-untrained-crew).",
       "followups": [
         "Why is the rate variance based on actual hours?",
         "When could a slower crew still pay off?",
         "What other decisions start a chain of linked variances?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00174.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00174.mcq-explain-choices": 1,
-    "MCQ-BAR-00174.mcq-concept": 2,
+    "MCQ-BAR-00174.mcq-concept": 3,
     "MCQ-BAR-00174.mcq-steps": 1
   }
 }

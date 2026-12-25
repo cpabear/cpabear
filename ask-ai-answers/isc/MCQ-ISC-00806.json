@@ -3,33 +3,33 @@
   "hash": "228687204c3b",
   "answers": [
     {
-      "id": "MCQ-ISC-00806.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00806.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the statement that no procedures were performed on operating effectiveness. Reducing control risk needs evidence that controls operated during Year 2, and this says the report gives none.\n\n**That the controls were suitably designed as of September 30, Year 2.** Design is necessary but not enough. A well-designed control can still be skipped.\n\n**That no procedures were performed on operating effectiveness.** This is the answer. A Type 1 report expresses no opinion on operating effectiveness. Grizzly's auditor needs other evidence, such as a Type 2 report overlapping the year or its own tests.\n\n**That the description fairly presents the system as of September 30.** This helps explain the system but says nothing about operation in Year 2.\n\n**That the report is restricted to Sun Bear, its clients, and their auditors.** Grizzly's auditor is one of those parties, so it may use the report.",
+      "text": "The answer is the statement that no procedures were performed on operating effectiveness. Grizzly's auditor wants to reduce control risk, which needs evidence that Sun Bear's controls operated effectively during Year 2, and this statement says plainly that the Type 1 report gives none.\n\n**That the controls were suitably designed as of September 30, Year 2.** Suitable design is necessary for reliance, but it is not enough. A control can be well designed and still be skipped or performed carelessly. Reducing control risk requires evidence that the controls operated effectively during the year, and a design opinion as of one date does not provide it.\n\n**That no procedures were performed on operating effectiveness.** This is the answer. A Type 1 report states that the service auditor did not perform any procedures regarding the operating effectiveness of the controls and, accordingly, does not express an opinion on it. That is the statement that blocks the auditor's plan: on its own, the report cannot support reducing control risk.\n\n**That the description fairly presents the system as of September 30.** Fair presentation helps Grizzly's auditor understand Sun Bear's system and where its controls sit. But it says nothing about whether the controls operated during Year 2.\n\n**That the report is restricted to Sun Bear, its clients, and their auditors.** The restriction is real, but Grizzly's auditor is one of the specified parties. It may use the report; the question is what the report can support.\n\nSo Grizzly's auditor can use the Type 1 report to understand Sun Bear's controls, but before reducing control risk it needs other evidence, such as a later Type 2 report covering a period that overlaps Grizzly's year, or its own tests of the controls.",
       "followups": [
         "What would a Type 2 report add for Grizzly's auditor?",
         "Why isn't suitable design enough for reliance?",
         "What does Section IV of a Type 1 report contain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00806.mcq-concept.v2",
+      "id": "MCQ-ISC-00806.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A Type 1 report shows that controls were suitably designed and in place on one date. It gives no evidence about how they operated before or after.\n\n| | Type 1 | Type 2 |\n|---|---|---|\n| Time covered | As of a date | Throughout a period |\n| Opinion on description and design | Yes | Yes |\n| Opinion on operating effectiveness | No; says no procedures were performed | Yes |\n| Tests of controls and results | None | Yes |\n| Supports reducing control risk | No | Yes, if the period overlaps the user's year |\n\nSo a Type 1 report alone cannot support reducing Grizzly's control risk.\n\nSee [What a Type 1 Report Leaves Out](/isc/soc-engagements/reporting-on-soc-engagements#what-a-type-1-report-leaves-out).",
+      "text": "This question tests what a Type 1 report can and cannot do for a user auditor.\n\nThe idea in plain English: a Type 1 report shows that controls were suitably designed and in place on one date. It is a snapshot of the setup. It gives no evidence about how consistently the controls operated before or after that date. A user auditor who wants to lean on the controls, and test less as a result, needs to know they worked during the year under audit.\n\nThe rule: a Type 1 report's scope and opinion speak as of a date and stop at the description and the suitability of design. The service auditor states expressly that it did not perform any procedures regarding the operating effectiveness of the controls and does not express an opinion on it. There is no description of tests of operating effectiveness and results.\n\n| | Type 1 | Type 2 |\n|---|---|---|\n| Time covered | As of a date | Throughout a period |\n| Opinion on the description and design | Yes | Yes |\n| Opinion on operating effectiveness | No; the report says no procedures were performed | Yes |\n| Tests of controls and results | None | Yes |\n| Supports reducing control risk | No | Yes, if the period overlaps the user entity's year |\n\nSun Bear's report is a Type 1 as of September 30, Year 2, and Grizzly's auditor wants to reduce control risk for the year ending December 31, Year 2. The statement that bears most directly on that plan is the one saying no procedures were performed on operating effectiveness, because it tells the auditor the report cannot support reduced control risk on its own. See [What a Type 1 Report Leaves Out](/isc/soc-engagements/reporting-on-soc-engagements#what-a-type-1-report-leaves-out).",
       "followups": [
         "Can Grizzly's auditor test Sun Bear's controls itself?",
         "What other evidence could support reducing control risk?",
         "Is a Type 1 SOC 1® report still restricted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00806.mcq-explain-choices": 2,
-    "MCQ-ISC-00806.mcq-concept": 2,
+    "MCQ-ISC-00806.mcq-explain-choices": 3,
+    "MCQ-ISC-00806.mcq-concept": 3,
     "MCQ-ISC-00806.mcq-remember": 1
   }
 }

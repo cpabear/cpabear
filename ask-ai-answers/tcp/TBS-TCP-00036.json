@@ -3,45 +3,45 @@
   "hash": "07dd8e69a86e",
   "answers": [
     {
-      "id": "TBS-TCP-00036.tbs-concept.v2",
+      "id": "TBS-TCP-00036.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Retirement distributions raise two separate questions: how much is income, and whether a penalty or excise tax applies.\n\n- **Required distributions.** Each year's amount is generally the prior year-end balance divided by a factor for the owner's age. After the first one, it is due by December 31. A shortfall bears a 25% excise tax, or 10% if corrected in time.\n- **Income.** Without after-tax money, traditional accounts are fully taxable. Nonqualified Roth withdrawals come out of contributions first.\n- **Early distributions.** Before 59½, the taxable part bears 10% unless an exception applies. One covers an employee who leaves in or after the year of turning 55, but only for that employer's plan. Another covers higher education costs, but only for IRAs.\n\nWalter's account raises the required distribution rules, and June's raise the early ones. See [Traditional IRA](/tcp/personal-financial-planning/#traditional-ira).",
+      "text": "A retirement account postpones tax in exchange for two promises: the owner will not take the money too early, and will not leave it in too long. Each promise has its own extra tax. Keep those separate from the ordinary question of how much of a distribution is income.\n\n- **Not too late.** A traditional IRA owner must take a required minimum distribution (RMD) each year from the applicable age on. It is the balance at the end of the year before, divided by a factor for the owner's age. The very first one gets extra time, until April 1 of the next year.\n- **The price of a shortfall.** The excise tax is 25% of the amount not taken. It drops to 10% if the owner takes the missed amount and reports the tax within a correction period. The IRS can also waive it for good cause, but only if the owner asks.\n- **Not too early.** Before age 59½, the taxable part of a distribution bears a 10% additional tax unless an exception applies. Some exceptions belong only to employer plans and others only to IRAs, so check the kind of account as well as the reason.\n- **How much is income.** An exception removes the additional tax, never the income tax. Money that was deducted or never taxed is income when it comes out.\n- **Roth IRAs.** A withdrawal that is not a qualified distribution comes out in order: contributions first, which were already taxed, then conversions, then earnings.\n\nFor Walter, find his age at the end of 2026 and work out which year was his first. For June, look at her age when she left Halden, at the kind of account, and at what each withdrawal paid for. See [Traditional IRA](/tcp/personal-financial-planning/#traditional-ira).",
       "followups": [
-        "When may a first required distribution be delayed?",
-        "What makes a Roth distribution qualified?",
-        "Which exceptions apply to IRAs but not 401(k) plans?"
+        "Which beneficiaries can stretch an inherited IRA?",
+        "Do Roth IRAs have required distributions?",
+        "How does the 60-day rollover rule work?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00036.tbs-steps.v2",
+      "id": "TBS-TCP-00036.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Walter's RMD (B2).** Walter is 74 at the end of 2026, with a factor of 25.5 in the Uniform Lifetime Table (Excerpt). Divide the 2025 year-end balance by it: $612,000 ÷ 25.5 = $24,000. His children are the beneficiaries, so the joint table does not apply.\n2. **Deadline (B3).** Only the first required distribution may wait until April 1 of the next year. Walter's first was for 2025, so the 2026 amount was due December 31, 2026.\n3. **Excise tax (B4).** The shortfall is $24,000 - $15,000 = $9,000. Walter made it up in time, before any IRS notice, so the tax is 10% × $9,000 = $900.\n4. **401(k) (second table, B2 and C2).** All $40,000 is income, and withholding does not reduce it. An employee who leaves in or after the year of turning 55 owes no additional tax on that employer's plan. The June Brennan: 2026 Distributions exhibit shows June left Halden in the year she turned 56, so the additional tax is 0.\n5. **Rollover IRA (B3, C3).** All $25,000 is income. The age-55 exception does not cover IRAs, but the education exception covers $18,000. The tax is 10% × $7,000 = $700.\n6. **Roth IRA (B4, C4).** June is under 59½, so this is not qualified. Contributions of $9,000 come out tax-free first, leaving $12,000 - $9,000 = $3,000 of taxable earnings. No exception covers buying a car, so the additional tax is 10% × $3,000 = $300.",
+      "text": "1. **Walter's RMD (first table, B2).** He was born on March 3, 1952, so he is 74 at the end of 2026, and the table's factor is 25.5. Use the balance at the end of the year before: $612,000 ÷ 25.5 = **$24,000**. The $598,000 balance is for his 2027 RMD. June is more than 10 years younger, but the joint table applies only when the spouse is the sole beneficiary, and his children are the beneficiaries.\n2. **The deadline (B3).** Only the first RMD may wait until April 1 of the next year. Walter reached 73 in 2025 and took that year's RMD in December 2025, so 2026 was his second. Choose **December 31, 2026**. April 15, 2027, is the due date of the return, not of the distribution.\n3. **The excise tax (B4).** The July withdrawal was $15,000, so he fell short by $24,000 - $15,000 = $9,000. He took the missed $9,000 in February 2027, before the IRS contacted him, and he will report the tax on Form 5329. That earns the 10% rate: 10% × $9,000 = **$900**. The 25% rate would give $2,250. It would be $0 only with a waiver, which he will not request.\n4. **The 401(k) (second table, B2 and C2).** June made no after-tax contributions, so all **$40,000** is income. The $8,000 withheld is a payment toward the couple's tax, not a reduction of income. June retired on September 30, 2025, the year she turned 56. An employee who leaves in or after the year of turning 55 owes no additional tax on that employer's plan, so C2 is **$0**.\n5. **The rollover IRA (B3 and C3).** With no basis, all **$25,000** is income, whatever it paid for. The age-55 exception does not reach IRAs. The education exception covers the $18,000 of tuition and fees, but a new roof has no exception: ($25,000 - $18,000) × 10% = **$700**.\n6. **The Roth IRA (B4 and C4).** June is 57, so this is not a qualified distribution, although her first contribution was more than five years ago. Her $9,000 of contributions comes out first, tax-free. The rest is earnings: $12,000 - $9,000 = **$3,000** of income. Buying a car is no exception, so the additional tax is 10% × $3,000 = **$300**.",
       "followups": [
-        "Why does the February 2027 withdrawal not count for 2026?",
-        "Why doesn't the five-year rule make the Roth qualified?",
-        "How would a rollover have changed the 401(k) result?"
+        "What if June had moved the 401(k) to an IRA first?",
+        "What if June had left Halden at 54?",
+        "What if June's Roth withdrawal had been $8,000?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00036.tbs-exhibits.v2",
+      "id": "TBS-TCP-00036.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Walter Brennan: IRA Statement Summary.** Use his birth date, beneficiaries, and the right year-end balance for the required distribution. The dated distributions, Form 5329 plan, and waiver and IRS facts bear on the excise tax.\n\n**Uniform Lifetime Table (Excerpt).** Pick the row for Walter's age at the end of 2026, which you get from the birth date on the statement.\n\n**June Brennan: 2026 Distributions.** Use June's birth and retirement dates and each account's note to decide whether an early distribution exception applies. The notes also say how the money was used. The sentence on nondeductible and after-tax contributions tells you whether any of the money was already taxed. Decide whether the plan's withholding changes what is income. Compare the Roth withdrawal with her total contributions. You can skip what the Roth account was worth.",
+      "text": "**Walter Brennan: IRA Statement Summary.** This is for the first table.\n\n- **Birth date.** Work out his age at the end of 2026, and the year in which he reached 73.\n- **Beneficiaries.** They tell you whether the Uniform Lifetime Table is the right one for him.\n- **The two balances.** Decide which year-end balance the 2026 distribution is based on.\n- **The three distributions.** Sort them by the year each one counts for. The December 2025 entry also helps you decide whether 2026 was his first required year.\n- **The paragraph below the table.** Four facts bear on the excise tax: when he made up the shortfall, that he will file Form 5329, that he will not ask for a waiver, and that the IRS has not contacted him.\n\n**Uniform Lifetime Table (Excerpt).** Use a single factor from it. The row is for the age that Walter reaches during 2026, not his age on the date of a withdrawal.\n\n**June Brennan: 2026 Distributions.** This is for the second table. For each account, figure the income first and the additional tax second.\n\n- **Birth and retirement dates.** Work out her age when she left Halden, and her age in 2026. They answer different questions.\n- **No nondeductible or after-tax contributions.** This tells you whether any of the money in the first two accounts was already taxed.\n- **Halden 401(k).** Decide whether tax withheld changes the amount of income.\n- **Rollover IRA.** The money was used for two things. Match each use with the exceptions that apply to an IRA. Decide whether it matters that the money once came from an employer's plan.\n- **Roth IRA.** Compare the withdrawal with her total contributions, and use her age as well as the date of her first contribution. The account's $16,500 value changes no answer.",
       "followups": [
-        "How is a required minimum distribution figured?",
-        "What are the Roth ordering rules?",
-        "When does the age-55 exception apply?"
+        "When does a 401(k) participant have to start distributions?",
+        "What makes a Roth distribution qualified?",
+        "What is the additional tax on early SIMPLE IRA withdrawals?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00036.tbs-concept": 2,
-    "TBS-TCP-00036.tbs-steps": 2,
-    "TBS-TCP-00036.tbs-exhibits": 2
+    "TBS-TCP-00036.tbs-concept": 3,
+    "TBS-TCP-00036.tbs-steps": 3,
+    "TBS-TCP-00036.tbs-exhibits": 3
   }
 }

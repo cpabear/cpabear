@@ -3,45 +3,45 @@
   "hash": "adb4074c1d89",
   "answers": [
     {
-      "id": "TBS-ISC-00022.tbs-concept.v1",
+      "id": "TBS-ISC-00022.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Name the threat agent by who acted and why, and the attack type by how it was done.\n\n- **Outsider motives.** A hacktivist promotes a cause. An organized crime group seeks profit. A competitor wants business information. A nation-state actor is backed by a government.\n- **Insiders.** A malicious insider uses granted access to do harm on purpose. A negligent insider causes harm by accident.\n- **Attack methods.** Look at the mechanism: how access or damage happened, such as through a flood of traffic, a deceptive message, hidden code, or a physical door.\n\nCalder's five incidents each come with investigation findings that point to the actor, while the register shows the method. See [Types of Threat Agents](/isc/security/threats-and-attacks#types-of-threat-agents).",
+      "text": "A threat agent is who is behind an attack, and the type of attack is how it was carried out. Keep the two questions apart, because the same kind of attacker can use many methods.\n\n**Who acted and why.** First ask whether the person had authorized access.\n\n- **Insiders** did, as employees or contractors. A malicious insider means to do harm, and a negligent one causes it by accident.\n- **Outsiders** are told apart by motive and backing. Hacktivists promote a cause, organized crime wants money, competitors want trade secrets, and nation-state actors work for a government. Script kiddies use ready-made tools for the thrill.\n\nThe person whose mistake let the attacker in is not always the agent behind the incident.\n\n**How it was done.** Look at the mechanism and not at the harm, since very different attacks can end in the same loss. Some types are easy to confuse:\n\n- A **Trojan horse** is a harmful program dressed up as a useful one. A **logic bomb** is harmful code inside a real program that waits for a condition.\n- **Spear phishing** goes after a chosen person's password or computer, and **whaling** does the same to an executive. **Business email compromise** poses as someone trusted to get money sent or payment details changed.\n- **Pharming** corrupts the address lookup, so victims land on a fake site. A **watering hole attack** infects the real site that the victims already visit.\n\nFor Calder Ridge, each incident has one record of what happened and one of what investigators learned later. You usually need both to answer both questions. See [Types of Threat Agents](/isc/security/threats-and-attacks#types-of-threat-agents).",
       "followups": [
-        "How does a hacktivist differ from a nation-state actor?",
-        "What is the difference between a logic bomb and a Trojan?",
-        "How does spear phishing differ from business email compromise?"
+        "What is an advanced persistent threat?",
+        "Is a former contractor an internal or external threat?",
+        "What is a recruited insider?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00022.tbs-steps.v1",
+      "id": "TBS-ISC-00022.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **IR-1, order portal (B2, C2).** The Investigation Notes show a group protesting the old-growth harvest, with no demand for money. That makes it a Hacktivist. Traffic from about 60,000 devices flooded the portal, a Distributed denial of service (DDoS).\n2. **IR-2, payment (B3, C3).** A criminal ring took the money for profit, so it is an Organized crime group. It used the supplier's taken-over email to redirect payments, which is Business email compromise. The clerk's missed call was careless, but the attacker is the ring.\n3. **IR-3, deleted files (B4, C4).** The programmer acted on purpose with access Calder gave him, so he is a Malicious insider. His hidden code waited until his employee number disappeared, which makes it a Logic bomb.\n4. **IR-4, drawings (B5, C5).** The rival paid for the drawings and used the design, so the agent is the Competitor. The man followed an engineer through a badge door, which is Tailgating.\n5. **IR-5, malware (B6, C6).** A federal advisory ties the malware to a foreign intelligence service, a Nation-state actor. Attackers planted code on an association site the engineers visited, a Watering hole attack.",
+      "text": "1. **IR-1, agent (B2).** The Investigation Notes say a group took the portal down to protest a timber harvest. It asked for no money, and nothing points to a government. Acting for a cause makes it a **Hacktivist**.\n2. **IR-1, attack (C2).** The register shows 40 times the normal traffic from about 60,000 addresses, mostly home routers and cameras. Flooding a site from many sources so that customers cannot reach it is a **Distributed denial of service (DDoS)**.\n3. **IR-2, agent (B3).** The money went to a ring that has run the same scheme against dozens of companies. Crime for profit on that scale is an **Organized crime group**. The clerk who did not call the supplier was careless, but the clerk did not start the attack, so Negligent insider is wrong.\n4. **IR-2, attack (C3).** The email came from the supplier's real account, which criminals had taken over, and it asked for a change of bank details. That is **Business email compromise**. Spear phishing aims at a password or at planting malware, and this email aimed at a payment.\n5. **IR-3, agent (B4).** The programmer had been told in April that the job would end, and added the code in May through rights that Calder had granted. Authorized access used on purpose to do harm makes a **Malicious insider**.\n6. **IR-3, attack (C4).** The code sat inside the payroll program and did nothing until the programmer's employee number was gone from the master file. Harmful code that waits for a condition is a **Logic bomb**. It is not a Trojan horse, because nobody was tricked into installing a fake program.\n7. **IR-4, agent (B5).** A contractor said the rival sawmill paid a man to get the drawings, and its brochure then described the same design. The agent is a **Competitor**. The man in the uniform was no insider, since he had no authorized access.\n8. **IR-4, attack (C5).** He followed an engineer through a badge-controlled door without badging in: **Tailgating**.\n9. **IR-5, agent (B6).** A federal advisory ties the malware to a foreign intelligence service, and it stayed hidden for about 14 months while it sent out data: **Nation-state actor**. Kiln designs would interest a competitor too, but the evidence names a government.\n10. **IR-5, attack (C6).** Attackers planted code on the website of an association that the engineers trust and visit, and out-of-date browsers let it in: **Watering hole attack**. In pharming, the engineers would have landed on a fake site. This one was real.",
       "followups": [
-        "Why is the man in IR-4 not an insider?",
-        "How does pharming differ from a watering hole attack?",
-        "What control stops business email compromise?"
+        "Which change controls would have stopped the deletion of the timekeeping files?",
+        "How could Calder have kept the man out?",
+        "Would antivirus software have caught the code in the payroll program?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00022.tbs-exhibits.v1",
+      "id": "TBS-ISC-00022.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Security Incident Register.** It shows how each incident happened, which decides the type of attack in column C. For each, note the delivery method: traffic volume, an email request, when files vanished, how someone entered, or how workstations were infected. The dollar amounts and delays change no choice.\n\n**Investigation Notes.** These decide the threat agent in column B. For each, ask who was behind it, what they wanted, and whether they had authorized access. Also check for payment, government ties, or a stated cause. The IR-3 and IR-5 notes also explain how the code behaved and how it arrived, which helps with column C.",
+      "text": "**Security Incident Register.** This tells you what happened, so start here for the type of attack in column C.\n\n- **IR-1.** Look at how much traffic there was, where it came from, and what customers could no longer do.\n- **IR-2.** Look at whose account sent the email and what it asked for. Compare that with what each kind of deceptive message is after.\n- **IR-3.** Look at when the files vanished and what was running at the time. The register does not say how it was done, so you need the notes for that.\n- **IR-4.** Look at how the man got past the door and what he did inside.\n- **IR-5.** The register tells you what the malware did and for how long. The notes explain how it arrived.\n- **The amounts, delays, and recoveries.** They show how serious each incident was and change no answer.\n\n**Investigation Notes.** This tells you who was behind each incident and why, so use it for the threat agent in column B.\n\n- **The motive.** For each incident, look for a demand for money, a cause, a grudge, a commercial gain, or a tie to a government. Where the notes say that something was not found, use that too.\n- **The access.** Ask whether the person had been given access to the system or the building, and whether the harm was intended.\n- **The people in the middle.** Some of the people mentioned made a mistake or were used by someone else. Decide who was behind the attack and who only made it easier.\n- **How the code worked or arrived.** The notes on IR-3 and IR-5 hold facts that you need for column C as well.\n- **Dates.** For IR-3, put the April, May, and June dates in order before you judge intent.",
       "followups": [
-        "What makes an insider malicious rather than negligent?",
-        "What is a watering hole attack?",
-        "How can a company prevent tailgating?"
+        "How does a virus differ from a worm?",
+        "What separates a white-hat hacker from a black-hat hacker?",
+        "Which controls protect against social engineering?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00022.tbs-concept": 1,
-    "TBS-ISC-00022.tbs-steps": 1,
-    "TBS-ISC-00022.tbs-exhibits": 1
+    "TBS-ISC-00022.tbs-concept": 2,
+    "TBS-ISC-00022.tbs-steps": 2,
+    "TBS-ISC-00022.tbs-exhibits": 2
   }
 }

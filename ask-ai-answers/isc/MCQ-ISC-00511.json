@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00511.mcq-concept.v2",
+      "id": "MCQ-ISC-00511.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A finding is built from parts that each answer one question:\n\n| Element | Question | Bear's finding |\n|---|---|---|\n| Condition | What did we find? | 4 of 25 sampled former employees kept access for more than 30 days |\n| Criteria | What should have happened? | Policy requires access to be removed within one business day |\n| Cause | Why did it happen? | HR does not notify IT when employees leave |\n| Effect | What is the risk? | Former employees could read or export customer data, increasing the risk of data theft |\n| Recommendation | What should be done? | Not yet written; for example, an automated workflow that sends each departure from HR to IT |\n\nThe quoted sentence looks ahead to possible harm from the problem found. That is the effect, which tells management why the finding matters. See [Security Assessment Reports](/isc/security/security-testing#security-assessment-reports).",
+      "text": "This question tests the structure of a finding in a security assessment report.\n\nThe idea: a finding is more useful when it is built the same way every time, so a reader can see what was wrong, by what standard, why, and why it matters. The chapter uses the five-part structure familiar from internal audit.\n\nEach element answers one question. Here is Bear Co.'s finding, sorted into them:\n\n| Element | Question | Bear's finding |\n|---|---|---|\n| Condition | What did we find? | 4 of 25 sampled former employees kept access for more than 30 days |\n| Criteria | What should have happened? | Policy requires access to be removed within one business day |\n| Cause | Why did it happen? | HR does not notify IT when employees leave |\n| Effect | What is the risk? | Former employees could read or export customer data, increasing the risk of data theft |\n| Recommendation | What should be done? | Not yet written; for example, an automated workflow that sends each departure from HR to IT |\n\nThe quoted sentence looks forward to harm that could follow from the condition. That is the effect. It is the element that tells management why the finding deserves attention, and together with the likelihood of that harm it supports the finding's risk rating.\n\nSo the sentence states the effect. See [Security Assessment Reports](/isc/security/security-testing#security-assessment-reports).",
       "followups": [
         "What sections does a security assessment report contain?",
         "How should the recommendation relate to the cause?",
         "How do likelihood and impact combine into a rating?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00511.mcq-explain-choices": 1,
-    "MCQ-ISC-00511.mcq-concept": 2,
+    "MCQ-ISC-00511.mcq-concept": 3,
     "MCQ-ISC-00511.mcq-remember": 1
   }
 }

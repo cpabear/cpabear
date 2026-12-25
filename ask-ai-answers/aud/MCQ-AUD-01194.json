@@ -3,33 +3,33 @@
   "hash": "cab815d39b2e",
   "answers": [
     {
-      "id": "MCQ-AUD-01194.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01194.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the report should include an alert restricting its use to Bear and Kodiak. When criteria are available only to specified parties, the report is restricted to them.\n\n**The firm should express a qualified opinion on the schedule.** A qualified opinion answers a misstatement or scope limitation. Neither exists.\n\n**The report should include an alert restricting its use to Bear and Kodiak.** This is the answer. Only they have the confidential contract, so others could not understand what \"on time\" means. The opinion is unmodified.\n\n**The report should describe the criteria as an inherent limitation.** Inherent limitations are difficulties in measurement, not limited access.\n\n**The firm should decline the engagement, since criteria must be publicly available.** Criteria need only be available to intended users, and restricting the report to them meets that.",
+      "text": "The answer is that the report should include an alert restricting its use to Bear and Kodiak. The criteria decide who may use an attestation report, and when the criteria are available only to specified parties, the report is restricted to those parties.\n\n**The firm should express a qualified opinion on the schedule.** A qualified opinion answers a material misstatement or a scope limitation. The examination found no material misstatements, and nothing limited the work. The availability of the criteria affects who may use the report, not the opinion.\n\n**The report should include an alert restricting its use to Bear and Kodiak.** This is the answer. The delivery criteria sit in a confidential supply contract that only Bear and Kodiak can see. A reader without the criteria could not understand what \"on time\" was measured against, so the report carries an alert limiting its use to the two parties that have them. The opinion itself is unmodified.\n\n**The report should describe the criteria as an inherent limitation.** Inherent limitations concern difficulties in measuring the subject matter, such as estimates or uncertain measurement methods. Confidential criteria raise no measurement problem; they raise a question of who may use the report.\n\n**The firm should decline the engagement, since criteria must be publicly available.** Criteria must be available to the intended users, not to everyone. Criteria available only to specified parties are acceptable when the report's use is restricted to those parties.\n\nManagement's written assertion is there to show that the engagement is otherwise ordinary. It does not change who may use the report.",
       "followups": [
         "What if Bear published the delivery criteria on its website?",
         "Must the criteria be suitable as well as available?",
         "Could the firm report on management's assertion here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01194.mcq-concept.v2",
+      "id": "MCQ-AUD-01194.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An opinion means something only to readers who can see the criteria.\n\n| Criteria | Report |\n|---|---|\n| Suitable and available to all users, such as published with the schedule | General use, no alert |\n| Available only to specified parties, such as in a confidential contract | Alert restricting use to those parties |\n\nThis restriction is separate from the opinion, which responds to what the examination found. Inherent limitations, such as estimates, get their own paragraph.\n\nBear's delivery criteria sit in a confidential contract with Kodiak, and there is no misstatement. So the opinion is unmodified, with a restricted-use alert. See [Examination Report](/aud/attestation-and-review-engagements/sample-accountant-reports#examination-report).",
+      "text": "This question tests how the availability of criteria affects an attestation report. An examination measures a subject matter against criteria, so the opinion means something only to a reader who can see the criteria. If only some readers can see them, the report is meant only for those readers.\n\nThe rule, as the chapter states it: when the criteria are suitable and available to all users, the report is for general use. When the criteria are available only to specified parties, the report carries an alert restricting its use to those parties. An agreed-upon procedures report may carry the same kind of alert when the practitioner decides to restrict it.\n\n| Criteria | Report |\n|---|---|\n| Suitable and available to all users, such as published with the schedule | General use, no alert |\n| Available only to specified parties, such as in a confidential contract | Alert restricting use to those parties |\n\nThe alert is separate from the opinion. The opinion responds to what the examination found: unmodified when there is no material misstatement, modified when there is one or when the work was limited. Inherent limitations, such as estimates, get their own descriptive paragraph.\n\nBear's on-time delivery criteria come from its confidential contract with Kodiak, so only Bear and Kodiak have them. The examination found no material misstatements, so the opinion is unmodified, and the report carries an alert restricting its use to Bear and Kodiak. See [Examination Report](/aud/attestation-and-review-engagements/sample-accountant-reports#examination-report).",
       "followups": [
         "Why must users be able to see the criteria?",
         "Does an agreed-upon procedures report need a restriction too?",
         "Who are the three parties every attestation report names?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01194.mcq-explain-choices": 2,
-    "MCQ-AUD-01194.mcq-concept": 2,
+    "MCQ-AUD-01194.mcq-explain-choices": 3,
+    "MCQ-AUD-01194.mcq-concept": 3,
     "MCQ-AUD-01194.mcq-remember": 1
   }
 }

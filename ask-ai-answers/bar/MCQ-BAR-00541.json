@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00541.mcq-concept.v2",
+      "id": "MCQ-BAR-00541.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The fixed price is split by relative standalone selling price, so the discount is shared. Variable consideration goes entirely to one obligation when it relates specifically to it and that result fits the allocation objective.\n\nThe bonus rewards only how the equipment performs, so all of it goes to the equipment: $570,000 (75% of $760,000) + $80,000 = $650,000.\n\nSee [Putting It Together: A Multi-Element Contract](/bar/technical-accounting-assets-and-revenue/revenue-recognition#putting-it-together-a-multi-element-contract).",
+      "text": "This question tests how to allocate a transaction price that has a fixed part and a variable part tied to one obligation.\n\nThe idea: the fixed price is a price for the whole package, so it is split by relative standalone selling price, and any discount goes along in proportion. A bonus that rewards only how the equipment performs, though, is really part of the equipment's price, so all of it goes to the equipment.\n\nThe rule: the transaction price is allocated by relative standalone selling price, except that variable consideration is allocated entirely to one performance obligation when it relates specifically to that obligation and the result is consistent with the allocation objective.\n\n| Obligation | SSP | Share | Fixed price | Bonus | Total |\n|---|--:|--:|--:|--:|--:|\n| Custom equipment | $600,000 | 75% | $570,000 | $80,000 | $650,000 |\n| Maintenance | 200,000 | 25% | 190,000 | | 190,000 |\n| Total | $800,000 | 100% | $760,000 | $80,000 | $840,000 |\n\nBear's record with similar equipment supports including the bonus, so the transaction price is $840,000. The equipment is recognized over time and is 50% complete: $650,000 × 50% = $325,000. Maintenance has not begun. That is why Year 1 revenue is $325,000. See [Putting It Together: A Multi-Element Contract](/bar/technical-accounting-assets-and-revenue/revenue-recognition#putting-it-together-a-multi-element-contract).",
       "followups": [
         "When must variable consideration be spread by standalone selling price?",
         "How would a constrained bonus change the allocation?",
         "What entry records the $325,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00541.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00541.mcq-explain-choices": 1,
-    "MCQ-BAR-00541.mcq-concept": 2,
+    "MCQ-BAR-00541.mcq-concept": 3,
     "MCQ-BAR-00541.mcq-steps": 1
   }
 }

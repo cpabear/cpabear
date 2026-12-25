@@ -3,45 +3,45 @@
   "hash": "5bc5b027068f",
   "answers": [
     {
-      "id": "TBS-ISC-00064.tbs-concept.v1",
+      "id": "TBS-ISC-00064.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Change management makes sure only authorized, reviewed, and tested changes reach production. You test it by comparing what actually changed with what the policy requires.\n\n- **Independent review.** Someone other than the author approves code, including changes to the pipeline itself.\n- **Gates.** A build deploys only after every required stage passes.\n- **Emergencies.** A faster path applies only to true emergencies, with approval afterward on time.\n- **Parameters.** Settings such as credit limits need approval before they change.\n- **Completeness.** Start from production logs, because changes that skip the process leave no ticket.\n\nHarlowe's policy sets the exact conditions for each, so test every change against them.\n\nSee [Testing Change Control Policies](/isc/information-systems/change-management#testing-change-control-policies).",
+      "text": "Change management exists so that nothing reaches a live system unless someone with authority approved it, someone independent reviewed it, and the required tests passed. An audit of it compares what actually changed with what the policy demands.\n\n- **Independent review.** Whoever writes a change cannot be the one who approves it. A senior title or an administrator role does not make a person independent of their own work.\n- **Gates.** A required test is a control only if a failure stops the build. If someone can wave a failed build through, the test only gives advice.\n- **The pipeline itself.** Whoever can edit its settings can weaken every gate, so its settings need the same review as code.\n- **Emergencies.** The faster path is for defined situations only. Check two things in order: did the change qualify, and were the later steps done on time?\n- **Parameters.** A setting such as a credit limit can matter more than code, because it affects every loan from that moment. Approval has to come first. Approval afterward shows that somebody noticed, not that the change was authorized.\n- **Where a test starts.** A test that begins with a list can never reach something that is not on it. Before you choose a population, ask what each record would leave out.\n- **Prevent or detect.** A preventive control stops a wrong change from happening. A detective control finds it later.\n\nFor Harlowe, match each log entry to one section of the policy, and compare the names, the route to production, and the dates. See [Testing Change Control Policies](/isc/information-systems/change-management#testing-change-control-policies).",
       "followups": [
-        "What makes a change an emergency?",
-        "Why protect the deployment pipeline's configuration?",
-        "Why is detecting an unauthorized change not enough?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-ISC-00064.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **D-1 and D-6 (first table, B2, B7).** D-1 had a ticket, independent approval, and passed all stages. D-6 restored stopped disbursements, had phone approval, and the owner approved it the next business day. Choose No exception for both.\n2. **D-2 (B3).** R. Dyal wrote and approved the pull request, so no independent engineer reviewed it. Choose merged without that approval.\n3. **D-3 (B4).** The security scan failed, but an override deployed the build. Choose deployed although a required stage failed.\n4. **D-4 (B5).** Files were copied to production with no pull request or ticket. Choose reached production outside the pipeline.\n5. **D-5 (B6).** S. Novak committed pipeline configuration directly to the main branch. A ticket does not replace a reviewed pull request, so choose the pipeline configuration result.\n6. **D-7 (B8).** A banner neither restores loan processing nor closes an exploited vulnerability. Choose handled as an emergency although it did not qualify.\n7. **P-1 and P-4 (second table, B2, B5).** The chief credit officer approved each ticket before the change. Choose No exception.\n8. **P-2 (B3).** The change on November 12 preceded approval on November 16. Choose changed before approval.\n9. **P-3 (B4).** The vendor account raised the limit with no ticket. Detection later does not authorize it, so choose no approved ticket.\n10. **Population (third table, B2).** Trace the production change log and admin console log back to tickets. Starting from tickets would miss changes that never had one.\n11. **Prevention (B3).** Choose removing developers' standing administrator access, which stops direct copying. Log reviews only detect it, and tickets or scans can be skipped.",
-      "followups": [
-        "What does tracing tickets forward to production test?",
-        "How should emergency access to production be granted?",
-        "Why can't a repository administrator approve their own change?"
+        "How is a standard change different from an emergency change?",
+        "Which parameters matter most in an ERP system?",
+        "What can a small IT department do without enough people?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00064.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Change Management Policy.** Each row is judged against one of its sections. Note who may approve, which stages must pass, what qualifies as an emergency, the deadline for later approval, and when parameter approval must come.\n\n**Production Change Log.** For every row in the first table, compare author with approver, how the change reached production, the ticket, and for emergencies what was fixed and the approval day. The quarter's deployment total changes no answer.\n\n**Credit Parameter Change Log.** For the second table, compare each change date with its approval date and who approved it, and check whether a ticket exists. These logs also help with the questions in the third table.",
+      "id": "TBS-ISC-00064.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **D-1 (first table, B2).** The Production Change Log shows a ticket, an approver other than the author, and all stages passed: **No exception**.\n2. **D-2 (B3).** R. Dyal is both author and approver. Section 4.2 wants another engineer, and administrator rights do not change that: **Merged without approval by an engineer other than the author**.\n3. **D-3 (B4).** Review was proper, but the security scan failed, and an administrator overrode it. Section 4.3 has no override: **Deployed although a required pipeline stage failed**.\n4. **D-4 (B5).** Files went from a workstation straight to the servers, with no pull request: **Reached production outside the pipeline, with no ticket**.\n5. **D-5 (B6).** A ticket exists, but S. Novak committed the pipeline setting directly to the main branch. Section 4.4 requires a pull request: **Pipeline configuration changed without an approved pull request**.\n6. **D-6 (B7).** All disbursements had stopped, so section 4.5 applies. The manager approved by phone, and the application owner approved on Wednesday, the next business day. The integration test may be left out on this path: **No exception**.\n7. **D-7 (B8).** The approvals were on time, but a holiday banner neither restores loan processing nor closes an exploited flaw: **Handled as an emergency although it did not qualify as one**.\n8. **P-1 (second table, B2).** The Credit Parameter Change Log shows approval on October 8 and the change on October 9: **No exception**.\n9. **P-2 (B3).** The ratio changed on November 12 and was approved on November 16. For four days, loans were judged by a limit nobody had authorized: **Changed before the chief credit officer approved it**.\n10. **P-3 (B4).** The vendor's support account raised the limit with no ticket: **Changed with no approved ticket**. The Monday comparison caught it, but catching a change does not authorize it.\n11. **P-4 (B5).** This change reversed P-3. The chief credit officer approved the ticket that same day, before the change: **No exception**.\n12. **Population (third table, B2).** D-4 and P-3 have no ticket, so no test that starts from tickets could find them. Choose **The production change log and the admin console log, traced back to tickets**. Pull requests would miss both changes too, because neither had one.\n13. **Prevention (B3).** D-4 was possible because a developer holds an administrator account on the servers. Choose **Remove developers' standing administrator access to the production servers**. A monthly review finds the change too late, and a ticket rule or another scan does nothing to someone who goes around the process.",
       "followups": [
-        "What should a change ticket show?",
-        "How do auditors test completeness of changes?",
-        "What does file integrity monitoring detect?"
+        "Should the vendor's support account keep its access?",
+        "How should Harlowe follow up on the loans affected by P-2?",
+        "What would show that the emergency path is overused?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-ISC-00064.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Change Management Policy.** This is the yardstick for the first two tables.\n\n- **4.1 to 4.4.** They govern ordinary changes: a ticket, one route to production, an independent approver, three test stages, and the same review for the pipeline's own settings.\n- **4.5.** Separate its parts: what counts as an emergency, who approves at first, which stage may be left out, and the deadline for the owner's approval.\n- **4.6.** Note who must approve a parameter, in what form, and whether that comes before or after the change.\n\n**Production Change Log.** This is for the first table. Read each row in the same order.\n\n- **What changed.** Decide which section applies. For the emergencies, test this against the definition before you look at any dates.\n- **How it reached production.** Look for a stage that did not pass, or a route other than the pipeline.\n- **Pull request.** Compare the author's name with the approver's. Job titles do not matter here.\n- **Ticket.** Check that there is one, and for emergencies compare the approval day with the change day.\n- **The lines above the table.** They say which systems produced this list, which helps with the first question of the third table. The count of 126 deployments changes no answer.\n\n**Credit Parameter Change Log.** This is for the second table.\n\n- **Changed, and ticket and approval.** Compare the two dates and see who approved. When both fall on one day, look for what the log says about the order.\n- **Who made the change.** Ask whether the account belongs to someone who should be changing credit policy.\n- **The old and new values.** Whether a new limit is wise is not the question, so the amounts change no answer.",
+      "followups": [
+        "What does version control history show an auditor?",
+        "What is a firefighter account?",
+        "Who should review changes to a pipeline's settings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00064.tbs-concept": 1,
-    "TBS-ISC-00064.tbs-steps": 2,
-    "TBS-ISC-00064.tbs-exhibits": 1
+    "TBS-ISC-00064.tbs-concept": 2,
+    "TBS-ISC-00064.tbs-steps": 3,
+    "TBS-ISC-00064.tbs-exhibits": 2
   }
 }

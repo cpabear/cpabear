@@ -3,33 +3,33 @@
   "hash": "c7359bdec514",
   "answers": [
     {
-      "id": "MCQ-AUD-01083.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01083.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that management is responsible for the other information. The auditor got the annual report before the report date, so the report has an Other Information section. That section states management's responsibility.\n\n**That the auditor provides limited assurance on the other information.** The auditor gives no assurance of any kind on it. Limited assurance comes from a review, and reading is not a review.\n\n**That the other information is fairly stated in relation to the statements.** That wording belongs to supplementary information reported on under AU-C 725. Other information gets no such statement.\n\n**That the auditor audited the other information along with the statements.** The auditor only reads and considers it. It does not audit or review it.\n\n**That management is responsible for the other information.** This is the answer. The section also identifies what was obtained, says the opinion does not cover it, and describes the auditor's duty to read it.",
+      "text": "The answer is that management is responsible for the other information. Honeycomb & Hollow obtained the annual report before the report date, so its report on Bear Co. includes an Other Information section, and the section opens with management's responsibility.\n\n**That the auditor provides limited assurance on the other information.** The auditor provides no assurance of any kind on other information. The section says the opinion does not cover it and that the auditor does not express an opinion or any form of assurance on it. Limited assurance is what a review provides, and reading other information is not a review.\n\n**That the other information is fairly stated in relation to the statements.** That wording comes from AU-C 725, for supplementary information the auditor reports on in relation to the financial statements as a whole. Other information under AU-C 720 gets no such statement.\n\n**That the auditor audited the other information along with the statements.** The auditor reads and considers the other information but does not audit or review it.\n\n**That management is responsible for the other information.** This is the answer. The section states management's responsibility, identifies the other information obtained (here, the letter to shareholders and the selected financial data), says the opinion does not cover it and that no opinion or any form of assurance is expressed, describes the auditor's responsibility to read and consider it, and says the auditor must describe any uncorrected material misstatement. Honeycomb & Hollow found none, so nothing further is described.",
       "followups": [
         "What changes in the section if a misstatement is found?",
         "Does an issuer's report include this section too?",
         "How is other information different from supplementary information?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01083.mcq-concept.v2",
+      "id": "MCQ-AUD-01083.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Readers might assume the auditor stands behind everything in the annual report. So the report says who is responsible for other information and how little the auditor did with it.\n\nWhen the auditor has some or all of it by the report date, a separate \"Other Information\" section:\n\n- says management is responsible for it;\n- identifies what was obtained;\n- says the opinion does not cover it and no opinion or assurance is expressed;\n- describes the auditor's duty to read it and consider whether it is materially inconsistent with the statements or otherwise seems materially misstated; and\n- says any uncorrected material misstatement must be described, and describes one if it exists.\n\nHoneycomb & Hollow found none. See [Nonissuers](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#nonissuers).",
+      "text": "This question tests what a nonissuer's auditor's report says about other information. Because readers might assume the auditor stands behind everything in the annual report, the report spells out who is responsible for the other information and how little the auditor did with it.\n\nWhen the auditor has obtained some or all of the other information by the report date, the report includes a separate section titled \"Other Information.\" It:\n\n- states that management is responsible for the other information;\n- identifies the other information obtained before the report date;\n- states that the opinion does not cover it and that the auditor does not express an opinion or any form of assurance on it;\n- describes the auditor's responsibility to read it and consider whether it is materially inconsistent with the financial statements or otherwise appears to be materially misstated; and\n- states that the auditor must describe any uncorrected material misstatement of it, and describes one if it exists.\n\nHoneycomb & Hollow obtained Bear's letter to shareholders and selected financial data before the report date and found no misstatement. So its section names those documents, states management's responsibility, and disclaims any assurance, with no misstatement described. Limited assurance, \"fairly stated,\" and an audit of the other information all claim more than the auditor did. See [Nonissuers](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#nonissuers).",
       "followups": [
-        "Which other information does the section identify?",
         "When is the Other Information section left out?",
-        "How does the section describe the auditor's responsibility?"
+        "Must an issuer's audit report have an Other Information section?",
+        "Is a press release part of Bear's other information?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01083.mcq-explain-choices": 2,
-    "MCQ-AUD-01083.mcq-concept": 2,
+    "MCQ-AUD-01083.mcq-explain-choices": 3,
+    "MCQ-AUD-01083.mcq-concept": 4,
     "MCQ-AUD-01083.mcq-remember": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "97a70b3c17c8",
   "answers": [
     {
-      "id": "MCQ-FAR-01247.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01247.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $15,000. A change in accounting principle adjusts the beginning retained earnings of the earliest period presented, net of tax.\n\n**$15,000.** This is the answer. Year 2 is the earliest period, so use the December 31, Year 1, difference: $20,000 × (1 - 0.25).\n\n**$20,000.** This uses the right date but forgets that the higher past income would have been taxed at 25%.\n\n**$24,000.** This is $32,000 × 75%, the December 31, Year 2, difference. It would apply only if Year 3 were presented alone.\n\n**$30,000.** This is $40,000 × 75%. Year 2 and Year 3 effects belong in those years' income, not beginning retained earnings.",
+      "text": "The answer is $15,000. A change in accounting principle is applied retrospectively. With comparative statements, the cumulative effect on all periods before the earliest period presented, net of tax, adjusts that period's beginning retained earnings.\n\n**$15,000.** This is the answer. The earliest period presented is Year 2, so the adjustment at January 1, Year 2, uses the difference at December 31, Year 1: $20,000 × (1 - 0.25) = $15,000.\n\n**$20,000.** This uses the right date but leaves out the tax. Higher inventory means higher past income and higher income taxes on it, so the adjustment to retained earnings is net of the $5,000 tax effect.\n\n**$24,000.** This uses the December 31, Year 2, difference net of tax: $32,000 × 75%. That would be the adjustment if Polar presented Year 3 alone, when January 1, Year 3, would be the earliest date. Because Year 2 is presented too, the adjustment moves back to January 1, Year 2, and Year 2 itself is restated.\n\n**$30,000.** This uses the December 31, Year 3, difference net of tax: $40,000 × 75%, as if the cumulative effect ran through the year of change. The effects for Year 2 and Year 3 show up in each year's restated or reported income, not in beginning retained earnings.\n\n| Piece of the $40,000 difference | Where it goes |\n|---|---|\n| $20,000 through Year 1 | Beginning retained earnings of Year 2 ($15,000 net of tax) |\n| $12,000 during Year 2 | Restated Year 2 income |\n| $8,000 during Year 3 | Year 3 income under FIFO |",
       "followups": [
         "How would a change in depreciation method be handled?",
         "What if Polar presented only Year 3?",
         "Is a change from FIFO to weighted-average treated the same?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01247.mcq-concept.v2",
+      "id": "MCQ-FAR-01247.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A change from weighted-average to FIFO is a **change in accounting principle**. It is applied retrospectively, as if the new method had always been used.\n\n- Restate every period presented.\n- Put the after-tax effect on all earlier periods in the beginning retained earnings of the **earliest period presented**.\n- Never run it through current net income.\n\nPolar presents Year 2 and Year 3, so only the difference built up before Year 2 adjusts retained earnings. The $12,000 added during Year 2 goes into restated Year 2 income.\n\nSee [Changes in Accounting Principle](/far/equity/stockholders-equity#changes-in-accounting-principle).",
+      "text": "The question tests retrospective application of a change in accounting principle when more than one year is presented. The goal is comparability: the reader should see every year presented as if the new method had always been used. Anything that belongs to years before those shown is gathered into one adjustment at the start of the earliest year.\n\nThe rule: a **change in accounting principle**, such as weighted-average to FIFO, is applied retrospectively. The statements for every period presented are restated, and the cumulative effect on all earlier periods, net of tax, adjusts the beginning retained earnings of the **earliest period presented**. It never passes through the current year's net income.\n\nApplied to Polar: it presents Year 2 and Year 3, so the earliest period is Year 2, and the adjustment is at January 1, Year 2. The cumulative effect on all years before that is the $20,000 difference in inventory at December 31, Year 1. Net of 25% tax, it is $20,000 × 75% = $15,000, an increase in retained earnings. The $12,000 the difference grew during Year 2 goes into restated Year 2 income, and Year 3 is simply reported under FIFO.\n\nThe chapter covers this in [Changes in Accounting Principle](/far/equity/stockholders-equity#changes-in-accounting-principle).",
       "followups": [
         "How does a change in estimate differ from this?",
         "What would the adjustment be with single-year statements?",
         "How is the tax effect on the adjustment computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01247.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01247.mcq-explain-choices": 2,
-    "MCQ-FAR-01247.mcq-concept": 2,
+    "MCQ-FAR-01247.mcq-explain-choices": 3,
+    "MCQ-FAR-01247.mcq-concept": 3,
     "MCQ-FAR-01247.mcq-steps": 1
   }
 }

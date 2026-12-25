@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00952.mcq-concept.v2",
+      "id": "MCQ-FAR-00952.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An asset bought on account is an addition when it arrives but a cash outflow only when paid.\n\nSo cash paid is additions, less noncash acquisitions, less any increase (plus any decrease) in payables for PP&E:\n\n| | Amount |\n|---|---:|\n| Additions | $540,000 |\n| Add: owed at January 1, paid this year | 45,000 |\n| Less: owed at December 31, not yet paid | (70,000) |\n| Cash paid for property, plant, and equipment | $515,000 |\n\nDepreciation is not a cash flow. See [Cash Flows From the Rollforward](/far/accounting-basics/reconciling-inventory-ppe-and-payables#cash-flows-from-the-rollforward).",
+      "text": "This question tests the difference between the additions line of a fixed asset rollforward and the cash paid for those additions.\n\nIn plain terms, an asset bought on account is an addition the day it arrives but a cash outflow only when the invoice is paid. So the year's cash paid includes last year's unpaid purchases, which were settled this year, and excludes this year's unpaid purchases, which will be settled next year.\n\nThe rule, as the chapter states it: cash paid for additions is the additions line, less noncash acquisitions, less any increase (or plus any decrease) in payables for PP&E during the year.\n\n| | Amount |\n|---|---:|\n| Additions | $540,000 |\n| Add: owed at January 1, paid this year | 45,000 |\n| Less: owed at December 31, not yet paid | (70,000) |\n| Cash paid for property, plant, and equipment | $515,000 |\n\nThe two middle lines together are the $25,000 increase in the amount owed. Bear acquired no assets for notes or stock, so there is no noncash adjustment.\n\nDepreciation reduces the net book value in the rollforward, but it is not a cash flow and has no place in the investing computation. See [Cash Flows From the Rollforward](/far/accounting-basics/reconciling-inventory-ppe-and-payables#cash-flows-from-the-rollforward).",
       "followups": [
         "What if one addition were bought with a note?",
         "What if Bear had paid cash for every addition?",
         "How would a trade-in of old equipment be reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00952.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00952.mcq-explain-choices": 1,
-    "MCQ-FAR-00952.mcq-concept": 2,
+    "MCQ-FAR-00952.mcq-concept": 3,
     "MCQ-FAR-00952.mcq-steps": 1
   }
 }

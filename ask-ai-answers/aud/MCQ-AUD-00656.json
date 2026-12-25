@@ -3,33 +3,33 @@
   "hash": "45c7e87ca1eb",
   "answers": [
     {
-      "id": "MCQ-AUD-00656.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00656.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is monetary unit sampling, another name for PPS. The facts all fit: few expected misstatements, an overstatement test, no estimate of the standard deviation, and an interim start.\n\n**Mean-per-unit estimation.** It ignores recorded values, which helps only when records are unreliable. It also needs a standard deviation estimate and usually takes the largest sample.\n\n**Ratio estimation.** It needs a reasonable number of misstatements for a reliable estimate, and its sample size depends on variability.\n\n**Difference estimation.** It has the same two problems: few errors to work with and an unknown variability.\n\n**Monetary unit sampling.** This is the answer. PPS is efficient with few misstatements, needs no standard deviation, and suits testing existence. Its interval can be applied to invoices as they are posted.",
+      "text": "The answer is monetary unit sampling. Kodiak's facts line up with monetary unit sampling, another name for PPS, on every point: few misstatements expected, an overstatement test, no reliable estimate of the standard deviation, and selection that starts at an interim date.\n\n**Mean-per-unit estimation.** Mean-per-unit ignores recorded values, which helps only when records are unreliable, and Kodiak's records are reliable. As a classical method, it also needs an estimate of the standard deviation to set its sample size, which the auditor does not have, and its sample is usually the largest of the methods.\n\n**Ratio estimation.** Ratio estimation needs a reasonable number of misstatements in the sample to give a reliable estimate, and few are expected here. Its sample size also depends on the population's variability, which the auditor cannot estimate.\n\n**Difference estimation.** Like ratio estimation, it needs a reasonable number of misstatements, and its sample size depends on variability too.\n\n**Monetary unit sampling.** This is the answer. PPS is efficient when few misstatements are expected. Its sample size does not depend on the population's standard deviation. It is well suited to testing for overstatement, such as the existence of receivables. And because selection applies an interval to a running total, the auditor can begin selecting as invoices are posted, before the complete population is available.\n\nThe 1,800 customer accounts would matter to mean-per-unit or difference estimation; PPS samples dollars, so the count plays no part.",
       "followups": [
         "What would make a classical method the better choice?",
         "How does interim selection work with a sampling interval?",
         "What weakness of PPS could matter for receivables?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00656.mcq-concept.v2",
+      "id": "MCQ-AUD-00656.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Match the method to the facts. Four of Kodiak's facts point to PPS:\n\n- **Few misstatements expected.** PPS is efficient here. Ratio and difference estimation need a reasonable number of misstatements.\n- **No standard deviation estimate.** PPS does not need one. Classical methods do.\n- **Existence of receivables.** PPS suits tests for overstatement.\n- **Interim selection.** PPS can apply its interval as invoices are posted.\n\nPPS is weak at finding understatements and needs separate treatment of credit balances, but neither rules it out here. See [Advantages and Disadvantages](/aud/audit-sampling/sampling-for-substantive-tests#advantages-and-disadvantages).",
+      "text": "This question tests how to match a sampling method to the facts of a test. PPS and the classical methods each have conditions where they work best, and the stem gives four facts, each pointing to PPS:\n\n- **Few misstatements expected.** PPS is efficient here. Ratio and difference estimation need a reasonable number of misstatements in the sample to give a reliable estimate.\n- **No reliable estimate of the standard deviation.** PPS sample size does not depend on it. The classical methods rely on the normal distribution, so their sample sizes depend on an estimate of variability.\n- **Existence of receivables.** An overstatement test, which PPS is well suited to.\n- **Selection at an interim date.** PPS can apply its interval to invoices as they are posted, before the complete population is available.\n\nReliable records keep the methods that use recorded values open, but mean-per-unit, whose strength is working without reliable records, would only add sample size.\n\nFor Kodiak Corp., every fact points the same way, so monetary unit sampling, which is PPS by another name, fits best. Its weaknesses, poor detection of understatements and the separate treatment that credit balances need, do not rule it out for a test of existence. See [Advantages and Disadvantages](/aud/audit-sampling/sampling-for-substantive-tests#advantages-and-disadvantages).",
       "followups": [
         "Why do classical methods need a standard deviation estimate?",
         "Which method fits when records are unreliable?",
         "Would PPS suit a completeness test of payables?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00656.mcq-explain-choices": 2,
-    "MCQ-AUD-00656.mcq-concept": 2,
+    "MCQ-AUD-00656.mcq-explain-choices": 3,
+    "MCQ-AUD-00656.mcq-concept": 3,
     "MCQ-AUD-00656.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00139.mcq-concept.v2",
+      "id": "MCQ-TCP-00139.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A gift is not a sale, so the donor never deducts the suspended losses. The losses are not erased either.\n\n- Under §469(j)(6), they are added to the basis of the interest just before the gift. The donee starts from that higher basis.\n- Under §1015, if the fair market value at the gift is below that basis, the donee's basis for figuring a loss is the fair market value. The basis for figuring a gain stays higher.\n\nSo the niece has $50,000 for gain and $42,000 for loss. A sale between the two gives neither gain nor loss. A gift of a fallen interest can waste losses that a fully taxable sale to an unrelated buyer would release. See [The Donee's Basis After a Gift](/tcp/passive-activity-and-at-risk-loss-limitations/#the-donees-basis-after-a-gift).",
+      "text": "This question tests what happens to suspended passive losses when the owner gives the interest away, and how the general gift basis rules cap the benefit.\n\nIn plain English, a gift is not a sale, so the donor never deducts the losses. They are not simply erased, though: they are folded into the interest's basis, so the donee pays less tax on a later gain. But the gift rules limit a donee's basis for a loss to the value at the time of the gift, so when the interest is worth less than the increased basis, part of the benefit goes unused.\n\nThe rules:\n\n- Under §469(j)(6), suspended losses are added to the basis of the interest immediately before the gift. The donee starts from the donor's adjusted basis plus those losses.\n- Under §1015, if the fair market value at the time of the gift is less than that increased basis, the donee's basis for figuring a loss is the fair market value. The basis for figuring a gain stays at the increased amount.\n\n| Parker's interest | Amount |\n|---|---:|\n| Adjusted basis | $30,000 |\n| Suspended losses added | 20,000 |\n| Basis for figuring a gain | $50,000 |\n| Fair market value at the gift, basis for figuring a loss | $42,000 |\n\nSo the niece's bases are $50,000 and $42,000. A later sale at a price between the two produces neither gain nor loss. When an activity has lost value, as this one has, a gift can waste suspended losses that a fully taxable sale to an unrelated buyer would have released. See [The Donee's Basis After a Gift](/tcp/passive-activity-and-at-risk-loss-limitations/#the-donees-basis-after-a-gift).",
       "followups": [
         "What if the interest were worth $60,000 at the gift?",
         "Would a sale to an unrelated buyer have been better?",
         "Why do suspended losses increase the basis at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00139.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00139.mcq-explain-choices": 1,
-    "MCQ-TCP-00139.mcq-concept": 2,
+    "MCQ-TCP-00139.mcq-concept": 3,
     "MCQ-TCP-00139.mcq-steps": 1
   }
 }

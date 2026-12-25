@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00922.mcq-concept.v2",
+      "id": "MCQ-FAR-00922.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The allowance for credit losses is a contra-asset that rolls forward like any account:\n\n| Allowance for credit losses | Year 2 |\n|---|---:|\n| Beginning balance, credit | $14,000 |\n| Add: credit loss expense | 21,000 |\n| Add: recoveries reinstated | 1,500 |\n| Less: write-offs | ? |\n| Ending balance, credit | $18,000 |\n\nExpense is whatever brings the allowance to its required year-end balance. Write-offs are the specific accounts given up, so the two differ. A write-off has no effect on expense. A recovery first reinstates the account with a credit to the allowance, so it is an increase.\n\nSolving gives write-offs of $18,500.\n\nSee [Review Findings](/far/accounting-basics/reconciliations-and-rollforwards#review-findings-1).",
+      "text": "The allowance for credit losses is a contra-asset, and it rolls forward like any other account. Its increases and decreases each come from their own entries:\n\n| Allowance for credit losses | Year 2 |\n|---|---:|\n| Beginning balance, credit | $14,000 |\n| Add: credit loss expense | 21,000 |\n| Add: recoveries reinstated | 1,500 |\n| Less: write-offs | ? |\n| Ending balance, credit | $18,000 |\n\nEach line is an entry. Credit loss expense debits expense and credits the allowance. A write-off debits the allowance and credits receivables, with no effect on expense. A recovery is two entries: reinstate the account (debit receivables, credit the allowance), then record the collection (debit cash, credit receivables). The reinstatement is why recoveries are an increase line.\n\nSolving: $14,000 + $21,000 + $1,500 - write-offs = $18,000, so write-offs are $18,500.\n\nTwo ideas are being tested. First, under the allowance method, expense and write-offs are different numbers: expense is whatever brings the allowance to its required balance at year-end, while write-offs are the specific accounts given up during the year. Second, a recovery adds to the allowance and so increases what it could absorb.\n\nSolving for write-offs is the right way to answer when the figure is withheld. In a review, though, each line would come from its source, here the approved write-off list, and the result would be compared with the ledger. See [Review Findings](/far/accounting-basics/reconciliations-and-rollforwards#review-findings-1).",
       "followups": [
         "Why does a write-off leave net receivables unchanged?",
         "What source supports the write-offs line in a review?",
         "How is credit loss expense computed from an aging?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00922.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00922.mcq-explain-choices": 1,
-    "MCQ-FAR-00922.mcq-concept": 2,
+    "MCQ-FAR-00922.mcq-concept": 3,
     "MCQ-FAR-00922.mcq-steps": 1
   }
 }

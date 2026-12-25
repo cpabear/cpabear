@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00680.mcq-concept.v2",
+      "id": "MCQ-BAR-00680.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An equity method investor records its share of the foreign investee's translation adjustments in its own OCI and AOCI. They are unrealized while it holds the shares.\n\nWhen it sells the whole investment, the related AOCI amount moves into the gain or loss, with a reclassification adjustment in OCI. That amount is the investor's share only, not the investee's full adjustment. A debit balance reduces the gain. See [Releasing the Cumulative Translation Adjustment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#releasing-the-cumulative-translation-adjustment).",
+      "text": "This question tests the release of an equity method investor's share of a foreign investee's translation adjustment.\n\nThe idea: an investor that uses the equity method for a foreign investee records its share of the investee's translation adjustments in its own OCI, and they build up in its own AOCI, just as a parent's CTA does. Those amounts are unrealized while Grizzly holds the shares. When it sells them, they are realized and move into net income with the rest of the gain or loss.\n\nThe rule: on the sale of the entire investment, the related amount in AOCI is released into the gain or loss, and OCI shows a reclassification adjustment for it. Grizzly's related amount is its share, 35% × $150,000 = $52,500, not Panda Japan's full $150,000.\n\n```journal\nDec 31, Year 4\nDr. Cash[a] 900,000\nCr. Investment in Panda Japan KK[a] 820,000\nCr. AOCI (Translation Adjustment)[e] 52,500\nCr. Gain on Sale of Investment[g] 27,500\n```\n\nReleasing a debit balance takes a credit to AOCI, and the accumulated loss cuts the gain from $80,000 to $27,500. In Year 4 OCI, the release appears as a $52,500 reclassification adjustment, a positive item that offsets the losses reported in OCI in earlier years. See [Releasing the Cumulative Translation Adjustment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#releasing-the-cumulative-translation-adjustment).",
       "followups": [
         "How did Grizzly record its share of the losses each year?",
         "What if the translation adjustments were a $150,000 credit?",
         "Why is the release a positive reclassification adjustment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00680.mcq-steps.v1",
+      "id": "MCQ-BAR-00680.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find Grizzly's share of the translation adjustments.** 35% × $150,000 = $52,500, a debit in Grizzly's AOCI.\n2. **Compare the price with the carrying amount.** $900,000 - $820,000 = $80,000.\n3. **Release the AOCI amount.** A debit is an accumulated loss, so it reduces the gain: $80,000 - $52,500 = $27,500.\n\nThe answer is a $27,500 gain.\n\nOn the exam, apply the investor's percentage before releasing anything. An equity method investor never holds the investee's whole translation adjustment, only its share.",
+      "text": "1. **Amount in Grizzly's AOCI.** An equity method investor records only its own share of the investee's translation adjustments: 35% × $150,000 = $52,500. The balance is a debit, so it is an accumulated loss.\n2. **Price over carrying amount.** $900,000 - $820,000 = $80,000. The carrying amount already reflects the translation losses, because Grizzly reduced the investment when it recorded them in OCI.\n3. **Release from AOCI.** Those losses have not yet been in net income. Selling the whole investment realizes them, so they move out of AOCI and into the result of the sale.\n4. **Gain on the sale.** A loss reduces the gain: $80,000 - $52,500 = **$27,500**.\n\nThe most common slip is to stop at $80,000, which leaves a loss in AOCI for an investment Grizzly no longer holds. Adding the $52,500, as if the debit were a gain, gives $132,500. Releasing all $150,000 turns the gain into a $70,000 loss.",
       "followups": [
-        "Why isn't the full $150,000 released?",
+        "What would Year 4 OCI show for this investment?",
         "What if the carrying amount had been $900,000?",
         "What entry records the sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00680.mcq-explain-choices": 1,
-    "MCQ-BAR-00680.mcq-concept": 2,
-    "MCQ-BAR-00680.mcq-steps": 1
+    "MCQ-BAR-00680.mcq-concept": 3,
+    "MCQ-BAR-00680.mcq-steps": 2
   }
 }

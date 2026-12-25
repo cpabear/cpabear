@@ -3,45 +3,45 @@
   "hash": "79edcff8c3f1",
   "answers": [
     {
-      "id": "TBS-TCP-00053.tbs-concept.v2",
+      "id": "TBS-TCP-00053.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "An S corporation shareholder deducts losses only up to stock basis plus debt basis, so both must be tracked each year.\n\n- **Ordering.** Stock basis goes up for income, then down for distributions, then nondeductible expenses, then losses.\n- **Debt basis.** Only a loan made directly to the corporation counts. A guarantee gives none until the shareholder pays on it.\n- **Restoration.** A later net increase rebuilds reduced debt basis before stock basis.\n- **Repayment.** Repaying a loan with reduced basis creates gain. It is capital gain if the loan is on a written note, and ordinary income if it is open account debt, an advance with no note.\n\nTalia's note and bank guarantee are treated differently, and the 2026 repayment comes after the 2025 loss. See [Restoring Debt Basis and Repayments](/tcp/entity-tax-compliance/s-corporations#restoring-debt-basis-and-repayments).",
+      "text": "A shareholder can deduct an S corporation's losses only up to what that person has put at stake, which the law measures as basis in the stock and basis in loans to the corporation. The two are tracked separately, and the order of each year's changes decides the results.\n\n- **Stock basis.** Each year, add all income items, tax-exempt income included. Then subtract distributions, next nondeductible expenses, and last losses. It cannot go below zero. So a distribution is measured against basis before the same year's loss has touched it.\n- **Debt basis.** Only money that the shareholder lends directly to the corporation counts. A guarantee of a bank loan adds nothing until the shareholder actually pays the bank.\n- **Losses.** They use up stock basis first and then debt basis. Any more is suspended.\n- **Restoration.** In a later year, a net increase first rebuilds debt basis that losses had reduced, and only the rest goes to stock. If the loan is repaid during that year, the rebuilding counts just before the repayment.\n- **Repayment.** When a loan has reduced basis, each dollar repaid is partly basis and partly gain, in the same proportion as the whole loan.\n- **Character.** With a written note, the gain is capital. On an open account, with no written instrument and no more than $25,000 owed at year-end, it is ordinary.\n\nFor Talia, finish 2025 completely before you start 2026, since each year's ending balances begin the next. Test the draft for order, for what counts as a loan, and for where the 2026 increase goes. See [Restoring Debt Basis and Repayments](/tcp/entity-tax-compliance/s-corporations#restoring-debt-basis-and-repayments).",
       "followups": [
-        "Why doesn't a guarantee create debt basis?",
-        "What is a net increase in basis?",
-        "How is a distribution taxed without earnings and profits?"
+        "What happens to losses suspended for lack of basis?",
+        "Which other loss limits apply after basis?",
+        "What if a shareholder pays the bank under a guarantee?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00053.tbs-steps.v2",
+      "id": "TBS-TCP-00053.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Stock basis for the 2025 loss (C2).** Add tax-exempt interest, then subtract the distribution and the penalties: $14,000 + $2,000 - $6,000 - $1,000 = $9,000.\n2. **Distribution gain (C3).** The $6,000 comes before the loss, against $16,000 of basis, so it is tax-free. Enter 0.\n3. **Debt basis for the loss (C4).** Count only Talia's $24,000 note. The guarantee gives nothing because she has paid nothing.\n4. **Loss deducted (C5).** Stock basis of $9,000 and debt basis of $24,000 total $33,000, which covers the whole $30,000 loss.\n5. **Debt basis, end of 2025 (C6).** Stock basis absorbs $9,000 of the loss, so the note absorbs the other $21,000: $24,000 - $21,000 = $3,000.\n6. **Restoration and stock basis (C7, C8).** The 2026 increase is $12,600 income plus $900 exempt interest, or $13,500. All of it restores debt basis, leaving stock basis at 0.\n7. **Repayment gain (C9).** Basis before repayment is $3,000 + $13,500 = $16,500, against $24,000 owed. Each dollar repaid carries the same share of basis, so the $12,000 repaid uses $12,000 × $16,500 ÷ $24,000 = $8,250 of it. Gain is $12,000 - $8,250 = $3,750.\n8. **Debt basis, end of 2026 (C10).** Subtract the basis Talia recovered on the repayment from the restored basis: $16,500 - $8,250 = $8,250.\n9. **Character with a note (second table, B2).** The note is a capital asset held more than one year, so the gain is long-term capital gain.\n10. **Open account (B3).** Without a written instrument, the $24,000 is open account debt, being $25,000 or less at year-end. Its repayment is not an exchange, so the gain is ordinary income.",
+      "text": "1. **Stock basis for the 2025 loss (first table, C2).** Take the opening $14,000 and the 2025 column of the Schedule K-1 summary, in order: $14,000 + $2,000 - $6,000 - $1,000 = **$9,000**. The draft left the distribution until after the loss.\n2. **Gain on the distribution (C3).** The $6,000 is measured against $14,000 + $2,000 = $16,000 of basis, so the gain is **$0**.\n3. **Debt basis for the loss (C4).** Count the note, **$24,000**. Leave out the $75,000 guarantee, because Talia has paid nothing under it.\n4. **Loss deducted (C5).** Total basis is $9,000 + $24,000 = $33,000, which covers the loss: **$30,000**. The draft's total is right, but its split between stock and debt is not.\n5. **Debt basis at the end of 2025 (C6).** Stock absorbs $9,000 of the loss and the note absorbs $30,000 - $9,000 = $21,000. That leaves $24,000 - $21,000 = **$3,000**.\n6. **Restoration in 2026 (C7).** The net increase is $12,600 + $900 = $13,500. The note's basis is $21,000 short, so all **$13,500** goes there.\n7. **Stock basis at the end of 2026 (C8).** Nothing is left over for the stock: **$0**. The draft added the income to stock first.\n8. **Gain on the repayment (C9).** The restoration counts just before the repayment, so the note's basis is $3,000 + $13,500 = $16,500 against $24,000 owed. The $12,000 repaid carries $12,000 × $16,500 ÷ $24,000 = $8,250 of basis. The gain is $12,000 - $8,250 = **$3,750**. Do not set the whole $16,500 against the first $12,000, which would show no gain.\n9. **Debt basis at the end of 2026 (C10).** $16,500 - $8,250 = **$8,250**, against the $12,000 still owed.\n10. **Character with the note (second table, B2).** Repaying a written note is treated as an exchange of a capital asset. Talia has held it since February 3, 2024, which is more than one year: **Long-term capital gain**.\n11. **Character on open account (B3).** With no written instrument and a balance of $25,000 or less at year-end, the advance is open account debt. Repaying it is not an exchange, so the same $3,750 is **Ordinary income**.",
       "followups": [
-        "Why is the distribution applied before the loss?",
-        "What happens to future increases after 2026?",
-        "What is open account debt?"
+        "What if Ravelstone had repaid the whole note in 2026?",
+        "What if the 2025 loss had been $40,000?",
+        "What if Ravelstone had lost money in 2026 too?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00053.tbs-exhibits.v1",
+      "id": "TBS-TCP-00053.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Shareholder Loan Documents.** The note gives the loan amount, date, and written form, which matter for the debt basis and the gain's character. Treat the guarantee separately from the note, and check whether Talia has paid anything under it. The repayment drives the gain line. You can skip the interest rate.\n\n**Schedule K-1 Summary.** Use both years' items for the basis adjustments, in the required order. The January 1, 2025, stock basis and the lack of earnings and profits matter. The interest Talia received is already her income, so it does not change basis.\n\n**Draft Basis Schedule.** This lists the lines you must recompute. Test each against the ordering rules and the loan facts before accepting it.",
+      "text": "**Shareholder Loan Documents.** This settles what counts as debt basis, and what kind of gain a repayment brings.\n\n- **Item 1.** Note who lent the money, how much, and when. The date is also used for the holding period.\n- **Items 2 and 3.** The interest rate and due date change no answer.\n- **The written note.** That there is one matters for the character of the gain. The last question asks what happens without it.\n- **Bank guarantee.** Read its last sentence, and ask whether Talia has had to pay anything.\n- **Repayment.** Only part of the principal was repaid, so think about how the basis is shared between the part repaid and the part still owed.\n\n**Schedule K-1 Summary.** This supplies each year's changes.\n\n- **The two columns.** Keep them apart, and finish 2025 first.\n- **The rows.** They are not listed in the order that basis uses, so put them in order yourself.\n- **Tax-exempt interest.** It is not taxed. Decide whether it still belongs in basis.\n- **No accumulated earnings and profits.** This rules out a dividend.\n- **Interest on the note.** It has already been deducted and reported, so make no separate adjustment for it.\n- **Opening stock basis and no suspended losses.** You have a clean starting point. There is also no election to change the usual order.\n\n**Draft Basis Schedule.** Many of its ten lines depend on the ones above them.\n\n- **The descriptions.** The words in parentheses tell you what the preparer assumed. Test each assumption against a rule.\n- **Line 2 and line 7.** A mistake in either would carry into later lines, so settle both before you go on.\n- **Line 5.** Check how the total is made up as well as the total itself.\n- **Line 9.** Compare the loan's basis with its face amount before you accept the figure.",
       "followups": [
-        "What adjustments change stock basis, and in what order?",
-        "When does a shareholder get debt basis?",
-        "How is debt basis restored?"
+        "When must Talia attach Form 7203 to her return?",
+        "How is stock basis different from a partner's outside basis?",
+        "Do two open account advances count as one debt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00053.tbs-concept": 2,
-    "TBS-TCP-00053.tbs-steps": 2,
-    "TBS-TCP-00053.tbs-exhibits": 1
+    "TBS-TCP-00053.tbs-concept": 3,
+    "TBS-TCP-00053.tbs-steps": 3,
+    "TBS-TCP-00053.tbs-exhibits": 2
   }
 }

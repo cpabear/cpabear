@@ -3,33 +3,33 @@
   "hash": "b982e3cbe129",
   "answers": [
     {
-      "id": "MCQ-BAR-00010.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00010.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Higher; lower.\" When prices rise, LIFO puts the newest, highest costs in cost of goods sold and leaves older, lower costs in inventory.\n\n**Higher; higher.** The turnover is right. But less inventory means fewer current assets, so the current ratio is lower.\n\n**Higher; lower.** This is the answer. Turnover is cost of goods sold over average inventory, so LIFO raises the top and lowers the bottom. Lower inventory also lowers the current ratio.\n\n**Lower; higher.** This reverses both. It is how the FIFO competitor looks next to Polar.\n\n**Lower; lower.** The current ratio is right, but turnover is higher. A bigger top over a smaller bottom gives a bigger ratio.",
+      "text": "The answer is \"Higher; lower.\" With rising prices, LIFO puts the newest, highest costs in cost of goods sold and leaves the oldest, lowest costs in inventory. That raises inventory turnover and lowers the current ratio.\n\n**Higher; higher.** The turnover is right. But LIFO's older, lower costs leave Polar with less inventory on its balance sheet, and so fewer current assets. With current liabilities the same as the competitor's, Polar's current ratio is lower, not higher.\n\n**Higher; lower.** This is the answer. Inventory turnover is cost of goods sold over average inventory. LIFO raises the numerator and lowers the denominator, so turnover rises on both counts. The lower inventory also shrinks current assets, so the current ratio falls.\n\n**Lower; higher.** This reverses both effects, as if Polar's newest costs stayed in inventory. That is FIFO's pattern, which is what the competitor reports.\n\n**Lower; lower.** The current ratio is right, but the turnover is not. A larger numerator over a smaller denominator can only make the ratio larger.\n\nTwo facts in the stem keep the comparison clean. \"Ignore income taxes\" means the companies' current liabilities are the same, so only current assets differ. Stable quantities mean the gap comes from prices alone, not from one company holding more goods. Restating Polar on a FIFO basis with its LIFO reserve would remove both differences, which is why an analyst does it before comparing the two.",
       "followups": [
         "How does LIFO affect Polar's gross margin in rising prices?",
         "How do I restate Polar's inventory to FIFO?",
         "What if prices had been falling instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00010.mcq-concept.v2",
+      "id": "MCQ-BAR-00010.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "LIFO and FIFO divide the same total cost differently between cost of goods sold and ending inventory. So two identical businesses can report different ratios.\n\nWhen prices rise, a LIFO company shows:\n\n| Item | LIFO vs. FIFO |\n|---|---|\n| Cost of goods sold | Higher |\n| Inventory | Lower |\n| Inventory turnover | Higher |\n| Current ratio | Lower |\n\nPolar's faster turnover is not better management, and its lower current ratio is not weaker liquidity. Both come from the accounting method. Taxes are ignored, so current liabilities are the same.\n\nSee [Comparing LIFO and FIFO Companies](/bar/business-analysis-historical/financial-statement-analysis#comparing-lifo-and-fifo-companies).",
+      "text": "This question tests how an inventory cost flow method changes ratios even when two companies' operations are identical.\n\nThe idea: LIFO and FIFO split the same total cost between the income statement and the balance sheet differently. When prices rise, LIFO sends the newest, highest costs to cost of goods sold and keeps the oldest, lowest costs in inventory. FIFO does the reverse. Nothing about the goods, the sales, or the customers differs, but the numbers do.\n\nCompared with an identical FIFO company in a period of rising prices, a LIFO company reports:\n\n| Item | LIFO company | Effect on ratios |\n|---|---|---|\n| Cost of goods sold | Higher | Raises turnover's numerator; lowers gross margin |\n| Inventory | Lower | Lowers turnover's denominator and current assets |\n| Inventory turnover | Higher | Looks faster |\n| Current ratio | Lower | Looks weaker |\n\nApply it to Polar. Turnover is cost of goods sold ÷ average inventory: a bigger numerator over a smaller denominator gives a higher ratio. The current ratio is current assets ÷ current liabilities: inventory is a current asset, so lower inventory means a lower ratio, and with taxes ignored, current liabilities match the competitor's. So the answer is \"Higher; lower.\"\n\nThe lesson for analysis: Polar's faster turnover is not better inventory management, and its weaker current ratio is not worse liquidity. Restating Polar on a FIFO basis with its disclosed LIFO reserve removes both differences. See [Comparing LIFO and FIFO Companies](/bar/business-analysis-historical/financial-statement-analysis#comparing-lifo-and-fifo-companies).",
       "followups": [
         "Would the two companies' quick ratios differ?",
         "How does the LIFO reserve restate cost of goods sold?",
         "Which company would report the higher gross margin?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00010.mcq-explain-choices": 2,
-    "MCQ-BAR-00010.mcq-concept": 2,
+    "MCQ-BAR-00010.mcq-explain-choices": 3,
+    "MCQ-BAR-00010.mcq-concept": 3,
     "MCQ-BAR-00010.mcq-remember": 1
   }
 }

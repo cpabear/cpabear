@@ -3,16 +3,16 @@
   "hash": "05231c5c28f5",
   "answers": [
     {
-      "id": "MCQ-FAR-01117.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01117.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $185,000. Inventory at base-year prices is $160,000 after Year 1 and $180,000 after Year 2. So the layers are $150,000, $10,000, and $20,000, each priced at its own year's index.\n\n**$185,000.** This is the answer: $150,000, plus $10,000 × 1.10 = $11,000, plus $20,000 × 1.20 = $24,000.\n\n**$186,000.** This prices both new layers, $30,000 in total, at 1.20. The Year 1 layer keeps its own index of 1.10.\n\n**$201,000.** This adds the $40,000 rise at year-end prices to Year 1's $161,000. Part of that rise is only higher prices.\n\n**$216,000.** This is inventory at current year-end prices, before any restatement to base-year prices.",
+      "text": "The answer is $185,000. Dollar-value LIFO measures each year's change in inventory at base-year prices, then prices each new layer at the index for the year it was added.\n\n**$185,000.** This is the answer. At base-year prices, inventory is $176,000 ÷ 1.10 = $160,000 at the end of Year 1 and $216,000 ÷ 1.20 = $180,000 at the end of Year 2. The layers are $150,000 at 1.00, $10,000 at 1.10 ($11,000), and $20,000 at 1.20 ($24,000), for $185,000.\n\n**$186,000.** This prices both new layers at the Year 2 index: $150,000 + $30,000 × 1.20. The Year 1 layer was added when the index was 1.10, and it keeps that index in every later year.\n\n**$201,000.** This takes the Year 1 balance of $161,000 and adds the $40,000 increase in inventory at year-end prices ($216,000 - $176,000), skipping the restatement to base-year prices. Part of the $40,000 is only higher prices. At base-year prices, quantities grew by $20,000, which is $24,000 at Year 2 prices.\n\n**$216,000.** This is inventory at current year-end prices, its current cost. Dollar-value LIFO keeps older layers at their older, lower price levels.\n\n| Layer | Base-year dollars | Index | LIFO cost |\n|---|---:|---:|---:|\n| Base | $150,000 | 1.00 | $150,000 |\n| Year 1 | 10,000 | 1.10 | 11,000 |\n| Year 2 | 20,000 | 1.20 | 24,000 |\n| Total | $180,000 | | $185,000 |",
       "followups": [
         "What if Year 2 inventory fell to $165,000 at base-year prices?",
         "Why use a price index instead of counting units?",
         "What is Bear's LIFO reserve at the end of Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01117.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01117.mcq-steps.v1",
+      "id": "MCQ-FAR-01117.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Restate Year 1 to base-year prices.** $176,000 ÷ 1.10 = $160,000.\n2. **Find the Year 1 layer.** $160,000 - $150,000 = $10,000 at base-year prices.\n3. **Restate Year 2 to base-year prices.** $216,000 ÷ 1.20 = $180,000.\n4. **Find the Year 2 layer.** $180,000 - $160,000 = $20,000 at base-year prices.\n5. **Price each layer at its own year's index.** Base: $150,000 × 1.00 = $150,000. Year 1: $10,000 × 1.10 = $11,000. Year 2: $20,000 × 1.20 = $24,000.\n6. **Add the layers.** $150,000 + $11,000 + $24,000 = $185,000.\n\nInventory is $185,000. On the exam, build a small table of layers in base-year dollars before applying any index.",
+      "text": "1. **Year 1 at base-year prices.** Part of the growth in inventory is only higher prices. Dividing by the index removes it and leaves the real change in quantity: $176,000 ÷ 1.10 = $160,000.\n2. **Year 1 layer.** $160,000 - $150,000 = $10,000.\n3. **Year 2 at base-year prices.** $216,000 ÷ 1.20 = $180,000.\n4. **Year 2 layer.** $180,000 - $160,000 = $20,000.\n5. **Price each layer.** LIFO keeps each layer at the prices of the year it was added, so multiply by that year's index. Base: $150,000 × 1.00 = $150,000. Year 1: $10,000 × 1.10 = $11,000. Year 2: $20,000 × 1.20 = $24,000.\n6. **Ending inventory.** $150,000 + $11,000 + $24,000 = **$185,000**.\n\nThe most common slip is to price both new layers at the latest index, which gives $186,000. Another is to add the whole $40,000 rise at year-end prices as if it were all new goods, which gives $201,000.",
       "followups": [
         "How would a decrease in Year 3 be priced?",
         "What if the Year 2 index had been 1.08?",
-        "Why isn't the Year 1 layer repriced each year?"
+        "How would inventory compare under FIFO?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-01117.mcq-explain-choices": 2,
+    "MCQ-FAR-01117.mcq-explain-choices": 3,
     "MCQ-FAR-01117.mcq-concept": 1,
-    "MCQ-FAR-01117.mcq-steps": 1
+    "MCQ-FAR-01117.mcq-steps": 2
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00806.mcq-concept.v2",
+      "id": "MCQ-TCP-00806.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "§267 lists who counts as related. To protect a loss, sell to someone off the list.\n\n| Buyer | On the list? | Why |\n|---|---|---|\n| Younger sister | Yes | Siblings are family |\n| Corporation his son owns | Yes | Morgan constructively owns his son's 100% |\n| Trust of which he is grantor | Yes | Grantor and fiduciary are related |\n| Wife's brother | No | In-laws are not family |\n\nFamily means siblings, spouse, ancestors, and lineal descendants only, not aunts, uncles, cousins, or in-laws. Selling to his wife's brother lets Morgan deduct the $50,000 capital loss. See [Planning Considerations](/tcp/property-transactions/related-party-transactions#planning-considerations).",
+      "text": "This question tests the §267 list of related parties, used here as a planning tool.\n\nIn plain English, the simplest way to protect a loss is to sell to someone the Code does not treat as an insider. Section 267 lists the insiders; anyone off the list is a stranger for this purpose, even a close relative by marriage.\n\n| Buyer | On the §267 list? | Why |\n|---|---|---|\n| Younger sister | Yes | Siblings are family |\n| Corporation his son owns entirely | Yes | Morgan constructively owns his son's 100%, more than 50% |\n| Trust of which he is the grantor | Yes | A grantor and the trust's fiduciary are related |\n| Wife's brother | No | In-laws are not family |\n\nFamily under §267 means brothers and sisters, a spouse, ancestors, and lineal descendants only. Aunts, uncles, nieces, nephews, cousins, and in-laws are left out, a point the exam tests.\n\nSo the sale to his wife's brother at fair market value lets Morgan deduct his $200,000 - $150,000 = $50,000 capital loss. A sale on the open market would work too; the planning point is to avoid every buyer on the list. See [Planning Considerations](/tcp/property-transactions/related-party-transactions#planning-considerations).",
       "followups": [
         "What if the family wants to keep the land?",
         "How does a below-value sale to family work?",
         "What if the son owned only 40% of the corporation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00806.mcq-explain-choices": 1,
-    "MCQ-TCP-00806.mcq-concept": 2,
+    "MCQ-TCP-00806.mcq-concept": 3,
     "MCQ-TCP-00806.mcq-remember": 1
   }
 }

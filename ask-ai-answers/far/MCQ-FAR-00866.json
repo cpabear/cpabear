@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00866.mcq-concept.v2",
+      "id": "MCQ-FAR-00866.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Dividend yield is the cash dividend an investor gets for each dollar paid for a share. It compares the dividend with the market price, not with earnings.\n\nDividend yield = dividends per common share ÷ market price per common share\n\nThe price is the current one, here the year-end $40, not the $32 low. Keep these three ratios apart:\n\n| Ratio | Formula | Panda |\n|---|---|---:|\n| Dividend payout ratio | Dividends per share ÷ EPS | $0.80 ÷ $3.00 = 26.7% |\n| P/E ratio | Market price ÷ EPS | $40 ÷ $3.00 = 13.3 |\n| Dividend yield | Dividends per share ÷ market price | $0.80 ÷ $40 = 2.0% |\n\nSee [Dividend Yield](/far/specialized-reporting/financial-ratio-analysis#dividend-yield).",
+      "text": "The dividend yield answers an investor's question: how much cash income does each dollar invested in the shares return? It compares the dividend with what the shares cost, the market price, rather than with what the company earned.\n\nDividend yield = dividends per common share ÷ market price per common share\n\nThe price is the current market price, usually the price at the end of the period when a question gives several. Panda's stock traded as low as $32, but an investor buying at year-end pays $40, so the yield is $0.80 ÷ $40 = 2.0%.\n\nThree per-share ratios share their parts, so it helps to keep them apart:\n\n| Ratio | Formula | Panda |\n|---|---|---:|\n| Dividend payout ratio | Dividends per share ÷ EPS | $0.80 ÷ $3.00 = 26.7% |\n| P/E ratio | Market price ÷ EPS | $40 ÷ $3.00 = 13.3 |\n| Dividend yield | Dividends per share ÷ market price | $0.80 ÷ $40 = 2.0% |\n\nEPS is $900,000 ÷ 300,000 = $3.00, since Panda has no preferred stock. Because the yield is dividends over price, it equals the payout ratio divided by the P/E ratio: 26.7% ÷ 13.3 = 2.0%. A company with a high P/E, which investors expect to grow, usually has a low yield; a mature company that pays out most of its earnings usually has a higher one. See [Dividend Yield](/far/specialized-reporting/financial-ratio-analysis#dividend-yield).",
       "followups": [
         "What happens to the yield if the stock price falls?",
         "How would a higher payout ratio change the yield?",
         "Why doesn't net income enter the dividend yield directly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00866.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00866.mcq-explain-choices": 1,
-    "MCQ-FAR-00866.mcq-concept": 2,
+    "MCQ-FAR-00866.mcq-concept": 3,
     "MCQ-FAR-00866.mcq-steps": 1
   }
 }

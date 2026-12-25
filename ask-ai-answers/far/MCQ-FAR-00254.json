@@ -3,28 +3,28 @@
   "hash": "a10b15e3f7aa",
   "answers": [
     {
-      "id": "MCQ-FAR-00254.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00254.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $84,000. Use the cost account to find the cost of what was sold, the sale to find its book value, and then solve for depreciation.\n\nThe cost sold is $900,000 + $150,000 - $980,000 = $70,000. Its book value is the $20,000 proceeds plus the $6,000 loss, $26,000. So the accumulated depreciation removed was $44,000.\n\n**$40,000.** This is only the net increase in accumulated depreciation. It misses the amount the sale removed.\n\n**$84,000.** This is the answer: ending $340,000 - beginning $300,000 + $44,000 removed = $84,000.\n\n**$90,000.** This treats the proceeds as book value, so only $50,000 is removed. With a loss, book value exceeds the proceeds.\n\n**$96,000.** This treats the loss as a gain, so $56,000 is removed.",
+      "text": "The answer is $84,000. Roll both columns forward: the cost column gives the cost of the equipment sold, the sale gives its book value, and the accumulated depreciation column then gives the year's depreciation.\n\nFirst, the equipment sold. Cost: $900,000 + $150,000 - disposals = $980,000, so the equipment sold cost $70,000. Book value: the proceeds plus the loss, $20,000 + $6,000 = $26,000. Accumulated depreciation removed: $70,000 - $26,000 = $44,000.\n\n**$40,000.** This is only the net increase in accumulated depreciation, $340,000 - $300,000. The sale removed $44,000 from the account, so the year's depreciation had to replace that amount as well as add the net $40,000.\n\n**$84,000.** This is the answer. Accumulated depreciation: $300,000 + depreciation - $44,000 = $340,000, so depreciation is $340,000 - $300,000 + $44,000 = $84,000.\n\n**$90,000.** This treats the $20,000 of proceeds as the book value of the equipment sold, so the accumulated depreciation removed becomes $70,000 - $20,000 = $50,000, and depreciation becomes $40,000 + $50,000. Book value is the proceeds plus the loss: a loss means Kodiak received less than book value.\n\n**$96,000.** This treats the $6,000 loss as a gain, giving a book value of $20,000 - $6,000 = $14,000, accumulated depreciation removed of $56,000, and depreciation of $40,000 + $56,000. With a loss, book value is above the proceeds, not below.",
       "followups": [
         "What journal entry records the equipment sale?",
         "What is Kodiak's net equipment at December 31?",
         "What does a fixed asset subledger reconciliation check?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00254.mcq-concept.v2",
+      "id": "MCQ-FAR-00254.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **PP&E rollforward** takes each account from beginning to ending balance. One missing figure can be solved for:\n\n- Cost: beginning + purchases - cost of assets disposed of = ending.\n- Accumulated depreciation: beginning + depreciation expense - amount on assets disposed of = ending.\n\nA disposal removes the asset's **full cost** and its **accumulated depreciation**. The difference is its book value. Book value equals proceeds plus a loss, or proceeds less a gain.\n\nSo the cost account and the sale give you the $44,000 removed, and depreciation is $84,000. See [Rollforwards and Subledger Reconciliations](/far/assets/property-plant-and-equipment#rollforwards-and-subledger-reconciliations).",
+      "text": "This question tests the **PP&E rollforward**. The idea: gross cost and accumulated depreciation each move from a beginning to an ending balance in the same pattern, beginning balance plus additions less disposals, and when one item is missing, the pattern solves for it.\n\n| | Gross cost | Accumulated depreciation |\n|---|---:|---:|\n| Beginning balance | $900,000 | $300,000 |\n| Additions (purchases) | 150,000 | |\n| Depreciation expense | | ? |\n| Disposals | (?) | (?) |\n| Ending balance | $980,000 | $340,000 |\n\nA disposal removes the asset's **full cost** from the cost column and its **accumulated depreciation** from the other, so the net effect is its book value. The proceeds and the gain or loss are not in the rollforward. They tie to book value instead: book value equals the proceeds plus a loss, or the proceeds less a gain.\n\nSolving in order:\n\n1. Cost column: $900,000 + $150,000 - disposals = $980,000, so the equipment sold cost $70,000.\n2. Book value of the equipment sold: $20,000 + $6,000 loss = $26,000.\n3. Its accumulated depreciation: $70,000 - $26,000 = $44,000.\n4. Accumulated depreciation column: $300,000 + depreciation - $44,000 = $340,000, so depreciation is $84,000.\n\nThe rollforward is a common simulation format, and solving backward for a missing item is how it is usually tested. See [Rollforwards and Subledger Reconciliations](/far/assets/property-plant-and-equipment#rollforwards-and-subledger-reconciliations).",
       "followups": [
         "What would the net column of this rollforward show?",
         "What if Kodiak had also scrapped fully depreciated equipment?",
         "What causes a subledger to disagree with the general ledger?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00254.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00254.mcq-explain-choices": 2,
-    "MCQ-FAR-00254.mcq-concept": 2,
+    "MCQ-FAR-00254.mcq-explain-choices": 3,
+    "MCQ-FAR-00254.mcq-concept": 3,
     "MCQ-FAR-00254.mcq-steps": 1
   }
 }

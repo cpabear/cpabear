@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00672.mcq-steps.v3",
+      "id": "MCQ-TCP-00672.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Find the realized gain.** $500,000 - $220,000 = $280,000.\n2. **Check the election.** Polar received cash and did not elect §1033, so no gain is deferred.\n3. **Find the recognized gain.** All $280,000 is taxed in 2026.\n4. **Find the new warehouse's basis.** With no deferred gain, the basis is its cost, $550,000.\n\nAnswer: **$280,000; $550,000**. With cash proceeds, look for whether the owner elected. Without an election, the replacement is just a purchase.",
+      "text": "1. **Find the realized gain.** $500,000 - $220,000 = $280,000.\n2. **Check the election.** Polar received cash proceeds and did not elect §1033, so no gain is deferred.\n3. **Find the recognized gain.** All $280,000, in 2026, the year it is realized.\n4. **Find the new warehouse's basis.** With no deferred gain, basis is cost: $550,000.\n5. **See what the election would have done.** Proceeds not reinvested: $500,000 - $550,000 is below zero, so $0, and all $280,000 would have been deferred, for a basis of $550,000 - $280,000 = $270,000. Those are the numbers in the $0; $270,000 choice, which assumes an election Polar did not make.\n\nAnswer: $280,000; $550,000.\n\nIn a §1033 question with cash proceeds, look for the word \"elect.\" Without it, the replacement is just a purchase.",
       "followups": [
         "What if Polar had elected and spent only $450,000?",
         "When does the new warehouse's holding period begin?",
         "What if the insurer had paid Polar in 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00672.mcq-explain-choices": 2,
     "MCQ-TCP-00672.mcq-concept": 2,
-    "MCQ-TCP-00672.mcq-steps": 3
+    "MCQ-TCP-00672.mcq-steps": 4
   }
 }

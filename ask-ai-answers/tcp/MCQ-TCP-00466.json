@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00466.mcq-steps.v2",
+      "id": "MCQ-TCP-00466.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Compare distributions with DNI.** $40,000 + $20,000 = $60,000 exceeds the $36,000 of DNI, so the tier rules apply.\n2. **Fill the first tier.** Dana's required $40,000 comes first and takes all $36,000 of DNI.\n3. **Find the DNI left.** $36,000 - $36,000 = $0.\n4. **Fill the second tier.** Sam's discretionary $20,000 gets nothing from DNI.\n5. **Find Sam's dividends.** Sam reports **$0**, and the $20,000 is tax-free corpus.",
+      "text": "1. **Compare distributions with DNI.** $40,000 + $20,000 = $60,000, more than the $36,000 of DNI, so the tier rules apply.\n2. **Fill the first tier.** Dana's $40,000 must be paid each year, so it is first tier. It would carry out $40,000 of DNI, but only $36,000 exists, so it carries out all $36,000.\n3. **Find the DNI left.** $36,000 - $36,000 = $0.\n4. **Allocate to the second tier.** Sam's $20,000 discretionary distribution shares the $0 left, so it carries out no DNI.\n5. **Find Sam's dividends.** With no DNI carried out, Sam reports $0 of qualified dividends; his $20,000 carries out no income and is tax-free.\n\nThe answer is $0.\n\nFor completeness, Dana's $36,000 splits by character into $27,000 of qualified dividends and $9,000 of tax-exempt interest.\n\nWhen a first-tier amount is at least as large as DNI, stop there: the second tier gets nothing, whatever its size.",
       "followups": [
         "What if DNI had been $50,000?",
         "How much does Dana receive tax-free?",
         "Does Sam's distribution make this a complex trust?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00466.mcq-explain-choices": 1,
     "MCQ-TCP-00466.mcq-concept": 1,
-    "MCQ-TCP-00466.mcq-steps": 2
+    "MCQ-TCP-00466.mcq-steps": 3
   }
 }

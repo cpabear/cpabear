@@ -3,45 +3,45 @@
   "hash": "91482f9d21c1",
   "answers": [
     {
-      "id": "TBS-REG-00014.tbs-concept.v2",
+      "id": "TBS-REG-00014.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Under UCC Article 2, a sale of goods for $500 or more generally needs a writing signed by the party it is enforced against. Several exceptions apply.\n\n- **Merchant's confirmation.** Between merchants, a signed confirmation binds a recipient who does not object in writing within 10 days.\n- **Special goods.** No writing is needed for goods made specially for the buyer, once the seller has substantially begun them.\n- **Partial exceptions.** An oral sale is also enforceable for goods received and accepted, or for the quantity admitted in court, but no further.\n- **Firm offers.** A merchant's signed promise to hold an offer open binds for at most three months.\n- **Added terms.** Between merchants, they join the contract unless they materially alter it, the offer limits acceptance to its own terms, or the other side objects.\n\nTest each Tillery agreement and exchange against these separately. See [Statute of Frauds](/reg/business-law/sales-article-of-the-ucc#statute-of-frauds).",
+      "text": "Two questions run through these disputes: was a contract formed, and can it be enforced against the person who now refuses? Article 2 of the UCC makes the first easy to satisfy for a sale of goods. The Statute of Frauds makes the second harder, because it wants proof beyond one party's word.\n\n**Enforcement.** A sale for $500 or more needs a writing that states the quantity and is signed by the party being held to it. Four exceptions replace that signature with some other proof:\n\n- **Special goods.** They are made for the buyer, cannot readily be sold to others, and the seller has substantially begun.\n- **Confirmation between merchants.** A signed confirmation binds a merchant who receives it, unless that merchant objects in writing within 10 days.\n- **Admission in court.** It binds the party that makes it, up to the quantity admitted.\n- **Performance.** Goods received and accepted, or paid for, are covered, and only those goods.\n\n**Formation**\n\n- **Firm offer.** A merchant's signed promise to hold an offer open is binding without payment, but for no more than three months. After that, the offer still stands until it is accepted or revoked.\n- **Added terms.** An acceptance that adds terms still forms a contract. Between merchants, the new terms join it unless the offer ruled them out, the other side objects, or they materially alter the deal. A material term is one that would bring the other party surprise or hardship if it slipped in unnoticed.\n\nFor Tillery, note who signed what, when each letter arrived, how much was delivered or admitted, and what each reply added. See [Statute of Frauds](/reg/business-law/sales-article-of-the-ucc#statute-of-frauds).",
       "followups": [
-        "What makes an added term a material alteration?",
-        "What is a merchant's firm offer?",
-        "Who counts as a merchant under Article 2?"
+        "What is the rule on added terms with a non-merchant?",
+        "Does a later change to a sales contract need a writing?",
+        "Which missing terms will the UCC fill in?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00014.tbs-steps.v2",
+      "id": "TBS-REG-00014.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "The first table, from the Schedule of Disputed Agreements:\n\n1. **Alder plywood (B2).** Tillery objected 14 days after receiving Alder's confirmation, past the 10 days. It is enforceable by merchant's written confirmation.\n2. **Lakeview cabinets (B3).** They carry Lakeview's logo, so Tillery could not sell them to others, and it had finished about 60% of the work. The agreement is enforceable because they are specially manufactured goods.\n3. **Brisco vanities (B4).** Nothing is signed, so it is enforceable only to the extent of goods received and accepted.\n4. **Ridgeline slides (B5).** Ridgeline objected in writing 5 days after receiving the confirmation, within the 10 days, and signed nothing else. Not enforceable.\n5. **Cormac lacquer (B6).** Cormac admits a contract in its court answer, so it is enforceable to the extent admitted.\n\nThe second table:\n\n6. **Vanity units (B2).** Brisco received and accepted only the first lot of vanities, so enter 15.\n7. **Lacquer gallons (B3).** Cormac admits 150 gallons, not 250, so enter 150.\n\nThe third table:\n\n8. **Cherry offer (B2).** Alder promised six months, but a firm offer made without payment is irrevocable for at most three, to April 5. Alder revoked on May 8, before Tillery accepted, so there is no contract.\n9. **Order 7714 (B3).** Trade-standard late interest is not material, and Tillery did not object. The contract includes the added term.\n10. **Order 7731 (B4).** A warranty disclaimer is material. The contract forms without the added term.",
+      "text": "1. **Alder plywood (first table, B2).** The Schedule of Disputed Agreements shows an $18,600 sale that Tillery never signed. Alder's signed letter of February 4 confirms it, and both are merchants. Tillery received the letter on February 6 and objected on February 20, 14 days later, so the 10 days had passed. Choose **Enforceable: merchant's written confirmation**.\n2. **Lakeview cabinets (B3).** Nothing is signed. But the cabinets follow Lakeview's drawings, carry its logo, and were about 60% finished when it backed out. Choose **Enforceable: specially manufactured goods**. Lakeview is not a merchant, but this exception does not require one.\n3. **Brisco vanities (B4, and the second table, B2).** This is an oral $16,000 sale of standard goods, so the special goods exception does not help. Brisco received and accepted the first lot. Choose **Enforceable to the extent of goods received and accepted**, and enter **15** units. The other 25 cannot be enforced.\n4. **Ridgeline slides (first table, B5).** Tillery's signed order could have bound Ridgeline, another merchant. But Ridgeline received it on March 4 and objected in a signed letter on March 9, five days later. That letter denies the deal, so it is no writing that shows a contract. Choose **Not enforceable**.\n5. **Cormac lacquer (B6, and the second table, B3).** Cormac's answer, filed in court, admits an agreement for 150 gallons and denies the rest. Choose **Enforceable to the extent admitted in court**, and enter **150**, not the 250 that Tillery claims.\n6. **Cherry lumber (third table, B2).** Alder promised in a signed letter to hold its offer for six months, but a firm offer is irrevocable for only three: January 5 to April 5. Alder revoked on May 8, and Tillery accepted on May 12. Choose **No contract: the offer was revoked before acceptance**.\n7. **Order no. 7714 (B3).** \"Accepted\" forms a contract even with a new term. The note says that 1% a month on overdue invoices is common in the trade, so the term is not material. Tillery's order did not rule out new terms, and Tillery did not object. Choose **Contract formed, including the added term**.\n8. **Order no. 7731 (B4).** Again there is a contract. But a clause that takes away the warranty of merchantability materially alters the deal, so silence is not consent. Choose **Contract formed, without the added term**.",
       "followups": [
-        "What if Tillery had objected to Alder within 10 days?",
-        "Would paying Alder have kept its offer open for six months?",
-        "What if late interest were unusual in the lumber trade?"
+        "What if Tillery had accepted Alder's offer on March 30?",
+        "What if Brisco had paid for all 40 vanities?",
+        "What if Tillery's orders had limited acceptance to their terms?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00014.tbs-exhibits.v1",
+      "id": "TBS-REG-00014.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Schedule of Disputed Agreements.** This drives the first two tables. For each item, check who signed something, whether the price reaches the writing requirement, and what else happened. Note receipt and objection dates for A and D, how the goods are made for B, what was delivered for C, and what was said in court for E.\n\n**Supplier Letters.** The February 4 letter belongs with item A. For the cherry offer, compare the January 5 promise to hold it open with the dates of the May 8 and May 12 emails.\n\n**Norrell Acknowledgments.** For each order, read what Norrell added. The note below the table tells you about trade practice, what the orders said, and whether Tillery replied.",
+      "text": "**Schedule of Disputed Agreements.** This decides the first two tables. For each agreement, compare the price with $500, find who signed anything, and then look for a fact that could replace the signature.\n\n- **A and D.** Both involve a confirmation. Note who sent it, when the other side received it, and the date and form of the reply. Count the days from receipt, not from the date on the letter.\n- **B.** Look at how the goods are made, who else could buy them, and how far the work had gone. Lakeview is the one party here that is not a merchant, so ask whether that matters.\n- **C.** Compare the quantity agreed with the quantity delivered and kept. The price of each unit changes no answer.\n- **E.** Two quantities appear. Note which one Cormac states, and where it states it.\n- **The note under the table.** It rules out any other signed writing.\n\n**Supplier Letters.** The letters serve two separate matters.\n\n- **February 4 letter.** This is the confirmation for agreement A. Check that it is signed and states a quantity.\n- **January 5 letter, and the emails of May 8 and May 12.** These decide the cherry lumber row. Ask how long the promise to hold the offer open can bind Alder, then put the two emails in order.\n\n**Norrell Acknowledgments.** This decides the last two rows of the third table. Both replies say \"Accepted\" and then add something.\n\n- **The added terms.** Compare them. Would each one surprise a buyer in this trade, or take away something important?\n- **The paragraph under the table.** It answers the other tests: whether the orders limited acceptance to their own terms, whether the term is usual in the trade, and whether Tillery objected. That Norrell shipped both orders changes no answer.",
       "followups": [
-        "What are the exceptions to the writing requirement?",
-        "When can a merchant revoke a written offer?",
-        "What happens when an acceptance adds new terms?"
+        "Can an offer be made irrevocable for more than three months?",
+        "Who counts as a merchant under Article 2?",
+        "When does shipping goods count as an acceptance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00014.tbs-concept": 2,
-    "TBS-REG-00014.tbs-steps": 2,
-    "TBS-REG-00014.tbs-exhibits": 1
+    "TBS-REG-00014.tbs-concept": 3,
+    "TBS-REG-00014.tbs-steps": 3,
+    "TBS-REG-00014.tbs-exhibits": 2
   }
 }

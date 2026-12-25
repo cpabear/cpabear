@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00404.mcq-concept.v2",
+      "id": "MCQ-FAR-00404.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A premium offer is like a warranty: the sale creates a probable cost that experience can estimate. So the expected cost is accrued in the **period of the sale**, not when the toys are mailed.\n\nCash sent with coupons offsets the cost, so use the **net cost**: $4 - $1 = $3.\n\n- Expense covers all 15,000 toys expected: $45,000.\n- The liability covers only the 6,000 not yet claimed: $18,000.\n\nFor a company's own customers, ASC 606 often treats a premium as a material right instead. This question says to accrue the cost.\n\nSee [Premium Offers](/far/liabilities/commitments-and-warranties#premium-offers).",
+      "text": "This question tests the cost-accrual approach to premium offers, and the net-cost rule when customers send cash with their coupons.\n\nA premium offer (\"send 10 coupons and $1 for a toy\") is like a warranty: the sale creates a probable future cost that experience can estimate. So the company estimates how many premiums will be claimed and accrues their cost in the **period of the sale**, not when the toys are mailed. Toys sent during the year are expensed as they go out, and the cost of those still expected is accrued as an estimated liability at year-end.\n\nWhen customers must send cash with their coupons, that cash offsets the cost, so the expense and the liability are measured at the **net cost** per premium: $4 - $1 = $3 here.\n\n| Premium computation | Amount |\n|---|---:|\n| Coupons expected back (500,000 × 30%) | 150,000 |\n| Toys expected (150,000 ÷ 10) | 15,000 |\n| Toys already sent (90,000 ÷ 10) | 9,000 |\n| Toys still to be claimed | 6,000 |\n| Net cost per toy | $3 |\n| Estimated liability for premiums | $18,000 |\n\nPremium expense for Year 1 is the full expected net cost, 15,000 × $3 = $45,000: $27,000 for toys sent plus the $18,000 accrued. The year-end liability is $18,000, which is the answer.\n\nUnder ASC 606, a premium earned by a company's own customers is often a material right instead, but this question says Polar accrues the expected net cost, so follow that method. See [Premium Offers](/far/liabilities/commitments-and-warranties#premium-offers).",
       "followups": [
         "How would toys bought but not yet sent be reported?",
         "What if no cash were required with the coupons?",
         "Why isn't premium expense recorded only when toys are mailed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00404.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00404.mcq-explain-choices": 1,
-    "MCQ-FAR-00404.mcq-concept": 2,
+    "MCQ-FAR-00404.mcq-concept": 3,
     "MCQ-FAR-00404.mcq-steps": 1
   }
 }

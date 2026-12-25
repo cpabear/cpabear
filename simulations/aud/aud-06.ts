@@ -232,7 +232,7 @@ const qualityManagement: TbsQuestion = {
         cell("F3: acceptance checklist"),
         findingEvaluation(
           "Not a deficiency: an isolated finding",
-          "The second partner did approve the acceptance, by email that is in the file, so the response operated; only the electronic sign-off is missing. The issue appeared on one engagement and on none in the last three cycles, so it does not indicate a deficiency in the system.",
+          "The second partner did approve the acceptance, by email that is in the file, so the response operated; only the electronic sign-off is missing. No other inspected engagement, in this cycle or the two before it, had the issue, so it does not indicate a deficiency in the system.",
         ),
         findingCause(
           "An isolated oversight by one individual",

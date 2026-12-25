@@ -3,45 +3,45 @@
   "hash": "08f6d894be6b",
   "answers": [
     {
-      "id": "TBS-FAR-00052.tbs-concept.v1",
+      "id": "TBS-FAR-00052.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A company's SEC filing deadlines and some of its contents depend on its filer category, and public float largely sets that category.\n\n- **Public float.** This is the market value of common equity held by nonaffiliates on the last business day of the second fiscal quarter.\n- **Accelerated filer.** Its float is at least $75 million but below $700 million, unless it qualifies for the smaller reporting company revenue exception.\n- **Reports.** The 10-K is the annual report and the 10-Q the quarterly one. A Form 8-K reports certain major events currently, generally within four business days.\n\nFor Tessaly, settle the filer category first, because the deadlines and requirements follow from it. See [Filer Categories](/far/specialized-reporting/public-company-reporting#filer-categories).",
+      "text": "The SEC asks more, and sooner, of companies with more public money at stake. It measures that by public float, and the float puts each company in a filer category. The category then sets the deadlines and some of the contents of its reports.\n\n- **Public float.** Multiply the common shares held by nonaffiliates by the price on the last business day of the second fiscal quarter. Insiders' shares stay out, because they are not in public hands.\n- **Categories.** A large accelerated filer has a float of $700 million or more, an accelerated filer $75 million up to that, and a non-accelerated filer less than $75 million. There is one exception: a company with annual revenue below $100 million and a float below $700 million is a non-accelerated filer.\n- **What follows from the category.** The deadline for the 10-K is 60, 75, or 90 days, with the largest filers first. For the 10-Q it is 40 days, or 45 for non-accelerated filers. The auditor attests to internal control only for the two accelerated categories, and emerging growth companies are exempt.\n- **Which report.** The 10-K covers the year, with audited statements. The 10-Q covers each of the first three quarters, with condensed statements. Each has its own item for the statements, for management's discussion, and for market risk.\n- **Form 8-K.** Some events cannot wait for the next report and are filed within four business days. For a cybersecurity incident, the clock starts when the company decides that it is material.\n\nFor Tessaly, settle the float and the category before anything else. Then sort each item by whether it covers the year, a quarter, or a single event. See [Filer Categories](/far/specialized-reporting/public-company-reporting#filer-categories).",
       "followups": [
-        "What is a smaller reporting company?",
-        "What goes in Item 7 of Form 10-K?",
-        "Which events require a Form 8-K?"
+        "Are the financial statements in a 10-Q audited?",
+        "Why is there no 10-Q for the fourth quarter?",
+        "What does Regulation S-K cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00052.tbs-steps.v2",
+      "id": "TBS-FAR-00052.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Public float (B2).** From Shareholder and Market Data, use nonaffiliates' shares and the June 30 price: 35,500,000 × $18.00 = $639,000,000.\n2. **Category (B3).** The float is between $75 million and $700 million. Year 2 revenue of $188 million is above the $100 million limit for the smaller reporting company exception, so that exception does not apply. Tessaly is an Accelerated filer.\n3. **Deadlines (B4, B5).** An accelerated filer has 75 days for the 10-K and 40 days for each 10-Q.\n4. **Contents (B6, B7).** The auditor's attestation on internal control is Required, since Tessaly is accelerated and not an emerging growth company. It is not a smaller reporting company, so it presents 3 years of income statements.\n5. **Data incident (B8).** The four business days run from the March 12 materiality decision, not from discovery. They end Wednesday, March 18, Year 4.\n6. **Current events (second table, B2 to B4).** From the Calendar of Events, the significant acquisition and the chief financial officer's resignation go on Form 8-K (current report). A regional sales director is not a principal officer, so select No SEC filing required.\n7. **Annual report (second table, B5 to B7).** Audited cash flows and the auditor's report go in Form 10-K, Part II, Item 8. Management's discussion of liquidity and estimates is MD&A, Item 7. The interest rate sensitivity table is market risk, Item 7A.\n8. **Quarterly report (second table, B8, B9).** Condensed financial statements go in Form 10-Q, Part I, Item 1. The interim MD&A on changes since the 10-K goes in Part I, Item 2.",
+      "text": "1. **Public float (first table, B2).** Take nonaffiliates' shares and the June 30 price from the shareholder data: 35,500,000 × $18.00 = **$639,000,000**. Directors' and officers' shares are left out, and so is the December price.\n2. **Filer category (B3).** The float is at least $75 million and below $700 million. Check the revenue exception too: Year 2 revenue of $188 million is above $100 million, so it does not apply. Choose **Accelerated filer**. The wrong inputs change the category: all 42,000,000 shares give $756,000,000, and the December price gives 35,500,000 × $24.50 = $869,750,000. Both would point to a large accelerated filer.\n3. **Deadlines (B4 and B5).** An accelerated filer has **75** days for the 10-K and **40** days for the 10-Q.\n4. **Auditor's attestation (B6).** Choose **Required**. Every filer after its first 10-K gives management's report on internal control. Accelerated filers add the auditor's, and the exhibit says that Tessaly is not an emerging growth company.\n5. **Years of income statements (B7).** Enter **3**. The two-year option is for smaller reporting companies, and Tessaly's float and revenue are both too high. Two years is right for the balance sheets only.\n6. **Data incident (B8).** From the calendar, management decided on Thursday, March 12, that the incident was material. Count four business days: Friday the 13th, Monday the 16th, Tuesday the 17th, and **Wednesday, March 18, Year 4**. Counting from the March 2 discovery gives March 6, and counting weekend days gives March 16.\n7. **Events (second table, B2 to B4).** Completing a significant acquisition and losing a principal officer both trigger a **Form 8-K (current report)**. A regional sales director is not a principal officer, so choose **No SEC filing required**.\n8. **Annual report (B5 to B7).** Audited statements and the auditor's report on them go in **Form 10-K, Part II, Item 8**. The discussion of liquidity and critical estimates is MD&A, **Item 7**. The table on a rise in interest rates measures market risk, **Item 7A**. Item 9A is for controls, so it takes none of these.\n9. **Quarterly report (B8 and B9).** Balance sheets at March 31 are condensed interim statements, **Form 10-Q, Part I, Item 1**. The explanation of changes since the 10-K is interim MD&A, **Part I, Item 2**.",
       "followups": [
-        "Why is the December 31 price not used?",
-        "How do large accelerated filers' deadlines differ?",
-        "Where do quarterly market risk updates go?"
+        "Which periods does a 10-Q income statement compare?",
+        "What other events require a Form 8-K?",
+        "What does the 10-K say about cybersecurity risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00052.tbs-exhibits.v1",
+      "id": "TBS-FAR-00052.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Shareholder and Market Data.** Use this for public float and filer category. Decide which holders' shares and which date's price to use, and which year's revenue matters. The notes below the table help with the internal control row.\n\n**Calendar of Events.** This is for the last Form 8-K date and for the current events in the second table. For the data incident, note when it was detected and when it was judged material. For the other events, decide whether each must be filed. Check the weekdays and the holiday note.\n\n**Email from Chief Accounting Officer.** It sets out your assignment: status, deadlines, and placement. You can skip the audit committee date and the new system.",
+      "text": "**Shareholder and Market Data.** This settles the float and the category, on which most of the first table depends.\n\n- **The three share counts.** The total splits into shares held by insiders and shares held by everyone else. Decide which count is in public hands.\n- **The two closing prices.** One is on the last business day of the second quarter, and the other is at year-end. Only one belongs in the float.\n- **Revenue.** Use it to test the exception for smaller companies. Think about which year's audited revenue was available on the date the float was measured.\n- **The paragraph below the table.** The filing history rules out the relief for a first 10-K. The emerging growth sentence is for the row on the auditor's attestation. The variable-rate debt is background for one row of the second table.\n\n**Calendar of Events.** This is for the last row of the first table and the first three rows of the second.\n\n- **The data incident.** It has two dates, one when it was detected and one when management reached a conclusion. Decide which one starts the clock, then count business days. Use the weekdays in the exhibit and the note that no federal holiday falls in the period.\n- **The acquisition.** Note the word \"significant\".\n- **The two personnel changes.** Compare the two positions, and ask which of them the SEC treats as a principal officer.\n- **The fall in the share price.** No row asks about it.\n\n**Email from Chief Accounting Officer.** This sets out the assignment: confirm the filer status, then the deadlines, then where each item goes. That is a good order to work in, because each part rests on the one before it. The email gives no fact that a response needs. The audit committee's February 24 meeting is an internal date, not an SEC deadline. The new system in July may slow the close, but it changes no due date.",
       "followups": [
-        "How is public float measured?",
-        "When does the Form 8-K clock start?",
-        "What is the difference between Items 7 and 7A?"
+        "Does a Form 8-K include financial statements?",
+        "What does Part II of a 10-Q cover?",
+        "How would a change of auditor be reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00052.tbs-concept": 1,
-    "TBS-FAR-00052.tbs-steps": 2,
-    "TBS-FAR-00052.tbs-exhibits": 1
+    "TBS-FAR-00052.tbs-concept": 2,
+    "TBS-FAR-00052.tbs-steps": 3,
+    "TBS-FAR-00052.tbs-exhibits": 2
   }
 }

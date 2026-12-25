@@ -3,45 +3,45 @@
   "hash": "77ebc87376f2",
   "answers": [
     {
-      "id": "TBS-AUD-00003.tbs-concept.v2",
+      "id": "TBS-AUD-00003.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "An audit engagement letter records terms that GAAS and the AICPA Code allow the firm to agree to.\n\n- **Objective.** An audit gives reasonable assurance, which is high but not absolute, that the statements are free from material misstatement. It ends in a report with the auditor's opinion.\n- **Management's responsibilities.** Management must agree that it is responsible for the statements under the applicable framework and for the related internal control. It must also give the auditor full access to information and people, and written representations.\n- **Limits.** The auditor cannot promise a particular opinion, or give assurance on internal control when it only audits the statements.\n- **Fees.** A fee contingent on an outcome is banned for an audit client.\n\nMarlowe is a nonissuer whose bank and board have asked for special terms, so test each passage against what GAAS and the Code allow. See [The Engagement Letter](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#the-engagement-letter).",
+      "text": "An engagement letter puts on paper what the auditor will do, what management must do, and what an audit cannot do. The two sides can agree on fees and dates as they like, but much of the content is fixed by the standards, and some promises may not be made at all.\n\n- **Objective.** The auditor obtains reasonable assurance, which is high but not absolute, about whether the statements as a whole are free from material misstatement. The work ends in an opinion. Limited assurance belongs to a review.\n- **Standards.** GAAS govern the audit of a nonissuer, and the PCAOB's standards the audit of an issuer. Keep auditing standards apart from the framework management uses, such as U.S. GAAP.\n- **Management's side.** Management prepares the statements, maintains the related internal control, and gives the auditor all relevant information and unrestricted access to people. Without these, there is no basis for an audit. It also agrees to give written representations.\n- **Inherent limitations.** The letter has to say that some material misstatements may go undetected, even in a proper audit.\n- **Internal control.** The auditor studies it in order to plan procedures. An audit of the statements alone is not designed to give an opinion or any other assurance on it.\n- **The report.** The letter describes the expected report and says that it may turn out differently. The evidence decides that, not the client or its bank.\n- **Fees.** The AICPA Code bans a fee from an audit client that depends on a result, because it gives the auditor a stake in the outcome.\n\nFor Marlowe, ask whether each sentence is accurate, complete, and something the firm is allowed to promise. See [The Engagement Letter](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#the-engagement-letter).",
       "followups": [
-        "What are the preconditions for an audit?",
-        "Why can't an audit give absolute assurance?",
-        "What makes a fee contingent?"
+        "What happens if management will not accept its responsibilities?",
+        "What must the firm ask a predecessor auditor?",
+        "When does a continuing client need a new letter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00003.tbs-steps.v1",
+      "id": "TBS-AUD-00003.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"The objective of our audit\".** Choose the version with reasonable assurance about misstatement from fraud or error, plus an opinion. No audit can give absolute assurance.\n2. **\"We will conduct our audit\".** The Engagement Acceptance Notes show that Marlowe is a nonissuer. Choose the version naming GAAS, because PCAOB standards govern issuers.\n3. **\"Because of the inherent limitations\".** Keep the original text, because it correctly states the unavoidable risk that the letter must describe.\n4. **\"As part of the audit\".** Choose the version saying the firm considers internal control to design procedures, not to give an opinion on it.\n5. **\"Management is responsible\".** Keep the original text, because it correctly names management's responsibility for U.S. GAAP statements and for internal control.\n6. **\"Management will give us access\".** Choose the version giving all relevant information, anything requested, and unrestricted access to persons. Management may not filter what the auditor sees.\n7. **\"At the conclusion\".** Keep the original text, because written representations from management are required at the end of every audit.\n8. **\"At the bank's request\".** Delete the text. An auditor may not report that no significant deficiencies were found, and both alternatives also offer assurance the audit does not support.\n9. **\"We will issue an unmodified opinion\".** Choose the version saying the report may differ from its expected form based on the results. The opinion cannot be promised in advance.\n10. **\"Our fee\".** A fee that depends on renewal or on the opinion is contingent, which is banned. Choose the fixed $68,000, billed 40% when fieldwork begins and 60% at report delivery.",
+      "text": "1. **\"The objective of our audit is to obtain absolute assurance...\"** No audit can promise that. Choose the version with **reasonable assurance about whether the financial statements as a whole are free from material misstatement, whether due to fraud or error**. Limited assurance describes a review.\n2. **\"We will conduct our audit in accordance with...\"** The acceptance notes call Marlowe a privately held nonissuer. Choose **auditing standards generally accepted in the United States of America (GAAS)**. PCAOB standards are for issuers. SSARS cover reviews and compilations, and nothing in the notes calls for Government Auditing Standards.\n3. **\"Because of the inherent limitations...\"** Keep **[Original text]**. The letter must include this warning. No firm examines every transaction, and fraud is often hidden, so the other versions are untrue.\n4. **\"As part of the audit, we will test and express an opinion...\"** Marlowe engaged the firm to audit its statements, not its internal control. Choose the version in which the firm considers internal control **in order to design audit procedures that are appropriate in the circumstances, but not for the purpose of expressing an opinion**. Skipping the understanding altogether is not allowed, and maintaining the controls is management's job.\n5. **\"Management is responsible for the preparation...\"** Keep **[Original text]**. It gives both responsibilities, and it names U.S. GAAP, the framework that the credit agreement requires. One alternative swaps in GAAS, which are standards for auditors.\n6. **\"Management will give us access...\"** As drafted, management decides what is relevant. Choose the version that gives **access to all information of which it is aware that is relevant**, any additional information the firm requests, and unrestricted access to people. Limits set by the CFO or the board would restrict the audit's scope.\n7. **\"At the conclusion of the audit...\"** Keep **[Original text]**. Written representations are required in every audit, whether or not there are adjustments, and they do not replace other procedures.\n8. **\"At the bank's request...\"** Choose **[Delete Text]**. The auditor may not issue this statement, because the bank would read it as assurance on internal control. Adding \"provided that none come to our attention\" does not cure it.\n9. **\"We will issue an unmodified opinion...\"** The CFO wants this for the bank, but the opinion depends on evidence that nobody has yet. Choose the version that begins **We expect to issue a written report upon completion of our audit** and says that the report may differ from its expected form. Switching to a review to avoid a modified opinion is not justified.\n10. **\"Our fee for the audit will be 1%...\"** This depends on the renewal, so it is a contingent fee. A cap does not change that, and neither does tying the $68,000 to an unmodified opinion. Choose **$68,000, billed 40% when fieldwork begins and 60% when the report is delivered**, as agreed on October 27. That is $68,000 × 0.40 = $27,200 and $68,000 × 0.60 = $40,800.",
       "followups": [
-        "Why can't the firm report that no significant deficiencies exist?",
-        "How does a review's assurance differ from an audit's?",
-        "When must written representations be obtained?"
+        "What if Marlowe became an issuer next year?",
+        "What if the CFO refused to sign the revised letter?",
+        "What if the bank later accepted reviewed statements instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00003.tbs-exhibits.v2",
+      "id": "TBS-AUD-00003.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Engagement Acceptance Notes.** Check the passages on auditing standards and the financial reporting framework against the entity description and the reason for the audit. Check the fee passage against the fee line, which shows the amount and billing terms agreed with the CFO. The timing and governance lines match parts of the letter that are not underlined, and the predecessor inquiries are complete, so none of them changes a passage.\n\n**Email from CFO.** Each of the three requests shows up in the draft. Compare the request about a bank letter, the request about the opinion, and the fee idea with the matching passages. Test each against what GAAS and the AICPA Code allow, not against what the bank or board wants. For the other passages, rely on the required contents of an engagement letter.",
+      "text": "**Engagement Acceptance Notes.** Use this to check the facts in the letter.\n\n- **Entity.** The type of company decides which auditing standards apply.\n- **Reason for the audit.** It names the financial reporting framework. Check that the letter uses the framework and the auditing standards in the right places. It also tells you exactly what the firm has been asked to audit.\n- **Fees.** Compare the amount, the billing, and the date agreed with the draft and with every version of the fee sentence.\n- **Governance, timing, and other services.** Dates and addressees appear in parts of the letter that are not underlined. They change no answer.\n- **Predecessor auditor.** The inquiries are finished, and nothing in them affects a passage.\n\n**Email from CFO.** This explains where some of the draft's sentences came from. Each request has a passage to match.\n\n- **First request.** Ask what the bank would think such a letter meant, and whether the audit is designed to support it.\n- **Second request.** Ask what the firm can know before it has done any work.\n- **Third request.** Ask what the fee would depend on. Look for the same feature in the alternatives, even where the wording or the amount is different. The last sentence says what else the CFO would accept.\n\nA client may ask for anything, so a request is not a reason to keep a sentence.\n\nThe remaining passages, such as those on objectives, limitations, access, and representations, have no matching fact. Compare them with what GAAS require in every engagement letter.",
       "followups": [
-        "What must an audit engagement letter contain?",
-        "Which standards govern audits of nonissuers?",
-        "Can a client dictate the opinion it receives?"
+        "Which terms does the letter include only by choice?",
+        "What must be in place before accepting an audit?",
+        "Who agrees to the terms in an issuer's audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00003.tbs-concept": 2,
-    "TBS-AUD-00003.tbs-steps": 1,
-    "TBS-AUD-00003.tbs-exhibits": 2
+    "TBS-AUD-00003.tbs-concept": 3,
+    "TBS-AUD-00003.tbs-steps": 2,
+    "TBS-AUD-00003.tbs-exhibits": 3
   }
 }

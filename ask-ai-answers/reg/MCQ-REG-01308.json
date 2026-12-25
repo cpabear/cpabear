@@ -3,28 +3,28 @@
   "hash": "b7e38af21a56",
   "answers": [
     {
-      "id": "MCQ-REG-01308.mcq-explain-choices.v3",
+      "id": "MCQ-REG-01308.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $60,000. Section 179 expense is separately stated on Schedule K, but bonus depreciation stays in ordinary business income. Only the §179 amount comes off page 1.\n\n**$0.** This leaves both on line 14. Section 179's dollar and business income limits apply again to each shareholder, so it must move to Schedule K, line 11.\n\n**$35,000.** This reverses the rules. Bonus depreciation has no shareholder-level limit, so it stays on line 14, and the §179 expense moves.\n\n**$60,000.** This is the answer. Moving the roof's $60,000 to Schedule K raises ordinary business income by that amount. The bonus depreciation message is cleared with a workpaper note citing the invoice and Form 4562.\n\n**$95,000.** This moves both: $60,000 + $35,000. Bonus depreciation is not separately stated.",
+      "text": "The answer is $60,000. Section 179 expense is separately stated on Schedule K, while bonus depreciation stays in ordinary business income, so only the §179 amount comes off page 1.\n\n**$0.** This leaves both amounts on line 14, treating §179 expense as just another kind of depreciation. Section 179 expense is separately stated because its dollar limit and business income limit apply again at the shareholder level, so it must move to Schedule K, line 11.\n\n**$35,000.** This moves the wrong item. It takes the bonus depreciation off page 1 and leaves the §179 expense, reversing the two rules. Bonus depreciation has no shareholder-level limit, so it belongs on line 14.\n\n**$60,000.** This is the answer. The $60,000 of §179 expense for the roof moves to Schedule K, line 11, raising ordinary business income by $60,000. The bonus depreciation message is correct as reported, and the reviewer clears it with a workpaper note citing the invoice and Form 4562.\n\n**$95,000.** This moves both amounts, $60,000 + $35,000, treating bonus depreciation as separately stated like §179. Bonus depreciation is applied at the entity level and stays in ordinary business income with the $20,000 of regular MACRS.\n\nA side point: the roof shows why the §179 election matters. A roof on nonresidential real property qualifies for §179 but not for bonus depreciation, so the election is how Panda expensed it.",
       "followups": [
         "Why do the §179 limits apply again at the shareholder level?",
         "Does moving the §179 expense change Schedule K, line 18?",
         "How should the reviewer document a cleared message?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01308.mcq-concept.v3",
+      "id": "MCQ-REG-01308.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "An item is separately stated when it can affect owners differently.\n\n- **Section 179 expense** has limits that each shareholder applies again, so it goes on Schedule K, line 11, of Form 1120-S.\n- **Bonus depreciation** has no owner-level limit. Like regular MACRS, it goes on page 1, line 14, and stays in ordinary business income.\n\nSo Panda's $60,000 moves off line 14, while the $35,000 of bonus and $20,000 of MACRS stay. The roof, on a nonresidential building, qualifies for §179 but not bonus depreciation, which explains the §179 election.\n\nSee [Solution](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#solution).",
+      "text": "The question tests why §179 expense and bonus depreciation, both ways of deducting an asset's cost at once, land in different places on an S corporation's return.\n\nThe idea: an item is separately stated when it can affect owners differently. Section 179 has limits that each owner applies again on his or her own return, so the entity cannot net it into ordinary business income. Bonus depreciation is simply a depreciation method used by the entity, with no owner-level limit, so it is netted in like any other depreciation.\n\nThe rule: §179 expense goes on Schedule K, line 11, of Form 1120-S. Bonus depreciation, like regular MACRS, goes on page 1, line 14, and stays in ordinary business income. A diagnostic that flags bonus depreciation in ordinary business income is cleared with a note, not a change.\n\nApplied to Panda: line 14 holds $60,000 of §179 expense, $35,000 of bonus depreciation, and $20,000 of regular MACRS. The $60,000 moves to Schedule K, line 11, and line 14 falls to $55,000, so ordinary business income rises by $60,000. The roof, an improvement to nonresidential real property, qualifies for §179 but not for bonus depreciation, which is why Panda made the §179 election for it.\n\nThe chapter works the same pair of messages in the Cub Supply [Solution](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#solution).",
       "followups": [
         "What is the 2026 §179 dollar limit?",
         "Can a shareholder undo the §179 election on his return?",
         "Why does the machine qualify for 100% bonus depreciation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01308.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01308.mcq-explain-choices": 3,
-    "MCQ-REG-01308.mcq-concept": 3,
+    "MCQ-REG-01308.mcq-explain-choices": 4,
+    "MCQ-REG-01308.mcq-concept": 4,
     "MCQ-REG-01308.mcq-steps": 2
   }
 }

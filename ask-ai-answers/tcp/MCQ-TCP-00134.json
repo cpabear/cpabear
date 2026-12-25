@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00134.mcq-concept.v2",
+      "id": "MCQ-TCP-00134.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Even a loss that clears the basis, at-risk, and passive rules cannot shelter unlimited wages and investment income in one year. This is the last of the four limits on a noncorporate taxpayer's business losses.\n\nUnder §461(l), the excess business loss is total business deductions minus total business income and gains, minus the threshold, $512,000 for joint filers in 2026. Spouses' business items are combined. Wages, interest, and other portfolio income are not business income. A passive loss still suspended stays out.\n\nThe excess is not lost. It carries forward as part of the net operating loss. So only Kai's loss counts here. See [Excess Business Loss Limitation (IRC §461(l))](/tcp/passive-activity-and-at-risk-loss-limitations/#excess-business-loss-limitation-irc-461l).",
+      "text": "This question tests the excess business loss limitation of §461(l), the fourth and last hurdle for a noncorporate taxpayer's business losses.\n\nIn plain English, even a loss that clears the basis, at-risk, and passive rules cannot shelter unlimited wages and investment income in one year. Business losses may exceed business income by no more than an annual threshold. The rest is not lost; it carries forward as part of the net operating loss.\n\nThe rule: the excess business loss is the amount by which total deductions from all trades or businesses exceed total business income and gains plus the threshold, $512,000 for joint filers in 2026. Wages and portfolio income such as interest are not business income. On a joint return, both spouses' business items are combined. Because the limit comes last, a passive loss still suspended under §469 stays out.\n\n| Item | Counts in §461(l)? |\n|---|---|\n| Kai's $750,000 sole proprietorship loss | Yes, it cleared the earlier hurdles |\n| Lee's $60,000 suspended passive loss | No, still suspended |\n| Lee's $600,000 of wages | No, not business income |\n| $50,000 of interest | No, portfolio income |\n\nSo the excess business loss is $750,000 - $512,000 = $238,000, carried to 2027 as part of the NOL. See [Excess Business Loss Limitation (IRC §461(l))](/tcp/passive-activity-and-at-risk-loss-limitations/#excess-business-loss-limitation-irc-461l).",
       "followups": [
         "How is the carryforward limited in 2027?",
         "Why are wages left out of business income?",
         "What is the threshold for a single filer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00134.mcq-steps.v2",
+      "id": "MCQ-TCP-00134.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Keep only losses that cleared earlier limits.** Kai's $750,000 counts. Lee's $60,000 is still suspended.\n2. **Total business income.** Wages and interest are not business income, so it is zero.\n3. **Subtract the threshold.** $750,000 - $512,000 = **$238,000**.\n\nThe $238,000 carries to 2027 as part of the NOL. The other $512,000 of the loss offsets wages and interest in 2026.",
+      "text": "1. **Keep only losses that cleared the earlier hurdles.** Kai's $750,000 loss clears basis and at-risk, and Kai materially participates, so it counts. Lee's $60,000 loss is suspended under §469, so it does not.\n2. **Total the business income.** Wages are not business income, and interest is portfolio income. Business income: $0.\n3. **Compute the net business loss.** $750,000 - $0 = $750,000.\n4. **Subtract the threshold.** Joint filers, 2026: $512,000. $750,000 - $512,000 = $238,000.\n5. **Carry it forward.** The $238,000 becomes part of the couple's NOL carried to 2027; $512,000 of the loss offsets wages and interest in 2026.\n\nAnswer: $238,000.\n\nOn the exam, cross out every item that is not business income or an allowed business loss before you subtract the threshold: wages, interest, dividends, and losses suspended by an earlier hurdle.",
       "followups": [
         "What if Kai had $100,000 of business income elsewhere?",
         "What is the 2027 threshold for joint filers?",
         "When would Lee's $60,000 enter the computation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00134.mcq-explain-choices": 1,
-    "MCQ-TCP-00134.mcq-concept": 2,
-    "MCQ-TCP-00134.mcq-steps": 2
+    "MCQ-TCP-00134.mcq-concept": 3,
+    "MCQ-TCP-00134.mcq-steps": 3
   }
 }

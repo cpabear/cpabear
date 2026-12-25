@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00607.mcq-concept.v2",
+      "id": "MCQ-BAR-00607.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Consideration transferred is what the acquirer gives the former owners, each piece at acquisition-date fair value. Fees paid to others are not part of it.\n\n| Component | Measured at |\n|---|---|\n| Cash | Amount paid |\n| Shares issued | Fair value |\n| Other assets transferred | Fair value (difference from carrying amount is a gain or loss) |\n| Notes to former owners | Fair value |\n| Contingent consideration | Fair value |\n\nTransaction costs are generally expensed. But share issue costs reduce additional paid-in capital, and debt issue costs reduce the debt's carrying amount.\n\nSo Panda counts $400,000 cash and the $460,000 note. The note is carried at $460,000 - $15,000 = $445,000.\n\nSee [Measuring the Consideration Transferred](/bar/technical-accounting-combinations-and-reporting/business-combinations#measuring-the-consideration-transferred).",
+      "text": "This question tests what goes into the consideration transferred and what stays out.\n\nThe idea: the consideration transferred is the price of the business, everything the acquirer gives the former owners for it, each piece at fair value on the acquisition date. Money paid to lawyers and advisers for doing the deal, or to issue securities, does not go to the owners, so it is not part of the price.\n\nThe rule:\n\n| Component | Measured at |\n|---|---|\n| Cash | Amount paid |\n| Shares issued | Fair value on the acquisition date |\n| Other assets transferred | Fair value (any difference from carrying amount is a gain or loss) |\n| Liabilities to the former owners, such as a note | Fair value on the acquisition date |\n| Contingent consideration | Fair value on the acquisition date |\n\nTransaction costs are never part of the consideration. They are expensed, with one exception: costs to issue shares reduce additional paid-in capital, and costs to issue debt reduce the carrying amount of the debt.\n\nFor Panda:\n\n- Cash: $400,000.\n- Note to the sellers: $460,000 fair value, not the $500,000 face amount.\n- Costs to issue the note: $15,000, which reduce the note's carrying amount to $460,000 - $15,000 = $445,000.\n- Legal fees: $35,000, expensed.\n\nConsideration transferred: $400,000 + $460,000 = $860,000. See [Measuring the Consideration Transferred](/bar/technical-accounting-combinations-and-reporting/business-combinations#measuring-the-consideration-transferred).",
       "followups": [
         "How are costs to issue shares treated?",
         "What if the earn-out were part of the deal?",
         "Is the legal fee ever capitalized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00607.mcq-steps.v1",
+      "id": "MCQ-BAR-00607.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List what goes to the sellers.** Cash of $400,000 and a 3-year note.\n2. **Measure the note at fair value.** $460,000, not the $500,000 face amount.\n3. **Add them.** $400,000 + $460,000 = $860,000.\n4. **Route the costs elsewhere.** The $35,000 of legal fees is expensed. The $15,000 of issue costs reduces the note's carrying amount.\n\nThe answer is $860,000.\n\nOn the exam, ask of each amount in the stem whether it goes to the former owners. Only what does, at fair value, is consideration.",
+      "text": "1. **What counts.** The consideration transferred is the acquisition-date fair value of what Panda gives the sellers. Here that is cash and a note.\n2. **Cash.** $400,000.\n3. **Note.** Use its $460,000 fair value. The $500,000 face amount is what Panda will pay in three years, not what the promise is worth on October 1.\n4. **Consideration transferred.** $400,000 + $460,000 = **$860,000**.\n5. **Legal fees.** The $35,000 goes to lawyers, not to the sellers, so it is expensed.\n6. **Note issue costs.** The $15,000 is a cost of borrowing. It reduces the note's carrying amount, to $460,000 - $15,000 = $445,000.\n\nThe most common slip is to use the note's face amount, which gives $900,000. Another is to add the legal fees, which gives $895,000. For each amount, ask whether the sellers receive it.",
       "followups": [
-        "What carrying amount does the note start with?",
-        "What if the note's fair value equaled its face?",
-        "Would the $35,000 change goodwill?"
+        "Would the $35,000 of legal fees change goodwill?",
+        "What if Panda had issued shares instead of a note?",
+        "How would an earn-out change the consideration?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00607.mcq-explain-choices": 1,
-    "MCQ-BAR-00607.mcq-concept": 2,
-    "MCQ-BAR-00607.mcq-steps": 1
+    "MCQ-BAR-00607.mcq-concept": 3,
+    "MCQ-BAR-00607.mcq-steps": 2
   }
 }

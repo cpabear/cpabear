@@ -3,45 +3,45 @@
   "hash": "3b035b05c3d2",
   "answers": [
     {
-      "id": "MCQ-ISC-00554.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00554.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $70,000. A control's value is the annualized loss expectancy (ALE) before it, less the ALE after it, less its annual cost.\n\n**($50,000).** This reads \"cut by 80%\" as cut to 80%, against today's ALE of $800,000 × 0.25 = $200,000. That leaves a rate of 0.25 × 80% = 0.2, an ALE of $800,000 × 0.2 = $160,000, and a value of $200,000 - $160,000 - $90,000 = ($50,000).\n\n**$70,000.** This is the answer. ALE before is $800,000 × 0.25 = $200,000. The new rate is 0.25 × 20% = 0.05, so ALE after is $40,000. Then $200,000 - $40,000 - $90,000 = $70,000.\n\n**$110,000.** This is $200,000 - $90,000, which assumes no risk remains. The $40,000 ALE after must also be subtracted.\n\n**$160,000.** This is the drop in ALE, before subtracting the program's $90,000 cost.",
+      "text": "The answer is $70,000. A control's value is the ALE before it, less the ALE after it, less its annual cost: $200,000 - $40,000 - $90,000 = $70,000.\n\n**($50,000).** This reads \"cut the expected rate of breaches by 80%\" as cutting it to 80% of today's rate. That gives an ARO of 0.25 × 80% = 0.2 and an ALE of $800,000 × 0.2 = $160,000, so the value would be $200,000 - $160,000 - $90,000 = ($50,000). A cut of 80% leaves 20% of today's rate, not 80%.\n\n**$70,000.** This is the answer. Before the program, the ALE is $800,000 × 0.25 = $200,000. Cutting the rate by 80% leaves an ARO of 0.25 × 20% = 0.05, so the ALE after is $800,000 × 0.05 = $40,000. The ALE falls by $160,000, and the program costs $90,000 a year, so it is worth $70,000 a year.\n\n**$110,000.** This subtracts the program's cost from the ALE before the program: $200,000 - $90,000 = $110,000. That treats the program as removing all risk. An ALE of $40,000 remains and must be subtracted too.\n\n**$160,000.** This is the reduction in ALE, $200,000 - $40,000, before the program's $90,000 annual cost. A control's value is measured net of what it costs.\n\nThe 40,000 customer records are there to distract. The number of records is already reflected in the $800,000 cost of a breach.",
       "followups": [
         "What if the program cut the cost per breach instead?",
         "Should Polar adopt a control with a negative value?",
         "How did the chapter's Bear Co. example come out?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00554.mcq-concept.v2",
+      "id": "MCQ-ISC-00554.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**ALE** is the loss from one breach (SLE) times the number of breaches a year (ARO). A control lowers it by making breaches rarer or cheaper. It is worth adopting if the value is positive:\n\nValue of a control = ALE before - ALE after - annual cost of the control\n\nPolar's program changes only the rate: cutting it by 80% leaves 20%, so the rate falls from 0.25 to 0.05. ALE falls from $200,000 to $40,000. After the $90,000 cost, the program is worth $70,000 a year.\n\nSee [Putting a Number on Breach Risk](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#putting-a-number-on-breach-risk).",
+      "text": "This question tests how to judge whether a security control is worth its cost, using annualized loss expectancy (ALE).\n\nALE turns breach risk into an expected loss per year: the single loss expectancy (SLE, the loss from one breach) times the annualized rate of occurrence (ARO, how many breaches a year). A control earns its keep by lowering the ALE, either by making breaches rarer (a lower ARO) or less costly (a lower SLE). Its value nets that reduction against its own annual cost:\n\nValue of a control = ALE before - ALE after - annual cost of the control\n\nA positive value means the control is worth adopting.\n\n| | Before | After |\n|---|---:|---:|\n| SLE | $800,000 | $800,000 |\n| ARO | 0.25 | 0.25 × 20% = 0.05 |\n| ALE | $200,000 | $40,000 |\n\nPolar's program changes only the ARO: cutting the rate by 80% leaves 20% of it. The ALE falls by $160,000, and the program costs $90,000 a year, so its value is $160,000 - $90,000 = $70,000. The method's strength is that it states the risk a control removes and the control's cost in the same units, even though the inputs are estimates, often rough ones. See [Putting a Number on Breach Risk](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#putting-a-number-on-breach-risk).",
       "followups": [
         "How would the value change if the program cost $200,000?",
         "What ARO does once every five years give?",
         "Which inputs to ALE are usually the roughest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00554.mcq-steps.v2",
+      "id": "MCQ-ISC-00554.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find ALE before.** One breach in four years is a rate of 0.25. $800,000 × 0.25 = $200,000.\n2. **Find the new rate.** A cut of 80% leaves 20%: 0.25 × 20% = 0.05.\n3. **Find ALE after.** $800,000 × 0.05 = $40,000.\n4. **Find the reduction.** $200,000 - $40,000 = $160,000.\n5. **Subtract the cost.** $160,000 - $90,000 = **$70,000**.\n\n\"Cut by 80%\" and \"cut to 80%\" give different answers. The record count is not used.",
+      "text": "1. **Find the ALE before the program.** The SLE is given: $800,000 per breach. One breach every four years is an ARO of 1 ÷ 4 = 0.25. ALE before = $800,000 × 0.25 = $200,000.\n2. **Find the new ARO.** Cutting the rate by 80% leaves 100% - 80% = 20% of it: 0.25 × 20% = 0.05.\n3. **Find the ALE after the program.** The cost of a breach does not change: $800,000 × 0.05 = $40,000.\n4. **Find the reduction in ALE.** $200,000 - $40,000 = $160,000.\n5. **Subtract the program's annual cost.** $160,000 - $90,000 = $70,000.\n6. **Ignore the record count.** The 40,000 customers are already reflected in the $800,000 estimate.\n\nThe program's annual value is $70,000, so it is worth adopting.\n\nExam tip: \"cut by 80%\" and \"cut to 80%\" give different answers. Write down the rate that remains, here 20%, before you multiply.",
       "followups": [
         "What would the value be if the rate fell by half?",
         "What is the most Polar should pay for this program?",
         "Does the formula work for controls that lower the SLE?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00554.mcq-explain-choices": 2,
-    "MCQ-ISC-00554.mcq-concept": 2,
-    "MCQ-ISC-00554.mcq-steps": 2
+    "MCQ-ISC-00554.mcq-explain-choices": 3,
+    "MCQ-ISC-00554.mcq-concept": 3,
+    "MCQ-ISC-00554.mcq-steps": 3
   }
 }

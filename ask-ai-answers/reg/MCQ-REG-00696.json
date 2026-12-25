@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00696.mcq-concept.v2",
+      "id": "MCQ-REG-00696.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A partnership pays no income tax, so each item reaches the partners. Items taxed the same for every partner are netted into ordinary business income. Items whose tax result depends on the partner, such as §179 expense, interest income, and charitable contributions, are separately stated. Distributions are withdrawals and never deducted.\n\nGuaranteed payments are deducted in ordinary business income. So Polar has $500,000 - $180,000 - $50,000 - $40,000 - $30,000 = $200,000.\n\nSee [Ordinary business income vs. separately stated items](/reg/taxation-of-entities/general-partnership#ordinary-business-income-vs-separately-stated-items).",
+      "text": "This question tests the split between ordinary business income and separately stated items on Form 1065.\n\nThe idea: a partnership pays no income tax, so every item ends up on a partner's return. Items that every partner treats the same way are netted into one number, ordinary business income, on page 1. Items whose tax result depends on the partner's own situation (his or her AGI, other capital or §1231 items, investment income, or business income limits) must reach the partner one by one, on Schedule K and the K-1s. Distributions are neither: they are withdrawals, never deducted.\n\n| Polar's item | Treatment |\n|---|---|\n| Service revenue, wages, rent, regular MACRS depreciation | Ordinary business income |\n| Guaranteed payment to Sarah | Deducted in ordinary business income; ordinary income on Sarah's K-1 |\n| §179 expense | Separately stated: dollar and business income limits at the partner level |\n| Interest income | Separately stated: portfolio income |\n| Charitable contributions | Separately stated: the partner's own AGI limits |\n| Cash distributions | Not deductible; they reduce outside basis |\n\nNetting only the first two rows gives $500,000 - $180,000 - $50,000 - $40,000 - $30,000 = $200,000. That is why the answer is $200,000. See [Ordinary business income vs. separately stated items](/reg/taxation-of-entities/general-partnership#ordinary-business-income-vs-separately-stated-items).",
       "followups": [
         "What other items does Form 1065 separately state?",
         "Which nondeductible items should I look for on Form 1065?",
         "Why does a partnership file if it pays no tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00696.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00696.mcq-explain-choices": 1,
-    "MCQ-REG-00696.mcq-concept": 2,
+    "MCQ-REG-00696.mcq-concept": 3,
     "MCQ-REG-00696.mcq-steps": 1
   }
 }

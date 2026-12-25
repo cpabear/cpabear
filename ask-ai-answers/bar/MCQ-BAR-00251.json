@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00251.mcq-concept.v2",
+      "id": "MCQ-BAR-00251.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each coefficient is an estimate with a standard error. If the coefficient is small relative to that error, the data cannot tell it apart from zero. Size and sign do not decide significance.\n\nt = coefficient ÷ standard error. A t above about 2 in absolute value, or a p-value below 0.05, marks a significant driver.\n\nOnly overtime hours fails, at 1.6. Drop it if adjusted R Square holds or improves without it.\n\nSee [Reading Regression Output](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#reading-regression-output).",
+      "text": "This question tests statistical significance: how to tell from a regression output whether a driver really helps predict the result.\n\nThe idea: every coefficient is an estimate from a sample, and its standard error says how precise that estimate is. A coefficient that is small compared with its own standard error could easily be zero; the data cannot tell it apart from no effect. So significance depends on the coefficient relative to its standard error, not on its size or its sign.\n\nThe rule: t = coefficient ÷ standard error. A t above about 2 in absolute value, or a p-value below 0.05, marks a significant driver.\n\n| Driver | Coefficient ÷ standard error | t | Significant? |\n|---|---|---:|---|\n| Machine hours | 4.20 ÷ 0.70 | 6.0 | Yes |\n| Batches run | 85.00 ÷ 25.00 | 3.4 | Yes |\n| Average batch size | -9.00 ÷ 3.00 | -3.0 | Yes |\n| Overtime hours | 6.50 ÷ 4.10 | 1.6 | No |\n\nOnly overtime hours fails, so it is the driver to consider dropping. The chapter's test for dropping one is that adjusted R Square holds up or improves without it, as it did when Bear Co. dropped rep experience (p = 0.551) and adjusted R Square rose from 0.862 to 0.865. The answer is overtime hours. See [Reading Regression Output](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#reading-regression-output).",
       "followups": [
         "What does the negative sign on batch size mean?",
         "Could overtime matter even though it isn't significant?",
         "Why did Bear Co.'s rep experience fail the test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00251.mcq-explain-choices": 1,
-    "MCQ-BAR-00251.mcq-concept": 2,
+    "MCQ-BAR-00251.mcq-concept": 3,
     "MCQ-BAR-00251.mcq-remember": 1
   }
 }

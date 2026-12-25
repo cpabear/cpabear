@@ -3,33 +3,33 @@
   "hash": "9886f804f8f2",
   "answers": [
     {
-      "id": "MCQ-ISC-00180.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00180.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to declare and enforce a foreign key from Orders to Customers. A database constraint applies to every insert and update, whatever program or person makes it.\n\n**Add the same customer check to the web store's import program.** It covers that import only, not the administrator's direct inserts or any future interface.\n\n**Review a sample of orders each month for unknown customers.** This is detective and partial. It finds some bad orders late and misses those outside the sample.\n\n**Declare and enforce a foreign key from Orders to Customers.** This is the answer. No path can then save an order for a missing customer.\n\n**Require clerks to confirm each customer number before saving.** The screen already checks it. Bad orders come from other paths.",
+      "text": "The answer is to declare and enforce a foreign key from Orders to Customers. A constraint in the database applies to every insert and update, whatever program or person makes it.\n\n**Add the same customer check to the web store's import program.** This closes one path, the nightly import, but not the database administrator's direct inserts, or the next interface someone builds. A rule kept in applications has to be repeated in every program that writes to the table, and anything that skips the programs skips the rule.\n\n**Review a sample of orders each month for unknown customers.** This is detective and partial: it finds some orphans after they are saved, up to a month late, and the ones outside the sample stay in the data. The question asks for a control that ensures every order refers to an existing customer.\n\n**Declare and enforce a foreign key from Orders to Customers.** This is the answer. With enforcement on, the database refuses any order whose customer number is not in Customers, whether it comes through the screen, the import, or a direct `INSERT`. No path can save an orphan.\n\n**Require clerks to confirm each customer number before saving.** The screen already checks the number, so this strengthens the one path that already works. The orphans come from paths that never pass through the screen.\n\nThe auditor would also run the orphan check on the existing orders, because a new constraint stops new orphans but, depending on the database, may not check the rows already there.",
       "followups": [
         "How would the orphan check look for Orders?",
         "Does a newly declared foreign key check existing rows?",
         "Why do direct inserts bypass the order entry screen?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00180.mcq-concept.v2",
+      "id": "MCQ-ISC-00180.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A rule enforced in a program protects only the data that passes through that program. Polar's screen check misses the nightly import and the administrator's direct inserts.\n\nA foreign key in the database checks every insert and update, from every source. It must be enabled, and adding it may not check rows already there, so also run the orphan check on existing orders. The question to ask of any rule is whether the database itself enforces it on every write, or only a program does. See [Declared Is Not the Same as Enforced](/isc/data-management/relational-databases#declared-is-not-the-same-as-enforced).",
+      "text": "This question tests where a data integrity rule should live: in an application or in the database.\n\nThe idea: a rule enforced in a program protects only the data that passes through that program. Polar's order entry screen refuses an unknown customer, but orders also arrive through a nightly import from the web store and through direct inserts by the database administrator. Neither path touches the screen, so neither is checked.\n\nA rule declared in the database works differently. The chapter asks whether each rule is written into the schema as a constraint that the database enforces on every insert and update, or is merely intended and left to users and programs:\n\n| Where the rule lives | Screen | Web store import | Administrator's insert |\n|---|---|---|---|\n| Order entry screen only | Checked | Not checked | Not checked |\n| Foreign key, enforced | Checked | Checked | Checked |\n\nThe foreign key needs enforcement turned on, since constraints can be disabled, and adding one may not check the rows already in the table, so the auditor also runs the orphan check on the existing orders.\n\nSo the best control is to declare and enforce a foreign key from Orders to Customers: it covers every path, including the next interface someone builds. See [Declared Is Not the Same as Enforced](/isc/data-management/relational-databases#declared-is-not-the-same-as-enforced).",
       "followups": [
         "What if the customers lived in a separate CRM system?",
         "Can an administrator switch the foreign key off?",
         "Would a trigger work as well as a foreign key?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00180.mcq-explain-choices": 2,
-    "MCQ-ISC-00180.mcq-concept": 2,
+    "MCQ-ISC-00180.mcq-explain-choices": 3,
+    "MCQ-ISC-00180.mcq-concept": 3,
     "MCQ-ISC-00180.mcq-remember": 1
   }
 }

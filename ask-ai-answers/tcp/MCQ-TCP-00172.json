@@ -3,16 +3,16 @@
   "hash": "5a0f7c76baba",
   "answers": [
     {
-      "id": "MCQ-TCP-00172.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00172.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $192,400. The charity gift is fully deductible for gift tax. The son's gift above Morgan's remaining $200,000 exclusion is taxed at 40%.\n\n**$192,400.** This is the answer. The son's taxable gift is $700,000 - $19,000 = $681,000. So ($681,000 - $200,000) × 40% = $192,400.\n\n**$200,000.** This skips the son's annual exclusion: ($700,000 - $200,000) × 40%.\n\n**$272,400.** This taxes the whole $681,000 at 40% and ignores the $200,000 of exclusion left.\n\n**$536,800.** This caps the charity deduction at the $120,000 income tax limit, making $1,000,000 - $19,000 - $120,000 = $861,000 taxable, so ($681,000 + $861,000 - $200,000) × 40% = $536,800. Gift tax has no percentage limit.",
+      "text": "The answer is $192,400. The gift to the charity is fully deductible for gift tax purposes, and the son's taxable gift is taxed at 40% to the extent it exceeds Morgan's remaining $200,000 of exclusion.\n\n**$192,400.** This is the answer. The son's gift is $700,000 - $19,000 = $681,000 taxable. The charity's gift gets its $19,000 exclusion and a charitable deduction for the other $981,000, so it adds nothing. The $200,000 of exclusion left shelters part of the son's gift, and the rest is taxed at 40%: ($681,000 - $200,000) × 40% = $481,000 × 40% = $192,400.\n\n**$200,000.** This gives the son's gift no annual exclusion: ($700,000 - $200,000) × 40%. A cash gift is a present interest, so the first $19,000 is excluded.\n\n**$272,400.** This taxes the son's whole $681,000 taxable gift at 40% and ignores the $200,000 of basic exclusion amount Morgan still has. The unified credit shelters that much before tax is due.\n\n**$536,800.** This limits the gift tax charitable deduction to the $120,000 allowed for income tax. The charity's gift would then add $1,000,000 - $19,000 - $120,000 = $861,000 of taxable gifts, for ($681,000 + $861,000 - $200,000) × 40% = $536,800. The gift tax charitable deduction has no percentage limit.\n\nThe $120,000 income tax limit is there to distract: it governs Morgan's income tax return, not her gift tax.",
       "followups": [
         "What if the son's gift had been $219,000?",
         "Why does the charity's gift get an annual exclusion first?",
         "How does the formal computation reach $192,400?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00172.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00172.mcq-steps.v1",
+      "id": "MCQ-TCP-00172.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the son's taxable gift.** Cash is a present interest: $700,000 - $19,000 = $681,000.\n2. **Compute the charity's taxable gift.** $1,000,000 - $19,000 exclusion - $981,000 charitable deduction = $0. The income tax limit does not apply.\n3. **Find the exclusion left.** $15,000,000 - $14,800,000 used = $200,000.\n4. **Find the excess.** $681,000 - $200,000 = $481,000.\n5. **Apply 40%.** Cumulative transfers are far above $1,000,000: $481,000 × 40% = $192,400.\n\nAnswer: $192,400.\n\nWhen a gift tax question gives an income tax limit, set it aside. The gift tax charitable deduction has no percentage limit.",
+      "text": "1. **Son's gift.** Cash is a present interest, so the annual exclusion applies: $700,000 - $19,000 = $681,000.\n2. **Charity's gift.** The gift tax deduction for charity has no percentage limit, so it covers everything the exclusion leaves: $1,000,000 - $19,000 - $981,000 = $0. The $120,000 is an income tax limit and stays out.\n3. **Exclusion left.** Morgan has $200,000 of her basic exclusion amount, so that much of the son's gift bears no tax: $681,000 - $200,000 = $481,000.\n4. **Gift tax.** Her cumulative gifts are far above $1,000,000, so the rest is taxed at the top rate: $481,000 × 40% = **$192,400**.\n\nThe most common slip is to carry the income tax limit into the gift tax. That leaves $861,000 of the charity's gift taxable and gives $536,800. Ignoring the $200,000 of exclusion left gives $272,400, and skipping the son's annual exclusion gives $200,000.",
       "followups": [
-        "What is the tentative tax on $15,481,000?",
         "What if Morgan had given her son $500,000 instead?",
-        "Must Morgan file Form 709 for 2026?"
+        "Must Morgan file Form 709 for 2026?",
+        "What if Morgan had not made any earlier gifts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00172.mcq-explain-choices": 2,
+    "MCQ-TCP-00172.mcq-explain-choices": 3,
     "MCQ-TCP-00172.mcq-concept": 1,
-    "MCQ-TCP-00172.mcq-steps": 1
+    "MCQ-TCP-00172.mcq-steps": 2
   }
 }

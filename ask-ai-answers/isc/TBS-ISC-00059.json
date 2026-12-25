@@ -3,45 +3,45 @@
   "hash": "79ce4cb50710",
   "answers": [
     {
-      "id": "TBS-ISC-00059.tbs-concept.v1",
+      "id": "TBS-ISC-00059.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Testing incident response means comparing what happened with what the plan requires, using the plan's own starting points and severity levels.\n\n- **Clocks.** Each time measure has its own start and end. Detection starts at the first malicious activity, while other clocks may start at the ticket or acknowledgment.\n- **Severity.** Targets and duties can differ by severity, so a step may not be required at all.\n- **Evidence.** Image a server before wiping it, when the plan requires it.\n- **Completeness.** A notice sent on time can still fail if it misses people.\n\nHere, check each incident separately, even when a quarterly average looks fine. See [Testing Whether the Entity Followed Its Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan).",
+      "text": "A plan makes promises about time, people, and evidence, and testing a response means holding each promise against the record. The plan's own words are the measure. A step that seems slow may meet the plan, and one that seems quick may not.\n\nFour questions settle most tests:\n\n- **When does the clock start and stop?** Each measure has its own two moments. Detection starts with the attacker's first activity, which the investigation finds later, while other measures start with the ticket or its acknowledgment. Taking the wrong start can create a deviation that never happened, or hide a real one.\n- **Does the requirement cover this incident?** Targets and duties can depend on severity or on what was taken. If a duty does not apply, its absence is not a failure.\n- **Was it done in full, and by whom?** Doing something in time is not enough if part of it was left out or the wrong role did it.\n- **What proves it?** A record shows that a step was done. When the plan requires a record and there is none, the auditor has no evidence that the step took place.\n\nAverages need care too. A quarterly mean answers one question: how the team did overall. It cannot show whether each incident met its own target, because quick responses offset a slow one. So compute the means as the plan defines them, then test every incident by itself.\n\nEvidence has a rule of its own. Wiping a server destroys what would show how the attacker got in, so a plan has the disks copied first.\n\nFor Glenhaven, read the section of the plan before you look at the log each time. See [Testing Whether the Entity Followed Its Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan).",
       "followups": [
-        "Why can an average hide a missed target?",
-        "What is a forensic image?",
-        "How do incidents and breaches differ?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-ISC-00059.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Detection (first table, B2, B3).** Count from the earliest malicious activity to the ticket. INC-340 ran from September 3 at 6:00 a.m. to September 5 at 10:00 a.m., which is 52 hours. INC-301 took 18.5 hours, INC-317 took 1, and INC-322 took 0.5. The quarter's mean is (18.5 + 1 + 0.5 + 52) ÷ 4 = 18.00 hours.\n2. **Response (B4).** Response runs from the ticket opening to acknowledgment: 18 minutes for INC-301, 26 for INC-317, 90 for INC-322, and 20 for INC-340. The mean is (18 + 26 + 90 + 20) ÷ 4 = 38.50.\n3. **Containment (B5).** Containment runs from the ticket opening until it is confirmed, not until closure. In the same order, that took 3.75, 3.75, 23, and 10.5 hours. The mean is (3.75 + 3.75 + 23 + 10.5) ÷ 4 = 10.25.\n4. **Targets (second table, B2, B3, B4, B5).** INC-301 met both high targets, 30 minutes and 8 hours. INC-322 met both medium targets, 4 hours and 3 business days. INC-317 missed only response, at 26 minutes against 15. INC-340 missed only containment, at 10.5 hours against 8.\n5. **Critical call and image (third table, B2, B3).** The call came 24 minutes after acknowledgment, so it was met. No image was made before the rebuild, so it was not done.\n6. **INC-322 call (B4).** Section 6.1 requires a call only for critical and high incidents. INC-322 is medium, so the requirement does not cover it, and a call was not required.\n7. **Tenant notices (B5).** Only 1,190 of 1,214 tenants got one, so it was done for only some.\n8. **Insurer report (B6).** The 72 hours ran from the ticket and ended September 8 at 10:00 a.m. The 3:00 p.m. report was late.",
-      "followups": [
-        "Why might a plan measure response from the ticket?",
-        "Why image a server before rebuilding it?",
-        "What happens in a lessons-learned meeting?"
+        "How do incidents and breaches differ?",
+        "What does a chain of custody record?",
+        "When is a missed step a design deficiency instead?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00059.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Incident Response Plan Excerpt.** Note where each clock in Section 5 starts and ends, and the target for each severity. For Section 6, check who must act, by when, and which incidents are covered.\n\n**Incident Log.** Use the times for both of the first two tables, and each severity to pick the targets. Use the notice list and the paragraph below it for the third table, counting who was covered. The closing dates are not containment times.\n\n**INC-317 Response Record.** This is for the two INC-317 rows in the third table. Check the times of the acknowledgment and call, and what was done to the server before rebuilding. Check the evidence log line at the end. The June exercise changes no answer.",
+      "id": "TBS-ISC-00059.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Time to detect INC-340 (first table, B2).** Section 5.1 runs from the earliest malicious activity to the ticket. September 3, 6:00 a.m., to September 5, 6:00 a.m., is 48 hours, plus 4 hours to 10:00 a.m.: **52**.\n2. **Mean time to detect (B3).** INC-301 took 18.5 hours, INC-317 took 1, and INC-322 took 0.5. So (18.5 + 1 + 0.5 + 52) ÷ 4 = 72 ÷ 4 = **18.00** hours.\n3. **Mean time to respond (B4).** Section 5.2 runs from ticket to acknowledgment: 18, 26, 90, and 20 minutes. So 154 ÷ 4 = **38.50** minutes.\n4. **Mean time to contain (B5).** Section 5.3 runs from ticket to confirmed containment, not to closing: 3.75, 3.75, 23, and 10.5 hours. So 41 ÷ 4 = **10.25** hours.\n5. **Targets for each incident (second table).** Use the row for its severity.\n   - **INC-301 (B2), high: met both.** 18 minutes against 30, and 3.75 hours against 8.\n   - **INC-317 (B3), critical: missed the response target only.** 26 minutes against 15, but 3.75 hours against 4.\n   - **INC-322 (B4), medium: met both.** 90 minutes against 4 hours, and 23 hours against 3 business days.\n   - **INC-340 (B5), high: missed the containment target only.** 20 minutes against 30, but 10.5 hours against 8.\n6. **INC-317, call to the CISO (third table, B2): Met.** Section 6.1 counts from the acknowledgment at 12:56 a.m., so the 1:20 a.m. call came after 24 minutes. Counting from the ticket gives 50 minutes and a false deviation.\n7. **INC-317, forensic image (B3): Not met, not done.** The team wiped the disks on August 3, and the evidence log has no items. The clean image used for the rebuild is a fresh system, not a copy of the attacked disks.\n8. **INC-322, call to the CISO (B4): Not required.** Section 6.1 asks for a call only for critical and high incidents. This one was medium, and it was in the weekly summary.\n9. **INC-340, tenant notices (B5): Not met, done for only some of those covered.** They were mailed on September 12, within 10 days of containment on September 5. But 1,190 of 1,214 tenants got one, so 24 did not.\n10. **INC-340, insurer report (B6): Not met, done later than the plan allows.** Tenant notices were required, so section 6.4 applies. Its 72 hours ran from the ticket to September 8 at 10:00 a.m. The report came at 3:00 p.m., 77 hours after the ticket.",
       "followups": [
-        "What are the phases of incident response?",
-        "Which metrics measure incident response?",
-        "Who decides whether tenants must be notified?"
+        "What does a late report to the insurer put at risk?",
+        "Which response phase includes disconnecting a server?",
+        "Why is a server's memory captured before its disks?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-ISC-00059.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Incident Response Plan Excerpt.** This is the standard for all three tables. Make a small table of your own from it before you open the log.\n\n- **Sections 5.1 to 5.3.** For each measure, write down the starting moment, the ending moment, and the target. The targets for response and containment differ by severity, while the one for detection is a quarterly mean.\n- **Section 5.4.** It says which incidents go into a mean.\n- **Sections 6.1 to 6.4.** For each duty, note four things: which incidents it covers, who must act, how long that person has, and from which moment. No two of the sections use quite the same rule.\n\n**Incident Log.** This gives the times for the first two tables and most facts for the third.\n\n- **The table of incidents.** Use the severity column to choose the row of targets. Watch for spans that cross midnight or several days. The closing dates are not needed for any measure.\n- **The table of notices.** Compare who gave each notice, when, and how, with the duty in section 6. Before you call something missing, check that the plan asks for it.\n- **The paragraph under the tables.** It says what was taken in each incident, which decides whether some duties apply. Compare every figure in it with the tables above it.\n\n**INC-317 Response Record.** This is for the two INC-317 rows of the third table.\n\n- Find the two times that section 6.1 depends on.\n- Then follow what was done to the server, in order, and compare it with the order that section 6.2 requires. Read the line on the evidence log together with it.\n- The June exercise and the August 16 meeting change no answer.",
+      "followups": [
+        "What should an incident's severity rating consider?",
+        "What if a whole quarter had no incidents?",
+        "Which findings are common when a response is tested?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00059.tbs-concept": 1,
-    "TBS-ISC-00059.tbs-steps": 2,
-    "TBS-ISC-00059.tbs-exhibits": 1
+    "TBS-ISC-00059.tbs-concept": 2,
+    "TBS-ISC-00059.tbs-steps": 3,
+    "TBS-ISC-00059.tbs-exhibits": 2
   }
 }

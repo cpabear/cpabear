@@ -3,33 +3,33 @@
   "hash": "25a797ed1aa6",
   "answers": [
     {
-      "id": "MCQ-AUD-01106.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01106.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the SASs; limited assurance. AU-C 930 applies when the latest annual statements were audited, the auditor is engaged for the current year, and the interim information uses the same framework. All three hold, and a review gives limited assurance.\n\n**The SASs; limited assurance.** This is the answer. The other firm audited Year 1, and Honeycomb & Hollow was engaged in January for Year 2.\n\n**The SASs; reasonable assurance.** Right standards, wrong level. Reasonable assurance comes from an audit.\n\n**PCAOB standards; limited assurance.** AS 4105 is for issuers. Polar is a nonissuer.\n\n**The SSARSs; limited assurance.** These apply when the reviewer is not the auditor. Being engaged for Year 2, plus the predecessor's Year 1 audit, makes AU-C 930 apply.",
+      "text": "The answer is the SASs; limited assurance. AU-C 930, the interim review standard in the SASs, applies when the entity's latest annual statements were audited (by the auditor or a predecessor), the auditor has been engaged to audit the current year, and the interim information uses the same framework as the annual statements. All three hold for Honeycomb & Hollow, and a review provides limited assurance.\n\n**The SASs; limited assurance.** This is the answer. Another firm audited Polar's Year 1 statements, which satisfies the first condition. Polar engaged Honeycomb & Hollow in January, Year 2, to audit Year 2, which satisfies the second. The March 31 interim information uses the same framework, which satisfies the third.\n\n**The SASs; reasonable assurance.** The standards are right, but a review consists mainly of analytical procedures and inquiries and provides only limited assurance. Reasonable assurance comes from an audit.\n\n**PCAOB standards; limited assurance.** The PCAOB's interim review standard, AS 4105, applies to reviews of an issuer's interim financial information. Polar is a nonissuer.\n\n**The SSARSs; limited assurance.** The SSARSs apply when the reviewer is not the entity's auditor. Honeycomb & Hollow did not audit Year 1, but it has been engaged to audit Year 2, and the predecessor's audit of Year 1 satisfies the audited-statements condition.\n\nThe lender's request is there to distract. Who asks for the review changes neither the standards nor the level of assurance.",
       "followups": [
         "What if Honeycomb & Hollow were not engaged for Year 2?",
         "Does the review report state an opinion or a conclusion?",
         "What if the interim information used a different framework?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01106.mcq-concept.v2",
+      "id": "MCQ-AUD-01106.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Which standards apply depends on the reviewer's tie to the entity, since a review's narrow procedures rely on the auditor's knowledge of it.\n\nAU-C 930 requires:\n\n| Condition | Polar |\n|---|---|\n| Latest annual statements audited, by auditor or predecessor | Yes |\n| Auditor engaged for the current year (or audited the latest) | Yes |\n| Same framework for interim and annual | Yes |\n\nA CPA who is not the auditor uses the SSARSs, and issuer reviews follow AS 4105.\n\nA review, mainly analytical procedures and inquiries, gives limited assurance: a conclusion, not an opinion. So the SASs apply with limited assurance. See [The Standards and When They Apply](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#the-standards-and-when-they-apply).",
+      "text": "This question combines two rules from the chapter: which standards govern an interim review, and what assurance a review provides.\n\n**Which standards.** AU-C 930 applies only when the reviewer stands in the auditor's shoes, because its narrow procedures depend on the auditor's knowledge of the entity. It requires:\n\n| Condition | Polar |\n|---|---|\n| The latest annual statements were audited, by the auditor or a predecessor | Yes: another firm audited Year 1 |\n| The auditor has been engaged to audit the current year's statements (or audited the latest ones) | Yes: engaged in January, Year 2, for the Year 2 audit |\n| The interim information uses the same framework as the annual statements | Yes |\n\nA CPA who is not the entity's auditor would use the SSARSs, and an issuer's review would follow AS 4105. Polar is a nonissuer, and Honeycomb & Hollow meets all three conditions even though it did not audit Year 1, so AU-C 930 applies.\n\n**What assurance.** A review consists mainly of analytical procedures and inquiries, generally without evidence from outside the entity. It provides limited assurance, and the report expresses a conclusion that the auditor is not aware of any material modifications, not an opinion.\n\nSo the review falls under the SASs and provides limited assurance. See [The Standards and When They Apply](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#the-standards-and-when-they-apply).",
       "followups": [
         "Why does AU-C 930 depend on the auditor's knowledge?",
         "Does the new auditor have enough knowledge for the review?",
         "Would the answer change if Polar were an issuer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01106.mcq-explain-choices": 2,
-    "MCQ-AUD-01106.mcq-concept": 2,
+    "MCQ-AUD-01106.mcq-explain-choices": 3,
+    "MCQ-AUD-01106.mcq-concept": 3,
     "MCQ-AUD-01106.mcq-remember": 1
   }
 }

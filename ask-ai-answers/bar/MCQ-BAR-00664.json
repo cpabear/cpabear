@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00664.mcq-concept.v2",
+      "id": "MCQ-BAR-00664.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each exchange effect has one home:\n\n| Item | Cause | Reported in |\n|---|---|---|\n| Translation adjustment | Subsidiary with a foreign functional currency | OCI |\n| Remeasurement gain or loss | Subsidiary with a dollar functional currency | Net income |\n| Transaction gain or loss | Receivable or payable in a foreign currency | Net income |\n\nOCI is shown net of tax, or before tax with the tax on its own line. A parent that intends to reinvest earnings indefinitely records no deferred tax; Bear does not intend to, so it records deferred tax. See [Presenting the Translation Adjustment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#presenting-the-translation-adjustment).",
+      "text": "This question tests where each kind of foreign exchange effect is reported. There are three kinds and only two homes:\n\n| Item | What causes it | Reported in | Bear, Year 2 |\n|---|---|---|---|\n| Translation adjustment | Translating a subsidiary whose functional currency is a foreign currency | OCI | $50,000 gain |\n| Remeasurement gain or loss | Remeasuring a subsidiary whose functional currency is the dollar | Net income | $12,000 gain |\n| Transaction gain or loss | A receivable or payable denominated in a foreign currency | Net income | $8,000 loss |\n\nThe reason for the split: a translation adjustment is an unrealized effect of rate changes on a long-term investment that will not be turned into cash any time soon, so it stays out of net income while the subsidiary is held. Remeasurement and transaction gains and losses reflect items that will be settled in dollars, so they hit net income as rates move.\n\nOCI is shown net of tax, or before tax with the tax effect on its own line. Often there is no tax effect, because a parent that intends to reinvest a subsidiary's earnings indefinitely records no deferred taxes on its investment. Bear does not intend that, so it records tax at 25%: $50,000 × 25% = $12,500, leaving OCI of $50,000 - $12,500 = $37,500. See [Presenting the Translation Adjustment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#presenting-the-translation-adjustment).",
       "followups": [
         "What does the CTA rollforward in the notes show?",
         "Does a net investment hedge gain also go to OCI?",
         "When does the translation gain move into net income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00664.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00664.mcq-explain-choices": 1,
-    "MCQ-BAR-00664.mcq-concept": 2,
+    "MCQ-BAR-00664.mcq-concept": 3,
     "MCQ-BAR-00664.mcq-steps": 1
   }
 }

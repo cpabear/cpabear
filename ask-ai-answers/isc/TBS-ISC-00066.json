@@ -3,45 +3,45 @@
   "hash": "a1b4cd535355",
   "answers": [
     {
-      "id": "TBS-ISC-00066.tbs-concept.v2",
+      "id": "TBS-ISC-00066.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Good access design matches the method to the need: how people prove who they are, and how their access is decided.\n\n- **Single sign-on.** One MFA-protected sign-in serves many applications.\n- **Federation.** A partner's identity provider signs in the partner's own people, and the company's applications accept that sign-in under a trust agreement.\n- **Phishing-resistant MFA.** A security key answers only the genuine site, so a fake page cannot replay it.\n- **RBAC and ABAC.** Use roles when job function decides access, and attributes when facts change with each request.\n- **Privileged access.** Use separate accounts, with rights granted only for a limited time.\n\nControls are also classed by timing: preventive stops an event, detective finds it, and corrective repairs afterward.\n\nSee [Authorization Models](/isc/security/mitigation#authorization-models).",
+      "text": "Access design answers two questions: how people prove who they are, and how the system decides what they may do. The right answer depends on who the people are, how much harm a stolen sign-in could do, and what their access depends on.\n\n**Proving identity**\n\n- **Single sign-on (SSO).** One sign-in opens many applications, so people have fewer passwords to reuse or forget. One stolen sign-in would also open them all, so SSO needs MFA.\n- **Federation.** A company accepts sign-ins that a partner's own identity provider has checked. The partner knows first when its people leave, so it is the right one to shut off their identities.\n- **Phishing-resistant MFA.** A code that a person can type can be typed into a fake page and passed on within seconds. A FIDO2 security key avoids this because it answers only the genuine site.\n\n**Deciding access**\n\n- **Role-based (RBAC).** It fits when job function settles everything.\n- **Attribute-based (ABAC).** It fits when the answer depends on facts that differ from one request to the next.\n- **Privileged access.** Administrators use a separate account, only when needed and only for a limited time.\n\nControls are also classified by when they act. A **preventive** control stops an event. A **detective** control finds one that is happening or has happened. A **corrective** control limits the damage and restores normal operation. If a control seems to do two of these, choose its main purpose.\n\nFor Castlemere, look at whose employees the users are, how the April attack worked, and whether access rests on a job or on each request. See [Authorization Models](/isc/security/mitigation#authorization-models).",
       "followups": [
-        "How does federation differ from single sign-on?",
-        "Why can push notifications still be phished?",
-        "When do roles stop being enough?"
+        "What is MFA fatigue?",
+        "When does mandatory access control make sense?",
+        "Why is anti-malware software hard to classify?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00066.tbs-steps.v2",
+      "id": "TBS-ISC-00066.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **R-1 (first table, B2).** Twenty-two passwords cause resets and reuse, and section 1 sends applications through the identity provider. Choose single sign-on with MFA.\n2. **R-2 (B3).** Inchcape has its own identity provider with MFA and a signed trust agreement. Choose federation, so Inchcape disables adjusters it releases.\n3. **R-3 (B4).** The April Incident Summary shows a password and code relayed within seconds. Section 2 requires phishing resistance, so choose FIDO2 security keys.\n4. **R-4 (B5).** Each approval depends on the policy's state, the payment amount, and the device in use, and these differ from one request to the next. Section 4 has such access decided at the time of each request, so choose attribute-based access control.\n5. **R-5 (B6).** Each of the 4 job functions needs identical access, so choose role-based access control.\n6. **R-6 (B7).** Section 5 bars standing rights and using administrator accounts for email. Choose separate vaulted accounts, checked out for limited time.\n7. **Blocking controls (second table, B2, B6).** Blocking unmanaged devices and locking accounts after failed attempts stop access before harm. Choose Preventive.\n8. **Alert and review (B3, B5).** The SIEM alert and quarterly review find problems that already exist. Choose Detective.\n9. **Playbook and restore (B4, B7).** Ending sessions, resetting passwords, and restoring approved settings repair after an event. Choose Corrective.",
+      "text": "1. **R-1 (first table, B2): Single sign-on through the corporate identity provider, with MFA at that sign-in.** The requirement describes 22 passwords for each person, heavy resets, and reuse. Section 1 of the standard sends applications through the identity provider. MFA matters because one stolen sign-in would now open all 22.\n2. **R-2 (B3): Federation with the partner's identity provider under the trust agreement.** Inchcape runs its own identity provider with MFA, the agreement is signed, and section 3 prefers this route. With adjusters released every week, accounts that the help desk removes on request would stay open too long.\n3. **R-3 (B4): FIDO2 security keys for every sign-in.** Section 2 requires a method that a look-alike site cannot capture and replay. The April Incident Summary shows an app code relayed within 20 seconds, and it says that number matching would not have helped. Text message codes fail in the same way.\n4. **R-4 (B5): Attribute-based access control, evaluated on each request.** Approval depends on the policy's state, the adjuster's own limit, and the device. Section 4 has such access decided at the time of each request. Roles would have to exist for every mix of state and limit, and they cannot check the device.\n5. **R-5 (B6): Role-based access control, with one role for each job function.** Everyone in a function needs the same access, so four roles serve 140 people. Attributes would add complexity for nothing.\n6. **R-6 (B7): A separate administrator account for each person, checked out from a vault for a limited time, with sessions recorded.** Section 5 bars standing rights and bars email and browsing on an administrator account. The six need the rights for about an hour a day in total.\n7. **Conditional access policy (second table, B2): Preventive.** It refuses the sign-in before any access is given.\n8. **SIEM alert (B3): Detective.** Both sign-ins have already happened when the alert is raised, and the alert blocks nothing.\n9. **Automated playbook (B4): Corrective.** It starts once the compromise is confirmed, ends the attacker's sessions, and makes the account safe again.\n10. **Quarterly access review (B5): Detective.** Its main purpose is to discover access that is no longer needed. Preventive is tempting because the extra access is then removed, but the review acts long after it was granted.\n11. **Account lockout (B6): Preventive.** It stops further guessing before a guess succeeds.\n12. **Restoring settings (B7): Corrective.** The unauthorized change has already been made, and this returns the system to its approved state.",
       "followups": [
-        "Why wouldn't roles work for approving claim payments?",
-        "Why aren't text message codes strong enough?",
-        "Why record privileged sessions?"
+        "Would FIDO2 keys help the other employees too?",
+        "Why are attribute policies harder to review than roles?",
+        "What should the SIEM do with the April sign-in pattern?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00066.tbs-exhibits.v1",
+      "id": "TBS-ISC-00066.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Identity and Access Standard.** Each requirement in the first table is judged against it. Note the sign-in rules, who needs phishing resistance, when federation is preferred, how to choose between roles and request-time policy, and the privileged account limits.\n\n**Access Requirements.** For each requirement, ask who the people are, whether they are outsiders, what decides their access, and how risky the action is. The help desk reset cost does not change the design choice.\n\n**April Incident Summary.** This matters for the treasury row. Note how the attacker captured the sign-in, which factors were passed along, and what the summary says about the push pilot. The wire amount and callback change no answer.",
+      "text": "**Identity and Access Standard.** This is what \"best\" means in the first table, so match each requirement to the section that speaks to it.\n\n- **Sections 1 to 3** are about signing in. Note how applications should be reached, which users need more than ordinary MFA, and what must be in place before a partner's sign-ins are accepted.\n- **Section 4** gives the test for choosing between two ways of granting access. Read its two sentences side by side.\n- **Section 5** sets limits on administrator accounts. A good design must meet all of them.\n\n**Access Requirements.** Each reference is a row of the first table. For each, write down who the people are, what goes wrong today, and what their access should depend on.\n\n- **R-1.** Note how many passwords each person has and what people do about it. The cost of a reset changes no answer.\n- **R-2.** These people work for another company. Note how often they come and go, and what that company already runs.\n- **R-3.** The exhibit sends you to the incident summary for the reason.\n- **R-4 and R-5.** Compare them. In one, ask what could change between two requests by the same person. In the other, ask whether anything does.\n- **R-6.** Note what the everyday accounts are used for and how long administrator rights are needed.\n\n**April Incident Summary.** This is for the treasury row.\n\n- Follow the steps of the attack and list what the attacker captured and how fast it was used. Then test each sign-in choice against the same attack.\n- The sentence on the push notification pilot speaks directly to one of the choices.\n- The size of the wire and the bank's callback change no answer.\n\nThe second table needs no exhibit. For each control, ask whether it acts before, during, or after the event.",
       "followups": [
-        "What makes a sign-in method phishing-resistant?",
-        "How does least privilege apply to administrators?",
-        "What is the difference between detective and corrective controls?"
+        "What does a SIEM do?",
+        "How does role-based access differ from rule-based access?",
+        "What makes SMS codes weaker than app codes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00066.tbs-concept": 2,
-    "TBS-ISC-00066.tbs-steps": 2,
-    "TBS-ISC-00066.tbs-exhibits": 1
+    "TBS-ISC-00066.tbs-concept": 3,
+    "TBS-ISC-00066.tbs-steps": 3,
+    "TBS-ISC-00066.tbs-exhibits": 2
   }
 }

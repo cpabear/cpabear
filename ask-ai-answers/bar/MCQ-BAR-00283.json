@@ -3,33 +3,33 @@
   "hash": "2bc64c0cbda7",
   "answers": [
     {
-      "id": "MCQ-BAR-00283.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00283.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"As noncurrent, because the lender waived its right for over a year.\" A waiver obtained before the statements are issued, for more than one year from the balance sheet date, keeps callable debt noncurrent.\n\n**As current, because the covenant was breached at the balance sheet date.** This misses the exception. Kodiak's 18-month waiver meets it.\n\n**As current, because any covenant breach is a technical default.** It is a default, but classification turns on whether the lender can demand payment within a year. It cannot.\n\n**As noncurrent, because every payment on the loan has been made on time.** Right classification, wrong reason. Without the waiver, the loan would be current.\n\n**As noncurrent, because the lender waived its right for over a year.** This is the answer. The waiver runs 18 months and came before issuance.",
+      "text": "The answer is \"As noncurrent, because the lender waived its right for over a year.\" A covenant violation normally makes callable debt current, but a waiver obtained before the statements are issued that lasts more than one year from the balance sheet date keeps it noncurrent. Kodiak's waiver runs 18 months.\n\n**As current, because the covenant was breached at the balance sheet date.** This states the general rule but stops before the exception. A violation at the balance sheet date makes callable debt current unless, before the statements are issued, the lender waives or loses the right to demand repayment for more than one year from that date. Kodiak's waiver meets the exception.\n\n**As current, because any covenant breach is a technical default.** A breach is a technical default, but classification turns on whether the lender can demand repayment within a year of the balance sheet date. The waiver takes that right away for 18 months.\n\n**As noncurrent, because every payment on the loan has been made on time.** This reaches the right classification for the wrong reason. Payment history does not decide it. Without the waiver, the loan would be current despite the on-time payments, because the lender could call it at once.\n\n**As noncurrent, because the lender waived its right for over a year.** This is the answer. The waiver was obtained before Kodiak issued its Year 1 statements and runs 18 months from December 31, Year 1, which is more than one year.\n\nThe Year 5 due date for principal is there to distract. The original schedule would make the loan noncurrent only if the lender could not call it sooner.",
       "followups": [
         "What if the waiver lasted only nine months?",
         "What if the waiver came after the statements were issued?",
         "How would a grace period change the classification?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00283.mcq-concept.v2",
+      "id": "MCQ-BAR-00283.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Debt is current if the lender can demand payment within a year, even if it is scheduled for later.\n\nA covenant violation at the balance sheet date that makes long-term debt callable makes it current, unless before the statements are issued:\n\n- the lender waives or loses the right to demand repayment for more than one year from the balance sheet date, or\n- a grace period applies and the violation will probably be cured.\n\nKodiak's 18-month waiver keeps the loan noncurrent. Its on-time payments do not matter. See [Loan Covenants](/bar/business-analysis-prospective/capital-structure#loan-covenants).",
+      "text": "This question tests how a covenant violation affects the classification of long-term debt.\n\nA liability is current if the creditor can demand payment within a year. A loan scheduled for repayment in Year 5 looks noncurrent, but a covenant breach that makes it callable means the lender could demand the whole balance at once. So GAAP looks at the lender's right to demand repayment, not at the original schedule.\n\nThe rule: if a covenant violation at the balance sheet date makes long-term debt callable, classify it as current, unless, before the statements are issued:\n\n- the lender waives or loses the right to demand repayment for more than one year from the balance sheet date, or\n- the loan has a grace period during which the violation will probably be cured.\n\n| Situation at issuance | Classification |\n|---|---|\n| No waiver, or a waiver of one year or less | Current |\n| Waiver of more than one year from the balance sheet date | Noncurrent |\n\nKodiak's waiver runs 18 months from December 31, Year 1, and was obtained before the statements were issued, so the loan stays noncurrent. That spares its working capital and current ratio the hit a $3,000,000 reclassification would cause. The on-time interest payments do not matter either way. See [Loan Covenants](/bar/business-analysis-prospective/capital-structure#loan-covenants).",
       "followups": [
         "How much would reclassification hurt the current ratio?",
         "What can a lender do after a technical default?",
         "Does a breach of a negative covenant work the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00283.mcq-explain-choices": 2,
-    "MCQ-BAR-00283.mcq-concept": 2,
+    "MCQ-BAR-00283.mcq-explain-choices": 3,
+    "MCQ-BAR-00283.mcq-concept": 3,
     "MCQ-BAR-00283.mcq-remember": 1
   }
 }

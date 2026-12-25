@@ -3,33 +3,33 @@
   "hash": "9734dd877844",
   "answers": [
     {
-      "id": "MCQ-ISC-00323.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00323.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an independent review of a report of overridden warnings. A warning control is only as strong as the review of its overrides.\n\n**A second warning when the clerk acknowledges the first one.** The same clerk answers it, so it adds a click, not a second person.\n\n**Training for clerks on reading each warning before posting.** It may cut honest mistakes, but no one else sees a careless or deliberate override.\n\n**A monthly reconciliation of the AP subledger to the general ledger.** A duplicate is recorded in both ledgers, so they still agree.\n\n**An independent review of a report of overridden warnings.** This is the answer. Someone independent of the clerks regularly checks who passed each warning and confirms none was a duplicate.",
+      "text": "The answer is an independent review of a report of overridden warnings. Bear's duplicate check is a warning control, and a warning is only as strong as the review of the overrides.\n\n**A second warning when the clerk acknowledges the first one.** The second message is answered by the same clerk who passed the first. It adds a click, not a second person, so a clerk who posts a duplicate in error, or on purpose, simply acknowledges twice.\n\n**Training for clerks on reading each warning before posting.** Training helps clerks judge warnings better, which may cut honest mistakes. But the clerk who passes a warning is still the only one who sees it, so nothing would catch a careless or deliberate override.\n\n**A monthly reconciliation of the AP subledger to the general ledger.** A duplicate invoice is recorded in both the subledger and the general ledger, so the two still agree. The reconciliation checks that the ledgers match each other, not that each invoice is genuine, and cannot find the duplicate.\n\n**An independent review of a report of overridden warnings.** This is the answer. The system logs who passed each warning and when, and someone independent of the clerks reviews that log regularly, confirming each invoice passed was not a duplicate. That brings a second person into every override, which is what turns a warning into a real control.\n\nThe 2,000 invoices a month is there to distract. Volume might affect how the review is staffed, but it does not change what the design needs.",
       "followups": [
         "Why not make the duplicate check a hard stop?",
         "Who would be independent enough to review the overrides?",
         "What should the override log record?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00323.mcq-concept.v2",
+      "id": "MCQ-ISC-00323.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **blocking control** will not let a transaction continue until a condition is met. A **warning control** lets the user acknowledge a message and carry on. A warning suits cases with common legitimate exceptions: a vendor can really send two same-amount invoices on one day.\n\nThe rule from the chapter: a warning is only as strong as the review of its overrides. Each warning control needs a log of who passed each warning and when, and a regular review of that log by someone independent of the users who passed the warnings.\n\nAs designed, only the AP clerk ever sees Bear's warning. An independent review of overrides adds the missing second person.\n\nSee [Blocking and Warning Controls](/isc/data-management/reconciling-and-improving-processes#blocking-and-warning-controls).",
+      "text": "This question tests the design choice between blocking and warning controls, and what a warning control needs to work.\n\nIn plain English, a **blocking control**, or hard stop, will not let a transaction go on until a condition is met. A **warning control**, or soft stop, shows a message the user can acknowledge and then carry on. A warning is the right choice where legitimate exceptions are common and a block would stop good work. A vendor really may send two invoices for the same amount on the same day, so a duplicate check that blocked them would stop genuine invoices.\n\nThe rule from the chapter: a warning is only as strong as the review of its overrides. Each warning control needs a log of who passed each warning and when, and a regular review of that log by someone independent of the users who passed the warnings.\n\n| | Blocking control | Warning control |\n|---|---|---|\n| What the user can do | Nothing until the condition is met | Acknowledge and carry on |\n| Suits | Conditions that must always be met, such as a required approval | Conditions with common legitimate exceptions |\n| Follow-up it needs | Less, if no one can override it | A log of overrides and an independent review |\n\nApplied to Bear Co., the duplicate check is rightly a warning, but as designed the AP clerk is the only one who ever sees it. An independent review of a report of overridden warnings adds the missing second person. A second warning or more training keeps the clerk as the only check, and a subledger reconciliation cannot see a duplicate recorded in both ledgers. See [Blocking and Warning Controls](/isc/data-management/reconciling-and-improving-processes#blocking-and-warning-controls).",
       "followups": [
         "When should a control block rather than warn?",
         "What makes a block a warning in disguise?",
         "How would process mining help review the overrides?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00323.mcq-explain-choices": 2,
-    "MCQ-ISC-00323.mcq-concept": 2,
+    "MCQ-ISC-00323.mcq-explain-choices": 3,
+    "MCQ-ISC-00323.mcq-concept": 3,
     "MCQ-ISC-00323.mcq-remember": 1
   }
 }

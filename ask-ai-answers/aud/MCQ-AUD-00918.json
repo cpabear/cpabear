@@ -3,33 +3,33 @@
   "hash": "c6d75fe3ce69",
   "answers": [
     {
-      "id": "MCQ-AUD-00918.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00918.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to ask management to remove the limitation. Under AU-C 705, this is the first step when management limits the audit after acceptance and a modified opinion is likely.\n\n**Ask management to remove the limitation.** This is the answer. If Bear lifts the restriction, the auditor observes the count and no modification is needed.\n\n**Tell the board of directors about the limitation.** This comes second, if management refuses. Management is asked first.\n\n**Qualify the opinion for the possible effects.** This may be where it ends, but only after management refuses, the board is told, and alternative procedures fail.\n\n**Disclaim an opinion, because management imposed it.** The general rule to disclaim is AS 3105's, for issuers. Bear is a nonissuer, and a limit at one of three warehouses is unlikely to be pervasive.",
+      "text": "The answer is to ask management to remove the limitation. Under AU-C 705, when management imposes a limitation after the auditor has accepted the engagement, and the auditor considers it likely to lead to a qualified opinion or a disclaimer, the first step is a request that management remove it.\n\n**Ask management to remove the limitation.** This is the answer. The CFO's refusal to let Honeycomb & Hollow observe one warehouse's count is a limitation imposed by management after acceptance, and the auditor expects it to lead to a qualified opinion. Asking comes first because the simplest fix is for management to change its mind: if Bear lifts the restriction, the auditor observes the count and no modification is needed.\n\n**Tell the board of directors about the limitation.** This is the second step, not the first. Those charged with governance are told if management refuses to remove the limitation. Going to the board before asking management skips the request the standard puts first.\n\n**Qualify the opinion for the possible effects.** A qualified opinion may well be where this ends. If management refuses, the board is told, and alternative procedures cannot give sufficient appropriate evidence about the $2,000,000 of inventory, the possible effects of one warehouse out of three are likely material but not pervasive. But the opinion is the last step, decided only after the others have failed.\n\n**Disclaim an opinion, because management imposed it.** The general rule to disclaim when the client imposes a restriction comes from AS 3105, the PCAOB standard for issuers. Bear is a nonissuer, so the opinion follows the AU-C 705 steps and then depends on whether the possible effects are pervasive. One restricted warehouse is unlikely to be.",
       "followups": [
         "What happens if Bear refuses and alternatives fail?",
         "What if the possible effects turned out to be pervasive?",
         "Could the restriction affect whether the firm stays on?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00918.mcq-concept.v3",
+      "id": "MCQ-AUD-00918.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A limitation management imposes is serious, but for a nonissuer, AU-C 705 does not jump straight to an opinion. If the limitation arises after acceptance and is likely to lead to a qualified opinion or disclaimer, the auditor works in order:\n\n1. **Ask management** to remove it.\n2. **Tell those charged with governance** if management refuses.\n3. **Try alternative procedures.**\n4. **Decide the opinion** if those fail: qualified if the possible effects are not pervasive; if pervasive, disclaim or, where practicable and legal, withdraw.\n\nBear's CFO has just barred the count observation, so the auditor is at step 1. See [Restrictions Imposed by the Client](/aud/completing-the-audit-and-reporting/sample-audit-reports#restrictions-imposed-by-the-client).",
+      "text": "This question tests the sequence AU-C 705 sets for a limitation that management imposes after the auditor has accepted the engagement.\n\nA restriction the client imposes is more serious than one caused by circumstances. It raises questions about what management does not want the auditor to see, so it may also affect the auditor's assessment of fraud risks and its decision whether to continue the engagement. For a nonissuer, though, AU-C 705 does not jump to an opinion. When the auditor considers the limitation likely to lead to a qualified opinion or a disclaimer, it works through steps:\n\n1. **Ask management** to remove the limitation.\n2. **Tell those charged with governance** if management refuses.\n3. **Try alternative procedures** to obtain sufficient appropriate evidence.\n4. **Decide the opinion** only if those fail: a qualified opinion if the possible effects are material but not pervasive, and, if they are pervasive, a disclaimer or withdrawal where practicable and allowed by law, at the auditor's choice.\n\nIssuers are different. AS 3105 says that when the client's restrictions significantly limit the scope of the audit, the auditor generally should disclaim an opinion.\n\nFor Bear, the CFO bars observation at one of three warehouses, holding $2,000,000 of inventory, and the auditor expects a qualified opinion. That puts the auditor at step 1: it asks management to remove the limitation. Only if Bear refuses do the board, the alternative procedures, and finally a likely qualified opinion come into play. See [Restrictions Imposed by the Client](/aud/completing-the-audit-and-reporting/sample-audit-reports#restrictions-imposed-by-the-client).",
       "followups": [
         "How does the qualified opinion describe a scope limitation?",
         "Would an issuer's auditor follow these same steps?",
         "Can a restriction change the auditor's fraud risk assessment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00918.mcq-explain-choices": 3,
-    "MCQ-AUD-00918.mcq-concept": 3,
+    "MCQ-AUD-00918.mcq-explain-choices": 4,
+    "MCQ-AUD-00918.mcq-concept": 4,
     "MCQ-AUD-00918.mcq-remember": 2
   }
 }

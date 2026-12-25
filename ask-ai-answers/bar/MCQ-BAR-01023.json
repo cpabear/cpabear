@@ -3,33 +3,33 @@
   "hash": "a59262242316",
   "answers": [
     {
-      "id": "MCQ-BAR-01023.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01023.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is as part of the primary government. Component unit rules apply only to legally separate organizations. The commission is not one, because the city holds its corporate powers.\n\n**As a blended component unit.** Blending is one way to present a component unit, and every component unit must be legally separate. The commission is not.\n\n**As a discretely presented component unit.** The mayor's appointments and the separate budget do not matter here. A component unit must be legally separate.\n\n**As a related organization, disclosed in the notes.** A related organization must also be legally separate. It is one whose board the city appoints without being financially accountable for it.\n\n**As part of the primary government.** This is the answer. Without the right to sue and own property in its own name, the commission is part of Bear City. The marina is reported in the city's own funds, such as an enterprise fund.",
+      "text": "The answer is as part of the primary government. The component unit tests apply only to legally separate organizations, and the Harbor Commission is not legally separate: the city charter leaves its corporate powers with Bear City.\n\n**As a blended component unit.** Blending is a way to present a component unit, and every component unit is legally separate. The commission's marina does end up in the city's own funds, but not because it is blended: it simply is part of the city.\n\n**As a discretely presented component unit.** The mayor's appointments and the commission's own budget invite a component unit analysis. That analysis never starts, because component units must be legally separate, and the commission has no corporate powers.\n\n**As a related organization, disclosed in the notes.** A related organization is a legally separate organization whose board majority the primary government appoints without being financially accountable for it. The commission fails the first part, legal separation, so this category does not fit either.\n\n**As part of the primary government.** This is the answer. An organization is legally separate only if it has corporate powers: its own name, the right to sue and be sued in its own name, and the right to buy, sell, lease, and mortgage property in its own name. Those powers rest with Bear City, so the commission is part of the city, and its marina operations are reported in the city's own funds, for example an enterprise fund.\n\nThe commission's own budget, which the council does not review, is there to distract. A name, a board, and a budget of its own do not make an organization legally separate.",
       "followups": [
         "What if the charter let the commission sue in its own name?",
         "Which fund would report the marina's slip rental fees?",
         "Does the mayor appointing the board matter at all here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01023.mcq-concept.v2",
+      "id": "MCQ-BAR-01023.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The first question is whether an organization is legally separate at all. It is if it has **corporate powers**:\n\n- its own name,\n- the right to sue and be sued in its own name, without recourse to a state or local government, and\n- the right to buy, sell, lease, and mortgage property in its own name.\n\nWithout these, it is part of the primary government that holds them, whatever it is called. No component unit or blending test applies, and its activities go in the government's own funds. So who appoints the commission and who reviews its budget do not matter.\n\nSee [Organizations That Are Not Legally Separate](/bar/governmental-financial-statements/financial-reporting-entity#organizations-that-are-not-legally-separate).",
+      "text": "This question tests the first step in every reporting entity question: is the organization legally separate at all?\n\nThe idea: the component unit rules sort out which separate organizations belong in a government's report. An organization that is not separate from the government needs no sorting. It is the government, whatever it is called and however it is run.\n\nThe rule: an organization is legally separate if it has **corporate powers**:\n\n- the capacity to have its own name,\n- the right to sue and be sued in its own name without recourse to a state or local government, and\n- the right to buy, sell, lease, and mortgage property in its own name.\n\nThese powers usually come from the law or charter that created the organization. An organization without them is part of the primary government that holds them. It is not a component unit, so neither the component unit criteria nor the blending tests apply, and its activities are reported in the primary government's own funds, governmental or proprietary as the activity requires.\n\nApplied here: the charter that created the Harbor Commission keeps the right to sue and be sued and to own property with Bear City. So the commission is part of Bear City, and the marina is reported in the city's own funds. Who appoints the commission and whether the council reviews its budget would matter only for a legally separate organization. See [Organizations That Are Not Legally Separate](/bar/governmental-financial-statements/financial-reporting-entity#organizations-that-are-not-legally-separate).",
       "followups": [
         "Where do corporate powers usually come from?",
         "How is a blended unit different from part of the government?",
         "What's the next step if the commission were legally separate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01023.mcq-explain-choices": 2,
-    "MCQ-BAR-01023.mcq-concept": 2,
+    "MCQ-BAR-01023.mcq-explain-choices": 3,
+    "MCQ-BAR-01023.mcq-concept": 3,
     "MCQ-BAR-01023.mcq-remember": 1
   }
 }

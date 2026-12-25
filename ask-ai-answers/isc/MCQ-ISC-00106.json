@@ -3,33 +3,33 @@
   "hash": "2c2e26ce3963",
   "answers": [
     {
-      "id": "MCQ-ISC-00106.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00106.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the list comes from the person whose changes are reviewed. An unauthorized change could simply be left off.\n\n**The controller is not independent of the IT function.** The controller is outside IT, which is what the review needs.\n\n**The list comes from the person whose changes are reviewed.** This is the answer. The list should be a system report from a log the administrator cannot edit, sent straight to the controller.\n\n**The review happens monthly rather than before each deployment.** Compensating reviews are usually after the fact, and timing would not fix an incomplete list.\n\n**The controller lacks the technical knowledge to evaluate each change.** The job is to match changes to approvals, not to judge code.",
+      "text": "The answer is that the list comes from the person whose changes are reviewed. A compensating review is only as good as the population it starts from, and Polar's controller reviews a spreadsheet the administrator prepared himself. An unauthorized change would simply be left off.\n\n**The controller is not independent of the IT function.** The controller works outside IT, which is exactly what a compensating review needs. Her independence is not the problem; what she is given to review is.\n\n**The list comes from the person whose changes are reviewed.** This is the answer. The spreadsheet shows only the changes the administrator chose to list. If he made a change no one approved, he has every reason to leave it out, and the controller would never see it. The changes should come from a report the system generates from its own log, which the administrator cannot edit, delivered straight to the controller. The auditor's clean reperformance for three months shows only that the listed changes were approved; it says nothing about changes that were never listed.\n\n**The review happens monthly rather than before each deployment.** A compensating control for a small IT staff is usually detective, performed after the fact. A monthly review is a reasonable frequency, and requiring review before every deployment would not fix the incomplete list.\n\n**The controller lacks the technical knowledge to evaluate each change.** The reviewer's job is to confirm that each change was authorized, by matching it to an approved request, not to evaluate the code. That does not take programming expertise.\n\nThe trap is the auditor's clean result. Reperforming the review confirms the controller did her job on the list she had, not that the list was complete.",
       "followups": [
         "How should the change report reach the controller?",
         "What should the system's change log include?",
         "What should the controller do with an unmatched change?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00106.mcq-concept.v2",
+      "id": "MCQ-ISC-00106.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A review catches only what it sees. A sound compensating review has:\n\n1. A list generated from a system log of every production change, which IT cannot alter unnoticed.\n2. A reviewer outside IT matching each change to an approved request.\n3. Follow-up of unmatched changes, documented.\n\nPolar has an independent reviewer and checks approvals, but the list is the administrator's own spreadsheet. The auditor's clean reperformance shows only that listed changes were approved, not that the list was complete.\n\nSee [Compensating Controls in Small IT Departments](/isc/information-systems/change-management#compensating-controls-in-small-it-departments).",
+      "text": "This question tests what makes a compensating review effective, and in particular where its list of changes comes from.\n\nThe idea in plain English: a review can only catch what it can see. If the person being checked decides what the reviewer sees, the review checks nothing that matters, because anything improper can be left out. The completeness of the list is the control.\n\nThe rule: when a small IT department cannot segregate duties, the compensating control is a detective review by someone independent of IT. The chapter's design has three parts: the system records every change to production in a log IT cannot edit or switch off without a trace; someone outside IT receives a report generated from that log and matches every change to an approved request; and the reviewer follows up on any change without a match and documents the review. The chapter is direct about the first part: a list of changes prepared by the IT administrator who made them shows only the changes that person chose to list, so reviewing it compensates for nothing.\n\n| Part of the design | Polar |\n|---|---|\n| Reviewer independent of IT | Yes: the controller |\n| Every listed change matched to an approved request | Yes |\n| Source of the list | The administrator's own spreadsheet, not the system log |\n\nApplied to Polar, two of the three parts are in place, but the source of the list breaks the control. The auditor's reperformance confirms every listed change was approved, which only proves the review works on the list. A change the administrator left off would never be seen. See [Compensating Controls in Small IT Departments](/isc/information-systems/change-management#compensating-controls-in-small-it-departments).",
       "followups": [
         "How does Kodiak Corp. deliver its change log to the controller?",
         "Why can't the administrator be allowed to edit the log?",
         "Would a weekly review fix Polar's weakness?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00106.mcq-explain-choices": 2,
-    "MCQ-ISC-00106.mcq-concept": 2,
+    "MCQ-ISC-00106.mcq-explain-choices": 3,
+    "MCQ-ISC-00106.mcq-concept": 3,
     "MCQ-ISC-00106.mcq-remember": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00350.mcq-concept.v2",
+      "id": "MCQ-REG-00350.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A building is 39-year property, and bonus depreciation reaches only recovery periods of 20 years or less. Qualified improvement property (QIP) is the exception: it is 15-year straight-line property, eligible for bonus and Section 179.\n\nQIP is an improvement to the interior of a nonresidential building, made after the building was first placed in service (by anyone). It excludes enlargements, elevators and escalators, and internal structural framework.\n\nSo Grizzly's new interior walls, ceilings, and lighting qualify, at 100% bonus. The roof is not interior, and the elevator and addition are excluded.\n\nSee [Recovery Periods and Eligibility](/reg/property-transactions/how-to-review-a-depreciation-schedule#recovery-periods-and-eligibility).",
+      "text": "This question tests the definition of qualified improvement property (QIP) and why it matters for bonus depreciation.\n\nA building is 39-year property, and bonus depreciation reaches only property with a recovery period of 20 years or less, so most work on a building gets no bonus depreciation. QIP is the exception: it is 15-year property, depreciated straight-line, and eligible for both bonus depreciation and Section 179.\n\nThe rule: QIP is an improvement to the interior of a nonresidential building made after the building was first placed in service (by anyone), other than:\n\n- an enlargement,\n- an elevator or escalator, or\n- the internal structural framework.\n\n| Grizzly's improvement | QIP? | Class | Bonus |\n|---|---|---|---|\n| Replacement roof | No, structural | 39-year | No (Section 179 allowed) |\n| Passenger elevator | No, excluded | 39-year | No |\n| Two-story addition | No, an enlargement | 39-year | No |\n| Interior walls, ceilings, lighting | Yes | 15-year | Yes, 100% |\n\nGrizzly signed every contract in 2026, so its qualifying property was acquired after January 19, 2025, and the bonus rate is 100%. Only the interior walls, ceilings, and lighting qualify. See [Recovery Periods and Eligibility](/reg/property-transactions/how-to-review-a-depreciation-schedule#recovery-periods-and-eligibility).",
       "followups": [
         "Why can the roof be expensed but get no bonus?",
         "Does QIP count in the mid-quarter 40% test?",
         "What if Grizzly had signed the contracts in 2024?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00350.mcq-explain-choices": 1,
-    "MCQ-REG-00350.mcq-concept": 2,
+    "MCQ-REG-00350.mcq-concept": 3,
     "MCQ-REG-00350.mcq-remember": 1
   }
 }

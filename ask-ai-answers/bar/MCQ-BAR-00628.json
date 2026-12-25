@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00628.mcq-steps.v1",
+      "id": "MCQ-BAR-00628.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Confirm provisional goodwill.** ($900,000 + $280,000) - $1,000,000 = $180,000.\n2. **Classify the appraisal.** It shows the building's value on January 1 and arrives on May 1, within one year: a measurement period adjustment.\n3. **Adjust the identifiable net assets.** $1,000,000 - $60,000 = $940,000.\n4. **Recompute goodwill.** $1,180,000 - $940,000 = $240,000.\n5. **Classify the fire.** It happened after the acquisition date, so the $30,000 is a loss in earnings and leaves goodwill alone.\n\nThe answer is $240,000.\n\nOn the exam, with the NCI at fair value, a measurement period adjustment moves goodwill by its full amount, in the opposite direction from the asset.",
+      "text": "1. **Provisional goodwill.** $900,000 + $280,000 = $1,180,000 for the whole company, and $1,180,000 - $1,000,000 = $180,000.\n2. **Appraisal.** It shows what the building was worth on January 1, the acquisition date, and it arrived within one year. That makes it a measurement period adjustment, so it changes the acquisition accounting.\n3. **Revised net assets.** $1,000,000 - $60,000 = $940,000.\n4. **Revised goodwill.** Goodwill is the residual, so it rises by the full $60,000 that the net assets fall: $1,180,000 - $940,000 = **$240,000**.\n5. **Fire.** It happened on November 1 and says nothing about January 1. The $30,000 is a loss in Year 1 earnings.\n\nThe most common slip is to move goodwill in the same direction as the building, which gives $120,000. Another is to add the fire loss to goodwill, which gives $270,000.",
       "followups": [
         "What is Polar's own share of the revised goodwill?",
-        "What if the building were worth $200,000 more?",
-        "What if the fire had happened before January 1?"
+        "Are earlier quarters restated for the appraisal?",
+        "What if the appraisal had arrived after one year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00628.mcq-explain-choices": 1,
     "MCQ-BAR-00628.mcq-concept": 1,
-    "MCQ-BAR-00628.mcq-steps": 1
+    "MCQ-BAR-00628.mcq-steps": 2
   }
 }

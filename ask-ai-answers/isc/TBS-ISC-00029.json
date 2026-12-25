@@ -3,45 +3,45 @@
   "hash": "eb61262bf680",
   "answers": [
     {
-      "id": "TBS-ISC-00029.tbs-concept.v1",
+      "id": "TBS-ISC-00029.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A sound network design layers controls so that a failure in one does not expose everything.\n\n- **Placement.** Public servers sit in a perimeter network (DMZ). Weak or untrusted devices get separate segments.\n- **Zero trust.** Every request is verified, wherever it comes from, and segmentation still matters.\n- **Matching tools.** A web application firewall reads application requests. An intrusion prevention system sits inline and blocks. An intrusion detection system only alerts.\n- **Default deny.** Firewalls and allowlists permit only what is approved.\n\nEach passage in Bramblewood's draft should carry out one of the partners' decisions. See [Layered Security and Defense in Depth](/isc/security/mitigation#layered-security-and-defense-in-depth).",
+      "text": "Good network protection assumes that any one control can fail and arranges the others so that the failure stays small. Security experts call this defense in depth. Each layer should work in a different way, because two copies of the same control fail together.\n\n- **Segmentation.** Dividing the network into zones keeps an attacker who enters one from moving freely to the rest. A system goes in a zone according to who must reach it and what harm a break-in would do. Servers that the public uses belong in a perimeter network, the DMZ, which stands between the internet and the internal network.\n- **Zero trust.** No request is trusted because of where it comes from. Each is checked against the user's identity, the health of the device, and what is being asked for. It also assumes that an attacker may already be inside.\n- **What each tool can read and do.** A packet-filtering or stateful firewall looks at addresses, ports, and connections, not at content. A web application firewall reads the requests themselves. Detection systems watch a copy of the traffic and raise an alert. Prevention systems stand in its path and can stop it.\n- **Default deny.** Listing what is allowed and refusing the rest stops things no one has thought of. Listing what is forbidden stops only what is already known.\n\nA draft can be wrong because it picks the wrong tool, puts a system in the wrong place, or misreads an idea it relies on. It can also be right as it stands. For Bramblewood, match each passage to one of the partners' decisions and ask whether the wording carries it out. See [Layered Security and Defense in Depth](/isc/security/mitigation#layered-security-and-defense-in-depth).",
       "followups": [
-        "What is a DMZ?",
-        "How does zero trust differ from perimeter security?",
-        "How does allowlisting differ from antivirus software?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-ISC-00029.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **\"on the internal network, beside\".** The partners want a break-in at the web server to leave no direct path to the escrow database. Choose \"in a perimeter network (DMZ), separated by firewalls from the internet and from the internal network\".\n2. **\"the stateful inspection firewall\".** It does not read request contents. Choose the web application firewall, which blocks SQL injection.\n3. **\"Users in the office are inside\".** Zero trust rejects trust based on location. Choose the sentence that authenticates and authorizes every request by identity and device health.\n4. **\"Because the firm is adopting\".** Zero trust relies on segmentation, so choose Delete the text.\n5. **\"on a network segment of their own\".** The draft already isolates the devices that cannot be patched, so keep the original text.\n6. **\"a separate network with its own\".** Visitors have no route inside, so keep the original text.\n7. **\"An intrusion detection system\".** Only a prevention system blocks automatically. Choose An intrusion prevention system.\n8. **\"allows any traffic not denied\".** The partners want the firewall to let through only what they have decided to allow, which is called default deny. Choose \"denies any traffic not allowed by an earlier rule\".\n9. **\"run anti-malware software\".** A list of known bad programs misses new ones. Choose running only IT-approved programs and blocking the rest.",
-      "followups": [
-        "Why not put the portal on the guest network?",
-        "Why keep segmentation under zero trust?",
-        "Why are MAC filters weak protection?"
+        "What is microsegmentation?",
+        "How does signature-based detection differ from anomaly-based detection?",
+        "What are the three types of controls in the layers?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00029.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Network Zones.** Check each passage about placement against what the zone holds and who connects. Note that the portal is open to anyone signed in, the database holds wire instructions, the cameras and readers get no more updates, and visitors use guest Wi-Fi. This also shows which staff work from home.\n\n**Email from Managing Partner.** Each bullet is a decision the standard must carry out. Match every marked passage to one bullet. Look at how each bullet limits access, what should be stopped automatically, and what may run or pass by default. The annual review sentence is not marked.",
+      "id": "TBS-ISC-00029.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **\"on the internal network, beside\": choose \"in a perimeter network (DMZ), separated by firewalls from the internet and from the internal network\".** The partners' email says that a break-in at the web server must not give a direct path to the escrow database. Beside the database is the worst place for it. An air gap would shut out the public, who must be able to use the portal.\n2. **\"the stateful inspection firewall at the perimeter\": choose \"a web application firewall, which reads the content of each request and blocks attacks such as SQL injection\".** A stateful firewall tracks connections but does not read what is typed into a form. That is why the testers' database commands got through on the web port. Intrusion detection would alert, not block.\n3. **\"Users in the office are inside the firewall\": choose \"Every request to the escrow system or the file server, from the office or from home, will be authenticated and authorized based on the user's identity and the health of the device.\"** Zero trust gives the office no special standing. The other two choices still ask less of people in the office.\n4. **\"Because the firm is adopting zero trust\": choose Delete the text.** Zero trust assumes that an attacker is already inside, so it depends on segmentation to limit the damage. The two replacements also take layers away, against the decision that other controls must hold when one fails.\n5. **\"on a network segment of their own\": keep the original text.** The Network Zones exhibit says the cameras and badge readers get no more firmware updates. On this segment, a device that is taken over can reach only the servers that manage it.\n6. **\"a separate network with its own internet connection\": keep the original text.** With no route inside, visitors' devices cannot reach the firm's systems. A hidden name and MAC filtering are easy to defeat.\n7. **\"An intrusion detection system\": choose \"An intrusion prevention system\".** The sentence says the device sits inline and blocks attacks automatically, which only a prevention system does. A SIEM correlates logs and alerts, and a vulnerability scanner looks for weaknesses.\n8. **\"allows any traffic not denied\": choose \"denies any traffic not allowed by an earlier rule\".** The firewall is to pass only what the partners decided to allow. Logging unexpected traffic and letting it through would still let it through.\n9. **\"run anti-malware software that blocks\": choose \"run only the programs on a list that IT has approved, and block every other program\".** The partners will not count on antivirus to recognize new malware. A list of known threats misses new ones, even if it is updated every hour.",
       "followups": [
-        "What is the purpose of network segmentation?",
-        "What does a web application firewall inspect?",
-        "What does default deny mean?"
+        "How should the 22 remote employees connect securely?",
+        "What is the main risk of an intrusion prevention system?",
+        "What would a next-generation firewall add at the perimeter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-ISC-00029.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Network Zones.** This tells you what each part of the network holds and who must reach it. Use it for the passages about where things go and who signs in.\n\n- **Customer document portal.** Note who has to be able to connect. That rules out any location the public cannot reach.\n- **Internal network.** Note what the escrow database holds, and picture what an attacker could do from a server placed beside it.\n- **Building systems.** The sentence about firmware updates tells you that these devices will only get weaker. Note also which servers they need to talk to.\n- **Guest Wi-Fi.** Compare what visitors need with what they should never reach.\n- **Remote staff.** Staff connect from two kinds of places, which matters for the passage on signing in again. The counts of employees change no answer.\n\n**Email from Managing Partner.** This is the test for every passage. Each bullet is one decision, and the draft is right only where its wording carries that decision out.\n\n- Find the bullet behind each passage, then compare verbs. Does the bullet ask to stop, check, or report something, and which of these does the control in the draft do?\n- For the portal bullets, separate two problems: where an intruder could go next, and what kind of content got through the firewall.\n- For the bullets on the firewall and the escrow workstations, ask whether the draft lists what is allowed or what is forbidden.\n- Where the draft gives a reason for what it does, check that reason against what the idea means.\n- Test each marked passage before you read its other choices. Keeping it, or deleting it, may be the best revision.\n\nThe sentence about reviewing the standard each year is not marked, so it needs no decision.",
+      "followups": [
+        "What are the three ideas behind zero trust?",
+        "What does a firewall that inspects packet headers miss?",
+        "How does an allowlist differ from a denylist?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00029.tbs-concept": 1,
-    "TBS-ISC-00029.tbs-steps": 2,
-    "TBS-ISC-00029.tbs-exhibits": 1
+    "TBS-ISC-00029.tbs-concept": 2,
+    "TBS-ISC-00029.tbs-steps": 3,
+    "TBS-ISC-00029.tbs-exhibits": 2
   }
 }

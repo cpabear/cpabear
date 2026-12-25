@@ -3,33 +3,33 @@
   "hash": "678854ee1255",
   "answers": [
     {
-      "id": "MCQ-AUD-01155.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01155.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a summary of the significant assumptions. AR-C 70 covers preparing prospective information, and it bars leaving out this summary, although historical statements may omit disclosures.\n\n**A compilation report disclaiming assurance.** A preparation engagement has no report. A statement on each page that no assurance is provided takes its place. Compilation reports come from AR-C 80.\n\n**The CPA's opinion on the assumptions.** An opinion on the assumptions comes from an examination. A preparation gives no assurance.\n\n**A statement that the CPA is independent.** Independence is not required, so the brother's job does not matter and nothing about independence is stated.\n\n**A summary of the significant assumptions.** This is the answer. A projection must also identify the hypothetical assumption, here the unapproved stores, and describe the limitations on its usefulness. If the owner insists on no summary, the CPA does not prepare the projection.",
+      "text": "The answer is a summary of the significant assumptions. AR-C 70 governs the preparation of prospective financial information as well as historical statements, and the accountant may not prepare prospective information that leaves out the summary of significant assumptions, even though historical statements may omit substantially all disclosures.\n\n**A compilation report disclaiming assurance.** A preparation engagement ends in no report, whether the information is historical or prospective; a statement on each page that no assurance is provided takes its place. A compilation report comes only from a compilation under AR-C 80.\n\n**The CPA's opinion on the assumptions.** An opinion on whether the assumptions provide a reasonable basis comes from an examination under the attestation standards. A preparation engagement gives no assurance of any kind.\n\n**A statement that the CPA is independent.** Independence is not required in a preparation engagement, so the brother's job as controller does not stop the CPA, and nothing about independence is stated.\n\n**A summary of the significant assumptions.** This is the answer. No reader can make sense of a projection without knowing what it assumes. Because this is a projection, it must also identify the hypothetical assumption, the three unapproved stores, and describe the limitations on its usefulness.\n\nThe owner's wish for a single page with no notes cannot be met: if the owner insists, the CPA does not prepare the projection. The $2,000,000 loan does not change any of these requirements.",
       "followups": [
         "How is a projection different from a forecast?",
         "Does a prepared projection need the no-assurance statement?",
         "Could Grizzly's historical statements leave out their notes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01155.mcq-concept.v2",
+      "id": "MCQ-AUD-01155.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "AR-C 70 also covers preparing prospective information, such as a budget, forecast, or projection. As with historical statements, there is no report or assurance, independence is not required, and each page states that no assurance is provided.\n\nThe difference is disclosure. Historical statements may omit substantially all disclosures if clearly indicated. Prospective information must include the summary of significant assumptions. A projection, which rests on hypothetical assumptions, must also identify them and describe its limitations.\n\nSo Grizzly's projection must carry the summary, whatever the owner's wish for one page without notes. See [Preparing Prospective Financial Information](/aud/attestation-and-review-engagements/accounting-and-review-services#preparing-prospective-financial-information).",
+      "text": "This question tests the one rule that changes when a preparation engagement covers prospective rather than historical information. Since SSARS 23, AR-C 70 governs engagements to prepare prospective financial information, such as a budget, a forecast, or a projection. Most of the rules carry over unchanged:\n\n| Rule | Historical statements | Prospective information |\n|---|---|---|\n| Report | None | None |\n| Assurance | None | None |\n| Independence | Not required | Not required |\n| No-assurance statement on each page | Yes | Yes |\n| Disclosures | May omit substantially all, if clearly indicated | Must include the summary of significant assumptions |\n\nThe exception is disclosure. Historical statements may omit substantially all disclosures, but no reader can make sense of a forecast or projection without knowing what it assumes. A projection, built on one or more hypothetical \"what if\" assumptions, carries two more requirements: it must identify the hypothetical assumptions and describe the limitations on the usefulness of the presentation.\n\nGrizzly's projection assumes three new stores its board has not approved. The CPA need not be independent, so the brother in the controller's job is no obstacle, and no report or opinion is issued. But the projection must include a summary of the significant assumptions, and if the owner insists on a single page without it, the CPA does not prepare it. See [Preparing Prospective Financial Information](/aud/attestation-and-review-engagements/accounting-and-review-services#preparing-prospective-financial-information).",
       "followups": [
         "What must the projection say about its limitations?",
         "Does the brother's job matter if Grizzly wants a review?",
         "What assumptions should Grizzly's summary cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01155.mcq-explain-choices": 2,
-    "MCQ-AUD-01155.mcq-concept": 2,
+    "MCQ-AUD-01155.mcq-explain-choices": 3,
+    "MCQ-AUD-01155.mcq-concept": 3,
     "MCQ-AUD-01155.mcq-remember": 1
   }
 }

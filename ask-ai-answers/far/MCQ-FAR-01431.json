@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01431.mcq-steps.v1",
+      "id": "MCQ-FAR-01431.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find net credit sales.** All sales were on credit: $2,600,000 - $80,000 = $2,520,000.\n2. **Find net receivables at each date.** January 1: $210,000 - $10,000 = $200,000. December 31: $250,000 - $30,000 = $220,000.\n3. **Average them.** ($200,000 + $220,000) ÷ 2 = $210,000.\n4. **Divide.** $2,520,000 ÷ $210,000 = 12.00 times.\n5. **Convert to days if asked.** 365 ÷ 12.00 = 30.4 days sales outstanding.\n\nThe turnover is 12.00 times. On the exam, adjust both parts before dividing: net the sales, net the receivables, then average.",
+      "text": "1. **Net credit sales.** Returned goods and allowances will never be collected, so they come out of sales: $2,600,000 - $80,000 = $2,520,000. All sales were on credit, so nothing else comes out.\n2. **Net receivables at each date.** Subtract the allowance to get the amount Grizzly expects to collect. January 1: $210,000 - $10,000 = $200,000. December 31: $250,000 - $30,000 = $220,000.\n3. **Average net receivables.** Sales cover the whole year, while a balance covers one date, so use the average of the two: ($200,000 + $220,000) ÷ 2 = $210,000.\n4. **Turnover.** $2,520,000 ÷ $210,000 = **12.00 times**. Grizzly collected its average receivables about once a month.\n\nThe most common slip is to average the gross receivables, $230,000, and ignore the allowance, which gives 10.96 times. Leaving the returns and allowances in sales gives 12.38 times, and using only the beginning balance gives 12.60 times.",
       "followups": [
         "What turnover would ending receivables give?",
         "What if the allowance were $10,000 at both dates?",
-        "Why use average rather than ending receivables?"
+        "What if only 80% of the sales were on credit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01431.mcq-explain-choices": 1,
     "MCQ-FAR-01431.mcq-concept": 1,
-    "MCQ-FAR-01431.mcq-steps": 1
+    "MCQ-FAR-01431.mcq-steps": 2
   }
 }

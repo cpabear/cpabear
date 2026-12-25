@@ -3,33 +3,33 @@
   "hash": "d7a1156b3b5b",
   "answers": [
     {
-      "id": "MCQ-AUD-00086.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00086.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is yes, because the auditor complied with every relevant AU-C section. A section on using internal auditors is not relevant to an entity with none.\n\n**No, because GAAS requires compliance with every AU-C section.** It requires compliance only with the relevant ones: a section is relevant when it is in effect and its circumstances exist.\n\n**Yes, because the auditor complied with every relevant AU-C section.** This is the answer. The auditor also obtained sufficient appropriate evidence.\n\n**Yes, but only if the report says the internal audit section was not applied.** The report does not list sections that did not apply.\n\n**Yes, but only if the file documents a departure from that section.** A departure applies to a relevant requirement. This section is not relevant at all.",
+      "text": "The answer is yes, because the auditor complied with every relevant AU-C section. GAAS require compliance with every section relevant to the audit, and a section on using the work of internal auditors is not relevant to an entity that has none.\n\n**No, because GAAS requires compliance with every AU-C section.** This drops the key word. AU-C 200 requires compliance with every AU-C section relevant to the audit. A section is relevant when it is in effect and the circumstances it addresses exist, and Panda has no internal audit function for that section to address.\n\n**Yes, because the auditor complied with every relevant AU-C section.** This is the answer. The auditor may not claim compliance with GAAS without having complied with all the relevant requirements, and it did: it complied with every other relevant section and obtained sufficient appropriate evidence.\n\n**Yes, but only if the report says the internal audit section was not applied.** The report does not list sections that did not apply. Stating that the audit was conducted in accordance with GAAS already means complying with every relevant requirement, so there is nothing to add.\n\n**Yes, but only if the file documents a departure from that section.** A departure is a decision not to follow a relevant presumptively mandatory requirement, made in rare circumstances with alternative procedures and documented with its justification. A section that is not relevant at all involves no departure.",
       "followups": [
         "When is an AU-C section relevant to an audit?",
         "What is a departure from a presumptively mandatory requirement?",
         "What else must the auditor do to comply with GAAS?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00086.mcq-concept.v2",
+      "id": "MCQ-AUD-00086.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "AU-C 200 requires compliance with every AU-C section **relevant** to the audit. A section is relevant when it is in effect and the circumstances it addresses exist. An auditor may not claim compliance with GAAS without meeting all relevant requirements.\n\nA section on a situation that does not exist needs no compliance, no documented departure, and no mention in the report.\n\nSo with no internal audit function at Panda, that section is irrelevant.\n\nSee [The General Requirements of GAAS](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#the-general-requirements-of-gaas).",
+      "text": "This question tests the fifth general requirement of AU-C 200: comply with every AU-C section relevant to the audit. The auditor may not claim compliance with GAAS without having complied with all the relevant requirements.\n\nThe word doing the work is \"relevant.\" A section is relevant when it is in effect and the circumstances it addresses exist. GAAS contain sections for situations many audits never meet, such as using the work of internal auditors, and an auditor is not expected to comply with a section whose subject is missing from the engagement.\n\n| Situation | What the auditor does |\n|---|---|\n| The section is relevant | Complies with its requirements (or, in rare cases, departs from a \"should\" requirement with alternative procedures and documentation) |\n| The section is not relevant | Nothing: no compliance needed, no departure to document, nothing in the report |\n\nPanda has no internal audit function, so the section on using internal auditors' work addresses circumstances that do not exist and is not relevant. The auditor complied with every other relevant section and obtained sufficient appropriate evidence, so it has complied with GAAS and the report may say so. See [The General Requirements of GAAS](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#the-general-requirements-of-gaas).",
       "followups": [
         "What are the other general requirements of AU-C 200?",
         "What if Panda later set up an internal audit function?",
         "Can an auditor claim partial compliance with GAAS?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00086.mcq-explain-choices": 2,
-    "MCQ-AUD-00086.mcq-concept": 2,
+    "MCQ-AUD-00086.mcq-explain-choices": 3,
+    "MCQ-AUD-00086.mcq-concept": 3,
     "MCQ-AUD-00086.mcq-remember": 1
   }
 }

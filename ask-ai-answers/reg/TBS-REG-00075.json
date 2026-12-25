@@ -3,45 +3,45 @@
   "hash": "9409077267b6",
   "answers": [
     {
-      "id": "TBS-REG-00075.tbs-concept.v1",
+      "id": "TBS-REG-00075.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A fringe benefit is wages unless a specific exclusion covers it, and most exclusions have a limit above which the rest is wages.\n\n- **Limited by amount.** Dependent care, educational assistance (including payments on student loans), parking, and employee discounts are excluded only up to a cap.\n- **Excluded in full.** Lodging the job requires on the premises and no-additional-cost services have no dollar limit.\n- **No longer excluded.** Moving expense reimbursements are taxable, except for the Armed Forces and certain intelligence employees, and so are bicycle reimbursements.\n\nBox 1 of Form W-2 then adds the taxable part to salary and leaves out traditional 401(k) deferrals and pretax health premiums. Box 3 leaves out the premiums but keeps the deferrals. Each hotel employee has a different mix. See [Fringe Benefits](/reg/taxation-of-individuals/gross-income#fringe-benefits).",
+      "text": "A benefit from an employer is pay in another form. It is wages unless a specific exclusion covers it, and even then only up to the exclusion's limit. The task has two stages: find the taxable part of each benefit, then put it into Form W-2.\n\n- **Benefits with a dollar limit.** Educational assistance, dependent care, and parking are excluded up to a set amount. Whatever is above it is wages. Payments on an employee's student loans count as educational assistance.\n- **Discounts.** For a service, the excluded part cannot exceed 20% of the price charged to customers.\n- **Benefits with conditions and no dollar limit.** Lodging is excluded if it is on the employer's premises, for the employer's convenience, and a condition of the job. A no-additional-cost service is one that the employer sells to customers in the employee's line of business and can give away at almost no cost, because the capacity would otherwise go unused.\n- **Exclusions that have ended.** Congress has permanently repealed some. A benefit that was tax free years ago may not be now, so check that the exclusion still exists.\n- **Box 1 and Box 3.** Box 1 is wages for income tax. Box 3 is wages for Social Security tax. Traditional 401(k) deferrals escape only the first, because the employee's future Social Security benefits depend on the pay. Roth deferrals escape neither. Health premiums paid through a cafeteria plan escape both.\n\nFor the three Thistlemoor employees, decide what kind of benefit each item is before you look for a limit. See [Fringe Benefits](/reg/taxation-of-individuals/gross-income#fringe-benefits).",
       "followups": [
-        "How is group-term life insurance above $50,000 taxed?",
-        "How is a discount on merchandise limited?",
-        "When is an award to an employee tax free?"
+        "How is group-term life insurance over $50,000 taxed?",
+        "Which holiday gifts from an employer are tax free?",
+        "How is the limit on merchandise discounts figured?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00075.tbs-steps.v1",
+      "id": "TBS-REG-00075.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Merriden's benefits (first table, B2 to B4).** The moving reimbursement of $6,500 is fully taxable, because the exclusion now covers only the Armed Forces and certain intelligence employees. Tuition and student loan payments share the $5,250 limit, and the degree is not for the job, so the excess is wages: $4,000 + $2,700 - $5,250 = $1,450. The apartment adds $0, because the contract requires living there for the hotel's convenience.\n2. **Lockhaven's benefits (B5 to B7).** Parking is taxable above $340 a month: 12 × ($415 - $340) = $900. Child care is taxable above $7,500: $9,300 - $7,500 = $1,800. The vacation discount was $2,000 - $1,100 = $900, and 20% × $2,000 = $400 is excluded, which leaves $500.\n3. **Adair's benefits (B8, B9).** The bicycle reimbursement is taxable: 12 × $40 = $480. Standby rooms that would stay empty are a no-additional-cost service, so they add $0.\n4. **Merriden's Form W-2 (second table, B2, C2).** Box 1 subtracts the traditional deferrals and the pretax premiums: $92,000 - $7,360 - $3,600 + $6,500 + $1,450 = $88,990. Box 3 does not subtract the deferrals: $92,000 - $3,600 + $6,500 + $1,450 = $96,350.\n5. **Lockhaven's Form W-2 (B3, C3).** Roth deferrals come from pay that is taxed now, so they reduce neither box. The pretax premiums reduce both, and the three taxable benefits are added to both: $118,000 - $4,200 + $900 + $1,800 + $500 = $117,000.\n6. **Adair's Form W-2 (B4, C4).** Box 1 subtracts the traditional deferrals and adds the bicycle money: $54,000 - $2,700 + $480 = $51,780. Box 3 keeps the deferrals, which are still subject to Social Security tax: $54,000 + $480 = $54,480.",
+      "text": "1. **Moving costs (first table, B2).** This exclusion now covers only the Armed Forces and certain intelligence employees, so all of it is wages: **$6,500**. Having receipts does not help.\n2. **Education (B3).** Tuition and student loan payments share one limit: $4,000 + $2,700 - $5,250 = **$1,450**. The degree has nothing to do with the job, so no other exclusion covers the excess.\n3. **Apartment (B4).** It is inside the hotel, the contract requires it, and it lets the manager handle emergencies: **$0**.\n4. **Parking (B5).** The limit is monthly: $415 - $340 = $75, and 12 × $75 = **$900**.\n5. **Child care (B6).** A head of household gets the full limit: $9,300 - $7,500 = **$1,800**.\n6. **Family vacation (B7).** Lockhaven reserved the rooms, so the hotel gave up space it could have sold. That makes this a discount, not a no-additional-cost service. The discount is $2,000 - $1,100 = $900, and 20% × $2,000 = $400 is excluded: $900 - $400 = **$500**.\n7. **Bicycle (B8).** This exclusion has ended too, and the transit limit does not cover bicycles: 12 × $40 = **$480**.\n8. **Standby rooms (B9).** They would have stayed empty, they cost almost nothing, and rooms are what Thistlemoor sells: **$0**.\n9. **Merriden (second table, B2 and C2).** Box 1 takes out the traditional deferrals and the pretax premiums and adds the taxable benefits: $92,000 - $7,360 - $3,600 + $6,500 + $1,450 = **$88,990**. Box 3 leaves the deferrals in: $88,990 + $7,360 = **$96,350**.\n10. **Lockhaven (B3 and C3).** Roth deferrals come from pay that is taxed now, so the $9,440 is not subtracted. Box 1 is $118,000 - $4,200 + $900 + $1,800 + $500 = **$117,000**. Nothing separates the two boxes, so box 3 is also **$117,000**.\n11. **Adair (B4 and C4).** Box 1 is $54,000 - $2,700 + $480 = **$51,780**. Box 3 puts the deferrals back: $51,780 + $2,700 = **$54,480**.\n\nAll three box 3 amounts are below the $184,500 wage base. The premiums that Thistlemoor pays are excluded, so they enter neither box.",
       "followups": [
-        "What if Merriden's courses had been required for the job?",
-        "Why don't Roth deferrals lower box 1?",
-        "Would a room reserved in advance count as no-additional-cost?"
+        "What if Adair had reserved the rooms in advance?",
+        "What if Lockhaven were married and filing separately?",
+        "What if Merriden had chosen Roth deferrals?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00075.tbs-exhibits.v1",
+      "id": "TBS-REG-00075.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Payroll Register.** Use this for the second table. Salary is the starting point for both boxes. For each reduction, decide whether it lowers box 1, box 3, both, or neither, and note which 401(k) deferrals are traditional and which are Roth. The health premiums that Thistlemoor pays are not part of either box.\n\n**Benefits File.** Each of the eight items is one row of the first table. For each, ask what kind of benefit it is, whether the facts meet the conditions for excluding it, and whether a limit applies. Watch for amounts stated by the month, for two payments that may share one limit, and for the difference between a reserved room and a standby room. The apartment's rental value and the standby room rate matter only if you decide that those benefits are taxable.\n\n**2026 Limits.** Decide which benefit in the file, if any, each limit covers. Some of the limits fit none of the eight items. The wage base caps box 3, so compare it with the totals.",
+      "text": "**Payroll Register.** This is for the second table, after the benefits are settled.\n\n- **Salary.** Both boxes start here. The note below the table says that none of the benefits is in it yet.\n- **The two 401(k) lines.** One is traditional and one is Roth. For each kind, decide whether it reduces box 1, box 3, both, or neither.\n- **The two health premium lines.** One was paid by the employees from salary, and the other by the company. Ask of each whether it was ever part of the salary.\n\n**Benefits File.** Each of the eight items is one row of the first table. Name the kind of benefit first. Then check its conditions, and then any limit.\n\n- **Moving and bicycle.** Ask whether an exclusion for these still exists, and for whom.\n- **Education.** Two payments were made. Ask whether each one has its own limit.\n- **Apartment.** Check the three conditions: where it is, whose convenience it serves, and whether it is required. Its rental value matters only if a condition fails.\n- **Parking and child care.** Watch whether the limit is by the month or by the year. Lockhaven's filing status decides which child care limit applies.\n- **Vacation and standby rooms.** Both are hotel rooms, so compare how each was obtained and what it cost the hotel to provide.\n\n**2026 Limits.** Match each limit with an item in the file.\n\n- **The unused lines.** Some limits fit none of the eight items, so do not force one to fit.\n- **The two discount lines.** Decide whether a hotel stay is goods or a service.\n- **The wage base.** Compare it with your box 3 totals at the end.",
       "followups": [
-        "When is employer-provided lodging tax free?",
-        "What does the educational assistance limit cover?",
-        "What is a de minimis fringe benefit?"
+        "How will the educational assistance limit change in 2027?",
+        "Can meals from an employer be tax free?",
+        "Can an employer pay into a Trump account tax free?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00075.tbs-concept": 1,
-    "TBS-REG-00075.tbs-steps": 1,
-    "TBS-REG-00075.tbs-exhibits": 1
+    "TBS-REG-00075.tbs-concept": 2,
+    "TBS-REG-00075.tbs-steps": 2,
+    "TBS-REG-00075.tbs-exhibits": 2
   }
 }

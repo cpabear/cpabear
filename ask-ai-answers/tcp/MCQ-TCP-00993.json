@@ -3,28 +3,28 @@
   "hash": "23dfd3d55c07",
   "answers": [
     {
-      "id": "MCQ-TCP-00993.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00993.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $17,000. A loss is limited to stock basis plus debt basis. Debt basis carries over from last year, and an unpaid guarantee adds nothing.\n\n**$5,000.** This stops at stock basis, the $5,000 contributed in January. Losses also reduce debt basis from Kim's direct loan.\n\n**$17,000.** This is the answer: $5,000 of stock basis plus $12,000 of debt basis left on the note after the 2025 losses.\n\n**$35,000.** This removes the guarantee but keeps the note at $30,000. The 2025 losses reduced its basis to $12,000, and only later net income restores it.\n\n**$50,000.** This accepts the draft. A guarantee is not an economic outlay, so Kim gets debt basis only as she actually pays on it.",
+      "text": "The answer is $17,000. A loss is limited to stock basis plus debt basis, debt basis starts each year from the last year's ending balance, and a guarantee adds nothing until it is paid.\n\n**$5,000.** This stops at Kim's stock basis, the $5,000 she contributed in January. Her direct loan to Cub gives her debt basis, and losses reduce debt basis once stock basis reaches zero. Leaving it out understates the deduction.\n\n**$17,000.** This is the answer: $5,000 of stock basis from the contribution plus $12,000 of debt basis, the note's balance after the 2025 losses. No net income in 2026 restores it, and the guarantee adds nothing.\n\n**$35,000.** This fixes the guarantee error but keeps the draft's other error: it starts debt basis at the note's $30,000 face. The 2025 losses reduced debt basis to $12,000, and only later net income can restore it. A beginning debt basis that ignores last year's reduction is one of the errors a reviewer looks for.\n\n**$50,000.** This accepts the draft as prepared. With the note at $30,000 and the guaranteed bank loan at $40,000, the draft shows $75,000 of basis, enough for the whole loss. But for an S corporation, a guarantee is not an economic outlay; Kim gets debt basis only to the extent she actually pays on it.\n\n| Draft entry | Draft | Corrected |\n|---|---:|---:|\n| Stock basis | $5,000 | $5,000 |\n| Debt basis, note | $30,000 | $12,000 |\n| Debt basis, guarantee | $40,000 | $0 |\n| Loss allowed | $50,000 | $17,000 |",
       "followups": [
         "What happens to the $33,000 of disallowed loss?",
         "What if Kim pays $10,000 on the guarantee in 2027?",
         "Which part of Form 7203 shows the carried loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00993.mcq-concept.v2",
+      "id": "MCQ-TCP-00993.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A shareholder's losses are limited to stock basis plus debt basis. Debt basis comes only from direct loans to the corporation or actual payments on a guarantee. A guarantee alone creates none.\n\nLosses reduce debt basis once stock basis is zero. The reduced debt basis carries into the next year until net income restores it.\n\nKim's draft makes two common errors: counting a guaranteed bank loan as debt basis, and ignoring last year's reduction of the note's basis. The loss that exceeds her corrected basis carries forward. See [Reviewing Stock and Debt Basis Schedules](/tcp/entity-tax-compliance/s-corporations#reviewing-stock-and-debt-basis-schedules).",
+      "text": "The question tests what a reviewer looks for on a shareholder's stock and debt basis schedule (Form 7203). The basis rules decide how much loss the shareholder can deduct, so each error in the schedule changes the return.\n\nThe rules: a shareholder's share of losses is limited to stock basis plus debt basis. Debt basis comes only from loans the shareholder makes directly to the corporation, or from actual payments on a guarantee; a guarantee by itself creates nothing. Losses reduce debt basis once stock basis is zero, and the reduced debt basis carries into the next year until net income restores it. The chapter lists the errors reviewers most often find, including a guaranteed bank loan counted as debt basis and a beginning debt basis that ignores last year's reduction.\n\nApplied to Kim: the draft has both of those errors. Correcting them leaves $5,000 of stock basis, from her January contribution, and $12,000 of debt basis on the note. The $50,000 loss is allowed up to $17,000, both bases go to zero, and $33,000 carries forward, to be deducted when Kim has basis again. The corrected Form 7203 shows the split between the amount allowed and the amount carried forward.\n\nSee [Reviewing Stock and Debt Basis Schedules](/tcp/entity-tax-compliance/s-corporations#reviewing-stock-and-debt-basis-schedules).",
       "followups": [
         "What other errors do reviewers commonly find on Form 7203?",
         "Why doesn't a guarantee create basis for an S shareholder?",
         "How would Cub's 2027 income be applied to Kim's bases?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00993.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00993.mcq-explain-choices": 2,
-    "MCQ-TCP-00993.mcq-concept": 2,
+    "MCQ-TCP-00993.mcq-explain-choices": 3,
+    "MCQ-TCP-00993.mcq-concept": 3,
     "MCQ-TCP-00993.mcq-steps": 1
   }
 }

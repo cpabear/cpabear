@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00104.mcq-concept.v2",
+      "id": "MCQ-FAR-00104.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Ask of each item: will it take current assets within the next year?\n\n| Item | Amount | Rule | Classification |\n|---|---:|---|---|\n| Accounts payable | $100,000 | Trade payables | Current |\n| Second Bank overdraft | 12,000 | An overdraft is offset only against an account at the same bank, and Polar has none there | Current |\n| Demand note | 80,000 | Due on demand means the lender can call it now | Current |\n| Cash dividends payable | 25,000 | Declaring a cash dividend creates an obligation to pay assets | Current |\n| Stock dividend distributable | 30,000 | Settled in shares, not assets | Equity |\n| Bonds due June 30, Year 3 | 400,000 | Debt to be paid from a noncurrent sinking fund will not use working capital | Noncurrent |\n\nSee [Debt to Be Paid from a Sinking Fund](/far/financial-statement-presentation/balance-sheet#debt-to-be-paid-from-a-sinking-fund).",
+      "text": "This question combines four classification rules from the chapter. Current liabilities are obligations expected to be settled within one year, usually with current assets, and each item here tests a different edge of that idea.\n\n| Item | Amount | Rule | Classification |\n|---|---:|---|---|\n| Accounts payable | $100,000 | Trade payables | Current |\n| Second Bank overdraft | 12,000 | An overdraft is offset only against an account at the same bank, and Polar has none there | Current |\n| Demand note | 80,000 | Due on demand means the lender can call it now | Current |\n| Cash dividends payable | 25,000 | Declaring a cash dividend creates an obligation to pay assets | Current |\n| Stock dividend distributable | 30,000 | Settled in shares, not assets | Equity |\n| Bonds due June 30, Year 3 | 400,000 | Debt to be paid from a noncurrent sinking fund will not use working capital | Noncurrent |\n\nThe common thread is the question behind current liabilities: will this obligation take current assets within the next year? The accounts payable, the overdraft, and the cash dividend will, and the bank can make the demand note do so at any time. The stock dividend will take shares, and the bonds will take the sinking fund, which is not a current asset.\n\nCurrent liabilities are $100,000 + $12,000 + $80,000 + $25,000 = $217,000. See [Debt to Be Paid from a Sinking Fund](/far/financial-statement-presentation/balance-sheet#debt-to-be-paid-from-a-sinking-fund) for the rule that keeps the bonds noncurrent.",
       "followups": [
         "How are demand notes and subjective acceleration clauses different?",
         "What journal entry records the cash dividend declaration?",
         "Where is the bond sinking fund reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00104.mcq-steps.v2",
+      "id": "MCQ-FAR-00104.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with accounts payable:** $100,000.\n2. **Add the overdraft.** No same-bank balance offsets it: $112,000.\n3. **Add the demand note:** $192,000.\n4. **Add the cash dividends:** $192,000 + $25,000 = **$217,000**.\n\nLeave out the stock dividend (equity) and the bonds (paid from the sinking fund).",
+      "text": "1. **Start with accounts payable.** $100,000, current.\n2. **Classify the overdraft.** It is Polar's only account at Second Bank, so nothing at that bank can offset it. It is a current liability: $100,000 + $12,000 = $112,000.\n3. **Classify the demand note.** The bank can demand payment at any time, so it is current: $112,000 + $80,000 = $192,000.\n4. **Add the cash dividends payable.** Declared December 15, so they are a liability at year-end: $192,000 + $25,000 = $217,000.\n5. **Leave out the stock dividend distributable.** It will be settled in shares, so the $30,000 is equity.\n6. **Leave out the bonds.** The $400,000 is due within a year, but the sinking fund, a noncurrent asset, will pay it, so it stays noncurrent.\n7. **Total current liabilities: $217,000.**\n\nOn the exam, ask of each item what will settle it: current assets make it current, while shares or a noncurrent fund keep it out.",
       "followups": [
         "What would Polar's working capital be with $300,000 of current assets?",
         "What if Polar also had $20,000 in checking at Second Bank?",
         "What if the bonds were to be paid from operating cash?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00104.mcq-explain-choices": 1,
-    "MCQ-FAR-00104.mcq-concept": 2,
-    "MCQ-FAR-00104.mcq-steps": 2
+    "MCQ-FAR-00104.mcq-concept": 3,
+    "MCQ-FAR-00104.mcq-steps": 3
   }
 }

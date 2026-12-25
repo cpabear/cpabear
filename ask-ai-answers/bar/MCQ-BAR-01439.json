@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01439.mcq-steps.v1",
+      "id": "MCQ-BAR-01439.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Daily usage.** 20,000 ÷ 250 business days = 80 stoves a day.\n2. **Normal demand during the lead time.** 80 × 8 days = 640 stoves.\n3. **Safety stock.** Reorder point less lead-time demand: 900 - 640 = 260 stoves.\n4. **Set the EOQ aside.** The 2,000-stove order size affects how much Panda orders, not when.\n\nThe answer is 260 stoves. On the exam, match the days in daily usage to the days in the lead time: business days with business days.",
+      "text": "1. **What the reorder point holds.** The 900 stoves have two jobs: cover normal sales while the order is on its way, and leave a cushion. The cushion is the safety stock, so find the first part and subtract it.\n2. **Daily sales.** Panda sells only on business days: 20,000 ÷ 250 = 80 stoves.\n3. **Normal sales during the lead time.** The lead time is in business days too: 80 × 8 = 640 stoves.\n4. **Safety stock.** 900 - 640 = **260 stoves**.\n5. **Order size.** The 2,000 stoves stay out. The economic order quantity sets how much Panda orders, not when.\n\nThe most common slip is to report the 640 stoves, which Panda expects to sell before the delivery comes. Safety stock is what should still be on the shelf that day. Another is to divide by 365 days, which understates daily sales and gives 462 stoves.",
       "followups": [
         "What reorder point would 400 stoves of safety stock need?",
         "What if Panda's lead time were 6 business days?",
-        "How often will Panda place an order?"
+        "What does the safety stock add to annual holding cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01439.mcq-explain-choices": 1,
     "MCQ-BAR-01439.mcq-concept": 1,
-    "MCQ-BAR-01439.mcq-steps": 1
+    "MCQ-BAR-01439.mcq-steps": 2
   }
 }

@@ -3,28 +3,28 @@
   "hash": "19ef6a58f76d",
   "answers": [
     {
-      "id": "MCQ-AUD-00640.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00640.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 77. With no misstatements expected, PPS sample size is recorded balance × reliability factor ÷ tolerable misstatement. A 10% risk of incorrect acceptance means 90% confidence, so $3,000,000 × 2.31 ÷ $90,000 = 77.\n\n**34.** This is $3,000,000 ÷ $90,000 = 33.3, rounded up. It leaves out the reliability factor, which carries the confidence level.\n\n**58.** This uses the $120,000 performance materiality: $3,000,000 × 2.31 ÷ $120,000 = 57.75, rounded up. Use the $90,000 tolerable misstatement.\n\n**77.** This is the answer. The interval is $3,000,000 ÷ 77, about $38,961.\n\n**100.** This uses the 95% factor: $3,000,000 × 3.00 ÷ $90,000 = 100. It treats the 5% risk of incorrect rejection as setting confidence. The factor depends on the risk of incorrect acceptance.",
+      "text": "The answer is 77. With no misstatements expected, the PPS sample size is the recorded balance times the reliability factor, divided by tolerable misstatement. A 10% risk of incorrect acceptance means 90% confidence, so the factor is 2.31: $3,000,000 × 2.31 ÷ $90,000 = 77.\n\n**34.** This divides the recorded balance by tolerable misstatement, $3,000,000 ÷ $90,000 = 33.3, rounded up to 34, and leaves out the reliability factor. The factor is how the confidence level enters the sample size, so it cannot be dropped.\n\n**58.** This uses performance materiality instead of tolerable misstatement: $3,000,000 × 2.31 ÷ $120,000 = 57.75, rounded up to 58. The sample is sized to the $90,000 tolerable misstatement set for this test, which is below performance materiality.\n\n**77.** This is the answer. The confidence level is 100% - 10% = 90%, the factor is 2.31, and $3,000,000 × 2.31 ÷ $90,000 = 77. The sampling interval is $3,000,000 ÷ 77, about $38,961, which is also $90,000 ÷ 2.31.\n\n**100.** This uses the 95% factor: $3,000,000 × 3.00 ÷ $90,000 = 100. It treats the 5% risk of incorrect rejection as if it set the confidence level. The reliability factor depends on the risk of incorrect acceptance, the risk of accepting a balance that is materially misstated.\n\nPerformance materiality and the risk of incorrect rejection are both in the stem to distract; neither enters the PPS formula.",
       "followups": [
         "What does the risk of incorrect rejection affect, then?",
         "How is the random start chosen for this interval?",
         "Which balances are certain to be selected here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00640.mcq-concept.v2",
+      "id": "MCQ-AUD-00640.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "PPS treats each dollar as a sampling unit. With no misstatements expected:\n\nSample size = Recorded balance × Reliability factor ÷ Tolerable misstatement\n\nSampling interval = Tolerable misstatement ÷ Reliability factor\n\nThe reliability factor depends on confidence, which is 100% minus the risk of incorrect acceptance. For zero misstatements it is 3.00 at 95% and 2.31 at 90%.\n\nThat risk governs because the sample guards against accepting a materially misstated balance. The risk of incorrect rejection and performance materiality are not in the PPS formula. So Grizzly uses the 90% factor. See [Sample Size and Sampling Interval](/aud/audit-sampling/sampling-for-substantive-tests#sample-size-and-sampling-interval).",
+      "text": "This question tests how a PPS sample is sized when no misstatements are expected. PPS treats each dollar in the population as a sampling unit, and its sample size depends on three things: the recorded balance, the tolerable misstatement for the test, and a reliability factor for the confidence the auditor wants.\n\nSample size = Recorded balance × Reliability factor ÷ Tolerable misstatement\n\nSampling interval = Recorded balance ÷ Sample size = Tolerable misstatement ÷ Reliability factor\n\nThe reliability factor comes from a table and depends on the confidence level, which is 100% minus the risk of incorrect acceptance:\n\n| Risk of incorrect acceptance | Confidence level | Reliability factor (zero misstatements) |\n|---|---|---|\n| 5% | 95% | 3.00 |\n| 10% | 90% | 2.31 |\n\nThe risk of incorrect acceptance governs because it is the risk the sample guards against: concluding that the balance is fairly stated when it is materially misstated. The risk of incorrect rejection appears among the factors for classical methods, but it does not enter the PPS formula.\n\nFor Grizzly Industries, a 10% risk of incorrect acceptance means 90% confidence and a factor of 2.31. The sample size is $3,000,000 × 2.31 ÷ $90,000 = 77, and the interval is about $38,961. Performance materiality is not in the formula either; the test uses the tolerable misstatement set for it. See [Sample Size and Sampling Interval](/aud/audit-sampling/sampling-for-substantive-tests#sample-size-and-sampling-interval).",
       "followups": [
         "Why does PPS not need the population's standard deviation?",
         "How does expected misstatement change this formula?",
         "Why is a larger balance more likely to be selected?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-00640.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00640.mcq-explain-choices": 2,
-    "MCQ-AUD-00640.mcq-concept": 2,
+    "MCQ-AUD-00640.mcq-explain-choices": 3,
+    "MCQ-AUD-00640.mcq-concept": 3,
     "MCQ-AUD-00640.mcq-steps": 1
   }
 }

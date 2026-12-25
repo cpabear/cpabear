@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01310.mcq-concept.v2",
+      "id": "MCQ-FAR-01310.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An error means earlier statements were wrong when issued. The fix belongs to the earlier period, not the current one.\n\nRestate the prior periods presented. The effect on earlier periods is a **prior period adjustment** to beginning retained earnings of the earliest period presented, net of tax.\n\nHere the duplicate sale overstated Year 2 income, and Grizzly recovers the tax on its amended return. It presents only Year 3, so the adjustment is at January 1, Year 3. See [Error Corrections](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#error-corrections).",
+      "text": "The question tests how a company corrects an error in previously issued financial statements.\n\nThe idea: an error means last year's statements were wrong when they were issued. The fix belongs to last year, not this one, so it goes straight into the retained earnings that last year's income built, and current income stays clean.\n\nThe rule: a material error in prior-period statements is corrected by restatement. The prior-period statements presented are restated, and the cumulative effect on earlier periods is a prior period adjustment to the beginning balance of retained earnings, net of tax, for the earliest period presented. The correction never runs through current-year income.\n\nApplied to Grizzly:\n\n- The duplicate sale overstated Year 2 pretax income by $60,000. The tax return reported it too, so Grizzly overpaid $15,000 of tax and will recover it, leaving an after-tax overstatement of $45,000.\n- Grizzly presents only Year 3, so the adjustment goes to retained earnings at January 1, Year 3: $900,000 - $45,000 = $855,000 as restated.\n- Year 3 net income stays at $200,000.\n- Ending retained earnings is $855,000 + $200,000 - $50,000 = $1,005,000.\n\nThe statement of retained earnings shows the beginning balance as previously reported, the prior period adjustment, and the restated beginning balance, then net income and dividends. See [Error Corrections](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#error-corrections).",
       "followups": [
         "What if the error had understated Year 2 income?",
         "How would the correction differ with comparative statements?",
         "Is a change from cash basis to accrual an error?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01310.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-01310.mcq-explain-choices": 1,
-    "MCQ-FAR-01310.mcq-concept": 2,
+    "MCQ-FAR-01310.mcq-concept": 3,
     "MCQ-FAR-01310.mcq-steps": 1
   }
 }

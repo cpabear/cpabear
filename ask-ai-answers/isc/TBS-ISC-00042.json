@@ -3,45 +3,45 @@
   "hash": "5026e91dfbe6",
   "answers": [
     {
-      "id": "TBS-ISC-00042.tbs-concept.v2",
+      "id": "TBS-ISC-00042.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "The right report depends on what the readers need to rely on, over what time, and who may read it.\n\n- **SOC 1.** Controls relevant to user entities' financial reporting. It is restricted to the service organization, its user entities during the period, and their auditors.\n- **SOC 2.** Security, availability, processing integrity, confidentiality, or privacy, in detail. It is restricted to specified parties who know enough about the system. They can include current and prospective user entities, business partners, practitioners serving them, and regulators.\n- **SOC 3.** The same categories without the detailed description and tests, for general use.\n- **SOC for Cybersecurity.** An entity-wide cybersecurity risk management program, for any entity, for general use.\n- **Type 1 or Type 2.** Type 1 covers design at a date. Type 2 also covers operating effectiveness over a period.\n\nEach inquiry turns on subject, timing, and audience. See [Types of SOC Reports](/isc/soc-engagements/planning-and-performing-soc-engagements#types-of-soc-reports).",
+      "text": "A SOC report lets one independent CPA examine a provider once, so that hundreds of customers do not each have to inspect it. Which report fits depends on three things: what the readers need to rely on, over what time, and who the readers are.\n\n**Subject**\n\n- **SOC 1.** Controls that affect the customers' own financial reporting. Ask whether the service produces numbers that end up in the customers' financial statements.\n- **SOC 2 and SOC 3.** Controls over security, availability, processing integrity, confidentiality, or privacy. A SOC 2 report describes the system in detail. A SOC 3 report leaves out the detailed description and the tests.\n- **SOC for Cybersecurity.** An entity's whole cybersecurity risk management program. The entity need not provide services to anyone.\n\n**Time**\n\n- **Type 1** speaks as of a date and covers the design of the controls.\n- **Type 2** covers a period and adds tests of whether the controls operated effectively. The controls must have been running for a period before anyone can test them that way.\n\n**Readers**\n\n- A SOC 1 report is limited to the service organization's management, its user entities during the period, and the auditors of those user entities.\n- A SOC 2 report is limited to specified parties who know enough to understand it. They can include current and prospective user entities, their practitioners, business partners, and regulators.\n- SOC 3 and SOC for Cybersecurity reports are for general use, because a reader needs no knowledge of the system to use them safely.\n\nFor each inquiry, settle the subject first, then the time, then the readers. For each party in the controller's email, settle its relationship to Marrowind. See [Types of SOC Reports](/isc/soc-engagements/planning-and-performing-soc-engagements#types-of-soc-reports).",
       "followups": [
-        "Why is a SOC 2 report restricted but not a SOC 3?",
-        "When is a Type 1 report enough?",
-        "Who is a user entity?"
+        "Which attestation standards apply to a SOC 1 engagement?",
+        "What does management assert in a SOC 3 engagement?",
+        "What is a subservice organization?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00042.tbs-steps.v1",
+      "id": "TBS-ISC-00042.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "The first six steps use the Inquiry Log, and the last four use the Email from Marrowind's Controller.\n\n1. **Claim payments (B2 in the first table).** They affect the employers' financial statements, and auditors want to rely on controls for a whole year. Select SOC 1 Type 2.\n2. **Security detail (B3).** Security officers want security and confidentiality controls and tests for Year 2, which is SOC 2 Type 2.\n3. **Pickering (B4).** Payroll taxes affect financial reporting. The new system has no useful period to cover, and only design is requested: SOC 1 Type 1.\n4. **Ventrice (B5).** Security design for newly placed controls calls for SOC 2 Type 1.\n5. **Cobaltline (B6).** Anyone may read a report posted on a website, so it must be general use: SOC 3.\n6. **Hartsell (B7).** It serves no other entities and wants an entity-wide program report, so select SOC for Cybersecurity.\n7. **Delacroix's auditor (B2 in the second table).** A user entity's auditor is a specified party for both reports, so select Both reports.\n8. **County (B3).** A prospective user may receive the SOC 2 report, but not the SOC 1: The SOC 2 Type 2 report only.\n9. **Insurance department (B4).** A knowledgeable regulator is a specified party only for SOC 2: The SOC 2 Type 2 report only.\n10. **Private equity fund (B5).** Investors are not specified parties of either report, so select Neither report.",
+      "text": "1. **Marrowind, claim payments (first table, B2): SOC 1 Type 2.** The Inquiry Log says that Marrowind pays claims from the employers' bank accounts, so its controls affect their financial statements. Their auditors plan to rely on the controls for all of Year 2, which takes tests of operation over the period.\n2. **Marrowind, security (B3): SOC 2 Type 2.** Security and confidentiality are Trust Services categories. The security officers want detail and the tests performed throughout the year. A SOC 3 report would leave those out.\n3. **Pickering (B4): SOC 1 Type 1.** Payroll taxes flow into the clients' financial statements. The new system started on September 1, and the auditors ask only for the system and the design of its controls before January. Type 2 is tempting because auditors are the readers, but they have not asked for evidence of operation.\n4. **Ventrice (B5): SOC 2 Type 1.** The subject is the security of a hosted platform, not financial reporting. The controls were finished in November, so there is no period to test by the end of December.\n5. **Cobaltline (B6): SOC 3.** A report posted for anyone to read must be for general use. A SOC 2 report covers the same categories, but its use is restricted.\n6. **Hartsell (B7): SOC for Cybersecurity.** Hartsell provides no services to other entities, and its board wants a report on the entity-wide program. SOC 3 is also for general use, but it is about a system that serves customers.\n7. **Delacroix's auditor (second table, B2): Both reports.** Delacroix was a user entity throughout Year 2, and the auditors of user entities may use a SOC 1 report. A SOC 2 report's specified parties include practitioners who serve user entities.\n8. **The county (B3): The SOC 2 Type 2 report only.** It is a prospective customer, which SOC 2 allows. It was not a user entity during the period, so the SOC 1 report is not for it.\n9. **The insurance department (B4): The SOC 2 Type 2 report only.** A regulator with enough knowledge of the system can be a specified party of a SOC 2 report. SOC 1 has no place for a regulator.\n10. **The private equity fund (B5): Neither report.** An investor is not a specified party of either report, however serious its interest. It would need a general-use report.",
       "followups": [
-        "Why can't a prospective user receive a SOC 1 report?",
-        "When is a Type 1 report useful?",
-        "What kind of report can investors read?"
+        "When could Ventrice move to a Type 2 report?",
+        "Which report could Marrowind give the private equity fund?",
+        "What criteria would Hartsell's report use?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00042.tbs-exhibits.v1",
+      "id": "TBS-ISC-00042.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Inquiry Log.** Each row of the first table matches one inquiry. For each, mark whether the concern is financial reporting, security and similar categories, or an entity-wide cybersecurity program. Then check who will read the report, whether detail and tests are wanted, and how long the controls have operated by the deadline. The counts of employers and clients change no answer.\n\n**Email from Marrowind's Controller.** This drives the second table. Assume Marrowind has the reports that fit inquiries 1 and 2. For each party, settle its relationship to Marrowind: current user entity's auditor, possible future customer, regulator, or possible investor. Note the period in which Delacroix was a user. Then check that relationship against each report's restriction on use. The December board date does not matter.",
+      "text": "**Inquiry Log.** Each inquiry is one row of the first table. For every caller, underline three things.\n\n- **What the readers care about.** Decide whether it is their own financial statements, the security of a system, or a whole company's cybersecurity program. The two Marrowind inquiries come from the same company, so compare what each group of readers wants.\n- **Time.** Find when the system or its controls began to operate and when the report is needed. Then look at the words the caller uses: do the readers ask about design, or about how the controls worked over a period?\n- **Who will read it.** Note whether the readers are a named group with knowledge of the system or anyone at all. Note also whether they want the CPA's tests.\n- **What changes no answer.** The numbers of employers and clients.\n\n**Email from Marrowind's Controller.** This is for the second table, which assumes that Marrowind has the reports that meet inquiries 1 and 2. Settle those two rows first.\n\n- For each party, name its relationship to Marrowind before you think about reports: the auditor of a customer, a possible customer, a regulator, or an investor.\n- For Delacroix, note the period in which it was a customer. For the county, note when it would become one.\n- Then check the relationship against each report's list of permitted users. Take the two reports one at a time, because a party may be on one list and not the other.\n- The date of the board meeting changes no answer.",
       "followups": [
-        "What limits who may read a SOC 1 report?",
-        "Who are the specified parties of a SOC 2 report?",
-        "How does a SOC 1 differ from a SOC 2?"
+        "Why is a SOC 1 report restricted at all?",
+        "What does \"specified parties\" mean?",
+        "How does a user auditor differ from a service auditor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00042.tbs-concept": 2,
-    "TBS-ISC-00042.tbs-steps": 1,
-    "TBS-ISC-00042.tbs-exhibits": 1
+    "TBS-ISC-00042.tbs-concept": 3,
+    "TBS-ISC-00042.tbs-steps": 2,
+    "TBS-ISC-00042.tbs-exhibits": 2
   }
 }

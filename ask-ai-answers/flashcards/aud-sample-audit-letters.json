@@ -6,46 +6,47 @@
       "hash": "2b8bd96c21a9",
       "answers": [
         {
-          "id": "aud-sample-audit-letters.engagement-letter-overpromise.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An engagement letter is the contract that says what the client is buying. This one sells two things an ordinary audit does not include.\n\nFirst, no audit can promise to find all fraud. People who commit it forge papers, lie, and work together to hide it, and the auditor tests samples rather than every transaction. The honest promise is a high level of assurance, not a guarantee.\n\nSecond, the auditor of a private company studies the controls to decide what to test, much as a painter checks the walls before choosing a primer. That look does not end in a grade for the controls.",
+          "id": "aud-sample-audit-letters.engagement-letter-overpromise.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both promises go beyond what an audit under GAAS delivers, and the letter is a signed agreement, so the client could hold the firm to them.\n\n**\"We will detect all fraud.\"** The letter may promise only what the standards aim for: **reasonable assurance** that the statements are free from material misstatement, whether due to fraud or error. That is a high level, but not absolute, for these reasons:\n\n- people who commit fraud hide it, through forgery, collusion, or override of controls\n- the auditor tests samples and uses judgment\n- the aim is **material** misstatement, not every dollar\n\nThe letter must also say that, because of the inherent limitations of an audit and of internal control, some material misstatements may not be detected.\n\n**\"We will give an opinion on internal control.\"** In an audit of a nonissuer's statements, the auditor gains an understanding of internal control in order to **design procedures**. No opinion comes out of it. An opinion on controls would be a separate engagement with much more work.\n\n**What the letter does say about controls.** The auditor will report in writing any **significant deficiencies or material weaknesses** that it identifies. This is not a third error. Reporting what was found is not the same as giving an opinion on the whole.\n\nOn the exam, an engagement letter question may mix true and false sentences. \"Fees are not mentioned\" is not an error, because fees are optional. A missing statement about management's responsibilities is one, because that is required.",
           "followups": [
-            "What must every engagement letter include?",
-            "What does \"reasonable assurance\" mean here?",
-            "Which items in the letter are optional?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-sample-audit-letters.engagement-letter-overpromise.card-example.v1",
-          "preset": "card-example",
-          "text": "Bear Co. is private. A first draft of its engagement letter says: \"Our audit will detect any fraud, and we will report on whether your internal control is effective.\"\n\nThe reviewing partner rewrites both halves:\n\n- \"We will plan and perform the audit to obtain **reasonable assurance** about whether the financial statements are free from material misstatement, whether due to fraud or error.\"\n- \"We will obtain an understanding of internal control in order to **design audit procedures**, but not for the purpose of expressing an opinion on its effectiveness.\"\n\nThe letter still promises something about controls: the auditor will report in writing any significant deficiencies or material weaknesses it identifies.",
-          "followups": [
-            "What does the letter say about inherent limitations?",
-            "Who signs the engagement letter for the client?",
-            "What are management's responsibilities in the letter?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-sample-audit-letters.engagement-letter-overpromise.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Suppose a bookkeeper has been stealing for years and hid it well. The audit was done properly and missed it. With the standard wording, the owner learns that an audit carries this risk. With \"we will detect any fraud\" in a signed letter, the firm has broken a promise and may have to pay for the loss, however good its work was.\n\nThe promise about controls does harm too. An owner who thinks the auditor is grading the controls stops watching them, and may tell a bank that they were \"audited\" when the auditor only used them to plan its tests.",
-          "followups": [
-            "Can the letter limit the auditor's liability?",
-            "Is a new letter needed every year?",
+            "What must every engagement letter contain?",
+            "Which parts of the letter are optional?",
             "How do issuer engagement letters differ?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-sample-audit-letters.engagement-letter-overpromise.card-example.v2",
+          "preset": "card-example",
+          "text": "Bear Co. is a private company. The first draft of its engagement letter says: \"Our audit will detect any fraud, and we will report on whether your internal control is effective.\" The reviewing partner rewrites both halves.\n\n1. **Fraud.** \"The objectives of our audit are to obtain **reasonable assurance** about whether the financial statements as a whole are free from material misstatement, whether due to fraud or error.\"\n2. **Internal control.** \"We will obtain an understanding of internal control in order to **design audit procedures**, but not for the purpose of expressing an opinion on its effectiveness.\"\n3. **Kept.** The sentence that the auditor will report in writing any significant deficiencies or material weaknesses it identifies stays, because it was correct.\n\n**Change one fact.** Bear's lender asks for a real opinion on internal control, and Bear agrees to pay for that work. The letter may then promise it, because the auditor has been engaged to do it. The fraud sentence would still be wrong. No engagement of any kind could promise to detect all fraud.",
+          "followups": [
+            "Who signs the letter on behalf of Bear?",
+            "What does the letter say about inherent limitations?",
+            "What are management's responsibilities in the letter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-sample-audit-letters.engagement-letter-overpromise.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The engagement letter is the first thing that everyone reads when an audit is followed by a loss. Whatever it promised becomes the standard that the firm is judged by.\n\nSuppose a bookkeeper at Cub Co. has stolen $40,000 a year for five years, or $200,000, and hidden it with forged invoices. The amount in any one year was too small to be material, and the audits were done properly.\n\n- **With the standard wording,** the owner learns that an audit gives reasonable assurance about material misstatement and that this risk was stated from the start.\n- **With \"we will detect any fraud\",** the firm broke a promise in each of the five years. It may have to pay the $200,000, however good its work was.\n\nThe other promise does its harm more quietly. An owner who believes that the auditor grades the controls stops watching them. Nobody asks why one person orders, receives, and pays, since \"the auditors look at that\". The owner may even tell a bank that the controls were audited, and the bank lends on it.\n\nPlain limits in the letter are not an excuse in advance. They tell the owner which jobs are still the owner's own.",
+          "followups": [
+            "Must the auditor report control problems it finds?",
+            "When does a continuing client need a new letter?",
+            "Can the letter limit the auditor's liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sample-audit-letters.engagement-letter-overpromise.card-plain": 1,
-        "aud-sample-audit-letters.engagement-letter-overpromise.card-example": 1,
-        "aud-sample-audit-letters.engagement-letter-overpromise.card-matters": 1
+        "aud-sample-audit-letters.engagement-letter-overpromise.card-example": 2,
+        "aud-sample-audit-letters.engagement-letter-overpromise.card-matters": 2,
+        "aud-sample-audit-letters.engagement-letter-overpromise.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "2a8b0b035bf4",
       "answers": [
         {
-          "id": "aud-sample-audit-letters.representation-letter-form.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The letter is management speaking to the auditor: \"Here is what we told you, and we stand by it.\" Everything about its form follows from who is talking. It goes on the client's paper, it is addressed to the audit firm, and it is signed by the people in charge of the business and its accounting, usually the CEO and CFO.\n\nWhat confuses people is that the auditor often types it. That does not make it the auditor's letter, just as a lawyer who drafts your affidavit does not become the witness. You sign it, so the statements are yours.",
+          "id": "aud-sample-audit-letters.representation-letter-form.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Every detail of the form follows from one fact: **management is speaking, and the auditor is listening**.\n\n- **Letterhead: the client's.** The statements inside begin with \"we\", and \"we\" is management.\n- **Addressee: the auditor.** The letter is evidence for the audit, so it goes to the people collecting the evidence, not to the board or the shareholders.\n- **Signers: normally the CEO and the CFO.** They have overall responsibility for the company's financial and operating matters. A staff accountant may know the details, but cannot take responsibility for the statements as a whole.\n- **Date: as of the date of the auditor's report.**\n\n**Who writes it does not matter.** Auditors usually prepare the draft, because they know which representations they need. Signing is what makes the words management's.\n\n**Coverage.** The letter covers **every period** in the auditor's report. A CEO who joined last month still signs for the earlier year.\n\n**What the letter is worth.** It is evidence, but weak evidence alone. It confirms in writing what management said during the audit and does not replace tests that the auditor could have done.\n\nOn the exam, compare it with the other letters. The engagement letter goes out on the auditor's letterhead and is signed by both sides. The legal letter is also on the client's letterhead, but it is addressed to the lawyer. If a sample is \"addressed to the board\" or \"signed by the engagement partner\", that is the error.",
           "followups": [
-            "What date goes on the representation letter?",
             "Which representations are required on every audit?",
-            "What happens if management refuses to sign?"
+            "What happens if the CFO refuses to sign?",
+            "Why is the letter dated with the report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-audit-letters.representation-letter-form.card-example.v1",
+          "id": "aud-sample-audit-letters.representation-letter-form.card-example.v2",
           "preset": "card-example",
-          "text": "An auditor's assistant prepares the representation letter for Grizzly Inc. on the audit firm's letterhead, addresses it to Grizzly's board of directors, and leaves a line for the audit partner to sign. All three are wrong.\n\nCorrected, the letter is printed on **Grizzly's** letterhead, addressed to the **audit firm**, and signed by Grizzly's **CEO and CFO**. The body changes to match, from \"management has provided us\" to \"we have provided you.\"\n\nThe assistant may keep the draft. Only the voice, the direction, and the signatures had to change.",
+          "text": "A staff auditor at Honeycomb & Hollow LLP prepares the representation letter for Grizzly Inc. The draft is on the firm's letterhead, is addressed to Grizzly's board, and has a line for the audit partner to sign.\n\nAll three have to change.\n\n1. **Letterhead.** Grizzly's, because Grizzly's management is making the statements.\n2. **Addressee.** Honeycomb & Hollow LLP, because the auditor needs the evidence.\n3. **Signers.** Grizzly's CEO and CFO.\n\nThe wording changes with them. \"Management has provided us with all records\" becomes \"**We have provided you** with all records.\"\n\n**Change one fact.** The draft was already on Grizzly's letterhead and addressed to the firm, but Grizzly's payroll supervisor signed it. The supervisor may be honest and well informed about payroll. But nobody in that job can speak for the statements as a whole or for related parties, lawsuits, and fraud. The auditor still needs the signatures of the CEO and the CFO.",
           "followups": [
-            "Why the CEO and CFO rather than the controller?",
-            "Who else might be asked to sign?",
-            "Does the letter cover every period in the report?"
+            "Would a new CEO have to sign for last year?",
+            "What date should Grizzly's letter carry?",
+            "Can the auditor add representations of its own choice?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-audit-letters.representation-letter-form.card-matters.v1",
+          "id": "aud-sample-audit-letters.representation-letter-form.card-matters.v2",
           "preset": "card-matters",
-          "text": "The letter is audit evidence, and its value lies in who takes responsibility. Say a CFO never mentioned a related party loan. If the CFO signed a statement that all related parties were disclosed, the auditor has that officer's own written word, and the officer cannot later say that no one asked.\n\nA letter on the auditor's paper, or signed by a staff accountant, gives far less. Someone without authority over the statements cannot speak for them, so the auditor has gone into the opinion without evidence it needed, and a lender harmed by the hidden loan will point that out.",
+          "text": "The worth of this letter lies in who takes responsibility for it. The same sentences signed by the wrong person, or printed on the wrong paper, prove very little.\n\nSuppose the CFO of Polar Inc. never told the auditor about a $2,000,000 loan to a company owned by the CEO's son. The representation letter says that all related party relationships have been disclosed.\n\n- **Signed by the CEO and the CFO on Polar's letterhead,** it is a false written statement by the two people who knew. They cannot say later that nobody asked.\n- **Signed by an accounts payable clerk,** it is a statement by someone who had never heard of the loan. The clerk was honest and wrong.\n\nWith the second letter, the auditor has gone into its opinion without evidence that the standards require. When the son's company fails and Polar's lender loses money, the lender will ask why nobody in charge was made to put their name to the disclosure.\n\nBeing asked to sign also has an effect of its own. An officer who reads \"we have disclosed to you all related party relationships\" and has to pick up a pen sometimes remembers something. A clerk has nothing to remember.",
           "followups": [
-            "Can representations replace other audit evidence?",
+            "Which procedures might have found the loan anyway?",
             "What does the letter say about fraud?",
-            "Are uncorrected misstatements attached to the letter?"
+            "Are uncorrected misstatements listed with the letter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sample-audit-letters.representation-letter-form.card-plain": 1,
-        "aud-sample-audit-letters.representation-letter-form.card-example": 1,
-        "aud-sample-audit-letters.representation-letter-form.card-matters": 1
+        "aud-sample-audit-letters.representation-letter-form.card-example": 2,
+        "aud-sample-audit-letters.representation-letter-form.card-matters": 2,
+        "aud-sample-audit-letters.representation-letter-form.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "7bff6fc0eada",
       "answers": [
         {
-          "id": "aud-sample-audit-letters.representation-letter-signed-late.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The report date says, \"By this day we had the evidence we needed.\" Management's signed letter is part of that evidence. Until it is signed, one piece is missing, so the date cannot arrive.\n\nFinishing everything else on February 20 does not help, any more than a house sale closes when all the papers but the deed are signed.\n\nWaiting has a cost. The report now covers six more days, so the auditor has to look at what happened in them: new lawsuits, big losses, large payments. And management's letter has to speak as of the new date, not the old one.",
+          "id": "aud-sample-audit-letters.representation-letter-signed-late.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The report date tells readers the day by which the auditor had enough appropriate evidence for the opinion. Written representations are part of that evidence. Until they exist, the date cannot arrive.\n\n**The dates are linked both ways.** The letter is dated **as of the report date**, and the report cannot be dated **before** the letter. So if the letter moves to February 26, the report moves with it.\n\n**What the auditor has to do about the six extra days.** The report now covers events up to February 26. The auditor extends its subsequent events procedures through that day, for example by reading new minutes, asking about new lawsuits, and looking at large recent payments. The rest of the fieldwork does not have to be repeated.\n\n**What management has to do.** The representations must speak **as of February 26**. A letter that is signed on February 26 but says \"as of February 20\" leaves six days with no one's word behind them.\n\n**Why was it late?** An officer on a plane is harmless. Reluctance to sign a particular sentence is not. AU-C 580 has the auditor discuss it with management, reconsider management's integrity and the reliability of its other statements, and consider the effect on the opinion.\n\nOn the exam, the tempting answer keeps February 20 \"because all audit procedures were complete\". They were not, since obtaining the letter is one of them. Another wrong answer uses the date on which the report is delivered.",
           "followups": [
-            "What are subsequent events procedures?",
-            "Can the letter be dated after the report?",
-            "What if management is reluctant rather than just busy?"
+            "What procedures cover the extra six days?",
+            "What if management refuses a required representation?",
+            "How is the report date different from the release date?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-audit-letters.representation-letter-signed-late.card-example.v1",
+          "id": "aud-sample-audit-letters.representation-letter-signed-late.card-example.v2",
           "preset": "card-example",
-          "text": "The auditor of Koala Co. finishes all other work on April 9. The CFO is overseas and signs on April 14.\n\n- **Report date:** April 14 at the earliest.\n- **Extra work:** subsequent events procedures run through April 14. The auditor reads minutes of an April 11 board meeting and learns that Koala settled a lawsuit for $300,000 more than it had accrued at year-end. That calls for an adjustment.\n- **The letter:** its representations are \"as of April 14.\"\n\nHad the auditor kept April 9, the report would have gone out without the settlement, and with a date on which a needed piece of evidence did not yet exist.",
+          "text": "The auditor of Koala Co. finishes all other work on April 9. The CFO is overseas and signs on April 14.\n\n1. **Report date.** April 14 at the earliest, because that is when the last piece of evidence exists.\n2. **Extra work.** Subsequent events procedures run through April 14. The auditor reads the minutes of an April 11 board meeting and learns that Koala settled an old lawsuit for $300,000 more than it had accrued at year-end. The statements are **adjusted** by $300,000.\n3. **The letter.** Its representations are \"as of April 14\".\n\nIf the auditor had kept April 9, the report would have gone out without the settlement.\n\n**Change one fact.** The CFO signs on April 9 as well, and the report is dated April 9, but the printer delivers copies only on April 14. The report date **stays April 9**. Delivery does not move it, because the evidence was complete. Only a missing piece of evidence holds the date back.",
           "followups": [
-            "What period must the letter's representations cover?",
-            "Could the auditor accept an unsigned draft letter?",
-            "What if the CFO refused to sign at all?"
+            "Why did the settlement change the year-end figures?",
+            "What if the settlement came after the report was released?",
+            "Could an unsigned draft of the letter be enough?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-audit-letters.representation-letter-signed-late.card-matters.v1",
+          "id": "aud-sample-audit-letters.representation-letter-signed-late.card-matters.v2",
           "preset": "card-matters",
-          "text": "Backdating looks harmless when only a signature is missing. But it creates days that nobody covers. Management's representations stop at one date, the report claims another, and something can happen in between: a customer collapses, or a lawsuit is settled.\n\nIf that event should have been in the statements, investors and lenders relied on figures that were already out of date, and the auditor signed a date it could not support. A late signature can also be a signal. If management is hesitating over a particular sentence, the auditor needs to know why before it issues anything.",
+          "text": "Backdating looks harmless when only a signature is missing. It creates days that nobody covers.\n\nSuppose the auditor of Kodiak Co. finishes on February 20. The CEO signs on February 26. To save trouble, the firm dates the report February 20 and files the letter.\n\n- On February 23, a customer that owes Kodiak $1,400,000 closes its doors. It had been failing since the fall, so the receivable was already bad at year-end.\n- Management mentions it to nobody. The auditor stopped looking on February 20.\n- Receivables and income are overstated by $1,400,000. A lender signs a new loan on March 3.\n\nWith a report date of February 26, the auditor would have asked again about major customers, and management's letter would have had to say, as of that day, that all later events had been dealt with. One or the other would probably have brought it out.\n\nThe firm also has a problem of its own. Its report says that it had the evidence by February 20, and its own file holds a letter dated six days later. In a lawsuit, nobody has to argue about judgment. The two dates speak for themselves.",
           "followups": [
-            "What does the auditor do if management hesitates?",
-            "How does the report date differ from the release date?",
-            "What if the CFO only joined in October?"
+            "Which subsequent events require an adjustment?",
+            "What might a CEO's hesitation to sign tell the auditor?",
+            "Must the letter be signed on the report date itself?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sample-audit-letters.representation-letter-signed-late.card-plain": 1,
-        "aud-sample-audit-letters.representation-letter-signed-late.card-example": 1,
-        "aud-sample-audit-letters.representation-letter-signed-late.card-matters": 1
+        "aud-sample-audit-letters.representation-letter-signed-late.card-example": 2,
+        "aud-sample-audit-letters.representation-letter-signed-late.card-matters": 2,
+        "aud-sample-audit-letters.representation-letter-signed-late.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "035e4ab09122",
       "answers": [
         {
-          "id": "aud-sample-audit-letters.internal-control-letter-gaps.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The letter lists problems the auditor happened to come across while doing something else: auditing the numbers. Two sentences keep readers from expecting too much of it.\n\nOne says, \"We were not looking for every weakness, so there may be more.\" Otherwise the list looks complete, and anything not on it looks fine.\n\nThe other says who the letter is for: management, the board, others inside the company, and any regulator the auditor must report to. An outsider would not know how limited the work was and could read far too much, or too little, into the list.",
+          "id": "aud-sample-audit-letters.internal-control-letter-gaps.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both missing pieces set limits. One limits how **complete** the list is, and the other limits **who** should use it.\n\n**1. The warning.** The auditor looked at internal control in order to plan its tests. It was not searching for every problem. So the letter says that the work was not designed to identify all deficiencies that might be material weaknesses or significant deficiencies, and that others may exist. Without this, a reader takes the list as complete.\n\n**2. The alert restricting use.** The letter is intended solely for management, those charged with governance, others within the organization, and any governmental authority to which the auditor has to report. People outside do not know how limited the work was.\n\n**What the letter already has** shows the full structure:\n\n- a statement that no opinion on internal control is expressed\n- definitions of a deficiency, a material weakness, and a significant deficiency\n- the deficiencies found, sorted by type, with their **potential effects**\n\n**What is not a gap.** A dollar estimate of each deficiency is not required. Neither is management's written response. If the response is included, the auditor may add a paragraph saying that it gives no opinion on it.\n\n**Do not confuse** the disclaimer with the warning. The disclaimer says \"we give no opinion on the controls\". The warning says \"there may be more\". An exam question may count on candidates thinking that the first covers the second.",
           "followups": [
-            "What does the disclaimer in the letter say?",
-            "How are the two kinds of deficiency defined?",
-            "When must this letter be delivered?"
+            "By when must this letter be sent?",
+            "What makes a deficiency a material weakness?",
+            "Can the auditor say that no deficiencies were found?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-audit-letters.internal-control-letter-gaps.card-example.v2",
+          "id": "aud-sample-audit-letters.internal-control-letter-gaps.card-example.v3",
           "preset": "card-example",
-          "text": "Cub Co.'s auditor drafts a letter disclaiming an opinion on internal control, defining terms, and reporting a material weakness: nobody reviews manual journal entries.\n\nTwo things are missing. It must say the work was not designed to find all deficiencies. It must restrict use to management, those charged with governance, others within Cub, and any required government authority.",
+          "text": "Cub Co.'s auditor drafts a letter that gives no opinion on internal control, defines the terms, and reports one material weakness: nobody reviews manual journal entries. The partner checks it against the required contents.\n\n1. **Purpose and disclaimer:** there.\n2. **Definitions and the deficiency:** there. The partner sees that the potential effect is described too: a false entry could reach the statements unnoticed.\n3. **Warning that other deficiencies may exist:** **missing**. The partner adds that the work was not designed to identify all deficiencies.\n4. **Alert restricting use:** **missing**. The partner adds that the letter is solely for management, those charged with governance, others within Cub, and any governmental authority to which the auditor must report.\n\n**Change one fact.** Cub sends a written plan to fix the problem and asks to have it printed in the same document. That is allowed. The auditor may add a paragraph saying that the response was not audited and that it gives no opinion on it, so that nobody thinks the auditor has approved the plan.",
           "followups": [
-            "Must the letter put a dollar amount on each deficiency?",
-            "Can management's written response be included?",
-            "What if no deficiencies were found?"
+            "Must the letter estimate the possible misstatement in dollars?",
+            "Who at Cub should receive the letter?",
+            "How does this letter differ from an opinion on controls?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-audit-letters.internal-control-letter-gaps.card-matters.v1",
+          "id": "aud-sample-audit-letters.internal-control-letter-gaps.card-matters.v2",
           "preset": "card-matters",
-          "text": "Without the warning, an owner reads one listed weakness as \"everything else is fine.\" The next year money disappears through payroll, which the auditor never tested in depth, and the owner asks why the letter did not mention it.\n\nWithout the alert, the letter travels. A buyer or a bank gets a copy, takes it for a review of the company's controls, and sets a price or a loan on it. The auditor never did that kind of work for them. Both sentences tie the letter to the limited work behind it, and both protect the firm as well as the reader.",
+          "text": "The auditor came across these problems while doing something else. If the letter does not say so, readers will treat a short list as a complete inspection.\n\nSuppose Panda Industries' letter reports one weakness, late bank reconciliations, and leaves out both limits.\n\n- **No warning.** The owner fixes the reconciliations and relaxes. Payroll was never mentioned, so it must be fine. In the next year, a manager pays $95,000 to workers who do not exist. The auditor had not examined payroll controls closely, and the letter never told the owner that.\n- **No alert.** The owner gives a copy to a buyer, who reads it as a professional review with only one small problem. The buyer pays the full price and skips its own check of the controls. The payroll loss is now the buyer's.\n\nNeither reader was careless. The document looked complete and looked as if it was meant for them.\n\nTwo sentences would have changed what each of them did. \"Others may exist\" keeps the owner watching. \"Solely for the use of management\" tells the buyer to get its own answer. They also protect the firm, which was never paid to look for everything or to advise a buyer.",
           "followups": [
-            "Can the auditor report that no material weaknesses were found?",
-            "Is this letter different from an audit of internal control?",
-            "Can a material weakness be reported orally first?"
+            "Could the owner ask for a full examination of controls?",
+            "What deficiency would explain the payroll theft?",
+            "May a serious weakness be reported orally first?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sample-audit-letters.internal-control-letter-gaps.card-plain": 1,
-        "aud-sample-audit-letters.internal-control-letter-gaps.card-example": 2,
-        "aud-sample-audit-letters.internal-control-letter-gaps.card-matters": 1
+        "aud-sample-audit-letters.internal-control-letter-gaps.card-example": 3,
+        "aud-sample-audit-letters.internal-control-letter-gaps.card-matters": 2,
+        "aud-sample-audit-letters.internal-control-letter-gaps.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "26f38956fb58",
       "answers": [
         {
-          "id": "aud-sample-audit-letters.who-writes-each-letter.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Ask who has something to say to whom.\n\nThe auditor speaks for itself in two letters: here is the job we agree to do, and here are the control problems we found.\n\nThe other three have to come from the client. A customer or a lawyer will not discuss Bear Co.'s business with a stranger; they need Bear Co.'s own request. And only management can make management's representations.\n\n\"From the client\" does not mean \"handled by the client,\" though. For the letters to customers and lawyers, the auditor sends the letter and gets the reply directly, so that nobody can change it on the way.",
+          "id": "aud-sample-audit-letters.who-writes-each-letter.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Ask who has something to say, and who would be willing to answer.\n\n**The auditor speaks for itself in two letters.** The *engagement letter* says what the auditor agrees to do. The *internal control letter* says which deficiencies the auditor found.\n\n**The client has to speak in three.**\n\n- *Confirmation request.* The customer's relationship is with the client, not with the auditor. It is more likely to answer when its own supplier asks.\n- *Legal inquiry letter.* The lawyer owes the client confidentiality and needs the client's consent to talk. The letter gives it.\n- *Representation letter.* Only management can make management's statements.\n\n**\"From the client\" does not mean \"handled by the client\".** For the first two of these, the auditor keeps control: it sends the letters, and the replies come **directly to the auditor**. If they passed through the client, the client could change or remove them. The representation letter needs no such protection, because the client is its author.\n\nA useful pair of questions for any letter on the exam is: **whose letterhead?** and **who gets the reply?** For a confirmation, the answers are the client and the auditor. Many wrong choices get only one of them right, for example \"mailed by the client and returned to the auditor\" or \"sent on the auditor's letterhead\". A reply that the client forwards has lost much of its value, even if nothing was changed.",
           "followups": [
-            "Why must replies go straight to the auditor?",
-            "Who sends the legal letter once it is signed?",
-            "Why can't the auditor write to the lawyer itself?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-sample-audit-letters.who-writes-each-letter.card-example.v1",
-          "preset": "card-example",
-          "text": "Polar Inc.'s auditor picks 40 customer balances to confirm.\n\nPolar's CFO signs 40 requests on Polar's letterhead, each asking the customer to confirm its balance directly to the auditor. Then Polar's part is over. The auditor checks the addresses, mails the requests itself, and encloses envelopes addressed to its own office.\n\nOne customer sends its reply to Polar by mistake, and Polar forwards it. The auditor does not simply file it, because it passed through the hands of the company being audited. It contacts the customer and asks for a reply sent directly.",
-          "followups": [
-            "What if a customer never replies?",
-            "How do positive and negative requests differ?",
-            "Who chooses which balances to confirm?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-sample-audit-letters.who-writes-each-letter.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Imagine a sales manager who has recorded invented sales. If the client mails the confirmations and collects the replies, the manager can throw out the ones that say \"we owe nothing\" and forge a few that agree. The auditor then has a neat file supporting receivables that do not exist, and the bank lends against them.\n\nThe reverse mistake wastes time. A legal letter on the audit firm's paper, without the client's request, gets no useful answer, since the lawyer owes the client confidentiality. The auditor is then short of evidence about lawsuits just as the report is due.",
-          "followups": [
+            "When is each of these letters dated?",
             "What does the lawyer comment on in the reply?",
-            "What if the lawyer refuses to respond?",
-            "What if management won't allow a confirmation?"
+            "What does the auditor do if a customer doesn't reply?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-sample-audit-letters.who-writes-each-letter.card-example.v2",
+          "preset": "card-example",
+          "text": "The auditor of Polar Inc. picks 40 customer balances to confirm.\n\n1. **Polar's part.** Its CFO signs 40 requests on Polar's letterhead. Each asks the customer to confirm its balance directly to the auditor.\n2. **The auditor's part.** It chooses the 40 customers, checks their addresses, mails the requests itself, and encloses envelopes addressed to its own office.\n3. **A slip.** One customer sends its reply to Polar by mistake, and Polar forwards it. The auditor does not simply file it, because it passed through the hands of the company being audited. It asks the customer for a reply sent directly.\n\n**Change one fact.** To be helpful, Polar's bookkeeper mails all 40 requests along with the week's invoices. The replies still come to the auditor, but the auditor cannot know whether every request was sent, or whether an amount or an address was changed first. It has lost control of the process and should send new requests itself.",
+          "followups": [
+            "Why does the auditor check the customers' addresses?",
+            "Who mails the legal letter once it is signed?",
+            "What if Polar's CFO objects to confirming one customer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-sample-audit-letters.who-writes-each-letter.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Each letter has one right author because of what happens when somebody else has it in hand.\n\nSuppose a sales manager at Grizzly Inc. has recorded $750,000 of invented sales to six customers.\n\n- **The client mails the confirmations and collects the replies.** The manager throws away six letters that say \"we owe nothing\" and writes six that agree. The auditor has a neat file supporting receivables that do not exist, and a bank lends against them.\n- **The auditor mails them and gets the replies.** The six customers write directly that they never bought anything. The fraud is found in a week.\n\nThe opposite mistake costs time. Suppose the auditor writes to Grizzly's lawyer on its own letterhead and asks about lawsuits. The lawyer answers politely that it cannot discuss a client's affairs. By the time a proper letter from Grizzly goes out, the report is due, and the auditor has no evidence about a $400,000 claim. It must either wait or modify its opinion.\n\nSo the client's name opens the door, and the auditor's hands keep the answer honest. A letter needs both, and mixing them up loses one or the other.",
+          "followups": [
+            "What makes a forged confirmation reply hard to spot?",
+            "What happens if the lawyer refuses to respond?",
+            "Which procedures replace a missing confirmation reply?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sample-audit-letters.who-writes-each-letter.card-plain": 1,
-        "aud-sample-audit-letters.who-writes-each-letter.card-example": 1,
-        "aud-sample-audit-letters.who-writes-each-letter.card-matters": 1
+        "aud-sample-audit-letters.who-writes-each-letter.card-example": 2,
+        "aud-sample-audit-letters.who-writes-each-letter.card-matters": 2,
+        "aud-sample-audit-letters.who-writes-each-letter.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "b681ae62288b",
       "answers": [
         {
-          "id": "aud-sample-audit-letters.dates-on-the-letters.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Year-end is when the numbers stop, but the auditor keeps working for weeks afterward, and these letters belong to that work.\n\nManagement's letter has to match the day the auditor forms its opinion, so it carries the report date. The lawyer's reply should be as fresh as possible, because a lawsuit can change in a week, so it falls close to that same day.\n\nThe control letter is different. It is a follow-up to the audit rather than evidence for the opinion, so it gets a deadline instead of a matching date: 60 days, counted from when the report is released.",
+          "id": "aud-sample-audit-letters.dates-on-the-letters.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Each date follows from what the letter is for.\n\n**Representation letter: the same date as the report.** Management confirms what it told the auditor, and that has to cover everything up to the day the auditor forms its opinion. Earlier, there would be a gap. Later, the report would have been dated before the evidence existed.\n\n**Lawyer's response: close to the report date.** A lawsuit can change in a week, so the answer should be fresh. The inquiry letter asks for an *effective date* near the end of the work. The chapter's sample asks for a date no more than about two weeks before the report. If the response is much older, the auditor gets an **update**.\n\n**Internal control letter: a deadline, not a matching date.** This letter is not evidence for the opinion. It tells management and those charged with governance about significant deficiencies and material weaknesses. For a nonissuer, it is due **no later than 60 days after the report release date**, and is best sent by the release date.\n\n**Two dates that look alike.** The **report date** is when the evidence was complete. The **release date** is when the client may use the report, often some days later. The first governs the representation letter, and the second starts the 60 days.\n\n**Issuers differ on the last one.** The control letter must go out **before the auditor's report is issued**.\n\nOn the exam, a balance sheet date on any of these letters is probably the planted error.",
           "followups": [
-            "How do the report date and release date differ?",
-            "What if the lawyer's reply is dated too early?",
-            "What is the deadline for an issuer's control letter?"
+            "What if the lawyer's response is dated too early?",
+            "What if management signs its letter late?",
+            "Can the auditor report a control problem orally first?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-audit-letters.dates-on-the-letters.card-example.v1",
+          "id": "aud-sample-audit-letters.dates-on-the-letters.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries, a private company, has a December 31 year-end. The auditor's report is dated March 12 and released on March 18.\n\n| Letter | Date |\n|---|---|\n| Representation letter | March 12 |\n| Lawyer's response | Effective in early March, such as March 4 |\n| Internal control letter | By May 17 |\n\nThe last date runs from March 18, the release: 13 days left in March, 30 in April, and 17 in May make 60.\n\nA representation letter dated December 31 would say nothing about the ten weeks in which most of the audit was done.",
+          "text": "Panda Industries is a private company with a December 31 year-end. Its auditor's report is dated March 12 and released on March 18.\n\n| Letter | Date |\n|---|---|\n| Representation letter | March 12 |\n| Lawyer's response | Effective in early March, such as March 4 |\n| Internal control letter | No later than May 17 |\n\nThe last date is counted from March 18, the release: 13 days left in March, 30 in April, and 17 in May make 60. Counting from March 12 by mistake would give May 11.\n\nA representation letter dated December 31 would say nothing about the ten weeks in which most of the audit was done.\n\n**Change one fact.** Panda is an issuer. The first two dates stay as they are. The third changes completely: the written communication has to reach management and the audit committee **before** the report is issued, so May 17 would be about two months too late.",
           "followups": [
+            "Which control deficiencies must be put in writing?",
             "What if the lawyer's response were effective January 31?",
-            "When should Panda's control letter ideally go out?",
-            "What would change if Panda were an issuer?"
+            "When would it be best to send Panda's control letter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-audit-letters.dates-on-the-letters.card-matters.v1",
+          "id": "aud-sample-audit-letters.dates-on-the-letters.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each wrong date leaves a gap that someone can fall into. If the lawyer's response is effective in January and the report is dated in March, a $1,000,000 claim filed in February never reaches the auditor, and lenders read notes that leave it out. If management's letter stops at December 31, no one has confirmed in writing what happened after it.\n\nA late control letter hurts the client most. The board does not learn that one clerk both approves and pays vendors until summer, and the clerk has had those extra months to use it.",
+          "text": "A wrong date leaves days that nobody has covered, and those are the days on which the surprise arrives.\n\nSuppose Bear Co. is private and has a December 31 year-end. The auditor's report is dated March 12.\n\n- **The lawyer's response is effective January 20.** On February 9, a customer sues for $1,000,000 over an injury that happened in November. Nobody asks the lawyer again. The notes do not mention the claim, and a bank renews its loan without knowing.\n- **The representation letter is dated December 31.** Management knew about the claim in February. Its letter says nothing false, because it stops six weeks before the lawsuit was filed.\n- **The control letter goes out in September.** It reports that one clerk both approves and pays vendors. The clerk has had all summer to use that, and $60,000 is gone. The board would have acted in the spring if it had been told.\n\nThe auditor did all three things. Each was done as of the wrong day. An update from the lawyer, a letter dated March 12, and a control letter within 60 days of release would have cost no extra work and would have closed every one of these gaps.",
           "followups": [
-            "How does the auditor update an old lawyer's response?",
-            "What period does the lawyer's reply need to cover?",
-            "Can control problems be reported before the audit ends?"
+            "How does the auditor update a lawyer's response?",
+            "Would the November injury require an accrual?",
+            "What period do management's representations have to cover?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sample-audit-letters.dates-on-the-letters.card-plain": 1,
-        "aud-sample-audit-letters.dates-on-the-letters.card-example": 1,
-        "aud-sample-audit-letters.dates-on-the-letters.card-matters": 1
+        "aud-sample-audit-letters.dates-on-the-letters.card-example": 2,
+        "aud-sample-audit-letters.dates-on-the-letters.card-matters": 2,
+        "aud-sample-audit-letters.dates-on-the-letters.card-detail": 2
       }
     }
   ]

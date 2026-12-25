@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00392.mcq-steps.v1",
+      "id": "MCQ-REG-00392.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort each item as taxable or excluded on the federal return.**\n2. **Certificate of deposit at Kodiak Bank.** Taxable: $1,500.\n3. **U.S. Treasury notes.** Taxable federally (they are exempt only from state income tax): $2,000.\n4. **State general obligation bonds.** Excluded under §103: $0.\n5. **City private activity bonds.** Excluded for the regular tax, though possibly an AMT preference: $0.\n6. **Panda corporate bonds.** Taxable: $1,000.\n7. **Add the taxable items.** $1,500 + $2,000 + $1,000 = $4,500.\n\nOn the exam, read whether the question asks about the federal or the state return; Treasury interest flips between them.",
+      "text": "1. **Rule.** Interest is gross income unless a provision excludes it, and §103 excludes interest on state and local bonds. So ask of each item who issued the debt.\n2. **Bank and corporate interest.** Neither Kodiak Bank nor Panda is a government: $1,500 + $1,000 = $2,500 is taxable.\n3. **Treasury notes.** Federal debt is exempt from state income tax, not from federal, so the $2,000 is taxable on this return.\n4. **State bonds.** The $3,000 is excluded.\n5. **Private activity bonds.** The city's $800 is excluded too. It may be added back for the AMT, but that is a separate computation and does not change gross income.\n6. **Total.** $2,500 + $2,000 = **$4,500**.\n\nThe most common slip is to exclude the Treasury interest because it comes from a government, which gives $2,500. Including the private activity bond interest gives $5,300, and including everything gives $8,300.",
       "followups": [
         "What if the CD interest were credited on December 31?",
-        "Is the $800 ever added back for any tax?",
+        "Does Omar still report the tax-exempt interest anywhere?",
         "Are qualified dividends taxed at the same rates as interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00392.mcq-explain-choices": 1,
     "MCQ-REG-00392.mcq-concept": 1,
-    "MCQ-REG-00392.mcq-steps": 1
+    "MCQ-REG-00392.mcq-steps": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "29dbfd07e20c",
   "answers": [
     {
-      "id": "MCQ-AUD-00561.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00561.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to investigate why each lacks approval and evaluate the effect on reliance. The ADA covered every disbursement over $10,000, so the 6 are all the exceptions.\n\n**Accept the control as effective, since $84,000 is below tolerable misstatement.** A control's effectiveness depends on deviations and their causes, not their dollar size.\n\n**Investigate why each lacks approval and evaluate the effect on reliance.** This is the answer. Some may be approved somewhere the data missed. For real deviations, the auditor inquires, then decides whether reliance still holds, more tests are needed, or substantive work must cover the risk.\n\n**Project the 6 deviations to the population and compare with the tolerable rate.** Projection is for samples, and all 9,000 were tested.\n\n**Report the 6 disbursements to the audit committee as a material weakness.** This jumps ahead. The auditor investigates first, then judges how severe any deficiency is.",
+      "text": "The answer is to investigate why each lacks approval and evaluate the effect on reliance. The ADA tested the control across the whole population, so the 6 flagged disbursements are every exception there is, and each one needs an explanation before the auditor decides anything about the control.\n\n**Accept the control as effective, since $84,000 is below tolerable misstatement.** Whether a control operated effectively depends on the deviations and their causes, not on comparing their dollar amount with tolerable misstatement. That comparison belongs to evaluating misstatements, not control deviations. The $600,000 of tolerable misstatement is there to tempt it.\n\n**Investigate why each lacks approval and evaluate the effect on reliance.** This is the answer. Each flagged item may be a real deviation, an approval recorded somewhere the data did not capture, or a data problem. For confirmed deviations, the auditor makes specific inquiries to understand them and their potential consequences, then decides whether the tests still support the planned reliance, whether more tests of controls are needed, or whether the risk must be addressed with substantive procedures.\n\n**Project the 6 deviations to the population and compare with the tolerable rate.** Projection is for samples. The ADA covered all 9,000 disbursements, so there is nothing to project.\n\n**Report the 6 disbursements to the audit committee as a material weakness.** The auditor first investigates the exceptions and then evaluates the severity of any deficiency. Six unapproved payments do not by themselves establish a material weakness, and any deficiency is evaluated for severity before it is communicated.",
       "followups": [
         "What if the approvals were recorded outside the system?",
         "Which other controls suit a full-population ADA?",
         "Could a data problem explain a missing approval?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00561.mcq-concept.v2",
+      "id": "MCQ-AUD-00561.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An ADA can test a control on every item. Its exceptions are then the full list of possible deviations, not a sample to project.\n\nThe auditor investigates the cause of each: a deviation, an unusual but legitimate item, or a data problem. For confirmed deviations, the auditor makes inquiries about them and their consequences and decides whether:\n\n- The tests still support the planned reliance,\n- More tests of controls are needed, or\n- The risk must be addressed with substantive procedures.\n\nAny deficiency is evaluated for severity before it is communicated. Kodiak's dollar figures do not decide effectiveness; the deviations and their causes do.\n\nSee [Evaluating Exceptions](/aud/audit-evidence-and-procedures/audit-data-analytics#evaluating-exceptions).",
+      "text": "This question tests how the auditor evaluates exceptions from an ADA used as a test of controls.\n\n**The idea.** An ADA can test a control across the whole population instead of a sample, such as checking every disbursement over an approval limit for the required authorization. That changes what the exceptions mean: they are not a sample to project but the complete list of possible deviations. It does not change the need to understand them.\n\n**The rule.** When an ADA flags items, the auditor investigates the cause of each, which may be a misstatement or deviation, an unusual but legitimate item, or a data problem, and then decides whether more procedures are needed. For a test of controls, confirmed deviations call the planned reliance into question. The auditor makes specific inquiries to understand them and their potential consequences, then decides whether:\n\n- The tests still support the planned reliance,\n- More tests of controls are needed, or\n- The risk must be addressed with substantive procedures.\n\nAny deficiency is then evaluated for severity before it is communicated.\n\n**Applied to Kodiak.** The auditor tested the data and found them reliable, and the ADA flagged 6 of 9,000 disbursements over $10,000 with no second approval recorded. Some may have approvals the data did not capture. For those that are true deviations, the question is what they mean for relying on the control. The $84,000 total and the $600,000 of tolerable misstatement do not answer it, because control effectiveness turns on deviations and their causes, not on dollars.\n\nSo the auditor investigates each flagged disbursement and evaluates the effect on reliance. See [Evaluating Exceptions](/aud/audit-evidence-and-procedures/audit-data-analytics#evaluating-exceptions).",
       "followups": [
         "Why can't the 6 deviations be projected to the population?",
         "Can an ADA test segregation of duties as well?",
         "Why did the auditor need to test the data first?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00561.mcq-explain-choices": 2,
-    "MCQ-AUD-00561.mcq-concept": 2,
+    "MCQ-AUD-00561.mcq-explain-choices": 3,
+    "MCQ-AUD-00561.mcq-concept": 3,
     "MCQ-AUD-00561.mcq-remember": 1
   }
 }

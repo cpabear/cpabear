@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01059.mcq-concept.v2",
+      "id": "MCQ-BAR-01059.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Retired assets.** A demolition moves no cash, so the funds record nothing. Government-wide, the building's book value, $900,000 - $600,000 = $300,000, becomes a loss, so subtract it.\n\n```journal\nDr. Accumulated Depreciation[ca] 600,000\nDr. Loss on Disposal of Capital Assets[lo] 300,000\nCr. Capital Assets[a] 900,000\n```\n\n**Premium amortization.** It lowers government-wide interest expense below the funds' expenditures, so add it.\n\nAlso add back capital outlay, subtract depreciation, and subtract the increase in accrued interest.\n\nSee [Example: Operating Statement Reconciliation](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-operating-statement-reconciliation).",
+      "text": "This question tests the change-in-net-position reconciliation with two items that are easy to get backward: a capital asset retired with no proceeds, and premium amortization.\n\n**Retired assets.** When the building is demolished, no cash moves, so the funds record nothing. Government-wide, the building leaves the books at its book value, $900,000 - $600,000 = $300,000, and that is a loss. A loss the funds never record is subtracted. The worksheet entry:\n\n```journal\nDr. Accumulated Depreciation[ca] 600,000\nDr. Loss on Disposal of Capital Assets[lo] 300,000\nCr. Capital Assets[a] 900,000\n```\n\n**Premium amortization.** The funds report interest expenditures equal to the interest due. Government-wide, the premium is part of the debt and is amortized as a reduction of interest expense, so interest expense is $50,000 less than the funds' expenditures. Net position rises more than fund balance, so the amortization is added.\n\nThe other lines follow the usual pattern: capital outlay is added back, depreciation is subtracted, and the increase in accrued interest, an expense the funds have not recorded, is subtracted.\n\n| Item | Amount |\n|---|--:|\n| Net change in fund balances | $2,500,000 |\n| Capital outlay | 1,800,000 |\n| Depreciation | (1,100,000) |\n| Book value of building demolished | (300,000) |\n| Premium amortization | 50,000 |\n| Increase in accrued interest | (20,000) |\n| Change in net position | $2,930,000 |\n\nSee [Example: Operating Statement Reconciliation](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-operating-statement-reconciliation).",
       "followups": [
         "Why doesn't the demolition affect fund balance at all?",
         "What worksheet entry amortizes the bond premium?",
         "Does the demolition change the balance sheet reconciliation too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01059.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01059.mcq-explain-choices": 1,
-    "MCQ-BAR-01059.mcq-concept": 2,
+    "MCQ-BAR-01059.mcq-concept": 3,
     "MCQ-BAR-01059.mcq-steps": 1
   }
 }

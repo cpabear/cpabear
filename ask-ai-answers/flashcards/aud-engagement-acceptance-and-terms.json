@@ -6,46 +6,47 @@
       "hash": "c7b0e476c935",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.audit-preconditions.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Before a referee agrees to call a game, two things have to be true: there must be a rule book, and the teams must accept that they play and the referee only judges.\n\nAn audit is the same. The rule book is the reporting framework, such as U.S. GAAP. Without one, \"presented fairly\" has no meaning, because there is nothing to compare the statements with. The second condition is that management accepts its own part: it prepares the statements, runs the controls, and opens its records. If it does not, the auditor would be judging work that nobody owns.",
+          "id": "aud-engagement-acceptance-and-terms.audit-preconditions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Preconditions are the two things without which an audit cannot be done, however able the auditor is. They are settled **before** the engagement is accepted.\n\n**An acceptable framework.** An audit compares statements with a set of rules. U.S. GAAP, IFRS, or a suitable special-purpose framework supplies those rules. Without one, \"presented fairly\" has no meaning, because there is nothing to compare the statements with.\n\n**Management's acknowledgment.** Management accepts that it is responsible for three things: preparing and fairly presenting the statements, the internal control relevant to them, and giving the auditor full access to information and people. It also agrees to confirm this in **written representations** at the end of the audit. If management did not accept its part, the auditor would be judging statements that nobody answers for.\n\nIf either one is missing, the auditor should not accept the engagement, unless law or regulation requires it. One cannot make up for the other.\n\nMeeting both does not settle the matter. The firm still looks at management's integrity, its own competence and resources, and its independence. Exam questions may mix the two lists, so remember what each is about. The preconditions ask whether an audit is **possible**. The other factors ask whether **this firm** should perform it for **this client**. A signed engagement letter is not a precondition either. It comes afterward and records what was agreed.",
           "followups": [
             "Which frameworks are presumed acceptable?",
-            "What responsibilities must management acknowledge?",
-            "What happens if one precondition is missing?"
+            "What does full access to information and people include?",
+            "What does the firm check about management's integrity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.audit-preconditions.card-example.v1",
+          "id": "aud-engagement-acceptance-and-terms.audit-preconditions.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co., a private company, asks for an audit of statements prepared under \"house rules\" its owner made up: land at whatever the owner thinks it is worth, and no liability for unpaid bills. The owner signs readily for all of management's responsibilities.\n\nOnly one precondition is met. Cub's house rules are not suitable criteria for lenders who will read the statements, so the auditor has nothing sound to measure against. If Cub agrees to prepare its statements under U.S. GAAP, both conditions are present and the auditor can go on to the rest of the acceptance decision.",
+          "text": "Cub Co., a private company, asks for an audit of statements that follow \"house rules\" made up by its owner. Land is shown at whatever the owner thinks it is worth, and unpaid bills are left out. Lenders will read the statements.\n\n1. **Is the framework acceptable?** No. The rules depend on one person's opinion, and they hide liabilities from the lenders who need to see them.\n2. **Does management accept its responsibilities?** Yes. The owner readily agrees to all three.\n\nOne precondition is met and one is missing, so the auditor should not accept. If Cub agrees to prepare its statements under U.S. GAAP, both are present, and the auditor can go on to the rest of the acceptance decision.\n\n**Change one fact.** Cub already uses U.S. GAAP, but the owner says, \"The numbers are my accountant's responsibility, not mine.\" Now the first precondition is met and the second is missing. The answer is the same, although the reason is different.",
           "followups": [
-            "Could Cub Co. use the tax basis instead?",
-            "What else does the firm consider before accepting?",
-            "When is this decision made?"
+            "Could Cub use the tax basis for its lenders?",
+            "What if a law required Cub to be audited?",
+            "What else would the firm look at before accepting?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.audit-preconditions.card-matters.v1",
+          "id": "aud-engagement-acceptance-and-terms.audit-preconditions.card-matters.v2",
           "preset": "card-matters",
-          "text": "It is cheap to say no before the engagement starts and expensive to find out in March that it cannot be finished. An auditor who skips these checks may spend weeks on the work, then learn that management never meant to share its bank records or that the statements follow no recognized rules.\n\nBy then the client has paid a large part of the fee, the lender has been promised a report, and the best the auditor can offer may be a disclaimer. Everyone waited months to learn something two questions would have shown on the first day.",
+          "text": "It costs very little to say no before an engagement starts, and a great deal to discover halfway through that it cannot be finished.\n\nSuppose Grizzly Inc. needs audited statements for a $3,000,000 loan that closes on April 1. An audit firm accepts in December without raising the preconditions. In March, the team asks for the contracts of one division, and the CEO answers, \"We never agreed to show you those.\" The firm cannot obtain the evidence, and the best that it can offer is a disclaimer of opinion.\n\nGrizzly has paid $50,000 in fees and has a report that its lender will not accept. The loan does not close. The audit firm has spent 400 hours and has an angry client. A lender that had been told \"the audit is going well\" may have turned other borrowers away.\n\nOne conversation in December would have brought out the same answer. Grizzly could have agreed to full access, or looked for another kind of financing in time.\n\nThe step also protects people who never meet the auditor. An opinion on statements with no suitable rules behind them would look like every other opinion, and readers would trust it just as much.",
           "followups": [
-            "Can an auditor accept if law requires the audit?",
-            "How does management confirm its responsibilities at the end?",
-            "Do the preconditions alone settle acceptance?"
+            "What happens if access is refused after the audit starts?",
+            "How does the engagement letter record these responsibilities?",
+            "Who decides whether a framework is acceptable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.audit-preconditions.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.audit-preconditions.card-example": 1,
-        "aud-engagement-acceptance-and-terms.audit-preconditions.card-matters": 1
+        "aud-engagement-acceptance-and-terms.audit-preconditions.card-example": 2,
+        "aud-engagement-acceptance-and-terms.audit-preconditions.card-matters": 2,
+        "aud-engagement-acceptance-and-terms.audit-preconditions.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "b4e823d213a8",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.management-responsibilities.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Management has to say yes to three things: \"These are our statements\", \"Our controls are our job\", and \"You can see everything and talk to anyone.\"\n\nThe first two keep the roles straight. The auditor checks the statements and does not own them, so if they are wrong, management made the error, and management must fix it. The third makes the checking possible. An auditor allowed to see only what management picks out would be reviewing a sales brochure.",
+          "id": "aud-engagement-acceptance-and-terms.management-responsibilities.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The three responsibilities draw the line between the people who produce the statements and the auditor who examines them.\n\n1. **Preparing and fairly presenting the statements.** Management chooses the policies, makes the estimates, and decides what to disclose. The auditor may propose an adjustment, but the statements remain management's.\n2. **Internal control.** Management designs, implements, and maintains the controls needed to keep material misstatements out, whether from **fraud or error**. The auditor studies controls to plan the audit and does not run them.\n3. **Access.** This has three parts: all information that management knows is relevant, anything more that the auditor asks for, and unrestricted contact with people in the entity from whom the auditor needs evidence. \"Ask only me\" does not satisfy the last part.\n\nManagement accepts these before the audit begins and confirms them in **written representations** at the end. The engagement letter lists them too.\n\nExam questions may add a false responsibility, such as \"guaranteeing that the statements contain no fraud,\" \"selecting the audit procedures,\" or \"designing the auditor's tests.\" The first is a promise that nobody can make, and the others belong to the auditor.\n\nAnother trap treats the auditor's work as a replacement for control. An audit does not relieve management or those charged with governance of any of these responsibilities.",
           "followups": [
-            "What if management will not agree to these?",
-            "Does management confirm these again at the end?",
-            "Does management or the auditor correct errors found?"
+            "What if management will not accept one of the three?",
+            "When does management confirm these responsibilities again?",
+            "What is the other precondition for an audit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.management-responsibilities.card-example.v1",
+          "id": "aud-engagement-acceptance-and-terms.management-responsibilities.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries, a private company, wants an audit. Its CEO agrees that management is responsible for the statements and the controls, and promises the ledger, contracts, and bank records. Then the CEO adds, \"But please don't speak to the warehouse manager. Send those questions to me.\"\n\nThe third responsibility is not met. Access includes unrestricted contact with people inside the entity, and the warehouse manager may know about $200,000 of damaged stock that the CEO would rather not discuss. Unless the CEO drops the condition, the auditor should not accept the engagement.",
+          "text": "Panda Industries, a private company, wants an audit. Its CEO goes through the list with the auditor.\n\n1. **The statements.** The CEO agrees that management prepares them and answers for them.\n2. **Internal control.** The CEO agrees that running the controls is management's job.\n3. **Access.** The CEO promises the ledger, the contracts, and the bank records, then adds, \"Please don't speak to the warehouse manager. Send those questions to me.\"\n\nThe third is not met. Access includes unrestricted contact with people inside the entity. The warehouse manager may know about $200,000 of damaged stock that the CEO would rather not discuss. Unless the CEO drops the condition, the auditor should not accept the engagement.\n\n**Change one fact.** The CEO asks only that the auditor call the warehouse manager a day ahead, so that someone can cover the loading dock. That arranges the timing of the contact and does not restrict it. The auditor can still talk to the manager alone and ask anything, so the responsibility is met.",
           "followups": [
-            "What if only one document is withheld?",
-            "Does an acceptable framework make up for this?",
-            "Where are these responsibilities written down?"
+            "What if Panda withheld one contract instead?",
+            "Could law require the auditor to accept anyway?",
+            "What would the engagement letter say about access?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.management-responsibilities.card-matters.v1",
+          "id": "aud-engagement-acceptance-and-terms.management-responsibilities.card-matters.v2",
           "preset": "card-matters",
-          "text": "When a company's numbers turn out to be false, the first defense is often \"but the auditors approved them.\" Management's acknowledgment, made before the work starts, shuts that door. The people who recorded the sales answer for the sales.\n\nAccess matters just as much to the reader. If a CFO can put one subsidiary's records off limits, that is where the hidden debt will be, and a lender reading the opinion would have no idea that nobody looked. Settling the point early means that a refusal in the middle of the audit stands out as the warning sign it is.",
+          "text": "When statements turn out to be false, the people who prepared them often say, \"But the auditors approved them.\" An acknowledgment made before the work starts takes that answer away.\n\nSuppose the CFO of Kodiak Co. keeps the records of one subsidiary off limits from the start, and the auditor accepts the explanation that \"it is too small to matter.\" The subsidiary owes $2,400,000 that is not in the group's statements. The auditor's opinion is unmodified.\n\nLiabilities are understated by $2,400,000. A lender that would have refused the group a loan approves it. When the debt comes due, the group cannot pay either creditor. The auditor had no way to report the debt, because it never knew that it existed. It did know that a door had been closed.\n\nIf management had been asked to accept unrestricted access as a condition, the CFO would have had to agree or refuse openly. A refusal would have ended the matter before anyone relied on an opinion.\n\nThe other two responsibilities protect the client's owners. They show that hiring an auditor does not mean that someone else is now watching the cash. If managers believe that the audit is their control, the real controls soon stop.",
           "followups": [
-            "What kind of internal control does management answer for?",
-            "What does \"without restriction\" cover?",
-            "How does the engagement letter record these?"
+            "Does the auditor correct the errors it finds?",
+            "What should an auditor do about a severe limit on scope?",
+            "Who signs the engagement letter for the client?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.management-responsibilities.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.management-responsibilities.card-example": 1,
-        "aud-engagement-acceptance-and-terms.management-responsibilities.card-matters": 1
+        "aud-engagement-acceptance-and-terms.management-responsibilities.card-example": 2,
+        "aud-engagement-acceptance-and-terms.management-responsibilities.card-matters": 2,
+        "aud-engagement-acceptance-and-terms.management-responsibilities.card-detail": 1
       }
     },
     {
@@ -100,93 +102,95 @@
       "hash": "8c1bf2e1c91a",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.missing-precondition.card-plain.v1",
-          "preset": "card-plain",
-          "text": "If managers will not say \"these statements are ours\", the auditor should turn the job down. It is like a building inspector whose client says, \"I'm not admitting I built this, and you may not go upstairs.\" No useful inspection can follow.\n\nThe one way out is the law. Some entities must have an audit whether or not the conditions are ideal, and a law or regulation can require the auditor to take the engagement anyway. Friendliness, a good fee, or a promise to sort it out later does not count.",
+          "id": "aud-engagement-acceptance-and-terms.missing-precondition.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Management's acknowledgment is a condition for the audit, and it is not a formality that can be collected later. Without it, the auditor cannot expect accurate records, full access, or the written representations needed at the end.\n\nThe general rule covers **both** preconditions. If the framework is unacceptable, or if management will not accept its responsibilities, the auditor should not accept the engagement.\n\nThere is **one exception**: law or regulation requires the auditor to take the engagement. This can happen with some entities whose audits are set by statute. No business reason counts as an exception. A good fee, a long friendship, tidy books, or a promise to \"sort it out during the audit\" does not replace the missing condition.\n\nThe auditor would normally explain first what is being asked and why. Some owners refuse because they misunderstand, and they agree once they learn that accepting responsibility does not mean that they must keep the books themselves.\n\nThree wrong choices are tempting on the exam:\n\n- Accept, and issue a qualified opinion or a disclaimer later.\n- Accept, and describe the refusal in the engagement letter.\n- Accept, because the statements follow U.S. GAAP.\n\nThe first two begin an engagement that should not begin. The last looks at one precondition and forgets that both are needed.",
           "followups": [
-            "What are management's responsibilities?",
-            "Is using U.S. GAAP enough to meet the other precondition?",
-            "Does the same answer apply to an unacceptable framework?"
+            "What exactly must management take responsibility for?",
+            "Does the same rule apply to an unacceptable framework?",
+            "What if management limits the scope instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.missing-precondition.card-example.v1",
+          "id": "aud-engagement-acceptance-and-terms.missing-precondition.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. is private, and its new owner tells the auditor, \"The statements are the bookkeeper's problem. I won't sign anything that says I'm responsible for them.\" No law requires Koala to be audited.\n\nThe auditor explains what management has to accept and why. The owner still refuses, so the auditor declines the engagement. It makes no difference that Koala's books look tidy and that it uses U.S. GAAP. One precondition is met and the other is not, and an audit needs both.",
+          "text": "Koala Co. is private, and no law requires it to be audited. Its new owner tells the auditor, \"The statements are the bookkeeper's problem. I won't sign anything that says I'm responsible for them.\"\n\n1. **Explain.** The auditor tells the owner that management may have the bookkeeper prepare the statements but must still answer for them.\n2. **Ask again.** The owner still refuses.\n3. **Check for the exception.** No law or regulation requires the engagement.\n4. **Decline.** Koala's books look tidy, and it uses U.S. GAAP, but that satisfies only the other precondition.\n\n**Change one fact.** After the explanation, the owner says, \"I thought you meant I had to prepare them myself. If it means that they are my company's statements and I stand behind them, I agree.\" The refusal came from a misunderstanding. If the owner now accepts all three responsibilities, the precondition is met, and the firm can go on to consider integrity, resources, and independence.",
           "followups": [
-            "What if the owner changes their mind later?",
-            "What if a regulation required Koala's audit?",
-            "Could the auditor perform a different service?"
+            "What would the owner confirm at the end of the audit?",
+            "Would the auditor put this conversation in the engagement letter?",
+            "Could the owner's first answer raise doubts about integrity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.missing-precondition.card-matters.v1",
+          "id": "aud-engagement-acceptance-and-terms.missing-precondition.card-matters.v2",
           "preset": "card-matters",
-          "text": "A manager who will not own the statements before the audit is unlikely to own them after a problem is found. The auditor would reach the end without the written representations the opinion depends on and could not give one.\n\nTaking the job anyway also misleads outsiders. A bank that hears \"the audit is under way\" may extend credit on the strength of it. If the engagement collapses, the bank has already lent and the auditor has to explain why it accepted a client that told it no on the first day.",
+          "text": "A manager who will not stand behind the statements before the audit is unlikely to do so after a problem is found.\n\nSuppose an audit firm accepts Bear Co. although its CEO has refused to acknowledge responsibility for the statements. The partner expects the CEO to come around. In February, the team finds that inventory is overstated by $600,000 and asks for a correction. The CEO answers, \"I told you in the beginning, those are not my numbers.\" At the end, the CEO will not sign the written representations. The auditor cannot give an opinion without them.\n\nOutsiders are harmed in the meantime. Bear's bank had been told that an audit was under way and extended a $1,000,000 credit line on the strength of it. By the time the bank learns that there will be no opinion, Bear has drawn the money, and part of its security is inventory that does not exist.\n\nThe firm loses its fee and has to explain why it accepted a client that had told it no on the first day.\n\nDeclining at the start is uncomfortable for a week. It also tells the owner, and anyone waiting for the report, something that is worth knowing early.",
           "followups": [
             "What written representations does management give?",
-            "Is a scope limitation treated the same way?",
-            "What else might lead a firm to decline?"
+            "What other findings might lead a firm to decline?",
+            "What if the refusal comes only after the audit begins?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.missing-precondition.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.missing-precondition.card-example": 1,
-        "aud-engagement-acceptance-and-terms.missing-precondition.card-matters": 1
+        "aud-engagement-acceptance-and-terms.missing-precondition.card-example": 2,
+        "aud-engagement-acceptance-and-terms.missing-precondition.card-matters": 2,
+        "aud-engagement-acceptance-and-terms.missing-precondition.card-detail": 1
       }
     },
     {
       "question": "aud-engagement-acceptance-and-terms.severe-scope-limitation",
-      "hash": "6ae5a83e77dc",
+      "hash": "853bf842cef5",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Management says, \"You can audit us, but you can't look at that,\" and *that* is something so large that the auditor already knows how the story ends: with a report saying \"we could not form an opinion.\"\n\nThere is no reason to start. The client would pay for an audit and receive a page that tells readers nothing. The refusal also comes from management itself, which makes it more worrying than records lost in a storm. So the auditor declines at the door and does not wait to disclaim months later.",
+          "id": "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Two features make this limitation a reason to decline.\n\n**Management imposes it.** The client has chosen to keep something from the auditor. That is different from records lost in a fire. It raises doubt about management's integrity as well as about the evidence.\n\n**It is severe.** The part left out is so large that the auditor already expects to say, \"We do not express an opinion.\" The effects of what might be hidden would be both material and pervasive.\n\nStarting the work would then make no sense. The client would pay for an audit and receive a report that tells readers nothing, and the auditor would have known this from the beginning.\n\nA smaller limitation does not lead to the same automatic answer. The auditor asks for the reason and considers whether enough evidence can be obtained in other ways. A strange request can still count against the client in the acceptance decision.\n\n**Timing** matters on the exam. If the limitation is known **before** acceptance, the answer is to decline, unless law or regulation requires the entity to have an audit. Then, if a disclaimer is acceptable under that law, the auditor may accept but does not have to. If management imposes it **after** the audit has begun, the auditor asks for it to be removed and, if it stays, considers a modified opinion or withdrawal. \"Accept, and issue a disclaimer\" describes a possible ending for the second case and is the trap in the first.",
           "followups": [
-            "What if the limitation is minor?",
-            "What if the limitation appears after the audit starts?",
-            "How is a disclaimer different from a qualified opinion?"
+            "How does this relate to the access that management must provide?",
+            "What if management asks for a review instead?",
+            "What does the firm consider about management's integrity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-example.v1",
+          "id": "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly Inc., a private company, keeps 70% of its assets in a foreign subsidiary. Management asks for an audit of the group and says that the auditor may not visit the subsidiary, see its records, or speak with its staff.\n\nWith 70% of the assets untested, the auditor would expect to disclaim an opinion, so the auditor should decline.\n\nHad management only asked that a $5,000 petty cash fund be left out, the effect would be trivial. A limit that small would not lead to a disclaimer, though the auditor would still ask why it was requested.",
+          "text": "Grizzly Inc., a private company, keeps 70% of its assets in a foreign subsidiary. Management asks for an audit of the group. The auditor may not visit the subsidiary, see its records, or speak with its staff.\n\n1. **Who imposed the limit?** Management.\n2. **How severe is it?** With 70% of the assets untested, the auditor could not form an opinion on the group.\n3. **What would the report be?** A disclaimer, and the auditor knows it now.\n\nThe auditor should decline.\n\n**Change one fact.** Management asks only that a $5,000 petty cash fund be left out. Grizzly has assets of $20,000,000, so the fund could not affect the opinion, and a disclaimer is not in sight. This limit alone does not force the auditor to decline. The auditor would still ask why anyone cares about $5,000, because an odd request can point to a problem elsewhere, and would take the answer into account in deciding about the client.",
           "followups": [
-            "What if the subsidiary held 10% of assets?",
-            "Does it matter who imposed the limitation?",
-            "Could law require the auditor to accept anyway?"
+            "What if the subsidiary's records had been destroyed by a flood?",
+            "What if the subsidiary held only 10% of the assets?",
+            "Should the auditor tell those charged with governance about this?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-matters.v1",
+          "id": "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-matters.v3",
           "preset": "card-matters",
-          "text": "Some clients want to be able to say \"we are being audited\" more than they want the audit. A company that is hiding something can take that phrase to a lender for months while the auditor works toward a report that will say nothing.\n\nDeclining takes the phrase away. It also spares the firm a fight at year-end, when a client that has paid $80,000 in fees will press hard for something better than a disclaimer. Pressure of that kind is where bad opinions come from.",
+          "text": "Some companies want to be able to say \"we are being audited\" more than they want an audit. Accepting under these conditions gives them the phrase.\n\nSuppose Polar Inc. owes $5,000,000 that it has hidden in an affiliate, and it tells its prospective auditor that the affiliate is off limits. The firm accepts anyway and plans to disclaim. From September to March, Polar tells its lenders that the audit is in progress. Two of them extend a total of $1,500,000 of new credit while they wait.\n\nThe disclaimer arrives in March. It is accurate, and it comes six months too late for the lenders, whose money has gone to pay older debts.\n\nThere is a danger inside the firm as well. By March, the client has paid $80,000 in fees and argues that it deserves more than a disclaimer. It offers a few selected documents from the affiliate and asks for a qualified opinion instead. Tired people under pressure sometimes agree.\n\nA refusal in September avoids all of it. The lenders would have heard that Polar could not find an auditor, or heard nothing about an audit at all, and either would have made them more careful.",
           "followups": [
-            "What access must management promise?",
-            "Can a client later switch the audit to a review?",
-            "What should the firm check about management's integrity?"
+            "What might a predecessor auditor have said about Polar?",
+            "Can an audit be changed to a compilation to avoid a disclaimer?",
+            "Is there any exception to declining?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-example": 1,
-        "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-matters": 1
+        "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-example": 3,
+        "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-matters": 3,
+        "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-detail": 2
       }
     },
     {
@@ -194,37 +198,37 @@
       "hash": "353ef00d4b6f",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.special-purpose-framework-acceptable.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An audit asks whether the statements follow their rules, and those rules do not always have to be U.S. GAAP. A small business may track only cash coming in and going out. If its readers understand that and it tells them what they need, an auditor can check the statements against the cash basis perfectly well.\n\nThe test is fit: who will read the statements, and for what? A method that suits two partners and their banker may leave a large group of outside investors badly informed, and for them it would not do.",
+          "id": "aud-engagement-acceptance-and-terms.special-purpose-framework-acceptable.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An audit asks whether statements follow their framework. That framework does not always have to be U.S. GAAP. The cash basis can work if it fits.\n\n\"Fits\" has two sides:\n\n- **The purpose of the statements.** Why are they being prepared? To satisfy one loan agreement, or to inform anyone who might invest?\n- **The needs of the intended users.** Who will read them, and will this basis tell them what they need to know?\n\nA few partners and their banker may understand cash-basis statements perfectly well and have no use for accruals. A wide group of outside investors would probably be misled, because unpaid bills and uncollected sales do not appear.\n\nThe same test applies to the **tax basis**, a **regulatory basis**, and a **contractual basis**. The frameworks of the recognized standard setters, such as the FASB, are different. For general purpose statements, they are presumed acceptable for the kinds of entities they were written for.\n\nAccepting such an engagement adds work. **AU-C 800** applies along with the rest of GAAS. The auditor has to understand the purpose of the statements, their intended users, and the steps that management took to decide that the framework is acceptable.\n\nOn the exam, reject both extremes. \"Only U.S. GAAP is acceptable\" is wrong, and so is \"the cash basis is always acceptable for a small company.\" Size does not decide it.",
           "followups": [
-            "What other special purpose frameworks are there?",
-            "Which standard adds requirements for these audits?",
-            "Which frameworks are presumed acceptable without this test?"
+            "Which four factors help judge a framework?",
+            "Who first decides that the framework is acceptable?",
+            "What frameworks need no such test?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.special-purpose-framework-acceptable.card-example.v1",
+          "id": "aud-engagement-acceptance-and-terms.special-purpose-framework-acceptable.card-example.v2",
           "preset": "card-example",
-          "text": "Two friends own a rental house through Cub Co. Their loan agreement asks for yearly audited statements on the basis Cub uses for its tax return, and only the friends and the bank will read them. The tax basis fits those users, so the framework is acceptable and the auditor may go ahead.\n\nNow suppose Cub plans to raise $3 million from 40 outside investors, who would receive the same tax-basis statements as their main source of information. They have broader needs, and the auditor could well conclude that the basis does not suit that purpose.",
+          "text": "Two friends own a rental house through Cub Co. Their loan agreement asks for yearly audited statements on the basis Cub uses for its tax return.\n\n1. **Purpose.** To satisfy one loan agreement.\n2. **Users.** The two friends and the bank, which accepts tax-basis statements.\n3. **Fit.** The basis tells these readers what they want to know.\n\nThe tax basis is acceptable here. The auditor can go ahead, and AU-C 800 applies as well as the rest of GAAS.\n\n**Change one fact.** Cub plans to raise $3,000,000 from 40 outside investors, who would receive the same statements as their main source of information. The purpose is now to inform a wide range of users, and the tax basis was designed to compute a tax bill. The auditor could well conclude that it does not suit them. Cub would then need a general purpose framework, such as U.S. GAAP, before the audit could be accepted.",
           "followups": [
-            "What must the auditor understand about the users?",
-            "Would the cash basis have worked for the bank?",
-            "Does GAAS still apply to this audit?"
+            "What would the auditor ask Cub's owners about the framework?",
+            "Does the bank's agreement alone settle the question?",
+            "Which other precondition must Cub satisfy?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.special-purpose-framework-acceptable.card-matters.v2",
+          "id": "aud-engagement-acceptance-and-terms.special-purpose-framework-acceptable.card-matters.v3",
           "preset": "card-matters",
-          "text": "Making every small partnership prepare full U.S. GAAP statements would cost money and tell its two owners little they wanted to know. Allowing other bases lets a small entity get audited numbers that its readers can use.\n\nThe condition protects people outside that circle. Cash-basis statements can leave out a $90,000 unpaid supplier bill entirely. A banker who asked for the cash basis knows to ask about it. A buyer who assumes the statements follow U.S. GAAP may purchase the business and then discover the bill.",
+          "text": "The rule lets small entities get audited numbers that they can afford and understand, and it protects readers outside the small circle.\n\nRequiring U.S. GAAP from everyone would cost a two-owner partnership thousands of dollars a year for deferred taxes and lease schedules that neither owner wants. Many would simply go without an audit.\n\nThe condition about users is what keeps this safe. Suppose Sloth Bear Co. has cash-basis statements that were prepared for its owner and one bank. They show income of $210,000. They do not show $90,000 of unpaid supplier bills, because on the cash basis an unpaid bill is not recorded. The bank knows this and asks for a list of the bills every year.\n\nA buyer receives the same statements and assumes that they follow U.S. GAAP. The buyer offers a price based on $210,000 and a business with no debts to suppliers. After the sale, the bills arrive, and the buyer pays the $90,000.\n\nThe statements were correct for the people they were made for. That is why the auditor asks at the start who will read them, and why the audit report on such statements tells readers which framework was used.",
           "followups": [
-            "What factors decide whether a framework is acceptable?",
             "What is a contractual basis of accounting?",
-            "Which frameworks are presumed acceptable for general purpose statements?"
+            "What does AU-C 800 add to an audit like this?",
+            "When does the auditor settle the framework question?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -232,8 +236,9 @@
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.special-purpose-framework-acceptable.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.special-purpose-framework-acceptable.card-example": 1,
-        "aud-engagement-acceptance-and-terms.special-purpose-framework-acceptable.card-matters": 2
+        "aud-engagement-acceptance-and-terms.special-purpose-framework-acceptable.card-example": 2,
+        "aud-engagement-acceptance-and-terms.special-purpose-framework-acceptable.card-matters": 3,
+        "aud-engagement-acceptance-and-terms.special-purpose-framework-acceptable.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "2aadeb503a6c",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.general-purpose-frameworks.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Four bodies write accounting rules that everyone already trusts: the FASB for U.S. businesses and not-for-profits, the GASB for state and local governments, the FASAB for the federal government, and the IASB for companies that use international standards.\n\nWhen an entity uses the set written for its kind, the auditor does not have to investigate whether the rules are any good. The catch is the match. A set of rules built for city governments is excellent and still wrong for a shoe factory, as a hockey rule book is no use at a tennis match.",
+          "id": "aud-engagement-acceptance-and-terms.general-purpose-frameworks.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each of the four bodies is a recognized standard setter with its own territory:\n\n| Standard setter | Written for |\n|---|---|\n| **FASB** | U.S. businesses and not-for-profits |\n| **GASB** | State and local governments |\n| **FASAB** | Federal government entities |\n| **IASB** | Companies that use international standards (IFRS) |\n\nWhen an entity uses the set written for its kind in **general purpose** statements, the auditor may presume that the framework is acceptable. There is no need to study the quality of the rules each time, because they were developed in public, for a wide range of readers.\n\nThe presumption has two limits. First, the **entity** has to match. A good framework used by the wrong kind of entity is unsuitable. Second, it concerns **general purpose** statements, which are meant for many users with common needs. For cash-basis, tax-basis, regulatory, or contractual statements, the auditor looks at the purpose and the intended users instead.\n\n\"Presumed\" does not remove the other precondition. Management still has to acknowledge its responsibilities.\n\nExam questions may pair a respected standard setter with the wrong entity: a county that uses the FASB's standards, or a manufacturer that uses the GASB's. A **nongovernmental not-for-profit** is the other trap. A private charity follows the FASB, although it earns no profit and may look like a public body.",
           "followups": [
-            "What if an entity uses a framework outside these four?",
-            "Does the presumption cover special purpose statements?",
-            "What makes a framework unsuitable for an entity?"
+            "How is a special purpose framework judged?",
+            "Which factors matter when no presumption applies?",
+            "What if law prescribes the framework?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.general-purpose-frameworks.card-example.v1",
+          "id": "aud-engagement-acceptance-and-terms.general-purpose-frameworks.card-example.v2",
           "preset": "card-example",
-          "text": "Three clients ask Honeycomb & Hollow LLP for audits of general purpose statements:\n\n- Polar County uses the GASB's standards: presumed acceptable.\n- Bear Co., a private manufacturer, uses the FASB's: presumed acceptable.\n- Kodiak Co., a private trucking company, uses the GASB's, because its new controller came from a city government.\n\nKodiak's choice fails, although the GASB is a recognized standard setter, because its standards were not written for businesses. The firm asks Kodiak to change to a framework that fits before it accepts the audit.",
+          "text": "Three clients ask Honeycomb & Hollow LLP for audits of general purpose statements.\n\n1. **Polar County** uses the GASB's standards. A local government with the framework written for it: presumed acceptable.\n2. **Bear Co.**, a private manufacturer, uses the FASB's. A business with the framework written for it: presumed acceptable.\n3. **Kodiak Co.**, a private trucking company, uses the GASB's, because its new controller came from a city government. The standard setter is recognized, but its rules were not written for businesses: not acceptable here.\n\nThe firm asks Kodiak to change to a suitable framework before it accepts the audit.\n\n**Change one fact.** Kodiak is a private charity that delivers food. The GASB's standards are still wrong, because a private charity is not a government, even if a city pays for part of its work. The framework written for it is the FASB's, which has standards for not-for-profits. The word \"nonprofit\" does not send an entity to the GASB.",
           "followups": [
-            "Could Kodiak use the IASB's standards instead?",
-            "Which framework would a private charity use?",
-            "When must the framework question be settled?"
+            "What if Kodiak refused to change its framework?",
+            "Could Kodiak use the IASB's standards?",
+            "What else must be in place before the firm accepts Kodiak?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.general-purpose-frameworks.card-matters.v1",
+          "id": "aud-engagement-acceptance-and-terms.general-purpose-frameworks.card-matters.v2",
           "preset": "card-matters",
-          "text": "Readers of general purpose statements cannot ask the company how it keeps its books. They rely on knowing that a familiar set of rules was used, the one meant for that kind of entity. The presumption lets auditors accept such clients quickly without arguing about the rules each time.\n\nWithout the \"for its kind\" condition, a business on the wrong framework could show investors a fund balance and leave them unable to compare its profit with any competitor's. The auditor's opinion would say that the statements follow the framework, which would be true and no help at all.",
+          "text": "People who read general purpose statements usually cannot ask the company how it keeps its books. They rely on a familiar set of rules, and on its being the set meant for that kind of entity.\n\nThe presumption saves time. An auditor with 60 clients on U.S. GAAP does not have to defend the framework 60 times.\n\nThe matching condition does the protecting. Suppose Panda Industries, a manufacturer, presents its statements as a city would, with fund balances and expenditures. It spends $2,000,000 on machines this year, and all of that is shown as an expenditure of the year. An investor sees a large shortfall and cannot find an annual profit, or depreciation, or anything to compare with Panda's competitors. The investor walks away from a sound company, or guesses.\n\nAn auditor who accepted that framework could give an opinion that the statements follow it, and the opinion would be accurate. It would also give the investor confidence in numbers that answer none of the investor's questions.\n\nSettling the point before acceptance is cheap, because Panda can still choose better rules. After the year has been recorded in the wrong way, the statements have to be prepared again.",
           "followups": [
-            "What factors help judge other frameworks?",
             "What are general purpose financial statements?",
-            "Can law prescribe the framework to use?"
+            "When could a different framework suit Panda?",
+            "Who is responsible for choosing the framework?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.general-purpose-frameworks.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.general-purpose-frameworks.card-example": 1,
-        "aud-engagement-acceptance-and-terms.general-purpose-frameworks.card-matters": 1
+        "aud-engagement-acceptance-and-terms.general-purpose-frameworks.card-example": 2,
+        "aud-engagement-acceptance-and-terms.general-purpose-frameworks.card-matters": 2,
+        "aud-engagement-acceptance-and-terms.general-purpose-frameworks.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "e5311c6f6177",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.framework-factors.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The four factors boil down to who, why, what, and who says so.\n\nWho is reporting: a shop, a charity, or a town? Why are the statements being made: for anyone who might be interested, or for one bank with one question? What is being prepared: the full set, or only a statement of cash receipts? And does a law or regulator already say which rules must be used?\n\nNo factor decides alone. Together they tell the auditor whether these rules will give these readers what they need.",
+          "id": "aud-engagement-acceptance-and-terms.framework-factors.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each factor asks a different question, and together they show whether these rules will give these readers what they need.\n\n1. **Who is reporting?** A business, a charity, and a county have different activities. Rules written for one can leave out what matters about another.\n2. **Why are the statements being made, and for whom?** General purpose statements serve the common needs of many people who cannot ask for more. Special purpose statements serve known users who may have agreed to the basis.\n3. **What is being presented?** A complete set needs rules for everything in it. A single statement, such as a list of cash receipts, may need far fewer.\n4. **Does law or regulation prescribe the framework?** If a regulator says which basis to use, that is strong support for using it in reports to that regulator.\n\nNo single factor decides alone, and the auditor makes the judgment **before** accepting the engagement.\n\nThe factors do most of their work with **special purpose** frameworks. For general purpose statements, the frameworks of the FASB, GASB, FASAB, and IASB are presumed acceptable for the kinds of entities they were written for.\n\nOn the exam, watch for factors that sound sensible and are not on the list: the size of the fee, the number of misstatements expected, which framework is cheapest to apply, or which one the auditor knows best. The last concerns the firm's **competence**, which is part of a different decision.",
           "followups": [
-            "Which frameworks need no such analysis?",
-            "What if a law prescribes the framework?",
-            "When does the auditor make this judgment?"
+            "What makes statements general purpose?",
+            "When is the cash basis acceptable?",
+            "Which standard adds requirements for special purpose frameworks?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.framework-factors.card-example.v1",
+          "id": "aud-engagement-acceptance-and-terms.framework-factors.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co., a private insurance agency, must send its state regulator a single statement of assets each year, on a basis the regulator sets. It asks for an audit of that statement.\n\nThe auditor works through the factors: a business; one specific user, the regulator; one statement and not a full set; and a basis prescribed by regulation. All four point the same way, so the framework is acceptable for this purpose.\n\nIf Koala wanted to use the same statement to attract outside investors, the purpose would change, and the answer could change with it.",
+          "text": "Koala Co., a private insurance agency, must send its state regulator a single statement of assets each year, on a basis the regulator sets. It asks for an audit of that statement.\n\n1. **Nature of the entity.** A business.\n2. **Purpose.** To meet the needs of one specific user, the regulator.\n3. **Nature of the statements.** One statement and not a complete set.\n4. **Law or regulation.** The regulator prescribes the basis.\n\nAll of this supports the regulatory basis, so it is acceptable for this purpose.\n\n**Change one fact.** Koala wants to give the same statement to investors who are thinking of buying shares. The entity and the statement are the same, but the second factor has changed. Investors need income, cash flows, and notes, and they had no part in setting the basis. The regulator's rules were not written for them. The auditor could conclude that the framework is not acceptable for that purpose, although it is still right for the regulator.",
           "followups": [
             "What kind of framework is a regulatory basis?",
-            "What else must be present before accepting?",
-            "Would U.S. GAAP also have been acceptable?"
+            "What else must be present before the audit is accepted?",
+            "Would U.S. GAAP suit the investors better?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.framework-factors.card-matters.v1",
+          "id": "aud-engagement-acceptance-and-terms.framework-factors.card-matters.v2",
           "preset": "card-matters",
-          "text": "An opinion can be perfectly correct and still mislead if the rules behind it do not suit the reader. Suppose an auditor accepts a contractual basis that values property at the original price, without asking who will use the statements. Forty outside investors then receive them and never learn that the property has lost half its value.\n\nAsking the four questions at the start puts the mismatch on the table while management can still choose better rules. Once fieldwork is done, changing the framework means preparing and auditing the statements again, and the client pays twice.",
+          "text": "An opinion can be correct in every word and still mislead, if the rules behind the statements do not suit the person reading them.\n\nSuppose Bear Co. has a contract with one partner that says property is shown at its original price forever. An auditor accepts that contractual basis without asking who else will read the statements. Bear's land and building are shown at $4,000,000. They have lost half their value, so they are worth about $2,000,000.\n\nThe partner knows this, because it helped to write the contract. Bear then gives the audited statements to 40 outside investors. The opinion says that the statements follow the stated basis, and they do. The investors take $4,000,000 for a fair guide to what stands behind their money, and they pay too much.\n\nAsking about purpose and users at the start would have revealed the investors. Bear could have been told that it needed a general purpose framework for them.\n\nThe timing affects the client's cost. If the question comes up in April, after the work is done, the statements must be prepared again under different rules and audited again. Bear pays twice and misses the date it promised to its investors.",
           "followups": [
-            "What are common needs versus specific needs?",
-            "What is the second precondition for an audit?",
-            "Which standard sets out these factors?"
+            "What is the difference between common and specific needs?",
+            "Must the auditor understand how management chose the framework?",
+            "What happens if the framework is found unacceptable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.framework-factors.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.framework-factors.card-example": 1,
-        "aud-engagement-acceptance-and-terms.framework-factors.card-matters": 1
+        "aud-engagement-acceptance-and-terms.framework-factors.card-example": 2,
+        "aud-engagement-acceptance-and-terms.framework-factors.card-matters": 2,
+        "aud-engagement-acceptance-and-terms.framework-factors.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "cfce26035de1",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.acceptance-factors.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The preconditions ask whether an audit is possible. These three ask whether this firm should be the one to do it.\n\nCan we trust them? If the people in charge are dishonest, no amount of testing makes the job safe. Can we do it? A firm with no experience in banking, or no staff free in February, will do poor work even with good intentions. Are we allowed to? If a partner's spouse is the client's CFO, the firm lacks independence, and skill cannot fix that. A \"no\" on any of them can be enough to walk away.",
-          "followups": [
-            "How does a firm learn about management's integrity?",
-            "Can a firm hire specialists to fill a gap?",
-            "Do these factors apply to continuing clients?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-engagement-acceptance-and-terms.acceptance-factors.card-example.v1",
-          "preset": "card-example",
-          "text": "Honeycomb & Hollow LLP is asked to audit Kodiak Co., a private chain of clinics. Kodiak uses U.S. GAAP and accepts all of management's responsibilities, so the preconditions are met.\n\nThe partner then looks further. Kodiak's owner was fined last year for false billing, which raises doubt about integrity. The firm has never audited health care and has no one free before May, though Kodiak needs its report by March 31. Independence is fine.\n\nOne factor out of three is satisfied. The partner declines, and the acceptable framework does not change that.",
-          "followups": [
-            "Could the firm accept if Kodiak waited until fall?",
-            "Would the predecessor auditor know about the fine?",
-            "What red flags suggest weak integrity?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-engagement-acceptance-and-terms.acceptance-factors.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Most audit disasters could have been seen coming at this stage. A dishonest owner will forge, stall, and lie, and the firm discovers it after its name is on the report. A firm without the right skills will not notice that a bank's loan losses are far too low, and depositors and investors pay for what it missed.\n\nA failure on independence is worse in one way: it cannot be repaired later. The report is worthless however good the work was, and the client must buy a second audit.",
+          "id": "aud-engagement-acceptance-and-terms.acceptance-factors.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The preconditions show that an audit is possible. These factors decide whether this firm should take on this client.\n\n**Integrity.** This covers owners, managers, and those who govern the entity. Dishonest people can forge documents and lie in answers, and much audit evidence comes from them. Warning signs include regulatory sanctions, known fraud, and a reputation for aggressive accounting. Talking with the predecessor auditor is one of the main ways to find out.\n\n**Competence and resources.** The firm needs people who understand the industry, and enough hours before the deadline. A lack of expertise can sometimes be filled, for instance by a specialist. A lack of time in the busy season is harder to solve.\n\n**Independence and ethics.** An auditor must be independent, whatever its skill. If a partner's spouse is the client's CFO, no quality of work repairs that.\n\nThe three are not averaged. A serious problem with any one can be enough to decline.\n\nThe same questions come back every year, because the decision to **continue** with a client is also a decision. A client may change, and so may the firm.\n\nOn the exam, do not list the framework or management's acknowledgment here. Those are preconditions. And \"the client's ability to pay\" may worry a firm in practice, but it is not one of these factors.",
           "followups": [
             "What are the two preconditions for an audit?",
-            "Is a firm ever required to accept a client?",
-            "How often is the acceptance decision revisited?"
+            "What would a predecessor auditor be asked about integrity?",
+            "Do these factors apply to a continuing client?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-engagement-acceptance-and-terms.acceptance-factors.card-example.v2",
+          "preset": "card-example",
+          "text": "Honeycomb & Hollow LLP is asked to audit Kodiak Co., a private chain of clinics. Kodiak uses U.S. GAAP and accepts all of management's responsibilities, so the preconditions are met. The partner looks further.\n\n1. **Integrity.** Kodiak's owner was fined last year for false billing. That is a serious warning.\n2. **Competence and resources.** The firm has never audited health care, and no one is free before May. Kodiak needs its report by March 31.\n3. **Independence.** No one at the firm has any connection with Kodiak.\n\nTwo of the three are a problem, and the partner declines.\n\n**Change one fact.** The owner has a clean record, and Kodiak can wait until September for its report. The firm hires a manager with ten years of health care audits. Integrity and resources are no longer obstacles, so the firm may accept, after it has spoken with Kodiak's predecessor auditor. The facts that cured the problem had to be real before acceptance, and not hopes for the summer.",
+          "followups": [
+            "What would the firm ask Kodiak's predecessor?",
+            "Could the first owner's fine be explained away?",
+            "What follows once the firm decides to accept?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-engagement-acceptance-and-terms.acceptance-factors.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Many failed audits could have been avoided on the day the client was accepted, and each of the factors stands for a different kind of failure.\n\nSuppose a small firm with no banking experience accepts Grizzly Savings, because the fee of $120,000 is its largest ever. The team tests cash and buildings with care. It does not notice that the allowance for credit losses on loans is $6,000,000 too low, because nobody on the team knows what a normal figure would be.\n\nIncome before tax and assets are both overstated by that amount. Depositors and investors keep their money in a bank that is weaker than it looks. When the losses come out, they lose, and the firm's defense is that it did its best. It should never have accepted work that it could not judge.\n\nWeak **integrity** causes a different harm: the evidence itself is false, and careful people test forged papers. A failure of **independence** is the most complete. The report cannot be relied on, however good the work was, and the client has to pay for a second audit.\n\nTurning away a fee is painful for a small firm. It costs far less than any of these.",
+          "followups": [
+            "What red flags suggest weak integrity?",
+            "How can a firm check integrity before accepting?",
+            "Why isn't an acceptable framework enough to accept a client?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.acceptance-factors.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.acceptance-factors.card-example": 1,
-        "aud-engagement-acceptance-and-terms.acceptance-factors.card-matters": 1
+        "aud-engagement-acceptance-and-terms.acceptance-factors.card-example": 2,
+        "aud-engagement-acceptance-and-terms.acceptance-factors.card-matters": 2,
+        "aud-engagement-acceptance-and-terms.acceptance-factors.card-detail": 1
       }
     },
     {
@@ -382,37 +390,37 @@
       "hash": "1ec7f2e44640",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-process.card-plain.v1",
-          "preset": "card-plain",
-          "text": "It works like checking a reference before hiring. The person thinking of hiring makes the call, not the former boss. But the former boss will not talk without permission, because what they know is confidential.\n\nSo the new auditor asks the client for permission, the client tells the old auditor it may speak freely, and the new auditor asks its questions. The timing matters most: the call comes before saying yes, since its whole purpose is to help decide whether to say yes at all.",
+          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-process.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each part of the answer has a reason.\n\n**The successor starts it.** The new auditor has the decision to make, so it does the asking. The predecessor has no duty to call the successor with a warning.\n\n**The client authorizes it.** The predecessor learned what it knows while serving the client, and that information is confidential. The successor therefore asks management to permit the predecessor to respond **fully**, and not only on selected topics.\n\n**It comes before acceptance.** The purpose is to help decide whether to accept. Answers that arrive after the engagement letter is signed cannot serve that purpose.\n\nThe sequence is always the same:\n\n1. The successor asks management for the authorization.\n2. Management authorizes the predecessor.\n3. The successor makes its inquiries, and the predecessor responds promptly and fully.\n4. The successor weighs the answers and decides.\n\nThe inquiry is **required**. A client's explanation of why it changed auditors does not replace it. Issuers' auditors follow the same sequence under AS 2610.\n\nExam choices may change one element: the predecessor starts it, the predecessor needs no permission, or it takes place \"during planning.\" Another trap is the review of the predecessor's **workpapers**. That also needs the client's permission, but it is optional and usually happens after acceptance.",
           "followups": [
-            "What does the successor ask about?",
-            "What if the client refuses permission?",
-            "Must the predecessor answer?"
+            "What six matters does the successor ask about?",
+            "What if the client refuses to give permission?",
+            "What must the successor write down afterward?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-process.card-example.v1",
+          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-process.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co., a private company, wants Honeycomb & Hollow LLP to replace its old auditor.\n\n1. May 3: Honeycomb asks Bear to authorize the old firm to respond fully. Bear agrees in writing.\n2. May 6: Honeycomb calls the old firm and asks its questions.\n3. May 8: The old firm says that it had no disputes with management and that Bear wanted a firm nearer its new plant.\n4. May 10: Honeycomb accepts.\n\nIf Honeycomb had accepted on May 1 and called later, the information would have come too late to serve its purpose, even though the answers were good.",
+          "text": "Bear Co., a private company, wants Honeycomb & Hollow LLP to replace its old auditor.\n\n1. **May 3.** Honeycomb asks Bear to authorize the old firm to respond fully. Bear agrees in writing.\n2. **May 6.** Honeycomb calls the old firm and asks its questions.\n3. **May 8.** The old firm says that it had no disputes with management, and that Bear wanted a firm nearer its new plant.\n4. **May 10.** Honeycomb has weighed the answers and accepts.\n\n**Change one fact.** Honeycomb accepts on May 1, because Bear is in a hurry, and calls the old firm on May 6. This time, the old firm says that it resigned over a disputed $400,000 sale. Honeycomb would have wanted to know that on April 30. It is now committed, and it has to decide whether to leave a client it has just accepted. It has also failed to follow the requirement, and it would have failed even if the answers had been good.",
           "followups": [
-            "What would Honeycomb document about the call?",
-            "When would Honeycomb review the old workpapers?",
-            "Does a public company follow the same sequence?"
+            "What if the old firm limited its answers because of a lawsuit?",
+            "When would Honeycomb look at the old workpapers?",
+            "Why does the old firm need Bear's permission?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-process.card-matters.v2",
+          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-process.card-matters.v3",
           "preset": "card-matters",
-          "text": "The old auditor knows things that no one else will volunteer: that the CFO shouted down an adjustment, or that the board was told of a suspected fraud. A new firm that signs first and asks later has bound itself to a client it might have refused, and leaving is much harder than never starting.\n\nThe permission step protects the client, whose records the old firm must keep confidential. Skip it and the old auditor has to stay silent. The new firm then decides without the warning, and may accept a client it would have turned down.",
+          "text": "The predecessor knows things that nobody else will volunteer, and the best time to hear them is while the new firm can still say no.\n\nSuppose Panda Industries tells a new firm that it is changing auditors to save money. The firm accepts at once and plans to \"touch base\" with the old auditor later. In fact, the old auditor had told Panda's board about suspected false invoices of $250,000, and management had blocked its questions.\n\nThe new team starts its work with no idea of this. It treats purchases as an ordinary area and tests a small sample. The false invoices are missed, and the new firm's unmodified opinion covers statements in which money taken by an employee is reported as cost of goods sold. Panda's owners lose another $250,000 the following year, and its bank relies on a clean report.\n\nOne call before acceptance would have changed the decision, or at least the audit plan.\n\nThe permission step protects someone else. Without it, any firm that claimed to be a new auditor could call and ask for a client's secrets. A company has to be able to tell its auditor sensitive things without wondering who will hear them next.",
           "followups": [
-            "Why is the predecessor's information confidential?",
-            "What reasons might limit the predecessor's response?",
-            "Who documents the inquiry?"
+            "What does a client's refusal suggest?",
+            "Do public company audits follow the same steps?",
+            "How does this inquiry help judge management's integrity?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -420,8 +428,9 @@
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.predecessor-inquiry-process.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.predecessor-inquiry-process.card-example": 1,
-        "aud-engagement-acceptance-and-terms.predecessor-inquiry-process.card-matters": 2
+        "aud-engagement-acceptance-and-terms.predecessor-inquiry-process.card-example": 2,
+        "aud-engagement-acceptance-and-terms.predecessor-inquiry-process.card-matters": 3,
+        "aud-engagement-acceptance-and-terms.predecessor-inquiry-process.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "1697fac94ff6",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-topics.card-plain.v1",
-          "preset": "card-plain",
-          "text": "All six are ways of asking, \"What would we wish we had known?\"\n\nWere these people honest with you? Did you fight, and over what? Did you have to warn the board about fraud or broken laws? Were the controls badly broken? Do they do business with relatives or make odd deals? And why do you think they are leaving you?\n\nThe last is worth comparing with the client's own version. If the client says \"lower fees\" and the old auditor says \"we would not accept their revenue figure\", the difference tells the new firm a great deal.",
+          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-topics.card-detail.v2",
+          "preset": "card-detail",
+          "text": "All six topics help answer one question: is there something about this client that the new firm should know before it says yes?\n\n1. **Integrity.** Did anything lead the predecessor to doubt management's honesty?\n2. **Disagreements.** Were there disputes about accounting policies, audit procedures, or other significant matters?\n3. **Fraud and noncompliance.** What did the predecessor tell those charged with governance about identified or **suspected** fraud, and about broken laws?\n4. **Control deficiencies.** Which significant deficiencies and material weaknesses were reported?\n5. **Related parties and unusual transactions.** What did the predecessor understand about them? These are common hiding places.\n6. **The reason for the change.** Why, in the predecessor's view, is the client leaving? The answer can be compared with the client's own.\n\n**SAS 147** made the questions about fraud and noncompliance explicit. Before that, a predecessor might have mentioned nothing, because nobody had asked directly.\n\nThese are questions about what the predecessor **knows**. They do not ask for its opinion on this year's statements, its fees, its audit programs, or a promise that the client is honest. Such items may appear as wrong choices. So may questions that belong to the later review of workpapers, such as details of opening balances.\n\nA troubling answer does not force the firm to decline. It has to be weighed.",
           "followups": [
-            "When must these inquiries be made?",
-            "Which inquiries did SAS 147 add?",
-            "What if the predecessor gives a limited response?"
+            "Who must give permission before these questions are asked?",
+            "What must the successor document about the answers?",
+            "When does the review of workpapers take place?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-topics.card-example.v1",
+          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-topics.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc., a private company here, says it is changing auditors to save $10,000 a year. With permission, the new firm asks the old one the required questions.\n\nThe old firm reports no concerns about fraud or controls. It adds that it disagreed with management over a sale to a company owned by the CEO's brother, which Polar had not disclosed as a related party. In its view, that dispute is why it was replaced.\n\nThree topics are now in play: a disagreement, a related party, and the reason for the change. The new firm weighs them before deciding, and may decline.",
+          "text": "Polar Inc., a private company, says that it is changing auditors to save $10,000 a year. With Polar's permission, the new firm asks the old one the required questions.\n\n1. **Fraud, noncompliance, and controls.** The old firm had nothing to report.\n2. **Disagreements.** It disputed the accounting for a sale to a company owned by the CEO's brother.\n3. **Related parties.** Polar had not disclosed that the buyer was one.\n4. **Reason for the change.** In the old firm's view, that dispute is why it was replaced.\n5. **Integrity.** It had doubts, for the same reason.\n\nThe client's story and the predecessor's do not agree. The new firm weighs that before deciding, and it may decline.\n\n**Change one fact.** The old firm reports no disagreement and says that Polar did complain about its fee. The two stories match. The new firm still records all the questions and answers, and then turns to its own resources and independence. A clean response removes one worry and does not complete the decision.",
           "followups": [
-            "Could the new firm still accept Polar?",
-            "How should the firm document this answer?",
-            "What does this say about management's integrity?"
+            "Could the new firm still accept Polar in the first version?",
+            "What are significant unusual transactions?",
+            "What if Polar had forbidden the question about related parties?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-topics.card-matters.v1",
+          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-topics.card-matters.v2",
           "preset": "card-matters",
-          "text": "Companies sometimes change auditors to escape one. If nobody asks why, the next firm walks into the same dispute, and the change achieves what management wanted: a fresh set of eyes that has not yet noticed the problem.\n\nAsking about fraud directly closes an old gap. A predecessor might have mentioned \"some concerns\" and left it there, and the new firm would have accepted without learning that the board had been told of $300,000 in false invoices. Investors in the following years would rely on opinions from a firm that never knew where to look.",
+          "text": "Some companies change auditors to get away from one. If the new firm does not ask why, the change works.\n\nSuppose Koala Co. recorded $800,000 of revenue in Year 1 on goods that customers could return at any time. Its auditor objected and was replaced. The new firm hears only \"we wanted a fresh perspective.\" It asks the predecessor a general question, \"Any concerns we should know about?\" and receives a cautious \"nothing specific.\"\n\nIn Year 2, Koala uses the same method and records $1,100,000. The new team sees a method that was used last year and looks consistent, and it asks nothing. Revenue and income are overstated, and Koala's bank raises its credit limit. When the returns arrive, Koala cannot repay what it has drawn.\n\nIf the new firm had asked directly about **disagreements over accounting policies**, the predecessor would have had a clear question to answer, and the answer was one sentence long.\n\nThat is the reason for a list. General questions let both sides avoid an uncomfortable subject. A specific one makes the predecessor either answer it or say that its response is limited, and either of those tells the new firm something.",
           "followups": [
-            "What disagreements are worth asking about?",
-            "Do these inquiries apply to issuers as well?",
-            "What are significant unusual transactions?"
+            "What should a predecessor do if a lawsuit limits its answers?",
+            "Which inquiries did SAS 147 make explicit?",
+            "How should the firm respond to doubts about integrity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.predecessor-inquiry-topics.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.predecessor-inquiry-topics.card-example": 1,
-        "aud-engagement-acceptance-and-terms.predecessor-inquiry-topics.card-matters": 1
+        "aud-engagement-acceptance-and-terms.predecessor-inquiry-topics.card-example": 2,
+        "aud-engagement-acceptance-and-terms.predecessor-inquiry-topics.card-matters": 2,
+        "aud-engagement-acceptance-and-terms.predecessor-inquiry-topics.card-detail": 2
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "bdfd0a977997",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-documentation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Write down both halves of the conversation: what you asked and what you were told.\n\nA note that says \"Called prior auditor, no problems\" fails on both counts. Nobody reading it later can tell whether fraud was ever mentioned, or whether \"no problems\" was the old auditor's phrase or the new one's summary. Recording the questions shows that the new firm raised the topics it was supposed to raise. Recording the answers shows what it knew when it decided to accept.",
+          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-documentation.card-detail.v2",
+          "preset": "card-detail",
+          "text": "The file needs both halves, because each proves something different.\n\n**The inquiries** show that the successor raised the subjects it had to raise: management's integrity, disagreements, fraud and noncompliance, control deficiencies, related parties and unusual transactions, and the reason for the change. Without them, a reader cannot tell whether \"no problems\" was the answer to a question about fraud or to \"How did it go?\"\n\n**The responses** show what the successor knew when it decided. They should be specific enough to use, and they should include any limit that the predecessor placed on its answers. \"Declined to discuss fraud because of pending litigation\" is a response, and an important one.\n\nThe documentation requirement came with **SAS 147**, effective for periods beginning on or after June 30, 2023. The same standard made the inquiries about fraud and noncompliance explicit.\n\nA sensible record also gives the date and the names of the people who spoke. That is good practice, and an exam question may focus on the two required parts.\n\nWrong choices may offer \"only the matters that caused concern,\" \"only a conclusion that the client is acceptable,\" or \"copies of the predecessor's workpapers.\" A clean response still has to be recorded. And the workpaper review is a separate step, which is optional and usually takes place after acceptance.",
           "followups": [
-            "Which topics must the inquiries cover?",
-            "Which standard added this documentation requirement?",
-            "What if the predecessor's response was limited?"
+            "When must the inquiry take place?",
+            "Who authorizes the predecessor to respond?",
+            "What if the predecessor's answers were limited?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-documentation.card-example.v1",
+          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-documentation.card-example.v2",
           "preset": "card-example",
-          "text": "Honeycomb & Hollow LLP is considering Panda Industries, a private company. Its file contains this memo:\n\n\"October 4: Asked the prior engagement partner about management's integrity, disagreements, fraud and noncompliance communicated to governance, control deficiencies, related parties and unusual transactions, and the reason for the change. Response: one material weakness over cash was reported in Year 1 and corrected in Year 2. No other matters. Understands that the change follows Panda's move to another city.\"\n\nBoth the inquiries and the responses are there. If the memo gave only the response about cash, a reviewer could not tell whether fraud had been asked about.",
+          "text": "Honeycomb & Hollow LLP is considering Panda Industries, a private company. Its file contains this memo:\n\n\"October 4. Asked the prior engagement partner about management's integrity; disagreements; fraud and noncompliance communicated to governance; control deficiencies; related parties and unusual transactions; and the reason for the change. Response: one material weakness over cash was reported in Year 1 and corrected in Year 2. No other matters. The partner understands that the change follows Panda's move to another city.\"\n\n1. **Inquiries?** Yes, every subject is listed.\n2. **Responses?** Yes, including a specific finding.\n\nA reviewer can see what was asked and what was known.\n\n**Change one fact.** The memo says only, \"October 4. Spoke with prior auditor. Cash weakness fixed. OK to accept.\" The call may have been just as thorough, but the record does not show it. Nobody can tell whether fraud was mentioned. The inquiries are missing, so the documentation requirement is not met, even though the decision to accept might have been a good one.",
           "followups": [
-            "Would a phone call without a memo be enough?",
-            "When should this inquiry take place?",
-            "Who gave the predecessor permission to answer?"
+            "What would Honeycomb do next before accepting Panda?",
+            "Should a corrected material weakness worry the firm?",
+            "Which standard requires this documentation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-documentation.card-matters.v1",
+          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-documentation.card-matters.v2",
           "preset": "card-matters",
-          "text": "If the new client turns out to be a fraud, the first thing anyone asks the firm is, \"What did the last auditor tell you?\" Without a record, it is one person's memory against another's. The old auditor may remember giving a warning that the new one says it never heard.\n\nNotes made at the time settle the argument, whichever side they help. They work earlier as well: a partner who has to write down \"predecessor declined to discuss fraud\" will find it harder to accept the client as if nothing had been said.",
+          "text": "If a new client turns out to be dishonest, one of the first questions anyone will ask is, \"What did the last auditor tell you?\" Without a record, the answer is one person's memory against another's.\n\nSuppose Cub Co. fails two years after changing auditors, and its lender loses $700,000. The old auditor says that it warned the new firm about false supplier invoices. The new partner remembers a pleasant call about fees. The file says, \"Called predecessor, no issues.\" If a warning was given, the firm ignored it. If none was given, the firm cannot prove it. Either way, the record does the firm more harm than good.\n\nThe record also helps earlier, when it can still change something. A partner who has to write, \"Predecessor would not answer the question about fraud,\" finds it harder to accept the client the next morning as if nothing had happened. A second partner who reads the file can ask why.\n\nThe audit team needs it as well. If the predecessor mentioned a weakness over cash, and only the partner heard it, the staff who plan the cash work may never learn of it. A line in the file reaches them.",
           "followups": [
-            "What should follow a refusal to answer?",
-            "Do issuer audits require these inquiries too?",
-            "Does the inquiry replace reviewing the old workpapers?"
+            "Does the client have to approve what is written down?",
+            "What should the firm do about a warning of false invoices?",
+            "Are the predecessor's workpapers part of this record?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.predecessor-inquiry-documentation.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.predecessor-inquiry-documentation.card-example": 1,
-        "aud-engagement-acceptance-and-terms.predecessor-inquiry-documentation.card-matters": 1
+        "aud-engagement-acceptance-and-terms.predecessor-inquiry-documentation.card-example": 2,
+        "aud-engagement-acceptance-and-terms.predecessor-inquiry-documentation.card-matters": 2,
+        "aud-engagement-acceptance-and-terms.predecessor-inquiry-documentation.card-detail": 2
       }
     },
     {
@@ -523,37 +534,37 @@
       "hash": "3b4679137167",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.predecessor-response-refused.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A job applicant who says \"please don't call my last employer\" has not proved anything against themselves, but you would certainly want to know why. The same goes for a company that tells its old auditor to keep quiet.\n\nThere may be an innocent reason, so the new auditor asks. A poor answer, or none, counts strongly against taking the client.\n\nIt is different when the old auditor is the one holding back, for example on a lawyer's advice during a lawsuit. It should then say that its answer is incomplete, so the new firm does not mistake silence for a clean record.",
+          "id": "aud-engagement-acceptance-and-terms.predecessor-response-refused.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A refusal is evidence about management, although it does not prove anything by itself. The successor does two things with it.\n\n**Ask why.** There may be an acceptable reason, such as a lawsuit between the client and the old firm over fees. The explanation may also be vague or change from day to day.\n\n**Weigh it heavily.** The inquiry is the best source on management's integrity, and management has just closed it. Unless the reason is convincing and the firm can satisfy itself in other ways, declining is the likely result. The standards do **not** say that a refusal forces the firm to decline. They leave the decision to judgment. A choice with \"must automatically decline\" is too strong, and one with \"may accept without further inquiry\" is far too weak.\n\nThe rule covers a client that **limits** the response as well as one that blocks it. \"You may talk about everything except the inventory\" deserves the same treatment.\n\nThe second situation is different, because the **predecessor** is the one holding back. Pending litigation, for example, may lead it to say less. It should then state that its response is limited. The successor learns that something is missing and does not mistake silence for a clean record. It still has to consider what the limited answer means for its decision.",
           "followups": [
-            "Does a refusal automatically mean declining?",
-            "What unusual circumstances could limit the response?",
-            "What would the predecessor normally be asked?"
+            "What would the successor have asked about?",
+            "Should a refusal be documented in the file?",
+            "What other factors go into the acceptance decision?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.predecessor-response-refused.card-example.v1",
+          "id": "aud-engagement-acceptance-and-terms.predecessor-response-refused.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc., a private company, tells its prospective auditor, \"We would rather you didn't contact the last firm. It ended badly.\" The auditor asks what happened. The CFO says it was \"personal\" and will not explain or change the instruction.\n\nThe auditor cannot learn whether there was fraud, a dispute over revenue, or only a clash of personalities. With no good reason offered, it gives the refusal heavy weight and declines.\n\nHad Grizzly explained that it was suing the old firm over fees and agreed to let the firm answer on everything else, the auditor could have weighed that and might have gone ahead.",
+          "text": "Grizzly Inc., a private company, tells its prospective auditor, \"We would rather you didn't contact the last firm. It ended badly.\"\n\n1. **Ask why.** The CFO says that it was \"personal\" and will not explain.\n2. **Ask for a change of mind.** The CFO will not lift the instruction.\n3. **Weigh it.** The auditor cannot learn whether there was fraud, a dispute over revenue, or a clash of personalities. It has no good reason to set against the refusal.\n4. **Decide.** The auditor declines.\n\n**Change one fact.** Grizzly explains that it is suing the old firm over a $40,000 fee and shows the court papers. It allows the old firm to answer everything not connected with the lawsuit. The old firm responds, says that its answer is limited because of the case, and reports no concerns about fraud. The auditor now has a reason that it can check and most of the information. It may accept, if the other factors are satisfactory.",
           "followups": [
-            "What if the predecessor simply never replies?",
-            "Should the refusal be documented?",
-            "What other sources could reveal management's integrity?"
+            "What other sources could show Grizzly's integrity?",
+            "Whose permission does the old firm need to answer?",
+            "What if the old firm had raised a concern about fraud?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.predecessor-response-refused.card-matters.v2",
+          "id": "aud-engagement-acceptance-and-terms.predecessor-response-refused.card-matters.v3",
           "preset": "card-matters",
-          "text": "A refusal hides the one piece of information the new auditor most needs, and hides it on purpose. A firm eager for a $75,000 fee may tell itself the reason is harmless, sign up, and find out during fieldwork that the old auditor had resigned over false invoices.\n\nThe rule asks for heavy weight and not an automatic no because honest companies do have ugly disputes. But the firm has to be able to say why it was satisfied. If it cannot, the lenders who later rely on its opinion are carrying a risk that the firm saw and did not mention.",
+          "text": "A refusal hides the information that the new auditor needs most, and somebody has chosen to hide it.\n\nSuppose Sloth Bear Co. tells a new firm not to call the old one. The firm wants the $75,000 fee and tells itself that the old auditor was probably difficult. It accepts. The truth is that the old auditor had resigned after finding $500,000 of invoices to customers who did not exist.\n\nThe new firm learns this in month five, when a customer confirmation comes back marked \"no such address.\" Sales and receivables have been overstated for two years. In the meantime, a supplier has shipped $300,000 of goods on credit, because Sloth Bear told it that \"a new audit is under way.\" The supplier will not be paid.\n\nThe firm knew from the beginning that something was being kept from it. That is hard to explain to the supplier, and to the firm's own insurer.\n\nThe rule asks for heavy weight and not an automatic refusal, because honest companies do have ugly disputes. It does expect the firm to be able to say what satisfied it. \"We needed the work\" is not an answer.",
           "followups": [
-            "Who must authorize the predecessor to respond?",
-            "What would the successor ask a predecessor who may respond?",
-            "How does integrity affect the acceptance decision?"
+            "What does management's integrity include?",
+            "Can a firm withdraw after learning something like this?",
+            "What if management restricts only one topic?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -561,8 +572,9 @@
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.predecessor-response-refused.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.predecessor-response-refused.card-example": 1,
-        "aud-engagement-acceptance-and-terms.predecessor-response-refused.card-matters": 2
+        "aud-engagement-acceptance-and-terms.predecessor-response-refused.card-example": 2,
+        "aud-engagement-acceptance-and-terms.predecessor-response-refused.card-matters": 3,
+        "aud-engagement-acceptance-and-terms.predecessor-response-refused.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "010e2ac7a543",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.predecessor-workpaper-review.card-plain.v1",
-          "preset": "card-plain",
-          "text": "These are two separate contacts with the old auditor, for two different purposes.\n\nThe first is a conversation: \"Should we take this client?\" It has to happen, and it has to happen before the answer is given. The second is a look through the old files: \"Now that we have taken it, what can we learn about last year's balances?\" That is useful but optional, and it normally comes later.\n\nThe client must agree to both, since the information is confidential. The files belong to the old firm, so it chooses which pages to show and which may be copied.",
+          "id": "aud-engagement-acceptance-and-terms.predecessor-workpaper-review.card-detail.v1",
+          "preset": "card-detail",
+          "text": "These are two contacts with the same firm, and they serve different decisions.\n\n| | Inquiry | Workpaper review |\n|---|---|---|\n| **Question** | Should we accept this client? | What can we learn about last year? |\n| **When** | Before acceptance | Usually after acceptance |\n| **Required?** | Yes | No |\n| **Useful for** | Management's integrity | Opening balances, consistency of policies, planning |\n\nBoth involve confidential client information, so the client has to authorize both.\n\nThe workpapers **belong to the predecessor**. It decides, as a matter of judgment, what to show and what may be copied. It ordinarily makes available documentation of matters of continuing significance, such as its analyses of balance sheet accounts and its work on contingencies.\n\nBefore granting access, the predecessor may ask for two letters. The client may be asked for a **consent and acknowledgment letter**, and the successor for a letter on how the documentation will be used.\n\nThe review can change how much the successor tests. It does not replace the successor's own procedures on opening balances, and the successor's report does not mention it.\n\nOn the exam, watch for two swaps: a **required** review of workpapers before acceptance, and an **optional** inquiry. Another wrong choice says that the predecessor must hand over all of its files once the client agrees. The client's permission allows access, and the predecessor still chooses what to provide.",
           "followups": [
-            "What if the predecessor refuses to share workpapers?",
-            "Which workpapers are usually made available?",
-            "What is a consent and acknowledgment letter?"
+            "What does the successor ask about in the inquiry?",
+            "What if the client will not authorize either contact?",
+            "Can the successor rely on the predecessor's conclusions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.predecessor-workpaper-review.card-example.v1",
+          "id": "aud-engagement-acceptance-and-terms.predecessor-workpaper-review.card-example.v2",
           "preset": "card-example",
-          "text": "Honeycomb & Hollow LLP speaks with Kodiak Co.'s old auditor on June 2, learns nothing worrying, and accepts the engagement on June 10.\n\nOn July 15, with Kodiak's permission, it visits the old firm to look at last year's files. The old firm shows its analysis of equipment and its work on a pending lawsuit, allows the equipment schedule to be copied, and keeps its internal planning notes to itself. Honeycomb uses the schedule in planning its work on opening balances.\n\nHad Honeycomb never made the July visit, no rule would be broken. Skipping the June call would have been a violation.",
+          "text": "Honeycomb & Hollow LLP is asked to audit Kodiak Co.\n\n1. **June 2: the inquiry.** With Kodiak's permission, it speaks with the old auditor about integrity, fraud, disagreements, and the other required matters. Nothing is worrying.\n2. **June 10: acceptance.**\n3. **July 15: the workpaper review.** Again with Kodiak's permission, it visits the old firm. The old firm shows its analysis of equipment and its work on a pending lawsuit, allows the equipment schedule to be copied, and keeps its planning notes to itself.\n4. **Planning.** Honeycomb uses the schedule to decide how much to test in opening equipment.\n\n**Change one fact.** The old firm refuses to show any files in July. Honeycomb has broken no rule, because the review is optional. It still needs evidence about opening balances, so it does more work of its own, such as inspecting equipment and old purchase documents. If the **June** conversation had been skipped, Honeycomb would have failed to meet a requirement.",
           "followups": [
-            "What letters might the old firm ask for?",
-            "How else can Honeycomb test opening balances?",
-            "Can Honeycomb's report mention the July visit?"
+            "What letters might the old firm have asked for?",
+            "Why are the opening balances important in a first audit?",
+            "May Honeycomb's report mention the July visit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.predecessor-workpaper-review.card-matters.v1",
+          "id": "aud-engagement-acceptance-and-terms.predecessor-workpaper-review.card-matters.v2",
           "preset": "card-matters",
-          "text": "Confusing the two leads a firm to put off the required conversation: \"We will talk to them when we go through the files.\" By then the firm has accepted, and a warning about a dishonest CFO arrives too late to act on easily.\n\nThe review has its own value. This year's profit depends on last year's closing balances. If opening inventory was overstated by $100,000, cost of goods sold this year is too high by the same amount and profit too low. Seeing how the old auditor tested inventory helps the new one decide how much more work the opening figure needs.",
+          "text": "Treating the two as one contact causes the important one to happen too late.\n\nSuppose a firm accepts Grizzly Inc. on March 1 and tells itself, \"We will talk to the old auditor when we go through the files in June.\" In June, over the workpapers, the old partner says that the CFO had altered bank statements. The firm would never have accepted this client. It has now spent $60,000 of staff time, and leaving means explaining itself to Grizzly's board and lenders.\n\nThe review of the files has its own value, which is lost if a firm thinks that the June call covered everything. This year's profit depends on last year's closing figures. Suppose opening inventory was overstated by $100,000. Cost of goods sold for this year is then too high by $100,000, and income before tax is too low by the same amount, although every entry made this year is right.\n\nA buyer who prices Grizzly on this year's income pays the owners too little. Seeing how the old auditor tested the count would help the new one judge how much more work the opening figure needs.",
           "followups": [
-            "Who owns the predecessor's workpapers?",
-            "Does the review replace testing opening balances?",
-            "What does the predecessor inquiry cover?"
+            "What documentation does a predecessor usually make available?",
+            "What does the successor document about the inquiry?",
+            "Who is responsible for conclusions on opening balances?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.predecessor-workpaper-review.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.predecessor-workpaper-review.card-example": 1,
-        "aud-engagement-acceptance-and-terms.predecessor-workpaper-review.card-matters": 1
+        "aud-engagement-acceptance-and-terms.predecessor-workpaper-review.card-example": 2,
+        "aud-engagement-acceptance-and-terms.predecessor-workpaper-review.card-matters": 2,
+        "aud-engagement-acceptance-and-terms.predecessor-workpaper-review.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "a4ae49e75e7d",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.successor-report-reference.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You may read a friend's notes before writing your essay, but you cannot tell the teacher, \"Part of this grade belongs to my friend.\" Your name is on it, so you stand behind all of it.\n\nThe new auditor can study the old one's files and use what is there to decide where to look and how hard. What it cannot do is lean on them in public. A sentence such as \"our opinion rests partly on the prior firm's work\" would blur who is responsible. The opinion belongs to the new firm, and it needs enough evidence of its own to support it.",
+          "id": "aud-engagement-acceptance-and-terms.successor-report-reference.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The successor signs an opinion on this year's statements and is responsible for all of it. A sentence such as \"our opinion is based in part on the work of the prior auditor\" would blur that responsibility.\n\nThe predecessor's files still have a proper use. They are **information for planning**. If they show careful testing of fixed assets and no errors, the successor may decide on a different **nature**, **timing**, or **extent** of procedures for the opening balances. If they show repeated errors in inventory, it may plan more.\n\nTwo limits apply:\n\n- **Evidence.** The successor must reach its own conclusion about the opening balances and have enough appropriate evidence for it.\n- **Report.** It may not refer to the predecessor's report or work as a basis, in part, for its own opinion.\n\nThere is an easily confused case. When last year's statements appear beside this year's and the predecessor's report is **not reissued**, a nonissuer successor adds an other-matter paragraph saying that other auditors audited the prior year. That tells readers **who audited what**. It does not use the predecessor's work as support for this year's opinion, so there is no conflict.\n\nA report that divides responsibility with another firm is different too. There, the other firm audited part of **this** year's group, and it is not a predecessor.",
           "followups": [
-            "What may the successor use the old workpapers for?",
-            "What are opening balances?",
-            "What if the opening balances cannot be supported?"
+            "Who allows the successor to see the old files?",
+            "What kinds of workpapers help with opening balances?",
+            "Is the review of old workpapers required?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.successor-report-reference.card-example.v1",
+          "id": "aud-engagement-acceptance-and-terms.successor-report-reference.card-example.v2",
           "preset": "card-example",
-          "text": "Honeycomb & Hollow LLP takes over the audit of Cub Co., a private company. The old firm's files show careful testing of equipment, which opened the year at $1.2 million. After reading them, Honeycomb plans to inspect 10 large machines and does not think it needs 30.\n\nIt then inspects the machines and examines the purchase documents itself. Its report says nothing about the old firm's work. If a machine worth $150,000 turns out not to exist, Honeycomb cannot answer that the old firm had checked it. The decision to test less, and the conclusion, were its own.",
+          "text": "Honeycomb & Hollow LLP takes over the audit of Cub Co., a private company. Equipment opened the year at $1,200,000.\n\n1. **Learn.** The old firm's files show careful testing of equipment and no errors.\n2. **Adjust the plan.** Honeycomb decides to inspect 10 large machines. Without the files, it would have chosen 30.\n3. **Do its own work.** It inspects the 10 machines and examines their purchase documents.\n4. **Conclude and report.** It reaches its own conclusion about the opening balance. The report says nothing about the old firm's work.\n\n**Change one fact.** A machine carried at $150,000 turns out not to exist, and it was not among the 10. Honeycomb cannot answer that the old firm had checked it. The decision to test 10 was Honeycomb's, and so was the conclusion. If the evidence was not enough to support that conclusion, the failure is Honeycomb's as well, whatever the old files said.",
           "followups": [
-            "Could Honeycomb have done no testing at all?",
-            "Why did the old files reduce the testing?",
-            "Does Honeycomb need permission to see these files?"
+            "Could Honeycomb have done no testing of its own?",
+            "What if the old files had shown many errors?",
+            "What might the old firm ask Honeycomb to sign?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.successor-report-reference.card-matters.v1",
+          "id": "aud-engagement-acceptance-and-terms.successor-report-reference.card-matters.v2",
           "preset": "card-matters",
-          "text": "Shared credit becomes shared blame, and shared blame often ends with no one responsible. If a report could cite the old auditor's work, the new firm might skip the opening balances, the old firm would say that it never audited this year, and an investor misled by a $400,000 overstatement would be sent back and forth between them.\n\nA reader also cannot see the old files and has no way to judge them. Keeping the reference out leaves one firm, one opinion, and one place to go when something is wrong.",
+          "text": "When two firms can each point to the other, a reader who loses money may find that nobody is responsible.\n\nSuppose reports could cite a predecessor's work. A new auditor of Polar Inc. writes that its opinion \"relies in part on the prior auditor's examination of opening inventory,\" and it does no work on that balance. The old firm says that it never audited this year and never agreed to be relied on. Opening inventory was overstated by $400,000, so this year's cost of goods sold is too high and income is too low by the same amount.\n\nPolar's founder sells a share of the company at a price based on that low income and loses a good part of its value. Each firm sends the founder to the other.\n\nA reader of the report could not have protected themselves either. The old files are not public, and nobody outside can judge how good that work was.\n\nUnder the actual rule, there is one firm, one opinion, and one place to go. It also changes how the new auditor behaves. A firm that knows it cannot share the blame looks at the opening inventory itself.",
           "followups": [
-            "When does the workpaper review usually take place?",
-            "Can the old files change the timing of procedures?",
-            "What does the predecessor decide about access?"
+            "How does opening inventory affect this year's income?",
+            "When does the successor usually review the old files?",
+            "Does the predecessor decide what may be copied?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.successor-report-reference.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.successor-report-reference.card-example": 1,
-        "aud-engagement-acceptance-and-terms.successor-report-reference.card-matters": 1
+        "aud-engagement-acceptance-and-terms.successor-report-reference.card-example": 2,
+        "aud-engagement-acceptance-and-terms.successor-report-reference.card-matters": 2,
+        "aud-engagement-acceptance-and-terms.successor-report-reference.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "8b356a9ad9dd",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.engagement-letter-elements.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The engagement letter is a contract that also manages expectations. Its six parts answer what a client might later claim to have misunderstood.\n\nWhat are you doing? What is your job, and what is mine? What can an audit not promise? Which rules are you checking us against? And what will I get at the end?\n\nThe last part has a careful edge. The letter describes the report the auditor expects to give, then says that the real one may differ. A client cannot wave the letter and say, \"You promised us a clean opinion.\"",
+          "id": "aud-engagement-acceptance-and-terms.engagement-letter-elements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The letter is an agreement, and its purpose is to prevent misunderstandings. Each required element answers something that a client might otherwise assume wrongly.\n\n1. **Objective and scope.** The audit is performed to express an opinion on the financial statements. It is not a search for every error, or a review of how well the business is run.\n2. **Auditor's responsibilities.** The audit will be conducted in accordance with GAAS.\n3. **Management's responsibilities.** These are the ones accepted as a precondition: the statements, internal control, and access.\n4. **Inherent limitations.** Some material misstatements may not be detected, even in an audit that is properly planned and performed.\n5. **Framework.** For example, U.S. GAAP or the tax basis.\n6. **Expected report.** The letter describes its form and content and says that the actual report may differ. It is a description and not a promise of an unmodified opinion.\n\nThe agreement must be **in writing**, in a letter or another suitable form. It is made with management or with those charged with governance, as appropriate.\n\nFees, dates, and specialists are often included, but the standard does not require them.\n\nOn the exam, be careful with words that promise too much, such as \"ensure,\" \"guarantee,\" or \"detect all fraud.\" An engagement letter that contains them contradicts the paragraph on inherent limitations.",
           "followups": [
-            "Are fees a required part of the letter?",
-            "Who signs the engagement letter?",
-            "Does a nonissuer need a new letter every year?"
+            "Which terms are common but not required?",
+            "Does a private company need a new letter every year?",
+            "What happens when the terms change during the audit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.engagement-letter-elements.card-example.v1",
+          "id": "aud-engagement-acceptance-and-terms.engagement-letter-elements.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co., a private company, receives a draft letter. It says the firm will audit the Year 1 statements to express an opinion, will follow GAAS, and will bill $45,000. It lists management's responsibilities, names U.S. GAAP, and warns that some material misstatements may go undetected. It then says, \"We will issue an unmodified opinion on March 20.\"\n\nOne element is wrong. The letter should describe the expected report and state that circumstances may lead to a different one. As drafted, it promises a result before any work has been done. The fee and the date may stay, though neither is required.",
+          "text": "Bear Co., a private company, receives a draft letter. Check it against the required elements.\n\n1. **Objective and scope:** audit the Year 1 statements to express an opinion. Present.\n2. **Auditor's responsibilities:** follow GAAS. Present.\n3. **Management's responsibilities:** listed. Present.\n4. **Inherent limitations:** some material misstatements may go undetected. Present.\n5. **Framework:** U.S. GAAP. Present.\n6. **Expected report:** \"We will issue an unmodified opinion on March 20.\" **Wrong.** This promises a result before any work has been done.\n\nThe letter should describe the report that is expected and state that circumstances may lead to a different one. The $45,000 fee in the draft may stay, although it is not required.\n\n**Change one fact.** The sixth item is corrected, but the partner deletes the fourth to make the letter \"friendlier.\" Now the letter is deficient in another way. A client who has never been told what an audit can miss is likely to expect that nothing will be missed.",
           "followups": [
-            "What does the letter say about inherent limitations?",
-            "What if Bear refuses to sign the letter?",
-            "What management responsibilities does the letter list?"
+            "Who agrees to the letter on Bear's side?",
+            "Is the March 20 date a required term?",
+            "What are management's three responsibilities?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.engagement-letter-elements.card-matters.v1",
+          "id": "aud-engagement-acceptance-and-terms.engagement-letter-elements.card-matters.v2",
           "preset": "card-matters",
-          "text": "A client who believes that \"audit\" means \"you will catch any thief\" will sue when a bookkeeper is found to have taken $60,000. If the letter explained an audit's limits and management's duty to run its controls, the misunderstanding is answered in writing, above the client's own signature.\n\nThe client gains as well. Naming the framework and the scope prevents a March surprise, such as learning that the auditor expected U.S. GAAP statements when the company had prepared tax-basis ones. The cost of a vague letter falls on whichever side remembered the conversation differently.",
+          "text": "Two people can leave the same meeting with different ideas about what was agreed. The letter settles it before money is at stake.\n\nSuppose the owner of Panda Industries believes that an audit means that any thief will be caught. A bookkeeper takes $60,000 over the year. It is well hidden, and the amount is below what the auditor considers material. When the theft comes out, the owner refuses to pay the fee and sues.\n\nIf the letter explained that an audit gives an opinion on the statements, that it has inherent limitations, and that management is responsible for internal control, the answer is in writing, over the owner's own signature. Without the letter, it is the partner's word against the owner's.\n\nThe client is protected as well. Suppose that Panda had prepared tax-basis statements and the auditor had expected U.S. GAAP. If no letter names the framework, both discover this in March, two weeks before the bank's deadline. The statements must be prepared again, and Panda pays a late fee to the bank.\n\nThe most useful effect may be that an owner who has read the letter keeps watching the bookkeeper.",
           "followups": [
-            "Which optional terms are often included?",
-            "How do issuers handle the engagement letter?",
-            "What triggers a revised letter?"
+            "What do inherent limitations of an audit mean?",
+            "How do public companies handle the engagement letter?",
+            "What sign of misunderstanding would call for a new letter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.engagement-letter-elements.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.engagement-letter-elements.card-example": 1,
-        "aud-engagement-acceptance-and-terms.engagement-letter-elements.card-matters": 1
+        "aud-engagement-acceptance-and-terms.engagement-letter-elements.card-example": 2,
+        "aud-engagement-acceptance-and-terms.engagement-letter-elements.card-matters": 2,
+        "aud-engagement-acceptance-and-terms.engagement-letter-elements.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "3dda54a76729",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.engagement-letter-optional-terms.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Ask what each term does. Some explain what an audit is: which rules the statements are checked against, and why even a good audit can miss something. The client cannot understand the service without those, so the standard insists on them.\n\nOthers arrange the business side: what it costs, when the team arrives, whether an outside expert will help. Any sensible firm writes these down, much as a plumber gives a quote. But leaving out the price does not mislead anyone about what an audit is, so the auditing standard does not demand it.",
+          "id": "aud-engagement-acceptance-and-terms.engagement-letter-optional-terms.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Sort each term by what it does.\n\n**Required terms explain the audit itself.** The **framework** tells the client which rules the statements will be measured against. The paragraph on **inherent limitations** tells the client why a properly performed audit may still miss a material misstatement. A client who lacks either one does not understand the service.\n\nThe other required terms belong to the same group: the objective and scope, the auditor's responsibilities, management's responsibilities, and the expected form and content of the report.\n\n**Optional terms arrange the business side.** Fees and billing, the timing of fieldwork, the involvement of specialists or internal auditors, and arrangements with a predecessor auditor all help the work go smoothly. A letter without them still tells the client what an audit is.\n\n\"Not required\" means not required by the **auditing standard**. A firm would be unwise to leave out its fee, and nearly every letter includes it. That is why fees can be a tempting wrong choice: they look as if they belong in every letter.\n\nRead the question's wording with care. \"Which of the following would **most likely** be included?\" can have fees as a correct answer. \"Which of the following is **required** to be included?\" cannot. The same list of choices may lead to different answers.",
           "followups": [
-            "What are all six required elements?",
-            "Are arrangements with a predecessor auditor required?",
-            "Why mention inherent limitations in a letter?"
+            "What are the six required elements?",
+            "What does the letter say about the expected report?",
+            "Does the letter have to be signed again every year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.engagement-letter-optional-terms.card-example.v1",
+          "id": "aud-engagement-acceptance-and-terms.engagement-letter-optional-terms.card-example.v2",
           "preset": "card-example",
-          "text": "Two firms send letters to Koala Co., a private company.\n\nFirm A's covers the objective and scope, both sides' responsibilities, U.S. GAAP, inherent limitations, and the expected report. It forgets the fee. Firm B's covers the same points except inherent limitations. It includes a $30,000 fee, fieldwork starting February 5, and the name of a real estate appraiser.\n\nFirm A's letter meets the auditing standard, although it invites an awkward talk about money. Firm B's does not, in spite of all its detail.",
+          "text": "Two firms send letters to Koala Co., a private company.\n\n1. **Firm A** covers the objective and scope, both sides' responsibilities, U.S. GAAP, inherent limitations, and the expected report. It forgets the fee.\n2. **Firm B** covers the same points except inherent limitations. It includes a $30,000 fee, fieldwork starting February 5, and the name of a real estate appraiser.\n\nFirm A's letter meets the auditing standard, although an awkward talk about money lies ahead. Firm B's does not, in spite of all its detail.\n\n**Change one fact.** Firm B adds a paragraph that says, \"Because of the inherent limitations of an audit and of internal control, some material misstatements may not be detected, even though the audit is properly planned and performed.\" Every required element is now present, and the fee, the date, and the appraiser do no harm. Firm B now has the more useful letter of the two, because it meets the standard and settles the practical questions too.",
           "followups": [
-            "How could Firm B fix its letter?",
-            "What does the expected-report term say?",
-            "Does the letter need management's responsibilities?"
+            "What management responsibilities must both letters list?",
+            "Could Koala and the firm use another form of agreement?",
+            "What if the expected report turns out to be different?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.engagement-letter-optional-terms.card-matters.v1",
+          "id": "aud-engagement-acceptance-and-terms.engagement-letter-optional-terms.card-matters.v2",
           "preset": "card-matters",
-          "text": "Fees and dates get attention because both sides care about them every day, so they rarely go missing. A paragraph on inherent limitations is easy to cut as legal padding, and that is the one whose absence does damage.\n\nSuppose it is dropped and a controller's forged contracts come to light a year later. The client says that nobody ever told it an audit could miss such a thing, and the letter, silent on the point, seems to agree. The firm faces a claim it could have answered with one sentence, and it has not met the standard either.",
+          "text": "Clients and partners both care about fees and dates, so these are seldom forgotten. The required paragraphs are the ones that somebody cuts to keep the letter short.\n\nSuppose a firm drops the paragraph on inherent limitations from its letter to Kodiak Co., because \"nobody reads it.\" A year later, forged sales contracts of $900,000 come to light. Revenue had been overstated, the forgeries were skillful, and the auditor had followed GAAS. Kodiak's owners say that nobody ever told them that an audit could miss such a thing.\n\nThe letter seems to agree with them. It has a full page on billing and says nothing about what an audit can fail to detect. The firm's position is weaker than it needed to be, and it has also failed to meet the standard.\n\nThe owners are hurt too. Believing that the audit would catch anything serious, they had stopped checking large contracts themselves.\n\nThe opposite mistake costs less. If the letter omits the fee, the two sides argue over an invoice. If it omits what an audit cannot do, they may argue over a loss of $900,000.",
           "followups": [
-            "What unavoidable risk does the letter describe?",
-            "When is a new letter appropriate?",
-            "Can the letter be another form of written agreement?"
+            "Who is responsible for controls over sales contracts?",
+            "What would show that a client misunderstands the audit?",
+            "Why does the letter have to name the framework?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.engagement-letter-optional-terms.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.engagement-letter-optional-terms.card-example": 1,
-        "aud-engagement-acceptance-and-terms.engagement-letter-optional-terms.card-matters": 1
+        "aud-engagement-acceptance-and-terms.engagement-letter-optional-terms.card-example": 2,
+        "aud-engagement-acceptance-and-terms.engagement-letter-optional-terms.card-matters": 2,
+        "aud-engagement-acceptance-and-terms.engagement-letter-optional-terms.card-detail": 2
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "c7aee6c81bba",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.annual-engagement-letter.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A private company's engagement letter can carry over from year to year, like a lease that renews itself. The auditor cannot simply forget about it, though. Each year someone has to ask, \"Has anything changed?\" If so, the letter may need rewriting. If not, a reminder of what was agreed keeps it fresh in everyone's mind.\n\nA public company starts fresh every year, and the agreement is made with the audit committee, not with management. That committee represents the shareholders, and it needs to see in writing, each year, what the auditor has been hired to do.",
+          "id": "aud-engagement-acceptance-and-terms.annual-engagement-letter.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two sets of standards share an aim, which is that the client understands the terms each year. They reach it differently.\n\n**Nonissuer (AU-C 210).** The letter can continue from year to year. What must happen **every year** is an assessment: do circumstances call for revised terms? If they do, a new or revised letter is appropriate. If not, the auditor reminds management of the existing terms, **in writing or orally**, and documents the reminder.\n\n**Issuer (AS 1301).** The auditor establishes the terms with the **audit committee**, records them in an engagement letter, and provides the letter to the committee **every year**, whether or not anything has changed.\n\nSo there are two differences: how often a letter is given, and **who** agrees to it. For an issuer, management does not set the terms alone. The audit committee represents the shareholders and oversees both management and the auditor.\n\nThree exam traps follow from this:\n\n- \"Nonissuers need no action in a year without changes.\" Wrong, because the assessment and the reminder still take place.\n- \"The reminder must be written.\" Wrong, because it may be oral, as long as it is documented.\n- \"An issuer's letter goes to the CFO.\" Wrong, because the terms are established with the audit committee.",
           "followups": [
-            "What changes call for a revised letter?",
-            "Which standard sets the issuer rule?",
-            "Why does the audit committee set the terms?"
+            "What changes would call for a revised letter?",
+            "What must the engagement letter contain?",
+            "Can a nonissuer's auditor send a new letter anyway?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.annual-engagement-letter.card-example.v1",
+          "id": "aud-engagement-acceptance-and-terms.annual-engagement-letter.card-example.v2",
           "preset": "card-example",
-          "text": "Honeycomb & Hollow LLP has audited both Cub Co., a private company, and Polar Inc., a public one, for four years.\n\nFor Cub's Year 5 audit, the partner notes that ownership, management, and the business are unchanged and that the owner clearly understands the audit. The Year 1 letter stands. The partner reminds the owner of its terms and notes the assessment and the reminder in the file.\n\nFor Polar's Year 5 audit, nothing has changed either. The firm still settles the terms with the audit committee and provides it with a new engagement letter.",
+          "text": "Honeycomb & Hollow LLP has audited Cub Co., a private company, and Polar Inc., a public one, for four years. Year 5 begins.\n\n1. **Cub: assess.** Ownership, management, the business, and the framework are unchanged, and the owner clearly understands the audit. No revision is needed.\n2. **Cub: remind and document.** The partner reminds the owner of the terms by phone and notes the assessment and the call in the file. The Year 1 letter stands.\n3. **Polar: a letter in any case.** Nothing has changed there either. The firm still settles the terms with the audit committee and provides it with an engagement letter for Year 5.\n\n**Change one fact.** During the call, Cub's owner says, \"And of course you will let me know if anyone is stealing.\" That is a sign that the owner misunderstands the objective of an audit. The reminder is no longer enough, and a new or revised letter is appropriate, although nothing about the company has changed.",
           "followups": [
-            "What if Cub's owner sold the business?",
-            "What are the four triggers for revising a letter?",
-            "What does Polar's letter have to contain?"
+            "What are the other triggers for a revised letter?",
+            "Why does Polar's audit committee receive the letter?",
+            "What happens if Cub's owner sells the business?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.annual-engagement-letter.card-matters.v1",
+          "id": "aud-engagement-acceptance-and-terms.annual-engagement-letter.card-matters.v2",
           "preset": "card-matters",
-          "text": "Letting a private client's letter roll over saves both sides paperwork, but only if someone does the yearly check. If the firm forgets, a letter signed by a CEO who left three years ago may be all it has to show the new CEO, who thinks the audit includes a hunt for employee theft.\n\nAt a public company the stakes are wider. If management alone arranged the audit, it could narrow the work or lean on the fee without the shareholders' representatives knowing. A yearly letter to the audit committee keeps the people who oversee management in charge of the terms.",
+          "text": "A letter that nobody looks at again can become a letter that nobody has agreed to.\n\nSuppose a firm has audited Grizzly Inc., a private company, for six years on one letter. The CEO who signed it left three years ago, and nobody made the yearly assessment. The new CEO believes that the audit includes a test of every store's cash. In Year 6, a store manager is found to have taken $85,000. The CEO asks why the auditors missed it and learns of the letter for the first time. A ten-minute talk in any of the three years would have corrected the idea, and Grizzly might have started checking its stores' cash itself.\n\nAt a public company, more people depend on the answer. If the CFO alone arranged the audit each year, the CFO could agree to a lower fee in return for less work at a troubled division, and the shareholders' representatives might never hear of it. An investor would see the same kind of report as before.\n\nA letter given to the audit committee every year puts the terms in front of people who do not work for the CFO.",
           "followups": [
-            "What must the auditor assess each year for nonissuers?",
-            "What are the required elements of the letter?",
-            "Do growth and acquisitions affect the letter?"
+            "Which standard sets the rule for issuers?",
+            "What does the letter say about finding fraud?",
+            "Is a change of CEO a reason for a new letter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.annual-engagement-letter.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.annual-engagement-letter.card-example": 1,
-        "aud-engagement-acceptance-and-terms.annual-engagement-letter.card-matters": 1
+        "aud-engagement-acceptance-and-terms.annual-engagement-letter.card-example": 2,
+        "aud-engagement-acceptance-and-terms.annual-engagement-letter.card-matters": 2,
+        "aud-engagement-acceptance-and-terms.annual-engagement-letter.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "41b25f767942",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.revised-letter-triggers.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An old agreement still works as long as the same people run the same business under the same rules and remember what they agreed to. The four triggers are the ways that stops being true.\n\nNew people may never have read the letter. A business that has doubled is not the one the letter described. New laws or accounting rules change what is being checked. And a client who says something like \"you'll catch any fraud, right?\" shows that the message was lost, even if nothing else has moved.",
+          "id": "aud-engagement-acceptance-and-terms.revised-letter-triggers.card-detail.v2",
+          "preset": "card-detail",
+          "text": "An old letter still works while the same people run the same business under the same rules and remember what they agreed to. Each trigger is one way in which that stops being true.\n\n1. **People.** A new CEO or a new board may never have seen the letter. The change has to be in **senior** management or in governance. A new clerk does not count.\n2. **The business.** A sale of most of the shares, a large acquisition, or a move into a new industry can change what the audit has to cover. The change must be **significant**.\n3. **The rules.** A new law, a new regulatory requirement, or a switch from the tax basis to U.S. GAAP changes what the auditor measures.\n4. **Understanding.** Management says something that shows a wrong idea of the audit's objective or scope.\n\nThe first three are events. The fourth is a remark or an expectation, so an auditor has to listen for it.\n\nThe auditor looks for these **every year** for a nonissuer. When one is present, a new or revised letter is usually appropriate. When none is, a documented reminder of the terms is enough.\n\nOn the exam, wrong choices may describe ordinary change: normal growth in sales, a new accounts payable clerk, or a new audit senior on the team. For an **issuer**, no trigger is needed, because a letter goes to the audit committee every year.",
           "followups": [
-            "Is a new letter required every year?",
-            "What if none of the triggers is present?",
-            "How do issuers differ on this point?"
+            "What form may the yearly reminder take?",
+            "What must a revised letter include?",
+            "Does an increase in the audit fee count as a trigger?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.revised-letter-triggers.card-example.v1",
+          "id": "aud-engagement-acceptance-and-terms.revised-letter-triggers.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries, a private company, has used the same auditor since Year 1. In Year 4 it hires a new sales manager, repaints its offices, and has sales growth of 3%. No trigger applies, and the letter can stand.\n\nIn Year 5 its founder sells 80% of the shares to an investment group, which brings in a new CEO. Two triggers are present: a significant change in ownership and a change in senior management. The auditor issues a new letter, so the people now in charge have agreed to the terms themselves.",
+          "text": "Panda Industries, a private company, has used the same auditor since Year 1.\n\n1. **Year 4.** It hires a new regional sales manager, repaints its offices, and has sales growth of 3%. The manager is not senior management, and the growth is ordinary. No trigger applies. The auditor reminds management of the terms and documents it.\n2. **Year 5.** The founder sells 80% of the shares to an investment group, which brings in a new CEO. Two triggers are present: a significant change in ownership and a change in senior management. The auditor issues a new letter, so that the people now in charge have agreed to the terms themselves.\n\n**Change one fact.** In Year 4, Panda also decides to stop preparing tax-basis statements and to use U.S. GAAP. The people and the business are the same. The reporting framework is not, and the old letter names the wrong one. That single change is enough for a revised letter.",
           "followups": [
-            "Would a new accounts payable clerk be a trigger?",
-            "What if Panda adopted a different reporting framework?",
-            "Who should sign the new letter?"
+            "Would buying a large competitor be a trigger?",
+            "Who should agree to the new letter for Panda?",
+            "How would this differ if Panda were public?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.revised-letter-triggers.card-matters.v1",
+          "id": "aud-engagement-acceptance-and-terms.revised-letter-triggers.card-matters.v2",
           "preset": "card-matters",
-          "text": "A letter protects no one if the people it binds have never seen it. Suppose a company buys a foreign business and the audit letter still describes one domestic plant. The client expects the new business to be covered, the auditor planned and priced one plant, and the dispute surfaces in the week the bank needs its report.\n\nThe fourth trigger is the easiest to miss, because it is a remark and not an event. A client who thinks the audit guarantees no fraud will stop watching its own cash, and that is when the money goes.",
+          "text": "A letter protects neither side once it describes a company that no longer exists.\n\nSuppose Bear Co. buys a business in Canada that adds 40% to its sales. The engagement letter still describes the audit of one domestic plant, and nobody revises it. Bear assumes that the new business is included. The auditor has planned and priced the audit of one plant.\n\nThey discover the difference in March, a week before Bear's bank expects the report. The Canadian records have not been examined, and the auditor cannot give an opinion on the combined statements yet. The bank delays a $2,000,000 loan. Bear blames the auditor, the auditor points to the letter, and both are partly right.\n\nThe fourth trigger is the easiest to miss, because nothing happens. An owner mentions at lunch that the audit \"keeps everybody honest.\" If the auditor lets it pass, the owner goes on believing that someone else is watching the cash and does not review the bank statements. When money disappears, the loss comes from that belief.\n\nAsking about all four each year takes little time, and the answers go straight into the audit plan.",
           "followups": [
-            "What must the auditor assess every year?",
-            "What does the letter say about scope?",
-            "Does an issuer's auditor wait for a trigger?"
+            "What does the letter have to say about scope?",
+            "What if none of the four triggers is present?",
+            "Where does management accept responsibility for controls?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.revised-letter-triggers.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.revised-letter-triggers.card-example": 1,
-        "aud-engagement-acceptance-and-terms.revised-letter-triggers.card-matters": 1
+        "aud-engagement-acceptance-and-terms.revised-letter-triggers.card-example": 2,
+        "aud-engagement-acceptance-and-terms.revised-letter-triggers.card-matters": 2,
+        "aud-engagement-acceptance-and-terms.revised-letter-triggers.card-detail": 2
       }
     },
     {
@@ -852,37 +870,37 @@
       "hash": "26451349d6d2",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.reasonable-justification.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Stopping an audit halfway to do something smaller is not forbidden. What counts is the reason.\n\nThere are two honest ones. Either the world changed, so the audit is no longer needed, or the client asked for the wrong thing from the start and has only now realized it. In both cases the smaller service is what the readers need.\n\nThe dishonest reasons share a pattern: the audit was about to say something unwelcome. Moving to a review then would be like leaving the doctor's office just before the test results come back.",
+          "id": "aud-engagement-acceptance-and-terms.reasonable-justification.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Ending an audit and doing something smaller is allowed. What decides is the **reason**.\n\n**A change in circumstances.** Something outside the audit has altered the need for it. The lender has been repaid, or it will now accept a review. The people who wanted an audit no longer want one.\n\n**A misunderstanding.** The client asked for an audit when it needed something else, perhaps because it did not know that a review was a different service. The need was never there.\n\nIn both cases, the smaller service gives the users what they want, and nothing is hidden from them.\n\nThe bad reasons reverse that. A request that follows an unwelcome finding, or one made because evidence cannot be obtained, would keep users from learning something that the audit would have told them.\n\nThe auditor also considers **how much work is left** to complete the audit. If only a little remains, a request to stop looks odd and deserves a harder look.\n\nWhen the change is justified, the new terms are agreed **in writing**. The new report then says nothing about the original audit.\n\nThe rule is the same for a change to a **compilation** or to **agreed-upon procedures**. On the exam, look at the **timing** in the story. A request that arrives just after a discovery is seldom a coincidence, and \"to reduce the audit fee\" is not one of the two justifications.",
           "followups": [
-            "What if the auditor has found a problem already?",
-            "What does the new report say about the audit?",
-            "What else does the auditor consider before agreeing?"
+            "What should the auditor do if the change is not justified?",
+            "What happens to a scope limitation when the audit continues?",
+            "Is there an exception to the silence about earlier work?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.reasonable-justification.card-example.v1",
+          "id": "aud-engagement-acceptance-and-terms.reasonable-justification.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co., a private company, asks its auditor in January to switch from an audit to a review.\n\n**Version 1:** Kodiak has paid off its bank loan, and the bank was the only one that required an audit. The auditor confirms the payoff and agrees. That is a change in circumstances.\n\n**Version 2:** The loan is still outstanding, and the request comes four days after the auditor asked about $350,000 of inventory that could not be found. The auditor refuses. Kodiak has not stopped needing an audit; it wants to avoid what this one will report.",
+          "text": "Kodiak Co., a private company, asks its auditor in January to change the audit to a review.\n\n1. **Ask why.** Kodiak says that it has repaid its bank loan, and that the bank was the only one that required an audit.\n2. **Check the reason.** The auditor sees the bank's letter confirming the repayment.\n3. **Look for another motive.** The audit has turned up no problems, and no evidence has been refused.\n4. **Agree.** This is a change in circumstances. The new terms are put in writing.\n\n**Change one fact.** The loan is still outstanding. The request comes four days after the auditor asked about $350,000 of inventory that could not be found. Kodiak still needs an audit, and it wants to avoid what this one will report. There is no reasonable justification, so the auditor refuses. Kodiak's words may be the same in both versions, such as \"a review will do.\" The facts around the request decide.",
           "followups": [
-            "What if Kodiak then stops the audit in Version 2?",
-            "Would a misunderstanding by the owner count?",
-            "What if the audit was almost finished?"
+            "What if Kodiak then refuses to let the audit continue?",
+            "What would the review report say about January's work?",
+            "Would a misunderstanding by Kodiak's owner count?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.reasonable-justification.card-matters.v2",
+          "id": "aud-engagement-acceptance-and-terms.reasonable-justification.card-matters.v3",
           "preset": "card-matters",
-          "text": "A review does not require testing the records, so a problem found in an audit might never appear in the review report. If clients could switch at will, a company could buy an audit, see what turned up, and trade down whenever the news was bad. Its lender would receive a tidy review report and no hint of what was found.\n\nAn auditor who agrees to such a switch has helped to hide the problem. When the loan fails, the lender's lawyers will ask why the change came in the same week as the discovery.",
+          "text": "A review consists mainly of inquiry and analytical procedures. A problem that an audit has uncovered might never show up in one, and that is the attraction for a client with something to hide.\n\nSuppose Grizzly Inc. overstated its inventory by $700,000. Its auditor asks for the count sheets, and the CFO proposes a review instead, \"to save time.\" If the auditor agrees and the matter is quietly dropped, Grizzly's lender receives a review report with no mention of an audit or of missing sheets.\n\nInventory and income stay overstated by $700,000. The lender renews a $2,000,000 loan that is secured by the inventory. When Grizzly fails, the goods bring in far less than expected, and the lender's lawyers find that the change was made in the same week as the question about the sheets.\n\nThe auditor is then part of the story. By agreeing, the firm helped to remove a warning that the lender had been about to receive.\n\nThe rule still leaves honest clients free. A company whose lender has gone should not have to pay for the rest of an audit that nobody will read.",
           "followups": [
-            "What should an auditor do after refusing?",
-            "Can an audit be changed to agreed-upon procedures?",
-            "Must the changed terms be in writing?"
+            "Which three steps follow if the client blocks the audit?",
+            "Must the changed terms be in writing?",
+            "Can an audit be changed to a compilation?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -890,8 +908,9 @@
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.reasonable-justification.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.reasonable-justification.card-example": 1,
-        "aud-engagement-acceptance-and-terms.reasonable-justification.card-matters": 2
+        "aud-engagement-acceptance-and-terms.reasonable-justification.card-example": 2,
+        "aud-engagement-acceptance-and-terms.reasonable-justification.card-matters": 3,
+        "aud-engagement-acceptance-and-terms.reasonable-justification.card-detail": 1
       }
     },
     {
@@ -899,46 +918,47 @@
       "hash": "33b8c6067971",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.sort-change-requests.card-plain.v1",
-          "preset": "card-plain",
-          "text": "For each request, ask one question: would the client still want this change if the audit were going well?\n\nA company whose lender has dropped the audit requirement would. It has no more use for the audit, good news or bad. A company that asks just after the auditor finds something wrong is running from the finding. A company whose auditor cannot get enough evidence is in a similar position: a review does not call for that evidence, so changing would make the gap disappear from view without filling it.",
+          "id": "aud-engagement-acceptance-and-terms.sort-change-requests.card-detail.v1",
+          "preset": "card-detail",
+          "text": "One question sorts them: would the client still ask for this if the audit were going well?\n\n**The lender no longer requires an audit: yes.** The reason lies outside the audit. No user is waiting for an opinion, so no user loses anything.\n\n**The auditor has discovered a problem: no.** Without the discovery, there would be no request. A smaller service would let the client avoid the result, and users would not learn of the problem.\n\n**The auditor could not get sufficient evidence: no.** This one is harder, because nobody may have acted dishonestly. A review calls for less evidence, so stepping down can look reasonable. But the gap in the evidence is itself something that users need to know. In an audit, it leads to a **qualified opinion or a disclaimer**. In a review, it would disappear, since the report on the new engagement does not mention the scope limitation that led to the change. That is why the change is refused.\n\nThe third case is a trap to watch for on the exam. A choice may say that a review is \"appropriate because the evidence is limited.\" The right response is to report the limitation in the audit report.\n\nA **misunderstanding** about the service is the other justified reason, and it belongs with the first case.",
           "followups": [
-            "What if the client misunderstood what an audit was?",
-            "What happens when evidence is missing and the audit continues?",
-            "What are the two accepted justifications?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-engagement-acceptance-and-terms.sort-change-requests.card-example.v1",
-          "preset": "card-example",
-          "text": "The auditor of Grizzly Inc., a private company, gets three requests over the years:\n\n- \"We thought an audit and a review were the same thing. Our investor only wants a review.\" A misunderstanding of the service: **justified**.\n- \"You say our warranty liability is $500,000 too low. Let's make this a compilation.\" It follows a finding: **not justified**.\n- \"We can't let you contact our largest customer, so please do a review instead.\" The change would hide a scope limitation: **not justified**.\n\nAll three end in the same request for less work. Only the first leaves nothing hidden from the investor.",
-          "followups": [
-            "What should the auditor do about the second request?",
-            "Would the report mention the original audit?",
-            "Would the new terms need to be in writing?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-engagement-acceptance-and-terms.sort-change-requests.card-matters.v1",
-          "preset": "card-matters",
-          "text": "The third case catches careful people. An auditor who cannot confirm receivables may feel that a review is an honest step down: less evidence, less assurance. But the reader of the review report is never told that $800,000 of receivables could not be supported. That is news a lender would badly want, and the audit report would have delivered it through a modified opinion.\n\nAn auditor who sorts these requests wrongly becomes part of the concealment, and the lender finds out only when the customers do not pay.",
-          "followups": [
-            "What kind of opinion follows a scope limitation?",
+            "What are the two accepted justifications?",
             "What if the client insists on the change?",
-            "Does the amount of work remaining matter?"
+            "Does the amount of audit work left matter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-engagement-acceptance-and-terms.sort-change-requests.card-example.v2",
+          "preset": "card-example",
+          "text": "The auditor of Grizzly Inc., a private company, receives three requests over the years.\n\n1. \"We thought an audit and a review were the same thing. Our investor wants only a review.\" A misunderstanding about the service: **justified**.\n2. \"You say our warranty liability is $500,000 too low. Let's make this a compilation.\" The request follows a finding: **not justified**.\n3. \"We can't let you contact our largest customer, so please do a review instead.\" The change would hide a scope limitation: **not justified**.\n\nAll three ask for less work. Only the first leaves nothing hidden from the investor.\n\n**Change one fact.** In the second case, Grizzly corrects the warranty liability by recording the $500,000. A month later, the investor writes that a compilation will be enough from now on. The problem has been corrected and not avoided, and the request now comes from a change in what the user needs. After confirming this with the investor, the auditor could find it justified.",
+          "followups": [
+            "What should the auditor do if Grizzly insists in the third case?",
+            "Would the new report mention the original audit?",
+            "What kind of opinion follows a scope limitation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-engagement-acceptance-and-terms.sort-change-requests.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The third kind of request misleads careful people, because it sounds modest: we have less evidence, so we will give less assurance.\n\nSuppose the auditor of Koala Co. cannot confirm $800,000 of receivables. The customers do not reply, and Koala has no shipping records. The CFO suggests a review, and the auditor agrees, thinking that a lower level of assurance suits the weaker evidence.\n\nThe review report does not mention the $800,000. Koala's lender knows that a review gives less assurance than an audit. It does not know that someone tried to verify $800,000 of the receivables and failed. It lends $500,000 against them. The customers never existed, and the lender collects nothing from the pledged receivables.\n\nAn audit report with a qualified opinion or a disclaimer would have given the lender the one fact that it needed.\n\nAn auditor who sorts these requests correctly may have an unhappy client. The one who sorts them wrongly has helped to hide a gap that it knew about. The lender would have had good reason to ask about it, if anyone had told the lender that there was something to ask.",
+          "followups": [
+            "What makes a scope limitation severe enough for a disclaimer?",
+            "Who should be told if the auditor withdraws?",
+            "When is changing to a review perfectly acceptable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.sort-change-requests.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.sort-change-requests.card-example": 1,
-        "aud-engagement-acceptance-and-terms.sort-change-requests.card-matters": 1
+        "aud-engagement-acceptance-and-terms.sort-change-requests.card-example": 2,
+        "aud-engagement-acceptance-and-terms.sort-change-requests.card-matters": 2,
+        "aud-engagement-acceptance-and-terms.sort-change-requests.card-detail": 1
       }
     },
     {
@@ -946,46 +966,47 @@
       "hash": "8f4b17f1e52b",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.unjustified-change-response.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The auditor has said, \"No, there is no good reason to change this,\" and the client has answered, \"Then you can't finish the audit.\" There is nothing left to do but leave properly.\n\nLeaving properly has three parts. Step away, if the law allows it. Tell the board or owners what happened, because they may not know that management shut the audit down. Then ask whether anyone else must be told, such as a regulator. The auditor does not go straight to outsiders; it first works out whether an obligation exists.",
+          "id": "aud-engagement-acceptance-and-terms.unjustified-change-response.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor has refused a change, and management will not let the audit go on. There is no engagement left to perform, so the auditor leaves, and it leaves in a way that tells the right people.\n\n1. **Withdraw, where law or regulation permits.** Some audits are required by law, and an auditor may not be free to walk away. Otherwise, staying would serve only the client's wish to say that an auditor is involved.\n2. **Communicate with those charged with governance.** The board or the owners may not know that management stopped the audit, or why. The auditor describes the circumstances: the request, the refusal, and what happened next.\n3. **Consider any obligation to report to others.** The auditor works out whether a law, a regulation, or a contract requires it to tell someone outside, such as a regulator. The step is to **consider**. It does not mean that the auditor informs the bank or the press on its own initiative, since client information is confidential.\n\nOn the exam, do not choose an answer that produces a report. \"Issue a review report\" gives in to the request. \"Issue a disclaimer and say nothing\" skips the communication. \"Notify the SEC at once\" turns the third step into a duty that may not exist.",
           "followups": [
-            "What makes a change unjustified?",
-            "Who are those charged with governance?",
-            "Could the auditor issue a review report instead?"
+            "What would make the requested change acceptable?",
+            "Who counts as those charged with governance?",
+            "What might a successor auditor later ask this auditor?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.unjustified-change-response.card-example.v1",
+          "id": "aud-engagement-acceptance-and-terms.unjustified-change-response.card-example.v2",
           "preset": "card-example",
-          "text": "The auditor of Koala Co., a private company, finds $220,000 of sales recorded before delivery. The CFO asks to convert the audit to a compilation. The auditor refuses, and the CFO locks the team out of the accounting system.\n\nThe auditor withdraws, since no law prevents it. It writes to Koala's board describing the request, the refusal, and the lockout. It then checks with its legal adviser whether a regulator, or anyone else outside Koala, must be informed.\n\nThe board, which had heard from the CFO only that \"the audit is taking a while\", now knows why.",
+          "text": "The auditor of Koala Co., a private company, finds $220,000 of sales recorded before delivery. The CFO asks to change the audit to a compilation.\n\n1. **Refuse the change.** The request follows a finding, so there is no reasonable justification. The CFO then locks the team out of the accounting system.\n2. **Withdraw.** No law requires the auditor to continue.\n3. **Communicate.** The auditor writes to Koala's board about the finding, the request, the refusal, and the lockout.\n4. **Consider others.** It asks its legal adviser whether anyone outside Koala must be told. The adviser finds no such obligation, so it tells no one else.\n\n**Change one fact.** The auditor writes to the board before it withdraws. The board overrules the CFO, restores the access, and asks the auditor to finish the audit. The auditor can now continue. The problem was that **management** blocked the work, and the people above management have removed the block. That is a good reason to tell them.",
           "followups": [
             "What if the CFO owned the whole company?",
-            "What if law prevented the auditor from withdrawing?",
-            "Would the next auditor hear about this?"
+            "Would a new auditor hear about this?",
+            "When may an auditor agree to change an engagement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.unjustified-change-response.card-matters.v1",
+          "id": "aud-engagement-acceptance-and-terms.unjustified-change-response.card-matters.v2",
           "preset": "card-matters",
-          "text": "An auditor who simply packs up and goes leaves the people who could act in the dark. The board may hear only that \"we parted ways over fees\", hire another firm, and let the same CFO start again. Shareholders pay for whatever the CFO was hiding.\n\nAn auditor who stays and goes along with it is worse off, with its name on a report meant to conceal a problem. The three steps take the auditor's name away from the statements and put the facts in front of those with the authority to fix them.",
+          "text": "An auditor who simply packs up leaves the people who could act without the facts.\n\nSuppose the auditor of Bear Co. refuses to change the audit, is shut out by the CEO, and resigns with a one-line letter that mentions \"scheduling differences.\" The board hears from the CEO that the firm was too expensive. It hires another firm, and the CEO goes on recording sales that never took place.\n\nOver the next year, false sales reach $1,300,000. Revenue and receivables are overstated by that amount, the board approves a bonus for the CEO on the strength of them, and it pays dividends that Bear cannot afford. The owners' money leaves the company twice. The auditor knew enough to stop it with one honest page.\n\nGiving in would have been worse. A compilation report on statements that the firm knew were wrong would have attached its name to them.\n\nThe three steps take the firm's name off the statements and put the facts in front of the directors, who can dismiss a CEO. They also protect the firm, which can show later what it knew, whom it told, and when.",
           "followups": [
-            "When may an auditor agree to a change?",
-            "What would a successor auditor ask the old firm?",
-            "Must the auditor always report outside the entity?"
+            "What does a predecessor tell a successor in such a case?",
+            "Must the auditor always report outside the entity?",
+            "What if law prevents the auditor from withdrawing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.unjustified-change-response.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.unjustified-change-response.card-example": 1,
-        "aud-engagement-acceptance-and-terms.unjustified-change-response.card-matters": 1
+        "aud-engagement-acceptance-and-terms.unjustified-change-response.card-example": 2,
+        "aud-engagement-acceptance-and-terms.unjustified-change-response.card-matters": 2,
+        "aud-engagement-acceptance-and-terms.unjustified-change-response.card-detail": 1
       }
     },
     {
@@ -993,46 +1014,47 @@
       "hash": "338659e06c2a",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.report-after-change.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Once the change is agreed for a good reason, the review stands on its own, as if it had been a review from the start.\n\nSaying \"this began as an audit\" might seem more open, but it would confuse readers. Some would wonder what went wrong. Others would think the statements had been partly audited and trust them more than a review deserves. Since the change was justified, nothing is being hidden, and the cleanest message is a plain review report with no history in it.",
+          "id": "aud-engagement-acceptance-and-terms.report-after-change.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Once a justified change has been agreed in writing, the new engagement stands on its own. The review report is written as if the engagement had been a review from the start.\n\nThree things stay out of it:\n\n- **The original engagement.** No \"we were originally engaged to audit.\"\n- **Procedures performed under it.** No list of confirmations or counts.\n- **Any scope limitation that led to the change.**\n\nThe reason is the reader. A mention of the abandoned audit could be taken in two wrong ways. Some would suspect that something bad was found. Others would believe that the statements were partly audited and give them more trust than a review deserves.\n\nThe silence is honest only because the reason was tested **before** the change. The auditor has already concluded that nothing is being avoided or hidden. If a scope limitation was the real reason for the request, the change should have been refused, and the audit report should have dealt with it.\n\nThere is one exception for procedures. A report on **agreed-upon procedures** lists the procedures performed, including earlier work that is among those agreed.\n\nOn the exam, a choice that offers \"an explanatory paragraph describing the reason for the change\" sounds open and responsible. It is wrong. So is \"a statement that the audit was not completed.\"",
           "followups": [
-            "Is there an exception for agreed-upon procedures?",
-            "What makes the change justified?",
-            "How are the new terms documented?"
+            "What reasons make the change justified in the first place?",
+            "Why is an agreed-upon procedures report different?",
+            "What should happen if evidence was missing in the audit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.report-after-change.card-example.v1",
+          "id": "aud-engagement-acceptance-and-terms.report-after-change.card-example.v2",
           "preset": "card-example",
-          "text": "Halfway through the audit of Bear Co., a private company, its lender agrees in writing to accept a review. The auditor has already confirmed receivables and observed the inventory count.\n\nAfter the new terms are signed and the review is finished, the report describes a review and gives the usual conclusion. It does not say, \"We also confirmed receivables of $640,000.\" A reader who saw that line could believe that receivables had been audited and only the rest reviewed. The confirmations stay in the firm's files.",
+          "text": "Halfway through the audit of Bear Co., a private company, its lender agrees in writing to accept a review. The auditor has already confirmed receivables and observed the inventory count.\n\n1. **Justification.** The lender's needs have changed. No problem was found, and no evidence was refused.\n2. **New terms.** Bear and the firm agree on them in writing.\n3. **The review.** The firm completes the procedures that a review requires.\n4. **The report.** It describes a review and gives a review conclusion. It does not say, \"We also confirmed receivables of $640,000.\"\n\nA reader who saw that sentence could believe that receivables had been audited and only the rest reviewed.\n\n**Change one fact.** The lender asks for a report on specified procedures applied to receivables, and confirmation is one of them. That is an agreed-upon procedures engagement. Its report lists the confirmation work and the findings, because the lender asked for exactly that. It still does not say that the work began as an audit.",
           "followups": [
-            "What if the change were to agreed-upon procedures?",
-            "Can the reviewer still use what the audit showed?",
-            "Could Bear Co. go back to an audit later?"
+            "What if the lender had not agreed to the change?",
+            "What would the new written terms have to cover?",
+            "Does the agreed-upon procedures report express an opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.report-after-change.card-matters.v1",
+          "id": "aud-engagement-acceptance-and-terms.report-after-change.card-matters.v2",
           "preset": "card-matters",
-          "text": "A lender compares reports quickly. One that says \"review, following an audit that was discontinued\" invites two wrong guesses: that the auditor found something terrible, which could cost an honest borrower its loan, or that the numbers carry more assurance than they do, which could cost the lender its money.\n\nThe silence is safe only because the reason was tested first. If the change had been made to bury a scope limitation, leaving it out of the report would be part of the deception. That is why an auditor must refuse such a change in the first place.",
+          "text": "A lender may read an accountant's report in two minutes. One unusual sentence can change the decision, in either direction.\n\nSuppose Cub Co. moves from an audit to a review for a good reason: the investor who wanted an audit has been bought out. The firm, trying to be open, writes, \"This engagement began as an audit, which was discontinued.\"\n\nOne bank reads it as a warning. It assumes that the auditor found something and turns down a $400,000 loan to a sound borrower. A second bank reads it the other way. It decides that the numbers must be \"mostly audited,\" charges a lower rate, and skips its own check of the receivables. Neither has understood what it received, which was a review and nothing more.\n\nLeaving the history out gives both banks the same clear message.\n\nThe same silence would be harmful if the reason for the change were bad. A report that omits a scope limitation, after a change made to bury it, conceals the one fact the lender needed. The strict test of the reason has to come first, because the report will give the reader no sign that anything had changed.",
           "followups": [
-            "Which reasons for a change are acceptable?",
-            "What level of assurance does the new report give?",
-            "What should the auditor do if the change is unjustified?"
+            "Which requests to change must the auditor refuse?",
+            "What does the auditor do if management insists?",
+            "Can earlier audit work ever appear in the new report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.report-after-change.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.report-after-change.card-example": 1,
-        "aud-engagement-acceptance-and-terms.report-after-change.card-matters": 1
+        "aud-engagement-acceptance-and-terms.report-after-change.card-example": 2,
+        "aud-engagement-acceptance-and-terms.report-after-change.card-matters": 2,
+        "aud-engagement-acceptance-and-terms.report-after-change.card-detail": 1
       }
     },
     {
@@ -1040,46 +1062,47 @@
       "hash": "64b9fb4c503e",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.change-to-agreed-upon-procedures.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An agreed-upon procedures report is a list: here is what I did, and here is what I found. If something the CPA already did is on the agreed list, leaving it out would make the list wrong.\n\nSo this report differs from a review report after a change, which stays silent about earlier work. Here the earlier work can appear, but as an ordinary item on the list. The report does not say that it started life in an audit, does not call it an audit procedure, and does not say whether the results are good or bad.",
+          "id": "aud-engagement-acceptance-and-terms.change-to-agreed-upon-procedures.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An agreed-upon procedures report consists of a list: what the CPA did, and what the CPA found. If earlier work is one of the agreed procedures, leaving it out would make the list incomplete.\n\nThat is why this case is an **exception** to the rule that a new report does not mention procedures performed under the original engagement. The exception is narrow:\n\n- The procedure must be **among those the engaging party agreed to**. Other audit work stays out.\n- It is described like any other procedure, with its findings. It is not called an **audit** procedure.\n- The report does **not refer to the original audit**.\n- It gives **no opinion** and no conclusion. Readers draw their own from the findings.\n\nThe change itself follows the ordinary test. It needs **reasonable justification**, such as a change in what the users of the report need. After it, **AT-C 215** applies. The parties agree on the terms in writing, and the engaging party acknowledges that the procedures are appropriate for its purpose.\n\nCompare the two reports after a justified change. A **review** report is silent about earlier work, because it gives a conclusion on the statements and an odd mention of extra work would confuse readers. An **agreed-upon procedures** report names earlier work, because the procedures are the content of the report. Exam choices may apply the review rule to both.",
           "followups": [
-            "Must this change also have a reasonable justification?",
+            "What reasons would not justify this change?",
             "Who decides which procedures are on the list?",
-            "Which standard applies after the change?"
+            "What does a review report leave out after a change?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.change-to-agreed-upon-procedures.card-example.v1",
+          "id": "aud-engagement-acceptance-and-terms.change-to-agreed-upon-procedures.card-example.v2",
           "preset": "card-example",
-          "text": "Midway through the audit of Panda Industries, a private company, its only lender says it no longer needs audited statements. It wants a CPA to count the vehicles pledged on its loan and agree the loan balance to the lender's records. Panda and the firm agree in writing.\n\nThe firm counted the vehicles last month. The new report says, \"We counted 24 delivery vans on January 12 and agreed the number to Panda's list without exception.\" It never mentions the audit. The firm had also tested payroll, but that is not on the lender's list, so the report leaves it out.",
+          "text": "Midway through the audit of Panda Industries, a private company, its only lender says that it no longer needs audited statements. It wants a CPA to count the vans pledged on its loan and to compare the loan balance with the lender's records.\n\n1. **Justification.** The user's needs have changed.\n2. **New agreement.** Panda and the firm agree on the terms in writing, and Panda acknowledges that the procedures are appropriate for its purpose.\n3. **Earlier work.** The firm had counted the vans on January 12. The count is on the agreed list.\n4. **The report.** \"We counted 24 delivery vans on January 12 and agreed the number to Panda's list without exception.\"\n5. **Left out.** The firm had also tested payroll. That is not on the list, so the report does not mention it.\n\n**Change one fact.** The count found 22 vans, and Panda's list shows 24. The report states both numbers and the difference of two. It does not say whether that is acceptable. The lender decides what the missing vans mean for its loan.",
           "followups": [
-            "What if the count had shown 22 vans?",
-            "Would a review report mention the van count?",
-            "Who concludes whether the collateral is enough?"
+            "May the report mention that an audit was started?",
+            "Which standard now governs the engagement?",
+            "What if Panda had asked for the change to hide the missing vans?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.change-to-agreed-upon-procedures.card-matters.v1",
+          "id": "aud-engagement-acceptance-and-terms.change-to-agreed-upon-procedures.card-matters.v2",
           "preset": "card-matters",
-          "text": "Applying the usual silence here would hurt the user. A lender who asked for the vans to be counted would get a report with no count in it, or would pay the firm to do the same count again.\n\nGoing too far the other way is the greater danger. If the report said \"during our audit we counted 24 vans\", the lender might think that everything else had been audited and lend against numbers nobody finished checking. Listing the procedure without its history gives the lender the fact it wanted and no false comfort beside it.",
+          "text": "Two mistakes are possible in this report, and each misleads the user in its own way.\n\n**Saying too little.** Suppose the lender of Sloth Bear Co. asks for a report on a count of machines pledged for a $600,000 loan. The firm counted them in January, during the audit, and leaves the count out, remembering that \"the new report never mentions earlier work.\" The lender receives a report without the one fact that it asked for, or Sloth Bear pays for the same count twice.\n\n**Saying too much.** Suppose the report says, \"During our audit, we counted 18 machines.\" The word \"audit\" suggests that the rest of the statements were examined too. In fact, the audit stopped halfway, and nobody had looked at a $350,000 debt to another lender. The first lender relaxes, does not ask about other debts, and later finds that it has to compete for the same machines.\n\nThe rule avoids both. The count appears, with its date and result, and nothing suggests any wider assurance. The lender knows exactly what was done and can see that everything else is still an open question, which it may want to ask about.",
           "followups": [
-            "What does an agreed-upon procedures report leave out?",
-            "What must the engaging party acknowledge?",
-            "What justifies changing an audit to this service?"
+            "Does this kind of report express an opinion?",
+            "What makes a change from an audit justified?",
+            "Why must the engaging party accept the procedures?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.change-to-agreed-upon-procedures.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.change-to-agreed-upon-procedures.card-example": 1,
-        "aud-engagement-acceptance-and-terms.change-to-agreed-upon-procedures.card-matters": 1
+        "aud-engagement-acceptance-and-terms.change-to-agreed-upon-procedures.card-example": 2,
+        "aud-engagement-acceptance-and-terms.change-to-agreed-upon-procedures.card-matters": 2,
+        "aud-engagement-acceptance-and-terms.change-to-agreed-upon-procedures.card-detail": 1
       }
     }
   ]

@@ -3,32 +3,32 @@
   "hash": "5fa420125fc7",
   "answers": [
     {
-      "id": "MCQ-BAR-01380.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01380.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Accept it, because it beats the 8% rate that fits its risk.\" A project is judged against a rate for its own risk, and 9.5% beats 8%.\n\n**Reject, short of the 11% WACC.** The WACC fits Kodiak's current business, not this safer one.\n\n**Reject, pure-play rates apply only to riskier projects.** The method works for safer lines too. It gives this one 8%.\n\n**Accept, a new line diversifies Kodiak.** Right decision, wrong reason. If it were expected to return only 7%, Kodiak should reject it.\n\n**Accept, beats the 8% rate for its risk.** This is the answer. It adds value, though it is below the WACC.",
+      "text": "The answer is \"Accept it, because it beats the 8% rate that fits its risk.\" A project should be judged against a discount rate that reflects its own risk, not the company's overall WACC.\n\n**Reject, short of the 11% WACC.** Kodiak's 11% WACC reflects the risk of the business it already runs. This project is in a safer line, so investors would accept a lower return on it. Using 11% sets the hurdle too high and turns away a project that earns more than its risk requires. This is the mistake the question is built to catch.\n\n**Reject, pure-play rates apply only to riskier projects.** The pure-play method works in both directions. It finds companies that operate only in the project's line of business and uses their betas to set a rate for that line, whether the line is riskier or safer than the company's own. Here it gives 8%.\n\n**Accept, a new line diversifies Kodiak.** The decision is right, but the reason is wrong. Diversification alone does not justify a project. If this project were expected to return only 7%, below the 8% rate for its risk, Kodiak should reject it, however different the line is.\n\n**Accept, beats the 8% rate for its risk.** This is the answer. The expected 9.5% return exceeds the 8% risk-adjusted rate, so the project adds value for Kodiak's owners, even though it falls below Kodiak's WACC.\n\nA company that uses one rate for every project makes two errors at once: it rejects safe projects like this one and accepts risky ones that do not earn enough for their risk. Over time, that steers the company into riskier businesses.",
       "followups": [
         "How is a pure-play beta turned into a discount rate?",
         "What if the comparable companies carried much more debt?",
         "What rate fits a project in a riskier line?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01380.mcq-concept.v2",
+      "id": "MCQ-BAR-01380.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A company's WACC fits the risk of its current business. A riskier or safer project needs its own rate.\n\nThe pure-play method takes the beta of companies that operate only in that line, uses it in CAPM, and blends it with debt at the project's financing mix. Betas are adjusted if those companies' debt levels differ much from the company's.\n\nUsing one rate for all projects rejects safe ones like this and accepts risky ones that do not earn enough. See [Adjusting for Project Risk](/bar/business-analysis-prospective/capital-structure#adjusting-for-project-risk).",
+      "text": "The question tests adjusting the discount rate for a project's risk.\n\nThe idea: a company's WACC is the return its investors require for the business it already runs. A project in a different line of business may be riskier or safer than that, and investors would require a higher or lower return on it to match. So WACC is the right hurdle rate only for projects of about the same risk as the company.\n\nThe rule: discount a project at a rate that reflects its own risk. The chapter's tool is the pure-play method: find companies that operate only in the project's line of business, use their beta in CAPM to get a cost of equity for that line, and blend it with the cost of debt at the project's financing mix. If the comparable companies carry much more or much less debt than the company, their betas are first adjusted for the difference in leverage.\n\nApplied to Kodiak: the pure-play companies are low-risk, and at Kodiak's capital structure they imply an 8% rate. The project's expected 9.5% return clears 8%, so Kodiak should accept it. Judged against the 11% WACC, it would have been rejected. Repeated over time, that error steers a company away from safe projects and toward risky ones that do not earn enough for their risk.\n\nSee [Adjusting for Project Risk](/bar/business-analysis-prospective/capital-structure#adjusting-for-project-risk).",
       "followups": [
         "How does CAPM turn a beta into a cost of equity?",
         "What if the project's expected return were 7.5%?",
         "Why does one company-wide rate favor risky projects?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01380.mcq-explain-choices": 2,
-    "MCQ-BAR-01380.mcq-concept": 2
+    "MCQ-BAR-01380.mcq-explain-choices": 3,
+    "MCQ-BAR-01380.mcq-concept": 3
   }
 }

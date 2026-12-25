@@ -3,33 +3,33 @@
   "hash": "4cd3136690d0",
   "answers": [
     {
-      "id": "MCQ-BAR-00130.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00130.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Sales mix variance; sales volume variance.\" A change in the proportions of products sold is a volume effect.\n\n**Sales quantity variance; sales volume variance.** The second part is right. The quantity variance measures total units sold, which were on budget.\n\n**Sales mix variance; flexible budget variance.** The first part is right. The flexible budget variance covers prices and costs, which were on budget.\n\n**Materials mix variance; materials quantity variance.** These concern inputs used in production, not products sold.\n\n**Sales mix variance; sales volume variance.** This is the answer. More low-margin crates lowers the average margin.",
+      "text": "The answer is \"Sales mix variance; sales volume variance.\" A shift in the proportions of products sold is a volume effect, and on the variance map the sales volume variance splits into a sales quantity variance and a sales mix variance.\n\n**Sales quantity variance; sales volume variance.** The second part is right, but the sales quantity variance measures selling more or fewer units in total at the budgeted mix. Panda sold exactly the budgeted number of crates, so its quantity variance is zero.\n\n**Sales mix variance; flexible budget variance.** The first part is right, but the flexible budget variance measures performance at the volume achieved: the prices charged and the costs incurred. Panda sold at budgeted prices and costs, so its flexible budget variance is zero. Which products were sold is a volume effect.\n\n**Materials mix variance; materials quantity variance.** These sit on the cost side of the map. The materials mix variance concerns the proportions of inputs used in production, and it is part of the materials quantity variance. Panda's question is about products sold, not inputs used.\n\n**Sales mix variance; sales volume variance.** This is the answer. Selling more of the lower-margin model than planned lowers the average contribution margin per crate, so the mix variance is unfavorable. Together with the sales quantity variance, it makes up the sales volume variance.\n\nBecause total units, prices, and costs were all on budget, Panda's entire static budget variance is this unfavorable sales mix variance.",
       "followups": [
         "Why is a mix shift a volume effect, not a price effect?",
         "Where does the sales price variance sit on the map?",
         "What if Panda had also sold more crates in total?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00130.mcq-concept.v2",
+      "id": "MCQ-BAR-00130.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The static budget variance splits into two parts:\n\n- **Sales volume variance:** flexible budget less static budget. It splits into **sales quantity** (total units sold) and **sales mix** (the proportion of each product).\n- **Flexible budget variance:** actual less flexible budget. It covers selling prices and costs.\n\nPanda's total units, prices, and costs were all on budget. Only the proportions changed, toward the lower-margin model. So the one variance left is an unfavorable sales mix variance, which belongs to sales volume.\n\nSee [The Variance Map](/bar/business-analysis-historical/variance-analysis#the-variance-map).",
+      "text": "This question tests the variance map: every variance is a branch of the static budget variance, and each branch answers one question.\n\nThe first split asks whether operating income missed the plan because of volume or because of performance at the volume achieved:\n\n- The **sales volume variance** (flexible budget minus static budget) covers volume. It splits again into the **sales quantity variance**, for the total number of units sold, and the **sales mix variance**, for the proportions of products sold.\n- The **flexible budget variance** (actual minus flexible budget) covers performance: the sales price variance and the cost variances, which split into price, rate, and spending variances and quantity and efficiency variances. The materials mix and yield variances sit under quantity.\n\nPanda's facts close every branch but one:\n\n| Branch | Panda in Year 2 | Variance |\n|---|---|---|\n| Total crates sold | On budget | Sales quantity: zero |\n| Proportions of models sold | Shifted to the lower-margin model | Sales mix: unfavorable |\n| Prices and costs | On budget | Flexible budget: zero |\n\nA different mix of products is about which units were sold, not what they sold for or cost, so it is a volume effect. The answer is the sales mix variance, part of the sales volume variance. See [The Variance Map](/bar/business-analysis-historical/variance-analysis#the-variance-map).",
       "followups": [
         "Why is the production volume variance missing from the map?",
         "Where would a materials mix variance appear on the map?",
         "Which variances make up the flexible budget variance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00130.mcq-explain-choices": 2,
-    "MCQ-BAR-00130.mcq-concept": 2,
+    "MCQ-BAR-00130.mcq-explain-choices": 3,
+    "MCQ-BAR-00130.mcq-concept": 3,
     "MCQ-BAR-00130.mcq-remember": 1
   }
 }

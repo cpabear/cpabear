@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00769.mcq-concept.v2",
+      "id": "MCQ-REG-00769.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An NOL is negative taxable income, but three items have their own rules:\n\n| Item | Effect on the NOL |\n|---|---|\n| Dividends-received deduction | Allowed in full; its taxable income limit does not apply when the DRD creates or increases an NOL |\n| Charitable contributions | Cannot create an NOL; the 10% cap is figured on taxable income before the charitable deduction and the DRD, so if that is zero or negative, nothing is deductible and the contributions carry forward |\n| Net capital loss | Never offsets ordinary income, so it does not add to the NOL; it carries back 3 years and forward 5 under the capital loss rules |\n\nSo Kodiak's NOL is $100,000, which carries forward indefinitely. See [Net operating losses](/reg/taxation-of-entities/c-corporation#net-operating-losses).",
+      "text": "This question tests what goes into a corporation's current-year NOL. An NOL is negative taxable income, but three items follow their own rules when income is negative:\n\n| Item | Effect on the NOL |\n|---|---|\n| Dividends-received deduction | Allowed in full; its taxable income limit does not apply when the DRD creates or increases an NOL |\n| Charitable contributions | Cannot create an NOL; the 10% cap is figured on taxable income before the charitable deduction and the DRD, so if that is zero or negative, nothing is deductible and the contributions carry forward |\n| Net capital loss | Never offsets ordinary income, so it does not add to the NOL; it carries back 3 years and forward 5 under the capital loss rules |\n\nFor Kodiak:\n\n| Step | Amount |\n|---|---:|\n| Gross profit - operating expenses + dividends: $500,000 - $650,000 + $100,000 | ($50,000) |\n| Charitable deduction: 10% of a negative amount | 0 |\n| DRD: 50% × $100,000, in full | (50,000) |\n| Capital loss | 0 |\n| NOL | ($100,000) |\n\nThe NOL is $100,000, and it carries forward indefinitely. The $20,000 of contributions and the $30,000 capital loss wait for later years under their own rules. See [Net operating losses](/reg/taxation-of-entities/c-corporation#net-operating-losses).",
       "followups": [
         "How much of this NOL can Kodiak use next year?",
         "Why can't contributions create an NOL?",
         "Can the 2026 NOL be carried back?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00769.mcq-steps.v2",
+      "id": "MCQ-REG-00769.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start before the special deductions.** $500,000 - $650,000 + $100,000 = -$50,000.\n2. **Apply the charitable cap.** 10% of a negative amount is zero. The $20,000 carries forward.\n3. **Compute the DRD.** 50% × $100,000 = $50,000.\n4. **Skip the DRD limit.** The DRD increases an NOL, so deduct it in full.\n5. **Leave out the capital loss.** It cannot offset ordinary income.\n6. **Compute.** -$50,000 - $50,000 = -$100,000, an **NOL of $100,000**.",
+      "text": "1. **Compute taxable income before the charitable deduction and the DRD.** $500,000 - $650,000 + $100,000 = -$50,000.\n2. **Apply the charitable cap.** 10% of a negative amount is zero, so none of the $20,000 is deductible. It carries forward.\n3. **Compute the DRD.** Kodiak owns 10%, so the rate is 50%: 50% × $100,000 = $50,000.\n4. **Check the DRD limit.** The DRD increases an NOL, so the limit does not apply. Deduct the full $50,000.\n5. **Leave out the capital loss.** A net capital loss cannot offset ordinary income. The $30,000 carries back 3 years and forward 5.\n6. **Compute the NOL.** -$50,000 - $50,000 = -$100,000, an NOL of $100,000.\n\nOn the exam, build a corporate NOL from income, operating expenses, dividends received, and the full DRD. Contributions and capital losses go to their own carryovers.",
       "followups": [
         "What if Kodiak had received no dividends?",
         "What if Kodiak also had $30,000 of capital gains?",
         "What if operating expenses were $700,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00769.mcq-explain-choices": 1,
-    "MCQ-REG-00769.mcq-concept": 2,
-    "MCQ-REG-00769.mcq-steps": 2
+    "MCQ-REG-00769.mcq-concept": 3,
+    "MCQ-REG-00769.mcq-steps": 3
   }
 }

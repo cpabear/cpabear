@@ -1,4 +1,4 @@
-import { getAskSide } from "../AskAI/side";
+import { chosenAskSide } from "../AskAI/side";
 import { savedAskWidth } from "../AskAI/width";
 import {
   countsTime,
@@ -193,7 +193,7 @@ function noteSettings(): void {
   const scale = parseFloat(root.style.getPropertyValue("--cpab-text-scale")) || 1;
   const data: SettingsEvent["data"] = {
     askOpened,
-    askSide: getAskSide(),
+    askSide: chosenAskSide(),
     askWidth: savedAskWidth(),
     textSize: Math.round(scale * 100),
     colorMode: root.getAttribute("data-theme") === "dark" ? "dark" : "light",

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00584.mcq-concept.v2",
+      "id": "MCQ-REG-00584.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The kiddie tax stops parents from shifting investment income to a child in a lower bracket. It applies to a child with enough unearned income, a living parent, and no joint return, who at year-end is:\n\n- under 18;\n- 18, with earned income not more than half of support; or\n- 19 through 23, a full-time student, with earned income not more than half of support.\n\nAva earns over half her support, Ben is part time, and Cal is too old. So only Dee is subject to it. See [Kiddie Tax](/reg/taxation-of-individuals/other-individual-taxes#kiddie-tax).",
+      "text": "This question tests which children are subject to the kiddie tax.\n\nThe kiddie tax keeps parents from shifting investment income to a child in a lower bracket. It applies to a child who has unearned income above the threshold, does not file a joint return, has at least one living parent, and at year-end falls in one of three age groups:\n\n| Age at year-end | Subject to the kiddie tax if |\n|---|---|\n| Under 18 | Always |\n| 18 | Earned income is not more than half of his or her own support |\n| 19 through 23 | A full-time student whose earned income is not more than half of his or her own support |\n\nThe support test asks whether the child pays his or her own way with earnings. A child who does falls outside the tax.\n\nApply it:\n\n- **Ava (18)** earns more than half of her support. Not subject.\n- **Ben (21)** is a part-time student. Not subject.\n- **Cal (24)** is past the age range. Not subject.\n- **Dee (20)** is a full-time student with no earnings. Subject.\n\nSo Dee's unearned income above $2,700 is taxed at her parent's rate. See [Kiddie Tax](/reg/taxation-of-individuals/other-individual-taxes#kiddie-tax).",
       "followups": [
         "What if Dee filed a joint return with a spouse?",
         "What counts as unearned income for the kiddie tax?",
         "How are Dee's wages taxed if she takes a job?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00584.mcq-explain-choices": 1,
-    "MCQ-REG-00584.mcq-concept": 2,
+    "MCQ-REG-00584.mcq-concept": 3,
     "MCQ-REG-00584.mcq-remember": 1
   }
 }

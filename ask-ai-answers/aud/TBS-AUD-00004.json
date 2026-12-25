@@ -3,45 +3,45 @@
   "hash": "67e897d14fd4",
   "answers": [
     {
-      "id": "TBS-AUD-00004.tbs-concept.v1",
+      "id": "TBS-AUD-00004.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The terms of an audit rest on preconditions, and they must be agreed in writing and kept current.\n\n- **Before acceptance.** The successor gets the client's authorization and asks the predecessor about matters such as fraud and disagreements.\n- **Preconditions.** An acceptable reporting framework, and management's acknowledgment of its responsibilities, including internal control.\n- **Recurring audits.** Revise the terms when circumstances call for it. Otherwise remind management and document the reminder.\n- **Change to a review.** It needs reasonable justification, such as changed bank requirements. Avoiding a modified opinion is not one.\n\nSablewood's case tests each stage, from the CFO's requests through a later change. See [Preconditions for an Audit](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#preconditions-for-an-audit).",
+      "text": "The terms of an audit are not settled once. They matter before the firm accepts, when the letter is signed, each year after that, and whenever someone asks for a change.\n\n- **Contact with the predecessor.** Some of it helps the firm decide whether to take the client, and some helps later with the opening balances. Ask which purpose a step serves. The client has to authorize it either way, because the predecessor must keep client information confidential. Whatever the successor learns, its conclusions are its own.\n- **Preconditions.** The framework must be acceptable. Management must acknowledge its responsibility for the statements, for internal control, and for giving access. If one of these is missing, the firm does not accept, unless a law requires the audit.\n- **What the letter must contain.** It covers the objective and scope, both sides' responsibilities, the inherent limitations of an audit, the framework, and the expected reports. Other content, such as fees and timing, is optional.\n- **Later years.** The auditor asks each year whether something calls for new terms, such as a new framework, new owners or senior management, a significant change in the business, or new reporting requirements. If nothing does, a reminder is still needed, and it is documented.\n- **A request for a lower service.** The auditor agrees only with reasonable justification. A real change in what users need is one. Escaping a problem that the audit has run into is not. If the auditor agrees, the new report stands alone.\n\nWatch the difference between a client that asks and one that refuses. The first can be answered with an explanation. The second may mean that a precondition is missing.\n\nFor Sablewood, place each item at its stage, then apply that stage's rule. See [Preconditions for an Audit](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#preconditions-for-an-audit).",
       "followups": [
-        "Why does the predecessor need the client's authorization?",
-        "What happens if management refuses to acknowledge its responsibilities?",
-        "What counts as reasonable justification for a change?"
+        "What if the client will not let the predecessor respond?",
+        "What makes a financial reporting framework acceptable?",
+        "How do the terms work in an issuer's audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00004.tbs-steps.v1",
+      "id": "TBS-AUD-00004.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Fraud inquiries (first table, B2).** A successor must ask the predecessor about fraud and noncompliance, so this is required before the firm accepts the engagement.\n2. **Year 2 documentation (B3).** Reviewing it helps with opening balances but is not required. It is permitted after acceptance, with Sablewood's authorization.\n3. **Relying on the predecessor (B4).** The successor is responsible for its own conclusions, so it is not permitted to cite the predecessor as partial support for its opinion.\n4. **U.S. GAAP (second table, B2).** The letter must identify the reporting framework. Keep the item, because GAAS require the letter to include it.\n5. **Internal control (B3).** Management must acknowledge its responsibility for internal control before an audit can be accepted, and no law requires this audit. Decline unless management relents.\n6. **Paragraph 4 (B4).** The letter must describe the inherent limitations of an audit. Keep the paragraph, whatever the bank may think of it.\n7. **Paragraph 6 (B5).** GAAS do not require the letter to cover arrangements with the predecessor auditor. The firm can therefore make the change.\n8. **Income tax basis (third table, B2).** The reporting framework changes, so revise the terms and document them in a new written agreement.\n9. **5% growth (B3).** Nothing significant has changed. Keep the terms, remind management of them, and document the reminder.\n10. **Covenant report (B4).** The auditor will now issue a new report, so revise the terms and document them in a new written agreement.\n11. **Reviewed statements accepted (fourth table, B2).** The bank's decision is a reasonable justification for the change. Agree and document the new terms in writing. The review report does not mention the audit.\n12. **Missing confirmations (B3).** Refuse the change, because the CEO wants it only to avoid a modified opinion. If Sablewood will not let the audit continue, withdraw and inform the board.",
+      "text": "1. **Asking about fraud and noncompliance (first table, B2).** These inquiries bear on whether to take the client: **Required before the firm accepts the engagement**.\n2. **Reviewing the Year 2 documentation (B3).** This helps with opening balances, not with the decision to accept. Corbin Tate's reply asks for acceptance and authorization first: **Permitted after acceptance, with Sablewood's authorization**.\n3. **Naming Corbin Tate's audit in the report (B4).** The firm's conclusions on opening balances are its own, whatever it read: **Not permitted**.\n4. **Item 1, U.S. GAAP (second table, B2).** The letter must name the framework, and Year 3 is under U.S. GAAP. A possible switch in Year 4 can be handled then: **Keep the item: GAAS require the letter to include it**.\n5. **Item 2, internal control (B3).** The CFO is not just asking for different wording. The email says that management will not accept the responsibility, and that its answer has not changed. No law requires this audit, so the exception does not apply: **Decline unless management relents: a precondition is missing**. Keeping words that nobody will sign solves nothing.\n6. **Item 3, paragraph 4 (B4).** It states the inherent limitations of an audit, which the letter must include. The CFO is worried about how the bank will read it, and the firm can explain: **Keep the item: GAAS require the letter to include it**.\n7. **Item 4, paragraph 6 (B5).** Arrangements with a predecessor are optional content, and Sablewood says that it will sign the consent letter anyway: **Make the change: GAAS do not require the item in the letter**.\n8. **Income tax basis (third table, B2).** The framework changes, and so does the form of the report. The bank's agreement makes the switch workable, but the Year 3 terms no longer fit: **Revise the terms and document them in a new written agreement**.\n9. **Revenue up 5% (B3).** Nothing that matters has changed, and 5% is not a significant change in size. A reminder is still required each year: **Keep the terms; remind management of them and document it**.\n10. **Covenant report (B4).** The terms must cover each report the firm expects to issue, and this one is new: **Revise the terms and document them in a new written agreement**.\n11. **Bank accepts a review (fourth table, B2).** The need for an audit has gone, and the team has found no problems, so the change is justified. The old letter covers only an audit: **Agree; document the new terms in writing; the review report does not mention the audit**.\n12. **Unconfirmed receivables (B3).** The team lacks evidence for 60% of receivables, and the CEO blocks the other way to get it. The bank still requires an audit, and the aim is to avoid a modified opinion: **Refuse; if Sablewood will not let the audit continue, withdraw and inform the board**. A review with a modified conclusion would still hide the problem.",
       "followups": [
-        "What may a successor learn from the predecessor's documentation?",
-        "Why doesn't the review report mention the audit?",
-        "How often must the terms be revisited?"
+        "What if a law required Sablewood to be audited?",
+        "What if Corbin Tate had limited its replies?",
+        "What if the bank wanted agreed-upon procedures instead of a review?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00004.tbs-exhibits.v1",
+      "id": "TBS-AUD-00004.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Reply from Predecessor Auditor.** For the first table, note that Corbin Tate answered about integrity, fraud, disagreements and internal control, and why it left. Note its conditions for letting you review documentation.\n\n**Draft Engagement Letter.** Each request targets one numbered paragraph, so read paragraphs 1, 3, 4 and 6. Ask of each whether GAAS require that content and whether it is a precondition. Paragraph 7's timing and fee are not in dispute.\n\n**Email from CFO.** These four items are the rows of the second table. Note the reason behind each, and especially how firm management is on internal control. Also weigh whether any law requires this audit, which the task states. The third and fourth tables rest on the task's own facts, not on the exhibits.",
+      "text": "**Reply from Predecessor Auditor.** This is for the first table.\n\n- **The five numbered replies.** They show the kinds of matters a successor asks about, and the date shows when it asked. Nothing in the replies decides an answer by itself.\n- **The last paragraph.** Read its conditions closely, and note what has to happen first and who has to agree.\n- **The fee increase and the significant deficiency.** They are useful background for the audit, but they change no answer.\n\n**Draft Engagement Letter.** This is for the second table. Each request aims at one paragraph.\n\n- **Paragraphs 1, 3, 4, and 6.** For each, ask whether GAAS require the content, and whether the audit could go ahead without it. Those are two different questions.\n- **Paragraph 5.** It describes the report the firm expects to issue. Keep it in mind for the third table.\n- **Paragraphs 2, 7, and 8.** Nobody disputes them. They change no answer.\n\n**Email from CFO.** Read the wording of each request as well as its subject.\n\n- **The reason given.** Ask whether a bank's possible reaction, or a plan for a later year, bears on what this year's letter must say.\n- **The tone.** Separate what the CFO would like from what the CFO says management will not sign.\n- **Offers.** Note anything that Sablewood says it will do regardless of the letter.\n\nThe task itself supplies the other facts. It says what the bank requires and whether any law requires an audit. The third and fourth tables rest on their own rows. In each, look for what has changed since the letter was signed, who wants the change, and why.",
       "followups": [
-        "What must the written terms of an audit include?",
-        "When must a successor contact the predecessor?",
-        "How does a recurring audit differ from a first audit?"
+        "Who decides which working papers the successor may see?",
+        "What are the warning signs about management's integrity?",
+        "When may a tax-basis framework be acceptable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00004.tbs-concept": 1,
-    "TBS-AUD-00004.tbs-steps": 1,
-    "TBS-AUD-00004.tbs-exhibits": 1
+    "TBS-AUD-00004.tbs-concept": 2,
+    "TBS-AUD-00004.tbs-steps": 2,
+    "TBS-AUD-00004.tbs-exhibits": 2
   }
 }

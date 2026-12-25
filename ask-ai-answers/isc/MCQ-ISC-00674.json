@@ -3,33 +3,33 @@
   "hash": "19d1a2bef27b",
   "answers": [
     {
-      "id": "MCQ-ISC-00674.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00674.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that DC2 is not met, since the principal commitments are not stated. A reference to contracts does not put them in the description.\n\n**Not met, since the principal commitments are not stated.** This is the answer. The 99.95% availability and 72-hour breach notification commitments are in every customer's agreement, so they are principal and must be stated.\n\n**Met, since the agreement is available to every customer.** Many readers, such as prospective customers and regulators, never see it. The service auditor evaluates the description itself.\n\n**Met, since the commitments apply to every customer alike.** That is what makes them principal, so it is a reason to state them.\n\n**Not met unless every contract's terms are summarized.** DC2 asks only for the principal commitments, not individually negotiated promises.",
+      "text": "The answer is that DC2 is not met, since the principal commitments are not stated. DC2 requires the principal service commitments and system requirements to appear in the description itself, and a reference to the contracts does not put them there.\n\n**Not met, since the principal commitments are not stated.** This is the answer. Polar's 99.95% monthly availability commitment and its 72-hour breach notification commitment are in the standard agreement every customer signs, so they are principal. The description has to state them, so that readers understand the service and the controls the opinion addresses. Pointing to the agreement leaves them out.\n\n**Met, since the agreement is available to every customer.** Making the agreement available does not put the commitments in the description. Many readers of a SOC 2® report never see the agreement: other specified parties such as business partners, prospective customers, and regulators have not signed one. And the description is what the service auditor evaluates against the criteria.\n\n**Met, since the commitments apply to every customer alike.** Applying to every customer is what makes these commitments principal, and that is exactly why DC2 requires them to be stated. It is a reason to include them, not to leave them out.\n\n**Not met unless every contract's terms are summarized.** The conclusion is right, but the fix overshoots. DC2 asks only for the principal commitments. Special promises negotiated by individual customers need not be described.\n\nThe fix is short: state the availability and breach notification commitments in the description.",
       "followups": [
         "Who besides customers reads a SOC 2® report?",
         "What makes a commitment principal rather than special?",
         "Would DC2 be met if Polar quoted the commitments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00674.mcq-concept.v2",
+      "id": "MCQ-ISC-00674.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A SOC 2® report is built around the organization's commitments, since controls and system incidents are measured against them. Readers need to know what was promised.\n\nDC2 asks for the **principal** service commitments and system requirements, those that help a broad range of users understand the service. A commitment to every customer is principal. These must actually be **stated**, not just referenced in contracts.\n\nPolar's 99.95% availability and 72-hour breach notice are principal, but the draft only points to the subscription agreement. So DC2 is not met.\n\nSee [DC1 and DC2: Services, Commitments, and Requirements](/isc/soc-engagements/the-system-description#dc1-and-dc2-services-commitments-and-requirements).",
+      "text": "This question tests a requirement of DC2 that drafts often miss: the principal commitments must actually be stated in the description.\n\nThe idea: a SOC 2® examination is built around the service organization's service commitments and system requirements. The controls are evaluated by whether they provide reasonable assurance that those commitments and requirements are achieved, and system incidents are measured against them. A reader who does not know what Polar promised cannot understand what the report is telling them. So the description must say what the principal commitments are, in its own words.\n\nThe rule has two parts:\n\n1. DC2 asks for the **principal** service commitments and system requirements, those that help a broad range of users understand the service and the controls. A commitment made to every customer is principal; a special promise in one customer's contract is not.\n2. The commitments must actually be **stated**. Referring readers to the contracts does not meet DC2.\n\nApplied to Polar's draft: the 99.95% availability and 72-hour breach notification commitments appear in the standard agreement that every customer signs, so both are principal. The draft does not state them; it says they are \"set out in each customer's subscription agreement, which is available on request.\" That is a pointer, not a disclosure, so DC2 is not met. Polar should state the two commitments and can leave out promises negotiated by individual customers. See [DC1 and DC2: Services, Commitments, and Requirements](/isc/soc-engagements/the-system-description#dc1-and-dc2-services-commitments-and-requirements).",
       "followups": [
         "How do commitments shape the service auditor's tests?",
         "Does a SOC 1® description have to state commitments?",
         "Where do commitments usually sit in a description?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00674.mcq-explain-choices": 2,
-    "MCQ-ISC-00674.mcq-concept": 2,
+    "MCQ-ISC-00674.mcq-explain-choices": 3,
+    "MCQ-ISC-00674.mcq-concept": 3,
     "MCQ-ISC-00674.mcq-remember": 1
   }
 }

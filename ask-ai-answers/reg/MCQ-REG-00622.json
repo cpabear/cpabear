@@ -3,33 +3,33 @@
   "hash": "6cc4caed91a9",
   "answers": [
     {
-      "id": "MCQ-REG-00622.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00622.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is on Schedule 1, line 8z. The fee is taxable, but judging one contest is not a trade or business, and it has no line of its own. There is no self-employment tax.\n\n**On Schedule C, with self-employment tax.** Schedule C is for a business carried on regularly for profit. This is a single job she will not repeat.\n\n**On Schedule 1, line 8j, as hobby income.** A hobby is not done for profit. Tia took the job to be paid.\n\n**On Form 1040, line 1a, as wages.** She is not the business's employee and got no Form W-2.\n\n**On Schedule 1, line 8z, as other income.** This is the answer. A Form 1099-NEC shows only that a nonemployee was paid, not that it is business income.",
+      "text": "The answer is on Schedule 1, line 8z, as other income. The fee is taxable, but judging one art contest is not a trade or business, so it does not belong on Schedule C. It has no line of its own, so it goes on line 8z, with no self-employment tax.\n\n**On Schedule C, with self-employment tax.** This is the draft's treatment. Schedule C is for a trade or business, carried on regularly for profit. A single paid task that Tia has never done before and does not plan to repeat is not one.\n\n**On Schedule 1, line 8j, as hobby income.** Line 8j is for an activity not engaged in for profit. Tia judged the contest to be paid, so it is not a hobby; it is a one-time job.\n\n**On Form 1040, line 1a, as wages.** Tia is not the business's employee, and no Form W-2 was issued. Line 1a is for wages.\n\n**On Schedule 1, line 8z, as other income.** This is the answer. Line 8z is for income that has no line of its own and does not come from a business.\n\nForm 1099-NEC tells the reviewer only that the fee was paid to someone who is not an employee, not that it is business income. Removing Schedule C and Schedule SE also removes the self-employment tax and the adjustment for half of it.",
       "followups": [
         "What if Tia judged contests every month?",
         "Are hobby expenses deductible against line 8j income?",
         "What else goes on Schedule 1, line 8z?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00622.mcq-concept.v2",
+      "id": "MCQ-REG-00622.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A Form 1099-NEC does not decide where a fee goes. The activity does:\n\n| Activity | Where the income goes | Self-employment tax? |\n|---|---|---|\n| A trade or business, carried on regularly for profit | Schedule C | Yes |\n| An activity not engaged in for profit (a hobby) | Schedule 1, line 8j, with no deduction for expenses | No |\n| A one-time paid task that is not a business | Schedule 1, line 8z | No |\n\nTia teaches full time and judged one contest, so it is not regular enough to be a business. She did it for pay, so it is not a hobby either. That leaves line 8z, with no self-employment tax. See [Nonemployee Compensation on Form 1099-NEC](/reg/taxation-of-individuals/how-to-review-form-1040#nonemployee-compensation-on-form-1099-nec).",
+      "text": "This question tests the line between business income and other income, which the form behind a payment does not settle.\n\nForm 1099-NEC reports fees paid to someone who is not an employee, and that is all it says. Where the fee goes depends on the activity:\n\n| Activity | Where the income goes | Self-employment tax? |\n|---|---|---|\n| A trade or business, carried on regularly for profit | Schedule C | Yes |\n| An activity not engaged in for profit (a hobby) | Schedule 1, line 8j, with no deduction for expenses | No |\n| A one-time paid task that is not a business | Schedule 1, line 8z | No |\n\nTia teaches full time. She judged one art contest, had never done such work, and does not plan to again. That is not regular, so it is not a trade or business. But she did it to be paid, so it is not a hobby either. The $1,500 is taxable income with no line of its own, so it goes on line 8z.\n\nMoving it there removes Schedule C and Schedule SE, so the self-employment tax and the adjustment for half of it disappear. Compare a side business: consulting fees someone earns regularly do belong on Schedule C, with self-employment tax. See [Nonemployee Compensation on Form 1099-NEC](/reg/taxation-of-individuals/how-to-review-form-1040#nonemployee-compensation-on-form-1099-nec).",
       "followups": [
         "Does a Form 1099-NEC ever report wages?",
         "Is the $1,500 still subject to income tax?",
         "How does hobby income differ from line 8z income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00622.mcq-explain-choices": 2,
-    "MCQ-REG-00622.mcq-concept": 2,
+    "MCQ-REG-00622.mcq-explain-choices": 3,
+    "MCQ-REG-00622.mcq-concept": 3,
     "MCQ-REG-00622.mcq-remember": 1
   }
 }

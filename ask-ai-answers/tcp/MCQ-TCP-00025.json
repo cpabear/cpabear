@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00025.mcq-concept.v2",
+      "id": "MCQ-TCP-00025.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The kiddie tax reaches only net unearned income, the amount above the threshold. A smaller amount keeps the child's own tax treatment.\n\nFor 2026, the first $1,350 is offset by the child's standard deduction. The next $1,350 is taxed at the child's rate. Only what is above $2,700 is taxed at the parent's rate.\n\nThis child has $2,500, so nothing reaches Dana's 32% rate. A dependent with only unearned income gets a $1,350 standard deduction, not the single filer's $16,100.\n\nSee [Tax on a Child's Unearned Income (Kiddie Tax)](/tcp/individual-compliance-and-tax-planning/#tax-on-a-childs-unearned-income-kiddie-tax).",
+      "text": "This question tests where the kiddie tax starts: only net unearned income, the amount above the threshold, is taxed at the parent's rate.\n\nThe idea: the kiddie tax does not tax all of a child's investment income at the parent's rate. A modest amount keeps the child's own treatment. The first layer is offset by the child's standard deduction, the second is taxed at the child's own rate, and only what lies above both is taxed at the parent's rate.\n\nFor 2026, each of the first two layers is $1,350:\n\n| Layer, 2026 | Child's interest | Treatment | Tax |\n|---|---:|---|---:|\n| First $1,350 | $1,350 | Standard deduction | $0 |\n| Next $1,350 | 1,150 | Child's 10% rate | 115 |\n| Above $2,700 | 0 | Dana's 32% rate | 0 |\n| Total | $2,500 | | $115 |\n\nA dependent whose income is all unearned gets a standard deduction of $1,350, not the $16,100 of a single filer. The child is 17, so the kiddie tax would reach any net unearned income, but there is none. That is why the answer is $115. Keeping a child's investment income at or below $2,700 keeps all of it at the child's own rates. See [Tax on a Child's Unearned Income (Kiddie Tax)](/tcp/individual-compliance-and-tax-planning/#tax-on-a-childs-unearned-income-kiddie-tax).",
       "followups": [
         "When does the kiddie tax stop applying as a child ages?",
         "How would a 529 plan help avoid the kiddie tax?",
         "Are a child's summer job wages ever taxed at Dana's rate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00025.mcq-steps.v1",
+      "id": "MCQ-TCP-00025.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Standard deduction.** A dependent with only unearned income: $1,350.\n2. **Taxable income.** $2,500 - $1,350 = $1,150.\n3. **Net unearned income.** Unearned income of $2,500 is below the $2,700 threshold, so net unearned income is zero. Nothing is taxed at Dana's rate.\n4. **Tax at the child's rate.** 10% × $1,150 = $115.\n\nAnswer: $115.\n\nBefore reaching for the parent's rate, compare unearned income with the threshold. If it is $2,700 or less for 2026, the kiddie tax computation stops there.",
+      "text": "1. **Standard deduction.** A dependent with only unearned income gets the $1,350 base amount, not the full deduction for a single filer.\n2. **Taxable income.** $2,500 - $1,350 = $1,150.\n3. **Kiddie tax test.** At 17, the child is young enough for the kiddie tax. It reaches only unearned income above two layers of the base amount, though: 2 × $1,350 = $2,700. The child's $2,500 is below that, so none of it is taxed at Dana's 32% rate.\n4. **Tax.** All of the taxable income falls in the second layer, which is taxed at the child's own rate: $1,150 × 10% = **$115**.\n\nThe most common slip is to see a parent's rate in the question and use it. Taxing the $1,150 at 32% gives $368. Skipping the standard deduction gives $250, and giving the child the full $16,100 single deduction gives $0.",
       "followups": [
         "What if the interest had been $3,000?",
         "Which form would the child file if the kiddie tax applied?",
         "What are the layer amounts for 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00025.mcq-explain-choices": 1,
-    "MCQ-TCP-00025.mcq-concept": 2,
-    "MCQ-TCP-00025.mcq-steps": 1
+    "MCQ-TCP-00025.mcq-concept": 3,
+    "MCQ-TCP-00025.mcq-steps": 2
   }
 }

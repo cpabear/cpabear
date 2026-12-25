@@ -378,7 +378,7 @@ Count a benefit only if it follows from the change and can be estimated reasonab
 Grizzly Inc. buys \$600,000 a month from vendors whose terms are 2/10, net 30. Its approval process takes about 18 days, so Grizzly now takes no discounts. An ERP workflow module would let Grizzly pay 75% of those invoices within 10 days and would save 200 clerk hours a year at \$40 an hour. The module costs \$25,000 to set up and \$9,000 a year. What is the module's 3-year net benefit?
 
 - (\$28,000)
-  > This counts only clerk time and the fee, as the comparison of options above does. The module's main benefit is the discounts, \$108,000 a year.
+  > This counts only the clerk time saved against the fee and the setup cost. The module's main benefit is the discounts, \$108,000 a year.
 - \$272,000
   > This leaves out the \$8,000 a year of clerk time the module saves.
 - [o] \$296,000

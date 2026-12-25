@@ -3,33 +3,33 @@
   "hash": "03affc5a6334",
   "answers": [
     {
-      "id": "MCQ-FAR-00658.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00658.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Records it, with the offset in additional paid-in capital.\" Pushdown accounting brings Bear's new basis, including goodwill, into Polar's own books.\n\n**Records it, with the offset in additional paid-in capital.** This is the answer. The new basis comes from Polar's owner, so it is treated like a capital contribution.\n\n**Records it, with the offset in retained earnings.** Retained earnings holds income Polar earned. The new basis was not earned.\n\n**Records it, with the offset as a gain in net income.** Polar earned nothing when its owner changed. Even a bargain purchase gain goes to additional paid-in capital under pushdown.\n\n**Does not record it, since only the consolidated statements change.** That is true without the election. Polar elected pushdown accounting.",
+      "text": "The answer is \"Records it, with the offset in additional paid-in capital.\" Pushdown accounting carries the new basis Bear established in the acquisition, goodwill included, into Polar's own books, and the offset goes to additional paid-in capital, as if Bear had contributed it.\n\n**Records it, with the offset in additional paid-in capital.** This is the answer. Under pushdown accounting, Polar restates its assets and liabilities to the amounts Bear recognized, generally fair value, and records the goodwill from Bear's acquisition. The new basis comes from Bear, the owner, not from anything Polar earned, so it is treated like a capital contribution.\n\n**Records it, with the offset in retained earnings.** This gets the first half right but puts the offset in the wrong equity account. Retained earnings hold the income Polar has earned. The new basis comes from the acquirer, so it belongs in additional paid-in capital.\n\n**Records it, with the offset as a gain in net income.** Polar earned nothing when its owner changed, so nothing belongs in its earnings. Even a bargain purchase gain is recorded in additional paid-in capital under pushdown accounting, not in net income.\n\n**Does not record it, since only the consolidated statements change.** This describes Polar's statements without the election. Normally the new basis exists only in the consolidation worksheet, but Polar elected pushdown accounting. The reasoning is also backward: pushdown accounting changes only Polar's separate statements, and the consolidated statements are the same either way.\n\nThat Bear paid more than the fair value of Polar's identifiable net assets is what creates the goodwill. It does not change where the offset goes.",
       "followups": [
         "Is the pushdown election ever reversible?",
         "When can Polar make the pushdown election?",
         "Does pushdown change Bear's consolidated goodwill?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00658.mcq-concept.v2",
+      "id": "MCQ-FAR-00658.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Normally the acquirer's new basis (fair values and goodwill) exists only in the consolidation worksheet. **Pushdown accounting** lets the acquired company use it in its own separate statements.\n\n- The company records the acquirer's amounts, including goodwill. The offset goes to **additional paid-in capital**, as does any bargain purchase gain.\n- It may elect when the acquirer obtains control or later. A later election is a change in accounting principle. The election is irrevocable.\n- Consolidated statements are the same either way.\n\nSee [Pushdown Accounting](/far/special-topics-and-transactions/consolidated-financial-statements#pushdown-accounting).",
+      "text": "Normally an acquisition changes nothing in the acquired company's own books. Bear's new basis in Polar's assets, the fair values and goodwill it recognized when it bought control, exists only in the consolidation worksheet, while Polar keeps reporting its old carrying amounts in its standalone statements.\n\n**Pushdown accounting** is an optional election that lets the acquired company reflect the acquirer's new basis in its own standalone financial statements. The rules:\n\n- Polar restates its assets and liabilities to the amounts Bear recognized, generally fair value, and records the goodwill on its own books.\n- The offset goes to **additional paid-in capital**. A bargain purchase gain also goes to additional paid-in capital, not to earnings.\n- Polar may elect it each time an acquirer obtains control, in the period of the change in control or later. A later election is a change in accounting principle. Once made, the election is irrevocable.\n- It affects only Polar's separate statements. Bear's consolidated statements are the same either way.\n\nWhy additional paid-in capital? The new basis was not earned by Polar through operations, so it cannot be income or retained earnings. It arrives because of a transaction by Polar's owner, which is why it is recorded like a contribution of capital. So Polar records the goodwill, with the offset in additional paid-in capital. See [Pushdown Accounting](/far/special-topics-and-transactions/consolidated-financial-statements#pushdown-accounting).",
       "followups": [
         "Would Polar's depreciation change after the election?",
         "How would a bargain purchase change Polar's entry?",
         "What does the investment elimination do without pushdown?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00658.mcq-explain-choices": 2,
-    "MCQ-FAR-00658.mcq-concept": 2,
+    "MCQ-FAR-00658.mcq-explain-choices": 3,
+    "MCQ-FAR-00658.mcq-concept": 3,
     "MCQ-FAR-00658.mcq-remember": 1
   }
 }

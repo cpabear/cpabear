@@ -3,33 +3,33 @@
   "hash": "dba64daa157f",
   "answers": [
     {
-      "id": "MCQ-BAR-00538.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00538.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"On January 1, Year 4, when the renewal period begins.\" Software is functional IP, recognized when the customer can use it, and a renewal cannot be used before its period starts.\n\n**On October 1, Year 3, when Kodiak signs the renewal.** Kodiak cannot yet use the renewed rights. The $100,000 is a contract liability until January 1, Year 4.\n\n**Evenly over Years 4 and 5, as the license period passes.** This treats the software as symbolic IP. Software has standalone functionality, and there are no updates.\n\n**On December 31, Year 5, when the renewal period ends.** Revenue is recognized when the customer can first use the license, not when it expires.\n\n**On January 1, Year 4, when the renewal period begins.** This is the answer: the first day Kodiak can use the renewed rights.",
+      "text": "The answer is \"On January 1, Year 4, when the renewal period begins.\" Software is functional IP, so a license to it is recognized at the point in time the customer can use and benefit from it, and for a renewal, that point cannot come before the renewal period begins.\n\n**On October 1, Year 3, when Kodiak signs the renewal.** Kodiak pays at signing, but it cannot use the renewed rights until its current license ends. Revenue for a renewal cannot be recognized before the renewal period begins, so Grizzly reports the $100,000 as a contract liability from October 1, Year 3.\n\n**Evenly over Years 4 and 5, as the license period passes.** This treats the software as symbolic IP, a right to access recognized over time. Software has standalone functionality, and the contract includes no updates or other services, so the license is a right to use, recognized at a point in time.\n\n**On December 31, Year 5, when the renewal period ends.** A right to use functional IP is recognized when the customer can first use and benefit from the license, not when the license expires.\n\n**On January 1, Year 4, when the renewal period begins.** This is the answer. It is the first day Kodiak can use and benefit from the renewed rights.\n\n```journal\nOct 1, Year 3\nDr. Cash[a] 100,000\nCr. Contract Liability[l] 100,000\n```\n\n```journal\nJan 1, Year 4\nDr. Contract Liability[l] 100,000\nCr. License Revenue[r] 100,000\n```",
       "followups": [
         "What if the renewal included two years of updates?",
         "How would a brand license renewal be recognized?",
         "When was the original three-year fee recognized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00538.mcq-concept.v2",
+      "id": "MCQ-BAR-00538.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A license of **functional IP** (software, a drug formula, a finished film) is a right to use it, recognized when the customer can first use it. **Symbolic IP** (a brand) is a right to access, recognized over time.\n\nFor a renewal, revenue cannot be recognized before the renewal period begins, even if paid. So Grizzly records a contract liability on October 1, Year 3, and revenue on January 1, Year 4.\n\nSee [Licenses of Intellectual Property](/bar/technical-accounting-assets-and-revenue/revenue-recognition#licenses-of-intellectual-property).",
+      "text": "This question tests the renewal rule for licenses, layered on the functional IP rule.\n\nThe idea: a license of finished software is earned when the customer can start using it, since what the customer bought is the software as it exists. A renewal extends that right into a new period. Until that period starts, the customer has nothing new to use, even if it has already paid.\n\nThe rules:\n\n- **Functional IP** (software, a drug formula, a completed film) is a right to use, recognized at the point in time the customer can first use and benefit from the license.\n- **Symbolic IP** (a brand name, a logo) is a right to access, recognized over time.\n- Revenue for a **renewal** of a license cannot be recognized before the renewal period begins.\n\n| Date | Event | Accounting |\n|---|---|---|\n| Oct 1, Year 3 | Kodiak signs and pays $100,000 | Contract liability of $100,000 |\n| Jan 1, Year 4 | Renewal period begins; Kodiak can use the renewed rights | Revenue of $100,000 |\n| Years 4 and 5 | License period runs | Nothing further |\n\nGrizzly's contract includes no updates or other services, so there is no second obligation to recognize over Years 4 and 5. All $100,000 is recognized on January 1, Year 4. See [Licenses of Intellectual Property](/bar/technical-accounting-assets-and-revenue/revenue-recognition#licenses-of-intellectual-property).",
       "followups": [
         "Why can't Kodiak benefit from the renewal before Year 4?",
         "What makes software functional rather than symbolic IP?",
         "How would promised updates change the timing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00538.mcq-explain-choices": 2,
-    "MCQ-BAR-00538.mcq-concept": 2,
+    "MCQ-BAR-00538.mcq-explain-choices": 3,
+    "MCQ-BAR-00538.mcq-concept": 3,
     "MCQ-BAR-00538.mcq-remember": 1
   }
 }

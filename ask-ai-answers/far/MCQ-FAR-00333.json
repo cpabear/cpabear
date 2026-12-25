@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00333.mcq-concept.v2",
+      "id": "MCQ-FAR-00333.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under ASC 710-10, accrue a liability for compensated absences only when all four conditions are met:\n\n1. The obligation relates to services already rendered.\n2. The rights vest or accumulate.\n3. Payment is probable.\n4. The amount is reasonably estimable.\n\nRights **vest** when the employer must pay even if the employee leaves. They **accumulate** when unused days carry forward. Sick pay that accumulates but does not vest may be accrued but need not be.\n\nSo Grizzly accrues its vested vacation days, not its sick days.\n\nSee [Compensated Absences (Vacation and Sick Pay)](/far/liabilities/current-liabilities-and-contingencies#compensated-absences-vacation-and-sick-pay).",
+      "text": "This question tests when an employer must accrue a liability for compensated absences.\n\nIn plain English: employees who have earned paid days off have, in effect, been paid partly in future days off. If the employer will have to honor those days, it owes them now, and the cost belongs to the year the work was done.\n\nThe rule (ASC 710-10): accrue a liability for compensated absences when all four conditions are met:\n\n1. The obligation relates to services already rendered.\n2. The rights vest or accumulate.\n3. Payment is probable.\n4. The amount is reasonably estimable.\n\nRights **vest** when the employer must pay for them even if the employee leaves. They **accumulate** when unused days carry forward. Vacation pay that meets the conditions must be accrued. Sick pay that accumulates but does not vest is the exception: accrual is permitted but not required.\n\n| Benefit | Vests? | Accumulates? | Accrue? |\n|---|---|---|---|\n| Grizzly's vacation days | Yes | Yes | Required: 180 × $250 = $45,000 |\n| Grizzly's sick days | No | Yes | Permitted; Grizzly does not |\n\n```journal\nDec 31, Year 2\nDr. Vacation expense[x] 45,000\nCr. Vacation liability[l] 45,000\n```\n\nThe liability is $45,000. See [Compensated Absences (Vacation and Sick Pay)](/far/liabilities/current-liabilities-and-contingencies#compensated-absences-vacation-and-sick-pay).",
       "followups": [
         "What is the difference between vesting and accumulating?",
         "Why does sick pay get an exception?",
         "How is a paid sabbatical treated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00333.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00333.mcq-explain-choices": 1,
-    "MCQ-FAR-00333.mcq-concept": 2,
+    "MCQ-FAR-00333.mcq-concept": 3,
     "MCQ-FAR-00333.mcq-steps": 1
   }
 }

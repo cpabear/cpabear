@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00286.mcq-steps.v1",
+      "id": "MCQ-REG-00286.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the December 1 loss.** $7,000 - $10,000 = ($3,000).\n2. **Test for a wash sale.** Identical shares were bought December 15, 14 days later, within 30 days. The $3,000 loss is disallowed.\n3. **Compute the replacement shares' basis.** $7,500 cost + $3,000 disallowed loss = $10,500.\n4. **Compute the March 10 result.** $9,000 - $10,500 = ($1,500).\n5. **Classify it.** The holding period from January 2024 tacks on, so the loss is long-term.\n\nAs a check, total paid ($10,000 + $7,500 = $17,500) minus total received ($7,000 + $9,000 = $16,000) is $1,500, the same loss.",
+      "text": "1. **December 1 sale.** $10,000 - $7,000 = $3,000 loss.\n2. **Wash sale.** Sarah bought identical shares 14 days later, inside the 30 days after the sale. She still holds the same investment, so she may not deduct the loss for 2025.\n3. **Basis of the new shares.** The loss is postponed, not lost. It is added to what she paid for the replacement shares: $7,500 + $3,000 = $10,500.\n4. **March 10 sale.** $10,500 - $9,000 = $1,500 loss, or **($1,500)**. It is long-term, because the old shares' holding period, from January 2024, tacks on to the new ones.\n5. **Check.** Over both rounds, Sarah paid $10,000 + $7,500 = $17,500 and received $7,000 + $9,000 = $16,000. She is $1,500 behind, the same loss.\n\nThe most common slip is to use only the $7,500 cost, which gives a $1,500 gain and loses the December loss for good. Carrying over the old shares' $10,000 cost gives a loss of $1,000.",
       "followups": [
         "What if Sarah had bought only 50 shares on December 15?",
-        "What if she had sold the new shares for $10,500?",
-        "When does the replacement shares' holding period begin?"
+        "What if her IRA had bought the December 15 shares?",
+        "What if she bought more Kodiak stock in late March?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00286.mcq-explain-choices": 1,
     "MCQ-REG-00286.mcq-concept": 1,
-    "MCQ-REG-00286.mcq-steps": 1
+    "MCQ-REG-00286.mcq-steps": 2
   }
 }

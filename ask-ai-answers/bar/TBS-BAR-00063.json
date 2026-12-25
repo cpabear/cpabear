@@ -3,45 +3,45 @@
   "hash": "12adb0c54b9b",
   "answers": [
     {
-      "id": "TBS-BAR-00063.tbs-concept.v1",
+      "id": "TBS-BAR-00063.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The weighted average cost of capital (WACC) blends the cost of debt and equity by market value, and more debt changes both the costs and the covenant risk.\n\n- **Cost of equity.** The capital asset pricing model adds beta times the market risk premium to the risk-free rate. Beta usually rises with leverage.\n- **Cost of debt.** Use the current market yield, after tax, even when the coupon is fixed. Interest expense still follows the coupon.\n- **Weights.** Use market values, not book values.\n- **Covenants.** A plan with a lower WACC is no use if it breaches a limit.\n\nHere the board picks the lower WACC only among plans that pass both the leverage and coverage tests. See [Weighted Average Cost of Capital (WACC)](/bar/business-analysis-prospective/capital-structure#weighted-average-cost-of-capital-wacc).",
+      "text": "How a company pays for an acquisition changes three things at once: what its capital costs, what each share earns, and how close it comes to its lenders' limits. They need not point to the same plan, so each has to be measured on its own.\n\n- **WACC.** The weighted average cost of capital blends the after-tax cost of debt with the cost of equity, by market value. The capital asset pricing model gives the cost of equity: the risk-free rate, plus beta × (market return less risk-free rate). More debt makes the stock riskier, so beta rises with leverage.\n- **Yield and coupon.** They do different jobs. The cost of capital uses the yield that lenders require today on all of the debt. Interest expense uses the rate written in each contract. When yields move, a fixed coupon does not.\n- **Earnings per share.** Start from EBITDA, subtract depreciation and amortization, then interest, then tax, and divide by the shares outstanding under that plan. Pro forma amounts include both companies for the full year.\n- **Covenants.** A leverage covenant compares total debt with EBITDA. An interest coverage covenant compares EBITDA with interest expense. One looks at how much is owed and the other at what it costs each year, so passing one says nothing about the other.\n- **The decision.** A covenant is a promise in a contract. A breach is a default, even when every payment is made on time.\n\nFor Kingsferry, keep the two plans in separate columns from the start, because debt, shares, beta, and yield all differ. Apply the board's rule in its own order: find which plans meet both covenants, and compare WACC only among those. See [Weighted Average Cost of Capital (WACC)](/bar/business-analysis-prospective/capital-structure#weighted-average-cost-of-capital-wacc).",
       "followups": [
-        "Why does leverage raise a company's beta?",
-        "Why is debt cheaper than equity?",
-        "What happens when a company breaches a loan covenant?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00063.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Current WACC (first table, B2).** By CAPM, equity costs 4.0% + 1.10 × 6.0% = 10.6%, where 6.0% is the market return less the risk-free rate. Debt costs 6.0% × 75% = 4.5% after tax. Equity's market value is 4,000,000 × $40 = $160,000,000, so WACC is ($30,000,000 × 4.5% + $160,000,000 × 10.6%) ÷ $190,000,000 = 9.64%.\n2. **Debt to EBITDA (second table, B2, C2).** Pro forma EBITDA is $20,000,000 + $8,000,000 = $28,000,000. Plan D adds the $48,000,000 loan to the $30,000,000 of notes, and $78,000,000 of debt gives 2.79. Plan E debt stays $30,000,000, which gives 1.07.\n3. **Interest coverage (B3, C3).** Interest on the old notes follows their 6.0% coupon: $1,800,000. Plan D adds $48,000,000 × 7.5% = $3,600,000, for $5,400,000, so coverage is 5.19. Plan E interest is $1,800,000, giving 15.56.\n4. **Earnings per share (B4, C4).** EBIT is EBITDA less both companies' depreciation and amortization: $28,000,000 - $6,500,000 = $21,500,000. Plan D: ($21,500,000 - $5,400,000) × 75% = $12,075,000, over 4,000,000 shares = $3.02. Plan E: ($21,500,000 - $1,800,000) × 75% = $14,775,000, over 5,200,000 shares = $2.84.\n5. **Plan D WACC (B5).** Equity costs 4.0% + 1.20 × 6.0% = 11.2%, and debt 7.5% × 75% = 5.625%. Weighting $78,000,000 of debt and $160,000,000 of equity over $238,000,000 gives 9.37%.\n6. **Plan E WACC (C5).** Equity costs 4.0% + 1.06 × 6.0% = 10.36% and now totals 5,200,000 × $40 = $208,000,000. Weighted with $30,000,000 of debt at 4.5%, WACC is 9.62%.\n7. **Covenants (third table, B2, B3).** Plan D breaches the leverage covenant only, since 2.79 exceeds 2.75 but 5.19 clears 4.00. Plan E meets both.\n8. **Choice (B4).** Plan E, because Plan D would breach the leverage covenant. Plan D's lower WACC and higher earnings per share do not help it qualify.",
-      "followups": [
-        "How much debt could Kingsferry add without breaching leverage?",
-        "Why use market values for the weights?",
-        "Why is Plan D's earnings per share higher?"
+        "How does the dividend growth model estimate the cost of equity?",
+        "What can a lender do after a covenant breach?",
+        "When should an acquisition use its own discount rate?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00063.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Capital Structure and Market Data.** The notes, shares, price, beta, rates, and tax rate drive the current WACC. EBITDA and depreciation and amortization feed the pro forma measures. Book equity and the dividend change no answer in this task.\n\n**Financing Proposal.** Take each plan's new debt or shares, the debt yield, and the equity beta. Add Ebbsfleet's EBITDA and its depreciation and amortization to Kingsferry's figures. The yield is for the cost of capital, while the fixed coupon drives interest on the existing notes.\n\n**Credit Agreement Covenants.** The leverage and coverage limits decide the third table, and the definition tells you how to build EBITDA. The restricted payments limit is not part of the board's criterion.",
+      "id": "TBS-BAR-00063.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Current WACC (first table, B2).** Equity costs 4.0% + 1.10 × (10.0% - 4.0%) = 10.6%, and debt costs 6.0% × 75% = 4.5% after tax. Equity's market value is 4,000,000 × $40 = $160,000,000, not the $96,000,000 book value. Capital costs $30,000,000 × 4.5% + $160,000,000 × 10.6% = $18,310,000 a year, and $18,310,000 ÷ $190,000,000 × 100 = **9.64**.\n2. **Debt to EBITDA (second table, B2 and C2).** Pro forma EBITDA includes both companies: $20,000,000 + $8,000,000 = $28,000,000. Plan D owes $30,000,000 + $48,000,000 = $78,000,000, and $78,000,000 ÷ $28,000,000 = **2.79**. Plan E still owes $30,000,000, for **1.07**.\n3. **EBITDA to interest (B3 and C3).** The old notes keep their 6.0% coupon: $1,800,000. Plan D adds $48,000,000 × 7.5% = $3,600,000, for $5,400,000, and $28,000,000 ÷ $5,400,000 = **5.19**. Plan E: $28,000,000 ÷ $1,800,000 = **15.56**. Charging 7.5% on the old notes would be wrong, because their coupon is fixed.\n4. **Earnings per share (B4 and C4).** EBIT is $28,000,000 - $5,000,000 - $1,500,000 = $21,500,000 under both plans. Plan D: ($21,500,000 - $5,400,000) × 75% = $12,075,000, over 4,000,000 shares, is **$3.02**. Plan E: ($21,500,000 - $1,800,000) × 75% = $14,775,000, over 4,000,000 + 1,200,000 = 5,200,000 shares, is **$2.84**.\n5. **Plan D WACC (B5).** Equity costs 4.0% + 1.20 × 6.0% = 11.2%. All of the debt now yields 7.5%, so it costs 7.5% × 75% = 5.625%. $78,000,000 × 5.625% + $160,000,000 × 11.2% = $22,307,500, and $22,307,500 ÷ $238,000,000 × 100 = **9.37**.\n6. **Plan E WACC (C5).** Equity costs 4.0% + 1.06 × 6.0% = 10.36%, and there is more of it: 5,200,000 × $40 = $208,000,000. $30,000,000 × 4.5% + $208,000,000 × 10.36% = $22,898,800, and $22,898,800 ÷ $238,000,000 × 100 = **9.62**.\n7. **Plan D and the covenants (third table, B2).** Its 2.79 is over the 2.75 maximum, while 5.19 is above the 4.00 minimum: **Breaches the leverage covenant only**.\n8. **Plan E and the covenants (B3).** 1.07 and 15.56 both pass: **Meets the leverage and coverage covenants**.\n9. **The board's choice (B4).** Plan D has the lower WACC and the higher EPS, but it does not qualify. Choose **Plan E, because Plan D would breach the leverage covenant**. The other Plan E choice is wrong about WACC: 9.62 is higher than 9.37.",
       "followups": [
-        "How does the capital asset pricing model work?",
-        "What is the difference between a coupon and a yield?",
-        "How is EBITDA different from EBIT?"
+        "How would a mix of debt and shares work out?",
+        "At what EBIT would both plans give the same EPS?",
+        "Would a waiver from the noteholders change the choice?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00063.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Capital Structure and Market Data.** This is everything for the current WACC, and the base for the pro forma amounts.\n\n- **Notes and tax rate.** The notes trade at par, so face amount and market value are the same. Interest is deductible, so the tax rate matters.\n- **Shares and price.** They give the market value of equity. Set that beside the book value and decide which one the weights use.\n- **Beta, risk-free rate, and market return.** Check whether the last one is a return or a premium before you multiply.\n- **EBITDA and depreciation and amortization.** The note below the table says that Kingsferry's own Year 3 amounts will be the same. You still have to add the acquired company's.\n- **Dividend per share.** It matters only to a covenant that no response asks about.\n\n**Financing Proposal.** This gives what changes.\n\n- **The opening paragraph.** Take Ebbsfleet's two amounts, and note that Year 3 is treated as a full year.\n- **Plan D and Plan E.** For each, list the new debt or shares, the yield, and the beta.\n- **The last paragraph.** It says which values to use for the weights. It also says that the coupon on the old notes is fixed, so decide where the coupon belongs and where the yield belongs.\n\n**Credit Agreement Covenants.** This is for the third table.\n\n- **Covenants 1 and 2.** One sets a maximum and the other a minimum. Compare your ratios with both, for both plans.\n- **Covenant 3.** The task names the two covenants in the board's rule, and dividends are not one of them.\n- **Definition 4.** It allows no other adjustments, so build EBITDA only from the items it lists.\n- **The board's rule.** It is in the task, not in an exhibit. Read which test comes first.",
+      "followups": [
+        "Why are market values used for the weights?",
+        "How does EBITDA differ from EBIT?",
+        "Why do shareholders require more than lenders?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00063.tbs-concept": 1,
-    "TBS-BAR-00063.tbs-steps": 2,
-    "TBS-BAR-00063.tbs-exhibits": 1
+    "TBS-BAR-00063.tbs-concept": 2,
+    "TBS-BAR-00063.tbs-steps": 3,
+    "TBS-BAR-00063.tbs-exhibits": 2
   }
 }

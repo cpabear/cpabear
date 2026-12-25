@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00500.mcq-concept.v3",
+      "id": "MCQ-TCP-00500.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "§1202 lets a noncorporate investor exclude gain on qualified small business stock, which only a C corporation can issue. For stock acquired after July 4, 2025, OBBBA lets the exclusion build in steps:\n\n| Holding period | Gain excluded |\n|---|---:|\n| Less than 3 years | 0% |\n| At least 3 years | 50% |\n| At least 4 years | 75% |\n| At least 5 years | 100% |\n\nPat bought on September 1, 2025, and sold on March 1, 2030, after four years but before five, so 75% applies. That is 75% of the $8,000,000 gain, or $6,000,000. See [How OBBBA Changed the Comparison](/tcp/entity-tax-planning/formation-and-liquidation#how-obbba-changed-the-comparison).",
+      "text": "This question tests the expanded §1202 exclusion, one of the OBBBA changes that move the choice of entity toward a C corporation.\n\nThe idea: Congress lets a noncorporate investor exclude part or all of the gain on stock of a qualified small business, to reward investment in new companies. Before OBBBA, stock had to be held more than 5 years before any of the gain could be excluded. For qualified small business stock acquired after July 4, 2025, the exclusion now builds up in steps:\n\n| Holding period | Gain excluded |\n|---|---:|\n| Less than 3 years | 0% |\n| At least 3 years | 50% |\n| At least 4 years | 75% |\n| At least 5 years | 100% |\n\nThe per-company cap on excludable gain and the gross assets limit are also higher. Only stock issued by a C corporation qualifies, which is why founders expecting a large sale may accept the second tax on dividends to get the exclusion.\n\nPat acquired her Panda Industries stock on September 1, 2025, after the cutoff, and sold it on March 1, 2030. Her fourth anniversary was September 1, 2029, and her fifth would have been September 1, 2030, so she falls in the 75% tier. Her gain is $9,000,000 - $1,000,000 = $8,000,000, and she excludes 75% × $8,000,000 = $6,000,000. Had Panda been an S corporation or a partnership, none of the gain could be excluded. See [How OBBBA Changed the Comparison](/tcp/entity-tax-planning/formation-and-liquidation#how-obbba-changed-the-comparison).",
       "followups": [
         "Why does only C corporation stock qualify for §1202?",
         "Can an LLC that incorporates later issue qualifying stock?",
         "Why would founders accept a second tax for this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00500.mcq-steps.v3",
+      "id": "MCQ-TCP-00500.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Check the acquisition date.** It is after July 4, 2025, so the stepped exclusion applies.\n2. **Measure the holding period.** March 1, 2030, is past four years (September 1, 2029) but short of five.\n3. **Pick the tier.** At least four years: 75%.\n4. **Compute the gain.** $9,000,000 - $1,000,000 = $8,000,000.\n5. **Apply the exclusion.** 75% × $8,000,000 = **$6,000,000**. The gain is under the per-company limit.",
+      "text": "1. **Check the acquisition date.** September 1, 2025, is after July 4, 2025, so the partial exclusions of 50%, 75%, and 100% apply.\n2. **Measure the holding period.** From September 1, 2025: 3 years ends September 1, 2028; 4 years ends September 1, 2029; 5 years would end September 1, 2030. A March 1, 2030, sale is past 4 years but short of 5.\n3. **Pick the tier.** At least 4 years but less than 5: 75%.\n4. **Compute the gain.** $9,000,000 - $1,000,000 = $8,000,000.\n5. **Apply the exclusion.** 75% × $8,000,000 = $6,000,000 excluded; $8,000,000 - $6,000,000 = $2,000,000 taxable.\n6. **Check the cap.** The stem says the gain is well under the per-company limit, so nothing more is cut.\n\nAnswer: $6,000,000.\n\nOn the exam, count anniversaries from the purchase date rather than subtracting years in your head. A sale a few months before an anniversary drops to the lower tier.",
       "followups": [
         "What if Pat sold on August 1, 2028?",
         "Is the 75% exclusion figured on gain or sale price?",
         "What if Pat's stock had been bought in 2024?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00500.mcq-explain-choices": 2,
-    "MCQ-TCP-00500.mcq-concept": 3,
-    "MCQ-TCP-00500.mcq-steps": 3
+    "MCQ-TCP-00500.mcq-concept": 4,
+    "MCQ-TCP-00500.mcq-steps": 4
   }
 }

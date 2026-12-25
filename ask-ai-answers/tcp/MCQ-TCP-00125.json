@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00125.mcq-concept.v2",
+      "id": "MCQ-TCP-00125.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The participation tests apply activity by activity, so where the boundary is drawn matters.\n\nUnder Reg. §1.469-4, trade or business activities may be grouped if they form an appropriate economic unit. Factors include similar types of business, common control and ownership, location, and shared customers, employees, suppliers, or accounting. A new grouping must be disclosed and is generally kept in later years.\n\nShea's grouped 515 hours pass test 1, although neither bakery would alone. See [Grouping Activities](/tcp/passive-activity-and-at-risk-loss-limitations/#grouping-activities).",
+      "text": "This question tests grouping, which decides what counts as one activity before the material participation tests are applied.\n\nThe tests run activity by activity, so where the boundary is drawn matters. Two related businesses tested apart may each fall short, while the same hours counted together may clear a test easily.\n\nThe rule, from Reg. §1.469-4: a taxpayer may treat two or more trade or business activities as a single activity if together they form an appropriate economic unit for measuring gain or loss. The factors are similarities and differences in the types of business, common control, common ownership, geographic location, and interdependencies such as shared customers, employees, suppliers, or accounting. A new grouping must be disclosed on the return and generally kept in later years.\n\n| Tested as | Shea's hours | Meets test 1? |\n|---|---:|---|\n| First bakery alone | 420 | No |\n| Second bakery alone | 95 | No |\n| One grouped activity | 515 | Yes |\n\nTwo bakeries in one town with a shared manager, suppliers, and payroll fit the appropriate economic unit factors, and Shea disclosed the grouping. The combined 515 hours exceed 500, so the one activity is nonpassive under test 1, and the employees' greater hours do not matter for that test. See [Grouping Activities](/tcp/passive-activity-and-at-risk-loss-limitations/#grouping-activities).",
       "followups": [
         "What if the bakeries were in different states?",
         "When can a grouping be changed in a later year?",
         "How did grouping help Blair in the chapter's example?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00125.mcq-explain-choices": 1,
-    "MCQ-TCP-00125.mcq-concept": 2,
+    "MCQ-TCP-00125.mcq-concept": 3,
     "MCQ-TCP-00125.mcq-remember": 1
   }
 }

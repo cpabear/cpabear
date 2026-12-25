@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00526.mcq-concept.v2",
+      "id": "MCQ-FAR-00526.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Two kinds of contract costs are assets:\n\n- **Incremental costs to obtain** a contract, such as commissions, if recoverable. They would not exist without the contract.\n- **Costs to fulfill** it, not covered by another standard, that relate directly to it, create resources for future performance, and are recoverable.\n\nAmortize them as the services transfer, including **specific anticipated renewals** when renewals carry no commission. Costs to obtain may be expensed if the period is one year or less.\n\nSee [Costs to Obtain and Fulfill a Contract](/far/special-topics-and-transactions/revenue-recognition#costs-to-obtain-and-fulfill-a-contract).",
+      "text": "ASC 606 treats some contract costs as assets because they will produce future revenue. Two kinds qualify:\n\n| Kind | Capitalized when | Example |\n|---|---|---|\n| Incremental costs of obtaining a contract | They would not have been incurred without the contract and are expected to be recovered | Sales commissions |\n| Costs to fulfill a contract, not covered by another standard | They relate directly to a contract, generate resources used to satisfy future obligations, and are expected to be recovered | Setup work |\n\nCosts incurred whether or not the contract is won, such as legal fees for drafting a bid, are expensed. A practical expedient lets an entity expense incremental costs if the amortization period would be one year or less.\n\nCapitalized costs are **amortized** on a systematic basis consistent with the transfer of the related services. The period can extend past the current contract to **specific anticipated renewals**, for example when a commission is paid on the first contract but not on renewals, because that one commission pays for the whole expected relationship.\n\nFor Panda, the $24,000 commission is incremental. No commission is paid on the expected two-year renewal, so it relates to four years of service: $24,000 ÷ 4 = $6,000 is amortized in Year 1, and $18,000 remains at December 31, Year 1. The $6,000 of legal and travel costs is expensed. See [Costs to Obtain and Fulfill a Contract](/far/special-topics-and-transactions/revenue-recognition#costs-to-obtain-and-fulfill-a-contract).",
       "followups": [
         "What journal entry records the Year 1 amortization?",
         "Can an impairment loss on contract costs be reversed?",
         "What setup costs qualify as costs to fulfill a contract?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00526.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00526.mcq-explain-choices": 1,
-    "MCQ-FAR-00526.mcq-concept": 2,
+    "MCQ-FAR-00526.mcq-concept": 3,
     "MCQ-FAR-00526.mcq-steps": 1
   }
 }

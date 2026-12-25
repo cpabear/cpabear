@@ -3,33 +3,33 @@
   "hash": "8b0298f1e467",
   "answers": [
     {
-      "id": "MCQ-FAR-01004.mcq-explain-choices.v3",
+      "id": "MCQ-FAR-01004.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is authoritative guidance on similar transactions. ASC 105 says to look there first, and to use nonauthoritative sources only after that.\n\n**Authoritative guidance on similar transactions.** This is the answer. Grizzly reasons by analogy from the topics that cover transactions like this one, because that guidance is still authoritative GAAP.\n\n**Concepts Statements issued by the FASB.** It is tempting because the FASB wrote them. But they are not authoritative, so they come later. They can help Grizzly reason, but they do not become GAAP.\n\n**Practices widely followed in Grizzly's industry.** What others in the industry do is a nonauthoritative source. It cannot be used ahead of guidance on similar transactions.\n\n**Textbooks, handbooks, and articles on accounting.** These are also nonauthoritative. Grizzly turns to them only after it has searched the Codification for similar guidance.",
+      "text": "The answer is Codification guidance on similar transactions. When no topic in the Codification addresses a transaction, ASC 105 tells an entity to look first within authoritative GAAP for the principles that apply to similar transactions or events, and only then to nonauthoritative sources.\n\n**Codification guidance on similar transactions.** This is the first step. For Grizzly, a private company, authoritative GAAP is the Codification, so Grizzly looks for a topic that governs transactions like this one and reasons from it by analogy.\n\n**Concepts Statements issued by the FASB.** The mistake here is treating the Concepts Statements as a higher authority than the Codification. They guide the FASB in setting standards, but they are not authoritative GAAP. Grizzly may consider them, but only after it has looked for guidance on similar transactions, and even then they help it reason without becoming GAAP.\n\n**Practices widely followed in Grizzly's industry.** Widely followed industry practice is a nonauthoritative source. It can help, but it comes after authoritative guidance on similar transactions, not before it.\n\n**Textbooks, handbooks, and articles on accounting.** These are nonauthoritative sources too. Picking them first skips the step that the hierarchy puts ahead of all nonauthoritative guidance.\n\n| Step | Source | Authoritative? |\n|---|---|---|\n| First | Codification guidance on similar transactions | Yes |\n| Then | Concepts Statements, industry practice, textbooks | No |\n\nThe chapter lists the Concepts Statements, widely followed industry practice, and textbooks together as the nonauthoritative sources considered after that first step. Whichever of them Grizzly uses, the result is a reasoned answer, not GAAP.",
       "followups": [
         "Are the Concepts Statements still testable on the exam?",
         "What did ASU 2024-02 change about the Concepts Statements?",
         "Which SFAC No. 8 chapter covers measurement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01004.mcq-concept.v3",
+      "id": "MCQ-FAR-01004.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "GAAP has a pecking order, set in ASC 105-10-05-2. When no Codification topic addresses a transaction, an entity first considers authoritative GAAP for similar transactions or events. Only then does it consider nonauthoritative sources, such as the Concepts Statements, widely followed industry practice, and textbooks.\n\nThe Concepts Statements are never authoritative. Being private or the transaction being material does not change the order.\n\nSee [The Concepts Statements](/far/introduction-and-conceptual-framework/conceptual-framework#the-concepts-statements).",
+      "text": "GAAP has a pecking order. When a transaction falls outside every topic in the Codification, an entity does not jump to whatever source it likes. It stays inside authoritative GAAP as long as it can, by reasoning from how the Codification treats similar transactions, and only then reaches for nonauthoritative help.\n\nThe rule comes from ASC 105-10-05-2. When no Codification topic addresses a transaction, an entity first considers accounting principles for similar transactions or events within authoritative GAAP, and then nonauthoritative sources, such as the FASB's Concepts Statements, widely followed industry practice, and textbooks. The Concepts Statements are never authoritative. They set out the objectives and concepts the FASB uses to develop standards, and the FASB has even removed references to them from the Codification itself.\n\nApplied here: Grizzly is a private company, so its authoritative GAAP is the Codification. Its first step is to look for Codification guidance on transactions like this one and apply it by analogy. Only if that fails does Grizzly turn to the Concepts Statements, industry practice, or textbooks, and whatever it takes from them helps it reason without becoming GAAP. The fact that the transaction is material does not change the order.\n\nThe chapter covers this in [The Concepts Statements](/far/introduction-and-conceptual-framework/conceptual-framework#the-concepts-statements).",
       "followups": [
         "Which older Concepts Statements has SFAC No. 8 replaced?",
         "Can a Concepts Statement ever override the Codification?",
         "What do Chapters 7 and 8 of SFAC No. 8 address?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-01004.mcq-explain-choices": 3,
-    "MCQ-FAR-01004.mcq-concept": 3,
+    "MCQ-FAR-01004.mcq-explain-choices": 4,
+    "MCQ-FAR-01004.mcq-concept": 4,
     "MCQ-FAR-01004.mcq-remember": 1
   }
 }

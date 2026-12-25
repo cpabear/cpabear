@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00764.mcq-concept.v3",
+      "id": "MCQ-TCP-00764.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "How goodwill is taxed depends on who created it:\n\n| Goodwill | Basis | Character of the gain |\n|---|---|---|\n| Built by the seller | None | Capital asset: long-term capital gain if the business is more than a year old |\n| Bought and amortized under §197 | Cost less amortization | §1231 property, with the amortization recaptured under §1245 |\n\nHoney Bear bought this goodwill and amortized it, which reduced ordinary income. So §1245 recaptures the amortization. The basis is $150,000 - $70,000 = $80,000, so the gain is $200,000 - $80,000 = $120,000: $70,000 ordinary and $50,000 §1231 gain. See [Selling a Whole Business](/tcp/property-transactions/how-to-review-asset-disposition-schedules#selling-a-whole-business).",
+      "text": "This question tests how goodwill is characterized in the sale of a business, and why it matters who created it.\n\nA business is sold asset by asset, and each asset's gain takes its own character. Goodwill comes in two kinds:\n\n| Goodwill | Basis | Character of the gain |\n|---|---|---|\n| Built by the seller | None | Capital asset: long-term capital gain if the business is more than a year old |\n| Bought and amortized under §197 | Cost less amortization | §1231 property, with the amortization recaptured under §1245 |\n\nAmortization under §197 works like depreciation: it reduced Honey Bear's ordinary income over seven years, so §1245 recaptures it as ordinary income when the goodwill is sold at a gain, up to the gain. Only the gain above the amortization is §1231 gain.\n\n| Honey Bear's goodwill | Amount |\n|---|---:|\n| Cost in 2019 | $150,000 |\n| Amortization through the sale | (70,000) |\n| Adjusted basis | $80,000 |\n| Price allocated to goodwill | $200,000 |\n| Gain | $120,000 |\n| §1245 recapture: lesser of gain or amortization | $70,000 |\n| §1231 gain | $50,000 |\n\nThe recapture is computed in Form 4797, Part III, and the $50,000 is netted with Honey Bear's other §1231 items. The answer is $70,000; $50,000. See [Selling a Whole Business](/tcp/property-transactions/how-to-review-asset-disposition-schedules#selling-a-whole-business).",
       "followups": [
         "Which class of the residual method holds goodwill?",
         "What if the gain were less than the amortization?",
         "Is the $50,000 §1231 gain subject to the lookback?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00764.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00764.mcq-explain-choices": 2,
-    "MCQ-TCP-00764.mcq-concept": 3,
+    "MCQ-TCP-00764.mcq-concept": 4,
     "MCQ-TCP-00764.mcq-steps": 2
   }
 }

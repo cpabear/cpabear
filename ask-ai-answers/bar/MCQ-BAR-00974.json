@@ -3,33 +3,33 @@
   "hash": "33bed9558568",
   "answers": [
     {
-      "id": "MCQ-BAR-00974.mcq-explain-choices.v3",
+      "id": "MCQ-BAR-00974.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Describe it among currently known facts or conditions.\" A major taxpayer's announced closing is a known fact expected to make future results differ significantly.\n\n**Omit it, because it occurred after the fiscal year ended.** The test is what management knows when the statements are issued, not what existed at year-end. The February announcement came before issuance.\n\n**Describe it among currently known facts or conditions.** This is the answer. Management describes the closing objectively, from known facts such as the plant's share of Year 2 property taxes, without forecasting revenue.\n\n**Explain it in the detailed analyses of Year 2 results.** Those explain why this year's results changed. The plant was still operating and paying taxes in Year 2.\n\n**Show the projected revenue loss in the financial summary.** The summary holds only actual amounts for the current and prior years. It takes no forecasts.",
+      "text": "The answer is \"Describe it among currently known facts or conditions.\" MD&A rests on what management knows when the statements are issued, and its final section covers known facts expected to make future results differ significantly from this year's. A major taxpayer's announced closing is exactly that.\n\n**Omit it, because it occurred after the fiscal year ended.** This ties MD&A to the end of the fiscal year. Its basis is currently known facts, decisions, or conditions, meaning what management knows when the statements are issued, not only what existed at year-end. The closing was announced in February, Year 3, before Panda City issued its Year 2 statements, so it is currently known.\n\n**Describe it among currently known facts or conditions.** This is the answer. The closing is a known fact that is expected to significantly affect the city's financial position and make future results differ from Year 2's, chiefly through the property taxes the plant pays. Management describes it objectively, from what is known, such as the share of Year 2 property taxes the plant paid, rather than forecasting future revenues.\n\n**Explain it in the detailed analyses of Year 2 results.** The detailed analyses explain why this year's financial position and results changed. The plant was still operating and paying taxes in Year 2, so the closing explains nothing about Year 2's numbers.\n\n**Show the projected revenue loss in the financial summary.** The financial summary presents condensed government-wide amounts for the current and prior years only. A projected loss is not one of those amounts, and putting a forecast into the summary would mix it with actual results. The expected effect is described in the final section instead.\n\nThe closing may also be a subsequent event that the notes disclose, but that does not change where it belongs in MD&A.",
       "followups": [
         "Would a tax rate increase adopted for Year 3 go here too?",
         "Could MD&A describe next year's adopted budget here?",
         "What if the closing were announced after issuance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00974.mcq-concept.v3",
+      "id": "MCQ-BAR-00974.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "MD&A is mostly about the year just ended. Its last section also warns readers of things already in motion.\n\nUnder GASB 103, it describes facts, decisions, or conditions that management knows when the statements are issued and that are expected to significantly affect financial position or make future results differ significantly. Examples include unemployment trends and actions by other parties that will affect the government.\n\nA known fact is one that has already occurred or been decided. A forecast built on assumptions about conditions not yet known does not belong.\n\nSo Panda City describes the closing there, without projecting the revenue loss. See [Section 5: Currently Known Facts, Decisions, or Conditions](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-5-currently-known-facts-decisions-or-conditions).",
+      "text": "This question tests the timing and content of MD&A's final section.\n\nThe idea: MD&A is mostly about the year just ended, but readers also need to know about things already in motion that will change the picture. The final section gives them that, without guessing. It looks ahead only from facts management already has in hand when the statements go out.\n\nThe rule: under GASB 103, the section on currently known facts, decisions, or conditions describes facts, decisions, or conditions that management knows when the statements are issued and that are expected to significantly affect financial position or to make future results differ significantly from this year's. GASB's examples include trends in economic and demographic data, such as unemployment, and actions other parties have taken that will affect the government. A known fact is one that has already occurred or been decided. A forecast built on assumptions about conditions not yet known does not belong in MD&A.\n\nEach of MD&A's sections answers a different question:\n\n| Question | Section |\n|---|---|\n| What were this year's and last year's amounts? | Financial summary |\n| Why did this year's position and results change? | Detailed analyses |\n| What known facts will make future results differ? | Currently known facts, decisions, or conditions |\n\nThe plant closing did not change Year 2's results, but it was known before issuance and will affect future property tax revenue. So Panda City describes it in the final section, objectively and without projecting the revenue loss. See [Section 5: Currently Known Facts, Decisions, or Conditions](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-5-currently-known-facts-decisions-or-conditions).",
       "followups": [
         "Can MD&A quote the plant's share of property taxes?",
         "How is a known fact different from a forecast?",
         "Must an item here also be a subsequent event?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00974.mcq-explain-choices": 3,
-    "MCQ-BAR-00974.mcq-concept": 3,
+    "MCQ-BAR-00974.mcq-explain-choices": 4,
+    "MCQ-BAR-00974.mcq-concept": 4,
     "MCQ-BAR-00974.mcq-remember": 2
   }
 }

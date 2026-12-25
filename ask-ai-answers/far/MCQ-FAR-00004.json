@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00004.mcq-steps.v1",
+      "id": "MCQ-FAR-00004.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Write the retained earnings rollforward.** Beginning + net income - dividends declared = ending.\n2. **Drop what does not belong.** The $100,000 stock issuance goes to contributed capital, and the $8,000 of OCI goes to accumulated other comprehensive income. Neither touches retained earnings.\n3. **Fill in the known amounts.** $300,000 + net income - $45,000 = $375,000.\n4. **Solve.** Net income = $375,000 - $300,000 + $45,000 = $120,000.\n5. **Check it.** $300,000 + $120,000 - $45,000 = $375,000, which ties to the ending balance.\n\nA quick shortcut for the exam: net income equals the change in retained earnings plus the dividends declared, $75,000 + $45,000 = $120,000.",
+      "text": "1. **Rollforward.** Retained earnings are the profits a company has kept. They rise with net income and fall with dividends: beginning balance + net income - dividends declared = ending balance.\n2. **Stock issued.** The $100,000 stays out. It came from the owners, not from earnings, so it goes to contributed capital.\n3. **Other comprehensive income.** The $8,000 stays out too. It goes to accumulated other comprehensive income, a separate part of equity.\n4. **Known amounts.** $300,000 + net income - $45,000 = $375,000.\n5. **Net income.** Undo the dividends to see what was earned before they came out: $375,000 - $300,000 + $45,000 = **$120,000**.\n6. **Check.** $300,000 + $120,000 - $45,000 = $375,000.\n\nThe most common slip is to subtract the dividends from the $75,000 increase instead of adding them back, which gives $30,000. Stopping at the increase itself gives $75,000, and taking out the other comprehensive income gives $112,000.",
       "followups": [
         "What if retained earnings had decreased instead?",
         "How would a net loss show in this rollforward?",
         "Where would the OCI appear in Grizzly's statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00004.mcq-explain-choices": 1,
     "MCQ-FAR-00004.mcq-concept": 1,
-    "MCQ-FAR-00004.mcq-steps": 1
+    "MCQ-FAR-00004.mcq-steps": 2
   }
 }

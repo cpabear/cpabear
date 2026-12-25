@@ -15,21 +15,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00818.mcq-concept.v3",
+      "id": "MCQ-TCP-00818.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "§7872 taxes the gap between the interest charged and the AFR. Close the gap, and nothing is imputed. A loan is below-market if a demand loan charges less than the AFR, or a term loan's payments have a present value, at the AFR, below the amount loaned.\n\n| Idea | Avoids §7872? | Why |\n|---|---|---|\n| Demand loan | No | Recast yearly at short-term AFR |\n| 3-year term | No | Only changes the AFR used |\n| $250,000 or less | No | That line is for §483 and §1274; §7872's limit is $10,000 |\n| Charge at least the AFR | Yes | Not below-market |\n\nA 5-year loan is measured against the mid-term AFR. Put terms in a written note and make real payments. See [Planning Considerations](/tcp/property-transactions/related-party-transactions#planning-considerations).",
+      "text": "This question tests what makes a loan subject to §7872 in the first place, as a planning matter.\n\nIn plain English, §7872 does not tax loans between related parties as such. It taxes the gap between the interest charged and the market rate the AFR stands for. Close the gap, and there is nothing to recast.\n\nThe rule: §7872 applies to below-market loans, which are:\n\n- **Demand loans** with interest below the AFR, and\n- **Term loans** whose payments have a present value, discounted at the AFR, below the amount loaned.\n\n| Planning idea | Avoids §7872? | Why |\n|---|---|---|\n| Make it a demand loan | No | Demand loans are recast each year at the short-term AFR |\n| Shorten the term to 3 years | No | It only changes the AFR to the short-term rate |\n| Keep it at $250,000 or less | No | That line is for §483 and §1274; §7872's de minimis limit is $10,000 |\n| Charge at least the AFR | Yes | The loan is not below-market |\n\nBear's loan runs 5 years, more than 3 and up to 9, so the benchmark is the mid-term AFR. Charging at least that rate, with the terms in a written note and real payments, keeps §7872 out of the picture. See [Planning Considerations](/tcp/property-transactions/related-party-transactions#planning-considerations).",
       "followups": [
         "What happens if Bear charges no interest at all?",
         "How would a below-market loan to Jordan be taxed?",
         "Why put the loan terms in writing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00818.mcq-explain-choices": 2,
-    "MCQ-TCP-00818.mcq-concept": 3,
+    "MCQ-TCP-00818.mcq-concept": 4,
     "MCQ-TCP-00818.mcq-remember": 1
   }
 }

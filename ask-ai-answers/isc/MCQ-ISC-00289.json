@@ -3,33 +3,33 @@
   "hash": "3049603bc50f",
   "answers": [
     {
-      "id": "MCQ-ISC-00289.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00289.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a logical DFD of the billing process. It shows what billing must do, without saying who or what does it, so the new design is free to change that.\n\n**A physical DFD of the current billing process.** It records today's clerks, forms, and programs, which the team wants to look past.\n\n**A logical DFD of the billing process.** This is the answer. It names activities and data, not people or technology.\n\n**A system flowchart of the current billing system.** It shows current inputs, processing, and files, so it would carry today's software into the new design.\n\n**A document flowchart of billing in department columns.** It follows today's forms among today's departments, the very way of working the team wants to get past.",
+      "text": "The answer is a logical DFD of the billing process. It shows what billing must accomplish, its activities and the data they use and produce, without assuming who or what performs them, so the new design can choose a new way to perform each one.\n\n**A physical DFD of the current billing process.** A physical DFD records today's implementation: the clerks, paper forms, and programs, workarounds included. That is exactly what the team wants to look past. It is the model to compare with what a walkthrough observes, not the one to redesign from.\n\n**A logical DFD of the billing process.** This is the answer. A logical DFD names each process for the business activity it performs and each store for the data it holds, with nothing about people, documents, or technology. The team can improve the logical design first, then decide how each process will be performed in the new system, which gives the new physical DFD.\n\n**A system flowchart of the current billing system.** A system flowchart shows the current system's inputs, computer processing, files, and outputs. It carries today's technology into the model, which would tie the new design to the old software.\n\n**A document flowchart of billing in department columns.** A document flowchart follows today's documents among today's departments. Its columns and forms are the current way of working, the very thing the team wants the design to be free of.\n\nThe three wrong choices share one flaw: each describes how billing is done now. Only the logical DFD describes what billing must do.",
       "followups": [
         "Should the team still draw the current physical DFD?",
         "What makes a step drop out of the logical design?",
         "When is a physical DFD the better model?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00289.mcq-concept.v2",
+      "id": "MCQ-ISC-00289.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "To design a better process, separate **what** it must achieve from **how** it is done today. A **logical DFD** shows only the activities and data. Physical DFDs, system flowcharts, and document flowcharts all describe today's way of working.\n\nThe usual sequence is:\n\n1. Draw the current physical DFD.\n2. Strip it to the logical DFD.\n3. Improve the logical design.\n4. Decide how each process will be performed, giving the new physical DFD.\n\nSo Kodiak should start from the logical DFD. See [Logical and Physical DFDs](/isc/data-management/business-process-models#logical-and-physical-dfds).",
+      "text": "This question tests which model a redesign starts from.\n\nThe idea: to design a better process, first separate what the process must achieve from how it happens to be done today. If the team starts from a picture of today's clerks, forms, and software, the new design tends to copy them. A model with all of that stripped out leaves room for a new way of doing each activity.\n\nThe rule: a logical DFD states what a process must do, its activities and the data they use and produce, independent of the people, documents, and technology that carry it out. A physical DFD, a system flowchart, and a document flowchart all describe today's implementation. The chapter gives the usual sequence:\n\n1. Draw the current physical DFD.\n2. Strip it down to the logical DFD.\n3. Improve the logical design.\n4. Decide how each logical process will be performed, which gives the new physical DFD.\n\nApplied to Kodiak, the team wants a model of what billing must accomplish, free of the current clerks, paper forms, and software. That is the definition of a logical DFD. The other three models are the right tools for other jobs, such as comparing documentation with a walkthrough or tracing forms among departments, but each carries today's way of working into the design. See [Logical and Physical DFDs](/isc/data-management/business-process-models#logical-and-physical-dfds).",
       "followups": [
         "How are processes named on a logical DFD?",
         "What does a physical DFD show that a logical one omits?",
         "Why might a spreadsheet log vanish in the logical design?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00289.mcq-explain-choices": 2,
-    "MCQ-ISC-00289.mcq-concept": 2,
+    "MCQ-ISC-00289.mcq-explain-choices": 3,
+    "MCQ-ISC-00289.mcq-concept": 3,
     "MCQ-ISC-00289.mcq-remember": 1
   }
 }

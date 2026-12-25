@@ -3,33 +3,33 @@
   "hash": "196b9cca96e3",
   "answers": [
     {
-      "id": "MCQ-AUD-01151.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01151.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to decline, because each of these engagements requires independence. A CPA on Panda's board of directors is not independent of Panda.\n\n**Perform an examination and disclose the lack of independence in the report.** Disclosure does not cure it. Disclosing a lack of independence is allowed only in a compilation under the SSARSs.\n\n**Perform a review, since it provides only limited assurance.** A review requires independence too. Also, the SSAEs do not permit a review of compliance with specified requirements.\n\n**Perform agreed-upon procedures, with Kodiak Bank as the engaging party.** The modified rules require independence of the responsible party. That is Panda, which must comply with its covenants no matter who engages the CPA.\n\n**Decline, because each of these engagements requires independence.** This is the answer. Kodiak's flexibility does not get around this.",
+      "text": "The answer is to decline, because each of these engagements requires independence. The practitioner must be independent in every examination, review, and agreed-upon procedures engagement, and a CPA who serves on Panda's board of directors is not independent of Panda.\n\n**Perform an examination and disclose the lack of independence in the report.** An examination of compliance under AT-C 315 requires independence, and disclosure does not cure its absence. Disclosing a lack of independence is allowed only in a compilation under the SSARSs.\n\n**Perform a review, since it provides only limited assurance.** A review requires independence too, and the SSAEs do not permit a review of compliance with specified requirements in any case.\n\n**Perform agreed-upon procedures, with Kodiak Bank as the engaging party.** The modified independence rules for agreed-upon procedures require independence only of the responsible party, so changing who engages the CPA does not help. Panda is responsible for complying with its covenants whoever engages the CPA.\n\n**Decline, because each of these engagements requires independence.** This is the answer. In each engagement the CPA would have to be independent of Panda, and serving on its board rules that out.\n\nKodiak Bank's flexibility, accepting any of three engagements and offering to engage the CPA itself, is there to suggest a way around the problem. There is none, because independence of the responsible party is required in all three.",
       "followups": [
         "Which engagements can a CPA perform without independence?",
         "What can a CPA offer on covenant compliance besides an examination?",
         "Who is the engaging party if Panda hires the CPA?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01151.mcq-concept.v2",
+      "id": "MCQ-AUD-01151.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The practitioner must be independent in every examination, review, and agreed-upon procedures (AUP) engagement. AUP engagements use modified rules that narrow whom the practitioner must be independent of: the responsible party, not the engaging party. By contrast, an SSARS compilation can proceed without independence if the report discloses that fact.\n\nFor compliance with specified requirements, a practitioner may examine or perform AUP (AT-C 315). A review is not available.\n\nPanda must comply with its loan covenants, so it is the responsible party even if Kodiak engages the CPA. A CPA on Panda's board must therefore decline. See [The Building Blocks: Subject Matter, Criteria, and Assertions](/aud/attestation-and-review-engagements/attestation-engagements#the-building-blocks-subject-matter-criteria-and-assertions).",
+      "text": "This question combines two rules from the chapter: independence in attestation engagements, and which engagements are available for compliance.\n\n**Independence.** The practitioner must be independent in every examination, review, and agreed-upon procedures engagement. AUP engagements use a modified version of the rules, but the modification only narrows whom the practitioner must be independent of: the responsible party, not the engaging party. Only a compilation under the SSARSs lets an accountant who is not independent go ahead, by disclosing that fact in the report.\n\n**Compliance.** Under AT-C 315, a practitioner may examine an entity's compliance with specified requirements or perform agreed-upon procedures on it. A review of compliance is not available.\n\n| Option | Available for compliance? | Independence of Panda required? |\n|---|---|---|\n| Examination | Yes | Yes |\n| Review | No | Yes, as in every review |\n| Agreed-upon procedures | Yes | Yes: Panda is the responsible party |\n\nPanda is responsible for complying with its loan covenants, so it is the responsible party no matter who engages the CPA. A CPA on Panda's board is not independent of Panda, so neither the examination nor the agreed-upon procedures engagement is possible, and a review is not available at all. The CPA should decline. See [The Building Blocks: Subject Matter, Criteria, and Assertions](/aud/attestation-and-review-engagements/attestation-engagements#the-building-blocks-subject-matter-criteria-and-assertions).",
       "followups": [
         "What other compliance engagements does AT-C 315 allow?",
         "Could the CPA compile Panda's financial statements instead?",
         "Why doesn't Kodiak Bank engaging the CPA help?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01151.mcq-explain-choices": 2,
-    "MCQ-AUD-01151.mcq-concept": 2,
+    "MCQ-AUD-01151.mcq-explain-choices": 3,
+    "MCQ-AUD-01151.mcq-concept": 3,
     "MCQ-AUD-01151.mcq-remember": 1
   }
 }

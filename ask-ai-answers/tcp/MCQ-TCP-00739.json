@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00739.mcq-concept.v2",
+      "id": "MCQ-TCP-00739.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A business is not one capital asset. Selling it is selling each asset. Under §1060's residual method, the price fills the asset classes in order, up to each asset's fair market value, and what is left is goodwill.\n\n| Asset | Price | Basis | Gain | Character |\n|---|---:|---:|---:|---|\n| Inventory | $40,000 | $30,000 | $10,000 | Ordinary |\n| Equipment | 160,000 | 20,000 | 140,000 | §1245 recapture (less than $180,000 of depreciation) |\n| Goodwill Sage built (the residual) | 500,000 | 0 | 500,000 | Long-term capital gain |\n| Total | $700,000 | $50,000 | $650,000 | |\n\nGoodwill the seller built has no basis and is a capital asset, long-term here. Purchased, amortized goodwill would instead be §1231 property, with the amortization recaptured. So the draft's $650,000 total is right, but only $500,000 is long-term capital gain. See [Selling a Whole Business](/tcp/property-transactions/how-to-review-asset-disposition-schedules#selling-a-whole-business).",
+      "text": "This question tests how the sale of a whole business is reported.\n\nThe tax law does not treat a business as one capital asset. A sale of a sole proprietorship, or of any group of assets that make up a trade or business, is a sale of each asset, and the price must be allocated among them. Section 1060 requires the residual method: the price fills seven classes in order, each up to the FMV of its assets, and whatever is left is goodwill and going-concern value (Class VII).\n\nCharacter then follows each asset:\n\n| Asset | Price | Basis | Gain | Character |\n|---|---:|---:|---:|---|\n| Inventory | $40,000 | $30,000 | $10,000 | Ordinary |\n| Equipment | 160,000 | 20,000 | 140,000 | §1245 recapture (less than $180,000 of depreciation) |\n| Goodwill Sage built (the residual) | 500,000 | 0 | 500,000 | Long-term capital gain |\n| Total | $700,000 | $50,000 | $650,000 | |\n\nGoodwill that a seller built is a capital asset with no basis, and its gain is long-term because the business is more than a year old. Goodwill a seller bought and amortized would instead be §1231 property, with the amortization recaptured under §1245.\n\nThe draft's single $650,000 capital gain has the right total and the wrong character on $150,000 of it. The long-term capital gain is $500,000. See [Selling a Whole Business](/tcp/property-transactions/how-to-review-asset-disposition-schedules#selling-a-whole-business).",
       "followups": [
         "What are the seven asset classes, in order?",
         "Is the buyer bound by the allocation in the agreement?",
         "How are a cash-method business's receivables treated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00739.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00739.mcq-explain-choices": 1,
-    "MCQ-TCP-00739.mcq-concept": 2,
+    "MCQ-TCP-00739.mcq-concept": 3,
     "MCQ-TCP-00739.mcq-steps": 1
   }
 }

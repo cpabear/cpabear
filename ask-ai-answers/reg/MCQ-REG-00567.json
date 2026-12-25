@@ -3,16 +3,16 @@
   "hash": "a643ebc28145",
   "answers": [
     {
-      "id": "MCQ-REG-00567.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00567.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $6,000. For a U.S. child, expenses paid before the year the adoption becomes final count in the year after payment. Expenses paid in the final year count then. So 2027 gets $4,000 + $2,000.\n\n**$2,000.** This counts only 2027 payments. The 2026 payment also counts in 2027, one year later.\n\n**$4,000.** This delays the 2027 payment too. Expenses in the final year count that year.\n\n**$6,000.** This is the answer: the $4,000 paid in 2026 plus the $2,000 paid in 2027.\n\n**$9,000.** This uses the foreign child rule, where everything waits for finality. The $3,000 paid in 2025 counted on the 2026 return.\n\nThe total is within the dollar limit.",
+      "text": "The answer is $6,000. For a U.S. child, expenses paid before the year the adoption becomes final count in the year after they are paid, and expenses paid in the final year count when paid. On the 2027 return, that is the $4,000 paid in 2026 plus the $2,000 paid in 2027.\n\n**$2,000.** This takes each year's expenses into account in the year paid, so only the 2027 payment lands on the 2027 return. The $4,000 paid in 2026 came before the year the adoption became final, so it waits one year and counts in 2027 too.\n\n**$4,000.** This applies the one-year delay to the 2027 expenses as well, so only the 2026 payment shows up. Expenses paid in the year the adoption becomes final count in that year.\n\n**$6,000.** This is the answer. The $3,000 paid in 2025 counted on the 2026 return. The $4,000 paid in 2026 counts on the 2027 return, one year after payment. The $2,000 paid in 2027 counts on the 2027 return, because 2027 is the year the adoption became final. $4,000 + $2,000 = $6,000.\n\n**$9,000.** This applies the rule for a foreign child, whose expenses all wait until the adoption becomes final. For a U.S. child, the $3,000 paid in 2025 was already taken into account on the 2026 return.\n\nThe $9,000 total is within the per-child limit, so the dollar limit does not affect the answer.",
       "followups": [
         "What if the adoption had become final in 2026?",
         "What if the domestic adoption never became final?",
         "Does the dollar limit apply to each year separately?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00567.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00567.mcq-explain-choices": 2,
+    "MCQ-REG-00567.mcq-explain-choices": 3,
     "MCQ-REG-00567.mcq-concept": 1,
     "MCQ-REG-00567.mcq-steps": 1
   }

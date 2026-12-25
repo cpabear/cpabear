@@ -3,33 +3,33 @@
   "hash": "a96bbfd7ba3e",
   "answers": [
     {
-      "id": "MCQ-ISC-00734.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00734.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a design deficiency in the access removal control. The HR system, which triggers it, never holds contractors. So it cannot remove their access on time, however well it works.\n\n**As three operating deviations with an isolated cause.** An isolated cause is a one-time slip. Here every contractor departure misses the trigger.\n\n**As three operating deviations with a systematic cause.** The cause is systematic, but it is built into the process. The control did what it was designed to do and never reached contractors.\n\n**As neither, since contractors are not Bear's employees.** CC6.2 requires removing access once it is no longer authorized, whoever holds it.\n\n**As a design deficiency in the access removal control.** This is the answer. A control covering only part of the population is a standard design deficiency.",
+      "text": "The answer is a design deficiency in the access removal control. The control is triggered only by the HR system, which never contains contractors, so it could not remove their access on time even if it worked perfectly.\n\n**As three operating deviations with an isolated cause.** An isolated cause is a one-time slip, such as a ticket closed by mistake. This cause is the opposite: every contractor's departure misses the trigger, so extending the sample would only find more of the same.\n\n**As three operating deviations with a systematic cause.** The cause is systematic, which is closer, but it is built into the process itself. An operating deviation is a failure of a suitably designed control to operate as designed. Here the control did exactly what it was designed to do, react to HR terminations, and contractors were simply never in its reach. That makes it a design problem, not a failure to operate.\n\n**As neither, since contractors are not Bear's employees.** CC6.2 requires access to be removed when it is no longer authorized, whoever holds it. Contractors with system access are part of the population the control must cover, and the service auditor rightly drew its sample from both HR records and procurement's contractor list.\n\n**As a design deficiency in the access removal control.** This is the answer. A control that covers only part of the population is one of the chapter's standard design deficiencies. Three late removals looked like deviations until investigation of their cause showed that the gap would catch every contractor.\n\nNext, the service auditor would identify all contractor departures in the period to measure the effect and evaluate whether CC6.2 was met, considering any other controls that address the risk in time.",
       "followups": [
         "Why must every deviation be investigated before it is classified?",
         "Could another control still leave CC6.2 met here?",
         "How would this design deficiency affect the opinions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00734.mcq-concept.v2",
+      "id": "MCQ-ISC-00734.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Three late removals out of 25 look like operating deviations. But a deviation is a well-designed control failing to do its job. If the control could never do the job for a whole group, the problem is design. That is why each deviation's cause is investigated before classifying it.\n\nA design deficiency exists when a needed control is missing or would not give reasonable assurance even if operated exactly as described, such as one covering only part of the population.\n\nBear Co.'s contractors never reach the HR system, so the control never learns they left. The auditor then identifies all contractor departures to measure the effect.\n\nSee [Telling Them Apart](/isc/soc-engagements/evaluating-soc-2-controls#telling-them-apart).",
+      "text": "This question tests how the cause of a finding can change its classification.\n\nThe idea: on the surface, three late removals in a sample of 25 look like three operating deviations. But a deviation is a failure of a well-designed control to do its job. If investigation shows the control was never able to do the job for a whole group of people, the real problem is the design, and calling it a deviation would understate it.\n\nThe rule: a **design deficiency** exists when a needed control is missing or would not provide reasonable assurance even if it operated exactly as described. The chapter's table lists \"the control covers only part of the population, such as a new data feed or contractors\" as a design deficiency. When several deviations share a cause built into the process, the real problem is design, which is why every deviation is investigated before it is classified.\n\nApplied to Bear Co.:\n\n| Step | Finding |\n|---|---|\n| Test | 3 of 25 sampled departures disabled 20 to 40 days late, all contractors |\n| Investigate the cause | Contractors are engaged through procurement and never entered in the HR system |\n| Ask the design question | If the control worked perfectly, would it disable a contractor's access within 24 hours? No, because it never learns that a contractor left |\n| Classify | Design deficiency: the control covers only part of the population |\n\nSo the matter is a design deficiency in the access removal control. The service auditor would then identify all contractor departures to measure the effect and consider other controls before concluding on CC6.2. See [Telling Them Apart](/isc/soc-engagements/evaluating-soc-2-controls#telling-them-apart).",
       "followups": [
         "What other findings point to a design deficiency?",
         "How should the auditor measure the full effect here?",
         "Would a monthly contractor list review fix the design?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00734.mcq-explain-choices": 2,
-    "MCQ-ISC-00734.mcq-concept": 2,
+    "MCQ-ISC-00734.mcq-explain-choices": 3,
+    "MCQ-ISC-00734.mcq-concept": 3,
     "MCQ-ISC-00734.mcq-remember": 1
   }
 }

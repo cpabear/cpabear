@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00291.mcq-concept.v2",
+      "id": "MCQ-BAR-00291.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Adding debt raises financial risk, so both lenders and shareholders ask for more. WACC falls only if the cheaper mix outweighs those higher costs.\n\nSo recompute with the new weights and the new costs, adjusting only the cost of debt for tax. Here WACC rises from 9.7% to 10.0%, so the plan adds risk and raises cost. The optimal structure minimizes WACC with acceptable risk. See [Modigliani-Miller and the Trade-Off Theory](/bar/business-analysis-prospective/capital-structure#modigliani-miller-and-the-trade-off-theory).",
+      "text": "This question tests how a change in capital structure feeds back into the cost of each source.\n\nDebt is the cheaper source, so shifting toward it looks as if it should lower WACC. But each added dollar of debt raises financial risk. Lenders then demand a higher rate, and shareholders, whose return now comes after larger fixed payments, demand more too. Whether WACC falls depends on whether the cheaper mix outweighs those higher costs.\n\nThe rule: recompute WACC with the new weights and the new costs, and take only the cost of debt after tax.\n\n| | Today | After recapitalization |\n|---|--:|--:|\n| Weight of debt | 20% | 50% |\n| After-tax cost of debt | 6% × 75% = 4.5% | 8% × 75% = 6% |\n| Weight of equity | 80% | 50% |\n| Cost of equity | 11% | 14% |\n| WACC | 0.9% + 8.8% = 9.7% | 3% + 7% = 10.0% |\n\nWACC rises from 9.7% to 10.0%. This is the trade-off theory at work: the proposal would carry Grizzly past the point where added debt lowers its cost of capital. The optimal capital structure is the mix that minimizes WACC while keeping financial risk acceptable, and this proposal raises WACC while adding risk. See [Modigliani-Miller and the Trade-Off Theory](/bar/business-analysis-prospective/capital-structure#modigliani-miller-and-the-trade-off-theory).",
       "followups": [
         "What costs of financial distress push these rates up?",
         "Is there a debt level where WACC is lowest?",
         "How would M&M without taxes view this change?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00291.mcq-steps.v1",
+      "id": "MCQ-BAR-00291.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the new after-tax cost of debt.** 8% × (1 - 25%) = 6%.\n2. **Take the new cost of equity.** 14%, with no tax adjustment.\n3. **Weight each.** Debt: 50% × 6% = 3%. Equity: 50% × 14% = 7%.\n4. **Add.** 3% + 7% = 10%.\n5. **Compare with today.** 20% × (6% × 75%) + 80% × 11% = 0.9% + 8.8% = 9.7%. The recapitalization raises WACC by 0.3 percentage points.\n\nThe answer is 10.00%.\n\nOn the exam, when a question changes the capital structure and gives new costs, replace every input: both weights and both costs.",
+      "text": "1. **After-tax cost of debt.** Interest is deductible, so the tax saving pays part of it. Use the new 8% rate, because lenders will charge more for the added risk: 8% × (1 - 25%) = 6%.\n2. **Cost of equity.** More debt puts more fixed interest ahead of the shareholders, so they require 14%. Dividends are not deductible, so there is no tax adjustment.\n3. **Weight each cost.** Use the proposed mix: 50% × 6% = 3% for debt, and 50% × 14% = 7% for equity.\n4. **WACC.** 3% + 7% = **10.00%**.\n5. **Compare with today.** 20% × (6% × 75%) + 80% × 11% = 9.7%. The recapitalization raises WACC, because both sources cost more, and that outweighs the shift toward cheaper debt.\n\nThe most common slip is to change the weights but keep the old 11% cost of equity, which gives 8.50%. Taxing the cost of equity as well gives 8.25%.",
       "followups": [
         "What WACC would 30% debt give at today's costs?",
-        "Why is today's cost of debt 4.5% after tax?",
+        "How could more debt ever lower WACC?",
         "Does a higher WACC lower the value of Grizzly's projects?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00291.mcq-explain-choices": 1,
-    "MCQ-BAR-00291.mcq-concept": 2,
-    "MCQ-BAR-00291.mcq-steps": 1
+    "MCQ-BAR-00291.mcq-concept": 3,
+    "MCQ-BAR-00291.mcq-steps": 2
   }
 }

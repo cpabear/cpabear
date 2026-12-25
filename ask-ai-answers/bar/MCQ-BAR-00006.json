@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00006.mcq-concept.v2",
+      "id": "MCQ-BAR-00006.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Times interest earned shows how many times a company's operating earnings could pay its interest.\n\n**Times interest earned = EBIT ÷ Interest expense**\n\nInterest is paid before income taxes and before the owners get anything, so use EBIT. If a question gives net income, add back income tax expense and interest expense. Do not add back depreciation, since EBIT is after it. Principal repayments are not an expense, so they do not enter this ratio.\n\nSee [Solvency Ratios](/bar/business-analysis-historical/financial-statement-analysis#solvency-ratios).",
+      "text": "This question tests times interest earned, the solvency ratio that measures how comfortably operating earnings cover interest.\n\nThe idea: interest is paid out of earnings before taxes are computed and before anything is left for the owners. So the right measure of what is available to pay it is earnings before both interest and taxes, EBIT. The ratio says how many times over those earnings could pay the year's interest.\n\nThe rule: Times interest earned = EBIT ÷ Interest expense.\n\nQuestions often give net income rather than EBIT, so rebuild it from the bottom of the income statement:\n\n| Item | Amount |\n|---|---:|\n| Net income | $300,000 |\n| Add: income tax expense | 100,000 |\n| Earnings before taxes | $400,000 |\n| Add: interest expense | 80,000 |\n| EBIT | $480,000 |\n\nThen $480,000 ÷ $80,000 = 6.00x, the answer. Grizzly earns six dollars of operating income for each dollar of interest.\n\nTwo items stay out. Depreciation is an operating expense already deducted in reaching EBIT, so it is not added back; adding it gives EBITDA. Principal repayments are not an expense at all; they reduce the debt. A lender would compare 6.00x with any minimum coverage ratio written into the loan covenants. See [Solvency Ratios](/bar/business-analysis-historical/financial-statement-analysis#solvency-ratios).",
       "followups": [
         "How do debt-to-equity and times interest earned differ?",
         "Why is depreciation not added back for this ratio?",
         "Where would the principal repayments appear in cash flows?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00006.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00006.mcq-explain-choices": 1,
-    "MCQ-BAR-00006.mcq-concept": 2,
+    "MCQ-BAR-00006.mcq-concept": 3,
     "MCQ-BAR-00006.mcq-steps": 1
   }
 }

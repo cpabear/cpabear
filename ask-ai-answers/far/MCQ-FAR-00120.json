@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00120.mcq-concept.v2",
+      "id": "MCQ-FAR-00120.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A sale of equipment touches two sections under the indirect method:\n\n- **Investing:** report the full cash proceeds.\n- **Operating:** remove the gain or loss from net income. Subtract a gain; add back a loss, which used no cash.\n\nThe carrying amount is a book value, so it never appears as a cash flow. Purchases and sales of equipment stay on separate investing lines, so the $90,000 purchase does not offset the $16,000.\n\nSee [A Complete Statement](/far/financial-statement-presentation/statement-of-cash-flows#a-complete-statement).",
+      "text": "This question tests how a sale of equipment splits between the operating and investing sections under the indirect method. The sale brings in cash once, but it touches net income too, through the gain or loss.\n\nThe rule has two parts:\n\n- **Investing activities** report the full cash proceeds, $16,000.\n- **Operating activities** remove the gain or loss from net income: subtract a gain, add back a loss. A gain left in net income would count part of the proceeds twice, and a loss left in would understate operating cash flows, since it used no cash.\n\nKodiak's sections show both parts, along with the new trucks:\n\n| Section | Line | Amount |\n|---|---|---:|\n| Operating | Loss on sale of trucks, added back | 6,000 |\n| Investing | Purchase of trucks | (90,000) |\n| Investing | Proceeds from sale of trucks | 16,000 |\n\nThe investing lines stay separate because cash flows are generally reported gross. Purchases and sales of equipment never qualify for net reporting, however often they happen.\n\nA quick check: the loss is the trucks' $22,000 carrying amount less the $16,000 received. The carrying amount never appears in the statement, because it is a book value, not a cash flow. See [A Complete Statement](/far/financial-statement-presentation/statement-of-cash-flows#a-complete-statement).",
       "followups": [
         "How would a gain on the sale be adjusted?",
         "What items may be reported net instead of gross?",
         "Does the direct method show the loss on the sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00120.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00120.mcq-explain-choices": 1,
-    "MCQ-FAR-00120.mcq-concept": 2,
+    "MCQ-FAR-00120.mcq-concept": 3,
     "MCQ-FAR-00120.mcq-steps": 1
   }
 }

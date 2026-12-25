@@ -3,33 +3,33 @@
   "hash": "a32eddf01aaf",
   "answers": [
     {
-      "id": "MCQ-AUD-00140.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00140.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the reserve rests on judgments about future claim rates. Judgment in determining an amount raises the likelihood of an error. The other facts measure the amount exposed, which is magnitude.\n\n**The reserve rests on judgments about future claim rates.** This is the answer. An unreviewed estimate is more likely to contain an uncaught error.\n\n**The reserve balance at year-end is $3,000,000.** This is the statement amount exposed to the deficiency, so it measures magnitude.\n\n**Claims charged to the reserve during the year total $1,200,000.** This is the total of transactions exposed, which also measures magnitude.\n\n**The number of warranty claims processed rose 40% this year.** Volume of activity is a magnitude factor, even though it may feel like more risk.",
+      "text": "The answer is that the reserve rests on judgments about future claim rates. The subjectivity, complexity, or judgment needed to determine an amount, as with an accounting estimate, is a likelihood factor: it makes it more likely that a misstatement could occur and go undetected. The other three facts measure how much is exposed to the deficiency, which is magnitude.\n\n**The reserve rests on judgments about future claim rates.** This is the answer. A warranty reserve is an estimate built on assumptions about future claims, so an unreviewed calculation is more likely to contain an error, whether a wrong assumption or a simple mistake, that nobody catches.\n\n**The reserve balance at year-end is $3,000,000.** This is the financial statement amount exposed to the deficiency. It bears on how large a misstatement could be, which is magnitude, not on how likely one is.\n\n**Claims charged to the reserve during the year total $1,200,000.** This is the total of the transactions exposed to the deficiency, also a magnitude factor. It measures how much could be misstated.\n\n**The number of warranty claims processed rose 40% this year.** This is the tempting one, because more activity feels like more risk. But the volume of activity in the account or class of transactions, in the current period or expected in future periods, is listed as a magnitude factor. More claims means more exposed to the deficiency, not a greater chance that any given calculation goes wrong.\n\nThe auditor needs both sides to classify the deficiency. This question only asks which fact sits on the likelihood side.",
       "followups": [
         "What other factors raise the likelihood of a misstatement?",
         "How would the auditor use the $3,000,000 balance?",
         "Does the misstatement the auditor finds measure magnitude?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00140.mcq-concept.v2",
+      "id": "MCQ-AUD-00140.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The auditor asks how easily something could go wrong, and how much could be affected.\n\n| Likelihood | Magnitude |\n|---|---|\n| Nature of the accounts and assertions | Statement amounts exposed |\n| Susceptibility to loss or fraud | Total transactions exposed |\n| Judgment or complexity | Volume of activity |\n| Cause and frequency of exceptions | |\n| Interaction with other controls and deficiencies | |\n| Possible future consequences | |\n\nErrors actually found do not measure magnitude.\n\nThe reserve's reliance on claim rate judgments is a likelihood factor. The balance, claims charged, and claim volume are magnitude.\n\nSee [Factors That Affect Severity](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#factors-that-affect-severity).",
+      "text": "This question tests the two dimensions the auditor uses to judge a deficiency's severity. In plain English, the auditor asks two separate questions about any control weakness: how easily could something go wrong, and how much could be affected if it did?\n\nAU-C 265 describes the factors for each (AS 2201 lists similar ones for issuers):\n\n| Likelihood: could a misstatement occur and get through? | Magnitude: how large could it be? |\n|---|---|\n| Nature of the accounts, transactions, disclosures, and assertions | Financial statement amounts exposed to the deficiency |\n| Susceptibility of the asset or liability to loss or fraud | Total of the transactions exposed |\n| Subjectivity, complexity, or judgment needed to determine the amount | Volume of activity, current or expected |\n| Cause and frequency of exceptions found in testing | |\n| Interaction with other controls and deficiencies | |\n| Possible future consequences | |\n\nThe misstatements the auditor happened to find are not the measure of magnitude; the amounts exposed are.\n\nAt Kodiak Partners, no one reviews the controller's warranty reserve calculation. The reserve depends on judgments about future claim rates, which puts it in the \"subjectivity, complexity, or judgment\" row: an estimate is easier to get wrong without anyone noticing. The $3,000,000 balance, the $1,200,000 of claims charged, and the 40% rise in the number of claims all describe how much is exposed, so they belong in the magnitude column. See [Factors That Affect Severity](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#factors-that-affect-severity).",
       "followups": [
         "How do likelihood and magnitude lead to a classification?",
         "Do issuer audits weigh the same severity factors?",
         "Would a compensating control lower the likelihood here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00140.mcq-explain-choices": 2,
-    "MCQ-AUD-00140.mcq-concept": 2,
+    "MCQ-AUD-00140.mcq-explain-choices": 3,
+    "MCQ-AUD-00140.mcq-concept": 3,
     "MCQ-AUD-00140.mcq-remember": 1
   }
 }

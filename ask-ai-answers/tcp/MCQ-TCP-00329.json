@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00329.mcq-concept.v2",
+      "id": "MCQ-TCP-00329.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "S corporation stock basis tracks what the shareholder put in and was taxed on, less what came out. The order is income (including tax-exempt), then nondividend distributions, then nondeductible expenses, then losses and deductions.\n\nA charitable gift of property has its own measure. Basis falls by the shareholder's share of the corporation's **adjusted basis** in the property (§1367(a)(2)), even though the deduction generally reflects fair market value. The appreciation was never taxed to Jordan, so it was never in his basis.\n\nSo the land reduces basis by $6,000, not $15,000, leaving $40,000.\n\nSee [Adjustments and Their Order](/tcp/entity-tax-compliance/s-corporations#adjustments-and-their-order).",
+      "text": "This question tests how an S shareholder's stock basis is adjusted each year, and the one deduction that has its own measure.\n\nBasis tracks what the shareholder has put in and been taxed on, less what has come out. Because it cannot go below zero, the order of the adjustments matters:\n\n| Step | Adjustment | Jordan |\n|---|---|---:|\n| | Beginning basis | $40,000 |\n| 1 | Income items, including tax-exempt income | 32,000 |\n| 2 | Distributions that are not dividends | (25,000) |\n| 3 | Nondeductible expenses | (1,000) |\n| 4 | Losses and deductions | (6,000) |\n| | Ending basis | $40,000 |\n\nTax-exempt interest goes into basis so it can later come out tax-free. The penalty is not deductible, but it still uses up basis in step 3.\n\nThe charitable contribution is a separately stated deduction in step 4, with a special measure. When an S corporation gives property to charity, each shareholder's stock basis falls by his share of the corporation's **adjusted basis** in the property (§1367(a)(2)), here $6,000, even though the deduction that passes through generally reflects the $15,000 FMV. The $9,000 of appreciation was never taxed to Jordan, so it never entered his basis, and it does not come out of it either.\n\nThat leaves $40,000. See [Adjustments and Their Order](/tcp/entity-tax-compliance/s-corporations#adjustments-and-their-order).",
       "followups": [
         "What happens to losses that exceed stock basis?",
         "Why do distributions come before losses in the order?",
         "Does the disallowed half of business meals reduce basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00329.mcq-steps.v2",
+      "id": "MCQ-TCP-00329.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with beginning basis.** $40,000.\n2. **Add income.** $40,000 + $30,000 + $2,000 = $72,000.\n3. **Subtract the distribution.** $72,000 - $25,000 = $47,000.\n4. **Subtract the penalty.** $47,000 - $1,000 = $46,000.\n5. **Subtract the gift.** Use the $6,000 basis of the land, not its $15,000 value: $46,000 - $6,000 = **$40,000**.",
+      "text": "1. **Start with beginning basis.** $40,000.\n2. **Add all income items.** Ordinary business income and tax-exempt interest both increase basis: $40,000 + $30,000 + $2,000 = $72,000.\n3. **Subtract the distribution.** Bear Co. has no accumulated E&P, so the $25,000 is tax-free to the extent of basis: $72,000 - $25,000 = $47,000.\n4. **Subtract nondeductible expenses.** The penalty: $47,000 - $1,000 = $46,000.\n5. **Subtract losses and deductions.** The charitable contribution reduces basis by Bear Co.'s $6,000 adjusted basis in the land, not its $15,000 FMV: $46,000 - $6,000 = $40,000.\n6. **Answer.** Jordan's stock basis at December 31, 2026, is $40,000.\n\nWhen a question gives both the FMV and the basis of donated property, the FMV is the trap for the basis computation. Stock basis falls by the corporation's basis in the property.",
       "followups": [
         "What if the distribution had been $80,000?",
         "Would a cash gift to charity reduce basis differently?",
         "Where does Jordan report the charitable contribution?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00329.mcq-explain-choices": 1,
-    "MCQ-TCP-00329.mcq-concept": 2,
-    "MCQ-TCP-00329.mcq-steps": 2
+    "MCQ-TCP-00329.mcq-concept": 3,
+    "MCQ-TCP-00329.mcq-steps": 3
   }
 }

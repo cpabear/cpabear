@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00923.mcq-concept.v2",
+      "id": "MCQ-BAR-00923.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A fiduciary fund reports **additions** and **deductions**, not revenues and expenses. The difference is the net increase or decrease in fiduciary net position.\n\n- **Accrual basis:** contributions legally due by year-end are additions, even if not yet received.\n- **Fair value:** the change in investments' fair value is part of net investment income, an addition.\n- **Deductions:** include benefits, refunds, and administrative expenses.\n\nThe county's $12,000,000 net pension liability does not belong here. It is the employer's obligation, reported in the county's own statements.\n\nSee [Statement of Changes in Fiduciary Net Position](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#statement-of-changes-in-fiduciary-net-position).",
+      "text": "This question tests how a pension trust fund builds its statement of changes in fiduciary net position.\n\nThe idea: a fiduciary fund's operating statement uses its own words. Inflows are **additions**, not revenues, and outflows are **deductions**, not expenses, because the resources belong to the beneficiaries. The statement ends with the net increase or decrease in fiduciary net position, which is added to beginning net position to reach ending net position.\n\nTwo rules decide what goes in:\n\n- **Accrual basis.** Contributions legally due by year-end are additions, received or not.\n- **Fair value.** The change in the fair value of investments is part of net investment income, an addition.\n\nFor Grizzly County's pension trust fund:\n\n| | Amount |\n|---|--:|\n| Employer contributions | $5,000,000 |\n| Member contributions | 2,400,000 |\n| Interest and dividends | 1,800,000 |\n| Net increase in fair value of investments | 2,700,000 |\n| Total additions | $11,900,000 |\n| Benefit payments | $4,100,000 |\n| Refunds of contributions | 300,000 |\n| Administrative expenses | 250,000 |\n| Total deductions | $4,650,000 |\n| Net increase in fiduciary net position | $7,250,000 |\n\nThe county's $12,000,000 net pension liability does not appear. The plan's statements show what the plan owns and owes now; the employer reports the net pension liability in its own statements. See [Statement of Changes in Fiduciary Net Position](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#statement-of-changes-in-fiduciary-net-position).",
       "followups": [
         "How does this statement tie to fiduciary net position?",
         "What if investments had fallen in value instead?",
         "Where does the employer report its pension expense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00923.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00923.mcq-explain-choices": 1,
-    "MCQ-BAR-00923.mcq-concept": 2,
+    "MCQ-BAR-00923.mcq-concept": 3,
     "MCQ-BAR-00923.mcq-steps": 1
   }
 }

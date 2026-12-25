@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00420.mcq-concept.v2",
+      "id": "MCQ-REG-00420.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Compensatory damages for a personal physical injury are excluded (§104(a)(2)). Punitive damages are always taxable.\n\nUnder the tax benefit rule (§111), recovering an amount deducted earlier is income to the extent the deduction reduced tax. It overrides the exclusion, or Uma would get two benefits for one expense. Uma deducted $11,000 - 7.5% × $80,000 = $5,000, and all of it reduced tax.\n\n| Part of the settlement | Treatment | Included |\n|---|---|---:|\n| Compensatory damages other than the medical reimbursement | Excluded | $0 |\n| Reimbursement of the $6,000 below the 7.5% floor | Never deducted | 0 |\n| Reimbursement of the $5,000 deducted in 2025 | Tax benefit rule | 5,000 |\n| Punitive damages | Always taxable | 15,000 |\n| Total | | $20,000 |\n\nSee [The Tax Benefit Rule](/reg/taxation-of-individuals/gross-income#the-tax-benefit-rule).",
+      "text": "This question combines two rules: the exclusion for physical injury damages and the tax benefit rule.\n\n**Physical injury damages.** Compensatory damages for a personal physical injury are excluded under §104(a)(2). Punitive damages are not; they are always taxable.\n\n**The tax benefit rule (§111).** Recovering an amount deducted in an earlier year is income to the extent the earlier deduction reduced tax. Here it overrides the physical injury exclusion: if part of the settlement reimburses medical expenses Uma already deducted, excluding that part too would give her two tax benefits for the same expense.\n\n| Part of the settlement | Treatment | Included |\n|---|---|---:|\n| Compensatory damages other than the medical reimbursement | Excluded | $0 |\n| Reimbursement of the $6,000 below the 7.5% floor | Never deducted, so excluded | 0 |\n| Reimbursement of the $5,000 deducted in 2025 | Income under the tax benefit rule | 5,000 |\n| Punitive damages | Always taxable | 15,000 |\n| Total | | $20,000 |\n\nHer 2025 deduction was $11,000 - 7.5% × $80,000 = $5,000, and because her itemized deductions exceeded the standard deduction by more than $20,000, all $5,000 reduced her tax. So Uma includes $20,000. See [The Tax Benefit Rule](/reg/taxation-of-individuals/gross-income#the-tax-benefit-rule).",
       "followups": [
         "How does the tax benefit rule apply to state tax refunds?",
         "Why are punitive damages never excluded?",
         "What if Uma's 2025 AGI had been $120,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00420.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00420.mcq-explain-choices": 1,
-    "MCQ-REG-00420.mcq-concept": 2,
+    "MCQ-REG-00420.mcq-concept": 3,
     "MCQ-REG-00420.mcq-steps": 1
   }
 }

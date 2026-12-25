@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00034.mcq-concept.v2",
+      "id": "MCQ-TCP-00034.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A worker in a listed tipped occupation can deduct voluntary tips reported on a W-2, 1099, or Form 4137. Tips from a specified service trade or business do not count.\n\nThe deduction has a ceiling of $25,000, and higher earners get less. It drops $100 for each $1,000 of modified AGI (MAGI) over $150,000, or $300,000 joint. Cap first, then phase out.\n\nIt is taken after AGI, and FICA still applies. For Skyler, $25,000 - $2,500 = $22,500.\n\nSee [Temporary Deductions for 2025-2028](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#temporary-deductions-for-2025-2028).",
+      "text": "This question tests the temporary deduction for qualified tips and the order of its two limits.\n\nIn plain English: a tipped worker can deduct tips from taxable income up to a ceiling, and the ceiling shrinks for higher earners. The order matters: cap the deduction first, then phase it out.\n\nThe rule:\n\n- **Qualifying tips:** voluntary tips in an occupation on Treasury's list of tipped occupations, reported on a W-2, 1099, or Form 4137, and not earned in a specified service trade or business.\n- **Maximum:** $25,000 per return.\n- **Phase-out:** $100 for each $1,000 of MAGI over $150,000 ($300,000 MFJ).\n- **Other conditions:** a Social Security number on the return, and married taxpayers must file jointly. The deduction is taken after AGI, and FICA still applies.\n\n| Skyler | Amount |\n|---|---:|\n| Qualified tips | $30,000 |\n| Limited to the cap | $25,000 |\n| Phase-out: 25 × $100 for MAGI $25,000 over $150,000 | (2,500) |\n| Deduction | $22,500 |\n\nThe tips deduction shares its phase-out rate with the overtime deduction. The car loan interest deduction phases out twice as fast, at $200 for each $1,000, and the senior deduction uses a percentage, 6% of the excess. See [Temporary Deductions for 2025-2028](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#temporary-deductions-for-2025-2028).",
       "followups": [
         "At what MAGI would Skyler's tips deduction disappear?",
         "Which businesses are specified service trades or businesses?",
         "Does a question's \"wages\" include tips on the exam?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00034.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00034.mcq-explain-choices": 1,
-    "MCQ-TCP-00034.mcq-concept": 2,
+    "MCQ-TCP-00034.mcq-concept": 3,
     "MCQ-TCP-00034.mcq-steps": 1
   }
 }

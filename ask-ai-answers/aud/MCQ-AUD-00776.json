@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00776.mcq-concept.v2",
+      "id": "MCQ-AUD-00776.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An event after year-end that adds evidence about a condition existing at year-end is a recognized subsequent event, so the statements are adjusted. A pending lawsuit is such a condition, and a settlement before issuance is the best evidence of what was owed. A suit whose cause arose after year-end is not accrued.\n\nKodiak's suit was pending at December 31 with a probable loss, and the February 20 settlement precedes issuance. So the liability is $450,000, not the $300,000 estimate. The demand and April payment date do not matter. The auditor learns of the settlement through subsequent events procedures and counsel. See [Settlements and Rulings After Year-End](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#settlements-and-rulings-after-year-end).",
+      "text": "This question tests how a legal matter that settles between year-end and the issuance of the statements is reported.\n\nThe idea: an event after year-end that gives more evidence about a condition that existed at the balance sheet date is a recognized subsequent event, and the statements are adjusted for it. A lawsuit pending at year-end is such a condition, and a settlement is the best evidence of what the entity owed on that date.\n\n| Event after year-end, before issuance | Condition existed at year-end? | Treatment |\n|---|---|---|\n| Settlement of a suit pending at year-end | Yes, the suit | Adjust the accrual to the settlement |\n| Suit whose cause arose after year-end | No | No accrual; disclose if needed |\n\nApplied to Kodiak: the suit came from a Year 1 shipment and was pending at December 31, Year 1, with a loss probable then. The $450,000 settlement on February 20, Year 2, came before the statements were issued, so Kodiak reports a $450,000 liability, not its $300,000 estimate. The $1,000,000 the plaintiff sought is a demand, and the April payment date affects only when cash leaves.\n\nThe auditor learns of the settlement through its subsequent events procedures and an updated response from counsel. See [Settlements and Rulings After Year-End](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#settlements-and-rulings-after-year-end).",
       "followups": [
         "How would a lawsuit gain be treated instead?",
         "Why isn't the extra $150,000 a Year 2 loss?",
         "What if Kodiak had accrued nothing at year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00776.mcq-steps.v2",
+      "id": "MCQ-AUD-00776.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the condition.** The suit was pending at December 31, Year 1, and Kodiak accrued $300,000.\n2. **Date the evidence.** The February 20, Year 2, settlement came before issuance.\n3. **Classify it.** It is a recognized subsequent event, so adjust Year 1.\n4. **Measure the liability.** Use **$450,000**, raising the accrual by $450,000 - $300,000 = $150,000.\n\nThe $1,000,000 demand and the April payment date do not measure the loss.",
+      "text": "1. **Find the condition.** The suit arose from a Year 1 shipment and was pending at December 31, Year 1. A loss was probable, and Kodiak accrued $300,000.\n2. **Date the new evidence.** The settlement came on February 20, Year 2, before the Year 1 statements were issued.\n3. **Classify the event.** It gives evidence about a condition that existed at year-end, so it is a recognized subsequent event: adjust the Year 1 statements.\n4. **Measure the liability.** Use the settlement, $450,000. The adjustment raises the accrual by $450,000 - $300,000 = $150,000.\n5. **Set aside what does not measure the loss.** The $1,000,000 the plaintiff sought is a demand, and the April payment date affects only the timing of cash.\n\nKodiak reports a $450,000 liability.\n\nOn the exam, ask two questions about any event after year-end: did the condition exist at year-end, and did the news arrive before the statements were issued? Two yeses mean adjust.",
       "followups": [
         "What if the settlement had been for $250,000?",
         "Does the auditor need an updated letter from counsel?",
         "What if the suit arose from a Year 2 shipment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00776.mcq-explain-choices": 1,
-    "MCQ-AUD-00776.mcq-concept": 2,
-    "MCQ-AUD-00776.mcq-steps": 2
+    "MCQ-AUD-00776.mcq-concept": 3,
+    "MCQ-AUD-00776.mcq-steps": 3
   }
 }

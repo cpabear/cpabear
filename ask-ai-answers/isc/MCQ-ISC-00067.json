@@ -3,33 +3,33 @@
   "hash": "6baa2fe921d8",
   "answers": [
     {
-      "id": "MCQ-ISC-00067.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00067.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the general ledger. Its recovery time objective (RTO) of 48 hours is longer than its maximum tolerable downtime (MTD) of 24 hours.\n\n**General ledger.** This is the answer. The MTD is when damage becomes severe or irreversible, so the RTO cannot be longer. Meeting a 48-hour RTO could still leave the ledger down a full day too long.\n\n**Payroll.** The 24-hour RTO is well within the 72-hour MTD, and its 4-hour recovery point objective (RPO) causes no conflict.\n\n**Fixed assets.** The 168-hour RPO is longer than the 72-hour RTO, but that is allowed. The RPO limits data lost, while the RTO limits downtime. The RTO is well within the 240-hour MTD.\n\n**Accounts payable.** A 15-minute RPO calls for very frequent copying, but it does not conflict with an 8-hour RTO. That RTO is well within the 48-hour MTD.",
+      "text": "The answer is the general ledger. Its recovery time objective of 48 hours is longer than its maximum tolerable downtime of 24 hours, which breaks the one rule that ties the objectives together.\n\n**General ledger.** This is the answer. The maximum tolerable downtime (MTD) is the outer limit before the damage becomes severe or irreversible, so the recovery time objective (RTO) can be no longer and is usually shorter. A recovery that met a 48-hour RTO could finish a full day after the damage became severe. Either the RTO must come down below 24 hours, or the MTD must be reconsidered.\n\n**Payroll.** A 24-hour RTO fits well within the 72-hour MTD, and a 4-hour recovery point objective (RPO) is consistent with both.\n\n**Fixed assets.** The RPO of 168 hours is longer than the RTO of 72 hours, which may look wrong. But the two measure different things: the RPO is how much data can be lost, and the RTO is how long the system can be down. Neither limits the other, and a week of data loss may be acceptable for a system that changes rarely. Its 72-hour RTO sits well within its 240-hour MTD.\n\n**Accounts payable.** A 15-minute RPO with an 8-hour RTO is consistent too. The short RPO calls for near-continuous replication, while restoring the system may take 8 hours, well within its 48-hour MTD.\n\nCompare the RTO with the MTD on every row first. The RPO is a separate measure that drives how often data is copied, not how fast the system comes back.",
       "followups": [
         "How short should the general ledger's RTO be?",
         "What does a 15-minute RPO require in practice?",
         "Why might fixed assets tolerate a week of data loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00067.mcq-concept.v2",
+      "id": "MCQ-ISC-00067.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "| Metric | Limits |\n|---|---|\n| Recovery time objective (RTO) | The time taken to restore a function |\n| Recovery point objective (RPO) | The data lost, measured in time |\n| Maximum tolerable downtime (MTD) | The total downtime before damage becomes severe or irreversible |\n\nThe RTO can be no longer than the MTD and is usually shorter, because recovery must finish in time. The RPO concerns data, not downtime, so it may be shorter or longer than the RTO.\n\nSo compare the RTO with the MTD. Only the general ledger fails: 48 hours against 24.\n\nSee [Business Impact Analysis (BIA)](/isc/information-systems/availability#business-impact-analysis-bia).",
+      "text": "This question tests how the three business impact analysis metrics fit together.\n\n| Metric | Measures | Drives |\n|---|---|---|\n| Recovery time objective (RTO) | The longest acceptable time to restore a function | How fast recovery must be: the recovery site and procedures |\n| Recovery point objective (RPO) | The largest acceptable data loss, measured in time | How often data must be backed up or replicated |\n| Maximum tolerable downtime (MTD) | The total time a function can be down before the damage becomes severe or irreversible | The outer limit for the RTO |\n\nOne rule links them: the RTO can be no longer than the MTD, and is usually set shorter, since recovery has to finish before the damage becomes intolerable. The RPO is about data, not downtime, so it can be shorter or longer than the RTO without any conflict.\n\nChecking the RTO against the MTD on each of Polar's rows:\n\n| System | RTO | MTD | RTO within the MTD? |\n|---|---:|---:|---|\n| Payroll | 24 hours | 72 hours | Yes |\n| Accounts payable | 8 hours | 48 hours | Yes |\n| General ledger | 48 hours | 24 hours | No |\n| Fixed assets | 72 hours | 240 hours | Yes |\n\nOnly the general ledger fails, so its objectives must be revised. The fixed assets row, with an RPO longer than its RTO, is a distraction: those two measures do not limit each other. See [Business Impact Analysis (BIA)](/isc/information-systems/availability#business-impact-analysis-bia).",
       "followups": [
         "How does the RPO shape the backup schedule?",
         "What steps of a BIA come before setting objectives?",
         "How does the BIA decide which system recovers first?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00067.mcq-explain-choices": 2,
-    "MCQ-ISC-00067.mcq-concept": 2,
+    "MCQ-ISC-00067.mcq-explain-choices": 3,
+    "MCQ-ISC-00067.mcq-concept": 3,
     "MCQ-ISC-00067.mcq-remember": 1
   }
 }

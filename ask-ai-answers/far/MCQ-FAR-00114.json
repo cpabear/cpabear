@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00114.mcq-concept.v2",
+      "id": "MCQ-FAR-00114.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under the equity method, the investor records its share of the investee's earnings as income before any cash arrives. Dividends reduce the investment account rather than adding to income. So the indirect method makes two adjustments:\n\n- **Subtract** the equity in earnings (income, no cash).\n- **Add** distributions that are returns **on** the investment (cash, not in income).\n\nBecause Grizzly's cumulative earnings exceed its cumulative distributions, the dividends are returns on the investment.\n\nSee [Distributions From Equity Method Investees](/far/financial-statement-presentation/statement-of-cash-flows#distributions-from-equity-method-investees).",
+      "text": "This question tests how the indirect method handles an equity method investment. Under the equity method, the investor records its share of the investee's earnings as income, but no cash arrives until the investee pays a distribution. Distributions, in turn, reduce the investment account instead of increasing income. So net income and cash part ways twice:\n\n- The **equity in earnings** is in net income but brought in no cash, so it is **subtracted**.\n- **Distributions received** that are returns **on** the investment are cash that net income does not include, so they are **added**.\n\nThe entries show why. Grizzly records its 30% share of Polar's $400,000 of income and its 30% share of the $100,000 of dividends:\n\n```journal\nDr. Investment in Polar[a] 120,000\nCr. Equity in earnings of investee[r] 120,000\n```\n\n```journal\nDr. Cash[a] 30,000\nCr. Investment in Polar[a] 30,000\n```\n\nOnly the second entry touches cash. Because Grizzly's cumulative equity in Polar's earnings exceeds the cumulative distributions it has received, the $30,000 is a return on the investment and belongs in operating activities. The net adjustment is -$120,000 + $30,000 = -$90,000, which is also how much the investment account grew during the year. See [Distributions From Equity Method Investees](/far/financial-statement-presentation/statement-of-cash-flows#distributions-from-equity-method-investees).",
       "followups": [
         "What is the difference between a return on and of investment?",
         "How would the direct method show the dividends received?",
         "Which accounting policies can Grizzly elect for distributions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00114.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00114.mcq-explain-choices": 1,
-    "MCQ-FAR-00114.mcq-concept": 2,
+    "MCQ-FAR-00114.mcq-concept": 3,
     "MCQ-FAR-00114.mcq-steps": 1
   }
 }

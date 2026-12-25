@@ -3,16 +3,16 @@
   "hash": "5c853417920f",
   "answers": [
     {
-      "id": "MCQ-REG-00026.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00026.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a suspension, plus a monetary penalty of up to $8,000. For disreputable conduct, OPR may censure, suspend, or disbar a practitioner, and it may impose a monetary penalty alone or in addition to another sanction, up to the gross income derived from the conduct. Priya derived $8,000 from the return.\n\n**Nothing, because the preparer penalty covers the same conduct.** Code penalties and Circular 230 sanctions are separate systems. The IRS's $6,000 preparer penalty does not stop OPR from acting on the same conduct.\n\n**A suspension or a monetary penalty, but not both.** A Circular 230 monetary penalty may be imposed alone or in addition to censure, suspension, or disbarment, so OPR need not choose.\n\n**A monetary penalty of up to $6,000, the amount of the preparer penalty.** This borrows the Code's figure. The $6,000 is the §6694(b) penalty, the greater of $5,000 or 75% × $8,000 = $6,000. Circular 230's limit is the gross income derived from the conduct, the full $8,000 fee.\n\n**A suspension, plus a monetary penalty of up to $8,000.** This is the answer. OPR may suspend Priya and add a monetary penalty of up to $8,000, on top of the $6,000 Code penalty she already owes.",
+      "text": "The answer is a suspension, plus a monetary penalty of up to $8,000. For disreputable conduct, OPR may censure, suspend, or disbar a practitioner, and it may impose a monetary penalty alone or in addition to another sanction, up to the gross income derived from the conduct. Priya derived $8,000 from the return.\n\n**Nothing, because the §6694(b) penalty covers the same conduct.** Code penalties and Circular 230 sanctions are separate systems. The IRS's $6,000 preparer penalty does not stop OPR from acting on the same conduct.\n\n**A suspension or a monetary penalty, but not both.** A Circular 230 monetary penalty may be imposed alone or in addition to censure, suspension, or disbarment, so OPR need not choose.\n\n**A monetary penalty of up to $6,000, the limit under §6694(b).** This borrows the Code's figure. The $6,000 is the §6694(b) penalty, the greater of $5,000 or 75% × $8,000 = $6,000. Circular 230's limit is the gross income derived from the conduct, the full $8,000 fee.\n\n**A suspension, plus a monetary penalty of up to $8,000.** This is the answer. OPR may suspend Priya and add a monetary penalty of up to $8,000, on top of the $6,000 Code penalty she already owes.",
       "followups": [
         "Could OPR disbar Priya instead of suspending her?",
         "Could OPR also penalize Priya's firm?",
         "When could a disbarred practitioner seek reinstatement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00026.mcq-concept.v2",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00026.mcq-explain-choices": 3,
+    "MCQ-REG-00026.mcq-explain-choices": 4,
     "MCQ-REG-00026.mcq-concept": 2,
     "MCQ-REG-00026.mcq-remember": 1
   }

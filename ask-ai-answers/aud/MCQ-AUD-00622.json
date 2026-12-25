@@ -3,16 +3,16 @@
   "hash": "ce1724985f95",
   "answers": [
     {
-      "id": "MCQ-AUD-00622.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00622.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is replace them with other vouchers; count it as a deviation. A properly voided voucher was never subject to the control. A missing voucher was, and there is no evidence it was approved.\n\n**Replace them; replace it.** The voided vouchers are replaced, but a missing one cannot be swapped out. Its absence means no evidence of approval.\n\n**Replace them; count it as a deviation.** This is the answer. Two new random vouchers keep the sample at 60.\n\n**Count them as deviations; replace it.** This reverses the rules. Voided vouchers did not fail the control, and a missing one is treated as a failure.\n\n**Count them as deviations; count it as a deviation.** Counting the voided vouchers would overstate the deviation rate.",
+      "text": "The answer is replace them with other vouchers; count it as a deviation. The sample has to come from items that were subject to the control. A properly voided voucher never was, so it is replaced. A voucher that cannot be found belongs in the population, and with no document there is no evidence it was approved, so it counts as a deviation.\n\n**Replace them; replace it.** Replacing the two voided vouchers is right, but a voucher that cannot be found is not simply swapped out. Without the document, there is no evidence the approval control was performed, and replacing it would let an unsupported item drop out of the results.\n\n**Replace them; count it as a deviation.** This is the answer. The auditor selects two other vouchers at random to take the place of the voided ones, keeping the sample at 60 items that were subject to the control, and counts one deviation for the missing voucher.\n\n**Count them as deviations; replace it.** This reverses the two rules. Properly voided vouchers did not fail the control, while a missing one is treated as a failure.\n\n**Count them as deviations; count it as a deviation.** The missing voucher is handled correctly, but a properly voided voucher was never processed or paid, so its lack of approval is not a control failure. Counting the two would overstate the deviation rate.",
       "followups": [
         "How is a replacement voucher selected?",
         "Should a missing voucher raise a fraud concern?",
         "What sampling unit fits a test of voucher approval?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-00622.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00622.mcq-explain-choices": 2,
+    "MCQ-AUD-00622.mcq-explain-choices": 3,
     "MCQ-AUD-00622.mcq-concept": 1,
     "MCQ-AUD-00622.mcq-remember": 1
   }

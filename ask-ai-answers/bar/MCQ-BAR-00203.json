@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00203.mcq-steps.v1",
+      "id": "MCQ-BAR-00203.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find April's desired ending inventory.** 25% × May sales of 10,000 = 2,500 units.\n2. **Find April's beginning inventory.** March 31 met the policy, so it was 25% × April sales of 8,000 = 2,000 units.\n3. **Compute required production.** 8,000 + 2,500 - 2,000 = 8,500 units.\n4. **Skip the price.** $40 a unit matters to the sales budget, not to the units produced.\n\nThe answer is 8,500 units.\n\nOn the exam, when inventory is a percentage of next month's sales, each month's beginning inventory uses that same month's sales. April's beginning inventory comes from April's sales, not March's.",
+      "text": "1. **Desired ending inventory.** The policy looks ahead, so April must end with 25% of May's sales: 25% × 10,000 = 2,500 units.\n2. **Beginning inventory.** April opens with what March closed with. March 31 met the policy, so that was 25% of April's sales: 25% × 8,000 = 2,000 units.\n3. **Production.** Make enough to cover April's sales and the ending inventory, less what is already on hand: 8,000 + 2,500 - 2,000 = **8,500** units.\n4. **Check.** Inventory must rise by 500 units, because May's sales are higher than April's. Production should therefore be 500 above sales, and it is.\n5. **Price.** The $40 stays out. It belongs in the sales budget, and production is counted in units.\n\nThe most common slip is to forget the 2,000 units on hand, which gives 10,500. Another is to swap the two inventory amounts, which gives 7,500.",
       "followups": [
         "What happens to production when next month's sales fall?",
         "How would I budget production for a whole quarter?",
         "What if Polar wanted 30% of next month's sales on hand?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00203.mcq-explain-choices": 1,
     "MCQ-BAR-00203.mcq-concept": 1,
-    "MCQ-BAR-00203.mcq-steps": 1
+    "MCQ-BAR-00203.mcq-steps": 2
   }
 }

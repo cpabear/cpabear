@@ -3,33 +3,33 @@
   "hash": "f87df2788cec",
   "answers": [
     {
-      "id": "MCQ-ISC-00099.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00099.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is one exception, because the threshold change is not in the catalog. The other four changes are pre-approved types that followed their procedure.\n\n**No exceptions, because all 5 were logged as standard changes.** A label does not make a change standard. Only the three listed types are.\n\n**One exception, because the threshold change is not in the catalog.** This is the answer. Raising the approval threshold changes a payment control, so it needed its own approval.\n\n**Four exceptions, because storage changes need advisory board review.** A change advisory board reviews higher-risk normal changes. Adding storage is pre-approved.\n\n**Five exceptions, because every change needs an approval of its own.** Standard changes are approved once as a type, in the catalog.",
+      "text": "The answer is one exception, because the threshold change is not in the catalog. The four storage changes are a pre-authorized type and followed the written procedure, so they need no approval of their own. Raising the payment approval threshold is not a standard change at all, so it needed its own approval and had none.\n\n**No exceptions, because all 5 were logged as standard changes.** Logging a change as standard does not make it one. Only the change types in the catalog the IT steering committee approved are pre-authorized: adding storage to a virtual server, the daily anti-malware signature updates, and replacing a failed disk. The payment threshold is not among them.\n\n**One exception, because the threshold change is not in the catalog.** This is the answer. The auditor checks each sampled standard change against the approved catalog. The four storage changes are a listed type and followed the procedure, so they pass. The fifth changed the dollar amount above which the ERP system requires a second approval of a payment. That alters a control over every payment, so it was a normal change that reached production with no approval, and it is the one exception.\n\n**Four exceptions, because storage changes need advisory board review.** A change advisory board reviews higher-risk normal changes. Adding storage is a low-risk type in the approved catalog, so each instance is pre-authorized and needs no board review. This choice also gets the threshold change backward, treating it as fine.\n\n**Five exceptions, because every change needs an approval of its own.** Standard changes are approved once, as a type, when the catalog is approved. Requiring a separate approval for each instance is exactly what the standard category exists to avoid.",
       "followups": [
         "How does the auditor test the catalog itself?",
         "Which changes should go to a change advisory board?",
         "Why would someone log a control change as standard?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00099.mcq-concept.v2",
+      "id": "MCQ-ISC-00099.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Following the ITIL framework, many organizations use three kinds of change.\n\n| Category | What it is | Approval |\n|---|---|---|\n| Standard | Low-risk, frequent, documented procedure | Approved once as a type |\n| Normal | Everything else | Approved individually, sometimes by a board |\n| Emergency | Cannot wait | Expedited, approved after the fact |\n\nA standard change without its own approval is fine if its type is in the approved catalog and its procedure was followed. A change that does not qualify, such as a control setting change logged as standard, is an exception.\n\nSee [Standard Changes](/isc/information-systems/change-management#standard-changes).",
+      "text": "This question tests standard changes: how pre-authorization works, and how it changes the auditor's question.\n\nThe idea in plain English: not every change deserves the same review. Many organizations, following the ITIL framework, sort changes into three categories so the effort matches the risk.\n\n| Category | What it is | Approval |\n|---|---|---|\n| Standard | Low-risk, frequent, documented procedure, known outcome | Approved once as a type, in a catalog; each instance pre-authorized |\n| Normal | Everything else, through the full process | Approved individually; higher-risk ones often by a change advisory board |\n| Emergency | Cannot wait for the normal cycle | Expedited, with approval after the fact |\n\nThe rule for the auditor: a standard change with no individual approval is not an exception if its type is in the approved catalog and its documented procedure was followed. It is an exception if the change did not qualify, such as a change to a control setting logged as \"standard\" to avoid review. So the auditor inspects the approval of the catalog itself, then checks each sampled standard change against it.\n\nApplied to Kodiak, the catalog lists three types. Four sampled changes added storage to virtual servers and followed the written procedure: listed type, procedure followed, no exception. The fifth raised the payment amount that triggers a second approval. That type is not in the catalog, and it changes a payment control for every transaction, which is the opposite of a low-risk routine change. It was a normal change with no approval, so there is one exception. See [Standard Changes](/isc/information-systems/change-management#standard-changes).",
       "followups": [
         "What makes a change low-risk enough to be standard?",
         "What should the auditor do about the one exception?",
         "How do emergency changes differ from standard changes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00099.mcq-explain-choices": 2,
-    "MCQ-ISC-00099.mcq-concept": 2,
+    "MCQ-ISC-00099.mcq-explain-choices": 3,
+    "MCQ-ISC-00099.mcq-concept": 3,
     "MCQ-ISC-00099.mcq-remember": 1
   }
 }

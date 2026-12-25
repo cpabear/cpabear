@@ -3,33 +3,33 @@
   "hash": "edc59d8be180",
   "answers": [
     {
-      "id": "MCQ-FAR-01006.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01006.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"It was free from error, though it proved to be imprecise.\" Free from error does not mean exactly right. It means the estimate is described as one and the process was applied without error.\n\n**Not free from error, because the actual claims were higher.** This judges the estimate by hindsight. The $6,000 gap between $60,000 and $66,000 came from uncertainty, not from a mistake.\n\n**Free from error, though it proved to be imprecise.** This is the answer. Panda used its usual method correctly and called the amount an estimate.\n\n**Not neutral, because it understated the final cost.** Neutrality means no bias. Nothing suggests Panda picked a low figure to reach a result.\n\n**Not complete, because the final amount was still unknown.** Complete means a user gets everything needed to understand the item. A labeled estimate does that.",
+      "text": "The answer is that the estimate was free from error, though it proved to be imprecise. Free from error does not mean perfectly accurate: an estimate is free from error when it is clearly described as an estimate and the process used to make it was applied without error.\n\n**Not free from error, because the actual claims were higher.** This is the most common mistake. It treats free from error as accuracy in hindsight. The $6,000 gap between the $60,000 estimate and the $66,000 of claims comes from uncertainty that existed at December 31, Year 1, not from a mistake in Panda's process or in its description of the amount.\n\n**Free from error, though it proved to be imprecise.** This is the answer. Panda used its usual method, applied it without error to the data it had, and described the amount as an estimate. Both conditions are met.\n\n**Not neutral, because it understated the final cost.** Neutrality is about bias in selecting or presenting information. A biased estimate is one chosen to reach a result, such as picking the lowest of several supported amounts to hit an earnings target. Nothing suggests Panda did that, and an honest estimate that turns out low is not biased.\n\n**Not complete, because the final amount was still unknown.** Completeness means including everything a user needs to understand the item. Uncertainty about the final amount does not make the depiction incomplete, especially when the notes describe the amount as an estimate.\n\nThe $2,400,000 of sales plays no part in the answer. It is there to make the scenario realistic, not to change the analysis.",
       "followups": [
         "How is neutrality different from freedom from error?",
         "What term did faithful representation replace?",
         "Can a biased estimate still be free from error?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01006.mcq-concept.v2",
+      "id": "MCQ-FAR-01006.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A faithful representation is complete, neutral, and free from error. Many amounts in financial statements are estimates, so the last test cannot demand perfect precision.\n\nAn estimate is free from error if it is clearly described as an estimate and the process behind it was applied without error.\n\nPanda used its usual method correctly and labeled the $60,000 an estimate. So it was free from error when made, even though claims later totaled $66,000.\n\nSee [Faithful Representation](/far/introduction-and-conceptual-framework/conceptual-framework#faithful-representation).",
+      "text": "Information is useful only if it depicts what it claims to depict. But many amounts in financial statements are estimates, and an estimate can be honest and well made yet still differ from what happens later. The framework does not treat that difference as an error.\n\nThe rule: information faithfully represents an economic phenomenon when it is complete, neutral, and free from error. Complete means it includes everything a user needs to understand the phenomenon. Neutral means it is free from bias in selection or presentation. Free from error means the description has no errors or omissions, and it does not mean perfectly precise: an estimate can be free from error if it is clearly described as an estimate and the process used to make it was applied without error.\n\nApplied here: at December 31, Year 1, Panda could not know exactly what its warranty claims would cost. It used its usual method, applied it without error, and labeled the $60,000 as an estimate in the notes. That estimate was free from error and faithfully represented the liability, even though the claims later came to $66,000. Nothing suggests bias, so it was neutral, and it was reported and described, so it was complete.\n\nThe chapter explains the three components in [Faithful Representation](/far/introduction-and-conceptual-framework/conceptual-framework#faithful-representation).",
       "followups": [
         "What makes information complete under the framework?",
         "How does verifiability relate to faithful representation?",
         "What happens if information is relevant but not faithful?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-01006.mcq-explain-choices": 2,
-    "MCQ-FAR-01006.mcq-concept": 2,
+    "MCQ-FAR-01006.mcq-explain-choices": 3,
+    "MCQ-FAR-01006.mcq-concept": 3,
     "MCQ-FAR-01006.mcq-remember": 1
   }
 }

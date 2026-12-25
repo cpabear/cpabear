@@ -3,45 +3,45 @@
   "hash": "f16da7f88c56",
   "answers": [
     {
-      "id": "TBS-TCP-00024.tbs-concept.v2",
+      "id": "TBS-TCP-00024.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A liquidating distribution usually moves the partner's outside basis onto the property received, instead of creating gain.\n\n- **Money first.** Cash and relief from partnership debt reduce basis. Gain arises only if this money exceeds basis.\n- **Receivables and inventory next.** They take no more than the partnership's basis.\n- **Other property last.** It absorbs all remaining basis, with any increase going first to appreciated assets.\n- **§754 election.** When this election is in effect and the partner's basis in the property differs from the partnership's, the partnership adjusts its remaining property of the same class.\n- **Later sales.** Distributed inventory keeps ordinary character for five years.\n\nHere Teresa's debt share and two parcels of land drive the work. See [Liquidating Distributions](/tcp/entity-tax-compliance/partnerships#liquidating-distributions).",
+      "text": "When a partnership buys out a partner with property, the law does not treat the partner as selling. It lets the partner's outside basis move onto whatever comes out, so the gain waits until the property is sold. Because the interest is ending, all of the basis has to land somewhere.\n\n- **Bring basis up to date.** Add the partner's share of income, tax-exempt income included, up to the date of the distribution.\n- **Money comes out first.** Cash reduces basis, and so does relief from the partner's share of debt, which is treated as money. There is gain only if the money is more than the basis.\n- **Receivables and inventory come next.** They take the partnership's basis and never more, so that the ordinary income built into them is not lost. A loss is possible only when the partner receives nothing but money, receivables, and inventory.\n- **Other property takes what is left.** Each property starts with the partnership's basis. If basis remains, the increase goes first to properties worth more than their basis, in proportion to that appreciation, not to their values.\n- **The partnership's side.** With a §754 election in effect, a difference between the partner's basis in the property and the partnership's basis changes the basis of what the partnership keeps. The change goes to property of the same kind as the property distributed.\n- **Later sales.** Distributed inventory gives ordinary income if it is sold within five years. For other property, the partner's holding period includes the partnership's.\n\nFor Teresa, keep to that order and track the basis left after each step. The two parcels of land are where the work is. See [Allocating Basis Among Several Properties](/tcp/entity-tax-compliance/partnerships#allocating-basis-among-several-properties).",
       "followups": [
-        "Why is debt relief treated as a cash distribution?",
-        "When can a partner recognize a loss on liquidation?",
-        "Which assets count as hot assets?"
+        "What changes if the partner keeps an interest?",
+        "How is a basis decrease spread among distributed properties?",
+        "What if the partnership had no §754 election?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00024.tbs-steps.v2",
+      "id": "TBS-TCP-00024.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Basis before distribution (first table, B2).** Add her share of the year's income items: $196,000 + $22,000 + $2,000 = $220,000.\n2. **Money and gain (B3, B4).** Her released loan share counts as money: $16,000 + $60,000 = $76,000. That is below basis, so the gain is 0.\n3. **Receivables and inventory (B5, B6).** They take the partnership's basis, $24,000 and $36,000, not their market value.\n4. **Land (B7, B8).** The basis left is $220,000 - $76,000 - $24,000 - $36,000 = $84,000. The parcels start at $30,000 and $24,000, leaving a $30,000 increase. Split it by their appreciation, $40,000 and $8,000. Land A gets $30,000 × $40,000 ÷ $48,000 = $25,000, and Land B gets the other $5,000. Land A is $30,000 + $25,000 = $55,000, and Land B is $24,000 + $5,000 = $29,000.\n5. **Partnership adjustment (B9).** Halcyon has a §754 election in effect, so it must adjust. Teresa takes the land at $84,000 against Halcyon's $54,000, so Halcyon reduces other property by the difference: enter -30,000.\n6. **Which asset (second table, B2).** The land is capital gain property, so the adjustment goes to the plant, the only remaining asset in that class.\n7. **Inventory sale (B3).** A 2029 sale is within five years of the distribution, so the gain is ordinary income.\n8. **Holding period (B4).** A partner's holding period for distributed property includes the partnership's holding period, so choose that for Land A.",
+      "text": "1. **Teresa's basis (first table, B2).** The email gives $196,000 on January 1 and her share of the items through June 30: $196,000 + $22,000 + $2,000 = **$220,000**. The tax-exempt interest counts. Without the increase, it would be taxed later.\n2. **Money distributed (B3).** She receives $16,000 of cash, and section 2.2 of the agreement releases her from her $60,000 share of the loan: $16,000 + $60,000 = **$76,000**.\n3. **Gain recognized (B4).** $76,000 is less than $220,000, so the gain is **$0**. There is no loss either, because she also receives land.\n4. **Receivables and inventory (B5 and B6).** Basis left is $220,000 - $76,000 = $144,000, which is enough to give both assets Halcyon's basis: **$24,000** and **$36,000**. The inventory's $45,000 value is not used.\n5. **Land A and Land B (B7 and B8).** The land takes what is left: $144,000 - $24,000 - $36,000 = $84,000. Halcyon's bases are $30,000 + $24,000 = $54,000, so there is $84,000 - $54,000 = $30,000 to add. Land A has appreciated by $40,000 and Land B by $8,000, or $48,000 together.\n   - Land A: $30,000 × $40,000 ÷ $48,000 = $25,000, so $30,000 + $25,000 = **$55,000**.\n   - Land B: $30,000 × $8,000 ÷ $48,000 = $5,000, so $24,000 + $5,000 = **$29,000**.\n\n   Splitting the $84,000 by fair market value is the tempting shortcut, and §732(c) does not allow it.\n6. **Halcyon's adjustment (B9).** The §754 election is in effect. Teresa took the land at $84,000, $30,000 more than Halcyon's $54,000, so Halcyon lowers the basis of what it keeps: **-$30,000**. Otherwise the same basis would be used twice.\n7. **Where it goes (second table, B2).** The difference arose on land, which is capital gain property. The balance sheet shows that Halcyon's only remaining property of that kind is the **Plant (building)**, whose basis falls to $426,000 - $30,000 = $396,000. Receivables and inventory are ordinary income property.\n8. **Sale of the inventory in 2029 (B3).** That is within five years of June 30, 2026, so all of the gain is **Ordinary income**, even though Teresa is no longer in the lumber business.\n9. **Holding period for Land A (B4).** Choose **It includes the partnership's holding period**. Halcyon bought the land in 2011, so Teresa's period goes back to 2011, not to 2014, when she joined.",
       "followups": [
-        "Why can't Land A be valued at fair market value?",
-        "Why does the plant's basis go down?",
-        "What happens to inventory sold after five years?"
+        "What if Teresa had received only cash and inventory?",
+        "What if her outside basis had been only $120,000?",
+        "What if Teresa sells the inventory in 2032?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00024.tbs-exhibits.v1",
+      "id": "TBS-TCP-00024.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Balance Sheet.** Use it to see what Halcyon keeps, since the basis adjustment must go to a remaining asset of the right class. The bases of the distributed assets also appear here. The note about depreciable property helps you classify the plant.\n\n**Redemption Agreement Excerpt.** The distributed property's bases and values feed the basis lines, taken in the required order. Section 2.2 matters for how much money she is treated as receiving.\n\n**Email from Tax Manager.** Start her basis from the January 1 figure, and decide how each later item changes it. Her loan share is for the money line. The §754 note controls whether Halcyon adjusts, and the planned 2029 sale raises the character question. You can skip the reason §751(b) does not apply.",
+      "text": "**Balance Sheet.** This shows what Halcyon had just before the distribution, and so what it keeps afterward.\n\n- **Basis and value of each asset.** Compare them for the land. The gap between the two columns is what you need when there is basis left over to divide.\n- **The assets that stay.** Cross off what goes to Teresa. Then sort the rest into ordinary income property and capital gain or §1231 property, for the question on where the adjustment goes.\n- **The notes below the table.** The accrual method explains why the receivables have a basis. The note on leased machinery and the plant helps you classify what is left. Because every partner contributed only cash, no built-in gain rules apply.\n\n**Redemption Agreement Excerpt.** This is the list of what Teresa receives.\n\n- **The basis column.** Start from it for the receivables, the inventory, and each parcel.\n- **The fair market value column.** Before you use a value, ask whether that asset can take a basis above the partnership's.\n- **Section 2.2.** The release is as important as the cash. Decide what being freed from a debt is treated as.\n- **\"Complete liquidation\".** This phrase tells you whether any of Teresa's basis can be left in the interest.\n\n**Email from Tax Manager.** This supplies her starting basis and three facts that switch rules on or off.\n\n- **The January 1 basis.** It already includes her share of the loan, so do not add that again.\n- **Her share of the 2026 items.** Decide what each one does to basis, including the one that is never taxed.\n- **The §754 election.** It decides whether Halcyon has an adjustment at all.\n- **Section 751(b).** The email says that it does not apply, so you can leave it out.\n- **Her plans.** Compare the planned year of the inventory sale with the date of the distribution.",
       "followups": [
-        "In what order does distributed property take basis?",
-        "What does a §754 election do after a distribution?",
-        "How is holding period measured for distributed property?"
+        "When must a partnership adjust basis without an election?",
+        "Why are receivables and inventory assigned basis before land?",
+        "Does a distribution ever change the character of a receivable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00024.tbs-concept": 2,
-    "TBS-TCP-00024.tbs-steps": 2,
-    "TBS-TCP-00024.tbs-exhibits": 1
+    "TBS-TCP-00024.tbs-concept": 3,
+    "TBS-TCP-00024.tbs-steps": 3,
+    "TBS-TCP-00024.tbs-exhibits": 2
   }
 }

@@ -3,45 +3,45 @@
   "hash": "af83dcb520c0",
   "answers": [
     {
-      "id": "TBS-TCP-00065.tbs-concept.v1",
+      "id": "TBS-TCP-00065.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A corporation's net operating losses and net capital losses carry over under different rules, so track them on separate schedules.\n\n- **Capital loss.** It offsets only capital gains. It goes back three years, earliest first, then forward five. A carryback may not create or increase an NOL.\n- **NOL.** A loss arising after 2020 only goes forward, without time limit, except farming and certain insurance losses.\n- **80% limit.** The NOL deduction cannot exceed 80% of taxable income figured before it.\n\nHere, apply the capital loss carryover to each year first, because it changes the income the 80% limit is based on. See [Capital Losses](/tcp/entity-tax-compliance/c-corporations#capital-losses).",
+      "text": "A corporation's operating losses and its capital losses are two separate accounts, and each has its own rules for moving to other years. Keep a schedule for each and never let one fill the other.\n\n- **Capital losses offset only capital gains.** A corporation may not deduct any of a net capital loss against ordinary income. The loss goes back three years, earliest year first, and then forward five. After that it expires.\n- **A limit on the carryback.** A capital loss carried back may not create or increase a net operating loss (NOL) in the earlier year. Otherwise a capital loss that expires could be turned into an NOL that does not.\n- **NOLs offset ordinary income and gains.** An NOL arising after 2020 only goes forward, but without a time limit. Farming losses and certain insurance company losses are the exceptions.\n- **The 80% limit.** For losses arising after 2017, the NOL deduction may not be more than 80% of taxable income figured before it. A corporation with income therefore pays some tax even while it still has losses. The limit is a ceiling, so also compare it with the loss that is left.\n- **Order.** Net the capital items first, including the capital loss carryover. The result is part of the taxable income that the 80% applies to.\n\nFor Mainwaring, the 2023 loss year matters twice: it starts the NOL schedule, and it is one of the three years a 2024 capital loss may look back to. After that, take the years in order, because what is left at the end of one year opens the next. See [Capital Losses](/tcp/entity-tax-compliance/c-corporations#capital-losses).",
       "followups": [
-        "How does a corporation's capital loss differ from an individual's?",
-        "How is the 80% NOL limit computed?",
-        "Which losses can still be carried back?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-TCP-00065.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Capital loss carried back (B2).** Start with the earliest year, 2021, which had $16,000 of net capital gain. So $16,000 goes there, and 2022 had none.\n2. **Carried forward (B3).** 2023 was a loss year, so nothing goes there. The remainder is $50,000 - $16,000 = $34,000.\n3. **2024 NOL deduction (B4).** The capital loss cannot reduce operating income. The limit is 80% × $180,000 = $144,000.\n4. **2025 taxable income (B5).** The carryover absorbs the $14,000 gain, leaving $210,000. Deduct 80% of that, $168,000, to get $42,000. Dividends paid are not deductible.\n5. **2026 NOL and income (B6, B7).** The NOL left is $520,000 - $144,000 - $168,000 = $208,000. The capital loss carryover absorbs the $9,000 gain, so the limit is 80% × $300,000 = $240,000. The NOL is under it, so deduct it all: $300,000 - $208,000 = $92,000.\n6. **Left for 2027 (B8, B9).** The NOL is used up, so enter 0. The capital loss left is $34,000 - $14,000 - $9,000 = $11,000.\n7. **Last year (second table, B2).** A corporation's capital loss goes forward five years, so a 2024 loss can be used through 2029.\n8. **No 2023 carryback (B3).** A capital loss carryback may not create or increase an NOL. Offsetting the $12,000 gain would have made the 2023 NOL larger, so choose that answer.\n9. **NOL carryback (B4).** An NOL arising after 2020 only goes forward, apart from farming and certain insurance losses.",
-      "followups": [
-        "Why doesn't the capital loss reduce operating income?",
-        "What happens to capital loss still unused after 2029?",
-        "What character does a carried-over capital loss take?"
+        "How are NOLs from years before 2018 treated?",
+        "How does an ownership change limit an NOL carryforward?",
+        "Which deductions behave differently in a loss year?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00065.tbs-exhibits.v2",
-      "preset": "tbs-exhibits",
-      "text": "**Prior Return Data.** Look at each year's capital gain and whether the year had income or a loss, for the carryback rows. The 2023 loss starts the NOL schedule. The note under the table says there were no earlier losses, so you have no older carryovers to use first.\n\n**Results for 2024 to 2026.** Run the years in order. Apply capital gains and losses first, then the NOL limit, on each year's figures. Decide how dividends paid affect taxable income. The paragraph under the table says what kind of business this is not, which matters because a few industries have their own NOL rules.\n\n**Email from Controller.** It says to assume earlier returns handled the carryovers correctly. It also asks what remains for 2027 and about the 2021 refund.",
+      "id": "TBS-TCP-00065.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Capital loss carried back to 2021 (B2).** The 2024 loss of $50,000 may go back three years, and the earliest comes first. The Prior Return Data shows a net capital gain of $16,000 in 2021, so that much is absorbed: **$16,000**. The other $194,000 of 2021 income is ordinary, which a capital loss cannot touch.\n2. **Capital loss carried forward (B3).** 2022 had no capital gain. 2023 had $12,000, but it was a loss year, so none may go there. The rest moves on: $50,000 - $16,000 = **$34,000**. Using the 2023 gain would wrongly leave $22,000.\n3. **2024 NOL deduction (B4).** The 2024 capital loss does not reduce operating income, so taxable income before the NOL is $180,000. The limit is 80% × $180,000 = **$144,000**, well below the $520,000 loss.\n4. **2025 taxable income (B5).** The capital loss carryover wipes out the $14,000 gain, which leaves $210,000. The NOL deduction is 80% × $210,000 = $168,000, so taxable income is $210,000 - $168,000 = **$42,000**. The $40,000 of dividends paid is not deductible.\n5. **2026 NOL deduction (B6).** The NOL still left is $520,000 - $144,000 - $168,000 = $208,000. The carryover also covers the $9,000 gain, so the limit is 80% × $300,000 = $240,000. Deduct the smaller amount, **$208,000**.\n6. **2026 taxable income (B7).** $300,000 - $208,000 = **$92,000**.\n7. **NOL carried to 2027 (B8).** The last $208,000 was used in 2026, so enter **0**.\n8. **Capital loss carried to 2027 (B9).** $34,000 - $14,000 in 2025 - $9,000 in 2026 = **$11,000**.\n9. **Last year for the capital loss (second table, B2).** Five years after 2024 is **2029**. The choice with no time limit describes an individual's capital losses, or an NOL.\n10. **Why none went to 2023 (B3).** Choose the answer that it would increase the net operating loss for that year. Removing the $12,000 gain would have raised the $520,000 loss to $532,000. The loss had not run out either, since 2021 used only $16,000 of it.\n11. **Why the NOL did not go back to 2021 (B4).** Choose the answer that an NOL arising after 2020 may only be carried forward, with the farming and insurance exceptions. The five-year carryback covered only losses of 2018 through 2020, so no election could have brought the refund.",
       "followups": [
-        "How long does a corporate capital loss carry over?",
-        "What is taxable income for the 80% limit?",
-        "Can dividends paid reduce a corporation's taxable income?"
+        "What tax did the 2021 capital loss carryback save?",
+        "What character does the carried-over capital loss have?",
+        "What if 2023 had shown a small profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00065.tbs-exhibits.v3",
+      "preset": "tbs-exhibits",
+      "text": "**Prior Return Data.** This holds the years that a 2024 capital loss may look back to, and the loss that starts the NOL schedule.\n\n- **Net capital gain included.** This column, not taxable income, shows how much capital loss a year can absorb. Start with the earliest year.\n- **Taxable income (loss).** Check whether each year had income or a loss before you carry anything back to it.\n- **2023.** The loss is the opening balance of the NOL schedule. That it came from a quarry contract changes no answer. Its gain is the subject of a question in the second table.\n- **The line under the table.** With no earlier losses, no older carryover has to be used first.\n\n**Results for 2024 to 2026.** Run the first table from this, one year at a time.\n\n- **Net capital gain (loss).** Deal with this row first in each year. Decide whether a loss may reduce operating income, and whether a gain is covered by a carryover from before.\n- **Taxable income from operations.** Once the capital items are settled, apply the 80% limit, then compare it with the NOL that is left.\n- **Dividends paid.** Decide whether a corporation may deduct them before you let them into any figure.\n- **The paragraph under the table.** The type of business matters for the NOL rules. The unrelated company whose stock was sold changes no answer.\n\n**Email from Controller.** This frames the task and adds two instructions.\n\n- **Earlier returns.** Assume that every carryback and carryover on the 2024 and 2025 returns was right, so rebuild what should have happened.\n- **What is left for 2027.** Carry both schedules through the 2026 projection.\n- **The 2021 refund.** The controller means the operating loss, not the capital loss, so decide which carryback rules apply to a loss like this one.",
+      "followups": [
+        "What counts as a corporation's net capital loss?",
+        "Why does the year in which an NOL arose matter?",
+        "Do dividends received affect a corporation's NOL?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00065.tbs-concept": 1,
-    "TBS-TCP-00065.tbs-steps": 2,
-    "TBS-TCP-00065.tbs-exhibits": 2
+    "TBS-TCP-00065.tbs-concept": 2,
+    "TBS-TCP-00065.tbs-steps": 3,
+    "TBS-TCP-00065.tbs-exhibits": 3
   }
 }

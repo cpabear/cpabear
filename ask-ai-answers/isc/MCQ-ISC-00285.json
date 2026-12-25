@@ -3,33 +3,33 @@
   "hash": "6792398b3277",
   "answers": [
     {
-      "id": "MCQ-ISC-00285.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00285.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a shape with a sloped top, for manual input. The clerk, a person, is keying data into the system.\n\n**A rectangle, for a process performed by the computer.** That fits the ERP updating the purchase order, not the clerk's typing.\n\n**A trapezoid, for an operation performed by hand.** That fits counting the delivery, which enters no data.\n\n**A shape with a wavy bottom, for a document.** The clerk is entering data on a screen, not producing a document.\n\n**A shape with a sloped top, for manual input.** This is the answer. Manual input is data keyed in by a person.",
+      "text": "The answer is a shape with a sloped top, for manual input. The clerk is a person keying data into the ERP system, and manual input is the symbol for data keyed in by a person.\n\n**A rectangle, for a process performed by the computer.** A rectangle is a step the computer performs. In this process, it fits the ERP system updating the purchase order once the quantities are in. The typing itself is done by the clerk.\n\n**A trapezoid, for an operation performed by hand.** This is the right symbol for the step before the typing: the clerk counting the delivery. A manual operation is work done by hand with no data entry. Keying the count into the system is a separate step with its own symbol.\n\n**A shape with a wavy bottom, for a document.** The document symbol shows a document, such as a packing slip that arrives with a delivery. The clerk is entering data into a screen, not producing a document.\n\n**A shape with a sloped top, for manual input.** This is the answer. Manual input is data keyed in by a person, which is exactly what the clerk does at the receiving screen.\n\nSo the receiving process takes three symbols in a row: a trapezoid for the count, a sloped top for the typing, and a rectangle for the ERP's update. The distinction matters to a reviewer, because every manual input is a point where data can be keyed wrong, and so the natural place to look for an input control, or for a way to capture the data electronically, such as scanning bar codes.",
       "followups": [
         "How would bar code scanning change the flowchart?",
         "What does an arrow pointing back up the page mean?",
         "Which symbol would show the ERP's purchase order data?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00285.mcq-concept.v2",
+      "id": "MCQ-ISC-00285.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A flowchart's shapes show who does each step and where data enters. Kodiak's receiving process uses three:\n\n| Step at Kodiak | Who or what does it | Symbol |\n|---|---|---|\n| Counting the delivery | The clerk, by hand, with no data entry | Trapezoid (manual operation) |\n| Typing the quantities into the receiving screen | The clerk, entering data | Shape with a sloped top (manual input) |\n| Updating the purchase order | The ERP system | Rectangle (computer process) |\n\n**Manual input** is data keyed by a person. A **manual operation** is work by hand that enters no data. A rectangle is a computer step.\n\nEvery manual input is a place where data can be keyed wrong, so look there for input controls or for automated capture, such as bar code scanning. See [Flowcharts](/isc/data-management/business-process-models#flowcharts).",
+      "text": "This question tests how a flowchart tells apart work done by a person, data entered by a person, and work done by a computer.\n\nThe idea: a flowchart uses different shapes so that a reviewer can see who or what performs each step, and where data enters the system. Three symbols are easy to mix up, and Kodiak's receiving process uses all three:\n\n| Step at Kodiak | Who or what does it | Symbol |\n|---|---|---|\n| Counting the delivery | The clerk, by hand, with no data entry | Trapezoid (manual operation) |\n| Typing the quantities into the receiving screen | The clerk, entering data | Shape with a sloped top (manual input) |\n| Updating the purchase order | The ERP system | Rectangle (computer process) |\n\nThe rule: manual input is data keyed in by a person. A manual operation is work by hand that enters no data. A rectangle is a step the computer performs.\n\nApplied to Kodiak, the typing is done by a person, so it is not a rectangle, and it puts data into the system, so it is not a trapezoid. It is a manual input.\n\nThe distinction is worth learning because every manual input is a point where data can be keyed wrong. When reading a model for improvements, a sloped top is where to look for an input control, or for a way to capture the data electronically, such as scanning bar codes. See [Flowcharts](/isc/data-management/business-process-models#flowcharts).",
       "followups": [
         "How does manual re-keying show on a flowchart?",
         "Which symbol shows a decision in the flow?",
         "What symbol would the ERP's database get?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00285.mcq-explain-choices": 2,
-    "MCQ-ISC-00285.mcq-concept": 2,
+    "MCQ-ISC-00285.mcq-explain-choices": 3,
+    "MCQ-ISC-00285.mcq-concept": 3,
     "MCQ-ISC-00285.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "8544833113d1",
   "answers": [
     {
-      "id": "MCQ-REG-00049.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00049.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to ask the IRS to abate (cancel) the assessment within 60 days of the notice. That reopens the normal route to the Tax Court, with no payment first.\n\n**Petition the Tax Court within 90 days after the math error notice.** A math error notice is not a notice of deficiency, so it does not open the Tax Court.\n\n**Request an Appeals conference within 30 days of the notice.** That window comes with a 30-day letter after an examination. A math error involves no examination.\n\n**Wait for the IRS to send her a statutory notice of deficiency.** The tax is already assessed. No notice will come unless she asks for abatement.\n\n**Ask the IRS to abate the assessment within 60 days of the notice.** This is the answer. The IRS must abate. To collect, it must then issue a notice of deficiency, which she can take to the Tax Court.",
+      "text": "The answer is to ask the IRS to abate the assessment within 60 days of the notice. A math error notice lets the IRS assess without a notice of deficiency, but a timely abatement request puts the IRS back on the normal deficiency procedures, which lead to a notice of deficiency and the right to petition the Tax Court without paying first.\n\n**Petition the Tax Court within 90 days after the math error notice.** This treats the math error notice as a statutory notice of deficiency, the 90-day letter. It is not one, so it does not open the Tax Court. Priya first needs the IRS to switch to the deficiency procedures.\n\n**Request an Appeals conference within 30 days of the notice.** The 30-day window for Appeals comes with a 30-day letter, which follows an examination that proposes changes. A math error is assessed directly, with no examination and no 30-day letter.\n\n**Wait for the IRS to send her a statutory notice of deficiency.** For a math error, the IRS does not need one before it assesses, and it has already assessed the $2,200. Unless Priya asks for abatement, no notice of deficiency will come, and the IRS may collect.\n\n**Ask the IRS to abate the assessment within 60 days of the notice.** This is the answer. A timely request requires the IRS to abate the assessment and follow the normal deficiency procedures. If it still believes Priya owes the tax, it must issue a notice of deficiency, and she can then petition the Tax Court within 90 days without paying.\n\nPriya's proof that her son qualifies shows she has a real dispute to bring. It does not change the route, which starts with the abatement request.",
       "followups": [
         "Which identification number errors count as math errors?",
         "What if Priya had left off her own Social Security number?",
         "Which courts can hear a tax case after payment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00049.mcq-concept.v3",
+      "id": "MCQ-REG-00049.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Normally the IRS cannot assess more income tax until it sends a statutory notice of deficiency (the 90-day letter). That notice opens the Tax Court, the one court that hears a case before the tax is paid.\n\nFor a **mathematical or clerical error**, the IRS may skip this step and assess directly. A missing or wrong identification number that a credit requires, such as a child's Social Security number, is such an error.\n\nThe taxpayer has **60 days** after the math error notice to ask for abatement. The IRS must then abate and follow the normal deficiency procedures.\n\nSo Priya's route to the Tax Court without paying starts with that request. See [Math Error Notices](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#math-error-notices).",
+      "text": "This question tests math error authority, the IRS's shortcut for obvious mistakes, and the taxpayer's way back to the normal route.\n\nNormally the IRS cannot assess additional income tax until it sends a statutory notice of deficiency, the 90-day letter. That notice is what opens the Tax Court, the one forum that hears a tax case before the tax is paid. For a **mathematical or clerical error**, the Code lets the IRS skip that step: it corrects the error, assesses the tax directly, and sends a math error notice.\n\nThe taxpayer's protection is a 60-day window:\n\n| Step | What happens |\n|---|---|\n| Math error notice | The tax is already assessed; no Tax Court right yet |\n| Abatement request within 60 days | The IRS must abate and follow the normal deficiency procedures |\n| Notice of deficiency | The taxpayer may petition the Tax Court within 90 days, without paying |\n\nThe Code lists which errors count. Leaving off a correct identification number that a credit requires, such as a child's Social Security number on a child tax credit claim, has long been one. OBBBA added more, including the taxpayer's own number for the child tax credit and a missing or incorrect number on a claim for the new senior, tips, and overtime deductions.\n\nPriya's wrong number for her son is a math error, so the IRS could assess the $2,200 directly. Because she can show her son qualifies, she has a real dispute, and her way to the Tax Court without paying first is to ask for abatement within 60 days. See [Math Error Notices](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#math-error-notices).",
       "followups": [
         "Why is the Tax Court the only prepayment forum?",
         "What must a math error notice explain under the new law?",
         "How does an Appeals conference fit into a normal audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00049.mcq-explain-choices": 3,
-    "MCQ-REG-00049.mcq-concept": 3,
+    "MCQ-REG-00049.mcq-explain-choices": 4,
+    "MCQ-REG-00049.mcq-concept": 4,
     "MCQ-REG-00049.mcq-remember": 2
   }
 }

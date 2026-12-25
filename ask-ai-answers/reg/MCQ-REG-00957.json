@@ -3,32 +3,32 @@
   "hash": "757a9d491665",
   "answers": [
     {
-      "id": "MCQ-REG-00957.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00957.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that a contract was formed on April 5, when Bear mailed its acceptance. Acceptance by an authorized means is effective when sent, even if lost.\n\n**Formed on April 5.** This is the answer. Kodiak offered by mail, so mail was authorized, and Bear sent it properly and in time.\n\n**No contract, because Kodiak never received it.** The receipt rule covers offers, revocations, rejections, and counteroffers, not acceptances.\n\n**No contract, because the offer lapsed on April 20.** Bear accepted on April 5, before the offer could lapse, so April 20 no longer matters.\n\n**No contract, because a $24,000 services contract needs a writing.** The $500 rule covers only goods, and this work can be done within a year.",
+      "text": "The answer is that a contract was formed on April 5, when Bear mailed its acceptance. Under the mailbox rule, an acceptance sent by an authorized means is effective when it is dispatched, even if it is lost and never arrives.\n\n**Formed on April 5.** This is the answer. Kodiak sent its offer by mail, so mail was an authorized means of acceptance. Bear mailed a properly addressed and stamped acceptance on April 5, while the offer was still open, and the acceptance took effect that day. The loss of the letter does not undo the contract.\n\n**No contract, because Kodiak never received it.** This applies the receipt rule to the wrong communication. Offers, revocations, rejections, and counteroffers are effective only when received. An acceptance sent by an authorized means is the one exception.\n\n**No contract, because the offer lapsed on April 20.** An offer lapses at the end of the time it states, but Bear accepted on April 5, fifteen days earlier. Because the acceptance was effective on dispatch, the offer was accepted before it could lapse. What Kodiak knew on April 20 does not matter.\n\n**No contract, because a $24,000 services contract needs a writing.** This borrows the $500 rule, which applies only to sales of goods. Grounds maintenance is a service, and work from May through October can be performed within one year, so the Statute of Frauds does not require a writing.\n\nKodiak's refusal on April 25 to do Bear's work is therefore a breach of the contract formed on April 5, not a refusal of an open offer.",
       "followups": [
         "When is a revocation of an offer effective?",
         "What if Kodiak had phoned a revocation on April 4?",
         "Does the mailbox rule apply to rejections?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00957.mcq-concept.v2",
+      "id": "MCQ-REG-00957.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under the **mailbox rule**, an acceptance sent by an authorized means is effective when **dispatched**. Offers, revocations, rejections, and counteroffers are effective only when **received**. So the offeror, who chose to deal by mail, bears the risk of a lost letter.\n\nBear mailed its acceptance on April 5, before the April 20 deadline, so the contract existed then. Kodiak's refusal on April 25 is a breach.\n\nSee [Acceptance](/reg/business-law/contracts#acceptance).",
+      "text": "The question tests when an acceptance takes effect. Once an offeree sends its acceptance in a way the offeror invited, it has done all it can, so the law treats the contract as formed at that moment, and the risk of a lost letter falls on the offeror, who chose to deal by mail.\n\nThe rule is the **mailbox rule**: an acceptance sent by an authorized means is effective when it is **dispatched**, not when it arrives. Every other communication, including offers, revocations, rejections, and counteroffers, is effective only when **received**.\n\nApplied here: Kodiak made its offer by mail, so a mailed acceptance was authorized. Bear mailed its acceptance on April 5, well before the offer's April 20 deadline. The contract was formed on April 5, even though the letter was lost and Kodiak never learned of it. When Kodiak signed up another customer on April 25 and refused to do Bear's work, it was breaching an existing contract, not declining an offer.\n\nThe same rule decides races between an acceptance and a revocation: a mailed acceptance beats a revocation that has been sent but not yet received. See [Acceptance](/reg/business-law/contracts#acceptance) for the mirror image rule and an example of that race.",
       "followups": [
         "What if the revocation reached Bear before it mailed its acceptance?",
         "How does the mirror image rule affect acceptance?",
         "Does the UCC relax the mirror image rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00957.mcq-explain-choices": 2,
-    "MCQ-REG-00957.mcq-concept": 2
+    "MCQ-REG-00957.mcq-explain-choices": 3,
+    "MCQ-REG-00957.mcq-concept": 3
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00043.mcq-concept.v2",
+      "id": "MCQ-TCP-00043.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A bargain sale to charity is part sale and part gift. The donor cannot set the whole basis against the price.\n\n- Gift part = fair market value minus what the charity pays, including debt it takes over.\n- Basis for the sale = adjusted basis × amount realized ÷ value.\n- Gain = amount realized minus that basis.\n\nHere one-third of the stock is sold, so $10,000 of basis goes with the $40,000 price. That leaves $30,000 of gain, and the gift part is $80,000.\n\nSee [Bargain Sales to Charity](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#bargain-sales-to-charity).",
+      "text": "This question tests the bargain sale to charity: a sale for less than fair market value, which is part sale and part gift.\n\nThe idea: when a charity pays for part of an asset's value, the donor has really done two things at once, sold a slice of the asset and given away the rest. Basis has to be split between the two slices in proportion to their values, so the donor cannot set the whole basis against the price. That is why even a sale at cost produces a gain.\n\nThe rule:\n\n- Gift part = FMV - the amount the charity pays, including any debt it takes over.\n- Basis allocated to the sale = adjusted basis × amount realized ÷ FMV.\n- Gain = amount realized - basis allocated to the sale.\n\n| Jordan's stock | Sale part | Gift part |\n|---|---:|---:|\n| Share of the $120,000 FMV | $40,000 | $80,000 |\n| Share of the $30,000 basis | 10,000 | 20,000 |\n| Result | $30,000 long-term gain | $80,000 deductible at FMV |\n\nThe gift part's $80,000 - $20,000 = $60,000 of appreciation is never taxed, and because it is long-term capital gain property, Jordan deducts its full $80,000 value, within the 30% of AGI limit and subject to the 0.5% floor. See [Bargain Sales to Charity](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#bargain-sales-to-charity).",
       "followups": [
         "Why does a sale at cost still produce a gain?",
         "Which AGI limit applies to the $80,000 gift part?",
         "How does this compare with giving the whole block?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00043.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00043.mcq-explain-choices": 1,
-    "MCQ-TCP-00043.mcq-concept": 2,
+    "MCQ-TCP-00043.mcq-concept": 3,
     "MCQ-TCP-00043.mcq-steps": 1
   }
 }

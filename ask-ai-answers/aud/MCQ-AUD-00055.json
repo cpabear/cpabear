@@ -3,33 +3,33 @@
   "hash": "113ab6ecce80",
   "answers": [
     {
-      "id": "MCQ-AUD-00055.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00055.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a partner in the Chicago office with no Kodiak work. Every partner in the lead engagement partner's primary office is a covered person, even with no client work. A covered person may hold no direct investment in the client, however small.\n\n**A tax manager in Denver who gave Kodiak 6 hours of tax help this year.** Nonaudit work makes a manager covered only at ten or more hours, provided or expected on a recurring basis.\n\n**A senior associate in the Chicago office with no Kodiak work.** The office rule reaches only partners, principals, and shareholders.\n\n**A partner in the Denver office with no Kodiak work.** This partner is not in the lead partner's office and falls in no covered group.\n\n**A partner in the Chicago office with no Kodiak work.** This is the answer. The partner is in the lead partner's office, so even a small holding impairs independence.",
+      "text": "The answer is a partner in the Chicago office with no Kodiak work. Every partner in the office where the lead audit engagement partner primarily practices is a covered person, whether or not the partner works on the client, and a covered person may hold no direct investment in the audit client, however small.\n\n**A tax manager in Denver who gave Kodiak 6 hours of tax help this year.** A partner or managerial employee becomes a covered person through nonaudit work only by providing, or expecting to provide on a recurring basis, ten or more hours of nonaudit services to the client. Six hours falls short, and Denver is not the lead partner's office.\n\n**A senior associate in the Chicago office with no Kodiak work.** The office category reaches only partners, principals, and shareholders in the lead partner's office. A senior associate there who is not on the team, not in the chain of command, and has no nonaudit hours for Kodiak is not a covered person.\n\n**A partner in the Denver office with no Kodiak work.** A partner outside the lead partner's office, with no role on the audit, no place in its chain of command, and no nonaudit work for Kodiak, falls in none of the four groups.\n\n**A partner in the Chicago office with no Kodiak work.** This is the answer. She falls in the fourth group, partners in the lead partner's office, so her small holding is a direct investment by a covered person and impairs the firm's independence.\n\nNote how the choices pair up: Chicago versus Denver tests the office rule, and partner versus senior associate tests who the office rule reaches. Only a partner in Chicago meets both.",
       "followups": [
         "Who is in the audit's chain of command?",
         "Does a technical consultant to the team count as covered?",
         "Do the investment rules apply to the firm itself?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00055.mcq-concept.v2",
+      "id": "MCQ-AUD-00055.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The SEC applies its investment rules to the firm and to **covered persons**, not to everyone at the firm. Covered persons are:\n\n1. the **audit engagement team**, including anyone who consults with it on technical or industry issues;\n2. the **chain of command**: those who supervise or directly manage the audit, evaluate the engagement partner or recommend that partner's pay, or provide quality control or other oversight, up to the chief executive;\n3. any other partner, principal, shareholder, or managerial employee who provides **ten or more hours of nonaudit services** to the client; and\n4. any other partner, principal, or shareholder in the **office where the lead engagement partner primarily practices** on the audit.\n\nCovered persons and their immediate family may hold no direct investment in the client. Here only the Chicago partner fits a group.\n\nSee [Covered Persons and Their Families](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#covered-persons-and-their-families).",
+      "text": "This question tests who counts as a covered person under the SEC's investment rules.\n\nThe idea: at a large firm, most people have nothing to do with a given audit, so the SEC applies its investment rules to the firm and to a defined group of **covered persons**, not to everyone.\n\nThe four groups are:\n\n1. the **audit engagement team**, including anyone who consults with it on technical or industry issues;\n2. the **chain of command**: people who supervise the audit or have direct management responsibility for it, evaluate the audit engagement partner's performance or recommend his or her pay, or provide quality control or other oversight of the audit, up to the firm's chief executive;\n3. any other partner, principal, shareholder, or managerial employee who provides **ten or more hours of nonaudit services** to the client; and\n4. any other partner, principal, or shareholder in the **office where the lead audit engagement partner primarily practices** in connection with the audit.\n\nA covered person, and his or her immediate family, may hold no direct investment in the audit client.\n\n| Person | Group | Covered? |\n|---|---|---|\n| Denver tax manager, 6 hours | Under ten hours of nonaudit services | No |\n| Chicago senior associate | Office rule reaches only partners, principals, shareholders | No |\n| Denver partner | Not in the lead partner's office | No |\n| Chicago partner | Partner in the lead partner's office | Yes |\n\nThe chapter's Polar example makes the same contrast: a Chicago tax partner who never served Polar may not own its stock, while a Chicago audit senior with no Polar work may. See [Covered Persons and Their Families](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#covered-persons-and-their-families).",
       "followups": [
         "Who counts as immediate family for the investment rules?",
         "What if the Denver tax manager reached ten hours?",
         "Could the Chicago senior associate become covered another way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00055.mcq-explain-choices": 2,
-    "MCQ-AUD-00055.mcq-concept": 2,
+    "MCQ-AUD-00055.mcq-explain-choices": 3,
+    "MCQ-AUD-00055.mcq-concept": 3,
     "MCQ-AUD-00055.mcq-remember": 1
   }
 }

@@ -3,32 +3,32 @@
   "hash": "5ced64ff2bb0",
   "answers": [
     {
-      "id": "MCQ-TCP-00926.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00926.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is annual distributions from 2027, with the full balance by the end of 2036. The 10-year rule applies, and Drew died after the required beginning date.\n\n**Annual distributions, full balance by the end of 2036.** This is the answer. The deadline is the end of the tenth year after death, 2026 + 10 = 2036, with yearly distributions until then.\n\n**Life expectancy, no final deadline.** Only an eligible designated beneficiary gets this. The son, 50, is 30 years younger than Drew and is not disabled or chronically ill.\n\n**Roll over and wait until 75.** Only a surviving spouse can roll over an inherited IRA.\n\n**Nothing until 2036, then the full balance.** This is the rule when the owner dies before the required beginning date.",
+      "text": "The answer is annual distributions from 2027, with the full balance by the end of 2036. Drew's son is a designated beneficiary but not an eligible designated beneficiary, so the 10-year rule applies, and because Drew died after his required beginning date, annual distributions are required in the meantime.\n\n**Annual distributions, full balance by the end of 2036.** This is the answer. The 10-year period ends on December 31 of the tenth year after the year of death: 2026 + 10 = 2036. Because Drew had reached his required beginning date, the son must also take annual distributions in 2027 through 2035.\n\n**Life expectancy, no final deadline.** This is the stretch that only an eligible designated beneficiary gets: a surviving spouse, the owner's child under 21, a disabled or chronically ill beneficiary, or one not more than 10 years younger than the owner. The son is 50, 30 years younger than Drew, and neither disabled nor chronically ill, so he does not qualify. Being the owner's child helps only while the child is under 21.\n\n**Roll over and wait until 75.** Only a surviving spouse can roll an inherited IRA into his or her own IRA and postpone distributions until reaching the applicable age. A son keeps the account as an inherited IRA.\n\n**Nothing until 2036, then the full balance.** This is the rule when the owner dies before the required beginning date: no annual distributions are needed, as long as the account is empty by the end of the tenth year. Drew died at 80, after his required beginning date, so annual distributions are required as well.\n\nWhichever way the son takes the money, the distributions are ordinary income with no 10% additional tax, because they are made after Drew's death.",
       "followups": [
         "What if Drew had died at 70 instead?",
         "How would a surviving spouse's options differ?",
         "What if the son were disabled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00926.mcq-concept.v2",
+      "id": "MCQ-TCP-00926.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "How fast an inherited IRA must be emptied depends on the beneficiary, and for most, on whether the owner had reached the required beginning date.\n\n- Most individuals must empty it by the end of the tenth year after the year of death.\n- If the owner had reached that date, they also take annual distributions meanwhile.\n- Eligible designated beneficiaries (spouse, owner's child under 21, disabled or chronically ill, or not more than 10 years younger) may use their life expectancies.\n\nAn adult son is none of these, and Drew, at 80, had passed that date. Distributions from an inherited IRA carry no 10% additional tax. See [Inherited IRAs](/tcp/personal-financial-planning#inherited-iras).",
+      "text": "The idea: an inherited IRA can keep growing tax-deferred for a while, but how long depends on who the beneficiary is and, for most beneficiaries, whether the owner had already reached the required beginning date.\n\nThe rules:\n\n- Most individual beneficiaries must empty an inherited IRA by the end of the tenth year after the year of the owner's death.\n- If the owner had already reached the required beginning date, they must also take annual distributions in the meantime.\n- Eligible designated beneficiaries (the surviving spouse, the owner's child under 21, a disabled or chronically ill beneficiary, and one not more than 10 years younger than the owner) can instead take distributions over their own life expectancies.\n- Only a spouse can roll the IRA into his or her own IRA. Distributions from an inherited IRA never bear the 10% additional tax.\n\nApplied to Drew's son: at 50, he is an adult child 30 years younger than Drew and is not disabled or chronically ill, so he is not an eligible designated beneficiary. The 10-year rule applies, with a deadline of December 31, 2036. Because Drew died at 80, after his required beginning date, the son must also take annual distributions from 2027 through 2035.\n\nSee [Inherited IRAs](/tcp/personal-financial-planning#inherited-iras).",
       "followups": [
         "When does a minor child's 10-year period start?",
         "Why might a young spouse keep an inherited IRA?",
         "Does a grandchild count as an eligible designated beneficiary?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00926.mcq-explain-choices": 2,
-    "MCQ-TCP-00926.mcq-concept": 2
+    "MCQ-TCP-00926.mcq-explain-choices": 3,
+    "MCQ-TCP-00926.mcq-concept": 3
   }
 }

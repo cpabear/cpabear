@@ -3,33 +3,33 @@
   "hash": "0afb527ce715",
   "answers": [
     {
-      "id": "MCQ-BAR-00710.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00710.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Kodiak documented the hedging relationship four months after inception.\" Designation and documentation must exist at the inception of the hedge.\n\n**Kodiak documented the hedging relationship four months after inception.** This is the answer. Until the hedge is documented, the swap's fair value changes go to earnings.\n\n**Kodiak expects the swap to offset about 90% of the hedged cash flow changes.** That counts as highly effective, which means about 80% to 125%.\n\n**The hedged interest payments are forecasted transactions, not recognized items.** A cash flow hedge may cover forecasted transactions that are probable and specifically identified.\n\n**Kodiak hedged with an interest rate swap rather than with a forward contract.** A swap is a derivative, so it is an eligible hedging instrument.",
+      "text": "The answer is \"Kodiak documented the hedging relationship four months after inception.\" Formal designation and documentation must exist at the inception of the hedge, so a late file blocks hedge accounting from March 1.\n\n**Kodiak documented the hedging relationship four months after inception.** This is the answer. Hedge accounting is elective, and it must be earned, starting with documentation at inception that identifies the hedging instrument, the hedged item, the nature of the risk being hedged, the risk management objective and strategy, and how effectiveness will be assessed. Kodiak can apply hedge accounting only from the date it designates and documents the hedge. Until then, the swap is an ordinary derivative, with its changes in fair value in earnings.\n\n**Kodiak expects the swap to offset about 90% of the hedged cash flow changes.** A hedge must be expected to be highly effective, which in practice means offsetting about 80% to 125%. An offset of about 90% is inside that range, so it does not disqualify the hedge.\n\n**The hedged interest payments are forecasted transactions, not recognized items.** A cash flow hedge may hedge a forecasted transaction, as long as it is probable and specifically identified. Future interest payments on existing variable-rate debt qualify.\n\n**Kodiak hedged with an interest rate swap rather than with a forward contract.** The hedging instrument must generally be a derivative, and a swap is one. A pay-fixed, receive-variable swap is the standard instrument for hedging variable interest payments.\n\nOf the four facts, only the timing of the documentation breaks a requirement.",
       "followups": [
         "What must the hedge documentation include?",
         "How are the swap's value changes reported before documentation?",
         "Can a swap be designated as a hedge after inception?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00710.mcq-concept.v2",
+      "id": "MCQ-BAR-00710.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Hedge accounting is optional and must be earned:\n\n- Formal designation and documentation at inception.\n- An eligible hedged item.\n- An eligible hedging instrument.\n- An expectation that the hedge is highly effective (about 80% to 125%).\n\nThe documents name the instrument, hedged item, risk, objective and strategy, and how effectiveness will be assessed. Requiring them at inception stops an entity from choosing hedge accounting with hindsight. Late documents allow it only from that date forward. See [Qualifying for Hedge Accounting](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#qualifying-for-hedge-accounting).",
+      "text": "This question tests the requirements for hedge accounting, and above all the one with a deadline: formal designation and documentation at inception.\n\nHedge accounting is optional, and an entity earns it by meeting every requirement:\n\n| Requirement | Kodiak's facts |\n|---|---|\n| Formal designation and documentation at inception | Fails: documented four months late |\n| Eligible hedged item | Met: probable, specifically identified interest payments |\n| Eligible hedging instrument | Met: a swap is a derivative |\n| Expected to be highly effective | Met: about 90%, within 80% to 125% |\n\nThe documentation must identify the hedging instrument, the hedged item, the nature of the risk, the risk management objective and strategy, and how effectiveness will be assessed. It has to exist when the hedge begins because hedge accounting changes where gains and losses go. Requiring it up front keeps an entity from choosing hedge accounting with hindsight, after it sees whether the derivative gained or lost.\n\nSo until Kodiak documents the hedge, the swap gets the default treatment: fair value, with every change in earnings. From the documentation date, if the other requirements are met, Kodiak can apply cash flow hedge accounting going forward, but not back to March 1. See [Qualifying for Hedge Accounting](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#qualifying-for-hedge-accounting).",
       "followups": [
         "What if the expected offset were only 70%?",
         "Why must a forecasted transaction be probable?",
         "How is effectiveness assessed after the hedge begins?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00710.mcq-explain-choices": 2,
-    "MCQ-BAR-00710.mcq-concept": 2,
+    "MCQ-BAR-00710.mcq-explain-choices": 3,
+    "MCQ-BAR-00710.mcq-concept": 3,
     "MCQ-BAR-00710.mcq-remember": 1
   }
 }

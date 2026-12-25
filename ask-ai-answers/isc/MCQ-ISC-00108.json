@@ -3,33 +3,33 @@
   "hash": "5607496b654a",
   "answers": [
     {
-      "id": "MCQ-ISC-00108.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00108.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the staging environment did not mirror production. Staging is where changes are tested in conditions as close to production as possible, and Polar's ran an older version of the database software.\n\n**The change was promoted by the release manager, not the developer.** This is a sound control, not a weakness, because it separates duties.\n\n**The staging environment did not mirror production.** This is the answer. Tests passed in staging, but invoices failed in production, which runs newer database software. A test on a different setup cannot show how the change will behave live.\n\n**The test data in staging was masked rather than copied as is.** Masking correctly protects real data while keeping its format and volume. The failure came from the software.\n\n**The system tests were run by QA staff rather than by users.** This is normal; users join at acceptance. Users testing in the same mismatched staging would have seen the same results.",
+      "text": "The answer is that the staging environment did not mirror production. Staging exists so that changes are tested in conditions as close to production as possible. Polar's staging ran an older version of the database software than production, so its clean test results could not show how the change would behave in production.\n\n**The change was promoted by the release manager, not the developer.** Promotion by someone other than the developer is the control the environments are built around, not a weakness. If the developer had promoted the change, that would have been the segregation of duties problem.\n\n**The staging environment did not mirror production.** This is the answer. Every test passed in staging, yet invoices failed to print in production, and the stem gives the reason: production runs a newer version of the database software. Tests in an environment that differs from production test a different system. The fix is to keep staging's software versions and configuration in step with production.\n\n**The test data in staging was masked rather than copied as is.** Masking is the right practice: production data should be masked or anonymized before it is copied into a test environment. Masked data keeps the format and volume of the real data, and the failure came from the database software, not the data.\n\n**The system tests were run by QA staff rather than by users.** System testing is normally the QA team's job; users take part at acceptance. Who ran the tests did not cause the failure. Users running the same tests in the same mismatched staging environment would have seen the same clean results.\n\nThe question mixes one weakness with three sound practices: independent promotion, masked test data, and system testing by QA.",
       "followups": [
         "How can Polar keep staging in step with production?",
         "Would regression testing have caught the printing failure?",
         "Who should have access to the staging environment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00108.mcq-concept.v2",
+      "id": "MCQ-ISC-00108.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A test is only as good as the conditions it runs in. Changes move through three separate environments:\n\n| Environment | Purpose |\n|---|---|\n| Development | Where developers write and change code |\n| Staging (test or QA) | Where changes are tested in conditions that mirror production as closely as possible |\n| Production | The live system the business uses |\n\nMirroring production means the same software versions, the same configuration, and realistic data, masked to protect it. Polar's staging ran an older database version, so its clean results said little about production. The fix is to keep staging in step with production. See [Environments](/isc/information-systems/change-management#environments).",
+      "text": "This question tests the purpose of the staging environment.\n\nThe idea in plain English: a test is only as good as the conditions it runs in. Staging is a rehearsal for production, and a rehearsal on a different stage, with different equipment, cannot show what will happen on opening night.\n\nThe rule: changes move through separate environments, each with its own purpose.\n\n| Environment | Purpose |\n|---|---|\n| Development | Where developers write and change code |\n| Staging (test or QA) | Where changes are tested in conditions that mirror production as closely as possible |\n| Production | The live system the business uses |\n\nStaging must mirror production so that a change that passes there will work in production. That means the same software versions, the same configuration, and realistic (masked) data.\n\nApplied to Polar, the QA team ran system tests in staging with masked copies of production data, and every test passed. The release manager promoted the change, and invoices failed to print, because production runs a newer version of the database software than staging. The tests passed in a system that was not the one the change would run in, so the clean results said little about production. The weakness is that staging did not mirror production, and the fix is to keep staging's software versions and configuration in step with production. The other facts describe sound practice: independent promotion by the release manager, masked test data, and system testing by QA. See [Environments](/isc/information-systems/change-management#environments).",
       "followups": [
         "Why should production data be masked in staging?",
         "Who promotes changes from staging to production?",
         "What tests would users run in staging?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00108.mcq-explain-choices": 2,
-    "MCQ-ISC-00108.mcq-concept": 2,
+    "MCQ-ISC-00108.mcq-explain-choices": 3,
+    "MCQ-ISC-00108.mcq-concept": 3,
     "MCQ-ISC-00108.mcq-remember": 1
   }
 }

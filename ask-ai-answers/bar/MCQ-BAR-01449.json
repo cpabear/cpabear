@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01449.mcq-steps.v1",
+      "id": "MCQ-BAR-01449.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Interest.** Interest is paid at maturity on the amount borrowed: 7% × $5,000,000 = $350,000.\n2. **Unused portion.** $8,000,000 - $5,000,000 = $3,000,000.\n3. **Commitment fee.** 0.25% × $3,000,000 = $7,500.\n4. **Annual cost.** $350,000 + $7,500 = $357,500.\n5. **Usable funds.** Sun Bear keeps no other money at the bank, so the whole balance comes out of the loan: $5,000,000 - 10% × $5,000,000 = $4,500,000.\n6. **Effective rate.** $357,500 ÷ $4,500,000 = 7.94%.\n\nThe answer is 7.94%. On the exam, list every cost in the numerator and take every dollar held back out of the denominator before dividing.",
+      "text": "1. **Interest.** Paid at maturity on the amount borrowed: 7% × $5,000,000 = $350,000.\n2. **Commitment fee.** The bank must stand ready to lend the rest, and it charges for that promise: $8,000,000 - $5,000,000 = $3,000,000 unused, and 0.25% × $3,000,000 = $7,500.\n3. **Annual cost.** $350,000 + $7,500 = $357,500.\n4. **Compensating balance.** 10% × $5,000,000 = $500,000 must stay on deposit. Sun Bear keeps no other money at this bank, so all of it comes out of the loan.\n5. **Usable funds.** $5,000,000 - $500,000 = $4,500,000.\n6. **Effective rate.** Annual cost divided by the money Sun Bear can use: $357,500 ÷ $4,500,000 = **7.94%**.\n\nThe most common slip is to divide by the full $5,000,000, which gives 7.15%. Another is to leave out the commitment fee, which gives 7.78%. Charging the fee on the whole $8,000,000 gives 8.22%.",
       "followups": [
         "What if Sun Bear borrowed the full $8,000,000?",
         "What if the loan were discounted as well?",
         "How much must Sun Bear borrow to use $5,000,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01449.mcq-explain-choices": 1,
     "MCQ-BAR-01449.mcq-concept": 1,
-    "MCQ-BAR-01449.mcq-steps": 1
+    "MCQ-BAR-01449.mcq-steps": 2
   }
 }

@@ -129,7 +129,9 @@ Payroll divides into four functions, and a sound design keeps them apart:
 | Personnel | Human resources | Approves hires, pay rates, and terminations; alone can change the employee master file |
 | Timekeeping | Employees and supervisors | Hours captured by the timekeeping system; supervisors approve their staff's hours |
 | Payroll preparation | Payroll department | Pay calculated from approved hours and master-file rates; payroll cannot change the master file |
-| Payment | Treasury | Releases the net pay transfer; reconciles the payroll bank account; follows up on unclaimed pay |
+| Payment | Treasury | Releases the net pay transfer after payroll is approved; has no part in preparing payroll or reconciling the payroll bank account |
+
+The **payroll bank account** is reconciled by someone outside all of this, such as an accountant in the controller's office. Whoever releases the pay should not also be the one who checks that the bank paid the right amounts.
 
 Two risks drive most of the design. Pay can go to **people who do not work for the entity**: a fictitious employee added to the file, or a terminated employee never removed, which misstates the occurrence of payroll expense. HR's exclusive control of the master file, prompt processing of terminations, and a periodic comparison of the payroll register with HR's list of active employees address that risk. Pay can also be **wrong in amount**, through unapproved hours or unauthorized rate changes. Supervisors' approval of hours, and review of the master file's change log by someone outside payroll, address that one. A department manager's review of each pay run's register for her own staff catches both after the fact, because she knows who works for her and roughly what each person earns.
 
@@ -160,7 +162,7 @@ Panda Industries' hourly employees record their time in a timekeeping system, an
   > A supervisor knows who worked and for how long. Approving the hours before pay is calculated prevents payment for time that was not worked.
 - Human resources approves each employee's pay rate before it enters the master file
   > Rate approval addresses whether the rate is authorized. Pay for unworked hours can be calculated at a properly approved rate.
-- Treasury reconciles the payroll bank account each month
+- The controller's office reconciles the payroll bank account each month
   > The reconciliation shows that the bank paid what payroll sent. It cannot tell whether the hours behind each payment were worked.
 - Payroll recalculates net pay from gross pay and withholdings
   > Recalculating net pay checks the deductions, not the hours that produced gross pay.

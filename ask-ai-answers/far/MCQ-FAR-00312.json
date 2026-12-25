@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00312.mcq-concept.v2",
+      "id": "MCQ-FAR-00312.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Crypto assets meeting all six conditions of ASC 350-60 are remeasured to **fair value** at each reporting date, with the change in **net income**, whether or not they are sold. They are presented separately from other intangibles, and so are their gains and losses.\n\nBear measures at December 31 ($1,300). The $1,250 price in February belongs to Year 3 and does not change Year 2.\n\nSee [Crypto Assets](/far/assets/intangible-assets#crypto-assets).",
+      "text": "This question tests how a qualifying crypto asset is measured under ASC 350-60: at fair value, with every change in fair value in net income.\n\nThe idea: a crypto asset is an intangible asset, but one that meets all six conditions (no claim on underlying assets, on a blockchain, secured by cryptography, fungible, and not issued by the entity or its related parties) is not carried at cost. It is remeasured to fair value at each reporting date, so the income statement shows gains and losses as they happen, whether or not Bear sells.\n\nThe rule: measure qualifying crypto assets at fair value and recognize the change in net income. Present them separately from other intangibles on the balance sheet, and present their remeasurement gains and losses separately from changes in other intangibles in the income statement.\n\nApplied to Bear's Year 2:\n\n| Units | From | To | Gain |\n|---|---:|---:|---:|\n| 5 sold November 15 | $1,000 | $1,100 | $500 |\n| 15 held at December 31 | $1,000 | $1,300 | 4,500 |\n| Total | | | $5,000 |\n\nThe $1,250 fair value when Bear issues its statements in February, Year 3, does not change the Year 2 measurement. Fair value is measured at the reporting date, December 31, and the later decline belongs to Year 3. See [Crypto Assets](/far/assets/intangible-assets#crypto-assets).",
       "followups": [
         "How would an NFT be measured instead?",
         "What if fair value fell to $900 at year-end?",
         "Why isn't the gain deferred until the units are sold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00312.mcq-steps.v2",
+      "id": "MCQ-FAR-00312.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Gain on units sold.** 5 × ($1,100 - $1,000) = $500.\n2. **Count units held.** 20 - 5 = 15.\n3. **Remeasure them.** 15 × ($1,300 - $1,000) = $4,500.\n4. **Add.** $500 + $4,500 = **$5,000**.\n\nThe February, Year 3, price does not count.",
+      "text": "1. **Confirm the measurement.** The crypto asset meets all the conditions, so it is measured at fair value with changes in net income.\n2. **Compute the gain on the units sold.** 5 units × ($1,100 - $1,000) = $500.\n3. **Find the units held at year-end.** 20 - 5 = 15 units.\n4. **Remeasure them.** 15 units × ($1,300 - $1,000) = $4,500.\n5. **Add the two.** $500 + $4,500 = $5,000.\n6. **Ignore events after year-end.** The drop to $1,250 in February, Year 3, is a Year 3 change.\n\nOn the exam, split the units into those sold during the year and those still held at year-end. Measure the first group from its carrying amount to the sale price, and the second from its carrying amount to year-end fair value.",
       "followups": [
         "What if Bear had held the units since Year 1?",
         "How does Bear record the sale in November?",
         "What journal entry records the year-end gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00312.mcq-explain-choices": 1,
-    "MCQ-FAR-00312.mcq-concept": 2,
-    "MCQ-FAR-00312.mcq-steps": 2
+    "MCQ-FAR-00312.mcq-concept": 3,
+    "MCQ-FAR-00312.mcq-steps": 3
   }
 }

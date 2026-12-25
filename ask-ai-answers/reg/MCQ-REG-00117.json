@@ -3,33 +3,33 @@
   "hash": "0a34bb62b895",
   "answers": [
     {
-      "id": "MCQ-REG-00117.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00117.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is all $60,000, because the driver's own negligence caused the loss. Bear was liable only vicariously, and an agent whose wrong makes the principal pay must indemnify it.\n\n**Nothing, because respondeat superior places the loss on the employer.** Respondeat superior decides whom the cyclist may collect from, not who bears the loss between Bear and the driver.\n\n**All $60,000, because the driver's own negligence caused the loss.** This is the answer. Bear checked his record and trained him, so it did nothing wrong itself.\n\n**Half of the $60,000, because Bear and the driver were both liable.** Being liable is not being at fault. There is no fault of Bear's to share.\n\n**Nothing, because a principal must indemnify its agent for losses on the job.** That duty covers authorized acts, not the agent's own negligence. Here the duty runs the other way.",
+      "text": "The answer is all $60,000, because the driver's own negligence caused the loss. Bear's liability to the cyclist was purely vicarious, and an agent whose own wrong makes the principal pay a third party must indemnify the principal for the whole loss.\n\n**Nothing, because respondeat superior places the loss on the employer.** Respondeat superior decides who the cyclist may collect from: Bear, the driver, or either. It does not decide who bears the loss as between Bear and the driver. Between them, the loss falls on the one at fault, and that is the driver.\n\n**All $60,000, because the driver's own negligence caused the loss.** This is the answer. The driver ran the stop sign; Bear did nothing wrong itself, since it checked his record before hiring him and trained him. Bear paid only because the law made it answer for its employee's tort. The driver must indemnify Bear for the full $60,000.\n\n**Half of the $60,000, because Bear and the driver were both liable.** Being liable to the cyclist is not the same as being at fault. Bear was liable only vicariously, so there is no fault of Bear's to share, and the driver must repay Bear in full, not split the loss.\n\n**Nothing, because a principal must indemnify its agent for losses on the job.** This reverses the duty. A principal indemnifies an agent for losses from carrying out authorized acts, not for losses caused by the agent's own negligence. When the agent's own wrong is the cause, the duty runs the other way.\n\nThe facts that Bear checked the driver's record and trained him are there to show Bear was not negligent itself, which is why its liability is purely vicarious.",
       "followups": [
         "Why does it matter that he was on his shift?",
         "Could the cyclist have collected only from the driver?",
         "What losses must a principal indemnify an agent for?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00117.mcq-concept.v2",
+      "id": "MCQ-REG-00117.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "There are two separate questions.\n\n**Whom can the cyclist collect from?** Under respondeat superior, an employer is liable for an employee's torts within the scope of employment. The employee stays liable too. So the cyclist could collect from Bear or the driver.\n\n**Who bears the loss in the end?** That turns on fault. A principal owes no indemnity for an agent's own negligence. When it has to pay a third party because of the agent's wrong, the agent must indemnify the principal.\n\nBear was not negligent, so it may recover the full $60,000 from the driver.\n\nSee [Reimbursement and Indemnification](/reg/business-law/agency#reimbursement-and-indemnification).",
+      "text": "This question combines respondeat superior with the indemnification duties between principal and agent. It asks two different questions about the same accident.\n\n**Who can the cyclist collect from?** Under respondeat superior, an employer is liable for an employee's torts within the scope of employment. The driver was making deliveries in a Bear van during his shift, so Bear is liable. The driver remains personally liable for his own tort. The cyclist won a $60,000 judgment against both and could collect from either; Bear paid.\n\n**Who bears the loss in the end?** That is a question between Bear and its driver, and it turns on fault. A principal owes no indemnity for an agent's own negligence. Instead, when a principal has to pay a third party because of the agent's own wrong, such as an employee's negligent driving under respondeat superior, the agent must indemnify the principal.\n\n| Question | Rule | Result |\n|---|---|---|\n| Liability to the cyclist | Respondeat superior, plus the employee's own liability | Bear and the driver are both liable |\n| Loss between Bear and the driver | The agent indemnifies the principal for the agent's own wrong | The driver owes Bear $60,000 |\n\nBear checked the driver's record and trained him, so Bear was not at fault. Its liability was purely vicarious, and it may recover the full $60,000 from the driver. See [Reimbursement and Indemnification](/reg/business-law/agency#reimbursement-and-indemnification).",
       "followups": [
         "Would Bear be liable if the driver were on a frolic?",
         "What does the duty of reimbursement cover?",
         "Does the duty of care apply to the driver here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00117.mcq-explain-choices": 2,
-    "MCQ-REG-00117.mcq-concept": 2,
+    "MCQ-REG-00117.mcq-explain-choices": 3,
+    "MCQ-REG-00117.mcq-concept": 3,
     "MCQ-REG-00117.mcq-remember": 1
   }
 }

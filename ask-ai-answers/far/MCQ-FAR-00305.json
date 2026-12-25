@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00305.mcq-concept.v2",
+      "id": "MCQ-FAR-00305.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Advertising creates no intangible asset, because the brands and customer relationships it builds are internally developed. What remains is timing:\n\n| Kind of cost | Examples | When expensed |\n|---|---|---|\n| Producing | Filming a commercial, designing a print ad | As incurred, or the first time the advertising takes place, by policy |\n| Communicating | Television airtime, magazine space | When the advertising runs |\n\nSo airtime paid before the commercials air is **prepaid advertising**, an asset until used. Production costs can be an asset only under the first-time-it-runs policy, which Grizzly does not use.\n\nSee [Advertising Costs](/far/assets/intangible-assets#advertising-costs).",
+      "text": "This question tests how advertising costs are timed under ASC 720-35, and why the only asset advertising can leave behind is a prepayment.\n\nThe idea: advertising does not create an intangible asset. The brands and customer relationships it builds are internally developed, so they are never capitalized. What remains is a timing question, and the answer depends on the kind of cost:\n\n| Kind of cost | Examples | When expensed |\n|---|---|---|\n| Producing | Filming a commercial, designing a print ad | As incurred, or the first time the advertising takes place, by policy |\n| Communicating | Television airtime, magazine space | When the advertising runs |\n\nBecause communication costs wait for the advertising to run, airtime paid before the commercials air is **prepaid advertising**, an asset, until it is used. Production costs can be an asset only under the first-time-it-runs policy.\n\nApplied to Grizzly at December 31, Year 1:\n\n- January airtime, paid in December: not yet used, so prepaid advertising.\n- Commercial produced in December: Grizzly's policy is as incurred, so expensed.\n- Campaign to win customers for three years: expensed, because its benefits are an internally developed intangible.\n- December magazine space: the ad ran, so expensed.\n\nOnly the airtime is an asset. See [Advertising Costs](/far/assets/intangible-assets#advertising-costs).",
       "followups": [
         "When does Grizzly expense the prepaid airtime?",
         "Is any advertising ever capitalized as an asset?",
         "What if airtime covered both December and January?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00305.mcq-explain-choices": 1,
-    "MCQ-FAR-00305.mcq-concept": 2,
+    "MCQ-FAR-00305.mcq-concept": 3,
     "MCQ-FAR-00305.mcq-remember": 1
   }
 }

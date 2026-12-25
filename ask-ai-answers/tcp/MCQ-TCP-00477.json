@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00477.mcq-concept.v3",
+      "id": "MCQ-TCP-00477.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "The §4968 tax reaches the net investment income of private colleges with large endowments. For tax years beginning after 2025, a school is covered only if it has at least **3,000** tuition-paying students, more than half of them in the United States, and at least $500,000 of endowment per student. The rate then rises with that figure:\n\n| Endowment per student | Rate |\n|---|---:|\n| Below $500,000 | No tax |\n| $500,000 to $750,000 | 1.4% |\n| $750,000 to $2,000,000 | 4% |\n| Above $2,000,000 | 8% |\n\nPolar's $2,400,000 per student would mean 8%, and most of its students are in the United States. But it has only 2,800 tuition-paying students, so it owes nothing. See [Other Excise Taxes](/tcp/entity-tax-compliance/tax-exempt-organizations#other-excise-taxes).",
+      "text": "This question tests the excise tax on the net investment income of private colleges and universities (§4968), as OBBBA changed it for tax years beginning after December 31, 2025.\n\nThe tax reaches the investment income of private schools with large endowments. OBBBA narrowed who pays, by raising the size threshold to 3,000 students, and raised the rate for the richest schools, by replacing the flat 1.4% rate with tiers.\n\nA school is taxed only if it passes every test:\n\n1. It is a private college or university.\n2. It has at least **3,000** tuition-paying students, more than half of them in the United States.\n3. Its endowment is at least $500,000 per student.\n\nThen the rate depends on the endowment per student:\n\n| Endowment per student | Rate |\n|---|---:|\n| Below $500,000 | No tax |\n| $500,000 to $750,000 | 1.4% |\n| $750,000 to $2,000,000 | 4% |\n| Above $2,000,000 | 8% |\n\nPolar's $2,400,000 per student would put it in the 8% tier, and 2,600 of its 2,800 students are in the United States. But with only 2,800 tuition-paying students, under 3,000, it fails the size test and owes nothing. The rate table never comes into play. See [Other Excise Taxes](/tcp/entity-tax-compliance/tax-exempt-organizations#other-excise-taxes).",
       "followups": [
         "What rate applies to an endowment of $600,000 per student?",
         "When did these OBBBA changes become testable on TCP?",
         "What other excise tax did OBBBA change for exempt organizations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00477.mcq-steps.v3",
+      "id": "MCQ-TCP-00477.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Check the size test first.** The tax needs at least 3,000 tuition-paying students. Polar has 2,800.\n2. **Stop there.** Polar is not covered, so the tax is **$0**.\n\nThe other facts are the trap. With 3,000 or more students, Polar's $2,400,000 per student would put it in the 8% tier: 8% × $30,000,000 = $2,400,000.",
+      "text": "1. **Check the size test first.** The tax applies only with at least 3,000 tuition-paying students. Polar has 2,800.\n2. **Stop there.** Polar fails the size test, so §4968 does not apply.\n3. **Note what the other facts would have produced.** Polar meets the other tests: 2,600 of its 2,800 students are in the United States, more than half, and its $2,400,000 endowment per student is in the 8% tier. With 3,000 or more students, the tax would be 8% × $30,000,000 = $2,400,000. That is the trap the largest choice sets.\n4. **Answer.** None of the rates apply, so the tax is $0.\n\nAnswer: $0.\n\nOn the exam, test eligibility before rates. A question that hands you a large endowment and a precise rate often turns on the student count.",
       "followups": [
         "How was this tax computed before OBBBA?",
         "Which schools fall in the 1.4% tier?",
         "Does owing this tax affect Polar's exemption?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00477.mcq-explain-choices": 2,
-    "MCQ-TCP-00477.mcq-concept": 3,
-    "MCQ-TCP-00477.mcq-steps": 3
+    "MCQ-TCP-00477.mcq-concept": 4,
+    "MCQ-TCP-00477.mcq-steps": 4
   }
 }

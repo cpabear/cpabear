@@ -45,7 +45,7 @@ Under AU-C 700, the auditor's report for a nonissuer has a title that includes t
 3. **Sections that appear only when they apply**: a going concern section, key audit matters (if the auditor is engaged to report them), and emphasis-of-matter and other-matter paragraphs. The auditor places emphasis-of-matter and other-matter paragraphs according to their content, so some other-matter paragraphs appear later in the report (see item 6).
 4. **Responsibilities of Management for the Financial Statements.** Management is responsible for preparing and fairly presenting the statements, for designing, implementing, and maintaining internal control relevant to that preparation, and (when the framework requires it) for evaluating whether conditions raise substantial doubt about going concern.
 5. **Auditor's Responsibilities for the Audit of the Financial Statements.** The auditor's objectives are to obtain reasonable assurance about whether the statements are free from material misstatement, whether due to fraud or error, and to issue a report that includes an opinion. The section explains that reasonable assurance is not absolute, that the risk of not detecting fraud is higher than for error, and that the auditor exercises professional judgment and skepticism, assesses risks, considers internal control without expressing an opinion on it, evaluates accounting policies, estimates, and overall presentation, concludes on going concern, and communicates with those charged with governance.
-6. **Sections that follow the auditor's responsibilities when they apply**: other-matter sections on **supplementary information** and **required supplementary information** (see [Supplementary Information](./supplementary-information.md)), the **Other Information** section when the entity issues an annual report containing the financial statements (see [Other Information in Audited Documents](./other-information-in-audited-documents.md)), and any **other reporting responsibilities** required by law or regulation.
+6. **Sections that follow the auditor's responsibilities when they apply**: separate sections on **supplementary information** and **required supplementary information** (see [Supplementary Information](./supplementary-information.md)), the **Other Information** section when the entity issues an annual report containing the financial statements (see [Other Information in Audited Documents](./other-information-in-audited-documents.md)), and any **other reporting responsibilities** required by law or regulation.
 7. **The firm's signature, the city and state where the auditor practices, and the date.**
 
 <MultipleChoice id="MCQ-AUD-00885">
@@ -173,7 +173,7 @@ For each CAM, the report must:
 - **Describe how** the CAM was addressed in the audit
 - **Refer to** the relevant accounts or disclosures
 
-If the auditor determines there are no CAMs, the report says so. Communicating a CAM is not a substitute for a modified opinion: a matter that requires a qualified or adverse opinion is explained in the basis for the modified opinion. A qualified report still includes the CAM section, but under AS 3105 the CAM requirements do not apply when the auditor expresses an adverse opinion or disclaims an opinion.
+If the auditor determines there are no CAMs, the report says so. Communicating a CAM is not a substitute for a modified opinion: a matter that requires a qualified or adverse opinion is explained in a separate paragraph right after the opinion. A qualified report still includes the CAM section, but under AS 3105 the CAM requirements do not apply when the auditor expresses an adverse opinion or disclaims an opinion.
 
 **Example.** Polar Inc. has long-term contracts with several performance obligations, and allocating the transaction price required especially subjective auditor judgment and significant effort. The CAM section identifies revenue recognition on these contracts, explains why it was challenging, describes the procedures (such as testing management's estimates of standalone selling prices), and refers to the revenue note.
 
@@ -203,7 +203,7 @@ Each of the following audits is performed under PCAOB standards. In which audit 
 - A registered broker-dealer, with an unqualified opinion
   > Audits of brokers and dealers are exempt from the CAM requirements.
 - [o] A large accelerated filer, with a qualified opinion
-  > A large accelerated filer is not exempt, and a qualified report still includes the CAM section. The matter that causes the qualification is explained in the basis for the qualified opinion.
+  > A large accelerated filer is not exempt, and a qualified report still includes the CAM section. The matter that causes the qualification is explained in a paragraph right after the opinion.
 - A large accelerated filer, with an adverse opinion
   > Under AS 3105, the CAM requirements do not apply when the auditor expresses an adverse opinion or disclaims an opinion.
 

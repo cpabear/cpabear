@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00884.mcq-concept.v2",
+      "id": "MCQ-BAR-00884.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The governmental fund operating statement runs in order: revenues, expenditures, the excess (deficiency), other financing sources and uses, then the net change in fund balance.\n\nThe deficiency line shows how revenues covered spending before any borrowing or transfers. So bond proceeds and transfers go below it, however large. A bond discount is an other financing use, also below. Bond issuance costs are expenditures, so they go above the line, even when the underwriter withholds them. See [Statement of Revenues, Expenditures, and Changes in Fund Balances](/bar/governmental-financial-statements/governmental-funds-financial-statements#statement-of-revenues-expenditures-and-changes-in-fund-balances).",
+      "text": "This question tests the order of the governmental fund operating statement and what belongs above the excess (deficiency) line.\n\nThe statement runs in a fixed order: revenues, expenditures, the excess (deficiency) of revenues over expenditures, then other financing sources and uses, then the net change in fund balance. The excess (deficiency) line shows how well the fund's revenues covered its spending before any borrowing or transfers, so financing flows stay below it, however large they are.\n\n| Library capital projects fund | Section | Amount |\n|---|---|--:|\n| State construction grant | Revenue | $800,000 |\n| Investment earnings | Revenue | 30,000 |\n| Payments to the contractor | Expenditure (capital outlay) | (2,900,000) |\n| Bond issuance costs | Expenditure (debt service) | (40,000) |\n| Deficiency of revenues over expenditures | | (2,110,000) |\n| Face amount of bonds | Other financing source | 2,000,000 |\n| Discount (bonds sold at 99) | Other financing use | (20,000) |\n| Transfer in | Other financing source | 300,000 |\n| Net change in fund balance | | $170,000 |\n\nTwo details trip candidates up. Issuance costs withheld by the underwriter are still expenditures, so they belong above the line. A bond discount, though, is an other financing use, so it belongs below. See [Statement of Revenues, Expenditures, and Changes in Fund Balances](/bar/governmental-financial-statements/governmental-funds-financial-statements#statement-of-revenues-expenditures-and-changes-in-fund-balances).",
       "followups": [
         "Why is a discount a financing use, not an expenditure?",
         "How would a premium be reported instead?",
         "Where would an unusual or infrequent item go?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00884.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00884.mcq-explain-choices": 1,
-    "MCQ-BAR-00884.mcq-concept": 2,
+    "MCQ-BAR-00884.mcq-concept": 3,
     "MCQ-BAR-00884.mcq-steps": 1
   }
 }

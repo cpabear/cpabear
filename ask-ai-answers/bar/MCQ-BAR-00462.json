@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00462.mcq-concept.v2",
+      "id": "MCQ-BAR-00462.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A private company amortizes goodwill straight-line over 10 years, or less if it shows a shorter life is more appropriate. When events warrant, it may revise the remaining life, shorter or longer.\n\nThe limit: the total amortization period for goodwill from one business combination cannot exceed 10 years. A revision is a change in estimate, so past amortization stays.\n\nPolar expects 10 more years, but 2 are already used, so only 8 are allowed. See [Revising the Amortization Period](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#revising-the-amortization-period).",
+      "text": "This question tests how a private company that amortizes goodwill revises its amortization period.\n\nUnder the private company alternative, goodwill is amortized straight-line over 10 years, or less if the company shows that a shorter life is more appropriate. That choice is not locked in. When events and changes in circumstances warrant, the company may revise the remaining life, shorter or longer, within one limit: the cumulative amortization period for the goodwill from any one business combination can never exceed 10 years.\n\nA revision is a change in estimate, so it is prospective. Past amortization stays as recorded, and the carrying amount on the revision date is amortized straight-line over the revised remaining life.\n\n| | Amount |\n|---|---:|\n| Goodwill recognized January 1, Year 1 | $1,000,000 |\n| Amortization for Years 1 and 2, at $125,000 a year | (250,000) |\n| Carrying amount, January 1, Year 3 | $750,000 |\n| Remaining life: 10 estimated, but at most 10 - 2 = 8 | 8 years |\n| Year 3 amortization | $93,750 |\n\nPolar estimates 10 more years, but 2 years used plus 10 more would make 12, so 8 is the most it can use: $750,000 ÷ 8 = $93,750. See [Revising the Amortization Period](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#revising-the-amortization-period).",
       "followups": [
         "What if Polar had wanted only 5 more years?",
         "What entry records Year 3 amortization?",
         "Could Polar have chosen a 12-year life at the start?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00462.mcq-steps.v1",
+      "id": "MCQ-BAR-00462.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the original annual amortization.** $1,000,000 ÷ 8 = $125,000.\n2. **Find the carrying amount on the revision date.** Two years: $1,000,000 - 2 × $125,000 = $750,000.\n3. **Cap the revised remaining life.** Polar estimates 10 more years, but the cumulative period cannot exceed 10 years: 10 - 2 = 8 years at most.\n4. **Amortize prospectively.** $750,000 ÷ 8 = $93,750.\n\nThe answer is $93,750.\n\nOn the exam, add the years already used to the revised life; if the total passes 10, cut the remaining life to 10 minus the years used.",
+      "text": "1. **Amortization so far.** The original life was 8 years: $1,000,000 ÷ 8 = $125,000 a year.\n2. **Carrying amount at the revision.** Two years have passed: $1,000,000 - 2 × $125,000 = $750,000.\n3. **Revised remaining life.** Polar may lengthen the life, but the total for the goodwill of any one acquisition can never exceed 10 years. Two are used, so 10 - 2 = 8 years is the most that can remain, whatever Polar estimates.\n4. **Year 3 amortization.** A revision is a change in estimate. It looks forward only, so spread what is left: $750,000 ÷ 8 = **$93,750**.\n\nThe most common slip is to accept the 10 more years, which gives $75,000 and a total life of 12 years. Going back to the start and using $1,000,000 ÷ 10 = $100,000 restates years that are already closed. Keeping the old schedule gives $125,000 and ignores the revision.",
       "followups": [
         "What if the revision came on January 1, Year 5?",
         "How would an impairment change the amortization afterward?",
-        "Why did Polar need to justify the original 8 years?"
+        "What if Polar had shortened the remaining life to 3 years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00462.mcq-explain-choices": 1,
-    "MCQ-BAR-00462.mcq-concept": 2,
-    "MCQ-BAR-00462.mcq-steps": 1
+    "MCQ-BAR-00462.mcq-concept": 3,
+    "MCQ-BAR-00462.mcq-steps": 2
   }
 }

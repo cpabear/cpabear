@@ -3,45 +3,45 @@
   "hash": "d891967e0040",
   "answers": [
     {
-      "id": "TBS-TCP-00008.tbs-concept.v2",
+      "id": "TBS-TCP-00008.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "The kiddie tax taxes part of a child's unearned income at the parents' rate, and a 529 plan shelters earnings only for qualified education costs.\n\n- **Who is covered.** A child under 18 is covered. An 18-year-old, or a full-time student aged 19 to 23, is covered only if earned income is not more than half of support.\n- **Threshold.** Unearned income above $2,700 is taxed at the parents' rate. Tax-exempt interest is not counted.\n- **Parents' election.** It needs income that is solely interest and dividends.\n- **529 excess.** When distributions exceed qualified expenses, only the earnings share of the excess is taxable. Those earnings also bear a 10% additional tax, except on the part of the excess matched by a tax-free scholarship.\n\nEach Ashby child is tested alone. See [Tax on a Child's Unearned Income (Kiddie Tax)](/tcp/individual-compliance-and-tax-planning/#tax-on-a-childs-unearned-income-kiddie-tax).",
+      "text": "Families can lower tax by moving investments to children, whose rates are low, and by saving for college in a section 529 plan. The law sets a limit on each. The kiddie tax takes back much of the first benefit, and the second depends on what the money pays for.\n\n- **Who the kiddie tax covers.** A child under 18 is covered. So is an 18-year-old, or a full-time student aged 19 through 23, whose earned income is not more than half of the child's own support. The point of the support test is that a child who mostly pays his or her own way is not being used to shift income.\n- **What is taxed at the parents' rate.** Only unearned income above the yearly threshold. Wages are always taxed at the child's own rates, and income that is not in gross income does not count at all.\n- **The parents' election.** Parents may sometimes report a child's income on their own return. The conditions cover the child's age, the kinds and amount of income, and any tax already paid in. Failing one is enough to rule it out.\n- **Tax-free 529 distributions.** The distribution is tax-free up to adjusted qualified expenses, which are the qualified costs less tax-free scholarships.\n- **An excess distribution.** Each dollar is part contributions and part earnings, in the same proportion as the whole distribution. Only the earnings in the excess are taxable. They also bear a 10% additional tax, but not on the part of the excess that a scholarship explains.\n\nFor the Ashbys, compare each older child's wages with that child's support. Then sort Thaddeus's college costs into those the law counts and those it does not. See [Tax on a Child's Unearned Income (Kiddie Tax)](/tcp/individual-compliance-and-tax-planning/#tax-on-a-childs-unearned-income-kiddie-tax).",
       "followups": [
-        "Which children are subject to the kiddie tax?",
-        "How does a scholarship affect 529 distributions?",
-        "Why isn't tax-exempt interest counted?"
+        "Which gifts to children avoid the kiddie tax?",
+        "How can a 529 plan be combined with an education credit?",
+        "Can leftover 529 money go to a Roth IRA?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00008.tbs-steps.v2",
+      "id": "TBS-TCP-00008.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Thaddeus (first table, B2).** He is a full-time student whose $9,000 wages are under half his $31,000 support, and his $3,500 interest tops $2,700. He is subject.\n2. **Clio (B3).** Her $26,000 wages exceed half her $24,000 support, so she is not subject.\n3. **Mira's deduction (second table, B2).** A dependent's standard deduction is earned income plus $450 here, so Mira's is $3,000 + $450 = $3,450.\n4. **Net unearned income (B3).** Only Mira's $7,200 of taxable interest counts, and the first $2,700 is left out: $7,200 - $2,700 = $4,500.\n5. **Mira's tax (B4).** Taxable income is $3,000 + $7,200 - $3,450 = $6,750. The parents' 32% rate on $4,500 gives $1,440, and her own 10% on the other $2,250 gives $225. The total is $1,665.\n6. **Parents' election (third table, B2).** The election is only for a child whose income is all interest and dividends. Mira has earned income, so it is unavailable.\n7. **Qualified expenses (fourth table, B2).** Add tuition $15,000, housing $8,000, books $900 and laptop $1,300, then subtract the $2,000 scholarship: $23,200.\n8. **Taxable earnings (B3).** The excess is $30,000 - $23,200 = $6,800. Earnings are $12,000 ÷ $30,000 = 40% of the distribution, so $6,800 × 40% = $2,720 is taxable. Lorraine reports it because the plan paid her.\n9. **Added tax (B4).** The 10% tax skips the $2,000 matched by the scholarship, leaving earnings of ($6,800 - $2,000) × 40% = $1,920. The tax is $192.",
+      "text": "1. **Thaddeus (first table, B2).** He is 19 and a full-time student, so the support test applies. His $9,000 of wages is less than half of his support, $31,000 ÷ 2 = $15,500. His $3,500 of interest is above the $2,700 threshold. Choose **Subject to the kiddie tax**.\n2. **Clio (B3).** At 18 she faces the same support test, student or not. Her $26,000 of wages is more than half of $24,000. Choose **Not subject: earned income is more than half of the child's support**. She is not too old, and her $4,000 of interest is above $2,700, so no other reason fits.\n3. **Mira's standard deduction (second table, B2).** The 2026 Amounts give a dependent the greater of $1,350 or earned income plus $450: $3,000 + $450 = **$3,450**.\n4. **Mira's net unearned income (B3).** At 16 she is covered whatever she earns. The municipal bond interest is not in gross income, so only $7,200 counts: $7,200 - $2,700 = **$4,500**.\n5. **Mira's total tax (B4).** Taxable income is $3,000 + $7,200 - $3,450 = $6,750. The parents' rate applies to $4,500 × 32% = $1,440. The other $6,750 - $4,500 = $2,250 is taxed at her own 10%, or $225. The total is $1,440 + $225 = **$1,665**.\n6. **The parents' election (third table, B2).** It is open only for a child whose income is all interest and dividends, and Mira has wages. Choose **No, because she has earned income**. Her gross income is under $13,500, but that is only one of the conditions.\n7. **Adjusted qualified expenses (fourth table, B2).** From the college statement and the note below it, count tuition and fees, housing and meals, textbooks, and the laptop: $15,000 + $8,000 + $900 + $1,300 = $25,200. Health insurance and flights are not qualified. Subtract the scholarship: $25,200 - $2,000 = **$23,200**.\n8. **Lorraine's income (B3).** The distribution exceeds those expenses by $30,000 - $23,200 = $6,800. Form 1099-Q shows an earnings share of $12,000 ÷ $30,000 = 40%, so $6,800 × 40% = **$2,720**. The other 60% returns contributions. Lorraine reports the income because the plan paid her.\n9. **Additional tax (B4).** The 10% tax does not reach the part of the excess matched by the $2,000 scholarship: ($6,800 - $2,000) × 40% = $1,920, and $1,920 × 10% = **$192**. Taking 10% of the whole $2,720 gives $272, which ignores that relief.",
       "followups": [
-        "Why do health insurance and flights not qualify?",
-        "What if the plan had paid Thaddeus directly?",
-        "What form does Mira file?"
+        "What if Thaddeus had earned $16,000?",
+        "What if the family had claimed an education credit too?",
+        "What if the plan had been used for private high school?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00008.tbs-exhibits.v2",
+      "id": "TBS-TCP-00008.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Family Information.** Use each child's age, student status, wages and support for the kiddie tax test, and Mira's wages and interest for her return and the parents' election question. Decide whether her municipal bond interest counts. The notes give the parents' rate, which you need for Mira's tax.\n\n**2026 Amounts.** This gives the dependent standard deduction, the unearned income threshold and the 10% bracket. Check whether the K-12 tuition line applies to a college student.\n\n**Form 1099-Q and College Statement.** Use the distribution, earnings and basis, and note who was paid. Decide which charges and purchases are qualified expenses, and how the scholarship enters. Note that no education credit will be claimed.",
+      "text": "**Family Information.** This is for the first three tables.\n\n- **Age and school.** These decide which children face the support test and which do not.\n- **Wages and support.** For Thaddeus and Clio, compare wages with half of that child's own support. Mira's support changes no answer, because of her age.\n- **Taxable interest.** Compare each child's amount with the $2,700 threshold in the next exhibit.\n- **Mira's municipal bond interest.** Decide whether it is in gross income before you add it to anything.\n- **The first note.** It confirms that no tax was paid in for any child, which is one of the conditions for the parents' election. Check Mira's income against the others.\n- **The second note.** It gives the parents' marginal rate, which you need for Mira's total tax.\n\n**2026 Amounts.** This gives the figures for Mira's return.\n\n- **Standard deduction.** Work out both amounts for Mira, and compare them.\n- **The threshold and the 10% bracket.** One separates income taxed at the parents' rate, and the other covers what is left of Mira's taxable income.\n- **K-12 tuition.** This changes no answer, because Thaddeus is in college.\n\n**Form 1099-Q and College Statement.** This is for the last table.\n\n- **Boxes 1, 2, and 3.** Box 1 is what to compare with the qualified costs. Box 2 divided by box 1 gives the earnings share of any excess.\n- **Paid to.** It tells you whose return any income goes on.\n- **University charges.** Take one line at a time, and ask whether the law counts that kind of cost for a student enrolled at least half-time.\n- **The Dean's Scholarship.** Use it twice: once in figuring adjusted expenses, and again when you decide how much of the excess bears the additional tax.\n- **The paragraph below the table.** Lorraine paid for three more items. Decide on each one separately. The last sentence tells you that no expenses have to be set aside for a credit.",
       "followups": [
-        "What counts as earned income?",
-        "How is support measured for this test?",
-        "Which education costs qualify for 529 withdrawals?"
+        "What are the three layers of a child's unearned income?",
+        "How are 529 contributions treated for gift tax?",
+        "Which K-12 costs can a 529 plan pay?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00008.tbs-concept": 2,
-    "TBS-TCP-00008.tbs-steps": 2,
-    "TBS-TCP-00008.tbs-exhibits": 2
+    "TBS-TCP-00008.tbs-concept": 3,
+    "TBS-TCP-00008.tbs-steps": 3,
+    "TBS-TCP-00008.tbs-exhibits": 3
   }
 }

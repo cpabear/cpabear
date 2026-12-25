@@ -3,45 +3,45 @@
   "hash": "c897e81a8389",
   "answers": [
     {
-      "id": "TBS-REG-00061.tbs-concept.v2",
+      "id": "TBS-REG-00061.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Circular 230 sets the conduct rules for practice before the IRS, and some of its rules are absolute while others have stated exceptions.\n\n- **Client information.** You may rely on it in good faith, but must ask more when it looks wrong, inconsistent, or incomplete.\n- **Written advice.** It may not weigh the odds of an audit.\n- **Conflicts.** You may represent both clients only if you reasonably believe you can represent each competently and diligently, no law prohibits it, and each gives informed consent, confirmed in writing.\n- **Contingent fees.** They are generally barred, with narrow exceptions.\n- **Records.** A client's records go back promptly on request, even during a fee dispute.\n- **Competence.** It may be gained through study or consultation.\n\nHere, check each passage for a condition or exception it drops or invents. See [Duties of Every Practitioner](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#duties-of-every-practitioner).",
+      "text": "Circular 230 states duties, and most of its duties come with conditions or exceptions. A procedures memo goes wrong in one of three ways: it drops a condition, it invents one, or it turns an exception into the rule. So test each sentence against the full rule, not against whether it sounds strict.\n\n- **Client information.** A practitioner may rely on it in good faith without verifying it, but must ask more when it looks incorrect, inconsistent, or incomplete.\n- **Written advice.** It must stand on reasonable assumptions, the relevant facts, and the law. The odds of being audited are not part of the law.\n- **Conflicts of interest.** Going ahead takes a reasonable belief that each client can be served competently and diligently, no legal bar, and each client's informed consent, confirmed in writing. The rules also set how soon the confirmation must come and how long it is kept.\n- **Contingent fees.** They are generally barred. One exception covers work tied to an IRS examination, and for an amended return it depends on when the return is filed.\n- **Client records.** The client's own records go back on request. What the firm may hold depends on who prepared the document, whether it was delivered, and what state law says.\n- **Competence.** The question is whether the practitioner has, or gets, the knowledge and skill the matter requires.\n- **Enforcement.** Some sections set duties backed by discipline, and others describe aspirations. Sanctions follow conduct.\n\nFor Marchbanks & Dace, five of the passages turn on a matter in the file, and the others on the rule alone. See [Duties of Every Practitioner](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#duties-of-every-practitioner).",
       "followups": [
-        "When is a contingent fee allowed?",
-        "What counts as a client's records?",
-        "What sanctions can the IRS impose on a practitioner?"
+        "What are the other exceptions for contingent fees?",
+        "When may a practitioner refuse to give the IRS records?",
+        "What else does Circular 230 call disreputable conduct?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00061.tbs-steps.v2",
+      "id": "TBS-REG-00061.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Client information (\"You may rely\").** Keep the original text. Circular 230 lets you rely in good faith without verifying, but you must inquire if information seems incorrect, inconsistent, or incomplete.\n2. **Written advice (\"In written advice\").** Delete the text. Written advice may not consider either the chance of no examination or the chance the issue is not raised.\n3. **Conflicts (\"Because both\").** Oral consent is not enough. Choose the revision allowing both if we reasonably believe we can represent each competently and diligently, no law prohibits it, and each gives informed consent, confirmed in writing within 30 days.\n4. **Retention (\"We will keep\").** Keep the original text. Confirmations are kept at least 36 months after the representation ends and given to the IRS on request.\n5. **Ambrey fee (\"We will not charge\").** A contingent fee is allowed for an amended return filed within 120 days after written notice of examination. The notice came October 30, 2026, so the 120 days end February 27, 2027, and filing by February 10 is in time. Choose the revision allowing 20% for that reason.\n6. **Client records (\"Until Tullis\").** State law gives no right to hold records. Return the bank statements, payroll reports, and prior-year depreciation schedules, keeping copies. The unpaid amended 2025 return may be held.\n7. **Competence (\"Joss Kincaid\").** Keep the original text. Joss may become competent through study or consultation.\n8. **Best practices (\"The best practices\").** These are aspirational. Choose the revision saying that failing to follow them does not by itself lead to discipline, though everyone should follow them.\n9. **Sanctions (\"Because Bram\").** Misappropriating client funds is disreputable conduct. Bram may be censured, suspended, or disbarred, and a monetary penalty may be added or imposed alone. Leaving the firm does not end OPR's authority.",
+      "text": "1. **\"You may rely in good faith\".** Keep it. It states both halves of the rule. Checking every amount or getting a signed letter is more than Circular 230 asks, and never asking questions is less.\n2. **\"In written advice, you may\".** Delete it. Written advice may not consider the chance that a return goes unexamined or that an issue is not raised. Both halves are wrong, so the version that saves one half is wrong too.\n3. **\"Because both are long-standing clients\".** Replace it with the version that sets all three conditions: a reasonable belief in competent and diligent representation, no law against it, and informed consent confirmed in writing within 30 days. Oral consent noted in the file is not a confirmation in writing. The Pending Matters exhibit shows that the first two conditions are met.\n4. **\"We will keep each written confirmation\".** Keep it. The rule is at least 36 months after the representation ends, with copies to the IRS on request.\n5. **\"We will not charge Ambrey Bakery\".** Replace it with the version that allows the 20% because the return will be filed within 120 days after the written notice. Notice came on October 30, 2026, and 120 days later is February 27, 2027. Filing by February 10 is in time. The version that allows a fee on any amended return drops that condition.\n6. **\"Until Tullis Dental Group pays\".** Replace it with the version that returns the bank statements, payroll reports, and prior-year depreciation schedules but holds the amended 2025 return. The draft uses the narrow rule for states whose law lets a CPA keep records, and the partner's email says this state's does not. The schedules were already delivered, and Tullis needs them. The amended return is undelivered, unpaid work.\n7. **\"Joss Kincaid may prepare\".** Keep it. Study or consultation can make a practitioner competent. Having done the work before is not required, and the executor's waiver would not replace competence.\n8. **\"The best practices in §10.33\".** Replace it with the version that calls them aspirational. Failing to follow one does not by itself lead to discipline.\n9. **\"Because Bram Teague no longer works\".** Replace it with the version that says Bram may be censured, suspended, or disbarred, with a monetary penalty alone or added. Taking clients' tax money is disreputable conduct, and leaving the firm does not end OPR's authority over an enrolled agent. The penalty is limited to the gross income from the conduct, not to $1,000 a client.",
       "followups": [
-        "Why can the firm hold the amended 2025 return?",
-        "What must a written conflict consent confirm?",
-        "Who is responsible for the firm's Circular 230 procedures?"
+        "What if Ambrey's amended return were filed in March 2027?",
+        "What if the state let CPAs keep unpaid clients' records?",
+        "When may a disbarred practitioner ask to be reinstated?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00061.tbs-exhibits.v1",
+      "id": "TBS-REG-00061.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Email from Managing Partner.** The state law fact matters for the Tullis records passage, because it controls what the firm may hold back. Rosamund's principal authority is background for the duty to have procedures. You can skip the office move.\n\n**Pending Matters.** Match each item to its passage. For Ambrey, note the notice date, the planned filing date, and the fee. For Varnum and Nils, note their opposing stakes in the $90,000 payment and what the engagement partner believes. For Tullis, sort the records by who supplied or prepared each, and whether it was delivered or paid for. For the Rook estate, note Joss's experience. For Bram, note what he did with the clients' money, his credential, and that he has left the firm.",
+      "text": "**Email from Managing Partner.** This gives background facts that the memo leaves out.\n\n- **Her authority over the tax practice.** It explains who must make sure that the firm has adequate procedures. Keep that enforceable duty separate from the best practices when you read that passage.\n- **State law on client records.** This decides which version of the records rule applies to Tullis.\n- **The office move.** The memo does not cover it, so it changes no answer.\n\n**Pending Matters.** Each item goes with one passage, except that the first two passages and those on keeping confirmations and on best practices rest on the rules alone.\n\n- **Ambrey Bakery.** Note that the return is an amended one, the date of the written notice, and the planned filing date. Count the days between them and compare the count with the limit in the exception. The 20% rate itself is not the issue.\n- **Varnum Freight and Nils Petrakis.** Their treatments of the $90,000 payment show why the two are adverse. The last sentence says which conditions the engagement partner has already considered. Ask what is still missing and in what form it must come.\n- **Tullis Dental Group.** Sort the documents three ways: what Tullis supplied, what the firm prepared and delivered, and what the firm prepared and still holds. Note also which ones Tullis needs for its 2026 return.\n- **Estate of Winifred Rook.** The only fact is that Joss has never done this kind of return. Ask whether that settles the matter or can be cured, and how.\n- **Bram Teague.** Note what he did with the money, that he is an enrolled agent, and that he left in November. Decide which of these facts limits what OPR can do.",
       "followups": [
-        "Can a practitioner ever charge a fee based on results?",
-        "What records must a practitioner return on request?",
-        "What must a practitioner do to be competent?"
+        "What must a practitioner do about an error on a return?",
+        "How may an enrolled agent describe the credential?",
+        "When is a manager disciplined for others' violations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00061.tbs-concept": 2,
-    "TBS-REG-00061.tbs-steps": 2,
-    "TBS-REG-00061.tbs-exhibits": 1
+    "TBS-REG-00061.tbs-concept": 3,
+    "TBS-REG-00061.tbs-steps": 3,
+    "TBS-REG-00061.tbs-exhibits": 2
   }
 }

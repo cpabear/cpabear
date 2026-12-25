@@ -3,33 +3,33 @@
   "hash": "11e841589a28",
   "answers": [
     {
-      "id": "MCQ-AUD-00618.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00618.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is extra audit work that usually shows the balance is fairly stated. A fairly stated balance looked materially misstated. That is incorrect rejection, which hurts efficiency, not effectiveness.\n\n**An unmodified opinion on materially misstated statements.** That follows from incorrect acceptance, where a misstated balance looks fairly stated. Bear's sample did the opposite.\n\n**Too little substantive testing because a weak control was relied on.** That follows from assessing control risk too low in a test of controls. This was a test of details.\n\n**More substantive testing because an effective control was not relied on.** That follows from assessing control risk too high, the efficiency risk in a test of controls. The matching risk here would be incorrect rejection.\n\n**Extra audit work that usually shows the balance is fairly stated.** This is the answer. The auditor tests more or asks Bear to investigate, and usually finds the balance was fair.",
+      "text": "The answer is extra audit work that usually shows the balance is fairly stated. The sample made a fairly stated balance look materially misstated, which is the risk of incorrect rejection in a test of details. It threatens the audit's efficiency, not its effectiveness.\n\n**An unmodified opinion on materially misstated statements.** That follows from incorrect acceptance, where a misstated balance looks fairly stated. Bear's sample did the opposite: it made a fairly stated balance look misstated, which pushes the auditor toward more work, not toward a clean opinion on wrong numbers.\n\n**Too little substantive testing because a weak control was relied on.** That follows from assessing control risk too low in a test of controls. This was a test of details, and the sample made the balance look worse, not better.\n\n**More substantive testing because an effective control was not relied on.** That follows from assessing control risk too high, the efficiency risk in a test of controls. The direction is right, but a test of details has its own matching risk, incorrect rejection.\n\n**Extra audit work that usually shows the balance is fairly stated.** This is the answer. Facing results that suggest a material misstatement, the auditor expands testing or asks Bear to investigate, and the additional evidence usually reveals that the balance was fairly stated. The cost is time, not the opinion.",
       "followups": [
         "How does the auditor respond to a sample that rejects a balance?",
         "Why does incorrect rejection rarely affect the opinion?",
         "Which risk sets the confidence level in this test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00618.mcq-concept.v2",
+      "id": "MCQ-AUD-00618.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In a test of details, a sample can mislead in two directions:\n\n- **Incorrect acceptance:** the sample suggests the balance is fairly stated when it is materially misstated.\n- **Incorrect rejection:** the sample suggests the balance is misstated when it is fairly stated.\n\nAn auditor who wrongly accepts a balance has no reason to look further, so the misstatement can reach the opinion. An auditor who wrongly rejects it does look further, and the extra work usually shows the population was fine. So this error is costly but self-correcting.\n\nBear's fairly stated receivables looked materially misstated, which is incorrect rejection. See [The Four Sampling Risks](/aud/audit-sampling/audit-sampling-concepts#the-four-sampling-risks).",
+      "text": "This question tests the risk of incorrect rejection and why it costs time rather than the opinion.\n\nIn a test of details, a sample can mislead in two directions. **Incorrect acceptance** is the risk that the sample suggests the balance is fairly stated when it is materially misstated. **Incorrect rejection** is the risk that the sample suggests the balance is misstated when it is fairly stated. Tests of controls have the same pair: assessing control risk too low, and assessing it too high.\n\nThe two directions are not equal. An auditor who wrongly accepts a balance has no reason to look further, so the misstatement can reach the financial statements and the opinion. An auditor who wrongly rejects a balance does look further: it expands testing or asks the client to investigate, and that extra work usually reveals that the population was fine. That is why the efficiency risks are described as costly but self-correcting, and why sample size planning focuses on the effectiveness risks, the ones that make things look better than they are.\n\nBear's sample made a fairly stated receivables balance look materially misstated. That is incorrect rejection, and its most likely consequence is extra audit work that usually shows the balance is fairly stated. The other choices describe the consequences of incorrect acceptance and of the two control-test risks. See [The Four Sampling Risks](/aud/audit-sampling/audit-sampling-concepts#the-four-sampling-risks).",
       "followups": [
         "Why does sample size planning focus on effectiveness risks?",
         "What happens after an incorrect acceptance?",
         "How is incorrect rejection different from nonsampling risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00618.mcq-explain-choices": 2,
-    "MCQ-AUD-00618.mcq-concept": 2,
+    "MCQ-AUD-00618.mcq-explain-choices": 3,
+    "MCQ-AUD-00618.mcq-concept": 3,
     "MCQ-AUD-00618.mcq-remember": 1
   }
 }

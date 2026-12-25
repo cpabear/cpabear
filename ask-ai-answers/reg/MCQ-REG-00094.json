@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00094.mcq-steps.v2",
+      "id": "MCQ-REG-00094.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the rule.** Comparative negligence reduces recovery.\n2. **Find the CPA's share of fault.** Kodiak bears 25%, so the CPA bears 100% - 25% = 75%.\n3. **Apply it.** $60,000 × 75% = **$45,000**.\n\nMultiply by the CPA's share, not Kodiak's, because Kodiak absorbs its own 25%.",
+      "text": "1. **Identify the claim and the defense.** Kodiak sues for negligence, and the CPA's defense is the client's own fault: Kodiak gave the CPA an incorrect basis figure.\n2. **Find the state's rule.** The stem says comparative negligence, so Kodiak's fault reduces its recovery instead of barring it.\n3. **Find the CPA's share of fault.** Kodiak bears 25%, so the CPA bears 100% - 25% = 75%.\n4. **Apply it to the loss.** $60,000 × 75% = $45,000.\n5. **Check against Kodiak's own share.** $60,000 × 25% = $15,000 is what Kodiak absorbs. $45,000 + $15,000 = $60,000, so the loss is fully split.\n\nThe answer is $45,000.\n\nOn the exam, write down which rule the state follows before doing any math, and multiply the loss by the CPA's share, not the client's. Both shares usually appear among the choices.",
       "followups": [
         "What if Kodiak were 40% at fault instead?",
         "What if the penalties had totaled $80,000?",
         "Could the CPA argue the basis error caused the whole loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00094.mcq-explain-choices": 1,
     "MCQ-REG-00094.mcq-concept": 1,
-    "MCQ-REG-00094.mcq-steps": 2
+    "MCQ-REG-00094.mcq-steps": 3
   }
 }

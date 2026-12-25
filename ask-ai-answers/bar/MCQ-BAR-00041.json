@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00041.mcq-steps.v1",
+      "id": "MCQ-BAR-00041.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the original subscribers who stayed.** Ending subscribers less new ones: 4,300 - 900 = 3,400.\n2. **Divide by starting subscribers.** 3,400 ÷ 4,000 = 0.85.\n3. **Express as a percentage.** 0.85 × 100 = 85.0%.\n4. **Cross-check with churn.** Lost subscribers: 4,000 + 900 - 4,300 = 600. Churn: 600 ÷ 4,000 = 15.0%, and 100% - 15.0% = 85.0%.\n\nThe answer is 85.0%.\n\nOn the exam, the denominator is always the starting count, and new customers never appear in the numerator. Any result above 100% is growth, not retention.",
+      "text": "1. **What to measure.** Retention asks one thing: of the subscribers Sloth had on the first day, how many are still there?\n2. **Subscribers who stayed.** The 900 who joined during the year were not there to be retained, so take them out of the ending count: 4,300 - 900 = 3,400.\n3. **Retention rate.** Compare them with the group they came from, the starting subscribers: 3,400 ÷ 4,000 = **85.0%**.\n4. **Check with churn.** Sloth lost 4,000 + 900 - 4,300 = 600 subscribers, and 600 ÷ 4,000 = 15%. The two rates add up to 100%.\n5. **Net promoter score.** The rise from 32 to 41 stays out. It measures what customers say, not what they did.\n\nThe most common slip is to leave the new subscribers in, 4,300 ÷ 4,000, which gives 107.5%. A rate above 100% shows growth, not retention. Another is to divide by the ending count, which gives 79.1%.",
       "followups": [
-        "What would churn be if Sloth lost 800 subscribers?",
+        "What would retention be if 1,200 subscribers had joined?",
         "Can retention be computed for a quarter?",
-        "Why doesn't the rising NPS affect the answer?"
+        "Why is a falling retention rate an early warning?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00041.mcq-explain-choices": 1,
     "MCQ-BAR-00041.mcq-concept": 1,
-    "MCQ-BAR-00041.mcq-steps": 1
+    "MCQ-BAR-00041.mcq-steps": 2
   }
 }

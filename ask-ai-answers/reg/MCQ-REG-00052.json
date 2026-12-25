@@ -3,33 +3,33 @@
   "hash": "9d2e164054dc",
   "answers": [
     {
-      "id": "MCQ-REG-00052.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00052.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the U.S. Court of Appeals for the Federal Circuit. All appeals from the Court of Federal Claims go there, wherever the taxpayer is located.\n\n**The U.S. Court of Appeals for the Federal Circuit.** This is the answer. Grizzly sued in the Court of Federal Claims, so its Ninth Circuit location does not matter.\n\n**The U.S. Court of Appeals for the Ninth Circuit.** This is the rule for the Tax Court and district courts, whose appeals go to the taxpayer's circuit. Grizzly used neither.\n\n**The U.S. Court of Appeals for the D.C. Circuit, where the court sits.** The Court of Federal Claims sits in Washington, D.C., but its appeals still go to the Federal Circuit.\n\n**The U.S. Supreme Court, which must hear the appeal.** The first appeal does not go there. The Supreme Court hears a tax case only if it grants a writ of certiorari (agrees to review), which is rare.",
+      "text": "The answer is the U.S. Court of Appeals for the Federal Circuit. Appeals from the Court of Federal Claims go there, wherever the taxpayer is located.\n\n**The U.S. Court of Appeals for the Federal Circuit.** This is the answer. The Court of Federal Claims has its own appellate court, the Federal Circuit, so Grizzly's appeal goes there even though its principal office is in the Ninth Circuit.\n\n**The U.S. Court of Appeals for the Ninth Circuit.** This applies the rule for the other two trial courts. Appeals from the Tax Court and the district courts go to the Court of Appeals for the taxpayer's circuit. Had Grizzly litigated in the Tax Court or a district court, the Ninth Circuit would hear its appeal. Its choice of the Court of Federal Claims sends the appeal elsewhere.\n\n**The U.S. Court of Appeals for the D.C. Circuit, where the court sits.** This confuses where the trial court is located with where its appeals go. The Court of Federal Claims sits in Washington, D.C., but its appeals go to the Federal Circuit, not the D.C. Circuit.\n\n**The U.S. Supreme Court, which must hear the appeal.** This skips a level and misstates the Supreme Court's role. The Supreme Court is not the court that hears the first appeal, and it hears tax cases only when it grants a writ of certiorari, which it does for very few tax cases each term.",
       "followups": [
         "Where would Grizzly appeal from the Tax Court?",
         "Which trial courts require paying the tax first?",
         "What is a writ of certiorari?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00052.mcq-concept.v2",
+      "id": "MCQ-REG-00052.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Where an appeal goes depends on which trial court decided the case.\n\n| Trial court | Appeal goes to |\n|---|---|\n| U.S. Tax Court | U.S. Court of Appeals for the taxpayer's circuit |\n| U.S. District Court | U.S. Court of Appeals for the taxpayer's circuit |\n| U.S. Court of Federal Claims | U.S. Court of Appeals for the Federal Circuit |\n\nAbove these sits the **U.S. Supreme Court**, which takes very few tax cases, by granting a **writ of certiorari**.\n\nThis matters when choosing a trial court, because each follows the law of the circuit that hears its appeals. Grizzly chose the Court of Federal Claims, so it appeals to the Federal Circuit. See [Appellate Courts](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#appellate-courts).",
+      "text": "This question tests the appellate path for each trial court. In plain English, two of the three trial courts send their appeals to the regional Court of Appeals where the taxpayer is, and one sends them to a single national appeals court.\n\n| Trial court | Appeal goes to |\n|---|---|\n| U.S. Tax Court | U.S. Court of Appeals for the taxpayer's circuit |\n| U.S. District Court | U.S. Court of Appeals for the taxpayer's circuit |\n| U.S. Court of Federal Claims | U.S. Court of Appeals for the Federal Circuit |\n\nAbove all of them sits the **U.S. Supreme Court**, which hears a tax case only if it grants a **writ of certiorari**, and it does so for very few tax cases each term.\n\nThe path matters when a taxpayer picks a trial court, because a trial court follows the law of the circuit its appeals go to. Choosing the Court of Federal Claims means choosing the Federal Circuit's law rather than the taxpayer's home circuit's.\n\nGrizzly paid, sued in the Court of Federal Claims, and lost, so its appeal goes to the Federal Circuit. Its location in the Ninth Circuit would matter only if it had chosen one of the other two trial courts. See [Appellate Courts](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#appellate-courts).",
       "followups": [
         "Does the Tax Court follow its circuit's precedents?",
         "Which trial court offers a jury?",
         "Can a small tax case be appealed to the circuit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00052.mcq-explain-choices": 2,
-    "MCQ-REG-00052.mcq-concept": 2,
+    "MCQ-REG-00052.mcq-explain-choices": 3,
+    "MCQ-REG-00052.mcq-concept": 3,
     "MCQ-REG-00052.mcq-remember": 1
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00330.mcq-steps.v1",
+      "id": "MCQ-FAR-00330.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Recognize that receipts include the tax.** $212,000 is sales plus 6% tax, or 106% of sales.\n2. **Find sales.** $212,000 ÷ 1.06 = $200,000.\n3. **Find the tax collected.** $212,000 - $200,000 = $12,000. Check: $200,000 × 6% = $12,000.\n4. **Subtract anything remitted.** December's tax is not due until January 15, Year 2. November's $9,000 was remitted December 15 and is gone.\n5. **Answer.** Sales taxes payable at December 31, Year 1: $12,000.\n\nOn the exam, watch for the word \"including.\" When a total includes tax, divide by one plus the rate; multiplying the total by the rate overstates the tax.",
+      "text": "1. **What the receipts hold.** The $212,000 is sales plus 6% tax on those sales, so it is 106% of sales.\n2. **Sales.** Divide to take the tax out: $212,000 ÷ 1.06 = $200,000.\n3. **Tax collected in December.** $212,000 - $200,000 = **$12,000**. Check: $200,000 × 6% = $12,000.\n4. **Amount still owed.** Cub collects the tax for the state, so it is a liability from the sale until Cub remits it. December's tax is not due until January 15, Year 2, so all of it is still owed.\n5. **November's tax.** The $9,000 stays out, because Cub remitted it on December 15.\n\nThe most common slip is to multiply the total receipts by 6%: $212,000 × 6% = $12,720. That charges tax on the tax, because the 6% applies to sales alone. Adding November's $9,000 to the correct amount gives $21,000.",
       "followups": [
         "What if receipts excluded the sales tax?",
-        "How much revenue should Cub report for December?",
+        "What if Cub had credited all the receipts to revenue?",
         "What if Cub remitted quarterly instead of monthly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00330.mcq-explain-choices": 1,
     "MCQ-FAR-00330.mcq-concept": 1,
-    "MCQ-FAR-00330.mcq-steps": 1
+    "MCQ-FAR-00330.mcq-steps": 2
   }
 }

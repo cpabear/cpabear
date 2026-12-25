@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00917.mcq-concept.v2",
+      "id": "MCQ-BAR-00917.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Fiduciary funds report resources a government holds for others. Money saved for its own future bills stays its own unless it is put beyond the government's reach.\n\nUnder GASB 84, pension and OPEB resources are fiduciary if the government **controls** them and they are **held for others**. For these plans, \"held for others\" depends on a **qualifying trust**:\n\n- Contributions are irrevocable.\n- Assets are dedicated to paying benefits.\n- Assets are legally protected from creditors.\n\nBear City's account meets none of these, so the money stays in the city's own funds, even though it is earmarked for retiree health.\n\nSee [Identifying a Fiduciary Activity](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#identifying-a-fiduciary-activity).",
+      "text": "This question tests how GASB 84 decides whether pension and OPEB resources are fiduciary.\n\nThe idea: fiduciary funds report resources a government holds for someone else. Money a government saves for its own future bills, even bills owed to its retirees, is still the government's money unless it has been put beyond the government's reach.\n\nThe test has two steps. First, the government must **control** the assets: it holds them or can direct how they are used. Second, the assets must be **held for others**. For pension and OPEB plans, that second step asks one question: is the plan administered through a **qualifying trust**?\n\n| Qualifying trust feature | Bear City's account |\n|---|---|\n| Contributions are irrevocable | No: the council can redirect the money by resolution |\n| Assets are dedicated to paying benefits | No: they can go to other uses |\n| Assets are legally protected from creditors | No: the city's creditors can reach them |\n\nBear City controls the $5,000,000, so the first step is met, but the account fails every part of the trust test. The resources are not fiduciary. They stay in the city's own governmental funds and in its government-wide statements, however clearly the city has earmarked them for retiree health. See [Identifying a Fiduciary Activity](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#identifying-a-fiduciary-activity).",
       "followups": [
         "What is the test for activities other than pensions?",
         "Which fund type reports a qualifying OPEB trust?",
         "Does control alone make an activity fiduciary?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00917.mcq-explain-choices": 1,
-    "MCQ-BAR-00917.mcq-concept": 2,
+    "MCQ-BAR-00917.mcq-concept": 3,
     "MCQ-BAR-00917.mcq-remember": 1
   }
 }

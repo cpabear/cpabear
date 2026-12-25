@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00032.mcq-steps.v1",
+      "id": "MCQ-FAR-00032.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Combine the two balances.** $500,000 (Panda) + $150,000 (Polar) = $650,000.\n2. **Find the intercompany balance.** Panda's $500,000 includes the $200,000 note from Polar, which matches Polar's $200,000 note payable to Panda.\n3. **Eliminate it.** $650,000 - $200,000 = $450,000.\n4. **Check from the other direction.** Count only notes from outside parties: Panda's $500,000 - $200,000 = $300,000, plus Polar's $150,000, gives $450,000.\n\nThe interest rate on a loan within the group never changes the consolidated balance, because the interest income and expense are eliminated too.",
+      "text": "1. **Reporting entity.** Panda controls Polar, so the consolidated statements present both as one economic entity, although they are separate legal entities.\n2. **Combined balance.** $500,000 + $150,000 = $650,000.\n3. **Intercompany note.** Panda's $500,000 includes the $200,000 note from Polar. The group cannot have a receivable from itself, so this note comes out, together with Polar's matching $200,000 note payable.\n4. **Consolidated notes receivable.** $650,000 - $200,000 = **$450,000**.\n5. **Check.** Count only what outsiders owe the group. Panda's part is $500,000 - $200,000 = $300,000, and $300,000 + $150,000 = $450,000.\n6. **Interest rate.** The 6% stays out. It sets the interest income and expense on the loan, which are eliminated as well.\n\nThe most common slip is to add the two balances and stop, which gives $650,000 and counts a loan the group made to itself. Another is to forget Polar's own notes from outside parties, which gives $300,000.",
       "followups": [
-        "What is consolidated interest income from this loan?",
-        "Where does Polar's $200,000 note payable go?",
+        "How would accrued interest on the loan be handled?",
+        "What if Panda owned only 80% of Polar?",
         "What if Polar had lent money to Panda instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00032.mcq-explain-choices": 1,
     "MCQ-FAR-00032.mcq-concept": 1,
-    "MCQ-FAR-00032.mcq-steps": 1
+    "MCQ-FAR-00032.mcq-steps": 2
   }
 }

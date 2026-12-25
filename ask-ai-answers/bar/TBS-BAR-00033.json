@@ -3,45 +3,45 @@
   "hash": "450e0574d969",
   "answers": [
     {
-      "id": "TBS-BAR-00033.tbs-concept.v1",
+      "id": "TBS-BAR-00033.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "In a sale and leaseback, the seller-lessee records a sale only if the buyer really obtains control of the asset. The leaseback's classification is a key test.\n\n- **Finance leaseback.** The seller has not given up control, so there is no sale. The asset stays on the books, and the cash is a financial liability.\n- **Operating leaseback.** The transfer can be a sale, here with title passing and no repurchase option. The seller records the gain or loss and a lease.\n- **Off-market price.** Measure the sale at fair value. A shortfall in price is prepaid rent, and an excess is financing.\n\nSo each of Brightwater's three leasebacks is classified first, using the usual five criteria. See [Sale and Leaseback Transactions](/bar/technical-accounting-combinations-and-reporting/leases#sale-and-leaseback-transactions).",
+      "text": "In a sale and leaseback, a company sells an asset and keeps on using it. The accounting question is whether anything was really sold. The answer is yes only if the buyer obtained control of the asset. Otherwise the deal is a loan with the asset standing behind it.\n\n- **The leaseback is the main test.** Classify it with the usual five lease criteria, the term and present value tests among them. If it is a finance lease, the seller still has most of the asset's value, so control never passed.\n- **A repurchase option can also block a sale.** It does so unless the price is fair value at the time and similar assets are readily available in the market.\n- **When it is a sale,** the seller removes the asset, recognizes the whole gain or loss at once, and records the leaseback like any other lease, with a lease liability and a right-of-use asset.\n- **When it is not a sale,** the asset stays and goes on being depreciated. The cash is a financial liability, and each payment is part interest and part repayment.\n- **When the price is not fair value,** measure the gain as if it were. A shortfall is rent paid in advance, added to the right-of-use asset. An excess is extra borrowing.\n\nAn operating leaseback with level payments has one straight-line lease cost. Its liability still grows by interest and falls with each payment.\n\nFor Brightwater, begin with the length of each leaseback, then compare each price with fair value. Do not let the cash received or the passing of title settle the question. See [Sale and Leaseback Transactions](/bar/technical-accounting-combinations-and-reporting/leases#sale-and-leaseback-transactions).",
       "followups": [
-        "How is a price above fair value treated?",
-        "Why does a repurchase option matter?",
-        "How does the buyer-lessor account for a failed sale?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00033.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Transaction A (first table, B2).** The 5-year term is 20% of the 25-year life. The payments are worth $150,000 × 4.212364 = $631,855, only 32% of fair value. It is an operating lease, so the transfer is a sale.\n2. **Transaction B (B3).** The term is 20% of the life. The payments are worth $60,000 × 3.465106 = $207,906, only 21% of fair value. It is also an operating lease and a sale.\n3. **Transaction C (B4).** The leaseback covers all 6 remaining years, so it is a finance lease and not a sale.\n4. **Warehouse sale (entry 1).** The warehouse's book value is $2,400,000 - $1,000,000 = $1,400,000, so the gain is $2,000,000 - $1,400,000 = $600,000. The liability and right-of-use asset are the $631,855 from step 1.\n\n```journal\nDr. Cash[a] 2,000,000\nDr. Accumulated depreciation[ca] 1,000,000\nDr. Right-of-use asset[a] 631,855\nCr. Buildings[a] 2,400,000\nCr. Lease liability[l] 631,855\nCr. Gain on sale of assets[g] 600,000\n```\n\n5. **Outlet sale (entry 2).** The outlet's book value is $1,100,000 - $500,000 = $600,000. Measure the gain at fair value: $1,000,000 - $600,000 = $400,000. The lease liability is the $207,906 from step 2. The $100,000 price shortfall is prepaid rent, so the right-of-use asset is $207,906 + $100,000 = $307,906.\n\n```journal\nDr. Cash[a] 900,000\nDr. Accumulated depreciation[ca] 500,000\nDr. Right-of-use asset[a] 307,906\nCr. Buildings[a] 1,100,000\nCr. Lease liability[l] 207,906\nCr. Gain on sale of assets[g] 400,000\n```\n\n6. **Equipment (entry 3).** With no sale, debit Cash and credit Financial liability for $700,000.\n7. **First payment (entry 4).** Interest is $700,000 × 6% = $42,000. The remaining $100,355 of the $142,355 payment repays the liability.\n\n```journal\nDr. Interest expense[x] 42,000\nDr. Financial liability[l] 100,355\nCr. Cash[a] 142,355\n```\n\n8. **Warehouse lease expense (second table, B2).** An operating lease with level rent has a straight-line cost of $150,000.\n9. **Warehouse liability (B3).** The liability grows by a year of interest at 6% and falls by the payment: $631,855 × 1.06 - $150,000 = $519,766.",
-      "followups": [
-        "Why isn't any gain on the warehouse deferred?",
-        "What happens to the equipment's depreciation after a failed sale?",
-        "Why is the outlet's shortfall added to the right-of-use asset?"
+        "How is a sale price above fair value recorded?",
+        "How does the buyer-lessor record a failed sale?",
+        "When does a repurchase option not prevent a sale?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00033.tbs-exhibits.v1",
+      "id": "TBS-BAR-00033.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Warehouse (first table, B2).** The leaseback is 5 ÷ 25 = 20% of the remaining life. The payments are worth $150,000 × 4.212364 = $631,855, about 32% of the $2,000,000 fair value. No criterion is met, and there is no repurchase option: **Operating lease; the transfer is a sale**.\n2. **Outlet (B3).** The term is 4 ÷ 20 = 20%, and the payments are worth $60,000 × 3.465106 = $207,906, about 21% of $1,000,000: **Operating lease; the transfer is a sale**. The low price affects the amounts, not this conclusion.\n3. **Equipment (B4).** The term is 6 ÷ 6 = 100% of the remaining life, so Brightwater keeps the use of the equipment to the end: **Finance lease; the transfer is not a sale**.\n4. **Warehouse sale (entry 1).** The carrying amount is $2,400,000 - $1,000,000 = $1,400,000. The price equals fair value, so the gain is $2,000,000 - $1,400,000 = $600,000, with nothing deferred. The leaseback adds $631,855 on both sides:\n\n```journal\nDr. Cash[a] 2,000,000\nDr. Accumulated depreciation[ca] 1,000,000\nDr. Right-of-use asset[a] 631,855\nCr. Buildings[a] 2,400,000\nCr. Lease liability[l] 631,855\nCr. Gain on sale of assets[g] 600,000\n```\n\n5. **Outlet sale (entry 2).** The carrying amount is $1,100,000 - $500,000 = $600,000. The gain is measured at fair value: $1,000,000 - $600,000 = $400,000. The rent is at market, so the $100,000 price shortfall is prepaid rent: $207,906 + $100,000 = $307,906 of right-of-use asset. Using the $900,000 price would understate the gain at $300,000.\n\n```journal\nDr. Cash[a] 900,000\nDr. Accumulated depreciation[ca] 500,000\nDr. Right-of-use asset[a] 307,906\nCr. Buildings[a] 1,100,000\nCr. Lease liability[l] 207,906\nCr. Gain on sale of assets[g] 400,000\n```\n\n6. **Equipment (entry 3).** Nothing was sold, so the equipment stays on the books and the cash is borrowing. There is no gain, lease liability, or right-of-use asset:\n\n```journal\nDr. Cash[a] 700,000\nCr. Financial liability[l] 700,000\n```\n\n7. **First payment to Halsey (entry 4).** The CFO's email says to use the effective interest method at 6%. Interest is $700,000 × 6% = $42,000, and $142,355 - $42,000 = $100,355 repays the liability:\n\n```journal\nDr. Interest expense[x] 42,000\nDr. Financial liability[l] 100,355\nCr. Cash[a] 142,355\n```\n\n8. **Warehouse lease expense (second table, B2).** An operating lease with level rent has a single straight-line cost: **$150,000**.\n9. **Warehouse lease liability (B3).** Add a year of interest and subtract the payment: $631,855 × 1.06 - $150,000 = **$519,766**. This is also the present value of the four payments left, $150,000 × 3.465106.",
+      "followups": [
+        "What is the Halsey liability at the end of Year 2?",
+        "What if the outlet had sold for $1,100,000?",
+        "What if Brightwater could buy the warehouse back?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00033.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Sale and Leaseback Summary.** For each deal, compare the leaseback term with the remaining life, and the payments with fair value. Compare the sale price with fair value, and check whether the rent is at market. Cost and accumulated depreciation are for removing an asset if it was sold. Note Riverside's July 1 date.\n\n**Present Value Factors.** Pick the factor that matches each leaseback's term.\n\n**Email from Chief Financial Officer.** The 6% borrowing rate and the 75% and 90% policy are for classification and measurement. The failed-sale instruction applies only if you conclude a deal is not a sale. The credit line repayment and the bank relationship change nothing.",
+      "text": "**Sale and Leaseback Summary.** This has the facts for all three conclusions and most of the amounts.\n\n- **Remaining life and leaseback term.** Compare them for each asset. This is the quickest test of the leaseback.\n- **Annual rent and fair value.** Discount the rent and compare it with fair value, as the second numerical test.\n- **Sale price and fair value.** Check whether they agree. If they do not, note which is larger and whether the rent is at market, because that tells you what the difference stands for.\n- **Cost and accumulated depreciation.** Use these for any asset that leaves the books. Decide first whether it does.\n- **The dates.** The transactions do not all start on the same day. The second table and the last entry each cover a full year.\n- **The sentence below the table.** It settles title, repurchase options, specialized assets, and guarantees for all three.\n\n**Present Value Factors.** Match the number of periods to each leaseback term. You can use one of the factors again to check the second amount in the last table.\n\n**Email from Chief Financial Officer.** This gives the rate and the policy.\n\n- **The first bullet.** It tells you which discount rate to use for the leasebacks, and why.\n- **The second bullet.** These are the benchmarks for the two numerical tests.\n- **The third bullet.** It matters only if you find a transfer that is not a sale. In that case it gives the account and the method for the last two entries.\n- **The credit line and Halsey's parent bank.** What Brightwater does with the cash, and who owns the buyer-lessor, change no answer.",
       "followups": [
         "What makes a leaseback a finance lease?",
         "Which discount rate does a lessee use?",
-        "Why compare the sale price with fair value?"
+        "How does an operating lease liability change each year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00033.tbs-concept": 1,
-    "TBS-BAR-00033.tbs-steps": 2,
-    "TBS-BAR-00033.tbs-exhibits": 1
+    "TBS-BAR-00033.tbs-concept": 2,
+    "TBS-BAR-00033.tbs-steps": 3,
+    "TBS-BAR-00033.tbs-exhibits": 2
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00894.mcq-concept.v2",
+      "id": "MCQ-FAR-00894.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each adjusting entry has one income statement account and one balance sheet account, with no cash. So each changes pretax income by its full amount. There are four types:\n\n| Situation at year-end | Kodiak's item | Balance sheet effect | Effect on pretax income |\n|---|---|---|---|\n| Earned but not yet collected | Interest on the note receivable | Interest receivable up | +$2,000 |\n| Incurred but not yet paid | Wages earned by employees | Wages payable up | -$7,000 |\n| Paid before incurred | Insurance, 3 of 12 months expired | Prepaid insurance down | -$4,500 |\n| Collected before earned | Advance, 1 of 4 months performed | Unearned revenue down | +$3,000 |\n\nThe direction of a deferral adjustment depends on how the cash was first recorded. The result is $143,500.\n\nSee [Summary of Effects](/far/accounting-basics/adjusting-journal-entries#summary-of-effects).",
+      "text": "This question tests the four types of adjusting entries and their effect on income. Every adjustment touches one income statement account and one balance sheet account and involves no cash, so each changes pretax income by its full amount.\n\nThe four types sort by whether cash or performance came first:\n\n| Situation at year-end | Kodiak's item | Balance sheet effect | Effect on pretax income |\n|---|---|---|---|\n| Earned but not yet collected | Interest on the note receivable | Interest receivable up | +$2,000 |\n| Incurred but not yet paid | Wages earned by employees | Wages payable up | -$7,000 |\n| Paid before incurred | Insurance, 3 of 12 months expired | Prepaid insurance down | -$4,500 |\n| Collected before earned | Advance, 1 of 4 months performed | Unearned revenue down | +$3,000 |\n\n$150,000 + $2,000 - $7,000 - $4,500 + $3,000 = $143,500.\n\nThe deferral amounts depend on how much time has passed: $18,000 × 3/12 = $4,500 for October through December, and $12,000 × 1/4 = $3,000 for December. The direction depends on how the cash was first recorded. Kodiak debited prepaid insurance and credited unearned revenue, so the adjustments move the used and earned parts to the income statement. See [Summary of Effects](/far/accounting-basics/adjusting-journal-entries#summary-of-effects).",
       "followups": [
         "What happens if Kodiak never records the wage accrual?",
         "Why don't adjusting entries ever involve cash?",
         "How is accrued revenue different from deferred revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00894.mcq-steps.v2",
+      "id": "MCQ-FAR-00894.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with unadjusted pretax income.** $150,000.\n2. **Add accrued interest.** $150,000 + $2,000 = $152,000.\n3. **Subtract accrued wages.** $152,000 - $7,000 = $145,000.\n4. **Subtract expired insurance.** $18,000 × 3/12 = $4,500, leaving $140,500.\n5. **Add the earned advance.** $12,000 × 1/4 = $3,000, giving **$143,500**.",
+      "text": "1. **Start with unadjusted pretax income.** $150,000.\n2. **Accrued interest.** Earned on the note receivable but not received, so revenue rises: add $2,000. Running total: $152,000.\n3. **Accrued wages.** Incurred in Year 1 and paid January 6, Year 2, so expense rises: subtract $7,000. Running total: $145,000.\n4. **Expired insurance.** The policy began October 1, so 3 of its 12 months have expired: $18,000 × 3/12 = $4,500 of expense. Subtract it. Running total: $140,500.\n5. **Earned advance.** Service began December 1, so 1 of the 4 months has been performed: $12,000 × 1/4 = $3,000 of revenue. Add it. Running total: $143,500.\n\nPretax income for Year 1 is $143,500.\n\nOn the exam, for each item ask whether cash or performance came first, then give the adjustment a plus or minus before you add.",
       "followups": [
         "What is prepaid insurance at December 31, Year 1?",
         "How much unearned revenue remains at year-end?",
         "What if the advance had covered six months?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00894.mcq-explain-choices": 1,
-    "MCQ-FAR-00894.mcq-concept": 2,
-    "MCQ-FAR-00894.mcq-steps": 2
+    "MCQ-FAR-00894.mcq-concept": 3,
+    "MCQ-FAR-00894.mcq-steps": 3
   }
 }

@@ -344,7 +344,14 @@ The prior-year safe harbor requires that a prior-year return was filed for a ful
 
 The penalty works like interest. It is figured separately for each installment, at the federal short-term rate plus 3 percentage points, so a large payment in the fourth quarter does not cure an underpayment in the first. The penalty is not deductible. Withholding is treated as paid evenly through the year unless the taxpayer elects otherwise, which is why extra withholding late in the year can fix earlier shortfalls when estimates cannot.
 
-> **Example:** Nadia is self-employed and expects 2026 tax of \$20,000. Her 2025 tax was \$18,000, and her 2025 AGI was under \$150,000. The required annual payment is the lesser of 90% × \$20,000 = \$18,000 or 100% × \$18,000 = \$18,000. She should pay at least **\$4,500** (\$18,000 ÷ 4) by each due date. If her 2025 AGI had been over \$150,000, the prior-year safe harbor would be 110% × \$18,000 = \$19,800, and the current-year figure of \$18,000 would be the lower requirement.
+> **Example:** Nadia is self-employed and expects 2026 tax of \$20,000. Her 2025 tax was \$18,000, and her 2025 AGI was under \$150,000.
+>
+> 1. **90% of this year's tax:** 90% × \$20,000 = \$18,000
+> 2. **100% of last year's tax:** 100% × \$18,000 = \$18,000
+> 3. **Required annual payment:** the lesser, \$18,000 either way
+> 4. **Each installment:** at least \$18,000 ÷ 4 = **\$4,500** by each due date
+>
+> If her 2025 AGI had been over \$150,000, the prior-year safe harbor would be 110% × \$18,000 = \$19,800, and the current-year figure of \$18,000 would be the lower requirement.
 
 :::tip[CPA Exam Strategy]
 
@@ -373,7 +380,10 @@ To avoid the penalty, a taxpayer pays the lesser of 90% of the current year's ta
 
 Farmers and commercial fishermen get simpler rules, because their income often arrives all at once, at harvest or at the end of a season. A taxpayer qualifies if at least two-thirds of his or her gross income for the current year or the prior year comes from farming or fishing. A qualifying taxpayer has only one required installment, due January 15 of the next year, instead of four. The current-year safe harbor drops from 90% to two-thirds of the year's tax, the prior-year safe harbor stays at 100% of last year's tax, and the 110% rule for high-income taxpayers does not apply. And no penalty applies at all if the taxpayer files the return and pays all of the tax by March 1 of the next year.
 
-> **Example:** Wade raises cattle, and all of his gross income comes from the ranch. His 2026 tax is \$36,000, his 2025 tax was \$30,000, and his 2025 AGI was \$190,000. He avoids the penalty by paying the lesser of two-thirds × \$36,000 = \$24,000 or 100% × \$30,000 = \$30,000, so **\$24,000**, by January 15, 2027. Or he can skip the estimate and instead file his 2026 return and pay the full \$36,000 by March 1, 2027.
+> **Example:** Wade raises cattle, and all of his gross income comes from the ranch. His 2026 tax is \$36,000, his 2025 tax was \$30,000, and his 2025 AGI was \$190,000. He can avoid the penalty in either of two ways:
+>
+> - **Pay an estimate by January 15, 2027:** the lesser of two-thirds × \$36,000 = \$24,000 or 100% × \$30,000 = \$30,000, so **\$24,000**
+> - **Skip the estimate:** file his 2026 return and pay the full \$36,000 by March 1, 2027
 
 <MultipleChoice id="MCQ-REG-00587">
 

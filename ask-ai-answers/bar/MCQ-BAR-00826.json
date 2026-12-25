@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00826.mcq-concept.v2",
+      "id": "MCQ-BAR-00826.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Funded status is net assets less accumulated plan benefits. So its change is the change in net assets less the change in the obligation.\n\n- **Net assets only:** contributions, investment income, expenses.\n- **Obligation only:** benefits accumulated, interest, amendments.\n- **Both:** benefits paid, which reduce each by the same amount and leave funded status unchanged.\n\nPanda began $1,000,000 overfunded and gained $900,000.\n\nSee [Accumulated Plan Benefits (Defined Benefit Plans Only)](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#accumulated-plan-benefits-defined-benefit-plans-only).",
+      "text": "This question tests the funded status of a defined benefit plan and which items move it.\n\nThe idea: the funded status is net assets available for benefits minus the actuarial present value of accumulated plan benefits, at the same date. Each side has its own statement of changes, so the change in the funded status is the change in net assets less the change in the obligation.\n\n| Item | Net assets | Accumulated plan benefits | Funded status |\n|---|---:|---:|---:|\n| Employer contributions | +2,000,000 | | +2,000,000 |\n| Investment income | +2,600,000 | | +2,600,000 |\n| Administrative expenses | -200,000 | | -200,000 |\n| Benefits accumulated | | +1,500,000 | -1,500,000 |\n| Interest | | +1,700,000 | -1,700,000 |\n| Plan amendment | | +300,000 | -300,000 |\n| Benefits paid | -2,400,000 | -2,400,000 | 0 |\n| Change for Year 3 | +2,000,000 | +1,100,000 | +900,000 |\n\nBenefits paid are the item to notice: they reduce both sides by the same $2,400,000, so they leave the funded status unchanged. The plan amendment is the reverse case: it touches only the obligation.\n\nThe plan began Year 3 overfunded by $1,000,000 and ends it overfunded by $1,000,000 + $900,000 = $1,900,000. See [Accumulated Plan Benefits (Defined Benefit Plans Only)](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#accumulated-plan-benefits-defined-benefit-plans-only).",
       "followups": [
         "What would make the plan underfunded at year-end?",
         "How do changes in actuarial assumptions affect the funded status?",
         "Does a defined contribution plan have a funded status?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00826.mcq-explain-choices": 1,
-    "MCQ-BAR-00826.mcq-concept": 2,
+    "MCQ-BAR-00826.mcq-concept": 3,
     "MCQ-BAR-00826.mcq-remember": 1
   }
 }

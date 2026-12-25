@@ -1,35 +1,35 @@
 {
   "question": "MCQ-AUD-00987",
-  "hash": "bcf454db0c3e",
+  "hash": "5e717f61b740",
   "answers": [
     {
-      "id": "MCQ-AUD-00987.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00987.mcq-explain-choices.v5",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it need not refer to the information or to the limited procedures. Under AS 2705, an issuer's report mentions required supplementary information only when there is an exception, and there is none.\n\n**It need not refer to the information or to the limited procedures.** This is the answer. The procedures are still applied, but there is nothing to report.\n\n**It includes an other-matter paragraph saying limited procedures were applied.** That is required for a nonissuer under AU-C 730, not for an issuer.\n\n**It gives an opinion on whether the information is fairly stated in relation to the statements.** That opinion is for supplementary information the auditor is engaged to report on. Required information gets no assurance.\n\n**It covers the information within the opinion on the financial statements.** It is not part of the statements and is not audited.",
+      "text": "The answer is that it need not refer to the information or to the limited procedures. Under AS 2705, an issuer's report refers to required supplementary information only when there is an exception, and Grizzly has none.\n\n**It need not refer to the information or to the limited procedures.** This is the answer. The auditor still applies the limited procedures, but the information is complete, follows the FASB's guidelines, and leaves no unresolved doubts. With no exception to describe, the issuer's report says nothing about the RSI.\n\n**It includes a section stating that limited procedures were applied.** That section is always required in a nonissuer's report under AU-C 730. For issuers, AS 2705 calls for a reference only when there is an exception.\n\n**It gives an opinion on whether the information is fairly stated in relation to the statements.** An \"in relation to\" opinion is for supplementary information the auditor is engaged to report on. Required supplementary information gets limited procedures and no assurance.\n\n**It covers the information within the opinion on the financial statements.** Required supplementary information is not part of the financial statements, and the auditor does not audit it, so the opinion does not extend to it.\n\nThe exceptions that would bring RSI into Grizzly's report are the same four that expand a nonissuer's section on RSI: the information is omitted, departs materially from the guidelines, could not be subjected to the limited procedures, or leaves the auditor with unresolved doubts.",
       "followups": [
         "What would the report say if Grizzly omitted the information?",
         "Does the auditor still perform limited procedures for an issuer?",
-        "What does a nonissuer's RSI paragraph say?"
+        "What does a nonissuer's RSI section say?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00987.mcq-concept.v2",
+      "id": "MCQ-AUD-00987.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how issuer and nonissuer reports differ on required supplementary information. The work is the same under both: the auditor applies limited procedures (inquiry, comparison, and written representations) and gives no assurance. What differs is when the report mentions it.\n\n| Situation | Nonissuer (AU-C 730) | Issuer (AS 2705) |\n|---|---|---|\n| RSI complete and in order | Other-matter paragraph always included: limited procedures applied, no opinion or assurance | No reference to RSI |\n| An exception exists | The paragraph is expanded to describe it | The report refers to RSI and describes the exception |\n| Effect on the opinion on the statements | None | None |\n\nThe exceptions are the same four under both: the information is omitted, departs materially from the guidelines, could not be subjected to the limited procedures, or leaves the auditor with unresolved doubts.\n\nGrizzly Inc. is an issuer. Its FASB-required information is complete and follows the guidelines, and the auditor has no unresolved doubts. No exception means no reference, so the report need not mention the information or the limited procedures, and the opinion on the statements is unqualified. See [Reporting on RSI](/aud/completing-the-audit-and-reporting/supplementary-information#reporting-on-rsi).",
+      "text": "This question tests how issuer and nonissuer reports differ on required supplementary information. The work is the same under both: the auditor applies limited procedures (inquiry, comparison, and written representations) and gives no assurance. What differs is when the report mentions it.\n\n| Situation | Nonissuer (AU-C 730) | Issuer (AS 2705) |\n|---|---|---|\n| RSI complete and in order | Separate section always included: limited procedures applied, no opinion or assurance | No reference to RSI |\n| An exception exists | The section is expanded to describe it | The report refers to RSI and describes the exception |\n| Effect on the opinion on the statements | None | None |\n\nThe exceptions are the same four under both: the information is omitted, departs materially from the guidelines, could not be subjected to the limited procedures, or leaves the auditor with unresolved doubts.\n\nGrizzly Inc. is an issuer. Its FASB-required information is complete and follows the guidelines, and the auditor has no unresolved doubts. No exception means no reference, so the report need not mention the information or the limited procedures, and the opinion on the statements is unqualified. See [Reporting on RSI](/aud/completing-the-audit-and-reporting/supplementary-information#reporting-on-rsi).",
       "followups": [
         "What would an issuer's report say about unresolved doubts?",
         "Which standard setters can require supplementary information?",
         "Does an RSI exception ever affect an issuer's opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-22"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00987.mcq-explain-choices": 3,
-    "MCQ-AUD-00987.mcq-concept": 2,
+    "MCQ-AUD-00987.mcq-explain-choices": 5,
+    "MCQ-AUD-00987.mcq-concept": 3,
     "MCQ-AUD-00987.mcq-remember": 1
   }
 }

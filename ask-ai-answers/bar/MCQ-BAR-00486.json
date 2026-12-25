@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00486.mcq-concept.v2",
+      "id": "MCQ-BAR-00486.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Software in service is tested under the long-lived asset model (ASC 360) when events suggest it may not be recoverable:\n\n1. **Recoverability:** impaired if carrying amount exceeds undiscounted cash flows.\n2. **Measurement:** loss is carrying amount less fair value.\n\nSoftware under development that is no longer probable of completion is written off, since uncompleted software is presumed to have no fair value.\n\nThe customer system passes step 1 despite its lower fair value. Losses are never reversed. See [Impairment and Abandonment](/bar/technical-accounting-assets-and-revenue/internally-developed-software#impairment-and-abandonment).",
+      "text": "This question tests the two ways internal-use software loses value: impairment of software in service, and abandonment of software still being built.\n\n**Software in service** is a finite-lived asset, tested under the ASC 360 model for long-lived assets held and used when events suggest its carrying amount may not be recoverable. The test has two steps:\n\n1. **Recoverability.** If the carrying amount exceeds the undiscounted future cash flows, the asset is impaired.\n2. **Measurement.** The loss is carrying amount minus fair value.\n\n**Software under development** whose completion is no longer probable is written off, because uncompleted software is presumed to have no fair value.\n\n| Software | Carrying amount vs. undiscounted cash flows | Loss |\n|---|---|--:|\n| Customer relationship | $600,000 below $650,000: recoverable | $0 |\n| Warehouse | $200,000 above $150,000: impaired | $200,000 - $130,000 = $70,000 |\n| Human resources | Completion no longer probable: written off | $250,000 |\n| Total | | $320,000 |\n\nThe customer relationship system's fair value, $480,000, is below its carrying amount, but that does not matter: an asset that passes the recoverability test has no loss. The $130,000 becomes the warehouse system's new cost basis, and the loss is never reversed. See [Impairment and Abandonment](/bar/technical-accounting-assets-and-revenue/internally-developed-software#impairment-and-abandonment).",
       "followups": [
         "How is the goodwill impairment test different from this?",
         "What events would trigger the impairment test?",
         "Does software for sale use this same test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00486.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00486.mcq-explain-choices": 1,
-    "MCQ-BAR-00486.mcq-concept": 2,
+    "MCQ-BAR-00486.mcq-concept": 3,
     "MCQ-BAR-00486.mcq-steps": 1
   }
 }

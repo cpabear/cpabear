@@ -6,46 +6,47 @@
       "hash": "e74c0d5dd274",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.organizational-test.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Before anyone looks at what a charity does, the IRS reads its founding papers. The question is what those papers **promise and permit**.\n\nThey have to say that the group exists for exempt purposes. They must not give it a license to run other things on the side in a big way. And they have to say where the money goes if it closes: to another exempt purpose, not back to the people who started it. That last promise is what makes a gift permanent. Good intentions or a good record cannot replace the words.",
+          "id": "tcp-tax-exempt-organizations.organizational-test.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The organizational test is about words, not conduct. It reads the governing document (the articles of incorporation, the trust instrument, or the articles of association) and asks what the organization has promised and what it is allowed to do.\n\n1. **Limited purposes.** The document must confine the organization to purposes on the §501(c)(3) list, such as educational or charitable ones. A clause that lets it pursue \"any lawful purpose\" is too broad, even if the founders only plan to run a school.\n2. **No power to do much else.** The document must not give the organization the power to carry on nonexempt activities, except to an insubstantial degree. A side activity is tolerated. A charter to run a trading company is not.\n3. **Assets dedicated for good.** If the organization dissolves, what is left must go to exempt purposes, such as another charity, or to a government for public use. It may not go back to the founders. Donors received a deduction because the money left private hands, and this clause keeps it from returning.\n\nGood works do not make up for missing language. A group that teaches people to read every day still fails if its articles let the founders divide the assets at the end.\n\nAn exam question may pair this test with the operational test, which looks at what the organization actually does. An organization needs both. When a question quotes the articles or a dissolution clause, it is asking about this one.",
           "followups": [
-            "Which documents does the IRS read for this test?",
-            "What does the operational test add?",
-            "Can a charity fix a missing clause?"
+            "What purposes are on the §501(c)(3) list?",
+            "How much nonexempt activity does the operational test allow?",
+            "When must a new charity file Form 1023?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.organizational-test.card-example.v1",
+          "id": "tcp-tax-exempt-organizations.organizational-test.card-example.v2",
           "preset": "card-example",
-          "text": "Ava and Ben form Koala Learning Center to teach adults to read. Its articles limit it to educational purposes and give it no power to run other businesses. Then the last clause says: \"If the corporation dissolves, its remaining assets will be divided among its founders.\"\n\nIt meets the first two requirements and **fails the third**, even though it is teaching people every day and has no plan to close. Nothing Koala does in its classrooms repairs that.\n\nThe fix is an amendment sending any remaining assets to another exempt organization or to a government for a public purpose.",
+          "text": "Ava and Ben form Koala Learning Center to teach adults to read. They send its articles to a CPA before applying.\n\n1. **Purposes.** The articles say that Koala is formed only for educational purposes. That is on the list, so the first requirement is met.\n2. **Powers.** Nothing in them lets Koala run other businesses. The second is met.\n3. **Dissolution.** The last clause says: \"If the corporation dissolves, its remaining assets will be divided among its founders.\" The third is **not met**, so Koala fails the test.\n\nIt does not matter that classes are full and nobody plans to close. The fix is an amendment that sends any remaining assets to another exempt organization or to a government for a public purpose.\n\n**Change one fact.** The dissolution clause is fine, but the articles also allow Koala \"to engage in any business for profit\". Now the second requirement fails. The power is the problem, even if Koala never uses it.",
           "followups": [
-            "What if the articles allow a small unrelated business?",
             "Would Koala pass the operational test?",
-            "When should Koala file Form 1023?"
+            "How far back can Koala's recognition reach?",
+            "What if the articles allowed a small gift shop?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.organizational-test.card-matters.v1",
+          "id": "tcp-tax-exempt-organizations.organizational-test.card-matters.v2",
           "preset": "card-matters",
-          "text": "The dissolution clause is what a donor is relying on without knowing it. Someone who gives $50,000 to build a library expects the money to stay in charity if the group folds. Without the clause, the founders could close the doors and keep it.\n\nFor the founders, a missing sentence can delay or sink the application, and until the exemption is recognized, larger donors and grant makers often will not give. It is a cheap mistake to avoid: a paragraph in the articles at the start, against an amendment and a second round with the IRS after money has already been raised.",
+          "text": "Someone who gives to a charity takes a deduction and gives up the money for good. The governing document is what makes sure that both halves are true. Without it, a donor would have only the founders' word.\n\nSuppose Riley gives $50,000 to a new group, Bruin Library Project, to build a reading room. The articles say nothing about dissolution. Two years later the group gives up, with $30,000 left in the bank.\n\n- **With a dissolution clause,** the $30,000 goes to another charity, and Riley's gift still does what it was meant to do.\n- **Without one,** the founders may claim it, and money that was deducted as a gift ends up in private hands.\n\nThe founders are hurt as well, and sooner. The IRS reads the articles with the application, so a missing clause can delay the exemption or sink it. Large donors and grant makers often wait for the determination letter before giving anything.\n\nThe cost of getting it right is one paragraph when the articles are drafted. The cost of getting it wrong is an amendment, another round with the IRS, and months without the largest gifts.",
           "followups": [
-            "What counts as an exempt purpose?",
-            "How far back can recognition reach?",
-            "Does a trust instrument face the same test?"
+            "What is an IRS determination letter?",
+            "What else can cost a charity its exemption?",
+            "Why does the law care about gains to founders?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-exempt-organizations.organizational-test.card-plain": 1,
-        "tcp-tax-exempt-organizations.organizational-test.card-example": 1,
-        "tcp-tax-exempt-organizations.organizational-test.card-matters": 1
+        "tcp-tax-exempt-organizations.organizational-test.card-example": 2,
+        "tcp-tax-exempt-organizations.organizational-test.card-matters": 2,
+        "tcp-tax-exempt-organizations.organizational-test.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "9221763927c6",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.operational-test.card-plain.v1",
-          "preset": "card-plain",
-          "text": "This test ignores the paperwork and watches what the organization does all day. \"Exclusively\" sounds like \"one hundred percent\", but nobody runs a school or a shelter without a few side activities. So the real question is whether the side activities stay small.\n\nNo official percentage marks the line. The IRS looks at the time, money, and attention that go into each activity. A charity with a little snack bar is still a charity. A snack bar company with a little charity attached is not.",
+          "id": "tcp-tax-exempt-organizations.operational-test.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The operational test looks at what the organization does all year, whatever its articles say. Its main activities must further an exempt purpose, and everything else together must stay insubstantial.\n\n**\"Exclusively\" does not mean 100%.** Read literally, the word would disqualify nearly every charity, since most have a snack bar, a rental, or some advertising. In practice, the primary activities must serve the exempt purpose, and no more than an insubstantial part may not.\n\n**There is no fixed percentage.** The IRS weighs the facts, such as the time, staff, and money that go into each activity. So an answer choice that offers a precise limit, such as 5% or 15%, is wrong.\n\n**What the money is used for does not decide it.** An unrelated business does not become an exempt activity because its profits pay for one. The activity itself has to further the purpose.\n\n**A small unrelated business has a different result.** While it stays insubstantial, the exemption is safe, and the organization simply pays tax on the business's profit. The exemption is in danger once the business becomes a primary activity. The same activity can therefore be a tax bill at one size and a loss of status at another.\n\nAn organization that passes the organizational test can still fail here. Good articles describe the plan, while this test checks whether the organization is following it.",
           "followups": [
-            "How is \"insubstantial\" measured?",
-            "Does an unrelated business always threaten exemption?",
-            "How does this differ from the organizational test?"
+            "What must the governing documents say?",
+            "How is a small unrelated business taxed?",
+            "Is there a fixed limit for lobbying activity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.operational-test.card-example.v1",
+          "id": "tcp-tax-exempt-organizations.operational-test.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Arts Foundation gives free music lessons. On Saturdays it rents its hall for private parties, which takes one part-time employee and brings in a small share of its revenue. The rentals are insubstantial, so it passes.\n\nOver five years the party business grows. Now most of the staff book weddings, most of the money comes from catering, and lessons are down to one afternoon a week. The articles still say \"music education\", so the organizational test is met. The **operational test fails**, because the main activity no longer serves an exempt purpose.",
+          "text": "Cub Arts Foundation gives free music lessons six days a week. On some Saturdays it rents its hall for private parties. The rentals take one part-time employee and bring in 4% of its revenue.\n\n1. **Find the primary activity.** It is music lessons, which are educational.\n2. **Look at the rest.** The rentals take little time and bring in little money.\n3. **Conclude.** They are insubstantial, so Cub **passes**.\n\n**Change one fact.** Five years later, the party business has grown. Most of the staff book weddings, catering brings in 80% of the revenue, and lessons are down to one afternoon a week. The articles still say \"music education\", and the profits pay for the lessons. Neither point helps. The primary activity is now an events business, so Cub **fails** the test and may lose its exemption.\n\nIf Cub had moved the catering into a separate taxable company while it was still growing, the foundation could have gone on doing mainly what it was formed to do.",
           "followups": [
-            "What if the catering profits pay for the lessons?",
-            "Would the rentals be taxed even while small?",
-            "Could Cub move the catering into a separate company?"
+            "What elements make the party income unrelated business income?",
+            "How are payments from a controlled company taxed?",
+            "Which return reports unrelated business income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.operational-test.card-matters.v1",
+          "id": "tcp-tax-exempt-organizations.operational-test.card-matters.v2",
           "preset": "card-matters",
-          "text": "Few charities plan to drift. A side business makes money, the board feeds it, and one day it is the main thing the organization does. At that point the penalty is not a tax on the side business. It is the loss of the exemption, so the organization's other income becomes taxable and donors can no longer deduct what they give.\n\nBoards that watch the balance have choices while the activity is still small: keep it modest and pay tax on its profit, or move it into a taxable subsidiary. Those who find out in an IRS examination have none.",
+          "text": "The exemption is a subsidy, and the test makes sure the public still gets what it is paying for. Without it, a company could write charitable articles, run an ordinary business, and pay no tax.\n\nFew charities plan to drift. Suppose Kodiak Zoo opens a public parking lot to raise money. It does well, so the board adds a second lot and then a third. After six years, parking brings in $900,000 of the zoo's $1,200,000 of revenue, and most employees work in the lots.\n\n- **While parking was small,** the zoo paid 21% on its profit and kept its exemption.\n- **Now,** the IRS can say that parking is the primary activity. The zoo could lose the exemption for the whole organization. Its other income may become taxable, and donors can no longer deduct their gifts.\n\nThe animals and the visitors bear the cost of a decision nobody made on purpose. A board that reviews the share of time and money in side activities each year has choices, such as holding the size down or moving the business into a taxable subsidiary. A board that first hears of the problem from an examiner has few.",
           "followups": [
-            "What tax applies to an unrelated business that stays small?",
-            "How are payments from a subsidiary taxed?",
-            "What else can cost a charity its exemption?"
+            "What are the other ways to lose an exemption?",
+            "How is unrelated business taxable income computed?",
+            "Does the organization have to reapply after losing status?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-exempt-organizations.operational-test.card-plain": 1,
-        "tcp-tax-exempt-organizations.operational-test.card-example": 1,
-        "tcp-tax-exempt-organizations.operational-test.card-matters": 1
+        "tcp-tax-exempt-organizations.operational-test.card-example": 2,
+        "tcp-tax-exempt-organizations.operational-test.card-matters": 2,
+        "tcp-tax-exempt-organizations.operational-test.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "f56f086dd252",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.exempt-purposes.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The government gives up tax on certain groups because they do things the public wants done: teaching, healing the poor, research, worship, protecting children and animals, and so on. The list says which ones.\n\nDoing good in a general way is not the test, and neither is being a nonprofit. The group has to fit one of the named purposes and serve the public, not just its own members. \"Charitable\" is the widest door on the list. A group that maintains a city park, for example, takes a burden off the government, and that counts.",
+          "id": "tcp-tax-exempt-organizations.exempt-purposes.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Being a nonprofit is not enough. To qualify under §501(c)(3), an organization must pursue at least one purpose that the Code names, and it must serve the public rather than a private group.\n\n**The narrow items** are easy to recognize: religion, science, literature, education, testing for public safety, amateur sports competition, and protecting children or animals. Two of them are narrower than they sound. The sports purpose is national or international amateur competition, not a local club for its members. The testing purpose is public safety, not a manufacturer's own product development.\n\n**\"Charitable\" is the wide item.** It covers relieving the poor, advancing education or religion, and lessening the burdens of government. The last one surprises people. A group that keeps up a city park or helps a volunteer fire department is doing work the government would otherwise pay for, so it can count as charitable.\n\n**What is not on the list.** Recreation for members, promoting a trade, and general social welfare are not §501(c)(3) purposes. Such groups may be exempt under other parts of §501(c), but gifts to them are generally not deductible as charitable contributions.\n\nThe purpose also matters after the organization is approved. It is the measure for deciding whether an income-producing activity is related or unrelated. An organization may have more than one exempt purpose, and it must be organized and operated for them.",
           "followups": [
-            "What does \"lessening the burdens of government\" mean?",
-            "Does a social club qualify?",
-            "Can an organization have more than one purpose?"
+            "How is income related to an exempt purpose treated?",
+            "What makes a social club different from a charity?",
+            "What does the organizational test require?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.exempt-purposes.card-example.v1",
+          "id": "tcp-tax-exempt-organizations.exempt-purposes.card-example.v2",
           "preset": "card-example",
-          "text": "Two groups apply for 501(c)(3) status.\n\n**Grizzly Literacy League** teaches adults to read, and anyone in the city may enroll. That is educational, one of the named purposes, and it serves the public.\n\n**Grizzly Golf Club** keeps a course and a dining room for its 300 members. Recreation for members is not on the list, however well the club is run and even though nobody takes a profit. It may qualify as an exempt social club under Section 501(c)(7), but that is a different status, and members cannot deduct their dues as charitable gifts.",
+          "text": "Two groups ask whether they can qualify under §501(c)(3).\n\n1. **Grizzly Literacy League** teaches adults to read. Anyone in the city may enroll. Education is a named purpose, and the league serves the public. It **qualifies**, if it also passes the organizational and operational tests.\n2. **Grizzly Golf Club** keeps a course and a dining room for its 300 members. Recreation for members is not a named purpose, however well the club is run. It **does not qualify**. It may be exempt as a social club under §501(c)(7), but members cannot deduct their dues as gifts.\n\n**Change one fact.** The golf club offers a free lesson to local children one Saturday a year. That is a good thing to do, and one part of it may be educational. But the club still exists mainly for its members' recreation, so its status does not change. A separate organization that taught golf to children all year, open to everyone, would have a much better case.",
           "followups": [
             "How is a social club's investment income taxed?",
-            "What if the club ran free youth golf lessons?",
-            "Does training Olympic athletes qualify?"
+            "Which application would the literacy league file?",
+            "What if the literacy league also ran a public coffee shop?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.exempt-purposes.card-matters.v1",
+          "id": "tcp-tax-exempt-organizations.exempt-purposes.card-matters.v2",
           "preset": "card-matters",
-          "text": "Falling outside the list costs both the organization and its supporters. A donor who gives $10,000 to a group that is \"nonprofit\" but not described in Section 501(c)(3) generally gets no charitable deduction, which at a 24% rate is $2,400 they were counting on.\n\nThe stated purpose also follows the organization for the rest of its life. It decides which activities are related and tax-free, and which are unrelated and taxed. A museum that sells art books is carrying out its purpose. The same museum selling novelty T-shirts is not. So the purpose chosen on the first day keeps having tax effects years later.",
+          "text": "Congress gives up tax twice for these organizations: once on their own income and once on the donors' deductions. The list decides who gets that double benefit, so falling outside it costs both the group and its supporters.\n\nTake a donor, Sam, who gives $10,000 to a neighborhood improvement club that describes itself as a nonprofit. Sam deducts the gift. The club is exempt under a different part of §501(c), and its purpose is not one of those named.\n\n- **Sam's return** is wrong. The deduction is disallowed, and at a 24% rate Sam owes $2,400 plus interest.\n- **The club** has a problem it did not expect. Donors who hear about Sam stop giving, or ask for their money back.\n\n\"Nonprofit\" describes how an organization is set up under state law. It says nothing about whether gifts to it are deductible.\n\nThe purpose has effects inside a qualifying charity too. An educational museum that sells art books is furthering its purpose, so the profit is not taxed. The same shop selling novelty T-shirts is not, and that profit is. A purpose chosen on the first day goes on deciding tax results for as long as the organization exists.",
           "followups": [
-            "How does the purpose affect unrelated business income?",
-            "Which tests must it pass besides having a purpose?",
-            "Does advancing religion count as charitable?"
+            "What three elements make income unrelated?",
+            "Which organizations are exempt without filing an application?",
+            "Can an organization with a good purpose still lose status?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-exempt-organizations.exempt-purposes.card-plain": 1,
-        "tcp-tax-exempt-organizations.exempt-purposes.card-example": 1,
-        "tcp-tax-exempt-organizations.exempt-purposes.card-matters": 1
+        "tcp-tax-exempt-organizations.exempt-purposes.card-example": 2,
+        "tcp-tax-exempt-organizations.exempt-purposes.card-matters": 2,
+        "tcp-tax-exempt-organizations.exempt-purposes.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "37218cabab11",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.retroactive-recognition.card-plain.v1",
-          "preset": "card-plain",
-          "text": "New charities start working, and raising money, before the paperwork is done. The law gives them a little over two years to catch up. Apply inside that window, and the exemption reaches back to the first day, as if the approval had been there all along.\n\nApply late, and the exemption generally begins only when the application is filed. The earlier period is left uncovered. The clock starts at the end of the month in which the organization was formed, so the day of the month does not matter.",
+          "id": "tcp-tax-exempt-organizations.retroactive-recognition.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A new charity usually starts operating before the IRS has approved it. The 27-month rule lets a timely application cover that early period, so the organization is treated as exempt from the day it was formed.\n\n**How to count.** Start at the end of the month of formation, not on the formation date. Then add 27 months. An organization formed on any day in May Year 1 counts from May 31, Year 1, and its deadline is August 31, Year 3. An easy method is two years plus three months from the end of that month.\n\n**What has to happen in time.** The application, Form 1023 or Form 1023-EZ, must be filed by then. The IRS may take longer to answer, and a determination letter that arrives later still reaches back to formation.\n\n**What happens if it is late.** The organization can still be recognized, but generally only from the date it files. Income earned before that may be taxable, and gifts made before that may not be deductible.\n\n**Who can ignore the deadline.** Churches need no application. Neither do organizations, other than private foundations, whose gross receipts are normally $5,000 or less.\n\nThe wrong choices on the exam may change one of three things: the number of months, the starting point (the formation date itself), or the result of being late. Late filing costs the early period, not the right to apply.",
           "followups": [
-            "What happens to income earned before a late application?",
-            "Who can skip the application?",
-            "When can a charity use Form 1023-EZ?"
+            "When can a small organization use Form 1023-EZ?",
+            "What status is a new charity presumed to have?",
+            "Does a new charity file annual returns before approval?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.retroactive-recognition.card-example.v1",
+          "id": "tcp-tax-exempt-organizations.retroactive-recognition.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Arts Foundation is incorporated on March 10, Year 1. The count starts on March 31, Year 1, and 27 months later is **June 30, Year 3**.\n\n- **Files June 15, Year 3:** once approved, it is exempt from March 10, Year 1. A $20,000 gift it received in Year 1 went to a recognized charity.\n- **Files September 1, Year 3:** the exemption generally starts at filing. The Year 1 and Year 2 gifts came before it, so donors' deductions for them are in doubt, and Cub's income for those years may be taxable.",
+          "text": "Cub Arts Foundation is incorporated on March 10, Year 1, and receives a $20,000 gift that summer.\n\n1. **Find the starting point.** Formation was in March, so count from March 31, Year 1.\n2. **Add 27 months.** Two years takes it to March 31, Year 3, and three more months to **June 30, Year 3**.\n3. **Compare the filing date.** Cub files on June 15, Year 3, which is in time. Once the IRS approves, Cub is exempt from March 10, Year 1, and the $20,000 went to an exempt charity.\n\n**Change one fact.** Cub files on September 1, Year 3, about two months late. Recognition generally begins on September 1. The $20,000 gift came long before that, so the donor's deduction is in doubt, and Cub's own income from March Year 1 through August Year 3 may be taxable.\n\nNothing about Cub's work differs between the two cases. Only the filing date does.",
           "followups": [
-            "What is the count from a December formation?",
+            "What if Cub had been formed on December 5, Year 1?",
             "What if Cub were a church?",
-            "What does the IRS send when it approves?"
+            "Would normal receipts of $4,000 change the answer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.retroactive-recognition.card-matters.v1",
+          "id": "tcp-tax-exempt-organizations.retroactive-recognition.card-matters.v2",
           "preset": "card-matters",
-          "text": "Missing the date leaves a hole at the start of the charity's life, and that is when founders and friends tend to give the most. Someone who gave $20,000 in the first year and deducted it could owe $4,800 at a 24% rate, plus interest, because the group's founders filed two months late.\n\nIt is awkward for the charity to explain and hard to repair afterward. The deadline is easy to forget, too: it comes in the third year, no notice arrives, and by then the group feels established. An adviser who helps form a charity should write the date down the same day.",
+          "text": "The early months are when a charity is most exposed. Founders and friends often give their largest gifts then, and the group is too busy to think about forms. The rule gives it more than two years to catch up without penalty, and nothing after that.\n\nSuppose Kodiak Shelter is formed in April Year 1. Kai, a founding supporter, gives $20,000 that year and deducts it. The deadline is July 31, Year 3. No one on the board has written it down, and the application goes in that October.\n\n- **Kai** may lose the deduction, because the gift came before the exemption began. At a 24% rate, that is $4,800, plus interest.\n- **The shelter** may owe income tax returns for its first years. It also has to tell its earliest and most loyal donors that their gifts may not have been deductible.\n\nNo notice from the IRS warns a group that the date is near, and by the third year the shelter feels fully established. The simplest protection is for the adviser who drafts the articles to compute the deadline that same day and put it in the board's calendar, along with who is responsible for the form.",
           "followups": [
-            "Who does not have to apply at all?",
-            "Which annual return does a new charity file?",
-            "Does the deadline apply to a very small group?"
+            "What information does a determination letter give donors?",
+            "Which organizations do not need to apply?",
+            "What must the articles say before Kodiak applies?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-exempt-organizations.retroactive-recognition.card-plain": 1,
-        "tcp-tax-exempt-organizations.retroactive-recognition.card-example": 1,
-        "tcp-tax-exempt-organizations.retroactive-recognition.card-matters": 1
+        "tcp-tax-exempt-organizations.retroactive-recognition.card-example": 2,
+        "tcp-tax-exempt-organizations.retroactive-recognition.card-matters": 2,
+        "tcp-tax-exempt-organizations.retroactive-recognition.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "951027bfd722",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.organizations-that-need-not-apply.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Most charities have to ask the IRS to recognize them. Two kinds are excused.\n\nChurches are excused because the government keeps its distance from religion, so they are left out of the annual return as well. Very small groups are excused because it would be wasteful to review thousands of clubs that raise a few hundred dollars at bake sales.\n\nBeing excused from asking is not being excused from the rules. These groups must still be organized and run for exempt purposes. They simply do not have to prove it up front.",
+          "id": "tcp-tax-exempt-organizations.organizations-that-need-not-apply.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Most organizations must ask the IRS to recognize them under §501(c)(3). Two kinds are treated as exempt without asking, as long as they meet the requirements.\n\n**Churches.** The government keeps its distance from religious bodies. A church does not have to apply, and it does not have to file the annual information return either. This second exemption belongs to churches alone on this card.\n\n**Very small organizations.** Reviewing an application from every reading circle that collects a few hundred dollars would cost more than it protects. The limit has two conditions:\n\n- Gross receipts must *normally* be $5,000 or less. The word looks at the usual pattern, not at one unusual year.\n- The organization must not be a private foundation. A small group funded by one family gets no pass, because it lacks the public's attention that comes with broad support.\n\n**Excused from applying is not excused from the rules.** Both kinds must still be organized and operated for exempt purposes. They may not benefit insiders or take part in campaigns.\n\n**Small groups still file each year.** A tiny charity that never applied owes the electronic Form 990-N. This is a trap to watch for on the exam: a choice that says such a group has no filing at all is wrong, and three years of silence would end its exemption.",
           "followups": [
-            "Must a tiny charity file an annual return?",
-            "Why are private foundations left out?",
-            "Why might a church apply anyway?"
+            "What happens after three years without filing?",
+            "What application would the group use once it grows?",
+            "Why are private foundations treated more strictly?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.organizations-that-need-not-apply.card-example.v1",
+          "id": "tcp-tax-exempt-organizations.organizations-that-need-not-apply.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Reading Circle, funded by small gifts from many neighbors, gives books to children. Its receipts are about $3,000 a year. It qualifies as a 501(c)(3) organization without filing Form 1023, though it still files the yearly e-Postcard, Form 990-N.\n\nIn its fourth year it wins grants and now brings in $40,000 every year. Its receipts are no longer **normally** $5,000 or less, so it has to apply.\n\nIf one family had supplied all of the money from the start, the group would be a private foundation, and the $5,000 rule would not have helped it at all.",
+          "text": "Cub Reading Circle gives books to children. Many neighbors support it with small gifts, and it takes in about $3,000 a year.\n\n1. **Is it a private foundation?** No. Its support comes from many people.\n2. **Are receipts normally $5,000 or less?** Yes, about $3,000.\n3. **Must it apply?** No. It can operate as a §501(c)(3) organization without Form 1023.\n4. **Does it file anything?** Yes. It sends Form 990-N each year.\n\nIn its fourth year, the circle wins grants that will bring in $40,000 every year. Its receipts are no longer normally $5,000 or less, so it now has to apply.\n\n**Change one fact.** Go back to the $3,000 a year, but have one family supply all of it. Without broad support, the circle is a private foundation. The $5,000 rule does not cover private foundations, so it would have had to apply from the start, although it is just as small.",
           "followups": [
-            "What does \"normally\" mean here?",
-            "Which application could it use?",
-            "What if it never files Form 990-N?"
+            "How does an organization show broad public support?",
+            "What would a private foundation file each year?",
+            "Would a church giving away books have to apply?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.organizations-that-need-not-apply.card-matters.v1",
+          "id": "tcp-tax-exempt-organizations.organizations-that-need-not-apply.card-matters.v2",
           "preset": "card-matters",
-          "text": "The trap is hearing \"you need not apply\" as \"you have nothing to file\". A small charity with $3,000 of receipts still owes the annual e-Postcard, and three years of silence costs it the exemption it never had to ask for.\n\nThere is also a practical price for not applying. Without a determination letter, a group cannot easily show a donor or a grant maker that gifts to it are deductible. Someone deciding on a $5,000 gift may simply give elsewhere. That is why some churches and small groups apply even though they do not have to.",
+          "text": "The exceptions save paperwork where a review would do little good. They cause trouble when a small group hears \"you need not apply\" as \"you have nothing to do\".\n\nSuppose Panda Garden Club, a small charity with receipts of about $4,000 a year, never applied and never filed. After its third missed Form 990-N, its exemption ends automatically, although it never had to ask for it. In the next year the club receives a $10,000 bequest and plans a community garden.\n\n- **The club** must now apply for recognition before it can call itself exempt again, and until then its income may be taxable.\n- **Its donors** cannot count on deducting gifts made after the revocation is announced.\n\nNot applying has a price even for a group that does everything right. It has no determination letter to show. A grant maker or a donor thinking about $5,000 wants proof that the gift is deductible and may give to a group that has it.\n\nThat is why some churches and small groups apply anyway. The choice depends on what they need from outsiders, not only on what the law requires of them.",
           "followups": [
-            "What is a determination letter?",
-            "Do churches lose exemption for not filing returns?",
-            "What happens after an automatic revocation?"
+            "How does the 27-month rule affect a small group?",
+            "What does a determination letter show?",
+            "Do churches ever have to file a tax return?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-exempt-organizations.organizations-that-need-not-apply.card-plain": 1,
-        "tcp-tax-exempt-organizations.organizations-that-need-not-apply.card-example": 1,
-        "tcp-tax-exempt-organizations.organizations-that-need-not-apply.card-matters": 1
+        "tcp-tax-exempt-organizations.organizations-that-need-not-apply.card-example": 2,
+        "tcp-tax-exempt-organizations.organizations-that-need-not-apply.card-matters": 2,
+        "tcp-tax-exempt-organizations.organizations-that-need-not-apply.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "0b377dad476c",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.private-foundation-presumption.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A charity that answers to thousands of donors has many people watching it. A charity paid for by one family has almost nobody. The law worries about the second kind, so it assumes that every new charity is one until it shows otherwise.\n\nThe way out is to show public support, or to be the sort of institution that serves the public by its nature, such as a church, a school, or a hospital. A charity that cannot do either stays a private foundation, still exempt, but on a shorter leash.",
+          "id": "tcp-tax-exempt-organizations.private-foundation-presumption.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Every §501(c)(3) organization starts out presumed to be a private foundation. The burden is on the organization to show that it is a public charity.\n\n**Why the presumption runs that way.** A charity with thousands of donors is watched by all of them. One funded by a single family or company answers to almost nobody. Congress puts stricter rules on the second kind, and it treats an organization as that kind until it proves otherwise.\n\n**The two ways out.**\n\n- **By what it is.** Churches, schools with a regular faculty and student body, and hospitals are public charities by their nature. They need no computation, even if one donor pays for everything.\n- **By who supports it.** Other organizations show broad public support, usually by receiving at least one-third of total support from the public, governments, and other public charities over five years.\n\n**What it costs to stay a private foundation.** It is still exempt, and gifts to it are still deductible within limits. But it pays a tax on its net investment income, must distribute part of its assets each year, may not deal with its insiders even at fair prices, and files Form 990-PF at any size.\n\nThe exam trap is the direction of the presumption. A choice that says a new charity is a public charity until the IRS shows otherwise has it backward.",
           "followups": [
-            "What extra taxes does a private foundation pay?",
-            "How is broad public support measured?",
-            "Why do hospitals and schools qualify automatically?"
+            "How is the one-third support test computed?",
+            "What is the tax rate on a foundation's investment income?",
+            "What is self-dealing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.private-foundation-presumption.card-example.v1",
+          "id": "tcp-tax-exempt-organizations.private-foundation-presumption.card-example.v2",
           "preset": "card-example",
-          "text": "Two new charities each receive $1,000,000 in their early years.\n\n**The Kodiak Family Foundation** gets all of it from one family. It cannot show public support, so the presumption stands. It owes a 1.39% tax on its net investment income, must pay out roughly 5% of its investment assets for charity each year, and may not even buy a desk from the founder at a fair price.\n\n**Bruin Community Hospital** also starts with one family's money. It is a public charity anyway, because hospitals qualify for what they are. None of those rules applies to it.",
+          "text": "Two new organizations each start with $1,000,000 from a single wealthy family.\n\n1. **Kodiak Family Foundation** makes grants to food banks. It is not a church, school, or hospital, and one family supplies all of its support. The presumption stands, so it is a **private foundation**. If its investments earn $50,000 of net investment income, it owes 1.39% × $50,000 = $695. It must also pay out roughly 5% of its investment assets, about $50,000, each year.\n2. **Bruin Community Hospital** treats patients. Hospitals are **public charities** because of what they are, so the source of the money does not matter. None of those rules applies to it.\n\n**Change one fact.** Kodiak goes on to raise money every year from hundreds of small donors, until they provide half of its support over the five-year period. It can now show broad public support, so it can be a public charity too. The family's gifts no longer decide its status.",
           "followups": [
-            "What if the foundation later attracted many donors?",
-            "What is self-dealing?",
-            "Does a school need the public support test?"
+            "What if only 15% of Kodiak's support were public?",
+            "Could Kodiak buy office furniture from the family?",
+            "Which annual return does each organization file?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.private-foundation-presumption.card-matters.v1",
+          "id": "tcp-tax-exempt-organizations.private-foundation-presumption.card-matters.v2",
           "preset": "card-matters",
-          "text": "A founder who assumes that \"charity\" means \"public charity\" can break rules they never heard of. Lending the organization's money to a board member, or leasing it office space even at a fair price, can be self-dealing if it is a private foundation. The insider then owes 10% of the amount involved, and much more if it is not undone.\n\nThere is also a payout rule: a foundation that saves its money instead of using it faces a 30% tax on the shortfall. Knowing the status on the first day tells the board which transactions are off the table, before one of them happens.",
+          "text": "The label decides which transactions are allowed, and a board that does not know its own label can break rules it has never heard of.\n\nSuppose Ben founds a small educational trust with family money and assumes that it is a public charity, \"because it is a charity\". The trust buys a building from Ben for $300,000, the price an independent appraiser set. For a public charity, a fair price is acceptable. For a private foundation, any sale between it and its founder is self-dealing, whatever the price.\n\n- **Ben** owes an initial tax of 10% × $300,000 = $30,000.\n- **A trustee** who knowingly took part owes 5% × $300,000 = $15,000.\n- **If the sale is not undone,** Ben faces a further tax of 200%, or $600,000.\n\nNobody was cheated, and the trust got full value. The tax is there because the law does not try to judge the fairness of dealings inside a private foundation. It bans them.\n\nChecking the status first would have changed the decision. Ben could have sold the building to someone else, and the trust could have bought one from an unrelated owner.",
           "followups": [
-            "What reasonable payments to insiders are allowed?",
-            "Which form does a private foundation file?",
-            "Can a public charity lose its status?"
+            "What payments to insiders may a private foundation make?",
+            "How do the rules for public charity insiders differ?",
+            "What happens if a foundation does not distribute enough?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-exempt-organizations.private-foundation-presumption.card-plain": 1,
-        "tcp-tax-exempt-organizations.private-foundation-presumption.card-example": 1,
-        "tcp-tax-exempt-organizations.private-foundation-presumption.card-matters": 1
+        "tcp-tax-exempt-organizations.private-foundation-presumption.card-example": 2,
+        "tcp-tax-exempt-organizations.private-foundation-presumption.card-matters": 2,
+        "tcp-tax-exempt-organizations.private-foundation-presumption.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "0a8b81423436",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.public-support-test.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The question is whether the public really stands behind this charity, or whether it is one person's project. Someone who writes a huge check does not make it \"public\", so any one donor counts only up to a small ceiling, 2% of the total.\n\nHere the founder gave $400,000, but only $20,000 of it counts as public. The many small donors and the city count in full. Together they make up 40% of all the money that came in, which is more than a third, so the public's share is large enough.",
+          "id": "tcp-tax-exempt-organizations.public-support-test.card-detail.v2",
+          "preset": "card-detail",
+          "text": "The test asks whether the public really stands behind a charity. It compares public support with total support over five years, the current year and the four before it. One-third is enough.\n\n**What counts as public.**\n\n- **Gifts from ordinary donors,** but only up to 2% of total support from any one of them. Here the ceiling is $20,000. The smaller donors are all under it, so they count in full. The founder counts only up to it.\n- **Government grants,** with no ceiling. A government speaks for all its taxpayers, so the city's $80,000 is already public.\n- **Grants from other publicly supported charities,** also with no ceiling.\n\n**What counts in the total.** All gifts and grants, membership fees, and investment income such as interest and dividends. The founder's full $400,000 is there, and so is the $220,000 of investment income, which is never public support. Gains from selling capital assets are left out.\n\n**What happens below one-third.** The organization can still be a public charity with public support of at least 10%, if the facts show that it keeps trying to attract the public. An organization that passes no test is a private foundation.\n\nA trap to watch for is to handle a large donor the same way in both numbers. The 2% limit shrinks the donor's amount in the numerator only. The denominator always takes the whole gift.",
           "followups": [
-            "What period does the test cover?",
-            "Why does the city's grant count in full?",
-            "What happens below one third?"
+            "What if the city's grant had come from another charity?",
+            "How can a theater that lives on ticket sales qualify?",
+            "Which organizations skip this test altogether?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.public-support-test.card-steps.v1",
+          "id": "tcp-tax-exempt-organizations.public-support-test.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the ceiling for one donor:** 2% × $1,000,000 = $20,000.\n2. **Count the founder up to the ceiling:** $20,000 of the $400,000.\n3. **Count the other donors in full.** Each gave less than $20,000, so all $300,000 counts.\n4. **Count the city's grant in full:** $80,000. Government grants have no 2% limit.\n5. **Add public support:** $20,000 + $300,000 + $80,000 = $400,000.\n6. **Divide by total support:** $400,000 ÷ $1,000,000 = **40%**, above one third.\n\nThe slip is to shrink the bottom number as well. The founder's full $400,000 and the $220,000 of investment income stay in total support.",
+          "text": "1. **Find the ceiling for one donor.** It is 2% of total support: 2% × $1,000,000 = $20,000.\n2. **Count the founder up to the ceiling.** $20,000 of the $400,000 is public support.\n3. **Count the smaller donors.** Each gave less than $20,000, so the whole $300,000 counts.\n4. **Count the city's grant.** Government support has no ceiling, so all $80,000 counts.\n5. **Add public support.** $20,000 + $300,000 + $80,000 = $400,000.\n6. **Divide by total support.** $400,000 ÷ $1,000,000 = **40%**. That is more than one-third, so the test is **passed**.\n\nThe investment income adds to the total only. It is not a gift from the public.\n\nAn easy mistake is to leave the founder's excess out of the total as well: $1,000,000 - $380,000 = $620,000, which gives $400,000 ÷ $620,000 = 65%. Counting the founder's gift in full is another: $780,000 ÷ $1,000,000 = 78%. Both make the charity look far more public than it is.",
           "followups": [
-            "What if the founder had given $900,000 instead?",
-            "Would a capital gain count in total support?",
-            "How do program fees fit into the test?"
+            "What if the $220,000 had been gains on selling stock?",
+            "What if two founders had each given $200,000?",
+            "What percentage is enough under facts and circumstances?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.public-support-test.card-matters.v1",
+          "id": "tcp-tax-exempt-organizations.public-support-test.card-matters.v2",
           "preset": "card-matters",
-          "text": "Failing the test turns the organization into a private foundation. With this charity's $220,000 of investment income, the 1.39% tax alone would be about $3,058, before counting the cost of the payout rule and the ban on dealing with insiders.\n\nIt can also happen without anyone doing something wrong. If small donors drift away and the founder keeps writing the checks, the percentage slides year after year. A board that computes it annually sees 40% become 35% and can go out and find new donors. One that computes it only when asked may learn of the change after it has already crossed the line.",
+          "text": "A generous founder can harm a charity's status without meaning to. Each extra dollar from one donor adds to total support and almost nothing to public support.\n\nTake the charity on the card and suppose the founder adds another $400,000 to help it grow, with everything else the same.\n\n- **Total support** is now $1,400,000, and the 2% ceiling is $28,000.\n- **Public support** is $28,000 + $300,000 + $80,000 = $408,000.\n- **The percentage** is $408,000 ÷ $1,400,000 = 29%, below one-third.\n\nThe charity may still qualify under the 10% facts and circumstances test, but it now has to argue for the status it used to have by arithmetic. If it fails, it becomes a private foundation. It then pays 1.39% on its net investment income, must meet a payout requirement, and can no longer deal with the founder, even at fair prices.\n\nA board that computes the percentage every year sees the slide coming. It can look for a government grant, run a campaign for small gifts, or ask the founder to spread the money out. A board that computes it only when the return is due learns about it too late to change the mix.",
           "followups": [
-            "What is the 10% facts and circumstances test?",
-            "Can a very large gift hurt a public charity?",
-            "Do gifts from other public charities count in full?"
+            "What rules would apply to it as a private foundation?",
+            "Do membership fees count in total support?",
+            "What effort shows that a charity is attracting the public?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-exempt-organizations.public-support-test.card-plain": 1,
-        "tcp-tax-exempt-organizations.public-support-test.card-steps": 1,
-        "tcp-tax-exempt-organizations.public-support-test.card-matters": 1
+        "tcp-tax-exempt-organizations.public-support-test.card-steps": 3,
+        "tcp-tax-exempt-organizations.public-support-test.card-matters": 2,
+        "tcp-tax-exempt-organizations.public-support-test.card-detail": 2
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "e9c70e87f156",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.private-inurement-vs-private-benefit.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Both rules ask the same thing: is this organization really working for the public, or for somebody in particular? They differ in who that somebody is.\n\n**Inurement** is the inside job. The people with control, such as a founder or a director, use that control to take something out: a salary far above the market, a cheap purchase, free use of the car. **Private benefit** needs no insider. If the organization mostly serves the interests of one company or a small group of outsiders, it fails too, even if nobody on the board gained a cent.",
+          "id": "tcp-tax-exempt-organizations.private-inurement-vs-private-benefit.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both rules ask whether the organization works for the public or for somebody in particular. They differ in who that somebody is.\n\n**Private inurement** is about people with influence inside: a founder, an officer, a director. They can use their position to take value out of the organization, and it seldom looks like theft. It looks like a salary well above the market, a sale to a director at half price, or a car used for family trips. The rule covers any part of the net earnings, so there is no safe small amount.\n\n**Private benefit** needs no insider. The question is whom the organization's activities serve. If a program mainly helps one company or a small private group, the organization is not serving the public, even if no one on the board gains anything. Some private benefit always comes with public work, since a scholarship benefits the student who gets it. The trouble starts when the private side is more than incidental.\n\n**What is allowed.** Insiders can be paid. Reasonable pay for real work is not inurement, because the organization gets fair value in return. The same goes for a sale at a fair price by a public charity.\n\nOn the exam, look at the person first. An officer or director with a sweet deal points to inurement. An outside business that gets most of the benefit points to private benefit.",
           "followups": [
-            "Can an insider be paid a fair salary?",
-            "Is a small amount of inurement allowed?",
-            "Who counts as a disqualified person?"
+            "What excise tax can apply to an insider's excess benefit?",
+            "Does the inurement rule work differently for private foundations?",
+            "What else can cost an organization its exemption?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.private-inurement-vs-private-benefit.card-example.v1",
+          "id": "tcp-tax-exempt-organizations.private-inurement-vs-private-benefit.card-example.v2",
           "preset": "card-example",
-          "text": "**Inurement:** Cub Arts Foundation owns an apartment that would rent for $3,000 a month. It rents it to its founder, Riley, for $500. Each month $2,500 of the charity's value goes to an insider.\n\n**Private benefit:** Koala Job School trains warehouse workers. Its course teaches only the systems of one employer, Panda Industries, and nearly every graduate is sent there. Nobody at Panda sits on Koala's board. Even so, the school is mainly supplying one company with trained staff, and that serves a private interest.",
+          "text": "Two charities show the difference.\n\n1. **Inurement.** Cub Arts Foundation owns an apartment that would rent for $3,000 a month. It rents the apartment to its founder, Riley, for $500. Riley is an insider, and $3,000 - $500 = $2,500 of the charity's value goes to Riley each month, or $30,000 a year.\n2. **Private benefit.** Koala Job School trains warehouse workers. The course covers only the systems of one employer, Panda Industries, and nearly every graduate goes to work there. Nobody at Panda sits on Koala's board, so there is no insider. Even so, the school mainly supplies one company with trained staff.\n\nBoth charities put their exemption at risk, for different reasons.\n\n**Change one fact in each.** If Riley pays the full $3,000, Cub, a public charity, receives fair value and nothing goes to an insider. If Koala teaches skills that any warehouse can use and lets every employer recruit, its graduates and the public benefit, and Panda's gain is incidental.",
           "followups": [
-            "What if Riley paid the full $3,000?",
-            "What tax could Riley owe on the bargain?",
-            "How could Koala fix its program?"
+            "What tax could Riley owe on a year's bargain rent?",
+            "What if Cub were a private foundation?",
+            "What if Riley worked for Cub without pay?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.private-inurement-vs-private-benefit.card-matters.v2",
+          "id": "tcp-tax-exempt-organizations.private-inurement-vs-private-benefit.card-matters.v3",
           "preset": "card-matters",
-          "text": "Money given for the mission ends up with someone else. Inurement can cost the whole organization its exemption, so the law also offers an excise tax on the insider, and sometimes on approving board members. With a director, document a fair value before agreeing.",
+          "text": "Donors and taxpayers support a charity so that its money will reach the public. Both rules guard that promise, one against the people in charge and one against favored outsiders.\n\nSuppose Dana, the director of Kodiak Wildlife Trust, sells the trust a used truck for $60,000. It is worth $35,000. The board, all friends of Dana, approves it without asking for an appraisal.\n\n- **The trust** has spent $25,000 for nothing. That money came from donors and was meant for animals.\n- **Dana,** as an insider, has an excess benefit of $25,000. The excise tax starts at 25%, or $6,250, and Dana must pay the money back.\n- **The exemption** itself is at risk, because net earnings went to an insider. If it were lost, all donors would lose their deductions for later gifts, though only one person gained.\n\nNobody needed bad intentions for this to happen. An appraisal costing a few hundred dollars and a vote without Dana's friends would have caught it.\n\nA preparer or auditor reads the list of transactions with officers for the same reason. They are the first place where value leaks out.",
           "followups": [
-            "What is an excess benefit transaction?",
-            "How does a board show that pay is reasonable?",
-            "Are private foundations treated more strictly?"
+            "When does the 200% tax apply to Dana?",
+            "Can the board members who approved it owe tax?",
+            "How does private benefit arise without an insider?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-exempt-organizations.private-inurement-vs-private-benefit.card-plain": 1,
-        "tcp-tax-exempt-organizations.private-inurement-vs-private-benefit.card-example": 1,
-        "tcp-tax-exempt-organizations.private-inurement-vs-private-benefit.card-matters": 2
+        "tcp-tax-exempt-organizations.private-inurement-vs-private-benefit.card-example": 2,
+        "tcp-tax-exempt-organizations.private-inurement-vs-private-benefit.card-matters": 3,
+        "tcp-tax-exempt-organizations.private-inurement-vs-private-benefit.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "e457e8176625",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.events-that-cost-exemption.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The exemption is a deal: no tax, in exchange for serving the public. Each item on the list breaks the deal in its own way. The money goes to insiders. The group turns into a lobbying shop or takes sides in an election. A business takes over. Or it stops reporting, so nobody can check.\n\nThey are not equally strict. Lobbying and business activity are allowed in small doses. Campaigning is not allowed at all. And the missed returns end the exemption by themselves, on a count of three, with no one at the IRS having to decide.",
+          "id": "tcp-tax-exempt-organizations.events-that-cost-exemption.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each item on the list breaks a different part of the bargain behind the exemption, and they are not equally strict.\n\n1. **Private inurement or private benefit.** The organization serves an insider or a private group instead of the public. Paying a fair salary is fine.\n2. **Substantial lobbying.** Trying to influence legislation is allowed until it becomes a substantial part of the activities. A public charity can elect a formula in place of that vague standard.\n3. **Any campaign activity.** Helping or opposing a candidate is banned outright. Unlike lobbying and business activity, it has no threshold, so a single act is enough.\n4. **Substantial nonexempt activity.** An unrelated business is allowed, and taxed, while it stays small. When it becomes a primary activity, the organization fails the operational test.\n5. **No annual return for 3 consecutive years.** Revocation is automatic. The IRS does not have to examine or decide anything.\n\n**What does not cost the exemption by itself.** Earning unrelated business income, lobbying a little, paying an officer well for real work, or missing one return. Some abuses bring an excise tax first. An excess benefit, for example, is taxed to the insider who received it.\n\nWhen a question asks which event \"will\" cause a loss of status, check the amount in the facts. Words such as \"occasionally\" or \"an insubstantial part\" can save lobbying or a business, but never campaigning.",
           "followups": [
-            "Which of these can be punished with a tax instead?",
-            "How much lobbying is substantial?",
-            "Can a revoked organization get its exemption back?"
+            "How does the §501(h) election define too much lobbying?",
+            "What tax falls on an insider who is overpaid?",
+            "How does a revoked organization become exempt again?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.events-that-cost-exemption.card-example.v1",
+          "id": "tcp-tax-exempt-organizations.events-that-cost-exemption.card-example.v2",
           "preset": "card-example",
-          "text": "A CPA reviews Bruin Animal Shelter's year and finds four things.\n\n- It sells calendars, a small unrelated business. **Allowed,** and taxed if there is a profit.\n- It spent about 1% of its budget urging the state to fund shelters. **Allowed,** since that is insubstantial.\n- It did not file its last two annual returns. **Not fatal yet,** but a third miss is.\n- It pays its founder's son $60,000 a year for no work. **A real threat:** the charity's money is going to an insider's family.\n\nThe shelter should stop the payments, recover the money, and file the returns now.",
+          "text": "A CPA reviews Bruin Animal Shelter's year and finds four things.\n\n1. **Calendar sales.** The shelter sells novelty calendars at a small profit. This is a small unrelated business. It is **allowed**, though the profit may be taxed.\n2. **Lobbying.** It spent about 1% of its budget urging the state to fund shelters. That is insubstantial, so it is **allowed**.\n3. **Missing returns.** It has not filed for the last two years. The exemption still stands, but a third missed year in a row ends it. The shelter should file **now**.\n4. **Payments to family.** It pays the founder's child $60,000 a year for no work. The charity's earnings are going to an insider's family. This is a **real threat**, and the shelter should stop the payments and recover the money.\n\n**Change one fact.** The shelter's newsletter also carried one sentence urging readers to vote for a candidate for mayor. It cost nothing to print. That single sentence is campaign activity, and it goes to the top of the list of threats.",
           "followups": [
-            "What tax could the founder owe on these payments?",
-            "What if the shelter had endorsed a mayor?",
-            "What must the shelter do after a third miss?"
+            "When must the shelter file Form 990-T for the calendars?",
+            "What if lobbying had taken 40% of the budget?",
+            "What does a third missed return require afterward?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.events-that-cost-exemption.card-matters.v1",
+          "id": "tcp-tax-exempt-organizations.events-that-cost-exemption.card-matters.v2",
           "preset": "card-matters",
-          "text": "Losing the exemption undoes nearly everything a charity depends on. Its income becomes taxable, donors cannot deduct new gifts, foundations stop making grants, and state property tax relief may go with it. The people who feel it are usually those the charity serves, not the person who caused the problem.\n\nMost of these risks build up slowly and can be seen coming: a salary that creeps up, a shop that outgrows the museum, a return nobody was assigned to file. The exception is a campaign endorsement, which takes one afternoon and one careless post. That is the one to train the staff on.",
+          "text": "Losing the exemption punishes everyone who depends on the organization, most of whom had nothing to do with the cause. That makes prevention worth more here than almost anywhere else in the tax law.\n\nSuppose Koala Food Bank loses its exemption because a board member posted an endorsement of a candidate on its website.\n\n- **Its income** can become taxable, including income from its investments.\n- **Its donors** can no longer deduct gifts. One who gives $10,000 a year at a 32% rate is paying $3,200 more for the same gift, and may choose another charity.\n- **Grant makers** that fund only §501(c)(3) organizations stop.\n- **Its clients** get less food.\n\nThe person who wrote the post may lose nothing.\n\nMost of the other risks give a warning. A salary creeps up, a shop outgrows the museum, or a filing is assigned to nobody. Someone who looks once a year will see them. A campaign endorsement takes one person and one minute. So a careful board does two things: it reviews the slow risks every year, and it trains anyone who can post in the charity's name.",
           "followups": [
-            "What are intermediate sanctions?",
-            "How does an unrelated business become primary?",
-            "Do the same rules apply to a church?"
+            "Can the food bank speak out about legislation?",
+            "When does an unrelated business become too large?",
+            "Are churches subject to the campaign rule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-exempt-organizations.events-that-cost-exemption.card-plain": 1,
-        "tcp-tax-exempt-organizations.events-that-cost-exemption.card-example": 1,
-        "tcp-tax-exempt-organizations.events-that-cost-exemption.card-matters": 1
+        "tcp-tax-exempt-organizations.events-that-cost-exemption.card-example": 2,
+        "tcp-tax-exempt-organizations.events-that-cost-exemption.card-matters": 2,
+        "tcp-tax-exempt-organizations.events-that-cost-exemption.card-detail": 1
       }
     },
     {
@@ -429,37 +438,37 @@
       "hash": "5eccc4ce6333",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.lobbying-vs-campaigning.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Lobbying is about **laws**: asking legislators to pass or reject a bill. Campaigning is about **people**: helping someone win or lose an election.\n\nA charity often knows more than anyone about the problem a bill would fix, so it may speak up, as long as that does not become its main work. Elections are different. Donors get a tax deduction for their gifts, and the public should not be subsidizing one candidate over another. So there is no small, safe amount. One endorsement is already too much.",
+          "id": "tcp-tax-exempt-organizations.lobbying-vs-campaigning.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Lobbying is about laws, and campaigning is about candidates. The first is allowed within limits, and the second is not allowed at all.\n\n**Lobbying** means trying to influence legislation, such as asking lawmakers to pass or reject a bill, or urging the public to contact them. A charity often knows a problem better than anyone, so the law lets it speak, as long as this is not a substantial part of its activities. \"Substantial\" has no number. A public charity other than a church can elect the §501(h) formula instead, which sets the limit in dollars.\n\n**Campaigning** means taking part in an election for or against a candidate for public office. Endorsing someone, giving money to a campaign, and publishing statements for or against a candidate all count. The ban is absolute because deductible gifts would otherwise pay for politics. Size, cost, and good intentions make no difference.\n\n**The line is the subject, not the tone.** A strong statement on a bill is lobbying. A mild sentence that tells readers which candidate to choose is campaigning. Naming the lawmaker who sponsors a bill is not a problem until the message turns to that person's election.\n\nA trap to watch for is a choice that calls both activities \"prohibited\", or both \"allowed if insubstantial\". Each statement is right for one and wrong for the other. Remember \"some\" for lobbying and \"none\" for campaigns.",
           "followups": [
-            "Can a charity explain the issues in an election?",
+            "How is the §501(h) dollar limit computed?",
             "What is grassroots lobbying?",
-            "What else counts as campaign activity?"
+            "Can a private foundation make the lobbying election?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.lobbying-vs-campaigning.card-example.v1",
+          "id": "tcp-tax-exempt-organizations.lobbying-vs-campaigning.card-example.v2",
           "preset": "card-example",
-          "text": "Bruin Animal Shelter supports a state bill against puppy mills. Its director testifies before a committee, and the staff spend about 2% of their time on it for the year. That is lobbying, and it is insubstantial, so the shelter is **fine**.\n\nThen its newsletter prints one line: \"Dana wrote this bill, so vote for Dana for state senate.\" That is **campaign activity**. It took no money and one sentence, and it can cost the shelter its exemption.\n\nThe line would have been safe if it had stopped at thanking the legislature for hearing the bill.",
+          "text": "Bruin Animal Shelter supports a state bill against puppy mills. Its director testifies before a committee, and the staff spend about 2% of the year's time on the bill.\n\n1. **What is the message about?** A bill, so it is lobbying.\n2. **Is it substantial?** 2% of staff time is a small part of the shelter's activities.\n3. **Result.** It is **allowed**, and the exemption is safe.\n\n**Change one fact.** In the fall, the shelter's newsletter adds: \"Dana wrote this bill, so vote for Dana for state senate.\" The message is now about a candidate. There is no second question to ask, because no amount is allowed. One line that cost nothing puts the exemption **at risk**.\n\nThe shelter could have thanked the legislature for hearing the bill, or explained what the bill would do, without mentioning anyone's election. It could even have asked readers to write to their lawmakers about it, which is still lobbying.",
           "followups": [
-            "Would giving money to the campaign be different?",
-            "What if lobbying took 40% of staff time?",
-            "How would the 501(h) election help the shelter?"
+            "What if the shelter spent half its budget on lobbying?",
+            "Would a donation to Dana's campaign be treated the same way?",
+            "How does the lobbying election protect the shelter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.lobbying-vs-campaigning.card-matters.v2",
+          "id": "tcp-tax-exempt-organizations.lobbying-vs-campaigning.card-matters.v3",
           "preset": "card-matters",
-          "text": "Mixing the two up fails in both directions. A charity that thinks all politics is banned stays silent on a bill that affects the people it serves, giving up a right it has. One that thinks a little of everything is allowed prints an endorsement and puts its exemption at stake.\n\nThe vague word \"substantial\" worries careful boards, and there is a remedy. A public charity can elect a formula that tells it in dollars how much it may spend on lobbying. Going over usually costs a 25% tax on the excess, not the exemption. No election or formula exists for campaigning.",
+          "text": "Mixing the two up can hurt a charity in both directions. One mistake silences it, and the other can end it.\n\n**Treating lobbying like campaigning.** Kodiak Clinic Fund runs free clinics. The state plans to cut the money for them, and the fund says nothing, because its board believes that charities may not be involved in politics. It had every right to speak. The clinics lose the funding, and patients lose care.\n\n**Treating campaigning like lobbying.** The next year, a new director decides that \"a little politics is fine\" and lets the fund's newsletter endorse a candidate for governor. This time the exemption is at stake. If it is revoked, donors cannot deduct later gifts and the fund's income can be taxed.\n\nToo much lobbying usually has a softer landing for a charity that has made the §501(h) election. It pays a 25% tax on the excess for the year and keeps its status, unless the excess is large and repeated. Campaigning has no such formula and no safe amount.\n\nSo the board needs one question before anything is published: is this about a law, or about a person running for office?",
           "followups": [
-            "How is the lobbying limit computed?",
-            "Which charities cannot make the lobbying election?",
-            "When does excess lobbying cost the exemption?"
+            "When does lobbying cost an electing charity its exemption?",
+            "Which organizations cannot make the election?",
+            "What other events can cost the exemption?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -467,8 +476,9 @@
       ],
       "versions": {
         "tcp-tax-exempt-organizations.lobbying-vs-campaigning.card-plain": 1,
-        "tcp-tax-exempt-organizations.lobbying-vs-campaigning.card-example": 1,
-        "tcp-tax-exempt-organizations.lobbying-vs-campaigning.card-matters": 2
+        "tcp-tax-exempt-organizations.lobbying-vs-campaigning.card-example": 2,
+        "tcp-tax-exempt-organizations.lobbying-vs-campaigning.card-matters": 3,
+        "tcp-tax-exempt-organizations.lobbying-vs-campaigning.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "6421b45f5f00",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.failure-to-file-returns.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The annual return is how the public and the IRS check on an organization that pays no tax. If one goes quiet for a year, that may be an oversight. After three in a row, the law assumes it is no longer there, or no longer cares, and cancels the exemption.\n\n\"Automatically\" is the important word. There is no hearing and no judgment about how good the work is. A perfectly run food bank loses its status on the same terms as an abandoned one, and to get it back, it has to apply as if it were new.",
+          "id": "tcp-tax-exempt-organizations.failure-to-file-returns.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Missing the required annual return for three years in a row ends the exemption by operation of law. Nobody at the IRS weighs the facts, and the quality of the organization's work does not matter.\n\n**What counts as a return.** Whichever one the organization owes: Form 990, 990-EZ, 990-N, or 990-PF. The electronic postcard, Form 990-N, takes minutes, but it counts. So the smallest groups are the ones most often caught.\n\n**What \"consecutive\" means.** All three years must be missed in a row. Filing for the middle year breaks the run, and the count starts again. One or two missed returns can bring penalties for a larger organization, but they do not cause automatic revocation.\n\n**Who is not at risk.** Churches do not have to file the annual information return, so they cannot miss it.\n\n**What happens next.** The organization is no longer exempt. Its income may be taxed, and donors can no longer rely on deducting gifts. To become exempt again, it must apply, even if it never had to apply in the first place.\n\nCompare this with the other ways to lose an exemption. Inurement, lobbying, and an oversized business call for judgment about degree. This one is a count. On the exam, look for the number of years and whether they are consecutive. Choices that say \"after a hearing\" or \"after 2 years\" are wrong.",
           "followups": [
-            "Does the short e-Postcard count as a return?",
-            "Are churches at risk?",
-            "What does the organization owe after revocation?"
+            "Which size of organization files Form 990-N?",
+            "Does Form 990-T replace the annual information return?",
+            "What application would the organization file to return?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.failure-to-file-returns.card-example.v1",
+          "id": "tcp-tax-exempt-organizations.failure-to-file-returns.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Trail Club, a small charity, brings in about $8,000 a year. Its volunteers think that is too small to report, so they file nothing for Years 1, 2, and 3. All it had to do was send the electronic Form 990-N each year.\n\nWhen the third filing date passes, the exemption is revoked. A member who gives $1,000 the following year, after the revocation is public, cannot deduct it. To get its status back, the club has to file an application and wait for approval, like a new organization.\n\nHad it filed for Year 2 alone, the count would have started over.",
+          "text": "Cub Trail Club, a small charity, takes in about $8,000 a year. Its volunteers think that is too little to report, so they file nothing for Years 1, 2, and 3.\n\n1. **Was a return required?** Yes. With receipts normally of $50,000 or less, the club owed Form 990-N each year.\n2. **How many years were missed in a row?** Three.\n3. **Result.** When the third filing date passes, the exemption is **automatically revoked**.\n4. **What now?** The club must apply for recognition, like a new organization. Kai, who gives $1,000 after the revocation is public, cannot deduct it.\n\n**Change one fact.** The club filed Form 990-N for Year 2 but missed Years 1 and 3. The missed years are not consecutive, so nothing is revoked. It should still file every year from now on, because Year 3 may be the first of a new run.",
           "followups": [
-            "Which return would a larger charity have filed?",
-            "What if the club had been a church?",
-            "Is there any way back without applying again?"
+            "What if the club were part of a church?",
+            "Which return would the club owe with $90,000 of receipts?",
+            "What else could end the club's exemption?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.failure-to-file-returns.card-matters.v1",
+          "id": "tcp-tax-exempt-organizations.failure-to-file-returns.card-matters.v2",
           "preset": "card-matters",
-          "text": "The usual victims are small groups run by volunteers. The treasurer moves away, nobody takes over the filing, and since no tax is due, nobody notices. Then a grant maker looks the group up and finds it listed as revoked.\n\nBy that time it may owe income tax returns for the years since, donors have been told that their gifts were deductible, and the application to come back takes months. All of this can come from skipping a form that takes ten minutes. An adviser to a small nonprofit does it a real service by asking one question each year: who sent in the return?",
+          "text": "An exempt organization pays little or no tax, so its annual return is almost the only thing that tells the IRS and the public that it still exists and what it does. Automatic revocation clears away groups that have gone silent. It also catches active ones that forgot.\n\nSuppose Panda Youth Orchestra has a volunteer treasurer who moves away. Nobody takes over the filing. No tax is due, so no bill arrives, and three years pass. Then a foundation that was about to give $40,000 looks the orchestra up and finds it listed as revoked.\n\n- **The grant** is lost, because the foundation supports only recognized charities.\n- **The orchestra** may owe income tax returns for the time since the revocation.\n- **Donors** who gave after the list was published may have deducted gifts they could not deduct.\n- **Reinstatement** means an application and months of waiting.\n\nAll of it came from a form that takes about ten minutes. Anyone advising a small nonprofit can prevent it with one question a year: who sent in the return, and can I see the confirmation?",
           "followups": [
-            "What are the size limits for each form?",
-            "What else can cost a charity its exemption?",
-            "Which organizations have no annual return at all?"
+            "What limits decide which annual form to file?",
+            "Does recognition reach back after a new application?",
+            "Which organizations owe no annual information return?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-exempt-organizations.failure-to-file-returns.card-plain": 1,
-        "tcp-tax-exempt-organizations.failure-to-file-returns.card-example": 1,
-        "tcp-tax-exempt-organizations.failure-to-file-returns.card-matters": 1
+        "tcp-tax-exempt-organizations.failure-to-file-returns.card-example": 2,
+        "tcp-tax-exempt-organizations.failure-to-file-returns.card-matters": 2,
+        "tcp-tax-exempt-organizations.failure-to-file-returns.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "7c59f61abae1",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.annual-return-forms.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The bigger the organization, the more it has to tell the public. The smallest send in what amounts to an electronic postcard. The middle group files a short form. The large ones file the full return, with pay, programs, and governance laid out.\n\nThe small word to watch is **and** versus **or**. To use the short form, an organization must be under **both** limits. Going over either one, receipts or assets, sends it to the full return. So a quiet charity sitting on a valuable building can owe the long form even with little money coming in.",
+          "id": "tcp-tax-exempt-organizations.annual-return-forms.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The larger the organization, the more it has to tell the public. The three forms are steps on that scale, and the test for each is receipts, assets, or both.\n\n- **Form 990-N** is an electronic postcard with little more than the organization's name, address, and confirmation that it still exists. The test is receipts alone, and they must *normally* be $50,000 or less.\n- **Form 990-EZ** is the short return. The organization must be under **both** limits, $200,000 of gross receipts and $500,000 of total assets.\n- **Form 990** is the full return, with officers' pay, programs, and governance. Reaching **either** limit is enough to require it.\n\nThe words \"and\" and \"or\" do the work. A quiet charity that takes in $60,000 a year but owns a building worth $700,000 files the full Form 990. Its assets decide, although its receipts are small. Many questions on these forms use that kind of organization.\n\nA smaller form is always a choice, not a duty. An organization that may use a short form can file a fuller one.\n\nTwo situations fall outside the scale. A private foundation files Form 990-PF whatever its size. And Form 990-T is separate from all of these: it reports unrelated business income and is filed in addition to the annual return, never in place of it.",
           "followups": [
-            "What does a private foundation file?",
-            "Can a small charity choose the full return?",
-            "What does \"normally\" mean for the $50,000 limit?"
+            "When is Form 990-T required?",
+            "Do churches file any of these forms?",
+            "What happens after three years of missed returns?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.annual-return-forms.card-example.v1",
+          "id": "tcp-tax-exempt-organizations.annual-return-forms.card-example.v2",
           "preset": "card-example",
-          "text": "Three public charities compare notes:\n\n- **Cub Reading Circle:** receipts are normally $35,000. It can file Form 990-N.\n- **Koala Learning Center:** receipts of $180,000 and assets of $400,000. It is under both limits, so it can file Form 990-EZ.\n- **Polar Land Trust:** receipts of $180,000 and assets of $620,000. Its receipts are the same as Koala's, but its assets are over $500,000, so it must file the full **Form 990**.\n\nIf Polar Land Trust were a private foundation, none of these limits would matter. It would file Form 990-PF at any size.",
+          "text": "Three public charities work out which return they owe.\n\n1. **Cub Reading Circle** normally takes in $35,000. That is $50,000 or less, so it can file **Form 990-N**.\n2. **Koala Learning Center** has receipts of $180,000 and assets of $400,000. It is over the postcard limit but under both limits for the short form, so it can file **Form 990-EZ**.\n3. **Polar Land Trust** has receipts of $180,000 and assets of $620,000. Its receipts match Koala's, but $620,000 is over the $500,000 asset limit. It must file **Form 990**.\n\n**Change one fact.** In Year 2, Koala receives $210,000, while its assets stay at $400,000. It is still well under the asset limit, but its receipts have reached $200,000. One limit is enough, so Koala moves up to Form 990.\n\nIf Polar Land Trust were a private foundation, none of these numbers would matter, and it would file Form 990-PF.",
           "followups": [
-            "What if Koala's receipts reached $200,000?",
-            "Would Koala also file Form 990-T?",
-            "What if Cub received a one-time $90,000 gift?"
+            "What if Cub received one unusual $90,000 gift?",
+            "What if Koala also earned $5,000 from advertising?",
+            "What if Polar's assets fell to $480,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.annual-return-forms.card-matters.v1",
+          "id": "tcp-tax-exempt-organizations.annual-return-forms.card-matters.v2",
           "preset": "card-matters",
-          "text": "Choosing a form that is too small is not a harmless shortcut. A charity that sends the postcard when it owes a longer form has not met its filing duty. Penalties can build up for a missing or incomplete return, and they come out of money raised for programs.\n\nThese returns are also public. Donors, reporters, and grant makers read the full Form 990 to see what the director is paid and how much goes to programs. A charity that crosses $500,000 of assets after a building is donated should expect a much longer return that year and start gathering the information early.",
+          "text": "These returns are the public's window into organizations that pay little or no tax. Donors, reporters, and grant makers can read them, so the size rules put the most detail where the most money is.\n\nSuppose Grizzly History Museum has receipts of $150,000 and has always filed Form 990-EZ. In Year 5, a donor gives it a building worth $600,000. The bookkeeper sees that receipts from admissions and memberships have hardly changed, and files the short form again.\n\n- **The return is the wrong one.** Total assets are now over $500,000, so the museum owed Form 990. Penalties for a missing or incomplete return can build up, and they are paid with money raised for exhibits.\n- **The public is misinformed.** A foundation considering a grant looks for the pay and governance details that only the full form gives, does not find them, and moves on.\n\nThe full Form 990 takes far more work, because it asks about officers' pay, transactions with insiders, and policies the board has adopted. A museum that expects a large gift can gather that during the year. One that learns of it in the month the return is due may not finish in time.",
           "followups": [
-            "What information does Form 990 ask for?",
-            "Do these forms report unrelated business income?",
-            "What happens after three missed returns?"
+            "What would the museum file as a private foundation?",
+            "What if the exemption is revoked for not filing?",
+            "Which transactions with insiders could cause trouble?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-exempt-organizations.annual-return-forms.card-plain": 1,
-        "tcp-tax-exempt-organizations.annual-return-forms.card-example": 1,
-        "tcp-tax-exempt-organizations.annual-return-forms.card-matters": 1
+        "tcp-tax-exempt-organizations.annual-return-forms.card-example": 2,
+        "tcp-tax-exempt-organizations.annual-return-forms.card-matters": 2,
+        "tcp-tax-exempt-organizations.annual-return-forms.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "66615c642ecd",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.form-990-t-threshold.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An exempt organization's usual return reports what it did. Form 990-T is separate: it is an income tax return for the side business. It is due once the side business brings in $1,000, counted before any costs.\n\nThat is a filing test, not a tax test. A business that takes in $5,000 and spends $5,000 made nothing and owes nothing, but the form is still due. The IRS wants to see the costs and judge for itself whether they really belong to that business.",
+          "id": "tcp-tax-exempt-organizations.form-990-t-threshold.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Form 990-T is an exempt organization's income tax return. It reports unrelated business income and the tax on it, and it is due in addition to the annual information return, such as Form 990.\n\n**The test is gross income.** Add up what the unrelated businesses brought in, before subtracting any costs. At $1,000 or more, the form is due. Profit does not enter into it, so a business that breaks even or loses money can still require a return.\n\n**Why the test ignores costs.** The IRS wants to see the deductions and decide whether they really belong to the unrelated business. An organization that tested its own net income first could deduct costs of its charitable programs, conclude that it had no profit, and never report anything.\n\n**Two different $1,000 amounts.** The filing threshold compares *gross* income with $1,000. The specific deduction subtracts $1,000 from *net* income when the tax is computed. An organization can pass the first and owe nothing because of the second.\n\n**What does not count.** Only unrelated business income goes into the test. Contributions, income from related activities, and most dividends, interest, and royalties are left out.\n\n**Who is covered.** Any exempt organization. Churches are excused from the annual information return, but not from this one.\n\nAn exam question may give a business with high receipts and little profit and ask whether a return is due. Answer from the gross figure.",
           "followups": [
-            "Do churches file Form 990-T?",
-            "How is this $1,000 different from the specific deduction?",
-            "What income is left out of the count?"
+            "Which passive income is taxed after all?",
+            "What rate applies to unrelated business income?",
+            "How are two unrelated businesses reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.form-990-t-threshold.card-example.v1",
+          "id": "tcp-tax-exempt-organizations.form-990-t-threshold.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Arts Foundation sells advertising in its monthly newsletter, an unrelated business it carries on regularly.\n\n- **Year 1:** ads bring in $900. No Form 990-T is due.\n- **Year 2:** ads bring in $4,000, and the direct costs are $3,900. The profit is only $100, and the $1,000 specific deduction wipes it out, so no tax is owed. The **form is still due**, because gross income is $1,000 or more.\n\nThe $30,000 of dividends Cub earned in both years does not count, since dividends are not unrelated business income.",
+          "text": "Cub Arts Foundation sells advertising in its monthly newsletter, an unrelated business it carries on regularly. It also earns $30,000 of dividends each year from ordinary investments.\n\n1. **Year 1.** The ads bring in $900. Dividends are excluded, so gross unrelated business income is $900, below $1,000. **No Form 990-T.**\n2. **Year 2.** The ads bring in $4,000, and the direct costs are $3,900. Gross income is $4,000, so the form **is due**.\n3. **Year 2 tax.** Net income is $4,000 - $3,900 = $100. The $1,000 specific deduction wipes it out, so the tax is $0.\n\nCub files a return that shows no tax. That is a normal result.\n\n**Change one fact.** In Year 2 the direct costs are $4,600 instead. The ads lose $600, and the form is still due. Filing also helps Cub here, because the return records the loss, which can offset advertising income in a later year.",
           "followups": [
-            "What if Cub had two unrelated businesses?",
-            "Can Cub carry an advertising loss forward?",
-            "What would make the dividends taxable?"
+            "What if Cub bought the dividend-paying stock with borrowed money?",
+            "Could the $600 loss offset another business's income?",
+            "What costs count as directly connected?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.form-990-t-threshold.card-matters.v2",
+          "id": "tcp-tax-exempt-organizations.form-990-t-threshold.card-matters.v3",
           "preset": "card-matters",
-          "text": "Looking at profit misleads. A lot that takes in $12,000 but nets $400 still needs a return. Filing lets a loss carry forward to the same business and starts the IRS time limit. Even a church must file if it runs an unrelated business.",
+          "text": "The low threshold keeps organizations from deciding for themselves that they owe nothing. The return puts the income and the deductions side by side where someone else can check them.\n\nSuppose Bruin Community Center lets the public park in its lot on weekdays. The lot takes in $30,000 a year. The treasurer subtracts $30,000 of costs, including part of the salaries of the center's art teachers, sees no profit, and files nothing.\n\n- **The costs are wrong.** Only $11,000 relates to the lot. Net income is $30,000 - $11,000 = $19,000, and after the $1,000 deduction, $18,000 is taxable. The tax is 21% × $18,000 = $3,780 a year.\n- **No return was filed.** The time limit for the IRS to assess tax generally does not start until a return is filed, so all the years stay open. Five years of it is $18,900, before interest and penalties.\n\nHad the center filed, the IRS or its own preparer might have questioned the teachers' salaries in the first year. The money would have been a small, planned cost of running the lot. Instead it becomes one large bill, paid out of funds raised for classes.",
           "followups": [
-            "What costs can be deducted on the form?",
-            "What rate applies to the income?",
-            "What if the charity is organized as a trust?"
+            "How are costs shared between a program and a business?",
+            "Does the parking income threaten the center's exemption?",
+            "Would free parking for the center's visitors be taxed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-exempt-organizations.form-990-t-threshold.card-plain": 1,
-        "tcp-tax-exempt-organizations.form-990-t-threshold.card-example": 1,
-        "tcp-tax-exempt-organizations.form-990-t-threshold.card-matters": 2
+        "tcp-tax-exempt-organizations.form-990-t-threshold.card-example": 2,
+        "tcp-tax-exempt-organizations.form-990-t-threshold.card-matters": 3,
+        "tcp-tax-exempt-organizations.form-990-t-threshold.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "39610dbe7791",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.excess-benefit-transaction.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The director took $100,000 more than the job was worth, and that money came from donors. The law could punish the charity by ending its exemption, but that would hurt the people it helps. So it goes after the person who got the money.\n\nThe first tax, 25%, is a fine. The second, 200%, is a threat meant never to be collected: give the money back in time, and it goes away. A board member who knew the pay was too high and approved it anyway can be fined as well.",
+          "id": "tcp-tax-exempt-organizations.excess-benefit-transaction.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The tax falls on the person who received too much, not on the charity that paid it. Taking away the charity's exemption would punish its donors and the people it serves, so the law has a lighter tool, often called intermediate sanctions.\n\n**When it applies.** Three facts are needed. The payer is a public charity or a §501(c)(4) social welfare organization. The recipient is a **disqualified person**, someone with substantial influence, such as an officer or a director. And the recipient gets more than the value given in return. Here, the job is worth $250,000, so $100,000 is excess.\n\n**The first tax, 25%,** is owed as soon as the excess benefit occurs.\n\n**The second tax, 200%,** is meant to force a repayment. If the director returns the excess in time, it does not apply.\n\n**The manager's tax, 10%,** falls on an officer or trustee who approved the deal *knowing* that it was excessive. An honest mistake based on good data is not taxed. The cap is $20,000 for each transaction.\n\n**What is not covered.** Private foundations have their own rule, self-dealing, which applies even at a fair price. And the charity itself owes none of these taxes, although serious or repeated cases can still cost it the exemption.\n\nTempting wrong answers tax the whole salary, or send the bill to the charity.",
           "followups": [
-            "Who counts as a disqualified person?",
-            "What does correcting the excess require?",
-            "Is a social welfare organization covered too?"
+            "How does self-dealing differ from an excess benefit?",
+            "What if the excess benefit were $300,000?",
+            "Is there another tax when pay exceeds $1,000,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.excess-benefit-transaction.card-steps.v1",
+          "id": "tcp-tax-exempt-organizations.excess-benefit-transaction.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the excess benefit.** Pay above what comparable jobs pay: $350,000 - $250,000 = $100,000.\n2. **Compute the first tax on the director:** 25% × $100,000 = **$25,000**.\n3. **Compute the tax if it is not corrected in time:** 200% × $100,000 = **$200,000** more, also on the director.\n4. **Compute the manager's tax.** One who knowingly approved it owes 10% × $100,000 = $10,000, under the $20,000 cap.\n\nThe slip is to apply 25% to the whole $350,000. The first $250,000 bought $250,000 of work, so only the $100,000 above fair pay is taxed. The charity itself owes none of this.",
+          "text": "1. **Find the excess benefit.** Only pay above the value of the work counts: $350,000 - $250,000 = $100,000.\n2. **Compute the director's first tax.** 25% × $100,000 = **$25,000**. It is due even if the director later repays the excess.\n3. **Compute the tax if it is not corrected.** 200% × $100,000 = **$200,000** more, also owed by the director. Repaying the $100,000 in time avoids it.\n4. **Compute the manager's tax.** A board member who knowingly approved the pay owes 10% × $100,000 = $10,000. That is under the $20,000 cap, so it applies in full.\n\nIf the director never corrects it, the two taxes come to $25,000 + $200,000 = $225,000.\n\nAn easy mistake is to tax the entire salary: 25% × $350,000 = $87,500. The first $250,000 paid for $250,000 of work, so it was not a benefit at all. The charity's own share of these taxes is $0.",
           "followups": [
-            "What if the pay had been over $1,000,000?",
-            "What if the excess had been $300,000?",
-            "Does repaying the money cancel the 25% tax?"
+            "What would the manager owe on a $300,000 excess?",
+            "What if the director were an ordinary employee without influence?",
+            "What would change if the payer were a private foundation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.excess-benefit-transaction.card-matters.v1",
+          "id": "tcp-tax-exempt-organizations.excess-benefit-transaction.card-matters.v2",
           "preset": "card-matters",
-          "text": "For the director, doing nothing is ruinous. The $25,000 tax becomes $225,000 if the $100,000 is not repaid in time, and the money still has to go back.\n\nFor board members, the risk is personal. Approving a friend's salary with no comparison data can cost a volunteer who knew better $10,000 of their own money. That is why careful boards collect pay figures from similar organizations, keep the director out of the vote, and write down the reasons. The donors are the ones protected: each excess dollar of salary was given for the charity's work.",
+          "text": "Before this tax existed, the IRS had a choice between doing nothing and ending the exemption. Doing nothing let insiders keep donors' money. Ending the exemption hurt everyone except the insider. A tax on the person who gained fits the problem.\n\nSuppose Koala Learning Center's board sets the pay of its director, Pat, at $180,000, when similar centers pay $120,000. The board chair, Sam, has seen a survey with those figures and approves it anyway.\n\n- **Pat** owes 25% × $60,000 = $15,000. If Pat keeps the money past the deadline, another $120,000 is due.\n- **Sam** owes 10% × $60,000 = $6,000 from personal funds, for a volunteer position.\n- **The center** has $60,000 less for classes until it is repaid, and a story that donors will read about.\n\nSam could have avoided all of it. Careful boards collect pay data from similar organizations, keep the director out of the vote, and write down their reasons at the time. Those records show either that the pay is reasonable or, before the vote, that it is not.\n\nThe tax also gives Pat a strong reason to put things right quickly, which returns the money to the charity.",
           "followups": [
-            "Does the manager's tax apply to an honest mistake?",
-            "Can this also cost the charity its exemption?",
-            "How does self-dealing in a private foundation differ?"
+            "Would the tax apply to a cheap sale to Pat?",
+            "Could Koala also lose its exemption over this?",
+            "What if Koala were a private foundation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-exempt-organizations.excess-benefit-transaction.card-plain": 1,
-        "tcp-tax-exempt-organizations.excess-benefit-transaction.card-steps": 1,
-        "tcp-tax-exempt-organizations.excess-benefit-transaction.card-matters": 1
+        "tcp-tax-exempt-organizations.excess-benefit-transaction.card-steps": 3,
+        "tcp-tax-exempt-organizations.excess-benefit-transaction.card-matters": 2,
+        "tcp-tax-exempt-organizations.excess-benefit-transaction.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "df88d0dcf594",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.unrelated-business-elements.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A charity that runs an ordinary business competes with shops that pay tax. If it paid none, it could undercut them. So the law asks three questions. Is this a business? Is it run steadily, the way a commercial shop would be? Is it something other than the charity's mission?\n\nThree yeses mean that the profit is taxed. One no is enough to escape. People often ask a fourth question, \"but doesn't the money go to a good cause?\", and it does not count. What matters is how the money is earned, not where it goes.",
+          "id": "tcp-tax-exempt-organizations.unrelated-business-elements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Income is taxed only when all three elements are present, so one \"no\" is enough to end the inquiry.\n\n1. **A trade or business.** The organization sells goods or performs services to produce income. Collecting gifts is not a business, and neither is simply holding investments.\n2. **Regularly carried on.** Compare it with the way a commercial firm runs the same activity. A store is open all year, so a gift shop open all year is regular. A weekend carnival held once a year is not. For a seasonal business, a full season is regular.\n3. **Not substantially related.** Ask whether the activity itself contributes importantly to the exempt purpose. A museum's art books teach visitors about art. Its novelty mugs do not.\n\n**The fourth question people ask** is where the profit goes. It does not count. A parking garage is unrelated to medical care even if every dollar buys medicine. The law looks at how money is earned, because the concern is competition with businesses that pay tax.\n\n**After the three elements come the exclusions.** Some income that meets all three is still not taxed: work done by volunteers, sales of donated goods, and most passive income. So the order on the exam is three elements first, then the list of exclusions.\n\nOne organization can have related and unrelated activities under the same roof, and even in the same shop. Each line of goods is judged separately.",
           "followups": [
-            "What counts as substantially related?",
-            "Which businesses are excluded even with all three elements?",
-            "Does unrelated income threaten the exemption?"
+            "Which business activities are excluded even with all three elements?",
+            "How is unrelated business taxable income computed?",
+            "When does an unrelated business endanger the exemption?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.unrelated-business-elements.card-example.v1",
+          "id": "tcp-tax-exempt-organizations.unrelated-business-elements.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Zoo, a 501(c)(3) organization with an educational purpose, has three money-makers:\n\n- **A public parking lot,** open every day to downtown shoppers. It is a business, regular, and unrelated: **taxed**.\n- **A yearly weekend carnival.** It is a business and unrelated, but one weekend a year is not regular: **not taxed**.\n- **Guidebooks about its animals,** sold daily. They are a regular business, but they teach visitors, which is the zoo's purpose: **not taxed**.\n\nAll of the profits go to animal care. That does not help the parking lot.",
+          "text": "Kodiak Zoo, an educational §501(c)(3) organization, has three ways of earning money with paid staff. All the profits go to animal care.\n\n1. **A public parking lot,** open every day to downtown shoppers. It is a business, it is regular, and parking for shoppers has nothing to do with education. All three elements are present: **taxed**.\n2. **A weekend carnival,** held once a year. It is a business and it is unrelated, but it is not regularly carried on: **not taxed**.\n3. **Guidebooks about the animals,** sold daily. They are a regular business, but they teach visitors, which is the zoo's purpose: **not taxed**.\n\nSpending the parking profit on animal care changes nothing.\n\n**Change one fact.** The parking lot is open only to zoo visitors while they are at the zoo. Now it helps people visit, and it is run for their convenience. Its income is no longer unrelated business income, although the lot and the staff are the same.",
           "followups": [
-            "What if the parking were only for zoo visitors?",
-            "What if volunteers ran the parking lot?",
-            "How is the parking lot's tax computed?"
+            "What if volunteers ran the public parking lot?",
+            "What if the carnival were held every weekend?",
+            "What would the tax be on a $50,000 parking profit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.unrelated-business-elements.card-matters.v1",
+          "id": "tcp-tax-exempt-organizations.unrelated-business-elements.card-matters.v2",
           "preset": "card-matters",
-          "text": "The most common wrong answer from a charity's board is \"it all goes to the mission, so it is tax-free\". A parking lot with a $50,000 profit then goes unreported year after year. At 21%, that is more than $10,000 of tax a year, with interest and penalties on top when it comes to light.\n\nThe rule also guards the taxpaying garage across the street, which cannot match prices set by a competitor that pays no tax. And it helps the charity plan. Knowing which element a new project meets, the board can often design it to be related, occasional, or staffed by volunteers.",
+          "text": "A charity that ran an ordinary business tax-free could charge less than a taxpaying competitor and still come out ahead. The three elements find the activities where that would happen and leave the rest of the charity's work alone.\n\nThe mistake is nearly always the same sentence: \"It all goes to the mission, so it is tax-free.\" Suppose the board of Grizzly Community Hospital believes this about its garage, which serves a nearby stadium and earns $50,000 a year after costs.\n\n- **Each year,** the hospital leaves out 21% × ($50,000 - $1,000) = $10,290 of tax.\n- **After six years,** it owes $61,740, plus interest and penalties, from money budgeted for patients.\n- **The commercial garage next door** pays its taxes and has spent six years losing customers to a competitor that did not.\n\nKnowing the elements also helps before a project starts. The board can ask which one a new activity will meet and sometimes change the design. Selling goods that teach visitors makes it related. Holding it once a year keeps it from being regular. And if none of that suits, paying 21% on a good profit still leaves 79% for the mission.",
           "followups": [
-            "How much unrelated business is too much?",
-            "When is Form 990-T required?",
-            "Is advertising in a charity's magazine taxed?"
+            "Would advertising in a hospital magazine be taxed?",
+            "When must the hospital file Form 990-T?",
+            "How would a loss on the garage be used?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-exempt-organizations.unrelated-business-elements.card-plain": 1,
-        "tcp-tax-exempt-organizations.unrelated-business-elements.card-example": 1,
-        "tcp-tax-exempt-organizations.unrelated-business-elements.card-matters": 1
+        "tcp-tax-exempt-organizations.unrelated-business-elements.card-example": 2,
+        "tcp-tax-exempt-organizations.unrelated-business-elements.card-matters": 2,
+        "tcp-tax-exempt-organizations.unrelated-business-elements.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "aa621f312897",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.unrelated-business-tax-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "On its side business, the charity is taxed about the way a regular company would be. Take what came in, subtract what it cost to earn it, and pay the corporate rate on the profit.\n\nOne small courtesy is added: the first $1,000 of profit is free, so that tiny activities do not produce tiny tax bills. The rest of the charity stays out of the calculation. Its donations are not taxed here, and the cost of its programs cannot be used to shrink the business profit.",
+          "id": "tcp-tax-exempt-organizations.unrelated-business-tax-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "On its unrelated business, an exempt corporation is taxed much like any other corporation: income less the costs of earning it, at 21%.\n\n**Gross income, $80,000.** Only the unrelated business's revenue goes in. Gifts, grants, and related income stay out.\n\n**Directly connected expenses, $49,000.** A cost must have a close relationship to earning this income, such as the wages of the people who run the business or the goods it sells. The costs of the charitable programs do not count, however worthwhile they are. A cost that serves both, such as a manager who divides the week between them, has to be split on a reasonable basis, and only the business share is deducted.\n\n**The specific deduction, $1,000.** It is a flat amount that keeps very small profits from producing very small tax bills. The organization gets it once a year, not once for each business. It cannot create a loss.\n\n**The rate.** An organization set up as a corporation pays the corporate rate. One set up as a trust uses trust rates, which rise with income. The card says \"exempt corporation\", so 21% applies.\n\nThe $1,000 here has a twin that causes confusion. Form 990-T is due when *gross* unrelated business income is $1,000 or more. That is a filing rule. The deduction is part of the computation.",
           "followups": [
-            "What makes an expense directly connected?",
-            "What rate applies if the charity is a trust?",
-            "What if the business had a loss?"
+            "What if the organization had a second business with a loss?",
+            "How does a mortgage on business property affect the income?",
+            "Would interest on savings be added to the $80,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.unrelated-business-tax-computation.card-steps.v1",
+          "id": "tcp-tax-exempt-organizations.unrelated-business-tax-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Subtract the direct costs:** $80,000 - $49,000 = $31,000 of profit.\n2. **Subtract the specific deduction:** $31,000 - $1,000 = $30,000 of unrelated business taxable income.\n3. **Apply the corporate rate:** 21% × $30,000 = **$6,300**.\n\nTwo slips to avoid. Leaving out the $1,000 gives 21% × $31,000 = $6,510. The more serious one is subtracting costs of the charitable programs, such as the salaries of its teachers. Only expenses directly connected with this business count, and an expense that serves both has to be divided reasonably.",
+          "text": "1. **Subtract the directly connected expenses.** These are the costs of earning this income: $80,000 - $49,000 = $31,000.\n2. **Subtract the specific deduction.** Every exempt organization gets one a year: $31,000 - $1,000 = $30,000. This is unrelated business taxable income.\n3. **Apply the corporate rate.** The organization is a corporation: 21% × $30,000 = **$6,300**.\n\nCheck: the business keeps $31,000 - $6,300 = $24,700 after tax for the exempt purpose.\n\nAn easy mistake is to leave out step 2: 21% × $31,000 = $6,510, which is $210 too much. A more serious one is to deduct costs that belong to the charitable programs. If $20,000 of teachers' salaries were slipped in, taxable income would fall to $10,000 and the tax to $2,100, which is $4,200 too little.",
           "followups": [
-            "What if there were a second unrelated business?",
-            "Can the charity deduct part of its rent?",
-            "Would interest income be added here?"
+            "What if the direct expenses had been $85,000?",
+            "What if the organization were a trust?",
+            "Is Form 990-T due if the profit is under $1,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.unrelated-business-tax-computation.card-matters.v1",
+          "id": "tcp-tax-exempt-organizations.unrelated-business-tax-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Expenses are where the tax is won or lost. Every $10,000 of cost that truly belongs to the business and is left out adds $2,100 of tax. Every $10,000 that belongs to the charity's programs and is slipped in hides $2,100 the IRS can ask for later.\n\nThe board also needs the after-tax number to judge the idea. This business earns $31,000 before tax and leaves $31,000 - $6,300 = $24,700 for the mission. If running it takes much of the staff's attention, or starts to crowd out the charitable work, that may not be worth it.",
+          "text": "The computation tells the board what a side business is really worth to the mission, and expenses are where it goes wrong in both directions.\n\nSuppose Polar Science Center rents its telescope dome for corporate events and reports exactly the figures on the card. A new accountant looks at the records and finds two things.\n\n- **A missing cost.** $10,000 of wages for event staff was charged to the education program. Leaving it out of the business overstated the tax by 21% × $10,000 = $2,100.\n- **A cost that does not belong.** $6,000 of the dome's costs were for school visits. Deducting it understated the tax by 21% × $6,000 = $1,260.\n\nThe first error took money from the center's programs. The second is one the IRS can come back for, with interest. Neither is visible from the return, which shows only the totals. Time sheets and a log of how the dome is used are what settle it.\n\nThe board should judge the business on the after-tax figure and on the staff's attention. If events begin to crowd out the science, the larger risk is no longer the 21%. It is that the business becomes a primary activity.",
           "followups": [
-            "How are shared costs allocated?",
-            "When does a business become too large for the exemption?",
-            "Does this tax apply to a social club?"
+            "How large may a side business become?",
+            "What if the events were staffed entirely by volunteers?",
+            "Does the center get a $1,000 deduction for each business?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-exempt-organizations.unrelated-business-tax-computation.card-plain": 1,
-        "tcp-tax-exempt-organizations.unrelated-business-tax-computation.card-steps": 1,
-        "tcp-tax-exempt-organizations.unrelated-business-tax-computation.card-matters": 1
+        "tcp-tax-exempt-organizations.unrelated-business-tax-computation.card-steps": 3,
+        "tcp-tax-exempt-organizations.unrelated-business-tax-computation.card-matters": 2,
+        "tcp-tax-exempt-organizations.unrelated-business-tax-computation.card-detail": 1
       }
     },
     {
@@ -758,37 +774,37 @@
       "hash": "5d917a3ee669",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.mixed-leases.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Rent for a building is passive and tax-free for a charity. Renting equipment looks like a business. A furnished building is both, so the law checks how much of the rent is for equipment: a little is ignored, a middling share taxed alone, a majority taxes everything. Profit-based rent is taxed too.",
+          "id": "tcp-tax-exempt-organizations.mixed-leases.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Rent for land and buildings is excluded from unrelated business income, because owning real estate is a passive investment. Rent for equipment and furniture is not excluded, since that looks like an equipment rental business. A furnished building is both, so the law measures how much of the rent is for the personal property.\n\n- **10% or less.** The furniture is incidental. All the rent is treated as rent for the building, and none is taxed.\n- **More than 10%, up to 50%.** The two parts are separated. The part for personal property is taxed, and the part for the building is excluded.\n- **More than 50%.** The lease is mainly a rental of personal property. All the rent is taxed, even the part for the building.\n\nAt exactly 10% and exactly 50%, the lower band applies.\n\n**A second test runs beside the table.** If the rent depends on the tenant's income or profits, all of it is taxed at any percentage, even with no equipment at all. The charity is then sharing in the tenant's business rather than collecting rent. It is the reason a lease with a small furniture share can still be fully taxable.\n\n**Debt is a separate question.** If the building was bought with borrowed money, part of the otherwise excluded rent can be taxed as debt-financed income.\n\nSo with any lease on the exam, look at how the rent is set, then at the percentage, then for a mortgage.",
           "followups": [
-            "How is the personal property share measured?",
-            "What if the building has a mortgage?",
-            "What other kinds of rent are taxed?"
+            "How is the debt-financed share of rent computed?",
+            "Is rent from a controlled subsidiary excluded?",
+            "What is the difference between real and personal property?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.mixed-leases.card-example.v1",
+          "id": "tcp-tax-exempt-organizations.mixed-leases.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Research Institute, a charity, rents out a furnished laboratory with no debt on it for $100,000 a year. How much is unrelated business income depends on how much of the rent is for the equipment:\n\n- **Equipment is 8%:** incidental, so **$0** is taxed.\n- **Equipment is 30%:** the **$30,000** for equipment is taxed, and the $70,000 for the building is not.\n- **Equipment is 60%:** all **$100,000** is taxed.\n\nIf the rent were set at 5% of the tenant's net profits instead, all of it would be taxed, even with no equipment in the building.",
+          "text": "Polar Research Institute, a charity, rents out a furnished laboratory for a fixed $100,000 a year. There is no debt on it. Independent quotes show how much of the rent is for the equipment.\n\n1. **Equipment is $8,000, or 8%.** That is 10% or less, so it is incidental. Unrelated business income is **$0**.\n2. **Equipment is $30,000, or 30%.** That is between the limits. The **$30,000** is taxed, and the $70,000 for the building is excluded.\n3. **Equipment is $60,000, or 60%.** That is more than 50%. All **$100,000** is taxed.\n\nThe institute can deduct the expenses connected with whatever part is taxed.\n\n**Change one fact.** Equipment is 8%, as in the first case, but the rent is set at 5% of the tenant's net profits, which comes to $100,000. The rent now depends on the tenant's profits, so all $100,000 is taxed. The small share of equipment no longer matters.",
           "followups": [
-            "What if equipment were exactly 10%?",
-            "What expenses can be deducted against the $30,000?",
-            "What if the tenant were a controlled subsidiary?"
+            "What if equipment were exactly 50% of the rent?",
+            "What if a mortgage had financed the laboratory?",
+            "Would the $1,000 specific deduction apply here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.mixed-leases.card-matters.v2",
+          "id": "tcp-tax-exempt-organizations.mixed-leases.card-matters.v3",
           "preset": "card-matters",
-          "text": "The steps in this table are cliffs. On $100,000 of rent, equipment at 50% means that $50,000 is taxed. At 51%, all $100,000 is. That extra 1% can cost $50,000 × 21% = $10,500 before expenses.\n\nThe time to deal with it is when the lease is written. The charity can furnish less, have the tenant bring its own equipment, or set a fixed rent rather than a share of profits. After signing, the terms are what they are. A lease that looks like a generous partnership, with the charity earning more when the tenant does well, can turn tax-free rent into fully taxed income.",
+          "text": "The bands decide whether rent is a quiet investment or a taxable business, and they work like steps rather than a slope. A small change in the lease can move the whole rent.\n\nSuppose Bruin Hospital Foundation leases a furnished clinic for $100,000 a year. In the first draft, $50,000 of the rent is for equipment. During negotiations, the tenant asks for one more machine, and the share rises to 51%.\n\n- **At 50%,** $50,000 is taxed.\n- **At 51%,** all $100,000 is taxed.\n- **The difference** is $50,000 of income, or up to 21% × $50,000 = $10,500 of tax a year, less the effect of added deductions. The extra machine added only a little rent.\n\nA percentage of the tenant's profits is an even larger step. A board may offer it as a kindness to a young clinic and turn fully excluded rent into fully taxed rent.\n\nEverything here can be arranged while the lease is a draft. The tenant can bring its own equipment, the foundation can furnish less, or the rent can be a fixed amount. Once the lease is signed for ten years, the tax follows its terms for ten years.",
           "followups": [
-            "Why is real property rent normally excluded?",
-            "Is the $1,000 deduction available against this rent?",
-            "Does a mortgage on the building change the result?"
+            "Why is rent from real property normally excluded?",
+            "Which deductions can offset the taxed rent?",
+            "Does taxable rent put the foundation's exemption at risk?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -796,8 +812,9 @@
       ],
       "versions": {
         "tcp-tax-exempt-organizations.mixed-leases.card-plain": 2,
-        "tcp-tax-exempt-organizations.mixed-leases.card-example": 1,
-        "tcp-tax-exempt-organizations.mixed-leases.card-matters": 2
+        "tcp-tax-exempt-organizations.mixed-leases.card-example": 2,
+        "tcp-tax-exempt-organizations.mixed-leases.card-matters": 3,
+        "tcp-tax-exempt-organizations.mixed-leases.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "b8b07a7c3084",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.passive-income-exclusions.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A charity with savings may invest them, and what the investments earn is normally left alone, because owning stock or land does not compete with anyone's business.\n\nTwo of these four are different. When a charity controls a taxable company, interest the company pays is deducted from the company's income. If the charity were not taxed either, business profit would slip out with no tax at all. A dividend is not deducted, so there the company has already paid. An S corporation pays no tax itself, so its owner has to, and here the owner is the charity.",
+          "id": "tcp-tax-exempt-organizations.passive-income-exclusions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Investment income is normally left out of unrelated business income, because owning stock or land does not compete with anyone. The card tests two exceptions, and each has its own reason.\n\n**Payments from a controlled entity.** Control means owning more than 50%. Interest, rent, royalties, and annuities paid by a controlled taxable company are deducted by that company. If the charity were not taxed on them either, a subsidiary could pay out its business profit as interest, and nobody would pay tax on it. So they are taxed to the charity, to the extent they reduce the subsidiary's taxable income.\n\n**Why dividends are different.** A company does not deduct dividends. It has already paid tax on the profit behind them, so nothing escapes, and they stay excluded even from a controlled company.\n\n**S corporation income.** An S corporation generally pays no tax itself. Its income is taxed to its owners, and an exempt owner is no exception. All of it is unrelated business income, whether or not any cash is paid, and so is the gain when the stock is sold.\n\n**The general exception, debt.** Any of the excluded kinds can become partly taxable if the property that produces it was bought with borrowed money.\n\nTo sort a list on the exam, ask who paid the income, whether the charity controls the payer, and whether there is debt behind the investment.",
           "followups": [
-            "What makes an entity \"controlled\"?",
-            "What does debt-financed mean?",
-            "How is gain on selling S corporation stock treated?"
+            "How is a share of partnership income treated?",
+            "How is the debt-financed percentage computed?",
+            "Does a social club exclude its interest and dividends?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.passive-income-exclusions.card-example.v1",
+          "id": "tcp-tax-exempt-organizations.passive-income-exclusions.card-example.v2",
           "preset": "card-example",
-          "text": "Polar University owns all of Polar Labs Inc., a taxable corporation, and a few shares of Cub Co., an S corporation. This year it receives:\n\n- $50,000 of dividends from Polar Labs: **excluded**.\n- $40,000 of rent from Polar Labs for land. Polar Labs deducts it, which reduces its taxable income: **taxed**.\n- $5,000 of interest from a bank: **excluded**.\n- $12,000 as its share of Cub's income, although Cub distributed no cash: **taxed**.\n\nUnrelated business income is $40,000 + $12,000 = $52,000. If an unrelated tenant had paid the same land rent, the $40,000 would have been excluded.",
+          "text": "Polar University owns all of Polar Labs Inc., a taxable corporation, and a few shares of Cub Co., an S corporation. Nothing was bought with debt. This year it has four items:\n\n1. **$50,000 of dividends from Polar Labs.** Dividends stay excluded, even from a controlled company.\n2. **$40,000 of land rent from Polar Labs.** Polar Labs deducts it, and the university owns more than 50%. **Taxed.**\n3. **$5,000 of interest from a bank.** The university does not control the bank. Excluded.\n4. **$12,000 as its share of Cub's income.** Cub paid no cash, but S corporation income is always included. **Taxed.**\n\nGross unrelated business income is $40,000 + $12,000 = $52,000.\n\n**Change one fact.** The university owns only 40% of Polar Labs. It no longer has control, so the $40,000 is ordinary rent from real property and is excluded. Only Cub's $12,000 is left.",
           "followups": [
-            "What if the university owned only 40% of Polar Labs?",
-            "What if the land were mortgaged?",
-            "What happens when the university sells the Cub stock?"
+            "What if Polar Labs paid interest instead of rent?",
+            "What happens when the university sells its Cub stock?",
+            "What if the university had a mortgage on the land?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.passive-income-exclusions.card-matters.v2",
+          "id": "tcp-tax-exempt-organizations.passive-income-exclusions.card-matters.v3",
           "preset": "card-matters",
-          "text": "A charity can owe tax on cash it never got. Donated S corporation stock brings taxable income yearly, paid out or not, and taxable gain on sale, so ask before accepting. Also, calling a subsidiary's payment \"interest\" saves nothing: the company deducts it, but the charity pays tax.",
+          "text": "The exclusions let a charity live on its savings. The exceptions stop a taxable business from passing its profit through a charity untaxed. The people caught by them are usually boards that think \"investment income\" is always free of tax.\n\nSuppose a donor gives Kodiak Arts Foundation shares of Honey Supply, an S corporation. The K-1 for Year 1 shows $40,000 of income. Honey Supply keeps the cash to expand and pays no distributions.\n\n- **The foundation** has $40,000 of unrelated business income. After the $1,000 specific deduction, it owes 21% × $39,000 = $8,190, and it received nothing to pay it with.\n- **If it files nothing,** believing that a gift of stock works like any other, the tax grows with interest each year.\n- **When it sells the shares,** the gain is taxed too, although a gain on ordinary stock would be excluded.\n\nA foundation may still want the gift. But it should ask for the company's recent K-1s and its plans for distributions first, and perhaps agree on yearly cash to cover the tax. The donor's generous gift is worth less than its market price suggests.",
           "followups": [
-            "Why do dividends stay excluded from a controlled entity?",
-            "Is a partnership share treated like S corporation income?",
-            "Are royalties from a subsidiary taxed?"
+            "Why are dividends excluded when S corporation income is not?",
+            "Which form would the foundation file for this income?",
+            "How would C corporation stock have been taxed instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-exempt-organizations.passive-income-exclusions.card-plain": 1,
-        "tcp-tax-exempt-organizations.passive-income-exclusions.card-example": 1,
-        "tcp-tax-exempt-organizations.passive-income-exclusions.card-matters": 2
+        "tcp-tax-exempt-organizations.passive-income-exclusions.card-example": 2,
+        "tcp-tax-exempt-organizations.passive-income-exclusions.card-matters": 3,
+        "tcp-tax-exempt-organizations.passive-income-exclusions.card-detail": 1
       }
     },
     {
@@ -852,46 +870,47 @@
       "hash": "5ef646703feb",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.excluded-activities.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Some charity activities look like businesses, yet taxing them would make little sense. The five exclusions cover them.\n\nA bake sale staffed by volunteers has no paid workforce, so it hardly competes on equal terms. A hospital cafeteria exists for patients and staff, not to win customers. A thrift shop turns gifts into money, so the sale is really the second half of a donation. A sponsor who is only thanked bought nothing. Legal bingo gets its own pass. Each of these would otherwise be a regular, unrelated business, and that is why it needs an exclusion.",
+          "id": "tcp-tax-exempt-organizations.excluded-activities.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each of the five would otherwise be a regular, unrelated business. The law leaves them out because taxing them would do little to protect competitors.\n\n1. **Volunteer labor.** Substantially all the work must be done without pay. A few paid hours do not matter, but a paid staff ends the exclusion.\n2. **Convenience.** The business must be run mainly for the organization's own members, students, patients, or employees. A university cafeteria fits. A restaurant that advertises to the whole city does not.\n3. **Donated merchandise.** A thrift shop turns gifts into money, so the sale completes a donation. The goods must have been given, and the staff may be paid.\n4. **Qualified sponsorship payments.** The sponsor is thanked, not advertised. Praise, prices, or an invitation to buy takes the message outside the exclusion.\n5. **Bingo.** It must be legal where it is played. The exclusion covers bingo, not every kind of gambling.\n\n**Each exclusion stands on its own.** An activity needs only one. A thrift shop with paid clerks qualifies under the third even though it fails the first.\n\n**Test each line of business.** One shop can sell donated clothes, which are excluded, and new goods bought for resale, which are not.\n\nAn exam question may give a fact that breaks one exclusion and leave another in place. Go through the list before concluding that the income is taxed.",
           "followups": [
-            "How many workers must be volunteers?",
-            "Does the convenience rule cover the public?",
-            "What is a qualified sponsorship payment?"
+            "What wording turns a sponsorship into advertising?",
+            "What makes an activity a regularly carried on business?",
+            "Which kinds of investment income are excluded?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.excluded-activities.card-example.v2",
+          "id": "tcp-tax-exempt-organizations.excluded-activities.card-example.v3",
           "preset": "card-example",
-          "text": "Bruin Animal Shelter runs a shop with two paid clerks. Selling only donated clothing and furniture, its income is **excluded**, even with paid staff.\n\nLater it buys new lamps wholesale to resell. These were not donated, so no exclusion fits, and that profit is **taxed**. Keep records of the two lines apart.",
+          "text": "Bruin Animal Shelter runs a shop all year with two paid clerks. It sells only donated clothing and furniture.\n\n1. **Without an exclusion,** the shop would be taxed. It is a business, it is regular, and selling clothing does not further animal care.\n2. **Volunteers?** No, the clerks are paid.\n3. **Convenience of members or patients?** No, it is open to the public.\n4. **Donated merchandise?** Yes, all of it. The income is **excluded**.\n\n**Change one fact.** The shelter also buys new lamps wholesale and sells them in the same shop for a $6,000 profit. The lamps were not donated, so no exclusion fits, and that profit is **unrelated business income**. The clothing and furniture are still excluded.\n\nThe shelter should now keep separate sales and cost records for the lamps, including a fair share of the clerks' wages. Otherwise it cannot show which part of the shop's income is taxed.",
           "followups": [
             "What if volunteers ran the whole shop?",
-            "What if the shop sold only pet supplies?",
-            "How are costs split between the two kinds of goods?"
+            "What if the shop sold books on caring for pets?",
+            "When would the lamp sales require Form 990-T?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.excluded-activities.card-matters.v1",
+          "id": "tcp-tax-exempt-organizations.excluded-activities.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each exclusion has an edge, and charities tend to cross it as they grow. A volunteer coffee stand becomes popular, the board hires a manager and three baristas, and the income that was tax-free becomes taxable at 21%. On a $40,000 profit, the tax is about $8,000 a year, for a change nobody thought of as a tax decision.\n\nThe hiring may still be worth it. But the board should compare what the extra sales bring in with what the lost exclusion costs, and start keeping records of the stand's expenses, which now reduce the tax.",
+          "text": "The exclusions let small charities raise money in familiar ways without tax returns and tax bills. Each has an edge, though, and a growing charity can cross it without noticing.\n\nSuppose Panda Children's Hospital has a coffee stand in its lobby, open to the public on a busy street and run entirely by volunteers. It earns $15,000 a year, and none of it is taxed. It becomes so popular that the board hires a manager and three paid baristas. Profit rises to $40,000.\n\n- **The volunteer exclusion is gone.** Most of the customers come in from the street, so the convenience exclusion does not fit either.\n- **The tax** is 21% × ($40,000 - $1,000) = $8,190 a year.\n- **The hospital keeps** $40,000 - $8,190 = $31,810, still more than the $15,000 it had before.\n\nSo hiring was a good decision, but only the after-tax figure shows how good. The harm comes if nobody realizes that anything has changed. Then no Form 990-T is filed, no records of the stand's costs are kept, and the hospital faces several years of tax at once, with deductions it cannot prove.",
           "followups": [
-            "What records does an excluded activity need?",
-            "Can an excluded activity still threaten the exemption?",
-            "Is a university bookstore covered by the convenience rule?"
+            "Which costs of the stand can be deducted?",
+            "What if the stand served only patients and staff?",
+            "Can an excluded activity still grow too large?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-exempt-organizations.excluded-activities.card-plain": 1,
-        "tcp-tax-exempt-organizations.excluded-activities.card-example": 2,
-        "tcp-tax-exempt-organizations.excluded-activities.card-matters": 1
+        "tcp-tax-exempt-organizations.excluded-activities.card-example": 3,
+        "tcp-tax-exempt-organizations.excluded-activities.card-matters": 2,
+        "tcp-tax-exempt-organizations.excluded-activities.card-detail": 1
       }
     },
     {
@@ -899,46 +918,47 @@
       "hash": "076202944aa3",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.sponsorship-vs-advertising.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Saying \"thank you\" to a company is different from selling for it. When a charity prints a sponsor's name and address, it is telling people who helped. Readers may think well of the sponsor, but nobody asked them to buy anything.\n\nOnce the words praise the product, compare it with others, quote a price, or tell people to go and buy it, the charity is doing what an advertising agency does. The company is no longer making a gift. It is paying for a service, and that part of the payment loses its exclusion.",
+          "id": "tcp-tax-exempt-organizations.sponsorship-vs-advertising.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The question is what the sponsor gets for its money. If the charity only says who helped, the sponsor receives no substantial benefit, and the payment is much like a gift. If the charity promotes the sponsor's products, it is selling a service, as a newspaper would.\n\n**What stays an acknowledgment.** Facts about the sponsor: its name, logo, address, phone number, website, and a neutral list of what it sells. A slogan may be used too, if it makes no claim about quality.\n\n**What becomes advertising.**\n\n- Praise or comparison: \"the best coffee in town\".\n- Prices, discounts, or coupons.\n- An endorsement, or a call to buy or visit.\n\n**Size does not matter.** A huge banner with only a name is an acknowledgment. One small line with a price is advertising.\n\n**Three other ways to lose the exclusion.** The payment depends on attendance or ratings. The message appears in a periodical published on a regular schedule, such as a monthly magazine. Or the sponsor becomes the exclusive provider of its kind of product at the event. Being the event's exclusive *sponsor* is fine.\n\n**A payment can be split.** If the sponsor gets advertising worth part of what it paid, only the amount above that value stays excluded.\n\nFalling outside the exclusion does not make income taxable by itself. The advertising must still be an unrelated business that is regularly carried on.",
           "followups": [
-            "Does the size of the logo matter?",
-            "Is a link to the sponsor's website allowed?",
-            "What if the sponsor is the exclusive drink provider?"
+            "What makes an activity regularly carried on?",
+            "Can a mixed payment be partly excluded?",
+            "Which other activities are excluded from unrelated business income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.sponsorship-vs-advertising.card-example.v1",
+          "id": "tcp-tax-exempt-organizations.sponsorship-vs-advertising.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Coffee gives Kodiak Zoo $20,000 for its spring festival.\n\n**Banner A:** \"Thanks to our sponsor, Polar Coffee, 12 Main Street.\" Name and location only, so the whole $20,000 is a **qualified sponsorship payment** and is excluded.\n\n**Banner B:** \"Show this banner for 20% off at Polar Coffee, the best roast in town.\" It offers a discount and makes a quality claim, so it is **advertising**. If the advertising is worth $8,000, that part loses the exclusion, and the other $12,000 is still a qualified payment. The $8,000 is then taxed if the advertising is regularly carried on.",
+          "text": "Polar Coffee gives Kodiak Zoo $20,000 for its spring festival.\n\n1. **Banner A:** \"Thanks to our sponsor, Polar Coffee, 12 Main Street.\" It gives a name and an address, and nothing else. The whole $20,000 is a **qualified sponsorship payment** and is excluded.\n2. **Banner B:** \"Show this banner for 20% off at Polar Coffee, the best roast in town.\" It offers a discount and claims quality, so it is **advertising**. If advertising like this is worth $8,000, that part loses the exclusion. The other $20,000 - $8,000 = $12,000 is still a qualified sponsorship payment.\n\nThe $8,000 is taxed only if the zoo's advertising is regularly carried on, and one festival a year may not be.\n\n**Change one fact.** Banner A's wording is used, but Polar Coffee will pay $1 for each visitor who comes. The payment now depends on attendance, so it is not a qualified sponsorship payment, although the words are harmless.",
           "followups": [
-            "Would one festival a year count as regular?",
-            "What if the thanks appeared in a monthly magazine?",
-            "What if payment depended on attendance?"
+            "What if the same thanks ran in a monthly magazine?",
+            "What if Polar Coffee were the only coffee sold there?",
+            "How would the zoo compute tax on the $8,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.sponsorship-vs-advertising.card-matters.v2",
+          "id": "tcp-tax-exempt-organizations.sponsorship-vs-advertising.card-matters.v3",
           "preset": "card-matters",
-          "text": "One phrase like \"the best in town\" can turn a sponsorship into taxable advertising. On $50,000 of sponsorships, that could be $10,500 of tax. Give staff a rule before printing: names, logos, and locations are fine, but not praise, prices, or \"visit today.\"",
+          "text": "Sponsors are a good source of money for charities, and the exclusion lets a charity thank them in public without a tax bill. Because the test is about wording, a tax result can depend on a designer who has never heard of it.\n\nSuppose Cub Theater sells sponsorships for its year-round season, and Panda Industries pays $50,000. The contract asks only for Panda's name and logo. The person who writes the lobby screens adds \"Panda: lower prices every day. Stop by this weekend!\" The screens run all year.\n\n- **The message** quotes a price advantage and invites people to buy, so it is advertising.\n- **The payment** loses the exclusion for the advertising's fair market value. If that is the entire $50,000, the tax could be as high as 21% × $50,000 = $10,500, before deductions.\n- **The theater** gained nothing from the extra words. Panda had not even asked for them.\n\nThe remedy is a short rule for anyone who writes for the charity: names, logos, and locations are fine, but not praise, prices, or invitations. Having one person check each message before it appears costs a few minutes, against a tax bill larger than many of the theater's own donations.",
           "followups": [
-            "How is the advertising's value determined?",
-            "Can the charity deduct costs of the advertising?",
-            "Does a sponsor's slogan always count as advertising?"
+            "Who decides what the advertising is worth?",
+            "Does the size of the sponsor's logo matter?",
+            "Would volunteers running the screens change the result?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-exempt-organizations.sponsorship-vs-advertising.card-plain": 1,
-        "tcp-tax-exempt-organizations.sponsorship-vs-advertising.card-example": 1,
-        "tcp-tax-exempt-organizations.sponsorship-vs-advertising.card-matters": 2
+        "tcp-tax-exempt-organizations.sponsorship-vs-advertising.card-example": 2,
+        "tcp-tax-exempt-organizations.sponsorship-vs-advertising.card-matters": 3,
+        "tcp-tax-exempt-organizations.sponsorship-vs-advertising.card-detail": 1
       }
     },
     {
@@ -946,46 +966,47 @@
       "hash": "12f9fe6d5d61",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.debt-financed-income.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Rent from a building is normally tax-free to a charity. But suppose charities could borrow freely to buy buildings and pay no tax on the rent. They could outbid every taxpaying buyer, using a lender's money rather than donors' gifts.\n\nSo the exemption covers only the part of the building the charity has paid for. Here debt is a quarter of the building's basis, so a quarter of the rent is treated as business income. The other three quarters stay tax-free. As the mortgage is paid down, the taxed share shrinks.",
+          "id": "tcp-tax-exempt-organizations.debt-financed-income.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A charity's rent from real property is excluded only to the extent the charity has paid for the property with its own money. The part financed by a lender produces unrelated business income.\n\n**Why debt matters.** Without this rule, a charity could borrow the full price of a building, pay no tax on the rent, and use it to repay the loan. A taxpaying buyer could not compete. The charity would be selling its exemption, not investing its savings.\n\n**The percentage.** Divide the year's average acquisition indebtedness by the property's average adjusted basis. Acquisition indebtedness is debt taken on to buy or improve the property. Averages are used because both numbers move during the year: the loan is paid down, and depreciation lowers the basis.\n\n**What the percentage applies to.**\n\n- **Income:** 25% of the rent, or $15,000.\n- **Deductions:** 25% of the building's expenses, such as interest and depreciation. This keeps the two sides consistent.\n- **A sale:** part of the gain, although gains are normally excluded.\n\n**How it changes.** As the loan is repaid, the percentage falls, and the rent is fully excluded again in a year with no debt. Depreciation works the other way, because a smaller basis raises the percentage.\n\nThe amount is *gross* unrelated business income. Deductions and the $1,000 specific deduction still come off before the 21% rate applies.",
           "followups": [
-            "What counts as acquisition indebtedness?",
-            "What happens when the mortgage is paid off?",
-            "Is gain on a later sale taxed as well?"
+            "How would dividends on stock bought with debt be treated?",
+            "What if the rent also covered furniture?",
+            "Why is rent from real property normally excluded?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.debt-financed-income.card-steps.v1",
+          "id": "tcp-tax-exempt-organizations.debt-financed-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the debt-financed percentage.** Average debt over average adjusted basis: $200,000 ÷ $800,000 = 25%.\n2. **Apply it to the rent:** 25% × $60,000 = **$15,000** of gross unrelated business income.\n3. **Apply it to the costs as well.** If depreciation, interest, and other expenses of the building are $40,000, then 25% × $40,000 = $10,000 is deductible against the $15,000.\n\nThe slip is to divide the debt by the building's market value or original price. The bottom number is the **average adjusted basis** for the year, which falls as depreciation is taken. If the building is now worth $1,600,000, the percentage is still 25%.",
+          "text": "1. **Find the debt-financed percentage.** Average acquisition debt over average adjusted basis: $200,000 ÷ $800,000 = 25%.\n2. **Apply it to the rent.** 25% × $60,000 = **$15,000** of gross unrelated business income. The other $45,000 stays excluded.\n3. **Apply it to the deductions later.** The same percentage is used. If the building's interest, depreciation, and other expenses were $40,000, then 25% × $40,000 = $10,000 could be deducted against the $15,000.\n\nAn easy mistake is to put the wrong number at the bottom of the fraction. If the building is worth $1,600,000 today, dividing by value gives $200,000 ÷ $1,600,000 = 12.5% and income of only $7,500. The rule uses the average adjusted basis, which is cost less depreciation, so the answer does not move with the market.\n\nAnother mistake is to call all $60,000 taxable because the building has a mortgage. Only the debt's share is.",
           "followups": [
-            "Why does the test use averages?",
-            "How does the $1,000 specific deduction apply here?",
-            "What if the rent included furniture?"
+            "What if the charity paid off half the debt?",
+            "How much tax would remain after the $10,000 of deductions?",
+            "What if there had been no debt at all?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.debt-financed-income.card-matters.v1",
+          "id": "tcp-tax-exempt-organizations.debt-financed-income.card-matters.v2",
           "preset": "card-matters",
-          "text": "A mortgage changes the return on a building in a way that a board used to tax-free rent does not expect. At 25%, $15,000 of the rent is exposed. With a mortgage equal to 75% of basis, it would be $45,000, before expenses.\n\nThe effect lasts until the sale, because a share of the gain is taxed too. Paying the loan down early, or using cash that would otherwise sit in the bank, lowers the percentage. But borrowing can still be the right call: paying some tax on part of the rent may be better than emptying the reserves that keep programs running.",
+          "text": "A mortgage quietly changes what a building earns for a charity, and a board that is used to tax-free rent may not see it in the plan.\n\nSuppose Grizzly Education Fund can buy a $1,000,000 building that rents for $100,000 a year. It has the cash, but the treasurer suggests borrowing $700,000 and leaving the savings invested.\n\n- **Paid in cash:** none of the rent is taxed.\n- **With the loan:** about 70% of the rent, or $70,000, becomes gross unrelated business income in the first year. If 70% of the expenses comes to $50,000, then after the $1,000 deduction, 21% × $19,000 = $3,990 is due.\n\nThe loan is not necessarily a mistake. The $700,000 stays invested and may earn more than the interest and the tax together, and the fund keeps its reserves. The mistake is to leave the tax out of the comparison, or to file no Form 990-T because \"rent is exempt\".\n\nThe effect also lasts. A share of the gain on a later sale can be taxed as well, so a building that has risen in value can bring a tax bill in the year the fund least expects one.",
           "followups": [
-            "Are dividends taxed if stock is bought with debt?",
-            "How is the taxable share of a gain figured?",
-            "Does depreciation raise or lower the percentage?"
+            "How does paying down the loan change the taxed share?",
+            "What form reports the taxed rent?",
+            "Is debt-financed income a threat to the exemption?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-exempt-organizations.debt-financed-income.card-plain": 1,
-        "tcp-tax-exempt-organizations.debt-financed-income.card-steps": 1,
-        "tcp-tax-exempt-organizations.debt-financed-income.card-matters": 1
+        "tcp-tax-exempt-organizations.debt-financed-income.card-steps": 3,
+        "tcp-tax-exempt-organizations.debt-financed-income.card-matters": 2,
+        "tcp-tax-exempt-organizations.debt-financed-income.card-detail": 1
       }
     },
     {
@@ -993,46 +1014,47 @@
       "hash": "e15d6ee9f6cb",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.separate-businesses.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Each side business sits in its own box. The garage's profit stays in the garage box, and the advertising loss stays in the advertising box. The loss cannot climb out and help.\n\nThat is different from an ordinary company, which adds everything together. Congress suspected that charities were using weak side activities, ones that somehow lost money every year, to wipe out the tax on profitable ones. So a losing business now counts as zero for the year. Its loss waits until that same business makes money.",
+          "id": "tcp-tax-exempt-organizations.separate-businesses.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each unrelated business is measured on its own, and only the ones with a profit count toward taxable income. The garage's $30,000 goes in. The advertising loss counts as zero.\n\n**Why losses stay where they are.** An ordinary corporation adds all its activities together. Charities once did the same, and some had side activities that lost money year after year while sheltering the profit of others. Since 2018, a loss is locked inside the business that produced it.\n\n**What happens to the $12,000.** It is not wasted. It carries forward and can be deducted in a later year, but only against income from the advertising. If the advertising never makes a profit, the loss is never used.\n\n**Why there is one $1,000 deduction.** The specific deduction is taken once, against the total of all the businesses. Two profitable businesses do not get $2,000.\n\n**The order.**\n\n1. Compute each business separately, with its own directly connected expenses.\n2. Set any loss to zero for this year.\n3. Add the results.\n4. Subtract $1,000.\n\nAn exam question may offer the netted figure, $17,000, as a choice, since it is what a taxable corporation would report. Another wrong choice subtracts $1,000 twice, for $28,000. When a question mentions two unrelated businesses and one of them has a loss, it is testing this rule.",
           "followups": [
-            "Can the loss ever help another business?",
-            "How long has this rule been in effect?",
-            "Why is the $1,000 deduction taken only once?"
+            "What if advertising earns $5,000 next year?",
+            "What costs are directly connected with each business?",
+            "Do both businesses count toward the Form 990-T threshold?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.separate-businesses.card-steps.v1",
+          "id": "tcp-tax-exempt-organizations.separate-businesses.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compute the garage alone:** $30,000 of income.\n2. **Compute the advertising alone:** a $12,000 loss, which counts as $0 this year.\n3. **Add the boxes:** $30,000 + $0 = $30,000.\n4. **Take one specific deduction from the total:** $30,000 - $1,000 = **$29,000**.\n5. **Find the tax:** 21% × $29,000 = $6,090.\n6. **Record the carryforward:** $12,000, usable only against future advertising income.\n\nThe slip is to net the two. That gives $30,000 - $12,000 - $1,000 = $17,000 and tax of $3,570, which is $2,520 too little.",
+          "text": "1. **Compute the garage by itself.** It has $30,000 of income.\n2. **Compute the advertising by itself.** It has a $12,000 loss, which counts as $0 this year.\n3. **Add the results.** $30,000 + $0 = $30,000.\n4. **Take one specific deduction from the total.** $30,000 - $1,000 = **$29,000** of unrelated business taxable income.\n5. **Apply the corporate rate.** 21% × $29,000 = $6,090 of tax.\n6. **Record the carryforward.** The $12,000 can offset only advertising income in later years.\n\nAn easy mistake is to net the two businesses, as a taxable corporation would: $30,000 - $12,000 - $1,000 = $17,000. The tax would then be 21% × $17,000 = $3,570, which is $2,520 too little.",
           "followups": [
-            "What if advertising earned $5,000 next year?",
+            "What if the garage had lost money too?",
             "What if both businesses were profitable?",
-            "What if the garage lost money too?"
+            "How is the $12,000 used if advertising earns $20,000 later?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.separate-businesses.card-matters.v2",
+          "id": "tcp-tax-exempt-organizations.separate-businesses.card-matters.v3",
           "preset": "card-matters",
-          "text": "Netting the businesses underpays, here by $12,000 × 21% = $2,520 a year. A losing advertising business no longer cuts tax on the garage, so the board sees its full cost. If it closes, its losses may never be used. Keep records for each business separately.",
+          "text": "Keeping the businesses apart shows what each one really costs. Under netting, a losing activity looked cheaper than it was, because it cut the tax on a profitable one.\n\nSuppose Koala Historical Society has a gift shop with a $50,000 profit on unrelated goods and a magazine whose advertising loses $20,000 a year. The treasurer nets them, as in a former job at a taxable company.\n\n- **Tax reported:** 21% × ($50,000 - $20,000 - $1,000) = $6,090.\n- **Tax owed:** 21% × ($50,000 - $1,000) = $10,290.\n- **The shortfall** is $4,200 a year, and it repeats until someone notices.\n\nThe board is misled as well. It believes that the advertising's loss is partly paid for by tax savings, so it keeps the advertising going. In truth the full $20,000 comes out of the society's own funds, and the loss is worth something only if the advertising becomes profitable.\n\nIf the board closes the advertising, the losses carried forward will probably never be used. That is a reason to decide early, not to keep losing money. Either way, each business needs its own records of income and costs, and shared costs have to be divided on a basis the society can explain.",
           "followups": [
-            "What if the magazine starts earning a profit?",
-            "Is advertising in a magazine always unrelated?",
-            "How does a social club's taxable income differ?"
+            "Would the magazine's advertising be taxed if it were profitable?",
+            "What if the shop sold only related books?",
+            "What rate applies if the society is a trust?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-exempt-organizations.separate-businesses.card-plain": 1,
-        "tcp-tax-exempt-organizations.separate-businesses.card-steps": 1,
-        "tcp-tax-exempt-organizations.separate-businesses.card-matters": 2
+        "tcp-tax-exempt-organizations.separate-businesses.card-steps": 3,
+        "tcp-tax-exempt-organizations.separate-businesses.card-matters": 3,
+        "tcp-tax-exempt-organizations.separate-businesses.card-detail": 1
       }
     }
   ]

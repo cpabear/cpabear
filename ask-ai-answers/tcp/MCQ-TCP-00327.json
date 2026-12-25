@@ -3,33 +3,33 @@
   "hash": "d3a1b346a7ba",
   "answers": [
     {
-      "id": "MCQ-TCP-00327.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00327.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A shareholder transfers his shares to a partnership.\" An S election ends the day the corporation stops meeting the eligibility rules, and only this event breaks one.\n\n**A shareholder transfers his shares to a partnership.** This is the answer. A partnership is not an eligible shareholder, so the election ends that day.\n\n**A shareholder dies, and her estate holds her shares.** An estate is an eligible shareholder, so the election continues.\n\n**Polar issues nonvoting common stock to key employees.** Shares that differ only in voting rights are one class of stock.\n\n**Polar issues shares that bring it to 100 shareholders.** The limit is 100. Only a 101st shareholder would break it.",
+      "text": "The answer is \"A shareholder transfers his shares to a partnership.\" An S election ends on the day the corporation stops meeting the eligibility rules, and of these four events only the transfer to a partnership breaks one.\n\n**A shareholder transfers his shares to a partnership.** This is the answer. Eligible shareholders are individuals who are U.S. citizens or residents, estates, certain trusts, and certain tax-exempt organizations. A partnership is not on that list, so the election terminates on the day of the transfer. Polar's 2026 then splits into an S short year that ends the day before the transfer and a C short year that begins on that day.\n\n**A shareholder dies, and her estate holds her shares.** An estate is an eligible shareholder. The shares pass from one eligible owner to another, and the election continues while the estate holds them.\n\n**Polar issues nonvoting common stock to key employees.** This looks like a second class of stock, but shares that differ only in voting rights count as one class. Polar still has a single class of stock, so the election continues.\n\n**Polar issues shares that bring it to 100 shareholders.** The limit is 100 shareholders, and 100 is within it. Only a 101st shareholder would break the rule. (Family members can also count as one shareholder, which helps a corporation stay under the limit.)\n\nThe stem's 60 shareholders, all individuals who are U.S. citizens, establish that Polar qualifies before any of these events. The only question is which event breaks a rule.",
       "followups": [
         "What if the shares went to a corporation instead?",
         "How is income split between the S and C short years?",
         "Can a nonresident alien own S corporation stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00327.mcq-concept.v2",
+      "id": "MCQ-TCP-00327.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An S corporation must meet the eligibility rules every day, not only when it elects. When one is broken, the election ends that day.\n\nIt must be a domestic corporation with:\n\n- No more than 100 shareholders (family members can count as one).\n- Only eligible shareholders: U.S. citizen or resident individuals, estates, certain trusts, and certain tax-exempt organizations. Partnerships, corporations, and nonresident aliens are not allowed.\n- One class of stock. Differences in voting rights alone are allowed.\n\nHere only the partnership transfer breaks a rule. The year then splits into an S short year and a C short year.\n\nSee [Eligibility in Brief](/tcp/entity-tax-compliance/s-corporations#eligibility-in-brief).",
+      "text": "This question tests the eligibility rules an S corporation must keep meeting every day, not just on the day it elects. When one is broken, the election ends on that day.\n\nA corporation can elect and keep S status only if it is a domestic corporation and meets three tests:\n\n| Requirement | Allowed | Ends the election |\n|---|---|---|\n| Number of shareholders | Up to 100 (family members can count as one) | A 101st shareholder |\n| Kind of shareholder | Individuals who are U.S. citizens or residents, estates, certain trusts, certain tax-exempt organizations | A partnership, a corporation, or a nonresident alien |\n| Classes of stock | One class; differences in voting rights alone are allowed | A second class of stock |\n\nApply the table to Polar. The estate is an eligible shareholder. Nonvoting shares differ from the others only in voting rights, so Polar keeps one class of stock. One hundred shareholders is at the limit, not over it. The transfer to a partnership is the only event that puts an ineligible owner on the stock list, so it terminates the election on the day of the transfer.\n\nWhen an election ends partway through a year, the year splits in two: an S short year through the day before the termination date, reported on Form 1120-S, and a C short year beginning on that date, reported on Form 1120. See [Eligibility in Brief](/tcp/entity-tax-compliance/s-corporations#eligibility-in-brief).",
       "followups": [
         "Would preferred stock with a dividend preference end the election?",
         "Can an S corporation use a fiscal year?",
         "Which return covers the C short year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00327.mcq-explain-choices": 2,
-    "MCQ-TCP-00327.mcq-concept": 2,
+    "MCQ-TCP-00327.mcq-explain-choices": 3,
+    "MCQ-TCP-00327.mcq-concept": 3,
     "MCQ-TCP-00327.mcq-remember": 1
   }
 }

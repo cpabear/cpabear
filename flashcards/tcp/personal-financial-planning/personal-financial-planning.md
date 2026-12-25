@@ -395,7 +395,7 @@ Student loan interest deduction: limit, and who cannot claim it
 
 Up to **\$2,500** a year, **above the line**, phased out at higher MAGI.
 
-Not available to a married taxpayer **filing separately** or to anyone who can be claimed as a **dependent**.
+Not available to a married taxpayer **filing separately** or to anyone who is claimed as a **dependent**.
 
 ## student-loan-help
 title: Loans paid or forgiven by others

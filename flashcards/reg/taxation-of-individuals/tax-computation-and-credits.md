@@ -161,7 +161,7 @@ Child and dependent care credit?
 
 **\$1,750.** Eligible expenses are the smallest of the \$9,000 paid, the **\$6,000** limit for two or more individuals (\$3,000 for one), and the **lower-earning spouse's earned income**, \$5,000. The credit is \$5,000 × 35%.
 
-Excluded employer dependent care assistance would reduce the expenses further.
+Excluded employer dependent care assistance lowers the \$3,000 or \$6,000 limit dollar for dollar.
 
 ## qualifying-care-expenses
 title: Care that qualifies for the credit

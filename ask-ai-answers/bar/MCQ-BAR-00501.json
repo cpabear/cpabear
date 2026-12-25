@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00501.mcq-concept.v2",
+      "id": "MCQ-BAR-00501.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each cost goes where its benefit goes.\n\n- Amortization of software that is sold goes to cost of sales.\n- Duplication and packaging are inventory until the copies are sold.\n- Internal-use amortization follows the function it supports, such as administration.\n- Costs before technological feasibility are research and development.\n\nSo only the product's amortization and the cost of copies sold are in cost of sales. See [Presentation](/bar/technical-accounting-assets-and-revenue/internally-developed-software#presentation).",
+      "text": "This question tests where each software-related cost lands on the income statement. Each cost goes where its benefit goes: costs of the product sold go to cost of sales, a system that runs the office is an office cost, and research before feasibility is research.\n\n| Bear's cost | Rule | Year 2 line |\n|---|---|---|\n| Tax product amortization, $120,000 | Amortization of software to be sold goes to cost of sales or a similar expense | Cost of sales |\n| Duplication and packaging, $40,000 | Inventory, charged to cost of sales as units are sold | $30,000 to cost of sales; $10,000 stays in inventory |\n| Expense-reporting system amortization, $45,000 | Internal-use amortization follows the function the software supports | Selling and administrative expense |\n| Coding before technological feasibility, $80,000 | Costs before feasibility are research and development | R&D expense |\n\nDuplication and packaging are not capitalized software. They come after the product masters are finished and are the cost of the physical units, so they follow the units into cost of sales. Only the 3,000 copies sold, 3,000 × $10 = $30,000, are expensed in Year 2.\n\nCost of sales is $120,000 + $30,000 = $150,000. See [Presentation](/bar/technical-accounting-assets-and-revenue/internally-developed-software#presentation).",
       "followups": [
         "What are product masters, exactly?",
         "Where is capitalized internal-use software reported?",
         "Are software impairment losses part of cost of sales?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00501.mcq-steps.v1",
+      "id": "MCQ-BAR-00501.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Tax product amortization.** Software to be sold: cost of sales, $120,000.\n2. **Duplication and packaging.** Inventory costs that become cost of sales as copies are sold: 3,000 × $10 = $30,000 to cost of sales. The other 1,000 × $10 = $10,000 stays in inventory.\n3. **Expense-reporting system amortization.** Internal-use software that supports administration: selling and administrative expense, not cost of sales.\n4. **Coding before technological feasibility.** Research and development expense, not cost of sales.\n5. **Add.** $120,000 + $30,000 = $150,000.\n\nThe answer is $150,000.\n\nOn the exam, multiply a per-copy duplication cost by the copies sold, not the copies made.",
+      "text": "1. **Tax product amortization.** The product is what Bear sells, so using up its capitalized cost is a cost of the sales: $120,000.\n2. **Duplication and packaging.** The copies are inventory, like any goods made for sale. Their cost reaches cost of sales only when they are sold: 3,000 × $10 = $30,000. The other 1,000 × $10 = $10,000 is still an asset.\n3. **Expense-reporting system.** Bear uses this software and does not sell it. Its amortization follows the function it supports, so the $45,000 is an administrative expense.\n4. **Coding the new product.** Before technological feasibility, nobody knows whether a product will come of it. The $80,000 is research and development expense.\n5. **Cost of sales.** $120,000 + $30,000 = **$150,000**.\n\nThe most common slip is to charge all 4,000 copies, which gives $160,000. Adding the expense-reporting system gives $195,000, on the idea that all software amortization goes to cost of sales. Adding the early coding gives $230,000.",
       "followups": [
-        "What is Bear's R&D expense from these costs?",
-        "How much administrative expense do these costs add?",
-        "When will the $10,000 in inventory be expensed?"
+        "What total expense do these costs add to Year 2?",
+        "How is the tax product's yearly amortization computed?",
+        "How would coding after technological feasibility be reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00501.mcq-explain-choices": 1,
-    "MCQ-BAR-00501.mcq-concept": 2,
-    "MCQ-BAR-00501.mcq-steps": 1
+    "MCQ-BAR-00501.mcq-concept": 3,
+    "MCQ-BAR-00501.mcq-steps": 2
   }
 }

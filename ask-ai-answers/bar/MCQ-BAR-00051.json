@@ -3,33 +3,33 @@
   "hash": "b31f1201e618",
   "answers": [
     {
-      "id": "MCQ-BAR-00051.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00051.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is investor-day slides posted only on its website. Regulation G covers every public disclosure. The prominence requirement comes from Item 10(e) of Regulation S-K, which does not reach these slides.\n\n**The MD&A section of its annual report on Form 10-K.** A Form 10-K is filed with the SEC, so Item 10(e) applies, including prominence.\n\n**The MD&A section of its quarterly report on Form 10-Q.** A Form 10-Q is also filed, so Grizzly must meet the prominence requirement there too.\n\n**An earnings release it furnishes on Form 8-K.** Furnishing is not filing, but Item 10(e)'s prominence requirement still reaches these releases.\n\n**Investor-day slides posted only on its website.** This is the answer. They are neither filed with nor furnished to the SEC, so only Regulation G applies.",
+      "text": "The answer is investor-day slides posted only on its website. Regulation G covers every public disclosure of a non-GAAP measure, but the prominence requirement comes from Item 10(e) of Regulation S-K, which reaches filings and furnished earnings releases, not website slides.\n\n**The MD&A section of its annual report on Form 10-K.** A Form 10-K is filed with the SEC, so Item 10(e) applies in full, including the requirement to present net income with equal or greater prominence.\n\n**The MD&A section of its quarterly report on Form 10-Q.** A Form 10-Q is filed with the SEC too. Item 10(e) and its prominence requirement apply just as they do in the 10-K.\n\n**An earnings release it furnishes on Form 8-K.** An earnings release furnished on Form 8-K is not filed, which makes this choice tempting. But the SEC requires furnished earnings releases to meet Item 10(e)'s reconciliation, prominence, and purpose requirements anyway, so prominence applies here as well.\n\n**Investor-day slides posted only on its website.** This is the answer. The slides are neither filed with nor furnished to the SEC, so Item 10(e) does not reach them. They are still a public disclosure, so Regulation G applies: Grizzly must present net income and a reconciliation to it, and the measure may not be misleading. Regulation G has no prominence rule.\n\nThe question rests on the difference between the two rules: Regulation G is the floor for every public disclosure, and Item 10(e) adds requirements, prominence among them, for filings and furnished earnings releases.",
       "followups": [
         "What does Regulation G require in the slides?",
         "Why do furnished earnings releases follow Item 10(e)?",
         "Could the slides still be misleading under Regulation G?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00051.mcq-concept.v2",
+      "id": "MCQ-BAR-00051.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Non-GAAP rules come in two layers.\n\n**Regulation G** applies to any public disclosure. It requires the comparable GAAP measure, a reconciliation, and a measure that is not misleading. It has no prominence rule.\n\n**Item 10(e)** adds rules for SEC filings, including equal or greater prominence for the GAAP measure and a statement of why the measure is useful. Earnings releases furnished on Form 8-K must also meet the reconciliation, prominence, and purpose rules.\n\nSee [SEC Rules on Non-GAAP Measures](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#sec-rules-on-non-gaap-measures).",
+      "text": "The SEC regulates non-GAAP measures in two layers, and this question asks where the second layer stops.\n\n**Regulation G** applies whenever a public company discloses a non-GAAP measure publicly, in any medium. It requires the most directly comparable GAAP measure, a quantitative reconciliation to it, and a measure that is not misleading.\n\n**Item 10(e) of Regulation S-K** adds requirements for measures in SEC filings: the GAAP measure with equal or greater prominence, a statement of why management believes the measure is useful, and a list of prohibited presentations. Earnings releases furnished on Form 8-K are not filed, but they must still meet the reconciliation, prominence, and purpose requirements.\n\n| Where Grizzly presents adjusted EBITDA | Regulation G | Prominence requirement |\n|---|---|---|\n| Form 10-K MD&A (filed) | Yes | Yes |\n| Form 10-Q MD&A (filed) | Yes | Yes |\n| Earnings release furnished on Form 8-K | Yes | Yes |\n| Investor-day slides on its website only | Yes | No |\n\nThe website slides are the only place outside both filings and furnished releases. Grizzly must still reconcile adjusted EBITDA to net income there, but it need not give net income equal or greater prominence. That is why the slides are the answer. See [SEC Rules on Non-GAAP Measures](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#sec-rules-on-non-gaap-measures).",
       "followups": [
         "Why does the BAR blueprint emphasize Regulation S-K?",
         "Why does the SEC care about prominence?",
         "Is the furnished earnings release subject to Regulation G too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00051.mcq-explain-choices": 2,
-    "MCQ-BAR-00051.mcq-concept": 2,
+    "MCQ-BAR-00051.mcq-explain-choices": 3,
+    "MCQ-BAR-00051.mcq-concept": 3,
     "MCQ-BAR-00051.mcq-remember": 1
   }
 }

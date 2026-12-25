@@ -3,45 +3,45 @@
   "hash": "77242e25e0f7",
   "answers": [
     {
-      "id": "TBS-ISC-00012.tbs-concept.v2",
+      "id": "TBS-ISC-00012.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A normalized design stores each fact once, in the table whose key determines it.\n\n- **First normal form.** Each field holds one value, not a list.\n- **Second normal form.** With a composite key, every other field depends on the whole key, not just part of it.\n- **Third normal form.** A field depends on the key, not on another non-key field.\n- **Keys.** A candidate key could identify each row. The one chosen is the primary key, and the others are alternate keys. A foreign key holds the primary key value of a row in another table, or in its own table.\n\nHere, the managing partner's rules say what depends on what and how the tables relate. See [Second Normal Form](/isc/data-management/normalization-and-database-review#second-normal-form).",
+      "text": "A well-designed database stores each fact once, in the table whose key determines it. When a fact is stored in several places, someone changes one copy and misses another, and the system gives two answers to one question.\n\n**Keys**\n\n- **Candidate key.** Any field, or set of fields, that is never empty and is unique for every row. The one chosen becomes the primary key, and any other is an alternate key.\n- **Composite key.** A primary key made of two or more fields, used when no single field identifies a row.\n- **Foreign key.** A field that holds the primary key value of a row in another table, or of another row in its own table. It may repeat.\n\n**Relationships** come from the business rules, not from a few sample rows. Ask the question in both directions: how many of these can go with one of those?\n\n**Normal forms** are three tests, taken in order. Every non-key field must depend on the key, the whole key, and nothing but the key.\n\n- **First.** Each field holds one value, with no lists.\n- **Second.** No field depends on only part of a composite key. In a table of invoice lines keyed by invoice and product, the product's name would fail, because the product alone determines it.\n- **Third.** No field depends on another field that is not a key.\n\nA repeated value is not always a fault. What matters is what the value depends on, not whether it appears twice.\n\nFor Thistledown, write down each table's key first. Then, for each field, ask what you would need to know to look up its value. See [Normalization](/isc/data-management/normalization-and-database-review#normalization).",
       "followups": [
-        "What is a transitive dependency?",
-        "How is a many-to-many relationship built in tables?",
-        "What makes a field a candidate key?"
+        "What are update, insert, and delete anomalies?",
+        "When is it acceptable to store data redundantly?",
+        "Can sample rows prove a dependency?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00012.tbs-steps.v1",
+      "id": "TBS-ISC-00012.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Assignment pair (first table, B2).** In the Draft Table Design, ProjectID and EmployeeID identify a row only together. E-112 appears on two projects and P-410 has two employees. So the pair is a Composite primary key.\n2. **TaxID (B3).** TaxID is unique and required, so it could be the key. EmployeeID was chosen instead, which makes TaxID an Alternate key.\n3. **ManagerID (B4).** It holds another employee's EmployeeID in the same table, so it is a Foreign key.\n4. **Clients and Projects (second table, B2).** The email says each project has one client and a client can have many projects: One-to-many.\n5. **Projects and Employees (B3).** Engineers work on several projects, and each project has several engineers: Many-to-many.\n6. **Clearances (B4).** EmployeeID is the primary key of EmployeeClearances and points to Employees. Each employee has at most one record: One-to-one.\n7. **TasksAssigned (third table, B2).** The Sample Rows show lists such as \"Design review; Site visits\", so it Breaks first normal form: more than one value in the field.\n8. **EmployeeName (B3).** It depends on EmployeeID alone, part of the key, so it Breaks second normal form: depends on part of the key.\n9. **ClientName (B4).** It depends on ClientID, which is not the key of Projects, so it Breaks third normal form: depends on a non-key field.\n10. **BillingRate (B5).** Rates differ by employee and project, so it has No problem: depends on the whole key and nothing else.",
+      "text": "1. **ProjectID and EmployeeID together (first table, B2): Composite primary key.** The Draft Table Design lists the pair as the key of Assignments. The sample rows show why one field is not enough: E-112 is on two projects, and P-410 has two employees. Each field is also a foreign key by itself, but the row asks about them together.\n2. **TaxID (B3): Alternate key.** It is declared NOT NULL and UNIQUE, so it could identify every employee. The managing partner wants EmployeeID used instead because tax IDs are confidential. A candidate key that is not chosen is an alternate key.\n3. **ManagerID (B4): Foreign key.** It holds the EmployeeID of another row in the same table. It repeats, since a manager can have several reports, and it is empty for the managing partner, so it could not be a key that identifies a row.\n4. **Clients and Projects (second table, B2): One-to-many.** The email says that every project is for one client and a client can have many. The Town of Esterly has P-410 and P-422.\n5. **Projects and Employees (B3): Many-to-many.** Engineers work on several projects, and every project has several engineers. The Assignments table joins them, with one row for each pair.\n6. **Employees and EmployeeClearances (B4): One-to-one.** The firm keeps at most one clearance record for each employee. The design enforces this, because EmployeeID is both the primary key of EmployeeClearances and a reference to Employees.\n7. **TasksAssigned (third table, B2): Breaks first normal form: more than one value in the field.** One cell holds \"Drafting; Site visits; Permit filings\". Tasks need a table with one row for each project, employee, and task.\n8. **EmployeeName (B3): Breaks second normal form: depends on part of the key.** EmployeeID alone determines the name, so Dana Whitlock appears on two assignments. The name belongs only in Employees.\n9. **ClientName (B4): Breaks third normal form: depends on a non-key field.** ClientID determines it, and ClientID is not the key of Projects. Second normal form is the tempting choice because this is also a repeated name, but a table with a one-field key has no part of a key to depend on.\n10. **BillingRate (B5): No problem: depends on the whole key and nothing else.** E-112 bills $185 on P-410 and $210 on P-415, so you need both the project and the employee to know the rate.",
       "followups": [
-        "Where should the list of tasks be stored?",
-        "Why can't Projects have a partial dependency?",
-        "Why put clearances in a separate table?"
+        "Would a single AssignmentID key cure the EmployeeName problem?",
+        "What would happen if ManagerID were declared NOT NULL?",
+        "How would a changed client name cause trouble in this design?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00012.tbs-exhibits.v1",
+      "id": "TBS-ISC-00012.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Draft Table Design.** This drives all three tables. Use each table's primary key and its Notes to classify the three fields in the first table. Use the fields listed in each table to see where a name is repeated outside its home table. The EmployeeClearances key matters for the last relationship.\n\n**Sample Rows.** Use these to test dependencies. Check whether any cell holds more than one value, whether a name repeats when the same ID repeats, and whether one person's rate changes between projects.\n\n**Email from Managing Partner.** The bullets set the relationships and the dependencies. Read who can be on how many projects, how many clearance records each person has, and how tax IDs must be handled. You can skip the headcount, the vendor hosting, and the migration date.",
+      "text": "**Draft Table Design.** This is the design you are judging, and all three tables draw on it.\n\n- **Primary key column.** Mark each table's key first. Note which table's key has more than one field, because the test for second normal form depends on it.\n- **Notes column.** This describes what a field holds and how it is declared. Use it for TaxID and ManagerID, and compare each with the meaning of the five kinds of key.\n- **Fields column.** Look for a field that describes something other than the subject of its own table. Then find what determines it.\n- **EmployeeClearances.** Its key does two jobs, so compare the key column with the note beside it.\n\n**Sample Rows.** These let you test the dependencies.\n\n- Look inside each cell for more than one value.\n- Find rows with the same EmployeeID, or the same ClientID, and see which other fields stay the same and which change. A field that changes is not determined by that ID alone.\n- The fee caps and budget hours change no answer.\n\n**Email from Managing Partner.** The bullets are the business rules, and they decide where the rows only suggest.\n\n- **Relationships.** For each pair in the second table, find the sentence that says how many of one can go with the other, and read it in both directions.\n- **Billing rates.** Note what the firm sets a rate for. That tells you what the rate depends on.\n- **Tax IDs.** Two facts matter: whether they are unique, and why the firm does not want them used to identify employees.\n- **The last paragraph.** The number of employees, the vendor's hosting, and the migration date change no answer.",
       "followups": [
-        "How do you find dependencies in sample rows?",
-        "What is a composite key?",
-        "When is a one-to-one table useful?"
+        "What does a data dictionary add to a schema?",
+        "What makes splitting a table lossless?",
+        "How would you test for duplicate or missing keys?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00012.tbs-concept": 2,
-    "TBS-ISC-00012.tbs-steps": 1,
-    "TBS-ISC-00012.tbs-exhibits": 1
+    "TBS-ISC-00012.tbs-concept": 3,
+    "TBS-ISC-00012.tbs-steps": 2,
+    "TBS-ISC-00012.tbs-exhibits": 2
   }
 }

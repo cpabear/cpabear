@@ -3,33 +3,33 @@
   "hash": "da128cc15e3a",
   "answers": [
     {
-      "id": "MCQ-REG-00259.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00259.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Polar, because it received a negotiable document of title on May 3. For goods a bailee (here a warehouse) holds that are sold without being moved, risk passes when the buyer gets a negotiable document of title.\n\n**Bear, because the warehouse had not acknowledged Polar's right to the goods.** Acknowledgment matters when the buyer gets no negotiable document. Polar got one.\n\n**Bear, because Polar had not received the goods from the warehouse.** Receipt decides it when a merchant seller delivers with no carrier or bailee. Here a warehouse held the goods.\n\n**Cub Storage, because the goods were in its custody when they burned.** A warehouse pays for losses caused by its own lack of care. The fire was not its fault.\n\n**Polar, because it received a negotiable document of title on May 3.** This is the answer. Risk passed before the May 5 fire, so Polar still owes $60,000.",
+      "text": "The answer is Polar, because it received a negotiable document of title on May 3. When goods held by a bailee are sold without being moved, the risk of loss passes to the buyer when it receives a negotiable document of title covering them, or, if there is none, when the bailee acknowledges the buyer's right to the goods.\n\n**Bear, because the warehouse had not acknowledged Polar's right to the goods.** The bailee's acknowledgment is the test when the buyer does not receive a negotiable document of title. Polar received one, and that passed the risk on its own.\n\n**Bear, because Polar had not received the goods from the warehouse.** Receipt of the goods decides the question when a merchant seller delivers without a carrier or a bailee. Here a bailee held the goods, and they were to stay in the warehouse.\n\n**Cub Storage, because the goods were in its custody when they burned.** A warehouse is liable for goods lost through its own lack of care, but the fire was not Cub Storage's fault. The question is whether Bear or Polar bears the loss.\n\n**Polar, because it received a negotiable document of title on May 3.** This is the answer. Bear delivered a negotiable warehouse receipt covering the cases on May 3, so the risk passed to Polar then. The fire came two days later, so Polar bears the loss and must still pay the $60,000. Title passed on May 3 as well, because for goods not to be moved, title passes when the seller delivers a document of title.\n\nThat Polar had not yet presented the receipt or told the warehouse of the sale is there to distract. Holding a negotiable document is enough.",
       "followups": [
         "What if Bear had never handed over the receipt?",
         "What if the fire had been Cub Storage's fault?",
         "When did title to the soup pass to Polar?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00259.mcq-concept.v2",
+      "id": "MCQ-REG-00259.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A negotiable document of title, such as a negotiable warehouse receipt, stands for the goods. Whoever holds it controls them, so handing it over is like handing over the goods.\n\nFor goods held by a bailee and not to be moved, risk passes to the buyer when:\n\n- the buyer receives a negotiable document of title, **or**\n- the bailee acknowledges the buyer's right to the goods.\n\nThe parties may agree otherwise. Here Polar got the receipt on May 3, and the May 5 fire was no one's fault, so Polar bears the loss. See [Risk of Loss](/reg/business-law/sales-article-of-the-ucc#risk-of-loss).",
+      "text": "This question tests how risk of loss passes when the goods sit with a bailee, such as a warehouse, and are sold without being moved.\n\nA negotiable document of title, such as a negotiable warehouse receipt, stands for the goods themselves: whoever holds it controls them. So handing it over is treated as handing over the goods. Without such a document, the buyer has control only once the warehouse recognizes the buyer's right to the goods.\n\nThe risk of loss rules, unless the parties agree otherwise:\n\n| Situation | Risk passes to the buyer when |\n|---|---|\n| Shipment contract | The seller delivers the goods to the carrier |\n| Destination contract | The goods are tendered at the destination |\n| Goods held by a bailee, not to be moved | The buyer receives a negotiable document of title, or the bailee acknowledges the buyer's right to the goods |\n| No carrier, merchant seller | The buyer receives the goods |\n| No carrier, non-merchant seller | The seller tenders delivery |\n\nBear's 5,000 cases were at Cub Storage and were to stay there. Bear delivered a negotiable warehouse receipt to Polar on May 3, so the risk passed then, along with title. The fire on May 5 was no one's fault, so Polar bears the loss and still owes the $60,000. See [Risk of Loss](/reg/business-law/sales-article-of-the-ucc#risk-of-loss).",
       "followups": [
         "What is a document of title?",
         "Who bears the risk if the cases were shipped by carrier?",
         "Can the parties agree on a different risk rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00259.mcq-explain-choices": 2,
-    "MCQ-REG-00259.mcq-concept": 2,
+    "MCQ-REG-00259.mcq-explain-choices": 3,
+    "MCQ-REG-00259.mcq-concept": 3,
     "MCQ-REG-00259.mcq-remember": 1
   }
 }

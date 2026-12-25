@@ -6,46 +6,47 @@
       "hash": "dc74dffbd243",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.abc-two-stage-allocation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A factory's overhead is a mix of many things: setting up machines, inspecting, moving materials. A traditional system throws it all in one pile and hands it out by a single yardstick. If a product uses 10% of the labor hours, it gets 10% of everything, including activities it hardly touches.\n\nABC asks two questions instead. What was this money spent on? And who used it? Setup costs go to the products that needed setups, and inspection costs to the ones that needed inspecting. Total overhead does not change; it only lands closer to the products that caused it.",
+          "id": "bar-activity-based-and-variable-costing.abc-two-stage-allocation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Overhead is not one cost. It is a mix of setups, inspections, purchasing, and moving materials, and products use those activities in different amounts. ABC follows the money in two stages.\n\n1. **Costs to activities.** The company names its main activities and puts the overhead each one consumes into its own cost pool.\n2. **Activities to products.** Each pool gets a cost driver, a measure of use such as number of setups or inspection hours. The pool's cost divided by its total driver volume is the **activity rate**. Each product pays that rate for what it used.\n\nA traditional system skips the first stage. It puts all overhead in one pile and divides it by one base. A product with 10% of the labor hours takes 10% of everything, including activities it hardly touches. That is fair only when products use every activity in proportion to labor.\n\nSome things stay the same under both. Total overhead does not change, only its split. Direct materials and direct labor are still traced to the products that use them. And ABC does not replace job order or process costing. Those decide how costs are accumulated, while ABC decides how overhead is assigned.\n\nOn the exam, a good driver is one that the activity's cost depends on. Labor hours are a poor driver for setups, because a setup takes the same work whether the run is long or short. Be wary of a choice that says ABC makes product costs exact. An activity rate is still an average.",
           "followups": [
-            "How do I choose a cost driver?",
-            "How many activity pools does a company need?",
-            "Can ABC be used for selling costs too?"
+            "What are the five steps of ABC?",
+            "When do ABC and a traditional rate give the same answer?",
+            "Can ABC be used for selling and administrative costs?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.abc-two-stage-allocation.card-example.v1",
+          "id": "bar-activity-based-and-variable-costing.abc-two-stage-allocation.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. makes candles and first-aid kits and spends $30,000 a year on 1,000 inspections. The kits use only 5% of the labor hours but need 400 of the inspections, because every kit has to be checked closely.\n\n- Spread on labor hours: 5% × $30,000 = **$1,500** to the kits.\n- ABC: $30,000 ÷ 1,000 = $30 an inspection, and 400 × $30 = **$12,000**.\n\nLabor hours say nothing about how much inspecting a product needs, so the old system charged most of the kits' inspection cost to the candles.",
+          "text": "Koala Co. makes candles and first-aid kits and has $50,000 of overhead. The kits use only 5% of the labor hours.\n\n**One rate on labor hours.** The kits get 5% × $50,000 = $2,500.\n\n**ABC, stage one.** Koala finds that $30,000 of the overhead pays for 1,000 inspections and $20,000 pays for 100 setups.\n\n**ABC, stage two.**\n\n- Inspections: $30,000 ÷ 1,000 = $30 each. The kits need 400, so 400 × $30 = $12,000.\n- Setups: $20,000 ÷ 100 = $200 each. The kits need 30, so 30 × $200 = $6,000.\n\nThe kits' overhead is $12,000 + $6,000 = **$18,000**, not $2,500. The candles had been carrying the other $15,500.\n\n**Change one fact.** Suppose the kits needed only 50 inspections and 5 setups, which is 5% of each. ABC would charge 50 × $30 + 5 × $200 = $2,500, the same as the labor-hour rate. The two systems part ways only when a product's share of the activities differs from its share of the labor.",
           "followups": [
-            "How much inspection cost do the candles get?",
-            "What if both products needed equal inspection per labor hour?",
-            "How would setup costs be handled here?"
+            "How much overhead do the candles get under ABC?",
+            "Why would small batches need so many setups?",
+            "Which level of activity is a setup?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.abc-two-stage-allocation.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.abc-two-stage-allocation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Many companies set prices from product cost. When one broad rate spreads all the overhead, simple products carry costs that complicated ones cause. The company then charges too much for what it makes easily and too little for what gives it trouble, and customers respond by buying the wrong things from it.\n\nABC also shows managers what to work on. \"Overhead is $20 a labor hour\" suggests cutting labor hours, which may save almost nothing. \"Each setup costs $300\" points to something that can be changed: fewer setups, or quicker ones.",
+          "text": "Many companies set prices from product cost, so an error in the split of overhead turns into an error in the price list. Nothing in the accounts gives a warning, because total overhead is right either way.\n\nSuppose Bear Co. prices at cost plus 20%. Its plain table and its custom desk each have $70 of materials and labor, and one broad rate adds $30 of overhead to both. Each costs $100 and sells for $120. ABC would show that the table causes only $18 of overhead and the desk causes $90.\n\n- **The table** really costs $88. A competitor that knows this can quote $106 and still earn its 20%. Bear loses orders it could have filled at a profit.\n- **The desk** really costs $160. Bear loses $40 on each one it sells for $120, and customers are glad to buy more.\n\nSales drift toward the desk, and income falls while the product report shows a healthy profit on both. The owners pay for that.\n\nThe single rate also points cost cutters the wrong way. \"Overhead is $30 a unit\" suggests nothing useful. \"Each setup costs $200\" suggests fewer or quicker setups.",
           "followups": [
-            "When is ABC not worth the trouble?",
-            "Does GAAP allow ABC for inventory?",
-            "Which products usually turn out to be undercosted?"
+            "What signs suggest that product costs are distorted?",
+            "Is ABC worth it for a company with one product?",
+            "Which products does a volume-based rate usually undercost?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.abc-two-stage-allocation.card-plain": 1,
-        "bar-activity-based-and-variable-costing.abc-two-stage-allocation.card-example": 1,
-        "bar-activity-based-and-variable-costing.abc-two-stage-allocation.card-matters": 1
+        "bar-activity-based-and-variable-costing.abc-two-stage-allocation.card-example": 2,
+        "bar-activity-based-and-variable-costing.abc-two-stage-allocation.card-matters": 2,
+        "bar-activity-based-and-variable-costing.abc-two-stage-allocation.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "cdfd9ee3eec4",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.activity-levels.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Ask what makes a cost grow. One more unit: **unit-level**, such as machine power. One more production run: **batch-level**, such as a setup. One more product line: **product-sustaining**, such as keeping a design current. Only more plant capacity: **facility-level**.\n\nOnly the first rises with units.",
+          "id": "bar-activity-based-and-variable-costing.activity-levels.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each level names what has to happen before the cost goes up.\n\n- **Unit-level.** One more unit. Machine power is an example, and so is an inspection done on every unit. These costs rise with volume.\n- **Batch-level.** One more batch. A setup, a purchase order, or a move of materials costs the same for 20 units as for 2,000. What counts is the number of batches, so the cost per unit falls as batches get larger.\n- **Product-sustaining.** One more product line. Engineering design and keeping a parts list up to date go on as long as the product exists, whether it sells 10 units or 10,000.\n- **Facility-level.** The plant itself. Plant management and building depreciation support everything made there, and no product or batch causes them.\n\nThe levels explain why a volume-based rate goes wrong. A rate per unit or per labor hour is right for unit-level costs only. Applied to a setup or a design, it charges the high-volume product for work done for others.\n\nThey also guide the choice of driver. A batch-level pool needs a driver that counts batches, such as setups or purchase orders. Facility-level costs have no good driver, so many ABC systems leave them unallocated.\n\nA trap to watch for is to call a setup unit-level because machines are involved, or to call it fixed. A setup does vary, but with batches, not with units.",
           "followups": [
-            "What driver fits a batch-level cost?",
-            "Is inspection unit-level or batch-level?",
-            "What happens to facility-level costs in ABC?"
+            "Is a final inspection of every unit batch-level?",
+            "Why do facility-level costs have no good driver?",
+            "What driver fits a materials-handling pool?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.activity-levels.card-example.v1",
+          "id": "bar-activity-based-and-variable-costing.activity-levels.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. makes 1,000 chairs a month in 10 batches of 100. Then customers begin to order small lots, and it makes the same 1,000 chairs in 50 batches of 20. A setup costs $80.\n\n- **Unit-level:** power for the saws is the same, since the number of chairs is.\n- **Batch-level:** setups go from 10 × $80 = $800 to 50 × $80 = $4,000.\n- **Product-sustaining:** keeping the chair's design up to date costs the same.\n- **Facility-level:** the plant manager's salary does not move.\n\nA rate per chair would show no change at all, though Bear now spends $3,200 more a month.",
+          "text": "Bear Co. makes 1,000 chairs a month in 10 batches of 100. Its overhead is:\n\n| Level | Cost | Month's total |\n|---|---|---:|\n| Unit | Power, $2 a chair | $2,000 |\n| Batch | Setups, 10 at $80 | $800 |\n| Product-sustaining | Upkeep of the chair's design | $1,500 |\n| Facility | Plant manager's salary | $6,000 |\n\nCustomers then switch to small lots, and Bear makes the same 1,000 chairs in 50 batches of 20.\n\n- **Power** stays at $2,000, since the number of chairs is the same.\n- **Setups** rise to 50 × $80 = $4,000.\n- **Design upkeep and the salary** do not move.\n\nOverhead is $4,000 - $800 = **$3,200** higher on the same output. A rate based on the number of chairs would have predicted no change.\n\n**Change one fact.** Bear keeps its 10 batches of 100 but splits them between two chair designs. Power and setups stay where they were. Product-sustaining cost goes up, because a second design now has to be kept current. The volume of chairs and the salary are still the same.",
           "followups": [
-            "How should Bear charge customers for small lots?",
-            "What if Bear added a second chair design?",
-            "Would labor hours have caught the change?"
+            "What would happen to setup cost in batches of 200?",
+            "How would ABC charge customers for small lots?",
+            "Which of these costs would GAAP put in inventory?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.activity-levels.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.activity-levels.card-matters.v2",
           "preset": "card-matters",
-          "text": "A manager who thinks that all overhead follows volume will be wrong about what saves money. Cutting output by 10% trims the power bill but not the number of setups, unless there are fewer runs, and it leaves the engineers and the building untouched. The promised savings never arrive.\n\nThe same mistake makes small orders look harmless. With one rate per unit, a run of 20 seems to cost the same per unit as a run of 2,000, so the sales team accepts tiny orders at the standard price while the setup crew works overtime.",
+          "text": "Managers plan savings by asking which costs will fall when something changes. If they think that all overhead follows volume, the plan will be wrong before it starts.\n\nSuppose Grizzly Inc. has $500,000 of overhead and makes 100,000 units, and its reports say that overhead is $5 a unit. It cuts output by 10,000 units and budgets a saving of 10,000 × $5 = $50,000. The real mix is:\n\n- **Unit-level,** $100,000, or $1 a unit. This falls by $10,000.\n- **Batch-level,** $150,000. Grizzly runs the same number of smaller batches, so nothing is saved.\n- **Product-sustaining and facility-level,** $250,000. Nothing changes.\n\nThe saving is $10,000, not $50,000. Budgeted income is overstated by $40,000, and the company may already have promised that money to a lender or spent it.\n\nThe same belief makes small orders look harmless. At one rate per unit, a run of 20 seems to cost as much per unit as a run of 2,000. The sales team takes tiny orders at the standard price while the setup crew works overtime. Knowing the level of a cost tells a manager what to change: the size of the runs, the number of products, or the plant.",
           "followups": [
-            "How do I find savings at the batch level?",
-            "Which level does a design change belong to?",
-            "Do service companies have these levels too?"
+            "How would larger batches lower Grizzly's overhead?",
+            "What happens to these costs if a product is dropped?",
+            "Which level does purchasing belong to?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.activity-levels.card-plain": 2,
-        "bar-activity-based-and-variable-costing.activity-levels.card-example": 1,
-        "bar-activity-based-and-variable-costing.activity-levels.card-matters": 1
+        "bar-activity-based-and-variable-costing.activity-levels.card-example": 2,
+        "bar-activity-based-and-variable-costing.activity-levels.card-matters": 2,
+        "bar-activity-based-and-variable-costing.activity-levels.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "af6630548df2",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.classify-activity-level.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Look for the event that brings each cost.\n\nA machine is set up when a new batch starts, and it does not matter how many units are in it. Engineers design a product once, whether it sells 10 or 10,000. The building wears out with age even if a product is dropped. Power is used every time the machine makes one more unit.\n\nPurchase orders and moving materials are easy to misplace. They sound like general work, but each one happens for a particular run: one order, one trip across the floor, however many units it serves.",
+          "id": "bar-activity-based-and-variable-costing.classify-activity-level.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The test is what sets the activity off, not what it is called or how large it is. Ask what would have to happen for the company to do it one more time.\n\n- **Setups: one more batch.** The machine is reset before a run starts, and the work is the same however many units follow.\n- **Engineering design: one more product, or a change to one.** The engineers do the same work whether the product sells 10 units or 10,000.\n- **Building depreciation: nothing about the products.** It goes on if one product is dropped or another is added.\n- **Machine power: one more unit.** The machine runs a little longer for each one.\n\nPurchase orders and moving materials are the ones most often misplaced. They sound like general support for the plant, but each is done for a particular lot: one order, or one trip across the floor, however many units it serves.\n\nInspection can fall in either of two levels. Checking every finished unit is unit-level. Checking the first item of each run is batch-level. So read how the question says the work is done.\n\nAnother trap is to sort by fixed and variable. Setups and design are both fixed with respect to the number of units, yet they belong to different levels, and each needs its own driver. A traditional volume-based rate treats all four as if they were machine power.",
           "followups": [
-            "What driver would I use for purchase orders?",
-            "Where does equipment maintenance belong?",
-            "Can one department have costs at several levels?"
+            "What cost driver fits engineering design?",
+            "Which level do many ABC systems leave unallocated?",
+            "What does a volume-based rate do to batch-level costs?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.classify-activity-level.card-example.v1",
+          "id": "bar-activity-based-and-variable-costing.classify-activity-level.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries makes toys. Sort four of its costs:\n\n- Checking every finished toy before it is boxed: **unit-level**, since one more toy means one more check.\n- Ordering plastic for each production run: **batch-level**.\n- Keeping the parts list for its toy robot up to date: **product-sustaining**.\n- The plant manager's salary: **facility-level**.\n\nNow change one fact. If Panda checks only the first toy of each run, inspection becomes **batch-level**. The name of the activity does not settle the level; what sets it off does.",
+          "text": "Panda Industries makes toys and wants to sort four of its overhead costs. For each, ask what would make Panda do the work one more time.\n\n1. **Checking every finished toy before it is boxed.** One more toy means one more check: **unit-level**.\n2. **Ordering plastic for each production run.** One more run means one more order, whether the run is 50 toys or 5,000: **batch-level**.\n3. **Keeping the parts list for its toy robot up to date.** This goes on as long as the robot is in the catalog: **product-sustaining**.\n4. **The plant manager's salary.** No toy, run, or product line sets it off: **facility-level**.\n\n**Change one fact.** Panda decides to check only the first toy of each run. Inspection moves from unit-level to **batch-level**. The driver should change with it, from toys inspected to number of runs. If Panda makes 10,000 toys in 20 runs, the driver volume drops from 10,000 to 20. The name of the activity and the people who do it are the same as before.",
           "followups": [
-            "What driver would Panda use for the parts list?",
-            "How would the salary be treated in product costs?",
+            "How is the activity rate for the ordering pool computed?",
+            "Would Panda allocate the plant manager's salary to toys?",
             "What if plastic were ordered once a year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.classify-activity-level.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.classify-activity-level.card-matters.v2",
           "preset": "card-matters",
-          "text": "The level decides the driver, and the driver decides who pays. Spread engineering design over units made, and an old bestseller that needs no engineering picks up most of the bill, simply because it sells well. The new gadget that kept the engineers busy all year looks cheap, gets a low price, and is praised as a success.\n\nTreat a facility-level cost as if it were driven by batches, and managers will be told that fewer setups will lower the building's depreciation. They will plan for savings that cannot happen.",
+          "text": "The level decides which driver fits, and the driver decides which product pays. A cost put at the wrong level sends its bill to the wrong product.\n\nTake Koala Co., which spends $90,000 a year on engineering design. Nearly all of the work, $80,000 of it, is for a new lamp that sells 1,000 units. The rest is for an old lamp that sells 29,000. Koala treats design as unit-level and spreads it over all 30,000 lamps, at $90,000 ÷ 30,000 = $3 each.\n\n- **The new lamp** is charged 1,000 × $3 = $3,000 instead of $80,000. It looks cheap to make, gets a low price, and is praised as a success.\n- **The old lamp** is charged $87,000 instead of $10,000. It looks weak, and someone suggests cutting it.\n\nKoala could end up dropping the product that pays for the other one.\n\nThe opposite mistake wastes effort. If building depreciation is treated as batch-level, a report will say that fewer setups lower it. Managers will run longer batches, wait for the saving, and never see it, because the building costs the same however the work is scheduled.",
           "followups": [
-            "How are product-sustaining costs assigned to a product?",
-            "Who in a company decides the levels?",
-            "What if a cost seems to fit two levels?"
+            "Would Koala avoid the design cost by dropping the new lamp?",
+            "How does ABC choose a driver for each pool?",
+            "Why do low-volume products often look cheaper than they are?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.classify-activity-level.card-plain": 1,
-        "bar-activity-based-and-variable-costing.classify-activity-level.card-example": 1,
-        "bar-activity-based-and-variable-costing.classify-activity-level.card-matters": 1
+        "bar-activity-based-and-variable-costing.classify-activity-level.card-example": 2,
+        "bar-activity-based-and-variable-costing.classify-activity-level.card-matters": 2,
+        "bar-activity-based-and-variable-costing.classify-activity-level.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "845d2eef61ac",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.facility-level-costs.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The factory building is there whatever is made inside it. No product causes its depreciation, and none could make it smaller. You could divide it by floor space, by units, or by labor hours, and each would give a different answer with no way to say which is right.\n\nABC exists to charge products for what they use. Where there is no honest way to measure use, many companies stop rather than invent one. They leave the cost whole and ask all the products together to earn enough to cover it.",
+          "id": "bar-activity-based-and-variable-costing.facility-level-costs.card-detail.v1",
+          "preset": "card-detail",
+          "text": "ABC charges a product for what it uses, and no product uses a building or a plant manager in a way that can be measured. The cost is there whatever is made and does not change with units, batches, or product lines. So there is no driver that explains it.\n\nA company could still divide the cost by floor space, units, or labor hours. Each base gives a different answer, and nothing shows which is right. The product costs would look precise while resting on a choice someone made. Many ABC systems therefore keep facility-level costs in one amount and ask all the products together to earn enough to cover it.\n\nTwo distinctions matter:\n\n- **Facility-level and product-sustaining costs.** Neither varies with volume. But a product-sustaining cost, such as engineering design, supports one product line, so it can be charged to that line. A facility-level cost supports them all.\n- **Internal ABC reports and GAAP inventory.** Leaving the cost out is a choice for internal decisions. GAAP requires absorption costing, so fixed factory overhead, including the depreciation of the factory building, is still part of the cost of inventory in the financial statements.\n\nOn the exam, look for \"unallocated\" together with a reason such as \"no meaningful cost driver.\" A choice that says the cost is unallocated because it is small, or because it is a selling cost, gives the wrong reason.",
           "followups": [
-            "How does this fit with GAAP inventory costs?",
-            "Which other costs are facility-level?",
-            "How do prices cover costs that are not allocated?"
+            "Which costs besides depreciation are facility-level?",
+            "What does absorption costing put in inventory?",
+            "How do facility-level costs affect a keep-or-drop decision?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.facility-level-costs.card-example.v1",
+          "id": "bar-activity-based-and-variable-costing.facility-level-costs.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc.'s plant has $120,000 of building depreciation and two products. Ice cream takes up 75% of the floor but is only one third of the units made; frozen yogurt is the rest.\n\n- By floor space, ice cream gets $90,000.\n- By units, ice cream gets $40,000.\n\nIts reported cost moves by $50,000, and nothing in the plant has changed. So for its ABC report, Polar leaves the $120,000 out of both products. It charges each one for the setups and inspections it uses, and then checks whether the two together earn more than $120,000.",
+          "text": "Polar Inc.'s plant has $120,000 of building depreciation. Ice cream takes 75% of the floor but is only one third of the units. Frozen yogurt is the rest. After the setups and inspections each uses, ice cream earns $100,000 and yogurt earns $70,000.\n\nAllocate the building two ways:\n\n| After building cost | Ice cream | Yogurt |\n|---|---:|---:|\n| By floor space ($90,000 and $30,000) | $10,000 | $40,000 |\n| By units ($40,000 and $80,000) | $60,000 | ($10,000) |\n\nYogurt is either the stronger product or a loser, and nothing in the plant has changed. The ranking comes from the formula.\n\nSo Polar leaves the $120,000 unallocated. The two products together earn $100,000 + $70,000 = $170,000, which covers the building and leaves $50,000.\n\n**Change one fact.** Yogurt moves to its own building, with $25,000 of depreciation. No other product uses that building, so its cost can be charged to yogurt without guessing.",
           "followups": [
-            "What if one product had its own building?",
-            "Would Polar include depreciation in inventory for GAAP?",
-            "How would this affect a decision to drop yogurt?"
+            "What would Polar lose by dropping yogurt?",
+            "Would inventory under GAAP include this depreciation?",
+            "What level are the setups in this example?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.facility-level-costs.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.facility-level-costs.card-matters.v2",
           "preset": "card-matters",
-          "text": "A made-up share of the building can turn a good product into a weak one on paper. Its manager is then judged on a number nobody can control, and spends the budget meeting arguing for a different formula instead of fixing something real. If prices follow, customers pay for an arbitrary choice.\n\nLeaving the cost out has a danger of its own. Someone still has to remember that it exists: a line of products that all look profitable may not, together, pay for the plant. And this is a choice for internal reports; under GAAP, the depreciation of a factory is still part of inventory cost.",
+          "text": "An arbitrary share of a common cost can make a good product look bad, and people act on what the report says.\n\nSuppose Kodiak Co. spreads $200,000 of plant management and depreciation over its products by labor hours. Its hand-finished stools earn $30,000 after every cost they cause. They use a lot of labor, so they are assigned $45,000 of the plant's cost and show a loss: $45,000 - $30,000 = $15,000.\n\nKodiak drops the stools. The $200,000 does not change by a dollar. Company income falls by the $30,000 the stools were earning, and their $45,000 share moves to the other products, which now look weaker than they did.\n\nThere are quieter costs too. A manager judged on a share of the building cannot control the result, and spends the budget meeting arguing for another formula.\n\nLeaving the cost out has its own danger. Every product may show a profit while together they earn less than the $200,000 the plant costs. So the unallocated amount has to stay in view, as a hurdle for the products as a group.",
           "followups": [
-            "Why does GAAP require factory depreciation in inventory?",
-            "How do managers judge products with unallocated costs?",
-            "Are product-sustaining costs ever left out too?"
+            "Which costs are relevant when deciding to drop a product?",
+            "Are product-sustaining costs avoidable when a product is dropped?",
+            "What base does a traditional system use to spread overhead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.facility-level-costs.card-plain": 1,
-        "bar-activity-based-and-variable-costing.facility-level-costs.card-example": 1,
-        "bar-activity-based-and-variable-costing.facility-level-costs.card-matters": 1
+        "bar-activity-based-and-variable-costing.facility-level-costs.card-example": 2,
+        "bar-activity-based-and-variable-costing.facility-level-costs.card-matters": 2,
+        "bar-activity-based-and-variable-costing.facility-level-costs.card-detail": 1
       }
     },
     {
@@ -194,37 +198,37 @@
       "hash": "3630a1cf61a0",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.abc-overhead-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "It works like a price list. First the company works out what each service costs: a setup is $250, and an hour of inspection is $20. Then Product A pays for what it used, just as a customer would pay at a counter: 50 setups and 600 hours of inspection.\n\nThe two halves of its $24,500 bill are nearly the same size for different reasons. A used only an eighth of the setups but a fifth of the inspection hours. A single rate for all overhead would have blurred the two together.",
+          "id": "bar-activity-based-and-variable-costing.abc-overhead-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Product A's $24,500 is a bill for what it used, priced activity by activity. The company first works out what one unit of each service costs, and A then pays for its own quantity.\n\n- **The rates belong to the whole plant.** A setup costs $250 because all 400 setups share $100,000. An inspection hour costs $20 because all 3,000 hours share $60,000. Neither rate depends on Product A.\n- **The quantities belong to A.** It used 50 setups and 600 inspection hours.\n\nA's share is different in each pool. It used 50 ÷ 400 = 12.5% of the setups but 600 ÷ 3,000 = 20% of the inspection hours. That is why ABC keeps the pools apart. Any single base would force one percentage on both.\n\nThe rest of the overhead does not vanish. The pools total $160,000, so other products are charged $160,000 - $24,500 = $135,500.\n\nNotice what the answer is not. It is overhead only, so A's materials and labor still have to be added to get its full manufacturing cost. It is also a total for all of A's units, so a cost per unit needs the number of units made.\n\nAn exam question may add a fact that ABC does not use, such as A's share of labor hours. That is there for a traditional allocation. For ABC, use only each pool's cost, its total driver volume, and the product's own use.",
           "followups": [
-            "Who pays for the other 350 setups?",
-            "How would Product A lower its overhead?",
-            "What if some setup capacity goes unused?"
+            "How would I get A's overhead per unit?",
+            "What would a labor-hour allocation need that is not given?",
+            "Which level of activity are these two pools?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.abc-overhead-computation.card-steps.v1",
+          "id": "bar-activity-based-and-variable-costing.abc-overhead-computation.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Price each activity.** Divide each pool by its whole volume, for all products.\n   - Setups: $100,000 ÷ 400 = $250 each\n   - Inspections: $60,000 ÷ 3,000 = $20 an hour\n2. **Charge Product A for its use.**\n   - Setups: 50 × $250 = $12,500\n   - Inspections: 600 × $20 = $12,000\n3. **Add them.** $12,500 + $12,000 = **$24,500**.\n\nYou can check with shares: A has 50/400 = 12.5% of the setups and 600/3,000 = 20% of the hours.\n\nThe slip to avoid is dividing a pool by A's own use, $100,000 ÷ 50, which would charge A for everyone's setups. Another is averaging the two rates; each pool keeps its own.",
+          "text": "1. **Find the setup rate.** Divide the pool by the setups for all products: $100,000 ÷ 400 = $250 a setup. The whole volume goes in the denominator, because the whole pool is in the numerator.\n2. **Find the inspection rate.** $60,000 ÷ 3,000 = $20 an hour. It gets its own rate because it has its own driver.\n3. **Charge A for its setups.** 50 × $250 = $12,500.\n4. **Charge A for its inspection hours.** 600 × $20 = $12,000.\n5. **Add the two charges.** $12,500 + $12,000 = **$24,500**.\n\nYou can check the answer with shares. A used 12.5% of the setups, and 12.5% × $100,000 = $12,500. It used 20% of the hours, and 20% × $60,000 = $12,000.\n\nThe mistake to avoid is dividing each pool by A's own use: $100,000 ÷ 50 = $2,000 a setup and $60,000 ÷ 600 = $100 an hour. Multiply back by A's use and you get $100,000 + $60,000 = $160,000. That charges A for everyone's setups and inspections.",
           "followups": [
-            "How do I get overhead per unit from here?",
-            "What would a labor-hour allocation have given?",
-            "What costs besides overhead does Product A have?"
+            "What if A needed 80 setups instead of 50?",
+            "How much overhead goes to the other products?",
+            "Why not combine both pools into one rate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.abc-overhead-computation.card-matters.v2",
+          "id": "bar-activity-based-and-variable-costing.abc-overhead-computation.card-matters.v3",
           "preset": "card-matters",
-          "text": "The two rates tell Product A's manager what drives the bill. Running larger batches and cutting 50 setups to 25 would take 25 × $250 = $6,250 off A's cost. A single overhead rate based on labor would never show that, and the manager might chase labor savings that change nothing.\n\nThe figure still needs care. The company saves the $6,250 only if it really spends less on setups, by using fewer hours or people. If the setup crew stays the same size, A's cost falls and the other products' cost rises, and the company as a whole is no better off.",
+          "text": "A product's overhead feeds its price, its reported profit, and any decision to keep it, so the amount has to follow what the product uses.\n\nSuppose Product A takes 40% of the plant's labor hours. A labor-hour system would charge it 40% × $160,000 = $64,000, against $24,500 under ABC. That is $39,500 too much. If A sells 1,000 units, each one appears to cost $39.50 more than it does. The company quotes too high, loses the business to a competitor, and still has the same setup crew and inspectors to pay. Their cost lands on the products that are left, and company income falls.\n\nThe two rates also show A's manager what drives the bill. Cutting its setups from 50 to 25 would lower A's charge by 25 × $250 = $6,250. A labor-hour rate would send the same manager looking for labor to cut, which changes neither pool.\n\nOne caution goes with that number. The company saves the $6,250 only if it spends less on setups. If the crew stays the same size, A's charge falls and the rate for everyone else goes up.",
           "followups": [
-            "Is a setup a unit-level or a batch-level activity?",
-            "How often should activity rates be updated?",
-            "How would this number affect A's price?"
+            "Which products does a labor-hour rate usually overcharge?",
+            "When is ABC not worth the extra effort?",
+            "Would dropping Product A save the whole $24,500?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -232,8 +236,9 @@
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.abc-overhead-computation.card-plain": 1,
-        "bar-activity-based-and-variable-costing.abc-overhead-computation.card-steps": 1,
-        "bar-activity-based-and-variable-costing.abc-overhead-computation.card-matters": 2
+        "bar-activity-based-and-variable-costing.abc-overhead-computation.card-steps": 2,
+        "bar-activity-based-and-variable-costing.abc-overhead-computation.card-matters": 3,
+        "bar-activity-based-and-variable-costing.abc-overhead-computation.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "2e4641d87ae5",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.abc-vs-labor-hours.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The product takes little labor, 10% of the hours, but its small runs mean that machines are constantly being reset for it: 100 of 500 setups, or 20%. The labor-hour method looks only at the first fact and charges it 10% of the setup cost. ABC looks at the setups themselves and charges it 20%.\n\nThe $20,000 difference did not go away under the old method. Other products paid it, though they caused none of it.",
+          "id": "bar-activity-based-and-variable-costing.abc-vs-labor-hours.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each method charges the product a share of the same $200,000, and they measure the share differently. Labor hours give it 10%, because it used 10% of the labor. ABC gives it 100 ÷ 500 = 20%, because it used 20% of the setups. Setup cost follows setups, so ABC is closer to the truth.\n\nThe product has so many setups for its labor because it is made in small runs. The machines are reset for each run, however few units come out. Labor hours cannot see that. They measure how long people worked on the units, not how often the line was stopped.\n\n**Where the $20,000 goes.** Total setup cost is $200,000 under both methods, so whatever one product is undercharged, the others are overcharged. The labor-hour system puts $180,000 on them, and ABC puts $160,000.\n\n**What decides the direction.** Compare two shares: the product's share of the old base and its share of the activity's driver.\n\n- Driver share larger: the old method **undercosts** the product, as here.\n- Driver share smaller: the old method **overcosts** it.\n- Shares equal: the two methods agree.\n\nExam questions may ask which way the error runs. A product that is undercosted looks more profitable than it is, and the reader is tempted to say the reverse. Also check which cost is being split. Here it is setup cost alone, so the $20,000 is not the error in the product's total overhead.",
           "followups": [
-            "Why would a specialty product need so many setups?",
-            "When would the two methods agree?",
-            "What does this do to the price of the other products?"
+            "When would the two methods agree on this product?",
+            "How does batch size affect the number of setups?",
+            "What does undercosting do to a cost-plus price?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.abc-vs-labor-hours.card-steps.v1",
+          "id": "bar-activity-based-and-variable-costing.abc-vs-labor-hours.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Labor hours:** the product takes the same share of setup cost as of labor. 10% × $200,000 = **$20,000**.\n2. **ABC, find the rate:** $200,000 ÷ 500 setups = $400 a setup.\n3. **ABC, charge the use:** 100 × $400 = **$40,000**.\n4. **Compare.** $40,000 - $20,000 = $20,000 of cost that the labor-hour method put on other products.\n\nA quick check is to compare shares: 100 ÷ 500 = 20% of setups against 10% of labor, so ABC doubles the cost.\n\nThe slip is reading the direction backward. The labor-hour figure is too **low** for this product, so the product is **undercosted**, and the others are overcosted.",
+          "text": "1. **Allocate on labor hours.** The product takes the same share of setup cost as of labor: 10% × $200,000 = **$20,000**. The setups play no part in this method.\n2. **Find the ABC rate.** Divide the pool by all the setups: $200,000 ÷ 500 = $400 a setup.\n3. **Charge the product for its use.** 100 × $400 = **$40,000**.\n4. **Compare.** $40,000 - $20,000 = $20,000. The labor-hour figure is the lower one, so that method undercosts the product by $20,000.\n\nA quick check uses shares. The product has 100 ÷ 500 = 20% of the setups and 10% of the labor, so ABC should give it exactly twice as much, and it does.\n\nAn easy mistake is to carry the 10% into the ABC step and charge the product for 10% × 500 = 50 setups. That gives 50 × $400 = $20,000 and makes the two methods seem to agree. Once the driver is setups, the labor percentage has no further use.",
           "followups": [
-            "What if the product had 5% of the setups?",
-            "How much would each unit's cost change?",
-            "What other pools might shift cost the same way?"
+            "How much setup cost do the other products get?",
+            "What if the product used only 25 setups?",
+            "How would a second activity pool be added?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.abc-vs-labor-hours.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.abc-vs-labor-hours.card-matters.v2",
           "preset": "card-matters",
-          "text": "Say the product sells 1,000 units a year. Labor hours hide $20 of cost in each one. The company adds its usual markup to a cost that is too low, sells the product at a bargain, and wonders why so many orders for it arrive.\n\nMeanwhile, the products carrying the extra $20,000 are quoted too high and lose bids to competitors that cost them properly. Sales look busy while profit slips, and since total setup cost is $200,000 under either method, nothing in the total warns anyone. Only the split shows it.",
+          "text": "A cost that is too low feels like good news, so nobody questions it, and the company keeps selling at a price that does not pay for the work.\n\nSuppose this specialty product sells 1,000 units a year. Labor hours leave $20,000 ÷ 1,000 = $20 of cost out of each one. With other costs of $180 and $20 of setup cost, the report says $200, and the company sets a price of $215. The real cost is $220. Every sale loses $5 while the product report shows a $15 profit.\n\nCustomers notice the bargain and order more. Each order brings another small run and another setup. Meanwhile the standard products carry the missing $20,000. They are quoted too high and lose bids to competitors that cost them properly.\n\nTotal setup cost in the ledger is right the whole time, so the financial statements show only that income is slipping, not why. The owners lose the money, and the sales team may be rewarded for a growing line that shrinks profit. Only the split by setups shows where the loss comes from.",
           "followups": [
-            "Should the company raise the product's price?",
-            "Could fewer, larger batches solve the problem?",
-            "What signs suggest that product costs are distorted?"
+            "What pattern of lost orders hints at this problem?",
+            "Would making larger batches fix the loss?",
+            "Why do specialty products need more setups per unit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.abc-vs-labor-hours.card-plain": 1,
-        "bar-activity-based-and-variable-costing.abc-vs-labor-hours.card-steps": 1,
-        "bar-activity-based-and-variable-costing.abc-vs-labor-hours.card-matters": 1
+        "bar-activity-based-and-variable-costing.abc-vs-labor-hours.card-steps": 3,
+        "bar-activity-based-and-variable-costing.abc-vs-labor-hours.card-matters": 2,
+        "bar-activity-based-and-variable-costing.abc-vs-labor-hours.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "ce1e3ab29ddb",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.abc-cost-shift.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Resetting a machine takes the same hour whether the next run is 5,000 units or 50. Spread over 5,000 units, that hour is almost nothing for each. Spread over 50, it is a lot.\n\nA rate based on volume cannot see this. It charges both products the same amount for each unit or labor hour, so the big seller, with most of the volume, pays for most of the setups, including ones made for the small run. ABC sends those costs back to the small run. That is why the specialty item's cost usually jumps and the bestseller's falls a little.",
+          "id": "bar-activity-based-and-variable-costing.abc-cost-shift.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The shift comes from batch-level and product-sustaining work, the kind that does not grow with units. Resetting a machine takes the same hour whether the next run is 5,000 units or 50. Keeping a design current takes the same engineering time for a bestseller as for an item that sells a few hundred.\n\nA volume-based rate cannot see that. It charges every unit, or every labor hour, the same amount. The high-volume product has most of the units and hours, so it pays for most of the setups, including those made for the small runs. ABC charges by setups, and the cost goes back to the product that caused it.\n\n**The change per unit is lopsided.** The dollars that leave one product equal the dollars that reach the other, since total overhead is the same. But the high-volume product spreads its relief over many units, while the specialty product spreads its increase over few. The first falls a little, and the second may jump several times over.\n\n**Usually, not always.** The direction depends on how each product uses the activities. A low-volume product that is simple and made in one long run may pick up no cost at all. If products use every activity in proportion to volume, nothing moves.\n\nOn the exam, keep cost and profit apart. The old system **overcosts** the high-volume product, so it **understates** that product's profit, and the reverse holds for the specialty item. \"Overpriced\" on the card assumes that prices are set from cost.",
           "followups": [
-            "Does ABC always shift cost toward low-volume products?",
-            "Why is the change per unit so large for specialty items?",
-            "Does the total overhead change?"
+            "When does switching to ABC change nothing?",
+            "Which activities are batch-level?",
+            "What happens to total company income after the switch?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.abc-cost-shift.card-example.v1",
+          "id": "bar-activity-based-and-variable-costing.abc-cost-shift.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. makes 9,000 standard mugs in 3 setups and 1,000 custom mugs in 7. Each setup costs $500, so setups cost $5,000 in all.\n\n| Setup cost | Standard mugs | Custom mugs |\n|---|---:|---:|\n| Spread by units | $4,500 ($0.50 each) | $500 ($0.50 each) |\n| By setups (ABC) | $1,500 (about $0.17 each) | $3,500 ($3.50 each) |\n\nABC moves $3,000 from the standard mugs to the custom ones. For each standard mug that is only $0.33, but for each custom mug it is $3.00, because so few of them share it.",
+          "text": "Kodiak Co. makes 9,000 standard mugs in 3 setups and 1,000 custom mugs in 7 setups. Each setup costs $500, so setups cost 10 × $500 = $5,000 in all.\n\n| Setup cost | Standard mugs | Custom mugs |\n|---|---:|---:|\n| Spread by units | $4,500 ($0.50 each) | $500 ($0.50 each) |\n| By setups (ABC) | $1,500 (about $0.17 each) | $3,500 ($3.50 each) |\n\n1. **By units,** each mug costs $5,000 ÷ 10,000 = $0.50, whatever it is.\n2. **By setups,** the standard mugs pay 3 × $500 = $1,500 and the custom mugs pay 7 × $500 = $3,500.\n3. **The shift** is $4,500 - $1,500 = **$3,000**. It takes about $0.33 off each standard mug and adds $3.00 to each custom mug, because so few custom mugs share it.\n\n**Change one fact.** All the custom mugs are made in a single run. Now there are 4 setups costing $2,000. ABC gives the custom mugs $500, or $0.50 each, and the $3.50 is gone. What made them costly was the number of small runs, not their low volume as such.",
           "followups": [
             "What should Kodiak do about the custom mug's price?",
-            "What if custom mugs were made in one setup?",
-            "Would splitting by labor hours be any better?"
+            "Would splitting setup cost by labor hours be better?",
+            "Which mug was the old system overcosting?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.abc-cost-shift.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.abc-cost-shift.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company with a volume-based rate often sees a puzzling pattern. It keeps losing its biggest, simplest orders to competitors, while odd little jobs that no one else wants pour in. Managers may blame the sales team or the market.\n\nThe real cause is their own cost report. It overstates what the simple products cost, so those are quoted too high, and understates the specialty work, so that is sold for less than it takes to make. Each month the mix moves toward the jobs that lose money. ABC shows it in time to raise some prices and win back the others.",
+          "text": "A company with a volume-based rate often sees a puzzling pattern. It keeps losing its large, simple orders to competitors, while small specialty jobs that no one else wants pour in. The managers blame the sales team or the market, when the cause is their own cost report.\n\nFollow one case. Sloth Bear Co. sells a standard shelf at cost plus 10%. The report puts its cost at $50, so it quotes $55. Too much overhead is in that figure, and the true cost is $44. A competitor quotes $52 and wins an order for 10,000 shelves. At $52, Sloth Bear would have earned $8 a shelf, or $80,000.\n\nIt fills the idle time with special orders. The report says that one costs $60, and it charges $66. The true cost is $90, so each one loses $24.\n\nGross margin falls year after year while the report shows a 10% markup on everything sold. Each round of lost standard orders leaves the overhead on fewer units, which pushes the quotes higher still. The owners lose, and so do the workers on the standard line.",
           "followups": [
-            "What if customers refuse the higher specialty price?",
-            "Can a company keep a low-margin specialty product on purpose?",
-            "Would larger specialty batches fix the problem?"
+            "What three conditions make ABC worth its cost?",
+            "Could larger specialty batches lower the $90?",
+            "Does ABC say to stop selling specialty products?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.abc-cost-shift.card-plain": 1,
-        "bar-activity-based-and-variable-costing.abc-cost-shift.card-example": 1,
-        "bar-activity-based-and-variable-costing.abc-cost-shift.card-matters": 1
+        "bar-activity-based-and-variable-costing.abc-cost-shift.card-example": 2,
+        "bar-activity-based-and-variable-costing.abc-cost-shift.card-matters": 2,
+        "bar-activity-based-and-variable-costing.abc-cost-shift.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "dc026d93de66",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.when-abc-pays-off.card-plain.v1",
-          "preset": "card-plain",
-          "text": "ABC takes work: someone has to define activities, count setups and inspections, and keep the rates current. That work pays only when a simpler system would mislead someone who will act on the answer.\n\nSo three things have to come together. There must be enough overhead for a wrong split to matter. The products must use it in different ways; if they all use it alike, a single rate is already right. And the cost must feed a real decision, such as a price or whether to buy a part outside. If any one is missing, better numbers change little.",
+          "id": "bar-activity-based-and-variable-costing.when-abc-pays-off.card-detail.v1",
+          "preset": "card-detail",
+          "text": "ABC takes real work. Someone has to define the activities, count setups and inspections, and keep the rates current. That effort pays only when a simpler system would give a wrong cost to someone who will act on it. Each condition supplies one part of that.\n\n1. **Overhead is large.** ABC changes only the split of overhead. If overhead is a small part of total cost, even a bad split barely moves a product's cost.\n2. **Products differ.** Batch size, complexity, and support have to vary, so that products use activities in proportions that differ from their volumes. If they all use every activity in line with volume, one rate already gives about the right answer.\n3. **Costs drive decisions.** Prices, product mix, and outsourcing choices rest on product cost. If no one uses the figure, a better one changes nothing.\n\nThe conditions work together, so one missing condition can be enough to make ABC a poor investment. The clearest case is a company with a single product. All the overhead belongs to that product under any method, however large it is.\n\nThere is a warning sign that all three are present: the company loses its high-volume products to competitors while it wins specialty work that no one else wants. Its costs overstate the first and understate the second.\n\nOn the exam, \"diverse products\" points toward ABC, and \"one product\" or \"similar products\" points away. ABC is not limited to factories either. Service firms use it for engagements and customers.",
           "followups": [
-            "What signs show that the current system is failing?",
-            "Can a company use ABC in only one department?",
-            "What does it cost to keep ABC running?"
+            "How do service firms use ABC?",
+            "Why does a volume-based rate undercost specialty products?",
+            "What are the four levels of activities?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.when-abc-pays-off.card-example.v1",
+          "id": "bar-activity-based-and-variable-costing.when-abc-pays-off.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. makes one kind of bucket. Overhead is 60% of its cost, yet ABC would tell it nothing: whatever the method, all the overhead belongs to the buckets.\n\nThen Cub adds 40 custom versions, made in runs of anywhere from 10 to 5,000, and quotes each at cost plus 20%. Now all three conditions hold. Overhead is large, the versions use setups very differently for their volume, and every quote rests on product cost. A run of 10 priced from an average rate could easily be sold below what it costs.",
+          "text": "Cub Co. makes one kind of bucket. Overhead is 60% of its cost, yet ABC would tell it nothing, because all the overhead belongs to that bucket whatever the method.\n\nThen Cub adds 40 custom versions, made in runs of 10 to 5,000, and quotes each at cost plus 20%. All three conditions now hold: large overhead, runs of very different sizes, and prices based on cost.\n\nLook at one run of 10 buckets:\n\n- **With an average rate:** $4 of materials and labor plus $3 of overhead is $7 a bucket. The quote is $7 × 1.2 = $8.40 each, or **$84** for the run.\n- **With ABC:** a setup costs $150, which is $15 a bucket. Add $4 of materials and labor and $1 of machine power, and each costs $20, or **$200** for the run.\n\nCub would lose $200 - $84 = $116 on the order without knowing it.\n\n**Change one fact.** Every version is made in runs of 1,000 and needs the same support. The products no longer differ in how they use setups, so one rate gives about the same costs as ABC, and the extra record keeping buys nothing.",
           "followups": [
-            "What if overhead were only 5% of cost?",
-            "Which activities should Cub track first?",
-            "What if prices were set by the market?"
+            "What price would cover the run of 10?",
+            "What if overhead were only 5% of Cub's cost?",
+            "Which activity level is the $150 setup?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.when-abc-pays-off.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.when-abc-pays-off.card-matters.v2",
           "preset": "card-matters",
-          "text": "Companies get this wrong in both directions. Some pay consultants to build a system with dozens of activity rates, for products that are nearly alike, and end up with the costs they already had and a tracking chore that staff soon stop doing carefully.\n\nOthers keep one simple rate for a plant that has become complicated. There the cost shows up elsewhere: specialty orders priced below cost, or a part sent to an outside supplier because its in-house cost was overstated, while the overhead it was carrying stays behind. The test is whether a better number would change a decision.",
+          "text": "Companies get this decision wrong in both directions, and each mistake costs money.\n\n**Too much system.** A company whose products are nearly alike pays to build dozens of activity rates. It ends up with the costs it already had and a tracking chore that staff soon do carelessly. The design and running cost is an expense with nothing to show for it.\n\n**Too little.** Suppose Bear Co. keeps one plantwide rate after its products have become very different. The rate puts $40 of overhead on a simple bracket that causes only $15. With $30 of other costs, the bracket appears to cost $70 to make. A supplier offers it for $55, and Bear buys it outside.\n\nThe bracket really cost $45. Bear now pays $10 more for each one, and the overhead it had been wrongly carrying stays in the plant and moves to other products. On 20,000 brackets a year, that is 20,000 × $10 = $200,000 of lost income from a choice that the report showed as a saving.\n\nSo the question to ask is not whether ABC is more accurate, since it usually is. It is whether a more accurate cost would change what the company does.",
           "followups": [
-            "How does ABC help an outsourcing decision?",
-            "Are departmental rates a cheaper middle step?",
-            "Do service companies meet these conditions?"
+            "Which costs are relevant in an outsourcing decision?",
+            "What symptom suggests the traditional costs are wrong?",
+            "Why does ABC cost more to run than one rate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.when-abc-pays-off.card-plain": 1,
-        "bar-activity-based-and-variable-costing.when-abc-pays-off.card-example": 1,
-        "bar-activity-based-and-variable-costing.when-abc-pays-off.card-matters": 1
+        "bar-activity-based-and-variable-costing.when-abc-pays-off.card-example": 2,
+        "bar-activity-based-and-variable-costing.when-abc-pays-off.card-matters": 2,
+        "bar-activity-based-and-variable-costing.when-abc-pays-off.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "76bb41a458bb",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.abc-keep-or-drop.card-plain.v2",
-          "preset": "card-plain",
-          "text": "ABC shows how much activity a product uses, not which costs would disappear if it were dropped. A salaried setup crew is paid anyway, and the building stays.\n\nSo compare the lost sales with the costs that would actually end. A product showing a loss may still help.",
+          "id": "bar-activity-based-and-variable-costing.abc-keep-or-drop.card-detail.v1",
+          "preset": "card-detail",
+          "text": "ABC answers the question \"what does this product use?\" A keep-or-drop decision asks a different one: \"what would change without it?\" A product can use a great deal of activity that the company would go on paying for anyway.\n\nGo through the allocated costs level by level:\n\n- **Unit-level and batch-level.** Some of these end with the product, such as power or temporary setup workers. Others do not. A salaried setup crew is paid the same with fewer setups, unless the company cuts the crew.\n- **Product-sustaining.** The work for the product stops, but the engineers may stay on the payroll and turn to something else.\n- **Facility-level.** Plant management and depreciation go on in full.\n\nThere is also a problem in the rate itself. It is an average, the pool's cost divided by all its volume. If a setup rate is $300, that does not mean one setup fewer saves $300.\n\nSo the decision needs its own computation. Compare the revenue lost with the costs that would actually go away. If the lost revenue is larger, dropping the product lowers company income, whatever loss the ABC report shows. If the space could be put to better use, count what it would earn as well.\n\nABC is still useful here. A reported loss is a good reason to look closer, or to change batch sizes and prices. On the exam, reject a choice that drops the product because its allocated cost exceeds its margin.",
           "followups": [
-            "How do I tell which costs would go away?",
-            "What could the freed-up capacity be used for?",
-            "Is ABC useless for this decision, then?"
+            "What makes a cost relevant to a decision?",
+            "Why are facility-level costs often left unallocated?",
+            "How could larger batches make the product profitable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.abc-keep-or-drop.card-example.v1",
+          "id": "bar-activity-based-and-variable-costing.abc-keep-or-drop.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries' puzzle line earns $50,000 a year after its variable costs. ABC allocates $65,000 of activity costs to it, so it reports a **$15,000 loss**.\n\nLooking closer, $20,000 of the $65,000 pays temporary workers hired for its setups, who would not be needed. The other $45,000 is its share of staff engineers and the building, which would stay.\n\nDropping puzzles gives up $50,000 and saves $20,000. Panda's income would **fall by $30,000**. Puzzles should stay, unless the space could earn more than $30,000 doing something else.",
+          "text": "Panda Industries' puzzle line earns $50,000 a year after its variable costs. ABC allocates $65,000 of activity costs to it, so it reports a **$15,000 loss**.\n\nBefore dropping it, Panda asks what each part of the $65,000 would do:\n\n1. **Temporary setup workers, $20,000.** They were hired for puzzles and would not be needed. This cost would go away.\n2. **Staff engineers and the building, $45,000.** Panda would keep both, and this share would move to the other products.\n\nDropping puzzles gives up $50,000 and saves $20,000. Panda's income would **fall by $30,000**, so puzzles should stay, unless the space could earn more than $30,000 in another use.\n\n**Change one fact.** Suppose $35,000 of the $45,000 is one engineer who works only on puzzles and would leave with them. The savings become $20,000 + $35,000 = $55,000, more than the $50,000 given up. Dropping the line now raises income by $5,000. The allocated total never changed. What changed is how much of it could be avoided.",
           "followups": [
-            "What if the engineers could be let go?",
-            "What if puzzle customers also buy other products?",
-            "Would raising the price be a better move?"
+            "What happens to the other products' costs after the drop?",
+            "Could Panda fix the loss by changing batch sizes?",
+            "Which level of activity is the building?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.abc-keep-or-drop.card-matters.v2",
+          "id": "bar-activity-based-and-variable-costing.abc-keep-or-drop.card-matters.v3",
           "preset": "card-matters",
-          "text": "Dropping a product on allocated costs can backfire. Its sales disappear, but many costs stay and move onto other products. Then one of those looks unprofitable and gets cut too, shrinking the business. Use ABC as a warning to look closer, and decide on costs that would really change.",
+          "text": "Dropping a product on its allocated cost can start a chain. The sales disappear at once, the shared costs stay, and the next product in line begins to look bad.\n\nGrizzly Inc. has three products and $90,000 of shared cost that will not change. It splits the cost equally, $30,000 each.\n\n- **Product A** earns $25,000 before the shared cost, so it shows a loss of $5,000.\n- **Product B** earns $40,000 and shows $10,000.\n- **Product C** earns $50,000 and shows $20,000.\n\nCompany income is $115,000 - $90,000 = $25,000.\n\nGrizzly drops A. Now B and C carry $45,000 each, B shows a loss of $5,000, and company income is $90,000 - $90,000 = $0. Drop B for the same reason, and C must carry it all: $90,000 of cost against $50,000 is a $40,000 loss.\n\nEach step followed the report, and each made the company poorer. The owners lose a profitable business, and employees and customers of good product lines lose too. Asking which costs would really end would have stopped the chain at the first step.",
           "followups": [
-            "When is dropping a product the right call?",
-            "Which activity costs are easiest to avoid?",
-            "How do sunk costs fit into this?"
+            "When would dropping Product A be the right choice?",
+            "What does an activity rate leave out as an average?",
+            "How would ABC split the $90,000 differently?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.abc-keep-or-drop.card-plain": 2,
-        "bar-activity-based-and-variable-costing.abc-keep-or-drop.card-example": 1,
-        "bar-activity-based-and-variable-costing.abc-keep-or-drop.card-matters": 2
+        "bar-activity-based-and-variable-costing.abc-keep-or-drop.card-example": 2,
+        "bar-activity-based-and-variable-costing.abc-keep-or-drop.card-matters": 3,
+        "bar-activity-based-and-variable-costing.abc-keep-or-drop.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "1c8b5c3513a8",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.customer-profitability.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Some customers are more work than others. This one brings in $80,000 after the cost of the goods, but it placed 200 orders and needed 100 deliveries, and each of those takes someone's time and a truck. Taking an order costs $50 and a delivery $120, so serving this customer used up $22,000.\n\nWhat is left, $58,000, is what the company really gains from having it as a customer. Another one with the same purchases, ordered in a few big lots, would leave more.",
+          "id": "bar-activity-based-and-variable-costing.customer-profitability.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two customers can buy the same goods at the same prices and still leave the company with very different profits, because one is more work to serve. This analysis puts the cost of that work on the customer that causes it.\n\nIt starts from **gross margin**, which already has the cost of the goods taken out. Then it subtracts the activities the customer uses, each at its own activity rate. Here there are two, taking orders and making deliveries. Others might be service calls or rush handling. The drivers count what the customer does, such as orders placed, not how much it buys.\n\n**Why these costs never enter inventory.** Taking an order and delivering goods are selling and administrative activities. They are not part of making the product, so they are period costs. That holds under absorption costing and variable costing alike. The rates are used for internal decisions, and they change nothing in the balance sheet.\n\n**What the $58,000 means.** It is the customer's margin after the activity it causes. It is not the exact amount the company would lose if the customer left. Some of the $22,000, such as the pay of an order clerk, might continue without this customer.\n\nThe trap on the exam is to spread selling costs by sales dollars. That charges a customer for the size of its purchases and hides the difference the analysis is meant to show. Another is to add these costs to the product's inventory cost.",
           "followups": [
-            "What other activities could be charged to a customer?",
-            "Why not include these costs in inventory?",
-            "How are the $50 and $120 rates found?"
+            "What can a company do about a costly customer?",
+            "How are the $50 and $120 rates computed?",
+            "Why are selling costs always period costs?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.customer-profitability.card-steps.v1",
+          "id": "bar-activity-based-and-variable-costing.customer-profitability.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Cost of handling orders.** 200 × $50 = $10,000.\n2. **Cost of deliveries.** 100 × $120 = $12,000.\n3. **Subtract both from gross margin.** $80,000 - $10,000 - $12,000 = **$58,000**.\n\nStart from gross margin, not from sales, because the cost of the goods has already been taken out.\n\nThe usual slip is to spread selling and administrative costs over customers by their sales dollars. That charges a customer for how much it buys, not for how much work it causes, and it hides the very difference this analysis is meant to find.",
+          "text": "1. **Start with gross margin, $80,000.** The cost of the goods is already out of this figure, so do not subtract it again.\n2. **Price the orders.** Each order costs $50 to handle, and the customer placed 200: 200 × $50 = $10,000.\n3. **Price the deliveries.** Each costs $120, and there were 100: 100 × $120 = $12,000. Orders and deliveries need separate lines because each has its own driver and rate.\n4. **Total the cost of serving the customer.** $10,000 + $12,000 = $22,000.\n5. **Subtract it from gross margin.** $80,000 - $22,000 = **$58,000**.\n\nIf the question lists other activities, such as service calls, each one gets its own line in the same way.\n\nThe mistake to avoid is to stop at gross margin and call the $80,000 the customer's profit. That overstates it by $22,000 and makes this customer look equal to one with the same purchases and a tenth of the orders. A second slip is to charge for only one activity. Leaving out deliveries gives $70,000.",
           "followups": [
-            "What if the customer also made service calls?",
-            "How would half as many orders change the result?",
-            "Is this profit the amount lost if the customer leaves?"
+            "What if the customer placed 50 orders instead?",
+            "How would service calls enter the computation?",
+            "Would losing this customer cost exactly $58,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.customer-profitability.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.customer-profitability.card-matters.v2",
           "preset": "card-matters",
-          "text": "Sales teams tend to reward customers for size. A big buyer that sends a rush order every day may get the best discount and still earn the company less than a quiet one half its size. Without the activity costs, nobody knows, and the discount goes to the wrong customer.\n\nWith them, the seller has things to discuss: a minimum order, a delivery fee, or a better price for ordering weekly. Here, cutting the orders from 200 to 50 would take $7,500 off the cost of serving this customer. Dropping it would be a mistake, though: it still earns $58,000.",
+          "text": "Sales teams tend to reward customers for size. Without activity costs, no one can see that a large customer may be worth less than a small one.\n\nSuppose Polar Inc. has two customers:\n\n- **Big Buyer** has $80,000 of gross margin and sends rush orders every day. Serving it costs $75,000, so it leaves $5,000.\n- **Steady Shop** has $40,000 of gross margin and orders once a month. Serving it costs $4,000, so it leaves $36,000.\n\nLooking at gross margin alone, Polar gives Big Buyer a $10,000 discount to keep it happy. That customer now costs Polar $5,000 a year. Steady Shop gets nothing and moves to a competitor with a better offer, taking $36,000 with it.\n\nIn the financial statements, selling expenses climb and operating income falls, with no sign of which customer is behind it.\n\nThe activity rates also give Polar something to discuss. It could set a minimum order, add a delivery fee, or offer the discount only for larger orders. The aim is usually to change how the customer buys, not to end the relationship. Big Buyer still covers its costs before the discount.",
           "followups": [
-            "When should a company end a customer relationship?",
-            "Would cutting orders really save $7,500 in cash?",
-            "How would a minimum order size help?"
+            "How would a minimum order size help Polar?",
+            "Would dropping Big Buyer save the full $75,000?",
+            "Do customer activity costs affect gross margin?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.customer-profitability.card-plain": 1,
-        "bar-activity-based-and-variable-costing.customer-profitability.card-steps": 1,
-        "bar-activity-based-and-variable-costing.customer-profitability.card-matters": 1
+        "bar-activity-based-and-variable-costing.customer-profitability.card-steps": 2,
+        "bar-activity-based-and-variable-costing.customer-profitability.card-matters": 2,
+        "bar-activity-based-and-variable-costing.customer-profitability.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "0cb78854b82a",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.absorption-vs-variable.card-plain.v2",
-          "preset": "card-plain",
-          "text": "The difference is factory fixed overhead, such as rent.\n\n**Absorption** costing puts part of it on each unit, held in inventory until sold. **Variable** costing expenses it all this year. If the overhead per unit stays the same, the two incomes differ only when inventory rises or falls.",
+          "id": "bar-activity-based-and-variable-costing.absorption-vs-variable.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Both methods agree on almost everything. Direct materials, direct labor, and variable overhead are product costs under both. All selling and administrative costs, fixed and variable, are period costs under both. They disagree only about fixed manufacturing overhead, such as factory rent and the plant manager's salary.\n\n**Absorption costing** says that a unit cannot be made without a factory, so part of the factory's cost belongs to each unit. The cost waits in inventory and becomes expense, in cost of goods sold, when the unit is sold.\n\n**Variable costing** says that the factory costs the same this year whether one more unit is made or not. The cost buys a year of capacity, so all of it is expense in that year. It is shown below contribution margin.\n\nThe disagreement affects two figures. Inventory is higher under absorption costing, because each unit carries some fixed overhead. Income differs only when some of that cost moves into or out of inventory. If units on hand do not change, and the fixed overhead per unit stays the same, the two incomes are equal.\n\nGAAP requires absorption costing for external statements. Managers may use variable costing inside the company, where its contribution margin format shows what one more sale adds.\n\nOn the exam, watch for two traps. **Variable** overhead is inventoried under both methods, so the difference is not \"overhead\" in general. And fixed **selling** costs are never inventoried, so they never explain a difference in income.",
           "followups": [
-            "Which method gives the higher income?",
-            "How is variable overhead treated under each?",
-            "Why does GAAP choose absorption costing?"
+            "Which method shows higher income when production exceeds sales?",
+            "What is contribution margin?",
+            "How large is the income gap between the methods?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.absorption-vs-variable.card-example.v1",
+          "id": "bar-activity-based-and-variable-costing.absorption-vs-variable.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. pays $50,000 of factory rent, makes 10,000 units, and sells 7,000. It had no inventory at the start.\n\n- **Absorption:** the rent is $50,000 ÷ 10,000 = $5 a unit. Expense this year is 7,000 × $5 = $35,000, and the other $15,000 sits in inventory with the 3,000 unsold units.\n- **Variable:** all $50,000 is expense this year. The unsold units carry only their materials, labor, and variable overhead.\n\nAbsorption income is **$15,000 higher**, and so is the inventory on the balance sheet. Next year, when the 3,000 units sell, it will be the other way around.",
+          "text": "Cub Co. pays $50,000 of factory rent, makes 10,000 units, and sells 7,000. It had no inventory at the start.\n\n- **Absorption costing:** each unit carries $50,000 ÷ 10,000 = $5 of rent. Expense this year is 7,000 × $5 = $35,000. The other 3,000 × $5 = $15,000 stays in inventory with the unsold units.\n- **Variable costing:** all $50,000 is expense this year. The unsold units carry only materials, labor, and variable overhead.\n\nAbsorption income is $50,000 - $35,000 = **$15,000 higher**, and so is the inventory on the balance sheet. Everything else on the two income statements comes to the same total.\n\n**Change one fact.** Cub sells all 10,000 units. Absorption costing now expenses 10,000 × $5 = $50,000, the same as variable costing, and the two incomes are equal. The methods still treat rent differently, but no units are left to hold any of it.\n\nIf the $50,000 were rent on a sales office instead of a factory, it would be a period cost under both methods, and the incomes would be equal however many units were left.",
           "followups": [
-            "What if Cub had sold all 10,000 units?",
-            "Would sales commissions change the comparison?",
-            "What if Cub sold 9,000 but made 7,000?"
+            "What happens to the $15,000 when the units sell?",
+            "Which method would Cub use for its published statements?",
+            "What if Cub sold 11,000 units next year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.absorption-vs-variable.card-matters.v2",
+          "id": "bar-activity-based-and-variable-costing.absorption-vs-variable.card-matters.v3",
           "preset": "card-matters",
-          "text": "Lenders and investors need absorption costing. But inside the company it can mislead. A $50 product with $20 of variable cost and $10 of allocated rent shows $20 of profit, yet one more sale adds $30. A manager could reject a promotion that would pay.",
+          "text": "The two methods serve different readers. An investor wants inventory to show what it cost to make, factory included, and wants every company to measure it the same way. A manager wants to know what the next sale will add.\n\nUsing the wrong one for the job leads to bad results in both places.\n\n**Absorption costing used for a pricing decision.** Panda Industries sells a toy for $50. It has $20 of variable cost and $10 of allocated factory rent, so the report shows a profit of $20. Panda could run a promotion at $28. Against the full cost of $30, that looks like a $2 loss, and the manager says no. But the rent is paid either way. Each extra toy would have added $28 - $20 = $8, and 5,000 toys would have added $40,000 to income.\n\n**Variable costing used for outside reporting.** If Panda publishes those same figures, the rent on unsold toys is missing from inventory. With 4,000 toys on hand, assets are understated by 4,000 × $10 = $40,000. The statements do not follow GAAP, and a lender comparing Panda with a competitor is comparing two different measures.",
           "followups": [
-            "When is it safe to price below absorption cost?",
-            "How does a contribution margin statement look?",
-            "Can a company keep both sets of numbers?"
+            "Why is variable costing useful for cost-volume-profit analysis?",
+            "What income statement format does each method use?",
+            "Could absorption income mislead a bonus plan?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.absorption-vs-variable.card-plain": 2,
-        "bar-activity-based-and-variable-costing.absorption-vs-variable.card-example": 1,
-        "bar-activity-based-and-variable-costing.absorption-vs-variable.card-matters": 2
+        "bar-activity-based-and-variable-costing.absorption-vs-variable.card-example": 2,
+        "bar-activity-based-and-variable-costing.absorption-vs-variable.card-matters": 3,
+        "bar-activity-based-and-variable-costing.absorption-vs-variable.card-detail": 2
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "441fe6b74743",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.selling-costs-both-methods.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The name \"variable costing\" is a little misleading. It sounds as if every variable cost goes into the product, but it covers only the variable costs of **making** it.\n\nA sales commission is not part of making anything. It arises when a unit is sold, so a unit sitting in the warehouse has none yet, and there is nothing to put in inventory. The commission is expensed with the sale.\n\nIt does belong in contribution margin, because selling one more unit brings that cost along. A cost can count in the margin without ever being in the product.",
+          "id": "bar-activity-based-and-variable-costing.selling-costs-both-methods.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The name \"variable costing\" suggests that every variable cost goes into the product. It means something narrower: only the variable costs of **making** the unit are product costs. Those are direct materials, direct labor, and variable manufacturing overhead.\n\nA sales commission has nothing to do with making. It arises when a unit is sold, so a unit in the warehouse has not caused one yet. There is nothing to carry in inventory. The commission is expensed in the period of the sale, and the same goes for variable shipping to customers.\n\nTwo questions are easy to mix up:\n\n- **Is the cost inventoried?** That depends on function. Manufacturing costs can be, and selling and administrative costs cannot.\n- **Is the cost in contribution margin?** That depends on behavior. Every variable cost is, whether it comes from making or selling.\n\nSo a variable selling cost gets a \"no\" to the first question and a \"yes\" to the second. Fixed manufacturing overhead under variable costing gets a \"no\" to both. It is a period cost, and it is subtracted below contribution margin.\n\nOn a variable costing income statement, the order is sales, less variable cost of goods sold, less variable selling and administrative cost, which gives contribution margin. Fixed costs follow.\n\nAn exam question may use this in two ways. It adds a variable selling cost to a unit cost question to see whether you leave it out. Or it asks for contribution margin to see whether you remember to subtract it.",
           "followups": [
-            "What about shipping goods to customers?",
-            "Where do fixed selling costs go on the statement?",
-            "What is included in variable product cost?"
+            "What does absorption costing add to unit product cost?",
+            "Where do fixed selling costs appear on the statement?",
+            "Do selling costs explain differences between the two incomes?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.selling-costs-both-methods.card-example.v1",
+          "id": "bar-activity-based-and-variable-costing.selling-costs-both-methods.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. makes 500 chairs at a variable manufacturing cost of $40 each. It sells 400 at $70 and pays a $3 commission on each.\n\nUnder variable costing, a chair in inventory costs **$40**, not $43, and the 100 unsold chairs are carried at $4,000. The commissions, 400 × $3 = $1,200, are expense, and only for the chairs sold.\n\nContribution margin takes both: $70 - $40 - $3 = $27 a chair, or 400 × $27 = $10,800. Under absorption costing, the $3 would be left out of inventory in the same way.",
+          "text": "Bear Co. makes 500 chairs at a variable manufacturing cost of $40 each. It sells 400 at $70 and pays a $3 commission on each sale. Fixed costs are left out here.\n\n1. **Unit product cost** under variable costing is **$40**, not $43. The commission is not a cost of making a chair.\n2. **Ending inventory** is 100 × $40 = $4,000. No commission has been paid on these chairs.\n3. **Commission expense** is 400 × $3 = $1,200, for the chairs sold.\n4. **Contribution margin** takes both costs: 400 × ($70 - $40 - $3) = 400 × $27 = **$10,800**.\n\nUnder absorption costing, a chair would also carry its share of fixed factory overhead, but still not the $3.\n\n**Change one fact.** The $3 is paid to workers in the factory for each chair finished, not to a salesperson. Now it is direct labor. A chair costs $43, inventory is 100 × $43 = $4,300, and the $3 on the unsold chairs waits in inventory until they are sold. Contribution margin on the 400 sold is still $10,800, because it subtracts $43 either way.",
           "followups": [
-            "What would absorption costing add to the $40?",
-            "What if commissions were paid on chairs made?",
-            "How do I compute break-even from the $27?"
+            "What if Bear had sold all 500 chairs?",
+            "Where would a fixed sales salary go?",
+            "What would absorption costing add to the $40?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.selling-costs-both-methods.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.selling-costs-both-methods.card-matters.v2",
           "preset": "card-matters",
-          "text": "There are two ways to slip, and they hurt in different places. Add a $3 commission to the cost of each unit, and unsold stock is overstated by $3 apiece, as if the company had already paid to sell goods that no one has bought.\n\nLeave the commission out of contribution margin because it is \"only a period cost,\" and each sale looks $3 more profitable than it is. The break-even point comes out too low, and a manager may accept a price that seems to clear variable cost but loses money once the salesperson is paid.",
+          "text": "The commission has to be in one place and out of another, so there are two ways to go wrong, and they hurt different people.\n\n**Putting it in inventory.** Suppose Koala Co. adds a $4 commission to the cost of each lamp and has 10,000 lamps unsold at year-end. Inventory is overstated by $40,000, as if Koala had already paid to sell lamps that no one has bought. Expense is too low and income too high by the same amount. A lender that accepts inventory as security is counting on $40,000 that is not there.\n\n**Leaving it out of contribution margin** because it is \"only a period cost.\" The lamp sells for $30 and costs $22 to make, so the manager sees $8 a lamp. With $400,000 of fixed costs, break-even looks like $400,000 ÷ $8 = 50,000 lamps. The real margin is $30 - $22 - $4 = $4, and break-even is 100,000 lamps. Koala plans for 60,000, expects a profit, and ends the year with a loss.\n\nKeeping the two questions apart, whether a cost is for making or selling and whether it varies, prevents both errors.",
           "followups": [
-            "How does break-even use contribution margin?",
-            "Is freight-in a selling cost?",
-            "Which costs differ between the two methods?"
+            "How does variable costing help with break-even analysis?",
+            "What loss would Koala have at 60,000 lamps?",
+            "Is variable factory overhead treated like commissions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.selling-costs-both-methods.card-plain": 1,
-        "bar-activity-based-and-variable-costing.selling-costs-both-methods.card-example": 1,
-        "bar-activity-based-and-variable-costing.selling-costs-both-methods.card-matters": 1
+        "bar-activity-based-and-variable-costing.selling-costs-both-methods.card-example": 2,
+        "bar-activity-based-and-variable-costing.selling-costs-both-methods.card-matters": 2,
+        "bar-activity-based-and-variable-costing.selling-costs-both-methods.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "7690d538a23c",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.unit-cost-both-methods.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Making one more unit uses $12 of materials, $8 of labor, and $5 of power and supplies: $25. That is the variable cost of a unit.\n\nAbsorption costing says that a unit also needs a factory to be made in. The factory costs $90,000 whatever happens, and shared among 10,000 units that is $9 each, so a unit costs $34.\n\nThe $25 stays the same however many are made. The $34 does not: make fewer units and each one carries more of the factory. The $3 selling cost is in neither, because it is spent to sell the unit, not to make it.",
+          "id": "bar-activity-based-and-variable-costing.unit-cost-both-methods.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Sort each cost with two questions. Is it a cost of making the unit? If so, does it change with the number of units made?\n\n- **Materials $12, labor $8, variable overhead $5.** These are costs of making the unit, and they are variable. They go into the unit cost under both methods.\n- **Fixed overhead $90,000.** This is a cost of making, but it is fixed. Absorption costing spreads it over the units, and variable costing expenses it for the year.\n- **Variable selling $3.** This is not a cost of making. It is a period cost under both methods, even though it varies.\n\nSo the only gap between the two unit costs is fixed overhead per unit: $34 - $25 = $9.\n\nThe two figures behave differently when volume changes. The $25 stays the same at any level of output. The $34 depends on the 10,000 units in the denominator. At 9,000 units, the fixed share would be $10 and the full cost $35. That is why the absorption cost of a unit is an average for one level of production, and not what one more unit costs.\n\nUnder GAAP, the denominator is the plant's normal capacity, or actual production when that is close to normal. The card assumes that 10,000 units is a normal year.\n\nFor ending inventory, multiply the units on hand by $25 under variable costing or by $34 under absorption costing. Only the second belongs in the published balance sheet.",
           "followups": [
-            "What would the absorption cost be at 9,000 units?",
-            "Which figure goes on the balance sheet?",
-            "Where does the $3 appear on the income statement?"
+            "What happens to unit cost if production falls well below normal?",
+            "Is the $3 selling cost part of contribution margin?",
+            "Which method uses the $34 for external reporting?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.unit-cost-both-methods.card-steps.v1",
+          "id": "bar-activity-based-and-variable-costing.unit-cost-both-methods.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the variable costs of making a unit.** $12 + $8 + $5 = **$25**, the variable costing unit cost.\n2. **Find fixed overhead per unit.** Divide by the units **produced**: $90,000 ÷ 10,000 = $9.\n3. **Add it for absorption costing.** $25 + $9 = **$34**.\n\nTwo slips are common. One is adding the $3 of variable selling cost, which gives $28 and $37; it is variable, but it is not a manufacturing cost, so it stays out of both. The other is dividing fixed overhead by the units sold, if the question gives them. Overhead was spent to make all the units, so all of them share it.",
+          "text": "1. **Add the variable costs of making a unit.** $12 + $8 + $5 = **$25**. This is the full unit cost under variable costing, because no fixed cost is inventoried there.\n2. **Find fixed overhead per unit.** Divide by the units produced: $90,000 ÷ 10,000 = $9. The factory worked on every unit made, so every unit made takes a share, sold or not.\n3. **Add it for absorption costing.** $25 + $9 = **$34**.\n4. **Leave out the $3.** It is a cost of selling the unit. It goes to the income statement when the sale is made, under either method.\n\nA check: the two answers must differ by exactly the fixed overhead per unit, and $34 - $25 = $9.\n\nAn easy mistake is adding the $3 because it is labeled variable. That gives $28 and $37. A second one appears when the question also gives units sold. Dividing the $90,000 by, say, 9,000 units sold gives $10 and a unit cost of $35, which is wrong for units that were part of a run of 10,000.",
           "followups": [
-            "What if normal capacity were 12,000 units?",
-            "How do I find ending inventory from these?",
-            "Which of these costs is in contribution margin?"
+            "How would I value 1,000 unsold units under each method?",
+            "What if direct labor were a fixed cost?",
+            "How does fixed overhead reach income under variable costing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.unit-cost-both-methods.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.unit-cost-both-methods.card-matters.v2",
           "preset": "card-matters",
-          "text": "The two numbers answer different questions. For the balance sheet, $34 is right, and leaving out the $9 would understate inventory.\n\nNow suppose a new customer offers $30 a unit while the plant has room to spare. Against $34, the offer looks like a loss, and a manager might turn it down. But the $90,000 is being paid anyway. The order adds $25 to make and $3 to sell, so each unit brings in $2 more than it costs. The company that sees only the full cost sends that customer, and the profit, to someone else.",
+          "text": "Each number is right for one job and wrong for the other, and both mistakes happen.\n\n**Using $34 to judge a special order.** A new customer offers $30 a unit for 2,000 units while the plant has room to spare. Against $34, the offer looks like a loss of $4 a unit, and a manager turns it down. But the $90,000 is paid either way. Each unit in the order would add $25 to make and $3 to sell, so it would leave $30 - $28 = $2. The company gives up 2,000 × $2 = $4,000 of income, and the customer goes to someone else.\n\n**Using $25 in the published statements.** Suppose 3,000 units are unsold at year-end. GAAP inventory is 3,000 × $34 = $102,000. At $25 it would be $75,000, so assets and income are both understated by $27,000 (if there was no beginning inventory). A lender reading those statements sees a weaker company than the one that exists.\n\nThe $30 price would not work for every customer, though. Over the long run, sales have to cover the $90,000 too, and that is what the $34 reminds managers of.",
           "followups": [
-            "What if the plant were already full?",
-            "Can a company survive pricing at $30 for everyone?",
-            "How does unit cost change when production falls?"
+            "Would the special order make sense at full capacity?",
+            "Why does GAAP require absorption costing?",
+            "What price covers all costs in the long run?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.unit-cost-both-methods.card-plain": 1,
-        "bar-activity-based-and-variable-costing.unit-cost-both-methods.card-steps": 1,
-        "bar-activity-based-and-variable-costing.unit-cost-both-methods.card-matters": 1
+        "bar-activity-based-and-variable-costing.unit-cost-both-methods.card-steps": 3,
+        "bar-activity-based-and-variable-costing.unit-cost-both-methods.card-matters": 2,
+        "bar-activity-based-and-variable-costing.unit-cost-both-methods.card-detail": 1
       }
     },
     {
@@ -617,37 +630,37 @@
       "hash": "3d00a476e62e",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.income-under-both-methods.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Both statements describe the same year: 10,000 units made, 8,000 sold, and $200,000 spent on the factory. They disagree about how much of the factory's cost belongs to this year.\n\nVariable costing charges all $200,000 now. Absorption costing gives each unit $20 of it. The 2,000 units still on the shelf hold on to 2,000 × $20 = $40,000, which will be an expense when they are sold. So its profit is $40,000 higher.\n\nNo more cash came in under one than the other. The $40,000 has been spent; it is just waiting on the balance sheet.",
+          "id": "bar-activity-based-and-variable-costing.income-under-both-methods.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both statements describe the same year: the same sales, the same cash spent, the same 2,000 units on the shelf. They disagree about one thing, how much of the $200,000 factory cost belongs to this year.\n\n- **Variable costing** says all of it. The factory was open for the year, so the year bears the cost.\n- **Absorption costing** gives each of the 10,000 units made a $20 share. The 8,000 units sold take their share to expense, and the 2,000 unsold units keep theirs in inventory.\n\nThe unsold units hold 2,000 × $20 = $40,000, which is why absorption income is higher by exactly that amount.\n\n**The other costs do not add to the gap.** The $40 to make each unit is inventoried under both methods. The $5 to sell applies only to the 8,000 units sold. The $150,000 is not a factory cost, so both methods expense all of it.\n\n**The formats differ too.** Absorption costing separates manufacturing from other costs and shows gross profit. Variable costing separates variable from fixed and shows contribution margin. Gross profit of $320,000 and contribution margin of $440,000 are different measures, so do not compare them directly.\n\nThe words \"first year\" matter. They tell you that there is no beginning inventory, so nothing from an earlier year comes out. On the exam, look for that fact before you use the change in inventory. The $40,000 is a matter of timing, and it reverses when the 2,000 units are sold.",
           "followups": [
-            "What happens when the 2,000 units are sold?",
-            "Which income would investors see?",
-            "What if all 10,000 units had been sold?"
+            "How much inventory does each method report?",
+            "What would happen in Year 2 if 12,000 units sold?",
+            "Which income would appear in the published statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.income-under-both-methods.card-steps.v2",
+          "id": "bar-activity-based-and-variable-costing.income-under-both-methods.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Variable:** contribution per unit is $100 - $40 - $5 = $55. Then 8,000 × $55 = $440,000, less $200,000 and $150,000 fixed, gives **$90,000**.\n2. **Absorption unit cost:** $40 + $200,000 ÷ 10,000 = $60.\n3. **Absorption income:** 8,000 × ($100 - $60) = $320,000, less (8,000 × $5) + $150,000 = $190,000, gives **$130,000**.\n4. **Check:** 2,000 unsold × $20 = $40,000, the gap.\n\nDivide overhead by units made, not sold.",
+          "text": "**Variable costing**\n\n1. Contribution per unit takes out every variable cost: $100 - $40 - $5 = $55.\n2. Contribution margin covers the units sold: 8,000 × $55 = $440,000.\n3. Subtract all fixed costs, since none is inventoried: $440,000 - $200,000 - $150,000 = **$90,000**.\n\n**Absorption costing**\n\n4. Fixed factory cost per unit made is $200,000 ÷ 10,000 = $20, so a unit costs $40 + $20 = $60.\n5. Gross profit is 8,000 × ($100 - $60) = $320,000.\n6. Selling and other costs are 8,000 × $5 + $150,000 = $190,000.\n7. Income is $320,000 - $190,000 = **$130,000**.\n\n**Check.** The gap should equal the units added to inventory times $20: 2,000 × $20 = $40,000, and $130,000 - $90,000 = $40,000.\n\nAn easy mistake is dividing by the 8,000 units sold. That gives $25 of fixed cost and a $65 unit cost, so gross profit is 8,000 × $35 = $280,000 and income comes out at $90,000. It matches variable costing only because all the factory cost has been expensed, with none left for the unsold units.",
           "followups": [
-            "What is ending inventory under each method?",
-            "What would Year 2 look like if 12,000 sold?",
-            "How would normal capacity change the $20?"
+            "What if all 10,000 units had been sold?",
+            "How would Year 2 look if production equaled sales?",
+            "Why is the $5 selling cost not in the $60?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.income-under-both-methods.card-matters.v2",
+          "id": "bar-activity-based-and-variable-costing.income-under-both-methods.card-matters.v3",
           "preset": "card-matters",
-          "text": "An owner who sees $130,000 might pay a bonus or a dividend from it. But $40,000 of that is factory cost parked in goods nobody has bought. If those 2,000 units sell, the cost comes out next year and lowers that year's income. If they never sell, the $40,000 will have to be written off along with them.\n\nThe $90,000 answers a plainer question: did this year's sales cover this year's costs, and by how much? Anyone comparing the two figures without knowing about the unsold units would think that one of them must be wrong.",
+          "text": "A reader who sees only $130,000 will take it as what the year's sales earned. Part of it, $40,000, is factory cost that has been put off, not avoided.\n\nSuppose the owner pays the plant manager a bonus of 10% of operating income. On absorption income, the bonus is $13,000. On variable costing income, it would be $9,000. The extra $4,000 rewards goods that no customer has bought.\n\nThen follow the 2,000 units. If they sell next year, their $40,000 of fixed cost becomes expense then, and next year's profit looks weaker for a reason that has nothing to do with next year. If they become worthless, the company has to write off their full absorption cost, 2,000 × $60 = $120,000. The bonus has already been paid.\n\nA lender faces the same risk. It may count both the $130,000 of income and the $120,000 of inventory as signs of strength, though they rest on the same unsold goods.\n\nNeither figure is false. GAAP requires absorption costing, so $130,000 is the one to publish. The $90,000 tells a manager whether the year's sales covered the year's fixed costs, which is a different and useful fact.",
           "followups": [
-            "Which figure is better for judging a manager?",
-            "Which method does GAAP require for published statements?",
-            "How do I reconcile the two incomes?"
+            "Which method follows sales more closely?",
+            "How do I reconcile the two incomes?",
+            "How can a manager raise absorption income without more sales?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -655,8 +668,9 @@
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.income-under-both-methods.card-plain": 1,
-        "bar-activity-based-and-variable-costing.income-under-both-methods.card-steps": 2,
-        "bar-activity-based-and-variable-costing.income-under-both-methods.card-matters": 2
+        "bar-activity-based-and-variable-costing.income-under-both-methods.card-steps": 4,
+        "bar-activity-based-and-variable-costing.income-under-both-methods.card-matters": 3,
+        "bar-activity-based-and-variable-costing.income-under-both-methods.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "0ac9539d9927",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.income-difference-formula.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The two methods treat only one cost differently: the factory's fixed cost. Under absorption costing, every unit on the shelf holds a slice of it. So the gap between the two incomes depends on how many more, or fewer, units are on the shelf at the end than at the start.\n\nIf 1,000 units were added and each holds $5, then $5,000 that variable costing has expensed is still waiting in inventory. If 1,000 were removed, $5,000 from an earlier year came out. Prices, sales, and other costs do not matter, because both methods treat them the same way.",
+          "id": "bar-activity-based-and-variable-costing.income-difference-formula.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two methods treat only one cost differently, fixed manufacturing overhead. Absorption costing puts a slice of it on every unit, and that slice stays in inventory until the unit sells. So the gap in income depends on how many slices were added to inventory or taken out during the year.\n\n**The change in inventory** is units produced less units sold. If it is positive, more fixed cost went into inventory than came out, and absorption income is higher. If it is negative, cost from earlier units came out as well, and absorption income is lower. The formula keeps the sign for you, as long as you subtract in that order.\n\n**Fixed overhead per unit** is the year's fixed factory cost divided by units produced, not units sold. Fixed selling cost is never part of it.\n\n**What does not matter.** The selling price, variable costs, and selling and administrative costs are treated the same way under both methods. They change both incomes by the same amount and cannot change the gap. Exam questions may supply them anyway.\n\n**The condition.** The shortcut uses one rate for all units. If beginning inventory holds a different amount per unit than ending inventory, compute the two parts separately: ending units at the current rate, less beginning units at the prior rate. With no beginning inventory, the shortcut is safe, because only the current rate is involved.\n\nThe formula gives the difference between the incomes, not either income. You need one of them to find the other.",
           "followups": [
-            "What if the fixed cost per unit changed?",
-            "Which method is higher when inventory falls?",
-            "Do variable selling costs affect the gap?"
+            "When would the two methods report equal income?",
+            "How do I go from absorption income to variable income?",
+            "What makes fixed overhead per unit change between years?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.income-difference-formula.card-example.v1",
+          "id": "bar-activity-based-and-variable-costing.income-difference-formula.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. has $12,000 of fixed overhead a year and makes 6,000 tubs, or $2 a tub.\n\n**Year 1:** it sells 5,000 tubs. Inventory grows by 1,000, so absorption income is 1,000 × $2 = **$2,000 higher** than variable.\n\n**Year 2:** it makes 6,000 again and sells 6,800. Inventory falls by 800, so absorption income is 800 × $2 = **$1,600 lower**.\n\nAfter two years, 200 tubs are left, and absorption costing is ahead by $2,000 - $1,600 = $400. That is the 200 tubs × $2 still in inventory.",
+          "text": "Polar Inc. has $12,000 of fixed overhead a year and makes 6,000 tubs each year, so each tub carries $12,000 ÷ 6,000 = $2. It starts with no inventory.\n\n- **Year 1:** it sells 5,000 tubs. Inventory grows by 1,000, so absorption income is 1,000 × $2 = **$2,000 higher** than variable costing income.\n- **Year 2:** it sells 6,800 tubs. Inventory falls by 800, so absorption income is 800 × $2 = **$1,600 lower**.\n\nAfter two years, 200 tubs are left. Absorption costing is ahead by $2,000 - $1,600 = $400 in total, which is the 200 × $2 of fixed overhead still in inventory.\n\n**Change one fact.** Polar cuts its price by $1 a tub in Year 2. Income falls by 6,800 × $1 = $6,800 under both methods. The gap is still $1,600, because the price has nothing to do with the fixed overhead in inventory. Only the units added or removed, and the overhead each one holds, can change the gap.",
           "followups": [
-            "What if Year 2's rate were $3 a tub?",
-            "What do I need to know besides units and rate?",
-            "When will the $400 disappear?"
+            "When will the last $400 become an expense?",
+            "What if Polar had sold 6,000 tubs in Year 2?",
+            "What if the rate had been $3 in Year 2?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.income-difference-formula.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.income-difference-formula.card-matters.v2",
           "preset": "card-matters",
-          "text": "Many companies run on variable costing inside and publish absorption costing outside, so the board sees one profit and investors another. If nobody can explain the gap, people begin to doubt both. This one line of arithmetic does it: so many units went into stock, holding so much fixed cost each.\n\nIt is also a quick test of quality. If absorption income is up $40,000 and the formula says that all of it comes from growing inventory, the business did not sell better. It built more than it sold, and the reader should ask whether those goods will find buyers.",
+          "text": "Many companies manage on variable costing and publish absorption costing, so the board sees one profit and investors see another. One line of arithmetic explains the gap. Without it, people begin to doubt both numbers.\n\nIt is also a quick test of where a profit came from. Suppose Grizzly Inc. reports operating income of $500,000, up from $420,000, and calls it growth. An analyst learns that inventory grew by 8,000 units and that each holds $10 of fixed overhead. The formula says that 8,000 × $10 = $80,000 of this year's fixed overhead is waiting in inventory. That is the whole increase. If last year's inventory did not change, variable costing income is $420,000 in both years, and the sales earned no more than before.\n\nAn investor who misses this pays for growth that is not there. The next year, Grizzly makes 8,000 fewer units than it sells, and the $80,000 comes back as expense. On the same sales, reported income drops to $420,000 - $80,000 = $340,000, and the share price falls with it.\n\nThe formula does not say that anything improper happened. Building stock before a busy season is sensible. It tells the reader which question to ask: will these goods be sold, and at what price?",
           "followups": [
-            "When does the shortcut give a wrong answer?",
-            "How do I convert one income to the other?",
-            "Is growing inventory always a bad sign?"
+            "Which method reports higher income when inventory falls?",
+            "Why can managers raise income by overproducing?",
+            "Does cash differ between the two methods?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.income-difference-formula.card-plain": 1,
-        "bar-activity-based-and-variable-costing.income-difference-formula.card-example": 1,
-        "bar-activity-based-and-variable-costing.income-difference-formula.card-matters": 1
+        "bar-activity-based-and-variable-costing.income-difference-formula.card-example": 2,
+        "bar-activity-based-and-variable-costing.income-difference-formula.card-matters": 2,
+        "bar-activity-based-and-variable-costing.income-difference-formula.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "b07a281c53bb",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.production-vs-sales-direction.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Picture inventory as a tank that holds fixed factory cost under absorption costing. Make more than you sell, and the level rises: some of this year's cost goes into the tank instead of into expense, so income is higher. Sell more than you make, and the level drops: cost from earlier years flows out on top of this year's, so income is lower.\n\nVariable costing has no tank. It expenses each year's fixed cost in that year, so it is the steady figure to compare against. When the level does not move, the two agree.",
+          "id": "bar-activity-based-and-variable-costing.production-vs-sales-direction.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Variable costing is the steady reference point. It expenses exactly one year of fixed overhead every year, whatever happens to inventory. Absorption costing may expense more or less than one year's worth, depending on which way inventory moves.\n\n**Production exceeds sales.** Some of this year's units are still on hand at year-end, holding part of this year's fixed overhead. Less than a full year's cost reaches expense, so absorption income is higher.\n\n**Sales exceed production.** The company sells everything it made this year plus units from before. This year's fixed overhead all becomes expense, and so does the amount the older units were holding. More than a year's cost reaches expense, so absorption income is lower.\n\n**Production equals sales.** As much goes in as comes out, provided that fixed overhead per unit is the same in both years. If the rate changed, the incomes can differ even though the number of units did not.\n\nA memory aid for exam day is to follow the inventory: inventory up, absorption up. Inventory down, absorption down.\n\nWatch for two traps. The first is to compare sales with **last year's sales** instead of this year's production. Rising sales alone say nothing about the direction. The second is to answer the wrong question. \"Which method is higher?\" depends only on production and sales. \"How much higher?\" also needs the fixed overhead per unit.",
           "followups": [
             "How do I measure the size of the difference?",
-            "What if fixed overhead per unit changed?",
-            "Which method follows sales more closely?"
+            "Do the methods agree in total over several years?",
+            "Why does a rate change break the simple rule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.production-vs-sales-direction.card-example.v1",
+          "id": "bar-activity-based-and-variable-costing.production-vs-sales-direction.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. makes 5,000 units a year with fixed overhead of $10 each.\n\n- **Year 1:** it sells 4,200, and inventory grows by 800. Absorption income is 800 × $10 = **$8,000 higher**, because that much fixed overhead stays in stock.\n- **Year 2:** it sells 5,600, and inventory falls by 600. Absorption income is 600 × $10 = **$6,000 lower**, because cost of goods sold now includes $6,000 from Year 1.\n\nYear 2 was the better year for sales, yet it is the year in which absorption costing looks worse of the two.",
+          "text": "Grizzly Inc. makes 5,000 units a year. Fixed overhead is $50,000 a year, or $10 a unit, and there is no inventory at the start.\n\n| | Year 1 | Year 2 |\n|---|---:|---:|\n| Units made | 5,000 | 5,000 |\n| Units sold | 4,200 | 5,600 |\n| Change in inventory | 800 up | 600 down |\n| Fixed overhead expensed, variable | $50,000 | $50,000 |\n| Fixed overhead expensed, absorption | $42,000 | $56,000 |\n\n- **Year 1:** production is ahead of sales. Absorption costing expenses $8,000 less, so its income is **$8,000 higher**.\n- **Year 2:** sales are ahead of production. Absorption costing expenses $6,000 more, so its income is **$6,000 lower**.\n\nYear 2 had the better sales, yet it is the year in which absorption costing reports the lower of the two incomes.\n\n**Change one fact.** Grizzly sells exactly 5,000 units in Year 2. Inventory stays at 800 units, absorption costing expenses 5,000 × $10 = $50,000, and the two incomes are equal. The 800 units are still on hand, but a level that does not move creates no difference.",
           "followups": [
-            "What if Grizzly sold exactly 5,000 units?",
-            "How many units are left after Year 2?",
-            "What would each method report for inventory?"
+            "How many units remain after Year 2 in the table?",
+            "What would each method report for Year 1 inventory?",
+            "How much ahead is absorption costing after both years?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.production-vs-sales-direction.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.production-vs-sales-direction.card-matters.v2",
           "preset": "card-matters",
-          "text": "Picture an owner reading about a record year for sales: the company sold everything it made and cleared out last year's stock too. Under absorption costing, profit looks weaker than expected, because fixed cost from last year is coming out of inventory. The owner may decide that prices are too low or that the plant has lost control of its costs, and neither is so.\n\nThe year before had the opposite illusion, when goods piled up and profit looked strong. Checking whether production ran ahead of sales or behind them is the first thing to do before praising or blaming anyone.",
+          "text": "Reported profit can move the opposite way from the business, and a reader who does not check inventory will draw the wrong lesson.\n\nSuppose Koala Co. has fixed overhead of $20 a unit. In Year 1, demand is weak, and it makes 10,000 units more than it sells. Absorption costing leaves 10,000 × $20 = $200,000 of fixed overhead in inventory, and profit looks good. In Year 2, demand recovers. Koala sells everything it makes plus those 10,000 units, and the $200,000 comes out as expense.\n\nThe published statements can show a good year followed by a disappointing one. The owner concludes that something went wrong in Year 2, perhaps in prices or cost control, and replaces the manager who sold the old stock. The manager of Year 1, who let it pile up, has moved to a better job on the strength of that profit.\n\nVariable costing would have shown the two years in their true order.\n\nThe harm can come from the other direction too. A lender may relax in Year 1, when unsold goods were piling up and the risk was highest. So before judging a change in profit, compare units made with units sold.",
           "followups": [
-            "How do I adjust absorption income to see through this?",
-            "Where can a reader find the change in inventory?",
-            "Why do managers prefer variable costing internally?"
+            "Which method is better for judging a manager?",
+            "What balance sheet line shows the build-up?",
+            "How would I restate Year 2 under variable costing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.production-vs-sales-direction.card-plain": 1,
-        "bar-activity-based-and-variable-costing.production-vs-sales-direction.card-example": 1,
-        "bar-activity-based-and-variable-costing.production-vs-sales-direction.card-matters": 1
+        "bar-activity-based-and-variable-costing.production-vs-sales-direction.card-example": 2,
+        "bar-activity-based-and-variable-costing.production-vs-sales-direction.card-matters": 2,
+        "bar-activity-based-and-variable-costing.production-vs-sales-direction.card-detail": 2
       }
     },
     {
@@ -758,37 +774,37 @@
       "hash": "0b69f2020017",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Variable costing has already charged the full $160,000 of fixed factory cost against this year's sales. Absorption costing says that is too harsh: 3,000 of the 20,000 units are still on the shelf, and their share of the factory's cost should wait with them.\n\nEach unit's share is $8, so $24,000 waits. Take that much out of this year's expense, and income rises from $90,000 to $114,000. Nothing else is different, so nothing else needs adjusting.",
+          "id": "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Variable costing has already charged the whole $160,000 of fixed overhead against this year. Absorption costing would charge only the part that belongs to the units sold. The rest, for the 3,000 units still on hand, waits in inventory. To convert, put that part back into income.\n\n**Why add.** Income under variable costing is after an expense that absorption costing would not take yet. Removing part of an expense raises income. The direction always follows inventory: when it grows, absorption income is the higher one.\n\n**Why nothing else changes.** Sales, variable costs, and selling and administrative costs are the same under both methods. That is why the card can give only two dollar amounts and leave out prices.\n\n**Why \"no beginning inventory\" matters.** It tells you that the change in inventory equals the ending units, 20,000 - 17,000 = 3,000, and that no fixed overhead from an earlier year was released. With beginning inventory, you would also subtract the overhead those units brought in, at last year's rate if it was different.\n\nAnother way to see the answer is to compare the fixed overhead each method expenses. Variable costing expenses $160,000. Absorption costing expenses 17,000 × $8 = $136,000. The difference is $24,000.\n\nThe balance sheets differ by the same amount. Inventory is $24,000 higher under absorption costing, and that is the figure an exam question may ask for in place of income.",
           "followups": [
-            "What if all 20,000 units had been sold?",
-            "What happens to the $24,000 next year?",
-            "Why don't sales prices matter here?"
+            "What happens to the $24,000 in the following year?",
+            "Which method's inventory follows GAAP?",
+            "What if production had equaled sales?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-steps.v1",
+          "id": "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find fixed overhead per unit made.** $160,000 ÷ 20,000 = $8.\n2. **Find the change in inventory.** 20,000 made - 17,000 sold = 3,000 units added.\n3. **Find the overhead they hold.** 3,000 × $8 = $24,000, which absorption costing defers.\n4. **Add it to variable costing income.** $90,000 + $24,000 = **$114,000**.\n\nThe common slip is dividing by the 17,000 units sold, which gives about $9.41 a unit. Fixed overhead is spread over units **made**. The other is subtracting: when inventory grows, less fixed cost reaches the income statement, so absorption income has to be the higher one.",
+          "text": "1. **Find fixed overhead per unit made.** $160,000 ÷ 20,000 = $8. Every unit produced takes the same share.\n2. **Find the change in inventory.** 20,000 made - 17,000 sold = 3,000 units added. There was nothing on hand at the start, so these are all from this year.\n3. **Find the overhead those units hold.** 3,000 × $8 = $24,000. Absorption costing defers it in inventory, while variable costing has already expensed it.\n4. **Move the amount in the right direction.** Inventory grew, so absorption income is higher: $90,000 + $24,000 = **$114,000**.\n\nAn easy mistake is to divide by the 17,000 units sold. That gives about $9.41 a unit, a deferral of about $28,235, and income of about $118,235. The fixed overhead was spent to make all 20,000 units, so all of them share it.\n\nAnother mistake is to subtract, which gives $90,000 - $24,000 = $66,000. When inventory grows, less fixed cost reaches the income statement under absorption costing, so its income cannot be the lower one.",
           "followups": [
-            "What if there had been beginning inventory?",
-            "How do I go from absorption back to variable?",
-            "What would inventory be under each method?"
+            "What if 1,000 units had been on hand at the start?",
+            "How do I convert absorption income back to variable?",
+            "What if all 20,000 units had been sold?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-matters.v2",
+          "id": "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-matters.v3",
           "preset": "card-matters",
-          "text": "A company that manages itself with variable costing has to make this conversion before it reports to outsiders, because GAAP requires absorption costing. Skip it, and inventory and income are both $24,000 too low. A lender testing whether income meets a promised minimum could be told of a breach that never happened.\n\nIt also tells the people inside why the published profit is better than the one they have been watching. The extra $24,000 did not come from customers. It came from 3,000 units still in the warehouse, and it reverses when they are sold.",
+          "text": "A company that manages itself on variable costing has to make this conversion before it reports to outsiders, because GAAP requires absorption costing.\n\nSuppose the company has a loan that requires income of at least $100,000. The finance staff send the lender the internal figure, $90,000. The lender sees a breach and asks for early repayment or a higher interest rate. Under GAAP, income is $114,000, and there was no breach. Inventory was also $24,000 too low, so the statements were wrong in two places. The company pays for legal advice and a new negotiation over an error in presentation.\n\nThe conversion matters inside the company as well. The board has watched a profit of $90,000 build up month by month, and then the published statements show $114,000. Someone will ask where the extra came from. It did not come from customers. It came from 3,000 units still in the warehouse, and it will reverse when they are sold.\n\nIf the board treats the $24,000 as earned and pays it out as a dividend, the cash is gone, while the units may still be waiting for a buyer.",
           "followups": [
-            "What if last year's overhead rate had been different?",
-            "Should a manager's bonus use the $114,000?",
-            "What if those units can never be sold?"
+            "Does the $24,000 represent any cash received?",
+            "Which income is better for a manager's bonus?",
+            "How will next year's incomes compare if inventory falls?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -796,8 +812,9 @@
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-plain": 1,
-        "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-steps": 1,
-        "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-matters": 2
+        "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-steps": 3,
+        "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-matters": 3,
+        "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "cc76286a698e",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.absorption-to-variable-income.card-plain.v1",
-          "preset": "card-plain",
-          "text": "This year the company sold 1,500 more units than it made, taking them from last year's stock. Under absorption costing, each came off the shelf with $12 of **last** year's factory cost attached, so this year's profit paid for some of last year's factory: $18,000.\n\nVariable costing charged that $18,000 last year, when it was spent. This year it charges only this year's cost. So its profit is higher by $18,000, at $88,000.",
+          "id": "bar-activity-based-and-variable-costing.absorption-to-variable-income.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Inventory fell by 1,500 units, so this year the company sold more than it made. The extra units came from an earlier year's stock, and each brought $12 of that year's fixed overhead into cost of goods sold.\n\n- **Absorption costing** therefore charged this year with its own fixed overhead plus 1,500 × $12 = $18,000 from before.\n- **Variable costing** charged this year with its own fixed overhead only. It had expensed the $18,000 in the year the money was spent.\n\nMoving from absorption to variable costing takes the $18,000 out of this year's expense, so income goes up to $88,000.\n\nThe phrase \"$12 a unit both years\" is what lets one multiplication do the job. It means that the units leaving inventory and any units still in it carry the same amount. If the rate had changed, you would compute the overhead in beginning inventory at the prior year's rate and the overhead in ending inventory at the current rate, and use the difference.\n\nIt helps to think about which method has the larger expense this year. The method with more expense has the lower income. In a year when inventory falls, that is absorption costing.\n\nThe formula agrees. Absorption income less variable income is the change in inventory times the rate, or -1,500 × $12 = -$18,000. Watch for the sign when a question asks you to go \"backward\" from absorption income, since the adjustment runs the opposite way from the one you would make starting with variable costing income.",
           "followups": [
-            "What did absorption costing report the year before?",
-            "What if inventory had grown by 1,500 instead?",
-            "Over both years, which method shows more income?"
+            "What if inventory had grown by 1,500 units instead?",
+            "What did absorption costing report when the units were made?",
+            "Would the two methods agree over both years?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.absorption-to-variable-income.card-steps.v1",
+          "id": "bar-activity-based-and-variable-costing.absorption-to-variable-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Read the direction.** Inventory fell, so absorption costing released fixed overhead from an earlier year into cost of goods sold. Its income is the lower one.\n2. **Measure the amount.** 1,500 × $12 = $18,000.\n3. **Add it back.** $70,000 + $18,000 = **$88,000** of variable costing income.\n\nThe usual slip is subtracting, which gives $52,000. To avoid it, ask who has the extra expense. This year it is absorption costing, so moving to variable costing takes an expense away and raises income.",
+          "text": "1. **Read the direction.** Inventory fell, so sales exceeded production. Absorption costing released fixed overhead from an earlier year into cost of goods sold, and its income is the lower one.\n2. **Measure the amount.** 1,500 × $12 = $18,000. One rate is enough, because fixed overhead was $12 a unit in both years.\n3. **Take the extra expense back out.** $70,000 + $18,000 = **$88,000** of variable costing income.\n4. **Check with the formula.** Absorption less variable is $70,000 - $88,000 = -$18,000, a negative number, which fits a fall in inventory.\n\nAn easy mistake is to subtract, which gives $70,000 - $18,000 = $52,000. It comes from remembering that absorption costing \"defers cost and reports more income.\" That holds only when inventory grows. To avoid the slip, decide which method has the extra expense before you touch the numbers. Here it is absorption costing, so leaving that method removes an expense.",
           "followups": [
-            "What if the rate had been $10 last year?",
-            "What if production had equaled sales?",
-            "How do I prove this with full income statements?"
+            "What if last year's rate had been $10?",
+            "How would the answer change if production equaled sales?",
+            "Where does the $18,000 appear on the income statement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.absorption-to-variable-income.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.absorption-to-variable-income.card-matters.v2",
           "preset": "card-matters",
-          "text": "A manager who clears out old stock does the company a favor: cash comes in, and storage costs and the risk of obsolete goods go down. Absorption costing makes that year look poor. Here it shows $70,000 when the year's own sales and costs produced $88,000.\n\nJudge the manager on the $70,000, and the lesson learned is never to run inventory down. The person who built up the excess stock looked good for it, and the one who sold it takes the blame. Converting to variable costing shows who did what.",
+          "text": "A manager who clears out old stock usually does the company a favor. Cash comes in, storage costs drop, and there is less risk that the goods go out of date. Absorption costing makes that year look poor.\n\nSuppose Bear Co. pays its plant manager a bonus only when income reaches $80,000. This year the manager sold 1,500 units more than the plant made. Absorption income is $70,000, so there is no bonus. Variable costing shows that the year's own sales and costs produced $88,000.\n\nThe manager learns a lesson the owners would not want to teach: never run inventory down. Next year the plant makes more than it sells. Income under absorption costing rises, the bonus is paid, and Bear is left with cash tied up in goods it has to store and may have to mark down.\n\nIf someone else ran the plant last year, that person looked good for building up the excess stock, and the one who sold it takes the blame. Converting the figure shows who did what. Bear still publishes the $70,000, since GAAP requires absorption costing. It should not use that number alone to judge the people who run the plant.",
           "followups": [
-            "How could a bonus plan avoid this problem?",
-            "Do outside readers ever see variable costing income?",
-            "What else makes low inventory attractive?"
+            "How does variable costing discourage overproduction?",
+            "Why does absorption income rise with production?",
+            "Can outsiders see variable costing income in published statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.absorption-to-variable-income.card-plain": 1,
-        "bar-activity-based-and-variable-costing.absorption-to-variable-income.card-steps": 1,
-        "bar-activity-based-and-variable-costing.absorption-to-variable-income.card-matters": 1
+        "bar-activity-based-and-variable-costing.absorption-to-variable-income.card-steps": 3,
+        "bar-activity-based-and-variable-costing.absorption-to-variable-income.card-matters": 2,
+        "bar-activity-based-and-variable-costing.absorption-to-variable-income.card-detail": 1
       }
     },
     {
@@ -852,46 +870,47 @@
       "hash": "86a1f9746f43",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.fixed-rate-changes.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Each unit carries the fixed cost of the year it was made: $10 last year, $12 now.\n\nSelling the old units released $10,000 into expense. Adding new units held $18,000 back. So absorption income is $8,000 higher. A single rate times the 500-unit change would miss the rate difference.",
+          "id": "bar-activity-based-and-variable-costing.fixed-rate-changes.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Under absorption costing, a unit keeps the fixed overhead of the year in which it was made. Beginning units were made last year and hold $10 each. Ending units were made this year and hold $12 each. So the amount coming out of inventory and the amount going in have to be measured at different rates.\n\n- **Released:** 1,000 × $10 = $10,000 of last year's cost becomes expense this year, on top of this year's.\n- **Deferred:** 1,500 × $12 = $18,000 of this year's cost is held back from expense.\n\nMore was held back than released, so absorption income is $8,000 higher.\n\n**Why the rate moves.** Fixed overhead per unit is a fraction. It changes when the overhead budget changes or when production volume changes. Making fewer units raises the rate even if spending is the same (within the GAAP limit that an abnormally low year does not raise it).\n\n**Why the shortcut fails.** It multiplies the change in units by one rate, so it sees only the 500 extra units. It misses that the first 1,000 units now hold $2 more each than the units they replaced.\n\nThe words \"all sold\" matter. They tell you that no $10 units are left in ending inventory. If some had stayed, they would still carry $10, and the ending layer would need two rates.\n\nOn the exam, two different per-unit amounts in the question are the signal to use the two-part method.",
           "followups": [
-            "Why would the rate change from year to year?",
-            "Which rate does the shortcut formula use?",
-            "What if some beginning units were not sold?"
+            "When is the shortcut formula safe to use?",
+            "What if both rates had been $12?",
+            "How does normal capacity affect the rate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.fixed-rate-changes.card-steps.v1",
+          "id": "bar-activity-based-and-variable-costing.fixed-rate-changes.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find what this year put into inventory.** Ending units at this year's rate: 1,500 × $12 = $18,000 deferred.\n2. **Find what came out.** Beginning units at last year's rate: 1,000 × $10 = $10,000 released.\n3. **Take the difference.** $18,000 - $10,000 = **$8,000**. More was deferred than released, so absorption income is higher.\n\nThe slip is to use the shortcut on the 500-unit increase: 500 × $12 = $6,000, or 500 × $10 = $5,000. Both are wrong, because they ignore the $2 jump on the first 1,000 units: 1,000 × $2 = $2,000, plus $6,000, brings you back to $8,000.",
+          "text": "1. **Find what this year put into inventory.** Ending units are from this year, so use this year's rate: 1,500 × $12 = $18,000 deferred.\n2. **Find what came out.** Beginning units are from last year, so use last year's rate: 1,000 × $10 = $10,000 released into cost of goods sold.\n3. **Take the difference.** $18,000 - $10,000 = **$8,000**.\n4. **Set the direction.** More fixed overhead was deferred than released, so absorption income is higher than variable costing income.\n\nThe mistake is to use the shortcut on the 500-unit increase. At this year's rate it gives 500 × $12 = $6,000, and at last year's rate 500 × $10 = $5,000. Both are too low.\n\nYou can see what the $6,000 leaves out. The first 1,000 units in ending inventory hold $12 where the units they replaced held $10. That adds 1,000 × $2 = $2,000, and $6,000 + $2,000 = $8,000.",
           "followups": [
-            "What if ending inventory were 800 units?",
-            "When is it safe to use the shortcut?",
-            "How is this year's rate computed?"
+            "What if ending inventory were 800 units at $12?",
+            "How do I find variable income from absorption income here?",
+            "What would the gap be with no beginning inventory?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.fixed-rate-changes.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.fixed-rate-changes.card-matters.v2",
           "preset": "card-matters",
-          "text": "The rate changes more often than it stays put, because any change in volume or in the overhead budget moves it. A company that keeps using the shortcut will find that its two income figures refuse to tie, and someone will spend days looking for a missing entry that does not exist.\n\nWorse, the shortcut can say that there is no difference when there is one. Start with 1,000 units at $10 and end with 1,000 at $12: inventory has not grown at all, yet absorption income is $2,000 higher. A manager would be reporting better profit just because each unit now holds more overhead.",
+          "text": "The rate per unit moves more often than it stays put, because any change in volume or in the overhead budget moves it. The shortcut then gives an answer that looks precise and is wrong.\n\nThe worst case is when it says there is no difference at all. Suppose Panda Industries starts the year with 1,000 units holding $10 each and ends it with 1,000 units holding $12 each. Inventory in units has not changed, so the shortcut says that the two incomes are equal. In fact $12,000 was deferred and $10,000 released, and absorption income is $2,000 higher.\n\nNow put larger numbers on it. With 50,000 units, the gap is 50,000 × $2 = $100,000. Panda's controller tells the board that internal and published income should agree, because inventory did not grow. They do not agree, and staff spend days looking for a missing entry that does not exist.\n\nThe more serious harm is what the board does not hear. Absorption income is $100,000 higher only because each unit now holds more overhead, perhaps because the plant spent more. A rise in cost has turned up as better profit, and it will reverse when those units are sold.",
           "followups": [
-            "How does normal capacity affect the rate?",
-            "Can absorption income rise while inventory falls?",
-            "What does a rising rate say about the plant?"
+            "What makes fixed overhead per unit rise?",
+            "Can absorption income be higher while inventory units fall?",
+            "How is the amount released from beginning inventory measured?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.fixed-rate-changes.card-plain": 2,
-        "bar-activity-based-and-variable-costing.fixed-rate-changes.card-steps": 1,
-        "bar-activity-based-and-variable-costing.fixed-rate-changes.card-matters": 1
+        "bar-activity-based-and-variable-costing.fixed-rate-changes.card-steps": 2,
+        "bar-activity-based-and-variable-costing.fixed-rate-changes.card-matters": 2,
+        "bar-activity-based-and-variable-costing.fixed-rate-changes.card-detail": 1
       }
     },
     {
@@ -899,46 +918,47 @@
       "hash": "7e3942ca1534",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.total-income-over-time.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Both methods expense every dollar of the factory's fixed cost sooner or later. They argue only about **when**. Variable costing does it in the year the money is spent; absorption costing waits until the units are sold.\n\nSo absorption costing gets ahead in the years when stock builds up, and gives it back when the stock is sold. Once the shelf is empty, nothing is waiting any longer, and the totals match. It is like paying a bill now or next month: the monthly budgets look different, but the bill is the same size.",
+          "id": "bar-activity-based-and-variable-costing.total-income-over-time.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Every dollar of fixed factory overhead becomes an expense in the end under both methods. The only question is which year takes it. Variable costing uses the year the money was spent. Absorption costing uses the year the unit is sold.\n\nSo the difference works like a loan between years. When stock builds up, absorption costing holds some fixed overhead back and reports more income. When that stock is sold, the same dollars become expense, and absorption costing reports less. Once no units are left, nothing is being held back, and the totals match.\n\n**The condition is that inventory returns to where it started.** Here that means zero. If units remain at the end of the last year, absorption costing is still ahead by the fixed overhead those units hold. In that case, the total for the period differs by exactly that amount.\n\n**A changing rate does not matter here.** The overhead per unit may be different each year. Whatever a unit took into inventory, it takes out when it is sold.\n\n**Unsold goods do not break the rule.** If units become worthless and are written off, the fixed overhead in them becomes an expense then, as part of the write-off. It does not disappear.\n\nOn the exam, this supports two answers. \"Total income over the product's life\" is the same under both methods. \"Income in a given year\" can differ. A choice that says absorption costing always gives higher income is wrong.",
           "followups": [
-            "What if some units are never sold?",
-            "Which method shows the steadier income?",
-            "What if the company always keeps some stock?"
+            "Which method is higher in the year stock is sold?",
+            "What if production equals sales every single year?",
+            "How do I compute the difference for one year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.total-income-over-time.card-example.v1",
+          "id": "bar-activity-based-and-variable-costing.total-income-over-time.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. has $60,000 of fixed overhead a year and makes 6,000 units each year, or $10 a unit. It sells 4,000 in Year 1 and 8,000 in Year 2, which empties the warehouse.\n\n| Fixed overhead expensed | Year 1 | Year 2 | Total |\n|---|---:|---:|---:|\n| Absorption | $40,000 | $80,000 | $120,000 |\n| Variable | $60,000 | $60,000 | $120,000 |\n\nAbsorption income is $20,000 higher in Year 1 and $20,000 lower in Year 2. Everything else is treated alike, so over the two years the incomes are equal.",
+          "text": "Cub Co. has $60,000 of fixed overhead a year and makes 6,000 units each year, or $10 a unit. It starts with no inventory, sells 4,000 units in Year 1, and sells 8,000 in Year 2, which empties the warehouse.\n\n| Fixed overhead expensed | Year 1 | Year 2 | Total |\n|---|---:|---:|---:|\n| Absorption costing | $40,000 | $80,000 | $120,000 |\n| Variable costing | $60,000 | $60,000 | $120,000 |\n\n- **Year 1:** 2,000 units are left, holding 2,000 × $10 = $20,000. Absorption income is $20,000 higher.\n- **Year 2:** those units sell and release the $20,000. Absorption income is $20,000 lower.\n- **Both years:** every other cost is treated alike, so total income is the same.\n\n**Change one fact.** Cub sells only 7,000 units in Year 2, so 1,000 remain. Absorption costing expenses 7,000 × $10 = $70,000 that year, for a two-year total of $110,000. Its total income is $10,000 higher than under variable costing. That is the 1,000 × $10 still in inventory, and it reverses when those units are sold.",
           "followups": [
-            "What if Cub had sold only 7,000 in Year 2?",
-            "How would Year 1's balance sheets differ?",
-            "Does cash flow differ between the methods?"
+            "How would the Year 1 balance sheets differ?",
+            "What if the last 1,000 units were scrapped?",
+            "What does each method's income statement look like?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.total-income-over-time.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.total-income-over-time.card-matters.v2",
           "preset": "card-matters",
-          "text": "Profit that comes only from timing can still cost someone real money. Bonuses are paid a year at a time. A manager who collects one in the year stock builds up does not hand it back the next year, when the cost that was put off comes out of income.\n\nA buyer valuing a business on its latest year faces the same risk: pay a multiple of a profit that was lifted by growing inventory, and part of the price is for earnings that will reverse. Looking at several years together, or at the change in inventory, shows what the business earns over time.",
+          "text": "A difference that is only timing can still move real money, because bonuses, prices, and loans are settled on one year's figures.\n\nSuppose Kodiak Co. is for sale, and the buyer agrees to pay six times the latest year's operating income. In that year Kodiak made 5,000 units more than it sold, and each holds $20 of fixed overhead. Absorption income is $1,000,000. Of that, 5,000 × $20 = $100,000 is overhead waiting in inventory.\n\nThe buyer pays 6 × $1,000,000 = $6,000,000. Based on variable costing income of $900,000, the price would have been $5,400,000. The extra $600,000 was paid for a $100,000 shift between years. When the new owner sells the 5,000 units, the $100,000 becomes expense, and income drops just after the purchase.\n\nThe seller broke no rule, and over the life of those units the total income is what it always was. The buyer made the mistake of looking at one year alone.\n\nAdding several years together largely removes the effect, because the build-up in one year is offset by the release in another. Checking the change in inventory does the same job more quickly.",
           "followups": [
-            "How many years should an analyst look at?",
-            "Is one method more useful for long-term planning?",
-            "How would a write-down of old stock change this?"
+            "How do I convert absorption income to variable income?",
+            "What if the buyer looked at two years together?",
+            "Why might a seller build up inventory before a sale?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.total-income-over-time.card-plain": 1,
-        "bar-activity-based-and-variable-costing.total-income-over-time.card-example": 1,
-        "bar-activity-based-and-variable-costing.total-income-over-time.card-matters": 1
+        "bar-activity-based-and-variable-costing.total-income-over-time.card-example": 2,
+        "bar-activity-based-and-variable-costing.total-income-over-time.card-matters": 2,
+        "bar-activity-based-and-variable-costing.total-income-over-time.card-detail": 1
       }
     },
     {
@@ -946,46 +966,47 @@
       "hash": "1c4426c0b998",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.overproduction-incentive.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The factory's fixed cost is a set amount. Under absorption costing, it is divided among all the units made, and only the units **sold** take their share to the income statement. So a manager can make extra units, let them soak up part of the cost, and leave them in the warehouse. Reported profit goes up without one more customer.\n\nUnder variable costing the trick does nothing. The whole fixed cost is expensed no matter how many units are made, so only selling more can raise profit.",
+          "id": "bar-activity-based-and-variable-costing.overproduction-incentive.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Fixed overhead is a set amount for the year. Under absorption costing, it is divided among all the units **made**, but only the units **sold** carry their share to the income statement. The more units a plant makes, the smaller each share, and the less reaches expense on the same sales. The rest sits in inventory.\n\nSo production alone can raise reported income. A manager does not need another customer, a better price, or a lower cost.\n\nUnder variable costing, this does not work. The full fixed overhead is expensed however many units are made. Only sales, prices, and actual costs can change income, which is why companies often use it for internal evaluation.\n\nSome limits are worth knowing:\n\n- **Inventory has to grow.** If production and sales rise together, higher income under absorption costing is real.\n- **The effect lasts one year.** To keep it up, the plant must build more stock every year. When sales catch up, the deferred cost comes out.\n- **GAAP does not remove it.** In a year of abnormally high production, the rate per unit is lowered so that units do not absorb more than was spent. But the unsold units still hold their share of it.\n\nOn the exam, watch the wording \"with no change in sales.\" If production rises and sales do not, absorption income goes up and variable costing income stays the same. Selling costs do not change either, because they follow units sold.",
           "followups": [
-            "What are the costs of holding extra inventory?",
-            "Does this break any GAAP rule?",
-            "How could a bonus plan prevent this?"
+            "What happens to income when the extra stock is sold?",
+            "Why do outside statements still use absorption costing?",
+            "Does making more units lower the variable cost per unit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.overproduction-incentive.card-example.v1",
+          "id": "bar-activity-based-and-variable-costing.overproduction-incentive.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. has $300,000 of fixed overhead and sells 10,000 units a year.\n\n- It makes 10,000 units: $30 each, and all **$300,000** is expensed.\n- It makes 15,000 units instead: $20 each. Only 10,000 × $20 = **$200,000** is expensed, and $100,000 sits in the warehouse with 5,000 unsold units.\n\nUnder absorption costing, profit rises by $100,000 on exactly the same sales. Kodiak has also paid for the materials and labor in 5,000 units nobody ordered, so it has less cash than before. Variable costing would report the same profit in both cases.",
+          "text": "Kodiak Co. has $300,000 of fixed overhead and sells 10,000 units a year. Materials, labor, and variable overhead cost $25 a unit.\n\n- **It makes 10,000 units.** Fixed overhead is $30 each. All 10,000 × $30 = **$300,000** is expensed.\n- **It makes 15,000 units.** Fixed overhead is $20 each. Only 10,000 × $20 = **$200,000** is expensed, and 5,000 × $20 = $100,000 sits in inventory.\n\nUnder absorption costing, income rises by $300,000 - $200,000 = $100,000 on exactly the same sales. Kodiak has also spent 5,000 × $25 = $125,000 to make units nobody ordered, so it has less cash than before. Variable costing reports the same income in both cases.\n\n**Change one fact.** Customers buy all 15,000 units. Fixed overhead expensed is $300,000 again, and nothing is deferred. Income goes up under both methods, by the same amount, because of the 5,000 extra sales. Now the higher profit is real: it came from customers, not from the production schedule.",
           "followups": [
-            "What happens next year if sales stay flat?",
-            "How would normal capacity limit this effect?",
-            "How do lenders see the unsold units?"
+            "What happens next year if sales stay at 10,000?",
+            "How much inventory would each method report?",
+            "Is the 15,000-unit rate allowed if production is abnormally high?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.overproduction-incentive.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.overproduction-incentive.card-matters.v2",
           "preset": "card-matters",
-          "text": "The extra goods tie up cash, fill the warehouse, and may go out of date before they sell. The owners pay for all that, while the manager who ordered them collects a bonus on the higher profit, and perhaps moves on before the stock has to be marked down.\n\nFrom outside, the sign to look for is inventory growing faster than sales in a year of good profit. Lenders and investors who miss it are relying on earnings that came from the production schedule. Companies that judge plant managers on variable costing income, or charge them for the stock they hold, remove the temptation.",
+          "text": "A pay plan built on absorption income can reward a manager for hurting the company.\n\nTake Sloth Bear Co. Its plant manager earns a bonus when income reaches $1,000,000, and by October the forecast is $930,000. Sales will not improve. So the manager runs extra shifts and makes 10,000 units that no one has ordered. They hold $80,000 of fixed overhead, income is reported at $1,010,000, and the bonus is paid.\n\nThe owners are worse off on every other count. Cash went into materials and labor for goods that now need storage and insurance and may go out of date. The next year starts with a full warehouse, so production has to be cut, and the $80,000 comes back as expense. If the goods must be marked down, the loss is larger. The manager may have moved on by then.\n\nOutsiders are misled too. The income statement shows a good year, while the warning sits on the balance sheet, where inventory has grown faster than sales.\n\nCompanies deal with this by judging plant managers on variable costing income, or by charging them for the stock they hold. Either one takes away the reward for making goods without a buyer.",
           "followups": [
             "When is building up inventory a sensible decision?",
-            "What other measures balance a profit target?",
-            "How does inventory turnover help spot this?"
+            "Does variable costing income respond to production at all?",
+            "What makes absorption income fall the following year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.overproduction-incentive.card-plain": 1,
-        "bar-activity-based-and-variable-costing.overproduction-incentive.card-example": 1,
-        "bar-activity-based-and-variable-costing.overproduction-incentive.card-matters": 1
+        "bar-activity-based-and-variable-costing.overproduction-incentive.card-example": 2,
+        "bar-activity-based-and-variable-costing.overproduction-incentive.card-matters": 2,
+        "bar-activity-based-and-variable-costing.overproduction-incentive.card-detail": 1
       }
     },
     {
@@ -993,37 +1014,37 @@
       "hash": "caac53b945a3",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.low-production-overhead.card-plain.v1",
-          "preset": "card-plain",
-          "text": "In a normal year each unit's fair share of the factory is $12. A fire then stopped part of the year's work. Did the units that were made become more valuable because of it? No. They still get $12 each.\n\nThe $60,000 that would have gone to the 5,000 units never made is the cost of having an idle plant. Nobody can sell that to a customer, so it is not an asset. It is an expense of the year of the fire, however many units are still on the shelf.",
+          "id": "bar-activity-based-and-variable-costing.low-production-overhead.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Fixed overhead buys a certain amount of capacity. When a fire keeps part of it from being used, the units that were made did not cost more to make properly. They still take the normal share of $12 each. The share that would have gone to the 5,000 units never made, $60,000, is the cost of an idle plant.\n\n**Why it cannot go into inventory.** Inventory is an asset because customers will pay for it. No one will pay extra for a unit because the plant had a fire. So the $60,000 is an expense of the period in which it was incurred.\n\n**What normal capacity means.** It is the production expected on average over a number of periods under normal circumstances, allowing for planned maintenance. It is not the most the plant could make, and it is not this year's budget. Actual production may be used when it is close to normal, so an ordinary dip does not call for this treatment.\n\n**What does not matter.** The $60,000 is expensed whether the 15,000 units are sold or not. Only the $180,000 follows the units, into cost of goods sold for those sold and into inventory for the rest.\n\nThe rule concerns fixed overhead. Variable costs follow the units made. Other abnormal amounts, such as abnormal spoilage, freight, and handling costs, are also expensed at once.\n\nOn the exam, the words \"strike,\" \"fire,\" or \"shutdown\" point to normal capacity in the denominator.",
           "followups": [
-            "How is normal capacity determined?",
-            "What if output is only slightly below normal?",
-            "Does it matter how many units were sold?"
+            "Which rate applies when production is abnormally high?",
+            "What if production were 19,500 units?",
+            "Does this rule also apply under variable costing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.low-production-overhead.card-steps.v1",
+          "id": "bar-activity-based-and-variable-costing.low-production-overhead.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Set the rate on normal capacity.** $240,000 ÷ 20,000 = $12 a unit.\n2. **Charge the units actually made.** 15,000 × $12 = **$180,000** is allocated to production.\n3. **Expense the rest now.** $240,000 - $180,000 = **$60,000** of unallocated overhead.\n\nAnother way to see step 3: 5,000 units were not made, and 5,000 × $12 = $60,000.\n\nThe slip is to divide by the actual 15,000 units, which gives $16. That raises the cost of every unit by $4 because of the fire, and GAAP does not let abnormally low production increase the fixed overhead per unit.",
+          "text": "1. **Set the rate on normal capacity.** $240,000 ÷ 20,000 = $12 a unit. The fire makes this year's output abnormally low, so it is not used in the denominator.\n2. **Charge the units actually made.** 15,000 × $12 = **$180,000** is allocated to production. It becomes cost of goods sold or inventory, depending on which units are sold.\n3. **Expense the rest now.** $240,000 - $180,000 = **$60,000** of unallocated overhead.\n4. **Check it from the other side.** 20,000 - 15,000 = 5,000 units were not made, and 5,000 × $12 = $60,000.\n\nAn easy mistake is to divide by actual production: $240,000 ÷ 15,000 = $16. All $240,000 is then allocated to units, and nothing is expensed as unallocated. Each unit costs $4 more only because of the fire, and any unsold units carry that $4 into next year. GAAP does not let abnormally low production raise the fixed overhead per unit.",
           "followups": [
-            "How much is in inventory if 3,000 units remain?",
-            "What if production were abnormally high instead?",
-            "What entry records the $60,000?"
+            "How much overhead is in inventory if 3,000 units remain?",
+            "What if only 12,000 units had been made?",
+            "What would the rate be at 24,000 units?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.low-production-overhead.card-matters.v2",
+          "id": "bar-activity-based-and-variable-costing.low-production-overhead.card-matters.v3",
           "preset": "card-matters",
-          "text": "Divide by actual output, and the rate becomes $240,000 ÷ 15,000 = $16 a unit, $4 too much. With 5,000 units unsold at year-end, inventory would include 5,000 × $4 = $20,000 of the fire's cost, shown to lenders as an asset. This year would look better than it was, and next year would pay for a fire that it did not have.\n\nIt could mislead pricing as well. A manager who believes that units now cost $4 more might raise prices just when customers have been kept waiting. Expensing the idle time puts the loss in the year it happened.",
+          "text": "A bad year should look like a bad year. If the cost of an idle plant is spread over the few units made, part of the loss disappears into inventory.\n\nSuppose 5,000 of the 15,000 units are unsold at year-end, and the company divides by actual output. Each unit carries $16 in place of $12, so inventory includes 5,000 × $4 = $20,000 of the fire's cost.\n\n- **Balance sheet:** inventory is overstated by $20,000. A lender with a claim on that inventory believes it has more security than it does.\n- **This year's income:** overstated by $20,000, in the year when owners most need to know how much the shutdown cost.\n- **Next year's income:** understated by $20,000 when the units sell. A year with no fire pays for one.\n\nPrices can go wrong as well. A manager who reads that a unit now costs $4 more might raise the price just as the company is trying to win back customers who had to wait.\n\nUsing normal capacity keeps the cost of a unit comparable from year to year. The $60,000 then stands on its own, where the owners and the insurer can see it.",
           "followups": [
-            "What if only 12,000 units had been made?",
-            "Does the same rule cover strikes and shutdowns?",
-            "What other abnormal costs are expensed at once?"
+            "What other abnormal costs are expensed at once?",
+            "How is normal capacity determined?",
+            "Does the $60,000 depend on how many units sold?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -1031,8 +1052,9 @@
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.low-production-overhead.card-plain": 1,
-        "bar-activity-based-and-variable-costing.low-production-overhead.card-steps": 1,
-        "bar-activity-based-and-variable-costing.low-production-overhead.card-matters": 2
+        "bar-activity-based-and-variable-costing.low-production-overhead.card-steps": 3,
+        "bar-activity-based-and-variable-costing.low-production-overhead.card-matters": 3,
+        "bar-activity-based-and-variable-costing.low-production-overhead.card-detail": 1
       }
     },
     {
@@ -1040,46 +1062,47 @@
       "hash": "39c8adb8f7ac",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.high-production-overhead.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The factory cost $240,000, and that is all there is to hand out. In a normal year, $12 a unit does it. This year the plant made far more units than usual, and at $12 each they would be given $288,000, or $48,000 that nobody ever spent.\n\nSo the share has to shrink: $240,000 over 24,000 units is $10. Inventory is recorded at cost, and a unit cannot cost more than was paid to make it.\n\nA very slow year works differently. There the rate stays put, and the leftover cost is expensed.",
+          "id": "bar-activity-based-and-variable-costing.high-production-overhead.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Inventory is recorded at cost, and the factory cost only $240,000 this year. At the normal rate of $12, the 24,000 units would be given $288,000, which is $48,000 that nobody spent. So the rate comes down to $240,000 ÷ 24,000 = $10, and the units share exactly what was incurred.\n\nThis looks inconsistent with the rule for a slow year, when the normal rate stays. The aim is the same in both cases: a unit in inventory should not carry more than a fair cost.\n\n| Production | Rate used | Why |\n|---|---|---|\n| Abnormally low | Normal capacity | Actual output would put idle cost in inventory |\n| Near normal | Normal capacity or actual | The two are about the same |\n| Abnormally high | Actual production | Normal capacity would allocate more than was spent |\n\nA shortcut follows from the table. In an abnormal year, compute both rates and take the lower one.\n\n**Nothing is left over.** In a slow year, some overhead is unallocated and expensed at once. In a very busy year, all of it is allocated to the units, so there is no unallocated overhead to expense.\n\nThe rule applies when production is abnormally high, not simply good. Variation around the average is part of normal capacity. An exam question may signal it with the word \"abnormally\" or with output far above normal. The trap is to use $12 because \"GAAP uses normal capacity,\" which is true only as long as it does not overstate cost.",
           "followups": [
-            "Why isn't the rate raised in a slow year?",
-            "What counts as abnormally high production?",
-            "Does this apply to variable overhead too?"
+            "What happens to unallocated overhead in a slow year?",
+            "What rate would apply at 15,000 units?",
+            "How is normal capacity defined?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.high-production-overhead.card-steps.v1",
+          "id": "bar-activity-based-and-variable-costing.high-production-overhead.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Test the normal rate.** $240,000 ÷ 20,000 = $12 a unit.\n2. **See what the units would absorb.** 24,000 × $12 = $288,000, which is $48,000 more than was spent.\n3. **Lower the rate to actual production.** $240,000 ÷ 24,000 = **$10** a unit.\n4. **Check.** 24,000 × $10 = $240,000, exactly the cost incurred.\n\nThe slip is to use normal capacity every time because the low-production rule does. Remember which way each one protects inventory: in a slow year, normal capacity keeps the unit cost from rising too **high**; in an abnormally busy year, actual production does the same job.",
+          "text": "1. **Find the normal rate.** $240,000 ÷ 20,000 = $12 a unit. This is the starting point in every year.\n2. **See what the units would absorb at that rate.** 24,000 × $12 = $288,000.\n3. **Compare with the cost incurred.** $288,000 - $240,000 = $48,000 too much. Inventory cannot be carried above cost, so the $12 has to come down.\n4. **Use actual production instead.** $240,000 ÷ 24,000 = **$10** a unit.\n5. **Check.** 24,000 × $10 = $240,000, exactly what was spent, with nothing left to expense separately.\n\nAn easy mistake is to keep the normal $12 because the low-production rule does. The $2 excess sits on every unit. If 4,000 units are unsold, fixed overhead in inventory would be 4,000 × $12 = $48,000, where 4,000 × $10 = $40,000 is right, an overstatement of $8,000.",
           "followups": [
-            "What would the rate be at 16,000 units?",
-            "How much would inventory be overstated at $12?",
-            "Is any overhead expensed directly this year?"
+            "How would the steps change at 16,000 units?",
+            "How much overhead is expensed if 20,000 units are sold?",
+            "What if production were 20,500 units?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.high-production-overhead.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.high-production-overhead.card-matters.v2",
           "preset": "card-matters",
-          "text": "Leave the rate at $12, and the books record $48,000 of factory cost that never existed. Every unsold unit sits on the balance sheet at $2 more than it cost, and the extra has to be credited somewhere, which would lift profit. A plant could improve its results simply by running flat out.\n\nAn investor would see richer inventory and higher income in a year when the company had only been busy, and a lender counting that inventory as collateral would lend against value that is not there. Cutting the rate to $10 keeps inventory at what was really paid.",
+          "text": "Without this limit, a plant could create assets on paper by running flat out.\n\nSuppose the company keeps the $12 rate and sells 14,000 of its 24,000 units. The other 10,000 are in the warehouse, each carried at $2 more than it cost.\n\n- **Inventory** is overstated by 10,000 × $2 = $20,000.\n- **Income** is overstated by the same $20,000, because that much more of the year's fixed overhead has been kept out of expense than was really attached to those units.\n\nA lender that advances money against inventory is lending against cost that was never incurred. An investor sees a jump in profit in a year when the plant was busier than usual but sales may not have been. The next year, those units take the extra $20,000 into cost of goods sold, and income drops for no visible reason.\n\nThere is still a limit to what the rule does. Even at the correct $10, unsold units hold back 10,000 × $10 = $100,000 of fixed overhead, so making more than is sold still raises absorption income. The lower rate makes sure only that inventory holds real cost.",
           "followups": [
-            "Could overproduction still raise profit at $10?",
-            "How does this compare with overapplied overhead?",
-            "Who decides when production is abnormally high?"
+            "Why does overproduction still raise absorption income?",
+            "Would variable costing show any of this effect?",
+            "When may actual production be used in an ordinary year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.high-production-overhead.card-plain": 1,
-        "bar-activity-based-and-variable-costing.high-production-overhead.card-steps": 1,
-        "bar-activity-based-and-variable-costing.high-production-overhead.card-matters": 1
+        "bar-activity-based-and-variable-costing.high-production-overhead.card-steps": 3,
+        "bar-activity-based-and-variable-costing.high-production-overhead.card-matters": 2,
+        "bar-activity-based-and-variable-costing.high-production-overhead.card-detail": 1
       }
     },
     {
@@ -1087,46 +1110,47 @@
       "hash": "bfb29acfe596",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.operation-costing.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A pizza shop is a good picture. Every pizza goes through the same steps: roll the dough, add the toppings, bake. The work costs about the same for each, but the toppings do not. So you would cost the toppings pizza by pizza, and use one average for the work.\n\nOperation costing does this for batches. It watches closely what differs, the materials, and averages what is the same, the labor and overhead of each standard step. If a batch skips a step, it is not charged for it.",
+          "id": "bar-activity-based-and-variable-costing.operation-costing.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Some products differ in what they are made of but not in how they are made. A clothing maker cuts and sews every jacket the same way, whether the cloth is wool or nylon. Operation costing tracks closely what differs and averages what does not.\n\n- **Materials: by batch.** Each batch, or work order, is charged with the materials it uses. Averaging them would hide the largest difference between products. This half comes from job order costing.\n- **Conversion costs: by operation.** Direct labor and overhead are collected for each standard step, such as cutting or sewing. The step's cost divided by the units that go through it gives one rate per unit. This half comes from process costing.\n\nA batch's cost is its own materials plus the rate for each operation it goes through. A batch that skips a step is not charged for it, so two batches can differ in conversion cost as well as in materials.\n\nThe method depends on the steps being standard. If one product took far longer to sew than another, a single sewing rate would undercharge it, and the averaging would no longer be fair.\n\nOn the exam, compare it with its parents. Job order costing would track labor and overhead for each batch too, which is more record keeping than identical steps need. Process costing would average the materials as well. The wrong choice to watch for reverses the two halves and traces conversion costs to batches while averaging materials.",
           "followups": [
-            "What industries use operation costing?",
-            "How is the conversion rate for an operation computed?",
-            "How does this differ from pure job order costing?"
+            "When is full job order costing the better choice?",
+            "Which industries make products in batches like this?",
+            "Can operation costing be combined with activity-based overhead rates?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.operation-costing.card-example.v1",
+          "id": "bar-activity-based-and-variable-costing.operation-costing.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. builds desks in batches. Conversion cost per desk is $8 in Cutting, $12 in Assembly, and $10 in Varnishing.\n\n- **100 oak desks,** $9,000 of materials, all three operations: $9,000 + 100 × ($8 + $12 + $10) = $12,000, or **$120 a desk**.\n- **100 pine desks,** $3,000 of materials, sold without varnish: $3,000 + 100 × ($8 + $12) = $5,000, or **$50 a desk**.\n\nCutting an oak desk and cutting a pine one are charged the same $8, because the work is the same. The wood is traced to its own batch.",
+          "text": "Kodiak Co. builds desks in batches. Conversion cost per desk is $8 in Cutting, $12 in Assembly, and $10 in Varnishing.\n\n- **100 oak desks,** with $9,000 of materials, go through all three operations. Conversion is 100 × ($8 + $12 + $10) = $3,000. The batch costs $9,000 + $3,000 = $12,000, or **$120 a desk**.\n- **100 pine desks,** with $3,000 of materials, are sold without varnish. Conversion is 100 × ($8 + $12) = $2,000. The batch costs $3,000 + $2,000 = $5,000, or **$50 a desk**.\n\nCutting is charged at $8 for oak and pine alike, because the work is the same. The wood is traced to its own batch, because its cost is not.\n\n**Change one fact.** A customer asks for the pine desks to be varnished. The batch now goes through the third operation, which adds 100 × $10 = $1,000. It costs $6,000, or $60 a desk. Its materials and the other two charges stay the same, and the oak batch is not affected.",
           "followups": [
+            "What would process costing report for these 200 desks?",
             "What if oak took twice as long to cut?",
-            "What would process costing report here?",
-            "How would unfinished desks be costed?"
+            "How is the $8 cutting rate computed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.operation-costing.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.operation-costing.card-matters.v2",
           "preset": "card-matters",
-          "text": "Average everything, and a cheap product hides an expensive one. Two equal batches costing $120 and $50 a desk would both show $85. The company would overprice its simple desk and sell the costly one for less than it takes to build, and it might push the very product that loses money.\n\nTracking labor and overhead for each batch separately fixes that, but makes workers log time on jobs that all go through identical steps, to learn a number that hardly changes. Operation costing puts the record keeping where costs really differ and saves it elsewhere.",
+          "text": "A costing system has to show the differences that affect prices without charging workers' time to record ones that do not exist. Operation costing exists because the two standard systems each miss on one side.\n\n**Average everything, as in process costing.** Suppose Bear Co. makes 500 canvas bags and 500 leather bags. They go through the same cutting and sewing. A canvas bag really costs $40 and a leather bag $90, so the average is $65. Bear prices both at cost plus 20%, or $78.\n\n- The leather bag loses $90 - $78 = $12 on every sale, and customers see a bargain and buy more.\n- The canvas bag should sell for $48. At $78, it sits on the shelf.\n\nGross margin shrinks as sales move to leather, and the report shows the same $13 profit on both bags. The owners lose money on the product that seems most popular.\n\n**Track everything, as in job order costing.** Workers log their minutes on each batch, though a leather bag and a canvas bag take the same time. Bear pays for the clerical work and learns a number that hardly varies.\n\nOperation costing would trace the leather and the canvas to their batches and leave the sewing at one rate.",
           "followups": [
-            "When is full job order costing worth it instead?",
-            "Can operation costing use activity-based overhead rates?",
-            "What records does each batch need?"
+            "What are the two halves of operation costing taken from?",
+            "How would skipped operations change a bag's cost?",
+            "What makes process costing suitable for some products?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.operation-costing.card-plain": 1,
-        "bar-activity-based-and-variable-costing.operation-costing.card-example": 1,
-        "bar-activity-based-and-variable-costing.operation-costing.card-matters": 1
+        "bar-activity-based-and-variable-costing.operation-costing.card-example": 2,
+        "bar-activity-based-and-variable-costing.operation-costing.card-matters": 2,
+        "bar-activity-based-and-variable-costing.operation-costing.card-detail": 2
       }
     }
   ]

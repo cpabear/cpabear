@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01218.mcq-concept.v2",
+      "id": "MCQ-BAR-01218.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An enterprise fund uses the accrual basis, like a business. It reports the cost of resources used up, not the cash paid.\n\nSo wages are expensed when employees earn them. A new pump is capitalized, and its cost reaches expense through depreciation. Principal payments reduce the bond liability and are not expenses.\n\nFor Bear's utility, expenses are earned wages, interest, and depreciation: $1,185,000. See [Expenses Under Accrual](/bar/governmental-transactions-and-items/expenditures-and-expenses#expenses-under-accrual).",
+      "text": "This question tests how a proprietary fund recognizes expenses: on the accrual basis, with the economic resources measurement focus, just as a business does.\n\nThe idea: an enterprise fund such as a water utility reports the cost of resources used up in the year, not the cash it paid. So wages are expensed when employees earn them, capital assets are capitalized and depreciated, and debt principal is a reduction of a liability.\n\n| Payment or item | Year 2 expense | Why |\n|---|--:|---|\n| Wages | $915,000 | Earned in Year 2: $900,000 - $40,000 + $55,000 |\n| Principal on revenue bonds | 0 | Reduces the bond liability |\n| Interest on revenue bonds | 120,000 | Accrued and paid December 31 |\n| New pump | 0 | Capitalized |\n| Depreciation, including the pump | 150,000 | Allocates capital asset cost |\n| Total | $1,185,000 | |\n\nThe year-end wages are accrued in the fund itself, as a business would:\n\n```journal\nDec 31, Year 2\nDr. Operating Expenses (Wages)[x] 55,000\nCr. Accrued Wages Payable[l] 55,000\n```\n\nProprietary funds record these entries in the fund, so the utility's statement of revenues, expenses, and changes in fund net position reports $1,185,000 of expenses for these items. See [Expenses Under Accrual](/bar/governmental-transactions-and-items/expenditures-and-expenses#expenses-under-accrual).",
       "followups": [
         "What entry recorded the $40,000 of wages in Year 1?",
         "Would interest due January 1 be accrued here?",
         "Is the pump's depreciation recorded in the fund itself?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01218.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01218.mcq-explain-choices": 1,
-    "MCQ-BAR-01218.mcq-concept": 2,
+    "MCQ-BAR-01218.mcq-concept": 3,
     "MCQ-BAR-01218.mcq-steps": 1
   }
 }

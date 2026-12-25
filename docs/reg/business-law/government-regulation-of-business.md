@@ -549,7 +549,7 @@ The FCPA's anti-bribery provisions apply to U.S. companies, public or private, a
 | Trust fund recovery penalty | 100% of unpaid withheld taxes, assessed against responsible persons |
 | Worker classification | Common law right-to-control test: behavioral, financial, relationship |
 | Form 1099-NEC threshold | \$2,000 for payments made after 2025, indexed for inflation after 2026 (\$2,100 for 2027) |
-| Employer mandate | ALEs (50 or more full-time employees) must offer affordable coverage or face §4980H payments |
+| Employer mandate | ALEs (50 or more full-time employees, counting full-time equivalents) must offer affordable coverage or face §4980H payments |
 | Premium tax credit | Refundable; reconciled on Form 8962; no repayment cap from 2026 |
 | FCPA anti-bribery | No corrupt payments to foreign officials to obtain business; facilitating payment exception |
 | FCPA accounting | Issuers must keep accurate books and adequate internal controls |

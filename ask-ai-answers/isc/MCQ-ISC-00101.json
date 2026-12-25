@@ -3,33 +3,33 @@
   "hash": "a39614341f8c",
   "answers": [
     {
-      "id": "MCQ-ISC-00101.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00101.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to have process owners decide and approve each setting and record it in a baseline. Each control setting is a decision about Grizzly's controls.\n\n**Have process owners decide and approve each setting and record it in a baseline.** This is the answer. The owners of each process choose values, management approves them, and the setup is tested before go-live.\n\n**Keep the vendor's defaults, since the vendor has tested them with many customers.** Testing shows the software works, not that the settings fit Grizzly. Defaults may leave checks off or tolerances wide.\n\n**Have the consultant choose each setting, since the consultant knows the application best.** The consultant can explain settings but does not own Grizzly's processes or controls.\n\n**Keep the defaults at go-live, then compare the live settings with them every week.** This only confirms that unexamined defaults stay in place.",
+      "text": "The answer is to have process owners decide and approve each setting and record it in a baseline. Each control-relevant setting in the payables application is a decision about Grizzly's controls, so the people who own those processes should make it, management should approve it, and the approved values become the baseline configuration.\n\n**Have process owners decide and approve each setting and record it in a baseline.** This is the answer. During implementation, the project team lists the settings that affect controls, and the business process owner for each area decides its values: the payables manager for match tolerances and duplicate checks, the controller for approval rules. The decisions are approved and documented, the approved values become the baseline, and the setup is tested before go-live.\n\n**Keep the vendor's defaults, since the vendor has tested them with many customers.** Defaults are chosen to make installation easy and to suit as many customers as possible, not to fit any one company's controls. They may leave the duplicate invoice check off, set wide match tolerances, or leave audit logging off. The vendor's testing shows that the software works, not that its settings fit Grizzly. A company that goes live on the defaults has let the vendor design its application controls.\n\n**Have the consultant choose each setting, since the consultant knows the application best.** The consultant knows the software, but does not own Grizzly's processes or answer for its controls. The consultant can explain what each setting does; Grizzly's process owners should decide what it should be.\n\n**Keep the defaults at go-live, then compare the live settings with them every week.** A weekly comparison is a good detective control, but it detects changes from a baseline. A baseline built from the unexamined defaults would only confirm, week after week, that the defaults are still in place.\n\nThe go-live date is real pressure, but it does not change who should decide how Grizzly's controls are set.",
       "followups": [
         "Which vendor defaults are most likely to weaken controls?",
         "Why compare settings with the baseline after an upgrade?",
         "How should the configured settings be tested before go-live?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00101.mcq-concept.v2",
+      "id": "MCQ-ISC-00101.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Purchased software comes with default settings chosen to ease installation, not to fit one company's controls. So treat each control-relevant setting as a decision:\n\n1. List the settings that affect controls.\n2. Have the process owner for each area choose its value.\n3. Have management approve and document them.\n4. Make the approved values the baseline.\n5. Test the setup before go-live.\n\nAfterward, compare settings with the baseline, especially after upgrades, which can add or reset settings.\n\nSee [Selecting Parameters for Acquired Software](/isc/information-systems/change-management#selecting-parameters-for-acquired-software).",
+      "text": "This question tests how configuration parameters are selected when software is bought rather than built.\n\nThe idea in plain English: a purchased application arrives with vendor default settings, picked to make installation easy and to suit as many customers as possible. Those settings decide how strong the application's controls are: whether duplicate invoices are blocked, how wide the match tolerance is, whether journal entries need a second approval, whether audit logging is on. A company that goes live on the defaults has, in effect, let the vendor design its application controls.\n\nThe rule: treat each control-relevant setting as a decision.\n\n1. The project team lists the settings that affect controls.\n2. The business process owner for each area decides the value.\n3. Management approves the decisions, and they are documented.\n4. The approved values become the baseline configuration.\n5. The setup is tested before go-live to confirm the system behaves as the documented settings say.\n\nAfter go-live, monitoring against the baseline keeps the settings from drifting, and an upgrade calls for comparing the settings with the baseline again, since upgrades can add parameters with default values or reset existing ones.\n\nApplied to Grizzly, the consultant proposes keeping the defaults to meet the go-live date. The vendor's testing shows the software works, not that its settings fit Grizzly's controls, and the consultant does not own Grizzly's processes. So the right approach is to have Grizzly's process owners decide and approve each setting and record it in a baseline. See [Selecting Parameters for Acquired Software](/isc/information-systems/change-management#selecting-parameters-for-acquired-software).",
       "followups": [
         "Who would decide the match tolerance at Grizzly?",
         "How did Panda Industries handle its duplicate invoice default?",
         "What should happen to the baseline after a vendor upgrade?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00101.mcq-explain-choices": 2,
-    "MCQ-ISC-00101.mcq-concept": 2,
+    "MCQ-ISC-00101.mcq-explain-choices": 3,
+    "MCQ-ISC-00101.mcq-concept": 3,
     "MCQ-ISC-00101.mcq-remember": 1
   }
 }

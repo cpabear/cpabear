@@ -3,45 +3,45 @@
   "hash": "5615239163a6",
   "answers": [
     {
-      "id": "TBS-FAR-00048.tbs-concept.v2",
+      "id": "TBS-FAR-00048.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Commitments and contingencies are recorded or disclosed according to what has happened and what can be measured.\n\n- **Loss contingency.** Accrue a probable, estimable loss. With no best estimate, use the range's minimum. A recovery is a separate asset.\n- **Shared liability.** Accrue your own share plus your part of any share a party cannot pay.\n- **Guarantee.** Record the fair value of standing ready, even if default is remote.\n- **Unconditional purchase obligation.** Disclose the fixed amounts if the contract cannot be canceled, helped the supplier arrange financing, and has more than a year to run.\n- **Firm purchase commitment.** Recognize a loss when the market price falls below the contract price, except on amounts protected by firm sales.\n\nPinecrest's facts call on each of these. See [Loss Contingencies](/far/liabilities/contingencies-and-commitments#loss-contingencies).",
+      "text": "A company reports an obligation when something that has already happened leaves it likely to pay, and it can put a number on the payment. When only a promise exists, and neither side has performed, a note is usually enough. The rules here mark where each case falls.\n\n- **Loss contingencies.** Accrue a loss that is probable and can be estimated. Use the best estimate in a range, or the minimum if no amount is better, and disclose the reasonably possible excess. An event before year-end counts even if the news comes later.\n- **Shared cleanups.** Each responsible party accrues its own share, plus its part of any share that another party will not pay.\n- **Recoveries.** An insurer's payment does not shrink the liability. It is a separate asset, recorded when it is probable, up to the loss recognized.\n- **Guarantees.** Promising to pay someone else's debt has a cost from the first day, because the guarantor must stand ready. That obligation is recorded at fair value. When the guarantee is part of a sale, it takes a share of the proceeds. The liability shrinks as the risk period passes.\n- **Unconditional purchase obligations.** A noncancelable contract that helped the supplier arrange financing, with more than a year to run, is disclosed at its fixed and determinable amount.\n- **Firm purchase commitments.** These are the exception to leaving commitments off the books. If the market price falls below the contract price, the buyer records the loss now, except on goods protected by firm sales contracts.\n\nFor Pinecrest, ask of each matter what has already happened, whose cost it is, and which part of the amount is fixed. Two traps run through the facts: taking an amount for the whole when only a part is Pinecrest's, and netting items that belong on separate lines. See [Measuring a Range of Loss](/far/liabilities/contingencies-and-commitments#measuring-a-range-of-loss).",
       "followups": [
-        "How are recoveries from insurers recorded?",
-        "What is a take-or-pay contract?",
-        "What is a potentially responsible party?"
+        "Which guarantees are disclosed but not recognized?",
+        "When is an unasserted claim accrued?",
+        "What does the note on a purchase obligation include?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00048.tbs-steps.v2",
+      "id": "TBS-FAR-00048.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Remediation (B2, B3).** With no best estimate, start from the minimum in the Environmental Matter Summary. Aldine's share shifts to the other three parties, whose own shares total 75%, so Pinecrest bears 30% ÷ 75% = 40%. Accrue $2,000,000 × 40% = $800,000. The top is $3,200,000 × 40% = $1,280,000, so disclose $480,000 more.\n2. **Haddon (B4, B5).** The collapse predates year-end and the loss is probable, so accrue the most likely amount, $650,000. Coverage is accepted, so record a separate receivable for the loss less the deductible: $650,000 - $150,000 = $500,000.\n3. **Sale gain (B6).** The guarantee takes its $45,000 fair value from the proceeds: $2,100,000 - $45,000 - $1,800,000 = $255,000.\n4. **Guarantee (B7).** Three of 60 months have passed, releasing $45,000 × 3/60 = $2,250. The balance is $42,750.\n5. **Granite (B8).** Disclose fixed base prices for Years 4 to 8, not the variable surcharge: 50,000 × ($40 + $42 + $44 + $46 + $48) = $11,000,000.\n6. **Resin (B9).** The price fell $15.00 - $11.50 = $3.50. Firm sales protect 5,000 gallons, so the loss is 15,000 × $3.50 = $52,500.",
+      "text": "1. **Remediation liability (B2).** The environmental summary calls the loss probable and says no amount in the range is better, so use the minimum, $2,000,000. Aldine will pay nothing, and the other three absorb its share in proportion to their own. Their shares total 30% + 25% + 20% = 75%, so Pinecrest bears 30% ÷ 75% = 40%. $2,000,000 × 40% = **$800,000**. Stopping at 30% ($600,000) leaves out its part of Aldine's share. The timing of payments is not fixed, so do not discount.\n2. **Reasonably possible excess (B3).** At the top of the range, Pinecrest's part is $3,200,000 × 40% = $1,280,000. The amount above the accrual is $1,280,000 - $800,000 = **$480,000**.\n3. **Haddon liability (B4).** The roof collapsed in June, Year 3, so the condition existed at year-end, although counsel wrote in March. The loss is probable, and here there is a best estimate. Accrue **$650,000**, not the $400,000 minimum and not an amount net of insurance.\n4. **Insurance receivable (B5).** Timberline accepted coverage in December, so the recovery is probable. It pays the loss above the deductible: $650,000 - $150,000 = **$500,000**, well under the $2,000,000 limit.\n5. **Gain on the division (B6).** Pinecrest gave the buyer two things, the division and a guarantee worth $45,000. The guarantee takes its fair value out of the cash: $2,100,000 - $45,000 = $2,055,000 for the division. The gain is $2,055,000 - $1,800,000 = **$255,000**. A gain of $300,000 would ignore the guarantee.\n6. **Guarantee liability (B7).** The policy is straight-line over the five-year term, 60 months. October through December have passed: $45,000 × 3/60 = $2,250. $45,000 - $2,250 = **$42,750**. A remote chance of default does not remove the duty to stand ready.\n7. **Granite obligation (B8).** The contract cannot be canceled, supported Granite's financing of the kiln, and has five years left. Use the base prices for Years 4 to 8: $40 + $42 + $44 + $46 + $48 = $220, and 50,000 × $220 = **$11,000,000**. The surcharge varies with gas prices, so it is described in the note and not included. Year 3 has already been bought.\n8. **Resin contract (B9).** The market price is $15.00 - $11.50 = $3.50 a gallon below the contract. Firm sales contracts will recover the cost of 5,000 gallons, so only 20,000 - 5,000 = 15,000 are exposed: 15,000 × $3.50 = **$52,500**.",
       "followups": [
-        "Why is the insurance not netted against the liability?",
-        "Why is the surcharge left out of the Granite amount?",
-        "Why does a sales contract shield a purchase loss?"
+        "What if Haddon settles in April, Year 4, for $700,000?",
+        "What entry records the sale of the division?",
+        "At what amount is the resin recorded when it arrives?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00048.tbs-exhibits.v1",
+      "id": "TBS-FAR-00048.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Environmental Matter Summary.** It is for the two environmental rows. Use the cost range, each company's share, and Aldine's liquidation. Note whether payment timing is fixed, which bears on discounting.\n\n**Litigation and Insurance.** It is for the Haddon rows. Use counsel's likelihood and estimates, the event date, and the insurer's acceptance, deductible, and limit.\n\n**Division Sale Summary.** It is for the gain and guarantee rows. Note the cash, carrying amount, fair value of the guarantee, term, and policy. Decide what the low default risk changes.\n\n**Purchase Agreements.** For Granite, use the yearly base prices and decide which years remain and whether the surcharge counts. For resin, compare contract and market prices and note the gallons tied to firm sales contracts.",
+      "text": "**Environmental Matter Summary.** This is for the two environmental rows.\n\n- **Likelihood and range.** Check whether any amount in the range is better than the others, which decides where in the range to accrue. The other end matters for the disclosure row.\n- **The shares.** Pinecrest's own percentage is only the starting point. Read what happened to Aldine and how the others agreed to deal with it.\n- **Timing and recoveries.** Whether the payment dates are fixed bears on discounting, and the last bullet tells you whether to look for a recovery.\n\n**Litigation and Insurance.** This is for the two Haddon rows.\n\n- **Counsel's letter.** Look for the date of the collapse, not only the date of the letter. Then note the likelihood, and whether counsel names one amount as the most likely.\n- **Insurer's letter.** Check whether coverage has been accepted, and apply the deductible and the limit to the loss. Keep the two rows apart.\n\n**Division Sale Summary.** This is for the gain and guarantee rows.\n\n- **Cash and carrying amount.** The gain starts from these two, but ask what else Pinecrest gave the buyer.\n- **Fair value of the guarantee.** Decide what it does to the proceeds, and use it as the opening liability.\n- **Term and policy.** Count the months that have passed by December 31. The face amount of the loan is for the note and changes no amount here.\n- **Credit assessment.** Decide whether a remote default changes the obligation to stand ready.\n\n**Purchase Agreements.** This is for the last two rows.\n\n- **Granite.** Decide which years are still ahead at December 31, Year 3, and which part of the price is fixed.\n- **Resin.** Compare the contract price with the market price at year-end. Then ask how many of the gallons are really exposed, given the sales contracts Pinecrest holds.",
       "followups": [
-        "How is a shared cleanup cost allocated?",
-        "Does a remote default remove a guarantee liability?",
-        "When are purchase commitment losses recorded?"
+        "What makes a purchase obligation unconditional?",
+        "How is a range of loss accrued without a best estimate?",
+        "How does a take-or-pay contract work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00048.tbs-concept": 2,
-    "TBS-FAR-00048.tbs-steps": 2,
-    "TBS-FAR-00048.tbs-exhibits": 1
+    "TBS-FAR-00048.tbs-concept": 3,
+    "TBS-FAR-00048.tbs-steps": 3,
+    "TBS-FAR-00048.tbs-exhibits": 2
   }
 }

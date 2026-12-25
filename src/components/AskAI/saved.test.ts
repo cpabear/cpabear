@@ -9,11 +9,11 @@ describe("saved answers' IDs", () => {
       preset: "mcq-concept",
       version: 2,
     });
-    const id = savedId(savedKey("far-inventory.lifo-liquidation", "card-plain"), 1);
-    expect(id).toBe("far-inventory.lifo-liquidation.card-plain.v1");
+    const id = savedId(savedKey("far-inventory.lifo-liquidation", "card-detail"), 1);
+    expect(id).toBe("far-inventory.lifo-liquidation.card-detail.v1");
     expect(parseSavedId(id)).toEqual({
       question: "far-inventory.lifo-liquidation",
-      preset: "card-plain",
+      preset: "card-detail",
       version: 1,
     });
     expect(parseSavedId("TBS-FAR-00001.tbs-exhibits.v1")).toEqual({
@@ -25,11 +25,11 @@ describe("saved answers' IDs", () => {
 
   it("are refused when malformed", () => {
     for (const id of [
-      "far-inventory.card-plain.v1",
-      "../far.x.card-plain.v1",
-      "far-.x.card-plain.v1",
+      "far-inventory.card-detail.v1",
+      "../far.x.card-detail.v1",
+      "far-.x.card-detail.v1",
       "EX-FAR-00001.tbs-steps.v1",
-      "far-inventory.lifo-liquidation.card-plain",
+      "far-inventory.lifo-liquidation.card-detail",
     ]) {
       expect(parseSavedId(id)).toBeNull();
     }
@@ -79,8 +79,8 @@ describe("a flashcard's suggested questions", () => {
 
   it("come once the card is turned over, three to a card", () => {
     expect(ids(false, false)).toEqual([]);
-    expect(ids(true, false)).toEqual(["card-plain", "card-example", "card-matters"]);
-    expect(ids(true, true)).toEqual(["card-plain", "card-steps", "card-matters"]);
+    expect(ids(true, false)).toEqual(["card-detail", "card-example", "card-matters"]);
+    expect(ids(true, true)).toEqual(["card-detail", "card-steps", "card-matters"]);
   });
 
   it("take a card for a calculation when its answer is worked out from its figures", () => {

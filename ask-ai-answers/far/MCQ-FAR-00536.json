@@ -3,28 +3,28 @@
   "hash": "dd770cca1301",
   "answers": [
     {
-      "id": "MCQ-FAR-00536.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00536.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $60,000. The nonrefundable enrollment fees prepay the one-year membership, so they are earned over that year. Members pay again to renew, so the expected three-year stay does not apply.\n\n**$48,000.** This recognizes only the dues, 400 × $40 × 3. Three months of the enrollment fees are also earned.\n\n**$52,000.** This spreads the fees over three years: $48,000 × 3/36 = $4,000, plus dues. Expected renewals count only when the renewal option is a material right. Here renewing means paying the fee again.\n\n**$60,000.** This is the answer: dues of $48,000, plus 3/12 of the $48,000 of fees (400 × $120), $12,000.\n\n**$96,000.** This recognizes all the fees at enrollment. Enrolling transfers no service to the member, so the fee is not earned then.",
+      "text": "The answer is $60,000. The nonrefundable enrollment fees are an advance payment for the one-year memberships, so they are earned as the year passes. Members pay the fee again to renew, so the period is the one-year term, not the expected three-year stay.\n\n**$48,000.** This recognizes only the dues, 400 × $40 × 3 = $48,000, and leaves all of the enrollment fees as a liability. The fees are earned over the year of membership, and three months of it fall in Year 1.\n\n**$52,000.** This spreads the fees over the three-year expected stay: $48,000 × 3/36 = $4,000, plus $48,000 of dues. The period extends over expected renewals only when the renewal option is a material right. Members here pay the fee again to renew, so renewals give no material right.\n\n**$60,000.** This is the answer. Dues: 400 × $40 × 3 = $48,000. Fees: 400 × $120 = $48,000, of which 3/12, or $12,000, is earned. $48,000 + $12,000 = $60,000.\n\n**$96,000.** This recognizes all of the enrollment fees when members join: $48,000 + $48,000. Enrolling a member transfers no service, so it is not a performance obligation, and the fee cannot be recognized when the enrollment work is done.\n\nThe $20,000 of enrollment costs does not affect revenue: it is expensed, or capitalized if it meets the criteria for costs to fulfill a contract.",
       "followups": [
         "What if renewing members did not pay the fee again?",
         "How much of the enrollment fees is a contract liability?",
         "Can the enrollment costs be capitalized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00536.mcq-concept.v2",
+      "id": "MCQ-FAR-00536.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **nonrefundable upfront fee** pays in advance for future services. Work done at the start, such as enrolling a member, transfers nothing to the customer, so it earns no revenue. The period over which the fee is earned depends on renewals:\n\n| Renewal terms | Recognition period |\n|---|---|\n| Renewal requires paying the fee again | The contract term |\n| Customer can renew without the fee, and that option is a material right | The contract term plus expected renewals |\n\nCub's members pay the $120 fee again to renew, so renewal is not a material right. Each fee is earned over its one-year membership, even though members stay three years. See [Nonrefundable Upfront Fees](/far/special-topics-and-transactions/revenue-recognition#nonrefundable-upfront-fees).",
+      "text": "Many contracts start with a fee the customer pays once and cannot get back, such as a health club's joining fee. The fee is often tied to work at the start, such as enrolling the member. But that work transfers nothing to the customer, so it is not a performance obligation, and the fee cannot be recognized when the work is done.\n\nInstead, a **nonrefundable upfront fee** is an **advance payment for the future goods or services** in the contract, recognized as they are provided. The period depends on renewals:\n\n| Renewal terms | Recognition period |\n|---|---|\n| Renewal requires paying the fee again | The contract term |\n| Customer can renew without the fee, and that option is a material right | The contract term plus expected renewals |\n\nCub's members pay the $120 fee again to renew, so renewals carry no material right. Each fee is earned over its one-year membership, even though members stay three years on average:\n\n- Fees: 400 × $120 = $48,000, earned at $4,000 a month. October through December: $12,000.\n- Dues: 400 × $40 × 3 months = $48,000.\n- Year 1 revenue: $48,000 + $12,000 = $60,000, with $36,000 of fees still a contract liability.\n\nSee [Nonrefundable Upfront Fees](/far/special-topics-and-transactions/revenue-recognition#nonrefundable-upfront-fees).",
       "followups": [
         "How does a material right extend the recognition period?",
         "What journal entry records the enrollment fees received?",
         "Why isn't enrolling a member a performance obligation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00536.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00536.mcq-explain-choices": 2,
-    "MCQ-FAR-00536.mcq-concept": 2,
+    "MCQ-FAR-00536.mcq-explain-choices": 3,
+    "MCQ-FAR-00536.mcq-concept": 3,
     "MCQ-FAR-00536.mcq-steps": 1
   }
 }

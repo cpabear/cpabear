@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00367.mcq-steps.v2",
+      "id": "MCQ-REG-00367.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Classify.** Paving, curbs, and fencing are 15-year land improvements, 150% declining balance.\n2. **Remove Section 179.** Land improvements do not qualify, so the draft's $100,000 comes off.\n3. **Remove bonus depreciation.** Polar elected out for 15-year property.\n4. **Pick the convention.** The only addition is in June, so half-year applies.\n5. **Find the rate.** 150% ÷ 15 = 10%, and half for year one is 5%.\n6. **Compute.** $100,000 × 5% = **$5,000**.",
+      "text": "1. **Classify the asset.** Paving, curbs, and fencing are land improvements: 15-year property, 150% declining balance.\n2. **Rule out Section 179.** Land improvements are not Section 179 property, so the draft's $100,000 deduction must come off.\n3. **Rule out bonus depreciation.** Land improvements would qualify, but Polar elected out for 15-year property.\n4. **Find the convention.** The lot is the only addition and went into service in June, so nothing falls in the fourth quarter: half-year convention.\n5. **Compute the rate.** 150% ÷ 15 = 10% a year, and half of that in the first year: 5%.\n6. **Compute.** $100,000 × 5% = $5,000.\n\nThe answer is $5,000. On the exam, the method follows the class: 200% for 3- to 10-year property, 150% for 15- and 20-year property, and straight-line for buildings and QIP.",
       "followups": [
         "What would $100,000 of QIP get instead?",
         "What if the lot had gone into service in November?",
         "How should the reviewer correct the draft's Section 179?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00367.mcq-explain-choices": 1,
     "MCQ-REG-00367.mcq-concept": 1,
-    "MCQ-REG-00367.mcq-steps": 2
+    "MCQ-REG-00367.mcq-steps": 3
   }
 }

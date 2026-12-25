@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01097.mcq-concept.v2",
+      "id": "MCQ-BAR-01097.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When next year's budget uses existing fund balance to cover a projected deficit, that amount is **assigned**. The limit is the projected excess of expenditures over revenues. Appropriating more than that does not assign the extra.\n\nAn authorized official's earmark is also assigned. A board ordinance is formal action, so it commits. So Grizzly assigns $350,000 plus $100,000. The budget amount stops at $350,000 because only what is needed to close the gap reflects a plan to use fund balance. See [Assigned](/bar/governmental-transactions-and-items/fund-balances-and-components#assigned).",
+      "text": "This review question tests the budget source of assigned fund balance, and the limit on it.\n\nThe idea: when a government plans to spend more next year than it expects to collect, it often balances the budget by drawing on fund balance it already has. That plan signals intent to use part of today's fund balance for next year's operations, so that part is assigned. But only the amount actually needed to close the gap reflects that intent. Appropriating more than the deficit does not make the extra spoken for.\n\nThe rule: if next year's budget uses part of existing fund balance to cover a projected deficit, the amount, up to the projected excess of expenditures over revenues, is assigned. Intent expressed by the governing body or an authorized official, short of formal action, is assigned; formal action of the highest level of decision-making authority is committed.\n\n| Item | Classification | Amount |\n|---|---|--:|\n| Year 3 budget's use of fund balance, limited to the $350,000 deficit | Assigned | $350,000 |\n| Finance director's earmark for park equipment | Assigned | 100,000 |\n| Jail renovation, board ordinance | Committed | 400,000 |\n| Rest of the $500,000 appropriated | Unassigned | 150,000 |\n\nAssigned fund balance is $350,000 + $100,000 = $450,000. See [Assigned](/bar/governmental-transactions-and-items/fund-balances-and-components#assigned).",
       "followups": [
         "What other common source of assigned fund balance exists?",
         "Who can assign fund balance besides the board?",
         "How do encumbrances fit into assigned fund balance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01097.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01097.mcq-explain-choices": 1,
-    "MCQ-BAR-01097.mcq-concept": 2,
+    "MCQ-BAR-01097.mcq-concept": 3,
     "MCQ-BAR-01097.mcq-steps": 1
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01053.mcq-concept.v2",
+      "id": "MCQ-BAR-01053.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A governmental fund's pension expenditure is what it contributes for the year, plus any change in contributions due and unpaid. The statement of activities uses GASB 68 expense, which follows the net pension liability and its deferrals. The two can differ either way.\n\n$$\\text{Reconciling item} = \\text{Contributions reported as expenditures} - \\text{Pension expense}$$\n\nAdd a positive result and subtract a negative one. The $6,000,000 net pension liability is a balance, so it belongs in the fund balance reconciliation, not here.\n\nSee [Pension Contributions and Pension Expense](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#pension-contributions-and-pension-expense).",
+      "text": "This question tests why pension cost differs between the two views and how the difference enters the reconciliation.\n\nA governmental fund measures pensions by what it pays: its pension expenditure is the employer's contribution for the year, plus any change in contributions due and unpaid. The statement of activities measures pension expense under GASB 68, which follows the net pension liability and its deferrals and does not depend on how much the government paid. The two can differ in either direction, and after strong investment returns the expense is often lower than the contribution.\n\nThe rule:\n\n$$\\text{Reconciling item} = \\text{Contributions reported as expenditures} - \\text{Pension expense}$$\n\nWhen the result is positive, the funds charged more than the accrual measure, so it is added. When it is negative, it is subtracted.\n\n| Kodiak County | Amount |\n|---|--:|\n| Contributions reported as expenditures | $900,000 |\n| Pension expense under GASB 68 | (650,000) |\n| Reconciling item, added | $250,000 |\n\nSo the change in net position is $2,400,000 + $250,000 = $2,650,000. Many governments show the item as two lines, adding back the $900,000 and subtracting the $650,000, with the same result. The $6,000,000 net pension liability is a year-end balance: it belongs in the reconciliation of fund balance to net position, not in the year's change. See [Pension Contributions and Pension Expense](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#pension-contributions-and-pension-expense).",
       "followups": [
         "What if part of the contribution were still unpaid?",
         "How is the net pension liability shown in the other reconciliation?",
         "Does the general fund ever report pension expense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01053.mcq-steps.v1",
+      "id": "MCQ-BAR-01053.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the fund amount.** The general fund's pension expenditures equal its contributions: $900,000.\n2. **Find the government-wide amount.** Pension expense under GASB 68: $650,000.\n3. **Compute the reconciling item.** $900,000 - $650,000 = $250,000. It is positive, because the funds charged more, so it is added.\n4. **Apply it.** $2,400,000 + $250,000 = $2,650,000.\n5. **Set aside the liability.** The $6,000,000 net pension liability is a balance at year-end, not part of the change for the year.\n\nThe answer is $2,650,000.\n\nOn the exam, compute contributions minus pension expense and keep the sign: positive adds, negative subtracts.",
+      "text": "1. **What the funds charged.** Governmental funds report what they contributed, so $900,000 of pension expenditures is already in the net change in fund balances.\n2. **What the statement of activities charges.** It reports pension expense measured under GASB 68, which follows the net pension liability, not the cash paid: $650,000.\n3. **Reconciling item.** Take out the first and put in the second: $900,000 - $650,000 = $250,000. The funds charged more than the government-wide statements do, so the item is added.\n4. **Change in net position.** $2,400,000 + $250,000 = **$2,650,000**.\n5. **Net pension liability.** The $6,000,000 stays out. It is a balance at year-end, and the question asks for the change during the year.\n\nThe most common slip is to subtract pension expense without adding back the contributions, which gives $1,750,000 and counts pension cost twice. Subtracting the $250,000 instead of adding it gives $2,150,000. Making no adjustment gives $2,400,000.",
       "followups": [
         "What would the item be if the expense were $1,200,000?",
         "Can this item be shown as two reconciling lines?",
-        "Why isn't the contribution itself the pension expense?"
+        "What if some of the contributions were still unpaid at year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01053.mcq-explain-choices": 1,
-    "MCQ-BAR-01053.mcq-concept": 2,
-    "MCQ-BAR-01053.mcq-steps": 1
+    "MCQ-BAR-01053.mcq-concept": 3,
+    "MCQ-BAR-01053.mcq-steps": 2
   }
 }

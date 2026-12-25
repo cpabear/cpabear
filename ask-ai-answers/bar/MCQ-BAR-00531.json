@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00531.mcq-concept.v2",
+      "id": "MCQ-BAR-00531.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A January credit memo is a clue. What matters is why it was issued and whether the cause existed at December 31.\n\n| Cause of the credit memo | Correction to December revenue |\n|---|---|\n| Goods shipped without an order | No contract: reverse the revenue |\n| Side agreement granting a right of return | Variable consideration: revenue only for goods not expected to be returned, and none if returns cannot be estimated |\n| Returns under normal policy, within the year-end estimate | None: already covered |\n| Problem first arising in January, such as damage in the customer's warehouse | None |\n\nFor Polar, the unordered goods had no contract, and the side-letter returns cannot be estimated, so both are reversed. Standard returns were already estimated.\n\nSee [Reading Credit Memos After Year-End](/bar/technical-accounting-assets-and-revenue/revenue-recognition#reading-credit-memos-after-year-end).",
+      "text": "This question tests how to read a report of credit memos issued after year-end, a standard cutoff analytic.\n\nThe idea: a January credit memo is a clue, not a conclusion. What matters is why it was issued and whether the cause existed at December 31. If it did, December revenue was wrong. If the problem first arose in January, or was already covered by the year-end estimate, December revenue stands.\n\nThe rule:\n\n| Cause of the credit memo | Correction to December revenue |\n|---|---|\n| Goods shipped without an order | No contract: reverse the revenue |\n| Side agreement granting a right of return | Variable consideration: revenue only for goods not expected to be returned, and none if returns cannot be estimated |\n| Returns under normal policy, within the year-end estimate | None: already covered |\n| Problem first arising in January, such as damage in the customer's warehouse | None |\n\nPolar's report, sorted:\n\n- $120,000 of unordered goods: there was no contract, so the revenue is reversed.\n- $80,000 of side-letter goods: Polar has no basis for estimating returns under such terms, so the constraint excludes all of it.\n- $40,000 of standard returns within the estimate: no adjustment.\n\nYear 1 revenue is overstated by $120,000 + $80,000 = $200,000. See [Reading Credit Memos After Year-End](/bar/technical-accounting-assets-and-revenue/revenue-recognition#reading-credit-memos-after-year-end).",
       "followups": [
         "Why does a side letter make the consideration variable?",
         "What does a cluster of January credit memos suggest?",
         "Is a credit memo enough evidence on its own?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00531.mcq-steps.v2",
+      "id": "MCQ-BAR-00531.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Unordered goods.** The customer never ordered them, so there was no contract: $120,000 is overstated.\n2. **Side-letter goods.** Polar cannot estimate these returns, so the revenue is excluded: $80,000 is overstated.\n3. **Standard returns.** The year-end estimate already covers them: $0.\n4. **Add.** $120,000 + $80,000 = **$200,000**.",
+      "text": "1. **Unordered goods.** The customer never ordered them, so there was no contract and no revenue: $120,000 overstated.\n2. **Side-letter goods.** The side letter, signed in December, gave the distributor a right to return unsold goods. Polar has no basis for estimating such returns, so the constraint excludes the revenue: $80,000 overstated.\n3. **Standard returns.** Within the estimate Polar recorded at year-end, so revenue already reflects them: $0.\n4. **Add.** $120,000 + $80,000 + $0 = $200,000.\n\nThe answer is $200,000.\n\nOn the exam, sort each credit memo by two questions: did its cause exist at year-end, and did the year-end estimate already cover it? Only a cause that existed at year-end and was not already estimated corrects December revenue. Here that is the unordered shipment and the side letter, but not the routine returns.",
       "followups": [
         "What entry reverses the unordered shipment?",
         "What if the side letter had been signed in January?",
         "What if standard returns exceeded Polar's estimate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00531.mcq-explain-choices": 1,
-    "MCQ-BAR-00531.mcq-concept": 2,
-    "MCQ-BAR-00531.mcq-steps": 2
+    "MCQ-BAR-00531.mcq-concept": 3,
+    "MCQ-BAR-00531.mcq-steps": 3
   }
 }

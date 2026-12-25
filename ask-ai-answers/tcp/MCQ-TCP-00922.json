@@ -3,16 +3,16 @@
   "hash": "058b0a1335e2",
   "answers": [
     {
-      "id": "MCQ-TCP-00922.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00922.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $1,900. A self-employed person may deduct qualified long-term care premiums above the line, but only up to the age-based limit.\n\n**$0.** This allows the premiums only as an itemized expense, which Kim's standard deduction would waste. Self-employed people have the above-the-line route.\n\n**$1,900.** This is the answer: the premiums up to the limit, deducted above the line.\n\n**$2,500.** This deducts all the premiums. The $600 above the limit is not deductible.\n\n**$5,500.** This adds the $3,000 of other medical expenses. Those are itemized only, above 7.5% of AGI, and Kim takes the standard deduction.",
+      "text": "The answer is $1,900. A self-employed individual deducts qualified long-term care premiums above the line, but only up to the age-based limit for the insured's age.\n\n**$0.** This treats the premiums only as an itemized medical expense. Because Kim takes the standard deduction, an itemized deduction would give her nothing, but self-employed individuals have a second route: they can deduct qualified long-term care premiums above the line, whether or not they itemize.\n\n**$1,900.** This is the answer. The premiums count only up to the assumed age-based limit of $1,900, and as a self-employed individual with $90,000 of net earnings and no employer plan available, Kim deducts that amount above the line.\n\n**$2,500.** This deducts all of the premiums. Qualified long-term care premiums are treated as medical care only up to the age-based limit, and the same cap applies to the above-the-line deduction. The other $600 is not deductible.\n\n**$5,500.** This adds the $3,000 of other medical expenses to the $2,500 of premiums and deducts the total above the line. Only the insurance premiums get the self-employed deduction; other medical expenses are itemized deductions, deductible only above 7.5% of AGI, and Kim takes the standard deduction.\n\n| Item | Paid | Deductible |\n|---|---:|---:|\n| Long-term care premiums, up to the limit | $1,900 | $1,900 |\n| Premiums above the limit | $600 | $0 |\n| Other medical expenses (Kim does not itemize) | $3,000 | $0 |",
       "followups": [
         "What if Kim were a retired employee who itemizes?",
         "Are long-term care benefits taxable when Kim receives them?",
         "Are umbrella liability premiums ever deductible?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00922.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00922.mcq-explain-choices": 2,
+    "MCQ-TCP-00922.mcq-explain-choices": 3,
     "MCQ-TCP-00922.mcq-concept": 1,
     "MCQ-TCP-00922.mcq-steps": 1
   }

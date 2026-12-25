@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00501.mcq-concept.v2",
+      "id": "MCQ-FAR-00501.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A partnership is a **pass-through entity**. Partners report their shares of income and pay the tax themselves, so the partnership has no income tax expense.\n\nA **drawing** is partnership cash taken for a partner's personal use. It is a distribution, not an expense. It goes to the partner's drawing account, which is closed to capital at year-end.\n\nPaying Bear's tax spends Kodiak's cash for Bear, so it is a drawing. Net income and the other partners are unaffected.\n\nSee [Capital Accounts and Taxation](/far/equity/partnerships#capital-accounts-and-taxation).",
+      "text": "This question combines two ideas from the chapter: how partnerships are taxed, and what a drawing is.\n\n**Partnerships are pass-through entities.** A partnership files an information return but pays no federal income tax. Its income and losses pass through to the partners, who report their shares on their own returns and pay the tax. That is why partnership financial statements show no income tax expense.\n\n**A drawing is a distribution to a partner.** When a partner takes partnership cash for personal use, the amount is debited to that partner's drawing account, a temporary account closed to capital at year-end. Drawings are distributions to owners, not expenses, so they do not affect net income or its division.\n\nPut together, the $12,000 is Bear's personal tax bill, not Kodiak's. When Kodiak pays it at Bear's request, Kodiak spends its cash for Bear's benefit, which is the same in substance as giving Bear $12,000 to pay the tax:\n\n```journal\nDr. Bear, Drawing[ce] 12,000\nCr. Cash[a] 12,000\n```\n\nAt year-end:\n\n```journal\nDec 31, Year 2\nDr. Bear, Capital[e] 12,000\nCr. Bear, Drawing[ce] 12,000\n```\n\nKodiak's net income and the other partners' capital are unaffected. That is why the payment is a drawing by Bear, closed to Bear's capital account. See [Capital Accounts and Taxation](/far/equity/partnerships#capital-accounts-and-taxation).",
       "followups": [
         "How does a corporation's income tax differ from this?",
         "Does the drawing change Bear's share of net income?",
         "Do LLCs taxed as partnerships follow the same rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00501.mcq-explain-choices": 1,
-    "MCQ-FAR-00501.mcq-concept": 2,
+    "MCQ-FAR-00501.mcq-concept": 3,
     "MCQ-FAR-00501.mcq-remember": 1
   }
 }

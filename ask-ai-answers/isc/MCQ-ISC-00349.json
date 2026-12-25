@@ -3,33 +3,33 @@
   "hash": "81f537de897d",
   "answers": [
     {
-      "id": "MCQ-ISC-00349.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00349.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it is not a breach, because both people are authorized at the same hospital. An inadvertent disclosure between people authorized at the same covered entity, with no further use, is excluded from the definition.\n\n**A breach, because the pharmacist had no need for the results.** An impermissible disclosure is usually presumed a breach, but this situation is carved out.\n\n**A breach unless a risk assessment shows a low probability of compromise.** The assessment applies only outside the exceptions, and this falls inside one.\n\n**Not a breach, because both people are authorized at the same hospital.** This is the answer. The mistake was inadvertent, and the pharmacist deleted the email unused, so no notice is due.\n\n**Not a breach, because only one patient's information was involved.** Numbers affect who is notified and when, not whether a breach occurred.",
+      "text": "The answer is that it is not a breach, because both people are authorized at the same hospital. An inadvertent disclosure between two people authorized to access PHI at the same covered entity, with no further use or disclosure, is one of the three exceptions to the definition of a breach.\n\n**A breach, because the pharmacist had no need for the results.** It is true that the pharmacist had no need for them, and an impermissible disclosure is usually presumed to be a breach. But the rule carves this situation out: a slip from one authorized person to another at the same covered entity is excluded from the definition.\n\n**A breach unless a risk assessment shows a low probability of compromise.** The risk assessment is how a covered entity overcomes the presumption for disclosures that fall outside the exceptions. This one falls inside an exception, so it is not a breach in the first place, and there is no presumption to overcome.\n\n**Not a breach, because both people are authorized at the same hospital.** This is the answer. The nurse is authorized to access PHI at Grizzly Health, the pharmacist is authorized there too, the mistake was inadvertent, and the pharmacist deleted the email without using or forwarding it. Every condition of the exception is met, so no notice is due.\n\n**Not a breach, because only one patient's information was involved.** The number of people affected changes whom a covered entity must notify and when, not whether an event is a breach. One patient's PHI can be breached.\n\nThe name and diagnosis in the results are there to make the event feel serious. They would weigh heavily in a risk assessment, but the exception settles the question before any assessment is needed.",
       "followups": [
         "What if the pharmacist had forwarded the email to a friend?",
         "What would change if the email went to another hospital?",
         "What are the other two exceptions to a breach?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00349.mcq-concept.v2",
+      "id": "MCQ-ISC-00349.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **breach** is an impermissible acquisition, access, use, or disclosure of PHI that compromises its security or privacy. First check the exceptions, which are not breaches:\n\n| Exception | Example |\n|---|---|\n| A workforce member acting under the organization's authority unintentionally acquires, accesses, or uses PHI in good faith, within that authority, and it goes no further | A claims processor opens the wrong file and closes it at once |\n| A person authorized to access PHI inadvertently discloses it to another authorized person at the same covered entity, business associate, or organized health care arrangement, and it goes no further | A nurse emails results to the wrong colleague, who deletes them |\n| The organization believes in good faith that the recipient could not reasonably have retained the information | A misaddressed letter comes back unopened |\n\nAnything else impermissible is presumed a breach unless a risk assessment shows low probability of compromise.\n\nThe nurse's email fits the second exception.\n\nSee [What Counts as a Breach](/isc/regulations-standards-and-frameworks/#what-counts-as-a-breach).",
+      "text": "This question tests how the Breach Notification Rule defines a breach, and the order in which its two key parts apply.\n\nA **breach** is the acquisition, access, use, or disclosure of PHI in a manner the Privacy Rule does not permit, which compromises the security or privacy of the PHI. Two parts of the definition settle most questions. First, **the exceptions**: three situations are not breaches at all.\n\n| Exception | Example |\n|---|---|\n| A workforce member acting under the organization's authority unintentionally acquires, accesses, or uses PHI in good faith, within that authority, and it goes no further | A claims processor opens the wrong file and closes it at once |\n| A person authorized to access PHI inadvertently discloses it to another authorized person at the same covered entity, business associate, or organized health care arrangement, and it goes no further | A nurse emails results to the wrong colleague, who deletes them |\n| The organization believes in good faith that the recipient could not reasonably have retained the information | A misaddressed letter comes back unopened |\n\nSecond, **the presumption**: any other impermissible use or disclosure is presumed to be a breach unless a risk assessment shows a low probability that the PHI has been compromised.\n\nGrizzly Health's event fits the second exception exactly: the nurse and the pharmacist are both authorized at the same hospital, the disclosure was a mistake, and the pharmacist deleted the email unused. So it is not a breach, and no notice is required. See [What Counts as a Breach](/isc/regulations-standards-and-frameworks/#what-counts-as-a-breach).",
       "followups": [
         "What four factors does the risk assessment weigh?",
         "Does the exception cover a business associate's employees?",
         "Is opening the wrong file by mistake a breach?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00349.mcq-explain-choices": 2,
-    "MCQ-ISC-00349.mcq-concept": 2,
+    "MCQ-ISC-00349.mcq-explain-choices": 3,
+    "MCQ-ISC-00349.mcq-concept": 3,
     "MCQ-ISC-00349.mcq-remember": 1
   }
 }

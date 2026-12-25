@@ -6,46 +6,47 @@
       "hash": "089fe419f612",
       "answers": [
         {
-          "id": "bar-notes-to-financial-statements.notes-vs-rsi.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Notes are like the small print that completes a used car listing: the statements cannot be understood without them, so the auditor's opinion covers them. RSI is like an extra sheet of fuel costs over past years. GASB requires it, but it is outside the statements and gets much less auditing.",
+          "id": "bar-notes-to-financial-statements.notes-vs-rsi.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The notes are part of the basic financial statements, and required supplementary information is not. Both are required by GASB, so \"required\" does not settle the question. What differs is where each one stands and how much auditing it gets.\n\n**The basic financial statements** have three parts: the government-wide statements, the fund financial statements, and the notes. The auditor's opinion covers all three. The notes belong there because the totals cannot be understood without them. A figure for bonds says little until you know what secures them and when they are due.\n\n**RSI** gives background: trends, budgets, and management's own discussion. It sits outside the basic statements, and the auditor applies only limited procedures and expresses no opinion on it.\n\n**Where to find each kind of RSI:**\n\n- MD&A comes **before** the basic statements.\n- Budgetary comparison schedules, pension and OPEB schedules, and the modified approach schedules for infrastructure come **after** the notes.\n\n**The pairs that cause mistakes.** Pensions appear in both places: the plan description, assumptions, and components of the liability are in a note, and the schedules over many years are RSI. Infrastructure is similar. Choosing the modified approach is described in a note, and the condition assessments are RSI. Budgetary comparisons are RSI under GASB 103, so do not call them a basic statement.\n\nOn the exam, sort by location first. If it is a note, it is in. If it is MD&A or one of those schedules, it is out.",
           "followups": [
-            "Which schedules come after the notes as RSI?",
-            "What are the three parts of the basic statements?",
-            "What if a government leaves out its RSI?"
+            "Which note usually comes first?",
+            "What does the pension note disclose?",
+            "What does the accounting policies note cover?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-notes-to-financial-statements.notes-vs-rsi.card-example.v1",
+          "id": "bar-notes-to-financial-statements.notes-vs-rsi.card-example.v2",
           "preset": "card-example",
-          "text": "Koala City's annual report includes these pages. Which ones does the auditor's opinion cover?\n\n- MD&A, at the front: no, it is RSI\n- The General Fund balance sheet: yes\n- A note listing the city's bonds and what secures them: yes\n- A 10-year schedule of pension contributions: no, RSI\n- The General Fund's budgetary comparison schedule: no, RSI\n\nSuppose the bond note gives the wrong interest rate, and the pension schedule contains a wrong figure. The first is an error in the basic statements and can affect the opinion on them. The second is an error in RSI, which is a matter for a separate section of the auditor's report.",
+          "text": "Koala City's annual report has these pages. Which ones does the auditor's opinion cover?\n\n| Page | Covered? | Why |\n|---|---|---|\n| MD&A | No | RSI, before the statements |\n| General Fund balance sheet | Yes | A fund statement |\n| Note on bonds and their security | Yes | Notes are basic |\n| Pension contributions over ten years | No | RSI, after the notes |\n| General Fund budgetary comparison | No | RSI |\n\nNow suppose that two figures are wrong. The bond note gives the wrong interest rate, which is an error in the basic statements and can affect the opinion on them. The ten-year pension schedule has a wrong total, which is an error in RSI. The auditor's report deals with that in a separate section.\n\n**Change one fact.** The wrong pension figure is the discount rate in the pension **note**, not a total in the schedule. The subject is still pensions, but the error is now inside the basic statements. The place decides, not the topic.",
           "followups": [
-            "Which procedures does the auditor apply to RSI?",
-            "Where do modified approach schedules belong?",
-            "Which note usually comes first?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-notes-to-financial-statements.notes-vs-rsi.card-matters.v1",
-          "preset": "card-matters",
-          "text": "A bond buyer who leans on a figure should know how hard anyone has checked it. The debt note has been audited. The condition ratings of the city's bridges in RSI have not: the auditor asks questions and looks for inconsistencies, but gives no assurance.\n\nThe line also works against governments that would like to choose. A city could be tempted to move an awkward fact, such as a broken loan covenant, out of the notes and into a schedule where it gets less attention from the auditor. Because the notes are part of the statements, leaving that fact out of them makes the statements themselves incomplete.",
-          "followups": [
-            "Is a covenant violation a required disclosure?",
-            "Is MD&A before or after the basic statements?",
+            "Where would infrastructure condition assessments go?",
+            "What must the bond note say besides the rate?",
             "Why are budgetary comparisons RSI under GASB 103?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-notes-to-financial-statements.notes-vs-rsi.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Readers need to know how hard a figure has been checked before they lean on it, and the line between notes and RSI tells them.\n\nSuppose Bear City wants to sell bonds. An investor reads two things: a debt note that says the city met all of its covenants, and an RSI schedule that rates the city's bridges as \"good\". The first has been audited. On the second, the auditor asked questions and compared it with other information, but gave no opinion. If the investor treats both alike and the bridges turn out to be in poor condition, the city faces large repairs that the price of the bonds did not reflect. The investor bears that loss.\n\nThe line also stops a government from choosing where bad news goes. Suppose the city broke a covenant and mentioned it only in MD&A, where the auditor does less work and readers expect management's own view. Significant violations belong in the notes. Leaving this one out makes the basic statements themselves incomplete, and the auditor has to consider that in the opinion.\n\nSo the classification protects two groups: investors who would trust a figure too much, and citizens who might never have been told.",
+          "followups": [
+            "What must the notes say about covenant violations?",
+            "Which infrastructure schedules are RSI?",
+            "What do the notes disclose about commitments and contingencies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-notes-to-financial-statements.notes-vs-rsi.card-plain": 2,
-        "bar-notes-to-financial-statements.notes-vs-rsi.card-example": 1,
-        "bar-notes-to-financial-statements.notes-vs-rsi.card-matters": 1
+        "bar-notes-to-financial-statements.notes-vs-rsi.card-example": 2,
+        "bar-notes-to-financial-statements.notes-vs-rsi.card-matters": 2,
+        "bar-notes-to-financial-statements.notes-vs-rsi.card-detail": 1
       }
     },
     {
@@ -53,37 +54,37 @@
       "hash": "a0cd29bb1d49",
       "answers": [
         {
-          "id": "bar-notes-to-financial-statements.capital-asset-rollforward.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The statement gives one figure for everything a city has built and bought. This note opens it up, like a bank statement for roads and buildings: what was there at the start of the year, what came in, what went out, and what is there now.\n\nWear and tear has its own running total, so you can see how much of the original cost has been used up.\n\nLand is kept apart because it does not wear out. A half-finished library is kept apart because it has not begun to. The utility side has a separate table from the tax-supported side.",
+          "id": "bar-notes-to-financial-statements.capital-asset-rollforward.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The schedule shows how each class of capital asset got from its opening balance to its closing balance. The statement of net position gives one total, and this note explains it.\n\n**Four columns.** Beginning balance, increases, decreases, and ending balance, for each major class: land, construction in progress, buildings, equipment, infrastructure. Increases and decreases are both shown. Netting them would hide, for example, that a building had been sold and another bought.\n\n**Accumulated depreciation gets the same columns.** Readers can then compare it with cost and see how much of the assets has been used up.\n\n**Assets that are not depreciated stand apart.** Land does not wear out. Construction in progress is not in use yet. When a project is finished, its cost leaves that row and enters another, such as buildings.\n\n**Two separate sets.** Governmental activities and business-type activities each have their own schedule, because one is supported by taxes and the other by customers.\n\n**What else the note contains.** It reports depreciation expense by function, such as public safety or education. Under GASB 104, lease assets, subscription assets, and other intangible assets are shown separately from owned assets, and assets held for sale are disclosed by class.\n\nExam questions may combine classes that must be kept apart, such as leased buildings with owned ones, or offer a schedule with only a net change for each class. For **capital assets**, a net change is not enough. That shortcut is allowed for compensated absences, in the liability note.",
           "followups": [
-            "Why do both increases and decreases need to be shown?",
-            "Where is depreciation by function reported?",
-            "How are leased assets shown?"
+            "When is a capital asset held for sale?",
+            "What does the note say about idle assets?",
+            "How does the modified approach affect depreciation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-notes-to-financial-statements.capital-asset-rollforward.card-example.v1",
+          "id": "bar-notes-to-financial-statements.capital-asset-rollforward.card-example.v2",
           "preset": "card-example",
-          "text": "Polar City's governmental activities finish a $4,000,000 fire station in Year 2. It was started in Year 1, when $1,500,000 was spent on it.\n\n- **Construction in progress:** beginning $1,500,000, increases $2,500,000, decreases $4,000,000, ending $0\n- **Buildings:** beginning $20,000,000, increases $4,000,000, decreases $300,000 for an old shed torn down, ending $23,700,000\n\nThe $4,000,000 leaves one row and enters the other, so a reader does not count the station twice. The city spent only $2,500,000 on it this year. The $300,000 shows something the year-end total never would: a building is gone.",
+          "text": "Polar City finishes a $4,000,000 fire station in Year 2. It spent $1,500,000 on it in Year 1 and $2,500,000 in Year 2. It also tears down an old shed that cost $300,000. The rollforward for governmental activities shows:\n\n| | Beginning | Increases | Decreases | Ending |\n|---|---:|---:|---:|---:|\n| Construction in progress | $1,500,000 | $2,500,000 | $4,000,000 | $0 |\n| Buildings | $20,000,000 | $4,000,000 | $300,000 | $23,700,000 |\n\nThe $4,000,000 leaves one row and enters the other, so readers can see that the station was not bought twice. The city spent $2,500,000 on it this year, not $4,000,000.\n\n**Change one fact.** The station is not finished at the end of Year 2. Nothing moves between the rows. Construction in progress ends at $1,500,000 + $2,500,000 = $4,000,000, and buildings end at $20,000,000 - $300,000 = $19,700,000. The city has spent the same amount, but it has no new building in use, and no depreciation on one.",
           "followups": [
-            "What happens to the shed's accumulated depreciation?",
-            "When does depreciation on the fire station begin?",
-            "Would a water plant be in this table?"
+            "Would a city water plant be in this schedule?",
+            "What if the city had leased the fire station?",
+            "What other disclosure covers depreciation expense?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-notes-to-financial-statements.capital-asset-rollforward.card-matters.v2",
+          "id": "bar-notes-to-financial-statements.capital-asset-rollforward.card-matters.v3",
           "preset": "card-matters",
-          "text": "A city with $100 million of capital assets looks well equipped. The rollforward may show otherwise: $1 million of additions a year against $5 million of depreciation, or accumulated depreciation that has reached 80% of cost. Its streets and pipes are nearly worn out, and residents will soon face a large bill or bad roads.\n\nNetting the changes would hide that. So would mixing land in with the rest. Land keeps its full cost forever, and a city that owns a lot of it would look as if its buildings were in far better shape than they are.",
+          "text": "A large total can hide assets that are nearly worn out, and the rollforward is where a reader finds out.\n\nSuppose Kodiak County reports $40,000,000 of capital assets, net. Residents are told that the county is well equipped. The note shows more:\n\n- Roads and buildings cost $100,000,000, and accumulated depreciation has reached $80,000,000. Four-fifths of their cost has been used up.\n- Additions were $1,000,000 this year, and depreciation was $5,000,000. The county is wearing things out five times as fast as it replaces them.\n- Land makes up $20,000,000 of the total. It will never pay for a bridge.\n\nA buyer of the county's bonds who sees only the $40,000,000 does not know that a large repair bill is coming. When it arrives, taxes rise or other services are cut, and the county may ask to borrow more just when it looks weakest.\n\nEach separation in the note does part of the work. If land were mixed in with buildings, the assets would look only two-thirds used up. If additions and disposals were netted, a year with almost no replacement could look like a year in which nothing needed replacing.",
           "followups": [
-            "What did GASB 104 add to this note?",
-            "How does the modified approach change the schedule?",
-            "What does the note say about idle assets?"
+            "How does the note show leased assets?",
+            "Where are infrastructure condition ratings reported?",
+            "How would the county disclose a closed school?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -91,8 +92,9 @@
       ],
       "versions": {
         "bar-notes-to-financial-statements.capital-asset-rollforward.card-plain": 1,
-        "bar-notes-to-financial-statements.capital-asset-rollforward.card-example": 1,
-        "bar-notes-to-financial-statements.capital-asset-rollforward.card-matters": 2
+        "bar-notes-to-financial-statements.capital-asset-rollforward.card-example": 2,
+        "bar-notes-to-financial-statements.capital-asset-rollforward.card-matters": 3,
+        "bar-notes-to-financial-statements.capital-asset-rollforward.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "2e65c574b798",
       "answers": [
         {
-          "id": "bar-notes-to-financial-statements.due-within-one-year.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Knowing that you owe $300,000 in all is useful. Knowing how much you must pay in the next 12 months is what keeps you out of trouble.\n\nA government's statement of net position may show only two lines, due soon and due later, for all of its long-term debts together. The note splits them up. For each kind of debt, such as bonds, leases, and unused leave, the last column says how much falls due within a year.\n\nIt is the only column that looks forward. The others say how the debt got to where it is.",
-          "followups": [
-            "Which liabilities usually have nothing due within a year?",
-            "How are compensated absences shown?",
-            "Is short-term debt in this schedule?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-notes-to-financial-statements.due-within-one-year.card-example.v1",
-          "preset": "card-example",
-          "text": "In Grizzly City's note at the end of Year 2, two rows read:\n\n- **General obligation bonds:** ending $12,000,000, due within one year $1,000,000\n- **Lease liabilities:** ending $900,000, due within one year $400,000\n\nThe statement of net position shows only the totals: $1,400,000 due within one year and $11,500,000 due later.\n\nFrom the note you can tell that the leases, although small, need nearly half of their balance paid next year, while only one-twelfth of the bonds comes due. The $1,000,000 should also agree with the first year's principal on the bonds in the debt service schedule.",
+          "id": "bar-notes-to-financial-statements.due-within-one-year.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The last column of the liability schedule shows how much of each debt must be paid in the next 12 months. The other columns explain the past year, and this one looks ahead.\n\n**Why it is needed.** The government-wide statement of net position may show long-term liabilities in only two lines, due within one year and due in more than one year, for everything together. The note splits those totals by type: general obligation bonds, revenue bonds, notes, leases, compensated absences, pensions, and OPEB.\n\n**What to expect in the column.** Bonds usually show next year's principal, and that amount should agree with the first year of the debt service schedule. Compensated absences show an estimate of the leave to be used or paid. Net pension and OPEB liabilities often show nothing.\n\n**The rest of the schedule.** Each type has a beginning balance, increases, decreases, and an ending balance, and governmental and business-type activities are kept apart. Increases and decreases are shown gross, with one exception. For compensated absences, GASB 101 allows the **net** change if it is labeled as a net change.\n\n**What is not in it.** Short-term debt, such as tax anticipation notes, has a schedule of its own. Interest that has not yet accrued is not a liability, so it appears only in the debt service schedule.\n\nA common wrong choice offers a \"due in five years\" column, or the interest due next year. The requirement is the part of each **balance** that is due within one year.",
           "followups": [
             "What does the debt service schedule add?",
-            "What would the beginning balance and changes show?",
-            "Where are the terms of the bonds disclosed?"
+            "What terms of the debt must be disclosed?",
+            "What did GASB 101 change besides the net presentation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-notes-to-financial-statements.due-within-one-year.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Two cities can each owe $50 million and face very different years. One must pay $2 million in the next 12 months. The other must pay $15 million, and may have to raise taxes, cut services, or borrow again to do it. The total alone does not tell a lender or a council which city it is looking at.\n\nThe split by type matters because the money comes from different places. Revenue bonds are paid from fees, and general obligation bonds from taxes. A large amount due on one says who will feel it, ratepayers or taxpayers.",
+          "id": "bar-notes-to-financial-statements.due-within-one-year.card-example.v2",
+          "preset": "card-example",
+          "text": "Grizzly City has two long-term liabilities at the end of Year 2. Its note shows, among other columns:\n\n| | Ending balance | Due within one year |\n|---|---:|---:|\n| General obligation bonds | $12,000,000 | $1,000,000 |\n| Lease liabilities | $900,000 | $400,000 |\n| Total | $12,900,000 | $1,400,000 |\n\nThe statement of net position shows only two amounts: $1,400,000 due within one year and $11,500,000 due later.\n\nFrom the note, a reader learns that one-twelfth of the bonds comes due next year, but nearly half of the leases. The leases are small, and still take $400,000 of next year's $1,400,000.\n\n**Change one fact.** A large bond issue matures in Year 3, so $5,000,000 of the bonds is due within one year. The balance is still $12,900,000. But now $5,400,000 is due soon and $7,500,000 later. Nothing in the ending balance column warns the reader. The last column does.",
           "followups": [
-            "What are the other columns of the rollforward?",
-            "Are governmental and business-type liabilities kept apart?",
-            "What does the note say about covenant violations?"
+            "Which other schedule should show the $5,000,000?",
+            "Where would tax anticipation notes appear?",
+            "How would the city show unused vacation leave?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-notes-to-financial-statements.due-within-one-year.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Two governments can owe the same amount and face very different years, and the total does not show which is which.\n\nSuppose Panda City and Koala City each owe $50,000,000.\n\n- **Panda** must pay $2,000,000 in the next 12 months. Its budget covers that easily.\n- **Koala** must pay $15,000,000. Its yearly revenue is $60,000,000, so a quarter of it is already spoken for. It has to raise taxes, cut services, or borrow again to repay the old debt.\n\nA lender who sees only $50,000,000 offers both the same terms. If interest rates rise and Koala cannot refinance, it may miss a payment. The lender loses money, and Koala's residents lose services in a rush, because nobody planned for the year.\n\nThe split by type tells readers **who** will feel it. If Koala's $15,000,000 is on revenue bonds, the money comes from water or sewer charges. If it is on general obligation bonds, it comes from taxes. A council that sees the figure a year ahead can spread the burden, refinance early, or delay a project. Without the column, it might learn of the problem from its own bank balance.",
+          "followups": [
+            "What secures revenue bonds, and where is it disclosed?",
+            "What does the note say about broken covenants?",
+            "What does debt service to maturity show for later years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-notes-to-financial-statements.due-within-one-year.card-plain": 1,
-        "bar-notes-to-financial-statements.due-within-one-year.card-example": 1,
-        "bar-notes-to-financial-statements.due-within-one-year.card-matters": 1
+        "bar-notes-to-financial-statements.due-within-one-year.card-example": 2,
+        "bar-notes-to-financial-statements.due-within-one-year.card-matters": 2,
+        "bar-notes-to-financial-statements.due-within-one-year.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "307a6a90b795",
       "answers": [
         {
-          "id": "bar-notes-to-financial-statements.debt-service-to-maturity.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When you take out a mortgage, the lender can show you every payment to the end. This is the same thing for a city's debt.\n\nThe next five years are shown one at a time, since those are the budgets that people are making now. After that, a year-by-year list for 30-year bonds would run on for a page and tell you little more, so later years are bundled five at a time.\n\nInterest is listed apart from principal. It is not owed yet, so it is on no balance sheet, but the city will still have to pay it.",
+          "id": "bar-notes-to-financial-statements.debt-service-to-maturity.card-detail.v2",
+          "preset": "card-detail",
+          "text": "The schedule shows each of the next five years on its own line, then groups the later years five at a time until the debt is repaid. Principal and interest are in separate columns.\n\n**Why the first five are separate.** Those are the budgets that people are planning now. A council needs to know what is due in each of them.\n\n**Why the rest are grouped.** Bonds often run for 20 or 30 years. Listing every one would take a page and add little, since nobody is budgeting for Year 24. A block still shows whether a heavy period lies ahead.\n\n**Why interest is included.** Future interest has not accrued, so it is not a liability and is on no balance sheet. The government will still have to pay it. This is the only place where readers see the full cost of the borrowing.\n\n**Checks between notes.** Total principal should equal the ending balance of the same debt in the liability rollforward. The first year's principal should equal the amount due within one year.\n\n**Variable-rate debt.** Future rates are unknown, so interest is computed at the rate **in effect at the statement date**. It is not a forecast, and it is not the year's average. The notes also describe the terms by which the rate changes.\n\nWrong choices may change the pattern: ten single years, one total for everything after five years, or principal without interest. Remember it as five ones and then fives.",
           "followups": [
-            "What rate is used for variable-rate bonds?",
-            "Which totals should the principal column agree with?",
-            "Do lease payments get a schedule like this?"
+            "What other terms of the debt are disclosed?",
+            "How are direct placements presented?",
+            "Is short-term debt part of this schedule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-notes-to-financial-statements.debt-service-to-maturity.card-example.v1",
+          "id": "bar-notes-to-financial-statements.debt-service-to-maturity.card-example.v2",
           "preset": "card-example",
-          "text": "Panda County ends Year 2 with $20,000,000 of bonds that mature evenly over 20 years, $1,000,000 a year. Its schedule has eight rows:\n\n- Years 3, 4, 5, 6, and 7, each on its own: $1,000,000 of principal a year\n- Years 8 to 12: $5,000,000\n- Years 13 to 17: $5,000,000\n- Years 18 to 22: $5,000,000\n\n$5,000,000 + $15,000,000 = $20,000,000, which agrees with the bonds in the liability rollforward.\n\nBeside each amount is the interest for the same period. It is highest in Year 3 and falls as principal is repaid.",
+          "text": "Panda County ends Year 2 with $20,000,000 of bonds. They mature evenly over 20 years, $1,000,000 at the end of each year, with interest at 4%.\n\n| Fiscal years | Principal |\n|---|---:|\n| 3, 4, 5, 6, and 7 (one row each) | $1,000,000 a year |\n| 8 to 12 | $5,000,000 |\n| 13 to 17 | $5,000,000 |\n| 18 to 22 | $5,000,000 |\n\n1. **Rows:** five single years and three blocks, eight in all.\n2. **Total:** $5,000,000 + $15,000,000 = $20,000,000, which agrees with the liability rollforward.\n3. **Interest beside it:** $800,000 in Year 3, then $760,000 in Year 4, and less each year as principal is repaid.\n\n**Change one fact.** The bonds have a variable rate, which was 3% on average during Year 2 and is 4% on the last day. The schedule uses 4%, the rate at the statement date. The principal column does not change, and the notes explain how the rate is reset.",
           "followups": [
-            "What if the bonds had a variable rate?",
-            "Where do I see the amount due next year?",
-            "What else is disclosed about the terms of debt?"
+            "Which amount is due within one year here?",
+            "What if the county also owed lease liabilities?",
+            "What does the county disclose about the bonds' security?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-notes-to-financial-statements.debt-service-to-maturity.card-matters.v1",
+          "id": "bar-notes-to-financial-statements.debt-service-to-maturity.card-matters.v2",
           "preset": "card-matters",
-          "text": "Debt can be arranged so that the hard years come later. A city might owe $3 million a year for four years and then $12 million in the fifth, once the current mayor is out of office. A single total would not show that. The schedule does, in time for voters and the council to plan for it.\n\nIt also shows the full price of borrowing. A city with $20 million of bonds may have to pay another $10 million in interest, which appears on no balance sheet. A lender deciding whether the city can take on more needs both figures, year by year.",
+          "text": "Debt can be arranged so that the hard years come after the people who agreed to it have left. A schedule by year brings those payments into view.\n\nSuppose Bear City must repay $2,000,000 of principal a year for four years and then $12,000,000 in the fifth, when one large issue matures. The current council can truthfully say that payments are easy to afford. A resident who reads only \"total bonds, $20,000,000\" has no reason to doubt it.\n\nThe schedule shows the $12,000,000 on a line of its own. With four years of warning, the city can save toward it, refinance part of it, or avoid new borrowing that falls due at the same time. Without it, a later council finds the bill in its first budget. Taxes jump, or the city borrows in a hurry at whatever rate it can get.\n\nInterest matters as well. If Polar City owes $20,000,000 over 25 years and will pay another $10,000,000 of interest, a lender who sees only the first figure believes that a third of the burden does not exist. It may approve one more loan, and that loan may be the one that the city cannot carry.",
           "followups": [
-            "What is a direct placement?",
-            "How do unused lines of credit get disclosed?",
-            "What does the rollforward show that this does not?"
+            "Why is future interest not a liability?",
+            "What does the note disclose about unused lines of credit?",
+            "How would Bear plan for its due-within-one-year amount?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-notes-to-financial-statements.debt-service-to-maturity.card-plain": 1,
-        "bar-notes-to-financial-statements.debt-service-to-maturity.card-example": 1,
-        "bar-notes-to-financial-statements.debt-service-to-maturity.card-matters": 1
+        "bar-notes-to-financial-statements.debt-service-to-maturity.card-example": 2,
+        "bar-notes-to-financial-statements.debt-service-to-maturity.card-matters": 2,
+        "bar-notes-to-financial-statements.debt-service-to-maturity.card-detail": 2
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "383a2001f6f0",
       "answers": [
         {
-          "id": "bar-notes-to-financial-statements.short-term-debt-schedule.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A photo taken on December 31 shows a county with no short-term debt. A film of the year shows it borrowing $3,000,000 to get by until taxes came in, then paying it back. The statements are the photo. This schedule is the film.\n\nIt matters for anything that comes and goes within the year. The balance starts at zero and ends at zero, so without the schedule you would never know that the county needed help.\n\nThe county must also say why it borrowed, since running short for a few weeks is quite different from covering a loss.",
+          "id": "bar-notes-to-financial-statements.short-term-debt-schedule.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The notes must show the whole year's activity, even though the county owes nothing at year-end, and they must say what the borrowing was for.\n\n**What the schedule contains.** The beginning balance, increases, decreases, and ending balance of short-term debt. Here, that is $0, $3,000,000, $3,000,000, and $0. The increases and decreases are shown separately. Netting them would give zero and hide everything.\n\n**Why a zero balance is no excuse.** The balance sheet shows one day. Tax anticipation notes are issued in autumn, when cash is low, and repaid when taxes come in, so they are often gone by that day. GASB 38 asks for the schedule because the balance sheet cannot tell this story.\n\n**Why the purpose is required.** Borrowing for a few weeks until taxes arrive is a matter of timing. Borrowing to cover regular losses is a warning. The dollars look the same, and only the explanation separates the two.\n\n**What counts as short-term debt.** Tax anticipation notes, draws on lines of credit, and bond anticipation notes that do not qualify as long-term. None of these appears in the long-term liability rollforward, or in the schedule of debt service to maturity.\n\nThree wrong choices are common: no disclosure, because nothing is outstanding; a line in the long-term rollforward with equal increases and decreases; and a schedule without the purpose. The first is the most tempting, since most balance sheet disclosures explain a balance that exists.",
           "followups": [
-            "Where do bond anticipation notes go?",
-            "Which standard requires this schedule?",
-            "Does the interest appear anywhere in the statements?"
+            "What does the long-term liability rollforward add?",
+            "How is variable-rate debt disclosed?",
+            "When does an anticipation note count as long-term?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-notes-to-financial-statements.short-term-debt-schedule.card-example.v1",
+          "id": "bar-notes-to-financial-statements.short-term-debt-schedule.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak City starts Year 2 owing $1,000,000 on a line of credit. It borrows $2,500,000 more in the summer and repays $3,200,000 after its taxes arrive. The note shows:\n\n- Beginning balance: $1,000,000\n- Increases: $2,500,000\n- Decreases: $3,200,000\n- Ending balance: $1,000,000 + $2,500,000 - $3,200,000 = **$300,000**\n\nIt adds that the borrowing paid operating costs before property taxes were collected.\n\nThe city's 20-year bonds are not here. They are in the long-term liability rollforward, and the line of credit is not in that one.",
+          "text": "Kodiak City starts Year 2 owing $1,000,000 on a line of credit. It borrows $2,500,000 more in the summer and repays $3,200,000 after its taxes arrive. The note shows:\n\n| | Amount |\n|---|---:|\n| Beginning balance | $1,000,000 |\n| Increases | $2,500,000 |\n| Decreases | ($3,200,000) |\n| Ending balance | $300,000 |\n\nIt adds that the borrowing paid operating costs before property taxes were collected. The city's 20-year bonds are not here. They are in the long-term liability rollforward.\n\n**Change one fact.** In December, Kodiak draws another $800,000. Increases become $2,500,000 + $800,000 = $3,300,000, and the ending balance is $1,000,000 + $3,300,000 - $3,200,000 = $1,100,000. The new draw is not netted against the repayments. A reader can see that the city repaid its debt and then had to borrow again before the year was out, which the ending balance alone would not show.",
           "followups": [
-            "What if the city had repaid everything by year-end?",
-            "How is the line of credit shown in the General Fund?",
-            "Must the unused part of the line be disclosed?"
+            "Must the unused part of the line be disclosed?",
+            "What if the borrowing covered a continuing loss?",
+            "Which standard requires this schedule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-notes-to-financial-statements.short-term-debt-schedule.card-matters.v1",
+          "id": "bar-notes-to-financial-statements.short-term-debt-schedule.card-matters.v2",
           "preset": "card-matters",
-          "text": "A county that borrows every autumn to make payroll and repays in spring depends on its lenders to keep running. If one year they refuse, checks bounce. Yet every year-end balance sheet shows zero, and a resident or bond buyer would think that the county had never needed a loan.\n\nFollowing the schedule over several years makes the trend plain. Borrowing of $1 million, then $2 million, then $3 million says that the county is running lower on cash each year, long before it misses a payment. That warning lets a council act while it still has choices.",
+          "text": "A county that borrows every autumn and repays every spring depends on its lenders, and its year-end balance sheet says that it owes them nothing.\n\nSuppose Grizzly County needs notes to meet its payroll each October. Over three years, it issues $1,000,000, then $2,000,000, then $3,000,000, and repays them all by June 30. Each balance sheet shows zero short-term debt.\n\n- **A bond buyer** who reads only the balance sheet thinks that the county has never needed help with its cash.\n- **The schedules** show borrowing that has tripled. Cash is running lower every autumn, although no payment has been missed.\n\nIf a bank refuses in the fourth year, the county cannot pay its deputies or teachers, and the price of its bonds falls in a week. Holders lose money on a weakness that was visible for three years in the notes.\n\nThe stated purpose matters just as much. If the notes say \"to finance operations until property taxes are collected\", the council can ask why the gap is growing, move the tax due date, or build a reserve. It can do that calmly, in a year when the bank is still saying yes.",
           "followups": [
-            "What are tax anticipation notes?",
-            "When do bond anticipation notes count as long-term?",
-            "What does the long-term liability note cover?"
+            "What would the property tax note tell this reader?",
+            "When must a concentration or constraint be disclosed?",
+            "How does this differ from a debt service schedule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-notes-to-financial-statements.short-term-debt-schedule.card-plain": 1,
-        "bar-notes-to-financial-statements.short-term-debt-schedule.card-example": 1,
-        "bar-notes-to-financial-statements.short-term-debt-schedule.card-matters": 1
+        "bar-notes-to-financial-statements.short-term-debt-schedule.card-example": 2,
+        "bar-notes-to-financial-statements.short-term-debt-schedule.card-matters": 2,
+        "bar-notes-to-financial-statements.short-term-debt-schedule.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "2075ddd4db07",
       "answers": [
         {
-          "id": "bar-notes-to-financial-statements.conduit-debt-liability.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A city lets a private hospital borrow in its name to get tax-free rates. The hospital gets the money and pays, so the debt is really its own. The city records no liability unless it will more likely than not have to pay. A promise to help if needed is not enough.",
+          "id": "bar-notes-to-financial-statements.conduit-debt-liability.card-detail.v2",
+          "preset": "card-detail",
+          "text": "The issuer reports a liability only when it is more likely than not that it will have to help pay the debt. Until then, the debt belongs to someone else, although the government's name is on it.\n\n**Who is who.** A city issues bonds for a private hospital. The hospital receives the money and is primarily liable for repaying it. The city is a pass-through that helps the hospital to borrow tax-exempt.\n\n**Two kinds of commitment.**\n\n- **Limited.** The city promises, for example, to keep the bonds tax-exempt. It never pays debt service. Most issuers do no more than this.\n- **Additional.** The city promises support if the hospital cannot pay, such as a moral obligation pledge.\n\n**Why a promise is not enough.** An additional commitment creates the possibility of paying, not the probability. The city looks at **qualitative factors**, such as whether the hospital has missed payments or is in bankruptcy. If they show that support for one or more payments is more likely than not, it records a liability.\n\n**What the notes always show.** A general description of the conduit debt and the commitments, and the aggregate outstanding principal for each type of commitment. An additional commitment brings more, such as its legal authority and how long it lasts.\n\nThe wrong choices to watch for report a liability because the city's name is on the bonds, or as soon as it makes a pledge, or leave the debt out of the notes because there is no liability. GASB 91 rejects all three.",
           "followups": [
-            "What must the notes say if there is no liability?",
-            "What is a limited commitment?",
-            "What is a moral obligation pledge?"
+            "Why would a business borrow through a city?",
+            "Does the issuer ever recover payments it makes?",
+            "Where does the city's own debt appear in the notes?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-notes-to-financial-statements.conduit-debt-liability.card-example.v1",
+          "id": "bar-notes-to-financial-statements.conduit-debt-liability.card-example.v2",
           "preset": "card-example",
-          "text": "Cub City has issued two sets of conduit bonds.\n\n**For Polar Inc.'s warehouse, $10,000,000 outstanding.** Cub City's only commitment is to keep the bonds tax-exempt. It reports no liability.\n\n**For a nonprofit nursing home, $6,000,000 outstanding.** The city made a moral obligation pledge to help with payments. In Year 1 the home was healthy, so there was no liability. In Year 2 it filed for bankruptcy and told the city that it could not make its next two payments. The city now finds it more likely than not that it will have to pay, so it reports a liability.\n\nThe notes describe both sets of bonds in both years.",
+          "text": "Cub City has issued two sets of conduit bonds.\n\n1. **For Polar Inc.'s warehouse, $10,000,000 outstanding.** The city's only commitment is to keep the bonds tax-exempt. It reports **no liability**.\n2. **For a nonprofit nursing home, $6,000,000 outstanding.** The city made a moral obligation pledge to help with payments.\n   - **Year 1:** the home is healthy. The pledge exists, but support is not likely. **No liability.**\n   - **Year 2:** the home files for bankruptcy and tells the city that it cannot make its next two payments. Support is now more likely than not, so the city **reports a liability**.\n\nThe notes describe both sets of bonds, and their outstanding principal, in both years.\n\n**Change one fact.** The city never made the pledge. Its commitment to the nursing home's bonds is as limited as it is for the warehouse. The bankruptcy hurts the bondholders, but the city has promised them nothing, so it still reports no liability.",
           "followups": [
-            "What would the notes disclose about each group?",
-            "Which signs point to support being more likely than not?",
-            "Who reports the warehouse bonds as debt?"
+            "How are the two amounts grouped in the notes?",
+            "What extra details does the pledge require?",
+            "What if Polar Inc. repaid $2,000,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-notes-to-financial-statements.conduit-debt-liability.card-matters.v1",
+          "id": "bar-notes-to-financial-statements.conduit-debt-liability.card-matters.v2",
           "preset": "card-matters",
-          "text": "Put all conduit debt on its books, and a small city that helped a hospital and two colleges could seem to owe $400 million that it will never pay. Lenders might charge it more, and the city might stop helping such projects at all.\n\nLeave it all off no matter what, and taxpayers get the opposite surprise. When a borrower collapses and the city has promised to step in, the first payments could come out of the police budget. The \"more likely than not\" test puts the debt on the city's books when that becomes probable, and the notes tell readers about the promise before then.",
+          "text": "The test keeps debt off the books of a government that will never pay it, and puts it there when payment becomes likely. Either extreme would hurt somebody.\n\n**If all of it were reported.** Suppose Koala City has issued $400,000,000 of bonds for a hospital and two colleges, and owes $30,000,000 of its own. Reported together, it would seem to owe $430,000,000. Lenders would raise the rate on the city's own borrowing, and residents would pay for debts that are not theirs. The city might stop helping, and the hospital would have to borrow at a higher cost.\n\n**If none of it were ever reported.** Suppose Koala had pledged to support the hospital's bonds, and the hospital closed. A $5,000,000 payment is due in six months. If the statements say nothing, taxpayers and lenders learn about it when the money is taken from the police budget.\n\nUnder the rule, the notes disclose the pledge and the outstanding principal from the first year, while the hospital is healthy. When it fails, a liability appears. Readers get a quiet warning first and a loud one later, each at the right time. Koala's council also has a reason to watch the hospital's finances before it is too late.",
           "followups": [
-            "Why do private parties borrow through a government?",
-            "What extra detail do additional commitments require?",
-            "How is outstanding principal disclosed for conduit debt?"
+            "What is the difference between limited and additional commitments?",
+            "What must be disclosed about recovering payments?",
+            "Which other notes warn about possible future costs?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-notes-to-financial-statements.conduit-debt-liability.card-plain": 2,
-        "bar-notes-to-financial-statements.conduit-debt-liability.card-example": 1,
-        "bar-notes-to-financial-statements.conduit-debt-liability.card-matters": 1
+        "bar-notes-to-financial-statements.conduit-debt-liability.card-example": 2,
+        "bar-notes-to-financial-statements.conduit-debt-liability.card-matters": 2,
+        "bar-notes-to-financial-statements.conduit-debt-liability.card-detail": 2
       }
     }
   ]

@@ -3,33 +3,33 @@
   "hash": "954b612cdf40",
   "answers": [
     {
-      "id": "MCQ-AUD-00068.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00068.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is structural threat. It arises when an audit organization's place in a government, with the audited entity's structure, affects its ability to work and report objectively. This division reports to the director of the department it must audit.\n\n**Structural threat.** This is the answer. GAGAS examples include placing an audit function within the reporting line of the areas it audits.\n\n**Self-review threat.** This arises from evaluating one's own earlier nonaudit work. Nothing suggests the division designed or ran procurement.\n\n**Adverse interest threat.** This is an AICPA Code category, not a GAGAS one. GAGAS has bias and structural threats in place of adverse interest and advocacy.\n\n**Undue influence threat.** This comes from pressure outside the audit organization, such as interference with scope. No act of pressure is described, only the division's place in the organization.",
+      "text": "The answer is structural threat. A structural threat arises when an audit organization's placement within a government entity, together with the structure of the entity being audited, affects its ability to perform work and report results objectively. An internal audit division that reports to the director of finance, and takes its work plan from her, is placed inside the reporting line of the department it is asked to audit.\n\n**Structural threat.** This is the answer. GAGAS gives two examples that both fit: placing an audit function within the reporting line of the areas it audits, and administrative direction of an internal audit function by the audited entity's management. The finance director both supervises the division and runs the department under audit.\n\n**Self-review threat.** A self-review threat arises when auditors evaluate the results of their own earlier nonaudit services. Nothing suggests the division designed or ran the procurement process it is now auditing.\n\n**Adverse interest threat.** Adverse interest is one of the AICPA Code's threat categories, not one of GAGAS's. GAGAS replaces the Code's adverse interest and advocacy threats with bias and structural threats.\n\n**Undue influence threat.** Undue influence comes from pressures by sources external to the audit organization, such as interference with the scope of an engagement. The stem describes no particular act of pressure; it describes the division's permanent place in the city's organization, which GAGAS treats as a structural threat.\n\nThe city council's request is there to show who wants the audit. It does not change where the division sits.",
       "followups": [
         "How can a government reduce a structural threat?",
         "What is a bias threat under GAGAS?",
         "Which GAGAS threats match the AICPA Code's?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00068.mcq-concept.v2",
+      "id": "MCQ-AUD-00068.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "GAGAS has seven threat categories. Five match the AICPA Code's: self-interest, self-review, familiarity, undue influence, and management participation. Its other two are:\n\n| GAGAS-only threat | What it is |\n|---|---|\n| Bias | An auditor's political, ideological, social, or other convictions lead to a position that is not objective |\n| Structural | An audit organization's placement within a government entity, together with the audited entity's structure, affects its ability to perform work and report results objectively |\n\nA structural threat is about the organization chart, not anyone's behavior. Examples are placing an audit function within the reporting line of areas it audits, and having audited management direct the internal audit function administratively. Bear City has both.\n\nThe fix is usually in how government is organized, not in audit procedures.\n\nSee [Threats Under GAGAS](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#threats-under-gagas).",
+      "text": "This question tests one of the two threat categories GAGAS adds for work inside and for governments.\n\nGAGAS sorts threats to independence into seven categories. Five match the AICPA Code's: self-interest, self-review, familiarity, undue influence, and management participation. In place of the Code's adverse interest and advocacy threats, GAGAS has two of its own:\n\n| GAGAS-only threat | What it is |\n|---|---|\n| Bias | An auditor's political, ideological, social, or other convictions lead to a position that is not objective |\n| Structural | An audit organization's placement within a government entity, together with the audited entity's structure, affects its ability to perform work and report results objectively |\n\nA structural threat is about the organization chart, not about any one person's behavior. GAGAS gives two examples: an audit function placed within the reporting line of the areas it audits, and administrative direction of an internal audit function by the audited entity's management.\n\nBear City's internal audit division has both. It reports to the director of finance, who also sets its annual work plan, and it is being asked to audit the finance department's procurement process. Its boss runs the area under audit.\n\nStructural threats are usually addressed by how the government is organized rather than by the auditor's own procedures. For external audit organizations, GAGAS recognizes safeguards such as being at a different level of government, being in a different branch, or having a head who is elected or accountable to the legislature. See [Threats Under GAGAS](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#threats-under-gagas).",
       "followups": [
         "How does an elected city auditor avoid a structural threat?",
         "Which AICPA threats does GAGAS drop?",
         "Could the division report to the city council instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00068.mcq-explain-choices": 2,
-    "MCQ-AUD-00068.mcq-concept": 2,
+    "MCQ-AUD-00068.mcq-explain-choices": 3,
+    "MCQ-AUD-00068.mcq-concept": 3,
     "MCQ-AUD-00068.mcq-remember": 1
   }
 }

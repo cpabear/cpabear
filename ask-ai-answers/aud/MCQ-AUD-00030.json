@@ -3,33 +3,33 @@
   "hash": "0fd06f2a5988",
   "answers": [
     {
-      "id": "MCQ-AUD-00030.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00030.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is yes, because the report discloses the firm's lack of independence. The contingent fee ban reaches a compilation client only when third parties are expected to use the statements **and** the report does not disclose a lack of independence.\n\n**No, because a third party will use the compiled statements.** This checks only the first condition. Cub's bank will use the statements, but the report does disclose the lack of independence.\n\n**Yes, because the report discloses the firm's lack of independence.** This is the answer. The firm performs no covered service for Cub, and a shipping cost study is not tax return or refund work.\n\n**No, because the rule bans contingent fees for every compilation client.** This is too broad. The ban covers only compilations that meet both conditions.\n\n**Yes, because compilations are never subject to the fee rules.** This is also too broad. Some compilations are covered, and Cub is outside the ban only because of the disclosure.",
+      "text": "The answer is yes, because the report discloses the firm's lack of independence. The Contingent Fees Rule reaches a compilation client only when third parties are expected to use the statements and the compilation report does not disclose a lack of independence. Cub's report discloses it.\n\n**No, because a third party will use the compiled statements.** Third-party use is only half the condition. It brings a compilation client under the ban only when the report also omits an independence disclosure, and Cub's report includes one.\n\n**Yes, because the report discloses the firm's lack of independence.** This is the answer. With the disclosure, Cub is not a client for whom the firm performs any of the covered services: no audit, review, or examination of prospective financial information, and no compilation used by third parties without an independence disclosure. A fee of 30% of the shipping savings is not for a tax return or refund claim, so the firm may accept it.\n\n**No, because the rule bans contingent fees for every compilation client.** The rule does not reach every compilation. It covers a compilation only when a third party will use the statements and the report omits an independence disclosure.\n\n**Yes, because compilations are never subject to the fee rules.** This overcorrects. A compilation that third parties will use without an independence disclosure is covered by the ban. Cub's arrangement is allowed only because of the disclosure.\n\nThe two \"yes\" choices reach the same conclusion by different routes, and only one route is right: the disclosure, not a blanket exemption for compilations.",
       "followups": [
         "What if the compilation report omitted the disclosure?",
         "Could the firm take a contingent fee for Cub's tax return?",
         "Would a disclosed commission involving Cub be allowed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00030.mcq-concept.v2",
+      "id": "MCQ-AUD-00030.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A firm may compile statements without being independent if its report says so. The Contingent Fees Rule bans contingent fees for any service to a client for whom the firm performs:\n\n- an audit,\n- a review,\n- an examination of prospective financial information, or\n- a compilation that a third party will use, when the report does not disclose a lack of independence.\n\nIt also bans contingent fees for preparing tax returns or refund claims for any client.\n\nCub's bank will use the statements, but the report discloses the lack of independence, so the fee is allowed. See [How the Code Is Organized](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#how-the-code-is-organized).",
+      "text": "This question tests which compilation clients the contingent fee ban reaches. It combines the Contingent Fees Rule with a feature of compilations: a firm may compile financial statements without being independent, as long as its report discloses that it is not independent.\n\nThe Contingent Fees Rule prohibits contingent fees for any service to a client for whom the firm performs:\n\n- an audit,\n- a review,\n- an examination of prospective financial information, or\n- a compilation that a third party will use, when the compilation report does not disclose a lack of independence.\n\nIt also prohibits contingent fees for preparing an original or amended tax return or a claim for a tax refund, for any client.\n\nFor a compilation, both conditions in the last bullet must hold:\n\n| Third-party use expected? | Report discloses lack of independence? | Covered by the ban? |\n|---|---|---|\n| No | Either way | No |\n| Yes | No | Yes |\n| Yes | Yes | No |\n\nCub's bank will use the compiled statements, but the report discloses the firm's lack of independence, so Cub falls in the last row. The shipping cost study is not tax return work. So the firm may accept a fee equal to 30% of the savings. See [How the Code Is Organized](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#how-the-code-is-organized).",
       "followups": [
         "What if Cub's statements were for management's use only?",
         "Does the same compilation test apply to commissions?",
         "Which clients are always covered by the contingent fee ban?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00030.mcq-explain-choices": 2,
-    "MCQ-AUD-00030.mcq-concept": 2,
+    "MCQ-AUD-00030.mcq-explain-choices": 3,
+    "MCQ-AUD-00030.mcq-concept": 3,
     "MCQ-AUD-00030.mcq-remember": 1
   }
 }

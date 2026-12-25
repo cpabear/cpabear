@@ -3,28 +3,28 @@
   "hash": "3cb5412ec781",
   "answers": [
     {
-      "id": "MCQ-BAR-00306.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00306.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 3.11 years. Discounted payback adds up present values until they cover the $60,000 cost. After three years they total $58,828, leaving $1,172. Year 4's present value is $10,245, so the fraction is $1,172 ÷ $10,245 = 0.11 of a year.\n\n**2.50 years.** This is simple payback, which uses undiscounted cash flows. Two years recover $50,000, and half of Year 3 recovers the rest.\n\n**3.08 years.** This divides the $1,172 by Year 4's undiscounted $15,000. The amount left is a present value, so divide by Year 4's present value.\n\n**3.11 years.** This is the answer, with present values in both the running total and the fraction.\n\n**3.47 years.** This divides $60,000 by the average present value per year, $17,268. That shortcut works only for even cash flows.",
+      "text": "The answer is 3.11 years. Discounted payback adds up the present values of the cash flows until they cover the $60,000 cost. After three years they total $27,273 + $16,529 + $15,026 = $58,828, leaving $1,172 to recover from Year 4's present value of $10,245: 3 + $1,172 ÷ $10,245 = 3 + 0.11 = 3.11 years.\n\n**2.50 years.** This is the simple payback period. The undiscounted cash flows recover $30,000 + $20,000 = $50,000 in two years, and $10,000 of Year 3's $20,000 finishes the job: 2 + 0.50. Discounted payback uses present values, which are smaller, so the cost takes longer to recover.\n\n**3.08 years.** This finds the right year but measures the fraction with Year 4's undiscounted cash flow: $1,172 ÷ $15,000 = 0.08. The $1,172 still to recover is a present value, so it must be divided by Year 4's present value, $15,000 × 0.683013 = $10,245.\n\n**3.11 years.** This is the answer, with present values in both the running total and the fraction.\n\n**3.47 years.** This divides the cost by the average present value per year: $60,000 ÷ ($69,073 ÷ 4) = $60,000 ÷ $17,268 = 3.47. Dividing the investment by a yearly amount works only when the cash flows are even. These are uneven, with most of the money arriving early, so the year-by-year running total is needed.",
       "followups": [
         "What does discounted payback still leave out?",
         "How does a negative NPV show in discounted payback?",
         "When is the simple division shortcut allowed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00306.mcq-concept.v2",
+      "id": "MCQ-BAR-00306.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Discounted payback** is how long a project takes to recover its cost in present value terms.\n\nSimple payback adds up raw cash flows, so a dollar in Year 3 counts like a dollar today. Discounted payback adds up each cash flow's present value instead. Present values are smaller, so recovery takes longer.\n\n$$\\text{Payback} = \\text{Years before full recovery} + \\frac{\\text{Unrecovered amount at start of year}}{\\text{Present value of that year's cash flow}}$$\n\nHere the running total passes $60,000 during Year 4. Like simple payback, the measure ignores cash that arrives after the cost is recovered. See [Payback Period](/bar/business-analysis-prospective/investment-alternatives#payback-period).",
+      "text": "This question tests the **discounted payback period**: how long a project takes to recover its cost in present value terms.\n\nSimple payback counts how quickly the raw cash flows recover the investment. It is easy to read, and it matters to a company short of cash, but it treats a dollar in Year 3 the same as a dollar today. Discounted payback fixes that by using the present value of each cash flow. Present values are smaller than the raw amounts, so discounted payback is always longer than simple payback for a project like this.\n\nThe method is the same as simple payback, with present values:\n\n$$\\text{Payback} = \\text{Years before full recovery} + \\frac{\\text{Unrecovered amount at start of year}}{\\text{Present value of that year's cash flow}}$$\n\n| Year | Present value | Cumulative |\n|---|---:|---:|\n| 1 | $27,273 | $27,273 |\n| 2 | 16,529 | 43,802 |\n| 3 | 15,026 | 58,828 |\n| 4 | 10,245 | 69,073 |\n\nThe $60,000 is reached during Year 4: 3 + ($60,000 - $58,828) ÷ $10,245 = 3.11 years. Because the project pays back in present value terms within its life, its NPV is positive, $69,073 - $60,000 = $9,073. Like simple payback, though, the measure ignores anything that arrives after the cost is recovered. See [Payback Period](/bar/business-analysis-prospective/investment-alternatives#payback-period).",
       "followups": [
         "Why is discounted payback longer than simple payback?",
         "Which capital budgeting method should decide this project?",
         "What happens if the project never pays back?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00306.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00306.mcq-explain-choices": 2,
-    "MCQ-BAR-00306.mcq-concept": 2,
+    "MCQ-BAR-00306.mcq-explain-choices": 3,
+    "MCQ-BAR-00306.mcq-concept": 3,
     "MCQ-BAR-00306.mcq-steps": 1
   }
 }

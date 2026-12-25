@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01125.mcq-steps.v1",
+      "id": "MCQ-REG-01125.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List the items that qualify.** Braces for a dependent: $4,000. Surgery repairing accident scars: $3,000. Insulin: $600.\n2. **Drop the items that do not.** Teeth whitening (cosmetic), the funeral, and the gym membership.\n3. **Total the qualifying expenses.** $4,000 + $3,000 + $600 = $7,600.\n4. **Compute the floor.** 7.5% × $50,000 = $3,750.\n5. **Subtract.** $7,600 - $3,750 = $3,850.\n\nThe answer is $3,850. On the exam, screen each item first, then apply the floor once to the total.",
+      "text": "1. **Braces.** Dental care counts, and so do expenses paid for a dependent: $4,000.\n2. **Surgery.** Cosmetic surgery usually stays out, but this surgery corrects a deformity caused by an accident: $3,000.\n3. **Insulin.** It counts, unlike over-the-counter medicines: $600.\n4. **Items that stay out.** Teeth whitening ($800) only improves appearance. A funeral ($5,000) is not medical care, whoever it is for. A gym membership ($500) does not qualify either.\n5. **Total.** $4,000 + $3,000 + $600 = $7,600.\n6. **Floor.** Only the amount above 7.5% of AGI is deductible: 7.5% × $50,000 = $3,750.\n7. **Deduction.** $7,600 - $3,750 = **$3,850**.\n\nThe most common slip is to throw the surgery out as cosmetic, which gives $850. Ask what a procedure repairs, not whether it changes the patient's looks. Counting the whitening gives $4,650, and counting the funeral gives $8,850.",
       "followups": [
         "What if Joan's AGI were $120,000?",
         "Would her father's medical bills count if he were her dependent?",
         "Are prescription drugs treated like insulin?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01125.mcq-explain-choices": 1,
     "MCQ-REG-01125.mcq-concept": 1,
-    "MCQ-REG-01125.mcq-steps": 1
+    "MCQ-REG-01125.mcq-steps": 2
   }
 }

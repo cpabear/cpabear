@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01440.mcq-steps.v1",
+      "id": "MCQ-FAR-01440.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute EBITDA.** $255,000 + $85,000 + $60,000 + $100,000 = $500,000.\n2. **Find the debt cap.** 3.0 × $500,000 = $1,500,000.\n3. **Measure current debt.** Interest-bearing notes only: $150,000 + $1,100,000 = $1,250,000. Accounts payable is excluded.\n4. **Find the room left.** $1,500,000 - $1,250,000 = $250,000.\n5. **Check the ratio.** Now $1,250,000 ÷ $500,000 = 2.5; at the limit, $1,500,000 ÷ $500,000 = 3.0.\n\nGrizzly could borrow $250,000 more. On the exam, read the covenant's definition of debt first, then build EBITDA from net income by adding back all four items.",
+      "text": "1. **EBITDA.** This is earnings before interest, taxes, depreciation, and amortization. Net income is after all of them, so add each one back: $255,000 + $85,000 + $60,000 + $100,000 = $500,000.\n2. **Most debt allowed.** The limit is 3.0 times EBITDA: $500,000 × 3.0 = $1,500,000.\n3. **Debt now.** The agreement counts only interest-bearing borrowings, so take both parts of the notes: $150,000 + $1,100,000 = $1,250,000. The current portion still bears interest, so it counts.\n4. **Accounts payable.** The $200,000 stays out, because it is an operating liability to suppliers.\n5. **Room left.** $1,500,000 - $1,250,000 = **$250,000**.\n\nThe most common slip is to count accounts payable as debt, which leaves only $50,000. A mistake in EBITDA is multiplied by 3: leaving out the interest gives $70,000, and leaving out depreciation and amortization gives $0.",
       "followups": [
         "What if Grizzly's EBITDA fell to $400,000?",
         "How much EBITDA keeps $1,600,000 of debt under 3.0?",
-        "Does the current portion of notes count as debt?"
+        "What if the agreement set the limit at 2.5?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01440.mcq-explain-choices": 1,
     "MCQ-FAR-01440.mcq-concept": 1,
-    "MCQ-FAR-01440.mcq-steps": 1
+    "MCQ-FAR-01440.mcq-steps": 2
   }
 }

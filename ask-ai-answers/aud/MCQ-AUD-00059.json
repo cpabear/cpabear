@@ -3,33 +3,33 @@
   "hash": "f635988ea3c1",
   "answers": [
     {
-      "id": "MCQ-AUD-00059.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00059.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is one or more of the audit committee's own members. They report their decisions to the full committee. Preapproval may never be delegated to management.\n\n**One or more of the audit committee's own members.** This is the answer. A member can act between meetings while the committee keeps control.\n\n**The chief financial officer, with a report to the committee.** The CFO is management, and a later report does not change that.\n\n**The head of internal audit, who reports to the committee.** This person is also part of management, despite the reporting line.\n\n**The audit firm's lead engagement partner.** The auditor would approve its own services, which defeats the oversight. Small services still need preapproval, apart from a narrow de minimis exception for services not recognized as nonaudit services when the engagement began.",
+      "text": "The answer is one or more of the audit committee's own members. The audit committee may delegate preapproval authority to one or more of its members, who present their decisions to the full committee, but it may never delegate preapproval to management.\n\n**One or more of the audit committee's own members.** This is the answer. Delegation solves Grizzly's timing problem, since a member can act between quarterly meetings, while keeping the decision inside the committee. The members report back, so the full committee still oversees every service.\n\n**The chief financial officer, with a report to the committee.** The CFO is management, and preapproval may never be delegated to management, even with a later report. SOX puts the audit committee, not management, in charge of the auditor relationship, and the auditor's work includes auditing the statements the CFO is responsible for.\n\n**The head of internal audit, who reports to the committee.** A reporting line to the committee does not change the fact that the head of internal audit is part of management. The committee cannot delegate preapproval to that person either.\n\n**The audit firm's lead engagement partner.** Letting the auditor approve its own services would defeat the purpose of preapproval, which is the committee's oversight of the auditor.\n\nThe small size of the proposed services is there to distract. Every audit service and every permitted nonaudit service needs preapproval, whatever its size; the only narrow relief is the de minimis exception for services not recognized as nonaudit services when the engagement began.",
       "followups": [
         "Can the committee preapprove services through standing policies?",
         "How does the de minimis exception to preapproval work?",
         "What other responsibilities does SOX give the audit committee?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00059.mcq-concept.v2",
+      "id": "MCQ-AUD-00059.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "SOX puts the audit committee, not management, in charge of the auditor. Under Section 301, a listed company's committee appoints, pays, and oversees the auditor, who reports directly to it. Otherwise the auditor would earn fees at the pleasure of the people it audits.\n\n- The committee must preapprove every audit service and permitted nonaudit service.\n- It may do so case by case or through detailed policies.\n- It may delegate to one or more of its own members, who report to the full committee.\n- It may never delegate to management.\n\nSee [The Audit Committee's Role](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#the-audit-committees-role).",
+      "text": "This question tests who holds preapproval authority in an issuer audit, and how far it can be delegated.\n\nThe idea: SOX puts the audit committee, not management, in charge of the auditor relationship. Under Section 301, the audit committee of a listed company is directly responsible for appointing, compensating, and overseeing the auditor, and the auditor reports directly to it. Preapproval of the auditor's services is part of that oversight. If management could approve the auditor's extra work, the auditor would be earning fees at the pleasure of the people whose statements it audits.\n\nThe rules:\n\n- The audit committee must preapprove every audit service and every permitted nonaudit service.\n- It may preapprove engagement by engagement or through detailed preapproval policies.\n- It may delegate the authority to one or more of its own members, who report back to the full committee.\n- It may never delegate preapproval to management.\n\n| Possible delegate | Allowed? |\n|---|---|\n| A member of the audit committee | Yes |\n| The CFO | No: management |\n| The head of internal audit | No: management, despite the reporting line |\n| The lead engagement partner | No: the auditor approving itself |\n\nGrizzly's committee meets quarterly, so delegating to one or more of its own members lets small permitted services be approved between meetings without giving up the committee's control. See [The Audit Committee's Role](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#the-audit-committees-role).",
       "followups": [
         "What does the audit committee do with complaints about accounting?",
         "Must audit committee members be independent?",
         "What communications does the PCAOB require before preapproval?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00059.mcq-explain-choices": 2,
-    "MCQ-AUD-00059.mcq-concept": 2,
+    "MCQ-AUD-00059.mcq-explain-choices": 3,
+    "MCQ-AUD-00059.mcq-concept": 3,
     "MCQ-AUD-00059.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "880b338ec412",
   "answers": [
     {
-      "id": "MCQ-REG-00376.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00376.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to mark the truck as disposed of and allow half of its 2026 depreciation. The $75,000 difference is exactly its cost, and the register and Form 4797 show the September sale. The half-year convention gives half a year.\n\n**Adjust the book register to agree with the tax schedule's ending cost.** The register is right. This would make both records wrong.\n\n**Leave the truck on the schedule, because the year of sale gets depreciation.** It gets only half a year, and it must come off the schedule's ending cost.\n\n**Remove the truck from the schedule and claim no 2026 depreciation for it.** The year of sale still gets half a year.\n\n**Mark the truck as disposed of and allow half of its 2026 depreciation.** This is the answer. Also check that Form 4797's basis reflects it.",
+      "text": "The answer is to mark the truck as disposed of and allow half of its 2026 depreciation. The $75,000 difference is exactly the truck's cost, and the book register and Form 4797 both show the September sale, so the tax schedule is the one that missed the disposition. The truck was placed in service under the half-year convention, so it gets half a year of depreciation for the year of sale.\n\n**Adjust the book register to agree with the tax schedule's ending cost.** The book register already reflects the sale, which Form 4797 confirms. Changing the register would make the two records agree on the wrong answer.\n\n**Leave the truck on the schedule, because the year of sale gets depreciation.** The truck does get depreciation in the year of sale, but only half a year, not the full year the draft claims, and it must come off the schedule's ending cost.\n\n**Remove the truck from the schedule and claim no 2026 depreciation for it.** This drops the depreciation for the year of sale. Under the half-year convention, an asset disposed of during its recovery period gets half a year of depreciation in that year.\n\n**Mark the truck as disposed of and allow half of its 2026 depreciation.** This is the answer. Ending cost then agrees with the book register, and the truck, 5-year property in its third recovery year, gets half of the full year's 2026 amount.\n\nThe reviewer also confirms that the adjusted basis on Form 4797 reflects the corrected depreciation, since a full year's depreciation would lower basis and overstate the gain.",
       "followups": [
         "How does the corrected depreciation affect the gain on Form 4797?",
         "What if the truck had used the mid-quarter convention?",
         "How did Kodiak's roaster show the same error?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00376.mcq-concept.v2",
+      "id": "MCQ-REG-00376.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Roll-forward.** Beginning cost plus additions minus disposals equals ending cost, which should agree with the book register. A difference equal to one asset's cost points to a disposition recorded on only one side. Source documents show which is wrong.\n\n**Year of disposition.** A sold asset still gets depreciation, but only its convention's share: half a year under half-year.\n\nGrizzly's register and Form 4797 show the September sale, so the tax schedule is wrong. Mark the truck disposed of and halve its 2026 depreciation.\n\nSee [Messages Raised by the Software](/reg/property-transactions/reviewing-a-depreciation-schedule#messages-raised-by-the-software).",
+      "text": "This question tests the cost roll-forward and the year of disposition, two checks that often catch the same error.\n\n**The roll-forward.** Beginning cost plus additions minus disposals should equal ending cost, and ending cost should agree with the book fixed-asset register. A difference that equals one asset's cost points to a disposition recorded in one place but not the other. The source documents decide which side is wrong.\n\n**The year of disposition.** An asset sold during the year still gets depreciation for that year, but only the share its convention allows: half a year under the half-year convention.\n\n| Grizzly's truck | Draft | Corrected |\n|---|---|---|\n| In the schedule's ending cost? | Yes, $75,000 | No, marked as disposed of |\n| 2026 depreciation | A full year | Half a year |\n| Ending cost against the book register | $75,000 too high | Agrees |\n\nThe book register and Form 4797 both show the September sale, so the tax schedule is wrong. The reviewer marks the truck as disposed of, which brings ending cost into agreement, and cuts its 2026 depreciation to half a year. Message 7 in the Kodiak exercise is the same: a $200,000 difference that was exactly the cost of the roaster sold in December. See [Messages Raised by the Software](/reg/property-transactions/reviewing-a-depreciation-schedule#messages-raised-by-the-software).",
       "followups": [
         "Why does a full year's depreciation overstate the gain?",
         "What should Form 4797's adjusted basis reflect?",
         "What did Kodiak's roaster get for its year of sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00376.mcq-explain-choices": 2,
-    "MCQ-REG-00376.mcq-concept": 2,
+    "MCQ-REG-00376.mcq-explain-choices": 3,
+    "MCQ-REG-00376.mcq-concept": 3,
     "MCQ-REG-00376.mcq-remember": 1
   }
 }

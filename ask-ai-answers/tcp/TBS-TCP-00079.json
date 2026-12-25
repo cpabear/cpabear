@@ -3,45 +3,45 @@
   "hash": "b2b5f613f01a",
   "answers": [
     {
-      "id": "TBS-TCP-00079.tbs-concept.v1",
+      "id": "TBS-TCP-00079.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A deferred exchange puts off gain on real property only if the owner never has the money and meets every deadline.\n\n- **45 days.** Name the replacement in writing. The list may have three properties of any value, or more if their total is within 200% of the value given up.\n- **180 days.** Receive the replacement by then, or by the due date of that year's return with extensions, whichever is earlier.\n- **Related parties.** An exchange fails if a relative sells the replacement for cash. In a direct swap, both sides must keep their property for two years.\n\nAn exchange that fails is an ordinary taxable sale. One that qualifies is taxed only on cash or other boot received. Test each of Corbinian's exchanges against all of the rules.\n\nSee [Deferred (Starker) Exchanges](/tcp/property-transactions/nontaxable-disposition-of-assets#deferred-starker-exchanges).",
+      "text": "In a deferred exchange, the owner gives up one property now and receives another later. Tax is put off only if the whole thing still looks like a trade of property for property. Each condition guards against its becoming a sale for cash followed by a purchase.\n\n- **No access to the money.** A qualified intermediary holds the proceeds. If the owner receives them, even briefly, there has been a sale.\n- **45 days to name.** The replacement must be identified in writing within 45 days after the transfer. The owner may name three properties of any value, or more than three if their total value is not over 200% of the value given up.\n- **180 days to receive.** The replacement must arrive within 180 days after the transfer or by the due date of that year's return, with extensions, whichever is earlier. For a transfer late in the year, the return can come due first.\n- **Related parties.** If the intermediary buys the replacement from a related person who keeps the cash, the exchange fails, because the family has cashed out. In a direct swap between relatives, both must keep what they received for two years. An early sale by either one makes the deferred gain taxable in the year of that sale.\n- **What follows.** An exchange that qualifies is taxed only on boot, such as cash left over, up to the realized gain. The new basis is value less the deferred gain. An exchange that fails is a taxable sale of the whole property, and the new property's basis is its cost.\n\nFor Corbinian, run each exchange through every test before you compute anything, because one broken rule changes both the gain and the basis. See [Deferred (Starker) Exchanges](/tcp/property-transactions/nontaxable-disposition-of-assets#deferred-starker-exchanges).",
       "followups": [
-        "What if I find the replacement before I sell?",
-        "What counts as boot in an exchange?",
-        "Does a home or a vacation house qualify?"
+        "What if the replacement must be bought first?",
+        "When is an early sale by a relative excused?",
+        "How is basis split between two replacement properties?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00079.tbs-steps.v1",
+      "id": "TBS-TCP-00079.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Warehouse (B2, C2).** The notice came on day 37 and the building on day 169. Three properties may have any total value, so the exchange qualifies, with no rule broken. The $50,000 of cash that Tilden returned is boot, and it is less than the $370,000 realized, so the gain recognized is $50,000.\n2. **Duplex (B3, C3).** Four properties are allowed only up to 200% × $500,000 = $1,000,000, and these total $1,250,000. The exchange fails, with too many properties identified. The whole gain is taxed: $500,000 - $260,000 = $240,000.\n3. **Farmland (B4, C4).** Day 180 was April 18, 2027, but the return was due on April 15 with no extension. The orchard came on April 16, so the exchange fails, with the replacement received too late. The gain is $640,000 - $210,000 = $430,000.\n4. **Office condominium (B5, C5).** Corbinian's sister sold the replacement and kept the money, so the exchange fails because a related party was paid cash. The gain is $420,000 - $180,000 = $240,000.\n5. **Parking lot (B6, C6).** The buyer's money went into Corbinian's own account, so the exchange fails because the owner received the proceeds. The gain is $350,000 - $140,000 = $210,000.\n6. **Retail building (second table, B2).** The gain put off is $370,000 - $50,000 = $320,000. Basis is value less that gain: $750,000 - $320,000 = $430,000.\n7. **Medical office (B3).** No gain was put off, so basis is the cost, $420,000.\n8. **The 2025 swap (B4).** Hesper sold within two years, so Corbinian's deferred gain is taxed in 2026: $240,000 - $95,000 = $145,000.\n9. **Saving exchange 3 (B5).** Corbinian should have requested an extension of time to file the 2026 return. The limit would then have been day 180, two days after the closing.",
+      "text": "1. **Warehouse (first table, B2 and C2).** From February 11, the notice came on day 37 and the building on day 169. Three properties were named, so their total value does not matter. **Qualifies: no rule was broken.** The file notes show that Tilden paid $50,000 of leftover cash to Corbinian, which is boot. It is less than the realized gain of $800,000 - $430,000 = $370,000, so **$50,000** is recognized.\n2. **Duplex (B3 and C3).** Four properties were named, so the 200% limit applies: 200% × $500,000 = $1,000,000. Their total is $1,250,000. **Fails: too many properties identified.** The dates were met, but that does not help. The gain is $500,000 - $260,000 = **$240,000**.\n3. **Farmland (B4 and C4).** Day 180 after October 20, 2026, was April 18, 2027. The return was due on April 15, with no extension, so the period ended then. The orchard came on April 16. **Fails: replacement received too late.** The gain is $640,000 - $210,000 = **$430,000**. The $20,000 of savings is part of the orchard's cost and does not reduce it.\n4. **Office condominium (B5 and C5).** Both deadlines were met, but Tilden bought the medical office from Corbinian's sister, who kept the cash. **Fails: a related party was paid cash.** The gain is $420,000 - $180,000 = **$240,000**.\n5. **Parking lot (B6 and C6).** The buyer wired the money to Corbinian's own account on May 6. **Fails: the owner received the proceeds.** Sending it to Tilden five days later does not undo the sale. The gain is $350,000 - $140,000 = **$210,000**.\n6. **Basis in the retail building (second table, B2).** The deferred gain is $370,000 - $50,000 = $320,000, so basis is $750,000 - $320,000 = **$430,000**.\n7. **Basis in the medical office (B3).** That exchange failed and all of its gain is taxed now, so the office was simply bought for **$420,000**.\n8. **The 2025 swap (B4).** Hesper sold the lot on November 9, 2026, about 22 months after January 15, 2025, which is inside the two years. Corbinian's deferred gain becomes taxable in 2026: $240,000 - $95,000 = **$145,000**. Hesper's $255,000 price plays no part, and it does not matter that Corbinian kept the cottage.\n9. **Saving exchange 3 (B5).** Choose **Requested an extension of time to file the 2026 return**. With a later due date, day 180 would have come first, and April 16 is two days before it. The 180 days cannot be lengthened by agreement, the identification was already valid, and the 2027 return is not the return for the year of the transfer.",
       "followups": [
-        "Can a taxpayer choose to report the gain instead?",
-        "When does the two-year rule for relatives not apply?",
-        "How does a mortgage on either property change the boot?"
+        "What if Hesper had held the lot for three years?",
+        "What if the duplex notice had named only three properties?",
+        "How would a mortgage on the warehouse change the boot?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00079.tbs-exhibits.v1",
+      "id": "TBS-TCP-00079.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Properties Given Up.** The transfer date starts both clocks for each exchange. The net price is also the yardstick for the total value of the properties named. The price less the adjusted basis is the gain realized, which is the most that can be taxed. The selling costs are already out of the price.\n\n**Identification and Replacement.** For each exchange, count the days from the transfer to the notice and to the day the replacement was received. Then count the properties named, and use their total value only if the number calls for it. The price paid is for the basis questions and for finding any money left over.\n\n**File Notes.** Look for who held the money, who sold each replacement, and what happened to any cash left over. The filing date and the missing extension affect the end of an exchange period, so check them against exchange 3. The 2025 swap is for its own row in the second table: count the time until Hesper's sale.",
+      "text": "**Properties Given Up.** This starts every computation.\n\n- **Transferred.** Both clocks, 45 days and 180 days, start on this date. Notice which transfer came late in the year, and ask what else happens before its 180 days are over.\n- **Net price.** It is one side of the realized gain. It is also the figure to double when a list of named properties has to be tested against 200%.\n- **Adjusted basis.** Price less basis is the most gain that can be taxed on each row.\n- **The heading and notes.** The properties were rented and free of debt, so use and mortgages raise no issue. Selling costs are already out of the price.\n\n**Identification and Replacement.** This is for the timing and naming tests.\n\n- **Notice delivered.** Count the days from the transfer.\n- **Properties named, and their total value.** Count the properties first. The count tells you whether the total value matters at all.\n- **Replacement received.** Count the days again, and compare with the return's due date where that could come first.\n- **Price paid.** Compare it with the net price to see whether any money was left over or added. You also need it for the basis questions.\n\n**File Notes.** This holds the facts that no date shows.\n\n- **Tilden's role.** For each exchange, ask who held the money from the transfer to the purchase.\n- **The payment on July 31, 2026.** Decide what cash paid out after the purchase means for the gain.\n- **The $20,000 of savings.** Decide whether money that Corbinian added affects the gain given up.\n- **Who sold each replacement.** Look for any seller related to Corbinian, and for who ended up with the cash.\n- **The 2025 swap.** It is for its own row of the second table. Count the time to the lot's sale, and use the values from the day of the swap.\n- **The filing date.** Use it, with the note about an extension, for exchange 3 and the last question.",
       "followups": [
-        "What if I add my own cash to the purchase?",
-        "When does the 200% limit matter?",
-        "What must an intermediary do to keep the exchange valid?"
+        "How must a replacement property be identified?",
+        "What does adding cash do to the new basis?",
+        "Why does the law care if a relative cashes out?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00079.tbs-concept": 1,
-    "TBS-TCP-00079.tbs-steps": 1,
-    "TBS-TCP-00079.tbs-exhibits": 1
+    "TBS-TCP-00079.tbs-concept": 2,
+    "TBS-TCP-00079.tbs-steps": 2,
+    "TBS-TCP-00079.tbs-exhibits": 2
   }
 }

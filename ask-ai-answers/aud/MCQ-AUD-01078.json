@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01078.mcq-concept.v2",
+      "id": "MCQ-AUD-01078.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An ACFR is one document, but the auditor's responsibility differs from part to part.\n\n| ACFR content | Auditor's responsibility |\n|---|---|\n| Introductory section (such as the letter of transmittal) | Reads and considers it as other information |\n| Basic financial statements and notes | Audits them |\n| Required supplementary information (RSI), including MD&A | Applies limited procedures (AU-C 730) |\n| Combining and individual fund statements and schedules | Usually reports on them in relation to the statements as a whole (AU-C 725) |\n| Statistical section (ten-year trends) | Reads and considers it as other information |\n\nA company's MD&A is other information. A government's MD&A is RSI, because GASB requires it. So the ten-year revenue trends in the statistical section are the only other information listed. See [Identifying the Annual Report](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#identifying-the-annual-report).",
+      "text": "This question tests how the parts of a government's annual report sort into the auditor's categories. An ACFR is one document, but the auditor's responsibility changes from part to part.\n\n| ACFR content | Auditor's responsibility |\n|---|---|\n| Introductory section (letter of transmittal, organization chart, list of officials) | Reads and considers it as other information (AU-C 720) |\n| Basic financial statements and notes | Audits them |\n| MD&A, budgetary comparison schedules presented as RSI, and other RSI | Applies the limited procedures for required supplementary information (AU-C 730) |\n| Combining and individual fund statements and schedules | Usually reports on them in relation to the statements as a whole (AU-C 725) |\n| Statistical section (ten-year trends, demographic and economic data) | Reads and considers it as other information (AU-C 720) |\n\nThe rule for other information is the same as for a business: the auditor reads it and considers whether it is materially inconsistent with the statements or its knowledge from the audit, without auditing it. What differs is which items land in that category. A company's MD&A is other information, but GASB requires a government's MD&A, which makes it RSI.\n\nFor Bear City, MD&A and the budgetary comparison schedule are RSI, and the combining statements for nonmajor funds are supplementary information under AU-C 725. The statistical section's ten-year revenue trends are the only item that is other information. See [Identifying the Annual Report](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#identifying-the-annual-report).",
       "followups": [
         "Does the auditor's report name the statistical section?",
         "Would the answer change for a nonissuer company's MD&A?",
         "What are supplementary information and RSI in plain terms?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01078.mcq-explain-choices": 1,
-    "MCQ-AUD-01078.mcq-concept": 2,
+    "MCQ-AUD-01078.mcq-concept": 3,
     "MCQ-AUD-01078.mcq-remember": 1
   }
 }

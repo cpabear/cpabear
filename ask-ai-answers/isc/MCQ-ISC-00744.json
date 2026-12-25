@@ -3,33 +3,33 @@
   "hash": "15c1c93c9870",
   "answers": [
     {
-      "id": "MCQ-ISC-00744.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00744.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to investigate the 3 changes and weigh them in evaluating CC8.1. Failures Bear's own monitoring reveals count, even though none was sampled.\n\n**Rely on the clean sample, since none of the 3 changes was selected.** A clean sample estimates unseen failures. It cannot cancel known ones.\n\n**Leave the 3 changes to management's response in the other information.** Known deviations belong in the auditor's own evaluation and results.\n\n**Investigate the 3 changes and weigh them in evaluating CC8.1.** This is the answer. The auditor finds their cause, tests further where it could reach other changes, such as all that developer deployed, and reports them with how they were found.\n\n**Extend the sample by 15 changes and evaluate all 40 together.** That estimates unseen failures and does nothing about the 3 already known.",
+      "text": "The answer is to investigate the 3 changes and weigh them in evaluating CC8.1. Deviations the service auditor learns about from Bear's own monitoring count, even though none was in the sample.\n\n**Rely on the clean sample, since none of the 3 changes was selected.** A clean sample estimates the rate of failures the service auditor has not seen. It cannot cancel failures it already knows about. The 3 changes were deployed without approval whether or not they were selected.\n\n**Leave the 3 changes to management's response in the other information.** Management's response holds management's own explanations and fixes. Deviations the service auditor knows of are evidence about the control, so they belong in its own evaluation and its own results.\n\n**Investigate the 3 changes and weigh them in evaluating CC8.1.** This is the answer. The service auditor treats a deviation found outside the sample like one found in testing: it investigates the nature and cause, decides whether the cause is isolated or systematic, tests further where the cause could reach other items (here, every change the developer deployed), weighs the deviations in concluding on CC8.1, and reports them in the results with how they were found.\n\n**Extend the sample by 15 changes and evaluate all 40 together.** Extending the sample is a way to estimate the rate of failures not yet seen, used after one deviation with an isolated cause turns up in a sample. It does nothing about the 3 deviations already known, and more random items may well miss them again.\n\nThe October report is exactly the kind of source the service auditor reads besides its sample, along with internal audit reports, the incident log, customer complaints, and reports from regulators.",
       "followups": [
         "How would the results describe deviations found this way?",
         "What further testing would the developer's changes need?",
         "Could CC8.1 still be met after these 3 deviations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00744.mcq-concept.v2",
+      "id": "MCQ-ISC-00744.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A sample estimates what the service auditor cannot see. When the company's own records show a failure, there is nothing left to estimate.\n\nSo the auditor also reads sources such as internal audit reports, monitoring results, the incident log, complaints, and regulators' reports. A failure found there is a known deviation. The auditor investigates its nature and cause, decides whether it is isolated or systematic, tests further if needed, weighs it, and reports it with how it was found.\n\nBear's October report shows a developer can bypass approval. So the auditor examines all that developer's deployments before concluding on CC8.1.\n\nSee [Deviations Found Outside the Sample](/isc/soc-engagements/evaluating-soc-2-controls#deviations-found-outside-the-sample).",
+      "text": "This question tests how the service auditor treats a deviation it learns about outside its sample.\n\nThe idea: a sample is a tool for estimating what the service auditor cannot see. When the service organization's own records show a failure directly, there is nothing left to estimate about that failure. It happened, and it has to be dealt with like any other deviation.\n\nThe rule: a sample is not the service auditor's only evidence. It also reads what the service organization has found for itself: internal audit reports, monitoring results, the incident log, customer complaints, and reports from regulators. If any of these shows that a control failed during the period, the failure is a **known deviation**, and it counts even though it fell outside the items sampled and the sample came back clean. The service auditor then:\n\n1. investigates its nature and cause,\n2. decides whether the cause is isolated or systematic,\n3. tests further where needed, covering all the items a systematic cause could have touched,\n4. weighs it in the conclusion on the criterion, and\n5. reports it in the results with how it was found.\n\nApplied to Bear Co.: the sample of 25 of 400 changes was clean, but the October monitoring report lists 3 changes a developer deployed directly to production without approval. The cause, a developer able to deploy around the approval step, could reach other changes, so the service auditor examines every change that developer deployed and weighs all the deviations in evaluating CC8.1.\n\nSo the service auditor investigates the 3 changes and weighs them in evaluating CC8.1, rather than relying on the clean sample. See [Deviations Found Outside the Sample](/isc/soc-engagements/evaluating-soc-2-controls#deviations-found-outside-the-sample).",
       "followups": [
         "Which other sources might reveal deviations outside the sample?",
         "Why examine every change that developer deployed?",
         "Does the clean sample still count for anything here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00744.mcq-explain-choices": 2,
-    "MCQ-ISC-00744.mcq-concept": 2,
+    "MCQ-ISC-00744.mcq-explain-choices": 3,
+    "MCQ-ISC-00744.mcq-concept": 3,
     "MCQ-ISC-00744.mcq-remember": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "f962a3f16844",
   "answers": [
     {
-      "id": "MCQ-FAR-01390.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01390.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $42,000. A gift to buy a long-lived asset is released when the asset is placed in service, unless the donor says how long to use it. The release is limited to the amount spent.\n\n**$0.** This waits until the whole gift is spent. The $42,000 spent met the donor's purpose on July 1, Year 2.\n\n**$2,100.** This releases with depreciation: $42,000 ÷ 10 × 6/12 = $2,100. That applies only when the donor requires use over a stated period.\n\n**$42,000.** This is the answer. The machine cost $42,000 and was placed in service in Year 2.\n\n**$50,000.** This releases the whole gift. The unspent $8,000 stays restricted.",
+      "text": "The answer is $42,000. A purpose restriction on a gift for buying a long-lived asset expires when the asset is placed in service, unless the donor says how long it must be used, and the release is limited to the amount spent for the purpose.\n\n**$0.** This waits until the whole gift is spent, or until the donor answers about the leftover $8,000. The restriction expires amount by amount: the $42,000 used to buy the machine met the donor's purpose when the machine was placed in service on July 1, Year 2.\n\n**$2,100.** This releases the gift as the machine is depreciated: $42,000 ÷ 10 = $4,200 a year, times 6/12 for July through December. Releasing over the asset's life is the rule only when the donor requires the asset to be used for a stated period. This donor said nothing about how long.\n\n**$42,000.** This is the answer. The machine cost $42,000 and was placed in service in Year 2, so that much of the restriction expired.\n\n**$50,000.** This releases the whole gift. Only the $42,000 spent met the purpose. The other $8,000 stays in net assets with donor restrictions until the donor allows another use.\n\nThe case is the mirror image of Grizzly's X-ray unit, which cost more than the gift: there the release was capped at the $50,000 restricted, and the extra $8,000 came from unrestricted resources. Here the machine cost less, so the release is capped at the $42,000 spent.\n\n```journal\nJul 1, Year 2\nDr. Net assets with donor restrictions[e] 42,000\n    Cr. Net assets without donor restrictions[e] 42,000\n```",
       "followups": [
         "What if the donor required ten years of use?",
         "Where is the machine's depreciation reported?",
         "What if the machine was bought but not yet in service?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01390.mcq-concept.v2",
+      "id": "MCQ-FAR-01390.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A donor who gives money to buy a machine gets their wish once the machine is bought and in use.\n\n- The restriction expires when the asset is **placed in service**, unless the donor says how long it must be used. Then it expires over that period.\n- The release is limited to the amount actually spent. Unspent money stays restricted.\n\nDepreciation is an expense and is separate from the release. So only the machine's cost is released here. See [7. Release for the X-Ray Unit](/far/specialized-reporting/nfp-statement-of-financial-position#7-release-for-the-x-ray-unit).",
+      "text": "The question tests when a restriction on a gift for buying equipment is released, and how much of it.\n\nThe idea: a donor who gives money to buy an ultrasound machine gets what was asked for once the machine is bought and in use. At that point the restriction has done its job for the money spent. Any money not spent is still tied to the donor's purpose.\n\nThe rule (ASC 958-205-45): a purpose restriction on a gift for buying a long-lived asset expires when the asset is placed in service, unless the donor says how long the asset must be used. The release is limited to the restricted amount actually spent for the purpose. If the donor does say how long, the restriction instead expires over that period.\n\nApplied to Grizzly: the donor said nothing about how long, so the restriction on the $42,000 spent expired on July 1, Year 2, when the machine went into service. Grizzly reports $42,000 of net assets released from restrictions. The $8,000 not spent stays restricted until the donor allows another use. The machine's depreciation, $2,100 for the half year, is an expense of the without donor restrictions class and has nothing to do with the release.\n\nIn the worked example, the X-ray unit cost $58,000 against a $50,000 gift, so the release was capped at the gift. Here the cap is the $42,000 spent.\n\nSee [7. Release for the X-Ray Unit](/far/specialized-reporting/nfp-statement-of-financial-position#7-release-for-the-x-ray-unit).",
       "followups": [
         "How would a ten-year use requirement change the release?",
         "Where does the release appear in the statement of activities?",
         "When might the unspent $8,000 be released?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01390.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01390.mcq-explain-choices": 2,
-    "MCQ-FAR-01390.mcq-concept": 2,
+    "MCQ-FAR-01390.mcq-explain-choices": 3,
+    "MCQ-FAR-01390.mcq-concept": 3,
     "MCQ-FAR-01390.mcq-steps": 1
   }
 }

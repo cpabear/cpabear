@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00339.mcq-steps.v1",
+      "id": "MCQ-BAR-00339.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the swap's variable rate for the year.** SOFR + 0.75% = 4% + 0.75% = 4.75%.\n2. **List every rate Polar pays.** Bonds 7.00% + swap 4.75% = 11.75%.\n3. **Subtract what Polar receives.** 11.75% - 6.25% = 5.50%.\n4. **Apply the rate to the notional amount.** 5.50% × $6,000,000 = $330,000.\n5. **Check in dollars.** Bond interest $420,000 + swap payment $285,000 - swap receipt $375,000 = $330,000.\n\nThe answer is $330,000.\n\nOn the exam, write each leg with its sign before you add. Each wrong choice here comes from leaving out one or more legs.",
+      "text": "1. **Bond interest.** The swap does not replace the bonds, so Polar still pays their full 7%: $6,000,000 × 7% = $420,000.\n2. **Swap payment.** Polar pays the variable side, set by SOFR for the year: 4% + 0.75% = 4.75%, and $6,000,000 × 4.75% = $285,000.\n3. **Swap receipt.** It receives the fixed side: $6,000,000 × 6.25% = $375,000. The notional amount never changes hands. It only sets the size of these payments.\n4. **Net cost.** $420,000 + $285,000 - $375,000 = **$330,000**.\n5. **Check with rates.** 7% + 4.75% - 6.25% = 5.50%, and 5.50% × $6,000,000 = $330,000. The gap between the 7% paid and the 6.25% received never closes, so Polar's cost is always SOFR plus 1.50%.\n\nThe usual slip is to forget one of the three flows. Counting only the swap's variable payment gives $285,000, as if the 6.25% covered the whole coupon. Leaving that payment out gives $45,000.",
       "followups": [
         "What if SOFR averaged 3% instead?",
-        "How does Bear's pay-fixed swap example work?",
-        "Does the swap change the bonds' 7% coupon?"
+        "At what SOFR would the swap start to cost Polar money?",
+        "Why call this synthetic variable-rate debt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00339.mcq-explain-choices": 1,
     "MCQ-BAR-00339.mcq-concept": 1,
-    "MCQ-BAR-00339.mcq-steps": 1
+    "MCQ-BAR-00339.mcq-steps": 2
   }
 }

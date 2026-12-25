@@ -55,7 +55,7 @@ const effect = picker([
   "Disclaimer of opinion on the basic financial statements",
   "Add an emphasis-of-matter paragraph",
   "Describe the uncorrected misstatement in the Other Information section",
-  "Expand the paragraph on required supplementary information",
+  "Expand the section on required supplementary information",
   "Modify the in-relation-to opinion on the combining statements and describe the misstatement",
 ]);
 
@@ -1144,15 +1144,15 @@ export const simulations: TbsQuestion[] = [
         [
           cell("MD&A not presented"),
           effect(
-            "Expand the paragraph on required supplementary information",
-            "An omission of required supplementary information is reported by expanding the other-matter paragraph on RSI to say management omitted MD&A. It is never a reason to modify the opinions on the basic financial statements.",
+            "Expand the section on required supplementary information",
+            "An omission of required supplementary information is reported by expanding the report's section on RSI to say management omitted MD&A. It is never a reason to modify the opinions on the basic financial statements.",
           ),
         ],
         [
           cell("Pension schedule: inquiries refused"),
           effect(
-            "Expand the paragraph on required supplementary information",
-            "When the auditor cannot complete the limited procedures on RSI, the RSI paragraph is expanded to say so, with the reasons. The opinions on the basic financial statements are not affected, because RSI is not part of them.",
+            "Expand the section on required supplementary information",
+            "When the auditor cannot complete the limited procedures on RSI, the RSI section is expanded to say so, with the reasons. The opinions on the basic financial statements are not affected, because RSI is not part of them.",
           ),
         ],
         [

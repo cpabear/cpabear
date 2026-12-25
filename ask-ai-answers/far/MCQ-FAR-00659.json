@@ -3,33 +3,33 @@
   "hash": "5517bd1fefc0",
   "answers": [
     {
-      "id": "MCQ-FAR-00659.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00659.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A loan from a bank in Chicago that Bear must repay in euros.\" A foreign currency transaction is settled in a currency other than Bear's functional currency.\n\n**A sale to a customer in London, invoiced and collected in U.S. dollars.** Bear's receivable is fixed in dollars. The customer bears the exchange risk.\n\n**A purchase from a supplier in Japan, priced and paid in U.S. dollars.** Bear owes a fixed number of dollars. The supplier bears the risk.\n\n**A loan from a bank in Chicago that Bear must repay in euros.** This is the answer. The dollar cost of repaying depends on the exchange rate.\n\n**Translating its Canadian subsidiary's statements into U.S. dollars.** This is translation, a separate BAR topic, not a transaction of Bear's.",
+      "text": "The answer is \"A loan from a bank in Chicago that Bear must repay in euros.\" A foreign currency transaction is one settled in a currency other than the entity's functional currency. The currency of settlement decides, not where the other party is.\n\n**A sale to a customer in London, invoiced and collected in U.S. dollars.** Bear's receivable is fixed in dollars, so exchange rate changes cannot change it; the customer bears the exchange risk. This is not a foreign currency transaction for Bear.\n\n**A purchase from a supplier in Japan, priced and paid in U.S. dollars.** Bear owes a fixed number of dollars, so the purchase is not denominated in a foreign currency. The supplier bears the exchange risk.\n\n**A loan from a bank in Chicago that Bear must repay in euros.** This is the answer. The loan is denominated in euros, so the number of dollars Bear will need to repay it depends on the exchange rate. It is a foreign currency transaction even though the lender is a U.S. bank. Bear remeasures the loan at each balance sheet date at the current spot rate and reports the change as a transaction gain or loss in net income.\n\n**Translating its Canadian subsidiary's statements into U.S. dollars.** Restating a foreign subsidiary's statements in dollars for consolidation is translation, a separate topic tested in BAR. It is not a transaction of Bear's.",
       "followups": [
         "How does Bear account for the euro loan at year-end?",
         "What is a functional currency, exactly?",
         "Is interest on the euro loan also remeasured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00659.mcq-concept.v2",
+      "id": "MCQ-FAR-00659.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An entity's **functional currency** is that of its primary economic environment. Bear's is the U.S. dollar. A **foreign currency transaction** is one that will be settled in a different currency. Only then do the dollars received or paid depend on future exchange rates.\n\nThe other party's location does not matter. A foreign customer paying dollars creates no exposure, but a U.S. bank lending euros does.\n\nTranslating a subsidiary's statements is a different process.\n\nSee [What Counts as a Foreign Currency Transaction](/far/special-topics-and-transactions/foreign-currency-issues#what-counts-as-a-foreign-currency-transaction).",
+      "text": "This question tests the definition of a foreign currency transaction.\n\nEvery entity has a **functional currency**, the currency of the primary economic environment in which it operates; for Bear, the U.S. dollar. A **foreign currency transaction** is one **denominated** in a different currency, meaning it will be settled in that currency. Only then does Bear face exchange risk: the number of dollars it will receive or pay depends on the rate when the transaction settles.\n\nThe test looks only at the currency of settlement:\n\n| Transaction | Settled in | Foreign currency transaction? |\n|---|---|---|\n| Sale to a customer in London | Dollars | No |\n| Purchase from a supplier in Japan | Dollars | No |\n| Loan from a bank in Chicago | Euros | Yes |\n\nThe location of the other party does not matter. A foreign customer or supplier paid in dollars creates no exposure for Bear, while a U.S. bank lending in euros does.\n\nTranslating a foreign subsidiary's statements is a different process: restating a whole set of financial statements in dollars for consolidation, covered in BAR. It is not a transaction of Bear's.\n\nSo the euro loan is the answer. See [What Counts as a Foreign Currency Transaction](/far/special-topics-and-transactions/foreign-currency-issues#what-counts-as-a-foreign-currency-transaction).",
       "followups": [
         "How does translation differ from a foreign currency transaction?",
         "Where are transaction gains and losses reported?",
         "Are nonmonetary items like equipment ever remeasured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00659.mcq-explain-choices": 2,
-    "MCQ-FAR-00659.mcq-concept": 2,
+    "MCQ-FAR-00659.mcq-explain-choices": 3,
+    "MCQ-FAR-00659.mcq-concept": 3,
     "MCQ-FAR-00659.mcq-remember": 1
   }
 }

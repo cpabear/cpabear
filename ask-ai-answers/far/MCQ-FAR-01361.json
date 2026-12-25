@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01361.mcq-steps.v1",
+      "id": "MCQ-FAR-01361.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the total change.** $1,050,000 - $1,000,000 = $50,000 increase in the liability, a loss.\n2. **Split it by cause.** Own credit improvement: $35,000. Market interest rates: $15,000.\n3. **Route the market-rate part.** The $15,000 goes to net income as a loss.\n4. **Route the own-credit part.** The $35,000 goes to other comprehensive income as a loss.\n5. **Check.** $15,000 + $35,000 = $50,000, the whole increase in the note.\n\nBear reports a $35,000 loss in other comprehensive income. On the exam, for a fair value option liability, isolate the own-credit piece first and send it to OCI.",
+      "text": "1. **Total change.** $1,050,000 - $1,000,000 = $50,000. The note is a liability, so the increase is a loss.\n2. **Why better credit is a loss.** When Bear is less likely to default, its promise to pay is worth more. The note's fair value goes up, and so does the amount of the liability.\n3. **Own-credit part.** The part caused by Bear's own credit standing goes to other comprehensive income: **$35,000**. In net income, it would make a company look less profitable because its credit improved.\n4. **Market-rate part.** The $15,000 caused by lower market rates goes to net income, where fair value option changes normally go.\n5. **Check.** $35,000 + $15,000 = $50,000, the whole change.\n\nThe most common slip is to switch the two parts and report $15,000 in OCI. Another is to send the whole change to net income and answer $0.",
       "followups": [
         "What journal entry records the Year 2 change?",
         "What if Bear's credit had worsened instead?",
         "How would a note receivable's change be reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01361.mcq-explain-choices": 1,
     "MCQ-FAR-01361.mcq-concept": 1,
-    "MCQ-FAR-01361.mcq-steps": 1
+    "MCQ-FAR-01361.mcq-steps": 2
   }
 }

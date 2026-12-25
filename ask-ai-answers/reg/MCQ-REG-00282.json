@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00282.mcq-steps.v1",
+      "id": "MCQ-REG-00282.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the monthly amortization.** $9,000 ÷ 36 months = $250.\n2. **Find what was deducted in 2026.** October through December: 3 × $250 = $750.\n3. **Amortize 2027 up to the payoff.** January through June: 6 × $250 = $1,500.\n4. **Deduct the unamortized balance at payoff.** $9,000 - $750 - $1,500 = $6,750.\n5. **Add the 2027 amounts.** $1,500 + $6,750 = $8,250.\n\nAs a check, the 2027 deduction must be everything not deducted in 2026: $9,000 - $750 = $8,250.",
+      "text": "1. **Monthly amortization.** The fees buy the use of borrowed money for 3 years, so they are spread over the loan's 36 months: $9,000 ÷ 36 = $250.\n2. **Deducted in 2026.** October through December: 3 × $250 = $750.\n3. **2027, before the payoff.** January through June: 6 × $250 = $1,500.\n4. **2027, at the payoff.** Once the loan is gone, there are no later months to carry the fees, so the balance is deducted then: $9,000 - $750 - $1,500 = $6,750.\n5. **2027 deduction.** $1,500 + $6,750 = **$8,250**.\n6. **Check.** Everything not deducted in 2026 belongs to 2027: $9,000 - $750 = $8,250.\n7. **Source of the cash.** Paying with a new partner's contribution changes nothing.\n\nThe most common slip is to take the balance at payoff and forget the six months before it, which gives $6,750. Taking only the six months gives $1,500. Taking a full year, as if the loan were still outstanding, gives $3,000.",
       "followups": [
         "What if Grizzly had paid off the loan in December 2027?",
         "What if the fees had been paid on January 1, 2026?",
         "What if the loan had a term of 18 months?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00282.mcq-explain-choices": 1,
     "MCQ-REG-00282.mcq-concept": 1,
-    "MCQ-REG-00282.mcq-steps": 1
+    "MCQ-REG-00282.mcq-steps": 2
   }
 }

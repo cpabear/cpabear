@@ -3,33 +3,33 @@
   "hash": "fcdace5e6384",
   "answers": [
     {
-      "id": "MCQ-AUD-00926.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00926.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the risk of missing a material misstatement from fraud exceeds that from error. The report's auditor responsibilities section says so directly.\n\n**Reasonable assurance means a GAAS audit will always detect a material misstatement.** The report says the opposite. Reasonable assurance is high but not absolute, so it is not a guarantee.\n\n**The risk of missing a material misstatement from fraud exceeds that from error.** This is the answer. Fraud is hidden through collusion, forgery, deliberate omissions, false statements, or overriding controls, so it is harder to find.\n\n**The auditor is responsible for internal control relevant to the statements.** Management is responsible for internal control. The auditor only obtains an understanding of it to design procedures.\n\n**The audit provides a basis for an opinion on internal control effectiveness.** The report says no such opinion is expressed. The understanding of internal control is not for that purpose.",
+      "text": "The answer is that the risk of missing a material misstatement from fraud exceeds that from error. The nonissuer report says so directly: \"The risk of not detecting a material misstatement resulting from fraud is higher than for one resulting from error, as fraud may involve collusion, forgery, intentional omissions, misrepresentations, or the override of internal control.\"\n\n**Reasonable assurance means a GAAS audit will always detect a material misstatement.** The report says the opposite. Reasonable assurance \"is a high level of assurance but is not absolute assurance and therefore is not a guarantee that an audit conducted in accordance with GAAS will always detect a material misstatement when it exists.\"\n\n**The risk of missing a material misstatement from fraud exceeds that from error.** This is the answer. Fraud is designed to be hidden. People who commit it may collude, forge documents, leave things out on purpose, lie to the auditor, or override controls, so a properly performed audit has a harder time finding it than an honest mistake.\n\n**The auditor is responsible for internal control relevant to the statements.** Designing, implementing, and maintaining internal control is management's responsibility, and it appears in the Responsibilities of Management section. The auditor only obtains an understanding of internal control relevant to the audit, to design appropriate procedures.\n\n**The audit provides a basis for an opinion on internal control effectiveness.** The report says the opposite here too. The auditor's understanding of internal control is \"not for the purpose of expressing an opinion on the effectiveness of Bear Co.'s internal control. Accordingly, no such opinion is expressed.\"",
       "followups": [
         "What else does the auditor's responsibilities section list?",
         "How does the issuer report describe reasonable assurance?",
         "Does the issuer report include the fraud sentence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00926.mcq-concept.v2",
+      "id": "MCQ-AUD-00926.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The auditor responsibilities section tells readers what an audit is and is not. It seeks reasonable assurance that the statements are free of material misstatement, from fraud or error. It makes these points:\n\n- Reasonable assurance is high but not absolute, so not a guarantee.\n- Fraud is harder to detect than error, because it may involve collusion, forgery, or override of controls.\n- The auditor learns about internal control, but not to give an opinion on its effectiveness.\n\nManagement, not the auditor, is responsible for internal control. So only the fraud statement belongs in this section. See [Unmodified Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#unmodified-opinion).",
+      "text": "This question tests what the nonissuer report's section on the auditor's responsibilities says, and in particular how it limits what the audit promises.\n\nIn plain English: the section tells readers what an audit is and what it is not. It is a search for material misstatement that gives a high level of assurance. It is not a guarantee, and it is not an audit of internal control.\n\nThe section, as the chapter's sample shows it, makes these points:\n\n- **Objectives.** Obtain reasonable assurance that the statements as a whole are free from material misstatement, whether due to fraud or error, and issue a report with an opinion.\n- **Limits of reasonable assurance.** A high level of assurance but not absolute, so not a guarantee that a GAAS audit will always detect a material misstatement.\n- **Fraud versus error.** The risk of not detecting a material misstatement from fraud is higher than for one from error, because fraud may involve collusion, forgery, intentional omissions, misrepresentations, or the override of internal control.\n- **Internal control.** The auditor obtains an understanding of internal control relevant to the audit, but not to express an opinion on its effectiveness.\n\nResponsibility for internal control itself belongs to management, in the section before.\n\nOf the four choices, only the fraud statement appears in the section. The others either overstate the audit or assign management's job to the auditor. See [Unmodified Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#unmodified-opinion).",
       "followups": [
         "How does the report define a material misstatement?",
         "Does the auditor evaluate going concern in this section?",
         "Which section describes management's internal control duties?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00926.mcq-explain-choices": 2,
-    "MCQ-AUD-00926.mcq-concept": 2,
+    "MCQ-AUD-00926.mcq-explain-choices": 3,
+    "MCQ-AUD-00926.mcq-concept": 3,
     "MCQ-AUD-00926.mcq-remember": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "74c802d4dee6",
   "answers": [
     {
-      "id": "MCQ-REG-00214.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00214.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Ada may ask a court to dissolve Polar, because its directors are deadlocked. A court may order dissolution for director deadlock, and the 50-50 shareholders cannot break it either.\n\n**Ada may file articles of dissolution, because she owns half of the shares.** Voluntary dissolution needs a board recommendation and shareholder approval. Ben can block both.\n\n**Ada may withdraw as a shareholder, which automatically dissolves Polar.** That is the rule for an at-will general partnership. A corporation survives a shareholder's departure.\n\n**Ada may ask a court to dissolve Polar, because its directors are deadlocked.** This is the answer. The board has been unable to act for a year and the business is losing customers.\n\n**Ada cannot, because only the board may start the dissolution of a corporation.** The board's role applies to voluntary dissolution. A court needs no board approval.",
+      "text": "The answer is that Ada may ask a court to dissolve Polar, because its directors are deadlocked. A court may order dissolution when, for example, the directors are deadlocked, and here a 50-50 split in both the board and the shares means the shareholders cannot break the deadlock either.\n\n**Ada may file articles of dissolution, because she owns half of the shares.** Voluntary dissolution starts with a board recommendation and then needs shareholder approval before articles of dissolution are filed. A deadlocked board cannot recommend it, and Ben, as a director and a 50% shareholder, can block both steps. Half the shares cannot approve it alone.\n\n**Ada may withdraw as a shareholder, which automatically dissolves Polar.** This borrows the rule for an at-will general partnership, which a partner's notice of withdrawal dissolves. A corporation does not end when a shareholder leaves; it exists separately from its owners.\n\n**Ada may ask a court to dissolve Polar, because its directors are deadlocked.** This is the answer. The board has been unable to act for a year, the business is losing customers, and neither shareholder can outvote the other to elect a new board. Those facts support judicial dissolution.\n\n**Ada cannot, because only the board may start the dissolution of a corporation.** The board's role in starting dissolution belongs to voluntary dissolution only. A court may order judicial dissolution without the board's approval.\n\nThe fact that Polar is current on its annual reports and state fees rules out administrative dissolution, which follows a failure to file reports, pay fees, or keep a registered agent.",
       "followups": [
         "What happens to Polar's assets after the court orders dissolution?",
         "What if Polar stopped filing its annual reports?",
         "Could Ada and Ben agree to dissolve voluntarily?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00214.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00214.mcq-explain-choices": 2,
+    "MCQ-REG-00214.mcq-explain-choices": 3,
     "MCQ-REG-00214.mcq-concept": 1,
     "MCQ-REG-00214.mcq-remember": 1
   }

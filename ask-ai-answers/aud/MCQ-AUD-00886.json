@@ -3,33 +3,33 @@
   "hash": "939449a1d54e",
   "answers": [
     {
-      "id": "MCQ-AUD-00886.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00886.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the year the firm began serving consecutively as Grizzly's auditor. AS 3101 requires auditor tenure; AICPA standards do not.\n\n**The year the firm began serving consecutively as Grizzly's auditor.** This is the answer. It appears with the signature, city and state, and date.\n\n**A statement that the auditor is required to be independent of Grizzly.** Both reports have one, though the source of the requirement differs.\n\n**A statement that the audit was designed to obtain reasonable assurance.** Both reports say the audit aims at reasonable assurance, though they say it in different sections.\n\n**An Opinion section that comes before the Basis for Opinion section.** Both report models open with the opinion, so this order does not set the issuer report apart.",
+      "text": "The answer is the year the firm began serving consecutively as Grizzly's auditor. AS 3101 requires an issuer's report to state auditor tenure; AICPA standards have no such requirement for a nonissuer.\n\n**The year the firm began serving consecutively as Grizzly's auditor.** This is the answer. The tenure statement appears with the firm's signature, the city and state of the issuing office, and the date. A nonissuer report ends with the signature, the city and state, and the date, but no tenure.\n\n**A statement that the auditor is required to be independent of Grizzly.** Both reports have one. The issuer report says the firm is required to be independent under the federal securities laws and SEC and PCAOB rules; the nonissuer report says the auditor is required to be independent and to meet its other ethical responsibilities. The source of the requirement differs, but the statement is in both.\n\n**A statement that the audit was designed to obtain reasonable assurance.** Both reports describe the audit as aimed at reasonable assurance about whether the statements are free of material misstatement, whether due to error or fraud. The issuer report says it in Basis for Opinion; the nonissuer report says it among the auditor's responsibilities.\n\n**An Opinion section that comes before the Basis for Opinion section.** Both report models open with the opinion and follow it with the basis for it, so the order does not set the issuer report apart.\n\nThe other features found only in the issuer report are its title, \"Report of Independent Registered Public Accounting Firm,\" the statement that the firm is registered with the PCAOB, and critical audit matters for most issuers.",
       "followups": [
         "Where does management's responsibility appear in the issuer report?",
         "What standards does Grizzly's report say were followed?",
         "Do nonissuer reports ever describe the most significant matters?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00886.mcq-concept.v2",
+      "id": "MCQ-AUD-00886.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The issuer (AS 3101) and nonissuer (AU-C 700) reports share the core: opinion first, then basis, independence, and reasonable assurance. The differences:\n\n| Element | Nonissuer | Issuer |\n|---|---|---|\n| Title | Independent Auditor's Report | Report of Independent Registered Public Accounting Firm |\n| Management's duties | Separate section | In Basis for Opinion |\n| PCAOB registration | Not applicable | Stated |\n| Significant matters | Key audit matters, only if engaged or required by law | Critical audit matters, usually required |\n| Tenure | Not required | Required |\n\nSee [The Issuer Report](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-issuer-report).",
+      "text": "This question tests the differences between the PCAOB's report for an issuer (AS 3101) and the AICPA's report for a nonissuer (AU-C 700). The two models share their core and their order: an opinion first, then a basis for it that cites the standards, states the independence requirement, and rests on reasonable assurance. The differences are a short list worth knowing cold:\n\n| Element | Nonissuer (AICPA) | Issuer (PCAOB) |\n|---|---|---|\n| Title | Independent Auditor's Report | Report of Independent Registered Public Accounting Firm |\n| Standards cited | GAAS | Standards of the PCAOB |\n| Management's responsibilities | Separate section | Stated within Basis for Opinion |\n| Registration with the PCAOB | Not applicable | Stated in Basis for Opinion |\n| Significant matters | Key audit matters, only if engaged to report them | Critical audit matters, required for most audits |\n| Auditor tenure | Not required | Required |\n\nTenure is the year the firm began serving consecutively as the company's auditor. It sits with the firm's signature, the city and state of the issuing office, and the date.\n\nThe choices about independence, reasonable assurance, and the order of the sections describe features both reports share, so none of them sets Grizzly's report apart. The tenure statement appears only in the issuer report, which makes it the answer. See [The Issuer Report](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-issuer-report).",
       "followups": [
         "Which issuer audits are exempt from critical audit matters?",
         "Who is the issuer report addressed to?",
         "What does the issuer's Basis for Opinion section include?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00886.mcq-explain-choices": 2,
-    "MCQ-AUD-00886.mcq-concept": 2,
+    "MCQ-AUD-00886.mcq-explain-choices": 3,
+    "MCQ-AUD-00886.mcq-concept": 3,
     "MCQ-AUD-00886.mcq-remember": 1
   }
 }

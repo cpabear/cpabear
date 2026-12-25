@@ -3,33 +3,33 @@
   "hash": "735203cf61d8",
   "answers": [
     {
-      "id": "MCQ-AUD-00336.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00336.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to select entries and adjustments made at the end of the period. AU-C 240 requires this because override often happens then.\n\n**Test every manual entry above performance materiality.** AU-C 240 sets no dollar threshold and does not require testing every entry. The auditor chooses entries by signs of fraud.\n\n**Test a sample of entries from every month of the year in every audit.** The rule is only to consider the need to test entries throughout the period.\n\n**Select entries and adjustments made at the end of the period.** This is the answer. It is the one selection the standard names.\n\n**Have the CFO approve in writing each entry the auditor selects.** This adds no evidence, and the CFO may be the one overriding.",
+      "text": "The answer is to select entries and adjustments made at the end of the period. Override often happens at the end of a period, so AU-C 240 requires the auditor to select journal entries and other adjustments made at the end of the reporting period for testing.\n\n**Test every manual entry above performance materiality.** AU-C 240 sets no dollar threshold and does not require testing every entry above any amount. The auditor chooses selection criteria based on the characteristics associated with fraudulent entries, such as round amounts, unusual accounts, and entries by people who do not normally make them.\n\n**Test a sample of entries from every month of the year in every audit.** This overstates the rule about the rest of the year. The auditor must consider the need to test entries made throughout the period, but testing every month is not required on every audit.\n\n**Select entries and adjustments made at the end of the period.** This is the answer. Period-end entries and adjustments are where override tends to happen, and they are the one selection the requirement names.\n\n**Have the CFO approve in writing each entry the auditor selects.** Management's approval adds nothing to the auditor's evidence, and the CFO may be the very person overriding controls.\n\nThe full requirement has four parts: understand the financial reporting process and the controls over entries and adjustments, ask people involved in financial reporting about inappropriate or unusual activity in processing entries, select end-of-period entries and adjustments, and consider the need to test entries made throughout the period.",
       "followups": [
         "Why does override tend to happen at period-end?",
         "When would the auditor test entries from earlier months?",
         "Whom should the auditor ask about unusual entry activity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00336.mcq-concept.v2",
+      "id": "MCQ-AUD-00336.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under AU-C 240, the auditor must:\n\n- Understand the financial reporting process and controls over entries\n- Ask people in financial reporting about inappropriate or unusual activity\n- Select entries and adjustments made at period-end\n- **Consider** the need to test entries throughout the period\n\nSelection targets signs of fraud, not a dollar line: unusual accounts, unusual preparers, unexplained late entries, round amounts, or no account number. See [1. Test the Appropriateness of Journal Entries and Other Adjustments](/aud/internal-control/limitations-of-controls-and-management-override#1-test-the-appropriateness-of-journal-entries-and-other-adjustments).",
+      "text": "This question tests what AU-C 240 requires in the first override procedure, testing the appropriateness of journal entries and other adjustments, and the difference between what is required and what is only considered.\n\nThe idea: override usually needs a booked entry, and the pressure to book one peaks when results are being finalized. So the standard fixes one selection, the entries at the end of the period, and leaves the rest of the selection to the auditor's judgment.\n\n| Part of the requirement | Required, or a matter to consider? |\n|---|---|\n| Understand the financial reporting process and the controls over entries | Required |\n| Ask people involved in financial reporting about inappropriate or unusual activity | Required |\n| Select entries and adjustments made at the end of the reporting period | Required |\n| Test entries made throughout the period | Consider the need |\n\nThe selection then targets the characteristics associated with fraudulent entries rather than a dollar line: unusual or seldom-used accounts, people who do not normally post entries, entries at the end of the period or after closing with little explanation, round numbers or consistent ending digits, and entries with no account number.\n\nAgainst that, the choices sort out quickly. A threshold at performance materiality is not part of the rule. Testing every month on every audit turns \"consider the need\" into a requirement. CFO approval adds no evidence, and the CFO may be the one overriding. Selecting end-of-period entries and adjustments is what the auditor is required to do. See [1. Test the Appropriateness of Journal Entries and Other Adjustments](/aud/internal-control/limitations-of-controls-and-management-override#1-test-the-appropriateness-of-journal-entries-and-other-adjustments).",
       "followups": [
         "Does AS 2401 require the same journal entry procedure?",
         "Why vary selection criteria from year to year?",
         "What makes an entry after closing a red flag?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00336.mcq-explain-choices": 2,
-    "MCQ-AUD-00336.mcq-concept": 2,
+    "MCQ-AUD-00336.mcq-explain-choices": 3,
+    "MCQ-AUD-00336.mcq-concept": 3,
     "MCQ-AUD-00336.mcq-remember": 1
   }
 }

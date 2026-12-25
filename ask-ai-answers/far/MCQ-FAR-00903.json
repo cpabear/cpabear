@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00903.mcq-concept.v2",
+      "id": "MCQ-FAR-00903.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Purchases link two rollforwards: they increase inventory and also increase accounts payable.\n\n| Account | Increases | Decreases |\n|---|---|---|\n| Inventory | Purchases | Cost of goods sold (and shrinkage and returns, none here) |\n| Accounts payable | Purchases | Payments to suppliers (and returns, none here) |\n\nSolve inventory first for purchases, $612,000, then payables for payments, $606,000.\n\nSolving for a missing line answers an exam question, but it is not a review procedure. A rollforward solved that way always agrees with the ledger. In practice, take payments from the cash disbursements journal and compare.\n\nSee [The Rollforward Identity](/far/accounting-basics/reconciliations-and-rollforwards#the-rollforward-identity).",
+      "text": "This question chains two rollforwards. Every account follows the same identity, beginning balance + increases - decreases = ending balance, and one account's activity line can be another account's source.\n\nFor a company that buys all of its inventory on account, purchases appear in both:\n\n| Account | Increases | Decreases |\n|---|---|---|\n| Inventory | Purchases | Cost of goods sold (and shrinkage and returns, none here) |\n| Accounts payable | Purchases | Payments to suppliers (and returns, none here) |\n\nThe inventory rollforward has every line but purchases, so solve it first: $84,000 + purchases - $600,000 = $96,000, which gives $612,000. Then carry the $612,000 into the payables rollforward and solve for payments: $40,000 + $612,000 - payments = $46,000, which gives $606,000.\n\nThe intuition is worth keeping. Inventory rose by $12,000, so Kodiak bought $12,000 more than it sold. Payables rose by $6,000, so it paid $6,000 less than it bought: $600,000 + $12,000 - $6,000 = $606,000.\n\nSolving for a missing line is the way to answer an exam question when a fact is withheld. The chapter adds a caution: it is not a review procedure. A rollforward that solves for one of its lines agrees with the ledger by construction, so in practice payments would be taken from the cash disbursements journal and the result compared with the ledger. See [The Rollforward Identity](/far/accounting-basics/reconciliations-and-rollforwards#the-rollforward-identity).",
       "followups": [
         "Why does a solved rollforward line prove nothing?",
         "Where would payments come from in a real review?",
         "Which source supports cost of goods sold here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00903.mcq-steps.v2",
+      "id": "MCQ-FAR-00903.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Solve for purchases.** $96,000 + $600,000 - $84,000 = $612,000.\n2. **Set up payables.** Purchases are the increase line.\n3. **Solve for payments.** $40,000 + $612,000 - $46,000 = **$606,000**.\n4. **Check the direction.** Payables rose, so payments should be less than purchases. They are.",
+      "text": "1. **Set up the inventory rollforward.** Beginning inventory + purchases - cost of goods sold = ending inventory. There were no write-offs or returns, so there are no other lines.\n2. **Solve for purchases.** $84,000 + purchases - $600,000 = $96,000, so purchases = $96,000 + $600,000 - $84,000 = $612,000.\n3. **Set up the payables rollforward.** All inventory is bought on account, so purchases are the increase line: beginning payables + purchases - payments = ending payables.\n4. **Solve for payments.** $40,000 + $612,000 - payments = $46,000, so payments = $40,000 + $612,000 - $46,000 = $606,000.\n5. **Check the direction.** Inventory rose, so purchases should exceed cost of goods sold ($612,000 > $600,000). Payables rose, so payments should fall short of purchases ($606,000 < $612,000). Both hold.\n\nLeave the $850,000 of sales aside: it is a selling-price figure and belongs to neither rollforward.\n\nOn the exam, a quick direction check catches the two most common slips, adding a change that should be subtracted and the reverse.",
       "followups": [
         "What if payables had decreased by $6,000 instead?",
         "How does inventory shrinkage fit into the inventory rollforward?",
         "Could I work this from the changes alone?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00903.mcq-explain-choices": 1,
-    "MCQ-FAR-00903.mcq-concept": 2,
-    "MCQ-FAR-00903.mcq-steps": 2
+    "MCQ-FAR-00903.mcq-concept": 3,
+    "MCQ-FAR-00903.mcq-steps": 3
   }
 }

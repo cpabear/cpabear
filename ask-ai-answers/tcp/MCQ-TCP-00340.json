@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00340.mcq-concept.v2",
+      "id": "MCQ-TCP-00340.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An S corporation distributing appreciated property recognizes gain as if it sold the property at FMV, and the gain passes through. On property that has fallen in value, it recognizes no loss.\n\nEither way, stock basis falls by the FMV, and the shareholder takes FMV as basis.\n\nSo Jordan's basis is $70,000 - $30,000 = $40,000, and the land's basis is $30,000. The $20,000 decline is never deducted. Selling the land and distributing cash would have passed the loss through.\n\nSee [Distributions of Noncash Property](/tcp/entity-tax-compliance/s-corporations#distributions-of-noncash-property).",
+      "text": "This question tests the asymmetry in S corporation property distributions: gain is recognized, loss is not.\n\nWhen an S corporation distributes appreciated property, it recognizes gain as if it sold the property at FMV, and the gain passes through. When the property has fallen in value, the corporation recognizes **no** loss. Either way, the distribution reduces stock basis by the property's FMV, and the shareholder takes the property at FMV.\n\n| Item | Appreciated property | Property that has fallen in value |\n|---|---|---|\n| Corporation's gain or loss | Gain recognized; passes through | Loss not recognized |\n| Reduction in stock basis | FMV | FMV |\n| Shareholder's basis in the property | FMV | FMV |\n\nFor Jordan, no loss passes through, so his basis stays at $70,000 until the distribution reduces it by $30,000, to $40,000. He takes the land at $30,000. Because his basis in the land steps down to FMV, the $20,000 decline is never deducted by anyone: not by Bear Co., and not by Jordan if he later sells. The answer is $40,000; $30,000.\n\nThe practical lesson: an S corporation holding property that has lost value should sell it and distribute the cash, so the loss passes through to the shareholders. See [Distributions of Noncash Property](/tcp/entity-tax-compliance/s-corporations#distributions-of-noncash-property).",
       "followups": [
         "Does a liquidation treat the loss differently?",
         "What if Jordan's stock basis were only $20,000?",
         "Is the result the same for a partnership distribution?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00340.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00340.mcq-explain-choices": 1,
-    "MCQ-TCP-00340.mcq-concept": 2,
+    "MCQ-TCP-00340.mcq-concept": 3,
     "MCQ-TCP-00340.mcq-steps": 1
   }
 }

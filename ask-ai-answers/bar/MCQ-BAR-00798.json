@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00798.mcq-concept.v2",
+      "id": "MCQ-BAR-00798.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Tags let software compare the same item across companies, so filers use a standard U.S. GAAP taxonomy element whenever one fits. When none fits, they create an **extension element**. Extensions are accurate but harder to compare, so they are used only when needed.\n\nUsing a standard element with a different meaning misdescribes the data, and leaving the amount untagged is not allowed. So Polar extends only this one line.\n\nSee [XBRL](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#xbrl).",
+      "text": "This question tests how XBRL handles a concept the taxonomy does not cover.\n\nThe idea: XBRL is valuable because tags let software compare the same concept across many companies. That works only when companies use the same tags for the same things. So the taxonomy, the U.S. GAAP Financial Reporting Taxonomy maintained by the FASB, acts as a shared dictionary of standard elements, and filers draw on it first. But no dictionary covers every line item every company reports.\n\nThe rule: a filer uses standard elements whenever one fits. When no standard element fits a concept, it may create an **extension element** for it. Every amount still gets tagged, because the SEC requires tagging of the financial statements, notes, and cover page.\n\nThe balance this strikes:\n\n| Approach | Result |\n|---|---|\n| Standard element that fits | Accurate and comparable: always the first choice |\n| Extension element, when none fits | Accurate, though less comparable, so used only when needed |\n| Standard element with a different meaning | Misdescribes the data |\n| No tag | Not allowed: the financial statements must be tagged |\n\nPolar's one unusual line item has no standard element, so it creates an extension element for that item and keeps standard elements for everything else. That is why the answer is to create an extension element that defines the item. See [XBRL](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#xbrl).",
       "followups": [
         "What is Inline XBRL?",
         "What parts of a filing must be tagged?",
         "What are labels and references in the taxonomy?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00798.mcq-explain-choices": 1,
-    "MCQ-BAR-00798.mcq-concept": 2,
+    "MCQ-BAR-00798.mcq-concept": 3,
     "MCQ-BAR-00798.mcq-remember": 1
   }
 }

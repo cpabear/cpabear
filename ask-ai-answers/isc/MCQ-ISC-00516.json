@@ -3,33 +3,33 @@
   "hash": "e5bae6c93702",
   "answers": [
     {
-      "id": "MCQ-ISC-00516.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00516.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is tests of a sample of departures from across the year. A walkthrough covers one instance, which cannot show the control worked all year.\n\n**Tests of a sample of departures from across the year.** This is the answer. The auditor selects departures from January through December, Year 1, tests each for timely removal, and evaluates any deviations.\n\n**A second walkthrough of the same March departure.** Tracing the same case again says nothing about how the control worked in the other months.\n\n**A written representation from management that the control operated.** Representations support other evidence but cannot replace it. A statement does not show the control actually operated.\n\n**Inquiry of the IT staff who remove access for employees who leave.** Inquiry alone is not enough to conclude on operating effectiveness.",
+      "text": "The answer is tests of a sample of departures from across the year. A walkthrough covers one instance. To conclude that a control operated effectively throughout a Type 2 period, the auditor needs evidence about instances spread across the whole period.\n\n**Tests of a sample of departures from across the year.** This is the answer. The examination covers January 1 through December 31, Year 1, so the auditor selects departures from January through December and tests whether access was removed on time for each. Any deviations found are then evaluated.\n\n**A second walkthrough of the same March departure.** Tracing the same instance again adds nothing. It confirms what the auditor already knows about March and says nothing about how the control worked in the other eleven months.\n\n**A written representation from management that the control operated.** Management's representations support other evidence but cannot replace it. A statement that the control operated does not show that it actually did.\n\n**Inquiry of the IT staff who remove access for employees who leave.** Inquiry alone is not enough to conclude on operating effectiveness. It has to be combined with procedures such as inspection of evidence across the period.\n\nThe March walkthrough was still worth doing: it confirmed the auditor's understanding of the procedure and showed that the control has been implemented. It just cannot carry a conclusion about the whole year.",
       "followups": [
         "Why start the sample from HR's list of departures?",
         "What if one sampled removal took three days?",
         "Can a walkthrough reveal a design problem in this control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00516.mcq-concept.v2",
+      "id": "MCQ-ISC-00516.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A walkthrough follows one instance from start to finish. It shows how a procedure works and whether a control has been implemented, and it can reveal design problems. It does not show that the control operated effectively throughout a period. That takes testing a sample of instances across the period.\n\nSo Kingfisher's March trace cannot support a conclusion about all of Year 1. The auditor needs tests of departures from across the year, with any deviations evaluated. See [Walkthroughs of IT Security Procedures](/isc/security/security-testing#walkthroughs-of-it-security-procedures).",
+      "text": "This question tests what a walkthrough can and cannot show.\n\nThe idea: a walkthrough follows a procedure from start to finish for one instance, to see how the entity actually performs it and compare that with the documented policy. It is the right tool for understanding a procedure. It is the wrong tool for proving that the procedure worked all year, because one good instance says nothing about the others.\n\nThe rule: a walkthrough shows how a procedure works and whether a control has been implemented, and it can reveal design problems. It does not show that a control operated effectively throughout a period. That takes testing a sample of instances across the period.\n\n| | Walkthrough | Test of operating effectiveness |\n|---|---|---|\n| Instances | One, such as the March departure | A sample drawn from across the period |\n| What it shows | How the procedure works, that the control is implemented, any design problems | Whether the control operated effectively throughout the period |\n| Enough for a Type 2 conclusion? | No | Yes, with deviations evaluated |\n\nKingfisher's Type 2 examination covers all of Year 1. The March trace confirmed one same-day removal, but departures happened in other months too. So the auditor needs tests of a sample of departures from across the year. Management's representation and inquiry of IT staff cannot substitute for that evidence. See [Walkthroughs of IT Security Procedures](/isc/security/security-testing#walkthroughs-of-it-security-procedures).",
       "followups": [
         "What are the six steps of a walkthrough?",
         "What does the auditor do with deviations in the sample?",
         "Which areas does the blueprint name for walkthroughs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00516.mcq-explain-choices": 2,
-    "MCQ-ISC-00516.mcq-concept": 2,
+    "MCQ-ISC-00516.mcq-explain-choices": 3,
+    "MCQ-ISC-00516.mcq-concept": 3,
     "MCQ-ISC-00516.mcq-remember": 1
   }
 }

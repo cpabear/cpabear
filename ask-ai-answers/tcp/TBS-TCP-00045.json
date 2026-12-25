@@ -3,45 +3,45 @@
   "hash": "2d4b7c6d138b",
   "answers": [
     {
-      "id": "TBS-TCP-00045.tbs-concept.v1",
+      "id": "TBS-TCP-00045.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A like-kind exchange of real property defers gain, except to the extent the owner receives boot, such as cash or debt relief.\n\n- **Qualifying property.** Both properties must be real property held for business use or investment.\n- **Realized gain.** It is the value received, less exchange expenses and the old basis.\n- **Boot.** Net debt relief and cash are boot. A debt assumed never offsets cash received. Exchange expenses reduce boot.\n- **Recognized gain.** It is the lesser of boot or realized gain.\n- **Basis and holding period.** Deferred gain lowers the new property's basis, and the old holding period carries over.\n\nHere both sides carry mortgages, so net them before finding the boot. See [Gain Recognition, Deferral, and Basis](/tcp/property-transactions/nontaxable-disposition-of-assets#gain-recognition-deferral-and-basis).",
+      "text": "When an owner trades one investment property for another, the investment has changed form but has not been cashed in. Section 1031 therefore postpones the tax, except to the extent the owner takes out something that is not like-kind property.\n\n- **What qualifies.** Both properties must be real property held for business or investment. \"Like kind\" is broad for real estate, so the type of building does not matter. A 2-year holding rule applies only when the parties are related.\n- **Realized gain.** Add everything received: the new property, cash, and net relief from debt. Subtract the exchange expenses and the old property's adjusted basis.\n- **Boot.** Cash received is boot. A debt the other party takes over is also boot, because it is as good as cash. It is offset by debt the owner takes on and by cash the owner pays. The offset does not run the other way: a debt assumed never cancels cash received. Exchange expenses are not deducted. They reduce the boot, though not below zero.\n- **Recognized and deferred gain.** The recognized gain is the lesser of net boot or realized gain. The rest is deferred.\n- **Basis and holding period.** The new property's basis is its value less the deferred gain, so that the gain is taxed when it is sold. The old holding period carries over.\n- **Deadlines.** The 45-day and 180-day periods are for deferred exchanges, in which a qualified intermediary holds the money and the replacement arrives later.\n\nFor Harlan, the amounts turn on how you combine two mortgages, $30,000 of cash, and three closing costs. See [Gain Recognition, Deferral, and Basis](/tcp/property-transactions/nontaxable-disposition-of-assets#gain-recognition-deferral-and-basis).",
       "followups": [
-        "Why does a mortgage assumed not offset cash received?",
-        "Which properties count as like-kind?",
-        "What happens if the exchange produces a loss?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-TCP-00045.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **\"The exchange qualifies.\"** Keep it. Both are real property held for business or investment, and the parties are unrelated.\n2. **\"Harlan's realized gain.\"** Replace with $468,000. His net debt relief is $300,000 - $180,000 = $120,000. With the building and the cash, he received $750,000 + $30,000 + $120,000 = $900,000. Subtract the $12,000 of expenses and the $420,000 basis, leaving $468,000.\n3. **\"Because the mortgage.\"** Replace with boot of $138,000. The mortgage he assumed offsets only the mortgage he was relieved of, not the cash. Boot is the cash plus net debt relief, less the expenses: $30,000 + $120,000 - $12,000 = $138,000.\n4. **\"He recognizes.\"** Keep it. Recognized gain is the lesser of boot or realized gain, and $138,000 is less than $468,000.\n5. **\"The other $330,000.\"** Keep it, because the realized gain that is not recognized is deferred: $468,000 - $138,000 = $330,000.\n6. **\"Harlan's basis.\"** Replace with $420,000: the $750,000 value less the $330,000 deferred gain.\n7. **\"The office building's holding period.\"** Replace it. The warehouse period carries over, starting in 2011.\n8. **\"Harlan can still avoid.\"** Delete it, because nothing defers boot already received in a completed exchange.\n9. **\"The exchange is reported.\"** Keep it, since Form 8824 reports every like-kind exchange.",
-      "followups": [
-        "How else can the new basis be checked?",
-        "When does the 180-day period matter?",
-        "What if the parties had been related?"
+        "What happens to a loss in a like-kind exchange?",
+        "How does a qualified intermediary keep the exchange valid?",
+        "What if the exchange included furniture or equipment?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00045.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Exchange Agreement Summary.** Check the passage on qualifying against how each property is held and whether the parties are related. Use the two values, both mortgages, and the cash for the gain and boot passages, and the closing date and purchase year for the holding period passage.\n\n**Settlement Statement.** Its three costs and cash figures matter for the realized gain, boot, and reinvestment passages. Decide how the costs are treated, and check whether the net cash line is really the boot.\n\n**Depreciation Record.** Use the total adjusted basis, not the original cost, for the gain and basis passages. The separate building and land rows are not needed for any passage.",
+      "id": "TBS-TCP-00045.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **\"The exchange qualifies under §1031\".** Keep the original text. The agreement shows that Harlan has leased the warehouse to tenants and will lease the office building. Both are real property held for investment. The 2-year rule is for related parties, and these are unrelated.\n2. **\"Harlan's realized gain is $480,000\".** Choose **$468,000**. Net debt relief is $300,000 - $180,000 = $120,000, so he received $750,000 + $30,000 + $120,000 = $900,000. The settlement statement adds costs of $9,500 + $1,800 + $700 = $12,000. The gain is $900,000 - $12,000 - $420,000 = $468,000. The draft left out the costs.\n3. **\"Because the mortgage Harlan assumed\".** Choose **$138,000** of boot. The $180,000 he assumed offsets only part of the $300,000 he was relieved of, so $120,000 is boot, and the cash is boot as well. The costs reduce boot and are not deducted on Schedule E: $30,000 + $120,000 - $12,000 = $138,000. The $18,000 choice ignores the debt relief, and the $330,000 choice ignores the netting.\n4. **\"He recognizes $138,000 of gain\".** Keep it. Net boot of $138,000 is less than the realized gain of $468,000.\n5. **\"The other $330,000\".** Keep it: $468,000 - $138,000 = $330,000. The $342,000 choice starts from the draft's $480,000.\n6. **\"Harlan's basis in the office building\".** Choose **$420,000**, which is $750,000 - $330,000. The long way agrees: $420,000 old basis - $150,000 of boot + $12,000 of expenses + $138,000 of recognized gain = $420,000. A basis equal to value would let the deferred gain escape tax for good.\n7. **\"The office building's holding period\".** Choose the version that begins in **2011**. The new property takes over the old one's holding period, so a sale next year would not be short-term.\n8. **\"Harlan can still avoid tax\".** Delete it. The exchange closed on September 18, and he already has the cash and the debt relief. The 180 days are for receiving replacement property in a deferred exchange, and a 2-year period belongs to involuntary conversions. Neither rule reaches this boot, so no version of the sentence is right.\n9. **\"The exchange is reported on Form 8824\".** Keep it. Every like-kind exchange goes on Form 8824 for the year of the transfer, even when no gain is recognized. Form 6252 is for installment sales.",
       "followups": [
-        "How are exchange expenses treated?",
-        "What counts as boot?",
-        "How is the holding period of exchanged property found?"
+        "What if Harlan had assumed the larger mortgage?",
+        "How would the basis be split between building and land?",
+        "What if Harlan and Juniper Row had been related?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00045.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Exchange Agreement Summary.** This is the source for most of the memo.\n\n- **The parties.** Whether they are related matters for one of the choices about qualifying.\n- **How each property is held.** The warehouse has been leased since 2011, and Harlan plans to lease the office building. Use both facts to test whether the exchange qualifies. The purchase year also matters for the holding period.\n- **The two values.** Decide which value belongs in what Harlan received, and which one the new basis is measured from.\n- **The two mortgages.** Each one moves in a different direction. Work out which is relief and which is a burden, then whether one offsets the other.\n- **The cash.** Ask whether anything Harlan took on can cancel it.\n- **The closing.** Both transfers happened on the same day. Compare that with the kind of exchange the 180-day period was made for.\n\n**Settlement Statement.** This gives the closing costs and a figure that is easy to misuse.\n\n- **The three costs.** Add them. Then decide whether they are deducted on Schedule E or change the gain and the boot.\n- **Net cash paid.** It is what Harlan took home after paying the costs. Compare it with everything that counts as boot before you use it, including items that never passed through the cash column.\n- **The mortgage note at the bottom.** It repeats the two assumptions in the agreement.\n\n**Depreciation Record.** This gives what to subtract.\n\n- **Total adjusted basis.** Use it for the realized gain and as the starting point for the new basis. Original cost appears in one of the choices, so be clear about why the two differ.\n- **The building and land rows.** No sentence of the memo asks for the split, so they change no answer. Neither does the 39-year life.",
+      "followups": [
+        "Does giving boot ever trigger gain?",
+        "How are leftover exchange expenses treated?",
+        "Which documents prove that an exchange qualifies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00045.tbs-concept": 1,
-    "TBS-TCP-00045.tbs-steps": 2,
-    "TBS-TCP-00045.tbs-exhibits": 1
+    "TBS-TCP-00045.tbs-concept": 2,
+    "TBS-TCP-00045.tbs-steps": 3,
+    "TBS-TCP-00045.tbs-exhibits": 2
   }
 }

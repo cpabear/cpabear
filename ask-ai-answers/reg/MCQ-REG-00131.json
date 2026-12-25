@@ -3,33 +3,33 @@
   "hash": "221250f9bc20",
   "answers": [
     {
-      "id": "MCQ-REG-00131.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00131.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the oral promise, made the day before signing, that Cub would also pave the driveway. The parol evidence rule bars earlier or same-time agreements that contradict or add to a final, complete writing.\n\n**A written agreement made a month after signing to change the color of the garage doors.** The rule bars only earlier or same-time agreements, so a later change can be proved.\n\n**Testimony that Cub falsely claimed to be licensed in order to get Bear to sign.** This shows fraud in forming the contract, so the rule does not bar it.\n\n**Evidence of what the parties meant by \"standard finish,\" a term with two trade meanings.** It interprets an ambiguous term rather than contradicting or adding to the writing, so it is allowed.\n\n**An oral promise, made the day before signing, that Cub would also pave the driveway.** This is the answer. It came before the writing and adds a term, though the contract says it is complete.",
+      "text": "The answer is the oral promise, made the day before signing, that Cub would also pave the driveway. When the parties sign a writing intended as their final and complete agreement, the parol evidence rule bars evidence of earlier or contemporaneous agreements that contradict or add to it.\n\n**A written agreement made a month after signing to change the color of the garage doors.** The rule reaches only agreements made before or at the same time as the writing. A later modification can always be proved, so this evidence is admissible.\n\n**Testimony that Cub falsely claimed to be licensed in order to get Bear to sign.** Evidence of fraud in forming the contract is admissible. The rule protects a valid final writing; it does not shield a writing obtained by fraud.\n\n**Evidence of what the parties meant by \"standard finish,\" a term with two trade meanings.** Evidence that explains an ambiguous term is admissible. It interprets the writing rather than contradicting it or adding to it.\n\n**An oral promise, made the day before signing, that Cub would also pave the driveway.** This is the answer. The promise came before the writing, and it adds a term the writing does not contain. The contract says it is the parties' complete and final agreement, so a promise left out of it cannot be added by evidence of earlier talks. That is exactly what the rule bars.",
       "followups": [
         "What if the paving promise were made a week after signing?",
         "What if the contract did not say it was complete?",
         "Can oral evidence prove a condition precedent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00131.mcq-concept.v2",
+      "id": "MCQ-REG-00131.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When parties sign a writing meant as their final and complete agreement (an integrated contract), the writing is the deal. The parol evidence rule bars evidence of earlier or contemporaneous agreements, oral or written, that contradict or add to it. Evidence is still admissible to show:\n\n- fraud, duress, or mistake in forming the contract\n- the meaning of an ambiguous term\n- a condition precedent that had to occur before the contract took effect\n- that the writing was not intended as the complete agreement\n\nAgreements made after the writing are never barred.\n\nSo only the driveway promise, an earlier term added to the integrated contract, is excluded.\n\nSee [The Parol Evidence Rule](/reg/business-law/contracts#the-parol-evidence-rule).",
+      "text": "This question tests the parol evidence rule. In plain English, when the parties sign a writing they intend as their final and complete agreement (an integrated contract), the writing is the deal. A party cannot later add to it or contradict it with evidence of what was agreed before or while it was signed.\n\nThe rule bars evidence of earlier or contemporaneous agreements, oral or written, that contradict or add to an integrated writing. Evidence is still admissible to show:\n\n- fraud, duress, or mistake in forming the contract\n- the meaning of an ambiguous term\n- a condition precedent that had to occur before the contract took effect\n- that the writing was not intended as the complete agreement\n\nAnd the rule never reaches agreements made after the writing, so a later modification can always be proved.\n\nBear and Cub's contract states that it is their complete and final agreement, so it is integrated. The door color change came a month after signing, so the rule never reaches it. Cub's false claim to be licensed is evidence of fraud, and the meaning of \"standard finish\" explains an ambiguous term; both fall within the exceptions. Only the promise to pave the driveway is an earlier agreement that adds a term to the integrated writing, so it is the one the rule bars. See [The Parol Evidence Rule](/reg/business-law/contracts#the-parol-evidence-rule).",
       "followups": [
         "What is an integrated contract?",
         "Does the rule bar earlier written agreements too?",
         "Why can a later modification always be proved?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00131.mcq-explain-choices": 2,
-    "MCQ-REG-00131.mcq-concept": 2,
+    "MCQ-REG-00131.mcq-explain-choices": 3,
+    "MCQ-REG-00131.mcq-concept": 3,
     "MCQ-REG-00131.mcq-remember": 1
   }
 }

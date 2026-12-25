@@ -3,33 +3,33 @@
   "hash": "6030e344c4a3",
   "answers": [
     {
-      "id": "MCQ-FAR-00935.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00935.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Goods bought FOB destination and in transit, invoice recorded December 31.\" Only an error in the records needs a ledger entry. Correctly recorded items just adjust the count.\n\n**Goods bought FOB destination and in transit, invoice recorded December 31.** This is the answer. Title had not passed, so inventory and accounts payable are overstated.\n\n**Goods bought FOB shipping point and in transit, invoice recorded December 30.** Kodiak owned them and recorded them correctly. Add them to the count.\n\n**Goods held on consignment for a supplier, which were counted.** The supplier owns them. Remove them from the count.\n\n**Goods Kodiak placed on consignment with a retailer, which were not counted.** Kodiak still owns them. Add them to the count.",
+      "text": "The answer is \"Goods bought FOB destination and in transit, invoice recorded December 31.\" The question separates two kinds of fix. The count captures what is in the building, while the records should show what Kodiak owns. An item the records already treat correctly only changes the count, with no entry. Only an error in the records, which agree with the ledger, calls for a ledger entry.\n\n**Goods bought FOB destination and in transit, invoice recorded December 31.** This is the answer. Under FOB destination terms, title passes when the goods arrive. They were still in transit at December 31, so Kodiak did not own them, and recording the invoice in December was a cutoff error. Inventory and accounts payable are both overstated, in the perpetual records and in the ledger. In the chapter's exercise, the Cub Gear lanterns are this item, and the entry reverses the purchase:\n\n```journal\nDec 31\nDr. Accounts payable[l] 5,000\nCr. Inventory[a] 5,000\n```\n\n**Goods bought FOB shipping point and in transit, invoice recorded December 30.** Title passed when the goods shipped, so Kodiak owned them at year-end and recorded them correctly. They were not in the warehouse to be counted, so they are added to the count, with no entry.\n\n**Goods held on consignment for a supplier, which were counted.** The supplier, as consignor, owns these goods, and Kodiak's records rightly leave them out. The count picked them up only because they sat in Kodiak's warehouse, so they are taken out of the count, with no entry.\n\n**Goods Kodiak placed on consignment with a retailer, which were not counted.** A consignor keeps title until the consignee sells the goods, so these are still Kodiak's, and its records include them. They are added to the count, with no entry.",
       "followups": [
         "What if the FOB shipping point invoice were never recorded?",
         "Why don't count adjustments need a journal entry?",
         "Who owns goods sold FOB destination while in transit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00935.mcq-concept.v2",
+      "id": "MCQ-FAR-00935.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A count shows what is in the building. The statements need what the company owns, so first adjust the count for owned goods elsewhere and others' goods on hand. That takes no entry. Only errors in the records need a ledger entry.\n\n| Item | Owner at December 31 | In Kodiak's records? | Fix |\n|---|---|---|---|\n| In transit, FOB shipping point | Kodiak | Yes, correctly | Add to the count |\n| In transit, FOB destination | Seller | Yes, wrongly | Ledger entry |\n| Held on consignment for a supplier | Supplier | No, correctly | Remove from the count |\n| Kodiak's goods at a retailer | Kodiak | Yes, correctly | Add to the count |\n\nOnly the FOB destination purchase was recorded wrongly, so it needs an entry. See [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-2).",
+      "text": "This question tests the line between adjusting the count and correcting the records, the two steps that come before anything is called shrinkage.\n\nA physical count measures what is in the building. The financial statements need what the company owns, and the two differ: some owned goods are elsewhere, and some goods in the building belong to others. So the reconciliation makes two separate kinds of fix:\n\n1. **Adjust the count to owned goods.** Add owned goods in transit and goods out on consignment; take out goods held for others. The records already treat these correctly, so no entry is needed.\n2. **Correct the records for their own errors.** A purchase recorded before title passed, or a receipt never recorded, is an error in the records and the ledger, so it needs an entry.\n\nOwnership follows title:\n\n| Item | Owner at December 31 | In Kodiak's records? | Fix |\n|---|---|---|---|\n| In transit, FOB shipping point | Kodiak | Yes, correctly | Add to the count |\n| In transit, FOB destination | Seller | Yes, wrongly | Ledger entry |\n| Held on consignment for a supplier | Supplier | No, correctly | Remove from the count |\n| Kodiak's goods at a retailer | Kodiak | Yes, correctly | Add to the count |\n\nThe FOB destination purchase is the only item where the records disagree with ownership. Kodiak recorded goods it did not own yet, which overstates inventory and accounts payable, so it is the item that requires an entry in the general ledger. The chapter works the same items in [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-2).",
       "followups": [
         "How is shrinkage measured once both fixes are made?",
         "What is a goods received not invoiced accrual?",
         "Do the perpetual records need the same correction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00935.mcq-explain-choices": 2,
-    "MCQ-FAR-00935.mcq-concept": 2,
+    "MCQ-FAR-00935.mcq-explain-choices": 3,
+    "MCQ-FAR-00935.mcq-concept": 3,
     "MCQ-FAR-00935.mcq-remember": 1
   }
 }

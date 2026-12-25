@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01207.mcq-concept.v2",
+      "id": "MCQ-BAR-01207.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A governmental fund records an expenditure when it incurs a fund liability, usually when goods are received or work is done. Some obligations, such as compensated absences, pensions, and claims, are recorded only as they mature.\n\nA capital asset's full cost is an expenditure when acquired, so the fund never records depreciation. Under the consumption method, supplies are expenditures when used.\n\nSo Bear includes the vehicles in full, only $12,000 of the leave increase, and only the supplies used. See [Expenditures Under Modified Accrual](/bar/governmental-transactions-and-items/expenditures-and-expenses#expenditures-under-modified-accrual).",
+      "text": "This question tests the modified accrual rule for expenditures, applied to several items at once.\n\nThe idea: a governmental fund measures the flow of current financial resources. An expenditure is recognized when the fund liability is incurred, which for most items (salaries, supplies, equipment) is when the goods are received or the work is done. The exceptions are obligations not normally paid from current resources, such as compensated absences, pensions, and claims: the fund recognizes those only as they mature. And because a capital asset's full cost is an expenditure when acquired, the fund never records depreciation.\n\n| Item | General fund expenditure | Why |\n|---|--:|---|\n| Salaries | $1,840,000 | Liability incurred as earned |\n| Supplies | 105,000 | Consumption method: $10,000 + $120,000 - $25,000 used |\n| Compensated absences | 12,000 | Only the matured part, owed to retirees |\n| Police vehicles | 300,000 | Capital outlay, full cost |\n| Depreciation | 0 | Not a use of current financial resources |\n| Total | $2,257,000 | |\n\nThe other $58,000 of the compensated absences increase and the $90,000 of depreciation appear only in the government-wide statements, as expenses. See [Expenditures Under Modified Accrual](/bar/governmental-transactions-and-items/expenditures-and-expenses#expenditures-under-modified-accrual).",
       "followups": [
         "What counts as matured compensated absences under GASB 101?",
         "How is the $300,000 shown in the government-wide statements?",
         "Which other obligations are expenditures only when they mature?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01207.mcq-steps.v1",
+      "id": "MCQ-BAR-01207.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Salaries.** Earned and paid: $1,840,000.\n2. **Supplies (consumption method).** Supplies used = beginning + purchases - ending = $10,000 + $120,000 - $25,000 = $105,000.\n3. **Compensated absences.** Only the matured part: $12,000 owed to employees who retired in December. The other $70,000 - $12,000 = $58,000 is reported only government-wide.\n4. **Police vehicles.** Capital outlay at full cost: $300,000.\n5. **Depreciation.** Not a fund expenditure: $0.\n6. **Add them.** $1,840,000 + $105,000 + $12,000 + $300,000 = $2,257,000.\n\nThe answer is $2,257,000.\n\nOn the exam, a list like this mixes items for both bases. Before adding, mark each item fund, government-wide, or both; depreciation is always government-wide only.",
+      "text": "1. **Salaries.** The work was done and paid for in Year 2: $1,840,000.\n2. **Supplies.** Under the consumption method, the expenditure is what was used, not what was bought: $10,000 + $120,000 - $25,000 = $105,000.\n3. **Compensated absences.** A governmental fund recognizes leave only once it matures. The $12,000 owed to retired employees has matured. The other $58,000 of the increase has not, so it stays out.\n4. **Police vehicles.** The fund measures current financial resources, and all $300,000 was spent now, so it is a capital outlay expenditure.\n5. **Depreciation.** The $90,000 uses no current resources. It appears only in the government-wide statements.\n6. **Total expenditures.** $1,840,000 + $105,000 + $12,000 + $300,000 = **$2,257,000**.\n\nThe most common slip is to take the whole $70,000 increase in compensated absences, which gives $2,315,000. Charging all of the supplies bought gives $2,272,000. Using depreciation in place of the vehicles' cost gives $2,047,000.",
       "followups": [
-        "What would expenditures be under the purchase method?",
-        "What if all $70,000 of leave had matured?",
+        "What if the retirees had been paid before year-end?",
+        "How do the government-wide statements report the police vehicles?",
         "How much nonspendable fund balance does the supplies inventory create?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01207.mcq-explain-choices": 1,
-    "MCQ-BAR-01207.mcq-concept": 2,
-    "MCQ-BAR-01207.mcq-steps": 1
+    "MCQ-BAR-01207.mcq-concept": 3,
+    "MCQ-BAR-01207.mcq-steps": 2
   }
 }

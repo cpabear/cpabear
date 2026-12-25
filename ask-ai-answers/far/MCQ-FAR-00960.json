@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00960.mcq-concept.v2",
+      "id": "MCQ-FAR-00960.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Vacation is expensed when earned, not when taken. The year-end liability is the unused days at current pay rates. Expense is whatever moves the account to that balance after payments:\n\n| Vacation liability | Amount |\n|---|---:|\n| Balance, January 1 | $40,000 |\n| Add: vacation expense | 97,000 |\n| Less: vacation paid | (85,000) |\n| Balance, December 31, per schedule | $52,000 |\n\nSo the expense is $97,000. The schedule uses current rates, so the 4% raise is already included.\n\nSee [Payroll Liabilities](/far/accounting-basics/reconciling-inventory-ppe-and-payables#payroll-liabilities).",
+      "text": "This question tests how an accrued liability measured from a schedule determines its expense.\n\n**The idea.** Employees earn vacation as they work, so the cost is an expense when earned, not when the vacation is taken and paid. At year-end, the liability is the vacation earned but not used, priced at current pay rates. The expense is not computed directly; it is whatever it takes to move the account from its beginning balance to the schedule's ending balance, after the payments out of it.\n\n**The rule.** As with the allowance for credit losses, the schedule sets the ending balance, and the expense is the amount that brings the account to it:\n\n| Vacation liability | Amount |\n|---|---:|\n| Balance, January 1 | $40,000 |\n| Add: vacation expense | 97,000 |\n| Less: vacation paid | (85,000) |\n| Balance, December 31, per schedule | $52,000 |\n\nSo the expense is $52,000 + $85,000 - $40,000 = $97,000.\n\n**Why raises matter.** The schedule prices every unused day at current rates, so a raise reprices the whole balance, including days earned before the raise. That is why the year's expense is not simply the days earned at last year's rates. Kodiak's 4% raise is already in the $52,000, so it needs no separate entry. See [Payroll Liabilities](/far/accounting-basics/reconciling-inventory-ppe-and-payables#payroll-liabilities).",
       "followups": [
         "Why does the schedule, not the expense, come first?",
         "What entry records the year's vacation expense?",
         "How does this compare with the allowance for credit losses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00960.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00960.mcq-explain-choices": 1,
-    "MCQ-FAR-00960.mcq-concept": 2,
+    "MCQ-FAR-00960.mcq-concept": 3,
     "MCQ-FAR-00960.mcq-steps": 1
   }
 }

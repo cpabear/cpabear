@@ -15,33 +15,33 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01315.mcq-concept.v2",
+      "id": "MCQ-BAR-01315.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Fixed overhead is a lump sum, but it is applied to output at a set rate. The production volume variance is the gap between budget and applied amount. It reflects use of capacity, not spending.\n\n- **Rate** = budgeted fixed OH ÷ denominator hours\n- **Volume variance** = budgeted fixed OH - (SH allowed × rate)\n\nIt is favorable when standard hours exceed the denominator, and unfavorable when they fall short.\n\nHere you work backward: add the favorable variance to the budget to get applied overhead, then divide by the rate.\n\nSee [Fixed Overhead Variances](/bar/business-analysis-historical/variance-analysis#fixed-overhead-variances).",
+      "text": "The question tests the production volume variance and how to work it backward. Fixed overhead is a lump sum, but standard costing applies it to output at a rate set from a denominator level. When output differs from that denominator, the amount applied differs from the budget, and the difference is the production volume variance. It is not about spending: it shows how much of the plant's planned capacity the output used.\n\nThe rules:\n\n- **Fixed overhead rate** = budgeted fixed overhead ÷ denominator level\n- **Production volume variance** = budgeted fixed OH - (SH allowed × fixed OH rate), or (denominator hours - SH allowed) × rate\n- **Spending variance** = actual fixed OH - budgeted fixed OH\n\nAn unfavorable volume variance means output below the denominator; a favorable one means output above it.\n\nApplied to Bear: the rate is $120,000 ÷ 10,000 = $12. A $6,000 favorable volume variance means applied overhead exceeded the budget by $6,000, so $126,000 was applied, which at $12 an hour is 10,500 standard hours, 500 above the denominator. Actual fixed overhead of $118,500 is $1,500 below budget, a favorable spending variance that has nothing to do with volume. The 10,800 machine hours actually run enter neither fixed overhead variance.\n\nSee [Fixed Overhead Variances](/bar/business-analysis-historical/variance-analysis#fixed-overhead-variances).",
       "followups": [
         "Why does fixed overhead have no efficiency variance?",
         "Who should answer for the production volume variance?",
         "How does variable costing treat this fixed overhead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01315.mcq-steps.v1",
+      "id": "MCQ-BAR-01315.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Fixed overhead rate.** $120,000 ÷ 10,000 = $12 per machine hour, as given.\n2. **Read the sign.** Favorable means applied overhead exceeded the budget.\n3. **Applied overhead.** $120,000 + $6,000 = $126,000.\n4. **Standard hours allowed.** $126,000 ÷ $12 = 10,500 hours.\n5. **Check.** (10,000 - 10,500) × $12 = -$6,000, favorable.\n\nThe output allowed 10,500 standard machine hours. On the exam, set actual hours and actual fixed overhead aside when a question is about the volume variance; it uses only the budget, the rate, and the standard hours allowed.",
+      "text": "1. **Read the sign.** The production volume variance compares the budget with the fixed overhead applied to output. Favorable means that output absorbed more than the budget.\n2. **Overhead applied.** Work back from the budget: $120,000 + $6,000 = $126,000.\n3. **Standard hours allowed.** Overhead is applied at $12 for each standard hour, so divide it out: $126,000 ÷ $12 = **10,500 hours**.\n4. **Check.** Output allowed 500 hours more than the 10,000-hour denominator, and 500 × $12 = $6,000 favorable.\n5. **What stays out.** The 10,800 hours the plant ran measure how long the work took, not what the output allowed. The $118,500 of actual overhead belongs to the spending variance.\n\nThe most tempting slip is to start from actual overhead. Adding the $6,000 to $118,500 gives 10,375 hours, and dividing $118,500 alone gives 9,875. Reading favorable as less than the denominator gives 9,500, but using less capacity than planned is unfavorable.",
       "followups": [
-        "What would an unfavorable $6,000 variance imply instead?",
         "How do I compute the fixed overhead spending variance here?",
-        "What was the total overapplied or underapplied fixed overhead?"
+        "What was the total overapplied or underapplied fixed overhead?",
+        "Does a favorable volume variance mean fixed costs were lower?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01315.mcq-explain-choices": 2,
-    "MCQ-BAR-01315.mcq-concept": 2,
-    "MCQ-BAR-01315.mcq-steps": 1
+    "MCQ-BAR-01315.mcq-concept": 3,
+    "MCQ-BAR-01315.mcq-steps": 2
   }
 }

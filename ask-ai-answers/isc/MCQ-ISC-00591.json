@@ -3,33 +3,33 @@
   "hash": "9f36c60ee3c6",
   "answers": [
     {
-      "id": "MCQ-ISC-00591.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00591.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Identify, through its Improvement category. Revision 3 maps post-incident learning there, where lessons from any function can be taken in at any time.\n\n**Govern.** It is in the preparation layer, but Revision 3 does not place lessons learned there.\n\n**Identify, through its Improvement category.** This is the answer. Lessons from incidents, exercises, and operations feed it continually.\n\n**Respond.** Revision 3 moves learning out of the response itself and into ongoing risk management.\n\n**Recover.** Recovery restores systems after an incident. Improvements found there are captured under Identify.",
+      "text": "The answer is Identify, through its Improvement category. Revision 3 maps the old post-incident phase to the Improvement category of Identify, which takes in lessons learned from every function at any time, exactly what Bear wants.\n\n**Govern.** Govern sets cybersecurity strategy, policy, and expectations, and it is part of the preparation layer along with Identify and Protect. It sounds like the place for an organization-wide improvement program, but Revision 3 does not place lessons learned there.\n\n**Identify, through its Improvement category.** This is the answer. Revision 3 treats incident response as part of everyday cybersecurity risk management rather than a separate cycle. Lessons learned from incidents, exercises, and day-to-day operations feed the Improvement category of Identify, at any time rather than only after an incident closes.\n\n**Respond.** Respond covers handling an incident once it is detected. Revision 2 put learning at the end of that cycle, as post-incident activity, but Revision 3 moves the learning out of the response and into ongoing risk management. Bear's wish to capture lessons \"not only after an incident closes\" points away from Respond.\n\n**Recover.** Recover restores affected assets and operations after an incident. Improvements identified during recovery are captured under Identify, not Recover.\n\nThe phrase in the stem that settles it is \"continually, not only after an incident closes.\" That describes Revision 3's shift: improvement happens all the time, under Identify.",
       "followups": [
         "Which functions form Revision 3's preparation layer?",
         "Where does containment fall under Revision 3?",
         "When did NIST replace Revision 2 with Revision 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00591.mcq-concept.v2",
+      "id": "MCQ-ISC-00591.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Revision 3 (April 2025) treats incident response as part of everyday risk management, organized by CSF 2.0 functions. Govern, Identify, and Protect are the preparation layer. Detect, Respond, and Recover are the response.\n\n| Revision 2 phase | CSF 2.0 functions in Revision 3 |\n|---|---|\n| Preparation | Govern, Identify, Protect |\n| Detection and analysis | Detect |\n| Containment, eradication, and recovery | Respond, Recover |\n| Post-incident activity | Identify (its Improvement category) |\n\nLessons learned no longer wait for an incident to close. They come from every function and feed Identify's Improvement category, which is what Bear wants.\n\nSee [Phases of Incident Response](/isc/confidentiality-privacy-and-incident-response/incident-response#phases-of-incident-response).",
+      "text": "This question tests how NIST SP 800-61 Revision 3 reorganized incident response around the six functions of the NIST Cybersecurity Framework 2.0.\n\nRevision 2 described incident response as a four-phase cycle that ended with post-incident activity. In April 2025 NIST replaced it with Revision 3, which treats incident response as part of everyday cybersecurity risk management. It organizes the work around CSF 2.0's six functions, in two groups:\n\n- **Preparation layer:** Govern, Identify, and Protect, broader risk management activities that also support incident response.\n- **Incident response itself:** Detect, Respond, and Recover.\n\nNIST maps the old phases to the functions:\n\n| Revision 2 phase | CSF 2.0 functions in Revision 3 |\n|---|---|\n| Preparation | Govern, Identify, Protect |\n| Detection and analysis | Detect |\n| Containment, eradication, and recovery | Respond, Recover |\n| Post-incident activity | Identify (its Improvement category) |\n\nThe last row is the change that matters here. Lessons learned no longer wait for an incident to close. They come from every function, including exercises and ordinary operations, and feed the Improvement category of Identify at any time.\n\nBear wants lessons from incidents, exercises, and day-to-day operations captured and acted on continually. That is the Improvement category of Identify. Govern sets strategy but is not where Revision 3 puts learning, and Respond and Recover handle the incident itself. See [Phases of Incident Response](/isc/confidentiality-privacy-and-incident-response/incident-response#phases-of-incident-response).",
       "followups": [
         "Which Revision 3 function covers restoring operations?",
         "Why does Revision 3 treat learning as continuous?",
         "Can an exam question use either NIST vocabulary?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00591.mcq-explain-choices": 2,
-    "MCQ-ISC-00591.mcq-concept": 2,
+    "MCQ-ISC-00591.mcq-explain-choices": 3,
+    "MCQ-ISC-00591.mcq-concept": 3,
     "MCQ-ISC-00591.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "e6a074cb05ab",
   "answers": [
     {
-      "id": "MCQ-ISC-00800.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00800.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to describe the inconsistency in its own report. The opinion does not cover Section V, so it is not modified. The service auditor acts in other ways.\n\n**Describe the inconsistency in its own report.** This is the answer. The \"no security incidents\" claim contradicts the April incident in Bear Co.'s own description, and management refused to fix it. Withholding the report or withdrawing, usually after consulting legal counsel, are other options.\n\n**Qualify the opinion on the description for the statement.** The statement is in other information, outside the opinion. The description correctly discloses the incident.\n\n**Take no action, since the opinion does not cover Section V.** The service auditor still reads other information for material inconsistencies and misstatements of fact, and must act on them.\n\n**Rewrite the statement in Section V before issuing the report.** Section V is management's information. The service auditor can ask for a correction but not write it.",
+      "text": "The answer is to describe the inconsistency in its own report. When management refuses to correct a material inconsistency in the other information, the opinion is not modified, because it does not cover Section V, so the service auditor acts in other ways.\n\n**Describe the inconsistency in its own report.** This is the answer. Bear Co.'s claim of \"no security incidents during the period\" contradicts the April incident disclosed in its own description. The service auditor has asked for a correction and been refused. It can then add an explanation to its report so users do not take the statement as covered by the examination. Withholding the report until the statement is corrected or removed, or withdrawing from the engagement, usually after consulting legal counsel, are the other options.\n\n**Qualify the opinion on the description for the statement.** The statement is in the other information, which the opinion does not cover. The description itself is fine: it discloses the April incident correctly. A qualification would point at the one part of the report that got it right.\n\n**Take no action, since the opinion does not cover Section V.** The first half is true, the conclusion is not. The service auditor reads the other information for material inconsistencies with the description and the test results, and for material misstatements of fact. Reading it is not a formality, and a material inconsistency that management will not correct calls for further action.\n\n**Rewrite the statement in Section V before issuing the report.** Section V is management's information. The service auditor can ask management to correct it, but it does not write management's statements for it. Doing so would blur the line between management's words and the service auditor's.",
       "followups": [
         "When would withholding the report be the better choice?",
         "Would the answer change if the description were wrong?",
         "Why doesn't the opinion cover Section V?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00800.mcq-concept.v2",
+      "id": "MCQ-ISC-00800.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Section V travels with the report, so a false statement there could mislead users even though the opinion does not cover it.\n\n1. Read it for material inconsistencies with the description and test results, and material misstatements of fact.\n2. Ask management to correct anything found.\n3. If management refuses, do not modify the opinion.\n4. Act otherwise: describe the inconsistency in the service auditor's report, withhold the report until it is fixed, or withdraw, usually after consulting legal counsel.\n\nBear Co.'s claim of no security incidents contradicts its own Section III.\n\nSee [When Other Information Is Inconsistent](/isc/soc-engagements/reporting-on-soc-engagements#when-other-information-is-inconsistent).",
+      "text": "This question tests what the service auditor does with other information it disagrees with.\n\nThe idea: Section V travels with the report, even though the opinion does not cover it. If it contradicts the description or the test results, users could take a false statement as covered by the examination. So the service auditor reads it, even though it does not opine on it.\n\nThe rule runs in steps:\n\n1. Read the other information for material inconsistencies with the description and the test results, and for material misstatements of fact.\n2. Ask management to correct anything found.\n3. If management refuses, do not modify the opinion, because the opinion does not cover the other information.\n4. Take other action instead, depending on the circumstances: describe the inconsistency in the service auditor's report, withhold the report until the information is corrected or removed, or withdraw from the engagement, usually after consulting legal counsel.\n\nBear Co.'s Section V says the company \"experienced no security incidents during the period,\" while its Section III discloses an April incident that exposed one employer's payroll data. That is a material inconsistency between management's own sections. The service auditor asked for a correction, management refused, and the description is right, so a modified opinion is not the tool. Describing the inconsistency in its own report is one of the actions open to it. See [When Other Information Is Inconsistent](/isc/soc-engagements/reporting-on-soc-engagements#when-other-information-is-inconsistent).",
       "followups": [
         "How would the added paragraph explain the inconsistency?",
         "What does the scope section say about other information?",
         "What if management removes the statement instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00800.mcq-explain-choices": 2,
-    "MCQ-ISC-00800.mcq-concept": 2,
+    "MCQ-ISC-00800.mcq-explain-choices": 3,
+    "MCQ-ISC-00800.mcq-concept": 3,
     "MCQ-ISC-00800.mcq-remember": 1
   }
 }

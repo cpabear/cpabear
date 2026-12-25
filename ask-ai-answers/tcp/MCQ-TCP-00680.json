@@ -3,45 +3,45 @@
   "hash": "c9b8cbbaa981",
   "answers": [
     {
-      "id": "MCQ-TCP-00680.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00680.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $28,000. Only the parking lot and the delivery truck are §1231 property: used in the business and held more than one year.\n\n**$28,000.** This is the answer. The lot's $40,000 gain less the truck's $12,000 loss is $28,000.\n\n**$40,000.** This leaves out the truck's loss. Recapture applies only to gains, so the loss is a §1231 loss.\n\n**$48,000.** This nets all four sales. The machine, held 8 months, is an ordinary asset, and the investment land is a capital asset.\n\n**$53,000.** This adds the investment land's $25,000 gain. Land is §1231 property only if used in a business.",
+      "text": "The answer is $28,000. Only the parking lot and the delivery truck are §1231 property: property used in the business and held more than one year.\n\n**$28,000.** This is the answer. The parking lot's $40,000 gain and the truck's $12,000 loss net to $40,000 - $12,000 = $28,000. The machine and the investment land stay out of the netting.\n\n**$40,000.** This leaves out the truck's loss, perhaps treating it as ordinary because the truck is depreciable. Depreciation recapture applies only to gains, so a loss on business equipment held more than one year is simply a §1231 loss.\n\n**$48,000.** This nets all four sales: $40,000 - $5,000 + $25,000 - $12,000 = $48,000. The machine was held only 8 months, so it is an ordinary asset and its $5,000 loss is ordinary. The investment land is a capital asset, so its $25,000 gain is long-term capital gain outside §1231.\n\n**$53,000.** This adds the investment land's gain to the two §1231 items: $40,000 + $25,000 - $12,000 = $53,000. Land counts as §1231 property only when it is used in a trade or business; land held for investment is a capital asset.\n\nEach sale lands in one of the three groups:\n\n| Property | Group | Treatment |\n|---|---|---|\n| Parking lot (6 years) | §1231 | $40,000 gain in the netting |\n| Machine (8 months) | Ordinary asset | $5,000 ordinary loss |\n| Investment land (3 years) | Capital asset | $25,000 long-term capital gain |\n| Delivery truck (3 years) | §1231 | $12,000 loss in the netting |",
       "followups": [
         "How is the $28,000 net §1231 gain taxed?",
         "Would the truck's sale at a gain involve recapture?",
         "Why is land held for investment not §1231 property?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00680.mcq-concept.v3",
+      "id": "MCQ-TCP-00680.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Section 1231 nets the gains and losses on long-held business property each year. A net gain is long-term capital gain, and a net loss is ordinary.\n\n**§1231 property** is depreciable property and real property used in a trade or business and held more than one year. So:\n\n- Business property held one year or less is an ordinary asset.\n- Investment property, such as land held for investment, is a capital asset.\n\nHere only the parking lot and the truck enter the netting. The truck's loss stays in, because recapture applies only to gains. See [What Qualifies](/tcp/property-transactions/gains-and-losses-on-asset-disposition#what-qualifies).",
+      "text": "This question tests which property is §1231 property, the first step in characterizing a business sale.\n\nIn plain English, §1231 is a special home for long-held business property. Its gains and losses are netted at year-end, and the net decides the treatment: a net gain is long-term capital gain and a net loss is ordinary. Property outside that home gets the treatment of its own group.\n\nThe rule: **§1231 property** is depreciable property and real property **used in a trade or business** and held **more than one year**. Two common items fall outside it:\n\n- **Business property held one year or less** is an ordinary asset, so its gain or loss is ordinary.\n- **Investment property**, such as land held for investment, is a capital asset, so its gain or loss is capital.\n\nAvery's four sales sort this way:\n\n| Property | Used in business? | Held more than 1 year? | Group |\n|---|---|---|---|\n| Parking lot land | Yes | Yes | §1231 |\n| Machine | Yes | No (8 months) | Ordinary asset |\n| Investment land | No | Yes | Capital asset |\n| Delivery truck | Yes | Yes | §1231 |\n\nOnly the parking lot and the truck enter the netting: $40,000 - $12,000 = $28,000. The truck's loss stays in, because recapture applies only to gains. That is why the answer is $28,000. See [What Qualifies](/tcp/property-transactions/gains-and-losses-on-asset-disposition#what-qualifies).",
       "followups": [
         "Are copyrights held by their creator ever §1231 property?",
         "Do involuntary conversions of business property join §1231?",
         "Is inventory ever §1231 property?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00680.mcq-steps.v3",
+      "id": "MCQ-TCP-00680.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Test each sale.** Was it used in the business and held more than one year?\n2. **Parking lot.** Yes: §1231, $40,000 gain.\n3. **Machine.** Held 8 months: ordinary asset, $5,000 loss stays out.\n4. **Investment land.** Not used in the business: capital asset, $25,000 gain stays out.\n5. **Delivery truck.** Yes: §1231, $12,000 loss.\n6. **Net the §1231 items.** $40,000 - $12,000 = $28,000.\n\nAnswer: **$28,000**.",
+      "text": "1. **Test each sale for §1231 status.** Ask two questions: used in the trade or business, and held more than one year?\n2. **Parking lot land.** Used in the business, held 6 years: §1231. Gain $40,000.\n3. **Machine.** Used in the business, but held only 8 months: an ordinary asset. Its $5,000 loss is ordinary and stays out.\n4. **Investment land.** Held 3 years, but not used in the business: a capital asset. Its $25,000 gain is long-term capital gain and stays out.\n5. **Delivery truck.** Used in the business, held 3 years: §1231. It was sold at a loss, so there is no recapture. Loss $12,000.\n6. **Net the §1231 items.** $40,000 - $12,000 = $28,000.\n\nAnswer: $28,000.\n\nBefore you net anything, mark each item's group in the margin. Questions like this one hide a short holding period or an investment asset in the list to see whether you net everything.",
       "followups": [
         "What if the machine had been held 13 months?",
         "Does the $28,000 face the lookback rule?",
         "How is the machine's $5,000 ordinary loss deducted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00680.mcq-explain-choices": 3,
-    "MCQ-TCP-00680.mcq-concept": 3,
-    "MCQ-TCP-00680.mcq-steps": 3
+    "MCQ-TCP-00680.mcq-explain-choices": 4,
+    "MCQ-TCP-00680.mcq-concept": 4,
+    "MCQ-TCP-00680.mcq-steps": 4
   }
 }

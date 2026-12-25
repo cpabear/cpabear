@@ -3,33 +3,33 @@
   "hash": "5328808a910f",
   "answers": [
     {
-      "id": "MCQ-AUD-01098.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-01098.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to inform those charged with governance of the matter. Under AU-C 930, communications about a needed modification go up one step at a time.\n\n**Inform those charged with governance of the matter.** This is the answer. The controller and CFO were told, and three weeks of silence is not an appropriate response in a reasonable time.\n\n**Withdraw from the review engagement immediately.** Withdrawal is considered only if those charged with governance also fail to respond. This skips a step.\n\n**Notify Grizzly's lender.** The auditor cannot disclose confidential client information to the lender without Grizzly's consent.\n\n**Resign as auditor of the annual financial statements.** That is a last-step option, after those charged with governance fail to respond. They have not been told yet.",
+      "text": "The answer is to inform those charged with governance of the matter. Under AU-C 930, the auditor's communications about a needed material modification climb one step at a time, and Grizzly's management has had its chance.\n\n**Inform those charged with governance of the matter.** This is the answer. The auditor started at the right place, the appropriate level of management, by telling the controller and the CFO. Three weeks with no write-down and no reply is not an appropriate response within a reasonable time, so the next step is to take the matter to those charged with governance, such as Grizzly's board or its audit committee.\n\n**Withdraw from the review engagement immediately.** This skips a step. Withdrawal is something the auditor considers only if those charged with governance also fail to respond appropriately. Even then it is a judgment, weighed against modifying the review report, not an automatic exit.\n\n**Notify Grizzly's lender.** The lender receives the interim information, but the auditor may not disclose confidential client information to it without Grizzly's consent. The communications stay inside the entity: management first, then those charged with governance. If the write-down is never recorded, the auditor's response comes at the last step, when it considers modifying the review report or withdrawing.\n\n**Resign as auditor of the annual financial statements.** Resigning as the annual auditor belongs to the same last step as withdrawal. The auditor considers it only after those charged with governance have also failed to respond appropriately, which has not happened yet because they have not been told.",
       "followups": [
         "How would the review report be modified for this write-down?",
         "What if the board also refuses to act?",
         "Who gets told about possible fraud found in a review?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01098.mcq-concept.v3",
+      "id": "MCQ-AUD-01098.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "The people closest to the numbers get a chance to fix them first, then those who oversee them. Under AU-C 930:\n\n| Step | Action | Trigger |\n|---|---|---|\n| 1 | Tell the appropriate level of management | A material modification is needed |\n| 2 | Tell those charged with governance | No appropriate response in a reasonable time |\n| 3 | Consider modifying the report, withdrawing, and resigning as annual auditor | Those charged with governance also fail to respond |\n\nThe lender is not on the list, because client information is confidential. At Grizzly, step 1 is done and failed. See [Communications](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#communications).",
+      "text": "This question tests the order in which an auditor raises a problem found in a review of interim financial information. The idea is to give the people closest to the numbers a fair chance to fix them, and to go to the people who oversee them when that fails.\n\nUnder AU-C 930, when the auditor believes a material modification should be made to the interim information:\n\n| Step | Whom the auditor involves | What triggers the step |\n|---|---|---|\n| 1 | The appropriate level of management | The auditor believes a material modification is needed |\n| 2 | Those charged with governance | Management does not respond appropriately within a reasonable time |\n| 3 | The auditor considers modifying the report, withdrawing from the review, and resigning as annual auditor | Those charged with governance also do not respond appropriately |\n\nEach step depends on the one before it. The lender, though it receives the interim information, is not on the list: the auditor cannot share confidential client information with it without Grizzly's consent.\n\nFor Grizzly, step 1 is done: the controller and CFO were told that a material write-down of obsolete inventory should be recorded. Three weeks of silence, with nothing recorded, is the failure that triggers step 2. Withdrawal, resignation, and a modified report all wait on how those charged with governance respond.\n\nSo the auditor's next move is to inform those charged with governance of the matter. See [Communications](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#communications).",
       "followups": [
         "Where do significant deficiencies found in a review get reported?",
         "When does noncompliance with laws go straight to governance?",
         "What does a review report say when it is modified?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01098.mcq-explain-choices": 3,
-    "MCQ-AUD-01098.mcq-concept": 3,
+    "MCQ-AUD-01098.mcq-explain-choices": 4,
+    "MCQ-AUD-01098.mcq-concept": 4,
     "MCQ-AUD-01098.mcq-remember": 2
   }
 }

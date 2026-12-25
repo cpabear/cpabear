@@ -3,33 +3,33 @@
   "hash": "cd33ccd7e8ad",
   "answers": [
     {
-      "id": "MCQ-ISC-00642.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00642.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Bear Co.'s management and Kingfisher's management. Under the inclusive method, Kingfisher's relevant controls are part of what is reported on.\n\n**Bear Co.'s management only, since Bear Co. engaged the firm.** Representations come from the managements responsible for the controls examined. Bear Co.'s alone would fit only the carve-out method.\n\n**Bear Co.'s management and each of Bear Co.'s user entities.** User entities are customers who use the report. They are not responsible for what is examined.\n\n**Bear Co.'s management and Kingfisher's own service auditor.** An auditor does not make representations about a client's controls.\n\n**Bear Co.'s management and Kingfisher's management.** This is the answer. Kingfisher also provides an assertion, and its controls are described and tested.",
+      "text": "The answer is Bear Co.'s management and Kingfisher's management. Under the inclusive method, Kingfisher's relevant controls are part of what the service auditor reports on, so the service auditor obtains the same written representations from Kingfisher's management as from Bear Co.'s.\n\n**Bear Co.'s management only, since Bear Co. engaged the firm.** Who engaged the firm does not decide who represents. Representations come from the management responsible for the description and the controls being examined, and under the inclusive method that includes Kingfisher's management, which also provides its own written assertion. Bear Co.'s management alone would be right under the carve-out method.\n\n**Bear Co.'s management and each of Bear Co.'s user entities.** User entities are the customers who use the report. They are not responsible for the description or the controls being examined, so they give no representations. The 640 user entities are a distractor; their number makes no difference.\n\n**Bear Co.'s management and Kingfisher's own service auditor.** Kingfisher's service auditor reports on Kingfisher's own examination. An auditor does not make representations about a client's controls; the management responsible for them does.\n\n**Bear Co.'s management and Kingfisher's management.** This is the answer. Under the inclusive method, Kingfisher's management provides an assertion alongside Bear Co.'s, Kingfisher's relevant controls are described and tested, and the service auditor obtains the same representations from Kingfisher's management, dated as of the report date.\n\nThe fact that Honeycomb & Hollow is independent of both companies fits the inclusive method, which requires independence from the subservice organization, but it does not answer the question asked.",
       "followups": [
         "What would change if Kingfisher were carved out instead?",
         "Why must the firm be independent of Kingfisher here?",
         "What if Kingfisher's management refused to give representations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00642.mcq-concept.v2",
+      "id": "MCQ-ISC-00642.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Whoever is responsible for part of the subject matter must stand behind it, with an assertion and written representations. Under the inclusive method, Kingfisher's controls join the subject matter.\n\n| Feature | Inclusive | Carve-out |\n|---|---|---|\n| Subservice organization's controls | Included in the description and tested | Excluded, with CSOCs listed |\n| Written assertion | From both managements | From the service organization's management only |\n| Written representations | From both managements | From the service organization's management only |\n| Independence from the subservice organization | Required | Not required |\n\nRepresentations are dated as of the report date. Here, Kingfisher's management gives them alongside Bear Co.'s, and the 640 user entities give none. See [Management's Written Representations](/isc/soc-engagements/planning-and-performing-soc-engagements#managements-written-representations).",
+      "text": "This question tests how the inclusive method widens the group that must answer for the subject matter.\n\nThe idea: whoever is responsible for part of what the service auditor reports on has to stand behind it, first in an assertion and then in written representations. Under the inclusive method, Kingfisher's controls become part of the subject matter, so Kingfisher's management takes on the same role as Bear Co.'s.\n\nThe rule: written representations are required in every SOC 1® and SOC 2® engagement and are dated as of the report date. Under the inclusive method, the service auditor obtains the same representations from subservice organization management as from service organization management. The two methods compare this way:\n\n| Feature | Inclusive | Carve-out |\n|---|---|---|\n| Subservice organization's controls | Included in the description and tested | Excluded, with CSOCs listed |\n| Written assertion | From both managements | From the service organization's management only |\n| Written representations | From both managements | From the service organization's management only |\n| Independence from the subservice organization | Required | Not required |\n\nApplied to Bear Co.: Kingfisher hosts the payroll servers and is presented by the inclusive method, so its relevant controls are described and tested in Bear Co.'s examination. Kingfisher's management therefore provides representations, as Bear Co.'s does. Bear Co.'s 640 user entities give none, since they are not responsible for anything being examined. See [Management's Written Representations](/isc/soc-engagements/planning-and-performing-soc-engagements#managements-written-representations).",
       "followups": [
         "When is the inclusive method most practical?",
         "Can one report use both methods for different vendors?",
         "Why is the carve-out method more common in practice?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00642.mcq-explain-choices": 2,
-    "MCQ-ISC-00642.mcq-concept": 2,
+    "MCQ-ISC-00642.mcq-explain-choices": 3,
+    "MCQ-ISC-00642.mcq-concept": 3,
     "MCQ-ISC-00642.mcq-remember": 1
   }
 }

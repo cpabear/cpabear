@@ -3,45 +3,45 @@
   "hash": "e2b07ff90ea4",
   "answers": [
     {
-      "id": "TBS-TCP-00016.tbs-concept.v2",
+      "id": "TBS-TCP-00016.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Under §351, no gain or loss is recognized when people transfer property for stock and together control the corporation afterward.\n\n- **Control.** It is at least 80%, counting stock held by everyone who transfers property. Services are not property.\n- **Boot.** Cash triggers gain up to the cash received. Assumed debt usually does not.\n- **Shareholder basis.** Start with the property's basis, subtract boot and assumed debt, and add gain recognized.\n- **Corporation basis.** It takes the transferor's basis plus gain, but a net built-in loss can limit it to value.\n- **Capital contributions.** A shareholder's contribution is not income to the corporation, and it adds to the shareholder's stock basis. Property from a government is income to the corporation.\n\nHere, test control first, then each person. See [Contributions of Property (§351)](/tcp/entity-tax-compliance/c-corporations#contributions-of-property-351).",
+      "text": "When owners move property into a corporation they control, they have changed the form of their investment, not cashed it in. Section 351 therefore postpones the gain or loss, and the basis rules keep a record of it for later.\n\n- **Control.** The people who transfer property must together own at least 80% of the stock right afterward. Count all of their shares, old and new. Shares of someone who transfers no property do not help. Services are not property, and a token transfer made only to help another owner qualify does not count.\n- **Boot.** Cash or other property received makes gain taxable, up to the boot or the realized gain, whichever is less. A loss is never recognized.\n- **Debt.** A mortgage that the corporation takes over is not boot, unless it was meant to avoid tax or had no business purpose. If total debt is more than the total basis transferred, the excess is gain.\n- **Shareholder's stock basis.** Start with the basis of the property, subtract boot and debt assumed, and add any gain recognized.\n- **Corporation's basis.** It takes the shareholder's basis plus the gain recognized. For property that has fallen in value, it is generally limited to the value, so that one loss is not deducted twice.\n- **Contributions to capital.** An owner's contribution is not income to the corporation, and it adds to the basis of the owner's stock. Outsiders are not owners, so always check who gave the property.\n\nFor Harrow, test control for the group first, and then follow each person separately. See [Contributions of Property (§351)](/tcp/entity-tax-compliance/c-corporations#contributions-of-property-351).",
       "followups": [
-        "When does assumed debt create gain?",
-        "What does the 362(e)(2)(C) election do?",
-        "Why are services not property for control?"
+        "How is boot divided when several assets are transferred?",
+        "When is a shareholder's loan treated as equity?",
+        "What if someone providing only services gets over 20%?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00016.tbs-steps.v2",
+      "id": "TBS-TCP-00016.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **§351 (Table 1, B2).** Answer yes, because Dalia and Victor, who transferred property, together own at least 80% afterward: 93 + 34 = 127 of 130 shares.\n2. **Dalia's gain (second table, B2).** Dalia's 23 shares are worth $230,000. With the cash and the debt relief, the realized gain is $230,000 + $20,000 + $50,000 - $120,000 = $180,000, but Dalia recognizes it only up to the $20,000 of cash. The assumed mortgage adds no gain, because it was taken out to buy the land and is less than the land's basis.\n3. **Dalia's new shares (B3).** Start with the land's basis, subtract the cash and mortgage, and add the gain: $120,000 - $20,000 - $50,000 + $20,000 = $70,000.\n4. **Harrow's land (B4).** Harrow takes Dalia's basis in the land plus the gain Dalia recognized: $120,000 + $20,000 = $140,000.\n5. **Victor's loss (B5).** Victor realizes a loss of $55,000 - $40,000 = $15,000, but a §351 exchange recognizes no loss. It is deferred, so enter 0.\n6. **Victor's shares (B6).** His stock takes the router's $55,000 basis, since no election is made.\n7. **Router (B7).** Its basis exceeds its value, so Harrow is limited to the $40,000 value.\n8. **Pell (B8).** Services are not property, so Pell's shares are ordinary income at their value: 3 × $10,000 = $30,000.\n9. **County parcel (B9).** A contribution by a government is not a contribution to capital, so Harrow includes the parcel's $75,000 value in income.\n10. **Dalia at year end (B10).** Add her original basis, new shares, and October contribution: $210,000 + $70,000 + $93,000 = $373,000.",
+      "text": "1. **Section 351 (first table, B2).** Count every share held afterward by those who transferred property. Dalia has 70 + 23 = 93 and Victor has 30 + 4 = 34, so together they own 127 of 130 shares, about 97.7%. Victor's $40,000 router is more than 10% of his $300,000 of existing stock, so it is not a token transfer. Choose **Yes, because Dalia and Victor, who transferred property, together own at least 80%**. Pell's 3 shares do not break control.\n2. **Dalia's gain (second table, B2).** She receives $230,000 of stock, $20,000 of cash, and $50,000 of debt relief. Her realized gain is $230,000 + $20,000 + $50,000 - $120,000 = $180,000, but only the cash is boot: **$20,000**. The mortgage paid for the land and is less than its basis, so it adds no gain.\n3. **Dalia's new shares (B3).** $120,000 - $20,000 - $50,000 + $20,000 = **$70,000**.\n4. **Harrow's land (B4).** Her basis plus her gain: $120,000 + $20,000 = **$140,000**. The $300,000 value does not become the basis, because most of her gain was only postponed.\n5. **Victor's loss (B5).** He realizes a loss of $55,000 - $40,000 = $15,000, but section 351 never allows a loss to be recognized. Enter **0**.\n6. **Victor's new shares (B6).** With no boot and no debt, they take the router's basis, **$55,000**. His $15,000 loss waits in these shares until he sells them.\n7. **Harrow's router (B7).** The basis is more than the value, and nobody will elect to reduce Victor's stock basis instead. Harrow is limited to **$40,000**. Otherwise Victor and Harrow could each deduct the same $15,000 drop in value.\n8. **Pell's income (B8).** Services are not property, so section 351 does not protect Pell. The stock is pay at its value: 3 × $10,000 = **$30,000**.\n9. **The county's parcel (B9).** Property from a government is not a contribution to capital, so Harrow has income equal to its value, **$75,000**. The law changed in 2017, so the older rule that left such property out of income no longer helps. The shareholders' October cash is different, because it came from owners.\n10. **Dalia's total basis (B10).** Add her old shares, her new shares, and her October contribution, which adds to basis even though no shares were issued: $210,000 + $70,000 + $93,000 = **$373,000**.",
       "followups": [
-        "Why is Victor's loss preserved only in his stock?",
-        "What if Pell had also contributed property?",
-        "How is a contribution without new shares treated?"
+        "What if the mortgage had been $150,000?",
+        "What if Victor had transferred nothing?",
+        "What if Victor had elected to reduce his stock basis?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00016.tbs-exhibits.v1",
+      "id": "TBS-TCP-00016.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Summary of Stock Issuance Agreement.** Use the share counts and what each person gave to test control. For Dalia, use the land's value and basis, the mortgage and its purpose, and the cash. For Victor, compare the router's value and basis. For Pell, note what the shares paid for. The election sentence matters for Victor's and Harrow's bases.\n\n**Capital Activity After May 1.** Use the October contributions for Dalia's year-end basis. For the county parcel, note who gave it, why, and its value, then decide whether Harrow has income. The dividend entry changes no amount.",
+      "text": "**Summary of Stock Issuance Agreement.** This answers the first table, and most of the second.\n\n- **Shares before the closing.** Add each person's old shares to the new ones for the control test. The $10,000 a share also gives you the value of the new shares.\n- **Dalia's land.** You need its value, its adjusted basis, and the cash. For the mortgage, look at why she took it out, and compare its balance with the basis.\n- **Victor's router.** Compare its value with its basis, and with the value of the stock he already owns.\n- **Pell's shares.** Ask what he gave for them. The answer matters for control and for his own income.\n- **The sentence about the election.** Use it when you decide who carries the difference between the router's basis and its value.\n- **Dalia and Victor are not related.** This tells you that neither one's shares are treated as the other's.\n\n**Capital Activity After May 1.** This is for the last two rows of the second table.\n\n- **October 1.** Money came in, and no shares went out. Decide what that does to each owner's basis, and whether Harrow has income.\n- **November 15.** Look at who gave the parcel, and whether the giver owns any stock. Then decide whether it is treated like the October money.\n- **December 31.** No dividend was declared, so nothing reduces a shareholder's basis after October.\n- **Victor's and Pell's contributions.** They change no answer, because the only total asked for is Dalia's.",
       "followups": [
-        "What counts toward the 80% control test?",
-        "How is a shareholder's stock basis figured?",
-        "How is property from a government treated?"
+        "What happens to realized gains when section 351 does not apply?",
+        "How would a cash distribution affect Dalia's stock basis?",
+        "What makes a shareholder's loan look like real debt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00016.tbs-concept": 2,
-    "TBS-TCP-00016.tbs-steps": 2,
-    "TBS-TCP-00016.tbs-exhibits": 1
+    "TBS-TCP-00016.tbs-concept": 3,
+    "TBS-TCP-00016.tbs-steps": 3,
+    "TBS-TCP-00016.tbs-exhibits": 2
   }
 }

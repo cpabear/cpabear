@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00178.mcq-concept.v2",
+      "id": "MCQ-REG-00178.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Classification decides a business's employment tax duties.\n\n| Duty | Employee | Independent contractor |\n|---|---|---|\n| Withhold income tax and FICA | Yes | No |\n| Pay employer's share of FICA, and FUTA | Yes | No |\n| Information return | Form W-2 | Form 1099-NEC, once payments reach the threshold |\n| Who pays Social Security and Medicare | Employee and employer, 7.65% each | The contractor, as self-employment tax |\n\nThe designer controls how, when, and where she works, so she is a contractor. Her Social Security and Medicare are her own self-employment tax. Misclassifying an employee as a contractor can leave a business owing the taxes plus penalties and interest. See [Why It Matters](/reg/business-law/government-regulation-of-business#why-it-matters).",
+      "text": "This question tests why worker classification matters: it decides which employment tax duties a business has.\n\nFor an employee, a business has a full set of duties. For an independent contractor, it has one:\n\n| Duty | Employee | Independent contractor |\n|---|---|---|\n| Withhold income tax and FICA | Yes | No |\n| Pay employer's share of FICA, and FUTA | Yes | No |\n| Information return | Form W-2 | Form 1099-NEC, once payments reach the threshold |\n| Who pays Social Security and Medicare | Employee and employer, 7.65% each | The contractor, as self-employment tax |\n\nThe reporting threshold for Form 1099-NEC rose from $600 to $2,000 for payments made after 2025, and it is indexed after 2026.\n\nThe designer controls how, when, and where she works: her own studio, her own equipment, her own hours, and many other clients. She is an independent contractor, so Polar withholds nothing and pays no payroll tax on the $9,000. Its one duty is to report the payments on Form 1099-NEC, and the designer pays self-employment tax on what she earns.\n\nGetting this wrong is costly. A business that misclassifies an employee as a contractor can owe the employment taxes it should have withheld and paid, plus penalties and interest. See [Why It Matters](/reg/business-law/government-regulation-of-business#why-it-matters).",
       "followups": [
         "How does the IRS decide who is an employee?",
         "Can a contract label make the designer a contractor?",
         "How can Polar get an IRS ruling on her status?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00178.mcq-explain-choices": 1,
-    "MCQ-REG-00178.mcq-concept": 2,
+    "MCQ-REG-00178.mcq-concept": 3,
     "MCQ-REG-00178.mcq-remember": 1
   }
 }

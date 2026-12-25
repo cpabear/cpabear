@@ -3,33 +3,33 @@
   "hash": "1c2c10527ffd",
   "answers": [
     {
-      "id": "MCQ-ISC-00356.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00356.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to notify Sun Bear without undue delay. A processor's one breach duty is to tell the controller.\n\n**Notify Sun Bear without undue delay.** This is the answer. Ursa processes only on Sun Bear's instructions, so it is the processor.\n\n**Notify the supervisory authority within 72 hours.** That is the controller's duty, so it falls on Sun Bear.\n\n**Notify the affected customers without undue delay.** Telling data subjects, where the risk is high, is also the controller's duty.\n\n**Notify Sun Bear within 60 days of discovery.** Sixty days is HIPAA's outer limit for business associates. The GDPR requires notice without undue delay.",
+      "text": "The answer is to notify Sun Bear without undue delay. Ursa is a processor, and the GDPR gives a processor one breach duty: tell the controller without undue delay. The controller then handles the notices to the authority and to the people affected.\n\n**Notify Sun Bear without undue delay.** This is the answer. Ursa hosts the data and processes it only on Sun Bear's instructions, so Ursa is the processor and Sun Bear the controller. A processor that becomes aware of a personal data breach must notify the controller without undue delay.\n\n**Notify the supervisory authority within 72 hours.** The 72-hour notice is the controller's duty, so it falls on Sun Bear, not on Ursa. Sun Bear must notify the authority within 72 hours of becoming aware of the breach, unless it is unlikely to result in a risk to individuals. Ursa's prompt notice is what lets Sun Bear meet that clock.\n\n**Notify the affected customers without undue delay.** Telling the data subjects, when the breach is likely to result in a high risk to them, is also the controller's duty. Sun Bear has the relationship with its customers and decides on this notice.\n\n**Notify Sun Bear within 60 days of discovery.** Sixty days is HIPAA's outer limit for a business associate to notify a covered entity. The GDPR sets no 60-day window for a processor; it requires notice to the controller without undue delay.\n\nThat Ursa found the breach on Tuesday morning starts no fixed clock for Ursa. The GDPR's only hour count, the 72 hours, belongs to the controller.",
       "followups": [
         "When does Sun Bear's 72-hour clock start?",
         "When may Sun Bear skip notifying the authority?",
         "What must the Article 28 contract require of Ursa?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00356.mcq-concept.v2",
+      "id": "MCQ-ISC-00356.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The **controller** decides why and how data is processed and answers to regulators and people. The **processor** acts on its behalf and answers to the controller.\n\n| Who | Notifies | Deadline | When |\n|---|---|---|---|\n| Processor | The controller | Without undue delay | Every personal data breach it becomes aware of |\n| Controller | The supervisory authority | Within 72 hours of becoming aware | Unless the breach is unlikely to result in a risk to individuals |\n| Controller | The affected individuals | Without undue delay | When the risk to them is high |\n\nUrsa is the processor, so it notifies Sun Bear without undue delay. The other two notices are Sun Bear's. HIPAA has a similar chain, but a business associate must notify without unreasonable delay and within 60 days.\n\nSee [Key Concepts](/isc/regulations-standards-and-frameworks/#key-concepts).",
+      "text": "This question tests how the GDPR divides breach notification duties between a controller and a processor.\n\nThe idea: the organization that decides why and how personal data is processed (the **controller**) answers to the regulator and the people. The organization that processes the data on its behalf (the **processor**) answers to the controller. So the processor's job after a breach is to tell the controller quickly, and the controller takes it from there.\n\n| Who | Notifies | Deadline | When |\n|---|---|---|---|\n| Processor | The controller | Without undue delay | Every personal data breach it becomes aware of |\n| Controller | The supervisory authority | Within 72 hours of becoming aware | Unless the breach is unlikely to result in a risk to individuals |\n| Controller | The affected individuals | Without undue delay | When the risk to them is high |\n\nUrsa hosts Sun Bear's customer data and processes it only on Sun Bear's instructions under a processor contract. That makes Ursa the processor, so its duty is the first row: notify Sun Bear without undue delay. The other two notices are Sun Bear's.\n\nHIPAA has a similar chain, with a business associate notifying the covered entity, but on a different clock: without unreasonable delay and within 60 days. See [Key Concepts](/isc/regulations-standards-and-frameworks/#key-concepts).",
       "followups": [
         "What is the difference between a controller and a processor?",
         "Must Sun Bear tell customers about every breach?",
         "How would HIPAA handle the same event at a business associate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00356.mcq-explain-choices": 2,
-    "MCQ-ISC-00356.mcq-concept": 2,
+    "MCQ-ISC-00356.mcq-explain-choices": 3,
+    "MCQ-ISC-00356.mcq-concept": 3,
     "MCQ-ISC-00356.mcq-remember": 1
   }
 }

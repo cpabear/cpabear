@@ -3,33 +3,33 @@
   "hash": "fd80222ab606",
   "answers": [
     {
-      "id": "MCQ-AUD-01007.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01007.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is unqualified, because the new control was effective as of year-end. The ICFR opinion speaks as of December 31, Year 2, and a working control had replaced the failed one.\n\n**Adverse, because a material weakness existed during Year 2.** The opinion covers one date, not the year. The weakness was fixed by year-end.\n\n**Qualified, excepting the months before the new control began.** There is no qualified ICFR opinion, and it does not split the year.\n\n**Unqualified, because the new control was effective as of year-end.** This is the answer. The new control ran from July long enough to test, and no other material weakness exists.\n\n**A disclaimer, because the old reconciliation can no longer be tested.** A disclaimer requires a scope restriction, and the old control need not be tested.",
+      "text": "The answer is unqualified, because the new control was effective as of year-end. The opinion on ICFR speaks as of December 31, Year 2, and by then Bear had a working control in place of the one that failed.\n\n**Adverse, because a material weakness existed during Year 2.** This treats the ICFR opinion as covering the year. It does not: it speaks as of a point in time. The missed reconciliation would have been a material weakness had it still existed at year-end, but by December 31 it had been replaced by an automated reconciliation the auditor found effective.\n\n**Qualified, excepting the months before the new control began.** This makes two mistakes. There is no qualified opinion on ICFR, and the opinion does not carve the year into parts. It says one thing about one date.\n\n**Unqualified, because the new control was effective as of year-end.** This is the answer. When management replaces a deficient control before year-end, the auditor need not test the superseded control for the ICFR opinion if the new control achieves the control objective and has been in effect long enough for the auditor to test its design and operating effectiveness. The automated reconciliation began in July and was tested in the fourth quarter, and no other material weakness exists.\n\n**A disclaimer, because the old reconciliation can no longer be tested.** A disclaimer responds to a restriction on the scope of the engagement. Nothing restricted Bear's audit, and the old reconciliation does not need testing for the ICFR opinion.\n\nThe early failure still matters in the financial statement audit, which covers the whole year: the auditor cannot rely on the reconciliation for the months before July and uses substantive procedures for that period instead.",
       "followups": [
         "How long must a new control operate before it can be tested?",
         "What if Bear had not fixed the reconciliation by year-end?",
         "Why can't the auditor rely on the reconciliation before July?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01007.mcq-concept.v2",
+      "id": "MCQ-AUD-01007.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The ICFR opinion asks whether controls were effective as of year-end, so a deficiency fixed and proven fixed by then does not make ICFR ineffective.\n\nUnder AS 2201, if a replacement control achieves the control objective and has operated long enough to test design and operating effectiveness, the auditor need not test the old one for the ICFR opinion.\n\nThe financial statement audit covers the whole year. If it relies on the old control, the auditor tests it; if it cannot rely, as for Bear's months before July, it uses substantive procedures.\n\nSee [Timing of Tests and Changes in Controls](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#timing-of-tests-and-changes-in-controls).",
+      "text": "This question tests how a control fixed during the year affects the opinion on ICFR.\n\nThe idea follows from the opinion's date. The ICFR opinion asks whether controls were effective as of year-end, a point in time, so a deficiency that has been fixed and proven fixed by that date does not make ICFR ineffective. The financial statement audit, by contrast, covers the whole year, so the earlier failure still shapes that work.\n\nThe rule in AS 2201: if management replaces a control before year-end, and the new control achieves the control objective and has been in effect long enough for the auditor to test its design and operating effectiveness, the auditor need not test the superseded control for the ICFR opinion. If the auditor's control risk assessment in the financial statement audit depends on the superseded control, it tests that control too; if it cannot rely on it, it responds with substantive procedures.\n\n| | ICFR opinion | Financial statement audit |\n|---|---|---|\n| Time covered | As of December 31, Year 2 | All of Year 2 |\n| Control tested | The automated reconciliation | Any control relied on, for the months relied on |\n| Effect of the May failure | None, since it was fixed and tested | No reliance before July; substantive procedures instead |\n\nBear's automated reconciliation achieves the objective, operated from July, and was tested effective in the fourth quarter, and no other material weakness exists. So the opinion on ICFR is unqualified. See [Timing of Tests and Changes in Controls](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#timing-of-tests-and-changes-in-controls).",
       "followups": [
         "What if the new control started only in mid-December?",
         "Must the auditor ever test the superseded control?",
         "What makes a deficiency a material weakness in the first place?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01007.mcq-explain-choices": 2,
-    "MCQ-AUD-01007.mcq-concept": 2,
+    "MCQ-AUD-01007.mcq-explain-choices": 3,
+    "MCQ-AUD-01007.mcq-concept": 3,
     "MCQ-AUD-01007.mcq-remember": 1
   }
 }

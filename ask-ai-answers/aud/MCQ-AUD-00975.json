@@ -3,33 +3,33 @@
   "hash": "1fae5880a46b",
   "answers": [
     {
-      "id": "MCQ-AUD-00975.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00975.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is in an other-matter paragraph, separate from the paragraph on the basis. The basis of accounting is disclosed in the statements. The restriction concerns the report itself.\n\n**In the emphasis-of-matter paragraph that describes the contractual basis.** That paragraph refers to a matter disclosed in the statements. The restriction is about who may use the report.\n\n**In an other-matter paragraph, separate from the paragraph on the basis.** This is the answer. A required restriction on use is one of the situations that call for an other-matter paragraph.\n\n**In the basis for opinion section, after the statement of independence.** That section covers the standards followed, independence, and the sufficiency of evidence. The alert is not part of it.\n\n**In the opinion section, as a limitation on the auditor's opinion.** The alert does not limit or modify the opinion. It only restricts who may use the report.",
+      "text": "The answer is in an other-matter paragraph, separate from the paragraph on the basis. A report on contractual-basis statements carries two different paragraphs because they concern two different things: the basis of accounting is disclosed in the statements, and the restriction concerns the auditor's report.\n\n**In the emphasis-of-matter paragraph that describes the contractual basis.** That paragraph refers to the note describing the basis of accounting, a matter disclosed in the statements. The restriction is about who may use the report, not about anything in the statements, so it does not belong there.\n\n**In an other-matter paragraph, separate from the paragraph on the basis.** This is the answer. An other-matter paragraph covers matters other than those presented or disclosed in the statements that are relevant to users' understanding of the audit, the auditor's responsibilities, or the report. A required restriction on the report's use is one of the situations in which such a paragraph is required.\n\n**In the basis for opinion section, after the statement of independence.** The basis for opinion section covers the standards followed, the auditor's independence, and the sufficiency of the evidence. The alert is not part of that; it has a paragraph of its own.\n\n**In the opinion section, as a limitation on the auditor's opinion.** The alert does not limit or modify the opinion. Kodiak still receives an unmodified opinion; the alert only restricts who may use the report.\n\nNeither the emphasis-of-matter paragraph nor the other-matter paragraph modifies the opinion.",
       "followups": [
         "Does a tax-basis report also need a restricted-use alert?",
         "What does the emphasis paragraph on the contractual basis say?",
         "Could the alert ever modify the opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00975.mcq-concept.v2",
+      "id": "MCQ-AUD-00975.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "One report can need both kinds of paragraph, for different reasons. An emphasis-of-matter paragraph points to something in the financial statements. An other-matter paragraph covers something that is not in them but bears on the audit, the auditor's responsibilities, or the report.\n\n| What the report says | Where it lives | Paragraph |\n|---|---|---|\n| The statements are prepared on the contractual basis described in a note | In the statements | Emphasis of matter, required for a special-purpose framework |\n| Use of the report is restricted to Kodiak and the lender | About the report | Other matter, required when use must be restricted |\n\nNeither paragraph modifies the opinion. So Kodiak's restriction alert goes in its own other-matter paragraph. See [When an Other-Matter Paragraph Is Required](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#when-an-other-matter-paragraph-is-required).",
+      "text": "This question tests how one report can need both kinds of paragraph at once, each for a different reason.\n\nStart from the test that sorts the two. An emphasis-of-matter paragraph points to something presented or disclosed in the financial statements. An other-matter paragraph tells readers something that is not in the statements but bears on the audit, the auditor's responsibilities, or the report. Kodiak's report has one of each to say:\n\n| What the report says | Where it lives | Paragraph |\n|---|---|---|\n| The statements are prepared on the contractual basis described in a note | In the statements | Emphasis of matter, required for a special-purpose framework |\n| Use of the report is restricted to Kodiak and the lender | About the report | Other matter, required when use must be restricted |\n\nThe basis of accounting is something management discloses, so the paragraph about it points to the note. The restriction is a limit the auditor places on its own report, so nothing in the statements could carry it, and it goes in an other-matter paragraph. Neither paragraph limits or modifies the unmodified opinion, and neither belongs in the basis for opinion or opinion sections.\n\nSo the alert restricting use goes in an other-matter paragraph, separate from the emphasis-of-matter paragraph on the basis. See [When an Other-Matter Paragraph Is Required](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#when-an-other-matter-paragraph-is-required).",
       "followups": [
         "Which other situations require an other-matter paragraph?",
         "Does a regulatory-basis report always need a restriction?",
         "Must the auditor tell governance about both paragraphs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00975.mcq-explain-choices": 2,
-    "MCQ-AUD-00975.mcq-concept": 2,
+    "MCQ-AUD-00975.mcq-explain-choices": 3,
+    "MCQ-AUD-00975.mcq-concept": 3,
     "MCQ-AUD-00975.mcq-remember": 1
   }
 }

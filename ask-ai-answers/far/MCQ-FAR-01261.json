@@ -3,33 +3,33 @@
   "hash": "e3a002ededcd",
   "answers": [
     {
-      "id": "MCQ-FAR-01261.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01261.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the service fee depends on Grizzly buying the machine. Contracts signed with the same customer at about the same time are combined if one of three criteria is met, and a dependent price is one.\n\n**Same Grizzly officer.** Who signs a contract is not one of the three criteria, so it does not link the two contracts.\n\n**Service covers only the machine Polar sold.** Being related is not enough. The goods and services would have to form a single performance obligation, and here each is distinct.\n\n**Service fee depends on buying the machine.** This is the answer. The price of one contract depends on the other.\n\n**Same 30-day payment terms.** Common terms do not make one contract's price depend on the other.",
+      "text": "The answer is that the service fee depends on Grizzly buying the machine. Contracts with the same customer at or near the same time are combined only if they meet one of three criteria, and a price that depends on the other contract is one of them.\n\n**Same Grizzly officer.** Both contracts were signed on the same day with the same customer, which is only the starting point. Who signs them is not one of the criteria, so it adds nothing.\n\n**Service covers only the machine Polar sold.** The two promises relate to each other, but relation is not enough. Contracts are combined on this ground only if the goods or services in them form a single performance obligation, and the machine and the service are each distinct.\n\n**Service fee depends on buying the machine.** This is the answer. When the consideration in one contract depends on the price or performance of the other, the contracts are combined, and the total price is allocated to the machine and the service by their standalone selling prices.\n\n**Same 30-day payment terms.** Identical terms are common and do not tie one contract's price to the other's. They do not show a package negotiated with a single commercial objective either.\n\nThe three criteria to remember: negotiated as a package with one commercial objective, a price in one that depends on the other, or promises that together are a single performance obligation.",
       "followups": [
         "How is the combined price allocated after combining the contracts?",
         "What does negotiated as a package with one objective mean?",
         "Would combining change the number of performance obligations here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01261.mcq-concept.v2",
+      "id": "MCQ-FAR-01261.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Combining contracts stops a seller from shifting revenue by splitting one deal in two.\n\nContracts with the same customer, signed at or near the same time, are combined if **any one** of these applies:\n\n- They were negotiated as a package with one commercial objective.\n- The price of one depends on the price or performance of the other.\n- Their goods or services are a single performance obligation.\n\nA shared date and customer alone are not enough. Polar's service fee depends on the machine sale, so the contracts are combined. See [Contract Combination](/far/special-topics-and-transactions/revenue-recognition#contract-combination).",
+      "text": "The question tests when separate contracts must be treated as one. A seller could split one deal into two documents, pricing one low and the other high, and shift revenue between periods. Contract combination stops that by looking at the deal as a whole.\n\nThe rule: two or more contracts entered into at or near the same time with the same customer are combined if any of the following applies: they were negotiated as a package with a single commercial objective, the price in one depends on the price or performance of the other, or the goods or services promised in them are a single performance obligation. Being signed together with the same customer only makes contracts candidates; one of the three criteria must also be met.\n\nPolar's two contracts with Grizzly were signed the same day. The signer, the fact that the service covers the machine, and the matching payment terms meet none of the criteria; the machine and the service are each distinct, so they are not one performance obligation. A service fee that depends on Grizzly buying the machine meets the price criterion, so Polar combines the contracts and allocates the total price between the machine and the service by standalone selling prices.\n\nSee [Contract Combination](/far/special-topics-and-transactions/revenue-recognition#contract-combination).",
       "followups": [
         "How is the price allocated once the contracts are combined?",
         "Does combining change when revenue is recognized?",
         "How is combination different from a contract modification?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-01261.mcq-explain-choices": 2,
-    "MCQ-FAR-01261.mcq-concept": 2,
+    "MCQ-FAR-01261.mcq-explain-choices": 3,
+    "MCQ-FAR-01261.mcq-concept": 3,
     "MCQ-FAR-01261.mcq-remember": 1
   }
 }

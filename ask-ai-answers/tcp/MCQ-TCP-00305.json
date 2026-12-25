@@ -3,28 +3,28 @@
   "hash": "71d49cd2e1b8",
   "answers": [
     {
-      "id": "MCQ-TCP-00305.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00305.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $0; ($40,000). An intercompany dividend is excluded from CTI, but it reduces the parent's basis in the subsidiary's stock, even below zero.\n\n**$0; ($40,000).** This is the answer: $50,000 - $90,000 = ($40,000), an excess loss account.\n\n**$0; $0.** This stops the basis reduction at zero. In a consolidated group, basis can go negative.\n\n**$0; $50,000.** This leaves basis unchanged. Distributions to the parent reduce its stock basis.\n\n**$90,000; $50,000.** This treats the dividend like one from outside the group. A dividend between members is excluded.",
+      "text": "The answer is $0; ($40,000). The intercompany dividend is excluded from CTI, and it reduces Bear Co.'s basis in the Cub Supply stock by $90,000, taking the $50,000 basis $40,000 below zero, an excess loss account.\n\n**$0; ($40,000).** This is the answer. None of the $90,000 enters CTI. Instead, Bear Co. reduces its basis by the amount distributed: $50,000 - $90,000 = ($40,000). Cub Supply has no income or other items for 2026, so nothing else adjusts the basis.\n\n**$0; $0.** This excludes the dividend correctly but stops the basis reduction at zero. In a consolidated group, the parent's basis in a subsidiary's stock can go below zero. The negative amount is an excess loss account.\n\n**$0; $50,000.** This excludes the dividend but leaves Bear Co.'s basis unchanged. The exclusion is not free: distributions a subsidiary pays to the parent are one of the investment adjustments that reduce the parent's basis in the subsidiary's stock.\n\n**$90,000; $50,000.** This treats the dividend like one from a corporation outside the group, included in income. A dividend between members is excluded, with no DRD needed, and it reduces basis rather than leaving it alone.\n\nNothing is taxed now, but the excess loss account does not go away. If Bear Co. sells the Cub Supply stock, or Cub Supply leaves the group, the $40,000 is taken into income.",
       "followups": [
         "What would trigger the $40,000 excess loss account?",
         "How would Cub Supply's future income change the basis?",
         "What if Cub Supply had $90,000 of 2026 income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00305.mcq-concept.v2",
+      "id": "MCQ-TCP-00305.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A dividend between members moves cash within the group, so it is not income. Cub Supply's earnings were already taxed and had raised Bear Co.'s stock basis. When the cash comes out, the basis comes down.\n\nThe dividend is excluded, with no DRD. The parent reduces its basis in the payer's stock by the distribution. If reductions exceed basis, the negative amount is an **excess loss account**. It is taken into income if the parent sells the stock or the subsidiary leaves the group.\n\nHere $50,000 - $90,000 leaves ($40,000).\n\nSee [Basis in Subsidiary Stock](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#basis-in-subsidiary-stock).",
+      "text": "This question links two rules: how an intercompany dividend is taxed, and how it moves the parent's basis in the paying subsidiary's stock.\n\nIn plain English, a dividend from one member to another moves cash within the group, so it is not income. Cub Supply's earnings were already taxed on the group's return in the years it earned them, and they raised Bear Co.'s basis in the Cub Supply stock then. When the cash comes out, the basis comes back down, so the same earnings are neither taxed twice nor left in basis after they are gone.\n\nThe rules from the chapter:\n\n1. A dividend from one member to another is excluded from the recipient's gross income, with no DRD.\n2. The parent reduces its basis in the paying subsidiary's stock by the distribution.\n3. If the negative adjustments exceed the basis, the result is negative basis, an **excess loss account**, taken into income if the parent sells the stock or the subsidiary leaves the group.\n\n| Bear Co.'s basis in Cub Supply | Amount |\n|---|---:|\n| Start of 2026 | $50,000 |\n| Dividend paid to Bear Co. | (90,000) |\n| End of 2026: excess loss account | ($40,000) |\n\nSo CTI includes $0 of the dividend, and Bear Co.'s basis ends at ($40,000). See [Basis in Subsidiary Stock](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#basis-in-subsidiary-stock).",
       "followups": [
         "Why can basis go negative in a consolidated group?",
         "How does an excess loss account affect a later stock sale?",
         "Do distributions from lower-tier members reduce Bear Co.'s basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00305.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00305.mcq-explain-choices": 2,
-    "MCQ-TCP-00305.mcq-concept": 2,
+    "MCQ-TCP-00305.mcq-explain-choices": 3,
+    "MCQ-TCP-00305.mcq-concept": 3,
     "MCQ-TCP-00305.mcq-steps": 1
   }
 }

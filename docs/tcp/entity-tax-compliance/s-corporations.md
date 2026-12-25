@@ -132,7 +132,17 @@ A shareholder who contributes property to an S corporation follows the same **§
 
 The corporation's assumption of a liability on the property is treated as money received for basis purposes, so it **reduces** stock basis.
 
-> **Example:** Jordan contributes equipment (FMV \$80,000, adjusted basis \$50,000, subject to a \$20,000 liability that the corporation assumes) to Bear Co., an S corporation he controls. Jordan recognizes no gain because the liability does not exceed his basis. His added stock basis is \$50,000 - \$20,000 = **\$30,000**, and Bear Co.'s basis in the equipment is **\$50,000**. If the liability had been \$65,000, Jordan would recognize \$15,000 of gain (\$65,000 - \$50,000) and add zero to his stock basis (\$50,000 - \$65,000 + \$15,000), and Bear Co.'s basis in the equipment would be \$50,000 + \$15,000 = **\$65,000**.
+> **Example:** Jordan contributes equipment to Bear Co., an S corporation he controls. The equipment has an FMV of \$80,000, an adjusted basis of \$50,000, and a \$20,000 liability that the corporation assumes.
+>
+> - **Gain:** none, because the liability does not exceed his basis
+> - **His added stock basis:** \$50,000 - \$20,000 = **\$30,000**
+> - **Bear Co.'s basis in the equipment:** **\$50,000**
+>
+> If the liability had been \$65,000, more than his basis:
+>
+> - **Gain:** \$65,000 - \$50,000 = **\$15,000**
+> - **His added stock basis:** \$50,000 - \$65,000 + \$15,000 = **\$0**
+> - **Bear Co.'s basis in the equipment:** \$50,000 + \$15,000 = **\$65,000**
 
 <MultipleChoice id="MCQ-TCP-00331">
 

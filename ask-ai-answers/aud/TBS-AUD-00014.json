@@ -3,45 +3,45 @@
   "hash": "a42e94b7fd1d",
   "answers": [
     {
-      "id": "TBS-AUD-00014.tbs-concept.v1",
+      "id": "TBS-AUD-00014.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A user auditor can use a service organization's SOC 1 report as evidence about controls, but only as far as the report goes.\n\n- **Type.** A Type 1 report covers the description and design at a date. A Type 2 report also covers operating effectiveness over a period.\n- **Evaluate it.** Consider the service auditor's competence and independence, the standards used, and any deviations in controls you rely on.\n- **Fill gaps.** Uncovered months, complementary user entity controls, and carved-out subservice organizations may need more evidence.\n- **Keep responsibility.** An unmodified opinion on the financial statements does not refer to the service auditor.\n\nMarrowstone's two providers gave different report types, so judge each one separately. See [Using a SOC 1 Report](/aud/internal-control/soc-reports#using-a-soc-1-report).",
+      "text": "When a client hands payroll or billing to an outside provider, some of the controls over its financial statements sit in someone else's company. A SOC 1 report, written by the provider's own CPA, lets the client's auditor (the user auditor) learn about those controls. It can support reliance only as far as it goes, so the skill is finding where it stops.\n\n- **Type.** A Type 1 report covers the description of the system and the design of the controls as of a date. A Type 2 report also covers whether the controls operated effectively over a period, with tests and results. Only operating evidence supports relying on a control.\n- **Source.** The user auditor considers the service auditor's competence, its independence from the provider, and the standards used.\n- **Deviations.** The service auditor's opinion is about control objectives as a whole. The user auditor cares about the particular controls it relies on, so it reads the test results as well as the opinion.\n- **Period.** Months that the report does not cover need other evidence. A bridge letter comes from the provider's management, and nobody has examined it.\n- **Complementary user entity controls.** The provider's controls are designed on the assumption that each customer performs some of its own.\n- **Subservice organizations.** Under the inclusive method, their controls are in the report and were tested. Under the carve-out method, they are left out.\n- **Responsibility.** The user auditor alone answers for the opinion on the client's statements, and the wording of its report must not suggest otherwise.\n\nFor each provider, compare what the draft claims with what the report covers: the type, the dates, and whose controls were tested. See [Using a SOC 1 Report](/aud/internal-control/soc-reports#using-a-soc-1-report).",
       "followups": [
-        "What is a bridge letter?",
-        "How do the carve-out and inclusive methods differ?",
-        "What are complementary user entity controls?"
+        "Can a SOC 2 report replace a SOC 1 report?",
+        "When is a bank not treated as a service organization?",
+        "What if a provider will not supply any report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00014.tbs-steps.v1",
+      "id": "TBS-AUD-00014.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"Nettlebrook's report is a Type 2 report\".** Keep the original text. A Type 2 report covers operating effectiveness over a period, here October 1, Year 1, through September 30, Year 2.\n2. **\"We considered the service auditor's\".** Keep the original text. The user auditor checks the service auditor's competence, independence, and standards, without reperforming its tests.\n3. **\"Because the service auditor's opinion\".** Revise it: although the opinion is unmodified, consider the nature and cause of the two deviations in control 3.2 and whether more evidence about Marrowstone's pay rate changes is needed.\n4. **\"The report does not cover\".** Revise it: for October through December, obtain Nettlebrook management's bridge letter and test Marrowstone's payroll register review. The letter alone is only management's representation.\n5. **\"The complementary user entity controls\".** Revise it: these are Marrowstone's controls. Since you plan to rely on Nettlebrook's, determine that Marrowstone has implemented them and test their operating effectiveness.\n6. **\"The report uses the carve-out method\".** Revise it: Quarrystone's controls were excluded from testing, so consider whether you need other evidence, such as Quarrystone's own SOC 1 report.\n7. **\"Tallowmere's report is a Type 1 report\".** Revise it: the report shows design only. Do not rely on Tallowmere's controls, and design substantive procedures on patient revenue and receivables accordingly.\n8. **\"Our report on Marrowstone's financial statements\".** Delete the text. Referring to service auditors could suggest divided responsibility, and you alone are responsible for the opinion.",
+      "text": "1. **\"Nettlebrook's report is a Type 2 report...\"** Keep it: **[Original text]**. The summary shows an opinion on description, design, and operating effectiveness for October 1, Year 1, through September 30, Year 2. An opinion on design alone at one date would be a Type 1 report, and no SOC 1 report gives an opinion on a customer's payroll expense.\n2. **\"We considered the service auditor's professional competence...\"** Keep it: **[Original text]**. Those are the matters to evaluate before using the report. A CPA license does not settle them, and reperforming the service auditor's tests is not required.\n3. **\"Because the service auditor's opinion is unmodified...\"** Control 3.2 is one the team plans to rely on, and 2 of the 40 changes tested skipped portal authorization. Choose the version that will **consider the nature and cause of the two deviations** and whether more evidence about pay rate changes at Marrowstone is needed. An unmodified opinion covers the control objectives, not each control. Rejecting the whole report goes too far.\n4. **\"The report does not cover October through December...\"** Those three months still need evidence. Choose the version that will **obtain Nettlebrook management's bridge letter and test Marrowstone's review of the payroll registers**. The letter alone is only management's statement, and the service auditor gives no opinion on it.\n5. **\"The complementary user entity controls...\"** They are Marrowstone's controls. The controller's email says that the HR director approves changes and reviews each register, but that is only what the team was told. Choose the version that will **determine whether Marrowstone has implemented** them **and test their operating effectiveness**. The service auditor does not test controls at customers.\n6. **\"The report uses the carve-out method...\"** Carved out means not tested. Choose the version saying that Quarrystone's controls **were excluded from the service auditor's tests** and that the team will consider other evidence, such as Quarrystone's own SOC 1 report.\n7. **\"Tallowmere's report is a Type 1 report...\"** It covers design as of June 30, with no tests of operation. Choose the version that says it **provides no evidence that they operated effectively**, so the team will not rely on those controls and will design its substantive procedures to match. This holds for January through June too. A bridge letter cannot add evidence that the report never had, and the Type 2 report comes too late.\n8. **\"Our report on Marrowstone's financial statements will refer...\"** Choose **[Delete Text]**. With an unmodified opinion, a reference could look like shared responsibility or a qualification. The other two versions refer to the service auditors as well.",
       "followups": [
-        "Can a Type 1 report ever support reliance on controls?",
-        "Why isn't a bridge letter enough by itself?",
-        "Do deviations always change an unmodified opinion?"
+        "How long a gap can a bridge letter reasonably cover?",
+        "When may the auditor's report mention a service auditor?",
+        "What if the opinion on a control objective had been modified?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00014.tbs-exhibits.v1",
+      "id": "TBS-AUD-00014.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Nettlebrook SOC 1 Report Summary.** Check the payroll passages against this. Look at the report type, period, service auditor, subservice method, complementary user entity controls, and tests with deviations.\n\n**Tallowmere SOC 1 Report Summary.** Check the patient billing passage against its report type and date. The type decides what the report can show. The services covered show which accounts your testing concerns.\n\n**Email from Controller.** Use it for who performs Marrowstone's payroll controls, when the bridge letter arrives, and when Tallowmere's next report is due. The health plan insurer change and its premium saving change no passage.\n\nThe reporting passage rests on auditing standards for service organizations, not on a fact in an exhibit.",
+      "text": "**Nettlebrook SOC 1 Report Summary.** The payroll passages are checked against this, almost row by row.\n\n- **Report and period covered.** Use them to test the draft's description of the report. Then compare the period with Marrowstone's calendar year.\n- **Service auditor.** This gives the facts for the passage on evaluating the service auditor.\n- **Opinion and tests with deviations.** Read the two together. Ask whether control 3.2 is one the team plans to rely on, and what an opinion on control objectives does and does not tell you about a single control.\n- **Subservice organization.** Find the name of the method, and then what that method does with Quarrystone's controls.\n- **Complementary user entity controls.** Ask whose staff would perform each of the four.\n- **Services covered.** This confirms that the report is relevant to payroll. It changes no answer.\n\n**Tallowmere SOC 1 Report Summary.** This is for the patient billing passage. The type and the date set the limit on what the report can prove. Compare that with the draft's claim about all of Year 2. The unmodified opinion covers only what this type of report covers. The services listed show which balances the team still has to audit.\n\n**Email from Controller.** This tells you what Marrowstone itself does, and what will arrive later.\n\n- **Payroll approvals and portal access.** Compare them with the complementary controls in the Nettlebrook summary. Decide whether the controller's word is enough.\n- **Bridge letter.** Note who writes it and which months it covers.\n- **Tallowmere's next report.** Compare its period and issue date with this audit.\n- **Health plan.** The new insurer and the lower premiums change no answer.\n\nThe passage on reporting depends on no exhibit. Decide who is responsible for the opinion.",
       "followups": [
-        "What does a Type 2 report include?",
-        "What should a user auditor evaluate about a service auditor?",
-        "Who performs complementary user entity controls?"
+        "What does high interaction with a service organization mean?",
+        "Who may use a SOC 1 report?",
+        "What must a provider's management supply for a SOC 1 report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00014.tbs-concept": 1,
-    "TBS-AUD-00014.tbs-steps": 1,
-    "TBS-AUD-00014.tbs-exhibits": 1
+    "TBS-AUD-00014.tbs-concept": 2,
+    "TBS-AUD-00014.tbs-steps": 2,
+    "TBS-AUD-00014.tbs-exhibits": 2
   }
 }

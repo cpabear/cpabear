@@ -3,33 +3,33 @@
   "hash": "7ad1c2ad408a",
   "answers": [
     {
-      "id": "MCQ-FAR-00185.mcq-explain-choices.v3",
+      "id": "MCQ-FAR-00185.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"When the receivable is recognized, for its lifetime expected losses.\" CECL looks ahead from day one.\n\n**When a loss on the receivable becomes probable, for that loss.** This is the incurred loss model that CECL replaced.\n\n**When the customer fails to pay, for the amount written off.** This is the direct write-off method, not acceptable under GAAP when losses are material.\n\n**When the receivable becomes past due, for its lifetime expected losses.** The amount is right, but it is too late. Current accounts need an allowance too.\n\n**When the receivable is recognized, for its lifetime expected losses.** This is the answer.",
+      "text": "The answer is \"When the receivable is recognized, for its lifetime expected losses.\" CECL looks ahead from day one, so the expense falls in the period of the sale, before any account is past due or goes bad.\n\n**When a loss on the receivable becomes probable, for that loss.** This is the incurred loss model that CECL replaced. Waiting until a loss is probable pushes the expense past the period of the sale, into whatever later period the trouble shows up.\n\n**When the customer fails to pay, for the amount written off.** This is the direct write-off method. It records expense only when a specific account proves uncollectible, which puts the expense in the wrong period and overstates receivables until the write-off. It is not acceptable under GAAP when credit losses are material.\n\n**When the receivable becomes past due, for its lifetime expected losses.** This gets the amount right but the timing wrong. It waits for a sign of trouble, a missed due date. CECL does not: Bear records an allowance for expected losses on current accounts too, from the day it recognizes them. Past-due status matters only as an input to the estimate, since an aging schedule applies higher loss rates to older balances, but even the current group carries a rate.\n\n**When the receivable is recognized, for its lifetime expected losses.** This is the answer. Under ASC 326, Bear records an allowance for the lifetime expected credit losses on its receivables starting the day they are recognized. The estimate draws on historical loss experience, adjusted for current conditions and reasonable and supportable forecasts.",
       "followups": [
         "What information goes into a CECL estimate?",
         "Why is the direct write-off method not acceptable?",
         "What entry records credit loss expense under CECL?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00185.mcq-concept.v3",
+      "id": "MCQ-FAR-00185.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A company that sells on credit knows some customers will not pay. Under CECL (ASC 326), it records that expected loss right away, without waiting for anyone to fall behind.\n\n- **When:** the day the receivable is recognized.\n- **How much:** the **lifetime** expected credit losses, based on historical experience adjusted for current conditions and reasonable and supportable forecasts.\n\nThis puts the expense in the period of the sale. See [The Allowance for Credit Losses (CECL)](/far/assets/cash-and-receivables#the-allowance-for-credit-losses-cecl).",
+      "text": "This question tests the current expected credit loss (CECL) model in ASC 326, which U.S. GAAP uses for trade receivables and most other financial assets measured at amortized cost.\n\nThe idea in plain English: when Bear sells on credit, it already knows from experience that some customers will not pay. CECL makes Bear record that expected loss right away, in the period of the sale, rather than waiting for a particular customer to fall behind or default.\n\nThe rule has two parts:\n\n- **When:** from the day the receivable is recognized.\n- **How much:** the **lifetime** expected credit losses, estimated from historical loss experience adjusted for current conditions and reasonable and supportable forecasts.\n\nThe result is an allowance for credit losses, recorded with credit loss expense, that shows receivables at the net amount Bear expects to collect.\n\nOnly one choice gets both parts right:\n\n| Choice | When | How much | CECL? |\n|---|---|---|---|\n| Loss becomes probable | Too late | The incurred loss | No, this is the incurred loss model it replaced |\n| Customer fails to pay | Too late | The amount written off | No, this is the direct write-off method |\n| Receivable becomes past due | Too late | Lifetime losses | No, current accounts need an allowance too |\n| Receivable is recognized | Day one | Lifetime losses | Yes |\n\nSo Bear first recognizes credit losses when the receivable is recognized, for its lifetime expected losses. See [The Allowance for Credit Losses (CECL)](/far/assets/cash-and-receivables#the-allowance-for-credit-losses-cecl).",
       "followups": [
         "What practical expedient applies to current receivables?",
         "Does a write-off create credit loss expense under CECL?",
         "How does the aging approach estimate expected losses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00185.mcq-explain-choices": 3,
-    "MCQ-FAR-00185.mcq-concept": 3,
+    "MCQ-FAR-00185.mcq-explain-choices": 4,
+    "MCQ-FAR-00185.mcq-concept": 4,
     "MCQ-FAR-00185.mcq-remember": 2
   }
 }

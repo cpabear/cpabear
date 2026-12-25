@@ -3,45 +3,45 @@
   "hash": "c059a384ec80",
   "answers": [
     {
-      "id": "TBS-ISC-00058.tbs-concept.v2",
+      "id": "TBS-ISC-00058.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Which key you use depends on the goal: keeping data secret, proving who sent it, or showing it did not change.\n\n- **Secrecy.** Encrypt with the recipient's public key, so only the recipient's private key decrypts it.\n- **Signature.** Encrypt a hash with the sender's private key. The sender's public key verifies it.\n- **Hashing.** A one-way function with no key. It shows integrity, not secrecy.\n- **Certificates.** A certificate authority signs a certificate that binds a public key to its owner. If the private key is exposed, the certificate must be revoked.\n- **Key care.** Store a key apart from the data it protects, and do not let one person control both. Replace a key as soon as it may be compromised, and use a current algorithm.\n\nHere, ask who must be able to read or verify each item. See [Public Key Infrastructure (PKI)](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#public-key-infrastructure-pki).",
+      "text": "Which key to use depends on the goal: keeping data secret, proving who sent it, or showing that it did not change. With a key pair, what one key encrypts only the other can decrypt, so ask who must be able to open the result.\n\n- **Secrecy.** Encrypt with the recipient's public key. Only the recipient's private key opens it. Because this is slow, real systems use it to send a small symmetric key and let that fast key encrypt the large file.\n- **Signature.** Encrypt a hash with the sender's private key. Anyone holding the sender's public key can check it, and only the sender could have made it.\n- **Integrity.** A hash is a one-way function with no key. If the data changes at all, so does the hash. It hides nothing.\n- **Trust in a public key.** Anyone can send a key and claim a name. A certificate authority checks the identity and signs a certificate that ties the key to it. If the private key gets out, the certificate has to be revoked, because it goes on vouching for whoever holds that key.\n\nEncryption also moves the problem from protecting the data to protecting the key. Good key management keeps the key apart from the data, keeps the people who run a system from controlling its keys, and replaces a key on schedule and at once after a suspected compromise. It also keeps a secure backup, since data under a lost key is gone, and it uses a current algorithm.\n\nFor Corrigan, name the recipient or the signer in each step of the payment file. For each review note, ask where the key is, who controls it, and who else may have it. See [Public Key Infrastructure (PKI)](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#public-key-infrastructure-pki).",
       "followups": [
-        "What is the difference between symmetric and asymmetric encryption?",
-        "How does a digital signature show who sent a file?",
-        "What is a certificate revocation list?"
+        "What does a registration authority do?",
+        "Why are passwords hashed with a salt?",
+        "What should happen to a key no longer needed?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00058.tbs-steps.v2",
+      "id": "TBS-ISC-00058.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Signing and protecting the AES key (first table, B2, B3).** Corrigan signs the hash with its private key. It encrypts the AES key with First Harbor's public key, so only First Harbor can recover it.\n2. **First Harbor's checks (B4, B5).** It recovers the AES key with its own private key. It verifies Corrigan's signature with Corrigan's public key.\n3. **Acknowledgment and ledger (B6, B7).** The reply uses Corrigan's public key, since Corrigan is the recipient. The ledger comparison uses only a hash function, with no key.\n4. **Observations 1 and 2 (second table, B2, B3).** The tape key is kept with the tapes, so a thief would get both. Reyes controls both the database servers and their keys, so encryption does not protect the data from that administrator. Choose those two weaknesses.\n5. **Observations 3 and 4 (B4, B5).** A copied key should be replaced at once, not in February, Year 3. The HSM key with two-officer backup is sound practice.\n6. **Observation 5 (B6).** DES is obsolete, so that is the weakness.\n7. **Trusting the public key (third table, B2).** A trusted certificate authority's signed certificate ties the key to Corrigan.\n8. **Exposed website key (B3).** The old certificate remains usable until August 31. Trellis must revoke it, and Corrigan needs a new certificate for the new key pair.",
+      "text": "1. **Encrypting the hash (first table, B2): Corrigan's private key.** Step 2 is meant to show that the file came from Corrigan. Only Corrigan holds that key, so encrypting the hash with it works as a signature. The public key would prove nothing, since others have it.\n2. **Encrypting the AES key (B3): First Harbor's public key.** Step 4 says that only First Harbor may recover it, so use the recipient's public key.\n3. **Recovering the AES key (B4): First Harbor's private key.** It is the only key that opens what First Harbor's public key encrypted.\n4. **Checking the hash (B5): Corrigan's public key.** It opens what Corrigan's private key encrypted. If that hash equals the one First Harbor recomputes, the file is Corrigan's and unchanged.\n5. **Acknowledgment file (B6): Corrigan's public key.** The direction has turned around, and Corrigan is now the recipient. The AES key does not fit, because step 3 made it for the payment file only.\n6. **Ledger extract (B7): no key, a hash function only.** The consolidation team recomputes the SHA-256 value and compares. Nothing is encrypted.\n7. **Backup tapes (second table, B2): the key is kept with the data it protects.** The key is printed inside the case, so whoever takes the tapes can read them. AES-256 itself is a current algorithm.\n8. **Customer database (B3): one person controls both the data and its keys.** Tomas Reyes runs the database servers and is the only administrator of the key manager, so encryption does not protect the data from that one person.\n9. **HR file share (B4): the key was not replaced after a suspected compromise.** The contractor copied it on May 2, Year 2. Waiting for the scheduled rotation in February, Year 3, leaves the share open to anyone with the copy.\n10. **Payment-signing key (B5): sound key management practice.** The key never leaves the HSM in readable form, and the backup takes two officers. The second HSM is the backup, so the no-backup answer does not fit.\n11. **Archived payroll files (B6): the encryption algorithm is obsolete.** They use DES, which can be broken.\n12. **Trusting Corrigan's public key (third table, B2): a certificate authority it trusts signed a certificate binding the key to Corrigan.** Email can be forged, length says nothing about ownership, and a daily hash shows only that the key has not changed.\n13. **Exposed website key (B3): Trellis revokes the old certificate, and Corrigan obtains a new certificate for the new key pair.** The new key pair of June 17 does not cancel the old certificate, which would vouch for the exposed key until August 31.",
       "followups": [
-        "Why not encrypt the whole file with a public key?",
-        "Why does a backup under two officers' control matter?",
-        "What is a hardware security module?"
+        "How do split knowledge and dual control differ?",
+        "Why is MD5 unsafe for checking integrity?",
+        "How does TLS combine both kinds of encryption?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00058.tbs-exhibits.v1",
+      "id": "TBS-ISC-00058.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Payment File Procedure.** This is for the first table. For each step, decide who must be able to read or check the result, and who holds which key. The file size and payment count change no answer. Read the consolidation procedure for the last row.\n\n**IT Security Review Notes.** Each observation is a row of the second table. Look at where the key is, who controls it, whether it was exposed, how it is backed up, and which algorithm is used.\n\n**Memo on Website Certificate.** This is for the last question. Note who issued the certificate, when it expires, and what has been done so far. The weekly order count changes no answer.",
+      "text": "**Payment File Procedure.** This decides the first table.\n\n- **The sentence above the steps.** It says who holds which key. No one can use the other party's private key, which removes some choices at once.\n- **Steps 2 to 6.** For each step, find the purpose, which is usually in a phrase such as \"so that\". Decide whether it is secrecy or proof of origin, then who the recipient or signer is. Watch for the step where the file travels in the other direction.\n- **Step 3.** Note what the AES key was generated for, and nothing beyond that.\n- **Related procedure.** This is for the last row. Note what the consolidation team receives, what it recomputes, and what it would need in order to do so.\n- The file size and the number of payments change no answer.\n\n**IT Security Review Notes.** Each note is one row of the second table. The same five questions work for all of them:\n\n- Where is the key kept, compared with the data?\n- Who runs the system, and who controls the keys?\n- Could someone else have a copy, and what was done about it? Compare the two dates in the third note.\n- Is there a backup, and who can use it?\n- Is the algorithm a current one?\n\nOne of the choices is that nothing is wrong, so do not assume that every note describes a weakness.\n\n**Memo on Website Certificate.** This is for the last question in the third table.\n\n- Note who signed the certificate, since that party has a part to play.\n- Compare what Corrigan has already done with what the old certificate still says, and to whom. The expiration date matters here.\n- The 1,400 orders a week change no answer.\n\nThe other question in the third table rests on what a certificate does, not on a figure or date in any exhibit.",
       "followups": [
-        "What does a certificate authority do?",
-        "What is key rotation?",
-        "Why is DES no longer used?"
+        "What makes a hardware security module secure?",
+        "Why should keys be rotated on a schedule?",
+        "How does TLS protect an online order?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00058.tbs-concept": 2,
-    "TBS-ISC-00058.tbs-steps": 2,
-    "TBS-ISC-00058.tbs-exhibits": 1
+    "TBS-ISC-00058.tbs-concept": 3,
+    "TBS-ISC-00058.tbs-steps": 3,
+    "TBS-ISC-00058.tbs-exhibits": 2
   }
 }

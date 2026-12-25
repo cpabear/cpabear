@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01270.mcq-steps.v1",
+      "id": "MCQ-FAR-01270.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Confirm over-time recognition.** The county controls the roads as the work is done.\n2. **Use the stated method.** Output method, miles completed.\n3. **Measure progress.** 12 ÷ 30 = 40%.\n4. **Compute revenue.** 40% × $900,000 = $360,000.\n5. **Set aside the other data.** Costs of $380,000 and estimated total costs of $750,000 would matter only under cost-to-cost. Billings of $500,000 decide the contract balance: $500,000 - $360,000 = $140,000 contract liability.\n\nRevenue is $360,000. On the exam, read which progress measure the entity uses before you touch the cost data.",
+      "text": "1. **Timing.** The county controls the roads as Kodiak works on them, so revenue is recognized over time, in step with progress.\n2. **Measure of progress.** Kodiak uses an output method, miles completed. An output method looks at what the customer has received, not at what the work cost.\n3. **Progress.** 12 ÷ 30 miles = 40%.\n4. **Revenue.** 40% × $900,000 = **$360,000**.\n5. **Costs.** The $380,000 incurred and the $750,000 expected stay out. They would measure progress only under cost-to-cost, an input method.\n6. **Billings.** The $500,000 stays out too. When Kodiak sends a bill does not show how much work it has done. Billings only decide whether Kodiak reports a contract asset or a contract liability.\n\nThe most common slip is to go straight to cost-to-cost because the question gives cost figures, which gives $456,000. Another is to recognize what was billed, $500,000. Read which measure the company uses before touching the other amounts.",
       "followups": [
-        "What would Year 1 revenue be under cost-to-cost?",
+        "What contract balance does Kodiak report for Year 1?",
         "How are the costs of the work recognized each year?",
         "What if 18 miles were done by the end of Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01270.mcq-explain-choices": 1,
     "MCQ-FAR-01270.mcq-concept": 1,
-    "MCQ-FAR-01270.mcq-steps": 1
+    "MCQ-FAR-01270.mcq-steps": 2
   }
 }

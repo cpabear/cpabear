@@ -3,33 +3,33 @@
   "hash": "5faebab54c29",
   "answers": [
     {
-      "id": "MCQ-AUD-00964.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00964.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is signed by the CEO and CFO, covering both years. The letter covers every period in the report and is signed by the officers with overall responsibility now.\n\n**Signed by the CEO and CFO, covering both years.** This is the answer. The new CFO signs even for Year 1.\n\n**Signed by the CEO and CFO, covering Year 2 only.** The signers are right, but the report covers Year 1 too, so the letter must.\n\n**Signed by the CEO alone, covering both years.** The period is right, but the CFO, who now has responsibility for financial matters, signs too.\n\n**Signed by the CEO and CFO, covering July to December, Year 2.** Representations are not cut to fit a person's tenure.",
+      "text": "The answer is signed by the CEO and CFO, covering both years. The representation letter covers every period presented in the auditor's report and is signed by the members of management with overall responsibility for financial and operating matters, normally the CEO and CFO, even when one of them was not in place for all of it.\n\n**Signed by the CEO and CFO, covering both years.** This is the answer. Honeycomb & Hollow's report covers Year 2 and Year 1, so the representations do too. Polar's new CFO, hired in July, Year 2, signs alongside the CEO as one of the officers now holding overall responsibility for financial matters, and the CFO's representations extend to Year 1 even though the CFO was not there then.\n\n**Signed by the CEO and CFO, covering Year 2 only.** The signers are right, but the period is too short. The representations cover all the financial statements and periods referred to in the auditor's report, and the report covers Year 1 as well as Year 2.\n\n**Signed by the CEO alone, covering both years.** The period is right, but the signers are not. The letter is normally signed by both the CEO and the CFO. Leaving the CFO off as a newcomer would drop the officer with overall responsibility for financial matters.\n\n**Signed by the CEO and CFO, covering July to December, Year 2.** This limits the representations to the new CFO's time in office. Representations are not cut to fit anyone's tenure; they cover every period presented in the report.\n\nThe CEO's full tenure is a detail that does not change anything: the scope of the letter comes from the report, and the signers are whoever holds overall responsibility now.",
       "followups": [
         "How can a new CFO vouch for a year before joining?",
         "As of what date is Polar's letter made?",
         "Does an issuer's letter follow the same signing rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00964.mcq-concept.v2",
+      "id": "MCQ-AUD-00964.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Representations support the opinion, so they cover everything it covers and come from those responsible now.\n\n| Feature | Rule |\n|---|---|\n| Who signs | Management with overall responsibility, normally CEO and CFO |\n| Periods | All those in the auditor's report |\n| New management | Signs for every period presented |\n| Date | As of the report date |\n\nSo Polar's CEO and new CFO sign for both years. See [Management Representation Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#management-representation-letter).",
+      "text": "This question tests two features of the representation letter: who signs it and which periods it covers.\n\nThe idea: the representations support the auditor's opinion, so they must cover everything the opinion covers, and they must come from the people who are responsible for the financial statements now.\n\nThe rules in the chapter:\n\n| Feature | Rule |\n|---|---|\n| Who signs | The members of management with overall responsibility for financial and operating matters, normally the CEO and CFO |\n| What it covers | All the financial statements and periods referred to in the auditor's report |\n| Changes in management | Current management signs for every period presented, even if not in place during all of them |\n| Date | As of the date of the auditor's report |\n\nThe letter is also addressed to the auditor and written on the client's letterhead, because the representations are management's.\n\nPolar presents comparative statements for Year 2 and Year 1, and the auditor's report covers both, so the letter covers both. Its CEO and its new CFO are the officers with overall responsibility today, so both sign. The CFO joined in July, Year 2, but that does not shrink the period: current management makes the representations for every year in the report, after making whatever inquiries it needs to inform itself. That gives a letter signed by the CEO and CFO, covering both years. See [Management Representation Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#management-representation-letter).",
       "followups": [
         "What if the CEO also left during Year 2?",
         "Are the Year 1 representations made as of the report date?",
         "Which items must every representation letter include?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00964.mcq-explain-choices": 2,
-    "MCQ-AUD-00964.mcq-concept": 2,
+    "MCQ-AUD-00964.mcq-explain-choices": 3,
+    "MCQ-AUD-00964.mcq-concept": 3,
     "MCQ-AUD-00964.mcq-remember": 1
   }
 }

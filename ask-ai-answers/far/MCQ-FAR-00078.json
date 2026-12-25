@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00078.mcq-steps.v2",
+      "id": "MCQ-FAR-00078.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Leave out the beginning balance.** The $90,000 was in AOCI before Year 2, so it is not Year 2 OCI.\n2. **Add the amortization.** Moving $15,000 of prior service cost into expense raises OCI by $15,000.\n3. **Add the new gains.** The actuarial gain is $20,000, and the AFS holding gain is $5,000.\n4. **Total.** $15,000 + $20,000 + $5,000 = **$40,000**.",
+      "text": "1. **Separate the balance from Year 2 activity.** The $90,000 of unamortized prior service cost is the January 1 AOCI balance, not Year 2 OCI. Set it aside.\n2. **Reclassification for the amortization.** $15,000 of prior service cost moved from AOCI into pension expense. Removing a debit from AOCI increases OCI: +$15,000.\n3. **Net actuarial gain.** It is not yet in pension expense, so it is OCI: +$20,000.\n4. **AFS gain.** An unrealized holding gain on AFS debt securities: +$5,000.\n5. **Add.** $15,000 + $20,000 + $5,000 = $40,000.\n\nOCI for Year 2 is $40,000.\n\nAs a check on the pension side, AOCI moves from a $90,000 debit to a $55,000 debit: $90,000 - $15,000 - $20,000.\n\nOn the exam, give each pension amount a sign from AOCI's point of view: a cost leaving AOCI is a plus, and a new loss entering it is a minus.",
       "followups": [
         "What if the AFS securities had lost $5,000 instead?",
         "By how much did the amortization reduce net income?",
         "How would a 25% tax rate change OCI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00078.mcq-explain-choices": 1,
     "MCQ-FAR-00078.mcq-concept": 1,
-    "MCQ-FAR-00078.mcq-steps": 2
+    "MCQ-FAR-00078.mcq-steps": 3
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00540.mcq-concept.v2",
+      "id": "MCQ-BAR-00540.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When a business bills in advance, billings add to the contract liability and revenue draws it down:\n\nRevenue = beginning balance + billings - ending balance.\n\nUse the ending balance recomputed from the contracts, not the ledger's. Here $600,000 is still owed, so the ledger's liability is $150,000 too low and its revenue $150,000 too high.\n\nSee [Using Data Analytics to Detect Revenue Errors](/bar/technical-accounting-assets-and-revenue/revenue-recognition#using-data-analytics-to-detect-revenue-errors).",
+      "text": "This question tests the roll-forward of a contract liability, the simple arithmetic behind many revenue analytics.\n\nThe idea: for a business that bills in advance, the contract liability holds what customers have paid for but not yet received. Billings add to it, and revenue draws it down. So once the starting balance, the billings added, and the correct ending balance are known, revenue is whatever must have been drawn out.\n\nThe rule: the ending contract liability equals the beginning balance plus billings minus the revenue recognized from it. Rearranged, revenue equals the beginning balance plus billings minus the ending balance. Revenue that outruns billings must show up as a falling contract liability.\n\n| | Ledger | Correct |\n|---|--:|--:|\n| Beginning contract liability | $500,000 | $500,000 |\n| Billings | 1,200,000 | 1,200,000 |\n| Less: ending contract liability | (450,000) | (600,000) |\n| Revenue | $1,250,000 | $1,100,000 |\n\nThe recomputation from the subscription contracts is the independent evidence: $600,000 of service is still owed at December 31, Year 2. The ledger's ending balance is $150,000 too low, so its revenue is $150,000 too high. Panda should report $1,100,000 of subscription revenue. See [Using Data Analytics to Detect Revenue Errors](/bar/technical-accounting-assets-and-revenue/revenue-recognition#using-data-analytics-to-detect-revenue-errors).",
       "followups": [
         "Why does revenue outrunning billings shrink the contract liability?",
         "How would the error show on a quarterly dashboard?",
         "What causes revenue to be released too early?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00540.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00540.mcq-explain-choices": 1,
-    "MCQ-BAR-00540.mcq-concept": 2,
+    "MCQ-BAR-00540.mcq-concept": 3,
     "MCQ-BAR-00540.mcq-steps": 1
   }
 }

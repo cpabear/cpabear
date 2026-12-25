@@ -3,33 +3,33 @@
   "hash": "2fc833d355c5",
   "answers": [
     {
-      "id": "MCQ-BAR-00790.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00790.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Recast to the three product segments, with that fact disclosed.\" After a reorganization changes the reportable segments, earlier periods are recast unless that is impracticable, and the company says whether it did.\n\n**Recast to the three product segments, with that fact disclosed.** This is the answer. The data are available at reasonable cost, so recasting is practicable.\n\n**As originally reported, by the two geographic segments.** Years 1 and 2 could not be compared with Year 3.\n\n**As originally reported, with Year 3 also shown on the old basis.** Showing the current year on both bases is the fallback when recasting is impracticable.\n\n**Recast to the product segments for Year 2 only.** All earlier periods presented are recast, including Year 1.",
+      "text": "The answer is \"Recast to the three product segments, with that fact disclosed.\" When a reorganization changes the composition of the reportable segments, the company recasts the segment information for earlier periods to the new structure, unless that is impracticable, and discloses whether it has done so.\n\n**Recast to the three product segments, with that fact disclosed.** This is the answer. The information for Years 1 and 2 is available at reasonable cost, so recasting is practicable. Polar's Year 3 note shows Software, Hardware, and Services for all three years and says that the earlier years were recast.\n\n**As originally reported, by the two geographic segments.** This treats the reorganization prospectively, leaving Years 1 and 2 on a different basis from Year 3. Readers could not compare the years, which is what recasting is meant to prevent.\n\n**As originally reported, with Year 3 also shown on the old basis.** This is the fallback when recasting is impracticable: in the year of the change, the company discloses the current period's segment information under both the old basis and the new basis. Polar can recast at reasonable cost, so the fallback does not apply.\n\n**Recast to the product segments for Year 2 only.** Recasting covers all the earlier periods presented, including interim periods, not only the immediately preceding year. Polar presents Years 1, 2, and 3, so Year 1 is recast too.",
       "followups": [
         "When is recasting impracticable?",
         "Must Polar recast its earlier interim periods too?",
         "What if Polar could not recast Years 1 and 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00790.mcq-concept.v2",
+      "id": "MCQ-BAR-00790.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Segments follow how the CODM views the business, so a reorganization changes them. To keep years comparable:\n\n- The company **recasts** earlier periods, including interim periods, unless that is impracticable, and discloses whether it did.\n- If it does not recast, then in the year of the change it shows the current period on both the old and new bases, unless that too is impracticable.\n\nImpracticable means the information is not available and developing it would cost too much. Polar's data are available at reasonable cost, so it recasts Years 1 and 2.\n\nSee [Changes in Reportable Segments](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#changes-in-reportable-segments).",
+      "text": "This question tests how a company reports segment information after reorganizing its internal structure.\n\nThe idea: under the management approach, segments follow how the CODM looks at the business. When the company reorganizes, the segments change, and the old and new years no longer line up. To keep the years presented comparable, ASC 280 asks the company to rebuild the earlier years on the new basis.\n\nThe rule:\n\n1. If a change in internal structure changes the composition of the reportable segments, the company **recasts** the segment information for earlier periods, including interim periods, unless that is impracticable, and discloses whether it has recast.\n2. If it does not recast, then in the year of the change it discloses the current period's segment information under both the old basis and the new basis, unless that too is impracticable.\n\nInformation is impracticable to present when it is not available and the cost to develop it would be excessive.\n\nPolar moved from two geographic segments to three product segments, and the data for the earlier years are available at reasonable cost, so recasting is not impracticable. Its Year 3 note therefore shows Software, Hardware, and Services for Years 1, 2, and 3, and discloses that Years 1 and 2 were recast. That is why the answer is to recast to the three product segments, with that fact disclosed. See [Changes in Reportable Segments](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#changes-in-reportable-segments).",
       "followups": [
         "How is a newly reportable segment handled in prior years?",
         "What is the management approach to identifying segments?",
         "Does the reorganization change the 10% tests themselves?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00790.mcq-explain-choices": 2,
-    "MCQ-BAR-00790.mcq-concept": 2,
+    "MCQ-BAR-00790.mcq-explain-choices": 3,
+    "MCQ-BAR-00790.mcq-concept": 3,
     "MCQ-BAR-00790.mcq-remember": 1
   }
 }

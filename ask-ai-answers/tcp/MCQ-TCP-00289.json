@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00289.mcq-concept.v2",
+      "id": "MCQ-TCP-00289.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A subsidiary stays a member only while members hold 80% of both vote and value. Only plain nonvoting preferred stock that meets all four tests of §1504(a)(4) is ignored, and new common stock is not that.\n\nA dilution that drops the parent below either test removes the member at the end of that day, just like a sale. Its tax year ends then. Without a ratable election, each part of the year uses actual results. So only the $30,000 is the group's. See [The Affiliated Group](/tcp/entity-tax-compliance/consolidated-returns#the-affiliated-group).",
+      "text": "This question tests the vote and value tests, and what happens when a member stops meeting them partway through the year.\n\nThe idea: affiliation is not decided once and for all. The group must keep 80% of both the vote and the value of each member. When a stock issuance dilutes the parent below 80% on either test, the subsidiary leaves the group at that moment, just as if the parent had sold it.\n\nThe rules:\n\n- A member must be owned at least 80% by vote and 80% by value. Only plain nonvoting preferred stock that meets all four tests of §1504(a)(4) is left out of the count, and new common stock is not that.\n- A corporation stops being a member at the end of the day its ownership changes, and its tax year ends then.\n- Without a ratable election, each part of the year uses actual results.\n\n| Test | Bear Co. after June 30 | Met? |\n|---|---:|---|\n| Voting power | 88% | Yes |\n| Value | 76% | No |\n\nKodiak Realty leaves at the end of the day on June 30. The group's 2026 return includes its $30,000 for January through June, and its separate return takes the $90,000 for July through December. With no deferred intercompany items, nothing else comes due. See [The Affiliated Group](/tcp/entity-tax-compliance/consolidated-returns#the-affiliated-group).",
       "followups": [
         "Would 79% of the value also fail the test?",
         "What would the ratable election put on the group's return?",
         "Is Kodiak Realty liable for the group's 2026 tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00289.mcq-steps.v2",
+      "id": "MCQ-TCP-00289.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Test after the issuance.** Vote is 88% (passes); value is 76% (fails).\n2. **Check the new stock.** It is common stock, so it counts.\n3. **Departure.** Kodiak Realty leaves at the end of June 30.\n4. **Split on actual results.** The group gets $30,000; the later $90,000 goes on the separate return.\n5. **Deferred items.** None.\n\nThe answer is $30,000.",
+      "text": "1. **Test affiliation after the issuance.** Bear Co. holds 88% of the vote, which passes, and 76% of the value, which fails. Both must be at least 80%.\n2. **Check whether the new stock is left out.** It is common stock with limited voting rights, not plain nonvoting preferred stock, so it counts in both tests.\n3. **Find the day Kodiak Realty leaves.** At the end of the day on June 30, 2026, when the shares are issued. Its tax year ends then.\n4. **Split the year on actual results.** No ratable election: January 1 through June 30, $30,000, goes on the group's return; July 1 through December 31, $90,000, goes on Kodiak Realty's separate return.\n5. **Check for accelerated items.** There are no deferred intercompany items, so nothing is added.\n\nThe answer is $30,000.\n\nOn the exam, a member can leave the group without being sold. Any change in its stock, such as a new issuance to outsiders, calls for a fresh vote and value test.",
       "followups": [
         "What if Bear Co. had sold land to Kodiak Realty earlier?",
         "Does Kodiak Realty keep the calendar year after leaving?",
         "Who extends Kodiak Realty's separate return for July to December?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00289.mcq-explain-choices": 1,
-    "MCQ-TCP-00289.mcq-concept": 2,
-    "MCQ-TCP-00289.mcq-steps": 2
+    "MCQ-TCP-00289.mcq-concept": 3,
+    "MCQ-TCP-00289.mcq-steps": 3
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01116.mcq-concept.v3",
+      "id": "MCQ-REG-01116.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Adjustments lower AGI, and itemized deductions come after AGI. The medical floor is 7.5% of AGI, so a lower AGI also lowers that floor. For someone already over the floor, each dollar of adjustment adds 7.5 cents of medical deduction.\n\nKim's $4,000 IRA deduction drops AGI from $64,000 to $60,000. The floor falls from $4,800 to $4,500, so her medical deduction rises by $300. Taxable income falls $4,300. See [Adjustments to Gross Income](/reg/taxation-of-individuals/adjustments-and-deductions#adjustments-to-gross-income).",
+      "text": "The question tests why adjustments, the above-the-line deductions, are worth more than their face amount to some taxpayers. An adjustment is subtracted from gross income to reach AGI, and itemized deductions come after AGI. Because the floor on medical expenses is a percentage of AGI, anything that lowers AGI also lowers that floor.\n\nThe rule: adjustments are available whether or not the taxpayer itemizes, and they reduce AGI. Medical expenses are deductible only to the extent they exceed 7.5% of AGI. So for a taxpayer whose medical expenses already exceed the floor, each dollar of adjustment also lowers the floor by 7.5 cents and raises the medical deduction by the same amount.\n\nApplied to Kim: her $4,000 IRA deduction is an adjustment, so her AGI falls from $64,000 to $60,000. Her medical floor falls from $4,800 to $4,500, and her medical deduction rises from $2,200 to $2,500. Her taxable income falls by the $4,000 adjustment plus the extra $300 of medical deduction, $4,300.\n\nNot every AGI-based limit works in the taxpayer's favor this way. The percentage limits on charitable gifts are ceilings, not floors, so a lower AGI lowers them too and can shrink the deduction for a very large gift. See [Adjustments to Gross Income](/reg/taxation-of-individuals/adjustments-and-deductions#adjustments-to-gross-income).",
       "followups": [
         "Is the penalty on an early CD withdrawal also an adjustment?",
         "Does the QBI deduction lower AGI too?",
         "Why does the medical floor use AGI rather than taxable income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01116.mcq-steps.v1",
+      "id": "MCQ-REG-01116.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find AGI without the contribution.** $64,000.\n2. **Find AGI with the contribution.** The IRA deduction is an adjustment: $64,000 - $4,000 = $60,000.\n3. **Compute the medical deduction both ways.** Without: $7,000 - (7.5% × $64,000) = $7,000 - $4,800 = $2,200. With: $7,000 - (7.5% × $60,000) = $7,000 - $4,500 = $2,500.\n4. **Measure the two effects.** The adjustment reduces taxable income by $4,000, and the medical deduction grows by $2,500 - $2,200 = $300.\n5. **Add them.** $4,000 + $300 = $4,300.\n\nThe answer is $4,300. On the exam, whenever an adjustment changes, recheck every floor that is based on AGI.",
+      "text": "1. **AGI with the contribution.** The IRA deduction is an adjustment, so it lowers AGI: $64,000 - $4,000 = $60,000.\n2. **Medical deduction without it.** The floor is 7.5% × $64,000 = $4,800, so Kim would deduct $7,000 - $4,800 = $2,200.\n3. **Medical deduction with it.** Lower AGI means a lower floor, 7.5% × $60,000 = $4,500, so she deducts $7,000 - $4,500 = $2,500.\n4. **Extra medical deduction.** $2,500 - $2,200 = $300.\n5. **Drop in taxable income.** The contribution helps twice, once as an adjustment and once through the floor: $4,000 + $300 = **$4,300**.\n6. **Other itemized deductions.** The $14,000 is the same either way, so it stays out.\n\nThe most common slip is to stop at the $4,000 adjustment. Another is to use a 10% floor, which gives $4,400. A quick check is to multiply the change in AGI by the floor rate: 7.5% × $4,000 = $300.",
       "followups": [
         "What if her medical expenses were below the floor?",
         "How would a $4,000 itemized deduction change taxable income?",
         "Does the IRA deduction phase out for active participants?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01116.mcq-explain-choices": 1,
-    "MCQ-REG-01116.mcq-concept": 3,
-    "MCQ-REG-01116.mcq-steps": 1
+    "MCQ-REG-01116.mcq-concept": 4,
+    "MCQ-REG-01116.mcq-steps": 2
   }
 }

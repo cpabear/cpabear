@@ -3,33 +3,33 @@
   "hash": "80cc3d498d5b",
   "answers": [
     {
-      "id": "MCQ-ISC-00468.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00468.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is using WPA3 with 802.1X authentication of each user. Polar's real weaknesses are an older encryption standard and one shared password.\n\n**Using WPA3 with 802.1X authentication of each user.** This is the answer. WPA3 is stronger than WPA2. With 802.1X, each user signs in to a central server, so access can be granted and removed one person at a time.\n\n**Hiding the name of the guest network as well.** Devices still send a hidden name, so it is easy to find. This adds obscurity only.\n\n**Registering the MAC address of every visitor's laptop and phone.** An attacker can copy a registered address. Visitors belong on a separate guest network.\n\n**Moving the access points away from the building's outside walls.** This shortens the range, but anyone nearby with the shared password still gets in.",
+      "text": "The answer is using WPA3 with 802.1X authentication of each user. Polar's real weaknesses are an older encryption standard and one shared password known to everyone who has worked there in three years, and this change fixes both.\n\n**Using WPA3 with 802.1X authentication of each user.** This is the answer. WPA3 is the current, stronger encryption standard that replaces WPA2. 802.1X makes each user or device authenticate to a central server before joining, so access no longer depends on one shared password and can be granted and removed person by person.\n\n**Hiding the name of the guest network as well.** A hidden network name is easy to discover, because devices that connect still send it. Hiding one more name adds obscurity, not protection, and it is more of the step the consultant already said adds little.\n\n**Registering the MAC address of every visitor's laptop and phone.** MAC address filtering is easily defeated, because an attacker can copy a registered device's address. Registering more devices adds administration, not security. Visitors belong on a separate guest network anyway, not on a list of devices allowed onto the corporate one.\n\n**Moving the access points away from the building's outside walls.** This shrinks how far the signal reaches outside, but anyone within range who knows the shared password can still connect, and the encryption is still WPA2. It treats the symptom, not the two weaknesses.\n\nThe hidden SSID and MAC filtering in the stem are the chapter's examples of controls that should never be the main wireless defense. The question asks for the change that fixes what those steps leave open.",
       "followups": [
         "Why does 802.1X make revoking access easier?",
         "What should a guest network be separated from?",
         "Can a hidden SSID ever be worth enabling?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00468.mcq-concept.v2",
+      "id": "MCQ-ISC-00468.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Wireless signals pass through walls, so controls matter:\n\n- **Real protection:** WPA3 encryption, 802.1X individual authentication, and a separate guest network.\n- **Obscurity only:** a hidden network name (SSID) and MAC address filtering. Both are easily defeated, so neither should be the main control.\n\nPolar's single password, unchanged for three years, is known to former employees. No one person's access can be withdrawn without changing it for everyone. WPA3 strengthens encryption, and 802.1X replaces the shared password.\n\nSee [Wireless Network Security](/isc/security/mitigation#wireless-network-security).",
+      "text": "This question tests which wireless controls give real protection and which only add obscurity.\n\nWireless signals pass through walls, so anyone nearby can try to join or listen. The chapter sorts wireless controls into two groups:\n\n| Control | What it does | How much it protects |\n|---|---|---|\n| Strong encryption (WPA3) | Protects traffic over the air; replaces the weaker WPA2 | Real protection |\n| 802.1X authentication | Each user or device authenticates to a central server before joining | Real protection |\n| Separate guest network | Keeps visitors off the corporate network | Real protection |\n| Hidden network name (SSID) | Stops broadcasting the name | Obscurity; easily defeated |\n| MAC address filtering | Admits only registered device addresses | Obscurity; addresses can be spoofed |\n\nThe last two should never be the main control. A determined attacker finds the name and copies a registered device's address.\n\nPolar's network rests on WPA2 and a single password that has not changed in three years, so every former employee and anyone they told can still get in, and no one person's access can be withdrawn without changing it for everyone. The administrator's two steps sit in the obscurity group. Moving to WPA3 strengthens the encryption, and 802.1X replaces the shared password with individual authentication. That is why using WPA3 with 802.1X authentication of each user would most improve Polar's wireless security. See [Wireless Network Security](/isc/security/mitigation#wireless-network-security).",
       "followups": [
         "How would a guest network fit into Polar's setup?",
         "What makes a shared Wi-Fi password so risky?",
         "Is 802.1X a form of multi-factor authentication?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00468.mcq-explain-choices": 2,
-    "MCQ-ISC-00468.mcq-concept": 2,
+    "MCQ-ISC-00468.mcq-explain-choices": 3,
+    "MCQ-ISC-00468.mcq-concept": 3,
     "MCQ-ISC-00468.mcq-remember": 1
   }
 }

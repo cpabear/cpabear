@@ -101,7 +101,10 @@ The comparisons above ignore payroll and self-employment taxes, but for owners w
 
 The catch is that the salary must be reasonable for the work the owner does. If an S corporation pays its working owner little or nothing and distributes the profit instead, the IRS can treat the distributions as wages. In either form, part of these taxes is deductible for income tax purposes, and high earners also owe the 0.9% additional Medicare tax.
 
-> **Example:** Taylor's business earns \$150,000 a year before any pay to her, and \$60,000 is a reasonable salary for her work, both below the wage base. Run through an LLC with no election, the profit bears self-employment tax of 15.3% × 92.35% × \$150,000 = \$21,194. As an S corporation, the business bears payroll tax of 15.3% × \$60,000 = \$9,180, and the rest of the profit passes through free of it.
+> **Example:** Taylor's business earns \$150,000 a year before any pay to her, and \$60,000 is a reasonable salary for her work, both below the wage base.
+>
+> - **LLC with no election:** self-employment tax on the whole profit, 15.3% × 92.35% × \$150,000 = **\$21,194**
+> - **S corporation:** payroll tax on the salary alone, 15.3% × \$60,000 = **\$9,180**. The rest of the profit passes through free of it
 
 <MultipleChoice id="MCQ-TCP-00499">
 
@@ -238,7 +241,7 @@ Exactly 80% is enough. Stock issued for services is not issued for property, so 
 | **Gain** | Recognized only to the extent of boot (cash or other property) received, up to the realized gain, or to the extent liabilities assumed exceed basis (§357(c)) |
 | **Loss** | Never recognized |
 | **Shareholder's stock basis** | Basis of property transferred - boot received - liabilities assumed + gain recognized |
-| **Corporation's basis in property** | Shareholder's basis + gain recognized (limited to FMV for net built-in loss property unless the shareholder elects to reduce stock basis) |
+| **Corporation's basis in property** | Shareholder's basis + gain recognized (limited to FMV for net built-in loss property unless the shareholder and the corporation both elect to reduce the stock basis) |
 | **Liability assumed with no business purpose** | The entire liability is boot (§357(b)) |
 
 > **Example:** Sam transfers land (FMV \$300,000, adjusted basis \$100,000, subject to a \$130,000 mortgage) to newly formed Bear Co., a C corporation, for all of its stock. The \$130,000 liability exceeds Sam's \$100,000 basis by \$30,000, so Sam recognizes **\$30,000** of gain under §357(c). His stock basis is \$100,000 - \$130,000 + \$30,000 = **\$0**, and Bear Co.'s basis in the land is \$100,000 + \$30,000 = **\$130,000**.
@@ -785,7 +788,15 @@ Owners who want out often sell the business rather than simply liquidate it, and
 
 For an S corporation or a partnership, the choice matters much less. An S corporation's gain on an asset sale passes through and raises the shareholders' stock basis, so the assets can be sold with one level of tax, apart from any built-in gains tax. The character can differ, though: an asset sale passes through ordinary income from depreciation recapture, while a sale of the stock is generally all capital gain. A partnership's asset sale is likewise taxed once, to the partners.
 
-> **Example:** Black Bear Inc., a C corporation, has assets worth \$1,000,000 with a basis of \$400,000, and its sole shareholder's stock basis is \$300,000. Every gain the shareholder reports is taxed at 23.8%. A sale of the stock for \$1,000,000 costs the shareholder 23.8% × \$700,000 = \$166,600. An asset sale costs Black Bear 21% × \$600,000 = \$126,000, and when Black Bear distributes the remaining \$874,000, the shareholder pays 23.8% × \$574,000 = \$136,612, a total of \$262,612.
+> **Example:** Black Bear Inc., a C corporation, has assets worth \$1,000,000 with a basis of \$400,000. Its sole shareholder's stock basis is \$300,000, and every gain the shareholder reports is taxed at 23.8%.
+>
+> | Tax paid by | Stock sale | Asset sale |
+> |---|---:|---:|
+> | Black Bear | \$0 | 21% × \$600,000 = \$126,000 |
+> | Shareholder | 23.8% × \$700,000 = \$166,600 | 23.8% × \$574,000 = \$136,612 |
+> | Total | **\$166,600** | **\$262,612** |
+>
+> After an asset sale, Black Bear distributes the \$874,000 left after its tax, so the shareholder's gain is \$874,000 - \$300,000 = \$574,000.
 
 <MultipleChoice id="MCQ-TCP-00525">
 

@@ -3,16 +3,16 @@
   "hash": "d1d724d9ea03",
   "answers": [
     {
-      "id": "MCQ-ISC-00935.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00935.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 4; $0. `COUNT(Amount)` and `MIN` ignore NULLs, the unpriced orders, but a zero is a real amount.\n\n**3; $650.** This treats order 304's zero as if it were missing. A no-charge order has a known amount, so it counts.\n\n**4; $0.** This is the answer. Orders 301, 303, 304, and 305 have amounts, and the smallest is $0.\n\n**6; $0.** This counts every row, as `COUNT(*)` does, including the two unpriced orders.\n\n**6; NULL.** `COUNT(Amount)` and `MIN` skip NULLs, so they neither count nor rank them.",
+      "text": "The answer is 4; $0. Every aggregate function except `COUNT(*)` ignores NULLs, but a zero is a known value, so it is counted and can be the minimum.\n\n**3; $650.** This treats order 304's zero as if it were missing, leaving three amounts with $650 the smallest. A zero means the order was priced at nothing, a known amount, so `COUNT(Amount)` counts it and `MIN` returns it.\n\n**4; $0.** This is the answer. Four orders have an amount: 301 ($1,800), 303 ($650), 304 ($0), and 305 ($2,400). `COUNT(Amount)` counts them, and `MIN` returns the smallest, $0.\n\n**6; $0.** The minimum is right, but this counts every row, which is what `COUNT(*)` does. `COUNT(Amount)` counts only the rows where Amount has a value, so orders 302 and 306 are left out.\n\n**6; NULL.** This treats NULL as a value that is counted and sorts below everything else. `COUNT(Amount)` and `MIN` both ignore NULLs, so the two unpriced orders affect neither result.\n\n| Function | Rows it looks at | Result |\n|---|---|---:|\n| `COUNT(*)` | All 6 rows | 6 |\n| `COUNT(Amount)` | 4 rows with an amount | 4 |\n| `MIN(Amount)` | The same 4 values | $0 |\n| `MAX(Amount)` | The same 4 values | $2,400 |\n\nThe gap between `COUNT(*)` and `COUNT(Amount)`, 2, is the number of orders not yet priced, which a reviewer should follow up.",
       "followups": [
         "What would AVG(Amount) return for these orders?",
         "How can I list the orders not yet priced?",
         "Does COUNT(DISTINCT Amount) count the zero?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-ISC-00935.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00935.mcq-steps.v1",
+      "id": "MCQ-ISC-00935.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the rows with a value.** Amount is present for 301 ($1,800), 303 ($650), 304 ($0), and 305 ($2,400). Orders 302 and 306 are NULL.\n2. **Compute `COUNT(Amount)`.** It counts the rows with a value: 4. The zero counts, because it is a known amount.\n3. **Compute `MIN(Amount)`.** Compare the four values present: $0 is less than $650, $1,800, and $2,400, so the minimum is $0. The NULLs are ignored.\n\nThe query returns 4 and $0. On the exam, cross out the NULL rows before applying any aggregate except `COUNT(*)`, and keep the zeros.",
+      "text": "1. **Rows with an amount.** Every aggregate function except `COUNT(*)` skips NULLs, so set aside orders 302 and 306 first. That leaves 301 ($1,800), 303 ($650), 304 ($0), and 305 ($2,400).\n2. **Why order 304 stays.** A zero is a known amount: the replacement is free. A NULL means that nobody has recorded the amount yet. Only the NULLs are skipped.\n3. **Priced.** `COUNT(Amount)` counts the values that are present: 4.\n4. **Smallest.** `MIN(Amount)` compares the same four values, and $0 is the lowest. The query returns **4; $0**.\n5. **Check.** The table has 6 rows, and 6 - 2 = 4. The gap of 2 is the number of orders not yet priced, which a reviewer should follow up.\n\nThe most common slip is to treat the zero as missing, which gives 3; $650. Counting every row, as `COUNT(*)` does, gives 6; $0. Treating NULL as the lowest value gives 6; NULL.",
       "followups": [
-        "What would COUNT(*) return for this table?",
         "What would SUM(Amount) return?",
-        "Is a zero amount ever treated like a NULL?"
+        "How would AVG(Amount) treat the zero?",
+        "How could I list the orders not yet priced?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00935.mcq-explain-choices": 2,
+    "MCQ-ISC-00935.mcq-explain-choices": 3,
     "MCQ-ISC-00935.mcq-concept": 1,
-    "MCQ-ISC-00935.mcq-steps": 1
+    "MCQ-ISC-00935.mcq-steps": 2
   }
 }

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01893",
+  "hash": "70ecd0e4fdae",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01893.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Grizzly Industries presents a prior year that was only reviewed. An other-matter paragraph is for something that is not disclosed in the financial statements but that readers need in order to understand the audit, the auditor's responsibilities, or the report.\n\n**Polar Inc. changed its inventory method, with a material effect.** A change in accounting principle is disclosed in the notes, and AU-C 708 requires an emphasis-of-matter paragraph that points to that note. The paragraph is required, but it points into the statements.\n\n**Kodiak Corp. prepares its statements on the cash basis of accounting.** AU-C 800 requires an emphasis-of-matter paragraph here too. It refers to the note that describes the special-purpose framework, so the matter is again one the statements disclose.\n\n**Bear City presents MD&A as required supplementary information.** This is the closest trap, because the MD&A is outside the basic financial statements. But AU-C 730 gives RSI a section of its own, headed \"Required Supplementary Information.\" It says that the auditor applied limited procedures and gives no opinion or assurance.\n\n**Grizzly Industries presents a prior year that was only reviewed.** This is the answer. A reader who sees two years side by side would assume that both were audited. The paragraph says that Year 1 was reviewed, gives the date of the review report and any material modifications noted in it, and explains that a review is substantially less in scope than an audit and gives no basis for an opinion.\n\nStudy materials written before SAS 140 put RSI in an other-matter paragraph, so an older question may key the MD&A.",
+      "followups": [
+        "What would the paragraph say if Year 1 had been compiled?",
+        "What does the section on RSI say when nothing is wrong?",
+        "Does an other-matter paragraph change the opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "MCQ-AUD-01893.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to sort the extra content that an auditor's report can carry. Three places look alike, and two questions tell them apart.\n\n1. **Is the matter disclosed in the financial statements?** If so, a paragraph that points to it is an emphasis-of-matter paragraph.\n2. **If not, does the matter have a section of its own?** Required supplementary information (RSI), supplementary information the auditor reports on, and other information in an annual report each do. What is left, a matter about the audit, the auditor's responsibilities, or the report, goes in an other-matter paragraph.\n\n| Client | Disclosed in the statements? | Where the report covers it |\n|---|---|---|\n| Polar: change in inventory method | Yes, in a note | Emphasis of matter (AU-C 708) |\n| Kodiak: cash basis | Yes, in a note | Emphasis of matter (AU-C 800) |\n| Bear City: MD&A | No | Required Supplementary Information section (AU-C 730) |\n| Grizzly: reviewed prior year | No | Other-matter paragraph |\n\nThe other cases that call for an other-matter paragraph also concern the audit or the report rather than the company: a predecessor audited the prior period and its report is not reissued, the auditor's updated opinion on a prior period differs from the original, or use of the report is restricted.\n\nGrizzly's notes have no reason to say that Year 1 was only reviewed, so the auditor has to. See [When an Other-Matter Paragraph Is Required](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#when-an-other-matter-paragraph-is-required).",
+      "followups": [
+        "Where does a letter to shareholders get reported?",
+        "What if no CPA had looked at Year 1 at all?",
+        "Do issuer reports use other-matter paragraphs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01893.mcq-explain-choices": 1,
+    "MCQ-AUD-01893.mcq-concept": 1
+  }
+}

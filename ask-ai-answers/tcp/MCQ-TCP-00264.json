@@ -3,33 +3,33 @@
   "hash": "911ecd870ac1",
   "answers": [
     {
-      "id": "MCQ-TCP-00264.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00264.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a right to convert into Den Builders common stock. Preferred stock is ignored only if it meets all four tests of §1504(a)(4), and convertible stock fails one.\n\n**A right to convert into Den Builders common stock.** This is the answer. The stock then counts, so Bear Co. holds only 75% of the value, below 80%.\n\n**A 6% cumulative dividend, paid before any common dividend.** This is a limited, preferred dividend, which is what the test asks for. The stock stays ignored.\n\n**A liquidation preference equal to its issue price.** A preference up to the issue price plus a reasonable premium is allowed.\n\n**Redemption at its issue price plus a small premium.** A small premium is reasonable, so this also passes.",
+      "text": "The answer is a right to convert into Den Builders common stock. Preferred stock is left out of the 80% tests only if it meets all four tests of §1504(a)(4), and convertible stock fails one of them.\n\n**A right to convert into Den Builders common stock.** This is the answer. Stock that is convertible into another class of stock fails the fourth test, so it counts like common stock. Once it counts, Bear Co. owns 100% of the vote but only 75% of the value, short of 80%, and Den Builders cannot be a member. A conversion right lets the holders share in Den Builders' growth, which plain preferred stock does not do.\n\n**A 6% cumulative dividend, paid before any common dividend.** This is what the second test asks for, not what fails it. Plain preferred stock is limited and preferred as to dividends, and a fixed dividend paid ahead of the common is exactly that. Being cumulative does not give the holders a share in growth: they still get only the fixed 6%.\n\n**A liquidation preference equal to its issue price.** The third test allows liquidation rights up to the issue price plus a reasonable premium. A preference equal to the issue price is within the limit.\n\n**Redemption at its issue price plus a small premium.** The same test covers redemption rights. A small premium is a reasonable premium, so the stock can still be left out.\n\nWith any of the last three terms, the preferred stock is ignored, Bear Co. owns 100% of the stock that counts, and Den Builders is a member.",
       "followups": [
         "What if the preferred stock could vote on all matters?",
         "Would a redemption price of twice the issue price count?",
         "Does excluded preferred stock count in the vote test either?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00264.mcq-concept.v2",
+      "id": "MCQ-TCP-00264.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The 80% test measures who owns a corporation's votes and growth. Debt-like preferred stock is ignored only if it meets all four tests:\n\n1. It is not entitled to vote.\n2. It is limited and preferred as to dividends and does not share significantly in the corporation's growth.\n3. Its redemption and liquidation rights do not exceed its issue price plus a reasonable premium.\n4. It is not convertible into another class of stock.\n\nFailing any one makes it count. Here the preferred stock is nonvoting, so only the value test is at stake. Counted, it leaves Bear Co. with 75% of the value. A conversion right lets holders share in growth, so the stock counts and Den Builders is out. See [The Affiliated Group](/tcp/entity-tax-compliance/consolidated-returns#the-affiliated-group).",
+      "text": "This question tests when preferred stock is left out of the 80% vote and value tests.\n\nIn plain English: the 80% test measures who owns the corporation's equity, its votes and its growth. Stock that behaves like debt, with no vote, a fixed return, and a capped payout, says nothing about who owns the business, so it is ignored. Once stock can share in the growth, it counts like common.\n\nThe rule: stock is left out only if it meets all four tests in §1504(a)(4):\n\n1. It is not entitled to vote.\n2. It is limited and preferred as to dividends and does not share significantly in the corporation's growth.\n3. Its redemption and liquidation rights do not exceed its issue price plus a reasonable premium.\n4. It is not convertible into another class of stock.\n\nFail any one, and the stock counts in both tests.\n\nDen Builders' preferred stock is nonvoting, so only the value test is at stake. Left out, it leaves Bear Co. with 100% of the counted value. Counted, it leaves Bear Co. with 75%, which fails.\n\n| Term | Test it bears on | Result |\n|---|---|---|\n| 6% cumulative preferred dividend | Limited and preferred as to dividends | Left out |\n| Liquidation preference at issue price | Issue price plus a reasonable premium | Left out |\n| Redemption at issue price plus a small premium | Issue price plus a reasonable premium | Left out |\n| Conversion into common | Not convertible | Counted |\n\nSo the conversion right is the term that makes the preferred stock count and keeps Den Builders out of the group. See [The Affiliated Group](/tcp/entity-tax-compliance/consolidated-returns#the-affiliated-group).",
       "followups": [
         "Why does issuing plain preferred to outsiders not break affiliation?",
         "What if Bear Co. owned 80% of Den Builders' common?",
         "Does a participating dividend fail the second test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00264.mcq-explain-choices": 2,
-    "MCQ-TCP-00264.mcq-concept": 2,
+    "MCQ-TCP-00264.mcq-explain-choices": 3,
+    "MCQ-TCP-00264.mcq-concept": 3,
     "MCQ-TCP-00264.mcq-remember": 1
   }
 }

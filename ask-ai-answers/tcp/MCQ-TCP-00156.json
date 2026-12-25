@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00156.mcq-concept.v2",
+      "id": "MCQ-TCP-00156.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Some payments are not gifts at all: tuition paid directly to a school, and medical bills paid directly to the provider. They have no dollar limit and do not use the annual exclusion.\n\nThe rule (§2503(e)) is narrow:\n\n1. The money must go straight to the school or provider. A check to the student or patient is an ordinary gift.\n2. For education, only tuition counts, not books, room, or board.\n\nEverything else given to one person shares that person's single annual exclusion.\n\nSee [Tuition and Medical Payments](/tcp/gift-taxation/#tuition-and-medical-payments).",
+      "text": "This question tests the exclusion for tuition and medical payments (§2503(e)). Paying someone's tuition directly to a school, or medical bills directly to a provider, is not a gift at all. These payments are unlimited and do not use the annual exclusion.\n\nThe exclusion is narrow in two ways:\n\n1. **Direct payment.** The money must go to the school or the provider. A check to the student or patient is an ordinary gift, even if it pays the bill.\n2. **Tuition only.** For education, it covers tuition, not books, room, or board, even when those are paid to the school.\n\n| Payment | Treatment | Gift |\n|---|---|---:|\n| $40,000 of tuition, paid to the university | Not a gift | $0 |\n| $30,000 of room and board, paid to the university | Not tuition | 30,000 |\n| $30,000 for surgery, paid to the hospital | Not a gift | 0 |\n| $25,000 check to the grandson | Not a direct payment | 25,000 |\n| Gifts to the grandson | | $55,000 |\n| Less one annual exclusion | | (19,000) |\n| Taxable gifts | | $36,000 |\n\nAll the gifts go to one donee, so they share one $19,000 exclusion. The planning lesson is to pay tuition and medical bills straight to the school or provider and keep other support within the annual exclusion. See [Tuition and Medical Payments](/tcp/gift-taxation/#tuition-and-medical-payments).",
       "followups": [
         "Are political contributions also free of gift tax?",
         "How could Sam have avoided any taxable gift?",
         "Would paying the hospital through the grandson change anything?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00156.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00156.mcq-explain-choices": 1,
-    "MCQ-TCP-00156.mcq-concept": 2,
+    "MCQ-TCP-00156.mcq-concept": 3,
     "MCQ-TCP-00156.mcq-steps": 1
   }
 }

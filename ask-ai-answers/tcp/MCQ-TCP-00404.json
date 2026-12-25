@@ -3,28 +3,28 @@
   "hash": "260024be24dc",
   "answers": [
     {
-      "id": "MCQ-TCP-00404.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00404.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $110,000. An inherited partnership interest starts at its value at death, plus the heir's share of liabilities, minus any income in respect of a decedent.\n\n**$45,000.** This carries over the mother's basis, as for a gift. Inherited property gets a new basis based on value at death.\n\n**$90,000.** This leaves out liabilities. The $100,000 value is net of Kodiak's debts, so Alex adds his $20,000 share.\n\n**$110,000.** This is the answer: $100,000 + $20,000 - $10,000 = $110,000. The $10,000 of uncollected receivables is income in respect of a decedent.\n\n**$120,000.** This steps up everything: $100,000 + $20,000. Income in respect of a decedent gets no step-up, since Alex will report it when collected.",
+      "text": "The answer is $110,000. An inherited partnership interest takes its FMV at death, plus the heir's share of partnership liabilities, minus the value that is income in respect of a decedent.\n\n**$45,000.** This carries over his mother's outside basis, the rule for a gift. An interest acquired from a decedent gets a new basis drawn from its value at death, and the decedent's own basis drops out.\n\n**$90,000.** This subtracts the $10,000 of income in respect of a decedent but leaves out the liabilities: $100,000 - $10,000. The $100,000 value is the value of the equity, after Kodiak's debts, and outside basis always includes the partner's share of liabilities. Alex's $20,000 share has to be added.\n\n**$110,000.** This is the answer: $100,000 + $20,000 - $10,000 = $110,000. The value at death is the starting point, the share of liabilities that passes to Alex is added, and the uncollected receivables are subtracted because they are income in respect of a decedent.\n\n**$120,000.** This steps up the whole value and adds the liabilities: $100,000 + $20,000. Income in respect of a decedent never gets a step-up. Alex will report the $10,000 as Kodiak collects the receivables, so it comes out of his basis.\n\nThe lack of a §754 election does not change Alex's outside basis. It means the step-up stops at the interest: Kodiak's basis in its own assets does not change.",
       "followups": [
         "What would a §754 election change for Alex?",
         "How does Alex report the uncollected receivables?",
         "What if his mother had given him the interest instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00404.mcq-concept.v3",
+      "id": "MCQ-TCP-00404.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Inherited property takes a basis equal to its value at death. For a partnership interest, two adjustments apply:\n\n- **Liabilities.** The estate's value is equity after partnership debts, but outside basis includes a share of them. The heir adds that share.\n- **Income in respect of a decedent.** Income earned but not yet taxed, such as a cash-method partnership's uncollected receivables, gets no step-up. Its value is subtracted.\n\nSo the decedent's own basis plays no part. Without a §754 election, only the interest is stepped up, not Kodiak's assets. See [An Inherited Partnership Interest](/tcp/entity-tax-compliance/how-to-review-basis-schedules#an-inherited-partnership-interest).",
+      "text": "This question tests the basis of a partnership interest acquired from a decedent, and the two adjustments a schedule built from the estate's valuation often misses.\n\nLike other inherited property, the interest gets a new basis at its FMV at death. But two features of a partnership interest change the starting figure:\n\n- **Liabilities.** The value reported for the estate is the value of the decedent's equity, after the partnership's debts. Outside basis includes a share of those debts, so the heir adds the share of liabilities that comes with the interest.\n- **Income in respect of a decedent.** Part of the value may be income the decedent earned but had not yet been taxed on, such as her share of a cash-method partnership's uncollected receivables. That income never gets a step-up, so its value is subtracted.\n\n| Alex's starting outside basis | Amount |\n|---|---:|\n| FMV of the interest at death | $100,000 |\n| Plus share of Kodiak's liabilities | 20,000 |\n| Less value from income in respect of a decedent | (10,000) |\n| Outside basis | $110,000 |\n\nHis mother's $45,000 basis plays no part. And without a §754 election, the step-up reaches only the interest, not Kodiak's own assets.\n\nSo Alex's outside basis is $110,000. See [An Inherited Partnership Interest](/tcp/entity-tax-compliance/how-to-review-basis-schedules#an-inherited-partnership-interest).",
       "followups": [
         "Why does a cash-method partnership create this issue?",
         "Does item L reflect Alex's stepped-up basis?",
         "What document gives the value at death?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00404.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00404.mcq-explain-choices": 3,
-    "MCQ-TCP-00404.mcq-concept": 3,
+    "MCQ-TCP-00404.mcq-explain-choices": 4,
+    "MCQ-TCP-00404.mcq-concept": 4,
     "MCQ-TCP-00404.mcq-steps": 2
   }
 }

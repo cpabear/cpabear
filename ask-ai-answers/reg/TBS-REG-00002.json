@@ -3,45 +3,45 @@
   "hash": "ea78a903dce4",
   "answers": [
     {
-      "id": "TBS-REG-00002.tbs-concept.v2",
+      "id": "TBS-REG-00002.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Preparer penalties have their own triggers and formulas. Section 6694 punishes understatements. Section 6695 punishes compliance failures with fixed amounts.\n\n- **Unreasonable position (§6694(a)).** This applies when the preparer knew or should have known that an undisclosed position lacked substantial authority. The penalty is the greater of $1,000 or 50% of the preparer's income from the return. A disclosed position needs only a reasonable basis, unless it is a tax shelter or reportable transaction.\n- **Willful or reckless conduct (§6694(b)).** The greater of $5,000 or 75% of that income, reduced by any §6694(a) penalty paid for the return.\n- **Compliance failures (§6695).** A set amount for each failure, some with a yearly cap.\n\nThe tax understated is never the base. Match each finding here to its penalty. See [Penalties on Tax Return Preparers](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#penalties-on-tax-return-preparers).",
+      "text": "The Code penalizes a paid preparer for two different things: causing a client's tax to be understated, and skipping a routine duty. The first kind is scaled to the fee, so that taking a bad position does not pay. The second is a set amount for each failure.\n\n- **Unreasonable positions, §6694(a).** An undisclosed position needs substantial authority. A disclosed one needs only a reasonable basis, unless it is a tax shelter or reportable transaction. If the preparer knew or should have known that the position fell short and it understates tax, the penalty is the greater of $1,000 or 50% of the preparer's income from the return. Reasonable cause and good faith are a defense.\n- **Willful or reckless conduct, §6694(b).** The penalty is the greater of $5,000 or 75% of that income. It is reduced by any §6694(a) penalty paid for the same position, so the two do not stack.\n- **Compliance failures, §6695.** These apply even if the tax is right. Not signing, not giving a PTIN, and not providing or keeping copies are charged per failure, with a yearly cap. Negotiating a client's refund check and failing due diligence have no cap.\n- **Due diligence.** It covers head of household status, the earned income credit, the child tax credit, and the American opportunity credit, and each one missed is a separate failure.\n\nNone of this reaches someone who prepares a return for free, because a tax return preparer is one who is paid.\n\nFor each finding, decide first whether a penalty applies, then find its base, then test for a minimum, a cap, or a reduction. See [Penalties on Tax Return Preparers](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#penalties-on-tax-return-preparers).",
       "followups": [
-        "What counts as willful or reckless conduct by a preparer?",
-        "Who is a tax return preparer?",
-        "Which credits trigger preparer due diligence?"
+        "When can a court bar someone from preparing returns?",
+        "Who is penalized for aiding and abetting an understatement?",
+        "What counts as a substantial portion of a return?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00002.tbs-steps.v2",
+      "id": "TBS-REG-00002.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Kemp (B2).** The position was undisclosed and lacked substantial authority. The penalty is the greater of $1,000 or half the $3,600 fee: 50% × $3,600 = $1,800.\n2. **Lusk (B3).** The position was disclosed on Form 8275 and had a reasonable basis, and it is no tax shelter or reportable transaction. No penalty applies, so enter 0.\n3. **Ortega (B4).** This position was also undisclosed and lacked substantial authority, so the same penalty applies. Half the fee is 50% × $1,500 = $750. That is below the $1,000 floor, so enter 1,000.\n4. **Pruett (B5).** The willful penalty is the greater of $5,000 or 75% of the $4,000 fee, which is $3,000, so it is $5,000. Subtract the $2,000 already paid under §6694(a): $5,000 - $2,000 = $3,000.\n5. **Missing PTINs (B6).** The Section 6695 Penalty Amounts exhibit charges $65 per return, capped at $33,000 a year. 540 × $65 = $35,100, so enter 33,000.\n6. **Refund checks (B7).** The penalty is $665 for each client check negotiated, with no yearly cap. Three checks give 3 × $665 = $1,995.\n7. **Due diligence (B8).** Penalties apply separately to head of household status, the earned income credit, the child tax credit, and the American opportunity credit. The child and dependent care credit is not covered. 4 × $665 = $2,660.\n8. **Unsigned returns (B9).** Each of the 9 paid returns costs $65: 9 × $65 = $585. The sister's return was free, so Kerr is not a preparer for it.",
+      "text": "1. **Kemp (B2).** The deduction was not disclosed, had no substantial authority, and Navarro should have known. The §6694(a) penalty is the greater of $1,000 or half the fee: 50% × $3,600 = **$1,800**. The $14,200 understatement is not the base.\n2. **Lusk (B3).** This deduction was disclosed on Form 8275 and had a reasonable basis, which is enough because it was not a tax shelter or reportable transaction. Losing the deduction does not make the position unreasonable. Enter **0**.\n3. **Ortega (B4).** This is the same penalty as for Kemp, with a smaller fee: 50% × $1,500 = $750. That is less than the minimum, so the penalty is **$1,000**.\n4. **Pruett (B5).** Fictitious deductions are willful, so §6694(b) applies: the greater of $5,000 or 75% of the fee. Since 75% × $4,000 = $3,000, the $5,000 minimum applies. Delaney already paid $2,000 under §6694(a) for the same return, and that is taken off: $5,000 - $2,000 = **$3,000**. The 75% figure happens to be the same amount, but it is not where the answer comes from.\n5. **Missing PTINs (B6).** The penalty table charges $65 a return, up to $33,000 a year: 540 × $65 = $35,100. The cap applies, so the penalty is **$33,000**. The other 240 of the 780 returns were in order.\n6. **Refund checks (B7).** The charge is per check, with no yearly limit: 3 × $665 = **$1,995**. The $11,460 total of the checks does not matter.\n7. **Due diligence (B8).** Kerr did nothing for any item on the Yates return. Four carry the duty: head of household status, the earned income credit, the child tax credit, and the American opportunity credit. The child and dependent care credit does not. So 4 × $665 = **$2,660**. Charging one penalty for the whole return would miss that each item is a separate failure.\n8. **Unsigned returns (B9).** Kerr was paid for 9 of them: 9 × $65 = **$585**, well below the cap. His sister's return was prepared without charge, so he is not a tax return preparer for it.",
       "followups": [
-        "Why is the understated tax not the penalty base?",
-        "How does disclosure protect a preparer?",
-        "Why are free returns outside the preparer rules?"
+        "What if Navarro had acted with reasonable cause?",
+        "What if the Lusk position had been a reportable transaction?",
+        "What if Pruett's preparation fee had been $10,000?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00002.tbs-exhibits.v1",
+      "id": "TBS-REG-00002.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Summary of IRS Findings.** Each row of the table matches one finding. For findings 1 to 4, note the preparer's fee, whether the position was disclosed, how strong its support was, and whether the conduct was willful. Note any earlier penalty on the same return. The understatement amounts and check totals set no penalty. For findings 5, 6, and 8, take the counts of returns or checks. In finding 7, list the filing status and credits claimed and decide which carry due diligence duties.\n\n**Section 6695 Penalty Amounts.** This is for findings 5 to 8. Take the amount per return, check, or failure, and check whether a yearly maximum applies. The rows on furnishing and keeping copies match no finding here.",
+      "text": "**Summary of IRS Findings.** Each numbered finding matches one row of the response table. The first four concern understatements, and the last four concern routine duties.\n\n- **Findings 1 and 3.** Take the fee, whether the position was disclosed, how strong its support was, and what the preparer should have known. Test the percentage against the minimum each time.\n- **Finding 2.** Compare its disclosure and its level of support with finding 1. The notes on tax shelters and reportable transactions matter here. Decide whether the IRS winning on the deduction is enough for a penalty.\n- **Finding 4.** Note the word \"willfully\", which points to a different penalty, and the amount already paid for the same return.\n- **Finding 5.** Two counts are given. Take the one that measures the failure, and test the result against the yearly maximum.\n- **Finding 6.** Ask whether the penalty depends on the number of checks or on their total.\n- **Finding 7.** List the filing status and each credit, and decide which ones carry a due diligence duty.\n- **Finding 8.** Two kinds of unsigned returns are described. Ask whether Kerr was a paid preparer for both.\n- **The understatement amounts.** They show that tax was understated. They are not a base for any penalty here.\n\n**Section 6695 Penalty Amounts.** This is for findings 5 to 8 only.\n\n- **Per return or check.** Match the failure to its line. Two different amounts appear.\n- **Maximum for the calendar year.** Compare each product with this column, and note which lines have no limit.\n- **The lines on copies.** No finding involves furnishing or keeping copies, so they change no answer.",
       "followups": [
-        "Which §6695 penalties have no yearly maximum?",
-        "When is a position adequately disclosed?",
-        "How does a §6694(b) penalty differ from §6694(a)?"
+        "What must a preparer do to meet due diligence?",
+        "How does a preparer disclose a position?",
+        "How long must a preparer keep copies of returns?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00002.tbs-concept": 2,
-    "TBS-REG-00002.tbs-steps": 2,
-    "TBS-REG-00002.tbs-exhibits": 1
+    "TBS-REG-00002.tbs-concept": 3,
+    "TBS-REG-00002.tbs-steps": 3,
+    "TBS-REG-00002.tbs-exhibits": 2
   }
 }

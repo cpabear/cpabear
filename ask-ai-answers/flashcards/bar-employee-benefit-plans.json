@@ -6,46 +6,47 @@
       "hash": "0806ca27539c",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.defined-benefit-vs-contribution.card-plain.v1",
-          "preset": "card-plain",
-          "text": "One plan promises what comes out, and the other promises what goes in.\n\nWith a defined benefit plan, your employer says, \"Retire after 30 years and you will get $2,000 a month for life.\" How the money gets there is the employer's problem. If the investments do badly, it has to put in more.\n\nWith a defined contribution plan, the employer says, \"I will put 6% of your salary into your account.\" After that, you live with the result. A good market makes the account bigger, a bad one makes it smaller, and nobody tops it up.",
+          "id": "bar-employee-benefit-plans.defined-benefit-vs-contribution.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two plans fix different ends of the same process. A defined benefit plan fixes what comes **out**, and a defined contribution plan fixes what goes **in**. Whatever is not fixed is where the risk lies.\n\n**Defined benefit.** The benefit usually follows a formula, such as 2% of final salary for each year of service. The employer, called the **sponsor**, must see that the plan has enough. If investments do badly, or retirees live longer than expected, the sponsor pays in more. A traditional pension is this kind.\n\n**Defined contribution.** The employer pays a set amount into each participant's own account, such as 6% of salary. After that, its duty is done. The participant's benefit is whatever the account is worth. Examples are 401(k), 403(b), and profit-sharing plans.\n\n**What follows for the plan's statements.** Both kinds report net assets and the changes in them. Only a defined benefit plan also reports an obligation, because only it has promised an amount that may differ from what it holds.\n\n**Two exam traps:**\n\n- An employer match does not make a 401(k) plan a defined benefit plan. The match is a defined **contribution**.\n- \"The participants bear the risk\" is about investment results. It does not mean that the employer may skip a contribution it owes.\n\nDo not confuse the plan with its sponsor, either. The plan is a separate entity with its own statements, and the sponsor accounts for its pension cost in its own.",
           "followups": [
-            "Which kind of plan reports a benefit obligation?",
-            "Who pays if a defined benefit plan's investments fall?",
-            "Do both plans prepare the same statements?"
+            "How does each plan measure its investments?",
+            "What extra notes does each kind of plan need?",
+            "Who guarantees benefits if a pension plan is terminated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.defined-benefit-vs-contribution.card-example.v1",
+          "id": "bar-employee-benefit-plans.defined-benefit-vs-contribution.card-example.v2",
           "preset": "card-example",
-          "text": "Two companies each have a plan whose investments lose 20% in Year 2.\n\nBear Co. has a pension plan that pays 1.5% of final salary for each year of service. A retiree on $1,800 a month still gets $1,800 a month. Bear will probably have to contribute more in later years.\n\nPolar Inc. has a 401(k) plan and contributes 5% of pay. An employee whose account stood at $100,000 now has $80,000. Polar owes nothing extra, because it has already done everything it promised.\n\nIt was the same loss, but Bear carries it in one plan and the employee carries it in the other.",
+          "text": "Koala Co. offers two plans. Jordan joins one, and Casey joins the other. Each earns $80,000 a year.\n\n1. **Jordan's pension plan** pays 1.5% of final salary for each year of service. After 20 years, with a final salary of $80,000, Jordan is promised 1.5% × 20 × $80,000 = **$24,000 a year** for life.\n2. **Casey's 401(k) plan** receives 6% of salary from Koala each year: $80,000 × 6% = **$4,800**. No one has promised what it will grow to.\n\nNow the market drops by 25%. Jordan is still promised $24,000, and Koala may have to contribute more. If Casey's account held $120,000, it now holds $90,000, and Koala owes nothing more.\n\n**Change one fact.** The market rises by 25% instead. Casey's account grows to $150,000, and all of the gain belongs to Casey. Jordan's promise is still $24,000, and the gain helps Koala, which may be able to contribute less.",
           "followups": [
-            "Is a profit-sharing plan defined benefit or defined contribution?",
-            "How does each plan report the investment loss?",
-            "Why does only Bear's plan need an actuary?"
+            "Which of the two plans needs an actuary?",
+            "What does Casey keep after leaving Koala early?",
+            "How would each plan report the 25% loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.defined-benefit-vs-contribution.card-matters.v1",
+          "id": "bar-employee-benefit-plans.defined-benefit-vs-contribution.card-matters.v2",
           "preset": "card-matters",
-          "text": "The kind of promise tells you who should be worried when markets fall. A shareholder or lender of a company with a defined benefit plan has to ask how much cash the plan may demand, since a shortfall is the sponsor's to fill. With a 401(k) plan, that question goes away.\n\nAn employee has the opposite worry. Someone who mistakes a 401(k) balance for a guaranteed income may retire on too little. The difference also decides what the plan's own statements must show: a plan that promises a benefit has to report what that promise is worth today, so participants can see whether the assets cover it.",
+          "text": "Someone has to absorb a bad market, and the type of plan says who. Confusing the two leads people to plan for the wrong risk.\n\n**For an employee.** Suppose Morgan, age 60, has $300,000 in a 401(k) and thinks of it as \"my pension.\" Morgan counts on $2,000 a month for life. That is $24,000 a year, so the account would last about 12 years if it earned nothing, and less if the market fell first. No one will add to it when it runs out. Morgan could still have saved more or worked longer, but only by knowing this in time.\n\n**For a lender.** Suppose a bank lends to Grizzly Inc., which has a defined benefit plan that is short by $20,000,000. If the bank treats it like a 401(k), it assumes that Grizzly's duty ended with last year's contribution. In fact, Grizzly may have to send the plan millions of dollars that the bank expected to be used for loan payments.\n\nThe difference also explains why the plans' own statements are not alike. A participant in a pension plan needs to see the promise and the assets side by side. A participant in a 401(k) needs to see the account, what it is invested in, and what it costs to run.",
           "followups": [
-            "What is the present value of accumulated plan benefits?",
-            "Which note disclosures belong to only one kind of plan?",
-            "How do I judge a pension plan's funded status?"
+            "How do I tell whether a pension plan is underfunded?",
+            "Do both plans present the same two statements?",
+            "What does the PBGC do for pension participants?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-employee-benefit-plans.defined-benefit-vs-contribution.card-plain": 1,
-        "bar-employee-benefit-plans.defined-benefit-vs-contribution.card-example": 1,
-        "bar-employee-benefit-plans.defined-benefit-vs-contribution.card-matters": 1
+        "bar-employee-benefit-plans.defined-benefit-vs-contribution.card-example": 2,
+        "bar-employee-benefit-plans.defined-benefit-vs-contribution.card-matters": 2,
+        "bar-employee-benefit-plans.defined-benefit-vs-contribution.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "4516fd1f1b0d",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.plan-reporting-an-obligation.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A pension plan promises a certain income in retirement, so an actuary estimates today's value of the benefits earned so far, using assumptions such as life span and interest rates. A 401(k) promises only your account balance. There is no separate amount owed to figure out, so none is reported.",
+          "id": "bar-employee-benefit-plans.plan-reporting-an-obligation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A plan reports an obligation only if it has promised something beyond the assets it holds. A defined benefit plan has. A defined contribution plan has not.\n\n**What the figure is.** The **actuarial present value of accumulated plan benefits** is today's value of the future benefits that employees have earned by their service so far. Each word matters:\n\n- **Accumulated:** earned to date, not what people may earn by working longer.\n- **Present value:** the payments are years away, so they are discounted.\n- **Actuarial:** an actuary has to estimate how long people will live, when they will retire, and how many will leave early.\n\n**Where it appears.** The plan may present it as a separate statement, together with the net asset information, or in the notes. It is **not** a liability on the statement of net assets available for benefits. Many wrong answers on the exam subtract it there.\n\n**Why a defined contribution plan has none.** Each participant is entitled to the balance in the account. If the account falls, so does what the participant can claim. The assets and the claims always match, so there is nothing further to measure.\n\n**Not the sponsor's number.** The employer reports its own pension obligation under ASC 715, with a different measure and its own rules. A question about the **plan's** statements, under ASC 960, is asking for accumulated plan benefits.",
           "followups": [
-            "What assumptions go into the actuarial present value?",
-            "Is the obligation a liability on the net assets statement?",
-            "Can the obligation be shown only in the notes?"
+            "Must the obligation be measured at year-end?",
+            "What factors change the obligation during a year?",
+            "What are the three categories of accumulated benefits?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.plan-reporting-an-obligation.card-example.v1",
+          "id": "bar-employee-benefit-plans.plan-reporting-an-obligation.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. sponsors two plans, and each holds $10,000,000 of net assets.\n\nThe pension plan's actuary finds that the benefits earned to date have a present value of $11,200,000. The plan reports that figure along with its net assets, and a reader can see a gap of $1,200,000.\n\nThe 401(k) plan has 200 participants whose accounts add up to its net assets. It reports no obligation. There cannot be a gap, because nobody is entitled to more than the account holds.",
+          "text": "Cub Co. sponsors a pension plan and a 401(k) plan. An accountant prepares the Year 2 statements of both.\n\n1. **Pension plan.** Net assets are $6,000,000. The actuary values the benefits earned so far at $6,900,000. The plan reports both figures. A reader can see that it is short by $6,900,000 - $6,000,000 = **$900,000**.\n2. **401(k) plan.** Net assets are $6,000,000, spread over 150 accounts. What participants can claim is $6,000,000 too. The plan reports **no obligation**.\n\nThe accountant needs an actuary's report for the first plan and none for the second.\n\n**Change one fact.** The investments of both plans fall by $1,000,000. The pension plan's obligation is still $6,900,000, so the shortfall grows to $1,900,000. The 401(k) plan has $5,000,000, and its participants can claim $5,000,000. It still has no shortfall, because the participants have taken the loss.",
           "followups": [
-            "Which statements would each of Grizzly's plans present?",
-            "Where does the $11,200,000 appear?",
-            "What would change the obligation from year to year?"
+            "Who has to cover the $900,000?",
+            "Would a new discount rate change the $6,900,000?",
+            "Where may the pension plan show the obligation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.plan-reporting-an-obligation.card-matters.v1",
+          "id": "bar-employee-benefit-plans.plan-reporting-an-obligation.card-matters.v2",
           "preset": "card-matters",
-          "text": "For a pension plan, assets alone mislead. A plan with $50 million looks rich until you learn that it has promised benefits worth $70 million. A participant near retirement needs both figures to know whether the pension is safe, or whether it leans on a sponsor that may itself be in trouble.\n\nAsking a 401(k) plan for such a figure would mislead in the other direction. It would suggest that participants are owed something beyond their accounts, when in fact a bad market falls on them alone.",
+          "text": "The assets of a pension plan answer only half of a participant's question. The other half is what has been promised against them.\n\nSuppose the Panda Industries Pension Plan reports net assets of $50,000,000 and leaves out the $70,000,000 of accumulated benefits.\n\n- **Retirees** read that $50,000,000 is available and feel safe. In fact, the plan is $20,000,000 short.\n- **Workers** near retirement turn down a chance to save more elsewhere.\n- **Panda's lenders** do not ask how much cash the plan will need from the company, and find out when the contributions go up.\n\nIf Panda fails before it fills the gap, some participants may receive less than they were promised, and the plan's own statements gave no warning.\n\nReporting an obligation for a 401(k) plan would mislead in a different way. Participants would read it as a promise from someone to pay a set amount. When the market fell, they would expect the sponsor to make up the difference, and no one would.\n\nSo the rule follows the promise. Where one exists, readers see its size. Where none exists, the account balance is the whole story, and the statements should not suggest anything more.",
           "followups": [
-            "What does it mean for a plan to be overfunded?",
-            "Who guarantees benefits if a pension plan fails?",
-            "What happens to accounts when a 401(k) participant leaves early?"
+            "How is funded status computed?",
+            "What benefits does the PBGC guarantee?",
+            "Which note explains the actuary's assumptions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-employee-benefit-plans.plan-reporting-an-obligation.card-plain": 2,
-        "bar-employee-benefit-plans.plan-reporting-an-obligation.card-example": 1,
-        "bar-employee-benefit-plans.plan-reporting-an-obligation.card-matters": 1
+        "bar-employee-benefit-plans.plan-reporting-an-obligation.card-example": 2,
+        "bar-employee-benefit-plans.plan-reporting-an-obligation.card-matters": 2,
+        "bar-employee-benefit-plans.plan-reporting-an-obligation.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "d523ddb48ca2",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.statements-both-plans-present.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A retirement plan is a pot of money held for other people. Two questions cover most of what they want to know: how much is in the pot, and why is it different from last year?\n\nThe first statement answers the first question on the last day of the plan year. It lists what the plan owns, takes off what it owes, and shows what is left for benefits.\n\nThe second tells the year's story: contributions and investment results came in, and benefits and fees went out. Last year's ending figure plus the year's changes gives this year's, so the two statements always tie together.",
+          "id": "bar-employee-benefit-plans.statements-both-plans-present.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Every pension plan shows what it holds for participants on one date, and what changed that amount over the year.\n\n**Statement of net assets available for benefits.** It works like a balance sheet. It lists investments, receivables, and cash, subtracts liabilities such as unpaid fees, and ends with net assets available for benefits. It is as of the **end** of the plan year.\n\n**Statement of changes in net assets available for benefits.** It covers the **whole year**. Additions are investment income, net appreciation, and contributions. Deductions are benefits paid and administrative expenses.\n\n**How they fit.** Beginning net assets plus additions minus deductions equals ending net assets, the same number that the first statement shows.\n\n**What is not required:**\n\n- An income statement. A plan is not trying to earn a profit, so it has additions and deductions, not revenues and expenses.\n- A statement of cash flows. Plans are exempt from it, though in some cases one is encouraged.\n\n**What differs between plans.** For a defined contribution plan, these two statements and the notes are the full set. A defined benefit plan must also report the present value of accumulated plan benefits and the factors that changed it.\n\nAn exam question about \"both\" or \"every\" plan wants only the two. A choice that adds accumulated benefits is right for a defined benefit plan alone, so check which kind of plan the stem names.",
           "followups": [
-            "What else does a defined benefit plan present?",
-            "What counts as an addition or a deduction?",
-            "Why is there no income statement?"
+            "Why are plans exempt from a cash flow statement?",
+            "Is the benefit obligation subtracted from net assets?",
+            "May the extra pension information go in the notes?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.statements-both-plans-present.card-example.v1",
+          "id": "bar-employee-benefit-plans.statements-both-plans-present.card-example.v2",
           "preset": "card-example",
-          "text": "The Koala Co. 401(k) Plan has a December 31 year-end. For Year 2 it presents:\n\n- net assets available for benefits at December 31, Year 2: $6,300,000;\n- changes in net assets for the year: $6,000,000 at the start, plus additions of $900,000, less deductions of $600,000.\n\n$6,000,000 + $900,000 - $600,000 = $6,300,000\n\nWith the notes, that is the full set. A year-end figure alone would not tell a participant whether the $300,000 of growth came from the market or from new contributions. The second statement does.",
+          "text": "The Polar Inc. Pension Plan and the Cub Co. 401(k) Plan both close their books on December 31, Year 2.\n\n1. **Statement of net assets.** Polar's plan shows $9,000,000 at December 31, Year 2. Cub's shows $4,000,000.\n2. **Statement of changes.** Polar's plan began the year with $8,700,000, had additions of $1,100,000, and had deductions of $800,000: $8,700,000 + $1,100,000 - $800,000 = $9,000,000. Cub's prepares the same kind of statement, ending at $4,000,000.\n3. **After that, they part.** With its notes, Cub's plan is finished. Polar's, a defined benefit plan, must also report its accumulated plan benefits and what changed them.\n\n**Change one fact.** Polar's plan measures its accumulated benefits at the **beginning** of Year 2. It then also needs a statement of net assets as of that date and a statement of changes for Year 1, so that assets and benefits can be compared at the same date.",
           "followups": [
-            "What if Koala had a pension plan instead?",
-            "Does the plan need a statement of cash flows?",
-            "Which items might make up the $900,000 of additions?"
+            "What might be in Polar's $1,100,000 of additions?",
+            "Could Polar put the benefit information in a note?",
+            "Do both plans use fair value for investments?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.statements-both-plans-present.card-matters.v1",
+          "id": "bar-employee-benefit-plans.statements-both-plans-present.card-matters.v2",
           "preset": "card-matters",
-          "text": "A plan's net assets can rise while its investments lose money, simply because contributions poured in. They can also fall in a good market, because many people retired. With only the year-end balance, a participant could not tell a well-run plan from one that is losing ground.\n\nSeeing the pieces lets participants and regulators ask useful questions. Are fees taking too much? Are benefits running far ahead of contributions? In a pension plan, the answers show whether the sponsor may have to pay in more. In a 401(k) plan, high fees come straight out of the participants' own accounts.",
+          "text": "One number cannot tell participants whether their plan is doing well. The statement of changes shows how the plan got there.\n\nSuppose the Sloth Bear Co. 401(k) Plan reports net assets of $20,000,000, up from $19,000,000. A participant who sees only the balances concludes that the investments earned about 5%.\n\nThe statement of changes says otherwise:\n\n- contributions of $3,000,000;\n- a fall in the value of investments of $1,200,000;\n- benefits of $500,000 and fees of $300,000.\n\n$3,000,000 - $1,200,000 - $500,000 - $300,000 = $1,000,000. The growth came entirely from the participants' and the employer's own money. The investments lost value, and the fees came to 1.5% of the assets.\n\nSomeone who knows this can ask why the funds did badly, move money to other funds, or press the sponsor for lower fees. Someone who does not may leave everything as it is and lose a little each year.\n\nIn a pension plan, the same statement speaks to the sponsor. If benefits paid run far ahead of contributions, the plan depends on its investments, and one bad year may force the sponsor to find cash it had set aside for something else.",
           "followups": [
-            "Where do administrative fees appear?",
-            "Which accounting topics cover each kind of plan?",
-            "How do the two statements agree with each other?"
+            "Which additions come from the market and which from people?",
+            "How do the two statements tie together?",
+            "Where would a cash shortage in a plan show up?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-employee-benefit-plans.statements-both-plans-present.card-plain": 1,
-        "bar-employee-benefit-plans.statements-both-plans-present.card-example": 1,
-        "bar-employee-benefit-plans.statements-both-plans-present.card-matters": 1
+        "bar-employee-benefit-plans.statements-both-plans-present.card-example": 2,
+        "bar-employee-benefit-plans.statements-both-plans-present.card-matters": 2,
+        "bar-employee-benefit-plans.statements-both-plans-present.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "0ff5a94b1a7f",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.defined-benefit-extra-information.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A pension plan has two sides: the money it holds and the promises it has made. The two ordinary statements cover only the money. The extra items cover the promises.\n\nFirst, what are the benefits earned so far worth today? Second, why did that figure change this year? Perhaps the plan became more generous, or the actuary now expects people to live longer.\n\nThe plan may choose where to show them, on their own pages, beside the net assets, or in the notes. It may not scatter pieces of one item over several places, where a reader would have to put it together.",
+          "id": "bar-employee-benefit-plans.defined-benefit-extra-information.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A defined benefit plan has promises as well as assets, so its readers need two more things: the size of the promises, and why that size changed.\n\n**The present value of accumulated plan benefits.** It measures benefits earned by service to date. It is split into three categories: vested benefits of people already being paid, other vested benefits, and nonvested benefits.\n\n**The factors that changed it.** At a minimum, the plan shows the effects, when significant, of:\n\n- plan **amendments**, such as a better benefit formula;\n- changes in the **nature of the plan**, such as a merger with another plan;\n- changes in **actuarial assumptions**, such as a new discount rate.\n\nBenefits earned, interest, and benefits paid also move the figure, and plans often show them too.\n\n**Where it goes.** The plan may choose a separate statement, the face of a net asset statement, or a note. The one limit is that each item must be complete in one place.\n\n**Which date.** The end of the year is preferred, but the beginning is allowed. If the plan uses the beginning, it must also present net assets as of that date and the changes in net assets for the year before, so that assets and benefits can be compared.\n\nOn the exam, a choice that says these items \"must be presented as separate statements\" is wrong. So is one that puts the obligation among the plan's liabilities.",
           "followups": [
-            "Must these be measured at the end of the year?",
-            "Which factors must be shown when they are significant?",
-            "What are the three categories of accumulated benefits?"
+            "Which discount rate change would raise the obligation?",
+            "Does a 401(k) plan report either item?",
+            "How is the plan's funded status found?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.defined-benefit-extra-information.card-example.v1",
+          "id": "bar-employee-benefit-plans.defined-benefit-extra-information.card-example.v2",
           "preset": "card-example",
-          "text": "The Panda Industries Pension Plan reports accumulated plan benefits of $9,000,000 at the start of Year 2 and $9,500,000 at the end. During the year, people earned $600,000 of benefits, interest added $550,000, a plan amendment added $250,000, and $900,000 was paid out.\n\n$9,000,000 + $600,000 + $550,000 + $250,000 - $900,000 = $9,500,000\n\nPanda puts the $9,500,000 on the face of the statement of net assets and the whole reconciliation in a note. That works: each item sits complete in one place. Showing the amendment on one page and the rest of the changes on another would not.",
+          "text": "The Kodiak Co. Pension Plan reports accumulated plan benefits of $12,000,000 at the start of Year 2 and works out the ending figure.\n\n1. Benefits earned during the year add $900,000.\n2. Interest adds $700,000, because the payments are one year closer.\n3. A higher discount rate **reduces** the present value by $500,000.\n4. Benefits paid take off $1,100,000.\n\n$12,000,000 + $900,000 + $700,000 - $500,000 - $1,100,000 = **$12,000,000**\n\nThe total did not move, but a good deal happened. Without the change in assumptions, it would have been $12,500,000. Kodiak shows the ending amount on one page and the whole reconciliation in one note, which is allowed.\n\n**Change one fact.** Kodiak puts the effect of the discount rate in the accounting policy note and the other three items somewhere else. That is not allowed. The reconciliation has to be complete in one place.",
           "followups": [
-            "Why does interest increase the obligation?",
-            "What if Panda measured benefits at the beginning of the year?",
-            "Does the $900,000 also appear on another statement?"
+            "Why does a higher discount rate lower the obligation?",
+            "Where else do the benefits paid appear?",
+            "What if Kodiak had merged another plan into this one?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.defined-benefit-extra-information.card-matters.v2",
+          "id": "bar-employee-benefit-plans.defined-benefit-extra-information.card-matters.v3",
           "preset": "card-matters",
-          "text": "Net assets alone do not show whether a plan can keep its promises. The obligation shows what has been promised, and the changes show why it moved. A lower figure from paid benefits is normal. A lower figure from a higher discount rate leaves the promises unchanged, which a participant or lender should know.",
+          "text": "A pension obligation can fall for good reasons or for reasons that help no one. Only the list of factors shows which it was.\n\nSuppose the obligation of the Bear Co. Pension Plan drops from $40,000,000 to $37,000,000, while its net assets stay at $35,000,000. The shortfall has gone from $5,000,000 to $2,000,000, and Bear announces that the plan is \"much better funded.\"\n\n- The reconciliation shows that a higher discount rate alone took off $4,000,000. Everything else together added $1,000,000.\n- No one's pension is smaller, and not one dollar was added to the trust.\n- If the rate falls back next year, the $4,000,000 returns.\n\nWithout that line, workers may stop asking for higher contributions, and a lender may decide that Bear's pension problem is solved.\n\nThe reverse can happen as well. The obligation rises by $3,000,000 because of an amendment that Bear agreed to in wage talks. Shareholders should know that this was a decision, not bad luck in the market.\n\nThat is also why the pieces must stay together. A reader who finds the total on page 3, an amendment on page 11, and a new assumption on page 20 will probably never put them side by side.",
           "followups": [
-            "How does a discount rate change affect the obligation?",
-            "How do I compute the plan's funded status?",
-            "Which actuarial assumptions must be disclosed?"
+            "Which actuarial assumptions must be disclosed?",
+            "What if the change in assumptions is not significant?",
+            "How do benefits paid affect assets and obligation together?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-employee-benefit-plans.defined-benefit-extra-information.card-plain": 1,
-        "bar-employee-benefit-plans.defined-benefit-extra-information.card-example": 1,
-        "bar-employee-benefit-plans.defined-benefit-extra-information.card-matters": 2
+        "bar-employee-benefit-plans.defined-benefit-extra-information.card-example": 2,
+        "bar-employee-benefit-plans.defined-benefit-extra-information.card-matters": 3,
+        "bar-employee-benefit-plans.defined-benefit-extra-information.card-detail": 1
       }
     },
     {
@@ -194,37 +198,37 @@
       "hash": "4376d6209a77",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.plan-cash-flow-statement.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A plan's readers mainly want to know whether there is enough to pay benefits, and the net asset statements largely show that. So no plan must report cash flows. But if a plan holds office buildings it cannot sell quickly, or borrows to invest, it could be short of cash. Then adding the statement is encouraged.",
+          "id": "bar-employee-benefit-plans.plan-cash-flow-statement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Most entities that issue a full set of statements need a statement of cash flows. Pension plans are an exception, because their readers ask a different question.\n\n**The reason.** A participant wants to know whether the plan has enough to pay benefits. The statement of net assets shows what is available, and the statement of changes shows what moved it. In a defined benefit plan, the benefit information shows what has been promised. Where the cash came from adds little to that.\n\n**Who is exempt.** A defined benefit plan that reports under ASC 960, and other benefit plans, including defined contribution plans, that present similar information.\n\n**When one is encouraged.** The standard gives two examples:\n\n- The plan holds assets that are **not highly liquid**, such as real estate. Net assets may be large while cash is short.\n- The plan **borrows** to finance its investments. Part of its cash belongs to the lender before any participant.\n\nIn both, the usual statements may look comfortable while the cash to pay this month's benefits is hard to find.\n\n**Read the verb.** \"Encouraged\" is not \"required.\" An exam choice may say that a plan with real estate **must** present the statement, and it is wrong. So is the claim that a plan is not allowed to present one. A plan may always add it.",
           "followups": [
-            "What makes a full set of statements for each plan?",
-            "How would borrowing appear on the net assets statement?",
-            "Are real estate holdings usually Level 3?"
+            "What is the full set of statements for a 401(k) plan?",
+            "How are a plan's real estate holdings measured?",
+            "Which note would mention a plan's cash risk?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.plan-cash-flow-statement.card-example.v1",
+          "id": "bar-employee-benefit-plans.plan-cash-flow-statement.card-example.v2",
           "preset": "card-example",
-          "text": "The Bear Co. Pension Plan holds listed stocks and government bonds that it can sell on any business day. It presents no statement of cash flows, and its statements are complete.\n\nThe Kodiak Co. Pension Plan has 60% of its assets in apartment buildings and took out a mortgage to buy them. It does not have to present one either. But its participants would learn something from it: how much cash the buildings bring in, how much goes to the lender, and what is left for benefits. So Kodiak is encouraged to add one, and it does.",
+          "text": "Three plans ask their accountant whether they need a statement of cash flows for Year 2.\n\n1. **Koala Co. 401(k) Plan.** It holds mutual funds that can be sold on any business day. Not required, and there is little reason to add one.\n2. **Panda Industries Pension Plan.** Half of its $30,000,000 is in a real estate partnership that it cannot sell for five years. Not required, but **encouraged**, because the assets are not highly liquid.\n3. **Grizzly Inc. Pension Plan.** It borrowed $8,000,000 to buy more bonds. Not required, but **encouraged**, because the plan borrows to invest.\n\nThe answer to \"required?\" is no in all three. What differs is how much the statement would tell a participant.\n\n**Change one fact.** Panda's plan sells the partnership and moves the money into Treasury securities. It can now raise cash within days, so the reason for the encouragement is gone. It may still present the statement if it wants to.",
           "followups": [
-            "What liabilities would Kodiak's plan report?",
-            "How are the apartment buildings measured?",
-            "What do the notes say about risks like this?"
+            "Where would Grizzly's plan report the $8,000,000 loan?",
+            "Must Panda's plan explain the risk in its notes?",
+            "Are Treasury securities Level 1 fair value measurements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.plan-cash-flow-statement.card-matters.v2",
+          "id": "bar-employee-benefit-plans.plan-cash-flow-statement.card-matters.v3",
           "preset": "card-matters",
-          "text": "A statement that answers nobody's question still costs money to prepare and audit, and in a 401(k) plan the participants often pay that cost through fees. The exemption spares them.\n\nThe encouragement matters when the ordinary statements hide a danger. A plan can show plenty of net assets and still be forced to sell a building at a bad price to meet this month's pensions, or watch its rent go to a lender first. Participants who saw only the total would not know that. For them the danger is not the size of the fund but whether cash will be there when the checks are due.",
+          "text": "Net assets show whether a plan has enough. They do not show whether it has enough **this month**, and for a few plans that is the real question.\n\nSuppose the Polar Inc. Pension Plan reports net assets of $25,000,000 against accumulated benefits of $22,000,000. It looks healthy. But $21,000,000 of the assets are apartment buildings, and the plan pays $300,000 of pensions a month.\n\n- Rents bring in $200,000 a month, so $100,000 has to come from the $4,000,000 of other assets.\n- When a large repair uses up most of those, the plan has to sell a building quickly and gets 20% less than its value.\n- On a $5,000,000 building, that is $1,000,000 that retirees were counting on.\n\nA statement of cash flows would have shown the monthly gap a few years earlier, while there was time to sell without hurry.\n\nFor most plans, though, requiring the statement would do nothing but cost money. It has to be prepared and audited, and in many 401(k) plans fees like these come out of participants' accounts. Someone with a mutual fund learns nothing from it. The exemption, with an encouragement for the unusual cases, asks for the work where it can help someone.",
           "followups": [
-            "How does a plan measure investments without a market price?",
-            "What counts as an asset that is not highly liquid?",
-            "What must a defined benefit plan present instead?"
+            "Why is a plan's borrowing a risk to participants?",
+            "How would a sponsor respond to a cash shortage?",
+            "What does overfunded mean for a pension plan?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -232,8 +236,9 @@
       ],
       "versions": {
         "bar-employee-benefit-plans.plan-cash-flow-statement.card-plain": 2,
-        "bar-employee-benefit-plans.plan-cash-flow-statement.card-example": 1,
-        "bar-employee-benefit-plans.plan-cash-flow-statement.card-matters": 2
+        "bar-employee-benefit-plans.plan-cash-flow-statement.card-example": 2,
+        "bar-employee-benefit-plans.plan-cash-flow-statement.card-matters": 3,
+        "bar-employee-benefit-plans.plan-cash-flow-statement.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "870c87cc034a",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.participant-loan-measurement.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Some 401(k) plans let you borrow from your own account. While the loan is outstanding, the plan holds your promise to pay it back instead of the mutual funds it sold to give you the cash.\n\nThat promise is not something the plan could sell to anyone, and nobody quotes a price for it. So it is not treated like a stock or a bond. The plan shows it as an ordinary IOU: what you still owe, plus any interest that has built up and has not been paid.",
+          "id": "bar-employee-benefit-plans.participant-loan-measurement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When a participant borrows from a 401(k) account, the plan holds a claim on that participant. It is reported as what it is, a note receivable, at the amount still owed.\n\n**Unpaid principal plus accrued interest.** Take the original loan, subtract the principal repaid so far, and add any interest that has been earned but not yet paid.\n\n**Why not fair value.** Most plan investments are at fair value, because the price tells participants what their money is worth. A participant loan has no market. It will not be sold, and the borrower will repay the amount owed whatever happens to interest rates. An estimate of a selling price would cost effort and tell nobody anything.\n\n**Why not an investment.** The loan did not come from a decision to invest the plan's money for a return. It is one participant's use of that participant's own account. So it goes on its own line, outside total investments, and is left out of the fair value hierarchy.\n\n**The two exceptions to fair value** are worth learning as a pair: participant loans, at unpaid principal plus accrued interest, and fully benefit-responsive investment contracts, at contract value. Both are found in defined contribution plans.\n\nOn the exam, wrong choices may offer fair value, the original amount of the loan, or principal without the interest. Another puts the loans under \"investments.\"",
           "followups": [
-            "Does making the loan change the plan's net assets?",
-            "Where does the interest on the loan go?",
-            "What happens if the participant stops paying?"
+            "What happens to the note when a participant defaults?",
+            "Is a loan a deduction from net assets?",
+            "Where is the interest on these loans reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.participant-loan-measurement.card-example.v1",
+          "id": "bar-employee-benefit-plans.participant-loan-measurement.card-example.v2",
           "preset": "card-example",
-          "text": "A participant in the Cub Co. 401(k) Plan borrowed $15,000 at 6%. At December 31, Year 2, they still owe $12,000 of principal, and one month of interest has built up:\n\n$12,000 × 6% × 1/12 = $60\n\nThe plan reports a note receivable from participants of $12,000 + $60 = $12,060, on a line apart from its investments.\n\nMarket rates have since risen, so a buyer might offer only $11,500 for such a loan. That figure is not used anywhere, because participant loans are not carried at fair value.",
+          "text": "On July 1, Year 2, Riley borrows $9,000 from an account in the Bear Co. 401(k) Plan at 8%. Riley repays $1,000 of principal on December 1, with the interest due to that date.\n\nAt December 31, Year 2:\n\n1. **Unpaid principal:** $9,000 - $1,000 = $8,000.\n2. **Accrued interest for December:** $8,000 × 8% × 1/12 = $53.\n3. **Note receivable from participant:** $8,000 + $53 = **$8,053**.\n\nThe plan reports it on its own line, below total investments. The $1,000 that Riley repaid is back in Riley's mutual funds, and those are at fair value.\n\n**Change one fact.** Market rates jump to 12% in December, and an 8% loan could be sold only for less than its balance. The plan still reports $8,053. Riley owes the same amount, and no one is going to sell the loan. A bond fund held by the plan, by contrast, would be reported at its lower price.",
           "followups": [
-            "What would the plan report after the next payment?",
-            "Which other asset is not measured at fair value?",
-            "Is the $60 of interest an addition to net assets?"
+            "How does the loan affect total net assets?",
+            "What if Riley leaves Bear and stops paying?",
+            "Which other plan asset is not at fair value?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.participant-loan-measurement.card-matters.v1",
+          "id": "bar-employee-benefit-plans.participant-loan-measurement.card-matters.v2",
           "preset": "card-matters",
-          "text": "Put these loans in with investments at fair value, and someone would have to estimate a market price for thousands of small loans that will never be sold. That costs money, and the answer would tell participants nothing, since the borrower repays the same dollars either way.\n\nIt would also blur the picture of the investments themselves. A reader judging how the funds performed would see interest rate effects on loans mixed into the results. On a line of its own, the loan balance shows something useful: how much of their retirement money the participants have already taken out to spend.",
+          "text": "A participant's loan is worth what that participant will repay. Reporting any other number creates gains and losses that no one will ever receive.\n\nSuppose the Sloth Bear Co. 401(k) Plan has $2,000,000 of participant loans at 5%, and market rates rise to 9%. An accountant who treats them as investments estimates a fair value of $1,850,000.\n\n- The plan reports a $150,000 loss that will never happen, because the borrowers still owe $2,000,000.\n- Net depreciation includes it, so the funds seem to have done worse than they did. Some participants may leave a good fund because of it.\n- The plan pays for the estimate, and will pay again next year.\n\nLeaving the loans in total investments causes a second problem, even at the right amount. Suppose the total is $20,000,000 with the loans. Participants believe that all of it is earning market returns, when one dollar in ten has been lent out and spent.\n\nA separate line, at the amount owed, avoids both. It also shows the sponsor something it may want to act on. If loans grow from 3% to 10% of the plan, many employees are short of money now and are borrowing from their retirement.",
           "followups": [
-            "Do participant loans appear in the fair value hierarchy?",
-            "How are a plan's other investments measured?",
-            "Can a pension plan have participant loans?"
+            "Do participant loans appear in the hierarchy disclosures?",
+            "What makes a loan become a distribution?",
+            "Why is loan interest kept apart from investment income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-employee-benefit-plans.participant-loan-measurement.card-plain": 1,
-        "bar-employee-benefit-plans.participant-loan-measurement.card-example": 1,
-        "bar-employee-benefit-plans.participant-loan-measurement.card-matters": 1
+        "bar-employee-benefit-plans.participant-loan-measurement.card-example": 2,
+        "bar-employee-benefit-plans.participant-loan-measurement.card-matters": 2,
+        "bar-employee-benefit-plans.participant-loan-measurement.card-detail": 1
       }
     },
     {
@@ -288,37 +294,37 @@
       "hash": "24efbdfaeed5",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.contract-value-exception.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Some 401(k) plans offer a \"stable value\" choice that works much like a savings account. An insurer or a bank stands behind it and lets participants take out their deposits plus the interest credited, whatever has happened to interest rates.\n\nIf rates rise, the market price of such a contract might fall. But participants never receive the market price. They get the balance the contract gives them. So the plan reports that balance, called contract value, because it is what people can actually withdraw.",
+          "id": "bar-employee-benefit-plans.contract-value-exception.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The plan reports the amount that participants can actually take out. For nearly every investment, that is its fair value. For these contracts, it is contract value.\n\n**What the contract is.** An insurer or a bank agrees to pay participants their deposits plus the interest credited, even if market interest rates have changed. Some guaranteed investment contracts held by \"stable value\" funds are of this kind.\n\n**What contract value is.** In general, it is contributions made under the contract, plus interest credited, less withdrawals and any fees charged.\n\n**Why fair value would mislead.** When market rates rise, a contract that pays an older, lower rate would sell for less. But participants do not sell it. They withdraw at contract value. A lower figure would show them a loss that they do not have.\n\n**The word \"fully\" sets the limit.** The exception applies only when participants can transact at contract value under the terms of the contract. If they might receive less because rates have moved, market value matters to them again, and the ordinary rule of fair value applies.\n\n**Which plan.** The exception is for **defined contribution** plans, where participants have accounts and choose their funds.\n\nThe other exception to fair value is participant loans, at unpaid principal plus accrued interest. Exam choices may swap the two measures, so tie each to its asset: **loan** to principal and interest, **contract** to contract value.",
           "followups": [
-            "What other plan asset is not at fair value?",
-            "Which kind of plan holds these contracts?",
-            "What are the levels of the fair value hierarchy?"
+            "What happens to contract value when rates fall?",
+            "When can net asset value be used instead?",
+            "How are the plan's mutual funds measured?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.contract-value-exception.card-example.v1",
+          "id": "bar-employee-benefit-plans.contract-value-exception.card-example.v2",
           "preset": "card-example",
-          "text": "The Polar Inc. 401(k) Plan holds a fully benefit-responsive contract with an insurer. Participants have put in $2,000,000, and $150,000 of interest has been credited. Because rates have risen, the contract would be worth about $2,040,000 in a sale.\n\nIf every participant withdrew today, the insurer would pay $2,000,000 + $150,000 = $2,150,000.\n\nThe plan reports the contract at **$2,150,000**. The plan's stock and bond funds, by contrast, are at fair value, because market price is what a participant leaving one of those funds would get.",
+          "text": "The Grizzly Inc. 401(k) Plan offers two low-risk choices at December 31, Year 2.\n\n1. **A stable value contract,** fully benefit-responsive. Participants have deposited $3,000,000, $210,000 of interest has been credited, and $400,000 has been withdrawn. Contract value is $3,000,000 + $210,000 - $400,000 = **$2,810,000**. The contract might sell for $2,700,000.\n2. **A bond fund.** Its cost was $1,000,000, and its published price puts it at **$930,000**.\n\nThe plan reports $2,810,000 and $930,000. In each case, that is what participants would receive if they moved their money today. Rates went up and hurt both prices, but only the people in the bond fund feel it.\n\n**Change one fact.** The insurer may pay less than the full balance when rates have risen. The contract is no longer fully benefit-responsive, so the plan reports it at its fair value of $2,700,000.",
           "followups": [
-            "Would the plan also report the fall to $2,040,000?",
-            "What if the contract were not fully benefit-responsive?",
-            "How does the credited interest reach the statements?"
+            "Which other plan asset is not at fair value?",
+            "Where does the $210,000 of interest appear?",
+            "What level of the hierarchy is the bond fund?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.contract-value-exception.card-matters.v2",
+          "id": "bar-employee-benefit-plans.contract-value-exception.card-matters.v3",
           "preset": "card-matters",
-          "text": "Report the contract at a market price below what participants can take out, and the plan would show a loss that none of them will ever bear. Some might panic and move their savings out of the safest choice in the plan.\n\nThe general rule, fair value, exists because it tells people what their money is worth to them. Here contract value does that job better. The exception is narrow for the same reason: once a contract does not guarantee participants their full balance, its market value matters to them again, and hiding a decline would hurt whoever withdraws last.",
+          "text": "People choose a stable value fund because they do not want to see their savings go up and down. The measure should tell them the truth about that choice: they can take out what they were promised.\n\nSuppose the Koala Co. 401(k) Plan holds a fully benefit-responsive contract with a contract value of $10,000,000. Rates rise, and an accountant reports it at a market price of $9,300,000.\n\n- Participants see a loss of $700,000 in the fund they thought was safe.\n- Some move to a stock fund because \"nothing is safe anyway,\" a few years before they retire.\n- Had they asked for their money, each would have been paid in full. The loss was never theirs.\n\nThe opposite mistake does more harm. Suppose a contract does **not** guarantee the full balance, and the plan reports it at contract value all the same. Participants see $10,000,000 when only $9,300,000 can be paid. Those who leave first may get full value, and those who stay share the shortfall.\n\nSo the exception is useful only because it is narrow. The accountant has to read the contract, not the name of the fund. \"Stable value\" on a brochure does not decide the measurement. What participants would receive does.",
           "followups": [
-            "How are loans to participants measured?",
-            "What is a guaranteed investment contract?",
-            "When may a plan use net asset value instead?"
+            "What makes a contract fully benefit-responsive?",
+            "Why are other plan investments at fair value?",
+            "How are participant loans measured?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -326,8 +332,9 @@
       ],
       "versions": {
         "bar-employee-benefit-plans.contract-value-exception.card-plain": 1,
-        "bar-employee-benefit-plans.contract-value-exception.card-example": 1,
-        "bar-employee-benefit-plans.contract-value-exception.card-matters": 2
+        "bar-employee-benefit-plans.contract-value-exception.card-example": 2,
+        "bar-employee-benefit-plans.contract-value-exception.card-matters": 3,
+        "bar-employee-benefit-plans.contract-value-exception.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "eba194205e5e",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.unpaid-employer-contribution.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Money the employer has not paid yet counts only if the employer is truly on the hook for it at year-end.\n\n\"We usually try to put something in\" is a hope. \"The contract says we owe $200,000 for this year\" is a debt, and so is a board vote that approves a set amount before the year ends. The first is not an asset, and the others are.\n\nThe employer's pension expense does not settle it. A company can record a cost for pensions without promising to send that amount to the plan.",
+          "id": "bar-employee-benefit-plans.unpaid-employer-contribution.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Plan statements are on the accrual basis, so a contribution can be an asset before the cash arrives. The question is whether the employer was bound to pay it at the reporting date, or only meant to.\n\n**A legal or contractual requirement** is the clear case. A union contract that calls for $200,000 for the year creates a receivable.\n\n**A formal commitment** takes evidence. Any of these can show it:\n\n- a resolution by the employer's board approving a specified contribution;\n- a consistent pattern of paying after year-end, under an established funding policy, amounts that belong to the year just ended;\n- a deduction of the contribution for federal income tax for a period ending on or before the reporting date;\n- the employer's recognition, at that date, of a contribution payable to the plan.\n\n**What is not enough by itself** is the employer's accrued pension cost under ASC 715. That cost measures the expense of benefits. It says nothing about how much cash the employer has agreed to send. This is a trap to watch for on the exam.\n\n**Employees' contributions** are simpler. Once they are withheld from pay, the money is owed to the plan, and any part not yet sent is a receivable.\n\n**Two effects.** The receivable goes on the statement of net assets, and the same amount is in the year's employer contributions. A contribution approved later, for a later year, affects neither.",
           "followups": [
-            "What counts as evidence of a formal commitment?",
-            "Is a consistent pattern of late payments enough?",
-            "How are employees' own withheld contributions treated?"
+            "What if the board approves the contribution after year-end?",
+            "How would this receivable affect the funded status?",
+            "Is the receivable measured at fair value?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.unpaid-employer-contribution.card-example.v1",
+          "id": "bar-employee-benefit-plans.unpaid-employer-contribution.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co.'s board votes on December 10, Year 2, to contribute $400,000 to its pension plan for Year 2. The cash goes out in February, Year 3. In January, Year 3, the board also approves $100,000 for Year 3.\n\nAt December 31, Year 2, the plan reports a receivable of **$400,000** and the same amount in Year 2 employer contributions. The vote had already committed the company.\n\nThe $100,000 is left out. At year-end no one had promised it, and it is for the next year.",
+          "text": "At December 31, Year 2, the accountant for the Polar Inc. Pension Plan goes through four amounts that Polar has not yet paid.\n\n1. **$250,000 required by a union contract** for Year 2. A contractual requirement: a receivable.\n2. **$100,000 extra for Year 2,** approved by the board on December 20. A formal commitment: a receivable.\n3. **$15,000 withheld from employees' pay** in the last week of December. Owed to the plan: a participant contribution receivable.\n4. **$180,000 of pension cost** that Polar accrued above what it must pay. An expense of Polar's, not a commitment: **not** a receivable.\n\nThe plan reports $250,000 + $100,000 = **$350,000** of employer contributions receivable and $15,000 from participants.\n\n**Change one fact.** The board only discussed the $100,000 in December and approved it on January 20, for Year 3. At year-end, no commitment existed. The employer receivable is $250,000, and the $100,000 belongs to Year 3.",
           "followups": [
-            "What if the board had voted in January for Year 2?",
-            "What if Kodiak only accrued pension cost of $400,000?",
-            "Where does the receivable appear in the plan's statements?"
+            "What if Polar had deducted the $100,000 for Year 2?",
+            "When is the $15,000 counted as an addition?",
+            "Where does Polar report its own pension cost?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.unpaid-employer-contribution.card-matters.v1",
+          "id": "bar-employee-benefit-plans.unpaid-employer-contribution.card-matters.v2",
           "preset": "card-matters",
-          "text": "A receivable makes the plan look better funded. If a plan counted a contribution that its employer merely hoped to make, participants would see assets that might never arrive, and a struggling employer is the one most likely to change its mind.\n\nLeaving out a contribution the employer has truly committed to is wrong as well. Net assets would look too low, and the year's contributions would be reported a year late. The test of a legal duty or a formal commitment draws the line at money the plan could reasonably insist on.",
+          "text": "Counting a contribution that the employer has not committed to makes a plan look safer at the moment when its sponsor may be in trouble.\n\nSuppose the Cub Co. Pension Plan has net assets of $7,000,000 and accumulated benefits of $8,000,000. Cub's chief financial officer says that the company \"plans to\" contribute $900,000. The plan's accountant records a receivable.\n\n- The plan appears to be short by $100,000, when it is really short by $1,000,000.\n- Participants and their union see no reason to ask for more.\n- In March, Cub loses a large customer and decides not to pay. No contract or resolution requires it to.\n\nThe plan now has to remove an asset that was never there, and the people who relied on the figure have lost a year in which they could have acted.\n\nLeaving out a real commitment does harm too. If the board approved $900,000 in December and the plan omits it, net assets are too low, and Year 2's contributions appear in Year 3. A reader may think that Cub skipped a year. The sponsor looks as if it were neglecting the plan, although it did exactly what it should.",
           "followups": [
-            "How does a tax deduction show a commitment?",
-            "Why is the sponsor's accrued pension cost not enough?",
-            "Does the receivable count toward the funded status?"
+            "What evidence should an auditor of the plan look for?",
+            "Why is a pattern of past payments good evidence?",
+            "What does the funding policy note tell readers?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-employee-benefit-plans.unpaid-employer-contribution.card-plain": 1,
-        "bar-employee-benefit-plans.unpaid-employer-contribution.card-example": 1,
-        "bar-employee-benefit-plans.unpaid-employer-contribution.card-matters": 1
+        "bar-employee-benefit-plans.unpaid-employer-contribution.card-example": 2,
+        "bar-employee-benefit-plans.unpaid-employer-contribution.card-matters": 2,
+        "bar-employee-benefit-plans.unpaid-employer-contribution.card-detail": 1
       }
     },
     {
@@ -382,37 +390,37 @@
       "hash": "4cd00c4e9b78",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.net-assets-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Start with everything the plan owns, then take off the bills it has not paid. Here the bills are fees it owes and securities it bought but has not paid for yet. What is left is the money available for benefits.\n\nThe surprise is the $4,800,000 of promised benefits, which stays off the list. This statement answers \"how much is there to pay benefits with?\" Subtracting the benefits themselves would answer a different question: how much would be left over once everyone had been paid?",
+          "id": "bar-employee-benefit-plans.net-assets-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Net assets available for benefits is what the plan holds after it settles its own bills. The $5,100,000 is the amount from which benefits can be paid.\n\n**Assets, $5,250,000.** These are investments at fair value, contributions receivable, accrued interest and dividends, and cash. In a defined contribution plan, notes receivable from participants belong here too.\n\n**Liabilities, $150,000.** A plan's liabilities are ordinary ones:\n\n- **Accrued expenses, $30,000:** fees for trustees, recordkeeping, or the audit that have not been paid.\n- **Due to broker, $120,000:** securities bought before year-end and not yet paid for. The securities are already among the investments, so the price owed has to come off.\n\n**Accumulated benefits, $4,800,000.** This is the present value of what participants have earned. It is a kind of obligation, but the statement does not subtract it. The title of the statement explains why: it reports the net assets available **for** benefits, before those benefits. The obligation is reported as separate benefit information.\n\n**The comparison is a different question.** $5,100,000 against $4,800,000 shows that the plan is overfunded by $300,000. An exam question that asks for \"funded status\" wants that. One that asks for \"net assets available for benefits\" stops at $5,100,000.",
           "followups": [
-            "Is this plan overfunded or underfunded?",
-            "Where are the $4,800,000 of accumulated benefits reported?",
-            "Why is an unsettled purchase a liability?"
+            "How would an unsettled sale of bonds appear?",
+            "Does an employer's promised contribution count as an asset?",
+            "What changes net assets from one year to the next?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.net-assets-computation.card-steps.v1",
+          "id": "bar-employee-benefit-plans.net-assets-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with total plan assets:** $5,250,000, which covers investments, receivables, and cash.\n2. **Add up the plan's liabilities.** Fees not yet paid and the amount owed to the broker for securities bought: $30,000 + $120,000 = $150,000.\n3. **Subtract:** $5,250,000 - $150,000 = **$5,100,000**.\n4. **Leave out the accumulated benefits.** The $4,800,000 is reported as separate benefit information, not as a liability here.\n\nThe usual slip is to subtract the $4,800,000 too, which gives $300,000. That is a real figure, but it is the amount by which the plan is overfunded, not its net assets.",
+          "text": "1. **Total plan assets:** $5,250,000. This includes investments, receivables, and cash.\n2. **Total liabilities.** Unpaid fees and the amount owed to the broker: $30,000 + $120,000 = $150,000.\n3. **Subtract:** $5,250,000 - $150,000 = **$5,100,000** net assets available for benefits.\n4. **Set aside the accumulated benefits.** The $4,800,000 is benefit information, not a liability on this statement.\n5. **Check the meaning.** The answer should be a little less than total assets, because a plan's own bills are small.\n\nAn easy mistake is to subtract the $4,800,000 as well, which gives $300,000. That number is real, but it is the amount by which the plan is overfunded. Another is to leave out the $120,000 because the purchase has not settled, which gives $5,220,000. The securities bought are already in the $5,250,000, so the plan would be counting them without the debt.",
           "followups": [
-            "What if the plan had also sold securities before year-end?",
-            "Would participant loans count as assets here?",
-            "What would underfunded look like with these numbers?"
+            "What if accrued expenses had been left out?",
+            "What if the accumulated benefits were $5,600,000?",
+            "Which liabilities might a plan that borrows report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.net-assets-computation.card-matters.v2",
+          "id": "bar-employee-benefit-plans.net-assets-computation.card-matters.v3",
           "preset": "card-matters",
-          "text": "Subtract the benefits as a liability, and the plan would report $5,100,000 - $4,800,000 = $300,000. Retirees would think their pension fund was nearly empty. Kept apart, the two figures can be compared, and the comparison is what tells people whether the plan can pay.\n\nThe small liabilities count as well. The securities behind the $120,000 due to the broker are already in investments. Leave the debt out, and the plan is counting something it has not paid for. Its net assets would look $120,000 larger than they are, and it would seem better funded than it is.",
+          "text": "Two mistakes on this statement mislead readers in opposite directions, and one of them can start a panic.\n\n**Subtracting the benefits.** Suppose the accountant for the plan on the card reports $300,000 of \"net assets available for benefits.\" Retirees who are paid $400,000 a year in total read that the fund has less than one year of payments left. In fact, it holds $5,100,000 and has more than it needs for everything earned so far. Workers may retire early to get their money out, or demand contributions that the sponsor does not owe.\n\n**Leaving out the plan's own debts.** Suppose the accountant forgets the $120,000 due to the broker. Net assets are reported at $5,220,000, and the plan seems to be overfunded by $420,000, not $300,000. The sponsor may contribute less next year because of money that belongs to a broker. The error is smaller, but it points in the comfortable direction, so people are less likely to question it.\n\nKeeping the two amounts in separate places lets each answer its own question: what is there, and what has been promised. Readers can then compare them, and they can also see when one changes and the other does not.",
           "followups": [
-            "Where is the benefit obligation reported instead?",
-            "What other liabilities can a plan have?",
-            "Why are benefits measured at present value?"
+            "Where is the accumulated benefit information reported?",
+            "Why are benefits discounted to present value?",
+            "How does overfunding affect the sponsor's contributions?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -420,8 +428,9 @@
       ],
       "versions": {
         "bar-employee-benefit-plans.net-assets-computation.card-plain": 1,
-        "bar-employee-benefit-plans.net-assets-computation.card-steps": 1,
-        "bar-employee-benefit-plans.net-assets-computation.card-matters": 2
+        "bar-employee-benefit-plans.net-assets-computation.card-steps": 3,
+        "bar-employee-benefit-plans.net-assets-computation.card-matters": 3,
+        "bar-employee-benefit-plans.net-assets-computation.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "277291566e6e",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.trade-date-basis.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Once you agree to sell your car at a fixed price, you no longer care what happens to its value. That is the buyer's worry now, even if the money and the keys change hands on Friday.\n\nSecurities work the same way. When the order goes through on December 30, the price is locked. From then on the plan does not have bonds that may rise or fall. It has $80,000 coming. The settlement a few days later is only delivery, so the books follow the day of the deal.",
+          "id": "bar-employee-benefit-plans.trade-date-basis.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A plan records a trade on the day the order is executed. On that day, the price is fixed, and the gain or loss from later price changes passes to the other side. Settlement, when cash and securities change hands, only completes the exchange.\n\n**An unsettled sale.** The bonds leave investments. In their place is a receivable from the broker for the price, $80,000.\n\n**An unsettled purchase.** The securities enter investments, at their fair value on the reporting date. The unpaid price is a liability, due to the broker.\n\n**Effect on net assets.** For the sale, almost none: one asset replaces another. What changes is the **mix**, with investments lower and receivables higher.\n\n**When settlement date is acceptable.** Only when it makes no real difference. For trades that settle after the reporting date, both of these must be true:\n\n- the fair value of the securities does not change significantly between the trade date and the reporting date;\n- the trades do not significantly affect the composition of the plan's assets.\n\n**What misleads candidates** is the custodian's year-end list. It may still show the bonds, because they have not been delivered. That list is evidence of what is in custody, not of what the plan has at stake.\n\nAn exam question may ask for total investments, receivables, or net assets. Work out which one it wants before you decide whether the trade matters to the answer.",
           "followups": [
-            "How does an unsettled purchase appear?",
-            "When is settlement-date accounting acceptable?",
-            "Does the sale change net assets?"
+            "What if the bonds' price changes before settlement?",
+            "Is the broker receivable part of investments?",
+            "How are investments shown on the statement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.trade-date-basis.card-example.v1",
+          "id": "bar-employee-benefit-plans.trade-date-basis.card-example.v2",
           "preset": "card-example",
-          "text": "On December 29, the Panda Industries Pension Plan buys stock for $150,000, to settle on January 2. On December 31 the stock is worth $153,000.\n\nThe plan's year-end statement shows the stock in investments at its fair value of $153,000, and a liability of $150,000 due to the broker. Net assets are up by $3,000, the gain since the trade.\n\nHad Panda waited for settlement, both the stock and the debt would be missing, and so would the $3,000 gain that the plan had already earned.",
+          "text": "At December 31, Year 2, the custodian of the Kodiak Co. Pension Plan lists investments worth $10,000,000. Two trades have not settled.\n\n1. **Sale of stock for $400,000,** made December 30. The custodian still lists the stock, at $400,000. Take it out: $10,000,000 - $400,000 = $9,600,000. Add a **receivable of $400,000**.\n2. **Purchase of bonds for $250,000,** made December 31, when they are worth $250,000. The custodian does not list them yet. Add them: $9,600,000 + $250,000 = **$9,850,000** of investments. Add a **liability of $250,000**.\n3. **Net effect.** $9,850,000 + $400,000 - $250,000 = $10,000,000. The total is unchanged, but the lines are not.\n\n**Change one fact.** By December 31, the stock that Kodiak's plan sold has fallen, and the custodian lists it at $370,000. The receivable is still $400,000. The $30,000 drop belongs to the buyer, and a plan on the settlement date basis would have reported it as its own.",
           "followups": [
-            "What if the stock had fallen to $145,000?",
-            "Where does the $3,000 gain appear?",
-            "How would an unsettled sale look instead?"
+            "What if the purchased bonds had risen to $260,000?",
+            "Could Kodiak's plan use the settlement date here?",
+            "Where do realized gains on the sale appear?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.trade-date-basis.card-matters.v1",
+          "id": "bar-employee-benefit-plans.trade-date-basis.card-matters.v2",
           "preset": "card-matters",
-          "text": "Waiting for settlement lets the year-end picture show investments that the plan no longer has a stake in. If those $80,000 of bonds fell in price on December 31, a plan still carrying them would report a loss that belongs to the buyer.\n\nThe mix matters too. A plan that sold most of its stock on December 30 to get out of a risky market would still appear to be full of stock. Participants reading about concentrations and risk would be looking at a portfolio from last week. With large trades near year-end, that can change how safe the plan seems.",
+          "text": "A few days between trade and settlement seem harmless until a large trade falls across year-end.\n\nSuppose the trustees of the Bear Co. Pension Plan decide that stocks have become too risky. On December 29, they sell $12,000,000 of stock out of a $20,000,000 portfolio, to settle on January 2. On December 31, the stock market falls by 10%.\n\nIf the plan waits for settlement:\n\n- It reports $12,000,000 less 10%, or $10,800,000, of stock that it had already sold.\n- Net assets are $1,200,000 too low, a loss that belongs to the buyers.\n- The statement shows a plan heavily invested in stocks, just when its trustees had got out of them.\n\nParticipants would criticize the trustees for a loss they avoided. An actuary or a lender would plan around the wrong assets.\n\nWith an unsettled **purchase**, waiting hides a debt. Suppose the plan had bought $5,000,000 of securities on December 30 and left both sides out. Net assets might be nearly right, but readers would not know that $5,000,000 of cash was already spoken for. The trade date avoids all of this because it follows the decision, and it is the decision that changes the risk.",
           "followups": [
-            "What two conditions allow settlement-date accounting?",
-            "How are plan investments disclosed by type?",
-            "What line does the broker receivable go on?"
+            "Which note describes the risks in a plan's investments?",
+            "When would settlement-date accounting be close enough?",
+            "How does fair value apply to unsettled purchases?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-employee-benefit-plans.trade-date-basis.card-plain": 1,
-        "bar-employee-benefit-plans.trade-date-basis.card-example": 1,
-        "bar-employee-benefit-plans.trade-date-basis.card-matters": 1
+        "bar-employee-benefit-plans.trade-date-basis.card-example": 2,
+        "bar-employee-benefit-plans.trade-date-basis.card-matters": 2,
+        "bar-employee-benefit-plans.trade-date-basis.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "f66e93e8b0b2",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.additions-vs-deductions.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Money gets bigger inside a plan in two ways: the investments do well, or somebody puts more in. It gets smaller in two ways: people receive their benefits, or the plan pays to be run. Everything on the statement is one of those four.\n\nThe plan has no revenue or expenses, because it is not trying to earn a profit. It is only holding money for people, so the words are additions and deductions.\n\nA rollover is someone bringing savings from an old employer's plan. It counts as an addition because it is new money to this plan.",
+          "id": "bar-employee-benefit-plans.additions-vs-deductions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Anything that makes net assets larger is an addition, and anything that makes them smaller is a deduction. A plan has no revenues or expenses in the usual sense, because it holds money for others and does not try to earn a profit.\n\n**Additions come from two sources:**\n\n- **The investments:** interest, dividends, rents, and net appreciation in fair value, realized and unrealized together.\n- **People and employers:** employer contributions, participant contributions, and rollovers. A rollover is money that an employee brings from an earlier employer's plan, so it is typical of a defined contribution plan.\n\n**Deductions are also two kinds:** benefits paid, and the cost of running the plan, such as trustee, recordkeeping, audit, and legal fees.\n\n**If investments fall in value,** the line becomes net **depreciation**, and it reduces investment income.\n\n**What belongs in neither group** is money that moves inside the plan:\n\n- a new loan to a participant, and repayments of principal;\n- the forfeited part of a departing participant's account;\n- a purchase or sale of investments at fair value.\n\nThese are tempting distractors on the exam, because cash or accounts move in each case. Ask whether the plan's **total** changed.\n\nA loan that defaults does change the total. It is treated as a distribution, so it is a deduction for benefits paid. Interest on participant loans is an addition, usually on its own line.",
           "followups": [
-            "What if investments lose value during the year?",
-            "Is a loan to a participant a deduction?",
-            "Are forfeited balances an addition?"
+            "How do additions and deductions lead to ending net assets?",
+            "Is an unpaid employer contribution an addition?",
+            "Which additions does a pension plan usually not have?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.additions-vs-deductions.card-example.v1",
+          "id": "bar-employee-benefit-plans.additions-vs-deductions.card-example.v2",
           "preset": "card-example",
-          "text": "In Year 2, these things happen in the Grizzly Inc. 401(k) Plan:\n\n- Grizzly's matching contributions of $300,000: an addition\n- A new employee's $45,000 moved from an old employer's plan: an addition, as a rollover\n- $20,000 of recordkeeping fees: a deduction\n- $60,000 lent to participants: neither, because the plan swaps investments for notes receivable\n- $250,000 paid to a retiree: a deduction\n\nThe change from these items is $300,000 + $45,000 - $20,000 - $250,000 = **$75,000**, a net increase. The loans moved money around without changing the total.",
+          "text": "The Cub Co. 401(k) Plan reports these events for Year 2.\n\n1. **Employees contribute $400,000,** and Cub matches with $150,000: additions of $550,000.\n2. **A new hire moves $30,000** from an old employer's plan: a rollover, an addition.\n3. **Dividends of $45,000 and net appreciation of $125,000:** additions of $170,000.\n4. **A participant borrows $20,000:** neither. Investments go down, and notes receivable go up.\n5. **Retirees receive $310,000, and fees are $15,000:** deductions of $325,000.\n\nNet increase: $550,000 + $30,000 + $170,000 - $325,000 = **$425,000**.\n\n**Change one fact.** The borrower in item 4 leaves Cub and stops paying, with the whole $20,000 still owed. The plan treats the balance as a distribution. Benefits paid rise to $330,000, and the net increase falls to $405,000. The loan had no effect when it was made, but it does now.",
           "followups": [
-            "What happens if one of those loans defaults?",
-            "Where would dividends on the funds go?",
-            "Would a pension plan report rollovers?"
+            "What if the market had fallen by $125,000 instead?",
+            "Where does interest on the $20,000 loan go?",
+            "What if Cub's match was unpaid at year-end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.additions-vs-deductions.card-matters.v1",
+          "id": "bar-employee-benefit-plans.additions-vs-deductions.card-matters.v2",
           "preset": "card-matters",
-          "text": "The split shows whether a plan is growing because its investments work or because people keep paying in. Suppose a plan's net assets rose by $1 million, but contributions were $3 million. Something ate $2 million, and the statement shows whether it was benefits, fees, or a falling market.\n\nSorting an item wrongly hides that. If a participant loan were called a deduction, the plan would seem to have paid benefits it did not pay. If fees were netted against investment income, participants would never see what the managers charge, and those fees come out of their retirement money year after year.",
+          "text": "The labels tell participants why their plan is growing or shrinking. A wrong label gives them the wrong reason, even when the total is right.\n\nSuppose the Grizzly Inc. 401(k) Plan earns $900,000 on its investments and pays $250,000 in fees. The accountant subtracts the fees from the investment income and reports one addition of $650,000.\n\n- Net assets are correct, so no check catches it.\n- Participants see a lower return and blame the market or their choice of funds.\n- Nobody asks why running the plan takes more than a quarter of what the investments earn. The fees go on, year after year, out of retirement accounts.\n\nAnother mislabeling makes a plan look as if it were emptying. Suppose $600,000 of new participant loans are reported as benefits paid. Deductions jump, and the sponsor concludes that many employees are retiring. Next year, repayments of $400,000 come in as \"contributions,\" and saving seems to have improved.\n\nNone of that happened. The money never left the plan, and the sponsor may have changed its match or its budget because of it. Loans belong on the statement of net assets, as notes receivable, and only the interest on them is an addition.",
           "followups": [
-            "How do I get from beginning to ending net assets?",
-            "What does net appreciation include?",
-            "Which additions are usually the largest in a 401(k)?"
+            "Why doesn't a plan prepare an income statement?",
+            "When does a participant loan become a deduction?",
+            "What do administrative expenses include?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-employee-benefit-plans.additions-vs-deductions.card-plain": 1,
-        "bar-employee-benefit-plans.additions-vs-deductions.card-example": 1,
-        "bar-employee-benefit-plans.additions-vs-deductions.card-matters": 1
+        "bar-employee-benefit-plans.additions-vs-deductions.card-example": 2,
+        "bar-employee-benefit-plans.additions-vs-deductions.card-matters": 2,
+        "bar-employee-benefit-plans.additions-vs-deductions.card-detail": 1
       }
     },
     {
@@ -523,37 +534,37 @@
       "hash": "e381f441b0f8",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.net-appreciation-definition.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Suppose you sold one stock this year for $40,000 more than it was worth when the year began, while another stock you still own dropped by $25,000. How did prices treat you overall? You are up $15,000.\n\nThat is all net appreciation means: the total effect of price changes, whether you cashed them in or not. The plan carries its investments at current prices, so selling one does not make its gain any more real than the gain on one it keeps.\n\nInterest and dividends are income paid to you for holding the investments, so they get their own lines.",
+          "id": "bar-employee-benefit-plans.net-appreciation-definition.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Net appreciation is the total effect of price changes on the plan's investments during the year. It does not matter whether the plan sold them.\n\n**Why the two are combined.** Plan investments are at fair value at every year-end. A price change is therefore already in net assets, whether or not there was a sale. If a stock rises by $40,000, the plan is $40,000 better off on that day. Selling it only turns the stock into cash.\n\n**How much counts this year.** Only the change since the beginning of the year (or since the purchase, if later) does. Earlier changes were counted in earlier years, so starting again from the original cost would count them twice.\n\n**What is not in the line.** Interest and dividends are payments received for holding the investments, and they have their own lines. All of these together make up investment income. Participant loans are not investments, so nothing about them belongs here.\n\n**If losses are larger,** the line is net **depreciation**, and it reduces the additions.\n\n**One line is enough.** Plans used to break net appreciation down by type of investment. ASU 2015-12 removed that requirement, and older study materials may still list it.\n\nOn the exam, a choice of $40,000 tests whether you think unrealized losses wait for a sale. In a benefit plan, they never do. The rule here is simpler than the one for a company's available-for-sale securities.",
           "followups": [
-            "What if the losses were larger than the gains?",
-            "Does the plan disclose appreciation by type of investment?",
-            "Where do interest and dividends appear?"
+            "Which other additions does a plan report?",
+            "How does net depreciation appear on the statement?",
+            "Are any plan investments not at fair value?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.net-appreciation-definition.card-steps.v1",
+          "id": "bar-employee-benefit-plans.net-appreciation-definition.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the gain on investments sold:** $40,000, realized.\n2. **Bring in the change on investments still held:** a loss of $25,000, unrealized. Plan investments are at fair value, so it counts this year.\n3. **Combine them:** $40,000 - $25,000 = **$15,000**, one line among the additions.\n\nTwo slips are common. One is to report only the $40,000, on the idea that a loss is not a loss until you sell. The other is to add interest and dividends to the line. They are investment income as well, but reported separately.",
+          "text": "1. **Realized part.** Investments sold during the year gained $40,000.\n2. **Unrealized part.** Investments still held fell by $25,000. They are carried at fair value, so the loss counts this year.\n3. **Combine.** $40,000 - $25,000 = **$15,000** net appreciation, on one line among the additions.\n4. **Leave out other income.** Interest and dividends are reported on lines of their own.\n5. **Check the sign.** The gain is larger than the loss, so it is appreciation. If the loss had been $60,000, the result would be net **depreciation** of $60,000 - $40,000 = $20,000.\n\nAn easy mistake is to answer $40,000, because the loss \"has not happened yet.\" With investments at fair value, it has: the plan holds assets worth $25,000 less. Another is to add the two amounts, $40,000 + $25,000 = $65,000, as if an unrealized loss were another gain. Read each word before you combine.",
           "followups": [
-            "What if the unrealized amount were a $60,000 loss?",
-            "How is depreciation shown on the statement?",
-            "Are changes on participant loans included here?"
+            "What if the plan also earned $10,000 of dividends?",
+            "How does this line affect ending net assets?",
+            "Would selling the losing investments change the total?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.net-appreciation-definition.card-matters.v2",
+          "id": "bar-employee-benefit-plans.net-appreciation-definition.card-matters.v3",
           "preset": "card-matters",
-          "text": "If only realized gains counted, a manager could shape the year's result by choosing what to sell: cash in the winners, keep the losers, and report $40,000 when the portfolio really gained $15,000. Participants would think that their fund had done nearly three times as well as it did.\n\nOne combined line removes that trick, because it is the same whatever was sold. It also saves plans from sorting thousands of trades into realized and unrealized for readers who care about only one thing: how much the investments' value changed while the plan held them.",
+          "text": "If only sales counted, whoever manages the money could decide what the year looked like.\n\nSuppose the Panda Industries Pension Plan holds two groups of stock. One has gained $3,000,000 this year, and the other has lost $2,800,000. The true result is a gain of $200,000. A manager whose fee depends on \"realized gains\" sells the first group and keeps the second.\n\n- The plan would report $3,000,000, fifteen times the real gain.\n- The manager collects a fee on it, paid from the plan's assets.\n- The sponsor decides that all is well and lowers next year's contribution.\n- The plan is left holding the stocks that did badly, chosen for the report and not for the retirees.\n\nWith one combined line, the result is $200,000 whatever was sold. There is nothing to gain by choosing, so investment decisions can be made for better reasons.\n\nIt also makes plans comparable. Two plans with the same portfolio report the same appreciation, even if one traded every week and the other did nothing. A participant or trustee can compare the line with a market index and ask a fair question: did our investments do about as well as they should have, given what we paid to have them managed?",
           "followups": [
-            "How does net appreciation change ending net assets?",
-            "Why are plan investments at fair value?",
-            "Must gains be broken down by type of investment?"
+            "Must a plan show appreciation by type of investment?",
+            "Where are investment management costs reported?",
+            "Who bears the loss when a pension plan's stocks fall?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -561,8 +572,9 @@
       ],
       "versions": {
         "bar-employee-benefit-plans.net-appreciation-definition.card-plain": 1,
-        "bar-employee-benefit-plans.net-appreciation-definition.card-steps": 1,
-        "bar-employee-benefit-plans.net-appreciation-definition.card-matters": 2
+        "bar-employee-benefit-plans.net-appreciation-definition.card-steps": 3,
+        "bar-employee-benefit-plans.net-appreciation-definition.card-matters": 3,
+        "bar-employee-benefit-plans.net-appreciation-definition.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "a6a51c09937c",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.changes-in-net-assets-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "It works like a bathtub. You know how much was in it at the start of the year, how much ran in, and how much drained out, so you know how much is in it now.\n\nInterest, rising prices, and contributions ran in: $1,400,000. Benefits and fees drained out: $1,000,000. The level rose by $400,000, from $8,000,000 to $8,400,000.\n\nNotice that the plan paid out more in benefits than it took in as contributions. Investment results made up the difference, which is what a pension fund's investments are there for.",
+          "id": "bar-employee-benefit-plans.changes-in-net-assets-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Ending net assets are beginning net assets plus the year's additions minus its deductions. The computation is simple. The questions test whether each item is on the right side, or belongs in it at all.\n\n**Additions, $1,400,000.** Interest of $300,000 and contributions of $600,000 brought in cash. The $500,000 of net appreciation did not, but it counts in full, because investments are at fair value.\n\n**Deductions, $1,000,000.** Benefits of $900,000 went to participants, and $100,000 paid for running the plan.\n\n**What it says about this plan.** Contributions were $300,000 less than benefits. Investment results of $800,000 covered that and the expenses, and left $400,000. That is normal for a mature plan, whose investments are meant to pay for much of the benefits.\n\n**The tie to the other statement.** The $8,400,000 has to equal assets minus liabilities at year-end. The two statements share that number, so either can be used to check the other.\n\n**Items added to make you stumble:**\n\n- **Accumulated plan benefits.** They are never part of this computation.\n- **Loans to participants and forfeitures.** They move money within the plan.\n- **An employer contribution approved but unpaid.** It **is** an addition if it was a receivable at year-end.\n\nA question may also give the ending balance and ask for a missing item, such as benefits paid. Use the same equation and solve for it.",
           "followups": [
-            "What if the market had fallen by $500,000?",
-            "How does this tie to the other statement?",
-            "Would a loan to a participant change the total?"
+            "What if the investments had lost $500,000?",
+            "How do rollovers affect the total?",
+            "What does the plan report about promised benefits?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.changes-in-net-assets-computation.card-steps.v1",
+          "id": "bar-employee-benefit-plans.changes-in-net-assets-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add what increased net assets.** Interest, appreciation, and contributions: $300,000 + $500,000 + $600,000 = $1,400,000.\n2. **Add what decreased them.** Benefits and expenses: $900,000 + $100,000 = $1,000,000.\n3. **Find the net change:** $1,400,000 - $1,000,000 = $400,000, an increase.\n4. **Roll forward from the opening balance:** $8,000,000 + $400,000 = **$8,400,000**.\n\nThe slip to watch for is leaving out the $500,000 of appreciation because nothing was sold. The plan's investments are at fair value, so price changes count in the year they happen. Without it, you would get $7,900,000, and the total would not agree with the statement of net assets.",
+          "text": "1. **Additions.** Interest, appreciation, and contributions: $300,000 + $500,000 + $600,000 = $1,400,000.\n2. **Deductions.** Benefits and expenses: $900,000 + $100,000 = $1,000,000.\n3. **Net change.** $1,400,000 - $1,000,000 = $400,000 increase.\n4. **Ending net assets.** $8,000,000 + $400,000 = **$8,400,000**.\n5. **Check by source.** Investments added $800,000. People took out more than they put in: $600,000 - $900,000 = -$300,000. Expenses took $100,000. The total is $800,000 - $300,000 - $100,000 = $400,000.\n\nAn easy mistake is to leave out the $500,000 of appreciation because nothing was sold. That gives $7,900,000 and turns a good year into a loss. Another is to stop at step 3 and answer $400,000. That is the net increase, and the question asks for the ending balance.",
           "followups": [
-            "What if some contributions were still unpaid at year-end?",
-            "How would a rollover change this computation?",
-            "Which line is the largest deduction in most plans?"
+            "How would I find benefits paid if they were missing?",
+            "What if a $50,000 contribution was still receivable?",
+            "What if a $10,000 participant loan defaulted?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.changes-in-net-assets-computation.card-matters.v1",
+          "id": "bar-employee-benefit-plans.changes-in-net-assets-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "The roll-forward is a check as well as a statement. The $8,400,000 must equal the assets less the liabilities counted on December 31. If it does not, a contribution, a payment, or a change in value has been missed, and in a trust that holds other people's retirement money, missing amounts need an explanation.\n\nIt also shows how much the plan leans on the market. Here contributions of $600,000 did not cover $900,000 of benefits. In a flat year, net assets would shrink, and a sponsor who sees that early can plan to pay in more, before pensioners have reason to worry.",
+          "text": "The computation proves the year-end figure, and it also shows how long the plan can go on as it is.\n\n**As a proof.** Suppose the plan on the card counts assets less liabilities at year-end and gets $8,150,000, not $8,400,000. A difference of $250,000 has to have a cause: a contribution recorded and never received, benefits paid and not recorded, or money that someone took. Without the roll-forward, the plan would simply report $8,150,000, and the participants would never learn that anything was missing.\n\n**As a warning.** Suppose the sponsor, Koala Co., looks only at the increase of $400,000 and cuts its contribution from $600,000 to $300,000. Next year, the market is flat, so there is no appreciation:\n\n- Additions are $300,000 + $300,000 = $600,000.\n- Deductions are still $1,000,000.\n- Net assets fall by $400,000.\n\nA few years like that, and the plan is underfunded. If it is a pension plan, Koala must make up the difference, at a time when it may be short of cash itself.\n\nThe line for appreciation was the clue. A plan that grew only because prices rose has not shown that its contributions are enough.",
           "followups": [
-            "Who bears the risk when investments do badly?",
-            "What does the plan report about promised benefits?",
-            "Where do administrative expenses appear?"
+            "Who must act if a pension plan's assets keep shrinking?",
+            "How is net appreciation measured?",
+            "Why isn't a statement of cash flows required too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-employee-benefit-plans.changes-in-net-assets-computation.card-plain": 1,
-        "bar-employee-benefit-plans.changes-in-net-assets-computation.card-steps": 1,
-        "bar-employee-benefit-plans.changes-in-net-assets-computation.card-matters": 1
+        "bar-employee-benefit-plans.changes-in-net-assets-computation.card-steps": 3,
+        "bar-employee-benefit-plans.changes-in-net-assets-computation.card-matters": 2,
+        "bar-employee-benefit-plans.changes-in-net-assets-computation.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "82b84a0051c6",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.accumulated-benefit-categories.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A plan's promises are not all equally firm, so they are sorted by how sure they are.\n\nFirmest are the pensions already being paid. Next come benefits that people have locked in by working long enough. They will get them even if they quit tomorrow, though the checks have not started. Last come benefits that newer employees have begun to earn and would lose by leaving too soon.\n\nOnly work already done counts. What an employee may earn over the next ten years is left out, because it has not been earned.",
+          "id": "bar-employee-benefit-plans.accumulated-benefit-categories.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The categories sort what a defined benefit plan has promised by how certain and how near the payments are.\n\n**Vested benefits of participants currently receiving payments.** Retirees and beneficiaries are already being paid. This is the most certain part, and it needs cash now.\n\n**Other vested benefits.** These people have worked long enough to keep their benefits even if they leave tomorrow. They include current employees and former ones who have not started to collect.\n\n**Nonvested benefits.** Employees have earned them by their service so far but would lose them by leaving too soon. They are still included, because most of these employees are expected to stay. The actuary's assumption about turnover allows for those who will not.\n\n**Vested does not mean retired,** and it does not mean paid. It means that the right no longer depends on further work. Exam questions use this by describing a 45-year-old with 15 years of service. That person is in the second category.\n\n**Service to date only.** Benefits that employees may earn in later years are left out of all three.\n\n**Present value.** Each category is discounted for the time until payment and adjusted for assumptions such as life expectancy and retirement age.\n\nTotal vested benefits are the first two categories together. The sum of all three is the figure compared with net assets for funded status. Using only the vested part would make a plan look better funded than it is.",
           "followups": [
-            "What does vested mean in a pension plan?",
-            "Which category is usually largest?",
-            "What assumptions are used to measure these benefits?"
+            "Which assumptions affect these amounts most?",
+            "How do benefits paid change the first category?",
+            "Does a 401(k) plan report vested benefits this way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.accumulated-benefit-categories.card-example.v1",
+          "id": "bar-employee-benefit-plans.accumulated-benefit-categories.card-example.v2",
           "preset": "card-example",
-          "text": "Three people are in the Cub Co. Pension Plan, which vests after five years.\n\n- Pat retired in Year 1 and gets a monthly check. Pat's benefit is in the first category.\n- Lee has worked for twelve years and is still on the job. Lee's benefit so far is vested, in the second.\n- Sam has worked for two years. Sam has earned something, but would lose it by leaving now, so it is nonvested.\n\nThe plan reports the present value of all three, each in its own category. The raises and years of service that Lee and Sam may still add are not included.",
+          "text": "The Bear Co. Pension Plan vests benefits after five years of service. At December 31, Year 2, its actuary sorts the present values.\n\n1. **Retirees receiving checks:** $5,000,000. Already being paid.\n2. **Employees with five years or more:** $3,200,000. Vested, not yet being paid.\n3. **A former employee who left after nine years** and will collect at 65: $100,000. Also vested, so the second category is $3,200,000 + $100,000 = $3,300,000.\n4. **Employees with less than five years:** $700,000. Nonvested.\n\nThe total is $5,000,000 + $3,300,000 + $700,000 = **$9,000,000**, of which $8,300,000 is vested.\n\n**Change one fact.** An employee whose benefit is worth $40,000 completes a fifth year on December 31. The amount moves from the third category to the second. The total is still $9,000,000. Reaching the five years made the benefit more certain, not larger.",
           "followups": [
-            "What happens to the amounts when Sam reaches five years?",
-            "Would Pat's future checks all be counted?",
-            "What if Sam quits next year?"
+            "What if a nonvested employee quits next year?",
+            "Would raises expected next year be included?",
+            "How would I judge whether Bear's plan is overfunded?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.accumulated-benefit-categories.card-matters.v1",
+          "id": "bar-employee-benefit-plans.accumulated-benefit-categories.card-matters.v3",
           "preset": "card-matters",
-          "text": "Two plans can each owe $10 million and be in very different positions. If $9 million of it is owed to people already retired, cash must go out now and every month, and there is little time for investments to recover from a bad year. If most of it is owed to 30-year-olds, some may leave before vesting, and the rest will wait for decades.\n\nLump the categories together, and that difference disappears. Participants would not see how firm their own claim is, and the sponsor could be caught short of cash, or could invest money needed next month as if it were needed in 30 years.",
+          "text": "Two plans can owe the same total and face very different years ahead. The categories are where a reader sees it.\n\nSuppose the Polar Inc. and Kodiak Co. pension plans each report accumulated benefits of $30,000,000 and net assets of $28,000,000.\n\n- **Polar's:** $27,000,000 is owed to people already receiving payments.\n- **Kodiak's:** $4,000,000 is, and most of the rest belongs to employees in their thirties and forties.\n\nBoth are short by $2,000,000. But Polar's plan must pay out large amounts every month. If the market falls by 20%, it has to sell investments at low prices to meet the payments, and little time is left to recover. Polar should hold safer assets and may need to contribute soon. Kodiak's plan has decades.\n\nIf the plans gave only the total, Polar's retirees would not know how exposed they are, and Polar's lenders would treat the two companies alike. A trustee could also copy Kodiak's portfolio of stocks, which suits a young group of employees, and lose money that is due next month.\n\nThe split between vested and nonvested tells participants something too: how much of the promise no longer depends on people staying in their jobs.",
           "followups": [
-            "Where is this information presented?",
-            "Who gets paid first if the plan terminates?",
-            "What changes the present value during a year?"
+            "Who has first claim if a plan terminates?",
+            "Where may the plan present these categories?",
+            "What does the PBGC guarantee?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-employee-benefit-plans.accumulated-benefit-categories.card-plain": 1,
-        "bar-employee-benefit-plans.accumulated-benefit-categories.card-example": 1,
-        "bar-employee-benefit-plans.accumulated-benefit-categories.card-matters": 1
+        "bar-employee-benefit-plans.accumulated-benefit-categories.card-example": 2,
+        "bar-employee-benefit-plans.accumulated-benefit-categories.card-matters": 3,
+        "bar-employee-benefit-plans.accumulated-benefit-categories.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "8650744547ed",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.plan-funded-status.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Imagine that everything the plan has promised so far had to be covered by the money it holds today. Would it be enough? Here the promises are worth $5,600,000, and there is $5,100,000 to meet them, so the plan falls $500,000 short.\n\nThat does not mean that checks will bounce tomorrow. Most of the benefits are due years from now, and the investments may grow or the sponsor may pay in more. But as things stand, the plan has promised more than it can cover.",
+          "id": "bar-employee-benefit-plans.plan-funded-status.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Funded status compares what the plan has with what it has promised so far. The plan has $5,100,000 and has promised benefits worth $5,600,000 today, so it is $500,000 short.\n\n**Net assets available for benefits** already have the plan's own liabilities taken off, such as unpaid fees. Do not subtract those again.\n\n**Accumulated plan benefits** are the actuarial present value of benefits earned to date. Use the total of all three categories, nonvested included.\n\n**The same date.** Beginning-of-year benefits must be compared with beginning-of-year net assets. That is why a plan that measures benefits at the beginning of the year has to present net assets at that date too.\n\n**What underfunded does and does not mean.** The plan can go on paying benefits, because most of them are due years from now. But at today's values, the assets will not cover everything that has been earned. The gap closes only if the sponsor contributes more, the investments do better than assumed, or the obligation falls.\n\n**The obligation is an estimate.** A higher discount rate lowers it and can close a gap on paper with no new money.\n\n**Only defined benefit plans have a funded status.** In a 401(k) plan, claims and assets are the same accounts.\n\nThis is also not the funded status on the **sponsor's** balance sheet. That one follows ASC 715 and uses a different measure of the obligation.",
           "followups": [
-            "Who has to make up the shortfall?",
-            "Would a change in the discount rate close the gap?",
-            "Does a 401(k) plan have a funded status?"
+            "Is funded status shown on the statement of net assets?",
+            "What if the discount rate went up?",
+            "How does the funding policy relate to the gap?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.plan-funded-status.card-steps.v1",
+          "id": "bar-employee-benefit-plans.plan-funded-status.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the resources:** net assets available for benefits, $5,100,000. Liabilities such as unpaid fees have already come off this figure.\n2. **Take the obligation at the same date:** accumulated plan benefits, $5,600,000.\n3. **Compare them:** $5,100,000 - $5,600,000 = -$500,000. The obligation is larger, so the plan is **underfunded by $500,000**.\n\nDates matter in step 2. A plan may measure its benefits at the beginning of the year, and setting January's obligation against December's assets would mix in a year of contributions and market changes. Compare January with January, or December with December.",
+          "text": "1. **What the plan has.** Net assets available for benefits: $5,100,000.\n2. **What it has promised.** Accumulated plan benefits at the same date: $5,600,000.\n3. **Compare.** $5,600,000 - $5,100,000 = $500,000. The promises are larger, so the plan is **underfunded by $500,000**.\n4. **Express it as a percentage, if asked.** $5,100,000 ÷ $5,600,000 = about 91%. The plan has about 91 cents for each dollar of benefits earned.\n5. **Check the dates.** Both amounts must be from the same day.\n\nAn easy mistake is in the direction. A candidate finds the $500,000 and calls the plan overfunded, because net assets sound like a surplus. Net assets are what is available **before** benefits, so they have to be larger than the benefits for the plan to be overfunded. Another is to use only the vested benefits, which makes the shortfall look smaller than it is.",
           "followups": [
-            "What if net assets were $6,000,000 instead?",
-            "Which benefits are included in the $5,600,000?",
-            "Is the funded status a line on a statement?"
+            "What if the sponsor contributed $700,000 tomorrow?",
+            "What if the $5,600,000 were from the start of the year?",
+            "Which benefits are in the accumulated amount?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.plan-funded-status.card-matters.v1",
+          "id": "bar-employee-benefit-plans.plan-funded-status.card-matters.v2",
           "preset": "card-matters",
-          "text": "For people in the plan, a $500,000 shortfall means that part of their pension depends on the sponsor staying healthy enough to pay in more. If the company fails first, they may not get everything they were promised.\n\nFor the sponsor's investors and lenders, it is a claim on future cash. Money sent to fill the gap cannot go to dividends, debt, or new equipment. And because the plan's own statements list net assets and benefits separately, nobody subtracts one from the other for you. A reader who stops at \"$5,100,000 available for benefits\" misses the bad news.",
+          "text": "A shortfall is a claim on the sponsor's future cash and a risk for everyone who is counting on a pension. The plan reports the two amounts, but a reader has to put them together.\n\nSuppose Grizzly Inc. sponsors the plan on the card. A local bank reads the statement of net assets, sees \"$5,100,000 available for benefits,\" and concludes that the pension plan is in good shape. It lends Grizzly $2,000,000.\n\n- The plan needs $500,000 more, and Grizzly has to supply it over the next few years.\n- That cash was in the bank's forecast as money for loan payments.\n- A 10% fall in the plan's investments would add about $510,000 to the shortfall and roughly double it.\n\nThe participants have more to lose. If Grizzly fails while the gap is open, the plan cannot pay everything it promised. The PBGC guarantees certain benefits, not necessarily all of them.\n\nMixing dates can hide the problem as well. If benefits at the start of the year were $5,000,000, a careless reader would compare them with $5,100,000 at the end and report a surplus of $100,000. During the year, employees earned more, and that part is left out.",
           "followups": [
-            "What does the PBGC guarantee?",
-            "How can an amendment change the funded status?",
-            "What does the funding policy note tell me?"
+            "What does the plan's termination note explain?",
+            "How can a plan amendment widen the gap?",
+            "What could close the gap?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-employee-benefit-plans.plan-funded-status.card-plain": 1,
-        "bar-employee-benefit-plans.plan-funded-status.card-steps": 1,
-        "bar-employee-benefit-plans.plan-funded-status.card-matters": 1
+        "bar-employee-benefit-plans.plan-funded-status.card-steps": 3,
+        "bar-employee-benefit-plans.plan-funded-status.card-matters": 2,
+        "bar-employee-benefit-plans.plan-funded-status.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "2903ee814085",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.participant-loan-effect.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Borrowing from your own 401(k) is like taking money from your savings jar and leaving a signed note in its place. The jar holds less cash, but it also holds your promise to put the money back. Its total has not changed.\n\nAs you repay, cash goes back in and the note shrinks. Again, the total stays the same.\n\nThe interest is different. It is extra money that was never in the jar, so it makes the total bigger. That is why only the interest appears on the plan's statement of changes.",
+          "id": "bar-employee-benefit-plans.participant-loan-effect.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A new loan trades one plan asset for another. The plan sells investments, gives the participant the cash, and receives a promise to repay the same amount.\n\n**The loan.** Investments go down, and notes receivable from participants go up by the same amount. Net assets do not move.\n\n**Repayment of principal.** It is the reverse. The note gets smaller, and the cash is invested again in the participant's account.\n\n**Interest.** The participant pays more than was borrowed. The extra is new money to the plan, so it is an **addition**. Plans usually give it its own line, \"interest income on notes receivable from participants,\" because the loan is not an investment.\n\n**Why it is not a benefit paid.** The participant received cash, and that makes many candidates choose a deduction. But a benefit is money that the participant keeps. This money has to come back.\n\n**When that changes.** If the participant stops paying and the loan goes into default, the unpaid balance is treated as a distribution. Then it is a deduction for benefits paid, and net assets fall.\n\n**On the exam,** a question may ask for the effect on **investments**, on **net assets**, or on the statement of changes. The loan lowers investments but not net assets. So the same facts can have the answers \"decrease,\" \"no effect,\" and \"not reported.\" Read which one is wanted.",
           "followups": [
-            "What if I never pay the loan back?",
-            "Is the loan reported as one of the plan's investments?",
-            "Who ends up with the interest I pay?"
+            "How is the note measured at year-end?",
+            "Is interest that is owed but unpaid included?",
+            "Who receives the interest that a participant pays?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.participant-loan-effect.card-example.v1",
+          "id": "bar-employee-benefit-plans.participant-loan-effect.card-example.v2",
           "preset": "card-example",
-          "text": "In Year 2, a participant in the Koala Co. 401(k) Plan borrows $10,000. By year-end, the participant has repaid $2,000 of principal and $400 of interest.\n\n- **Loan:** investments fall by $10,000, and notes receivable rise by $10,000. No effect on net assets.\n- **Principal:** notes receivable fall by $2,000, to $8,000, and the cash is reinvested. No effect.\n- **Interest:** $400 comes in, with nothing given up. Net assets rise by **$400**.\n\nThe statement of changes shows only the $400, on its own line for interest on notes receivable from participants.",
+          "text": "The Bear Co. 401(k) Plan has investments of $500,000 and no loans on January 1, Year 2. During the year, Dana borrows $24,000, repays $6,000 of principal, and pays $1,200 of interest. All cash received is invested. Ignore everything else.\n\n1. **Loan.** Investments: $500,000 - $24,000 = $476,000. Notes receivable: $24,000. Total: still $500,000.\n2. **Principal.** Investments: $476,000 + $6,000 = $482,000. Notes receivable: $18,000. Total: still $500,000.\n3. **Interest.** Investments: $482,000 + $1,200 = $483,200. Notes receivable: $18,000. Total: **$501,200**.\n\nThe statement of changes shows one addition, $1,200 of interest on notes receivable from participants. The loan and the repayment do not appear on it.\n\n**Change one fact.** Dana leaves Bear in December and defaults on the $18,000. It comes off notes receivable and is reported as benefits paid. Net assets fall to $483,200.",
           "followups": [
-            "What if the remaining $8,000 goes into default?",
-            "How is the $8,000 measured at year-end?",
-            "Why is the $400 kept apart from investment income?"
+            "What if the interest was owed but unpaid at year-end?",
+            "Would the default affect other participants?",
+            "How would Dana's loan have been disclosed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.participant-loan-effect.card-matters.v1",
+          "id": "bar-employee-benefit-plans.participant-loan-effect.card-matters.v2",
           "preset": "card-matters",
-          "text": "If each loan counted as a benefit paid and each repayment as a contribution, the plan would look far busier than it is. A plan with $2 million of new loans would seem to have paid out $2 million more to retirees, and next year the repayments would look like a jump in savings. Participants and the sponsor would misjudge how fast money is really leaving.\n\nKeeping the interest apart from investment income helps too. It comes from the participants' own pockets, not from the market, so mixing the two would make the plan's investments seem to have earned more than they did.",
+          "text": "Loans create a lot of cash movement. If it reaches the statement of changes, readers see activity that never happened.\n\nSuppose the Koala Co. 401(k) Plan has $3,000,000 of new loans in Year 2 and $1,000,000 of principal repaid. The accountant reports the first as benefits paid and the second as participant contributions.\n\n- Benefits seem to have jumped by $3,000,000. Koala's managers think that experienced employees are leaving and spend money to keep them.\n- Contributions seem to be up by $1,000,000, so they also think that employees are saving more.\n- Net assets are $2,000,000 too low, because the notes that the plan still holds have been left out.\n\nThe truth is the opposite of the second point. Employees are taking savings out to spend now, and many may need help with a budget.\n\nThe separate line for loan interest matters in a smaller way. Suppose the plan's funds earned nothing, and participants paid $150,000 of interest on their loans. Reported as investment income, it suggests that the funds had a fair year. In fact, the participants paid it themselves, out of their own pockets, into their own accounts.",
           "followups": [
-            "When does a loan turn into a benefit paid?",
-            "Where do notes receivable appear on the statement?",
-            "Are loans common in defined benefit plans?"
+            "Which statement shows the balance of participant loans?",
+            "What does a default do to net assets?",
+            "Which other events move money within the plan only?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-employee-benefit-plans.participant-loan-effect.card-plain": 1,
-        "bar-employee-benefit-plans.participant-loan-effect.card-example": 1,
-        "bar-employee-benefit-plans.participant-loan-effect.card-matters": 1
+        "bar-employee-benefit-plans.participant-loan-effect.card-example": 2,
+        "bar-employee-benefit-plans.participant-loan-effect.card-matters": 2,
+        "bar-employee-benefit-plans.participant-loan-effect.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "928d747c190c",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.participant-loan-default.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A loan from your own retirement account is not a loss for the plan as long as you are paying it back. Once you stop, the plan accepts what has happened: you took money out of your account and kept it. That is the same as receiving part of your benefit early.\n\nSo the IOU comes off the books, and the unpaid balance is counted as money paid to you. Nobody else loses anything. Your account is smaller because you have already had the money.",
+          "id": "bar-employee-benefit-plans.participant-loan-default.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Once a participant stops repaying under the terms of the plan, the plan stops treating the balance as money it will get back. The participant has kept part of the account early, so the balance becomes a payment of benefits.\n\n**What the plan records.** Notes receivable from participants go down by the unpaid balance. Benefits paid, a deduction, go up by the same amount. No cash moves on that day, because the cash left when the loan was made.\n\n**Why net assets fall now and not then.** When the loan was made, the plan held a note in place of the cash. At default, the note is gone, and nothing replaces it.\n\n**The three events side by side:**\n\n- new loan: no effect on net assets;\n- repayment of principal: no effect;\n- default: a decrease.\n\n**Why it is not a bad debt.** A bad debt is a loss to a lender. Here the borrower and the owner of the account are the same person. The other participants lose nothing, and the plan has no credit loss to report.\n\n**A common name for it** is a **deemed distribution**. It often follows when an employee leaves, because payments were made through payroll deductions.\n\nOn the exam, a question may ask for a roll-forward of notes receivable: beginning balance, plus new loans, minus principal repaid, minus defaults. Interest is not part of it, unless some has accrued and is unpaid.",
           "followups": [
-            "Why is a default not a bad debt expense?",
-            "What is a deemed distribution?",
-            "Does leaving the employer cause a default?"
+            "How does a default differ from a forfeiture?",
+            "What was the note worth just before the default?",
+            "Does a default reduce the plan's investments?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.participant-loan-default.card-example.v1",
+          "id": "bar-employee-benefit-plans.participant-loan-default.card-example.v2",
           "preset": "card-example",
-          "text": "The Grizzly Inc. 401(k) Plan starts Year 2 with $200,000 of notes receivable from participants. During the year, participants borrow $90,000 and repay $70,000 of principal. One of them leaves the company and stops paying on a $12,000 loan, which goes into default.\n\nNotes receivable at year-end: $200,000 + $90,000 - $70,000 - $12,000 = **$208,000**\n\nThe new loans and the repayments did not touch net assets. The default did: the plan includes $12,000 in benefits paid, and net assets fall by $12,000.",
+          "text": "The Panda Industries 401(k) Plan starts Year 2 with notes receivable from participants of $300,000 and net assets of $5,000,000.\n\n1. **New loans of $110,000.** Notes: $300,000 + $110,000 = $410,000. Net assets: no change.\n2. **Principal repaid, $95,000.** Notes: $410,000 - $95,000 = $315,000. Net assets: no change.\n3. **Defaults of $18,000,** on loans to two people who left Panda. Notes: $315,000 - $18,000 = **$297,000**. Net assets fall by $18,000.\n4. **Benefits paid.** Retirees received $400,000, so the plan reports $400,000 + $18,000 = **$418,000**.\n\nCash paid to retirees was only $400,000. The other $18,000 went out when the loans were made and is counted as a benefit now.\n\n**Change one fact.** The two people keep paying after they leave, as Panda's plan allows. The $18,000 stays in notes receivable, for a balance of $315,000, and benefits paid are $400,000.",
           "followups": [
-            "What if the participant had kept up the payments?",
-            "Is any interest on the loan reported?",
-            "Does the default affect other participants' accounts?"
+            "Would unpaid interest be part of the distribution?",
+            "Which accounts bear the $18,000?",
+            "Where does the plan report the $297,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.participant-loan-default.card-matters.v1",
+          "id": "bar-employee-benefit-plans.participant-loan-default.card-matters.v2",
           "preset": "card-matters",
-          "text": "Leave a dead loan in notes receivable, and the plan reports an asset that no one is going to pay. Net assets, and that participant's own account, would look larger than they are, perhaps for years.\n\nThe label matters as well. Call the default a bad debt or a loss, and it would seem as if the plan had lost other people's money. In truth one person had an early payout from one account. Reporting it as a benefit paid puts the cost where it belongs: on the participant, who now has less to retire on.",
+          "text": "A loan that will never be repaid is no longer an asset, and the plan's statements should stop counting it.\n\nSuppose the Kodiak Co. 401(k) Plan leaves $250,000 of defaulted loans in notes receivable because \"they might still pay.\"\n\n- Net assets are $250,000 too high, this year and every year until someone corrects it.\n- Each borrower's account statement still shows the money. Someone who borrowed $20,000 at age 40 believes that it is there at 60, and plans retirement around it.\n- Benefits paid are too low, so the sponsor does not see how much is leaving the plan early.\n\nThe opposite error is to call the default a **loss**. Suppose the plan reports a $250,000 \"loss on loans\" as an expense of the plan. Other participants would think that their savings had paid for someone else's debt. They might push Kodiak to end the loan program, although it had cost them nothing.\n\nReporting it as a benefit paid says exactly what happened. One person received part of one account, earlier than planned. The sponsor can then see the real problem, which is that employees who leave are spending retirement money, and can offer them a way to go on repaying.",
           "followups": [
-            "How are participant loans measured before a default?",
-            "Where do benefits paid appear?",
-            "How is a default different from a forfeiture?"
+            "Does making a loan reduce net assets?",
+            "What kind of plan usually has participant loans?",
+            "Would a default change funded status?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-employee-benefit-plans.participant-loan-default.card-plain": 1,
-        "bar-employee-benefit-plans.participant-loan-default.card-example": 1,
-        "bar-employee-benefit-plans.participant-loan-default.card-matters": 1
+        "bar-employee-benefit-plans.participant-loan-default.card-example": 2,
+        "bar-employee-benefit-plans.participant-loan-default.card-matters": 2,
+        "bar-employee-benefit-plans.participant-loan-default.card-detail": 2
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "bb0689615444",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.forfeited-balance.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Employers often attach a string to the money they add to your account: stay for a few years, or give it back. This person left early. Of the $40,000 in the account, $25,000 was theirs to take, and $15,000 still had the string on it.\n\nOnly the $25,000 leaves the plan, so only that reduces what the plan holds. The $15,000 never goes anywhere. It stops belonging to one person's account and waits in the plan, often to cover part of what the employer would otherwise have to contribute.",
+          "id": "bar-employee-benefit-plans.forfeited-balance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Follow the money. Only the $25,000 leaves the plan, so only that reduces net assets.\n\n**The vested part, $25,000.** It is the participant's to take. When it is paid, it is a benefit paid, which is a deduction.\n\n**The nonvested part, $15,000.** It came from employer contributions, and the participant did not stay long enough to keep it. The participant gives it up, but the plan still holds it. It was in net assets before and is in net assets after.\n\n**What can be forfeited.** Only employer money, and the earnings on it. Participants are always fully vested in their own contributions.\n\n**What happens to it next** depends on the plan document. It may:\n\n- reduce the employer's future contributions;\n- pay the plan's administrative expenses;\n- be divided among the remaining participants.\n\n**The second trap comes later.** If the $15,000 covers part of next year's employer contribution, the plan reports as employer contributions only the cash that the employer pays in. With a match of $100,000, that is $85,000. Reporting $100,000 would count the $15,000 twice.\n\n**If it is used for expenses,** the plan reports the expense as a deduction in the ordinary way. That is when net assets fall.\n\nUnused forfeitures stay in net assets at year-end, and a note gives the amount and how it will be used. They are not a liability to the employer.",
           "followups": [
-            "What do plans usually do with forfeited money?",
-            "Can employees forfeit their own contributions?",
-            "What must the plan disclose about forfeitures?"
+            "What if the participant had been fully vested?",
+            "When is the $25,000 reported as a benefit paid?",
+            "How is a forfeiture different from a loan default?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.forfeited-balance.card-steps.v1",
+          "id": "bar-employee-benefit-plans.forfeited-balance.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the vested part.** It is $25,000, which the participant is entitled to take.\n2. **Find the forfeited part:** $40,000 - $25,000 = $15,000.\n3. **Record what leaves the plan.** The $25,000 is paid out, so it is a deduction for benefits paid, and net assets fall by **$25,000**.\n4. **Ask whether the $15,000 leaves.** It does not. It moves from one person's account to the plan's forfeitures, so its effect on net assets is **zero**.\n\nTwo slips are common: deducting the whole $40,000 because the account is closed, and adding the $15,000 back as if the plan had gained something. The money was already in net assets.",
+          "text": "1. **Vested balance.** $25,000. The participant is entitled to it.\n2. **Forfeited balance.** $40,000 - $25,000 = $15,000.\n3. **Deduction.** Only what is paid out counts: **$25,000** of benefits paid. Net assets fall by that amount.\n4. **Effect of the forfeiture.** The $15,000 stays in the plan: **no effect**.\n5. **Check with a total.** If the plan had net assets of $1,000,000, it now has $1,000,000 - $25,000 = $975,000. That includes the $15,000, which no longer belongs to any one participant's account.\n\nAn easy mistake is to deduct the full $40,000 because the account is closed. Net assets would come out $15,000 too low. The opposite mistake is to add the $15,000 as income to the plan, which gives a net deduction of only $10,000. The plan did not receive anything. The money was put in when the employer made its contributions, and it was counted then.",
           "followups": [
-            "What if the $15,000 reduces next year's employer contribution?",
-            "When is a participant fully vested?",
-            "Where do unused forfeitures appear at year-end?"
+            "What if the $15,000 pays plan fees next year?",
+            "What if $30,000 of the account had been vested?",
+            "What would the note about forfeitures say?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.forfeited-balance.card-matters.v1",
+          "id": "bar-employee-benefit-plans.forfeited-balance.card-matters.v2",
           "preset": "card-matters",
-          "text": "Treat the forfeiture as an addition, and the same $15,000 is counted twice: once when the employer first paid it in, and again now. If it later reduces the employer's contribution and the plan still reports the full contribution, it is counted twice there too.\n\nParticipants have a direct interest. Forfeited money must be used as the plan document says, such as to reduce employer contributions, to pay expenses, or to be shared among those who stay. If the plan's reports are muddled, nobody can tell whether the $15,000 was used properly or has been sitting idle for years.",
+          "text": "Forfeited money has no owner watching it. The participant is gone, and the other participants may not know that it exists. Clear reporting is what protects it.\n\nSuppose the Sloth Bear Co. 401(k) Plan collects $60,000 of forfeitures in Year 2. The plan document says that they are to be used for administrative expenses.\n\n- The accountant records them as an addition. Net assets are $60,000 too high on paper, because the money was already there.\n- No note mentions them, so nobody asks where they went.\n- In Year 3, the participants' accounts are charged $55,000 of fees that the forfeitures should have paid.\n\nThe participants are $55,000 poorer, and the statements give them no way to see it.\n\nThe employer's side can go wrong as well. Suppose forfeitures of $60,000 are used toward a match of $500,000. Sloth Bear pays in $440,000, but the plan reports $500,000. Its additions do not agree with the cash received, and an auditor has to ask where the other $60,000 is. It is in the plan already, counted in an earlier year. Reporting $440,000, with a note about the forfeitures, answers the question before anyone has to ask.",
           "followups": [
-            "How are employer contributions reported when forfeitures are used?",
-            "Is a forfeiture the same as a loan default?",
-            "Which plan disclosures cover vesting?"
+            "Which disclosure covers forfeited balances?",
+            "Are employees' own contributions ever forfeited?",
+            "What happens to forfeitures not yet used at year-end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-employee-benefit-plans.forfeited-balance.card-plain": 1,
-        "bar-employee-benefit-plans.forfeited-balance.card-steps": 1,
-        "bar-employee-benefit-plans.forfeited-balance.card-matters": 1
+        "bar-employee-benefit-plans.forfeited-balance.card-steps": 3,
+        "bar-employee-benefit-plans.forfeited-balance.card-matters": 2,
+        "bar-employee-benefit-plans.forfeited-balance.card-detail": 1
       }
     },
     {
@@ -852,46 +870,47 @@
       "hash": "b369f6c0f4c8",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.defined-benefit-only-disclosures.card-plain.v1",
-          "preset": "card-plain",
-          "text": "These notes answer the questions you would ask anyone who promised you an income for life. How much have you promised everybody? What did you assume to get that figure? How do you plan to pay for it? And if it all falls apart, who gets paid first, and does anyone stand behind you?\n\nA 401(k) plan needs none of them, because it promises only what is in your account.\n\nThe PBGC, the Pension Benefit Guaranty Corporation, is the backstop in the last question. It guarantees certain pension benefits when a plan cannot pay.",
+          "id": "bar-employee-benefit-plans.defined-benefit-only-disclosures.card-detail.v1",
+          "preset": "card-detail",
+          "text": "All four notes come from one fact: the plan has promised an income, and readers need to judge whether the promise will be kept. A defined contribution plan makes no such promise, so none of the four applies.\n\n**1. The obligation and what changed it.** How much has been promised, and why is it different from last year? If the plan presents this in separate statements, the notes do not repeat it.\n\n**2. The actuarial assumptions.** The obligation is an estimate, built on a discount rate, life expectancy, and retirement age. The note gives the significant ones and the effect of changing them.\n\n**3. The funding policy.** How does the sponsor decide how much to contribute, and has that changed? A policy describes intentions. It is not the same as the plan's funded status, which compares amounts on one date.\n\n**4. Plan termination.** If the plan ends without enough money, who is paid first? The note gives the order of claims and describes the benefits guaranteed by the Pension Benefit Guaranty Corporation (PBGC). The guarantee does not necessarily cover every benefit.\n\n**Telling the lists apart on the exam.** Notes about investments, tax status, related parties, and risks belong to **both** kinds of plan. Notes about account allocation, investment choice, and forfeitures belong to **defined contribution** plans. A choice with \"actuarial,\" \"funding,\" \"PBGC,\" or \"termination priority\" in it points to a defined benefit plan.",
           "followups": [
-            "Which assumptions are most often disclosed?",
-            "When can the first item be left out of the notes?",
-            "What notes does a 401(k) plan add?"
+            "How does the discount rate affect the obligation?",
+            "May the obligation be shown only in the notes?",
+            "Why does a 401(k) plan not need a funding policy note?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.defined-benefit-only-disclosures.card-example.v1",
+          "id": "bar-employee-benefit-plans.defined-benefit-only-disclosures.card-example.v2",
           "preset": "card-example",
-          "text": "The Bear Co. Pension Plan shows its accumulated benefits and the changes in them as two separate statements. So its notes do not have to repeat those figures.\n\nThey still explain that the actuary cut the discount rate from 6% to 5% this year and what that did to the obligation, how much Bear's funding policy calls for each year, and, if the plan ever ends, the order in which participants would be paid and which benefits the PBGC guarantees.\n\nBear's 401(k) plan has none of this in its notes. It explains how accounts and forfeitures work instead.",
+          "text": "A new accountant drafts notes for two plans of Cub Co., one a pension plan and one a 401(k) plan, and has six topics to place.\n\n1. **The discount rate went from 5% to 5.5%.** Actuarial assumption: pension plan only.\n2. **Cub contributes the amount its actuary recommends each year.** Funding policy: pension plan only.\n3. **The order in which participants are paid if the plan ends, and the PBGC guarantee.** Pension plan only.\n4. **Accumulated benefits of $4,000,000 and what changed them.** Pension plan only, in the notes because Cub has no separate statement for them.\n5. **Levels 1, 2, and 3 of the investments.** Both plans.\n6. **$12,000 of forfeitures.** 401(k) plan only.\n\n**Change one fact.** Cub presents the accumulated benefits and their changes as two separate statements. The fourth item can then be left out of the notes. The first three are still needed, because no statement shows them.",
           "followups": [
-            "What would the lower discount rate do to the obligation?",
-            "Which disclosures do both of Bear's plans share?",
-            "What if Bear showed the benefits only in the notes?"
+            "What would the higher discount rate do to the $4,000,000?",
+            "Which other notes do both plans share?",
+            "Must Cub disclose every actuarial assumption?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.defined-benefit-only-disclosures.card-matters.v1",
+          "id": "bar-employee-benefit-plans.defined-benefit-only-disclosures.card-matters.v2",
           "preset": "card-matters",
-          "text": "A pension obligation is an estimate, and the notes let a reader judge how good it is. A plan that assumes a high discount rate reports a smaller obligation and looks better funded, with no more money in the trust. Only the assumptions note gives that away.\n\nThe last item is for the worst case. A participant whose employer is failing needs to know where they stand in line, and that the federal guarantee covers certain benefits, not necessarily all. Someone who assumes that everything is guaranteed might put off saving, and find out too late that part of the pension was never covered.",
+          "text": "The same pension plan can look well funded or badly funded, depending on what its actuary assumes. The notes are where a reader finds out.\n\nSuppose two plans each have net assets of $18,000,000.\n\n- **Plan A** reports accumulated benefits of $17,500,000, using a discount rate of 7%.\n- **Plan B** reports $21,000,000, using 5%.\n\nA union compares the totals, decides that A is safe, and presses only Plan B's sponsor for higher contributions. But the benefits of the two plans may be almost the same. If A had used 5% too, its obligation might also be near $21,000,000, and its members would be the ones without a warning. The assumptions note shows the 7%.\n\nThe termination note matters to people whose employer is weak. Suppose Lee, age 55, is promised $9,000 a month and believes that \"the government guarantees it.\" If the guarantee covers less than that, Lee could lose part of the income when the company fails. With the note, Lee has ten years to save the difference. Without it, Lee learns of the limit at the worst possible time.\n\nA lender reads the third note. A sponsor that has just changed its funding policy to contribute less may be short of cash.",
           "followups": [
-            "What do the significant actuarial assumptions include?",
-            "How is the funding policy different from the funded status?",
-            "What factors changed the obligation this year?"
+            "What else can change a plan's obligation?",
+            "How is a shortfall measured from the plan's statements?",
+            "What do participants of a 401(k) plan learn from its notes?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-employee-benefit-plans.defined-benefit-only-disclosures.card-plain": 1,
-        "bar-employee-benefit-plans.defined-benefit-only-disclosures.card-example": 1,
-        "bar-employee-benefit-plans.defined-benefit-only-disclosures.card-matters": 1
+        "bar-employee-benefit-plans.defined-benefit-only-disclosures.card-example": 2,
+        "bar-employee-benefit-plans.defined-benefit-only-disclosures.card-matters": 2,
+        "bar-employee-benefit-plans.defined-benefit-only-disclosures.card-detail": 1
       }
     },
     {
@@ -899,37 +918,37 @@
       "hash": "a030385984ab",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.disclosures-of-both-plans.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Whichever kind of plan you are in, you would ask the same first questions. Who can join, and when is the money mine? How do you put a value on what you hold? What is it invested in? Is the plan in good standing for tax? Do you do business with my employer or your own trustee? What could go badly wrong?\n\nThe common notes answer them in that order. None depends on whether the plan promises a pension or keeps accounts. The notes that do depend on that are separate lists, one for each kind of plan.",
+          "id": "bar-employee-benefit-plans.disclosures-of-both-plans.card-detail.v1",
+          "preset": "card-detail",
+          "text": "These notes describe things that every plan has, whether it promises a pension or keeps individual accounts.\n\n**Description of the plan.** Who may join, how contributions and benefits work, when they vest, and any significant amendment during the year.\n\n**Accounting policies,** including how the plan measures its investments at fair value.\n\n**Investments.** By general type, such as stocks, bonds, or mutual funds, with the three levels of the fair value hierarchy. Investments at net asset value are left out of the levels.\n\n**Tax status.** A plan depends on favorable tax treatment. The note is **required** when the plan has not obtained or kept a favorable determination letter from the IRS. Most plans describe their status in any case.\n\n**Related parties,** also called parties in interest: the sponsor, the trustee, and others with a close connection. Holding the sponsor's own stock is a common example.\n\n**Risks and uncertainties,** such as so much money in one investment that a single event could do severe harm in the near term.\n\n**Two notes that are no longer required.** Older materials list individual investments of 5% or more of net assets, and net appreciation by type of investment. ASU 2015-12 removed both, and the exam can use them as wrong choices.\n\nTo sort a disclosure, ask whether it needs a promise or an account to make sense. If it needs neither, it is on this list.",
           "followups": [
-            "When is the tax status note required?",
-            "Who counts as a related party of a plan?",
-            "Which older disclosures are no longer required?"
+            "Which notes depend on the kind of plan?",
+            "Is a large holding in one stock still disclosed?",
+            "What are examples of Level 3 plan investments?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.disclosures-of-both-plans.card-example.v1",
+          "id": "bar-employee-benefit-plans.disclosures-of-both-plans.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. sponsors a pension plan and a 401(k) plan. In Year 2 the 401(k) plan puts 30% of its assets into Polar's own stock, and Polar shortens the vesting period in both plans by a year.\n\nBoth plans describe the new vesting period, since it is an amendment. The 401(k) plan also has two things to say about the stock: Polar is the sponsor, so holding its shares is a **related party** matter, and so much money in one company is a **risk** participants should know about.\n\nThe pension plan, which holds no Polar stock, has nothing to add on those two.",
+          "text": "Grizzly Inc. sponsors a pension plan and a 401(k) plan. In Year 2:\n\n1. **The pension plan's trustee is a bank,** and the plan keeps $2,000,000 on deposit there. The bank is a party in interest: a **related party** note.\n2. **The 401(k) plan has 40% of its assets in Grizzly stock.** Grizzly is the sponsor, so this is a **related party** matter, and so much in one company is a **risk** to describe.\n3. **Both plans now admit employees after six months instead of a year.** A significant amendment: in the **description** of each plan.\n4. **Both hold stocks and bonds.** Each shows them by general type and level.\n\nThe same six topics serve both plans, and only the facts differ.\n\n**Change one fact.** The 401(k) plan's Grizzly stock is 6% of its assets. It is still held in the sponsor, so it is still a related party matter. But it no longer has to be listed just because it is over 5%. That rule is gone.",
           "followups": [
-            "Would the 401(k) plan show the stock in the hierarchy?",
-            "What extra notes does the pension plan need?",
-            "Must a plan list each holding over 5%?"
+            "What does the pension plan disclose that the 401(k) doesn't?",
+            "How would the 401(k) plan describe its accounts?",
+            "When must the plans disclose their tax status?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.disclosures-of-both-plans.card-matters.v2",
+          "id": "bar-employee-benefit-plans.disclosures-of-both-plans.card-matters.v3",
           "preset": "card-matters",
-          "text": "The statements show one line for net assets, and a lot can hide behind it. A plan may hold most of its money in the employer's own stock. If the company fails, its workers can lose their jobs and their savings in the same week. The notes on investments, related parties, and risks are where they can see that coming.\n\nThe tax note protects people too. A plan's favorable treatment depends on following the tax rules, and losing it could be costly for the plan and its participants. Silence on that point would leave them unaware of a problem that they cannot see in the numbers.",
+          "text": "A participant can look at net assets of $50,000,000 and have no idea that most of it depends on one company. The notes are the only place that says so.\n\nSuppose the Polar Inc. 401(k) Plan has $30,000,000 of its $50,000,000 in Polar's own stock. The accountant lists \"common stocks, $30,000,000\" and leaves out the notes on related parties and risk.\n\n- Employees believe that their savings are spread over many companies.\n- Polar loses its largest customer, and its stock falls by 70%.\n- The plan loses $30,000,000 × 70% = $21,000,000, in the same month that Polar begins layoffs.\n\nPeople lose their income and their savings together. With the notes, many would have moved part of their money years before.\n\nThe tax note can matter as much. If a plan has lost its favorable status, the participants and the sponsor may face taxes that they did not plan for. The balances do not show it. Only a sentence in the notes does.\n\nEven the plain description of the plan protects people. An employee who learns there that employer contributions vest after three years may decide to stay two more months, and keep money that a few weeks' difference would have cost.",
           "followups": [
-            "What are the three fair value levels?",
-            "Who counts as a related party of a plan?",
-            "Which notes are only for defined contribution plans?"
+            "Why is the sponsor a related party of the plan?",
+            "How does a concentration become a risk disclosure?",
+            "Which disclosures did ASU 2015-12 remove?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -937,8 +956,9 @@
       ],
       "versions": {
         "bar-employee-benefit-plans.disclosures-of-both-plans.card-plain": 1,
-        "bar-employee-benefit-plans.disclosures-of-both-plans.card-example": 1,
-        "bar-employee-benefit-plans.disclosures-of-both-plans.card-matters": 2
+        "bar-employee-benefit-plans.disclosures-of-both-plans.card-example": 2,
+        "bar-employee-benefit-plans.disclosures-of-both-plans.card-matters": 3,
+        "bar-employee-benefit-plans.disclosures-of-both-plans.card-detail": 1
       }
     },
     {
@@ -946,46 +966,47 @@
       "hash": "8ac1a8cb1ba6",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.defined-contribution-disclosures.card-plain.v1",
-          "preset": "card-plain",
-          "text": "In a 401(k) plan you own an account, not a promise, so the notes explain the rules of the account.\n\nHow does the company decide how much goes into yours? What choices do you have for investing it? And when people leave before their employer money is fully theirs, what becomes of the part they give up?\n\nA pension plan has no accounts for each person, so these questions would make no sense there. Its extra notes are about the size of its promise and how it will be paid for.",
+          "id": "bar-employee-benefit-plans.defined-contribution-disclosures.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A participant in this kind of plan owns an account and bears its risk. The extra notes explain how money gets into the account, who chooses its investments, and what happens to money that people leave behind.\n\n**Allocation of employer contributions.** A match may follow each employee's own contributions. A profit-sharing contribution may be divided by salary. The note tells participants how their share is worked out.\n\n**Directing investments.** Many plans let participants choose among a list of funds. The note says what they may choose and how they may change it. Since they bear the results, they need to know which decisions are theirs.\n\n**Forfeitures.** Employees who leave before they are vested give up part of the employer's money. It stays in net assets but in no one's account. The note gives the amount and says how it will be used: to reduce employer contributions, to pay expenses, or to be shared among participants.\n\n**What is missing, and why.** There is nothing about actuarial assumptions, funding policy, or PBGC guarantees. There is no promised benefit to estimate, to fund, or to insure.\n\n**Vesting** can cause confusion. The vesting **provisions** are in the description of the plan, which both kinds of plan give. The **balance** of forfeited amounts is on this list. An exam question that asks what is specific to a defined contribution plan wants the second.",
           "followups": [
-            "What are forfeitures usually used for?",
-            "Which notes do both kinds of plan include?",
-            "Does a 401(k) plan report an obligation?"
+            "Do forfeitures count as an addition when they occur?",
+            "Which notes apply to both kinds of plan?",
+            "Can participants forfeit their own contributions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.defined-contribution-disclosures.card-example.v1",
+          "id": "bar-employee-benefit-plans.defined-contribution-disclosures.card-example.v2",
           "preset": "card-example",
-          "text": "The Kodiak Co. 401(k) Plan's notes for Year 2 say:\n\n- Kodiak matches half of what each employee puts in, up to 6% of pay, and adds the match to the employee's own account every payday.\n- Participants choose among 12 funds and may switch on any business day.\n- Employees who left before vesting gave up $35,000. It is still in the plan at year-end and will reduce Kodiak's contributions in Year 3.\n\nThe third is easy to overlook. The $35,000 is part of net assets, but belongs to no one's account yet, so readers need to be told what it is for.",
+          "text": "The Koala Co. 401(k) Plan has three facts to explain for Year 2.\n\n1. **How contributions are divided.** Koala contributes $200,000 of profit sharing in proportion to salary. Employees earn $4,000,000 in all, so each receives $200,000 ÷ $4,000,000 = 5% of salary. Someone who earns $60,000 gets **$3,000**. The note explains the method.\n2. **Investment choice.** Participants may choose among 15 funds and change their choice once a month.\n3. **Forfeitures.** Three employees left early and gave up $18,000. It is still in the plan and will reduce Koala's contribution in Year 3.\n\nA reader of the third note knows why Koala may pay in less next year: not because it is cutting the benefit, but because $18,000 is already there.\n\n**Change one fact.** The plan document says that forfeitures are shared among the remaining participants. The note says so, and Koala has to pay its whole Year 3 contribution itself.",
           "followups": [
-            "How will Kodiak's Year 3 contributions be reported?",
-            "What would a pension plan disclose instead?",
-            "Is the $35,000 an addition in Year 2?"
+            "What would the plan report as Year 3 employer contributions?",
+            "Is the $18,000 part of net assets?",
+            "What would a pension plan's notes say instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.defined-contribution-disclosures.card-matters.v1",
+          "id": "bar-employee-benefit-plans.defined-contribution-disclosures.card-matters.v2",
           "preset": "card-matters",
-          "text": "In this kind of plan the participants carry the investment risk, so they need to know what they control. Someone who does not know that they can choose their funds may leave everything in a money market fund for 30 years and retire with far less than they could have had.\n\nThe forfeiture note keeps the sponsor honest. Forfeited money must be used as the plan document says. If $200,000 builds up year after year with no explanation, participants can ask why it has not been used to cover fees that are still coming out of their accounts.",
+          "text": "In a 401(k) plan, nobody else will fix a participant's mistakes. The notes on how the accounts work are what a participant has to go on.\n\n**The choice of funds.** Suppose Pat does not know that participants direct their own investments, and leaves $50,000 in the plan's default money market fund for 20 years. At 2% a year, it grows to about $74,000. In a mix of funds that earned 6%, it would have grown to about $160,000. No one took the money. Pat simply did not know that there was a decision to make.\n\n**The forfeitures.** Suppose the Cub Co. 401(k) Plan has $150,000 of forfeitures and says nothing about them. The plan document calls for them to be used for expenses. Meanwhile, the accounts are charged $40,000 of fees every year. With the note, someone would have asked why the $150,000 was not paying them. Without it, participants lose $40,000 a year.\n\n**The allocation.** An employee who does not know that the match stops at 6% of pay may assume that any contribution is matched, or miss part of a match by contributing less.\n\nIn each case, the harm is small in any one month and large by retirement. That is why these notes are written for participants and not only for accountants.",
           "followups": [
-            "How does vesting work for employer contributions?",
-            "Do forfeitures change the plan's net assets?",
-            "Which statements does a defined contribution plan present?"
+            "Who bears the investment risk in this plan?",
+            "What are the plan's required statements?",
+            "How does vesting affect what an employee takes along?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-employee-benefit-plans.defined-contribution-disclosures.card-plain": 1,
-        "bar-employee-benefit-plans.defined-contribution-disclosures.card-example": 1,
-        "bar-employee-benefit-plans.defined-contribution-disclosures.card-matters": 1
+        "bar-employee-benefit-plans.defined-contribution-disclosures.card-example": 2,
+        "bar-employee-benefit-plans.defined-contribution-disclosures.card-matters": 2,
+        "bar-employee-benefit-plans.defined-contribution-disclosures.card-detail": 1
       }
     }
   ]

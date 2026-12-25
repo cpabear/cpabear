@@ -3,16 +3,16 @@
   "hash": "a2ca1cd036d3",
   "answers": [
     {
-      "id": "MCQ-AUD-01689.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01689.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to obtain updated representations as of March 4, Year 2. The letter is dated as of the auditor's report date, the end of the subsequent events procedures.\n\n**Accept the February 18 letter.** Signing after year-end is not enough. The letter says nothing about the period from February 18 to March 4.\n\n**Obtain updated representations as of March 4, Year 2.** This is the answer. Management's representations, including the one on subsequent events, then run to the same date as the auditor's work.\n\n**Date the report February 18, Year 2.** The evidence was not complete then, so the report cannot carry that date. The letter is matched to the report, not the reverse.\n\n**Obtain updated representations as of March 15, Year 2.** That is the planned issuance date. Subsequent events procedures stop at the report date.",
+      "text": "The answer is to obtain updated representations as of March 4, Year 2. The representation letter is dated as of the date of the auditor's report, the date through which the auditor performs subsequent events procedures, so management's representations cover the same period.\n\n**Accept the February 18 letter.** Being signed after year-end is not enough. The auditor's subsequent events procedures ran to March 4, and the February 18 letter says nothing about the period from February 18 to March 4. A letter dated earlier than the report leaves exactly that gap, and the auditor needs an updated letter to close it.\n\n**Obtain updated representations as of March 4, Year 2.** This is the answer. March 4 is the date of the auditor's report, so management's representations, including the one that all subsequent events requiring adjustment or disclosure have been reflected, now run to the same date as the auditor's work.\n\n**Date the report February 18, Year 2.** This gets the relationship backwards. The report is dated no earlier than the date the auditor obtained sufficient appropriate audit evidence, and the inventory work was not finished until March 4. The letter is dated to match the report; the report is not dated to match the letter.\n\n**Obtain updated representations as of March 15, Year 2.** March 15 is when Panda plans to issue its statements. Subsequent events procedures run to the report date, not the issuance date, so the representations do too.\n\n| Date | What it is | Letter dated then? |\n|---|---|---|\n| December 31, Year 1 | Balance sheet date | No |\n| February 18, Year 2 | Original letter | No, too early |\n| March 4, Year 2 | Auditor's report | Yes |\n| March 15, Year 2 | Planned issuance | No |",
       "followups": [
         "What periods must the updated letter cover?",
         "What if the report were dual dated for a later event?",
         "Who should sign the updated representations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-01689.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01689.mcq-explain-choices": 2,
+    "MCQ-AUD-01689.mcq-explain-choices": 3,
     "MCQ-AUD-01689.mcq-concept": 1
   }
 }

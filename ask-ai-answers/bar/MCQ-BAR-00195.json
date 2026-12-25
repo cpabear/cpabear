@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00195.mcq-steps.v1",
+      "id": "MCQ-BAR-00195.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Remove the seasonal effect.** $2,000,000 ÷ 1.25 = $1,600,000, an average quarter at the current pace.\n2. **Annualize.** $1,600,000 × 4 = $6,400,000.\n3. **Compare with the budget.** $7,000,000 - $6,400,000 = $600,000 short, and $600,000 ÷ $7,000,000 ≈ 8.6%.\n\nThe answer is $6,400,000.\n\nOn the exam, when a question asks what sales are really running at, or asks you to remove the seasonal effect, divide by the index. An index above 1.00 should lower the figure, and one below 1.00 should raise it.",
+      "text": "1. **Direction.** Actual sales already contain the seasonal effect. Dividing by the index takes it out, and multiplying would add it a second time.\n2. **Deseasonalized quarter.** $2,000,000 ÷ 1.25 = $1,600,000. This is what an average quarter would bring in at the current pace.\n3. **Annual rate.** A year has four average quarters: $1,600,000 × 4 = **$6,400,000**.\n4. **Budget.** The $7,000,000 is not needed for the answer, but it shows why the step matters. Sales are running $7,000,000 - $6,400,000 = $600,000 below budget, or about 8.6%, even though the quarter looks strong.\n\nThe most common slip is to multiply the actual quarter by 4, which gives $8,000,000 and makes a weak year look better than budget. The fourth quarter is normally 25% above average, so it cannot stand for the whole year. Multiplying by the index before annualizing gives $10,000,000.",
       "followups": [
-        "How would I forecast the fourth quarter instead?",
         "What if actual sales were $2,500,000?",
-        "Do the four quarterly indexes have to add to 4.00?"
+        "Do the four quarterly indexes have to add to 4.00?",
+        "What did Kodiak's budget imply for the fourth quarter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00195.mcq-explain-choices": 1,
     "MCQ-BAR-00195.mcq-concept": 1,
-    "MCQ-BAR-00195.mcq-steps": 1
+    "MCQ-BAR-00195.mcq-steps": 2
   }
 }

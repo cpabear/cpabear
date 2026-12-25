@@ -3,33 +3,33 @@
   "hash": "5c3a13347b35",
   "answers": [
     {
-      "id": "MCQ-AUD-01009.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01009.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to disagree, because unrecorded liabilities could exceed the recorded balance. The recorded amount limits an overstatement, not what is missing.\n\n**Agree, because a misstatement cannot exceed the recorded balance.** That limit applies to overstatement: accrued liabilities could be overstated by at most $80,000. The risk here is understatement.\n\n**Disagree, because unrecorded liabilities could exceed the recorded balance.** This is the answer. Nothing would catch an omission above the $400,000 materiality.\n\n**Agree, because severity depends on the misstatements actually found.** Severity depends on the reasonable possibility of failure, not on whether a misstatement has turned up.\n\n**Disagree, because every deficiency in controls over liabilities is a material weakness.** The classification depends on likelihood and magnitude in each case.",
+      "text": "The answer is to disagree, because unrecorded liabilities could exceed the recorded balance. The recorded amount limits how much a balance can be overstated, not how much is missing from it, and Kodiak's deficiency is about what is missing.\n\n**Agree, because a misstatement cannot exceed the recorded balance.** This is half true. The maximum amount by which a balance can be overstated is generally its recorded amount, so accrued liabilities could be overstated by at most $80,000, well below $400,000. But the missing procedures for unrecorded liabilities address completeness, the risk of understatement, and an understatement can be larger than the recorded balance.\n\n**Disagree, because unrecorded liabilities could exceed the recorded balance.** This is the answer. With no control over the completeness of liabilities, nothing would catch an omission of $400,000 or more, whatever was recorded. If a misstatement above materiality is reasonably possible, the deficiency is a material weakness, and the $80,000 balance does not change that.\n\n**Agree, because severity depends on the misstatements actually found.** Severity depends on whether there is a reasonable possibility that the controls will fail to prevent or detect a material misstatement, not on whether one has already turned up. A deficiency can be a material weakness even when no misstatement has been found.\n\n**Disagree, because every deficiency in controls over liabilities is a material weakness.** This reaches the right side for the wrong reason. Classification depends on the likelihood and magnitude of the potential misstatement in each case, and no account makes every deficiency in its controls a material weakness.",
       "followups": [
         "What other factors affect the magnitude of a potential misstatement?",
         "Would a precise compensating control change the conclusion?",
         "When is a deficiency only a significant deficiency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01009.mcq-concept.v2",
+      "id": "MCQ-AUD-01009.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Severity rests on how likely a misstatement is and how big it could be. Magnitude depends on the amounts or transaction totals exposed and on current and expected activity.\n\nDirection matters:\n\n| Direction of the potential misstatement | Limit on its size |\n|---|---|\n| Overstatement | Generally the recorded amount |\n| Understatement | No such limit: it can be larger than the recorded amount |\n\nThe procedures for unrecorded liabilities address completeness, an understatement risk. So the $80,000 balance does not limit the potential misstatement. If an omission above $400,000 is reasonably possible, the deficiency is a material weakness.\n\nSee [Likelihood, Magnitude, and Compensating Controls](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#likelihood-magnitude-and-compensating-controls).",
+      "text": "This question tests how the auditor judges the **magnitude** of a potential misstatement when classifying a control deficiency.\n\nA deficiency's severity rests on two questions: how likely a misstatement is, and how big it could be. Magnitude depends on the financial statement amounts or total of transactions exposed to the deficiency and on the volume of activity in the current period or expected in future periods. One more rule decides this question:\n\n| Direction of the potential misstatement | Limit on its size |\n|---|---|\n| Overstatement | Generally the recorded amount |\n| Understatement | No such limit: it can be larger than the recorded amount |\n\nThe logic is simple. A balance cannot be overstated by more than what is recorded in it, but a small recorded balance says nothing about how much may have been left out.\n\nKodiak's year-end procedures for finding unrecorded liabilities were not performed, and no other control addresses completeness. That is an understatement risk. The $80,000 recorded balance caps only an overstatement, so it does not limit the potential misstatement, and an omission above the $400,000 materiality may be reasonably possible. If it is, the deficiency is a material weakness. The controller's argument applies the overstatement limit to an understatement problem, so the right response is to disagree. The chapter's Polar Inc. example in [Likelihood, Magnitude, and Compensating Controls](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#likelihood-magnitude-and-compensating-controls) has the same pattern.",
       "followups": [
         "What factors decide whether a misstatement is reasonably possible?",
         "Does the auditor have to put a percentage on likelihood?",
         "How do interacting deficiencies affect classification?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01009.mcq-explain-choices": 2,
-    "MCQ-AUD-01009.mcq-concept": 2,
+    "MCQ-AUD-01009.mcq-explain-choices": 3,
+    "MCQ-AUD-01009.mcq-concept": 3,
     "MCQ-AUD-01009.mcq-remember": 1
   }
 }

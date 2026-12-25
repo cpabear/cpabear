@@ -3,45 +3,45 @@
   "hash": "e004dc55f13a",
   "answers": [
     {
-      "id": "MCQ-TCP-01225.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01225.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $9,700. The trust is taxed on the $10,000 gain it keeps, less a $300 exemption, because it must distribute all its income currently.\n\n**$3,700.** Gross income is $34,000. This deducts all $30,000 distributed. The deduction is limited to DNI, which is only the $24,000 of interest.\n\n**$9,400.** This uses the $600 exemption of an estate. A trust's exemption is $300 or $100.\n\n**$9,700.** This is the answer. The deduction is the $24,000 of DNI, and $34,000 - $24,000 - $300 = $9,700.\n\n**$9,900.** This uses the $100 exemption: $10,000 - $100. Paying corpus does make the trust complex for 2026, but the exemption depends only on whether all income must be distributed.",
+      "text": "The answer is $9,700. The trust is taxed on the $10,000 capital gain it keeps, less its exemption. The exemption is $300 because the instrument requires all of the trust's income to be distributed currently, and the $6,000 paid from corpus does not change that.\n\n**$3,700.** This deducts all $30,000 distributed: $34,000 - $30,000 - $300 = $3,700. The deduction is the lesser of the amount distributed or DNI. The capital gain is allocated to corpus and stays there, so DNI is only the $24,000 of interest, and the extra $6,000 of corpus carries out no taxable income to Dana.\n\n**$9,400.** This uses the $600 exemption of a decedent's estate: $10,000 - $600 = $9,400. A trust's exemption is $300 or $100.\n\n**$9,700.** This is the answer. Gross income is $24,000 + $10,000 = $34,000. The deduction is the lesser of $30,000 or DNI of $24,000, so $24,000, and $34,000 - $24,000 - $300 = $9,700.\n\n**$9,900.** This uses the $100 exemption: $10,000 - $100 = $9,900. The corpus distribution does make the trust complex for 2026, and it is tempting to pair \"complex\" with $100. But the exemption asks a different question: must the trust distribute all of its income currently? This one must, so it deducts $300 whichever label it has for the year.\n\nThe fact that the trust distributed only its income in 2025 is there to distract. The simple-or-complex test is applied each year, so 2025 does not decide 2026.",
       "followups": [
         "What does Dana report from the $30,000 she received?",
         "What if the trustee could choose to keep the income?",
         "Would the trust be simple again in 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01225.mcq-concept.v2",
+      "id": "MCQ-TCP-01225.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A trust is **simple** for a year only if it must distribute all income currently, gives nothing to charity, and distributes no corpus. Paying $6,000 of corpus makes this trust complex for 2026.\n\nThe **exemption** looks only at the first condition. A trust that must distribute all its income gets $300, even when complex. Others get $100.\n\nThe distribution deduction is the lesser of what is distributed or DNI. Here that is DNI of $24,000, not the $30,000 paid, because the gain stays in corpus. Taxable income is $34,000 - $24,000 - $300 = $9,700. See [Simple and Complex Trusts](/tcp/entity-tax-compliance/trusts#simple-and-complex-trusts).",
+      "text": "This question tests two rules working together: what decides a trust's exemption, and the cap that DNI places on the distribution deduction.\n\nA **simple trust** meets three conditions for the year: its instrument requires all accounting income to be distributed currently, it makes no charitable contributions, and it distributes no corpus. Fail any one and the trust is **complex** for that year. The Sloth Family Trust paid Dana $6,000 of corpus, so it is complex for 2026.\n\nThe **exemption** looks only at the first condition. A trust that must distribute all of its income currently deducts $300, even in a year when a corpus distribution makes it complex. Every other trust deducts $100. This trust must pay out all of its income, so it deducts $300.\n\nThe distribution deduction is the **lesser of** what the trust distributes or DNI. The trust paid out $30,000, but DNI is only $24,000, because the $10,000 capital gain is allocated to corpus and stays out of DNI.\n\n| Item | Amount |\n|---|---:|\n| Gross income: $24,000 interest + $10,000 gain | $34,000 |\n| Distribution deduction: lesser of $30,000 or DNI of $24,000 | (24,000) |\n| Exemption: all income must be distributed | (300) |\n| Taxable income | $9,700 |\n\nDana's extra $6,000 reaches her tax-free as corpus. See [Simple and Complex Trusts](/tcp/entity-tax-compliance/trusts#simple-and-complex-trusts).",
       "followups": [
         "Does a charitable gift change the exemption?",
         "Why is the capital gain left out of DNI?",
         "What exemption would a decedent's estate get?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01225.mcq-steps.v2",
+      "id": "MCQ-TCP-01225.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the exemption.** All income must be distributed currently, so it is $300, despite the corpus payment.\n2. **Compute gross income.** $24,000 of interest + $10,000 of gain = $34,000.\n3. **Subtract the exemption.** $34,000 - $300 = $33,700 before the distribution deduction.\n4. **Compute DNI.** Add back the exemption and remove the corpus gain: $33,700 + $300 - $10,000 = $24,000.\n5. **Deduct the distribution.** Take the lesser of $30,000 distributed or DNI: $24,000.\n6. **Compute taxable income.** $33,700 - $24,000 = **$9,700**.",
+      "text": "1. **Find the exemption.** The instrument requires all income to be distributed currently, so the exemption is $300. The corpus distribution makes the trust complex for 2026 but does not change this.\n2. **Compute gross income.** $24,000 of interest + $10,000 of capital gain = $34,000. There are no expenses.\n3. **Compute taxable income before the distribution deduction.** $34,000 - $300 = $33,700.\n4. **Compute DNI.** Add back the exemption and remove the capital gain allocated to corpus: $33,700 + $300 - $10,000 = $24,000.\n5. **Compute the distribution deduction.** The lesser of the $30,000 distributed or DNI of $24,000: $24,000. There is no tax-exempt income to remove.\n6. **Compute taxable income.** $33,700 - $24,000 = $9,700.\n\nThe answer is $9,700, the $10,000 gain the trust keeps less its $300 exemption.\n\nTo pick the exemption, read the instrument for one thing: must all of the income be paid out? If so, it is $300, whatever else the trust distributed that year.",
       "followups": [
         "What if the trust also had $2,000 of trustee fees?",
         "How much of Dana's $30,000 is tax-free?",
         "When would the exemption be $100?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-01225.mcq-explain-choices": 2,
-    "MCQ-TCP-01225.mcq-concept": 2,
-    "MCQ-TCP-01225.mcq-steps": 2
+    "MCQ-TCP-01225.mcq-explain-choices": 3,
+    "MCQ-TCP-01225.mcq-concept": 3,
+    "MCQ-TCP-01225.mcq-steps": 3
   }
 }

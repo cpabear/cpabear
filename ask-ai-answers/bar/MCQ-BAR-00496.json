@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00496.mcq-steps.v1",
+      "id": "MCQ-BAR-00496.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Annual amortization before the impairment.** $900,000 ÷ 6 = $150,000.\n2. **Carrying amount at December 31, Year 3.** $900,000 - $150,000 × 3 = $450,000.\n3. **Recoverability test.** $450,000 exceeds undiscounted cash flows of $390,000, so the system is impaired.\n4. **Measure the loss.** $450,000 - fair value $300,000 = $150,000. The new cost basis is $300,000.\n5. **Year 4 amortization.** $300,000 ÷ 3 remaining years = $100,000.\n\nThe answer is $100,000.\n\nOn the exam, after any write-down, divide the new basis by the years left, not by the original life.",
+      "text": "1. **Carrying amount.** Three years of amortization come first: $900,000 ÷ 6 = $150,000 a year, and $900,000 - 3 × $150,000 = $450,000.\n2. **Is it impaired?** Internal-use software is tested like other long-lived assets with finite lives. Ask whether the undiscounted cash flows will recover the carrying amount. $390,000 is less than $450,000, so they will not.\n3. **How large is the loss?** This step uses fair value: $450,000 - $300,000 = $150,000. The $300,000 becomes the new cost basis.\n4. **Year 4 amortization.** Spread the new basis over the years that are left: $300,000 ÷ 3 = **$100,000**.\n\nThe most common slip is to write the system down to the $390,000 of undiscounted cash flows, which gives $130,000 a year. Those cash flows only decide whether there is a loss. Dividing the new basis by the original 6 years gives $50,000. Ignoring the impairment leaves amortization at $150,000.",
       "followups": [
         "What entry records the impairment loss?",
         "What is the carrying amount at the end of Year 4?",
         "What if fair value had been $420,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00496.mcq-explain-choices": 1,
     "MCQ-BAR-00496.mcq-concept": 1,
-    "MCQ-BAR-00496.mcq-steps": 1
+    "MCQ-BAR-00496.mcq-steps": 2
   }
 }

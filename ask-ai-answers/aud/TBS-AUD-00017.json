@@ -3,45 +3,45 @@
   "hash": "b200f4b814a5",
   "answers": [
     {
-      "id": "TBS-AUD-00017.tbs-concept.v1",
+      "id": "TBS-AUD-00017.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A fraud risk factor is a condition linked to one side of the fraud triangle. Once a risk is assessed, the response must aim at it directly.\n\n- **Incentive or pressure.** A reason to misstate or steal, such as a bonus target or a tight loan covenant.\n- **Opportunity.** Circumstances that let fraud happen, such as weak segregation of duties or unreviewed entries.\n- **Attitude or rationalization.** A mindset or story that justifies it.\n- **Not a factor.** Strong, independent oversight reduces risk.\n\nPellham has pressures on reporting and chances to steal, so sort each matter before choosing procedures that reach the specific risk. See [The Fraud Triangle](/aud/audit-planning-and-risk-assessment/fraud-risk#the-fraud-triangle).",
+      "text": "Fraud usually needs three things at once: a reason, a chance, and a way to justify it. Auditors sort what they learn about a client into these three conditions, the fraud triangle, because each one tells them something different about who might commit fraud and how. A risk factor does not prove fraud. It shows where to look.\n\n- **Incentive or pressure.** A reason to misstate results or steal, such as pay tied to a target, a covenant that is hard to meet, or personal debt.\n- **Opportunity.** Circumstances that would let someone act and hide it: missing review, duties not separated, or valuable assets left unprotected. It describes access and controls, not motives.\n- **Attitude or rationalization.** A mindset that makes the act seem acceptable, seen in what people say about rules, controls, or how they have been treated.\n- **Neither.** Some facts lower the risk. Active, independent oversight is a safeguard.\n\nThe second step is the response. A good response is aimed at the scheme itself: at the assertion or asset at risk, the person who could act, and the time when it would happen. It also draws on evidence that the suspected person does not control. Testing journal entries is required in every audit, because management can override controls anywhere, but which entries to test depends on the client.\n\nAt Pellham, ask of each matter whether it describes a motive, access, a mindset, or a safeguard. For the assessed risks, ask what would have to stay hidden for each scheme to work, and which procedure would bring it out. See [The Fraud Triangle](/aud/audit-planning-and-risk-assessment/fraud-risk#the-fraud-triangle).",
       "followups": [
-        "What are examples of opportunity for misappropriation?",
-        "Why is journal entry testing required in every audit?",
-        "Why is revenue recognition a presumed fraud risk?"
+        "Which condition do internal controls act on most?",
+        "When can the revenue fraud presumption be rebutted?",
+        "Who must be told when the auditor finds fraud?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00017.tbs-steps.v1",
+      "id": "TBS-AUD-00017.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "The matters come from the Fraud Risk Discussion Notes.\n\n1. **Bonus and covenant (first table, B2 and B3).** Both are reasons to misstate results: the bonus target and a ratio barely above 1.50. Each is Incentive or pressure.\n2. **CFO and clerk access (B4, B5).** Unreviewed entries and combined vendor duties let fraud happen, so each is Opportunity.\n3. **Controller and supervisor (B6, B7).** Dismissing standards and saying the company \"owes him\" justify wrongdoing: Attitude or rationalization.\n4. **Audit committee (B8).** Independent oversight reduces risk, so choose Not a fraud risk factor.\n5. **Side agreements (second table, B2).** Choose Confirm with customers the terms of December sales, including any rights of return or side agreements, since Pellham's records would not show them.\n6. **CFO's entries (B3).** Choose Select journal entries posted by the CFO, particularly near year end, and examine their support. Asking the CFO would rely on the person in question.\n7. **Pigment theft (B4).** Choose Observe the year-end count at the Tulsa plant, without announcing the visit in advance, which checks that recorded drums exist.\n8. **Fictitious vendor (B5).** Choose Match the addresses and bank accounts in the vendor master file with those in the employee master file, to find an insider being paid.",
+      "text": "The first table uses the Fraud Risk Discussion Notes.\n\n1. **Bonus plan, F-1 (B2).** The CEO and CFO each earn 40% of salary only if EBITDA reaches $12,000,000, and the forecast is $11,600,000. Falling $400,000 short gives them a reason to overstate results: Incentive or pressure.\n2. **Current ratio covenant, F-2 (B3).** The loan requires 1.50 and the September ratio was 1.52. That thin margin creates pressure to misstate current assets or current liabilities at year end: Incentive or pressure.\n3. **CFO's entries, F-3 (B4).** Posting and approving his own entries, with no review, lets the CFO commit and hide a misstatement. It says nothing about why he would, so it is Opportunity.\n4. **Accounts payable clerk, F-4 (B5).** One person can create a vendor and enter its invoices. Duties that should be separate are combined, which is Opportunity for theft.\n5. **Controller's view, F-5 (B6).** Calling the standards a way to slow the company down shows a mindset that could justify a misstatement: Attitude or rationalization. The controller surely has access to the books, but this matter does not describe it.\n6. **Shipping supervisor, F-6 (B7).** \"Owes him\" is how someone justifies theft: Attitude or rationalization. The passed-over promotion may look like pressure, but the note reports a grievance, not a financial need, and gives no access to assets.\n7. **Audit committee, F-7 (B8).** Three independent directors who meet the auditors without management are a safeguard: Not a fraud risk factor.\n\nThe second table asks which procedure reaches each scheme.\n\n8. **December side agreements (B2).** A side agreement would not appear in Pellham's records, so the evidence has to come from the distributors. Choose confirming the terms of December sales, including rights of return and side agreements. Confirming September 30 balances misses December, and even an agreed balance says nothing about the right to return.\n9. **Override by the CFO (B3).** Choose selecting journal entries posted by the CFO, particularly near year end, and examining their support. That is where he can act alone and when both targets are measured. Asking him relies on the person in question, and comparing the ratio with the covenant would not show how it was reached.\n10. **Pigment theft (B4).** The Planning Observations describe $4,500 drums in an unlocked cage at a plant whose operations manager comes once a month. Choose observing the year-end count, unannounced. It shows whether the recorded drums are there, and nobody has time to cover a shortage.\n11. **Fictitious vendor (B5).** The money has to reach someone inside. Choose matching the addresses and bank accounts in the vendor master file with those in the employee master file, which would show a vendor that shares an employee's details.",
       "followups": [
-        "Why is a confirmation of September balances not enough?",
-        "How does an unannounced count add unpredictability?",
-        "Who can override controls in a company like Pellham?"
+        "What else must the auditor do about management override?",
+        "Which journal entries have the characteristics of fraud?",
+        "How would confirming credit memos reveal a theft?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00017.tbs-exhibits.v1",
+      "id": "TBS-AUD-00017.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Fraud Risk Discussion Notes.** Sort each matter in the first table. Ask whether it gives a reason to act, a chance to act, a way to justify acting, or a safeguard. Note who is involved and what they can access.\n\n**Planning Observations.** The December sales spike and January returns bear on the revenue response. The Tulsa plant facts bear on the theft response. Revenue forecast, materiality, customer count, and the tested costing system change no choice.",
+      "text": "**Fraud Risk Discussion Notes.** Every row of the first table comes from here. For each matter, ask what it describes: a reason someone would act, the means to act unnoticed, a way of justifying it, or something that makes fraud harder.\n\n- **F-1 and F-2.** Compare each target with the latest figure beside it to see how close Pellham is.\n- **F-3 and F-4.** List the steps one person can complete alone, and whether anyone checks them.\n- **F-5 and F-6.** Read the quoted words. Decide what they tell you about the person, and do not add facts that the note leaves out.\n- **F-7.** Note who sits on the committee and who is left out of its meetings.\n- **For the second table.** Some matters come back there. F-1, F-2, and F-3 belong with the override risk, and F-4 with the fictitious vendor. Note which records each person can change, and then look for evidence that person does not control.\n\nThe date of the discussion and the list of people who attended change no response.\n\n**Planning Observations.** Two of the four bullets support the assessed risks in the second table.\n\n- **December sales and January returns.** Compare December's 14% with the usual 8%, and note what happened to returns the next month. Then compare each possible procedure with that pattern: the period it covers, and what it would tell you about the terms of the sales.\n- **The Tulsa plant.** Note the value of a drum, how the drums are stored, and how often the operations manager is there. These facts tell you what is at risk, and where. The response has to match both.\n- **What to ignore.** The 900 customers, the $96,000,000 revenue forecast, and the $700,000 of materiality are background. The inventory costing change was tested last year and worked as designed, so it changes no response either.",
       "followups": [
-        "How do I tell pressure from rationalization?",
-        "What responses address management override?",
-        "What makes an audit procedure unpredictable?"
+        "How does days sales outstanding point to fictitious sales?",
+        "What kinds of assets are easiest to steal?",
+        "Why is fraud harder to detect than error?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00017.tbs-concept": 1,
-    "TBS-AUD-00017.tbs-steps": 1,
-    "TBS-AUD-00017.tbs-exhibits": 1
+    "TBS-AUD-00017.tbs-concept": 2,
+    "TBS-AUD-00017.tbs-steps": 2,
+    "TBS-AUD-00017.tbs-exhibits": 2
   }
 }

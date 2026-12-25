@@ -3,33 +3,33 @@
   "hash": "e7fe897e0d01",
   "answers": [
     {
-      "id": "MCQ-ISC-00808.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00808.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the attestation standards for examinations, with the SOC 2® guide: AT-C sections 105 and 205.\n\n**The attestation standards for examinations, with the SOC 2® guide.** This is the answer. The engagement examines the description and controls and gives an opinion. There is no SOC 2® AT-C section.\n\n**The attestation standard for controls relevant to user entities' financial reporting.** That is AT-C section 320, for SOC 1®. Polar's SOC 1® report does not change the SOC 2® standards.\n\n**The auditing standards for audits of financial statements.** AU-C sections govern financial statement audits, not system examinations.\n\n**The attestation standards for agreed-upon procedures.** AT-C section 215 reports findings without an opinion. SOC 2® ends in an opinion.",
+      "text": "The answer is the attestation standards for examinations, with the SOC 2® guide. A SOC 2® examination is an attestation engagement performed under the general requirements of AT-C section 105 and the examination requirements of AT-C section 205, applied through the AICPA's SOC 2® guide.\n\n**The attestation standards for examinations, with the SOC 2® guide.** This is the answer. Honeycomb & Hollow examines Polar's description and controls and expresses an opinion, which makes the engagement an examination under the attestation standards. There is no SOC 2®-specific AT-C section; the general and examination sections apply, and the SOC 2® guide shows how.\n\n**The attestation standard for controls relevant to user entities' financial reporting.** That standard, AT-C section 320, governs SOC 1® engagements. Polar's SOC 1® report on the same platform was performed under it, but a SOC 2® examination of security and availability is not about user entities' financial reporting, so AT-C section 320 does not apply. Polar's SOC 1® report is in the stem to tempt this choice.\n\n**The auditing standards for audits of financial statements.** The AU-C sections govern audits of financial statements. A SOC examination reports on a system and its controls, not on financial statements, so it is an attestation engagement, not an audit.\n\n**The attestation standards for agreed-upon procedures.** An agreed-upon procedures engagement, under AT-C section 215, reports findings without an opinion. A SOC 2® examination ends in an opinion on the description and the controls, so it is performed under the examination standards.\n\nThe same AT-C sections 105 and 205 also underlie SOC 3® and SOC for Cybersecurity examinations, each with its own AICPA guide.",
       "followups": [
         "Which AT-C sections apply to a SOC 1® engagement?",
         "What does AT-C section 205 require for a modified opinion?",
         "Why isn't a SOC examination an audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00808.mcq-concept.v2",
+      "id": "MCQ-ISC-00808.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "SOC engagements are attestation engagements: the service auditor reports on a system and its controls, not financial statements. A SOC 2® opinion gives reasonable assurance, so it is an examination.\n\n| Engagement | Standards | Guide |\n|---|---|---|\n| SOC 1® | AT-C section 320, with AT-C sections 105 and 205 | SOC 1® guide |\n| SOC 2® | AT-C sections 105 and 205 | SOC 2® guide |\n| SOC 3® and SOC for Cybersecurity | AT-C sections 105 and 205 | A guide for each |\n\nOnly SOC 1® has its own standard.\n\nSee [SOC 1® and SOC 2® Compared](/isc/soc-engagements/reporting-on-soc-engagements#soc-1-and-soc-2-compared).",
+      "text": "This question tests which professional standards govern each kind of SOC engagement.\n\nThe idea: SOC engagements are attestation engagements. The service auditor reports on a subject matter, here Polar's system description and controls, rather than auditing financial statements. Because the service auditor obtains reasonable assurance and gives an opinion, the engagement is an examination. So the attestation standards for examinations apply, with an AICPA guide for the practical details.\n\nThe rule, as the chapter lays it out:\n\n| Engagement | Standards | Guide |\n|---|---|---|\n| SOC 1® | AT-C section 320, with AT-C sections 105 and 205 | SOC 1® guide |\n| SOC 2® | AT-C sections 105 and 205 | SOC 2® guide |\n| SOC 3® and SOC for Cybersecurity | AT-C sections 105 and 205 | A guide for each |\n\nOnly SOC 1® has a standard of its own, AT-C section 320, which addresses controls relevant to user entities' financial reporting. A SOC 2® examination rests on the general requirements (AT-C section 105) and the examination requirements (AT-C section 205).\n\nTwo other sets of standards are close but wrong for SOC 2®: the AU-C auditing standards, which are for audits of financial statements, and AT-C section 215, which is for agreed-upon procedures engagements that report findings without an opinion.\n\nPolar's SOC 2® Type 2 examination covers security and availability and ends in an opinion. Its SOC 1® report on the same platform does not change that, so Honeycomb & Hollow performs the SOC 2® examination under the attestation standards for examinations, with the SOC 2® guide. See [SOC 1® and SOC 2® Compared](/isc/soc-engagements/reporting-on-soc-engagements#soc-1-and-soc-2-compared).",
       "followups": [
         "Who are the primary users of each report?",
         "Can a SOC 2® report support a financial statement audit?",
         "Is a SOC 3® report an examination too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00808.mcq-explain-choices": 2,
-    "MCQ-ISC-00808.mcq-concept": 2,
+    "MCQ-ISC-00808.mcq-explain-choices": 3,
+    "MCQ-ISC-00808.mcq-concept": 3,
     "MCQ-ISC-00808.mcq-remember": 1
   }
 }

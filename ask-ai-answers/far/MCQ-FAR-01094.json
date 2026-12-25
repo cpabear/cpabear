@@ -3,16 +3,16 @@
   "hash": "f2da12d64192",
   "answers": [
     {
-      "id": "MCQ-FAR-01094.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01094.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to report it as a separate item in reconciling the change in cash. Exchange rates changed the dollar value of cash Polar already held, but no cash came in or went out.\n\n**As a separate item in reconciling the change in cash.** This is the answer. The line follows the three activities, so the statement explains the whole change in cash.\n\n**As an adjustment to net income in operating activities.** This treats the $25,000 as an operating cash flow. No cash was received or paid in operations.\n\n**As an outflow in investing activities.** This treats it as money spent. Polar bought nothing. The cash is still cash, only measured differently in dollars.\n\n**In other comprehensive income only.** Translation adjustments do go to other comprehensive income, but the cash flow statement must still show this effect.",
+      "text": "The answer is to report it as a separate item in reconciling the change in cash. A change in exchange rates changes the dollar amount of cash held in foreign currencies without any cash coming in or going out, so it is not an operating, investing, or financing flow, but the statement must still explain it.\n\n**As a separate item in reconciling the change in cash.** This is the answer. The effect of exchange rate changes on cash gets a line of its own after the three activities, so that operating, investing, and financing activities plus the effect equal the change in cash on the balance sheet. Costco's statement shows this line, a $38 million decrease in its latest year.\n\n**As an adjustment to net income in operating activities.** No cash was received or paid in Polar's operations. The decline is a change in the dollar measure of cash already held, so putting it in operating activities would misstate operating cash flow.\n\n**As an outflow in investing activities.** Polar did not buy an investment or a long-term asset. The cash held abroad is still cash; only its value in dollars fell.\n\n**In other comprehensive income only.** For a foreign subsidiary, translation adjustments do go to other comprehensive income. But the statement of cash flows must account for the whole change in cash, and $25,000 of that change came from exchange rates, so the statement reports it.",
       "followups": [
         "Where does the $25,000 sit in the cash reconciliation?",
         "How would a $25,000 increase be reported?",
         "Why does Costco report membership fees separately?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01094.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01094.mcq-explain-choices": 2,
+    "MCQ-FAR-01094.mcq-explain-choices": 3,
     "MCQ-FAR-01094.mcq-concept": 1,
     "MCQ-FAR-01094.mcq-remember": 1
   }

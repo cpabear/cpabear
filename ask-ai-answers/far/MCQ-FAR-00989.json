@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00989.mcq-concept.v2",
+      "id": "MCQ-FAR-00989.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A bank borrows money, mostly as deposits, and lends it at a higher rate. So interest expense is a cost of its main business, netted against interest income near the top.\n\n| Line | Kodiak, Year 2 |\n|---|---:|\n| Noninterest revenue | $2,000,000 |\n| Interest income | 9,000,000 |\n| Interest expense | (3,500,000) |\n| Net interest income | 5,500,000 |\n| Total net revenue | 7,500,000 |\n| Provision for credit losses | (600,000) |\n| Noninterest expense | (4,000,000) |\n| Income before income taxes | $2,900,000 |\n\nThe provision for credit losses gets its own line after total net revenue, and there is no cost of goods sold. See [How Industries Differ](/far/financial-statement-presentation/sample-financial-statements#how-industries-differ).",
+      "text": "This question tests how a bank's income statement differs from a merchant's. A bank's main business is borrowing money, mostly as deposits, and lending or investing it at a higher rate. So the interest it pays is not a financing cost set below operating income, as it is for Bear Co. It is what the bank pays for the money it lends, and it is netted against interest income near the top of the statement.\n\nA bank's statement, condensed, in the order JPMorgan Chase uses:\n\n| Line | Kodiak, Year 2 |\n|---|---:|\n| Noninterest revenue | $2,000,000 |\n| Interest income | 9,000,000 |\n| Interest expense | (3,500,000) |\n| Net interest income | 5,500,000 |\n| Total net revenue | 7,500,000 |\n| Provision for credit losses | (600,000) |\n| Noninterest expense | (4,000,000) |\n| Income before income taxes | $2,900,000 |\n\nTotal net revenue is noninterest revenue plus net interest income, $7,500,000. There is no cost of goods sold. The provision for credit losses, the expense that brings the allowance for credit losses to the losses the bank expects on its loans, gets its own line after total net revenue, followed by noninterest expense such as compensation. See [How Industries Differ](/far/financial-statement-presentation/sample-financial-statements#how-industries-differ).",
       "followups": [
         "How does a bank's balance sheet differ from Bear's?",
         "Why is interest income other income for most companies?",
         "What does noninterest revenue include for a bank?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00989.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00989.mcq-explain-choices": 1,
-    "MCQ-FAR-00989.mcq-concept": 2,
+    "MCQ-FAR-00989.mcq-concept": 3,
     "MCQ-FAR-00989.mcq-steps": 1
   }
 }

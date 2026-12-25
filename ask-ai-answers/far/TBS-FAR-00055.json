@@ -3,45 +3,45 @@
   "hash": "9f301c19501d",
   "answers": [
     {
-      "id": "TBS-FAR-00055.tbs-concept.v1",
+      "id": "TBS-FAR-00055.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An available-for-sale debt security is carried at fair value, but its interest income is still based on amortized cost.\n\n- **Unrealized changes.** Holding gains and losses normally go to other comprehensive income (OCI), and build up in accumulated OCI.\n- **Credit losses.** A decline from credit goes to net income through an allowance. It cannot exceed the amount by which fair value is below amortized cost.\n- **Recoveries.** If the credit estimate improves, the allowance is reduced through net income.\n- **Sales.** The realized gain goes to net income, and the related accumulated OCI is reclassified out.\n\nCorrigan's two bonds need separate work: one for amortization and sale, the other for credit losses. See [Available-for-Sale Securities](/far/assets/investments#available-for-sale-securities).",
+      "text": "An available-for-sale bond needs two measures at once. The balance sheet shows fair value, because the bond may be sold. Interest income, credit losses, and the gain on a sale all start from amortized cost, which is what the bond has really cost so far.\n\n- **Interest income.** It is amortized cost times the effective rate. For a bond bought at a discount, income is more than the coupon, and the difference is added to amortized cost.\n- **Unrealized changes.** Fair value less amortized cost is the holding gain or loss. It goes to other comprehensive income (OCI) and builds up in accumulated OCI.\n- **Credit losses.** When fair value is below amortized cost, the part caused by credit goes to net income through an allowance. It is amortized cost less the present value of the cash flows the company expects to collect. It cannot exceed the whole decline, because the company could always sell the bond at fair value. The rest of the decline goes to OCI.\n- **Later recoveries.** If the estimate improves, the allowance is reduced through net income.\n- **Intent to sell.** This split is allowed only if the company does not intend to sell, and probably will not have to, before it recovers amortized cost.\n- **Sales.** The realized gain is the proceeds less amortized cost. Any gain already in accumulated OCI is reclassified out, so that it is not counted twice.\n\nCorrigan's bonds test different rules. Brookhurst was bought below face and then sold, so amortized cost and reclassification matter. Tasman was bought at face and had credit trouble, so compare the credit estimate with the total decline at each year-end. See [Available-for-Sale Securities](/far/assets/investments#available-for-sale-securities).",
       "followups": [
-        "How does the effective interest method amortize a discount?",
-        "Why is the credit loss allowance capped?",
-        "How do trading securities differ?"
+        "How is a trading security's change in value reported?",
+        "How does a held-to-maturity bond's allowance differ?",
+        "What happens to accumulated OCI when a bond is transferred?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00055.tbs-steps.v2",
+      "id": "TBS-FAR-00055.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Brookhurst interest (B2).** Interest income is the bond's amortized cost times the effective rate, not the coupon paid: $382,682 × 5% = $19,134.\n2. **Holding gain (B3).** The $16,000 coupon leaves $3,134 of amortization, so amortized cost is $385,816. Fair value of $391,000 less that is $5,184.\n3. **Credit loss (B4, entry 1).** Expected cash flows point to a loss of $800,000 - $730,000 = $70,000. But the allowance cannot exceed the amount by which fair value is below amortized cost, $800,000 - $742,000 = $58,000. Debit Credit loss expense and credit Allowance for credit losses for $58,000.\n4. **Sale (entry 2).** Remove the $391,000 carrying amount and reclassify the $5,184 from OCI. The gain is proceeds less amortized cost: $393,500 - $385,816 = $7,684.\n\n```journal\nDr. Cash[a] 393,500\nDr. Unrealized holding gain or loss (OCI)[oci] 5,184\nCr. Available-for-sale debt securities[a] 391,000\nCr. Gain on sale of investments[g] 7,684\n```\n\n5. **Year 2 remeasurement (entry 3).** Fair value is now $800,000 - $760,000 = $40,000 below amortized cost. The new credit estimate, $800,000 - $775,000 = $25,000, is within that. So the allowance falls from $58,000 to $25,000, a $33,000 recovery, and the other $15,000 of the decline goes to OCI.\n\n```journal\nDr. Allowance for credit losses[ca] 33,000\nDr. Unrealized holding gain or loss (OCI)[oci] 15,000\nCr. Credit loss expense[x] 33,000\nCr. Available-for-sale debt securities[a] 15,000\n```\n\n6. **Year 2 OCI (second table, B2).** The reclassified $5,184 gain and the $15,000 noncredit decline both reduce OCI. They total $20,184, so enter -20,184.\n7. **Accumulated OCI (second table, B3).** The $5,184 gain left with the sale, so only the Tasman bonds' noncredit loss of $15,000 remains. It is a debit balance, so enter -15,000.",
+      "text": "1. **Brookhurst interest (first table, B2).** From the register, multiply cost by the effective rate: $382,682 × 5% = **$19,134**. The coupon, $400,000 × 4% = $16,000, is only the cash received.\n2. **Brookhurst holding gain (B3).** The other $19,134 - $16,000 = $3,134 is discount amortized, which raises amortized cost to $385,816. The gain is $391,000 - $385,816 = **$5,184**. Measuring from the purchase price would give $8,318 and count the $3,134 twice.\n3. **Tasman credit loss (B4).** From the credit review, the estimate is $800,000 - $730,000 = $70,000. But fair value is only $800,000 - $742,000 = $58,000 below amortized cost, and the loss is limited to that: **$58,000**.\n4. **Tasman, end of Year 1 (entry 1).** The credit loss takes up the whole decline, so nothing goes to OCI:\n\n```journal\nDr. Credit loss expense[x] 58,000\nCr. Allowance for credit losses[ca] 58,000\n```\n\n5. **Brookhurst sale (entry 2).** The broker's confirmation shows proceeds of $393,500 and no accrued interest. Remove the bonds at their last fair value, $391,000. The realized gain is measured from amortized cost: $393,500 - $385,816 = $7,684. Take the $5,184 out of OCI, since it is now part of that gain. Recording only $393,500 - $391,000 = $2,500 would leave the rest in equity:\n\n```journal\nDr. Cash[a] 393,500\nDr. Unrealized holding gain or loss (OCI)[oci] 5,184\nCr. Available-for-sale debt securities[a] 391,000\nCr. Gain on sale of investments[g] 7,684\n```\n\n6. **Tasman, end of Year 2 (entry 3).** Fair value is now $800,000 - $760,000 = $40,000 below amortized cost. The credit estimate is $800,000 - $775,000 = $25,000, which is within that limit. The allowance falls by $58,000 - $25,000 = $33,000, a recovery in net income. The other $40,000 - $25,000 = $15,000 comes from interest rates and goes to OCI:\n\n```journal\nDr. Allowance for credit losses[ca] 33,000\nDr. Unrealized holding gain or loss (OCI)[oci] 15,000\nCr. Credit loss expense[x] 33,000\nCr. Available-for-sale debt securities[a] 15,000\n```\n\n7. **OCI for Year 2 (second table, B2).** Add the two OCI lines above: -$5,184 - $15,000 = **-20,184**. The $7,684 gain and the $33,000 recovery are in net income.\n8. **Accumulated OCI (B3).** Start with the Year 1 gain and add this year's amount: $5,184 - $20,184 = **-15,000**. Only the Tasman loss remains. The Treasury bills are cash equivalents and affect none of these amounts.",
       "followups": [
-        "Why is the realized gain measured from amortized cost?",
-        "What if Corrigan intended to sell the Tasman bonds?",
-        "Why does the recovery not go to OCI?"
+        "What if Corrigan had intended to sell the Tasman bonds?",
+        "What if Tasman's fair value rose above $800,000 in Year 3?",
+        "How would Brookhurst be reported if it were a trading security?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00055.tbs-exhibits.v1",
+      "id": "TBS-FAR-00055.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Investment Register.** Use it for both bonds: face, cost, rates, and year-end fair values. Brookhurst's cost and rates drive the interest and holding gain. Tasman's face, cost, and fair values matter for both of its remeasurements. Note how both bonds are classified.\n\n**Credit Review Results.** This is for the Tasman entries and credit loss row. Compare each present value with face, and compare that with the decline in fair value. The notes on intent and required sale decide which model applies. The rating history and market rates explain the causes.\n\n**Broker Trade Confirmation.** Use the price, proceeds, and accrued interest for the Brookhurst sale. The Treasury bill purchase affects none of the answers.",
+      "text": "**Investment Register.** This supplies the cost, the rates, and the fair values for both bonds.\n\n- **Cost and face.** Compare them for each bond. The comparison tells you whether amortized cost changes over time.\n- **Stated and effective rates.** One gives the cash coupon, and the other gives interest income. Decide which is which before you start on Brookhurst.\n- **Fair values.** Compare each one with amortized cost on the same date. For Brookhurst, that means amortized cost after the year's amortization.\n- **The text below the table.** The class and the effective interest method apply to both bonds.\n\n**Credit Review Results.** This is for the credit loss row and the two Tasman entries.\n\n- **The present values.** Take each one from amortized cost to get that year's credit estimate. Then compare the estimate with the total decline in fair value on the same date, and decide whether the limit matters.\n- **The two dates.** The second entry for Tasman records a change, so you need the allowance you had at the end of Year 1.\n- **Intent and required sale.** This decides whether a decline may be split between net income and OCI.\n- **Market interest rates.** They explain the part of a decline that credit does not.\n- **The lost contracts and the coupons paid on time.** They are background and change no amount.\n\n**Broker Trade Confirmation.** This is for the Brookhurst sale, and through it for the second table.\n\n- **Net proceeds.** Compare them with two amounts, amortized cost and the carrying amount on the books. Decide which comparison gives the realized gain, and what happens to the difference.\n- **Accrued interest and the date.** Check whether any interest has to be recorded, or any more discount amortized, before the sale.\n- **The Treasury bills.** They change no answer.",
       "followups": [
-        "What is amortized cost?",
-        "When does a decline count as a credit loss?",
-        "What does reclassification out of accumulated OCI mean?"
+        "How is amortized cost worked out for a discount bond?",
+        "Is accumulated OCI part of equity or of income?",
+        "Which securities can be classified as available for sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00055.tbs-concept": 1,
-    "TBS-FAR-00055.tbs-steps": 2,
-    "TBS-FAR-00055.tbs-exhibits": 1
+    "TBS-FAR-00055.tbs-concept": 2,
+    "TBS-FAR-00055.tbs-steps": 3,
+    "TBS-FAR-00055.tbs-exhibits": 2
   }
 }

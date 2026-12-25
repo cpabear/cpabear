@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00917.mcq-concept.v2",
+      "id": "MCQ-FAR-00917.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When a bank certifies a check, it deducts the money from the account at once and holds it to pay the check.\n\nSo a certified check is not outstanding, even if the payee has not cashed it. An outstanding check is one the books have deducted and the bank has not:\n\n| Check | Books deducted it? | Bank deducted it? | Outstanding? |\n|---|---|---|---|\n| Ordinary check not yet paid | Yes | No | Yes |\n| Certified check not yet cashed | Yes | Yes, when certified | No |\n\nPolar's outstanding checks are therefore $12,300 - $4,000 = $8,300. Adjusted cash is $84,600 + $5,200 - $8,300 = $81,500. The service charge is a book-side item.\n\nSee [Certified and Stale Checks](/far/accounting-basics/reconciliations-and-rollforwards#certified-and-stale-checks).",
+      "text": "A certified check is one the bank has guaranteed. When Polar asks its bank to certify a check, the bank deducts the amount from Polar's account at once and holds it to pay the check. So the balance per bank already reflects the payment, even if the payee has not cashed it yet.\n\nThat decides how it is treated on the reconciliation. An outstanding check is one the books have deducted and the bank has not, which is why outstanding checks are subtracted from the balance per bank. A certified check has been deducted by both, so it is never an outstanding check, and listing it subtracts it twice. On the books, it is recorded when it is issued, like any other check.\n\n| Check | Books deducted it? | Bank deducted it? | Outstanding? |\n|---|---|---|---|\n| Ordinary check not yet paid | Yes | No | Yes |\n| Certified check not yet cashed | Yes | Yes, when certified | No |\n\nApplied to Polar, the $12,300 of unpaid checks includes the $4,000 certified check, so the outstanding checks are $8,300. The adjusted balance per bank is $84,600 + $5,200 - $8,300 = $81,500. The $40 service charge is a book-side item: Polar records it, and its adjusted book balance reaches the same $81,500, the cash reported in the balance sheet. See [Certified and Stale Checks](/far/accounting-basics/reconciliations-and-rollforwards#certified-and-stale-checks).",
       "followups": [
         "How is a stale check treated on the reconciliation?",
         "What is Polar's balance per books before adjustment?",
         "Does certifying a check change the books' entry date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00917.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00917.mcq-explain-choices": 1,
-    "MCQ-FAR-00917.mcq-concept": 2,
+    "MCQ-FAR-00917.mcq-concept": 3,
     "MCQ-FAR-00917.mcq-steps": 1
   }
 }

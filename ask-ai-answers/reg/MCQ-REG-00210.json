@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00210.mcq-concept.v2",
+      "id": "MCQ-REG-00210.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Ask who lost something. If the corporation did, the claim is the corporation's, even though shareholders feel it through the share price.\n\n| | Direct suit | Derivative suit |\n|---|---|---|\n| Whose claim | The shareholder's | The corporation's |\n| Typical wrongs | Denial of voting, inspection, or a declared dividend | Directors or officers harming the corporation, such as by taking its money |\n| Recovery goes to | The shareholder | The corporation |\n\nUnder the Revised Model Business Corporation Act, a derivative plaintiff must have owned shares when the wrong occurred, make a written demand on the corporation, and wait 90 days, unless the demand is rejected sooner or waiting would cause irreparable injury. See [Derivative Suits](/reg/business-law/business-structures#derivative-suits).",
+      "text": "This question tests the difference between a derivative suit and a direct suit.\n\nIn plain English, ask who lost something. If the corporation lost something, the claim is the corporation's, even though every shareholder feels it through a lower share price. If the shareholder lost a right that belongs to the shareholder personally, the claim is the shareholder's own.\n\n| | Direct suit | Derivative suit |\n|---|---|---|\n| Whose claim | The shareholder's | The corporation's |\n| Typical wrongs | Denial of the right to vote, to inspect records, or to receive a declared dividend | Directors or officers harming the corporation, such as by taking its money |\n| Recovery goes to | The shareholder | The corporation |\n\nUnder the RMBCA, a derivative suit has extra steps because the shareholder is enforcing the corporation's claim: the shareholder must have owned shares when the wrong occurred, must make a written demand on the corporation, and must then wait 90 days, unless the demand is rejected sooner or waiting would cause irreparable injury to the corporation.\n\nOf Lee's four complaints, three involve his own rights: inspection, a declared dividend, and voting. Only the CEO's taking of $300,000 harmed Polar itself, so that is the claim Lee would have to bring as a derivative suit. See [Derivative Suits](/reg/business-law/business-structures#derivative-suits).",
       "followups": [
         "Can Lee sue if he bought shares after the taking?",
         "Why must a shareholder make a demand first?",
         "Can the court make Polar pay Lee's attorney's fees?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00210.mcq-explain-choices": 1,
-    "MCQ-REG-00210.mcq-concept": 2,
+    "MCQ-REG-00210.mcq-concept": 3,
     "MCQ-REG-00210.mcq-remember": 1
   }
 }

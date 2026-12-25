@@ -141,7 +141,18 @@ Before the bonus, Dana's MAGI is under \$100,000, so the full \$25,000 allowance
 
 For a retiree who collects Social Security, the bracket rate can understate the cost of other income by almost half. Benefits become taxable as **provisional income** (AGI before the benefits, plus tax-exempt interest, plus half of the benefits) rises past two base amounts that are fixed by statute and not indexed: \$32,000 and \$44,000 on a joint return, and \$25,000 and \$34,000 for a single filer. Between the two base amounts, each extra dollar of other income makes 50 cents of benefits taxable. Above the second, it makes 85 cents taxable, until 85% of the benefits is taxable; the full computation is in REG's [Retirement Income and Social Security](../../reg/taxation-of-individuals/gross-income.md#retirement-income-and-social-security). In that 85% zone, a dollar of IRA income adds \$1.85 of taxable income, so the 12% bracket costs 22.2% and the 22% bracket costs 40.7%.
 
-> **Example:** Jules, who is 63 and single, receives \$30,000 of Social Security benefits and \$30,000 of pension income. Provisional income is \$30,000 + \$15,000 = \$45,000, so \$13,850 of the benefits is taxable: 85% × (\$45,000 - \$34,000) = \$9,350, plus the smaller of half the benefits or \$4,500. A \$1,000 IRA distribution raises provisional income to \$46,000 and the taxable benefits to \$14,700, so taxable income rises by \$1,850. In the 12% bracket, the distribution costs \$222.
+> **Example:** Jules, who is 63 and single, receives \$30,000 of Social Security benefits and \$30,000 of pension income.
+>
+> 1. **Provisional income:** \$30,000 + \$15,000 = \$45,000
+> 2. **85% of the excess over \$34,000:** 85% × (\$45,000 - \$34,000) = \$9,350
+> 3. **Plus the smaller of half the benefits or \$4,500:** \$9,350 + \$4,500 = \$13,850 of taxable benefits
+>
+> Then Jules takes a \$1,000 IRA distribution:
+>
+> 1. **Provisional income:** \$45,000 + \$1,000 = \$46,000
+> 2. **Taxable benefits:** 85% × (\$46,000 - \$34,000) + \$4,500 = \$14,700, which is \$850 more
+> 3. **Increase in taxable income:** \$1,000 + \$850 = \$1,850
+> 4. **Cost in the 12% bracket:** 12% × \$1,850 = **\$222**
 
 Tax-exempt interest counts in provisional income, so moving savings into municipal bonds does not take a retiree out of the zone. Income that provisional income leaves out does, such as withdrawals from a Roth IRA, and a Roth conversion made in the years before benefits begin avoids the extra layer altogether. Once 85% of the benefits is taxable, the layer disappears and the next dollar costs only the bracket rate.
 

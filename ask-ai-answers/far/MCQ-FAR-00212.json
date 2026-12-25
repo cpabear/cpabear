@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00212.mcq-concept.v2",
+      "id": "MCQ-FAR-00212.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The moving-average method keeps a running average. After each purchase:\n\nnew average = total cost on hand ÷ units on hand\n\nEach sale is costed at the average on its date, and a sale does not change the average.\n\nBear's January 15 sale happens before the $14 units arrive. So all their cost stays in ending inventory, unlike under a periodic average. See [Comparing the Methods](/far/assets/inventory#comparing-the-methods).",
+      "text": "This question tests the moving-average method, the perpetual version of average cost. Instead of one average for the whole period, the company keeps a running average that changes each time it buys at a new price. Each sale takes the average in effect on its date, and the units left keep that average until the next purchase mixes in new costs.\n\nThe rule: after each purchase, the new average is total cost on hand ÷ units on hand. Each sale is costed at the current average.\n\n| Date | Units on hand | Cost on hand | Average |\n|---|---:|---:|---:|\n| Jan. 1 | 200 | $2,000 | $10.00 |\n| Jan. 10, after the purchase | 500 | 5,600 | 11.20 |\n| Jan. 15, after selling 400 | 100 | 1,120 | 11.20 |\n| Jan. 20, after the purchase | 400 | 5,320 | 13.30 |\n\nThe sale costs 400 × $11.20 = $4,480 and leaves the average unchanged. Ending inventory is $5,320.\n\nCompare the periodic weighted average, which pools the whole month into one $12.25 average and gives $4,900. The difference comes from the January 20 units at $14: under the moving average, the sale happened before they arrived, so all of their cost stays in ending inventory. See [Comparing the Methods](/far/assets/inventory#comparing-the-methods).",
       "followups": [
         "Why is moving average used only with perpetual systems?",
         "Why is ending inventory $13.30 a unit, not $14?",
         "How does FIFO compare with moving average here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00212.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00212.mcq-explain-choices": 1,
-    "MCQ-FAR-00212.mcq-concept": 2,
+    "MCQ-FAR-00212.mcq-concept": 3,
     "MCQ-FAR-00212.mcq-steps": 1
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00786.mcq-concept.v2",
+      "id": "MCQ-BAR-00786.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The test asks whether a segment's result is large compared with the segments as a whole. A segment is reportable if the **absolute amount** of its profit or loss is at least 10% of the greater, in absolute amount, of:\n\n- the combined profit of all profitable segments, or\n- the combined loss of all loss segments.\n\nSo a big loss counts as much as a big profit, and profits and losses are never netted. Here $700,000 of profits beats $560,000 of losses, giving a $70,000 threshold.\n\nSee [Example: Bear Co.'s Five Segments](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#example-bear-cos-five-segments).",
+      "text": "This question tests how the profit or loss test sets its threshold.\n\nThe idea: the test asks whether a segment's result is large relative to the company's segments as a whole. Two features make that work when some segments lose money. First, each segment is measured by the absolute amount of its result, so a big loss counts as much as a big profit. Second, the base is not the net of profits and losses, which could be tiny if they nearly cancel. It is the larger of the two totals.\n\nThe rule: a segment is reportable under this test if the absolute amount of its profit or loss is at least 10% of the greater, in absolute amount, of (a) the combined profit of all segments that reported a profit, or (b) the combined loss of all segments that reported a loss.\n\n| | Segments | Total |\n|---|---|---|\n| Profits | Software, Hardware, Cloud, Licensing | $700,000 |\n| Losses | Services, Training | $560,000 |\n| Greater of the two | | $700,000 |\n| Threshold, 10% | | $70,000 |\n\nNet segment profit, $140,000, plays no role, which is the most common mistake on this test.\n\nSo Polar's threshold is 10% × $700,000 = $70,000, which is why the answer is $70,000. See [Example: Bear Co.'s Five Segments](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#example-bear-cos-five-segments).",
       "followups": [
         "How does the assets test set its threshold?",
         "Does meeting this test alone make a segment reportable?",
         "What profit measure is used for each segment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00786.mcq-steps.v1",
+      "id": "MCQ-BAR-00786.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort the segments by sign.** Profits: Software, Hardware, Cloud, Licensing. Losses: Services, Training.\n2. **Total the profits.** $400,000 + $200,000 + $80,000 + $20,000 = $700,000.\n3. **Total the losses.** $500,000 + $60,000 = $560,000.\n4. **Take the greater.** $700,000 is greater than $560,000.\n5. **Take 10%.** 10% × $700,000 = $70,000.\n6. **Apply it.** Compare each segment's absolute result with $70,000: Software, Hardware, Services, and Cloud meet it; Training and Licensing do not.\n\nThe answer is $70,000.\n\nOn the exam, never net the profits against the losses. Keep two separate totals and pick the bigger one.",
+      "text": "1. **Combined profits.** The test keeps profits and losses apart, so that large losses cannot cancel large profits and shrink the base. Add the segments that earned a profit: $400,000 + $200,000 + $80,000 + $20,000 = $700,000.\n2. **Combined losses.** Add the other two as positive amounts: $500,000 + $60,000 = $560,000.\n3. **Base.** Use the greater of the two totals, $700,000.\n4. **Threshold.** 10% × $700,000 = **$70,000**.\n5. **What it means.** Compare the size of each result with $70,000 and ignore its sign. Software, Hardware, Services, and Cloud meet the test. Services meets it even though it lost money, because a large loss matters to investors as much as a large profit. Training and Licensing fall short.\n\nThe most common slip is to net everything first. Combined profit of $140,000 gives a threshold of only $14,000, and every segment would pass. Adding all six amounts without regard to sign gives $126,000.",
       "followups": [
         "What if Services had lost $800,000 instead?",
-        "Is Training's $60,000 loss compared as a negative number?",
-        "How does the chapter's Bear Co. example set this threshold?"
+        "Could Licensing still be reportable under another test?",
+        "How much external revenue must reportable segments cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00786.mcq-explain-choices": 1,
-    "MCQ-BAR-00786.mcq-concept": 2,
-    "MCQ-BAR-00786.mcq-steps": 1
+    "MCQ-BAR-00786.mcq-concept": 3,
+    "MCQ-BAR-00786.mcq-steps": 2
   }
 }

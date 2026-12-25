@@ -3,16 +3,16 @@
   "hash": "41d53c312775",
   "answers": [
     {
-      "id": "MCQ-TCP-00822.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00822.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $36,000; $36,000. A nonqualified option gives wages equal to the bargain element on every share exercised. Each share's basis becomes its value at exercise.\n\n**$21,600; $36,000.** This taxes only the 1,200 shares kept. Jordan exercised all 2,000. Selling 800 the same day is a separate sale.\n\n**$36,000; $14,400.** This uses only the $12 price as basis. The $18 per share taxed as wages is also basis.\n\n**$36,000; $21,600.** This uses only the $18 of income as basis and omits the $12 paid.\n\n**$36,000; $36,000.** This is the answer. Wages are ($30 - $12) × 2,000 = $36,000. Basis is $30 a share, so 1,200 × $30 = $36,000.",
+      "text": "The answer is $36,000; $36,000. A nonqualified option produces wages at exercise equal to the bargain element on every share exercised, and each share's basis becomes its value at exercise.\n\n**$21,600; $36,000.** This counts compensation only on the 1,200 shares Jordan keeps, 1,200 × $18. Jordan exercised the options on all 2,000 shares. Selling 800 of them the same day to pay the price is a separate sale of shares Jordan already owns; it does not undo the exercise.\n\n**$36,000; $14,400.** This gets the income right but uses only the $12 exercise price as the basis of the kept shares, 1,200 × $12. The $18 per share taxed as wages is also part of basis, or it would be taxed again when the shares are sold.\n\n**$36,000; $21,600.** This uses only the compensation on the kept shares, 1,200 × $18, as basis and leaves out the $12 per share Jordan paid. Basis is the price paid plus the income reported.\n\n**$36,000; $36,000.** This is the answer. Wages are ($30 - $12) × 2,000 = $36,000, and each share's basis is $12 + $18 = $30, its value at exercise, so the 1,200 kept shares have a basis of $36,000.\n\nThe same-day sale of 800 shares for $24,000 has a $24,000 basis, so it produces no gain or loss. Panda deducts the $36,000 of wages in 2026.",
       "followups": [
         "When does the holding period for the kept shares start?",
         "What if Jordan sold the 800 shares for $28 each?",
         "Would an ISO exercised this way be a disqualifying disposition?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00822.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00822.mcq-explain-choices": 2,
+    "MCQ-TCP-00822.mcq-explain-choices": 3,
     "MCQ-TCP-00822.mcq-concept": 1,
     "MCQ-TCP-00822.mcq-steps": 1
   }

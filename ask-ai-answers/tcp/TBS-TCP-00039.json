@@ -3,45 +3,45 @@
   "hash": "fbb32d813495",
   "answers": [
     {
-      "id": "TBS-TCP-00039.tbs-concept.v2",
+      "id": "TBS-TCP-00039.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "An owner's salary is judged by whether it is reasonable for the work, and the two entity types face opposite temptations.\n\n- **S corporation.** Wages bear FICA but distributions do not. Owners may set pay too low, and the IRS can recast distributions as wages.\n- **C corporation.** Salary is deductible but dividends are not. Unreasonably high pay becomes a constructive dividend.\n- **Year-end bonuses.** An accrual corporation deducts a bonus fixed by year-end in that year if it pays within 2½ months after year-end. If the payee is a related person on the cash method, the deduction waits until that person includes the pay in income.\n\nQuillfeather illustrates the first problem, and Ostrow the other two. See [Reasonable Compensation](/tcp/entity-tax-planning/tax-planning-for-s-corporations#reasonable-compensation).",
+      "text": "An owner who works in a corporation can take money out as pay or as a distribution, and because the owner controls both, the tax law asks whether the pay is reasonable for the work. The temptation runs in opposite directions in the two kinds of corporation.\n\n- **S corporation: pay set too low.** Profit is taxed to the owner whether or not it is distributed. Wages also bear FICA, half from the company and half from the owner, while distributions do not. If the owner's pay is too small for the work, the IRS can look past the labels on the payments.\n- **C corporation: pay set too high.** Salary is deductible, and dividends are not. Pay above a reasonable amount is not a business expense. It is treated as what it really is, a payment to an owner as an owner.\n- **Qualified business income deduction.** An S corporation shareholder's wages do not count toward it, but the business's remaining income does. Below an income threshold, the limit based on W-2 wages does not apply.\n- **Bonuses accrued at year-end.** An accrual-method company deducts a bonus fixed by year-end if it pays within two and a half months after year-end. If the employee is a related person on the cash method, such as an owner of more than 50%, the deduction waits until that person reports the income. The rule stops a company from deducting in one year what the owner reports in the next.\n\nFor Quillfeather, compare each salary with what the work is worth. For Ostrow, compare the pay with the study, and check whether each bonus goes to someone the law treats as related. See [Reasonable Compensation](/tcp/entity-tax-planning/tax-planning-for-s-corporations#reasonable-compensation).",
       "followups": [
-        "How does salary affect the business income deduction?",
-        "Who counts as related for accrued bonuses?",
-        "What factors show that pay is reasonable?"
+        "When can a low salary reduce the QBI deduction?",
+        "How does a shareholder loan avoid being treated as wages?",
+        "Does public company pay above $1,000,000 stay deductible?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00039.tbs-steps.v2",
+      "id": "TBS-TCP-00039.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Plan A FICA (B2).** From the Salary Options, the employer and Rhea each pay 7.65%, so the total is 15.3% × $36,000 = $5,508.\n2. **Plan B FICA (B3).** The same combined rate applies to the larger salary: 15.3% × $110,000 = $16,830.\n3. **Ordinary income (B4).** Quillfeather deducts the salary and its own FICA share, 7.65% × $110,000 = $8,415: $300,000 - $110,000 - $8,415 = $181,585.\n4. **QBI deduction (B5).** Rhea's wages are not qualified business income, so take 20% of the corporation's ordinary income: 20% × $181,585 = $36,317.\n5. **Plan A exam (B6).** The study shows $36,000 is far too low for Rhea's work. Choose that part of the distributions is treated as wages, with payroll taxes, interest, and penalties.\n6. **Excess salary (second table, B2).** Pay above a reasonable amount is not a business expense. The Meeting Notes show ample earnings and profits. The excess is therefore a constructive dividend, which Ostrow cannot deduct and Daniel is taxed on.\n7. **Extra tax (B3).** Ostrow loses the deduction for the excess, $700,000 - $450,000 = $250,000. The added tax is 21% × $250,000 = $52,500.\n8. **Bonus deduction (B4).** Both bonuses are fixed by year-end and paid within 2½ months after it, so they would normally be deducted in 2026. But pay owed to a related cash-method payee is deducted only when the payee includes it. Daniel owns all the stock, so his $60,000 waits until 2027. A nephew is not a related party here, so Felipe's $25,000 is deductible in 2026.",
+      "text": "1. **FICA under Plan A (first table, B2).** The Salary Options give 7.65% each for Quillfeather and Rhea, 15.3% together: 15.3% × $36,000 = **$5,508**.\n2. **FICA under Plan B (B3).** 15.3% × $110,000 = **$16,830**. The difference, $11,322, is what tempts Rhea to choose Plan A. Distributions bear no FICA.\n3. **Ordinary business income under Plan B (B4).** Quillfeather deducts the salary and its own half of FICA, 7.65% × $110,000 = $8,415. So $300,000 - $110,000 - $8,415 = **$181,585**. Rhea's half is withheld from her pay, so it is not another expense. Subtracting the full $16,830 would be wrong.\n4. **Qualified business income deduction (B5).** Rhea's salary does not count, so only the company's income does: 20% × $181,585 = **$36,317**. The exhibit rules out both limits. The couple's income is below the W-2 wage threshold, and 20% of their taxable income is the larger amount.\n5. **An IRS examination of Plan A (B6).** Rhea works about 50 hours a week as the only manager, and the independent study supports $110,000. Choose **Part of the distributions is treated as wages, and Quillfeather owes payroll taxes on it, with interest and penalties**. Low pay does not end an S election. There can be no dividend, because the company has no accumulated earnings and profits. The $36,000 actually paid stays deductible.\n6. **The excess salary (second table, B2).** The Meeting Notes show ample earnings and profits, and $450,000 as reasonable. Choose **A constructive dividend: Ostrow cannot deduct it, and Daniel is taxed on it as a dividend**. Calling it salary does not avoid the second tax. Nothing suggests a loan, and a return of capital comes only after earnings and profits run out.\n7. **Added corporate tax (B3).** The disallowed part is $700,000 - $450,000 = $250,000, and 21% × $250,000 = **$52,500**. The reasonable $450,000 is still deducted.\n8. **2026 bonus deduction (B4).** Both bonuses were fixed on December 18 and will be paid on March 1, within two and a half months after year-end, so timing alone would allow $85,000. But Daniel owns more than 50% of the stock and uses the cash method, so his $60,000 is deductible only in 2027, when he reports it. Felipe owns no stock, and a nephew is not family under these rules. His **$25,000** is the whole 2026 deduction.",
       "followups": [
-        "Would a low salary end the S election?",
-        "Which family members count as related for bonuses?",
-        "How is pay tested for being reasonable?"
+        "What if Daniel's bonus had been paid in December 2026?",
+        "What if Quillfeather had accumulated earnings and profits?",
+        "What if Rhea ran the shop as a sole proprietor?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00039.tbs-exhibits.v2",
+      "id": "TBS-TCP-00039.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Quillfeather Studio Inc.: Salary Options.** Use the two salaries, the FICA rates, and the expected profit for the first table. Rhea's role and the study matter for the IRS question. The income facts below the table settle the business income deduction.\n\n**Ostrow Fabrication Inc.: Meeting Notes.** Use the earnings and profits, proposed and reasonable pay, and the bonus dates, methods, ownership, and family tie. Check who is related to Daniel before deciding the bonus deduction.",
+      "text": "**Quillfeather Studio Inc.: Salary Options.** This is for the whole first table.\n\n- **Rhea's role.** Her hours and duties tell you what the pay is for. Use them for the question about an IRS examination.\n- **Support for each plan.** Compare the source of the two salaries. One rests on a study of similar jobs, and the other on a preference.\n- **Expected profit.** The $300,000 is before Rhea's pay and before the company's payroll taxes on that pay, so both must come off to reach ordinary business income.\n- **FICA rates.** There is one share for the company and one for Rhea. Combine them where the row asks for the total, and decide which share is the company's own expense.\n- **The tax facts at the end.** They tell you whether the W-2 wage limit or the taxable income limit reduces the deduction.\n- **History.** S status since 2018 and no accumulated earnings and profits help you rule out choices in the last row.\n\n**Ostrow Fabrication Inc.: Meeting Notes.** This is for the second table.\n\n- **Kind of corporation.** Ostrow is a C corporation with earnings and profits. Ask what that means for a payment to its owner that is not really pay.\n- **The 2027 salary.** Compare the proposal with the study's figure. The difference is what the first two rows are about.\n- **The bonuses.** Test each against the same list: was it fixed by year-end, when will it be paid, what accounting method does the employee use, and is the employee related to the company? For the last test, look at stock ownership and at whether the family tie is one that the rules count.\n- **2026 pay.** It is described as reasonable, so nothing about the amount of the bonuses is in question.",
       "followups": [
-        "Why does reasonable compensation matter?",
-        "How are bonuses paid after year end deducted?",
-        "How is pay above a reasonable amount taxed?"
+        "What payments other than salary can be constructive dividends?",
+        "Which family members count under the related party rules?",
+        "How does salary compare with a partner's guaranteed payment?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00039.tbs-concept": 2,
-    "TBS-TCP-00039.tbs-steps": 2,
-    "TBS-TCP-00039.tbs-exhibits": 2
+    "TBS-TCP-00039.tbs-concept": 3,
+    "TBS-TCP-00039.tbs-steps": 3,
+    "TBS-TCP-00039.tbs-exhibits": 3
   }
 }

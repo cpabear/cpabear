@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01092.mcq-steps.v1",
+      "id": "MCQ-REG-01092.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Test the Polar dividend.** U.S. corporation, held three years: qualified, $2,000.\n2. **Test the Grizzly dividend.** 30 days before plus 40 days after the ex-dividend date = 70 days, all inside the 121-day period. 70 is more than 60: qualified, $1,000.\n3. **Reclassify the savings and loan payment.** Interest, $500, at ordinary rates.\n4. **Tax the qualified dividends.** 15% × ($2,000 + $1,000) = $450.\n5. **Tax the interest.** 24% × $500 = $120.\n6. **Add.** $450 + $120 = $570.\n\nThe answer is $570. On the exam, sort every payment into qualified dividends and ordinary income before applying any rate.",
+      "text": "1. **Polar dividend.** A dividend is qualified, and taxed at the lower rate, only if the stock was held long enough. Three years easily passes: $2,000 qualified.\n2. **Grizzly dividend.** The test is more than 60 days during the 121-day period that begins 60 days before the ex-dividend date. Fay held the stock 30 days before it and 40 after, 70 in all: $1,000 qualified.\n3. **Savings and loan payment.** Amounts credited on a deposit account are interest, whatever the institution calls them: $500 taxed at ordinary rates.\n4. **Tax on the dividends.** ($2,000 + $1,000) × 15% = $450.\n5. **Tax on the interest.** $500 × 24% = $120.\n6. **Total tax.** $450 + $120 = **$570**.\n\nThe most common slip is to take the savings and loan \"dividends\" at their word and tax them at 15%, which gives $525. Treating the Grizzly dividend as ordinary, because 70 days sounds short, gives $660. Using 24% for everything gives $840.",
       "followups": [
         "What if Fay sold the Grizzly stock 25 days after?",
         "Would a 20% rate ever apply here?",
         "Where is the savings and loan interest reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01092.mcq-explain-choices": 1,
     "MCQ-REG-01092.mcq-concept": 1,
-    "MCQ-REG-01092.mcq-steps": 1
+    "MCQ-REG-01092.mcq-steps": 2
   }
 }

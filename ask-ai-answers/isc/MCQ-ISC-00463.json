@@ -3,33 +3,33 @@
   "hash": "86f3dec06cae",
   "answers": [
     {
-      "id": "MCQ-ISC-00463.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00463.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is account hijacking; external. The attacker used the administrator's stolen password to control Polar's cloud environment, and never had authorized access.\n\n**Account hijacking; internal.** The label follows the person, not the account used. A phished password gives no authorized relationship.\n\n**Insecure APIs; external.** This attacker exploited no flaw; he or she simply signed in to the console.\n\n**Account hijacking; external.** This is the answer. Stolen cloud administrator credentials giving control of the whole environment is account hijacking.\n\n**Provider insiders; internal.** These are the cloud provider's own staff. This attacker is an outsider.",
+      "text": "The answer is account hijacking; external. The attacker used the cloud administrator's stolen password to control Polar's cloud environment, which is account hijacking, and a person using a stolen password never had authorized access, so the attacker is external.\n\n**Account hijacking; internal.** The risk is right, but the classification is not. The attacker signed in as the administrator, so the activity runs under her account, but the label follows the person, not the account. The attacker only had a phished password and never had an authorized relationship with Polar.\n\n**Insecure APIs; external.** The classification is right, but the risk is not. Insecure APIs are management interfaces with flaws an attacker can exploit. This attacker exploited no flaw; the attacker signed in to the management console normally, with a stolen password.\n\n**Account hijacking; external.** This is the answer. Stolen cloud administrator credentials that give an attacker control of the whole environment are the account hijacking risk, as the deletion of Polar's virtual servers and their stored copies shows. And an outsider using a phished password is an external threat agent.\n\n**Provider insiders; internal.** Provider insiders are the cloud provider's own staff, who may have access to customer data. This attacker is an outsider who phished Polar's administrator.\n\nThe data center in another country is a distraction. Data location is a separate cloud risk, about the different laws that may apply to data stored abroad, and it played no part here. The main control for account hijacking is multi-factor authentication on administrator accounts.",
       "followups": [
         "Why is data location a separate cloud risk?",
         "How does multi-factor authentication stop account hijacking?",
         "Is Polar's administrator also an internal threat?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00463.mcq-concept.v2",
+      "id": "MCQ-ISC-00463.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Account hijacking** is the cloud risk where stolen administrator credentials give an attacker control of the whole environment. Insecure APIs involve flaws in management interfaces, and provider insiders are the provider's own staff.\n\nA threat agent's label follows the person, not the account used. An attacker with a phished password never had authorized access, so is external.\n\nThe data center abroad raises a separate risk, data location, which played no part. Multi-factor authentication on administrator accounts is the main control.\n\nSee [Cloud Environments](/isc/security/threats-and-attacks#cloud-environments).",
+      "text": "This review question combines two rules from the chapter: a cloud risk and the classification of a threat agent.\n\n**The cloud risk.** The chapter lists several risks that are absent or smaller on premises. Account hijacking is the one about stolen credentials: stolen cloud administrator credentials can give an attacker control of the whole environment. It differs from insecure APIs, where the attacker exploits a flaw in a management interface, and from provider insiders, where the threat is the provider's own staff.\n\n**The threat agent.** The internal or external label follows the person behind the activity, not the account it runs under. An attacker who signs in with a phished password never had an authorized relationship with the organization, so the attacker is external, even though every action runs under the employee's account.\n\n| Question | Rule | Applied to Polar |\n|---|---|---|\n| Which cloud risk? | Stolen administrator credentials that control the environment | Account hijacking |\n| Internal or external? | Did the person have authorized access? | No, so external |\n\nThe attacker phished Polar's cloud administrator, signed in to the provider's management console as her, and deleted Polar's virtual servers and their stored copies. That is account hijacking by an external attacker. The location of the data center abroad belongs to a separate risk, data location, that played no part. Multi-factor authentication on administrator accounts is the main control, since a phished password alone would no longer open the console. See [Cloud Environments](/isc/security/threats-and-attacks#cloud-environments).",
       "followups": [
         "What does the multi-tenancy risk mean?",
         "How do insecure APIs differ from account hijacking?",
         "Who protects the administrator account under shared responsibility?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00463.mcq-explain-choices": 2,
-    "MCQ-ISC-00463.mcq-concept": 2,
+    "MCQ-ISC-00463.mcq-explain-choices": 3,
+    "MCQ-ISC-00463.mcq-concept": 3,
     "MCQ-ISC-00463.mcq-remember": 1
   }
 }

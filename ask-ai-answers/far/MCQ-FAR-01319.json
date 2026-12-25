@@ -3,28 +3,28 @@
   "hash": "c25410ef3bc8",
   "answers": [
     {
-      "id": "MCQ-FAR-01319.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01319.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $390,000. Every item is measured at fair value, up or down. Goodwill is the price less the net assets.\n\n**$340,000.** This leaves inventory at $200,000. It must be written down to $150,000.\n\n**$390,000.** This is the answer. Net assets are $300,000 + $150,000 + $820,000 - $460,000 = $810,000, and $1,200,000 - $810,000 = $390,000.\n\n**$430,000.** This leaves the notes at $500,000. Their fair value is $460,000 because market rates have risen.\n\n**$500,000.** This uses the $700,000 carrying amount of net assets. Goodwill is measured against fair value.",
+      "text": "The answer is $390,000. The acquisition method measures every identifiable asset and liability at fair value, whether that raises or lowers it, and goodwill is the price less the resulting net assets.\n\n**$340,000.** This writes the equipment up but leaves the inventory at its $200,000 carrying amount. An asset worth less than its carrying amount is written down, so the inventory enters at $150,000. Leaving it at $200,000 overstates the net assets by $50,000 and understates goodwill by the same amount.\n\n**$390,000.** Sloth's identifiable net assets at fair value are $300,000 + $150,000 + $820,000 - $460,000 = $810,000, and goodwill is $1,200,000 - $810,000 = $390,000.\n\n**$430,000.** This leaves the notes payable at their $500,000 carrying amount. Liabilities assumed are measured at fair value too. The notes pay a fixed 5% when the market asks 7%, so they are worth $40,000 less than their carrying amount. Measuring them at $460,000 raises the net assets by $40,000 and lowers goodwill by the same amount.\n\n**$500,000.** This measures goodwill against the $700,000 carrying amount of Sloth's net assets ($300,000 + $200,000 + $700,000 - $500,000). Goodwill is the excess over fair value; the net $110,000 by which fair value exceeds book value goes to the individual assets and liabilities.\n\n| Item | Carrying amount | Fair value | Effect on net assets |\n|---|---:|---:|---:|\n| Inventory | $200,000 | $150,000 | -$50,000 |\n| Equipment | 700,000 | 820,000 | +120,000 |\n| Notes payable | 500,000 | 460,000 | +40,000 |\n| Net change | | | +$110,000 |",
       "followups": [
         "How would the answer change if rates had fallen instead?",
         "How is the notes discount shown in the elimination entry?",
         "Would a price of $800,000 produce a bargain purchase?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01319.mcq-concept.v2",
+      "id": "MCQ-FAR-01319.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Identifiable assets and liabilities are measured at acquisition-date fair value, which can move either way.\n\nAn asset worth less than book is written down. Fixed-rate debt is worth more than book when market rates have fallen, and less when they have risen.\n\nWith the same price, lower net assets mean more goodwill, and higher net assets mean less. Here inventory is written down, equipment is written up, and the notes are worth less because rates rose.\n\nSee [When Fair Value Reduces Net Assets](/far/special-topics-and-transactions/business-combinations#when-fair-value-reduces-net-assets).",
+      "text": "The question tests the point that remeasurement to fair value runs in both directions.\n\nThe idea: Panda has bought Sloth's assets and taken on its liabilities at current prices. Some assets are worth more than their book values and some less, and a fixed-rate liability's value moves with interest rates. Goodwill shows only what was paid beyond all of that, so each item has to be measured at what it is actually worth.\n\nThe rule: identifiable assets acquired and liabilities assumed are measured at acquisition-date fair value. An asset worth less than its carrying amount is written down. Fixed-rate debt is worth more than its carrying amount when market rates have fallen, and less when they have risen. With the price unchanged, anything that lowers the net assets raises goodwill, and anything that raises them lowers goodwill.\n\nApplied here: the hard-to-sell inventory is written down $50,000, lowering the net assets. The equipment is written up $120,000. Sloth's notes pay 5% when the market wants 7%, so they are worth less, $460,000, and the $40,000 discount raises the net assets. The identifiable net assets are $810,000, and goodwill is $1,200,000 - $810,000 = $390,000. In the elimination entry, inventory is credited $50,000 and a discount on the notes is debited $40,000.\n\nThe chapter's section [When Fair Value Reduces Net Assets](/far/special-topics-and-transactions/business-combinations#when-fair-value-reduces-net-assets) works the opposite case, with rates that have fallen.",
       "followups": [
         "Why does a rise in rates lower the notes' fair value?",
         "What if the equipment were worth less than book value?",
         "Which line of CAR IN BIG records these adjustments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01319.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01319.mcq-explain-choices": 2,
-    "MCQ-FAR-01319.mcq-concept": 2,
+    "MCQ-FAR-01319.mcq-explain-choices": 3,
+    "MCQ-FAR-01319.mcq-concept": 3,
     "MCQ-FAR-01319.mcq-steps": 1
   }
 }

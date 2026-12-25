@@ -3,33 +3,33 @@
   "hash": "87f8e6083e0c",
   "answers": [
     {
-      "id": "MCQ-TCP-00360.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00360.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is June 30, under the principal partners test. The required-year tests apply in order, and they look at interests, not the number of partners.\n\n**December 31, under the majority interest test.** This test needs partners with the same year owning more than 50%. The calendar-year individuals own only 46%, however many they are.\n\n**June 30, under the majority interest test.** Right year, wrong test. Polar and Panda own exactly 50%, not more than half.\n\n**December 31, under the least aggregate deferral test.** This third test applies only if the first two fail, and the second one succeeds.\n\n**June 30, under the principal partners test.** This is the answer. A principal partner owns 5% or more. Only Polar and Panda qualify, and both use June 30. Sloth Security's 4% does not count.",
+      "text": "The answer is June 30, under the principal partners test. The required-year tests apply in order, and each looks at interests, not the number of partners.\n\n**December 31, under the majority interest test.** The majority interest test needs a group of partners with the same tax year that owns more than 50% of profits and capital. The 46 calendar-year individuals own 46%. That they are most of the partners by number does not matter.\n\n**June 30, under the majority interest test.** This reaches the right year by the wrong test. Polar and Panda together own 25% + 25% = 50%, which is exactly half, not more than half. The majority interest test fails.\n\n**December 31, under the least aggregate deferral test.** Least aggregate deferral is the third test and applies only when the first two fail. Here the second test settles the year, so the deferral computation is never reached.\n\n**June 30, under the principal partners test.** This is the answer. A principal partner owns 5% or more. Polar and Panda, at 25% each, qualify; Sloth Security, at 4%, and the individuals, at 1% each, do not. Both principal partners use June 30, so Kodiak must use a June 30 year.\n\nSloth Security's 4% interest and September 30 year are there to distract. Below the 5% line, it does not count in the principal partners test, so its different year does not break the test.",
       "followups": [
         "What if Sloth Security owned 5% instead of 4%?",
         "How would Kodiak qualify for a natural business year?",
         "What does a §444 election require Kodiak to pay?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00360.mcq-concept.v3",
+      "id": "MCQ-TCP-00360.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Partners pay the tax on partnership income for the partnership year ending within their own year. So the law ties the partnership's year to its partners' years, to stop income being pushed into the future.\n\n| Order | Test | Applies when |\n|---|---|---|\n| 1 | Majority interest | Partners with the same year own more than 50% of profits and capital |\n| 2 | Principal partners | All partners owning 5% or more have the same year |\n| 3 | Least aggregate deferral | The first two tests fail |\n\nA different year needs a business purpose or a §444 election. Kodiak fails the first test, since no group exceeds 50%, and passes the second. See [Tax Year](/tcp/entity-tax-compliance/partnerships#tax-year).",
+      "text": "This question tests how a partnership's required tax year is set.\n\nA partnership does not pay tax; its partners do, on income for the partnership year that ends within their own years. If a partnership could pick any year, it could push income months into the future for its partners. So the Code ties its year to its partners' years, using three tests in order:\n\n| Order | Test | Applies when |\n|---|---|---|\n| 1 | Majority interest | Partners with the same year own more than 50% of profits and capital |\n| 2 | Principal partners | All partners owning 5% or more have the same year |\n| 3 | Least aggregate deferral | The first two tests fail |\n\nA different year needs a business purpose, such as a natural business year, or a §444 election.\n\nAt Kodiak:\n\n1. **Majority interest:** June 30 partners own 50% and calendar-year partners 46%. Neither group is more than 50%, so the test fails.\n2. **Principal partners:** Polar and Panda, at 25% each, are the only partners at 5% or more, and both use June 30. The test is met.\n\nKodiak must use June 30, under the principal partners test, and the third test is never reached. See [Tax Year](/tcp/entity-tax-compliance/partnerships#tax-year).",
       "followups": [
         "How is least aggregate deferral computed?",
         "How much deferral can a §444 election allow?",
         "Why does the Code limit a partnership's choice of year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00360.mcq-explain-choices": 3,
-    "MCQ-TCP-00360.mcq-concept": 3,
+    "MCQ-TCP-00360.mcq-explain-choices": 4,
+    "MCQ-TCP-00360.mcq-concept": 4,
     "MCQ-TCP-00360.mcq-remember": 1
   }
 }

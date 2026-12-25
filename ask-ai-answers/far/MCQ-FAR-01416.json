@@ -3,16 +3,16 @@
   "hash": "d590a137957e",
   "answers": [
     {
-      "id": "MCQ-FAR-01416.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01416.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Yes; no. Management's report is required after the first 10-K. Emerging growth companies are exempt from the auditor's attestation.\n\n**Yes; yes.** An accelerated filer normally needs the attestation, but an emerging growth company is exempt from it.\n\n**Yes; no.** This is the answer. This is Polar's fourth 10-K, so management reports, and its growth company status removes the attestation.\n\n**No; yes.** This swaps the two requirements. Management's report is the one nearly every filer needs.\n\n**No; no.** Only a newly public company's first 10-K may omit management's report, and this is Polar's fourth.",
+      "text": "The answer is Yes; no. Management's report on internal control over financial reporting is required in every 10-K except a newly public company's first, while the auditor's attestation is required only of accelerated and large accelerated filers, and emerging growth companies are exempt from it.\n\n**Yes; yes.** This applies the filer category rule by itself. An accelerated filer would normally need the auditor's attestation, but an emerging growth company is exempt from it, and Polar still qualifies as one in Year 4.\n\n**Yes; no.** This is the answer. Polar's Year 4 10-K is its fourth, well past the first-year exemption, so management's report is required. The emerging growth company exemption removes the auditor's attestation, even though Polar is an accelerated filer.\n\n**No; yes.** This swaps the two requirements. Management's report is the broad requirement that nearly every filer meets; the auditor's attestation is the narrow one, limited by filer category and lifted for emerging growth companies.\n\n**No; no.** This gets the attestation right but extends the exemption to management's report. The only relief from management's report is for a newly public company's first 10-K, and Polar has filed a 10-K every year since Year 1.\n\n| Requirement | Who must include it | Exemptions |\n|---|---|---|\n| Management's ICFR report | All filers | A newly public company's first 10-K |\n| Auditor's ICFR attestation | Accelerated and large accelerated filers | Emerging growth companies |",
       "followups": [
         "Does a non-accelerated filer need the auditor's attestation?",
         "What else does the 10-K include besides the ICFR reports?",
         "Which 10-K item contains the audited financial statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01416.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01416.mcq-explain-choices": 2,
+    "MCQ-FAR-01416.mcq-explain-choices": 3,
     "MCQ-FAR-01416.mcq-concept": 1,
     "MCQ-FAR-01416.mcq-remember": 1
   }

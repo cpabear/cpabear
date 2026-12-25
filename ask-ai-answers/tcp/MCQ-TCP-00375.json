@@ -3,16 +3,16 @@
   "hash": "470090c73d50",
   "answers": [
     {
-      "id": "MCQ-TCP-00375.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00375.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $10,000. Under §735, gain on distributed inventory sold within 5 years is ordinary, however the partner holds it. The land's gain is capital.\n\n**$0.** This uses Jordan's investment purpose for both. The 2028 sale of inventory is within 5 years of the 2026 distribution.\n\n**$2,000.** This gives the inventory an FMV basis of $20,000. Jordan takes Kodiak's $12,000 basis.\n\n**$8,000.** This treats only the gain at distribution as ordinary. All the gain on inventory sold within 5 years is ordinary.\n\n**$10,000.** This is the answer: $22,000 - $12,000 = $10,000. The land's $75,000 - $40,000 = $35,000 is long-term capital gain, since Kodiak's six years carry over.",
+      "text": "The answer is $10,000. Under §735, gain on distributed inventory sold within 5 years of the distribution is ordinary, however the partner holds it; the land keeps capital character.\n\n**$0.** This takes the character of both sales from Jordan's investment purpose. That works for the land, but not for the inventory. Jordan sold it in 2028, within 5 years of the 2026 distribution, so all of his gain on it is ordinary.\n\n**$2,000.** This gives the inventory a $20,000 basis, its FMV at the distribution: $22,000 - $20,000 = $2,000. In a nonliquidating distribution, Jordan takes Kodiak's $12,000 basis, since his $100,000 outside basis easily covers both properties' $52,000 of inside basis.\n\n**$8,000.** This treats only the gain built in at the distribution, $20,000 - $12,000 = $8,000, as ordinary and the later $2,000 as capital. Section 735 makes all of the gain on inventory sold within 5 years ordinary, including appreciation after the distribution.\n\n**$10,000.** This is the answer. Jordan's basis in the inventory is Kodiak's $12,000, and his gain is $22,000 - $12,000 = $10,000, all ordinary because he sold within 5 years. His gain on the land, $75,000 - $40,000 = $35,000, is long-term capital gain, because his holding period includes Kodiak's six years.\n\nThe FMVs at the distribution are there to distract. In a nonliquidating distribution that basis covers, the partner takes the partnership's basis, and value at that date plays no part.",
       "followups": [
         "What if Jordan held the inventory until 2032?",
         "What if the inventory were unrealized receivables?",
         "What is Jordan's outside basis after the distribution?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00375.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00375.mcq-explain-choices": 2,
+    "MCQ-TCP-00375.mcq-explain-choices": 3,
     "MCQ-TCP-00375.mcq-concept": 1,
     "MCQ-TCP-00375.mcq-steps": 1
   }

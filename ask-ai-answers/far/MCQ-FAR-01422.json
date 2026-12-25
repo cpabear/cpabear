@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01422.mcq-steps.v1",
+      "id": "MCQ-FAR-01422.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the line asked for.** The question wants basic EPS for discontinued operations only.\n2. **Decide whether to adjust it.** Preferred dividends reduce income from continuing operations and net income, not the discontinued operations line. No adjustment.\n3. **Divide.** ($120,000) ÷ 80,000 = ($1.50).\n4. **Check that the lines add across.** Continuing operations: ($400,000 - $40,000) ÷ 80,000 = $4.50. Net income: ($280,000 - $40,000) ÷ 80,000 = $3.00. $4.50 - $1.50 = $3.00.\n\nBasic loss per share from discontinued operations is ($1.50). On the exam, compute all three lines when discontinued operations appear; if they add across, the dividend went in the right place.",
+      "text": "1. **The line asked for.** A company with discontinued operations reports a per-share amount for each line, and the question wants only the discontinued one.\n2. **Preferred dividend.** The $40,000 comes out of income from continuing operations and out of net income. It is not also taken from the discontinued operations line, because that would count it twice.\n3. **Loss per share.** Divide the loss by the weighted average shares: ($120,000) ÷ 80,000 = **($1.50)**. The loss is already net of tax, so it needs no further adjustment.\n4. **Check with the other two lines.** Continuing operations: ($400,000 - $40,000) ÷ 80,000 = $4.50. Net income: ($280,000 - $40,000) ÷ 80,000 = $3.00. The lines add across: $4.50 - $1.50 = $3.00.\n\nThe most common slip is to add the preferred dividend to the loss, $160,000 ÷ 80,000, which gives ($2.00). The lines would then no longer add up to the $3.00 for net income.",
       "followups": [
         "What if Kodiak had a loss from continuing operations?",
         "Which line is the benchmark for testing dilution?",
         "Where can the discontinued operations per-share amount be shown?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01422.mcq-explain-choices": 1,
     "MCQ-FAR-01422.mcq-concept": 1,
-    "MCQ-FAR-01422.mcq-steps": 1
+    "MCQ-FAR-01422.mcq-steps": 2
   }
 }

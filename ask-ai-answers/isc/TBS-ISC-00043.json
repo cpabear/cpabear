@@ -3,45 +3,45 @@
   "hash": "d70e2fd5cf61",
   "answers": [
     {
-      "id": "TBS-ISC-00043.tbs-concept.v2",
+      "id": "TBS-ISC-00043.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A vendor is a subservice organization when its services are part of the system and its controls are needed, along with the service organization's, to meet the commitments. Management presents each one by one of two methods.\n\n- **Carve-out.** The vendor's controls are excluded. The description lists the controls assumed of it, called complementary subservice organization controls (CSOCs), and they are not tested.\n- **Inclusive.** The vendor's relevant controls are described and tested, and its management gives a written assertion.\n- **Changing the method.** Once the engagement is under way, the service auditor agrees to a change only if there is a reasonable justification for it.\n- **Complementary user entity controls (CUECs).** Controls that customers must perform. They are listed, not tested.\n\nFor Tidewell, ask of each item who performs the control. See [Subservice Organizations](/isc/soc-engagements/planning-and-performing-soc-engagements#subservice-organizations).",
+      "text": "A service organization often depends on other companies, so a SOC examination has to settle whose controls it covers. The first step is to find the subservice organizations. A vendor is one only if it meets both conditions.\n\n- **Part of the system.** Its services help provide what customers buy.\n- **Controls that are needed.** The commitments cannot be met without the vendor's own controls. If the service organization checks everything the vendor produces, and those checks are enough by themselves, the vendor does not qualify.\n\nManagement then picks a method for each subservice organization.\n\n- **Inclusive.** The vendor's relevant controls are in the description and are tested, and the vendor's management signs its own assertion. The vendor has to cooperate.\n- **Carve-out.** The vendor's controls are left out and not tested. The description lists the controls it is assumed to perform, called complementary subservice organization controls (CSOCs). The service organization's own monitoring of the vendor stays in scope.\n\nCustomers have a part too. **Complementary user entity controls (CUECs)** are the ones the system assumes its customers perform. They are listed but not tested, because they operate outside the service organization.\n\nOnce the engagement has begun, a change in its terms needs a reasonable justification, such as a change in circumstances that affects what users need. Otherwise management could reshape the scope after seeing the results.\n\nFor Tidewell, test each vendor against the two conditions. For each item in the draft, ask who performs the control, not where it happens. For the CFO's request, ask what has changed. See [Subservice Organizations](/isc/soc-engagements/planning-and-performing-soc-engagements#subservice-organizations).",
       "followups": [
-        "How does a service organization monitor a carved-out vendor?",
-        "What is an example of a complementary user entity control?",
-        "When is the inclusive method practical?"
+        "When must the service auditor be independent of a subservice organization?",
+        "Why do large cloud providers rarely agree to the inclusive method?",
+        "Who decides which user entity controls to list?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00043.tbs-steps.v1",
+      "id": "TBS-ISC-00043.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "Vendor facts come from the Vendor Summary, items from the Draft Description Excerpt, and the request from the Email from Tidewell's CFO.\n\n1. **Ormond (B2 in the first table).** The platform runs on its infrastructure, so its controls are needed. Select Yes.\n2. **Security Operations (B3).** It monitors and escalates alerts, part of the system, so it is also a Yes, affiliate or not.\n3. **Fennick (B4).** Tidewell reviews, tests, and approves all its code, and Fennick cannot reach production. Select No: Tidewell's own controls over the work meet the commitments without relying on Fennick's.\n4. **Saltmeadow (B5).** Cleaning offices with no servers or records is outside the system, so select No, its services are not part of the system.\n5. **Data center access (B2 in the second table).** Ormond performs this and is carved out, so it is a complementary subservice organization control.\n6. **Patching (B3).** The Vendor Summary shows Tidewell patching its own virtual servers, so it is Tidewell's own control.\n7. **Report review (B4).** Monitoring Ormond is Tidewell's own control, described and tested.\n8. **Night alerts (B5).** The affiliate performs this under the inclusive method, so its control is described and tested.\n9. **Removing employer staff (B6).** Employers do this, so it is a complementary user entity control.\n10. **CFO's request (B2 in the third table).** Once the engagement is under way, a method change needs a reasonable justification. Keeping late escalations out of the report is none. Select Decline on that ground.",
+      "text": "1. **Ormond (first table, B2): Yes: its services are part of the system, and its controls are needed with Tidewell's to meet the commitments.** The Vendor Summary says that the payroll platform and its databases run on Ormond's infrastructure. Carving Ormond out changes how it is presented, not what it is.\n2. **Tidewell Security Operations (B3): Yes, for the same reason.** Nights and weekends, it alone watches for security alerts, so detection depends on its controls. Being an affiliate does not make it part of Tidewell itself.\n3. **Fennick (B4): No: Tidewell's own controls over its work meet the commitments without relying on its controls.** Its code is part of the platform, which makes Yes tempting. But Tidewell reviews, tests, and approves every change, and Fennick cannot reach production.\n4. **Saltmeadow (B5): No: its services are not part of the system that Tidewell provides to user entities.** It cleans offices that hold no servers, network equipment, or customer records.\n5. **Item 1, data center access (second table, B2): Complementary subservice organization control: listed, not tested.** Ormond secures its data centers, and it is carved out.\n6. **Item 2, patching (B3): Tidewell's own control: described and tested.** The servers sit at Ormond, but under the shared responsibility model Tidewell patches the operating systems.\n7. **Item 3, review of Ormond's report (B4): Tidewell's own control: described and tested.** Carving out Ormond removes Ormond's controls, not Tidewell's monitoring of Ormond.\n8. **Item 4, night and weekend alerts (B5): Affiliate's control: described and tested under the inclusive method.** The affiliate does the triage, and it has agreed to be tested and to give an assertion.\n9. **Item 5, employers' own staff (B6): Complementary user entity control: listed, not tested.** Each employer removes its own people, so the control operates outside Tidewell.\n10. **The CFO's request (third table, B2): Decline, because a change requested to keep deviations out of the report has no reasonable justification.** The email says that nothing else about the arrangement has changed and that the CFO does not want the late escalations in the report. Management may choose a method for each vendor, but not in order to hide results. The last choice is wrong too, because no rule requires an affiliate to be included.",
       "followups": [
-        "What would justify changing the method mid-engagement?",
-        "Why test Tidewell's review of Ormond's report?",
-        "How does a CUEC affect the opinion?"
+        "What happens if management will not continue on the original terms?",
+        "What would make Fennick a subservice organization?",
+        "What representations must the affiliate's management give?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00043.tbs-exhibits.v1",
+      "id": "TBS-ISC-00043.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Vendor Summary.** Use it for the first table. For each vendor, note whether its work is part of the payroll system and whether Tidewell's own controls cover the risk without it. Ormond's shared responsibility model also shows who performs each task in the second table. Note the method shown for Ormond and the affiliate. You can skip the employer count.\n\n**Draft Description Excerpt.** This is for the second table. For each item, decide who performs the control: Tidewell, its affiliate, a carved-out vendor, or an employer. Where the work happens may differ from who does it.\n\n**Email from Tidewell's CFO.** This is for the third table. Look at what prompted the request and whether anything about the arrangement changed. Compare that with what justifies a change of method after an engagement starts.",
+      "text": "**Vendor Summary.** This decides the first table and helps with the second.\n\n- For each vendor, ask first whether its work is part of the payroll service that employers buy. Then ask whether Tidewell could meet its security and availability commitments if that vendor's own controls failed.\n- **Ormond.** The shared responsibility model divides the tasks between the two companies. Use that division again in the second table.\n- **Fennick.** Follow a change from the vendor to production, and note who checks it on the way.\n- **Method.** Note which method management uses for each subservice organization, because it affects how a control is treated. It does not affect whether a vendor is a subservice organization.\n- **The 820 employers.** The count changes no answer.\n\n**Draft Description Excerpt.** Each numbered item is a row of the second table.\n\n- Ask who performs the control: Tidewell, a vendor that is carved out, a vendor that is included, or an employer.\n- Do not go by where the equipment is, or by which company's name appears in the sentence. Go by whose people do the work.\n- Once you know who performs it, the method shown in the first exhibit tells you whether it is tested.\n\n**Email from Tidewell's CFO.** This is for the third table.\n\n- Find the reason for the request, and find what the CFO says about changes in the arrangement. Compare both with what justifies changing the terms of an engagement that is under way.\n- The choices agree on a decision in pairs but give different reasons, so check that the reason is a real rule.\n- The date shows how far the engagement has gone.",
       "followups": [
-        "What does a shared responsibility model divide?",
-        "What does management's assertion cover under the inclusive method?",
-        "How do the two methods differ in testing?"
+        "What does a carve-out description say about the vendor?",
+        "Can one report use both methods?",
+        "How do customers get assurance about a carved-out vendor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00043.tbs-concept": 2,
-    "TBS-ISC-00043.tbs-steps": 1,
-    "TBS-ISC-00043.tbs-exhibits": 1
+    "TBS-ISC-00043.tbs-concept": 3,
+    "TBS-ISC-00043.tbs-steps": 2,
+    "TBS-ISC-00043.tbs-exhibits": 2
   }
 }

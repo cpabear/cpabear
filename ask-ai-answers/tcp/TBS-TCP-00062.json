@@ -3,45 +3,45 @@
   "hash": "d9033a96aca1",
   "answers": [
     {
-      "id": "TBS-TCP-00062.tbs-concept.v2",
+      "id": "TBS-TCP-00062.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Year-end planning moves deductions and gains between years to lower the total tax over both years. Compare the two-year total for each plan, not one year alone.\n\n- **Bunching.** Paying two years of gifts in one year can lift itemized deductions well above the standard deduction. The other year still gets the standard deduction.\n- **0.5% floor.** Itemizers deduct charitable gifts only above 0.5% of AGI.\n- **Non-itemizers.** A joint return may deduct up to $2,000 of cash gifts to public charities, only in a year without itemizing.\n- **Capital gain rate.** Long-term gain is taxed at 0% while taxable income is not over $98,900. A large deduction in the sale year can open room there.\n\nHere, gift timing and sale timing interact. See [Deductions: Itemize or Take the Standard Deduction](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deductions-itemize-or-take-the-standard-deduction).",
+      "text": "The timing of a gift and the timing of a sale affect each other, because both change taxable income in the same year. A plan has to be judged on the total tax for both years, not on either move alone.\n\n- **Itemize or not.** Each year, the couple uses the larger of itemized deductions or the standard deduction. Itemized deductions below the standard deduction save nothing.\n- **Bunching.** Two years of gifts paid in one year can lift that year's itemized deductions above the standard deduction, while the other year still gets the standard deduction.\n- **The 0.5% floor.** An itemizer deducts only the gifts above 0.5% of AGI, so anything that raises AGI raises the floor.\n- **The deduction for non-itemizers.** A joint return may deduct up to $2,000 of cash given directly to public charities, but only in a year when the couple does not itemize.\n- **Stacking.** Ordinary income fills the brackets first, and long-term gain sits on top. The part of the gain that falls below $98,900 of taxable income is taxed at 0%, and the rest at 15%.\n\nFor the Valcourts, wages, interest, taxes, and mortgage interest are the same in both years. Only the gifts and the gain move, so lay out one column for each year under each plan. For the donor-advised fund, ask who receives the money and when the couple gives it up. See [Deductions: Itemize or Take the Standard Deduction](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deductions-itemize-or-take-the-standard-deduction).",
       "followups": [
-        "When does bunching gifts save nothing?",
-        "How is long-term gain stacked on ordinary income?",
-        "When is a year-end gift treated as made?"
+        "Which property is best to give to charity?",
+        "How does bunching work for medical expenses?",
+        "When is a gift paid by check treated as made?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00062.tbs-steps.v2",
+      "id": "TBS-TCP-00062.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Plan B, 2026 (B2, B3).** The 0.5% floor is $660 on AGI of $132,000, so $23,340 of the gift counts. Add taxes and mortgage interest: $9,500 + $8,000 + $23,340 = $40,840. Taxable income is $132,000 - $40,840 = $91,160.\n2. **Plan B, two years (B4).** The 2026 tax is $2,480 + 12% × ($91,160 - $24,800) = $10,443. In 2027, taxable income is $162,000 - $32,200 = $129,800. Without the gain, that is $99,800 of ordinary income, which already passes $98,900, so none of the gain is taxed at 0%. The tax is $2,480 + 12% × ($99,800 - $24,800) + 15% × $30,000 = $15,980. The total is $10,443 + $15,980 = $26,423.\n3. **Plan C, 2026 (B5).** The sale raises AGI to $162,000 and the floor to $810. Itemized deductions are $9,500 + $8,000 + $23,190 = $40,690, leaving $121,310.\n4. **Plan C gain and tax (B6, B7).** Ordinary income is $121,310 - $30,000 = $91,310. So $98,900 - $91,310 = $7,590 of gain is taxed at 0%, and the other $22,410 at 15%. Tax on ordinary income is $2,480 + 12% × ($91,310 - $24,800) = $10,461.20. Add 15% × $22,410 = $3,361.50 to get $13,823.\n5. **Plan C total (B8).** In 2027 there is no gift or gain, so taxable income is $132,000 - $32,200 = $99,800 and the tax is $11,480. Add the 2026 tax: $13,823 + $11,480 = $25,303.\n6. **Best plan (second table, B2).** Plan C saves $26,815 - $25,303 = $1,512 against Plan A, from the Plan A Projection.\n7. **Why C wins (B3).** Choose the 0% rate answer. The bunched deduction falls in the year of the sale, so $7,590 of gain escapes the 15% rate.\n8. **Donor-advised fund (B4).** The gift is complete in 2026, so $24,000 is an itemized deduction then, subject to the floor. The later grants are the fund's, so they give the couple no deduction.\n9. **Colleague's split (B5).** A 2026 gift $2,000 smaller raises ordinary income by $2,000 and pushes $2,000 of gain from 0% to 15%: 12% × $2,000 + 15% × $2,000 = $540. The 2027 deduction for non-itemizers saves 12% × $2,000 = $240. The tax is higher by $540 - $240 = $300.",
+      "text": "1. **Plan B, 2026 deductions (first table, B2).** The floor is 0.5% × $132,000 = $660, so $24,000 - $660 = $23,340 of the gift counts. Add taxes and mortgage interest: $9,500 + $8,000 + $23,340 = **$40,840**, more than $32,200. Medical expenses of $1,800 are far under 7.5% of AGI.\n2. **Plan B, 2026 taxable income (B3).** $132,000 - $40,840 = **$91,160**. The $2,000 deduction is not for a year when they itemize.\n3. **Plan B, both years (B4).**\n   - 2026: $2,480 + 12% × ($91,160 - $24,800) = $10,443.\n   - 2027: with no gift, only the standard deduction applies. $162,000 - $32,200 = $129,800, of which $99,800 is ordinary. That is past $98,900, so the whole gain is taxed at 15%: $2,480 + 12% × $75,000 + 15% × $30,000 = $15,980.\n   - Total: $10,443 + $15,980 = **$26,423**.\n4. **Plan C, 2026 taxable income (B5).** The sale lifts AGI to $162,000 and the floor to 0.5% × $162,000 = $810. Deductions are $9,500 + $8,000 + $23,190 = $40,690, and $162,000 - $40,690 = **$121,310**.\n5. **Gain taxed at 0% (B6).** Ordinary income is $121,310 - $30,000 = $91,310, which leaves $98,900 - $91,310 = **$7,590**.\n6. **Plan C, 2026 tax (B7).** On ordinary income, $2,480 + 12% × ($91,310 - $24,800) = $10,461.20. On the other $22,410 of gain, 15% × $22,410 = $3,361.50. Together, **$13,823**.\n7. **Plan C, both years (B8).** In 2027, $132,000 - $32,200 = $99,800, and the tax is $2,480 + 12% × $75,000 = $11,480. $13,823 + $11,480 = **$25,303**.\n8. **Lowest tax (second table, B2).** Plan A's projection totals $26,815. $26,815 - $25,303 = $1,512, so choose **Plan C, saving $1,512 compared with Plan A**. The $4,490 is extra deductions, not tax.\n9. **Why Plan C wins (B3).** Choose **The bunched 2026 deduction leaves room under the $98,900 top of the 0% rate, so $7,590 of the gain is taxed at 0% instead of 15%**. The higher floor works against the couple, not for them.\n10. **Donor-advised fund (B4).** Its sponsor is a public charity, and the gift is complete when made. Choose **The $24,000 is deductible as an itemized deduction for 2026, and the grants in 2027 and 2028 give no further deduction**.\n11. **The $22,000 and $2,000 split (B5).** In 2026, $2,000 more is taxed at 12% and pushes $2,000 of gain from 0% to 15%: 12% × $2,000 + 15% × $2,000 = $540. In 2027, the $2,000 deduction saves 12% × $2,000 = $240. $540 - $240 = $300, so choose **Higher by $300**.",
       "followups": [
-        "Would bunching still help without selling the shares?",
-        "Why does the gain change the charitable floor?",
-        "What is a donor-advised fund?"
+        "What if the couple gave the fund shares instead of cash?",
+        "Can a donor-advised fund grant pay a personal pledge?",
+        "Would Plan C still win without the 0% rate?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00062.tbs-exhibits.v2",
+      "id": "TBS-TCP-00062.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Email from Client.** It defines the three plans: when each gift is paid and when the shares are sold. The couple may pay the pledge on any schedule that ends by December 2027. The employer match is paid by the employer, not by the couple.\n\n**Client File Facts.** Use wages, interest, taxes paid, and mortgage interest for each year. Use the sale price and cost for the gain. Test the medical expenses against their limit.\n\n**Plan A Projection.** It gives Plan A's tax for comparison, so you need not recompute it. It also shows the layout for each year.\n\n**2026 Amounts.** Use the brackets for ordinary income, and the gain rates for stacking the gain on top. The floor and the non-itemizer rule tell you what a gift is worth in each year.",
+      "text": "**Email from Client.** This defines the plans.\n\n- **Plans A, B, and C.** For each, note which year has the gifts and which has the sale. Compare them in pairs to see what changes from one to the next.\n- **The pledge.** Nothing has been paid yet, so the date of payment is open.\n- **The employer match.** Ask whose gift it is before you add it to anything.\n\n**Client File Facts.** This has the amounts that repeat each year.\n\n- **Wages and interest.** They make up AGI in a year without the sale. Add the gain in the year of the sale.\n- **Taxes, mortgage interest, and medical expenses.** Test each against its own limit before it goes into itemized deductions.\n- **The fund shares.** You need the cost, the value, and how long the shares were held.\n- **What to ignore.** The last note rules out state tax, the net investment income tax, and credits.\n\n**Plan A Projection.** This is the plan already worked out for you.\n\n- **The columns.** Copy their layout for the other two plans, and change only the lines that the plan changes.\n- **The $2,000 line.** Check whether each plan meets the conditions for it in each year.\n- **The paragraph below the table.** It has the total to compare with. It also shows that you must test itemized deductions against the standard deduction every year.\n\n**2026 Amounts.** These apply to both years.\n\n- **The bracket table.** Use it for ordinary income only, after you take the gain out of taxable income.\n- **The gain rates.** Compare ordinary taxable income with the top of the 0% rate to see how much of the gain fits.\n- **The 0.5% floor.** Compute it again whenever AGI changes.",
       "followups": [
-        "What limit applies to medical expense deductions?",
-        "When can a taxpayer use the non-itemizer deduction?",
-        "How is taxable income split between ordinary income and gain?"
+        "Which deductions are allowed whether or not you itemize?",
+        "Can someone over 70½ give directly from an IRA?",
+        "Why test combined moves instead of adding their savings?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00062.tbs-concept": 2,
-    "TBS-TCP-00062.tbs-steps": 2,
-    "TBS-TCP-00062.tbs-exhibits": 2
+    "TBS-TCP-00062.tbs-concept": 3,
+    "TBS-TCP-00062.tbs-steps": 3,
+    "TBS-TCP-00062.tbs-exhibits": 3
   }
 }

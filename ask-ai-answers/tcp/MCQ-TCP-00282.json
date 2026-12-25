@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00282.mcq-concept.v3",
+      "id": "MCQ-TCP-00282.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A separate return limitation year (SRLY) loss arose before the member joined the group. Without it, a group could buy a loss corporation and use its old losses against everyone's income.\n\n- The group may deduct it only to the extent of the loss member's cumulative contribution to CTI since it joined.\n- For a loss arising after 2017, the 80% limit applies to that contribution too.\n- The group's own 80% limit on CTI still applies.\n\nSo Honey Supply's 2024 NOL offsets only up to $120,000 this year, and the other $280,000 carries forward. See [Losses Brought Into the Group: SRLY and §382](/tcp/entity-tax-compliance/consolidated-returns#losses-brought-into-the-group-srly-and-382).",
+      "text": "This question tests the SRLY rule, which limits a loss that a member brings into the group.\n\nThe idea: a group cannot buy a loss corporation and use its old losses freely against the group's income. When a corporation joins without an ownership change, as when a parent that has long held a majority stake buys enough more to reach 80%, §382 does not apply, and the SRLY rule fills the gap. It lets the old loss offset only income that the loss member itself earns inside the group.\n\nThe rules:\n\n- A separate return limitation year (SRLY) loss arose in a year when the member was not part of the group.\n- The group may deduct it only to the extent of the loss member's cumulative contribution to CTI since it joined.\n- For a loss arising after 2017, the 80% limit applies to that contribution too.\n- The group's own 80% limit on CTI still applies.\n\n| | Amount |\n|---|---:|\n| Honey Supply's contribution to CTI | $150,000 |\n| SRLY limit: 80% × $150,000 | $120,000 |\n| Group's 80% limit: 80% × $1,000,000 | $800,000 |\n| Deduction (the lower) | $120,000 |\n| CTI: $1,000,000 - $120,000 | $880,000 |\n\nPanda went from 75% to 85%, a 10-point rise, so there was no ownership change, and the SRLY rule applies. See [Losses Brought Into the Group: SRLY and §382](/tcp/entity-tax-compliance/consolidated-returns#losses-brought-into-the-group-srly-and-382).",
       "followups": [
         "What does \"cumulative contribution\" mean over several years?",
         "What counts as an ownership change under §382?",
         "Does the SRLY rule reach capital loss carryovers too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00282.mcq-steps.v3",
+      "id": "MCQ-TCP-00282.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Which rule.** Panda rose from 75% to 85%, so no ownership change. The 2024 loss is SRLY.\n2. **Contribution.** Honey Supply: $150,000.\n3. **80% of it.** 80% × $150,000 = $120,000.\n4. **Group limit.** 80% × $1,000,000 = $800,000; the lower one controls.\n5. **Deduct.** $1,000,000 - $120,000 = $880,000.\n\nThe answer is $880,000.",
+      "text": "1. **Decide which rule applies.** Panda's stake rose from 75% to 85%, only 10 points within three years, so there is no ownership change and §382 does not apply. Honey Supply's 2024 NOL arose before it joined, so it is a SRLY loss.\n2. **Find Honey Supply's contribution to CTI.** $150,000.\n3. **Apply the 80% limit to the contribution.** The loss arose after 2017: 80% × $150,000 = $120,000.\n4. **Check the group's own 80% limit.** 80% × $1,000,000 = $800,000. The SRLY limit is lower, so it controls.\n5. **Deduct.** $1,000,000 - $120,000 = $880,000.\n6. **Carry forward the rest.** $400,000 - $120,000 = $280,000, still usable only against Honey Supply's future income in the group.\n\nThe answer is $880,000.\n\nOn the exam, the 80% always applies to an income figure, never to the loss itself. Find the income the loss can offset, then take 80% of it.",
       "followups": [
         "What if Honey Supply contributed $50,000 to CTI?",
         "Can the $280,000 ever offset other members' income?",
         "What if the group's CTI were only $100,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00282.mcq-explain-choices": 2,
-    "MCQ-TCP-00282.mcq-concept": 3,
-    "MCQ-TCP-00282.mcq-steps": 3
+    "MCQ-TCP-00282.mcq-concept": 4,
+    "MCQ-TCP-00282.mcq-steps": 4
   }
 }

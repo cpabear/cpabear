@@ -1,35 +1,35 @@
 {
   "question": "MCQ-REG-00008",
-  "hash": "747edba71cde",
+  "hash": "7d2747bdc722",
   "answers": [
     {
-      "id": "MCQ-REG-00008.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00008.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a fee of 25% of the tax saved by representing Bear in an IRS examination of its original return. All four fees are contingent, and only this one fits an exception to the ban on contingent fees.\n\n**25% of the tax saved in an IRS examination of the original return.** This is the answer. Work on an IRS examination of an original return is an exception.\n\n**20% of the refund shown on the original return the CPA prepares.** This fee grows with the refund the CPA puts on the return. No exception covers preparing an original return.\n\n**25% of the refund on an amended return filed 8 months after the IRS gave notice of an examination.** An amended return qualifies only if filed within 120 days after the client receives written notice of the examination.\n\n**30% of the refund on an amended return claiming a missed deduction, with no examination under way.** Without an examination, a refund claim qualifies only if it is solely for statutory interest or penalties.",
+      "text": "The answer is a fee of 25% of the tax saved by representing Bear in an IRS examination of its original return. Every fee in the choices is contingent, since each depends on how something turns out, so the question is which one fits an exception to the general ban.\n\n**25% of the tax saved in an IRS examination of the original return.** This is the answer. Services in connection with an IRS examination of, or challenge to, an original return are the first of the three exceptions. An examiner is already testing the return, so the fee does not tempt the CPA to slip something past the IRS.\n\n**20% of the refund shown on the original return the CPA prepares.** Preparing an original return is the classic prohibited contingent fee. The fee rises with the refund the CPA itself puts on the return, and return preparation is not one of the exceptions.\n\n**25% of the refund on an amended return filed 8 months after the IRS gave notice of an examination.** This looks like the examination exception, but an amended return or refund claim qualifies only if it is filed within 120 days after the client received written notice of the examination. Eight months is roughly 240 days, well past the window.\n\n**$15,000 due only if the IRS grants a private letter ruling.** The amount is fixed, but whether Bear owes it depends on the outcome, and that makes it contingent. A ruling request is a matter before the IRS. It is not an examination, a claim for interest or penalties, or a court case, so no exception covers it. The same $15,000 would be allowed if Bear owed it whatever the IRS decided.\n\nSeparately from the contingent fee rules, any of these fees would also have to avoid being unconscionable.",
       "followups": [
         "Is any fee too high even if it is not contingent?",
         "What if the amended return were filed after 90 days?",
-        "Can a CPA charge contingent fees in Tax Court litigation?"
+        "What did Ridgely v. Lew change about refund claims?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00008.mcq-concept.v2",
+      "id": "MCQ-REG-00008.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A contingent fee depends on the outcome of a matter before the IRS, such as a percentage of the refund or of the tax saved. Circular 230 bans contingent fees, with three exceptions:\n\n1. Services in connection with an IRS examination of, or challenge to, an original return, or to an amended return or refund claim filed within 120 days after the client received written notice of the examination.\n2. Services on a refund claim filed solely for statutory interest or penalties.\n3. Services in a judicial proceeding under the Code.\n\nBear's examination fee fits the first exception. The other three proposals fit none: one is for preparing an original return, one misses the 120-day window, and one claims a missed deduction with no examination. See [Fees, Records, and Advertising](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#fees-records-and-advertising).",
+      "text": "This question tests Circular 230's ban on contingent fees. A contingent fee is one that depends on the outcome of a matter before the IRS, such as a percentage of the refund or of the tax saved, or a fixed amount owed only on success. The general rule is that a practitioner may not charge one, because a fee tied to the result rewards an aggressive position.\n\nThere are three exceptions:\n\n1. Services in connection with an IRS examination of, or challenge to, an original return, or to an amended return or refund claim filed within 120 days after the client received written notice of the examination.\n2. Services on a refund claim filed solely for statutory interest or penalties.\n3. Services in a judicial proceeding under the Code.\n\nApply them to Bear's four proposals:\n\n| Fee | Exception? | Allowed? |\n|---|---|---|\n| 25% of tax saved in an exam of the original return | First exception | Yes |\n| 20% of the refund on the original return the CPA prepares | None | No |\n| 25% of the refund on an amended return filed 8 months after notice | Misses the 120-day window | No |\n| $15,000 only if a ruling is granted | None | No |\n\nOnly the examination fee fits. One more case is worth knowing: a federal court held in *Ridgely v. Lew* (2014) that the IRS cannot enforce the ban on a refund claim filed before any examination, though the AICPA Code still forbids that fee for a CPA. See [Fees, Records, and Advertising](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#fees-records-and-advertising).",
       "followups": [
         "Is a flat fee for preparing an amended return allowed?",
         "When does the 120-day window start running?",
         "May the CPA advertise its hourly rates?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00008.mcq-explain-choices": 2,
-    "MCQ-REG-00008.mcq-concept": 2,
+    "MCQ-REG-00008.mcq-explain-choices": 4,
+    "MCQ-REG-00008.mcq-concept": 4,
     "MCQ-REG-00008.mcq-remember": 1
   }
 }

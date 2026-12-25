@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00440.mcq-concept.v2",
+      "id": "MCQ-FAR-00440.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Converting a bond under its original terms swaps one claim on the company for another, as the bonds promised. So the issuer just moves the carrying amount, including any unamortized discount or premium, from debt to equity. There is no gain or loss, and the stock's market price is ignored.\n\nPolar moves $488,000: $75,000 of par to common stock and $413,000 to additional paid-in capital.\n\nThe treatment differs if the issuer sweetens the terms to induce conversion. Then the extra value is an expense. See [Convertible Bonds and Induced Conversions](/far/liabilities/long-term-liabilities-and-bonds#convertible-bonds-and-induced-conversions).",
+      "text": "This question tests the conversion of convertible bonds under their original terms. For most convertible debt, the issuer records the entire proceeds as a single liability, like ordinary bonds. When holders convert, nothing new is bought or sold: the holders swap one claim on Polar for another, exactly as the bonds promised. So the issuer just moves the bonds' carrying amount from debt to equity.\n\nThe rule: on conversion under the original terms, remove the bonds' carrying amount, including any unamortized discount or premium, and credit equity for that amount. **No gain or loss** is recognized, and the stock's market price is not used.\n\nFor Polar:\n\n- Carrying amount: $500,000 of face - $12,000 of unamortized discount = $488,000\n- Shares: 500 bonds × 30 = 15,000\n- Common stock at par: 15,000 × $5 = $75,000\n- Additional paid-in capital: $488,000 - $75,000 = $413,000\n\nThe conversion came immediately after an interest payment, so the discount had been amortized to that date and the carrying amount is current.\n\nThe rule changes only when the issuer sweetens the terms to induce conversion. Then the fair value of the extra consideration is recognized as an expense. Polar's holders converted under the original terms, so that does not apply.\n\nThat is why the answer is $413,000. See [Convertible Bonds and Induced Conversions](/far/liabilities/long-term-liabilities-and-bonds#convertible-bonds-and-induced-conversions).",
       "followups": [
         "How is induced conversion expense measured?",
         "Are convertible bonds ever split into debt and equity?",
         "Why is no loss recognized when the stock is worth $600,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00440.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00440.mcq-explain-choices": 1,
-    "MCQ-FAR-00440.mcq-concept": 2,
+    "MCQ-FAR-00440.mcq-concept": 3,
     "MCQ-FAR-00440.mcq-steps": 1
   }
 }

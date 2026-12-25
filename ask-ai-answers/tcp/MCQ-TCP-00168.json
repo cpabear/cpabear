@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00168.mcq-steps.v1",
+      "id": "MCQ-TCP-00168.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Measure the gift.** Value $500,000 - price $300,000 = $200,000.\n2. **Split it.** $200,000 ÷ 2 = $100,000 treated as given by each spouse.\n3. **Apply Pat's own exclusion.** $100,000 - $19,000 = $81,000.\n4. **Report.** Pat reports $81,000 of taxable gifts, and Sam reports the same.\n\nAnswer: $81,000.\n\nSplit the gift first, then subtract one exclusion from each half. Taking both exclusions off one spouse's half is a common way to land on a wrong choice.",
+      "text": "1. **Measure the gift.** Selling property to a family member for less than it is worth is part sale and part gift. The gift is the value the daughter did not pay for: $500,000 - $300,000 = $200,000.\n2. **Split it.** The election treats every gift to a third party as made half by each spouse, although Pat alone owned the building: $200,000 ÷ 2 = $100,000 each.\n3. **Apply Pat's exclusion.** Each spouse has one $19,000 exclusion for the daughter, to use against that spouse's own half: $100,000 - $19,000 = **$81,000**.\n4. **Sam's half.** He uses his own exclusion on his own return and also reports $81,000. His exclusion cannot help Pat.\n\nThe most common slip is to take both exclusions from Pat's half, which gives $62,000. Ignoring the election leaves the whole gift with Pat and gives $181,000. Answering $0 assumes that a sale can never contain a gift. The $300,000 the daughter paid reduces the gift but does not remove it.",
       "followups": [
-        "What would Pat report without the election?",
         "Do Pat and Sam each owe gift tax on $81,000?",
-        "What if the daughter had paid $462,000?"
+        "What if the daughter had paid $462,000?",
+        "What if Sam were not a U.S. citizen or resident?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00168.mcq-explain-choices": 1,
     "MCQ-TCP-00168.mcq-concept": 1,
-    "MCQ-TCP-00168.mcq-steps": 1
+    "MCQ-TCP-00168.mcq-steps": 2
   }
 }

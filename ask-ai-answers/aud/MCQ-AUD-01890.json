@@ -3,32 +3,32 @@
   "hash": "225a28ef7642",
   "answers": [
     {
-      "id": "MCQ-AUD-01890.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01890.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to project the misstatement with the others and consider testing all of the clerk's invoices. AU-C 530 has no exception for a misstatement that seems isolated.\n\n**Leave it out, because one week in March does not represent the whole year.** The sample was chosen to represent the year, errors included.\n\n**Project it with the others and consider testing all of the clerk's invoices.** This is the answer. The invoices share a possible cause, so the auditor may identify and test them.\n\n**Leave it out if management represents in writing that it was a one-time event.** A written representation does not replace other evidence, and the error is projected whatever its cause.\n\n**Add it at its actual amount to the projection of the sample's other misstatements.** That is ISA 530's treatment of a proven anomaly, which U.S. standards do not allow.",
+      "text": "The answer is to project the misstatement with the others and consider testing all of the clerk's invoices. AU-C 530 has the auditor project the misstatements in a sample, with no exception for one that seems isolated, and use the cause to decide where else to look.\n\n**Leave it out, because one week in March does not represent the whole year.** The sample was chosen to represent the year, errors included. U.S. standards do not let the auditor remove one misstatement because it looks unrepresentative.\n\n**Project it with the others and consider testing all of the clerk's invoices.** This is the answer. The $9,000 goes into the projection. And because every invoice the clerk prepared shares a possible cause, the auditor may identify those invoices and extend its procedures to them.\n\n**Leave it out if management represents in writing that it was a one-time event.** A written representation supports other evidence; it does not replace it. The auditor investigates the cause itself, and the misstatement is projected whatever the cause turns out to be.\n\n**Add it at its actual amount to the projection of the sample's other misstatements.** This is the international treatment of a proven anomaly under ISA 530: out of the projection, but still counted as found. The Auditing Standards Board left that rule out of U.S. standards.\n\nTwo choices leave the misstatement out and one half counts it. Only the answer both counts it fully and follows up on its cause.",
       "followups": [
         "What if testing the clerk's invoices turns up more errors?",
         "Could the clerk's error point to a control deficiency?",
         "When does ISA 530 allow an anomaly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01890.mcq-concept.v2",
+      "id": "MCQ-AUD-01890.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The auditor does two things with a misstatement found in a sample.\n\n**Project it.** Under AU-C 530, an explanation that makes an error look isolated, such as a temporary clerk, does not remove it from the projection. ISA 530 has a narrow exception for a proven anomaly. U.S. standards do not.\n\n**Follow its cause.** The auditor investigates the nature and cause. When errors share a feature, such as a period, location, or preparer, the auditor may test every item with that feature. A pattern may also point to fraud.\n\nAt Bear, management's explanation is a lead to check, and the error raises a question about supervision in billing. See [Misstatements That Look Isolated](/aud/audit-sampling/sampling-for-substantive-tests#misstatements-that-look-isolated).",
+      "text": "The question tests two things the auditor does with a misstatement found in a sample: project it, and follow its cause.\n\n**Projecting.** Under AU-C 530, the auditor projects the sample's misstatements to the population. An explanation that makes an error look isolated, such as a temporary clerk who worked one week, does not take it out of the projection. The international standard, ISA 530, has a narrow exception for a proven anomaly. U.S. standards do not.\n\n**Following the cause.** The auditor investigates the nature and cause of misstatements and evaluates their possible effect on the rest of the audit. When errors share a feature, such as a type of transaction, a location, a period, or here the person who prepared the invoice, the auditor may identify every item with that feature and extend its procedures to those items. Such a pattern may also point to fraud.\n\n**Applied to Bear.** The $9,000 is projected with the sample's other misstatements. The clerk's week in March gives the auditor a group of invoices worth testing, and it raises a question about supervision and review in the billing department. Management's explanation is a lead to check, not a reason to set the error aside.\n\nSee [Misstatements That Look Isolated](/aud/audit-sampling/sampling-for-substantive-tests#misstatements-that-look-isolated).",
       "followups": [
         "How does the auditor project a misstatement from a sample?",
         "Why did U.S. standards leave out the anomaly exception?",
         "How do errors with a common cause raise a fraud question?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01890.mcq-explain-choices": 2,
-    "MCQ-AUD-01890.mcq-concept": 2
+    "MCQ-AUD-01890.mcq-explain-choices": 3,
+    "MCQ-AUD-01890.mcq-concept": 3
   }
 }

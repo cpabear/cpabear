@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00533.mcq-concept.v2",
+      "id": "MCQ-TCP-00533.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In a liquidating distribution, a partner's outside basis is assigned to the assets in a set order:\n\n1. Cash uses up basis first, dollar for dollar.\n2. Unrealized receivables and inventory come next, never at more than the partnership's basis, so their ordinary income is preserved.\n3. Other property, such as land, takes all that is left, which may be more or less than the partnership's basis.\n\nSo Alex's land gets what remains after the $30,000 of cash and the $20,000 inventory basis, even though that exceeds Kodiak's $40,000. With no land, the leftover basis would have been a capital loss. See [Partnership](/tcp/entity-tax-planning/formation-and-liquidation#partnership).",
+      "text": "This question tests the order in which a partner's outside basis is assigned in a liquidating distribution that includes cash, inventory, and other property.\n\nThe idea: the partner's outside basis follows the assets out, in a set order. Cash uses it up first, dollar for dollar. Unrealized receivables and inventory come next, and they never take more than the partnership's basis in them, so their ordinary income stays intact. Any other property, such as land, takes everything that is left, which can be more or less than the partnership's basis.\n\n| Alex's outside basis | Amount |\n|---|---:|\n| Outside basis | $100,000 |\n| Less: cash | (30,000) |\n| Left for property | 70,000 |\n| Less: inventory, at Kodiak's basis | (20,000) |\n| Basis for the land | $50,000 |\n\nThe land's $50,000 basis is $10,000 above Kodiak's inside basis; the extra basis has to go somewhere, and only the land can take it. That is the contrast with the loss rule: had Alex received only the cash and the inventory, the $50,000 would have had nowhere to go, and he would have recognized a $50,000 capital loss. With the land in the distribution, no loss arises. See [Partnership](/tcp/entity-tax-planning/formation-and-liquidation#partnership).",
       "followups": [
         "What if Alex's outside basis were $150,000?",
         "How would Kodiak's liabilities change this?",
         "What happens when Alex sells the inventory for $25,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00533.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00533.mcq-explain-choices": 1,
-    "MCQ-TCP-00533.mcq-concept": 2,
+    "MCQ-TCP-00533.mcq-concept": 3,
     "MCQ-TCP-00533.mcq-steps": 1
   }
 }

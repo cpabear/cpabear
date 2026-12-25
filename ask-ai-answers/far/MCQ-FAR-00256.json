@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00256.mcq-steps.v1",
+      "id": "MCQ-FAR-00256.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the fair values.** $400,000 + $1,200,000 = $1,600,000.\n2. **Allocate the price to the building.** $1,500,000 × $1,200,000 / $1,600,000 = $1,125,000.\n3. **Compute a full year's depreciation.** $1,125,000 / 30 = $37,500, with no salvage value.\n4. **Prorate for Year 2.** July 1 to December 31 is six months: $37,500 × 6/12 = $18,750.\n5. **Ignore the seller's carrying amount.** The $700,000 plays no part.\n\nThe answer is $18,750.\n\nWhen a question buys land and a building together, allocate before you depreciate. A choice built on the whole price is usually waiting.",
+      "text": "1. **Why allocate first.** The building is depreciated and the land is not, so the single price has to be divided before any depreciation is computed.\n2. **Building's share of fair value.** The appraisals set the proportions: $1,200,000 ÷ ($400,000 + $1,200,000) = 75%.\n3. **Building's cost.** Apply that share to what Polar paid: 75% × $1,500,000 = $1,125,000.\n4. **Full-year depreciation.** There is no salvage value, so the whole cost is spread over the life: $1,125,000 ÷ 30 = $37,500.\n5. **Year 2 depreciation.** Polar owned the building only from July 1, six months: $37,500 × 6/12 = **$18,750**.\n6. **Seller's carrying amount.** The $700,000 stays out. It reflects the seller's own cost and depreciation, not Polar's purchase.\n\nThe most common slip is to depreciate the $1,200,000 appraisal, which gives $20,000. The appraised total is $1,600,000, but Polar paid only $1,500,000. Depreciating the whole price, land included, gives $25,000.",
       "followups": [
         "What is the building's book value at December 31, Year 2?",
         "What if Polar had bought the property on October 1?",
-        "Why isn't the building recorded at its appraised value?"
+        "How would closing costs change the building's cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00256.mcq-explain-choices": 1,
     "MCQ-FAR-00256.mcq-concept": 1,
-    "MCQ-FAR-00256.mcq-steps": 1
+    "MCQ-FAR-00256.mcq-steps": 2
   }
 }

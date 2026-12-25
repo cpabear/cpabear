@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00906.mcq-concept.v2",
+      "id": "MCQ-BAR-00906.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The direct method turns an accrual expense into cash paid. Expense and cash differ when the fund uses supplies bought earlier or has not yet paid for supplies.\n\n| Change | Effect on cash paid |\n|---|---|\n| Inventory decreases | Subtract |\n| Inventory increases | Add |\n| Payables increase | Subtract |\n| Payables decrease | Add |\n\nDepreciation is never included. Receivables affect cash from customers, not cash to suppliers. See [Reconciliation of Operating Income to Operating Cash Flows](/bar/governmental-financial-statements/proprietary-funds-financial-statements#reconciliation-of-operating-income-to-operating-cash-flows).",
+      "text": "This question tests how the direct method turns an accrual expense into the cash actually paid.\n\nThe idea: an expense measures what the fund used up during the year; cash paid measures what it handed over. The two differ when the fund uses supplies it bought earlier, or buys supplies it has not paid for yet. The changes in inventory and in payables to suppliers capture both gaps.\n\nThe rule: cash paid to suppliers equals the expense, adjusted for changes in the related operating assets and liabilities:\n\n| Change | Effect on cash paid |\n|---|---|\n| Inventory decreases | Subtract: used supplies bought earlier |\n| Inventory increases | Add: bought more than was used |\n| Payables increase | Subtract: bills not yet paid |\n| Payables decrease | Add: paid down old bills |\n\nDepreciation is never part of the computation, because it involves no supplier and no cash.\n\nFor the golf course: $700,000 - $20,000 - $30,000 = $650,000. The chapter's water utility example works the same way: $2,960,000 of supplier expenses, less $30,000 drawn from inventory and the $40,000 increase in payables, gives $2,890,000 paid to suppliers.\n\nThese direct-method lines and the reconciliation of operating income come from the same changes, which is why a proprietary fund effectively prepares both. See [Reconciliation of Operating Income to Operating Cash Flows](/bar/governmental-financial-statements/proprietary-funds-financial-statements#reconciliation-of-operating-income-to-operating-cash-flows).",
       "followups": [
         "How is cash paid to employees computed?",
         "Why must proprietary funds use the direct method?",
         "What would net cash from operating activities be here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00906.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00906.mcq-explain-choices": 1,
-    "MCQ-BAR-00906.mcq-concept": 2,
+    "MCQ-BAR-00906.mcq-concept": 3,
     "MCQ-BAR-00906.mcq-steps": 1
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01055.mcq-concept.v2",
+      "id": "MCQ-BAR-01055.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An internal service fund's charges may differ from its costs. A profit means departments were overcharged, and a loss means they were undercharged. Government-wide, each function should show the actual cost.\n\nFor an internal service fund serving governmental departments:\n\n1. Add its net position to governmental activities.\n2. Eliminate the internal billings.\n3. Allocate its net income or loss back to the functions billed, by billings. A profit reduces expenses; a loss increases them.\n\nHere 60% of the $100,000 profit reduces public safety expenses, and 40% reduces public works expenses.\n\nSee [Internal Service Fund Adjustments](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#internal-service-fund-adjustments).",
+      "text": "This question tests the look-back adjustment for an internal service fund that serves governmental departments.\n\nThe idea: an internal service fund charges departments for its services, and the departments record the charges as expenditures. If the fund charges more than its costs, the departments' expenses are overstated; if it charges less, they are understated. Government-wide, each function's expenses should show what its services actually cost.\n\nThe rule has three parts. Add the internal service fund's net position to governmental activities. Eliminate the internal billings, so expenses are not counted twice. Then allocate the fund's net income or loss back to the functions it billed, in proportion to what it charged each one. A profit reduces their expenses; a loss increases them.\n\n| | Public safety | Public works | Total |\n|---|--:|--:|--:|\n| Billings | $600,000 | $400,000 | $1,000,000 |\n| Share of billings | 60% | 40% | 100% |\n| Actual cost allocated | 540,000 | 360,000 | 900,000 |\n| Reduction in expenses | $60,000 | $40,000 | $100,000 |\n\nPublic works' expenses were $5,000,000, including the $400,000 billing. Replacing the billing with its $360,000 share of actual cost reduces them by $40,000, to $4,960,000. See [Internal Service Fund Adjustments](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#internal-service-fund-adjustments).",
       "followups": [
         "What if the fleet fund had operated at a loss?",
         "Does the look-back adjustment change total net position?",
         "How does the fleet fund's profit show in the reconciliation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01055.mcq-steps.v1",
+      "id": "MCQ-BAR-01055.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the billings.** $600,000 + $400,000 = $1,000,000.\n2. **Find the fleet fund's profit or loss.** $1,000,000 billed - $900,000 cost = $100,000 profit. A profit means the departments were overcharged, so their expenses go down.\n3. **Find public works' share.** $400,000 ÷ $1,000,000 = 40%.\n4. **Allocate the profit.** $100,000 × 40% = $40,000.\n5. **Adjust public works expenses.** $5,000,000 - $40,000 = $4,960,000.\n\nThe answer is $4,960,000.\n\nOn the exam, check the direction first: a profit means the departments were overcharged, so expenses fall, and a loss means they were undercharged, so expenses rise. Then allocate by billings.",
+      "text": "1. **Total billings.** $600,000 + $400,000 = $1,000,000.\n2. **Fleet fund's profit.** Government-wide, a function's expenses should show what its services really cost, not what one part of the county charged another. So compare billings with cost: $1,000,000 - $900,000 = $100,000.\n3. **Direction.** A profit means the departments were overcharged, so their expenses come down.\n4. **Public works' share.** The profit goes back in proportion to what each function was billed: $400,000 ÷ $1,000,000 = 40%, and $100,000 × 40% = $40,000.\n5. **Public works expenses.** $5,000,000 - $40,000 = **$4,960,000**.\n6. **Check.** Its share of the actual cost is 40% × $900,000 = $360,000, which is $40,000 less than the $400,000 billed.\n\nThe most common slip is to give public works the whole profit, which gives $4,900,000. Removing the entire $400,000 billing gives $4,600,000 and leaves its vehicle services with no cost at all.",
       "followups": [
         "How much do public safety's expenses change?",
-        "What if public works had received all the billings?",
-        "Why is the profit allocated by billings rather than by cost?"
+        "What if the fleet fund had made a loss?",
+        "What if the fleet fund mainly served enterprise funds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01055.mcq-explain-choices": 1,
-    "MCQ-BAR-01055.mcq-concept": 2,
-    "MCQ-BAR-01055.mcq-steps": 1
+    "MCQ-BAR-01055.mcq-concept": 3,
+    "MCQ-BAR-01055.mcq-steps": 2
   }
 }

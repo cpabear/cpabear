@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00823.mcq-concept.v2",
+      "id": "MCQ-REG-00823.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An accrual business that owes a cash-method owner cannot deduct the amount until the owner reports it as income.\n\n- Under §267(a)(2), this applies to related cash-method payees.\n- For a partnership, §267(e) treats **every partner** as related, however small the interest.\n- **Guaranteed payments are excepted.** The partnership deducts them when accrued, and the partner reports them for the same year.\n\nSo Jordan's payment is deductible in 2026, while Sarah's interest and Ben's rent wait until paid. See [Amounts owed to owners at year end](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#amounts-owed-to-owners-at-year-end).",
+      "text": "This question tests the related party rule for amounts a partnership accrues to its partners, and the exception for guaranteed payments.\n\nIn plain English, when an accrual-method business owes money to one of its owners who reports on the cash method, the business may not deduct the amount until the owner reports it as income. That keeps the deduction and the income in the same year. A partnership applies this to all of its partners, not only the large ones.\n\nThe rules, as the chapter gives them:\n\n- Under §267(a)(2), an accrual-method payer cannot deduct an amount owed to a related cash-method person until the day the payee includes it in income.\n- For a partnership, §267(e) treats **every partner** as related, however small the interest.\n- **Guaranteed payments are excepted.** The partnership deducts them in the year it accrues them, and the partner reports them for that same year.\n\n| Accrued item | Rule | 2026 deduction |\n|---|---|---:|\n| Guaranteed payment to Jordan | Exception: deduct when accrued | $30,000 |\n| Interest to Sarah (60%) | Related; deduct when paid | 0 |\n| Rent to Ben (5%) | Related; deduct when paid | 0 |\n| Total | | $30,000 |\n\nThe guaranteed payment keeps its match through the exception itself: Jordan includes the $30,000 in his 2026 income, the same year Kodiak deducts it. See [Amounts owed to owners at year end](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#amounts-owed-to-owners-at-year-end).",
       "followups": [
         "Does the same rule apply to an S corporation's shareholders?",
         "How does a reviewer find accruals owed to partners?",
         "What if Kodiak used the cash method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00823.mcq-steps.v2",
+      "id": "MCQ-REG-00823.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Spot the guaranteed payment.** Jordan's $30,000 is deductible in 2026.\n2. **Test the others.** Sarah and Ben are partners, so both are related, whatever their percentages.\n3. **Defer them.** The $5,000 and $12,000 were paid in January 2027.\n4. **Answer.** **$30,000**.",
+      "text": "1. **Sort the accruals by payee.** All three are owed to partners, and all of the partners use the cash method.\n2. **Apply the guaranteed payment exception.** Jordan's $30,000 is a guaranteed payment for managing the business, so Kodiak deducts it when accrued, in 2026.\n3. **Apply the related party rule to the rest.** For a partnership, every partner is related. Sarah's $5,000 of interest and Ben's $12,000 of rent are deductible when paid, in January 2027.\n4. **Ignore the percentages.** Sarah's 60% and Ben's 5% lead to the same result.\n5. **Add the 2026 deductions.** $30,000 + $0 + $0 = $30,000.\n\nThe answer is $30,000. On the exam, when a partnership accrues something to a partner, ask first whether it is a guaranteed payment. If it is, deduct it when accrued; if not, wait until the partner is paid.",
       "followups": [
         "How much will Kodiak deduct in 2027?",
         "What if the rent were owed to a nonpartner landlord?",
         "Does the deferral change ordinary business income for 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00823.mcq-explain-choices": 1,
-    "MCQ-REG-00823.mcq-concept": 2,
-    "MCQ-REG-00823.mcq-steps": 2
+    "MCQ-REG-00823.mcq-concept": 3,
+    "MCQ-REG-00823.mcq-steps": 3
   }
 }

@@ -3,33 +3,33 @@
   "hash": "8bc1e307677f",
   "answers": [
     {
-      "id": "MCQ-AUD-00907.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00907.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an unqualified opinion with an emphasis paragraph. The lawsuit is properly accrued, disclosed, and supported, so the opinion is clean, and a paragraph can highlight the note.\n\n**A qualified opinion because of the uncertainty.** A properly handled uncertainty is not a departure or misstatement.\n\n**An unqualified opinion with an emphasis paragraph.** This is the answer. It is the issuer counterpart of an emphasis-of-matter paragraph and does not change the opinion.\n\n**An adverse opinion because the loss may be larger.** A possibly larger loss than a reasonable estimate is uncertainty, not misstatement.\n\n**A disclaimer because the outcome cannot be known.** The auditor has sufficient evidence. An unknowable outcome is not a scope limitation.",
+      "text": "The answer is an unqualified opinion with an emphasis paragraph. Polar has accounted for and disclosed the lawsuit as the framework requires, and the auditor has sufficient appropriate evidence about it, so the opinion is unqualified, the PCAOB's term for a clean opinion. The auditor may add an emphasis paragraph to direct readers to the litigation note.\n\n**A qualified opinion because of the uncertainty.** An uncertainty that is properly accounted for and disclosed is not a departure from the framework, so it does not call for a qualified opinion. An uncertain outcome is not a misstatement.\n\n**An unqualified opinion with an emphasis paragraph.** This is the answer. The accrual of management's best estimate and the full disclosure follow the framework, so the opinion is clean. The emphasis paragraph, the issuer counterpart of an emphasis-of-matter paragraph, points readers to the note without changing the opinion.\n\n**An adverse opinion because the loss may be larger.** An adverse opinion is for pervasive misstatements. A loss that may turn out larger than a reasonable accrued estimate is an uncertainty, not a misstatement.\n\n**A disclaimer because the outcome cannot be known.** The auditor obtained sufficient appropriate evidence about the lawsuit. An outcome that no one can know yet is not a scope limitation.\n\nThe fact that the lawsuit is not a critical audit matter closes off the CAM route, which leaves the emphasis paragraph as the auditor's way to draw attention to the note. Had Polar left the lawsuit out of the notes, the opinion would have been qualified or adverse for a departure from the framework.",
       "followups": [
         "What if Polar had not disclosed the lawsuit at all?",
         "Could the lawsuit have been reported as a CAM instead?",
         "Does the emphasis paragraph change the opinion in any way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00907.mcq-concept.v2",
+      "id": "MCQ-AUD-00907.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Uncertainty alone does not modify an opinion. The opinion depends on whether the matter is properly accounted for and disclosed:\n\n| Situation | Opinion |\n|---|---|\n| Follows the framework | Clean, with an optional paragraph pointing to the note |\n| Departs materially | Qualified, or adverse if pervasive |\n\nIssuers say \"unqualified\" and \"emphasis paragraph\" where nonissuers say \"unmodified\" and \"emphasis-of-matter.\" Polar's handling is proper and the matter is not a CAM, so to draw attention to it, the auditor adds an emphasis paragraph. See [Uncertainties](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#uncertainties).",
+      "text": "This question tests how an uncertainty affects an issuer's report. The idea is the same for issuers and nonissuers: uncertainty about how a matter will turn out is a fact of business, not a flaw in the statements. The opinion depends on whether the statements account for and disclose the matter as the framework requires.\n\n| Situation | Opinion |\n|---|---|\n| Accounted for and disclosed in accordance with the framework | Clean, with an optional paragraph pointing to the disclosure |\n| Accounting or disclosure departs from the framework, and the effect is material | Qualified, or adverse if pervasive |\n\nThe two sets of standards use different words for the same things:\n\n| | AICPA (nonissuers) | PCAOB (issuers) |\n|---|---|---|\n| Clean opinion | Unmodified | Unqualified |\n| Paragraph pointing to a matter | Emphasis-of-matter paragraph | Emphasis paragraph |\n\nPolar has accrued its best estimate of the probable loss and disclosed the case fully, and the auditor has sufficient appropriate evidence, so nothing departs from the framework and no evidence is missing. The opinion is unqualified. Because the auditor wants readers to notice the litigation note and has concluded the lawsuit is not a CAM, it adds an emphasis paragraph. See [Uncertainties](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#uncertainties).",
       "followups": [
         "When must a lawsuit loss be accrued?",
         "Is the emphasis paragraph ever required?",
         "What makes a matter a critical audit matter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00907.mcq-explain-choices": 2,
-    "MCQ-AUD-00907.mcq-concept": 2,
+    "MCQ-AUD-00907.mcq-explain-choices": 3,
+    "MCQ-AUD-00907.mcq-concept": 3,
     "MCQ-AUD-00907.mcq-remember": 1
   }
 }

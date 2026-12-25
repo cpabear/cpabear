@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00988.mcq-concept.v2",
+      "id": "MCQ-TCP-00988.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The accumulated adjustments account (AAA) is a corporate account, reported on Schedule M-2 of Form 1120-S. Roughly, it is taxable income the shareholders were taxed on and have not yet taken out. It matters with AE&P, because distributions come from AAA tax-free before reaching AE&P as dividends.\n\nAAA moves like stock basis, with three differences (§1368(e)(1)):\n\n- Tax-exempt income and related expenses go to the other adjustments account (OAA), not AAA.\n- Contributions raise stock basis but not AAA.\n- Losses can take AAA below zero, but distributions cannot.\n\nSo Bear Co.'s income and capital gain raise AAA, the penalty and distribution lower it, and the interest and Jordan's cash are ignored. See [What AAA Leaves Out](/tcp/entity-tax-compliance/s-corporations#what-aaa-leaves-out).",
+      "text": "The question tests what AAA measures and what it leaves out. AAA looks like stock basis, but it is a corporate account, reported on Schedule M-2 of Form 1120-S, and it is narrower: roughly, the taxable income the shareholders have already been taxed on and not yet taken out. It matters when the corporation has AE&P, because distributions come out of AAA tax-free before they reach AE&P as dividends.\n\nThe rule (§1368(e)(1)): AAA moves with most of the items that move stock basis, with three differences. Tax-exempt income and the expenses related to it never enter AAA; they go to the other adjustments account. Contributions increase stock basis but not AAA, because they are not income. And AAA can go below zero from losses, though distributions cannot push it below zero.\n\nApplied to Bear Co.: AAA starts at $30,000, rises by the $50,000 of ordinary income and the $6,000 capital gain to $86,000, falls by the $2,000 nondeductible penalty to $84,000, and falls by the $40,000 distribution to $44,000. The $4,000 of tax-exempt interest goes to OAA, and Jordan's $20,000 contribution goes only to his stock basis. AAA covers the whole distribution, so the $15,000 of AE&P is untouched.\n\nSee [What AAA Leaves Out](/tcp/entity-tax-compliance/s-corporations#what-aaa-leaves-out).",
       "followups": [
         "Why does AAA matter only when there is AE&P?",
         "When can OAA amounts come out tax-free?",
         "Why does a contribution not increase AAA?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00988.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00988.mcq-explain-choices": 1,
-    "MCQ-TCP-00988.mcq-concept": 2,
+    "MCQ-TCP-00988.mcq-concept": 3,
     "MCQ-TCP-00988.mcq-steps": 1
   }
 }

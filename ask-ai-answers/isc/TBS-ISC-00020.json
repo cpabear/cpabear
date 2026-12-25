@@ -3,45 +3,45 @@
   "hash": "cb518769d981",
   "answers": [
     {
-      "id": "TBS-ISC-00020.tbs-concept.v2",
+      "id": "TBS-ISC-00020.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A database rule protects data only if it is declared, switched on, and actually covers the risk.\n\n- **Keys.** A primary key is unique and never empty. A foreign key ties a child row to a parent, unless disabled. A UNIQUE field may still hold NULLs.\n- **Delete rules.** CASCADE removes child rows with the parent. RESTRICT blocks the delete.\n- **Checks and defaults.** A CHECK refuses bad values from any source. A default fills in a value nobody entered.\n- **Operations.** Logs help only if reviewed, and backups only if a restore works.\n\nEach memo passage tests one of these against Granbury's evidence. See [Declared Is Not the Same as Enforced](/isc/data-management/relational-databases#declared-is-not-the-same-as-enforced).",
+      "text": "A database rule protects data only if it is declared in the schema, switched on, and aimed at the risk in question. Table definitions show the design. Only the constraint status and tests of the data show whether the rule was applied. So ask two things of every claim: what does this setting really do, and what did the tests find?\n\n- **Primary key.** It is never duplicated and never NULL, so each record can be identified. It says nothing about links between tables.\n- **Foreign key.** Every value must match a record in the parent table. An administrator can disable the rule for a bulk load or a migration. A child row with no parent, called an orphan, shows that the rule was not applied.\n- **UNIQUE.** It refuses two equal values. The field may still be NULL, and most databases accept many NULLs, because two unknowns are not treated as equal.\n- **Delete rules.** CASCADE deletes the child rows with the parent, RESTRICT refuses the delete, and SET NULL keeps the child without a parent, which fails if the field is NOT NULL. Financial history has to survive.\n- **CHECK.** The database applies it to every insert, whatever the source. An application's edit checks cover only what passes through the application.\n- **Defaults.** A default fills in a value nobody entered. That is harmless for a true business rule and risky for a fact someone should have supplied.\n- **Operations.** A log detects problems only if someone reviews it. A backup job shows that a file was written, while a restore shows that the data can be recovered.\n\nFor Granbury, set each claim in the memo beside the status listing, the data tests, the dictionary's definitions, and the notes on who can reach the tables. See [Declared Is Not the Same as Enforced](/isc/data-management/relational-databases#declared-is-not-the-same-as-enforced).",
       "followups": [
-        "Why is CASCADE risky for financial records?",
-        "Why can a UNIQUE column hold more than one NULL?",
-        "Why test a restore?"
+        "When is CASCADE a proper delete rule?",
+        "How can a blank value get past NOT NULL?",
+        "How does a plain index differ from a unique index?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00020.tbs-steps.v2",
+      "id": "TBS-ISC-00020.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **\"Every table has a declared primary key\".** The declared keys and the clean duplicate test support it. Keep the original text.\n2. **\"Payments.InvoiceID is declared\".** The foreign key is disabled, and 6 payments totaling $48,300 have no invoice. Choose the revision that says so.\n3. **\"Vendors.TaxID is declared UNIQUE\".** UNIQUE allows NULL, and 41 vendors have no Tax ID, so a supplier could be set up twice. Choose the revision that also declares TaxID NOT NULL.\n4. **\"The ON DELETE CASCADE rule\".** Deleting a vendor would erase its invoices. Choose RESTRICT, with InactiveDate for unused vendors.\n5. **\"Because InvoiceDate is NOT NULL\".** When no date is entered, the default fills in the keying date instead of the printed date. That happened to 6 of the 40 invoices sampled. Choose removing the default and refusing a missing date.\n6. **\"Because the AP application already checks\".** The nightly import skips those checks, so keep the CHECK constraints. Delete the text.\n7. **\"AP clerks and the AP supervisor\".** The Access and Operations Notes confirm it. Keep the original text.\n8. **\"Two DBAs and a developer\".** Nobody reviews the log, and the developer's rights should have ended. Choose removing them and having someone independent of the DBAs review the log.\n9. **\"The backup job reported success\".** Success does not prove recovery, and the last test restore was October, Year 1. Choose testing a restore now and regularly.",
+      "text": "1. **\"Every table has a declared primary key\".** The Table Definitions show a primary key on all three tables, the status listing shows them enabled, and the duplicate test found none. Design and data agree, so keep the original text.\n2. **\"Payments.InvoiceID is declared\".** The key is declared, but the status listing says it was disabled on March 8, Year 2, for the migration and never switched back on. The orphan test found the result: 6 payments, $48,300, with no matching invoice. Choose the revision that says both. A payment with no invoice is never just a timing matter.\n3. **\"Vendors.TaxID is declared UNIQUE\".** UNIQUE accepts NULL, and 41 of 1,206 vendors have no Tax ID. A supplier entered twice without one would pass. Choose the revision that adds NOT NULL. A Tax ID would make a poor primary key, because it can change and is confidential.\n4. **\"The ON DELETE CASCADE rule\".** Deleting one vendor would erase its invoices and their history. Choose RESTRICT, with InactiveDate marking vendors no longer used. SET NULL would fail, because Invoices.VendorID is NOT NULL.\n5. **\"Because InvoiceDate is NOT NULL\".** The dictionary defines InvoiceDate as the date printed on the invoice, but the default fills in the day it was keyed. That happened to 6 of the 40 invoices sampled, and 2 printed in December landed in Year 3. Choose the revision that removes the default and refuses a missing date. A test for missing dates proves nothing here, because the default hides them.\n6. **\"Because the AP application already checks\".** The Access and Operations Notes say the nightly import writes straight to the table and skips the application's checks. The CHECK constraint is the only thing that stops a bad amount from that source, so delete the text. Disabling it during the import would remove it exactly where it is needed.\n7. **\"AP clerks and the AP supervisor\".** The notes confirm it word for word, so keep the original text. The version that adds \"no one can change the tables directly\" is false: the DBAs, the developer, and the import all can.\n8. **\"Two DBAs and a developer\".** A log that no one reviews detects nothing. Choose the revision that removes the developer's leftover migration rights and has someone independent of the DBAs review the log regularly. The DBAs keep their rights, because they need them to run the database.\n9. **\"The backup job reported success\".** Success shows that a file was written, not that the database can be rebuilt from it. The last test restore was in October, Year 1, more than a year before year-end. Choose the revision that tests a restore now and on a regular schedule.",
       "followups": [
-        "Why not change the delete rule to SET NULL?",
-        "Why is a monthly query weaker than a CHECK constraint?",
-        "Why are DBA rights acceptable with review?"
+        "Which query would find payments with no matching invoice?",
+        "Does a foreign key stop new invoices for an inactive vendor?",
+        "How would I find placeholder Tax IDs?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00020.tbs-exhibits.v1",
+      "id": "TBS-ISC-00020.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Table Definitions.** Use the declared keys, the UNIQUE and NOT NULL settings, the delete rule, the default, and the CHECKs for the integrity passages. The data dictionary note matters too. It defines InvoiceDate as the printed date and says InactiveDate marks vendors no longer used, which bears on the date and delete-rule passages.\n\n**Constraint Status and Data Tests.** Test each integrity passage against it. Check which constraints are enabled and what the tests found, including the invoice sample.\n\n**Access and Operations Notes.** Use these for the access and backup passages, and the passage about dropping CHECK constraints. Check who can write directly, whether logs are reviewed, how invoices arrive, and when a restore was last tested.",
+      "text": "**Table Definitions.** This shows the design, so it is where you start on the integrity passages. It cannot show whether a rule is working.\n\n- **Keys.** Find the primary key of each table and each REFERENCES clause.\n- **Vendors.TaxID.** Compare its constraint with those on the fields around it, and ask what it does not require.\n- **Invoices.VendorID.** Read the delete rule and the NOT NULL together. They decide which replacement rules could work.\n- **InvoiceDate.** Read its default beside the data dictionary note, which says what the date is supposed to mean.\n- **InactiveDate.** The dictionary says what it is for, which bears on how a vendor is retired.\n\n**Constraint Status and Data Tests.** This shows whether the design was applied. Take one row at a time and match it to a passage.\n\n- **The status listing.** Check whether every constraint is enabled.\n- **Tests that found nothing.** Decide which claims they support, and which claims they do not reach.\n- **Tests that found something.** Copy the counts and amounts exactly, because the revisions quote them.\n- **The invoice sample.** Ask why the dates differ, and what the difference does to the period an expense lands in.\n\n**Access and Operations Notes.** This is for the access and backup passages, and also for the passage about dropping the CHECK constraints.\n\n- **Who writes to the tables.** List everyone and everything that can change them, including the import, and note which of them pass through the application.\n- **The developer.** Compare the reason for the rights with the date of the review.\n- **The audit log.** Separate what it records from what anyone does with it. How long it is kept does not settle the passage.\n- **Backups.** Separate the evidence that copies were made from the evidence that they can be used. The second region protects against losing a site, which is a different risk.",
       "followups": [
-        "What is the difference between declared and enforced?",
-        "Who should review database audit logs?",
-        "Why does a default value need care?"
+        "What does a data dictionary record about each field?",
+        "What does an orphan record tell an examiner?",
+        "How do I list a table's constraints from the system catalog?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00020.tbs-concept": 2,
-    "TBS-ISC-00020.tbs-steps": 2,
-    "TBS-ISC-00020.tbs-exhibits": 1
+    "TBS-ISC-00020.tbs-concept": 3,
+    "TBS-ISC-00020.tbs-steps": 3,
+    "TBS-ISC-00020.tbs-exhibits": 2
   }
 }

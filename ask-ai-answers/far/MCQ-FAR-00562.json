@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00562.mcq-steps.v2",
+      "id": "MCQ-FAR-00562.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with the lease liability.** It is $600,000, with nothing paid at commencement.\n2. **Subtract the incentive.** The allowance reduces the ROU asset: $600,000 - $80,000 = **$520,000**.\n3. **Record the improvements.** Grizzly owns them, so record their full cost, **$240,000**.",
+      "text": "1. **Start with the lease liability.** $600,000, with no payments made at or before commencement.\n2. **Classify the allowance.** It is a payment from the landlord toward improvements Grizzly owns, so it is a lease incentive.\n3. **Measure the ROU asset.** Subtract the incentive received at commencement: $600,000 - $80,000 = $520,000.\n4. **Measure the leasehold improvements.** Grizzly owns them, so record their full cost: $240,000. The allowance does not reduce it.\n5. **Answer in the order asked.** $520,000; $240,000.\n\nLater, the improvements are amortized over the shorter of their 12-year life and the 8-year lease term: $240,000 ÷ 8 = $30,000 a year.\n\nOn the exam, ask who paid whom. Cash received from the lessor reduces the ROU asset; cash the lessee spends on improvements it owns is recorded at cost.",
       "followups": [
         "What is the improvements' carrying amount after Year 1?",
         "Does the allowance change the lease liability?",
         "Does Grizzly report the allowance as income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00562.mcq-explain-choices": 1,
     "MCQ-FAR-00562.mcq-concept": 1,
-    "MCQ-FAR-00562.mcq-steps": 2
+    "MCQ-FAR-00562.mcq-steps": 3
   }
 }

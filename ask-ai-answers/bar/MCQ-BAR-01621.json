@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01621.mcq-steps.v1",
+      "id": "MCQ-BAR-01621.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Decide whether there is a sale.** The leaseback covers the equipment's entire remaining life, so it is a finance lease, and the transfer is not a sale.\n2. **Keep and depreciate the equipment.** $360,000 - $45,000 = $315,000.\n3. **Record the cash as a financial liability.** $500,000.\n4. **Split the first payment.** Interest: $500,000 × 7% = $35,000. Repayment: $83,734 - $35,000 = $48,734.\n5. **Compute the year-end liability.** $500,000 - $48,734 = $451,266.\n\nThe answer is $315,000; $451,266. On the exam, once a sale fails, work the problem as a loan secured by an asset the seller still owns.",
+      "text": "1. **Is it a sale?** The leaseback covers the equipment's entire remaining life, so it is a finance lease. Polar never gave up control, and the transfer is not a sale, although Kodiak holds title.\n2. **Equipment.** Polar keeps it on its books and keeps depreciating it: $360,000 - $45,000 = $315,000. No gain is recognized.\n3. **Financial liability.** The $500,000 received is in substance a loan.\n4. **Year 1 interest.** $500,000 × 7% = $35,000.\n5. **Repayment.** Like any loan payment, the $83,734 covers interest first: $83,734 - $35,000 = $48,734.\n6. **Year-end liability.** $500,000 - $48,734 = $451,266. The answer is **$315,000; $451,266**.\n\nThe most common slip is to subtract the whole payment from the liability, which gives $416,266 and leaves no interest expense. Another is to stop depreciating the equipment, which leaves it at $360,000.",
       "followups": [
         "What total expense does Polar report for Year 1?",
         "What would the liability be after Year 2's payment?",
-        "Would a fair-value repurchase option change this answer?"
+        "How does Kodiak account for a failed sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01621.mcq-explain-choices": 1,
     "MCQ-BAR-01621.mcq-concept": 1,
-    "MCQ-BAR-01621.mcq-steps": 1
+    "MCQ-BAR-01621.mcq-steps": 2
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00107.mcq-concept.v2",
+      "id": "MCQ-BAR-00107.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Activity-based costing sorts activities by what makes their cost occur:\n\n| Level | Happens once per | Examples |\n|---|---|---|\n| Unit-level | Unit | Machine power, a final inspection of each unit |\n| Batch-level | Batch, whatever its size | Setups, purchase orders, moving materials |\n| Product-sustaining | Product line, whatever its volume | Engineering design, keeping a parts list up to date |\n| Facility-level | The plant as a whole | Plant management, building depreciation |\n\nGrizzly wants batch-level costs, and a setup is the same for 50 units or 5,000.\n\nThis matters because a volume-based rate treats every cost as unit-level. It undercharges products made in many small batches, which cause many setups but few labor or machine hours. See [Activity-Based Costing (ABC)](/bar/business-analysis-historical/activity-based-and-variable-costing#activity-based-costing-abc).",
+      "text": "This question tests ABC's cost hierarchy: activities consume resources at different levels, and only some of them move with the number of units.\n\nThe chapter sorts activities into four levels:\n\n| Level | Happens once per | Examples |\n|---|---|---|\n| Unit-level | Unit | Machine power, a final inspection of each unit |\n| Batch-level | Batch, whatever its size | Setups, purchase orders, moving materials |\n| Product-sustaining | Product line, whatever its volume | Engineering design, keeping a parts list up to date |\n| Facility-level | The plant as a whole | Plant management, building depreciation |\n\nGrizzly wants a pool for costs that depend on the number of batches, so it is looking for a batch-level activity. Setting up the machines fits: a run of 50 units needs the same setup as a run of 5,000. Shaping each unit is unit-level, maintaining a design is product-sustaining, and insuring and heating the building is facility-level.\n\nThe hierarchy matters because a single rate based on volume treats every cost as if it were unit-level. Setups are where that goes most wrong. A product made in many small batches causes many setups but few labor or machine hours, so a volume-based rate undercharges it, and the products made in long runs carry the difference. See [Activity-Based Costing (ABC)](/bar/business-analysis-historical/activity-based-and-variable-costing#activity-based-costing-abc).",
       "followups": [
         "Is a purchase order a batch-level activity too?",
         "Why do many ABC systems leave facility costs unallocated?",
         "How is the setup pool's activity rate computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00107.mcq-explain-choices": 1,
-    "MCQ-BAR-00107.mcq-concept": 2,
+    "MCQ-BAR-00107.mcq-concept": 3,
     "MCQ-BAR-00107.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "4c62fc89cd9a",
   "answers": [
     {
-      "id": "MCQ-BAR-00983.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00983.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Summarize the significant activity and refer readers to the note.\" MD&A highlights what was significant, and the note keeps the detail.\n\n**Repeat the note's full rollforward, so MD&A stands on its own.** This copies information readers already have. Unnecessary duplication is not appropriate in MD&A.\n\n**Leave capital assets out, because the notes already cover them.** Significant capital asset activity is a required MD&A topic.\n\n**Summarize the significant activity and refer readers to the note.** This is the answer. A short summary of main items, plus a reference for the class-by-class detail, is enough.\n\n**Move the rollforward from the notes into MD&A to avoid duplication.** It is a required note disclosure, part of the basic financial statements. MD&A is RSI and cannot replace a note.",
+      "text": "The answer is \"Summarize the significant activity and refer readers to the note.\" The section on significant capital asset and long-term financing activity describes the year's significant capital asset activity, and it may summarize the capital asset note and refer readers to it for detail.\n\n**Repeat the note's full rollforward, so MD&A stands on its own.** Unnecessary duplication is not appropriate in MD&A. A summary of the significant activity, with a reference to the note, gives readers the same information without making them read it twice.\n\n**Leave capital assets out, because the notes already cover them.** Significant capital asset additions and disposals are one of the required topics of this section, even though the notes give the detail. Leaving them out would drop a required topic.\n\n**Summarize the significant activity and refer readers to the note.** This is the answer. Panda City's MD&A can show a short summary, such as beginning capital assets, additions, disposals, depreciation and amortization, and ending capital assets for governmental and business-type activities, then explain the main items in a sentence or two and point to the note for the class-by-class rollforward.\n\n**Move the rollforward from the notes into MD&A to avoid duplication.** The rollforward is a required note disclosure, part of the basic financial statements. MD&A is RSI and cannot take the place of a note, so the fix for duplication is to trim MD&A, not the note.",
       "followups": [
         "What long-term financing activity does this section describe?",
         "Should the section mention the city's credit rating?",
         "Can MD&A also summarize the long-term liabilities note?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00983.mcq-concept.v2",
+      "id": "MCQ-BAR-00983.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The notes give the full detail on capital assets, class by class. MD&A's job is to point out what was significant this year.\n\nThe section describes significant capital asset activity (additions, disposals, and changes in commitments to acquire capital assets) and significant long-term financing activity. It may summarize the capital asset and long-term liability notes and refer readers to them. Unnecessary duplication is not appropriate. See [Section 4: Significant Capital Asset and Long-Term Financing Activity](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-4-significant-capital-asset-and-long-term-financing-activity).",
+      "text": "This question tests how MD&A's capital asset and long-term financing section relates to the notes.\n\nThe idea: the notes give the full detail of capital assets, class by class. MD&A's job is different: to point out what was significant this year and why it matters. So MD&A summarizes and points, while the note keeps the detail. Each does its own job without copying the other.\n\nThe rule: the section describes the year's significant capital asset activity (additions, disposals, and changes in commitments to acquire capital assets) and significant long-term financing activity. It may summarize the capital asset and long-term liability notes and refer readers to them for detail. Unnecessary duplication is not appropriate in MD&A.\n\nThe book's Panda City example shows the kind of summary that fits:\n\n| Capital assets (net), governmental activities | Amount |\n|---|---:|\n| Beginning balance | $82,000,000 |\n| Additions | 6,500,000 |\n| Disposals | (300,000) |\n| Depreciation and amortization | (3,200,000) |\n| Ending balance | $85,000,000 |\n\nA short narrative then explains the main items and refers to the note. That is why the answer is to summarize the significant activity and refer readers to the note. See [Section 4: Significant Capital Asset and Long-Term Financing Activity](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-4-significant-capital-asset-and-long-term-financing-activity).",
       "followups": [
         "What should the narrative say about a new bond issue?",
         "Does this section cover leases and SBITAs?",
         "Is the capital asset note part of the basic statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00983.mcq-explain-choices": 2,
-    "MCQ-BAR-00983.mcq-concept": 2,
+    "MCQ-BAR-00983.mcq-explain-choices": 3,
+    "MCQ-BAR-00983.mcq-concept": 3,
     "MCQ-BAR-00983.mcq-remember": 1
   }
 }

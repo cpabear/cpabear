@@ -3,33 +3,33 @@
   "hash": "16b46c58eda3",
   "answers": [
     {
-      "id": "MCQ-AUD-00052.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00052.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to update the procedures for the new line and obtain sufficient evidence. A deadline never excuses that requirement.\n\n**Roll the procedures forward, since they produced no exceptions last year.** Last year's results say nothing about a product line that did not exist then.\n\n**Roll them forward and document that the deadline prevented an update.** Documenting the pressure does not supply the missing evidence.\n\n**Roll them forward unless Polar's management reports problems with the new line.** The auditor must get evidence, not wait for management to flag problems.\n\n**Update the procedures for the new line and obtain sufficient evidence.** This is the answer. Perishables raise valuation and obsolescence risks, so the procedures must change even if the report cannot be early.",
+      "text": "The answer is to update the procedures for the new line and obtain sufficient evidence. Deadline pressure is one of the incentives that impede skepticism and judgment, but it is never an excuse: the standards require sufficient appropriate evidence regardless of budget or deadline.\n\n**Roll the procedures forward, since they produced no exceptions last year.** Rolling forward last year's workpapers without asking whether conditions have changed is one of the judgment-making shortcuts the chapter names. Last year's clean results say nothing about a perishable product line that did not exist last year.\n\n**Roll them forward and document that the deadline prevented an update.** Documenting the pressure does not supply the evidence the audit needs. The file would simply record why the evidence is missing.\n\n**Roll them forward unless Polar's management reports problems with the new line.** This waits for management to flag its own problems, which accepts management's view without corroboration, another shortcut. The auditor obtains its own evidence.\n\n**Update the procedures for the new line and obtain sufficient evidence.** This is the answer. Perishable products raise valuation and obsolescence questions that last year's inventory procedures did not address, so the procedures must reflect what has changed at Polar, even if that means the report is not issued two weeks early.\n\nThe early-report request is the pressure the question is testing. It explains why the manager is tempted, but it changes nothing about what the audit requires.",
       "followups": [
         "What other judgment-making shortcuts should I watch for?",
         "How does fee pressure differ from deadline pressure?",
         "Is deadline pressure a threat or an incentive?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00052.mcq-concept.v2",
+      "id": "MCQ-AUD-00052.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Deadline pressure, tight budgets, and wanting to keep a client can all lead to cut corners. None is an excuse: the standards require sufficient appropriate evidence regardless.\n\nUnder pressure, auditors fall back on shortcuts:\n\n- accepting management's first explanation without corroboration;\n- rolling forward last year's workpapers without asking whether conditions changed; and\n- assuming this engagement is \"just like\" another.\n\nPolar's new perishable line brings new valuation and obsolescence risks, so last year's inventory procedures must be updated. See [Judgment-Making Shortcuts](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#judgment-making-shortcuts).",
+      "text": "This question combines two of the chapter's impediments: an incentive (deadline pressure) and the shortcut it encourages (rolling forward last year's work).\n\n**Incentives and pressures.** Some impediments come from the way audits are run. Fee pressure and tight budgets can encourage cutting procedures, deadline pressure can lead to hurried conclusions, and the desire to keep a profitable client can discourage taking a hard position. None of these is an excuse; the standards require sufficient appropriate evidence regardless of budget.\n\n**Judgment-making shortcuts.** Under time or cognitive pressure, auditors fall back on mental shortcuts:\n\n- accepting management's first explanation without corroboration;\n- rolling forward last year's workpapers without asking whether conditions have changed; and\n- assuming this engagement is \"just like\" another one.\n\nPolar's audit shows the chain: the audit is behind, the client wants the report two weeks early, and the manager proposes the second shortcut. But conditions have changed. A perishable product line brings valuation and obsolescence risks that last year's inventory procedures were never designed to address.\n\nEach wrong choice is a version of the shortcut: rolling forward because last year was clean, rolling forward with a note blaming the deadline, or rolling forward unless management raises a problem. Only updating the procedures for the new line produces sufficient appropriate evidence for this year's statements, so that is the answer. See [Judgment-Making Shortcuts](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#judgment-making-shortcuts).",
       "followups": [
         "How does SQMS No. 1 address deadline and budget pressure?",
         "Why is accepting management's first explanation a shortcut?",
         "Is rolling forward last year's procedures ever acceptable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00052.mcq-explain-choices": 2,
-    "MCQ-AUD-00052.mcq-concept": 2,
+    "MCQ-AUD-00052.mcq-explain-choices": 3,
+    "MCQ-AUD-00052.mcq-concept": 3,
     "MCQ-AUD-00052.mcq-remember": 1
   }
 }

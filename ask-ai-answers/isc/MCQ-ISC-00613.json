@@ -3,33 +3,33 @@
   "hash": "80f94781110c",
   "answers": [
     {
-      "id": "MCQ-ISC-00613.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00613.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the common criteria together with criteria A1.1 to A1.3. Availability builds on the common criteria, so security comes along.\n\n**A1.1 to A1.3, without the common criteria.** The availability criteria are additional criteria that build on the common criteria. They are never used alone.\n\n**The common criteria, without A1.1 to A1.3.** The common criteria apply in every SOC 2® examination, but availability adds its own criteria too, such as backups and recovery testing.\n\n**The common criteria together with A1.1 to A1.3.** This is the answer. CC1 through CC9 are the security criteria and the foundation for every category. Availability adds A1.1 to A1.3.\n\n**All of the criteria in the five categories.** The processing integrity, confidentiality, and privacy criteria apply only when those categories are in scope.",
+      "text": "The answer is the common criteria together with criteria A1.1 to A1.3. A complete set of criteria for availability is all of the common criteria plus the availability criteria, so security comes along whether management wants it or not.\n\n**A1.1 to A1.3, without the common criteria.** The availability criteria are additional specific criteria that build on the common criteria. They are never used alone. Management's wish to skip security cannot remove the foundation the availability category rests on.\n\n**The common criteria, without A1.1 to A1.3.** The common criteria apply in every SOC 2® examination, but this choice stops halfway. Once availability is in scope, its additional criteria apply as well: capacity, environmental protections, backups and recovery infrastructure, and recovery testing.\n\n**The common criteria together with A1.1 to A1.3.** This is the answer. The common criteria, CC1 through CC9, are the complete criteria for the security category and the foundation for every other category. Putting availability in scope adds A1.1 to A1.3. Because the common criteria are the security criteria, Polar's examination covers security too.\n\n**All of the criteria in the five categories.** The processing integrity (PI1.1 to PI1.5), confidentiality (C1.1 and C1.2), and privacy (P1 through P8) criteria apply only when those categories are in scope. Polar chose availability, so those criteria stay out.\n\nManagement's view that security is unnecessary is the stem's trap. In a SOC 2® examination, security is always in scope.",
       "followups": [
         "What does each availability criterion, A1.1 to A1.3, address?",
         "What do criteria CC6 through CC9 cover?",
         "When would Polar add processing integrity to the examination?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00613.mcq-concept.v2",
+      "id": "MCQ-ISC-00613.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The Trust Services Criteria have two layers. The **common criteria**, CC1 through CC9, are the complete security criteria, and every other category builds on them. **Additional criteria** apply only when their category is in scope.\n\n| Category in scope | Criteria that apply |\n|---|---|\n| Security | Common criteria (CC1-CC9) |\n| Availability | Common criteria plus A1.1-A1.3 |\n| Processing integrity | Common criteria plus PI1.1-PI1.5 |\n| Confidentiality | Common criteria plus C1.1-C1.2 |\n| Privacy | Common criteria plus P1-P8 |\n\nSo any SOC 2® examination uses the common criteria, and management cannot leave security out. See [How the Criteria Are Organized](/isc/soc-engagements/planning-and-performing-soc-engagements#how-the-criteria-are-organized).",
+      "text": "This question tests how the Trust Services Criteria are layered, and why security is part of every SOC 2® examination.\n\nThe criteria come in two layers. The first is the common criteria, CC1 through CC9. They are the complete criteria for the security category, and every other category builds on them. The second is the additional specific criteria, which apply only when their category is in scope:\n\n| Category in scope | Criteria that apply |\n|---|---|\n| Security | Common criteria (CC1-CC9) |\n| Availability | Common criteria plus A1.1-A1.3 |\n| Processing integrity | Common criteria plus PI1.1-PI1.5 |\n| Confidentiality | Common criteria plus C1.1-C1.2 |\n| Privacy | Common criteria plus P1-P8 |\n\nThe rule that follows: management decides which of the other four categories to add, but it cannot leave security out. The common criteria are both the security criteria and the base the other categories need, so any SOC 2® examination uses them.\n\nPolar's customers care mainly about uptime, so management chose availability. That brings in A1.1 to A1.3 on top of the common criteria, and the common criteria bring security with them. Polar's examination therefore uses the common criteria together with A1.1 to A1.3. See [How the Criteria Are Organized](/isc/soc-engagements/planning-and-performing-soc-engagements#how-the-criteria-are-organized).",
       "followups": [
         "Why are the common criteria called \"common\"?",
         "Which COSO principles appear in CC1 through CC5?",
         "How does management decide which categories to add?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00613.mcq-explain-choices": 2,
-    "MCQ-ISC-00613.mcq-concept": 2,
+    "MCQ-ISC-00613.mcq-explain-choices": 3,
+    "MCQ-ISC-00613.mcq-concept": 3,
     "MCQ-ISC-00613.mcq-remember": 1
   }
 }

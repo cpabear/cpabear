@@ -3,33 +3,33 @@
   "hash": "324e9591f837",
   "answers": [
     {
-      "id": "MCQ-TCP-00246.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00246.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Bear Co. owns 30%, and a U.S. citizen owns 25%.\" Count only U.S. persons owning at least 10%, then ask whether their total exceeds 50%.\n\n**Bear Co. owns 30%, and a U.S. citizen owns 25%.** This is the answer. Both are U.S. shareholders, with 55% together.\n\n**Bear Co. owns 50%, and foreign persons own the rest.** Bear Co. is a U.S. shareholder, but exactly half is not more than 50%.\n\n**Bear Co. owns 44%, and two U.S. citizens own 8% each.** The citizens are under 10%, so only Bear Co.'s 44% counts.\n\n**Six U.S. citizens own 9% each.** Though they total 54%, none reaches 10%, so nothing counts.",
+      "text": "The answer is \"Bear Co. owns 30%, and a U.S. citizen owns 25%.\" The CFC test has two steps: count only U.S. persons who own at least 10% (the U.S. shareholders), then ask whether their total is more than 50%. Only this corporation passes both.\n\n**Bear Co. owns 30%, and a U.S. citizen owns 25%.** This is the answer. Each owner holds at least 10%, so both are U.S. shareholders, and together they own 30% + 25% = 55%, more than half.\n\n**Bear Co. owns 50%, and foreign persons own the rest.** Bear Co. is a U.S. shareholder, but its 50% is exactly half. The test requires more than 50%, so a 50-50 split with foreign owners is not a CFC.\n\n**Bear Co. owns 44%, and two U.S. citizens own 8% each.** U.S. persons own 60% in all, but the citizens each own less than 10%, so they are not U.S. shareholders and their shares do not count. Only Bear Co.'s 44% counts, which is not more than 50%.\n\n**Six U.S. citizens own 9% each.** U.S. persons own 54%, but none reaches 10%. With no U.S. shareholders at all, the qualifying total is 0%.\n\nThe trap in the last two choices is adding up every U.S. owner. The 10% screen comes first, and only the owners who pass it go into the total.",
       "followups": [
         "What if the U.S. citizen owned 20% instead?",
         "What does a U.S. shareholder include from a CFC?",
         "What if Bear Co. owned 51% by itself?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00246.mcq-concept.v2",
+      "id": "MCQ-TCP-00246.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A controlled foreign corporation (CFC) is defined by two tests applied in order:\n\n1. A **U.S. shareholder** is a U.S. person owning at least **10%** of the vote or value.\n2. The corporation is a **CFC** if U.S. shareholders together own **more than 50%** of the vote or value.\n\nThe 10% test decides who counts before the 50% test is applied, so small U.S. holdings are ignored.\n\nCFC status matters because each U.S. shareholder then includes its share of Subpart F income and net CFC tested income currently, even with no dividend. See [Controlled Foreign Corporations](/tcp/entity-tax-compliance/c-corporations#controlled-foreign-corporations).",
+      "text": "This question tests the definition of a controlled foreign corporation, which decides whether the CFC rules reach a foreign corporation's income at all.\n\nA **U.S. shareholder** is a U.S. person who owns at least **10%** of a foreign corporation's vote or value. A foreign corporation is a **CFC** when its U.S. shareholders together own **more than 50%** of its vote or value. The definition builds in two thresholds, and they work in sequence: the 10% test decides who counts, and the 50% test is applied only to those who do.\n\n| Corporation | U.S. shareholders (10% or more) | Their total | CFC? |\n|---|---|---:|---|\n| Bear Co. 30%, citizen 25% | Both | 55% | Yes |\n| Bear Co. 50% | Bear Co. | 50% | No |\n| Bear Co. 44%, two citizens 8% each | Bear Co. only | 44% | No |\n| Six citizens 9% each | None | 0% | No |\n\nOnce a corporation is a CFC, each U.S. shareholder includes its share of the CFC's Subpart F income and net CFC tested income currently, whether or not the CFC pays a dividend. That is why the definition matters: it is the line between deferral and current U.S. tax. See [Controlled Foreign Corporations](/tcp/entity-tax-compliance/c-corporations#controlled-foreign-corporations).",
       "followups": [
         "Does the CFC test look at vote or value?",
         "What is Subpart F income?",
         "Does a CFC's dividend qualify for the §245A deduction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00246.mcq-explain-choices": 2,
-    "MCQ-TCP-00246.mcq-concept": 2,
+    "MCQ-TCP-00246.mcq-explain-choices": 3,
+    "MCQ-TCP-00246.mcq-concept": 3,
     "MCQ-TCP-00246.mcq-remember": 1
   }
 }

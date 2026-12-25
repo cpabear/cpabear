@@ -3,45 +3,45 @@
   "hash": "0ce9319d9c28",
   "answers": [
     {
-      "id": "TBS-FAR-00063.tbs-concept.v2",
+      "id": "TBS-FAR-00063.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A hosting arrangement that gives no right to take the software is a service contract, so the customer owns no intangible asset. Some of its setup costs are still capitalized.\n\n- **Implementation costs.** Capitalize costs in the application development stage, such as configuring and testing the software. Expense preliminary work, training, data conversion and overhead.\n- **Amortization.** Spread them over the noncancelable term plus renewals reasonably certain to be exercised, starting when ready for use.\n- **Purchased software.** A package price is split by standalone prices, and only the software portion, with installation, is capitalized.\n- **Other intangibles.** Finite-lived ones are amortized, and tested for recoverability when events suggest a loss. Indefinite-lived ones are not amortized, but are tested for impairment at least once a year.\n\nHaverline has one asset of each kind. See [Cloud Computing Arrangements](/far/assets/intangible-assets#cloud-computing-arrangements).",
+      "text": "An intangible asset is something the company controls. So the first question about software is whether the company obtained the software itself or only a service that uses it. After that, ask which costs bring future benefits, and for how long.\n\n- **License or service.** If the customer has no right to take possession of hosted software, the arrangement is a service contract, and its fees are expensed as the service is received.\n- **Implementation costs.** Even in a service contract, the costs of the application development stage are capitalized. These are costs to configure, integrate, and test the platform, including the pay of employees who do that work. Choosing a vendor, converting data, training, and general overhead are expensed. Since the customer owns no software, ask which balance sheet line suits the cost of a service.\n- **The amortization period.** It starts when the software is ready for its intended use and runs to the end of the term. A renewal counts only if the customer is reasonably certain to exercise it.\n- **A package at one price.** Divide the price in proportion to what each element sells for separately, whatever the contract lists. Outside costs of getting the software ready are added to its share.\n- **Finite and indefinite lives.** A finite-lived intangible is amortized. If an event suggests that its carrying amount may not be recoverable, compare it with the undiscounted cash flows, and write it down to fair value if they fall short. An intangible whose life nothing limits is not amortized, but is tested for impairment at least once a year.\n\nFor Haverline, look for the dates each system was ready, management's view of each renewal, the separate prices, and what could limit each intangible's life. See [Cloud Computing Arrangements](/far/assets/intangible-assets#cloud-computing-arrangements).",
       "followups": [
-        "What is the difference between a license and a service contract?",
-        "Where does amortization of implementation costs appear?",
+        "How are hosting payments classified in the statement of cash flows?",
+        "What if the hosted software could be moved to the customer's servers?",
         "How is an indefinite-lived intangible tested for impairment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00063.tbs-steps.v2",
+      "id": "TBS-FAR-00063.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Capitalized setup costs (B2).** The ledger's configuration $96,000, analyst payroll $48,000 and testing $24,000 are development work, totaling $168,000. Expense the platform comparison, which came before development began, and the data conversion, training and allocated overhead, which are never capitalized.\n2. **Their amortization (B3 and entry 2).** The term runs from July 1, Year 2, through the reasonably certain first renewal, to February 28, Year 7. That is 56 months, so $168,000 × 6 ÷ 56 = $18,000. Debit Hosting service expense and credit Capitalized implementation costs for $18,000.\n3. **Forecaster cost (B4).** The invoice splits by standalone prices, so the license gets $150,000 × $144,000 ÷ $180,000 = $120,000. Add the $22,000 installation, which readies the software for use, for $142,000.\n4. **Forecaster amortization (B5).** It was ready October 1, so record three months: $142,000 ÷ 4 × 3 ÷ 12 = $8,875.\n5. **Customer list (B6).** Carrying amount is $300,000 less two years at $50,000, or $200,000. Cash flows of $170,000 do not recover it, so the loss is $200,000 - $128,000 = $72,000.\n6. **Trademark (B7).** Its life is indefinite and it passed its impairment test, so it stays at $250,000.\n7. **Presentation (second table, B2).** The costs create no software asset, so choose In the same line as prepaid hosting fees.\n8. **Invoice (entry 1).** Allocate the $150,000 by separate prices. Maintenance is $24,000 × 150 ÷ 180 = $20,000, a prepayment, and training is $12,000 × 150 ÷ 180 = $10,000, already received.\n\n```journal\nDr. Software[a] 120,000\nDr. Prepaid maintenance[a] 20,000\nDr. Training expense[x] 10,000\nCr. Cash[a] 150,000\n```",
+      "text": "1. **Implementation costs (first table, B2).** From the cost ledger, take the work that made the platform run: configuration and integration $96,000, the analysts' payroll for it $48,000, and testing $24,000. The total is **$168,000**. The vendor comparison came before development, and data conversion, training, and allocated overhead are never capitalized.\n2. **Their amortization (B3).** The platform was ready on July 1, Year 2. The first renewal is reasonably certain and the second is not, so the term ends on February 28, Year 7, which is 56 months. $168,000 × 6 ÷ 56 = **$18,000**. Leaving out the renewal would use 32 months and give $31,500.\n3. **Forecaster cost (B4).** The separate prices total $180,000 and Haverline paid $150,000, so each element gets 150/180 of its separate price. The license gets $144,000 × 150 ÷ 180 = $120,000. Add the consultant's $22,000 for installing it: **$142,000**. The $130,000 listed in the contract is not the basis.\n4. **Forecaster amortization (B5).** It was ready on October 1 and will be used for four years: $142,000 ÷ 4 × 3 ÷ 12 = **$8,875**.\n5. **Customer list (B6).** Year 2 amortization of $300,000 ÷ 6 = $50,000 brings the carrying amount to $300,000 - $100,000 = $200,000. The undiscounted cash flows of $170,000 are lower, so the list is impaired. The loss is $200,000 - $128,000 = **$72,000**. Stopping at the cash flows would give $30,000.\n6. **Trademark (B7).** Nothing limits its life, and the registration can be renewed at little cost, so it is not amortized. Its test found no impairment, so it stays at **$250,000**.\n7. **Presentation (second table, B2).** Haverline cannot take possession of the platform, so it has no software asset to report. Choose **In the same line as prepaid hosting fees**.\n8. **Ferncastle invoice (entry 1).** Use the same 150/180 split. Maintenance, $24,000 × 150 ÷ 180 = $20,000, covers the year ahead and is prepaid. Training, $12,000 × 150 ÷ 180 = $10,000, has been held and is expensed. The consultant's $22,000 was recorded in September:\n\n```journal\nDr. Software[a] 120,000\nDr. Prepaid maintenance[a] 20,000\nDr. Training expense[x] 10,000\nCr. Cash[a] 150,000\n```\n\n9. **Hosting amortization (entry 2).** The $18,000 goes to the same expense line as the hosting fees, not to amortization expense, and it reduces the asset directly:\n\n```journal\nDr. Hosting service expense[x] 18,000\nCr. Capitalized implementation costs[a] 18,000\n```",
       "followups": [
-        "Why is the second renewal left out of the term?",
-        "Why is the installation added to the software's cost?",
-        "How would a recoverable customer list be treated?"
+        "How much maintenance expense does Haverline record in Year 2?",
+        "How is the customer list amortized in Year 3?",
+        "What if the customer list's cash flows had been $210,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00063.tbs-exhibits.v1",
+      "id": "TBS-FAR-00063.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Hosting Arrangement and Implementation Costs.** The agreement's term, renewals and ready date set the amortization period, along with the note on management's intentions. Decide for each ledger row whether its activity is capitalized. The monthly hosting fee is not one of the setup costs.\n\n**Software Purchase Documents.** Use both price columns to split the invoice for entry 1. The text below the table gives the payment, installation cost, ready date and expected life for the software rows.\n\n**Intangible Asset Register.** The controller's notes decide the customer list and trademark rows. For the list, compare carrying amount after this year's amortization with the two estimates. For the trademark, check whether anything limits its life. You can skip the data scientists' pay, which touches no response.",
+      "text": "**Hosting Arrangement and Implementation Costs.** This is for the first two amounts, the presentation question, and the second entry.\n\n- **The agreement.** Use where the software runs, and what right Haverline has to it, to decide whether it bought software or a service. Then find the first and last days of the amortization period.\n- **Management's view of the renewals.** Judge each renewal on its own, and decide which ones belong in the term.\n- **The cost ledger.** Take one row at a time. Ask whether the money went to choosing a platform, making it work, or preparing people and data. Look separately at the payroll and the overhead, and ask whether each is a direct cost of the work.\n- **The monthly hosting fee.** It is not an implementation cost, and its amount changes no answer.\n\n**Software Purchase Documents.** This is for the Forecaster amounts and the first entry.\n\n- **The two price columns.** Decide which one is the basis for dividing the $150,000.\n- **The three elements.** Ask what Haverline had received from each by October 1: software, a service still to come, or a service already given.\n- **The text below the table.** It gives the installation cost, the date the software was ready, and its expected life. Decide whether the installation is part of the software's cost, and use its payment date to see whether it belongs in this entry.\n\n**Intangible Asset Register.** This is for the last two amounts in the first table.\n\n- **Customer list.** The accumulated amortization shown is for Year 1 only, so bring it up to date first. The notes then give undiscounted cash flows and fair value, and each is for a different step of the impairment test.\n- **Trademark.** Read the note on what might limit its life, and the result of its annual test.\n- **The data scientists' pay.** It changes no answer.",
       "followups": [
-        "Which hosting implementation stages allow capitalization?",
-        "How is a bundled software price allocated?",
-        "What are the steps of the impairment test?"
+        "Which costs belong to the preliminary project stage?",
+        "Why does maintenance differ from the software license?",
+        "What makes an intangible's useful life indefinite?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00063.tbs-concept": 2,
-    "TBS-FAR-00063.tbs-steps": 2,
-    "TBS-FAR-00063.tbs-exhibits": 1
+    "TBS-FAR-00063.tbs-concept": 3,
+    "TBS-FAR-00063.tbs-steps": 3,
+    "TBS-FAR-00063.tbs-exhibits": 2
   }
 }

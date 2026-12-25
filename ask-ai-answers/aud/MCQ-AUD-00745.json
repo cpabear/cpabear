@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00745.mcq-concept.v2",
+      "id": "MCQ-AUD-00745.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Interest accrues over time but is paid only on set dates. At year-end, the accrual is the interest earned since the last payment date and not yet paid. The auditor recalculates the year's expense and how much is still unpaid.\n\nPanda pays quarterly, and its last payment, on October 31, covered August through October. So at December 31 it owes November and December: $3,000,000 × 8% × 2/12 = $40,000.\n\nIf Panda recorded no accrual, both interest expense and accrued interest payable would be understated by $40,000. See [Recalculation and Cutoff](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#recalculation-and-cutoff).",
+      "text": "This question tests how the auditor recalculates interest and the year-end accrual on debt.\n\nInterest accrues day by day as time passes, but it is paid only on set dates. At year-end, the accrual is the interest earned by the lender since the last payment date and not yet paid. So the recalculation has two parts: the interest for the period, and how much of it is still unpaid at the balance sheet date.\n\nFor Panda:\n\n| Item | Computation | Amount |\n|---|---|---|\n| Annual interest | $3,000,000 × 8% | $240,000 |\n| Monthly interest | $240,000 ÷ 12 | $20,000 |\n| Year 1 expense, August through December | 5 × $20,000 | $100,000 |\n| Paid October 31, August through October | 3 × $20,000 | $60,000 |\n| Accrued at December 31, November and December | 2 × $20,000 | $40,000 |\n\nThe chapter's example uses a term loan with interest paid monthly in arrears, so the accrual there is one month's interest. Panda pays quarterly, so the accrual covers every month since the last quarterly payment.\n\nCutoff matters too: interest through the balance sheet date must be recorded in the right period. If Panda recorded no accrual, interest expense and accrued interest payable would both be understated by $40,000. See [Recalculation and Cutoff](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#recalculation-and-cutoff).",
       "followups": [
         "How is amortization recalculated for bonds issued at a discount?",
         "Why test interest with analytics as well as recalculation?",
         "What cutoff errors are common for debt near year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-00745.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-AUD-00745.mcq-explain-choices": 1,
-    "MCQ-AUD-00745.mcq-concept": 2,
+    "MCQ-AUD-00745.mcq-concept": 3,
     "MCQ-AUD-00745.mcq-steps": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00700.mcq-concept.v2",
+      "id": "MCQ-AUD-00700.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Where a test count starts decides what it can find.\n\n**Floor to count records tests completeness.** The auditor picks goods that exist and checks they are recorded in the right quantity.\n\n**Count records to floor tests existence.** The auditor picks tags and finds the goods.\n\nA test from the records only finds problems with what was recorded. A test from the goods only finds goods missing from the records. So auditors test both ways.\n\nHere the auditor starts with bins on the floor and agrees each count to its tag, so it tests completeness. Ownership and valuation need other evidence. See [Observing the Physical Count](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#observing-the-physical-count).",
+      "text": "This question tests the direction of a test count. Where a test starts decides what it can find.\n\n- **From the floor to the count records tests completeness.** The auditor picks goods that physically exist and checks that they are recorded, in the right quantity. An item with no tag, or an understated tag, is an omission.\n- **From the count records to the floor tests existence.** The auditor picks recorded tags and finds the goods. A tag for goods that are not there is an overstatement.\n\nA test that starts in the records can only find problems with what was recorded, and a test that starts with the goods can only find goods missing from the records. That is why the auditor makes test counts in both directions; in the chapter's Grizzly example, the auditor makes 40 test counts in both directions.\n\nIn this question, the auditor selects bins on the warehouse floor, counts them, and agrees each count to the tag. The starting point is the physical goods, so the procedure primarily tests completeness. Ownership (rights and obligations) and cost and net realizable value (valuation) need other evidence. The tags and perpetual records describe Grizzly's controls; they do not change the direction of the test. See [Observing the Physical Count](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#observing-the-physical-count).",
       "followups": [
         "Which direction would catch a fictitious tag?",
         "What else does the auditor record during the count?",
         "Who is responsible for taking the count?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00700.mcq-explain-choices": 1,
-    "MCQ-AUD-00700.mcq-concept": 2,
+    "MCQ-AUD-00700.mcq-concept": 3,
     "MCQ-AUD-00700.mcq-remember": 1
   }
 }

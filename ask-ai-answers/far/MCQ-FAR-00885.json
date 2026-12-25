@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00885.mcq-concept.v2",
+      "id": "MCQ-FAR-00885.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Most gains and losses, realized or not, go to net income. A few go to **other comprehensive income** (OCI) and build up in accumulated OCI, not retained earnings. The main ones:\n\n- Unrealized gains and losses on available-for-sale debt securities.\n- Foreign currency translation adjustments.\n- Pension and postretirement gains, losses, and prior service cost not yet in benefit cost.\n- Cash flow hedge gains and losses, until the hedged item affects earnings.\n\nEquity securities with readily determinable fair values are not on the list, so Grizzly's loss on them goes to net income.\n\nSee [Other Comprehensive Income](/far/accounting-basics/types-of-accounts#other-comprehensive-income).",
+      "text": "This question tests which gains and losses bypass net income and go to other comprehensive income instead.\n\nMost gains and losses, realized or not, go straight to net income. GAAP sends only a few to **other comprehensive income** (OCI), which is added to net income to give comprehensive income and builds up in an equity account, **accumulated other comprehensive income** (AOCI), rather than in retained earnings. Most are changes in value that have not been realized and may reverse. The ones a FAR candidate meets most often:\n\n- unrealized holding gains and losses on available-for-sale debt securities;\n- foreign currency translation adjustments from consolidating a foreign subsidiary;\n- pension and other postretirement benefit gains and losses, and prior service cost, not yet recognized in benefit cost; and\n- gains and losses on derivatives designated as cash flow hedges, until the hedged transaction affects earnings.\n\nSorting Grizzly's items:\n\n| Item | Reported in | Amount in OCI |\n|---|---|---:|\n| Unrealized gain, AFS debt securities | OCI | $4,000 |\n| Unrealized loss, listed equity securities | Net income | - |\n| Gain on sale of tow truck | Net income | - |\n| Foreign currency translation gain | OCI | 3,000 |\n| Other comprehensive income | | $7,000 |\n\nThe listed equity securities are the trap: equity securities with readily determinable fair values report their changes in net income, even though the loss is unrealized. See [Other Comprehensive Income](/far/accounting-basics/types-of-accounts#other-comprehensive-income).",
       "followups": [
         "How is a reclassification adjustment made?",
         "What happens to the translation gain if the subsidiary is sold?",
         "Do gains on trading debt securities go to OCI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00885.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00885.mcq-explain-choices": 1,
-    "MCQ-FAR-00885.mcq-concept": 2,
+    "MCQ-FAR-00885.mcq-concept": 3,
     "MCQ-FAR-00885.mcq-steps": 1
   }
 }

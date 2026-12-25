@@ -3,33 +3,33 @@
   "hash": "5ad700a4518e",
   "answers": [
     {
-      "id": "MCQ-TCP-00425.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00425.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a sale of all of his shares to an unrelated buyer for cash. Suspended passive losses are fully released only when the entire interest is disposed of in a fully taxable transaction to an unrelated party.\n\n**A gift of all of his shares to his daughter.** A gift releases nothing. The losses are added to the shares' basis.\n\n**A sale of all of his shares to his brother for cash.** A brother is related. The losses stay suspended until the shares go to an unrelated person.\n\n**A sale of half of his shares to an unrelated buyer for cash.** Marcus keeps half, so he has not disposed of his entire interest.\n\n**A sale of all of his shares to an unrelated buyer for cash.** This is the answer. It meets all three tests, and no gain is needed.",
+      "text": "The answer is a sale of all of his shares to an unrelated buyer for cash. Suspended passive losses are released in full only by a disposition of the taxpayer's entire interest in the activity, in a fully taxable transaction, to a party that is not related.\n\n**A gift of all of his shares to his daughter.** A gift does not release suspended passive losses. They are added to the basis of the shares immediately before the gift, the daughter takes that basis, and nobody ever deducts them.\n\n**A sale of all of his shares to his brother for cash.** A brother is a related party, so the sale does not release the losses. They stay suspended until the brother disposes of the shares to someone unrelated to Marcus.\n\n**A sale of half of his shares to an unrelated buyer for cash.** This is fully taxable and to an unrelated party, but it is not a disposition of Marcus's entire interest in Cub's activity. He still holds half, so the losses stay suspended.\n\n**A sale of all of his shares to an unrelated buyer for cash.** This is the answer. It meets all three conditions: the entire interest, a fully taxable transaction, and an unrelated party. All $30,000 of the suspended losses is released in the year of the sale.\n\nThe stem's note that each transaction would produce no gain is there to show that the release does not depend on a gain. The losses are freed because the activity has ended for Marcus, not because a gain absorbs them.",
       "followups": [
         "What if Marcus died holding the shares?",
         "When would the brother's sale release the losses?",
         "What if Marcus had losses suspended under the basis limit too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00425.mcq-concept.v2",
+      "id": "MCQ-TCP-00425.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Passive losses are held until passive income absorbs them, or until the owner's stake in the activity truly ends. Release on disposition (§469(g)(1)) requires three things:\n\n| Condition | Fails in this question when |\n|---|---|\n| The taxpayer's entire interest in the activity | Marcus sells only half of his shares |\n| A fully taxable transaction | Marcus gives the shares away |\n| To a party that is not related | Marcus sells to his brother |\n\nOtherwise, a gift adds the losses to basis, and a sale to a related party leaves them suspended. At death, they are deductible only to the extent they exceed the heir's step-up.\n\nOnly the full, taxable, unrelated sale passes all three. See [Suspended Losses in Later Years](/tcp/entity-tax-compliance/how-to-review-basis-schedules#suspended-losses-in-later-years).",
+      "text": "This question tests what it takes to release suspended passive losses on a disposition.\n\nThe passive activity rules hold back losses from an activity in which the owner does not materially participate until there is passive income to absorb them. The one other way out is to end the activity for good. When the owner's economic stake in the activity is truly over, the losses become deductible in full, because there is no longer any reason to hold them back.\n\nThe rule (§469(g)(1)) has three conditions, and all three must be met:\n\n| Condition | Fails in this question when |\n|---|---|\n| The taxpayer's entire interest in the activity | Marcus sells only half of his shares |\n| A fully taxable transaction | Marcus gives the shares away |\n| To a party that is not related | Marcus sells to his brother |\n\nThe other ways out work differently. A gift adds the suspended losses to the basis of the interest, and nobody deducts them. A sale to a related party leaves them suspended until the related buyer sells to someone unrelated. A partial sale leaves part of the interest in Marcus's hands. At death, the losses are deductible only to the extent they exceed the heir's step-up.\n\nOnly the sale of all of Marcus's shares to an unrelated buyer for cash meets all three conditions, so it is the transaction that releases all $30,000. See [Suspended Losses in Later Years](/tcp/entity-tax-compliance/how-to-review-basis-schedules#suspended-losses-in-later-years).",
       "followups": [
         "Why does a related-party sale not count?",
         "What happens to the losses on the gift?",
         "Can released passive losses offset Marcus's wages?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00425.mcq-explain-choices": 2,
-    "MCQ-TCP-00425.mcq-concept": 2,
+    "MCQ-TCP-00425.mcq-explain-choices": 3,
+    "MCQ-TCP-00425.mcq-concept": 3,
     "MCQ-TCP-00425.mcq-remember": 1
   }
 }

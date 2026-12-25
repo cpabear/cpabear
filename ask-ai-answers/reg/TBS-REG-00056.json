@@ -3,45 +3,45 @@
   "hash": "2216f3d62709",
   "answers": [
     {
-      "id": "TBS-REG-00056.tbs-concept.v1",
+      "id": "TBS-REG-00056.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A partnership's items pass through to the partner, and each keeps its character. Items that the partner must limit or tax differently are stated separately.\n\n- **Ordinary income and guaranteed payments.** Both go on Schedule E, and for a general partner both count for self-employment tax.\n- **Separately stated items.** Capital gains, dividends, interest, Section 179, and contributions each go to their own forms, where the partner's own limits apply.\n- **Tax-exempt interest.** It is reported but not taxed, and it raises basis.\n- **Distributions.** They reduce basis and produce gain only if cash exceeds basis.\n\nGideon's K-1 items are each placed by these rules, then used to build AGI. See [Why Items Are Separately Stated](/reg/taxation-of-individuals/pass-through-entity-reporting#why-items-are-separately-stated).",
+      "text": "A partnership computes its income but does not pay tax on it. Each partner reports a share on his or her own return, and the K-1 delivers it in pieces, because some items have to be netted, limited, or taxed at special rates by the partner. The work is a translation: find where each piece goes, then build the return from the pieces.\n\n- **Ordinary income and guaranteed payments.** The first is the partner's share of the business's net result. The second is pay for services, set without regard to the partnership's income. Both are ordinary income from the business.\n- **Separately stated items.** Each keeps its character and goes where it would go if the partner had earned or paid it directly. A deduction with limits of its own, such as Section 179, is tested again by the partner.\n- **Self-employment tax.** A partner is not an employee, so nothing is withheld. A general partner owes the tax on business income and on pay for services, after certain business deductions, but not on investment items. The 92.35% factor stands in for the employer's half of payroll taxes. Half of the resulting tax is then deducted to reach AGI.\n- **Basis.** A partner is taxed on income as it is earned, not when cash comes out. Distributions lower basis, and they produce gain only if cash exceeds it. Tax-exempt income raises basis.\n- **Charitable contributions.** From 2026, an individual who itemizes deducts only the amount above 0.5% of AGI, so AGI has to be settled first.\n\nFor Gideon, the amounts build on one another: income from Tallgrass, then self-employment tax, then AGI, then the contribution. An error early on runs through the rest. See [Why Items Are Separately Stated](/reg/taxation-of-individuals/pass-through-entity-reporting#why-items-are-separately-stated).",
       "followups": [
-        "How does a partner's basis change during the year?",
-        "Why are guaranteed payments subject to self-employment tax?",
-        "What limits apply to Section 179 at the partner level?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-REG-00056.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Capital gain (first table, B2).** Capital gains keep their character and go to Schedule D.\n2. **Section 179 (B3).** Its limits apply again to Gideon, so use Form 4562, then Schedule E.\n3. **Contributions (B4).** Gideon itemizes, so the gift goes on Schedule A.\n4. **Tax-exempt interest (B5).** Report it on Form 1040, line 2a, though it is not taxed.\n5. **Distributions (B6).** The $70,000 is well under the $205,000 starting basis, so it is not reported as income.\n6. **Schedule E income (second table, B2).** Add ordinary income and guaranteed payments, then subtract Section 179: $96,000 + $60,000 - $14,000 = $142,000.\n7. **Self-employment earnings (B3).** Reduce the box 14 amount by Section 179, $156,000 - $14,000 = $142,000, then apply the factor: $142,000 × 92.35% = $131,137.\n8. **Self-employment tax (B4).** Earnings are under the $184,500 wage base, so the full rate applies: $131,137 × 15.3% = $20,064.\n9. **AGI (B5).** Add Schedule E income, interest, ordinary dividends, and capital gain: $142,000 + $1,832 + $2,400 + $5,600 = $151,832. Subtract half the self-employment tax: $151,832 - $10,032 = $141,800. Qualified dividends are already in the ordinary dividends.\n10. **Charity (B6).** Only gifts above 0.5% of AGI count. The floor is $141,800 × 0.5% = $709, so deduct $3,000 - $709 = $2,291.",
-      "followups": [
-        "How are the qualified dividends taxed?",
-        "When would a distribution cause a gain?",
-        "When does the additional Medicare tax apply?"
+        "Are guaranteed payments part of qualified business income?",
+        "What happens when a guaranteed payment exceeds the partnership's profit?",
+        "How would a limited partner's self-employment income differ?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00056.tbs-exhibits.v2",
-      "preset": "tbs-exhibits",
-      "text": "**Schedule K-1 (Form 1065).** Each box is an item to place or compute. The box numbers match the first table. For the second, boxes 1, 4a, 12, and 14 feed the Schedule E and self-employment amounts, and box 13 feeds the charitable deduction. For AGI, decide which of the interest, dividend, capital gain, and distribution boxes count.\n\n**Partner's Instructions (Excerpt).** Use it for where guaranteed payments, Section 179, and distributions go, and for the adjustment before Schedule SE.\n\n**Notes from Client Meeting.** The participation fact and filing status set the treatment of the income. Use the starting basis for the distributions, the wage base for self-employment tax, and the plan to itemize for Schedule A. The Section 179 limit matters only to check that the deduction is allowed. You can skip the possible 2027 sale, and the state tax and mortgage interest, which no amount asked for uses.",
+      "id": "TBS-REG-00056.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Capital gain (first table, B2).** It keeps its character, and Gideon nets it with any gains and losses of his own on **Schedule D**.\n2. **Section 179 (B3).** The dollar and business income limits apply again to the partner. The instructions send it through **Form 4562, then Schedule E**. The $14,000 is far below both the limit and his business income.\n3. **Contributions (B4).** The meeting notes say that he will itemize, so choose **Schedule A**.\n4. **Tax-exempt interest (B5).** It is shown but not taxed. Choose **Form 1040, line 2a, as tax-exempt interest**.\n5. **Distributions (B6).** The instructions say that distributions are not income unless cash exceeds basis. His basis started at $205,000, far more than $70,000. Choose **Not reported as income**.\n6. **Income from Tallgrass (second table, B2).** Add ordinary income and guaranteed payments, then subtract Section 179: $96,000 + $60,000 - $14,000 = **$142,000**. Interest, dividends, and the gain go to other schedules.\n7. **Net earnings from self-employment (B3).** Box 14 shows $96,000 + $60,000 = $156,000. The instructions say to reduce it by the Section 179 deduction: $156,000 - $14,000 = $142,000. Then apply the factor: $142,000 × 92.35% = **$131,137**. Starting from $156,000 would overstate the tax.\n8. **Self-employment tax (B4).** The earnings are below the $184,500 wage base, so the full rate applies to all of them: $131,137 × 15.3% = **$20,064**. They are also below $200,000, so no additional Medicare tax is due.\n9. **AGI (B5).** Add the taxable items: $142,000 + $1,832 interest + $2,400 ordinary dividends + $5,600 gain = $151,832. Subtract half of the self-employment tax, $20,064 ÷ 2 = $10,032: $151,832 - $10,032 = **$141,800**. The $2,000 of qualified dividends is already inside the $2,400. The exempt interest and the distribution stay out.\n10. **Contribution deduction (B6).** The floor is $141,800 × 0.5% = $709. The deduction is $3,000 - $709 = **$2,291**. The 60%-of-AGI limit on cash gifts is far above this.",
       "followups": [
-        "What does material participation change for a partner?",
-        "How is self-employment tax computed for a general partner?",
-        "What floor applies to charitable deductions in 2026?"
+        "What if Gideon's starting basis had been only $20,000?",
+        "What if Gideon were a limited partner?",
+        "How does Section 179 affect his qualified business income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-REG-00056.tbs-exhibits.v3",
+      "preset": "tbs-exhibits",
+      "text": "**Schedule K-1 (Form 1065).** Every row starts from a box on this form.\n\n- **Boxes 9a, 12, 13, 18, and 19.** These are the five rows of the first table. For each, ask whether the partner must net it, limit it, or tax it specially, and whether it is income at all.\n- **Boxes 1 and 4a.** Decide whether each belongs in the income from Tallgrass on Schedule E.\n- **Box 14.** This is the starting point for Schedule SE, but check the instructions before you apply the 92.35% factor.\n- **Boxes 5, 6a, and 6b.** You need these for AGI. Box 6b describes part of box 6a, so decide which one to add.\n- **Box 20.** No row uses the Section 199A information.\n\n**Partner's Instructions (Excerpt).** This tells you what to do with four of the boxes.\n\n- **Box 4a and box 12.** Both name a schedule and a column. Read what has to happen to the Section 179 amount first.\n- **Box 14.** It names an adjustment that applies to a general partner. Check whether Gideon is one.\n- **Box 19.** It gives the test for whether a distribution produces gain.\n\n**Notes from Client Meeting.** This supplies the facts that the boxes depend on.\n\n- **Work and only income.** His full-time work makes the business income nonpassive. The K-1 is his whole income, so AGI comes from its boxes and one adjustment.\n- **Starting basis.** Compare it with the distribution.\n- **Section 179 limits.** Use them to check whether all of the deduction is allowed.\n- **Itemizing.** The plan to itemize decides where the contributions go. The state tax and mortgage interest change no answer.\n- **Wage base.** Compare it with his net earnings to see how much bears the Social Security part of the tax.\n- **Possible sale in 2027.** It changes no answer.",
+      "followups": [
+        "What makes a payment to a partner \"guaranteed\"?",
+        "Does box 14 include interest and dividends?",
+        "When does a partner report a fiscal-year partnership's income?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00056.tbs-concept": 1,
-    "TBS-REG-00056.tbs-steps": 2,
-    "TBS-REG-00056.tbs-exhibits": 2
+    "TBS-REG-00056.tbs-concept": 2,
+    "TBS-REG-00056.tbs-steps": 3,
+    "TBS-REG-00056.tbs-exhibits": 3
   }
 }

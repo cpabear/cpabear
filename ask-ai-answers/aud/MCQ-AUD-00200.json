@@ -3,33 +3,33 @@
   "hash": "2b79ec5df928",
   "answers": [
     {
-      "id": "MCQ-AUD-00200.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00200.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is building permits issued. They are a leading indicator: they change before construction and the wider economy do, and they relate directly to Polar's demand.\n\n**Building permits issued.** This is the answer. Permits come before building starts, so a rise signals lumber purchases to come.\n\n**Gross domestic product.** GDP is a coincident indicator. It moves with the economy, so it confirms a recovery rather than signaling one.\n\n**The unemployment rate.** This is a lagging indicator. It falls after the economy has turned.\n\n**The consumer price index.** Consumer price inflation tends to lag, and it says little about construction demand.",
+      "text": "The answer is building permits issued. Building permits are a leading indicator: they rise or fall before construction and the wider economy do, and they bear directly on demand for Polar's lumber and building products. To test a forecast that demand will recover next year, the auditor needs an indicator that moves first.\n\n**Building permits issued.** This is the answer. A permit is issued before a project starts, so a rise in permits signals construction, and lumber purchases, still to come. It is also tied to Polar's own market, which makes it more useful than a general measure of the economy.\n\n**Gross domestic product.** GDP is a coincident indicator. It measures the economy's output as it happens, so it confirms a recovery rather than signaling one in advance.\n\n**The unemployment rate.** Unemployment is a lagging indicator. Employers tend to hire only after a recovery is under way, so the rate falls after the economy has already turned. A falling unemployment rate would tell the auditor the recovery came, too late to test a forecast of it.\n\n**The consumer price index.** The CPI measures prices paid by consumers for a basket of goods and services and tends to lag the business cycle. It says little about whether construction demand is about to recover.\n\nThe question asks for an indicator that changes before the economy as a whole, so the timing of each indicator decides it. Only building permits lead.",
       "followups": [
         "What other leading indicators could the auditor use?",
         "What phase of the business cycle follows a recession?",
         "Why does the CPI matter to an auditor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00200.mcq-concept.v2",
+      "id": "MCQ-AUD-00200.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Indicators are grouped by when they move:\n\n| Group | Moves | Examples |\n|---|---|---|\n| Leading | Before the economy | Stock prices, building permits, new orders, the gap between long-term bond yields and short-term rates |\n| Coincident | With the economy | GDP, industrial production, personal income, payroll employment |\n| Lagging | After the economy | The unemployment rate, consumer price inflation, the prime rate |\n\nTo test a forecast of recovery, the auditor needs evidence that moves first, ideally tied to the entity's own market. Building permits do both for Polar. See [Economic Concepts the Exam Tests](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#economic-concepts-the-exam-tests).",
+      "text": "This question tests how economic indicators are grouped by their timing, and why that matters to an auditor testing a forecast. Indicators are grouped by when they move relative to the economy:\n\n| Group | Moves | Examples from the chapter |\n|---|---|---|\n| Leading | Before the economy | Stock prices, building permits, new orders, the gap between long-term bond yields and short-term rates |\n| Coincident | With the economy | GDP, industrial production, personal income, payroll employment |\n| Lagging | After the economy | The unemployment rate, consumer price inflation, the prime rate |\n\nThe economy moves through four phases: expansion, peak, recession, and trough, after which expansion begins again. Recessions raise many audit risks at once, including going concern doubts, so management's forecast of a recovery can carry a lot of weight in a going concern evaluation.\n\nTo test whether a recovery is coming, the auditor needs evidence that moves before the recovery does. Coincident indicators only confirm a turn as it happens, and lagging indicators confirm it afterward. A leading indicator gives an early signal, and one tied to the entity's own market gives a more relevant one.\n\nPolar sells lumber and building products, and its forecast assumes demand will recover next year. Building permits are a leading indicator and tie directly to construction, the source of Polar's demand. GDP is coincident, and the unemployment rate and CPI lag. So building permits best meet the auditor's need. See [Economic Concepts the Exam Tests](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#economic-concepts-the-exam-tests).",
       "followups": [
         "Is the producer price index leading or lagging?",
         "How do rising bond yields affect impairment tests?",
         "What does the federal funds rate measure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00200.mcq-explain-choices": 2,
-    "MCQ-AUD-00200.mcq-concept": 2,
+    "MCQ-AUD-00200.mcq-explain-choices": 3,
+    "MCQ-AUD-00200.mcq-concept": 3,
     "MCQ-AUD-00200.mcq-remember": 1
   }
 }

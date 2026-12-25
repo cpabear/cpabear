@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00993.mcq-concept.v2",
+      "id": "MCQ-BAR-00993.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "To reconcile the budgetary net change in fund balance to GAAP, ask two questions about each item. Did the budget charge something that GAAP does not treat as an expenditure this year? Add it back. Did GAAP charge something the budget did not? Subtract it.\n\n- **Year-end encumbrances:** charged to this budget, but goods not received. Add.\n- **Beginning encumbrances:** charged to last year's budget, goods received now. Subtract.\n- **Inventory increase:** the budget charged purchases; GAAP's consumption method charges only use. Add.\n\nSee [Example Reconciliation](/bar/governmental-financial-statements/budgetary-comparison-reporting#example-reconciliation).",
+      "text": "This question tests how to reconcile the budgetary net change in fund balance to the GAAP net change.\n\nThe idea: each adjustment answers one question. Did the budget charge something this year that GAAP does not treat as an expenditure this year? Then add it back. Did GAAP charge something this year that the budget did not? Then subtract it.\n\nThe rule, applied to Grizzly County:\n\n- **Year-end encumbrances.** Charged against this year's appropriations when the purchase orders were issued, but the goods have not arrived, so they are not GAAP expenditures. Add $130,000.\n- **Beginning encumbrances.** Charged to last year's budget, but the goods arrived this year, so they are GAAP expenditures this year. Subtract $90,000.\n- **Inventory increase.** The budget charges inventory when bought; the consumption method charges it when used. Purchases exceeded use by $20,000, so GAAP expenditures are $20,000 lower. Add $20,000.\n\n| Item | Amount |\n|---|---:|\n| Net change in fund balance (budgetary basis) | $500,000 |\n| Add: encumbrances outstanding at year-end | 130,000 |\n| Less: goods received against beginning encumbrances | (90,000) |\n| Add: increase in inventory (consumption method) | 20,000 |\n| Net change in fund balance (GAAP basis) | $560,000 |\n\nThe reconciliation is a schedule presented with the budgetary comparison, not a set of journal entries. That is why the answer is $560,000. See [Example Reconciliation](/bar/governmental-financial-statements/budgetary-comparison-reporting#example-reconciliation).",
       "followups": [
         "Where can the reconciliation be presented?",
         "What if the budget did not charge encumbrances at all?",
         "Which kind of budget-to-GAAP difference are encumbrances?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00993.mcq-steps.v2",
+      "id": "MCQ-BAR-00993.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with the budgetary amount:** $500,000.\n2. **Add year-end encumbrances.** $500,000 + $130,000 = $630,000.\n3. **Subtract goods received on beginning encumbrances.** $630,000 - $90,000 = $540,000.\n4. **Add the inventory increase.** $540,000 + $20,000 = $560,000.\n\nThe answer is **$560,000**.",
+      "text": "1. **Start with the budgetary amount.** Net change in fund balance on the budgetary basis: $500,000.\n2. **Add year-end encumbrances.** The budget charged $130,000 of open purchase orders as expenditures; GAAP does not. $500,000 + $130,000 = $630,000.\n3. **Subtract goods received against beginning encumbrances.** The $90,000 was charged to last year's budget, but the goods arrived this year, so GAAP reports them as expenditures now. $630,000 - $90,000 = $540,000.\n4. **Add the inventory increase.** The budget charged all purchases; the consumption method charges only what was used, so GAAP expenditures are $20,000 lower. $540,000 + $20,000 = $560,000.\n\nThe answer is $560,000.\n\nOn the exam, ask which year each item hit under each basis. Year-end encumbrances hit the budget this year and GAAP when the goods arrive; beginning encumbrances hit the budget last year and GAAP this year. The signs follow from that.",
       "followups": [
         "What if inventory had decreased by $20,000?",
         "Why is the inventory increase added rather than subtracted?",
         "How would GAAP expenditures compare with budgetary expenditures here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00993.mcq-explain-choices": 1,
-    "MCQ-BAR-00993.mcq-concept": 2,
-    "MCQ-BAR-00993.mcq-steps": 2
+    "MCQ-BAR-00993.mcq-concept": 3,
+    "MCQ-BAR-00993.mcq-steps": 3
   }
 }

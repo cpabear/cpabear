@@ -3,33 +3,33 @@
   "hash": "32cfc1154910",
   "answers": [
     {
-      "id": "MCQ-ISC-00538.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00538.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Bear's public key. A digital signature is made with the sender's private key and checked with the sender's public key.\n\n**Bear's private key.** Bear used it to create the signature, and it never leaves Bear. If Polar held it, Polar could sign orders in Bear's name, and the signature would prove nothing.\n\n**Bear's public key.** This is the answer. If the check succeeds, the order was signed with Bear's private key, which only Bear should hold, and has not changed since.\n\n**Polar's private key.** This decrypts messages sent to Polar under its public key. It plays no part in checking Bear's signature.\n\n**Polar's public key.** Bear would use this to send Polar a confidential message. It is not part of Bear's key pair, so it cannot verify Bear's signature.",
+      "text": "The answer is Bear's public key. A digital signature is made with the sender's private key and checked with the sender's public key, so Polar verifies Bear's signature with Bear's public key, which it already has.\n\n**Bear's private key.** Bear used this key to create the signature, which is exactly why Polar cannot use it: a private key never leaves its owner. If Polar held Bear's private key, Polar could sign orders in Bear's name, and the signature would prove nothing.\n\n**Bear's public key.** This is the answer. What Bear's private key signs, only Bear's public key verifies. If the signature checks out, the order came from whoever holds Bear's private key, which should be Bear alone, and it has not been changed since Bear signed it. Any change after signing would make the check fail.\n\n**Polar's private key.** This key decrypts messages that someone encrypted with Polar's public key. It belongs to the confidentiality direction, not the signature direction, and it plays no part in checking a signature Bear created.\n\n**Polar's public key.** This is the key Bear would use to encrypt a message that only Polar could read. It is not part of Bear's key pair, so it cannot verify anything Bear's private key signed.\n\nNote what the signature does not do: it does not make the purchase order secret. Anyone with Bear's public key can verify it, and anyone who intercepted the email could read it, unless Bear also encrypted the order with Polar's public key.",
       "followups": [
         "How would Bear sign and encrypt the same order?",
         "What does a certificate add to Bear's public key?",
         "Why can't a hash alone prove who sent the order?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00538.mcq-concept.v2",
+      "id": "MCQ-ISC-00538.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "What one key of a pair encrypts, only the other can decrypt. A signature uses the sender's pair: the sender signs with its private key, and anyone with its public key can verify.\n\nA signature that verifies with Bear's public key shows two things:\n\n- **Origin.** The order came from the holder of Bear's private key.\n- **Integrity.** The order was not altered after signing.\n\nIt does not provide confidentiality, because anyone can have Bear's public key. Confidentiality uses the recipient's pair instead.\n\nPolar wants origin and integrity, and Bear is the sender, so Polar uses Bear's public key.",
+      "text": "This question tests the direction of a digital signature, which runs the opposite way from encryption for confidentiality.\n\nA key pair follows one rule: what one key encrypts, only the other key of the pair can decrypt. For confidentiality, the sender uses the recipient's public key, so only the recipient can open the message. A signature flips this. The sender signs with its own private key, which only it holds, and anyone with the sender's public key can verify the signature. Because only Bear has Bear's private key, a signature that verifies with Bear's public key shows two things:\n\n- **Origin.** The order came from the holder of Bear's private key.\n- **Integrity.** The order was not altered after Bear signed it.\n\n| | Confidentiality | Signature |\n|---|---|---|\n| Whose key pair? | Recipient's | Sender's |\n| Lock or sign with | Recipient's public key | Sender's private key |\n| Open or verify with | Recipient's private key | Sender's public key |\n| What it shows | Only the recipient can read it | Who sent it, and that it is unchanged |\n\nA signature does not provide confidentiality: everyone can have Bear's public key, so it hides nothing.\n\nPolar wants origin and integrity, so this is a signature, and the sender is Bear. Polar verifies with the sender's public key, Bear's public key. Polar's own keys belong to messages sent to Polar in confidence, and Bear's private key never leaves Bear.",
       "followups": [
         "Which key would Polar use to reply in confidence?",
         "What if Bear's private key were stolen?",
         "Which algorithms can create digital signatures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00538.mcq-explain-choices": 2,
-    "MCQ-ISC-00538.mcq-concept": 2,
+    "MCQ-ISC-00538.mcq-explain-choices": 3,
+    "MCQ-ISC-00538.mcq-concept": 3,
     "MCQ-ISC-00538.mcq-remember": 1
   }
 }

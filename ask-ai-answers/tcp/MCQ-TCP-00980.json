@@ -3,16 +3,16 @@
   "hash": "0d8f63c16e02",
   "answers": [
     {
-      "id": "MCQ-TCP-00980.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00980.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is ($30,000); $620,000. Adjustments start at the lowest tier and carry up, and basis can go below zero.\n\n**($30,000); $620,000.** This is the answer. The $130,000 loss takes $100,000 to ($30,000). It also carries up: $600,000 + $150,000 - $130,000 = $620,000.\n\n**($30,000); $750,000.** This does not carry Den Builders' loss up to Bear Co.\n\n**$0; $620,000.** This stops basis at zero. A negative amount is an excess loss account.\n\n**$0; $650,000.** This stops at zero and carries up only $100,000. The whole $130,000 loss carries up.",
+      "text": "The answer is ($30,000) for Cub Supply's basis in Den Builders and $620,000 for Bear Co.'s basis in Cub Supply. Adjustments start at the lowest tier and tier up, and basis can go below zero.\n\n**($30,000); $620,000.** This is the answer. Den Builders' $130,000 loss, all used by the group, reduces Cub Supply's $100,000 basis to ($30,000), an excess loss account. That $130,000 reduction tiers up into Cub Supply's own adjustment together with its $150,000 of income: $600,000 + $150,000 - $130,000 = $620,000.\n\n**($30,000); $750,000.** This adjusts the lower tier correctly but does not carry the reduction up. Bear Co.'s basis in Cub Supply must reflect the results of every member below Cub Supply, including Den Builders' loss.\n\n**$0; $620,000.** This stops Cub Supply's basis at zero. In a consolidated group, negative adjustments can take basis below zero; the negative amount is an excess loss account, taken into income if the stock is sold or Den Builders leaves the group.\n\n**$0; $650,000.** This stops Cub Supply's basis at zero and then tiers up only the $100,000 that brought it there. The adjustment is the whole $130,000 loss the group used, at both levels.\n\n| Stock | Start | Adjustment | End |\n|---|---:|---:|---:|\n| Cub Supply's basis in Den Builders | $100,000 | ($130,000) | ($30,000) |\n| Bear Co.'s basis in Cub Supply | $600,000 | +$150,000 - $130,000 | $620,000 |\n\nBear Co.'s net change, $20,000, is the combined result of the two subsidiaries below it.",
       "followups": [
         "What happens to the excess loss account if Cub Supply sells Den Builders?",
         "How would a dividend from Den Builders to Cub Supply tier up?",
         "What if only part of Den Builders' loss were used?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00980.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00980.mcq-steps.v1",
+      "id": "MCQ-TCP-00980.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start at the lowest tier.** Cub Supply's basis in Den Builders: $100,000 - $130,000 = ($30,000), an excess loss account.\n2. **Carry the adjustment up.** The full $130,000 reduction tiers up into Cub Supply's own adjustment.\n3. **Add Cub Supply's own items.** Its adjustment: $150,000 - $130,000 = $20,000.\n4. **Adjust Bear Co.'s basis.** $600,000 + $20,000 = $620,000.\n\nThe answer is ($30,000) and $620,000. On the exam, work the bottom tier first and never stop a basis at zero.",
+      "text": "1. **Where to start.** Work from the lowest tier up, because Den Builders' results reach Bear Co. only through Cub Supply.\n2. **Cub Supply's basis.** The group deducted all $130,000 of the loss, so basis falls by all of it: $100,000 - $130,000 = ($30,000). Basis in a member's stock can go below zero. The negative amount is an excess loss account.\n3. **Carry it up.** The full $130,000 reduction joins Cub Supply's own $150,000 of income: $150,000 - $130,000 = $20,000.\n4. **Bear Co.'s basis.** It reflects every member below it: $600,000 + $20,000 = $620,000.\n5. **Answer in the order asked.** **($30,000); $620,000**.\n\nThe most common slip is to stop Cub Supply's basis at zero, which gives $0; $620,000, or $0; $650,000 if only $100,000 of the reduction is carried up. Forgetting to carry the loss up at all leaves Bear Co. at $750,000.",
       "followups": [
         "What if allocated tax reduced Cub Supply's adjustment?",
         "What if Den Builders had income instead of a loss?",
-        "How would Bear Co.'s basis change if Cub Supply paid a dividend?"
+        "What if Cub Supply paid Bear Co. a dividend?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00980.mcq-explain-choices": 2,
+    "MCQ-TCP-00980.mcq-explain-choices": 3,
     "MCQ-TCP-00980.mcq-concept": 1,
-    "MCQ-TCP-00980.mcq-steps": 1
+    "MCQ-TCP-00980.mcq-steps": 2
   }
 }

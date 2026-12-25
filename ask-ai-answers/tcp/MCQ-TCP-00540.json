@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00540.mcq-concept.v2",
+      "id": "MCQ-TCP-00540.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A corporation's capital loss carryforward lasts 5 years, offsets only capital gains, and expires if unused. To use one, it can sell appreciated stock and buy it right back.\n\nThis works because the wash sale rule (§1091) disallows only **losses** on repurchases within 30 days. A gain is recognized, and the new shares take a cost basis.\n\nGrizzly's sale gives $100,000 - $40,000 = $60,000 of gain, which absorbs that much of the $90,000 carryforward. The rest cannot offset ordinary income, so it expires after 2026. See [Harvesting Gains Without Giving Up the Investment](/tcp/entity-tax-planning/tax-planning-for-c-corporations#harvesting-gains-without-giving-up-the-investment).",
+      "text": "This question tests a planning move: harvesting a gain to use an expiring capital loss carryforward without giving up the investment.\n\nIn plain English, a corporation with a carryforward about to expire and appreciated stock it wants to keep can sell the stock, recognize the gain, and buy it right back. The carryforward absorbs the gain, and the new shares take a cost basis equal to their price, so the appreciation is not taxed later. It works because the wash sale rule stops only losses.\n\nThe rules:\n\n1. A corporation's capital loss carryforward lasts 5 years and offsets only capital gains; whatever is left at the end expires.\n2. The wash sale rule (§1091) disallows a **loss** when substantially identical stock is bought within 30 days before or after the sale. It does not apply to gains.\n3. Repurchased shares take a cost basis.\n\n| Grizzly | Amount |\n|---|---:|\n| Gain on sale ($100,000 - $40,000) | $60,000 |\n| Carryforward used | 60,000 |\n| Carryforward left ($90,000 - $60,000) | 30,000 |\n| Basis in repurchased shares | 100,000 |\n\nThe $30,000 left cannot touch Grizzly's ordinary income, so it expires after 2026. The answer is $30,000. See [Harvesting Gains Without Giving Up the Investment](/tcp/entity-tax-planning/tax-planning-for-c-corporations#harvesting-gains-without-giving-up-the-investment).",
       "followups": [
         "Could Grizzly have used the whole $90,000 carryforward?",
         "Why doesn't the wash sale rule apply to gains?",
         "What gain would a later sale at $100,000 produce?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00540.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00540.mcq-explain-choices": 1,
-    "MCQ-TCP-00540.mcq-concept": 2,
+    "MCQ-TCP-00540.mcq-concept": 3,
     "MCQ-TCP-00540.mcq-steps": 1
   }
 }

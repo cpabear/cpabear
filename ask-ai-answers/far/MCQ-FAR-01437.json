@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01437.mcq-steps.v1",
+      "id": "MCQ-FAR-01437.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Net sales.** $2,080,000 - $80,000 = $2,000,000.\n2. **Operating income.** $2,000,000 - $1,200,000 - $500,000 = $300,000.\n3. **Income before taxes.** $300,000 - $50,000 = $250,000.\n4. **Net income.** $250,000 - (20% × $250,000) = $250,000 - $50,000 = $200,000.\n5. **Margin.** Divide by net sales, not the $2,080,000 of gross sales: $200,000 ÷ $2,000,000 = 10.0%.\n\nThe net profit margin is 10.0%. On the exam, build the income statement line by line down to net income before you divide, and always divide by net sales.",
+      "text": "1. **Net sales.** The margin is measured on what Panda actually keeps from its sales, so take out returns and allowances: $2,080,000 - $80,000 = $2,000,000.\n2. **Operating income.** $2,000,000 - $1,200,000 - $500,000 = $300,000.\n3. **Income before taxes.** Net profit is what remains after every expense, including the cost of borrowing: $300,000 - $50,000 = $250,000.\n4. **Net income.** Tax is charged on income after interest: $250,000 × 20% = $50,000, and $250,000 - $50,000 = $200,000.\n5. **Net profit margin.** $200,000 ÷ $2,000,000 = **10.0%**. Panda keeps 10 cents of each sales dollar.\n\nThe most common slip is to stop before taxes, which gives 12.5%. Stopping at operating income gives 15.0%, a measure of the operations before interest and taxes. Dividing the right net income by gross sales of $2,080,000 gives 9.6%.",
       "followups": [
         "What would the margin be with a 30% tax rate?",
         "What is Panda's times interest earned ratio?",
-        "Why are returns subtracted from sales first?"
+        "How does net profit margin fit into DuPont analysis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01437.mcq-explain-choices": 1,
     "MCQ-FAR-01437.mcq-concept": 1,
-    "MCQ-FAR-01437.mcq-steps": 1
+    "MCQ-FAR-01437.mcq-steps": 2
   }
 }

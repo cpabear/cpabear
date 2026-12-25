@@ -3,16 +3,16 @@
   "hash": "2b279d444c96",
   "answers": [
     {
-      "id": "MCQ-BAR-01807.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01807.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $138,417; $120,000. Government-wide, interest is the market rate times the carrying amount. The debt service fund records cash interest due.\n\n**$101,583; $120,000.** This subtracts the $18,417 of amortization, as for a premium. A discount adds to interest expense.\n\n**$120,000; $120,000.** This reports the cash interest for both amounts. It ignores that the discount must be amortized into government-wide interest expense.\n\n**$138,417; $120,000.** This is the answer: $2,768,348 × 5% = $138,417, and $3,000,000 × 4% = $120,000.\n\n**$150,000; $120,000.** This applies 5% to the $3,000,000 face. Use the $2,768,348 carrying amount.",
+      "text": "The answer is $138,417; $120,000. Government-wide, the effective interest method charges the market rate on the carrying amount; the debt service fund records only the cash interest that comes due.\n\n**$101,583; $120,000.** This computes the $18,417 of amortization but subtracts it from the $120,000 of cash interest, as you would for a premium. A discount means the county received less than face and will repay face, so the difference is extra interest: discount amortization increases interest expense.\n\n**$120,000; $120,000.** This reports the cash interest government-wide with no amortization at all. Government-wide, the discount is amortized as an adjustment to interest expense, so expense differs from the cash paid.\n\n**$138,417; $120,000.** This is the answer. Interest expense is $2,768,348 × 5% = $138,417. The debt service fund records the $120,000 ($3,000,000 × 4%) as an expenditure when it is due on December 31.\n\n**$150,000; $120,000.** This applies the 5% market rate to the $3,000,000 face amount. The effective interest method applies the market rate to the bonds' carrying amount, which starts at the $2,768,348 issue price.\n\n| | Government-wide | Debt service fund |\n|---|---|---|\n| Basis | Carrying amount × market rate | Cash interest due |\n| Year 1 amount | $138,417 | $120,000 |\n| Discount | Amortized, $18,417 in Year 1 | Not recorded |\n\nAfter Year 1, the carrying amount rises to $2,786,765, so Year 2 interest expense will be a little higher: $2,786,765 × 5% = $139,338.",
       "followups": [
         "What is the carrying amount at the end of Year 2?",
         "How would straight-line amortization change Year 1 expense?",
         "What is the government-wide entry on December 31?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01807.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01807.mcq-steps.v1",
+      "id": "MCQ-BAR-01807.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Government-wide interest expense.** Carrying amount × market rate: $2,768,348 × 5% = $138,417.\n2. **Cash interest.** Face × stated rate: $3,000,000 × 4% = $120,000.\n3. **Amortization.** $138,417 - $120,000 = $18,417, which raises the carrying amount to $2,768,348 + $18,417 = $2,786,765.\n4. **Debt service fund expenditure.** The interest due on December 31: $120,000. The fund records no discount.\n\nThe answer is $138,417; $120,000. On the exam, check the direction: with a discount, expense is more than the cash paid; with a premium, less.",
+      "text": "1. **Government-wide interest expense.** These statements use full accrual, so they show the real cost of borrowing: the market rate times what the county owes at the start of the year. $2,768,348 × 5% = $138,417.\n2. **Cash interest.** The bonds pay the stated rate on face: $3,000,000 × 4% = $120,000.\n3. **Check with the amortization.** $138,417 - $120,000 = $18,417 of the discount is amortized. Investors paid less than face because 4% was too low, so a discount is extra interest, and expense should be more than cash.\n4. **Debt service fund.** The fund reports neither the bonds nor the discount. Its interest expenditure is the amount that came due on December 31, $120,000.\n\nThe answer is **$138,417; $120,000**. The most common slip is to apply 5% to face, which gives $150,000. Subtracting the amortization, as for a premium, gives $101,583. Reporting $120,000 in both places ignores the discount.",
       "followups": [
         "What would Year 2 interest expense be?",
         "How does the debt service fund record the December 31 payment?",
-        "Does the effective interest method affect the debt service fund?"
+        "How was the discount reported when the bonds were issued?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01807.mcq-explain-choices": 2,
+    "MCQ-BAR-01807.mcq-explain-choices": 3,
     "MCQ-BAR-01807.mcq-concept": 1,
-    "MCQ-BAR-01807.mcq-steps": 1
+    "MCQ-BAR-01807.mcq-steps": 2
   }
 }

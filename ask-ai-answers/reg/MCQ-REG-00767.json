@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00767.mcq-concept.v2",
+      "id": "MCQ-REG-00767.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The 50% and 65% DRDs are normally limited to that percentage of taxable income figured without the DRD, NOL deduction, or capital loss carryback. The limit does not apply if the full DRD creates or increases a net operating loss. So first subtract the full DRD. If the result is negative, deduct it in full. If positive, apply the limit.\n\n| Step | Grizzly |\n|---|---:|\n| Taxable income before the DRD: $400,000 - $460,000 + $150,000 | $90,000 |\n| Full DRD: 65% × $150,000 | 97,500 |\n| Taxable income after the full DRD | (7,500) |\n| Limit that would otherwise apply: 65% × $90,000 | 58,500 |\n\nGrizzly takes the full DRD, leaving a $7,500 NOL that carries forward indefinitely. See [Dividends-received deduction](/reg/taxation-of-entities/c-corporation#dividends-received-deduction).",
+      "text": "This question tests the exception to the DRD's taxable income limit.\n\nThe 50% and 65% DRDs are normally limited to that percentage of taxable income computed without the DRD, the NOL deduction, and any capital loss carryback. But the limit does not apply if taking the full DRD creates or increases a net operating loss. The result is an odd-looking pattern: a corporation with a little income gets a smaller DRD than one whose full DRD pushes it into a loss.\n\nThe test has two steps:\n\n1. Compute the full DRD and subtract it from taxable income before the DRD.\n2. If the result is negative (an NOL is created or increased), deduct the full DRD. If it is positive, apply the limit.\n\n| Step | Grizzly |\n|---|---:|\n| Taxable income before the DRD: $400,000 - $460,000 + $150,000 | $90,000 |\n| Full DRD: 65% × $150,000 | 97,500 |\n| Taxable income after the full DRD | (7,500) |\n| Limit that would otherwise apply: 65% × $90,000 | 58,500 |\n\nThe full DRD creates a $7,500 NOL, so the limit is ignored. Grizzly deducts $97,500 and has a $7,500 NOL, which carries forward indefinitely. See [Dividends-received deduction](/reg/taxation-of-entities/c-corporation#dividends-received-deduction).",
       "followups": [
         "What if the full DRD left $1,000 of income?",
         "What if taxable income before the DRD were $100,000?",
         "Does the 100% DRD ever face the limit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00767.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00767.mcq-explain-choices": 1,
-    "MCQ-REG-00767.mcq-concept": 2,
+    "MCQ-REG-00767.mcq-concept": 3,
     "MCQ-REG-00767.mcq-steps": 1
   }
 }

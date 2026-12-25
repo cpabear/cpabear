@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00220.mcq-concept.v2",
+      "id": "MCQ-FAR-00220.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A market price below a noncancelable purchase price is normally a loss in that period. But there is no loss if firm sales contracts adequately protect the amounts to be realized. An example is an agreement to sell the products made from the goods at a price covering the contract price and remaining costs.\n\nThe protection covers only those goods. So the copper records no loss, and the aluminum does, measured at December 31. See [Commitments Protected by Sales Contracts](/far/assets/inventory#commitments-protected-by-sales-contracts).",
+      "text": "This question tests when a firm purchase commitment produces no loss. Normally, when the market price of goods under a noncancelable purchase contract falls below the contract price, the company recognizes a loss in the period of the decline. But a price drop hurts only if the company will not get its money back. ASC 330 says there is no loss when the amounts to be realized from the goods are adequately protected by firm sales contracts: for example, an agreement already in place to sell the goods, or the products made from them, at a price that covers the contract price and the remaining costs.\n\n| Commitment | Decline at December 31, Year 2 | Protected by a firm sales contract? | Year 2 loss |\n|---|---:|---|---:|\n| Copper | $30,000 | Yes | $0 |\n| Aluminum | 15,000 | No | 15,000 |\n\nThe protection reaches only the goods the sales contract covers, so the aluminum is tested on its own. Its loss is measured at the balance sheet date: $120,000 - $105,000 = $15,000. The further $5,000 decline by February 10 is a Year 3 loss. The copper records no loss and no liability, and it goes into inventory at its $200,000 contract price when it arrives. See [Commitments Protected by Sales Contracts](/far/assets/inventory#commitments-protected-by-sales-contracts).",
       "followups": [
         "Why does a sales contract remove the loss?",
         "What if the copper's market value had risen instead?",
         "What entry records the copper when it arrives?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00220.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00220.mcq-explain-choices": 1,
-    "MCQ-FAR-00220.mcq-concept": 2,
+    "MCQ-FAR-00220.mcq-concept": 3,
     "MCQ-FAR-00220.mcq-steps": 1
   }
 }

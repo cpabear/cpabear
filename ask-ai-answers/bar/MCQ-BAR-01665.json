@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01665.mcq-steps.v1",
+      "id": "MCQ-BAR-01665.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with current expenditures.** $6,000,000.\n2. **Capitalize the capital outlay.** The $1,500,000 for the fire trucks becomes a capital asset, not an expense.\n3. **Add depreciation.** $6,000,000 + $1,100,000 = $7,100,000 of expenses.\n4. **Add up program revenues.** Charges $700,000 + operating grants $900,000 + capital grant $1,200,000 = $2,800,000.\n5. **Subtract.** $7,100,000 - $2,800,000 = $4,300,000 of net expense.\n\nPublic safety's net expense is $4,300,000. On the exam, convert expenses to full accrual before subtracting any revenue, and check every grant for a restriction to the function.",
+      "text": "1. **Current costs.** Salaries and similar costs are the same on both bases: $6,000,000.\n2. **Capital outlay.** The funds report the $1,500,000 as spending. Government-wide, the trucks are assets, so their cost is not an expense when they are bought.\n3. **Depreciation.** It charges the year for using the trucks and older assets: $6,000,000 + $1,100,000 = $7,100,000 of expenses.\n4. **Program revenues.** Revenue that comes from a function's users, or is restricted to it by an outside party, reduces its cost to taxpayers. The truck grant qualifies as a capital grant: $700,000 + $900,000 + $1,200,000 = $2,800,000.\n5. **Net expense.** $7,100,000 - $2,800,000 = **$4,300,000**. General revenues, such as taxes, must cover this amount.\n\nThe most common slip is to leave the capital grant out, on the idea that it matches the trucks and not expenses, which gives $5,500,000. Expensing the trucks instead of depreciation gives $4,700,000, and expensing both gives $5,800,000.",
       "followups": [
         "What would public safety's capital grants column show?",
         "How would a sales tax dedicated to public safety be classified?",
         "What if depreciation were $1,500,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01665.mcq-explain-choices": 1,
     "MCQ-BAR-01665.mcq-concept": 1,
-    "MCQ-BAR-01665.mcq-steps": 1
+    "MCQ-BAR-01665.mcq-steps": 2
   }
 }

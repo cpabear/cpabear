@@ -3,16 +3,16 @@
   "hash": "296382528045",
   "answers": [
     {
-      "id": "MCQ-TCP-00297.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00297.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $664,000. Only the profit on goods Sun Bear Sporting still holds is deferred. Grizzly's profit is $300,000 - $180,000 = $120,000, and 30% of it is $36,000.\n\n**$580,000.** This removes the whole $120,000 profit. The profit on the 70% resold has been earned from outsiders.\n\n**$610,000.** This defers 30% of the $300,000 sale price. Only 30% of the profit is deferred, not of the price.\n\n**$616,000.** This reverses the percentages and defers the profit on the 70% that was resold.\n\n**$664,000.** This is the answer: $600,000 + $100,000 - $36,000 = $664,000.",
+      "text": "The answer is $664,000. Only the profit on goods still in Sun Bear Sporting's inventory is deferred: 30% × $120,000 = $36,000, so CTI is $600,000 + $100,000 - $36,000 = $664,000.\n\n**$580,000.** This eliminates the whole $120,000 profit: $700,000 - $120,000. But Sun Bear Sporting resold 70% of the goods to customers in 2026, so the group has earned the profit on those goods, $84,000, from outsiders. Only the rest is deferred.\n\n**$610,000.** This defers 30% of the $300,000 sale price, $90,000, instead of 30% of the profit. The sale price is not income to the group; the deferred amount is Grizzly's profit on the goods still held, 30% × ($300,000 - $180,000) = $36,000.\n\n**$616,000.** This reverses the percentages, deferring the profit on the 70% that was resold: 70% × $120,000 = $84,000. Profit is deferred only on goods still inside the group, in Sun Bear Sporting's ending inventory.\n\n**$664,000.** This is the answer. Grizzly's intercompany profit is $300,000 - $180,000 = $120,000. The $84,000 on goods resold stays in 2026 income, and the $36,000 on goods still held is deferred until Sun Bear Sporting sells them.\n\nSun Bear Sporting's $100,000 needs no adjustment. Its cost of goods sold already reflects the $300,000 price it paid Grizzly, so once both members' items are counted, the group is taxed on the right total.",
       "followups": [
         "When does Grizzly take the $36,000 into account?",
         "What if Sun Bear Sporting resold all the goods in 2026?",
         "Would a loss on the goods be deferred the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00297.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00297.mcq-steps.v1",
+      "id": "MCQ-TCP-00297.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Add the members' separate incomes.** $600,000 + $100,000 = $700,000. Grizzly's figure includes the full profit.\n2. **Compute the intercompany profit.** $300,000 - $180,000 = $120,000.\n3. **Find the share of goods still in the group.** Sun Bear Sporting resold 70%, so 100% - 70% = 30% remain in its inventory.\n4. **Compute the deferred profit.** 30% × $120,000 = $36,000.\n5. **Subtract the deferral.** $700,000 - $36,000 = $664,000.\n\nAnswer: $664,000.\n\nApply the percentage still held to the profit, not to the sale price, and use the unsold percentage, not the sold one. Writing \"deferred = % still in inventory × profit\" before you compute avoids both traps.",
+      "text": "1. **Members' separate incomes.** $600,000 + $100,000 = $700,000. Grizzly's part includes the full profit on the sale, so any deferred profit must come out.\n2. **Intercompany profit.** $300,000 - $180,000 = $120,000.\n3. **What the group has earned.** The members count as one corporation, so moving goods to a subsidiary earns nothing. Profit counts once the goods reach an outside customer. That covers the 70% already resold.\n4. **Deferred profit.** The other 100% - 70% = 30% is still in inventory: $120,000 × 30% = $36,000. It waits until those goods are sold.\n5. **CTI.** $700,000 - $36,000 = **$664,000**.\n\nThe most common slip is to apply the 30% to the $300,000 price, which gives $610,000. Most of that price only recovers Grizzly's cost. Deferring profit on the 70% that was sold gives $616,000, and deferring all of it gives $580,000.",
       "followups": [
-        "What is Grizzly's deferred profit at the end of 2026?",
+        "How would 2027 CTI pick up the $36,000?",
         "What if Grizzly's goods had cost $320,000?",
-        "How would 2027 CTI pick up the $36,000?"
+        "How would separate returns have treated the profit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00297.mcq-explain-choices": 2,
+    "MCQ-TCP-00297.mcq-explain-choices": 3,
     "MCQ-TCP-00297.mcq-concept": 1,
-    "MCQ-TCP-00297.mcq-steps": 1
+    "MCQ-TCP-00297.mcq-steps": 2
   }
 }

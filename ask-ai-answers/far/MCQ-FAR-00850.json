@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00850.mcq-steps.v1",
+      "id": "MCQ-FAR-00850.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Choose the sales figure.** Use credit sales, $1,825,000. The $2,400,000 total includes cash sales, which never sit in receivables.\n2. **Average the receivables.** ($140,000 + $160,000) ÷ 2 = $150,000.\n3. **Compute receivable turnover.** $1,825,000 ÷ $150,000 = 12.17 times.\n4. **Convert to days.** 365 ÷ 12.17 = 30.0 days.\n5. **Check another way.** Credit sales per day are $1,825,000 ÷ 365 = $5,000, and $150,000 ÷ $5,000 = 30.0 days.\n\nOn the exam, the direct method in step 5 (average receivables ÷ credit sales per day) avoids rounding the turnover, which helps when the choices are close together, as 28.0, 30.0, and 32.0 are here.",
+      "text": "1. **Sales figure.** Days sales outstanding measures how long credit customers take to pay. Cash sales never create a receivable, so use the $1,825,000 of credit sales, not the $2,400,000 total.\n2. **Average receivables.** The sales cover a whole year, so compare them with the average balance during it: ($140,000 + $160,000) ÷ 2 = $150,000.\n3. **Receivable turnover.** $1,825,000 ÷ $150,000 = 12.17 times. Grizzly collects its average balance about 12 times a year.\n4. **Days sales outstanding.** 365 ÷ 12.17 = **30.0 days**.\n5. **Check without rounding.** Credit sales are $1,825,000 ÷ 365 = $5,000 a day, and $150,000 ÷ $5,000 = 30.0 days.\n\nThe most common slip is to use total sales, which gives 22.8 days and makes collection look faster than it is. Using one balance instead of the average gives 28.0 days with the beginning balance and 32.0 days with the ending balance.",
       "followups": [
         "What if ending receivables were $200,000?",
         "How do I compute days in inventory the same way?",
-        "Why not use the ending receivables balance?"
+        "What does a rising days sales outstanding suggest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00850.mcq-explain-choices": 1,
     "MCQ-FAR-00850.mcq-concept": 1,
-    "MCQ-FAR-00850.mcq-steps": 1
+    "MCQ-FAR-00850.mcq-steps": 2
   }
 }

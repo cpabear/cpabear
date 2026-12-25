@@ -3,28 +3,28 @@
   "hash": "b436af6095ea",
   "answers": [
     {
-      "id": "MCQ-TCP-00587.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00587.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $60,000. The §1368(e)(3) election makes the distribution come out of AE&P before AAA, so the first $60,000 is a dividend.\n\n**$0.** This treats all $180,000 as a tax-free return of stock basis, the rule for an S corporation with no AE&P. Polar still has $60,000 of AE&P from its C corporation years.\n\n**$30,000.** This is the result without the election. The first $150,000 would come from AAA, and only $180,000 - $150,000 = $30,000 from AE&P.\n\n**$60,000.** This is the answer. The first $60,000 exhausts AE&P as a dividend. The remaining $180,000 - $60,000 = $120,000 comes from AAA, which holds $150,000. It is tax-free because Jordan's $400,000 stock basis covers it.\n\n**$180,000.** This taxes the whole distribution as a dividend, as for a C corporation with ample E&P. In an S corporation, only the part coming out of AE&P is a dividend.",
+      "text": "The answer is $60,000. The §1368(e)(3) election makes the distribution come out of AE&P before AAA, so the first $60,000 is a dividend and the remaining $120,000 comes from AAA, tax-free.\n\n**$0.** This treats the whole $180,000 as a tax-free return of stock basis, the rule for an S corporation with no AE&P. Polar was a C corporation until 2019 and still has $60,000 of AE&P, and the election sends the distribution through it first.\n\n**$30,000.** This is the result without the election: the first $150,000 comes from AAA, and the remaining $180,000 - $150,000 = $30,000 comes from AE&P as a dividend. The election reverses that order, so AE&P is used first.\n\n**$60,000.** This is the answer. With the election, the first $60,000 exhausts AE&P as a dividend. The remaining $180,000 - $60,000 = $120,000 comes from AAA, which has $150,000, and it is tax-free because Jordan's $400,000 stock basis easily covers it.\n\n**$180,000.** This taxes the whole distribution as a dividend, as if Polar were a C corporation with ample E&P. In an S corporation with AE&P, only the part of a distribution that comes out of AE&P is a dividend.\n\nThe election costs Jordan $60,000 - $30,000 = $30,000 more dividend income this year. In exchange, Polar has no AE&P left, so its passive investment income can no longer trigger the §1375 tax or end its election. It needs the consent of every shareholder who receives a distribution during the year, here Jordan alone.",
       "followups": [
         "Why would Jordan agree to more dividend income?",
         "What is Jordan's stock basis after the distribution?",
         "How much AAA does Polar have left?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00587.mcq-concept.v3",
+      "id": "MCQ-TCP-00587.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "An S corporation that used to be a C corporation can have two pools of earnings. AAA holds S corporation income already taxed to shareholders. AE&P holds old C corporation earnings not yet taxed to them.\n\nBy default, distributions come from AAA first (tax-free up to stock basis), then from AE&P (dividends). The §1368(e)(3) election, with the consent of every shareholder who receives a distribution that year, takes AE&P first.\n\nThe shareholder pays tax sooner, but the election clears out AE&P. Without AE&P, passive investment income cannot trigger the §1375 tax or end the S election.\n\nJordan therefore reports $60,000 of dividends, the whole AE&P. See [Distributions From AAA and AE&P](/tcp/entity-tax-planning/tax-planning-for-s-corporations#distributions-from-aaa-and-aep).",
+      "text": "This question tests the order in which an S corporation with accumulated E&P makes distributions, and the election that changes it.\n\nIn plain English, an S corporation that used to be a C corporation can have two pools of earnings: AAA, the S corporation income already taxed to the shareholders, and AE&P, old C corporation earnings never taxed to them. The default order is kind to shareholders: tax-free AAA first, then dividends out of AE&P. The §1368(e)(3) election flips it, so AE&P comes out first. That sounds backward, but it is the way to get rid of AE&P, and with it the §1375 tax on passive income and the risk of losing the election.\n\n| Ordering | From AE&P (dividend) | From AAA (tax-free) |\n|---|---:|---:|\n| Default: AAA first | $30,000 | $150,000 |\n| Election: AE&P first | 60,000 | 120,000 |\n\nThe election needs the consent of every shareholder who receives a distribution during the year. With it, Jordan reports $60,000 of dividend income, and the other $120,000 reduces AAA and his stock basis without tax.\n\nThe trade-off is a tax now against risk later. Polar gives up $30,000 of deferral, but it ends the year with no AE&P, so passive investment income above 25% of gross receipts can no longer cost it the §1375 tax or its S status. See [Distributions From AAA and AE&P](/tcp/entity-tax-planning/tax-planning-for-s-corporations#distributions-from-aaa-and-aep).",
       "followups": [
         "Does a dividend out of AE&P reduce stock basis?",
         "How does the deemed dividend election differ from this?",
         "When is the AE&P-first election worth making?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00587.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00587.mcq-explain-choices": 3,
-    "MCQ-TCP-00587.mcq-concept": 3,
+    "MCQ-TCP-00587.mcq-explain-choices": 4,
+    "MCQ-TCP-00587.mcq-concept": 4,
     "MCQ-TCP-00587.mcq-steps": 2
   }
 }

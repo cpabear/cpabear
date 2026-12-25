@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00088.mcq-concept.v2",
+      "id": "MCQ-FAR-00088.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "For receivables, where they came from matters as much as when they are due.\n\n- **Trade installment receivables** from customers on normal terms are current in full, even if some payments are over a year away.\n- **Unusual receivables**, such as loans to officers or notes from selling a building, are current only for the part collected within 12 months.\n\nSo Grizzly includes all the trade receivables and the officer's advance, but not the warehouse note. See [Installment Receivables and Long-Term Prepayments](/far/financial-statement-presentation/balance-sheet#installment-receivables-and-long-term-prepayments).",
+      "text": "This question tests how the one-year test applies to receivables. The current group is meant to hold the assets that cycle through a company's ordinary operations, so the rule depends on where a receivable came from, not only on when it is due.\n\n- **Trade installment receivables** from customers are current in full, even when some payments fall more than a year away, as long as the terms match the company's normal trade practice. They are part of its ordinary business.\n- **Receivables from unusual transactions**, such as a loan to an officer, an employee, or an affiliate, or the sale of a building or equipment, are current only for the part expected to be collected within 12 months.\n\nApplied to Grizzly:\n\n| Item | Source and timing | Current amount |\n|---|---|---:|\n| Cash | | $90,000 |\n| Installment receivables | Normal 30-month trade terms | 210,000 |\n| Inventory | | 160,000 |\n| Note from warehouse sale | Unusual, due in Year 5 | 0 |\n| Officer's advance | Unusual, due in Year 3 | 15,000 |\n| **Total current assets** | | **$475,000** |\n\nThe chapter's Bear Co. example works the same way: all $80,000 of its 24-month furniture installment receivables are current, while its $50,000 loan to its chief financial officer, repayable in Year 5, is noncurrent. See [Installment Receivables and Long-Term Prepayments](/far/financial-statement-presentation/balance-sheet#installment-receivables-and-long-term-prepayments).",
       "followups": [
         "Why are normal installment receivables current in full?",
         "Is a loan to an affiliate treated like the officer's advance?",
         "How are long-term prepayments split between current and noncurrent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00088.mcq-steps.v2",
+      "id": "MCQ-FAR-00088.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Take cash and inventory.** $90,000 + $160,000 = $250,000.\n2. **Add all trade receivables.** $210,000.\n3. **Add unusual receivables due within 12 months.** The officer's $15,000. Not the $120,000 warehouse note.\n4. **Add.** $250,000 + $210,000 + $15,000 = **$475,000**.",
+      "text": "1. **Set the dividing line.** Grizzly's operating cycle is shorter than a year, so the line is 12 months after December 31, Year 2.\n2. **Take the easy items.** Cash and inventory are current: $90,000 + $160,000 = $250,000.\n3. **Classify the trade receivables by their source.** They follow Grizzly's normal 30-month terms, so all $210,000 is current. The $70,000 due after Year 3 does not change that.\n4. **Split the unusual receivables at 12 months.** The officer's advance is repayable in Year 3, within 12 months, so its $15,000 is current. The warehouse note is due in Year 5, so none of its $120,000 is current.\n5. **Add.** $250,000 + $210,000 + $15,000 = $475,000.\n\nOn the exam, ask where a receivable came from before you ask when it is due: customers on normal terms are current in full, and anything else is split at 12 months.",
       "followups": [
         "What if the officer repaid the advance in Year 4?",
         "Would part of the warehouse note ever become current?",
         "Would an allowance for credit losses change this total?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00088.mcq-explain-choices": 1,
-    "MCQ-FAR-00088.mcq-concept": 2,
-    "MCQ-FAR-00088.mcq-steps": 2
+    "MCQ-FAR-00088.mcq-concept": 3,
+    "MCQ-FAR-00088.mcq-steps": 3
   }
 }

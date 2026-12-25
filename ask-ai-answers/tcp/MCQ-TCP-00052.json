@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00052.mcq-steps.v2",
+      "id": "MCQ-TCP-00052.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Take 90% of the 2027 tax.** 90% × $20,000 = $18,000. This total includes self-employment tax.\n2. **Pick the prior-year rate.** Parker files separately, so the line is $75,000 of AGI. Parker's $80,000 is over it, so the rate is 110%.\n3. **Compute the prior-year amount.** 110% × $12,000 = $13,200.\n4. **Use the lesser.** The required annual payment is $13,200.\n5. **Divide into quarters.** $13,200 ÷ 4 = $3,300.\n\nThe answer is **$3,300**.",
+      "text": "1. **Check whether estimates are needed at all.** Parker has no withholding and projects $20,000 of tax, far more than the $1,000 below which no penalty applies.\n2. **Compute 90% of the 2027 tax.** 90% × $20,000 = $18,000, self-employment tax included.\n3. **Pick the prior-year percentage.** Parker files separately, and 2026 AGI of $80,000 exceeded $75,000: 110%.\n4. **Compute the prior-year amount.** 110% × $12,000 = $13,200.\n5. **Take the lesser.** $13,200.\n6. **Divide into quarters.** $13,200 ÷ 4 = $3,300, due April 15, June 15, and September 15, 2027, and January 15, 2028.\n7. **Find what is left for the return.** $20,000 - $13,200 = $6,800, paid with the 2027 return without a penalty.\n\nAnswer: $3,300.\n\nCheck the filing status before you choose 100% or 110%. For married filing separately, the line is $75,000, not $150,000.",
       "followups": [
         "How much will Parker owe with the 2027 return?",
         "What if Parker had $5,000 of withholding?",
         "What if Parker's 2026 tax had been $20,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00052.mcq-explain-choices": 1,
     "MCQ-TCP-00052.mcq-concept": 1,
-    "MCQ-TCP-00052.mcq-steps": 2
+    "MCQ-TCP-00052.mcq-steps": 3
   }
 }

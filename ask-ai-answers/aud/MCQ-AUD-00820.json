@@ -3,9 +3,9 @@
   "hash": "8039fa877cdc",
   "answers": [
     {
-      "id": "MCQ-AUD-00820.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00820.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to assess whether the other tests still support the opinion. Under AU-C 585, the first step after learning of an omitted procedure is to assess its importance to the firm's present ability to support the opinion.\n\n**Assess whether the other tests still support the opinion.** This is the answer. Customers paying every large balance in January and February is strong evidence the receivables existed.\n\n**Send the confirmations now and dual date the report.** Dual dating is for revised statements, and nothing here needs revising. An omitted procedure is performed only if the gap impairs support, which is not yet assessed.\n\n**Tell the bank not to rely on the report until confirmations are done.** Preventing reliance responds to an unaddressed misstatement. Here there is only a gap in the firm's work.\n\n**Take no action, since an auditor need not review released work.** There is no duty to look for omissions, but once one is known it must be assessed.",
+      "text": "The answer is to assess whether the other tests still support the opinion. Under AU-C 585, the first step after learning of an omitted procedure is to assess how important the omission is to the firm's present ability to support the opinion it expressed.\n\n**Assess whether the other tests still support the opinion.** This is the answer. The team skipped the receivable confirmations, but it traced cash received in January and February, Year 2, to every large year-end account and found no exceptions. Customers paying those balances after year-end is strong evidence that the receivables existed. If the firm concludes that this evidence still supports the opinion, nothing more is required.\n\n**Send the confirmations now and dual date the report.** Two problems. Dual dating applies when statements are revised, and nothing here calls for a revision. And the firm performs an omitted procedure only if the omission impairs its present ability to support the opinion, which it has not yet assessed and which the cash tests may answer.\n\n**Tell the bank not to rely on the report until confirmations are done.** Acting to prevent reliance is a response to a subsequently discovered fact that management will not address. Here there is no sign of misstatement at all, only a gap in the firm's own work that other evidence may fill.\n\n**Take no action, since an auditor need not review released work.** Half true. The auditor has no duty to look back over released engagements for omissions. But once it learns of one, as the inspection has shown it, it must assess what the omission means for its opinion.\n\nThe bank's reliance matters only if the assessment finds the opinion unsupported. Then the firm promptly performs the omitted procedure or alternative procedures.",
       "followups": [
         "What if no other procedure had covered receivables?",
         "Why does tracing cash receipts support existence?",
@@ -15,9 +15,9 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00820.mcq-concept.v3",
+      "id": "MCQ-AUD-00820.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Here nothing suggests the statements are wrong. The gap is in the auditor's own work, covered by AU-C 585 (AS 2901 for issuers). The auditor:\n\n1. **Assesses** how the omission affects its present ability to support the opinion, since other procedures may compensate.\n2. If it **impairs** that ability and people rely, or are likely to rely, on the report, **promptly performs** the omitted or alternative procedures.\n3. Follows the subsequently discovered facts requirements if that work reveals one.\n4. Consults legal counsel if the procedures cannot be performed.\n\nKodiak's team traced later receipts to every large account, which may compensate. So the firm starts with step 1.\n\nSee [Omitted Procedures Discovered After the Report Release Date](/aud/completing-the-audit-and-reporting/subsequent-events#omitted-procedures-discovered-after-the-report-release-date).",
+      "text": "This question tests what an auditor does on learning, after the report release date, that a procedure it considered necessary was never performed.\n\nThe situation differs from a subsequently discovered fact. Nothing suggests the statements are wrong; the gap is in the auditor's own work. AU-C 585 (AS 2901 for issuers) covers it. The auditor has no duty to search released engagements for omissions, but once it learns of one, it works through these steps:\n\n1. **Assess** the importance of the omission to its present ability to support the opinion. Other procedures may compensate.\n2. If the omission **impairs** that ability and people rely, or are likely to rely, on the report, **promptly perform** the omitted procedure or alternative procedures.\n3. If that work reveals a fact that existed at the report date and would have affected the report, follow the requirements for subsequently discovered facts.\n4. If the procedures cannot be performed, consult legal counsel.\n\nThe chapter's own illustration fits Kodiak closely: when the team did not confirm receivables but traced cash received after year-end to the same accounts, the opinion may still be supported, and nothing more is needed. Kodiak's team traced January and February receipts to every large year-end account with no exceptions.\n\nSo the firm's first move is the assessment in step 1. Sending confirmations now, warning the bank, or doing nothing all skip it. See [Omitted Procedures Discovered After the Report Release Date](/aud/completing-the-audit-and-reporting/subsequent-events#omitted-procedures-discovered-after-the-report-release-date).",
       "followups": [
         "Which standard covers omitted procedures for issuers?",
         "When must the firm consult legal counsel?",
@@ -28,8 +28,8 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00820.mcq-explain-choices": 3,
-    "MCQ-AUD-00820.mcq-concept": 3,
+    "MCQ-AUD-00820.mcq-explain-choices": 4,
+    "MCQ-AUD-00820.mcq-concept": 4,
     "MCQ-AUD-00820.mcq-remember": 1
   }
 }

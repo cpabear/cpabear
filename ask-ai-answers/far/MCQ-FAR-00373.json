@@ -3,33 +3,33 @@
   "hash": "92f01b02e83f",
   "answers": [
     {
-      "id": "MCQ-FAR-00373.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00373.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Cleaning up solvent that leaked from a corroded tank at a plant.\" A leak comes from improper operation, which creates a remediation liability. A duty that comes from building or normally using an asset is an asset retirement obligation (ARO).\n\n**Capping a landfill when it stops accepting waste, as its permit requires.** Closing the landfill is part of its normal operation, so this is an ARO.\n\n**Cleaning up solvent that leaked from a corroded tank at a plant.** This is the answer. It is accrued and expensed under the loss contingency rules.\n\n**Dismantling a nuclear plant when its operating license expires.** This is retirement at the end of normal life, so it is an ARO.\n\n**Removing an offshore platform at the end of its lease, as the lease requires.** A contract, not only a law, can create an ARO. The duty still arises from normal use.",
+      "text": "The answer is \"Cleaning up solvent that leaked from a corroded tank at a plant.\" A leak is improper operation, so its cleanup is an environmental remediation liability. The other three come from the normal operation and planned retirement of an asset, which makes them asset retirement obligations (AROs).\n\n**Capping a landfill when it stops accepting waste, as its permit requires.** The permit creates a legal duty that comes with operating the landfill normally. That is an ARO, measured at fair value and added to the landfill's cost.\n\n**Cleaning up solvent that leaked from a corroded tank at a plant.** This is the answer. Tanks are not supposed to leak; the spill is improper operation. Panda accrues the cleanup under the loss contingency rules when it is probable and reasonably estimable, and expenses it rather than capitalizing it.\n\n**Dismantling a nuclear plant when its operating license expires.** The law requires decommissioning at the end of the plant's normal life. That is an ARO.\n\n**Removing an offshore platform at the end of its lease, as the lease requires.** A contract can create the legal duty as well as a law or permit. Removal at the end of the platform's normal use is an ARO.\n\nAll four are legal duties to spend money on a long-lived asset, so \"Is there a legal obligation?\" does not separate them. The question to ask is whether the duty comes from normal operation or from something going wrong.",
       "followups": [
         "How is an ARO measured when it is first recorded?",
         "When is a remediation liability accrued?",
         "Can a remediation liability ever be capitalized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00373.mcq-concept.v2",
+      "id": "MCQ-FAR-00373.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "What creates the duty decides the rules.\n\n| | Asset retirement obligation | Environmental remediation liability |\n|---|---|---|\n| Arises from | Acquiring, building, or normally operating the asset | Improper operation, such as a leak or spill |\n| Example | Capping a landfill, decommissioning a plant | Cleaning up contaminated soil |\n| Measured | At fair value | Under the loss contingency rules: best estimate, or the minimum of a range |\n| Cost goes to | The asset's cost, then depreciation and accretion | Expense |\n\nRetiring an asset is a normal cost of using it. A spill is not, so Panda expenses the cleanup when it is probable and estimable. All four are legal duties, so ask whether the duty comes from normal use or from something going wrong. See [Environmental Remediation Liabilities](/far/liabilities/contingencies-and-commitments#environmental-remediation-liabilities).",
+      "text": "Two kinds of obligation involve spending money to deal with a long-lived asset, and the event that creates the duty decides which rules apply.\n\n| | Asset retirement obligation | Environmental remediation liability |\n|---|---|---|\n| Arises from | Acquiring, building, or normally operating the asset | Improper operation, such as a leak or spill |\n| Example | Capping a landfill, decommissioning a plant | Cleaning up contaminated soil |\n| Measured | At fair value | Under the loss contingency rules: best estimate, or the minimum of a range |\n| Cost goes to | The asset's cost, then depreciation and accretion | Expense |\n\nThe plain-English idea: retiring an asset at the end of its normal life is a cost of using it, so it is built into the asset's cost and spread over its life. A spill is not part of using the asset as planned, so its cleanup is a loss of the period, recognized when it is probable and reasonably estimable.\n\nApplying this to Panda's four obligations: capping the landfill under its permit, decommissioning the nuclear plant under the law, and removing the platform under the lease all come from normal operation and planned retirement, so they are AROs. Only the solvent cleanup comes from improper operation, a corroded tank that leaked, so it is the remediation liability. See [Environmental Remediation Liabilities](/far/liabilities/contingencies-and-commitments#environmental-remediation-liabilities).",
       "followups": [
         "Why is an ARO capitalized but remediation expensed?",
         "Does a potentially responsible party designation make the loss probable?",
         "Is a remediation liability ever discounted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00373.mcq-explain-choices": 2,
-    "MCQ-FAR-00373.mcq-concept": 2,
+    "MCQ-FAR-00373.mcq-explain-choices": 3,
+    "MCQ-FAR-00373.mcq-concept": 3,
     "MCQ-FAR-00373.mcq-remember": 1
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01122.mcq-steps.v1",
+      "id": "MCQ-BAR-01122.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Land.** Not depreciated: $5,000,000.\n2. **Buildings.** Cost less accumulated depreciation: $20,000,000 - $8,000,000 = $12,000,000.\n3. **Roads, start of year.** Carrying amount at January 1, Year 2: $50,000,000.\n4. **Roads, resurfacing.** Preservation, expensed: no change.\n5. **Roads, new lane.** Increases capacity, capitalized: $50,000,000 + $3,000,000 = $53,000,000.\n6. **Roads, depreciation.** None under the modified approach: still $53,000,000.\n7. **Add the classes.** $5,000,000 + $12,000,000 + $53,000,000 = $70,000,000.\n\nThe answer is $70,000,000.\n\nOn the exam, under the modified approach, a network's carrying amount moves only when something is added or improved. Maintenance and depreciation never touch it.",
+      "text": "1. **Land.** It is not depreciated: $5,000,000.\n2. **Buildings.** The accumulated depreciation already includes Year 2, so subtract it once: $20,000,000 - $8,000,000 = $12,000,000.\n3. **Roads, depreciation.** Under the modified approach, the county keeps the roads at a set condition and expenses the cost of doing so instead of depreciating them. The $1,500,000 stays out.\n4. **Roads, resurfacing.** The $2,000,000 preserves the roads as they were, so it is expensed and adds nothing to the asset.\n5. **Roads, new lane.** It gives the highway more capacity than before, so it is capitalized: $50,000,000 + $3,000,000 = $53,000,000.\n6. **Capital assets, net.** $5,000,000 + $12,000,000 + $53,000,000 = **$70,000,000**.\n\nThe most common slip is to capitalize the resurfacing along with the lane, which gives $72,000,000. Expensing both gives $67,000,000. The question to ask is whether the work preserves the road or adds to it.",
       "followups": [
         "What if the lane had only restored the road's condition?",
-        "What would net capital assets be with ordinary depreciation?",
+        "What must the county do to keep using this approach?",
         "Does the modified approach apply to the buildings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01122.mcq-explain-choices": 1,
     "MCQ-BAR-01122.mcq-concept": 1,
-    "MCQ-BAR-01122.mcq-steps": 1
+    "MCQ-BAR-01122.mcq-steps": 2
   }
 }

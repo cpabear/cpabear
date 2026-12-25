@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01095.mcq-concept.v2",
+      "id": "MCQ-REG-01095.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The 10% additional tax (§72(t)) applies to the taxable part of a distribution before age 59½. Exceptions for death, disability, substantially equal periodic payments, and medical costs above 7.5% of AGI apply to IRAs and plans. Others apply to only one:\n\n| Exception | IRA | Employer plan |\n|---|---|---|\n| Separation from service at 55 or later | No | Yes |\n| Payment to a former spouse under a QDRO | No | Yes |\n| Higher education expenses | Yes | No |\n| First-time home purchase, up to $10,000 lifetime | Yes | No |\n| Health insurance while unemployed | Yes | No |\n\nSo the QDRO $20,000 is excepted, the IRA home withdrawal only up to $10,000, and the 401(k) premium withdrawal not at all: 10% × ($5,000 + $6,000) = $1,100.\n\nSee [Exceptions to the 10% Additional Tax](/reg/taxation-of-individuals/gross-income#exceptions-to-the-10-additional-tax).",
+      "text": "The question tests the exceptions to the 10% additional tax on early distributions under §72(t). The idea: the tax discourages spending retirement savings before 59½, but Congress carved out uses it considers legitimate, and the exam likes to test which kind of account each exception covers.\n\nThe rule: the 10% tax applies to the part of a distribution before 59½ that is included in gross income. Exceptions for death, disability, substantially equal periodic payments, and medical expenses above 7.5% of AGI apply to both kinds of account. Others are split:\n\n| Exception | IRA | Employer plan |\n|---|---|---|\n| Separation from service at 55 or later | No | Yes |\n| Payment to a former spouse under a QDRO | No | Yes |\n| Higher education expenses | Yes | No |\n| First-time home purchase, up to $10,000 lifetime | Yes | No |\n| Health insurance while unemployed | Yes | No |\n\nLana's $20,000 from her former husband's 401(k) under a QDRO is excepted. Her IRA withdrawal for a first home is excepted only up to $10,000, so $5,000 is subject to the tax. Her 401(k) withdrawal for health insurance gets no exception, because that one is for IRAs only. The tax is 10% × ($5,000 + $6,000) = $1,100.\n\nSee [Exceptions to the 10% Additional Tax](/reg/taxation-of-individuals/gross-income#exceptions-to-the-10-additional-tax).",
       "followups": [
         "Is the QDRO distribution still ordinary income to Lana?",
         "What if Lana had already used the home exception?",
         "Does a rollover avoid the 10% tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01095.mcq-steps.v1",
+      "id": "MCQ-REG-01095.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **QDRO distribution.** From an employer plan to a former spouse under a QDRO: excepted, $0 subject.\n2. **IRA for a first home.** $15,000 - $10,000 lifetime cap = $5,000 subject.\n3. **401(k) for health insurance.** That exception is for IRAs only: $6,000 subject.\n4. **Total subject to the tax.** $0 + $5,000 + $6,000 = $11,000.\n5. **Apply 10%.** 10% × $11,000 = $1,100.\n\nThe answer is $1,100. On the exam, check two things for each distribution: which kind of account it came from, and whether that account's list of exceptions covers the use.",
+      "text": "1. **What to test.** The 10% tax reaches the taxable part of a distribution before age 59½ unless an exception fits. Some exceptions cover only IRAs and others only employer plans, so check both the kind of account and the use of the money.\n2. **Domestic relations order.** A payment from an employer plan to a former spouse under a qualified order is an exception: $0 subject to the tax.\n3. **First home.** This exception is for IRAs, which fits, but it stops at $10,000 over a lifetime: $15,000 - $10,000 = $5,000 subject.\n4. **Health insurance while unemployed.** This exception is also for IRAs only. The money came from a 401(k), so all $6,000 is subject.\n5. **Additional tax.** ($5,000 + $6,000) × 10% = **$1,100**.\n\nThe most common slip is to let the whole home withdrawal escape, which gives $600. Allowing no exception for the home gives $2,100, and taxing the payment under the court order gives $3,100.",
       "followups": [
         "What if the home withdrawal had been $8,000?",
-        "Would Lana owe the tax at age 60?",
+        "What if she had rolled the $6,000 into an IRA?",
         "How is the $20,000 QDRO payment taxed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01095.mcq-explain-choices": 1,
-    "MCQ-REG-01095.mcq-concept": 2,
-    "MCQ-REG-01095.mcq-steps": 1
+    "MCQ-REG-01095.mcq-concept": 3,
+    "MCQ-REG-01095.mcq-steps": 2
   }
 }

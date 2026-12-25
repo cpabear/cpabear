@@ -3,16 +3,16 @@
   "hash": "93bbf97ed240",
   "answers": [
     {
-      "id": "MCQ-FAR-01363.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01363.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is rent for the office and the animal hospital. A natural classification says what kind of cost it is, such as rent or salaries. A functional classification says what the money was for.\n\n**Program services.** This is a function. It groups every cost of carrying out the mission.\n\n**Management and general.** This is also a function, a supporting service. The audit fee inside it has its own natural class.\n\n**Fundraising.** Fundraising is a function. By nature, the salary would be listed under salaries.\n\n**Rent.** This is the answer. Rent names a kind of cost, which is then split among the functions.",
+      "text": "The answer is rent for the office and the animal hospital. A natural classification describes what kind of cost was incurred, while a functional classification describes what the money was spent for.\n\n**Program services.** This is a function. It groups the costs of carrying out the mission, here rescuing and caring for bears and teaching the public. In the analysis of expenses it is a column, and natural classes such as salaries and rent are split across it.\n\n**Management and general.** This is a supporting service, also a function. The annual audit inside it is a cost Grizzly would classify by nature, as professional fees or a similar class, and then assign to management and general.\n\n**Fundraising.** This is the other supporting service, again a function. The grant writer's salary is a natural cost (salaries) that Grizzly assigns to the fundraising function.\n\n**Rent.** This is the answer. Rent says what kind of cost it is, which is what the natural classification shows. In the analysis, Grizzly reports rent as one row and splits it among the functions that use the office and the animal hospital.\n\n| Classification | Answers the question | Grizzly's examples |\n|---|---|---|\n| Functional | What was the money spent for? | Program services, management and general, fundraising |\n| Natural | What kind of cost was it? | Salaries, rent, depreciation, supplies |",
       "followups": [
         "Where may an NFP present the function and nature analysis?",
         "Is depreciation a functional or a natural expense?",
         "How do fundraising costs differ from management and general?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01363.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01363.mcq-explain-choices": 2,
+    "MCQ-FAR-01363.mcq-explain-choices": 3,
     "MCQ-FAR-01363.mcq-concept": 1,
     "MCQ-FAR-01363.mcq-remember": 1
   }

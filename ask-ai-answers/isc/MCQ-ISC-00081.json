@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00081.mcq-steps.v2",
+      "id": "MCQ-ISC-00081.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the agreed service time.** 30 days × 24 hours = 720 hours.\n2. **Compute availability.** (720 - 6) ÷ 720 = **99.17%**.\n3. **Compute MTTR.** 6 hours of downtime ÷ 4 failures = **1.5 hours**.\n\nDo not divide the running time by 4. That gives the MTBF. The 2-second response time is not used.",
+      "text": "1. **Find the agreed service time.** Round-the-clock coverage for 30 days: 30 × 24 = 720 hours.\n2. **Find the downtime.** The system was down 6 hours in total, all within the agreed service time.\n3. **Compute availability.** (720 - 6) ÷ 720 = 714 ÷ 720 = 0.99167, or 99.17%.\n4. **Compute the MTTR.** Total repair time ÷ number of failures = 6 ÷ 4 = 1.5 hours.\n5. **Answer in the order asked.** Availability first, then the MTTR: 99.17%; 1.5 hours.\n6. **Set aside the extra fact.** The 2-second average response time measures performance, not availability, so it enters neither calculation.\n\nOn the exam, keep the two reliability measures apart. The MTTR divides downtime by failures; the MTBF divides running time, 714 hours here, by failures, which gives 178.5 hours, a tempting wrong choice.",
       "followups": [
         "What if the SLA covered only business hours?",
         "How is the MTBF computed for this month?",
         "What availability would 8 hours of downtime give?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00081.mcq-explain-choices": 1,
     "MCQ-ISC-00081.mcq-concept": 1,
-    "MCQ-ISC-00081.mcq-steps": 2
+    "MCQ-ISC-00081.mcq-steps": 3
   }
 }

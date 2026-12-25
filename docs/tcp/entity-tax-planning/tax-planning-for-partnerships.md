@@ -626,7 +626,7 @@ When the partnership itself buys out a retiring partner or a deceased partner's 
 
 | Category | Treatment |
 |---|---|
-| **§736(b) payments** | For the partner's share of partnership **property**, treated as a **distribution**: capital gain or loss to the retiring partner, no deduction for the partnership |
+| **§736(b) payments** | For the partner's share of partnership **property**, treated as a **distribution**: generally capital gain or loss to the retiring partner, although the hot asset rules (§751) can make part of it ordinary. No deduction for the partnership |
 | **§736(a) payments** | Everything else, treated as a **guaranteed payment** or distributive share: ordinary income to the retiring partner, which reduces the remaining partners' income |
 
 In a partnership where **capital is not a material income-producing factor** (typically a service partnership) and the retiring partner is a **general partner**, payments for unrealized receivables, and for goodwill unless the agreement provides for it, fall under §736(a). In all other partnerships, payments for those items are §736(b) payments.

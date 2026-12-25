@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00676.mcq-concept.v2",
+      "id": "MCQ-FAR-00676.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Ask when each event's cause arose.\n\n- **Recognized (Type I):** more evidence about a condition that existed at the balance sheet date. Adjust the statements.\n- **Nonrecognized (Type II):** a condition that arose after that date. Disclose if material, but do not adjust.\n\nThe injury happened in Year 1, and the inventory's value had fallen by year-end, so both are Type I. The February fire is Type II. See [Type I: Recognized Subsequent Events](/far/special-topics-and-transactions/subsequent-events#type-i-recognized-subsequent-events).",
+      "text": "This question tests how to sort subsequent events into the two types and adjust only for the first.\n\nThe question to ask of each event is when its cause arose. A recognized (Type I) event gives more evidence about a condition that existed at the balance sheet date, so the statements are adjusted. A nonrecognized (Type II) event reflects a condition that arose after that date, so it is at most disclosed.\n\n| Event | Cause arose | Type | Year 1 effect |\n|---|---|---|---:|\n| Lawsuit settled for $90,000 | Injury in October, Year 1 | I | $90,000 - $50,000 = $40,000 |\n| Inventory sold for $52,000 net | Value had fallen by year-end | I | $70,000 - $52,000 = $18,000 |\n| Warehouse fire, $120,000 | February, Year 2 | II | $0, disclosed if material |\n\nBoth Type I adjustments improve an estimate that was already in the statements. The litigation accrual moves from $50,000 to $90,000, and the inventory is written down to its $52,000 net realizable value:\n\n```journal\nDr. Loss from litigation[lo] 40,000\nCr. Estimated liability[l] 40,000\n```\n\n```journal\nDr. Cost of goods sold[x] 18,000\nCr. Inventory[a] 18,000\n```\n\nPretax income falls by $40,000 + $18,000 = $58,000. See [Type I: Recognized Subsequent Events](/far/special-topics-and-transactions/subsequent-events#type-i-recognized-subsequent-events).",
       "followups": [
         "Why does the inventory sale count as a recognized event?",
         "What does a disclosure of a nonrecognized event include?",
         "When is a customer bankruptcy after year-end recognized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00676.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00676.mcq-explain-choices": 1,
-    "MCQ-FAR-00676.mcq-concept": 2,
+    "MCQ-FAR-00676.mcq-concept": 3,
     "MCQ-FAR-00676.mcq-steps": 1
   }
 }

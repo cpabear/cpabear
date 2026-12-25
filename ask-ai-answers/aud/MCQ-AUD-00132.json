@@ -3,33 +3,33 @@
   "hash": "1e170c9d588b",
   "answers": [
     {
-      "id": "MCQ-AUD-00132.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00132.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the March discard is permitted, but the April discard is not. For an issuer, the documentation completion date is 14 days after release: March 16, Year 2.\n\n**Both are permitted, because the drafts were superseded.** Grizzly's file locked on March 16. Even superseded drafts may not be discarded after that.\n\n**Neither is permitted, because the report has been released.** Assembly follows release, and discarding superseded drafts is normal then.\n\n**Both are permitted if the April discard records when, who, and why.** That rule is for additions. Deletions after the documentation completion date are not allowed at all.\n\n**The March discard is permitted, but the April discard is not.** This is the answer. March 12 is inside the assembly period; April 10 is after it.",
+      "text": "The answer is that the March discard is permitted, but the April discard is not. For an issuer, AS 1215 sets the documentation completion date no later than 14 days after the report release date: March 2, Year 2, plus 14 days is March 16, Year 2. Discarding superseded drafts is ordinary assembly work before that date and forbidden after it.\n\n**Both are permitted, because the drafts were superseded.** This would be right for a nonissuer, whose 60-day assembly period would still be open on April 10. Grizzly is an issuer, so its file was locked on March 16. After that date, even a superseded draft is documentation that may not be deleted or discarded before the end of the retention period.\n\n**Neither is permitted, because the report has been released.** This gets the timing backward. Assembly takes place after the report is released, and discarding superseded drafts is one of its normal tasks. The March 12 discard falls inside the 14-day window.\n\n**Both are permitted if the April discard records when, who, and why.** Recording when, who, and why is the rule for additions after the documentation completion date. Deletions after that date are not permitted at all, however carefully they are labeled.\n\n**The March discard is permitted, but the April discard is not.** This is the answer. March 12 is within the assembly period, which ends March 16. April 10 is after the documentation completion date, so the overlooked draft of the inventory memo stays in the file.\n\nThe question turns on knowing that Grizzly's 14-day window, not the 60-day window for nonissuers, decides whether April 10 is too late.",
       "followups": [
         "Could the senior add a note explaining the old draft?",
         "How long must Grizzly's file be kept?",
         "What else may the team do during the 14 days?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00132.mcq-concept.v2",
+      "id": "MCQ-AUD-00132.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**During assembly**, the team organizes the file and may **discard superseded drafts**. **After the documentation completion date**, nothing may be deleted before retention ends. Additions are allowed if they show when, who made and reviewed them, and why.\n\n| | Nonissuer (AU-C 230) | Issuer (AS 1215) |\n|---|---|---|\n| Documentation completion date | 60 days after release | 14 days after release |\n\nGrizzly is an issuer and its report was released March 2, so its file locked March 16. The draft found April 10 stays.\n\nSee [Changes After the Documentation Completion Date](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#changes-after-the-documentation-completion-date).",
+      "text": "This question combines two rules: the deadline for assembling an issuer's audit file, and what may happen to the file after that deadline. In plain English, the team gets a short window to tidy up, and once the window closes, nothing comes out of the file.\n\n**During assembly**, the team performs administrative work: organizing and cross-referencing the file, signing off on completion checklists, and **discarding superseded drafts**. The final file need not include superseded drafts at all.\n\n**After the documentation completion date**, the auditor must not delete or discard any documentation before the end of the retention period. Additions are allowed if they show when they were made, who made and reviewed them, and why. Deletions are not.\n\nThe deadline depends on the entity:\n\n| | Nonissuer (AU-C 230) | Issuer (AS 1215) |\n|---|---|---|\n| Documentation completion date | 60 days after release | 14 days after release |\n\nGrizzly is an issuer, and the report was released March 2, Year 2, so the documentation completion date is March 16, Year 2.\n\n- **March 12:** inside the window. Discarding the superseded revenue memo drafts is ordinary assembly.\n- **April 10:** after the window. The overlooked inventory memo draft is now part of the locked file and must stay.\n\nSo the March discard is permitted and the April discard is not. See [Changes After the Documentation Completion Date](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#changes-after-the-documentation-completion-date).",
       "followups": [
         "What if Grizzly were a nonissuer?",
         "Can the team perform new procedures during assembly?",
         "What must an addition made after March 16 show?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00132.mcq-explain-choices": 2,
-    "MCQ-AUD-00132.mcq-concept": 2,
+    "MCQ-AUD-00132.mcq-explain-choices": 3,
+    "MCQ-AUD-00132.mcq-concept": 3,
     "MCQ-AUD-00132.mcq-remember": 1
   }
 }

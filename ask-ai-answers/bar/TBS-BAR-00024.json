@@ -3,45 +3,45 @@
   "hash": "0efef6a6745a",
   "answers": [
     {
-      "id": "TBS-BAR-00024.tbs-concept.v1",
+      "id": "TBS-BAR-00024.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Which rules capitalize software costs depends on why the software was built.\n\n- **Internal use (ASC 350-40).** Capitalize qualifying costs of the application development stage, such as outside fees, direct payroll, coding and testing. Expense preliminary-stage work, training, maintenance, overhead and data cleansing. Amortize from when the software is ready for its intended use.\n- **To be sold (ASC 985-20).** Expense costs as research and development until technological feasibility. Capitalize product master costs from then until general release. Amortize by the greater of the revenue-based or straight-line amount, and test against net realizable value.\n\nKestrel's route planner follows the first set, and FleetLink follows the second. See [Scope](/bar/technical-accounting-assets-and-revenue/internally-developed-software#scope).",
+      "text": "The purpose of the software decides which rules apply, and the two sets of rules start capitalizing at different points. Both rest on the same idea: a cost becomes an asset only once it is reasonably clear that the software will be finished and useful.\n\n**Internal use (ASC 350-40).** The software serves the company's own operations, and there is no substantive plan to market it.\n\n- **Timing.** Capitalize from the end of the preliminary stage, once management commits funding and completion is probable, until the software is ready for its intended use.\n- **Kind of cost.** Within that window, only outside fees and purchases, direct payroll, and interest qualify. Overhead, training, and data conversion are expensed whenever they occur. The one exception is software that converts or gives access to old data.\n- **Amortization.** Use straight-line from the date the software is ready, whether or not it is in service.\n\n**To be sold (ASC 985-20).** Customers will buy or license the product.\n\n- **Timing.** Costs are research and development until technological feasibility, which a detailed program design or a tested working model establishes. Then the costs of the product masters are capitalized until general release.\n- **Amortization.** Each year takes the greater of a revenue-based amount and a straight-line amount.\n- **Ceiling.** At each balance sheet date, unamortized cost cannot be above net realizable value, which is expected revenue less the costs still to come.\n\nKestrel has one project of each type. For each cost, note the date first and then the kind of cost, because a cost in the right window can still fail to qualify. See [The Three Stages](/bar/technical-accounting-assets-and-revenue/internally-developed-software#the-three-stages).",
       "followups": [
-        "What establishes technological feasibility?",
-        "When does the application development stage begin?",
-        "What is net realizable value for software?"
+        "How is software behind a hosted service accounted for?",
+        "What if internal-use software is later licensed to others?",
+        "What will ASU 2025-06 change for internal-use software?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00024.tbs-steps.v1",
+      "id": "TBS-BAR-00024.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Route planner capitalized (B2).** From the project costs, take the qualifying development-stage items: fees, payroll, testing, interest and conversion software. $420,000 + $260,000 + $55,000 + $18,000 + $25,000 = $778,000.\n2. **Route planner expense (B3).** The study, overhead, data cleansing, training and maintenance never qualify: $60,000 + $45,000 + $35,000 + $40,000 + $12,000 = $192,000.\n3. **Route planner amortization (B4).** It starts when the system was ready on September 30, not when placed in service. So Year 1 gets three months: $778,000 ÷ 5 × 3/12 = $38,900.\n4. **Route planner carrying amount (B5).** Year 2 takes a full year of amortization, which is $778,000 ÷ 5 = $155,600. Subtracting both years from the cost leaves $778,000 - $38,900 - $155,600 = $583,500.\n5. **FleetLink research and development (B6).** Costs before the June 30 working model are expensed: $150,000 + $210,000 = $360,000.\n6. **FleetLink capitalized (B7).** Final coding and the product masters' documentation fall between feasibility and release: $300,000 + $40,000 = $340,000.\n7. **FleetLink amortization (B8).** The revenue method gives $340,000 × $600,000 ÷ $1,500,000 = $136,000. Straight-line gives $340,000 ÷ 4 = $85,000. Take the greater, $136,000.\n8. **FleetLink carrying amount (B9).** Cost less amortization is $340,000 - $136,000 = $204,000. Net realizable value is $900,000 - $240,000 = $660,000, which is higher, so there is no write-down.",
+      "text": "1. **Route planner, capitalized cost (B2).** The project costs exhibit gives the window: board approval on March 1 to readiness on September 30. Inside it, take the kinds of cost that qualify: outside fees $420,000 + programmers' payroll $260,000 + testing $55,000 + interest $18,000 + data conversion software $25,000 = **$778,000**. Parallel processing counts as testing.\n2. **Route planner, Year 1 expense (B3).** Add the rest: feasibility study $60,000 + overhead $45,000 + data cleansing $35,000 + training $40,000 + maintenance $12,000 = **$192,000**. The overhead and the cleansing fall inside the window, but they are the wrong kind of cost. Buying conversion software is capitalized, while cleaning the data by hand is not.\n3. **Route planner, Year 1 amortization (B4).** It starts on September 30, when testing was complete, not on November 1, when the depots began using the system. That gives three months: $778,000 ÷ 5 × 3 ÷ 12 = **$38,900**. Starting in November would give only $25,933.\n4. **Route planner, carrying amount after Year 2 (B5).** A full year is $778,000 ÷ 5 = $155,600. So $778,000 - $38,900 - $155,600 = **$583,500**.\n5. **FleetLink, research and development (B6).** Customers run FleetLink on their own devices under licenses, so the rules for software to be sold apply. Kestrel prepares no detailed program design, so the tested working model of June 30 marks technological feasibility. The costs before it are $150,000 + $210,000 = **$360,000**.\n6. **FleetLink, capitalized cost (B7).** Between June 30 and general release, Kestrel spent $300,000 on the final product and $40,000 on documentation and training materials for the product masters: **$340,000**. Training materials belong here because they are part of the product. Training Kestrel's own dispatchers was not.\n7. **FleetLink, Year 2 amortization (B8).** Compare two amounts. Revenue-based: $340,000 × $600,000 ÷ ($600,000 + $900,000) = $136,000. Straight-line: $340,000 ÷ 4 = $85,000. Take the greater, **$136,000**.\n8. **FleetLink, carrying amount after Year 2 (B9).** Unamortized cost is $340,000 - $136,000 = $204,000. Net realizable value is $900,000 of expected revenue - $240,000 of expected costs = $660,000. Cost is lower, so there is no write-down, and the balance is **$204,000**. The $45,000 of Year 2 support is an expense.",
       "followups": [
-        "Why is data conversion software capitalized but data cleansing expensed?",
-        "When would FleetLink need a write-down?",
-        "Why does amortization start before the system is placed in service?"
+        "What if FleetLink ran only on Kestrel's own servers?",
+        "What if Kestrel cut its estimate of FleetLink's future revenue?",
+        "How would the route planner be tested for impairment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00024.tbs-exhibits.v1",
+      "id": "TBS-BAR-00024.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Route Planner Project Costs.** This feeds the four route planner rows. For each cost, decide its stage and whether its kind can be capitalized. The March 1 approval, the September 30 readiness date and the November 1 service date are the milestones to weigh. The closing note says the software is not for sale and gives its useful life.\n\n**FleetLink Product Costs.** This feeds the four FleetLink rows. Sort each cost against the June 30 working model and the January 1, Year 2, release. Year 2 revenue, expected future revenue and the 4-year life are for amortization. Expected future revenue and support costs are also for testing the carrying amount.",
+      "text": "**Route Planner Project Costs.** This supplies all four route planner amounts.\n\n- **The three rows without an amount.** They are the milestones: approval, readiness, and first use. Decide which one opens the period when costs can be capitalized, which one closes it, and which one starts amortization.\n- **The rows with an amount.** Ask two questions of each: does its date fall in that period, and is it a kind of cost that can be capitalized? Take special care with the overhead, the interest, and the two rows about old route data, which look alike but differ in what was bought.\n- **The text below the table.** It says whether the software will be marketed, which picks the set of rules. It also gives the life for the amortization in both years.\n\n**FleetLink Product Costs.** This supplies the other four amounts.\n\n- **The first bullet.** How customers get and run the product tells you which rules apply. Whether Kestrel prepares a detailed program design tells you which event marks technological feasibility.\n- **The two milestones.** Place each cost before the first, between the two, or after the second. Give the documentation and training materials a second look, and ask what they were made for.\n- **The Year 2 revenue and the estimates.** These give the two amounts to compare for amortization. Use the revenue still expected at the end of the year, and count the 4 years from release.\n- **The $240,000 of future costs.** Pair it with the revenue still expected to test the balance at the end of Year 2.\n- **The $45,000 of support.** Decide whether a cost after release belongs in the asset.",
       "followups": [
-        "What are the stages of an internal-use software project?",
-        "How is software to be sold amortized?",
-        "Which software costs are always expensed?"
+        "What opens the capitalization period for internal-use software?",
+        "How is net realizable value measured for software?",
+        "Which costs of software to be sold go to inventory?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00024.tbs-concept": 1,
-    "TBS-BAR-00024.tbs-steps": 1,
-    "TBS-BAR-00024.tbs-exhibits": 1
+    "TBS-BAR-00024.tbs-concept": 2,
+    "TBS-BAR-00024.tbs-steps": 2,
+    "TBS-BAR-00024.tbs-exhibits": 2
   }
 }

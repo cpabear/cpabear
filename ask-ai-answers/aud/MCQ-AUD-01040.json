@@ -3,33 +3,33 @@
   "hash": "34724065c0d1",
   "answers": [
     {
-      "id": "MCQ-AUD-01040.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01040.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to obtain an understanding of management's reasons for declining the corrections. The auditor must understand them and weigh them in deciding whether the statements are free from material misstatement.\n\n**Obtain an understanding of management's reasons for declining the corrections.** This is the answer. Bear recorded only the correction that raises pretax income and declined those that lower it, a sign of possible management bias.\n\n**Express a qualified opinion because management declined the corrections.** Declining does not by itself modify the opinion. The $85,000 is about 21% of the $400,000 materiality, so it would be material only if a qualitative factor applied.\n\n**Remove the three items from the summary because management judged them immaterial.** They stay on the summary of uncorrected misstatements. Management's view does not replace the auditor's evaluation.\n\n**Withdraw from the engagement because management declined the corrections.** Refusing to correct possibly immaterial misstatements is no reason to withdraw.",
+      "text": "The answer is to obtain an understanding of management's reasons for declining the corrections. When management declines to correct some or all of the misstatements the auditor communicates, the auditor must understand why and take that into account in evaluating whether the financial statements as a whole are free from material misstatement.\n\n**Obtain an understanding of management's reasons for declining the corrections.** This is the answer. Here the reasons matter more than usual: Bear recorded the one correction that raises pretax income and declined the three that would lower it. A pattern like that is an indicator of possible bias in management's judgments, which the auditor weighs along with the amounts.\n\n**Express a qualified opinion because management declined the corrections.** Declining corrections does not by itself modify the opinion. The opinion is modified only if the uncorrected misstatements are material, and $85,000 is about 21% of the $400,000 materiality ($85,000 ÷ $400,000), so they would be material only if a qualitative factor applied.\n\n**Remove the three items from the summary because management judged them immaterial.** The declined items are uncorrected misstatements, and they stay on the summary of uncorrected misstatements, which is attached to management's written representations. Management's view that they are immaterial does not replace the auditor's own evaluation.\n\n**Withdraw from the engagement because management declined the corrections.** Refusing to correct misstatements that may well be immaterial is not a reason to withdraw. The auditor evaluates them, and modifies the opinion only if they turn out to be material.",
       "followups": [
         "How does one-sided correcting suggest management bias?",
         "Who else is asked to correct the declined misstatements?",
         "What written representation covers the uncorrected misstatements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01040.mcq-concept.v2",
+      "id": "MCQ-AUD-01040.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The auditor asks management to correct all accumulated misstatements, not only material ones. If management declines any, the auditor **obtains an understanding of its reasons** and takes that into account in evaluating whether the statements as a whole are free from material misstatement.\n\nThe reasons can reveal what the amounts do not. Bear recorded the one correction that raises pretax income and declined three that lower it by $85,000. That pattern indicates possible bias.\n\nThe declined items stay on the summary of uncorrected misstatements. The auditor evaluates them, with any qualitative factors, against the $400,000 materiality. See [When Management Examines an Area or Declines to Correct](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#when-management-examines-an-area-or-declines-to-correct).",
+      "text": "This question tests what the auditor must do when management declines to correct misstatements.\n\nThe auditor communicates all accumulated misstatements to management and asks that every one be corrected, not only the material ones. Management may decline some or all of them, often saying they are immaterial. The auditor does not simply accept that. It **obtains an understanding of management's reasons** for not making the corrections and takes that understanding into account in evaluating whether the financial statements as a whole are free from material misstatement.\n\nWhy the reasons matter: they can reveal something the amounts do not. If management records every correction that raises income and declines every one that lowers it, the pattern is an indicator of possible bias in management's judgments. The auditor weighs that along with the amounts.\n\nBear's facts show the pattern:\n\n| Correction | Effect on pretax income | Management's response |\n|---|---|---|\n| One misstatement | Increases | Recorded |\n| Three misstatements, $85,000 in total | Decrease | Declined as immaterial |\n\nThe declined $85,000 stays on the summary of uncorrected misstatements, and the auditor evaluates it, with any qualitative factors, against the $400,000 materiality. Declining does not, on its own, lead to a modified opinion or a withdrawal, and management's judgment of immateriality does not take the items off the summary. What the auditor must do is understand the reasons and factor them in. See [When Management Examines an Area or Declines to Correct](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#when-management-examines-an-area-or-declines-to-correct).",
       "followups": [
         "What qualitative factors could make $85,000 material?",
         "Must the auditor ask those charged with governance to correct them?",
         "Does possible bias change how the auditor views other estimates?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01040.mcq-explain-choices": 2,
-    "MCQ-AUD-01040.mcq-concept": 2,
+    "MCQ-AUD-01040.mcq-explain-choices": 3,
+    "MCQ-AUD-01040.mcq-concept": 3,
     "MCQ-AUD-01040.mcq-remember": 1
   }
 }

@@ -458,7 +458,7 @@ Testing compliance is only half of the major program work. For each major progra
 3. **Perform the tests of controls** as planned
 4. Evaluate deficiencies and report significant deficiencies and material weaknesses in internal control over compliance
 
-This is stricter than a financial statement audit, where testing controls is optional unless the auditor plans to rely on them. The one exception: if the controls over a compliance requirement are **likely to be ineffective**, the auditor does not have to plan and perform those tests. Instead, the auditor reports the matter as a significant deficiency or material weakness, assesses control risk at the maximum, and considers whether more compliance testing is needed.
+This is stricter than a financial statement audit, where testing controls is required only when the auditor plans to rely on them or when substantive procedures alone are not enough. The one exception: if the controls over a compliance requirement are **likely to be ineffective**, the auditor does not have to plan and perform those tests. Instead, the auditor reports the matter as a significant deficiency or material weakness, assesses control risk at the maximum, and considers whether more compliance testing is needed.
 
 Internal control over compliance is a separate subject from internal control over financial reporting. An entity can keep excellent accounting records and still have weak controls over who qualifies for its program.
 

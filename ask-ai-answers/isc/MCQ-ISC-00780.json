@@ -3,33 +3,33 @@
   "hash": "a1e41f8335b8",
   "answers": [
     {
-      "id": "MCQ-ISC-00780.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00780.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is one deviation, evaluated against each criterion. The control failed once, but it serves two criteria.\n\n**As two deviations, one for each criterion the control addresses.** A deviation is one instance of a control not operating as designed. Counting it twice would overstate the deviations.\n\n**As one deviation, evaluated against each criterion.** This is the answer. The single failure is weighed under C1.2 and under P4.3, considering all controls that address each. With an isolated cause and 1 in 40 within tolerance, both criteria can be met. The deviation is still reported, with the 40 contracts tested.\n\n**As one deviation, evaluated against C1.2 only.** The count is right, but Bear's description also lists the control under P4.3, and the data included personal information.\n\n**As a design deficiency, since one control cannot serve two criteria.** One control can address more than one criterion. A skipped script is a failure to operate.",
+      "text": "The answer is one deviation, evaluated against each criterion. The control failed once, for one client, but it serves two criteria, so that one failure is weighed in the conclusion on each.\n\n**As two deviations, one for each criterion the control addresses.** This counts the failure once per criterion. But a deviation is an instance in which the control did not operate as designed, and the deletion control failed in only one instance. Counting it twice would overstate the deviations and could push a result within the tolerable rate, 1 in 40, toward one that is not.\n\n**As one deviation, evaluated against each criterion.** This is the answer. One control serves both C1.2 (disposing of confidential information) and P4.3 (securely disposing of personal information), so its single failure is evaluated against each. Each conclusion is reached for its criterion as a whole, considering every control that addresses it. Here 1 deviation in 40 with an isolated cause is within the tolerable rate, so both criteria can be met, and the deviation is reported in the results with the 40 contracts tested.\n\n**As one deviation, evaluated against C1.2 only.** The count is right, but the evaluation stops too soon. Bear's description lists the control under P4.3 as well, and the client's data included personal information, so the failure bears on privacy as much as on confidentiality.\n\n**As a design deficiency, since one control cannot serve two criteria.** A single control can address more than one criterion. Deleting client data serves confidentiality and privacy at once. And a skipped script is a failure to operate, not a flaw in design.",
       "followups": [
         "What if the cause had turned out to be systematic?",
         "How should the results entry for this deviation read?",
         "Could C1.2 be met while P4.3 is not?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00780.mcq-concept.v2",
+      "id": "MCQ-ISC-00780.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Deviations are counted per control. Conclusions are reached per criterion, because the opinion asks whether each criterion was met. When one control serves two criteria, the two levels differ.\n\n| Step | Level | Bear's finding |\n|---|---|---|\n| Count the deviations | The control | 1 skipped deletion in 40 contracts |\n| Evaluate them | Each criterion addressed | Weighed under C1.2 and again under P4.3 |\n| Report them | The control's results | One exception, with 40 contracts tested |\n\nThe cause is isolated and the rate is within tolerance, but the one deviation still bears on both confidentiality and privacy.\n\nSee [Case 4: Confidentiality and Privacy](/isc/soc-engagements/soc-2-control-cases#case-4-confidentiality-and-privacy).",
+      "text": "This question tests the difference between counting a deviation and evaluating it.\n\nThe idea: deviations are counted at the level of the control, because a deviation is one instance in which a control did not operate as designed. Conclusions are reached at the level of the criterion, because the opinion asks whether each criterion was met, considering all the controls that address it. When one control serves two criteria, those two levels separate.\n\n| Step | Level | Bear's finding |\n|---|---|---|\n| Count the deviations | The control | 1 skipped deletion in 40 contracts |\n| Evaluate them | Each criterion the control addresses | Weighed under C1.2 and again under P4.3 |\n| Report them | The control's results | One exception, with the 40 contracts tested |\n\nThe rule, as Case 4 states it: because one control serves both C1.2 and P4.3, the deviation is evaluated against each criterion, but it is still one deviation.\n\nApplied here: one client's data was not deleted because an engineer skipped the script. The cause is isolated, and 1 in 40 is within what the methodology tolerates. That is the same rate as Case 4, where Polar Inc. extended its sample to 40 after finding one isolated deviation and concluded that both criteria were met. So the finding is one deviation, evaluated against each criterion. See [Case 4: Confidentiality and Privacy](/isc/soc-engagements/soc-2-control-cases#case-4-confidentiality-and-privacy).",
       "followups": [
         "How did Case 4 confirm the deviation was isolated?",
         "Why is 1 deviation in 40 within the tolerable rate?",
         "What makes data deletion a privacy criterion too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00780.mcq-explain-choices": 2,
-    "MCQ-ISC-00780.mcq-concept": 2,
+    "MCQ-ISC-00780.mcq-explain-choices": 3,
+    "MCQ-ISC-00780.mcq-concept": 3,
     "MCQ-ISC-00780.mcq-remember": 1
   }
 }

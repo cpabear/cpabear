@@ -3,33 +3,33 @@
   "hash": "a720e3343b17",
   "answers": [
     {
-      "id": "MCQ-AUD-00869.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00869.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is seeking evidence that would corroborate or contradict the explanation. Professional skepticism means a questioning mind and a critical assessment of evidence.\n\n**Seeking evidence that would corroborate or contradict the explanation.** This is the answer. Sales rose 40% in a flat industry, and the manager's bonus depends on sales. The auditor might examine shipping documents, customer orders, and January returns.\n\n**Accepting the explanation, because management was honest in past audits.** Past honesty does not remove the need for persuasive evidence.\n\n**Documenting the manager's explanation as the cause of the increase.** This accepts inquiry alone, from the person with the strongest motive to inflate sales.\n\n**Treating the explanation as false and proposing to reverse the increase.** Skepticism does not presume dishonesty. Nothing yet shows the sales are misstated.",
+      "text": "The answer is seeking evidence that would corroborate or contradict the explanation. Professional skepticism is a questioning mind and a critical assessment of audit evidence, and here that means testing what the sales manager said.\n\n**Seeking evidence that would corroborate or contradict the explanation.** This is the answer. December sales up 40% over the prior December, in an industry that was flat, explained by a manager whose bonus depends on annual sales, call for corroboration from other sources. The auditor might examine shipping documents, customer orders, and January returns for the December sales, weighing evidence that contradicts management as heavily as evidence that supports it.\n\n**Accepting the explanation, because management was honest in past audits.** Past experience with management's honesty does not relieve the auditor of the need for persuasive evidence. Skepticism does not presume that management is honest.\n\n**Documenting the manager's explanation as the cause of the increase.** Recording the explanation without testing it accepts inquiry alone as evidence, and from the person with the strongest incentive to inflate the number.\n\n**Treating the explanation as false and proposing to reverse the increase.** Skepticism does not presume that management is dishonest either. Proposing an adjustment with no evidence that the sales are misstated is as unsupported as accepting the explanation.\n\nThe two wrong extremes are the useful contrast. Skepticism sits between trusting and accusing, and what it does is gather evidence.",
       "followups": [
         "What if the evidence supports the manager's explanation?",
         "How much weight does contradicting evidence get?",
         "Is inquiry of management ever enough evidence on its own?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00869.mcq-concept.v2",
+      "id": "MCQ-AUD-00869.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Professional skepticism is a questioning mind and a critical assessment of evidence, including evidence that contradicts management. It applies throughout every audit, under AU-C 200 and, for issuers, AS 1000.\n\nIt is neutral: it presumes neither honesty nor dishonesty, and requires evidence either way.\n\nKodiak gives reasons to question: a 40% jump while the industry was flat, an explanation from someone paid on sales, and a presumed fraud risk in revenue recognition. So the auditor tests the explanation with evidence from other sources. See [General Requirements of Every Audit](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#general-requirements-of-every-audit).",
+      "text": "This question tests professional skepticism, the first of the general requirements that apply throughout every audit.\n\nAU-C 200 sets out requirements for every GAAS audit, and AS 1000 sets similar ones for issuer audits. The chapter's memory aid is SEJEC: skepticism, ethics, judgment, evidence, and compliance with the standards. Skepticism means a questioning mind and a critical assessment of evidence, including evidence that contradicts management.\n\nThe key to applying it is that skepticism is neutral about management. It does not presume management is honest, and it does not presume management is dishonest. It requires evidence before a conclusion either way.\n\nKodiak's facts give the auditor reasons to question the explanation:\n\n- December sales rose 40% while sales across the industry were flat, an unusual fluctuation.\n- The explanation comes from the sales manager, whose bonus depends on annual sales.\n- Revenue recognition carries a presumed risk of fraud.\n\nNone of that proves the explanation false. It means the auditor should test it against evidence from sources other than the person who gave it, such as shipping documents, customer orders, and January returns. Accepting the explanation, merely documenting it, or rejecting it without that evidence would each fail the critical assessment skepticism requires. See [General Requirements of Every Audit](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#general-requirements-of-every-audit).",
       "followups": [
         "What does each letter of SEJEC stand for?",
         "How does professional judgment differ from skepticism?",
         "Does the PCAOB require skepticism in issuer audits too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00869.mcq-explain-choices": 2,
-    "MCQ-AUD-00869.mcq-concept": 2,
+    "MCQ-AUD-00869.mcq-explain-choices": 3,
+    "MCQ-AUD-00869.mcq-concept": 3,
     "MCQ-AUD-00869.mcq-remember": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00261.mcq-concept.v2",
+      "id": "MCQ-AUD-00261.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Aim the response at the assets at risk and at the records used to hide the loss. AU-C 240 examples include:\n\n- Counting cash or securities near year-end\n- Confirming account activity with customers\n- Analyzing inventory shortages\n- Reviewing senior management's expense reports\n- Computer searches for fake payees, such as payroll records with duplicate addresses, ID numbers, or bank accounts\n\nA fake employee looks normal to the payroll system. The weak point is where the pay goes, so Polar's auditor searches for shared accounts or addresses.\n\nSee [Responding to the Risk of Misappropriation](/aud/audit-planning-and-risk-assessment/fraud-risk#responding-to-the-risk-of-misappropriation).",
+      "text": "This question tests how the auditor responds to an assessed risk of misappropriation. The rule of thumb: aim the procedure at the assets at risk and at the records used to hide their loss.\n\nAU-C 240's examples include:\n\n- Counting cash or securities at or near year-end\n- Confirming account activity, including credit memos and sales returns, directly with customers\n- Analyzing inventory shortages by location or product type\n- Reviewing senior management's expense reports, and loans to senior management and related parties\n- Computer searches for schemes that create fake payees: matching the vendor list against the employee list, and searching payroll records for duplicate addresses, identification numbers, or bank accounts\n\nThe response should fit the scheme. A procedure aimed at the wrong thing gives comfort without evidence.\n\nPolar's risk is a ghost employee scheme: a clerk who can add employees adds fictitious ones and diverts their pay to accounts he controls. Once a fictitious employee is in the payroll file, the system treats it like anyone else. Its pay is computed correctly, the payroll processor pays it, and a handful of them barely moves total payroll. The scheme's weak point is where the money goes: several employees paid into the same bank account, or sharing an address. So searching payroll records for employees who share bank accounts or addresses best responds to the risk. See [Responding to the Risk of Misappropriation](/aud/audit-planning-and-risk-assessment/fraud-risk#responding-to-the-risk-of-misappropriation).",
       "followups": [
         "What procedure fits a clerk issuing false credit memos?",
         "How does matching vendors against employees work?",
         "What makes payroll open to misappropriation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00261.mcq-explain-choices": 1,
-    "MCQ-AUD-00261.mcq-concept": 2,
+    "MCQ-AUD-00261.mcq-concept": 3,
     "MCQ-AUD-00261.mcq-remember": 1
   }
 }

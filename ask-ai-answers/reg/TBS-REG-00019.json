@@ -3,45 +3,45 @@
   "hash": "d58f0f67dca4",
   "answers": [
     {
-      "id": "TBS-REG-00019.tbs-concept.v2",
+      "id": "TBS-REG-00019.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "In Chapter 7, the trustee first recovers improper transfers, then pays creditors in a fixed order.\n\n- **Preference.** The trustee can recover a payment on an old debt, made while the debtor was insolvent and within 90 days before filing (one year for insiders), if it gives the creditor more than liquidation would. A payment to a fully secured creditor or an exchange for new value is not a preference.\n- **Fraudulent transfer.** A transfer within two years for less than reasonably equivalent value while insolvent.\n- **Order of payment.** Secured creditors take their collateral. Priority claims follow, up to their dollar limits. General claims share what is left pro rata.\n\nA secured creditor's shortfall becomes a general claim, so Lowell's claimants can fall in two classes. See [Preferences and Fraudulent Transfers](/reg/business-law/debtor-creditor-relationships#preferences-and-fraudulent-transfers).",
+      "text": "A Chapter 7 case turns what the debtor has into cash and shares it by fixed rules, so that similar creditors are treated alike. The trustee works in two stages: first bring back transfers that would upset the sharing, then pay claims in order.\n\n- **Preference.** A payment to a creditor on an existing debt, made while the debtor was insolvent and within 90 days before filing, or 1 year if the creditor is an insider, that gives the creditor more than a liquidation would. All the parts must be present. So a payment to a fully secured creditor is not a preference, and neither is cash paid for goods as they are delivered.\n- **Fraudulent transfer.** A transfer within 2 years before filing, made either to hinder or defraud creditors or for less than reasonably equivalent value while insolvent. No existing debt is needed.\n- **Order of payment.** Secured creditors are paid first from their collateral, and any shortfall becomes a general unsecured claim. The priority classes follow in order, each paid in full before the next. General claims share what is left in proportion to their size.\n- **Limits.** Wage and consumer deposit claims have priority only up to a dollar amount for each person, and wages only if earned within 180 days before filing. The part above a limit is a general claim.\n\nOne claimant can therefore be paid from two classes. For Lowell, test each transfer by its date, its recipient, and what Lowell got for it. Then split each claim into its secured, priority, and general parts before paying anyone. See [Preferences and Fraudulent Transfers](/reg/business-law/debtor-creditor-relationships#preferences-and-fraudulent-transfers).",
       "followups": [
-        "Who counts as an insider?",
-        "What is the ordinary course of business defense?",
-        "What is a pro rata distribution?"
+        "Who counts as an insider in bankruptcy?",
+        "What is a gap claim in an involuntary case?",
+        "Does a corporation receive a discharge in Chapter 7?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00019.tbs-steps.v2",
+      "id": "TBS-REG-00019.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "The first table:\n\n1. **Truck (B2).** $5,000 for a $40,000 truck within two years, while insolvent, is recoverable as a fraudulent transfer.\n2. **President's loan (B3).** Lowell repaid an old unsecured debt about four months before filing. That is past 90 days, but the president is an insider, so the period is one year. It is recoverable as a preference.\n3. **Pacific (B4).** The $40,000 van fully covered the loan, so Pacific got no more than it would in liquidation. The payment is not recoverable.\n4. **Brennan (B5).** A late lump sum within 90 days, under threat of suit, is recoverable as a preference.\n5. **Hollis (B6).** Cash on delivery is new value, so it is not recoverable.\n\nThe second table:\n\n6. **Priority total.** Trustee, Chen, Ellis, Ross, Ibarra, and IRS priority amounts are $26,000 + $9,400 + $17,150 + $3,800 + $2,500 + $18,000 = $76,850. That leaves $126,850 - $76,850 = $50,000.\n7. **General dividend.** General claims are $40,000 (Granger's shortfall) + $4,000 (Ellis) + $6,000 (Fisk) + $1,200 (Ross) + $8,000 (Coral Bay) + $140,800 = $200,000. So each gets 25%.\n8. **Granger (B2).** Granger gets its collateral money plus the dividend on its shortfall: $110,000 + 25% × $40,000 = $120,000.\n9. **Ellis (B3).** His priority stops at $17,150, and the other $4,000 earns the dividend, for $18,150.\n10. **Fisk (B4).** His January wages are more than 180 days old, so he gets only the dividend: 25% × $6,000 = $1,500.\n11. **Ross and Coral Bay (B5, B6).** Ross, a household buyer, gets $3,800 first plus 25% of the other $1,200, for $4,100. Coral Bay is a business, so it gets only the dividend: 25% × $8,000 = $2,000.",
+      "text": "The first table. The transfer notes say that Lowell was insolvent throughout the two years, so that part is met for all five.\n\n1. **Truck (B2).** A $40,000 truck went for $5,000, far less than reasonably equivalent value, about 18 months before filing. That is within 2 years: **Recoverable as a fraudulent transfer**. It paid no debt, so it cannot be a preference.\n2. **President's loan (B3).** Lowell repaid an old unsecured debt almost four months before filing. That is outside 90 days, but the president is an insider, so the period is 1 year: **Recoverable as a preference**.\n3. **Pacific Auto Finance (B4).** The $40,000 van covered the whole $28,000 loan, so Pacific would have been paid in full in a liquidation anyway: **Not recoverable**.\n4. **Brennan (B5).** This paid old unsecured invoices 46 days before filing, and in full, while general creditors get only 25% (step 7). A lump sum under threat of suit was not ordinary for these two companies: **Recoverable as a preference**.\n5. **Hollis Steel (B6).** Cash for shelving delivered that day is an exchange for new value, not payment of an existing debt: **Not recoverable**.\n\nThe second table. The dividend on general claims comes first.\n\n6. **Priority claims.** From the Trustee's Report and the limits: trustee $26,000, Chen $9,400, Ellis $17,150, Ross $3,800, Ibarra $2,500, and the IRS $18,000, or $76,850 in all. That leaves $126,850 - $76,850 = $50,000.\n7. **General claims.** Granger's shortfall is $150,000 - $110,000 = $40,000. Add Ellis's excess $4,000, Fisk $6,000, Ross's excess $1,200, Coral Bay $8,000, and all others $140,800, for $200,000. Each receives $50,000 ÷ $200,000 = 25%.\n8. **Granger Bank (B2).** $110,000 + 25% × $40,000 = **$120,000**.\n9. **Rob Ellis (B3).** All his commissions fall within 180 days, but priority stops at $17,150: $17,150 + 25% × $4,000 = **$18,150**.\n10. **Tom Fisk (B4).** The 180 days began on March 18, 2026. January wages are too old for priority: 25% × $6,000 = **$1,500**.\n11. **Hannah Ross (B5).** The kitchen was for her home, so $3,800 has priority: $3,800 + 25% × $1,200 = **$4,100**.\n12. **Coral Bay (B6).** A restaurant is not an individual buying for household use, so its deposit has no priority: 25% × $8,000 = **$2,000**.",
       "followups": [
-        "Why is the Brennan payment not ordinary course?",
-        "What would Coral Bay get if it were an individual?",
-        "How would a smaller estate change the priority payments?"
+        "What if the president's loan had been repaid in August 2025?",
+        "What if the van had been worth only $20,000?",
+        "What would Granger receive if the equipment sold for $150,000?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00019.tbs-exhibits.v1",
+      "id": "TBS-REG-00019.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Excerpt: Bankruptcy Priorities.** This gives the payment order. Note the wage and deposit dollar limits, the 180-day window for wages, who qualifies for the deposit priority, and the tax look-back.\n\n**Trustee's Report.** Use it for the second table. Note the filing date, Granger's collateral proceeds against its claim, the cash for unsecured claims, and each claimant's dates and purpose. Work out every priority claim before the general ones, even for claimants the table does not ask about.\n\n**Trustee's Notes on Transfers.** This is for the first table. For each transfer, note its date, who received it, what Lowell got back, and whether the creditor was secured. The line above the table settles insolvency.",
+      "text": "**Excerpt: Bankruptcy Priorities.** This gives the order of payment and the limits for the second table.\n\n- **The opening paragraph.** Three rules to apply: each class is paid in full before the next, claims within a class share pro rata, and anything above a dollar limit drops to the general class.\n- **Wages, (a)(4).** Use the 180-day window and the $17,150 limit. Count back from the filing date and test each employee's dates.\n- **Deposits, (a)(7).** Use the $3,800 limit, and read who qualifies: check both who paid the deposit and what the purchase was for.\n- **Taxes, (a)(8).** Test the IRS claim by when the return was due.\n- **The rows for support, gap claims, and benefit plans.** The Trustee's Report says that there are none, so they change no answer.\n\n**Trustee's Report.** This holds the claims and the cash.\n\n- **The filing date.** Every time limit is counted back from it.\n- **Assets.** Compare what Granger's collateral brought with its loan, and decide what kind of claim the difference is. The $126,850 is for unsecured claims only, and it already includes the transfers the trustee recovered.\n- **The claims table.** Sort every claim into priority and general parts, including those of Chen, Ibarra, and the suppliers. The task does not ask for their payments, but you need their amounts to find the percentage that general claims receive.\n\n**Trustee's Notes on Transfers.** This is for the first table.\n\n- **The line above the table.** It settles insolvency for every transfer.\n- **Each transfer.** Count the time from its date to the filing. Then ask who received it and whether that person is an insider, whether it paid an existing debt, whether the creditor held collateral and how much it was worth, and what Lowell received in return. For the van, compare its value with the loan balance. For the appliance invoices, compare the payment with how the two companies usually dealt with each other.",
       "followups": [
-        "What are the priority claims in Chapter 7?",
-        "What makes a transfer a preference?",
-        "How is a partly secured claim treated?"
+        "Which debts survive a Chapter 7 discharge?",
+        "What property goes into the bankruptcy estate?",
+        "What does the automatic stay stop?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00019.tbs-concept": 2,
-    "TBS-REG-00019.tbs-steps": 2,
-    "TBS-REG-00019.tbs-exhibits": 1
+    "TBS-REG-00019.tbs-concept": 3,
+    "TBS-REG-00019.tbs-steps": 3,
+    "TBS-REG-00019.tbs-exhibits": 2
   }
 }

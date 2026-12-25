@@ -3,33 +3,33 @@
   "hash": "b64a0c8ad7bf",
   "answers": [
     {
-      "id": "MCQ-FAR-00731.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00731.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"As a liability to Polar University.\" The foundation has no variance power and no financial interrelationship with Polar, so it is only an agent.\n\n**As a liability to Polar University.** This is the answer. It records $150,000 of cash and an equal liability until it pays Polar.\n\n**As contribution revenue with donor restrictions.** The scholarship limit does not matter here, because the gift is not the foundation's contribution at all.\n\n**As contribution revenue without donor restrictions.** The foundation cannot keep or redirect the money. It must pass it to Polar.\n\n**In the notes only, with no amounts recognized.** The foundation holds the cash and must pass it on, so it records both the cash and a liability.",
+      "text": "The answer is \"As a liability to Polar University.\" With no variance power and no financial interrelationship with Polar, the foundation is only an agent. It records the cash it holds and an equal liability to the university.\n\n**As a liability to Polar University.** This is the answer. A recipient reports a gift for a specified beneficiary as its own contribution only if the donor gave it variance power or it is financially interrelated with the beneficiary. Kodiak did not let the foundation redirect the gift, and the two entities are not interrelated, so the foundation debits cash and credits a liability to Polar University for $150,000. The liability is settled when it pays the university.\n\n**As contribution revenue with donor restrictions.** This reasons that the gift is restricted to Polar's scholarships, so it must be restricted revenue. But a prior question comes first: is it the foundation's contribution at all? Without variance power or an interrelationship, it is not, restricted or otherwise.\n\n**As contribution revenue without donor restrictions.** This treats the cash as the foundation's to spend as it chooses. The foundation must pass the money to the university and has no power to keep or redirect it.\n\n**In the notes only, with no amounts recognized.** The foundation holds $150,000 of cash, so it must record it, along with its obligation to pass the cash on. Recording nothing would leave both an asset and a liability off its statement of financial position.\n\n```journal\nDr. Cash[a] 150,000\nCr. Liability to Polar University[l] 150,000\n```\n\nPolar University, as the specified beneficiary, recognizes its right to the assets and contribution revenue.",
       "followups": [
         "How would variance power change the foundation's entry?",
         "What does Polar University record now?",
         "What makes two NFPs financially interrelated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00731.mcq-concept.v2",
+      "id": "MCQ-FAR-00731.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When a donor gives assets to one organization for another, the recipient records contribution revenue if either applies:\n\n1. It has **variance power**: the donor explicitly let it redirect the assets to a different beneficiary.\n2. It and the beneficiary are **financially interrelated**: one can influence the other's operating and financial decisions, and one has an ongoing economic interest in the other's net assets.\n\nIf neither applies, the recipient is an agent and records a liability to the beneficiary. The foundation has neither.\n\nSee [Transfers Through Intermediaries](/far/specialized-reporting/not-for-profit-accounting#transfers-through-intermediaries).",
+      "text": "This question tests transfers through intermediaries: a donor gives assets to one organization (the recipient) for the benefit of another (the specified beneficiary). The recipient must decide whether it received a contribution or is only passing the gift along.\n\nTwo facts decide it:\n\n1. **Variance power.** Did the donor explicitly give the recipient the unilateral power to redirect the assets to a different beneficiary? If so, the gift is the recipient's contribution.\n2. **Financial interrelationship.** If there is no variance power, are the recipient and beneficiary financially interrelated? That requires both that one can influence the other's operating and financial decisions and that one has an ongoing economic interest in the other's net assets. If so, the recipient also records contribution revenue.\n\nIf neither is present, the recipient is an agent. It records the assets it holds and an equal liability to the beneficiary.\n\n| Facts | Recipient records |\n|---|---|\n| Variance power | Contribution revenue |\n| No variance power, financially interrelated | Contribution revenue |\n| Neither | Liability to the beneficiary |\n\nThe foundation has neither: Kodiak gave it no power to redirect the gift, and it is not interrelated with Polar. So it reports the $150,000 as a liability to Polar University. Polar, the beneficiary, recognizes its right to the assets as a receivable and contribution revenue. See [Transfers Through Intermediaries](/far/specialized-reporting/not-for-profit-accounting#transfers-through-intermediaries).",
       "followups": [
         "Why does variance power make the gift the foundation's?",
         "What does Polar report if the two are interrelated?",
         "When is the foundation's liability settled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00731.mcq-explain-choices": 2,
-    "MCQ-FAR-00731.mcq-concept": 2,
+    "MCQ-FAR-00731.mcq-explain-choices": 3,
+    "MCQ-FAR-00731.mcq-concept": 3,
     "MCQ-FAR-00731.mcq-remember": 1
   }
 }

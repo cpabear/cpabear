@@ -3,33 +3,33 @@
   "hash": "efe459a77004",
   "answers": [
     {
-      "id": "MCQ-ISC-00545.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00545.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is A privacy failure, because Bear used the addresses for an unstated purpose. Nothing leaked, so confidentiality held. Bear broke its promise about use.\n\n**A confidentiality failure, because marketing staff could read the addresses.** Confidentiality means keeping information from unauthorized people. The marketing staff are authorized to query the database.\n\n**A privacy failure, because Bear used the addresses for an unstated purpose.** This is the answer. Customers were told the addresses were only for order confirmations. Using them for a partner's promotions without consent breaks that commitment, under the choice and consent (P2) and use (P4) criteria.\n\n**A confidentiality failure, because the addresses were never anonymized.** Anonymization permanently removes identities, for example before sharing data for analysis. Bear needs real addresses to send confirmations.\n\n**No failure, because the addresses stayed in an encrypted database.** Encryption keeps outsiders out. It says nothing about whether Bear's own use matches what it told customers.",
+      "text": "The answer is a privacy failure, because Bear used the addresses for an unstated purpose. Nothing leaked, so confidentiality held. What broke was Bear's promise about how it would use the addresses.\n\n**A confidentiality failure, because marketing staff could read the addresses.** Confidentiality means keeping information from unauthorized people. The marketing staff are authorized to query the database, and the addresses stayed in Bear's encrypted database. Authorized people reading data is not a confidentiality failure, even when what they do with it is wrong.\n\n**A privacy failure, because Bear used the addresses for an unstated purpose.** This is the answer. Privacy covers how personal information is used, not only who can see it. Bear's checkout page told customers their addresses would be used only for order confirmations, and Bear used them to promote a partner's products without consent. That breaks Bear's privacy commitments, a matter for the choice and consent (P2) and use (P4) criteria.\n\n**A confidentiality failure, because the addresses were never anonymized.** Anonymization is one way to protect data shared for analysis, by removing identities permanently. Bear needs the real addresses to send confirmations, and only its own authorized staff use them, so the absence of anonymization is not a confidentiality failure.\n\n**No failure, because the addresses stayed in an encrypted database.** Encryption keeps data from outsiders. It says nothing about whether Bear's own use of the data matches what it told customers. A perfectly encrypted address can still be misused by the entity that holds it.\n\nThe encryption and the authorized staff are there to show that confidentiality held, so the question can be answered only by looking past them to the use.",
       "followups": [
         "What does the P2 choice and consent criterion require?",
         "Can one incident be both a confidentiality and privacy failure?",
         "What would Bear need before using the addresses for marketing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00545.mcq-concept.v2",
+      "id": "MCQ-ISC-00545.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Confidentiality** keeps sensitive information of any kind from unauthorized access or disclosure.\n\n**Privacy** concerns personal information: how it is collected, used, kept, shared, and disposed of, in line with commitments and the law. It adds notice, consent, limits on use, and access rights, which encryption does not address.\n\n| Question | Points to |\n|---|---|\n| Did someone unauthorized see or get the data? | Confidentiality |\n| Did the entity collect, use, keep, or share personal data differently from what it told people? | Privacy |\n\nBear's addresses stayed encrypted and visible only to authorized staff, so confidentiality held. But Bear used them for a purpose it had ruled out, without consent. That is a privacy failure under the choice and consent (P2) and use (P4) criteria.\n\nSee [Confidentiality and Privacy Compared](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#confidentiality-and-privacy-compared).",
+      "text": "This question tests the line between confidentiality and privacy.\n\n**Confidentiality** is about keeping sensitive information from unauthorized access or disclosure. It protects any sensitive information, from merger plans to personal data, and its obligations usually come from contracts, nondisclosure agreements, and the entity's own policies.\n\n**Privacy** is about personal information and the people it describes. It covers collecting, using, keeping, sharing, and disposing of personal information in line with the entity's commitments and the law. Privacy depends on confidentiality, since leaked personal data has plainly been mishandled, but it goes further: notice, consent, limits on use, and people's rights to see and correct their data, none of which encryption addresses.\n\n| Question | Points to |\n|---|---|\n| Did someone unauthorized see or get the data? | Confidentiality |\n| Did the entity collect, use, keep, or share personal data differently from what it told people? | Privacy |\n\nBear's facts answer the first question no: the addresses stayed in an encrypted database that only authorized staff could query. They answer the second yes: the checkout page limited the addresses to order confirmations, and Bear used them to market a partner's products without consent. That is a privacy failure under the choice and consent (P2) and use (P4) criteria, and encryption cannot cure it. See [Confidentiality and Privacy Compared](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#confidentiality-and-privacy-compared).",
       "followups": [
         "What kind of information is confidential but not private?",
         "Where do privacy obligations usually come from?",
         "Which Trust Services criteria cover privacy?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00545.mcq-explain-choices": 2,
-    "MCQ-ISC-00545.mcq-concept": 2,
+    "MCQ-ISC-00545.mcq-explain-choices": 3,
+    "MCQ-ISC-00545.mcq-concept": 3,
     "MCQ-ISC-00545.mcq-remember": 1
   }
 }

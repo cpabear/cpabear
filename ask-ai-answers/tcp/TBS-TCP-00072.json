@@ -3,45 +3,45 @@
   "hash": "db72995408d8",
   "answers": [
     {
-      "id": "TBS-TCP-00072.tbs-concept.v1",
+      "id": "TBS-TCP-00072.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Stock received for work is taxed as pay once, and the date that happens sets the basis and starts the holding period.\n\n- **Restricted stock.** Pay is the value less the price paid, measured when the shares vest. A section 83(b) election moves that to the transfer date, but it must be filed within 30 days of the transfer.\n- **Restricted stock units.** Pay is the value of the shares when they are delivered.\n- **Purchase plan.** Buying shares is not taxed. If they are sold more than two years after grant and more than one year after purchase, ordinary income is the smaller of the gain or the grant-date discount. In an earlier sale, it is the discount on the purchase date.\n\nAny other gain or loss is capital. Cressida's awards differ in which date controls.\n\nSee [Restricted Stock and Restricted Stock Units (RSUs)](/tcp/individual-compliance-and-tax-planning/#restricted-stock-and-restricted-stock-units-rsus).",
+      "text": "Stock that an employee gets from an employer is partly pay and partly an investment, and each award has to be split between the two. The pay is ordinary income, taxed once, on a date that the law picks. After that date the employee is an investor, and any further gain or loss is capital.\n\n- **Restricted stock.** The employee holds the shares but can lose them until they vest. The pay is counted at vesting: the value that day less the price paid.\n- **The section 83(b) election.** It moves the pay to the transfer date, at that day's value. It must be filed within 30 days after the transfer. The employee is betting that the stock will rise, and risks paying tax on shares that are later forfeited.\n- **Restricted stock units.** A unit is only a promise of shares, so the pay is counted when the shares are delivered.\n- **Basis and holding period.** Basis is the price paid plus the income reported. The holding period starts on the date that the income is recognized.\n- **Employee stock purchase plans.** Buying the shares is not taxed. In a sale more than 2 years after the grant date and more than 1 year after the purchase, ordinary income is the smaller of the actual gain or the discount at the grant date. In an earlier sale, it is the full discount on the purchase date. The rest is capital.\n\nFor Cressida, settle which date controls each award before you look up any price. Each kind of award has its own rules, so do not borrow a rule from another kind. See [Restricted Stock and Restricted Stock Units (RSUs)](/tcp/individual-compliance-and-tax-planning/#restricted-stock-and-restricted-stock-units-rsus).",
       "followups": [
-        "When is a section 83(b) election worth the risk?",
-        "What does the employer deduct for each kind of award?",
-        "Why can restricted stock units not use the election?"
+        "When is a section 83(b) election worth making?",
+        "How are nonqualified stock options taxed?",
+        "What makes an option an incentive stock option?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00072.tbs-steps.v1",
+      "id": "TBS-TCP-00072.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **RS-1 (B2, C2).** The election was mailed 26 days after the transfer, so it is valid. The pay of ($6 - $1) × 3,000 = $15,000 was taxed in 2023, and 2026 has 0. Basis is $3,000 + $15,000 = $18,000, so the capital gain is $102,000 - $18,000 = $84,000.\n2. **RS-2 (B3, C3).** The election was mailed on day 37, so it does not count. The 750 shares that vested on June 5, 2026, are pay of 750 × $32 = $24,000. They sold for $2 a share more, a gain of $1,500.\n3. **RSU-1 (B4).** Units are taxed when the shares are delivered, at that day's value: 400 × $35 = $14,000.\n4. **First offering (B5, C5).** The sale passes both holding tests. The grant-date discount of $1.50 a share is less than the gain, so ordinary income is $1.50 × 600 = $900. That raises basis to $10, and the capital gain is ($34 - $10) × 600 = $14,400.\n5. **Second offering (B6, C6).** The sale came too early for both tests. Ordinary income is the purchase-date discount: ($29.00 - $20.40) × 500 = $4,300. Basis is then $29, and the capital gain is ($34 - $29) × 500 = $2,500.\n6. **\"Your election for the RS-2 shares ...\"** Keep the original text. There is no way to file late.\n7. **\"Your gain on the RS-1 shares ...\"** Say that the gain is long-term, because the election started the holding period in February 2023.\n8. **\"If you had left Ludwell ...\"** Say that the only loss would have been a capital loss for any part of the $3,000 that Ludwell did not return. Income reported under the election is never deducted.\n9. **\"The discount on your plan shares ...\"** Delete the text. A purchase plan creates no adjustment for the alternative minimum tax.\n10. **\"If you had kept the shares ...\"** Keep the original text. By July 2, 2027, both tests are met, and the grant-date discount is $3.60 × 500 = $1,800.",
+      "text": "1. **RS-1 (B2 and C2).** The award summary shows an election mailed 26 days after the transfer, so it counts. The pay, ($6 - $1) × 3,000 = $15,000, was taxed in 2023, and 2026 has **0**, although the shares vested this year. Basis is $3,000 + $15,000 = $18,000. The shares sold for 3,000 × $34 = $102,000, so the gain is $102,000 - $18,000 = **$84,000**.\n2. **RS-2 (B3 and C3).** This election was mailed 37 days after the transfer, too late to count. The shares are taxed as they vest, and 750 vested in 2026: 750 × $32 = **$24,000**. Their basis is $32, so the gain is 750 × ($34 - $32) = **$1,500**.\n3. **RSU-1 (B4).** Units are taxed on delivery, November 16, not on vesting: 400 × $35 = **$14,000**.\n4. **First offering (B5 and C5).** The sale passes both holding tests. The grant-date discount of $10.00 - $8.50 = $1.50 is less than the $25.50 gain, so ordinary income is $1.50 × 600 = **$900**. Basis becomes $10, and the capital gain is ($34 - $10) × 600 = **$14,400**.\n5. **Second offering (B6 and C6).** This sale fails both tests, so the full purchase-date discount is ordinary: ($29.00 - $20.40) × 500 = **$4,300**. Basis becomes $29, and the capital gain is ($34 - $29) × 500 = **$2,500**.\n6. **\"Your election for the RS-2 shares ...\"** Choose **[Original text]**. Nothing done later, such as attaching a copy to a return, repairs a late election.\n7. **\"Your gain on the RS-1 shares ...\"** Choose the version that says the gain is **long-term, because your election started the holding period in February 2023**. Counting from vesting is right only without an election.\n8. **\"If you had left Ludwell in 2025 ...\"** Choose **your only loss would have been a capital loss for any part of the $3,000 you paid that Ludwell did not return**. No deduction is allowed for the $15,000 already reported.\n9. **\"The discount on your plan shares ...\"** Choose **[Delete Text]**. That adjustment belongs to incentive stock options, so every version is wrong.\n10. **\"If you had kept the shares ...\"** Choose **[Original text]**. By July 2, 2027, both tests are met. The grant-date discount is $24.00 - $20.40 = $3.60, less than the gain: $3.60 × 500 = $1,800.",
       "followups": [
-        "What is Cressida's basis in the 750 shares still to vest?",
-        "How do incentive stock options differ from purchase plan shares?",
-        "What if plan shares sell for less than their purchase price?"
+        "What if the RS-2 election had been mailed on time?",
+        "What if the second-offering shares had sold for $25?",
+        "What is Cressida's basis in the delivered RSU-1 shares?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00072.tbs-exhibits.v1",
+      "id": "TBS-TCP-00072.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Stock Award Summary.** For each award, find the date that sets the income: transfer, vesting, or delivery. Count the days from each transfer date to the date the election was mailed, for the first table and for the reply's paragraph on elections. The forfeiture terms are for the sentence about leaving Ludwell in 2025. Votes and dividends change no answer.\n\n**Employee Stock Purchase Plan Statement.** Measure each offering's sale date against the first day of the offering period and against the purchase date. The purchase price per share is what Cressida paid. Use the shares sold, not the shares bought, in the first table. The plan's 85% rule explains the prices, which are already worked out.\n\n**Ludwell Share Prices.** Match each value to the date you need: transfer, vesting, delivery, grant, or purchase. The note below the table gives the 2026 sale price. You will not need every date in the table. For the reply's last marked sentence, compare the new sale date with the grant date.",
+      "text": "**Stock Award Summary.** This gives the dates and terms for the first three rows of the table, and for the first three marked sentences in the reply.\n\n- **Transfer date and election date.** For each restricted stock award, count the days between the two.\n- **Vesting.** Note how many RS-2 shares vested in 2026. The others are not part of this year's return.\n- **Price paid.** It matters for the income, for the basis, and for what could be lost if shares are forfeited.\n- **The notes below the table.** The forfeiture terms are for the sentence about leaving Ludwell in 2025. The delivery note is for the units. Votes and dividends change no answer.\n\n**Employee Stock Purchase Plan Statement.** This is for the last two rows of the table, and for the last sentence in the reply.\n\n- **First day of the offering period and purchase date.** Measure both holding tests from these, separately for each offering.\n- **Purchase price per share.** The 85% formula has already been applied, so use the prices as given.\n- **Shares sold.** Use these, not the shares bought.\n\n**Ludwell Share Prices.** Look up a price only after you know which date you need.\n\n- **Dates that match an event.** Pair each one with a transfer, vesting, delivery, grant, or purchase. Some prices are there only to tempt you, such as a second date for the same award.\n- **The sale price.** It is the same for every share sold, so the differences come from basis and timing.\n- **The last marked sentence.** It changes only the sale date. Test the new date against both holding periods, then find the discount that goes with the result.",
       "followups": [
-        "How do I count the 30 days for the election?",
-        "When does the holding period start for each kind of award?",
-        "What makes a purchase plan sale qualifying?"
+        "Does an 83(b) election change total income over time?",
+        "What does the employer deduct when plan shares are sold?",
+        "How does the $100,000 limit on incentive stock options work?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00072.tbs-concept": 1,
-    "TBS-TCP-00072.tbs-steps": 1,
-    "TBS-TCP-00072.tbs-exhibits": 1
+    "TBS-TCP-00072.tbs-concept": 2,
+    "TBS-TCP-00072.tbs-steps": 2,
+    "TBS-TCP-00072.tbs-exhibits": 2
   }
 }

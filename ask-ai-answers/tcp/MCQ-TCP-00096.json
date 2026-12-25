@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00096.mcq-steps.v1",
+      "id": "MCQ-TCP-00096.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the salary.** $120,000.\n2. **Sort the reductions.** HSA and health FSA through the cafeteria plan: excluded from FICA wages. 401(k) deferral: still FICA wages.\n3. **Subtract the cafeteria plan amounts.** $120,000 - $4,000 - $2,000 = $114,000.\n4. **Leave the 401(k) in.** Medicare wages stay $114,000.\n5. **Check the other figure.** Income tax wages would be $114,000 - $20,000 = $94,000, which is the trap in the choices.\n\nAnswer: $114,000.\n\nWhen a stem asks for Medicare or Social Security wages, the 401(k) deferral stays in; when it asks for taxable wages, it comes out.",
+      "text": "1. **Starting point.** All of the $120,000 salary is Medicare wages unless a rule takes something out.\n2. **HSA and health FSA.** Amounts paid through a cafeteria plan are treated as benefits, not as pay, so they escape both income tax and FICA: $4,000 + $2,000 = $6,000.\n3. **401(k) deferral.** The $20,000 is pay that Sasha chose to save. Income tax on it waits until retirement, but Social Security and Medicare taxes are due now, so it stays in.\n4. **Medicare wages.** $120,000 - $6,000 = **$114,000**.\n5. **Compare with taxable wages.** For income tax the deferral also comes out: $114,000 - $20,000 = $94,000. The two amounts appear in different boxes of Form W-2.\n\nThe most common slip is to answer $94,000, the wages for income tax. Taking out only the 401(k) deferral gives $100,000, which has the rule backward.",
       "followups": [
         "What are Sasha's Social Security wages?",
         "How much Medicare tax does Sasha owe?",
-        "What if Sasha's HSA contribution were made directly?"
+        "What if Sasha paid the HSA contribution directly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00096.mcq-explain-choices": 1,
     "MCQ-TCP-00096.mcq-concept": 1,
-    "MCQ-TCP-00096.mcq-steps": 1
+    "MCQ-TCP-00096.mcq-steps": 2
   }
 }

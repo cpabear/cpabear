@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00936.mcq-concept.v2",
+      "id": "MCQ-AUD-00936.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A nonissuer report names every modification in its headings. An issuer report keeps its standard headings and changes the content inside, except when there is no opinion.\n\n| Report | Nonissuer first heading | Issuer first heading |\n|---|---|---|\n| Unmodified or unqualified | Opinion | Opinion on the Financial Statements |\n| Qualified (misstatement or scope) | Qualified Opinion | Opinion on the Financial Statements |\n| Adverse | Adverse Opinion | Opinion on the Financial Statements |\n| Disclaimer | Disclaimer of Opinion | Disclaimer of Opinion on the Financial Statements |\n\nSo only the disclaimer for uncounted inventories changes the heading. The others explain the matter in a paragraph after the opinion. See [Comparing the Reports](/aud/completing-the-audit-and-reporting/sample-audit-reports#comparing-the-reports).",
+      "text": "This question tests one of the layout differences between issuer and nonissuer modified reports: what happens to the section headings.\n\nIn plain English: the nonissuer report announces every modification in its headings. The issuer report keeps its standard headings and makes the changes inside the sections, except when there is no opinion at all.\n\n| Report | Nonissuer first heading | Issuer first heading |\n|---|---|---|\n| Unmodified or unqualified | Opinion | Opinion on the Financial Statements |\n| Qualified (misstatement or scope) | Qualified Opinion | Opinion on the Financial Statements |\n| Adverse | Adverse Opinion | Opinion on the Financial Statements |\n| Disclaimer | Disclaimer of Opinion | Disclaimer of Opinion on the Financial Statements |\n\nThe basis section follows the same pattern. In a nonissuer report it becomes Basis for Qualified Opinion, Basis for Adverse Opinion, or Basis for Disclaimer of Opinion. In an issuer report it stays Basis for Opinion except in a disclaimer, where it becomes Basis for Disclaimer of Opinion.\n\nSo among Bear's four issuer reports, the qualified reports (for a misstatement or a scope limitation) and the adverse report keep the standard heading and put the explanation in a paragraph after the opinion. Only the disclaimer for uncounted inventories changes the heading. See [Comparing the Reports](/aud/completing-the-audit-and-reporting/sample-audit-reports#comparing-the-reports).",
       "followups": [
         "Does a qualified issuer report change Basis for Opinion at all?",
         "What does the issuer disclaimer leave out?",
         "How can you tell the two issuer qualified reports apart?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00936.mcq-explain-choices": 1,
-    "MCQ-AUD-00936.mcq-concept": 2,
+    "MCQ-AUD-00936.mcq-concept": 3,
     "MCQ-AUD-00936.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "8389cc622a5e",
   "answers": [
     {
-      "id": "MCQ-AUD-01182.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01182.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"In our opinion, management's assertion about the schedule ... is fairly stated, in all material respects.\" That is the wording for reporting on management's assertion.\n\n**\"In our opinion, management's assertion about the schedule ... is fairly stated, in all material respects.\"** This is the answer. Management gave a written assertion, there was no material misstatement, and the firm chose to report on the assertion.\n\n**\"Based on our examination, we are not aware of any material modifications that should be made to management's assertion.\"** This is negative assurance, a review's wording. An examination gives an opinion.\n\n**\"In our opinion, the schedule presents fairly, in all material respects, the financial position of Bear Co. ...\"** This is audit wording. The schedule shows no financial position.\n\n**\"We express no opinion on management's assertion, because an examination opinion must address the schedule itself.\"** The premise is wrong. Only a material misstatement requires reporting directly on the subject matter.",
+      "text": "The answer is \"In our opinion, management's assertion about the schedule ... is fairly stated, in all material respects.\" When the practitioner reports on management's assertion, the opinion says the assertion is fairly stated, in all material respects.\n\n**\"In our opinion, management's assertion about the schedule ... is fairly stated, in all material respects.\"** This is the answer. Bear's management provided a written assertion that the schedule is presented in accordance with the criteria in Note 1, the examination found no material misstatements, and Honeycomb & Hollow chose to report on the assertion. An examination gives reasonable assurance, so the report says \"in our opinion,\" and the opinion addresses the assertion rather than the schedule.\n\n**\"Based on our examination, we are not aware of any material modifications that should be made to management's assertion.\"** \"Not aware of any material modifications\" is negative assurance, the language of a review. An examination gives reasonable assurance and expresses an opinion, whichever form the report takes.\n\n**\"In our opinion, the schedule presents fairly, in all material respects, the financial position of Bear Co. ...\"** This borrows the wording of a financial statement audit. A greenhouse gas schedule does not present financial position, and it is measured against the criteria in Note 1, not GAAP. It also reports on the schedule, while the firm chose to report on the assertion.\n\n**\"We express no opinion on management's assertion, because an examination opinion must address the schedule itself.\"** The premise is wrong. When management has provided a written assertion, the practitioner may report on either the assertion or the subject matter. Reporting directly on the subject matter is required only when the examination finds a material misstatement and the opinion is modified.",
       "followups": [
         "What would the opinion say on the schedule itself?",
         "What if the examination found a material misstatement?",
         "How would a review of the schedule be worded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01182.mcq-concept.v2",
+      "id": "MCQ-AUD-01182.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In an examination under AT-C 205, the practitioner gives reasonable assurance. With a written assertion, it may report on the subject matter or on the assertion:\n\n| Report on | Opinion sentence |\n|---|---|\n| The subject matter | \"In our opinion, the schedule ... is presented in accordance with the criteria set forth in Note 1, in all material respects.\" |\n| Management's assertion | \"In our opinion, management's assertion that the schedule ... is presented in accordance with the criteria ... is fairly stated, in all material respects.\" |\n\nThe choice is open only while the opinion is unmodified. If there is a material misstatement, the qualified or adverse opinion is stated directly on the subject matter.\n\nThe firm found none and chose the assertion. See [Examination Report](/aud/attestation-and-review-engagements/sample-accountant-reports#examination-report).",
+      "text": "This question tests the two ways an examination report can state its opinion. In an examination under AT-C 205, the practitioner measures a subject matter against criteria and gives reasonable assurance. When management has provided a written assertion about the subject matter, the practitioner may report on either one:\n\n| Report on | Opinion sentence |\n|---|---|\n| The subject matter | \"In our opinion, the schedule ... is presented in accordance with the criteria set forth in Note 1, in all material respects.\" |\n| Management's assertion | \"In our opinion, management's assertion that the schedule ... is presented in accordance with the criteria ... is fairly stated, in all material respects.\" |\n\nBoth give the same reasonable assurance. The choice between them is open only while the opinion is unmodified: if the practitioner finds a material misstatement, the report is qualified or adverse, and an assertion-based report must then report directly on the subject matter rather than on the assertion.\n\nHoneycomb & Hollow has a written assertion from Bear's management, found no material misstatements, and chose the assertion. So the opinion states that management's assertion is fairly stated, in all material respects. A review's negative wording and an audit's \"presents fairly ... financial position\" belong to other engagements. See [Examination Report](/aud/attestation-and-review-engagements/sample-accountant-reports#examination-report).",
       "followups": [
         "Why must a modified opinion address the subject matter directly?",
         "What three elements does every attestation report name?",
         "Does an examination give the same assurance as an audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01182.mcq-explain-choices": 2,
-    "MCQ-AUD-01182.mcq-concept": 2,
+    "MCQ-AUD-01182.mcq-explain-choices": 3,
+    "MCQ-AUD-01182.mcq-concept": 3,
     "MCQ-AUD-01182.mcq-remember": 1
   }
 }

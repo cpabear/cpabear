@@ -3,33 +3,33 @@
   "hash": "1d9647956b69",
   "answers": [
     {
-      "id": "MCQ-AUD-00136.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00136.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to document what was communicated, when, and to whom. Significant findings may be oral if the auditor judges that adequate, but an oral communication must be documented.\n\n**Document what was communicated, when, and to whom.** This is the answer.\n\n**Confirm the matters in writing within 60 days after release.** The 60-day limit applies to written communication of significant deficiencies and material weaknesses (AU-C 265).\n\n**Include the matters in management's representation letter.** That letter runs from management to the auditor, not from the auditor to the committee.\n\n**Nothing further, because the matters were discussed orally.** Oral communication is allowed here, but the file must still record it.",
+      "text": "The answer is to document what was communicated, when, and to whom. Significant findings, such as the auditor's views on the qualitative aspects of accounting practices and significant difficulties encountered, must be communicated in writing only when, in the auditor's judgment, oral communication would not be adequate. The partner judged oral communication adequate, so the discussion satisfies the communication requirement, but whenever a required matter is communicated orally, the auditor documents it.\n\n**Document what was communicated, when, and to whom.** This is the answer. The audit file must record the matters the partner discussed, the date of the meeting, and that they were communicated to Panda's audit committee.\n\n**Confirm the matters in writing within 60 days after release.** This borrows a deadline from a different requirement. The 60-day limit applies to the written communication of significant deficiencies and material weaknesses under AU-C 265. Significant findings may stay oral when the auditor judges oral communication adequate.\n\n**Include the matters in management's representation letter.** The representation letter is management's written confirmation to the auditor, so it runs in the opposite direction. It does not record what the auditor told the committee.\n\n**Nothing further, because the matters were discussed orally.** Communicating orally does satisfy the communication itself here, which makes this choice tempting. But the auditor must still document the communication in the audit file. An oral communication that leaves no trace in the file could not be shown to have happened.\n\nThe summary of corrected and uncorrected misstatements the partner presented is a supporting schedule for the meeting. It does not change what must be done about the matters discussed orally.",
       "followups": [
         "When must significant findings be communicated in writing?",
         "What materials does an audit committee meeting usually include?",
         "What does the summary of misstatements need to show?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00136.mcq-concept.v2",
+      "id": "MCQ-AUD-00136.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Some matters can be talked through, but the file must show the conversation happened.\n\n- **Significant findings**, such as views on accounting practices and significant difficulties, go in writing only if oral communication would not be adequate.\n- **Any required matter communicated orally** is documented: what, when, and to whom.\n- **Significant deficiencies and material weaknesses** always go in writing, within 60 days after release (AU-C 265).\n\nSo the partner may talk, but must record it.\n\nSee [Presentation Materials and Supporting Schedules](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#presentation-materials-and-supporting-schedules).",
+      "text": "This question tests the form of the auditor's communications with those charged with governance, and what the auditor does when it communicates orally. In plain English, some matters can be talked through rather than written up, but the audit file must still show that the conversation happened.\n\nThe rules:\n\n- **Significant findings** from the audit, such as the auditor's views on the qualitative aspects of the entity's accounting practices and significant difficulties encountered, must be communicated in writing when, in the auditor's judgment, oral communication would not be adequate. Otherwise they may be communicated orally.\n- **When the auditor communicates a required matter orally**, it documents what was communicated, when, and to whom.\n- **Significant deficiencies and material weaknesses** are different: under AU-C 265 they always go in writing, no later than 60 days after the report release date.\n\nThe meeting itself usually comes with prepared materials: a summary of the engagement terms, a short presentation of the audit plan, a packet of required communications, and supporting schedules such as a summary of corrected and uncorrected misstatements with their individual and aggregate effects.\n\nAt Panda, the partner presented the misstatement summary and discussed her views on accounting practices and the significant difficulties orally, judging that adequate. That choice is hers to make for these matters. What she cannot skip is recording, in the audit documentation, what she communicated, when, and to whom. See [Presentation Materials and Supporting Schedules](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#presentation-materials-and-supporting-schedules).",
       "followups": [
         "What if oral communication would not be adequate?",
         "Must significant deficiencies ever be communicated in writing?",
         "Who must receive the significant deficiency letter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00136.mcq-explain-choices": 2,
-    "MCQ-AUD-00136.mcq-concept": 2,
+    "MCQ-AUD-00136.mcq-explain-choices": 3,
+    "MCQ-AUD-00136.mcq-concept": 3,
     "MCQ-AUD-00136.mcq-remember": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "5f4b23d245bb",
   "answers": [
     {
-      "id": "MCQ-BAR-01298.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01298.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a $70,000 decrease. Count only what changes. Dropping Line T loses $400,000 of sales and saves $330,000 of costs.\n\n**$20,000 increase.** This treats the report's $20,000 loss as money Grizzly would stop losing. The facility costs and some engineers' salaries would continue.\n\n**$50,000 decrease.** This assumes all $30,000 of engineering goes away. Only $10,000 would be saved.\n\n**$70,000 decrease.** This is the answer. Grizzly saves $260,000 of variable costs, $60,000 of batch costs, and $10,000 of engineering, which is $70,000 less than the sales lost.\n\n**$80,000 decrease.** This saves no engineering cost, but $10,000 of it would go away with the line.",
+      "text": "The answer is a $70,000 decrease. In a keep-or-drop decision, only the costs that would actually go away are relevant, and allocated product-sustaining and facility-level costs often stay.\n\n**$20,000 increase.** This reads the report's $20,000 operating loss as the gain from dropping the line. That would be true only if every cost charged to Line T disappeared with it. The $70,000 of facility-level costs and $20,000 of the engineering salaries would remain and be carried by the other five lines.\n\n**$50,000 decrease.** This treats all $30,000 of engineering costs as avoidable: $400,000 - $260,000 - $60,000 - $30,000. Only $10,000 would be saved, because the engineers who move to other lines are still paid.\n\n**$70,000 decrease.** This is the answer. Grizzly gives up $400,000 of sales and saves $260,000 + $60,000 + $10,000 = $330,000 of costs, so income falls by $70,000.\n\n**$80,000 decrease.** This treats none of the engineering costs as avoidable: $400,000 - $260,000 - $60,000. Grizzly expects $10,000 of them to go away with the line.\n\n| Item | Lost or saved |\n|---|---:|\n| Sales lost | ($400,000) |\n| Variable costs saved | $260,000 |\n| Batch-level costs saved | $60,000 |\n| Engineering saved | $10,000 |\n| Change in operating income | ($70,000) |\n\nThe 12% floor space share does not matter, because the facility-level costs do not change whether or not Line T is made.",
       "followups": [
         "Why might an activity rate overstate the savings from dropping?",
         "Would the answer change if the freed space could be rented?",
         "Which levels of ABC cost are usually avoidable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01298.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01298.mcq-steps.v2",
+      "id": "MCQ-BAR-01298.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the sales lost.** $400,000.\n2. **Add up the costs saved.** $260,000 variable, $60,000 batch-level, and $10,000 of engineering make $330,000.\n3. **Leave out costs that stay.** The $70,000 of facility-level costs and $20,000 of engineers' salaries continue either way.\n4. **Subtract.** $400,000 lost - $330,000 saved = a **$70,000 decrease** in operating income.",
+      "text": "1. **List what is lost.** Dropping Line T gives up its sales: $400,000.\n2. **List what is saved.** Variable costs, $260,000; batch-level costs, which go away with the line, $60,000; the engineering that would be saved, $10,000. Total: $330,000.\n3. **Leave out what stays.** The $70,000 of facility-level costs and the $20,000 of salaries for engineers who move to other lines continue either way.\n4. **Net the two.** $400,000 - $330,000 = $70,000. Income falls, because Line T brings in more than its avoidable costs.\n5. **Check against the report.** The reported loss of ($20,000) plus the $90,000 of costs that stay is $70,000, the amount Line T contributes toward those costs.\n\nOperating income decreases by $70,000. On the exam, sort every cost in a keep-or-drop question into avoidable or not before you compute anything.",
       "followups": [
         "What if all the engineering costs would be saved?",
         "How would renting out the freed space change the decision?",
         "What is Line T's contribution margin?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01298.mcq-explain-choices": 2,
+    "MCQ-BAR-01298.mcq-explain-choices": 3,
     "MCQ-BAR-01298.mcq-concept": 1,
-    "MCQ-BAR-01298.mcq-steps": 2
+    "MCQ-BAR-01298.mcq-steps": 3
   }
 }

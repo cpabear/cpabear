@@ -6,46 +6,47 @@
       "hash": "a8f9380fd8ee",
       "answers": [
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.fund-entity-choice.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A venture fund is a pot of money that many investors fill and one team manages. The investors want the pot to be see-through for tax, as if each of them held the startups' stock directly. A partnership does that. A corporation would put a layer of tax between them and their gains.\n\nThe form also fits the people. The general partner makes the decisions, and the limited partners put in money and stay out of the way. And the partners can agree on almost any split of the profit, which a corporation's shares do not allow so easily.",
+          "id": "reg-venture-capital-and-emerging-growth-structures.fund-entity-choice.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A venture fund pools money from many investors and puts one team in charge of it. The investors want to be taxed as if each of them held the startups' stock directly. A partnership does that, and a corporation does not.\n\n- **One layer of tax.** The fund files Form 1065 but pays no income tax. Each partner reports a share of the gains, dividends, and interest from a Schedule K-1. A C corporation would pay its own tax first, and the investors would pay again on dividends.\n- **A clean split of roles.** The general partner chooses the investments. The limited partners supply most of the capital and stay out of daily operations. A management company, often an affiliate of the general partner, runs the fund for a fee.\n- **Flexible shares of profit.** The partners can agree to split profits differently from the way they put in money, which is how a manager can earn a share of the gains. An S corporation could not do this, because its shares must all have the same rights to profits.\n\nAn LLC can serve as well as a limited partnership, since it is taxed as a partnership unless it elects otherwise. What matters for tax is the partnership treatment, not the name.\n\nOn the exam, keep the two layers apart. The fund is usually a partnership, and the startup it invests in is usually a C corporation. A choice that swaps them, or that calls venture capital a type of entity, is wrong.",
           "followups": [
-            "Who are the limited partners, usually?",
-            "What does the management company do?",
-            "How are the managers paid?"
+            "Can an individual deduct a share of the management fee?",
+            "Are a limited partner's losses passive?",
+            "Why do startups choose the C corporation instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.fund-entity-choice.card-example.v1",
+          "id": "reg-venture-capital-and-emerging-growth-structures.fund-entity-choice.card-example.v3",
           "preset": "card-example",
-          "text": "Kodiak Ventures LP sells stock in a startup at a $1,000,000 gain. Under the partnership agreement, Ava, a limited partner, has a 10% share of it.\n\n**As a partnership,** the fund pays no income tax. Ava reports a $100,000 gain on her own return, and that is the only tax.\n\n**If the fund were a C corporation,** it would first pay 21%, or $210,000. Only $790,000 would be left for everyone, and Ava would be taxed again on her share when it was paid out as a dividend.",
+          "text": "Kodiak Ventures LP sells stock in a startup, held for four years, at a $1,000,000 gain and pays out everything it has. Ava, a limited partner, has a 10% share. Suppose her rate on long-term gains and qualified dividends is 20%.\n\n**The fund as a partnership:**\n\n1. The fund pays no income tax.\n2. Ava reports 10% × $1,000,000 = $100,000 of long-term gain.\n3. Her tax is $20,000, so she keeps **$80,000**.\n\n**The fund as a C corporation:**\n\n1. The fund first pays 21% × $1,000,000 = $210,000, which leaves $790,000.\n2. Ava's 10% arrives as a $79,000 dividend.\n3. Her tax is 20% × $79,000 = $15,800, so she keeps **$63,200**.\n\nThe extra layer costs her $16,800 on the same investment.\n\n**Change one fact.** The partnership agreement gives the general partner 20% of all gains. The other $800,000 goes to the limited partners, and Ava's 10% of that is $80,000. The partners could agree to this split without changing the kind of entity.",
           "followups": [
-            "What if the fund distributes nothing to Ava?",
+            "What if the fund distributed nothing to Ava?",
             "Would an S corporation have worked for the fund?",
-            "Can Ava deduct a share of the management fee?"
+            "What does Ava receive to prepare her return?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.fund-entity-choice.card-matters.v1",
+          "id": "reg-venture-capital-and-emerging-growth-structures.fund-entity-choice.card-matters.v2",
           "preset": "card-matters",
-          "text": "The investors who care most often pay no income tax at all, such as pension plans and charities. In a partnership, a $1,000,000 gain reaches them whole. Inside a C corporation, $210,000 of it would be gone before they saw a dollar, and they could not get it back.\n\nThe structure has a cost that taxable investors should know before they sign. They owe tax on their share of gains in the year the fund sells, whether or not it sends them any cash, and they have to wait for a Schedule K-1 before they can finish their own returns.",
+          "text": "Much of the money in venture funds comes from investors that pay no income tax, such as pension plans and university endowments. The choice of entity decides whether that advantage survives inside the fund.\n\nSuppose Ursa University's endowment holds a 10% interest in a fund that sells a startup at a $5,000,000 gain.\n\n- **Partnership fund:** the endowment's $500,000 share reaches it whole. The gain keeps its character as investment gain, which is generally not unrelated business income.\n- **C corporation fund:** the fund pays 21% × $5,000,000 = $1,050,000 first. The endowment's share of that tax is $105,000. Being exempt does not help, because the tax was the corporation's.\n\nA fund set up as a corporation would lose such investors before it raised any money.\n\nTaxable investors gain too, but they accept a cost. They owe tax on their share in the year of the sale, even if the fund keeps the cash. They also have to wait for a Schedule K-1 before they can finish their own returns. An investor who does not know this may file too early, leave the gain out, and have to amend.",
           "followups": [
-            "Why is a startup not set up this way?",
-            "Are a limited partner's losses usable?",
-            "Does the fund itself file a tax return?"
+            "What kinds of items are separately stated on the K-1?",
+            "Who manages the fund day to day?",
+            "Why do exempt investors avoid startups organized as LLCs?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-venture-capital-and-emerging-growth-structures.fund-entity-choice.card-plain": 1,
-        "reg-venture-capital-and-emerging-growth-structures.fund-entity-choice.card-example": 1,
-        "reg-venture-capital-and-emerging-growth-structures.fund-entity-choice.card-matters": 1
+        "reg-venture-capital-and-emerging-growth-structures.fund-entity-choice.card-example": 3,
+        "reg-venture-capital-and-emerging-growth-structures.fund-entity-choice.card-matters": 2,
+        "reg-venture-capital-and-emerging-growth-structures.fund-entity-choice.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "d8a2ae16776f",
       "answers": [
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.undistributed-fund-gain.card-plain.v1",
-          "preset": "card-plain",
-          "text": "For tax, a partnership is see-through. When the fund sells stock, each partner is treated as having sold a slice of it that same day. Whether the fund then mails out checks or keeps the money for the next investment makes no difference to the tax.\n\nThe kind of gain passes through as well. The fund held the stock for three years, so it is a long-term gain for everyone, even a partner who joined last year.",
+          "id": "reg-venture-capital-and-emerging-growth-structures.undistributed-fund-gain.card-detail.v1",
+          "preset": "card-detail",
+          "text": "For tax, the fund is see-through. When it sells stock, each partner is treated as having a share of that sale, and the tax follows the gain rather than the cash.\n\n**Why cash does not matter.** The partnership pays no income tax, so someone has to be taxed when the gain arises. If tax waited for a distribution, a fund could hold its profits for years and its partners would owe nothing.\n\n**Why the character stays.** Items that could be taxed differently on different partners' returns are separately stated. A capital gain goes to each partner as a capital gain. It is not blended with other income into one number.\n\n**Whose holding period.** The fund owned the stock, so its three years decide. The gain is long-term even for a partner who joined last year. In the same way, a gain on stock the fund held for eight months would be short-term even for a partner who has been in the fund for ten years.\n\n**No reduction for the management fee.** An individual partner's share of the fee is also separately stated, but it is an investment expense that gives an individual no deduction. So the partner reports the whole share of the gain, not the gain less the fee.\n\nOn the exam, three facts in a question like this may change nothing: the missing distribution, the date the partner joined, and the fee. Use the partner's percentage and the fund's holding period.",
           "followups": [
-            "What happens when the cash is finally distributed?",
-            "Is the partner's basis affected?",
-            "Can fund losses be deducted the same way?"
+            "What if the stock were qualified small business stock?",
+            "What other items does a venture fund state separately?",
+            "What return does the fund itself file?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.undistributed-fund-gain.card-steps.v1",
+          "id": "reg-venture-capital-and-emerging-growth-structures.undistributed-fund-gain.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the kind of gain, at the fund.** It held the stock for three years, more than one, so the gain is long-term.\n2. **Find the partner's share.** 5% × $2,000,000 = **$100,000**.\n3. **Ignore the missing cash.** The partner reports the $100,000 in the year of the sale, as a long-term capital gain.\n4. **Adjust basis.** The partner's outside basis goes up by $100,000, so the money is not taxed again when the fund pays it out.\n\nOne usual slip is to report nothing because nothing was received. Another is to measure the holding period from when the partner joined the fund.",
+          "text": "1. **Find the character at the fund.** The fund held the stock for three years, which is more than one year, so the gain is long-term. This is done first because the partner simply takes on the fund's answer.\n2. **Find the partner's share.** 5% × $2,000,000 = **$100,000**.\n3. **Decide the year.** The partner reports it for the year in which the fund sold the stock. The lack of a distribution does not delay it.\n4. **Put it on the return.** It is a $100,000 long-term capital gain, reported from Schedule K-1 and taxed at the partner's own capital gain rate.\n5. **Update the basis.** The partner's basis in the fund rises by $100,000, so the same money is not taxed again when it is paid out.\n\nAn easy mistake is to report $0 because no cash arrived. Another is to report the right amount as ordinary income, on the idea that anything on a Schedule K-1 is business income.",
           "followups": [
             "What if the fund had held the stock for ten months?",
-            "What if the stock were qualified small business stock?",
-            "Does a management fee reduce the $100,000?"
+            "Does the 5% share of the management fee reduce this?",
+            "What if the partner were a corporation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.undistributed-fund-gain.card-matters.v1",
+          "id": "reg-venture-capital-and-emerging-growth-structures.undistributed-fund-gain.card-matters.v2",
           "preset": "card-matters",
-          "text": "The partner has a tax bill and no money from the sale to pay it. At a 20% rate, $100,000 of gain costs $20,000, which has to come from somewhere else. Investors who do not plan for that may have to sell other assets, which is why many fund agreements promise distributions large enough to cover the tax.\n\nLeaving it off the return does not work. The fund files its Schedules K-1 with the IRS, so the missing $100,000 shows up in a matching notice. And a partner who forgets the increase in basis pays tax a second time when the cash arrives.",
+          "text": "Taxing partners as the income arises keeps a partnership from being used to put off tax. The cost is that a partner can owe tax without having received any money.\n\nFollow Priya, who invested $300,000 for a 5% interest and is taxed at 20% on long-term gains. Her share of this year's gain is $100,000.\n\n- **If she plans for it,** she sets aside $20,000 from other sources. Many fund agreements help by promising distributions large enough to cover the partners' tax.\n- **If she leaves it out** because no check came, the return understates her tax by $20,000. The fund sent the IRS a copy of her Schedule K-1, so the missing gain is easy to match, and she pays interest as well.\n\nThere is a second loss that no notice will point out. Reporting the gain raises her basis from $300,000 to $400,000. Suppose the fund later winds up and pays her $400,000 in cash. With the right basis, she has no further gain. If she forgot the increase, she reports $100,000 of gain again and pays a second $20,000 on money that was already taxed.",
           "followups": [
-            "What if the partner joined the fund last year?",
-            "How does the K-1 show this gain?",
-            "Would a C corporation fund change the timing?"
+            "Can Priya deduct her share of the fund's fee?",
+            "How are fund losses treated for a limited partner?",
+            "Would a C corporation fund have changed her timing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-venture-capital-and-emerging-growth-structures.undistributed-fund-gain.card-plain": 1,
-        "reg-venture-capital-and-emerging-growth-structures.undistributed-fund-gain.card-steps": 1,
-        "reg-venture-capital-and-emerging-growth-structures.undistributed-fund-gain.card-matters": 1
+        "reg-venture-capital-and-emerging-growth-structures.undistributed-fund-gain.card-steps": 3,
+        "reg-venture-capital-and-emerging-growth-structures.undistributed-fund-gain.card-matters": 2,
+        "reg-venture-capital-and-emerging-growth-structures.undistributed-fund-gain.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "663bda2c49ef",
       "answers": [
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.portfolio-company-entity.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Venture investors want better terms than the founders. If the company is sold for less than they hoped, they want their money back first. Preferred stock gives them that, and a C corporation can issue it freely.\n\nThey also want a company that anyone can own: funds, other corporations, foreign investors, employees with options. An S corporation has a short guest list and allows only one class of stock. A C corporation does pay tax on its own profit, but a young company with little or no profit does not feel that much.",
+          "id": "reg-venture-capital-and-emerging-growth-structures.portfolio-company-entity.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A startup's investors decide its form as much as its founders do. Venture investors want terms and flexibility that other entities do not offer.\n\n- **Preferred stock.** Investors want their money back before the founders if the company is sold for a low price. Preferred stock gives them that. An S corporation may have only one class of stock, so it cannot issue any.\n- **Any owner.** Funds, corporations, foreign investors, and tax-exempt organizations can all hold C corporation stock. An S corporation is closed to partnerships and corporations and limited to 100 shareholders.\n- **Income that stays put.** An LLC taxed as a partnership would pass business income to its owners. Tax-exempt and foreign investors want to avoid that. A corporation keeps the business income on its own return.\n- **Employee options.** Stock options are simple and familiar in a corporation and awkward in an LLC.\n\nThe price is a second layer of tax: the company pays on its profit, and shareholders pay on dividends and gains. This hurts less than it seems. A young company often has no profit, and qualified small business stock can free much of the shareholders' gain from tax.\n\n\"Delaware\" describes the state whose corporate law applies. It does not change the federal tax treatment, which is the same for a C corporation formed in any state.\n\nOn the exam, preferred stock or a fund as shareholder is the signal: the company must be a C corporation.",
           "followups": [
-            "Who can own stock in a C corporation?",
             "Can an LLC work in the early stages?",
-            "What tax benefit softens the second layer of tax?"
+            "What must stock satisfy to qualify for the exclusion?",
+            "What happens to an S election when a fund invests?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.portfolio-company-entity.card-example.v1",
+          "id": "reg-venture-capital-and-emerging-growth-structures.portfolio-company-entity.card-example.v2",
           "preset": "card-example",
-          "text": "Ava and Ben hold the common stock of Cub Robotics Inc., a C corporation. Kodiak Ventures LP invests $5,000,000 for preferred stock that is entitled to its $5,000,000 back before the common stock receives anything.\n\nThree years later, Cub is sold for $6,000,000. Kodiak takes the first $5,000,000, and $1,000,000 is left for the common stock.\n\nAs a C corporation, Cub could agree to those terms. If it had been an S corporation, selling this stock to this buyer would have ended its election twice over: a partnership is not an eligible shareholder, and preferred stock is a second class.",
+          "text": "Ava and Ben hold the common stock of Cub Robotics Inc., a C corporation. Kodiak Ventures LP invests $5,000,000 for preferred stock that is entitled to its $5,000,000 back before the common stock receives anything. Three years later, Cub is sold for $6,000,000.\n\n1. **Preferred first.** Kodiak takes $5,000,000.\n2. **Common next.** $6,000,000 - $5,000,000 = $1,000,000 is left for Ava and Ben.\n3. **Why the form allows it.** A C corporation may issue stock with different rights, and any kind of investor may own it, including a partnership.\n\nWithout the preference, Kodiak might have had to share the whole price with the founders and take back less than it put in. It would not have invested on those terms.\n\n**Change one fact.** Cub is an S corporation when Kodiak offers the money. Issuing this stock would end the S election for two reasons at once: a partnership is not an eligible shareholder, and preferred stock is a second class. Cub would become a C corporation the day the stock is issued.",
           "followups": [
-            "Could Cub also offer employees stock options?",
-            "How would the sale be taxed to Kodiak's partners?",
-            "What if Cub had been an LLC?"
+            "Could Cub also offer its employees stock options?",
+            "How would Kodiak's partners be taxed on the sale?",
+            "What if Cub had been an LLC taxed as a partnership?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.portfolio-company-entity.card-matters.v1",
+          "id": "reg-venture-capital-and-emerging-growth-structures.portfolio-company-entity.card-matters.v2",
           "preset": "card-matters",
-          "text": "Founders often start with an LLC or an S corporation because the early losses reach their own returns. When a venture fund offers money, the company usually has to become a C corporation first, and the lawyers' bill and the delay come at the worst moment.\n\nThere is a longer cost as well. Stock issued while the company is an S corporation never qualifies for the small business stock exclusion, even after it converts. A founder whose shares were issued too early can end up owing tax on a gain that the investors, with newer shares, exclude in full.",
+          "text": "The form a company takes on its first day can decide the founders' tax many years later, long before anyone has thought of a sale.\n\nSuppose Riley starts a software company as an S corporation, because its early losses will reach Riley's own return. Two years later, a venture fund invests, and the company becomes a C corporation. Everything goes well. Six years after that, the company is sold. Riley and an individual who bought new shares alongside the fund each have a $4,000,000 gain.\n\n- **The later investor** holds stock issued by a C corporation. If it meets the other requirements, the whole gain can be excluded.\n- **Riley** holds stock issued while the company was an S corporation. It never qualifies for the small business stock exclusion, even though the company converted. At a 20% rate, Riley owes 20% × $4,000,000 = $800,000.\n\nNo one made an error on a return. The cost came from choosing a form without asking what would follow. The early losses may still have been worth it, but Riley should have been able to compare the two.\n\nA delay is a smaller cost of the same kind. A company that has to change its form in the middle of a financing pays lawyers when it has the least time and money.",
           "followups": [
-            "What are the requirements for the exclusion?",
-            "Why do tax-exempt investors prefer a C corporation?",
-            "When does a startup do better as an LLC?"
+            "Which businesses cannot issue qualifying stock?",
+            "How long must the later investor hold the shares?",
+            "Why do funds insist on preferred stock?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-venture-capital-and-emerging-growth-structures.portfolio-company-entity.card-plain": 1,
-        "reg-venture-capital-and-emerging-growth-structures.portfolio-company-entity.card-example": 1,
-        "reg-venture-capital-and-emerging-growth-structures.portfolio-company-entity.card-matters": 1
+        "reg-venture-capital-and-emerging-growth-structures.portfolio-company-entity.card-example": 2,
+        "reg-venture-capital-and-emerging-growth-structures.portfolio-company-entity.card-matters": 2,
+        "reg-venture-capital-and-emerging-growth-structures.portfolio-company-entity.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "8ccaaf246862",
       "answers": [
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.qsbs-exclusion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Congress wants people to put money into young companies and leave it there. The reward grows with patience: sell qualifying stock after three years, and half of the gain is tax free. Wait for the fourth year, and it is three-quarters. After five, all of it is, up to a cap.\n\nThe cap keeps the reward from being unlimited on a single company. And someone who sells early pays up to 28% on the part that is not excluded, more than the usual top rate of 20% on long-term gains.",
+          "id": "reg-venture-capital-and-emerging-growth-structures.qsbs-exclusion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Congress wants people to put money into young companies and leave it there, so the reward grows with time: half of the gain is free of tax after three years, three-quarters after four, and all of it after five. A sale before three years gets no exclusion.\n\n**The cap.** For each company, the gain that can qualify is limited to the greater of two amounts: $15 million (indexed after 2026), less eligible gain from that company in earlier years, or 10 times the basis of the shares sold that year. The percentage applies to the gain within the cap.\n\n**The 28% rate.** Gain left in income only because the exclusion is 50% or 75% is taxed at up to 28%, not the usual top rate of 20%. The early seller still comes out ahead. At three years, 28% on half of the gain is 14% of the whole. Gain above the cap is different: it is regular long-term gain, taxed at up to 20%.\n\n**The dividing date.** Everything here is for stock acquired after July 4, 2025. Older stock follows the earlier rule. It gets nothing unless held for more than five years, and it has a $10 million cap. The date of the sale does not move stock from one rule to the other.\n\nOn the exam, write down three things before you compute: the date the stock was acquired, the holding period, and the cap. A question with a sale after four years is usually testing the first of these.",
           "followups": [
-            "How large is the cap?",
-            "What about stock acquired before July 5, 2025?",
-            "Which stock qualifies?"
+            "What five tests must the stock meet?",
+            "Can a corporation claim the exclusion?",
+            "Do partners in a venture fund get the exclusion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.qsbs-exclusion.card-example.v1",
+          "id": "reg-venture-capital-and-emerging-growth-structures.qsbs-exclusion.card-example.v2",
           "preset": "card-example",
-          "text": "Mira pays $200,000 for newly issued stock that meets all the requirements and was acquired after July 4, 2025. Mira later sells it for $1,200,000, a gain of $1,000,000, which is under the cap.\n\n| Held at least | Excluded | Taxable | Tax at 28% at most |\n|---|---:|---:|---:|\n| 3 years | $500,000 | $500,000 | $140,000 |\n| 4 years | $750,000 | $250,000 | $70,000 |\n| 5 years | $1,000,000 | $0 | $0 |\n\nEach extra year of waiting cuts the largest possible tax by $70,000.",
+          "text": "Mira pays $200,000 for newly issued stock, acquired after July 4, 2025, that meets every requirement. She later sells it for $1,200,000. The gain is $1,000,000, far below the cap. The result depends on how long she waited:\n\n| Held at least | Excluded | Taxable | Tax at 28% at most |\n|---|---:|---:|---:|\n| 3 years | $500,000 | $500,000 | $140,000 |\n| 4 years | $750,000 | $250,000 | $70,000 |\n| 5 years | $1,000,000 | $0 | $0 |\n\nEach extra year cuts the largest possible tax by $70,000.\n\n**Change one fact.** Mira sells after five years at a gain of $20,000,000. Now the cap matters. It is the greater of $15,000,000 (before indexing) or 10 × $200,000 = $2,000,000, so $15,000,000 qualifies, and all of that is excluded. The other $5,000,000 is regular long-term gain, taxed at up to 20%, or $1,000,000.",
           "followups": [
-            "What if Mira sold after only two years?",
-            "What if the gain were $20,000,000?",
+            "What if Mira had sold after two years?",
+            "What if Mira's basis had been $3,000,000?",
             "What if a venture fund held the stock for Mira?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.qsbs-exclusion.card-matters.v1",
+          "id": "reg-venture-capital-and-emerging-growth-structures.qsbs-exclusion.card-matters.v2",
           "preset": "card-matters",
-          "text": "A sale a few weeks too early can cost a fortune. On a $1,000,000 gain, selling just before the fifth anniversary instead of just after it can mean up to $70,000 of tax that would have been zero.\n\nThe date the stock was acquired matters as much as the date of sale. Stock acquired before July 5, 2025, follows the older rule, which gives nothing until it has been held for more than five years. An investor who sells such stock after four years, expecting 75%, owes tax on the whole gain. At 20% of $1,000,000, that is $200,000.",
+          "text": "Few tax rules put so much money on a date. The exclusion exists to draw patient investors to small companies, and it pays them only if they check two dates: when they acquired the stock and when they sell.\n\n**The sale date.** Suppose Kai has a $2,000,000 gain on stock acquired in 2026 and accepts an offer that closes three weeks before the fifth anniversary. The exclusion is 75%, so $500,000 is taxed at up to 28%, or $140,000. Three weeks later, the tax would have been zero. A closing date is often easy to move before the contract is signed and impossible to move afterward.\n\n**The acquisition date.** Suppose Noor bought similar stock in May 2025 and sells it after four years, also at a $2,000,000 gain, expecting to exclude 75%. Older stock gets nothing until it has been held for more than five years. The whole gain is taxable, and at 20% that is $400,000. A return that claims the 75% understates income by $1,500,000.\n\nBoth investors held good stock in good companies. An adviser who had asked for the purchase documents before the sale, rather than at tax time, could have saved each of them the money.",
           "followups": [
-            "How is the dollar cap reduced by earlier sales?",
-            "Can a corporation claim the exclusion?",
-            "Can partners in a fund claim the exclusion?"
+            "How do earlier sales reduce the dollar cap?",
+            "What rate applies to gain above the cap?",
+            "Which companies can issue qualifying stock?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-venture-capital-and-emerging-growth-structures.qsbs-exclusion.card-plain": 1,
-        "reg-venture-capital-and-emerging-growth-structures.qsbs-exclusion.card-example": 1,
-        "reg-venture-capital-and-emerging-growth-structures.qsbs-exclusion.card-matters": 1
+        "reg-venture-capital-and-emerging-growth-structures.qsbs-exclusion.card-example": 2,
+        "reg-venture-capital-and-emerging-growth-structures.qsbs-exclusion.card-matters": 2,
+        "reg-venture-capital-and-emerging-growth-structures.qsbs-exclusion.card-detail": 1
       }
     },
     {
@@ -194,37 +198,37 @@
       "hash": "a2a1a5baa564",
       "answers": [
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-plain.v2",
-          "preset": "card-plain",
-          "text": "The exclusion rewards people who put new money into small operating companies. So you must buy the shares from the company itself, which must be a C corporation and small when it issues them. It may grow later. Most of its assets must be used in a qualified business. And the holder cannot be a corporation.",
+          "id": "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-detail.v2",
+          "preset": "card-detail",
+          "text": "The exclusion rewards people who put new money into small operating companies. Each test checks one part of that sentence.\n\n1. **C corporation at issuance.** The company must be a C corporation on the day it issues the shares, and it must stay one for substantially all of the time the holder owns them. Stock issued by an S corporation never qualifies, even if the company converts later.\n2. **Original issuance.** The money, property, or services must go to the company. Buying from another shareholder gives the company nothing, so it earns no exclusion.\n3. **Small at issuance.** Gross assets cannot exceed $75 million when the stock is issued ($50 million for stock issued before July 5, 2025). The company may grow far beyond that afterward without harming shares already issued.\n4. **Active, qualified business.** At least 80% of the assets must be used in a qualified business. Some fields, such as professional services and banking, are excluded.\n5. **Noncorporate holder.** A corporation gets no exclusion. A partnership can hold the stock, and the exclusion passes through to its noncorporate partners, but only to those who held their interests when the partnership bought the stock.\n\nTests 2 and 3 are settled on the issue date. Tests 1 and 4 also look at the company while the holder owns the stock.\n\nPassing all five makes the stock eligible. The holding period and the cap then decide how much gain is excluded. Exam questions may describe a stock that has been held long enough and hide the failure in how it was acquired.",
           "followups": [
-            "What is the gross assets limit?",
-            "Which businesses do not qualify?",
-            "Can stock received for services qualify?"
+            "Which professional services are on the excluded list?",
+            "How is the cap on excluded gain computed?",
+            "What holding periods give a partial exclusion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-example.v1",
+          "id": "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Robotics Inc. is a small C corporation that makes robots, and its stock meets the company-level tests. Riley buys 1,000 newly issued shares from Panda for $50,000. Two years later, Riley sells 400 of them to Sam.\n\nSam holds the 400 shares for six years and sells at a gain. **No exclusion:** Sam bought them from Riley, not from Panda.\n\nRiley keeps the other 600 for more than five years. **They qualify,** even if Panda has grown far past the asset limit by then, because size is tested when the stock is issued.",
+          "text": "Panda Robotics Inc. is a small C corporation that makes robots, and its stock meets the company-level tests. Riley buys 1,000 newly issued shares from Panda for $50,000. Two years later, Riley sells 400 of them to Sam. Six years after that, both sell their shares at a gain.\n\n1. **Sam's 400 shares.** Sam held them for six years, long enough. But they came from Riley, not from Panda, so they fail the original issuance test. **No exclusion.**\n2. **Riley's 600 shares.** Riley got them from Panda and held them for eight years. They **qualify**, even if Panda has grown far past the asset limit by then, because size is tested when the stock is issued.\n\nThe shares are identical. Only the way each person acquired them differs.\n\n**Change one fact.** Sam buys 400 newly issued shares from Panda instead, while Panda is still under the limit. Panda received the money, so Sam's shares now pass the test and qualify after the same six years.",
           "followups": [
-            "Did Riley get any exclusion on the 400 shares?",
-            "What if the buyer had been a C corporation?",
-            "What if Panda had started as an S corporation?"
+            "Did Riley get an exclusion on the 400 shares sold early?",
+            "What if Sam had bought through a corporation?",
+            "What if Panda had been an S corporation at first?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-matters.v2",
+          "id": "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-matters.v3",
           "preset": "card-matters",
-          "text": "Most of these tests are settled on the day the shares are issued, and nothing done at the time of sale can fix them. An early investor with a $3,000,000 gain after five years pays nothing if the stock qualifies and $600,000 at 20% if it does not.\n\nSo the evidence has to be gathered early: the company's balance sheet on the issue date, proof that the shares came from the company, and the type of entity it was that day. Founders who began as an S corporation learn at the exit that their first shares can never qualify, even if the company converted years ago.",
+          "text": "Most of the tests are settled on the day the shares are issued, so an investor who asks about them at the sale is years too late to change the answer.\n\nSuppose two individuals invest in Grizzly Batteries Inc., a C corporation. Lou buys new shares when its gross assets are $20 million. Quinn buys new shares three years later, when they are $90 million, which is over the $75 million limit. Each holds for more than five years, and each has a $3,000,000 gain.\n\n- **Lou** excludes all of it and owes nothing.\n- **Quinn** excludes nothing. At a 20% rate, the tax is $600,000.\n\nQuinn may still be glad to have invested. But if Quinn's plan counted on the exclusion, the return after tax is $600,000 lower than expected. If the return claims it anyway, Quinn owes the $600,000 with interest.\n\nLou has a different risk: proof. Eight years later, Lou has to show that the company was under the limit, was a C corporation, and issued the shares itself. By then, the first accountant may be gone. The time to ask for the balance sheet and the stock purchase agreement is the week the shares are bought.",
           "followups": [
-            "How long must the stock be held?",
-            "How much gain can be excluded?",
-            "What if a partnership holds the stock?"
+            "What was the asset limit for older stock?",
+            "Does it matter how large Grizzly is at the sale?",
+            "What business activities would disqualify Grizzly?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -232,8 +236,9 @@
       ],
       "versions": {
         "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-plain": 2,
-        "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-example": 1,
-        "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-matters": 2
+        "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-example": 2,
+        "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-matters": 3,
+        "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-detail": 2
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "8a343f189d98",
       "answers": [
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.qsbs-qualified-business.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Congress aimed the break at companies that need outside money to make or develop something. The robotics company does: it needs machines, parts, and years of work before it earns much.\n\nA law firm mostly sells the skill of its people. A bank deals in money. Restaurants, hotels, and farms were left out by name. The 80% test adds a second check, on what the company does with its assets: one that calls itself a manufacturer but keeps much of its money in investments is not using enough of it in the business.",
+          "id": "reg-venture-capital-and-emerging-growth-structures.qsbs-qualified-business.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Congress aimed the break at companies that need outside money to make or develop something. A robotics manufacturer needs machines, parts, and years of work before it earns much. The businesses left out either depend mostly on people's skills or money, or were excluded by name.\n\n**What does not qualify:**\n\n- **Professional services:** health, law, accounting, engineering, and consulting. The main asset is the skill of the people.\n- **Financial businesses:** banking and investing.\n- **Farming.**\n- **Hotels and restaurants.**\n\n**The 80% test.** Being in the right line of business is not enough. At least 80% of the corporation's assets must be used in it. A manufacturer that keeps a third of its assets in unrelated investments fails, although what it makes is fine.\n\nSo there are two questions, and a company has to pass both: what is the business, and how are the assets used? A law firm fails the first question however it uses its assets.\n\nLook at what the company sells, not at the skills of its staff. A company full of engineers that sells robots is a manufacturer. A firm of engineers that sells designs and advice is a professional service.\n\nThis is only one of the tests. The robotics maker must also be a C corporation, be small enough when it issues the stock, and issue the shares directly to a holder who is not a corporation.",
           "followups": [
-            "Would a software company qualify?",
-            "Does an engineering firm qualify?",
-            "Would an accounting firm qualify?"
+            "What is the gross assets limit?",
+            "How long must the stock be held?",
+            "Can stock received for services qualify?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.qsbs-qualified-business.card-example.v1",
+          "id": "reg-venture-capital-and-emerging-growth-structures.qsbs-qualified-business.card-example.v2",
           "preset": "card-example",
-          "text": "Two companies each make sensors, a qualified business, and each has $10,000,000 of assets.\n\n**Polar Sensors** uses $9,000,000 in its factory, equipment, and inventory. That is 90%, so it passes the 80% test.\n\n**Grizzly Sensors** uses $6,000,000 in the business and keeps $4,000,000 in a portfolio of stocks it holds as a long-term investment. That is 60%, so it fails, although it makes the same product.\n\nA third company that advises sensor makers would fail however it used its assets, because consulting is not a qualified business.",
+          "text": "Two C corporations each make sensors, and each has $10,000,000 of assets.\n\n**Polar Sensors** uses $9,000,000 in its factory, equipment, and inventory.\n\n1. Making sensors is a qualified business.\n2. $9,000,000 ÷ $10,000,000 = 90%, which is above 80%.\n3. It **passes**.\n\n**Grizzly Sensors** uses $6,000,000 in the business and keeps $4,000,000 in a portfolio of stocks as a long-term investment.\n\n1. The business is the same.\n2. $6,000,000 ÷ $10,000,000 = 60%, which is below 80%.\n3. It **fails**.\n\nShareholders of the two companies could earn the same gain, and only Polar's could exclude it, if the other tests are met.\n\n**Change one fact.** Polar stops making sensors and uses the same 90% of its assets to advise other sensor makers. Consulting is on the excluded list, so Polar now fails too. Passing the asset test does not help a business of the wrong kind.",
           "followups": [
             "What if Grizzly used $8,500,000 in the business?",
-            "What if Grizzly sold its stock portfolio?",
-            "Do all the other tests still apply?"
+            "What if Polar were an S corporation?",
+            "Would a chain of restaurants pass if it used 100%?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.qsbs-qualified-business.card-matters.v1",
+          "id": "reg-venture-capital-and-emerging-growth-structures.qsbs-qualified-business.card-matters.v2",
           "preset": "card-matters",
-          "text": "Two investments that look alike can be taxed very differently. Someone who backs a maker of medical devices and someone who backs a chain of clinics may each earn a $1,000,000 gain after more than five years. The first may exclude all of it. The second, whose company performs health services, may owe $200,000 at a 20% rate.\n\nThe test can also be lost along the way. A startup that raises far more than it needs and parks the money in investments can fall below 80%, and its shareholders lose a benefit they had been counting on, because of a decision they did not make.",
+          "text": "Two investments that look alike can be taxed very differently, and the difference is seldom visible in a sales pitch.\n\nSuppose Drew invests in two new C corporations in the same field. One makes a device that monitors heart rhythms. The other runs clinics that treat heart patients. After six years, Drew sells both, each at a $1,000,000 gain.\n\n- **The device maker** is a manufacturer. If the stock meets the other tests, Drew excludes the whole gain.\n- **The clinics** perform health services, which do not qualify. At a 20% rate, Drew owes $200,000.\n\nIf Drew's preparer sees two \"medical startups\" and excludes both gains, the return understates tax by $200,000.\n\nThe test can also be lost along the way. Suppose the device maker raises far more money than it needs and leaves it for years in stocks and bonds. If the assets used in the business fall below 80%, its shareholders can lose the exclusion because of a decision they had no part in. That is why early investors often ask a company to promise, in the purchase agreement, that it will watch the test.",
           "followups": [
-            "Is there a limit on company size?",
-            "Which professional services are excluded?",
-            "How much gain can be excluded per company?"
+            "What other tests must the device maker's stock meet?",
+            "How much gain could Drew exclude for one company?",
+            "Does the 28% rate apply to the clinics' gain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-venture-capital-and-emerging-growth-structures.qsbs-qualified-business.card-plain": 1,
-        "reg-venture-capital-and-emerging-growth-structures.qsbs-qualified-business.card-example": 1,
-        "reg-venture-capital-and-emerging-growth-structures.qsbs-qualified-business.card-matters": 1
+        "reg-venture-capital-and-emerging-growth-structures.qsbs-qualified-business.card-example": 2,
+        "reg-venture-capital-and-emerging-growth-structures.qsbs-qualified-business.card-matters": 2,
+        "reg-venture-capital-and-emerging-growth-structures.qsbs-qualified-business.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "449ae35c98a2",
       "answers": [
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.s-corporation-and-venture-investors.card-plain.v1",
-          "preset": "card-plain",
-          "text": "S status is a deal for simple companies: owners who are people, or close to it, and shares that are all alike. A venture fund wants the opposite on both counts. It is a partnership, so it is not allowed to be an owner, and it wants shares that get paid before everyone else's.\n\nEither one alone would end the election. Giving the fund ordinary common stock would not save it, and neither would selling the preferred stock to an individual.",
+          "id": "reg-venture-capital-and-emerging-growth-structures.s-corporation-and-venture-investors.card-detail.v1",
+          "preset": "card-detail",
+          "text": "S status is meant for simple companies: a limited number of owners, nearly all of them individuals, holding shares that are all alike. A venture investment breaks that in two ways, and either one alone is enough.\n\n- **The owner.** Shareholders of an S corporation must be individuals, certain trusts and estates, or certain exempt organizations. A partnership is not on the list, and neither is a corporation. It does not matter that all of the fund's partners are eligible people. The shareholder is the fund.\n- **The stock.** All shares must have the same rights to distributions and to the proceeds if the company is liquidated. Preferred stock is paid first, so it is a second class. Common shares that differ only in voting rights are still one class.\n\nSo changing one term does not save the election. Common stock issued to the fund ends it because of the owner. Preferred stock issued to an individual ends it because of the stock.\n\nThe election ends on the day the disqualifying event happens, not at year-end. The company becomes a C corporation from that day, without anyone filing a form to say so.\n\nThe 100-shareholder limit is a separate test. One fund would not break it by number, but employees with shares and later investors might.\n\nOn the exam, a venture investor in an S corporation nearly always means termination. A choice saying that the company \"may keep its election if all shareholders consent\" confuses making an election with staying eligible.",
           "followups": [
-            "On what date does the election end?",
-            "Can the company elect S status again later?",
-            "What does the company become instead?"
+            "What entity type fits the company after the investment?",
+            "Why do venture investors want preferred stock?",
+            "Could an LLC take the fund's money instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.s-corporation-and-venture-investors.card-example.v1",
+          "id": "reg-venture-capital-and-emerging-growth-structures.s-corporation-and-venture-investors.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. is a calendar-year S corporation owned by Ava and Ben. On June 1, it issues preferred stock to Kodiak Ventures LP for $2,000,000.\n\nThe S election ends that day. Bear's S year runs from January 1 through May 31, and its C year begins on June 1. From then on, Bear pays tax on its own income.\n\nSuppose Kodiak had bought common stock instead: the election still ends, because a partnership cannot be a shareholder. Suppose Ava had bought the preferred stock: it still ends, because there are two classes of stock.",
+          "text": "Bear Co. is a calendar-year S corporation owned by Ava and Ben. On June 1, it issues preferred stock to Kodiak Ventures LP for $2,000,000.\n\n1. **Is the holder eligible?** No. Kodiak is a partnership.\n2. **Is there one class of stock?** No. The preferred stock is paid before the common.\n3. **Result.** The election **terminates on June 1**. Bear's S year runs from January 1 through May 31, and its C year begins on June 1.\n4. **Who is taxed?** Income assigned to the S year goes to Ava and Ben. Income after that is taxed to Bear itself at 21%.\n\n**Change one fact.** Kodiak buys common stock with the same rights as everyone else's. The second problem is gone, but the first remains, so the election still ends on June 1. Bear could keep it only by finding eligible investors, such as individuals, who will accept the same common stock that Ava and Ben hold.",
           "followups": [
-            "How is Bear's income split for the year?",
-            "What if 100 new individuals had invested instead?",
-            "Could the partners in Kodiak invest directly?"
+            "What if the preferred stock had gone to Ava instead?",
+            "What if 100 new individuals had each bought common stock?",
+            "Would nonvoting common stock have been a problem?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.s-corporation-and-venture-investors.card-matters.v1",
+          "id": "reg-venture-capital-and-emerging-growth-structures.s-corporation-and-venture-investors.card-matters.v2",
           "preset": "card-matters",
-          "text": "For founders, the first loss is the losses. A startup that burns $800,000 in the year after the investment can no longer pass that through to the founders' returns. It stays in the corporation, to be used only if the company makes money later.\n\nGoing back is not easy either, since the company generally has to wait five tax years to elect again and would first have to be rid of the fund and the preferred stock. None of this makes the deal a bad one. But founders should decide to give up S status, not find out from their tax preparer that they already have.",
+          "text": "The limits keep S corporations simple enough to tax through their owners' returns. Founders who sign a term sheet without knowing them lose S status without deciding to.\n\nSuppose Ava and Ben own a startup half each. A venture fund buys preferred stock on January 1, and the company then loses $800,000 during the year. Before the investment, each founder could have deducted half of such a loss, within the basis and other loss limits.\n\n- **What they do:** no one tells the preparer that the shareholders have changed, so the company files as an S corporation, and each founder deducts $400,000.\n- **What is right:** the company has been a C corporation since January 1. The loss stays inside it and can be used only against its own later profits.\n\nIn a 35% bracket, each founder has understated tax by 35% × $400,000 = $140,000, and each pays it back with interest while the startup is still losing money.\n\nGoing back is hard. The company would have to buy out the fund, retire the preferred stock, and generally wait five years before it could elect again. The investment may still be a good deal. The founders should give up S status by choice, after counting what it was worth.",
           "followups": [
-            "What structure fits the company now?",
-            "Does the founders' old stock qualify for the exclusion?",
-            "Why don't funds accept S corporation terms?"
+            "Can the founders' older shares qualify for the exclusion?",
+            "What form do venture funds usually take themselves?",
+            "Why is a C corporation easier for foreign investors?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-venture-capital-and-emerging-growth-structures.s-corporation-and-venture-investors.card-plain": 1,
-        "reg-venture-capital-and-emerging-growth-structures.s-corporation-and-venture-investors.card-example": 1,
-        "reg-venture-capital-and-emerging-growth-structures.s-corporation-and-venture-investors.card-matters": 1
+        "reg-venture-capital-and-emerging-growth-structures.s-corporation-and-venture-investors.card-example": 2,
+        "reg-venture-capital-and-emerging-growth-structures.s-corporation-and-venture-investors.card-matters": 2,
+        "reg-venture-capital-and-emerging-growth-structures.s-corporation-and-venture-investors.card-detail": 1
       }
     }
   ]

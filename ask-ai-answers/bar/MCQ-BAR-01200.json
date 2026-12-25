@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01200.mcq-steps.v1",
+      "id": "MCQ-BAR-01200.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Net the property taxes.** $5,000,000 × 2% = $100,000 uncollectible, so $5,000,000 - $100,000 = $4,900,000.\n2. **Remove property taxes not available.** $4,900,000 - $200,000 = $4,700,000. Check: $4,500,000 + $200,000 = $4,700,000.\n3. **Net the fines.** $400,000 × 20% = $80,000 uncollectible, so $400,000 - $80,000 = $320,000.\n4. **Remove fines not available.** $320,000 - $40,000 = $280,000. Check: $250,000 + $30,000 = $280,000.\n5. **Total.** $4,700,000 + $280,000 = $4,980,000.\n\nThe answer is $4,980,000.\n\nOn the exam, run every imposed revenue through the same two filters in the fund: net of uncollectibles, then available. Skipping the second filter for one item is the usual slip.",
+      "text": "1. **Two tests.** Both are imposed revenues. In the general fund, each counts only if it is expected to be collected and is available, which means in hand within 60 days after year-end.\n2. **Property taxes, net.** $5,000,000 × 98% = $4,900,000.\n3. **Property taxes, available.** The $200,000 expected later in Year 3 comes too late: $4,900,000 - $200,000 = $4,700,000.\n4. **Fines, net.** $400,000 × 80% = $320,000.\n5. **Fines, available.** The $40,000 expected later also comes too late: $320,000 - $40,000 = $280,000.\n6. **Total revenue.** $4,700,000 + $280,000 = **$4,980,000**. The $240,000 left out is a deferred inflow of resources.\n\nThe most common slip is to test the property taxes for availability but not the fines, which gives $5,020,000. The reverse gives $5,180,000. Skipping the test for both gives $5,220,000, the government-wide amount.",
       "followups": [
-        "What is the government-wide total for these revenues?",
         "What if all the fines were collected within 60 days?",
-        "How much is reported as deferred inflows at year-end?"
+        "When does the general fund recognize the deferred amounts?",
+        "When does the county recognize a fine as receivable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01200.mcq-explain-choices": 1,
     "MCQ-BAR-01200.mcq-concept": 1,
-    "MCQ-BAR-01200.mcq-steps": 1
+    "MCQ-BAR-01200.mcq-steps": 2
   }
 }

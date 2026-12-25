@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00862.mcq-concept.v2",
+      "id": "MCQ-BAR-00862.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A governmental fund reports only current financial resources and the liabilities paid from them. **Long-term debt** is not a fund liability, so the cash received is an **other financing source**. **Short-term debt**, repaid from current resources, is a fund liability, and the cash is not a financing source.\n\n| Transaction | General fund treatment |\n|---|---|\n| Tax anticipation notes issued, $600,000 | Cash and notes payable both increase |\n| Tax anticipation notes repaid, $600,000 | Cash and notes payable both decrease |\n| Interest on the notes, $18,000 | Expenditure |\n| Five-year note, $400,000 | Other financing source |\n| Transfer in, $250,000 | Other financing source |\n\nThe note entries:\n\n```journal\nMarch, Year 2\nDr. Cash[a] 600,000\nCr. Tax Anticipation Notes Payable[l] 600,000\n```\n\n```journal\nSeptember, Year 2\nDr. Tax Anticipation Notes Payable[l] 600,000\nDr. Expenditures: Interest[xp] 18,000\nCr. Cash[a] 618,000\n```\n\nSee [Short-Term Notes](/bar/governmental-financial-statements/governmental-funds-financial-statements#short-term-notes).",
+      "text": "This question tests why a governmental fund treats short-term and long-term borrowing differently.\n\nA governmental fund reports only current financial resources and the liabilities that will be paid from them. **Long-term debt** will be repaid over years, from future resources, so it is not a fund liability. It is reported only government-wide, and the cash the fund receives shows up as an **other financing source**. **Short-term debt**, such as a tax anticipation note, will be repaid from the fund's current resources, often within months, so it is a **fund liability**, and the cash received is not a financing source at all.\n\n| Transaction | General fund treatment |\n|---|---|\n| Tax anticipation notes issued, $600,000 | Cash and notes payable both increase |\n| Tax anticipation notes repaid, $600,000 | Cash and notes payable both decrease |\n| Interest on the notes, $18,000 | Expenditure |\n| Five-year note, $400,000 | Other financing source |\n| Transfer in, $250,000 | Other financing source |\n\nThe tax anticipation notes in entries:\n\n```journal\nMarch, Year 2\nDr. Cash[a] 600,000\nCr. Tax Anticipation Notes Payable[l] 600,000\n```\n\n```journal\nSeptember, Year 2\nDr. Tax Anticipation Notes Payable[l] 600,000\nDr. Expenditures: Interest[xp] 18,000\nCr. Cash[a] 618,000\n```\n\nOther financing sources are $400,000 + $250,000 = $650,000. See [Short-Term Notes](/bar/governmental-financial-statements/governmental-funds-financial-statements#short-term-notes).",
       "followups": [
         "Why isn't the five-year note a fund liability?",
         "What if the notes were still unpaid at year-end?",
         "Is a transfer in ever reported as revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00862.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00862.mcq-explain-choices": 1,
-    "MCQ-BAR-00862.mcq-concept": 2,
+    "MCQ-BAR-00862.mcq-concept": 3,
     "MCQ-BAR-00862.mcq-steps": 1
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00095.mcq-concept.v2",
+      "id": "MCQ-BAR-00095.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "FIFO measures only the work done in the current period. It has three pieces:\n\n| July's work | Equivalent units |\n|---|---:|\n| Finish beginning gallons: 5,000 × 40% | 2,000 |\n| Start and complete | 22,000 |\n| Start ending gallons: 8,000 × 25% | 2,000 |\n| Total | 26,000 |\n\nA shortcut: FIFO units = weighted average units - (beginning units × percent complete at the start). Here 29,000 - 3,000 = 26,000.\n\nSee [Why the Two Methods Differ](/bar/business-analysis-historical/costing-methods#why-the-two-methods-differ).",
+      "text": "This question tests FIFO equivalent units, and how they relate to the weighted average count.\n\nFIFO measures the work done in the current period, so that this period's costs can be compared with this period's output. The beginning gallons came into July already 60% converted. That 60% was June's work, and FIFO leaves it in June. In July, the department did three pieces of work:\n\n| July's work | Conversion equivalent units |\n|---|---:|\n| Finish beginning work in process: 5,000 × 40% | 2,000 |\n| Start and complete: 27,000 completed - 5,000 beginning | 22,000 |\n| Start ending work in process: 8,000 × 25% | 2,000 |\n| **FIFO equivalent units** | **26,000** |\n\nWeighted average counts all the work in the units completed and in ending work in process: 27,000 + 2,000 = 29,000. The difference, 3,000, is exactly the June work already in beginning inventory, 5,000 × 60%. That gives a shortcut:\n\nFIFO equivalent units = weighted average equivalent units - (beginning units × percent complete at the start of the period)\n\n29,000 - 3,000 = 26,000, the same answer. The key is to read whether the percentage given for beginning work in process is the work already done (60% here) or the work remaining (40%). See [Why the Two Methods Differ](/bar/business-analysis-historical/costing-methods#why-the-two-methods-differ).",
       "followups": [
         "Why is FIFO better for measuring July's performance?",
         "What would materials equivalent units be under each method?",
         "What is July's conversion cost per equivalent unit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00095.mcq-steps.v2",
+      "id": "MCQ-BAR-00095.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Count completed gallons.** 5,000 + 30,000 - 8,000 = 27,000.\n2. **Count started and completed.** 27,000 - 5,000 = 22,000.\n3. **Finish beginning gallons.** 5,000 × 40% = 2,000.\n4. **Work on ending gallons.** 8,000 × 25% = 2,000.\n5. **Add.** 2,000 + 22,000 + 2,000 = **26,000**.\n\nCheck whether a percentage is work done or work remaining.",
+      "text": "1. **Find the units completed.** 5,000 + 30,000 - 8,000 = 27,000 gallons.\n2. **Split them.** 5,000 came from beginning work in process; 27,000 - 5,000 = 22,000 were started and completed.\n3. **Work to finish the beginning gallons.** They were 60% done, so July did 40%: 5,000 × 40% = 2,000.\n4. **Work on the ending gallons.** 8,000 × 25% = 2,000.\n5. **Add July's work.** 2,000 + 22,000 + 2,000 = 26,000.\n6. **Check with the shortcut.** Weighted average is 27,000 + 2,000 = 29,000; subtract the June work, 5,000 × 60% = 3,000: 29,000 - 3,000 = 26,000.\n\nThe answer is 26,000.\n\nOn the exam, underline whether the beginning percentage is work done or work remaining before you multiply. Here 60% is the work done, so the work left for July is 40%.",
       "followups": [
         "What if the beginning gallons were 20% complete?",
         "Which count do I use for the cost per equivalent unit?",
         "How much July cost goes to finishing the beginning gallons?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00095.mcq-explain-choices": 1,
-    "MCQ-BAR-00095.mcq-concept": 2,
-    "MCQ-BAR-00095.mcq-steps": 2
+    "MCQ-BAR-00095.mcq-concept": 3,
+    "MCQ-BAR-00095.mcq-steps": 3
   }
 }

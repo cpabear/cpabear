@@ -62,17 +62,17 @@ Optional emphasis-of-matter paragraph: four kinds of matters
 3. Significant related party transactions.
 4. An unusually important subsequent event.
 
-## other-matter-required
-title: Required other-matter paragraphs
+## information-with-its-own-section
+title: Information with its own section
 section: when-an-other-matter-paragraph-is-required
 
-Required other-matter paragraph, not prior period: three cases
+Nonissuer's report: three kinds of information with a section of their own
 
 ???
 
-1. The auditor's report covers **supplementary information**.
-2. **Required supplementary information** accompanies the statements.
-3. Use of the report must be **restricted**.
+1. **Required supplementary information**, such as a city's MD&A.
+2. **Supplementary information** the auditor reports on, such as a consolidating schedule.
+3. **Other information** in an annual report, such as a letter to shareholders.
 
 ## other-matter-prior-period
 title: Other-matter paragraphs about prior periods

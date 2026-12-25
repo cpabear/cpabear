@@ -3,16 +3,16 @@
   "hash": "1aec0a838922",
   "answers": [
     {
-      "id": "MCQ-FAR-01323.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01323.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $100,000. Acquisition-related costs are expensed. The cost of issuing the shares is not.\n\n**$0.** This puts every cost into the investment. It is measured at the shares' $1,600,000 fair value, and deal costs are expensed.\n\n**$70,000.** This treats the finder's fee as part of the price. It pays a third party, not Polar's owners, so it is expensed.\n\n**$100,000.** This is the answer: $30,000 + $45,000 + $25,000 = $100,000.\n\n**$120,000.** This also expenses the $20,000 to register and issue the shares. That reduces additional paid-in capital.",
+      "text": "The answer is $100,000. Acquisition-related costs are expensed as incurred; the one exception is the cost of issuing the securities used to pay, which follows the standard for those securities.\n\n**$0.** This treats every cost as part of the cost of acquiring Polar, so it would end up in the investment and goodwill. Under the acquisition method the investment is measured at the fair value of the consideration, the shares' $1,600,000, and costs paid to others for completing the deal are expensed.\n\n**$70,000.** This expenses the legal, accounting, and due diligence costs ($45,000 + $25,000) but treats the $30,000 finder's fee as part of the price. A finder's fee pays a third party for bringing the companies together; it is not paid to Polar's owners for their shares, so it is an acquisition-related cost like the others.\n\n**$100,000.** The finder's fee, the legal and accounting fees, and the due diligence costs: $30,000 + $45,000 + $25,000 = $100,000, all expensed in Year 1.\n\n**$120,000.** This also expenses the $20,000 of costs to register and issue the shares. Stock issue costs follow the rules for issuing equity: they reduce additional paid-in capital, not earnings.\n\n| Cost | Treatment | Amount |\n|---|---|---:|\n| Finder's fee | Expense | $30,000 |\n| Legal and accounting fees | Expense | 45,000 |\n| Due diligence | Expense | 25,000 |\n| Share registration and issue | Reduces additional paid-in capital | 20,000 |",
       "followups": [
         "How would debt issue costs be treated instead?",
         "Does the finder's fee affect the goodwill computation?",
         "What if Bear had paid cash instead of issuing shares?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01323.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01323.mcq-steps.v1",
+      "id": "MCQ-FAR-01323.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort each cost.** Ask whether it pays for completing the deal or for issuing the securities.\n2. **Finder's fee, $30,000.** Completing the deal: expense.\n3. **Legal and accounting fees, $45,000.** Completing the deal: expense.\n4. **Due diligence, $25,000.** Completing the deal: expense.\n5. **Registration and issue costs, $20,000.** Issuing the shares: a reduction of additional paid-in capital, not an expense.\n6. **Total the expenses.** $30,000 + $45,000 + $25,000 = $100,000.\n\nYear 1 expense is $100,000. On the exam, split the costs into two piles, doing the deal and issuing the payment, and expense only the first.",
+      "text": "1. **The test.** Costs of completing an acquisition buy services, not a part of Polar, so they are expensed as incurred. The one exception is the cost of issuing the securities used to pay.\n2. **Finder's fee.** The $30,000 went to a third party, not to Polar's owners for their shares: expense.\n3. **Legal and accounting fees.** The $45,000 paid for help in completing the deal: expense.\n4. **Due diligence.** The $25,000 paid for examining Polar before buying it: expense.\n5. **Registration and issue costs.** The $20,000 is a cost of raising capital, so it reduces additional paid-in capital instead of income.\n6. **Total expense.** $30,000 + $45,000 + $25,000 = **$100,000**.\n7. **Shares.** Their $1,600,000 fair value is the consideration, not an expense.\n\nThe most common slip is to expense every cost on the list, which gives $120,000. Treating the finder's fee as part of the price gives $70,000.",
       "followups": [
-        "What amount goes into the investment account here?",
+        "What entry records the $20,000 of issue costs?",
         "What if Bear issued bonds instead of shares?",
-        "Would any of these costs change goodwill?"
+        "When is a cost expensed if the deal closes next year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-01323.mcq-explain-choices": 2,
+    "MCQ-FAR-01323.mcq-explain-choices": 3,
     "MCQ-FAR-01323.mcq-concept": 1,
-    "MCQ-FAR-01323.mcq-steps": 1
+    "MCQ-FAR-01323.mcq-steps": 2
   }
 }

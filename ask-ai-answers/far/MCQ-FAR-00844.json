@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00844.mcq-concept.v2",
+      "id": "MCQ-FAR-00844.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "One benchmark, the **control number**, decides dilution for every line: **income from continuing operations after preferred dividends**.\n\nIf it is a **loss**, all potential common shares are antidilutive, because adding them would shrink the loss per share. Then diluted EPS equals basic EPS on every line, even if a discontinued operations gain makes net income positive.\n\nKodiak's control number is a $220,000 loss, so its options are excluded from net income too. See [Antidilution](/far/specialized-reporting/public-company-reporting#antidilution).",
+      "text": "This question tests the **control number** in the antidilution test.\n\n**The idea.** A security is antidilutive if including it would raise EPS or reduce a loss per share. When a company has both continuing and discontinued operations, the lines could disagree: the same options might lower EPS on one line and shrink a loss on another. The rules settle this with one benchmark for every line.\n\n**The rule.** The test always uses **income from continuing operations, after preferred dividends**, as the control number, even when the entity also reports discontinued operations. If that number is a **loss**, every potential common share is antidilutive, and diluted EPS equals basic EPS on every line, even if a gain on discontinued operations makes net income positive.\n\n**Applied to Kodiak:**\n\n| Line | Numerator | Basic | With options (120,000 shares) |\n|---|---:|---:|---:|\n| Continuing operations, after the $20,000 dividend | ($220,000) | ($2.20) | ($1.83) |\n| Net income, after the $20,000 dividend | $280,000 | $2.80 | $2.33 |\n\nAdding the options would cut the continuing operations loss per share from ($2.20) to ($1.83), so they are antidilutive on the control number. That decides every line: the options are left out of net income too, even though they would lower it. Diluted EPS for net income is $2.80. See [Antidilution](/far/specialized-reporting/public-company-reporting#antidilution).",
       "followups": [
         "What if Kodiak had no discontinued operations?",
         "How are antidilutive securities disclosed?",
         "What if Kodiak had convertible bonds instead of options?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00844.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00844.mcq-explain-choices": 1,
-    "MCQ-FAR-00844.mcq-concept": 2,
+    "MCQ-FAR-00844.mcq-concept": 3,
     "MCQ-FAR-00844.mcq-steps": 1
   }
 }

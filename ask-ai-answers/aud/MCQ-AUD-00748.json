@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00748.mcq-concept.v2",
+      "id": "MCQ-AUD-00748.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Recalculation tests debt the auditor already knows about. An analytical procedure can also point to debt the auditor does not know about. The auditor sets an expectation from each borrowing's rate and months outstanding, then compares it with recorded expense.\n\nGrizzly's expectation is $320,000 on the $4,000,000 for the full year, plus $120,000 on the $2,000,000 for nine months, or $440,000. Recorded expense of $470,000 is $30,000 higher.\n\nRecorded interest well above expectation may mean an unrecorded borrowing or a wrong debt schedule. Well below may mean accrued interest was left out. The auditor investigates a difference it cannot explain. See [Analytical Procedures on Interest Expense](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#analytical-procedures-on-interest-expense).",
+      "text": "This question tests an analytical procedure on interest expense, and why the auditor uses one alongside recalculation.\n\nRecalculation tests interest on debt the auditor already knows about. An analytical procedure can also point to debt the auditor does not know about. The auditor builds an expectation from the debt outstanding during the year, weighted for the months each borrowing was outstanding, and the interest rates, then compares it with the recorded expense:\n\n| Borrowing | Months outstanding | Expected interest |\n|---|---|---|\n| $4,000,000 at 8% | 12 | $320,000 |\n| $2,000,000 at 8%, from April 1 | 9 | $120,000 |\n| Total expectation | | $440,000 |\n\nGrizzly recorded $470,000, $30,000 more than expected.\n\nThe direction of the difference tells the auditor where to look. Recorded interest well above the expectation may mean the entity is paying interest on a borrowing that is missing from its records, or that the debt schedule is wrong. Recorded interest well below it may mean accrued interest was left out. Either way, the auditor investigates a difference it cannot explain, by asking management, reviewing cash disbursements for interest payments, and reading the bank confirmations and board minutes.\n\nFor a sense of scale, $30,000 is what $375,000 of additional 8% debt would cost for a full year ($30,000 ÷ 8%), which is the kind of rough sizing the chapter's example uses. See [Analytical Procedures on Interest Expense](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#analytical-procedures-on-interest-expense).",
       "followups": [
         "Why weight each borrowing by months outstanding?",
         "How is this different from recalculating interest?",
         "Which assertion does this analytical procedure mainly address?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00748.mcq-steps.v2",
+      "id": "MCQ-AUD-00748.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Time the debt.** $4,000,000 was outstanding all year; $2,000,000 for 9 months, from April 1.\n2. **Interest on the old notes.** $4,000,000 × 8% = $320,000.\n3. **Interest on the new note.** $2,000,000 × 8% × 9/12 = $120,000.\n4. **Set the expectation.** $320,000 + $120,000 = $440,000.\n5. **Compare.** $470,000 - $440,000 = **$30,000** more than expected.\n\nA difference in this direction can point to an unrecorded borrowing or a debt schedule error.",
+      "text": "1. **List the debt and when it was outstanding.** $4,000,000 all year; $2,000,000 from April 1, which is 9 months (April through December).\n2. **Interest on the original notes.** $4,000,000 × 8% = $320,000.\n3. **Interest on the new note.** $2,000,000 × 8% × 9/12 = $120,000.\n4. **Total the expectation.** $320,000 + $120,000 = $440,000.\n5. **Compare with the recorded amount.** $470,000 - $440,000 = $30,000, recorded above expected.\n6. **Decide what to do.** A difference above the expectation can point to a borrowing missing from the records or an error in the debt schedule, so the auditor investigates it.\n\nThe difference is $30,000.\n\nOn the exam, count months from the borrowing date to year-end, and do not use a simple average of beginning and ending balances unless the debt changed evenly through the year.",
       "followups": [
         "What if Grizzly had repaid $1,000,000 on October 1?",
         "Should the auditor also recalculate accrued interest here?",
         "Would a smaller difference still need investigation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00748.mcq-explain-choices": 1,
-    "MCQ-AUD-00748.mcq-concept": 2,
-    "MCQ-AUD-00748.mcq-steps": 2
+    "MCQ-AUD-00748.mcq-concept": 3,
+    "MCQ-AUD-00748.mcq-steps": 3
   }
 }

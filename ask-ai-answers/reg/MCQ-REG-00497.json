@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00497.mcq-steps.v3",
+      "id": "MCQ-REG-00497.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Sort the payments.** The mortgage is acquisition debt, the premiums insure it, and card interest is personal.\n2. **Deduct mortgage interest:** $15,000, well under the $750,000 limit.\n3. **Find excess AGI.** The joint threshold is $100,000, so $104,000 - $100,000 = $4,000.\n4. **Reduce premiums** 10% per $1,000: $2,000 × 40% = $800 off, leaving $1,200.\n5. **Drop** the $1,500 of card interest.\n6. **Add:** $15,000 + $1,200 = **$16,200**.",
+      "text": "1. **Sort each payment by what the debt paid for.** The mortgage bought their main home, so it is acquisition debt. The premiums insure that same loan. The credit card interest is personal interest.\n2. **Mortgage interest.** The debt is well under the $750,000 limit, so no proration is needed: $15,000.\n3. **Find how far AGI is over the threshold.** They file jointly, so the threshold is $100,000: $104,000 - $100,000 = $4,000.\n4. **Reduce the premiums.** 10% for each $1,000: 4 × 10% = 40%. $2,000 × 40% = $800 of reduction, leaving $2,000 - $800 = $1,200.\n5. **Drop the personal interest.** The $1,500 of credit card interest is not deductible.\n6. **Add.** $15,000 + $1,200 = $16,200.\n\nOn the exam, watch the year. A 2026 question treats mortgage insurance premiums as interest again, subject to the AGI phase-out, while the rule for 2022 through 2025 left them out.",
       "followups": [
         "What if their AGI were $112,000?",
         "What if the premiums were on a vacation home loan?",
         "Is investment interest treated like personal interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00497.mcq-explain-choices": 2,
     "MCQ-REG-00497.mcq-concept": 2,
-    "MCQ-REG-00497.mcq-steps": 3
+    "MCQ-REG-00497.mcq-steps": 4
   }
 }

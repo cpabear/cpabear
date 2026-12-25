@@ -3,33 +3,33 @@
   "hash": "cdf11d8bcac9",
   "answers": [
     {
-      "id": "MCQ-AUD-00128.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00128.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the firm must prove the tests were done with persuasive other evidence. AS 1215 presumes that work not shown in the file was not performed.\n\n**The firm must prove the tests were done with persuasive other evidence.** This is the answer. The file shows no payroll control tests, so the firm has the burden.\n\n**The senior's oral explanation is enough to show the tests were done.** Her memory is only an oral explanation, which alone is not persuasive other evidence.\n\n**The firm may add a memo dated as of the report date describing the tests.** An addition must carry its real date, author, reviewer, and reason. A memo from memory is still just oral explanation.\n\n**The firm may not offer any evidence once the file is complete.** The presumption can still be overcome with persuasive evidence.",
+      "text": "The answer is that the firm must prove the tests were done with persuasive other evidence. AS 1215 presumes that work the documentation does not show was not performed. The firm can overcome that presumption only by demonstrating, with persuasive other evidence, that the procedures were performed, the evidence was obtained, and appropriate conclusions were reached.\n\n**The firm must prove the tests were done with persuasive other evidence.** This is the answer. The audit plan called for tests of the operating effectiveness of payroll controls, and the file shows none. Under PCAOB standards the burden is on the firm to show the work was done, and the evidence it offers must be persuasive.\n\n**The senior's oral explanation is enough to show the tests were done.** Oral explanation alone is not persuasive other evidence. The senior's memory of performing the tests and finding no exceptions can clarify what a file shows, but it cannot replace documentation that does not exist.\n\n**The firm may add a memo dated as of the report date describing the tests.** The firm may add to the file after the documentation completion date, but an addition must show when it was actually made, who made and reviewed it, and why. A memo dated as of the report date would misrepresent when it was written. And even a properly dated memo built on the senior's recollection would still be oral explanation in written form.\n\n**The firm may not offer any evidence once the file is complete.** This overstates the rule. The presumption that undocumented work was not done can be overcome, but only with persuasive other evidence. The file being complete does not shut the door.",
       "followups": [
         "Does the presumption cover conclusions as well as procedures?",
         "Does this presumption apply to nonissuer audits too?",
         "What must an addition to Grizzly's file show?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00128.mcq-concept.v2",
+      "id": "MCQ-AUD-00128.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "For an issuer, if the file does not show a procedure, evidence, or conclusion, the firm must demonstrate with **persuasive other evidence** that it happened (AS 1215). **Oral explanation alone is not enough.**\n\nUnder both standards, oral explanations can only clarify what the file shows. The PCAOB adds this presumption and puts the burden of proof on the firm.\n\nAfter the documentation completion date, nothing may be deleted, and additions must show when, who made and reviewed them, and why.\n\nThe senior's memory is oral explanation, so the presumption stands unless persuasive other evidence exists.\n\nSee [PCAOB Requirements Beyond AU-C 230](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#pcaob-requirements-beyond-au-c-230).",
+      "text": "This question tests the PCAOB's presumption about undocumented work. In plain English, for an issuer audit, if the file does not show it, the starting assumption is that it did not happen, and the firm has to prove otherwise.\n\nThe rule in AS 1215: if the documentation does not show that a procedure was performed, evidence was obtained, or a conclusion was reached, the auditor must demonstrate with **persuasive other evidence** that it was. **Oral explanation alone is not persuasive other evidence.**\n\nThis sharpens an idea both standards share. Under the experienced auditor standard, oral explanations by the engagement team can only clarify what the file already shows; they cannot on their own support work that is not documented. The PCAOB adds an explicit presumption and puts the burden of proof on the firm.\n\nThe rules on changing the file still apply alongside it. After the documentation completion date, nothing may be deleted, and anything added must show when it was made, who made and reviewed it, and why.\n\nAt Grizzly, the audit plan called for tests of payroll controls, and the inspector finds no documentation of them. The senior remembers doing them, but her memory is oral explanation. So the presumption stands unless the firm produces persuasive other evidence that the tests were performed, and any memo it adds now must carry its real date and reason. See [PCAOB Requirements Beyond AU-C 230](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#pcaob-requirements-beyond-au-c-230).",
       "followups": [
         "Why isn't the senior's recollection enough evidence?",
         "How long must Grizzly's audit file be retained?",
         "What other documentation does AS 1215 add for issuers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00128.mcq-explain-choices": 2,
-    "MCQ-AUD-00128.mcq-concept": 2,
+    "MCQ-AUD-00128.mcq-explain-choices": 3,
+    "MCQ-AUD-00128.mcq-concept": 3,
     "MCQ-AUD-00128.mcq-remember": 1
   }
 }

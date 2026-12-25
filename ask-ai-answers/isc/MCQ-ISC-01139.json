@@ -15,20 +15,20 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-01139.mcq-concept.v2",
+      "id": "MCQ-ISC-01139.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A separate communication line, such as a whistleblower hotline, is a backup for when normal channels fail. An employee who sees a supervisor bypass a control may not tell that supervisor.\n\nThe points of focus for the communication criteria call for separate lines that allow anonymous or confidential reporting when normal channels are inoperative or ineffective. Such a line works only if:\n\n- reports reach someone outside the chain of command they may concern, such as the audit committee or chief compliance officer;\n- people know the line exists; and\n- they trust that using it will not bring retaliation.\n\nSending reports to the director over the supervisors keeps them in the same chain of command.\n\nSee [Separate Communication Lines](/isc/soc-engagements/planning-and-performing-soc-engagements#separate-communication-lines).",
+      "text": "The question tests what makes a separate communication line work.\n\nThe idea: ordinary reporting channels can fail exactly when they matter most. An employee who sees a supervisor bypass a control may not report it to that supervisor. A separate line, such as a whistleblower hotline, is a fail-safe that still works when the normal channel is the problem.\n\nThe rule: the points of focus for the communication criteria (CC2.2 for personnel and CC2.3 for external parties) include separate communication lines that let people report anonymously or confidentially when normal channels are inoperative or ineffective. A separate line works only if:\n\n- Reports reach someone outside the chain of command they may concern, such as the audit committee or the chief compliance officer, directly or through an outside hotline provider.\n- People inside and outside the organization know the line exists.\n- They trust that using it will not bring retaliation.\n\nApplied here: Bear Co.'s normal channel runs through shift supervisors. A hotline that delivers reports to the director over those supervisors stays inside the same chain of command, so a concern about a supervisor or the director may never leave it. The outside provider, anonymous reporting, and publicity in the handbook and training all help the line work.\n\nSee [Separate Communication Lines](/isc/soc-engagements/planning-and-performing-soc-engagements#separate-communication-lines) in the chapter.",
       "followups": [
         "What would the service auditor inspect to understand the hotline?",
         "Who should receive hotline reports at Bear Co.?",
         "How do external users learn about a separate line?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-01139.mcq-explain-choices": 1,
-    "MCQ-ISC-01139.mcq-concept": 2
+    "MCQ-ISC-01139.mcq-concept": 3
   }
 }

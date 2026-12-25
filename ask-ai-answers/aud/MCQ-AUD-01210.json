@@ -3,33 +3,33 @@
   "hash": "2d52a9a2d8f8",
   "answers": [
     {
-      "id": "MCQ-AUD-01210.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-01210.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the GAGAS report plus an opinion on compliance for each major program. The GAGAS audit requires the first, and $3,000,000 of federal awards adds a single audit.\n\n**The GAGAS report plus an opinion on compliance for each major program.** This is the answer. Expending $1,000,000 or more of federal awards requires a single audit ($750,000 for years beginning before October 1, 2024).\n\n**Only the GAGAS report on internal control and compliance.** That is enough only for an entity below the single audit threshold.\n\n**An opinion on compliance for each major program instead of the GAGAS report.** The single audit is added to the GAGAS financial audit. It does not replace its report.\n\n**Opinions on internal control over financial reporting and on compliance.** The GAGAS report gives no opinion on either. The significant deficiency goes into that report as a finding.",
+      "text": "The answer is the GAGAS report plus an opinion on compliance for each major program. Grizzly County's audit is a GAGAS financial audit, which always adds a report on internal control and compliance, and its federal spending brings in a single audit on top.\n\n**The GAGAS report plus an opinion on compliance for each major program.** This is the answer. A non-federal entity that expends $1,000,000 or more of federal awards in a fiscal year needs a single audit: a GAGAS financial audit plus a compliance audit of its major programs. Grizzly County expended $3,000,000, above the $1,000,000 threshold and above the $750,000 threshold that applied to fiscal years beginning before October 1, 2024, so it needs a single audit whichever year this is. The single audit adds an opinion on compliance for each major program, here both of them, along with a report on internal control over compliance, an opinion on the schedule of expenditures of federal awards in relation to the financial statements, and a schedule of findings and questioned costs.\n\n**Only the GAGAS report on internal control and compliance.** That is all a GAGAS audit produces for an entity below the single audit threshold. At $3,000,000 of federal awards expended, the single audit reports are added.\n\n**An opinion on compliance for each major program instead of the GAGAS report.** The single audit is layered on top of the GAGAS financial audit, not substituted for it, so the GAGAS report on internal control over financial reporting and on compliance is still issued.\n\n**Opinions on internal control over financial reporting and on compliance.** The GAGAS report gives no opinion on either, because the testing was done as part of the financial statement audit. It describes the scope of the testing and reports findings. The significant deficiency is the bait here: it goes into that report as a finding, not into an opinion on internal control.",
       "followups": [
         "What goes in the schedule of findings and questioned costs?",
         "Is the GAGAS report issued when there are no findings?",
         "Who issues Government Auditing Standards?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01210.mcq-concept.v3",
+      "id": "MCQ-AUD-01210.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Governmental audit reports stack in layers, each adding to the one below.\n\n| Layer | When it applies | What it adds |\n|---|---|---|\n| GAAS audit | Every audit | Opinion on the financial statements |\n| GAGAS financial audit | A law, regulation, contract, grant agreement, or policy requires GAGAS | A report on internal control over financial reporting and on compliance, with no opinion |\n| Single audit | $1,000,000 or more of federal awards expended in the fiscal year | Opinion on compliance for each major program, report on internal control over compliance, in-relation-to opinion on the schedule of expenditures of federal awards, and schedule of findings and questioned costs |\n\nGrizzly County is in all three, so nothing replaces anything. The $1,000,000 threshold applies to fiscal years beginning on or after October 1, 2024; earlier years used $750,000. See [Single Audits in Brief](/aud/attestation-and-review-engagements/governmental-auditing#single-audits-in-brief).",
+      "text": "This question tests how the reports stack up in a governmental audit when federal spending crosses the single audit threshold.\n\nThink of it as layers, each adding reports to the one below:\n\n| Layer | When it applies | What it adds |\n|---|---|---|\n| GAAS audit | Always | Opinion on the financial statements |\n| GAGAS financial audit | When a law, regulation, contract, grant agreement, or policy requires GAGAS | A report on internal control over financial reporting and on compliance, with no opinion on either |\n| Single audit | $1,000,000 or more of federal awards expended in the fiscal year | Opinion on compliance for each major program, report on internal control over compliance, opinion on the schedule of expenditures of federal awards in relation to the financial statements, and a schedule of findings and questioned costs |\n\nThe GAGAS report describes the scope of the testing of internal control and compliance, reports significant deficiencies, material weaknesses, and material fraud and noncompliance, and is issued even when there is nothing to report. It never gives an opinion.\n\nThe $1,000,000 threshold applies to fiscal years beginning on or after October 1, 2024; for earlier years it was $750,000.\n\nApplied to Grizzly County, the audit already follows GAGAS, so the GAGAS report is issued, and the one significant deficiency is reported in it. The county expended $3,000,000 of federal awards, above either threshold, so a single audit is layered on top, and the auditor gives an opinion on compliance for each of the two major programs. Nothing replaces anything. See [Single Audits in Brief](/aud/attestation-and-review-engagements/governmental-auditing#single-audits-in-brief).",
       "followups": [
         "What are the elements of a GAGAS finding?",
         "How are less-than-material noncompliance findings communicated?",
         "Does GAGAS apply to a nonprofit with a state grant?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01210.mcq-explain-choices": 3,
-    "MCQ-AUD-01210.mcq-concept": 3,
+    "MCQ-AUD-01210.mcq-explain-choices": 4,
+    "MCQ-AUD-01210.mcq-concept": 4,
     "MCQ-AUD-01210.mcq-remember": 2
   }
 }

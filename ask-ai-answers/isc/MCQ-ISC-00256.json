@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00256.mcq-concept.v2",
+      "id": "MCQ-ISC-00256.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "`WHERE` works row by row, so it cannot compute an average itself. A subquery can: `(SELECT AVG(Amount) FROM Expenses)` runs on its own and returns one number for the outer query to use.\n\nTwo rules apply:\n\n- The subquery must return exactly one value here.\n- Only the subquery's own `WHERE` sets which rows it averages. The outer filters do not reach inside.\n\nThis subquery has no `WHERE`, so the benchmark is all claims, $900, not the $800 Sales average. Only the $1,400 Sales claim is above it. See [Subqueries That Return One Value](/isc/data-management/sql-joins-and-query-review#subqueries-that-return-one-value).",
+      "text": "This question tests a subquery that returns one value, and the rule that the outer query's filters do not reach inside it.\n\n`WHERE` works row by row, so on its own it cannot compare a row with an average. A subquery solves that: `(SELECT AVG(Amount) FROM Expenses)` runs by itself, returns one number, and the outer query uses it as if it had been typed into the condition. Two rules keep such a query honest: the subquery must return exactly one value, and its population is set only by its own `WHERE` clause.\n\n| Benchmark | Subquery | Value | Sales claims above it | Total |\n|---|---|---:|---|---:|\n| All claims (this query) | `SELECT AVG(Amount) FROM Expenses` | $900 | $1,400 | $1,400 |\n| Sales claims only | Adds `WHERE Department = 'Sales'` | $800 | $850 and $1,400 | $2,250 |\n\nIn this query, the outer `WHERE Department = 'Sales'` limits which claims are tested, but the benchmark is the average of all six claims, $5,400 ÷ 6 = $900. Only the $1,400 Sales claim exceeds it, so the query returns $1,400. Read the inner query as carefully as the outer one, because it decides what every row is measured against. See [Subqueries That Return One Value](/isc/data-management/sql-joins-and-query-review#subqueries-that-return-one-value).",
       "followups": [
         "When should a comparison use IN instead of >?",
         "Does the outer WHERE ever filter the subquery?",
         "Why is the subquery allowed to use AVG?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00256.mcq-steps.v1",
+      "id": "MCQ-ISC-00256.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Work out the subquery first.** It has no `WHERE` clause, so it averages all six claims: $300 + $850 + $650 + $1,400 + $1,500 + $700 = $5,400, and $5,400 ÷ 6 = $900.\n2. **Apply the outer filters.** Keep rows where Department = 'Sales' and Amount > $900. The Sales claims are $300 (no), $850 (no), $650 (no), and $1,400 (yes).\n3. **Sum what is left.** Only $1,400 remains.\n4. **Answer.** The query returns $1,400.\n\nOn the exam, work out the subquery's value on its own, using only its own `WHERE` clause, before you look at the outer query.",
+      "text": "1. **Run the subquery first.** The outer query needs a number to compare with, so the database works out the average before it filters any rows.\n2. **What the subquery averages.** It has no `WHERE` clause of its own, and the outer `WHERE` does not reach inside it. So it uses all six claims, Finance included: $300 + $850 + $650 + $1,400 + $1,500 + $700 = $5,400, and $5,400 ÷ 6 = $900.\n3. **Filter the rows.** `AND` means that a claim must be from Sales and above $900. The Sales claims of $300, $850, and $650 fail the second test. Only $1,400 passes both.\n4. **Add what is left.** `SUM` has one row to add, so the query returns **$1,400**.\n\nThe most common slip is to average only the Sales claims, $800, which lets the $850 claim through and gives $2,250. Another is to forget the department test and add Finance's $1,500, which gives $2,900.",
       "followups": [
         "What would the query return for Finance claims?",
-        "How does the Sales-only average change the answer?",
+        "Why does an aggregate work in this WHERE clause?",
         "What if a claim equaled exactly $900?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00256.mcq-explain-choices": 1,
-    "MCQ-ISC-00256.mcq-concept": 2,
-    "MCQ-ISC-00256.mcq-steps": 1
+    "MCQ-ISC-00256.mcq-concept": 3,
+    "MCQ-ISC-00256.mcq-steps": 2
   }
 }

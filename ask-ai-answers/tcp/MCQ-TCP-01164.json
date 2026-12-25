@@ -3,16 +3,16 @@
   "hash": "66771cfb3a4c",
   "answers": [
     {
-      "id": "MCQ-TCP-01164.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01164.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $170,000. Section 1250 makes only the excess of accelerated over straight-line depreciation ordinary. The rest of the gain is §1231 gain.\n\n**$0.** This recaptures depreciation up to the whole gain, as §1245 would. A building is §1250 property.\n\n**$136,000.** This also makes 20% of the remaining $170,000 ordinary under §291. That add-on applies only to C corporations, and Dana is an individual.\n\n**$170,000.** This is the answer. The basis was $600,000 - $330,000 = $270,000, so the gain was $500,000 - $270,000 = $230,000. Excess depreciation was $330,000 - $270,000 = $60,000. So $230,000 - $60,000 = $170,000 is §1231 gain.\n\n**$230,000.** This recaptures nothing, the usual result for straight-line. Dana used an accelerated method.",
+      "text": "The answer is $170,000. Section 1250 recaptures as ordinary income only excess depreciation, the amount by which accelerated depreciation exceeded straight-line, and the rest of the gain on the building is §1231 gain.\n\n**$0.** This recaptures depreciation up to the whole $230,000 gain, as §1245 would for equipment. An apartment building is §1250 property, and §1250 is gentler: it recaptures only the $60,000 of depreciation above straight-line.\n\n**$136,000.** This takes the $60,000 of §1250 recapture and then also makes 20% of the remaining $170,000, or $34,000, ordinary under §291. That add-on applies only to C corporations, which get no capital gain rate preference. Dana is an individual.\n\n**$170,000.** This is the answer. Dana's adjusted basis was $600,000 - $330,000 = $270,000, so the gain was $500,000 - $270,000 = $230,000. Excess depreciation was $330,000 - $270,000 = $60,000, and the gain covers it, so $60,000 is §1250 ordinary income. The other $170,000 is §1231 gain.\n\n**$230,000.** This treats the whole gain as §1231 gain, the usual result for a building depreciated straight-line, such as one placed in service after 1986. Dana used an accelerated method, so the excess over straight-line is recaptured as ordinary income.\n\n| Layer | Amount | Character |\n|---|---:|---|\n| Excess depreciation | $60,000 | §1250 ordinary income |\n| Rest of the gain | 170,000 | §1231 gain |\n| Total gain | $230,000 | |",
       "followups": [
         "Why is §1250 recapture rare for newer buildings?",
         "How would a C corporation treat the same sale?",
         "What if the building had sold for $300,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01164.mcq-concept.v2",
@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01164.mcq-steps.v2",
+      "id": "MCQ-TCP-01164.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the adjusted basis.** $600,000 - $330,000 = $270,000.\n2. **Compute the gain.** $500,000 - $270,000 = $230,000.\n3. **Find the excess depreciation.** $330,000 claimed - $270,000 straight-line = $60,000.\n4. **Apply §1250.** Lesser of the $230,000 gain or the $60,000 excess = $60,000 of ordinary income.\n5. **Find the §1231 gain.** $230,000 - $60,000 = $170,000. Dana is an individual, so §291 does not apply, and nothing more is ordinary.\n\nThe answer is $170,000. On the exam, check how a building was depreciated before computing recapture: straight-line means no §1250 recapture.",
+      "text": "1. **Gain.** The adjusted basis was $600,000 - $330,000 = $270,000, so the gain was $500,000 - $270,000 = $230,000.\n2. **The rule.** A building is §1250 property. Recapture takes only the excess depreciation, the amount above straight-line, not all of it.\n3. **Excess depreciation.** $330,000 - $270,000 = $60,000.\n4. **Ordinary income.** The lesser of the $230,000 gain and the $60,000 excess: $60,000.\n5. **§1231 gain.** $230,000 - $60,000 = **$170,000**. Dana is an individual, so §291, which makes more of a corporation's gain ordinary, does not apply.\n\nThe most common slip is to assume that a building never has recapture, which gives $230,000. That holds for buildings placed in service after 1986, which must be depreciated straight-line, but Dana bought this one in 1984 and used an accelerated method. Recapturing as for equipment makes the whole gain ordinary and gives $0. Applying §291 as well gives $136,000.",
       "followups": [
-        "What if Dana had used straight-line depreciation?",
+        "How much of the $170,000 is unrecaptured §1250 gain?",
         "What if the gain were only $40,000?",
-        "How much would a C corporation treat as ordinary?"
+        "What if Dana had used straight-line depreciation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-01164.mcq-explain-choices": 3,
+    "MCQ-TCP-01164.mcq-explain-choices": 4,
     "MCQ-TCP-01164.mcq-concept": 2,
-    "MCQ-TCP-01164.mcq-steps": 2
+    "MCQ-TCP-01164.mcq-steps": 3
   }
 }

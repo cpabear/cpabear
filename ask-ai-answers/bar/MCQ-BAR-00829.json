@@ -3,33 +3,33 @@
   "hash": "478309e18747",
   "answers": [
     {
-      "id": "MCQ-BAR-00829.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00829.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is in the business-type activities column. An internal service fund goes with the activities it mainly serves, and the fleet fund bills enterprise funds for about 80% of its services.\n\n**In the business-type activities column.** This is the answer. The government-wide statements have no separate column for internal service funds.\n\n**In the governmental activities column.** Most internal service funds go here because they mainly serve governmental funds. This one does not.\n\n**Split between the two columns in proportion to billings.** The balances go in one column. Billings matter for allocating the fund's profit or loss back to functions.\n\n**In neither column, because internal service funds are eliminated.** Only the internal billings are eliminated. The fund's assets and liabilities are still reported.",
+      "text": "The answer is in the business-type activities column. An internal service fund's assets and liabilities go with the activities it mainly serves, and Bear City's fleet fund bills the water and sewer enterprise funds for about 80% of its services.\n\n**In the business-type activities column.** This is the answer. Internal service funds are proprietary funds, but the government-wide statements have no column of their own for them. Each one is folded into the activity type of its predominant customers. Here those are enterprise funds, so the fleet fund's vehicles, garage, and other assets and liabilities are reported with business-type activities.\n\n**In the governmental activities column.** This is where most internal service funds go, because most mainly serve general fund departments and other governmental funds. That makes it the usual answer, which is why it tempts. But this fund's main customers are enterprise funds, and the 20% billed to general fund departments does not decide the column.\n\n**Split between the two columns in proportion to billings.** The fund's assets and liabilities go in one column, the one for the activities it predominantly serves. The billings matter for something else: allocating the fund's profit or loss back to the functions it charged. They do not divide its balances.\n\n**In neither column, because internal service funds are eliminated.** Only the internal billings are eliminated, so the same cost is not counted twice. The fund itself stays. Its vehicles and garage are resources of the primary government, so they are reported. The funds left out of the government-wide statements are the fiduciary funds.",
       "followups": [
         "What happens to the fleet fund's internal billings?",
         "Which funds make up governmental activities?",
         "Where are fiduciary funds reported instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00829.mcq-concept.v2",
+      "id": "MCQ-BAR-00829.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An internal service fund provides services, such as fleet maintenance, to other parts of the same government. The government-wide statements give it no column of its own. Its assets and liabilities go with its main customers:\n\n| Main customers of the internal service fund | Column for its assets and liabilities |\n|---|---|\n| Governmental funds (the usual case) | Governmental activities |\n| Enterprise funds (the predominant participants) | Business-type activities |\n\nThe fund goes into one column only. Its internal billings are eliminated so a cost is not counted twice.\n\nThe fleet fund mainly serves enterprise funds. See [Activities Reported](/bar/governmental-financial-statements/government-wide-financial-statements#activities-reported).",
+      "text": "This question tests how internal service funds fit into the government-wide statements, which have columns for activity types rather than for funds.\n\nThe idea: an internal service fund provides goods or services, such as fleet maintenance, to other parts of the same government. It is a proprietary fund, but because it mainly serves other parts of the government, the government-wide statements give it no column of its own. They fold it into the activities it exists to serve.\n\nThe rule:\n\n| Main customers of the internal service fund | Column for its assets and liabilities |\n|---|---|\n| Governmental funds (the usual case) | Governmental activities |\n| Enterprise funds (the predominant participants) | Business-type activities |\n\nThe fund goes into one column only. Its internal billings are eliminated, so a department's cost is not counted once in the fund and again in the department.\n\nBear City's fleet fund bills the water and sewer enterprise funds for about 80% of its services, so enterprise funds are the predominant participants. Its vehicles, garage, and other assets and liabilities are reported in the business-type activities column, which is why that is the answer. Contrast the fiduciary funds, which are left out of the government-wide statements entirely, because their resources belong to others. See [Activities Reported](/bar/governmental-financial-statements/government-wide-financial-statements#activities-reported).",
       "followups": [
         "Is an internal service fund a governmental or proprietary fund?",
         "Why are fiduciary funds never in these statements?",
         "What goes in the total primary government column?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00829.mcq-explain-choices": 2,
-    "MCQ-BAR-00829.mcq-concept": 2,
+    "MCQ-BAR-00829.mcq-explain-choices": 3,
+    "MCQ-BAR-00829.mcq-concept": 3,
     "MCQ-BAR-00829.mcq-remember": 1
   }
 }

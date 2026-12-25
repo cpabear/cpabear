@@ -3,33 +3,33 @@
   "hash": "d76dfbe57fa8",
   "answers": [
     {
-      "id": "MCQ-FAR-00684.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00684.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Year 2, the period in which the lawsuit settled.\" The settlement came after the statements were first issued.\n\n**Year 2, the period in which the lawsuit settled.** This is the answer. The extra $20,000 is a change in estimate.\n\n**Year 1, by increasing the accrual in the reissued statements.** Reissued statements do not recognize events after the original issuance unless GAAP or regulators require it.\n\n**Year 1, as a correction of an error in the reissued statements.** The $60,000 was the best estimate at the time, so it was not an error.\n\n**Year 2, as an adjustment to opening retained earnings.** That corrects errors. A change in estimate goes through income.",
+      "text": "The answer is \"Year 2, the period in which the lawsuit settled.\" The settlement came after the Year 1 statements were first issued, and reissued statements do not recognize events from that later period.\n\n**Year 2, the period in which the lawsuit settled.** This is the answer. The $60,000 accrual was Grizzly's best estimate when the statements were issued on March 5, Year 2. The June 10 settlement for $80,000 is new information, so the extra $20,000 is a change in estimate, recognized as a loss in Year 2.\n\n**Year 1, by increasing the accrual in the reissued statements.** This applies the rule for recognized subsequent events to an event that came after the original issuance date. In reissued statements, an entity does not recognize events between the original issuance and the reissuance unless GAAP or regulatory requirements call for it, and here none does.\n\n**Year 1, as a correction of an error in the reissued statements.** The $60,000 was Grizzly's best estimate on the information then available, so it was not an error. A later settlement for a different amount is new information, not a mistake in the original statements.\n\n**Year 2, as an adjustment to opening retained earnings.** Adjusting opening retained earnings is how a company corrects an error in prior-period statements. A change in estimate goes through income in the period of the change.\n\nGrizzly would disclose the settlement in the reissued statements if leaving it out would make them misleading.",
       "followups": [
         "What if the settlement had come on March 1, Year 2?",
         "What counts as revised financial statements?",
         "When would reissued statements be adjusted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00684.mcq-concept.v2",
+      "id": "MCQ-FAR-00684.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The subsequent events period ends at the **original** issuance date. Reissued statements, such as those in a registration statement, do not recognize events between original issuance and reissuance unless GAAP or regulators require it.\n\nThe June settlement came after March 5. Because $60,000 was a reasonable estimate then, the extra $20,000 is a change in estimate, recognized in Year 2. The reissued statements disclose it if omitting it would mislead. See [Reissued and Revised Financial Statements](/far/special-topics-and-transactions/subsequent-events#reissued-and-revised-financial-statements).",
+      "text": "This question tests reissued financial statements, and where the subsequent events window closes for them.\n\nFinancial statements are sometimes reissued after they were first issued, for example in a later filing such as a registration statement, or presented again as comparative statements. The evaluation of subsequent events ended at the original issuance date. In reissued statements, the entity does not recognize events that occurred between the original issuance date and the reissuance date, unless GAAP or regulatory requirements call for the adjustment.\n\nThe timeline for Grizzly:\n\n| Date | Event | Effect on Year 1 |\n|---|---|---|\n| March 5, Year 2 | Statements issued with a $60,000 accrual | Evaluation period ends |\n| June 10, Year 2 | Lawsuit settled for $80,000 | After issuance: not recognized |\n| September, Year 2 | Statements reissued | No adjustment required |\n\nBecause the $60,000 was a reasonable estimate on the information then available, the $20,000 difference is a change in estimate, not an error. A change in estimate is recognized in income in the period of the change, Year 2. In the reissued statements, Grizzly discloses the settlement if leaving it out would make them misleading. See [Reissued and Revised Financial Statements](/far/special-topics-and-transactions/subsequent-events#reissued-and-revised-financial-statements).",
       "followups": [
         "How is a change in estimate different from an error correction?",
         "What is the difference between reissued and revised statements?",
         "Would Grizzly's reissued statements mention the June settlement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00684.mcq-explain-choices": 2,
-    "MCQ-FAR-00684.mcq-concept": 2,
+    "MCQ-FAR-00684.mcq-explain-choices": 3,
+    "MCQ-FAR-00684.mcq-concept": 3,
     "MCQ-FAR-00684.mcq-remember": 1
   }
 }

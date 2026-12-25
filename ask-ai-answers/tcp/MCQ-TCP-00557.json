@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00557.mcq-concept.v3",
+      "id": "MCQ-TCP-00557.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "§1244 lets an individual deduct a loss on stock bought directly from a small business corporation as an **ordinary** loss, usable against salary, up to $50,000 a year ($100,000 on a joint return).\n\nOnly stock issued for the investment counts. A later contribution to capital with no new shares raises basis, but that increase is treated as stock that is not §1244 stock. A loss is then divided in proportion to basis.\n\nSo of Casey's $50,000 basis, only the $30,000 original share qualifies, and 60% of the loss is ordinary. See [Adding Capital Later](/tcp/entity-tax-planning/tax-planning-for-c-corporations#adding-capital-later).",
+      "text": "This question tests §1244 and how adding capital without new shares affects it.\n\nIn plain English, §1244 helps people who invest in small corporations: a loss on stock bought directly from a small business corporation can be an ordinary loss, deductible against salary and other income, rather than a capital loss with limited use. But only stock issued for the investment counts. Money added later as a contribution to capital, with no new shares, raises basis without creating §1244 stock.\n\nThe rules:\n\n- An individual who acquired stock directly from a small business corporation can deduct a loss on it as ordinary, up to $50,000 a year ($100,000 on a joint return).\n- A basis increase from a later contribution to capital is treated as stock that is not §1244 stock.\n- On a sale or worthlessness, the loss is divided in proportion to basis.\n\n| Casey's basis | Amount | Share | Loss |\n|---|---:|---:|---:|\n| Original §1244 stock | $30,000 | 60% | $24,000 ordinary |\n| Later contribution | 20,000 | 40% | 16,000 capital |\n| Total | $50,000 | | $40,000 |\n\nThe $24,000 is within the $50,000 limit for a single filer. When a small corporation is still under the $1,000,000 limit, the better plan is to take newly issued shares for new money, since those shares can qualify on their own. See [Adding Capital Later](/tcp/entity-tax-planning/tax-planning-for-c-corporations#adding-capital-later).",
       "followups": [
         "What makes a corporation a small business corporation?",
         "Would a loan to Kodiak have qualified under §1244?",
         "What if Casey's ordinary loss exceeded $50,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00557.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00557.mcq-explain-choices": 2,
-    "MCQ-TCP-00557.mcq-concept": 3,
+    "MCQ-TCP-00557.mcq-concept": 4,
     "MCQ-TCP-00557.mcq-steps": 2
   }
 }

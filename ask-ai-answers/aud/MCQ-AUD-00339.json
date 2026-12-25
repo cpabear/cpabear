@@ -3,33 +3,33 @@
   "hash": "2d97461f4368",
   "answers": [
     {
-      "id": "MCQ-AUD-00339.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00339.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is access controls and controls over configuration changes. Kodiak cannot change the source code, so its risk lies in who uses the software and how it is set up.\n\n**Controls over changes to the program source code.** These matter for custom or modifiable software. Kodiak cannot change this code.\n\n**Controls over the vendor's development of new versions.** That work happens outside Kodiak's IT environment. The auditor cares how Kodiak sets up and uses the application.\n\n**Backup and recovery controls for the server hardware.** These IT operations controls keep data available. They do not address the main risks of who can use or reconfigure the application.\n\n**Access controls and controls over configuration changes.** This is the answer. A controller who widens the invoice matching tolerance changes how every invoice is processed, without touching code.",
+      "text": "The answer is access controls and controls over configuration changes. The kind of software decides which risks arising from IT matter, and Kodiak's packaged application can be changed only through its settings, not its code.\n\n**Controls over changes to the program source code.** These would be the focus for a custom or heavily modified application, or an ERP system the entity's own programmers can change. Kodiak cannot change this application's source code, so the risk of unauthorized program changes is low, and the auditor does not center its work there.\n\n**Controls over the vendor's development of new versions.** The vendor's software development happens outside Kodiak's IT environment. The auditor is concerned with how Kodiak uses and sets up the application, not with how the vendor builds it.\n\n**Backup and recovery controls for the server hardware.** Backup and recovery are IT operations controls. They matter for keeping data available, but they do not address the main risks in a packaged application: who can use it and who can change how it processes transactions.\n\n**Access controls and controls over configuration changes.** This is the answer. Logical access controls decide who can use and administer the application. Configuration controls decide who can change settings such as approval limits and the tolerance for matching invoices to purchase orders, and how those changes are approved. The settings are where the risk sits: if the controller widens the matching tolerance, every invoice is processed under the looser rule, even though not a line of code changed.",
       "followups": [
         "Who should approve a change to the matching tolerance?",
         "What if Kodiak's programmers could modify the application?",
         "What are some examples of risks arising from IT?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00339.mcq-concept.v2",
+      "id": "MCQ-AUD-00339.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The kind of software decides which IT risks matter, and so which general IT controls the auditor examines. For each application relevant to the audit, the auditor identifies those risks and evaluates whether the controls are designed properly and in place.\n\nThe key question is who can change the program:\n\n| Kind of software | Risk of unauthorized program changes | Where the auditor focuses |\n|---|---|---|\n| Packaged, source code the entity cannot change | Low | Access, and how the entity configures the application |\n| Custom, heavily modified, or changed by the entity's own programmers | Higher | Program change controls, as well as access |\n\nKodiak's application is packaged, but its settings still drive processing, such as which purchases need sign-off. So the focus is access and configuration changes. See [The IT Environment](/aud/internal-control/information-technology-controls#the-it-environment).",
+      "text": "This question tests how the kind of software shapes the auditor's work on general IT controls.\n\nThe auditor starts by understanding the IT environment: the applications, the infrastructure beneath them, and the IT processes for managing access, managing program and other changes, and managing IT operations. For each application relevant to the audit, such as one whose automated controls the auditor plans to rely on or one that produces reports it will use, the auditor identifies the risks arising from the use of IT and the general IT controls that address them. It then evaluates their design and whether they have been implemented. SAS 145 requires this for nonissuers.\n\nWhich risks matter depends on who can change the program:\n\n| Kind of software | Risk of unauthorized program changes | Where the auditor focuses |\n|---|---|---|\n| Packaged, source code the entity cannot change | Low | Access, and how the entity configures the application |\n| Custom, heavily modified, or changed by the entity's own programmers | Higher | Program change controls, as well as access |\n\nKodiak's application is packaged, so its program logic is fixed by the vendor. What Kodiak can change are its settings, and settings drive processing: an approval limit decides which purchases need sign-off, and a matching tolerance decides which invoices pass the match. So the auditor focuses on who can use and administer the application and on how configuration changes are controlled. See [The IT Environment](/aud/internal-control/information-technology-controls#the-it-environment).",
       "followups": [
         "Is configuring settings the same as changing a program?",
         "What makes an IT application relevant to the audit?",
         "Does evaluating design and implementation include testing effectiveness?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00339.mcq-explain-choices": 2,
-    "MCQ-AUD-00339.mcq-concept": 2,
+    "MCQ-AUD-00339.mcq-explain-choices": 3,
+    "MCQ-AUD-00339.mcq-concept": 3,
     "MCQ-AUD-00339.mcq-remember": 1
   }
 }

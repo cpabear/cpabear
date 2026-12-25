@@ -3,45 +3,45 @@
   "hash": "3707fed967a2",
   "answers": [
     {
-      "id": "TBS-AUD-00052.tbs-concept.v1",
+      "id": "TBS-AUD-00052.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Independence rules depend on which standards govern the engagement, so test each audit under its own rules.\n\n- **GAGAS nonaudit services.** Management must name someone with suitable skill, knowledge, or experience to oversee the service. Assuming a management responsibility impairs independence, whatever safeguards apply.\n- **GAGAS threats.** They include self-interest, self-review, bias, familiarity, undue influence, management participation, and structural threats.\n- **DOL rules for ERISA plans.** They define who is a member of the firm and bar financial interests in the plan and its sponsor, with limited exceptions. They can be stricter than the AICPA Code.\n\nThe county requests and threats fall under GAGAS, and the Quenby items fall under the DOL rules. See [Government Auditing Standards (GAO)](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#government-auditing-standards-gao).",
+      "text": "Independence is not one rule. It depends on the kind of client, because each regulator worries about something different. A county audit follows Government Auditing Standards (GAGAS), and an ERISA plan audit follows the Department of Labor (DOL).\n\n- **GAGAS nonaudit services.** Ask two questions before anything else. Would the firm make decisions that belong to management? If so, independence is impaired, and no safeguard helps. Has management named someone with suitable skill, knowledge, or experience to oversee the service? If not, the firm cannot provide it. Only a service that passes both is judged by how serious the threat is, with safeguards and documentation where the threat is significant.\n- **GAGAS threats.** Look for what is pulling at the auditor's judgment. It may be a conviction, pressure from outside, the auditor's own past work, an interest of its own, or the place of an audit group within a government. GAGAS does not use the AICPA Code's advocacy and adverse interest categories.\n- **DOL periods.** The rules cover the year being audited as well as the engagement and the opinion date, and they reach the plan sponsor too.\n- **DOL members of the firm.** Partners count wherever they work. Other professional employees count only if they take part in the audit or work in an office that has a significant part in it.\n- **DOL services.** Keeping the plan's records is barred, whatever oversight there is. Other professional services for the sponsor are allowed.\n\nFor the Quenby items, settle two things in order: is the person a member of the firm, and on which dates did the interest or job exist? See [Who Is a Member of the Firm](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#who-is-a-member-of-the-firm).",
       "followups": [
-        "What counts as a management responsibility?",
-        "How do bias and undue influence threats differ?",
-        "Who is a member of the firm under DOL rules?"
+        "How do the DOL rules treat actuarial services?",
+        "What safeguards help against a structural threat?",
+        "Which independence rules apply to a public company's auditor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00052.tbs-steps.v2",
+      "id": "TBS-AUD-00052.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Financial statements (first table, B2).** Preparing them entirely from the trial balance is a significant threat. The deputy finance director can oversee the work, so provide it only if safeguards reduce the threat to an acceptable level. Document the threat and the safeguards.\n2. **Invoices and federal awards schedule (B3, B4).** Approving invoices is a management responsibility, so it impairs independence. For the schedule, no one at the county can oversee the work, so do not provide it.\n3. **Threats (second table, B2 to B4).** Loyalty to the county executive's political rival is bias. A threat to drop the firm unless a finding is removed is undue influence. An internal audit division that reports to the finance director raises a structural threat.\n4. **Toledo tax partner (third table, B2).** A partner is a member of the firm, whatever the office. However, the firm did not audit the plan's Year 1 statements, the stock is publicly traded, and the sale on February 20 came before the March 3 engagement letter. The new-auditor exception applies, so independence is not impaired.\n5. **Audit manager and senior associate (B3, B4).** The Dayton office performs the audit, so the manager is a member. The April 2 purchase came during the engagement, so it impairs independence. The Toledo associate has no role and is not in a participating office, so is not a member.\n6. **Bookkeeping and tax returns (B5, B6).** Keeping the plan's records impairs independence, even with Quenby's review. Preparing the sponsor's tax returns is a permitted other service.\n7. **Former payroll employee (B7).** She worked at Quenby during part of Year 2 and is on the audit team, so independence is impaired.",
+      "text": "1. **County financial statements (the first table, B2).** Preparing complete statements from the trial balance is a **Significant threat** under GAGAS. The deputy finance director, a CPA with 15 years of experience, can oversee it, so the service is possible with safeguards and documentation. Agreement and oversight alone would be enough only for a lesser threat.\n2. **Vendor invoices (B3).** Approving payments is management's decision. **Impairs independence: the firm would assume a management responsibility**, even for one month.\n3. **Federal awards schedule (B4).** The email rules out everyone: the grants manager has no background, the finance director is on leave until December, and no one else has worked with federal awards. Choose **Do not provide the service**, because no one can oversee it.\n4. **Campaign treasurer (the second table, B2).** Loyalty to the county executive's opponent is a political conviction that could color the work: **Bias**.\n5. **Commissioner's demand (B3).** Someone outside the firm is using the contract to change the report: **Undue influence**. Self-interest is tempting, but the pressure on the report's content is the point.\n6. **Internal audit division (B4).** It reports to, and takes its work plan from, management it audits. Its place in the organization is the problem: **Structural**.\n7. **Toledo tax partner (the third table, B2).** Every partner is a member of the firm, and the shares were held in the year under audit. The new-auditor exception applies: another firm audited Year 1, the stock is listed, and the February 20 sale came before the engagement letter on March 3 and planning on March 10. **Does not impair independence: a new auditor's people sold publicly traded sponsor stock in time**.\n8. **Dayton audit manager (B3).** Dayton performs the audit, so its professional employees are members even when they are not on the team. The April 2 purchase came during the engagement, which the exception does not cover. **Impairs independence: a member of the firm held a financial interest in the plan sponsor**.\n9. **Toledo senior associate (B4).** This person is not a partner, has no role in the audit, and works in an office with no part in it. **Does not impair independence: the person is not a member of the firm**.\n10. **Outsourced accounting group (B5).** It keeps the plan's general ledger. **Impairs independence: the firm maintains the plan's financial records**. The monthly review by Quenby's benefits manager would matter under the AICPA Code, not here.\n11. **Quenby's tax returns (B6).** **Does not impair independence: the firm may provide other professional services to the plan sponsor**.\n12. **Staff accountant (B7).** She worked for Quenby until May 31, Year 2, and is on the team for the Year 2 audit. **Impairs independence: a former sponsor employee works on the audit of a period of employment**. Taking her off the team would solve it.",
       "followups": [
-        "Would the Toledo partner's later purchase matter?",
-        "What safeguards could apply to preparing financial statements?",
-        "Why is the DOL bookkeeping rule stricter than AICPA's?"
+        "Could the exception help if the firm had audited Year 1?",
+        "What does the auditor document before a GAGAS nonaudit service?",
+        "Would a structural threat arise if internal audit reported elsewhere?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00052.tbs-exhibits.v1",
+      "id": "TBS-AUD-00052.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Email from the County Finance Director.** This drives the first table. For each request, ask whether the firm would be making management's decisions, and who at the county could oversee the work. Note each person's qualifications and leave dates. You can skip the population figure and the expected rise in awards.\n\n**Quenby 401(k) Plan: Independence Inquiry Results.** This is for the third table. Note each person's office and role, the dates of any stock trades or employment, and the engagement letter and planning dates above the table. The plan's net assets change no answer.\n\n**Independence Manual (Excerpt).** Use it to decide who is a member of the firm, which periods count, and whether the new-auditor exception on sponsor stock fits an item.",
+      "text": "**Email from the County Finance Director.** This is for the first table. Take each request through the same two questions: who would be making the decision, and who could oversee the work?\n\n- **Request 1.** Note how much of the statements the firm would prepare, and from what. Then weigh the qualifications of the person who would review them.\n- **Request 2.** Note the verb. Ask whose decision it normally is to release a payment.\n- **Request 3.** Go through everyone the director mentions, and check what each one knows and when each is available.\n- **The last paragraph.** The population and the expected growth in awards change no answer.\n\n**Quenby 401(k) Plan: Independence Inquiry Results.** This is for the third table.\n\n- **Dates above the table.** You need the engagement letter date, the date planning began, the plan year, and who audited Year 1.\n- **Which office does the audit.** Match it with the office of each person in the table.\n- **Items a, b, and c.** For each, write down the person's position, the office, and the dates the shares were held.\n- **Items d and e.** Ask whether the work is for the plan or for the sponsor, and whether it touches the plan's own records.\n- **Item f.** Compare the dates of employment with the year being audited, and check whether the person is on the team.\n- **The note below.** The stock's listing matters. The plan's net assets change no answer, and neither does what the plan offers its participants.\n\n**Independence Manual (Excerpt).** This holds the DOL rules for the third table. Use the first point for the periods, the second to decide who is a member, and the third for its conditions, which must all be met. It does not cover the county, so use GAGAS for the first two tables.\n\nNo exhibit describes the three circumstances in the second table. For each, name the source of the pressure on the auditor's judgment, and then match it with GAGAS's own list of threats.",
       "followups": [
-        "What periods do the DOL independence rules cover?",
-        "What makes someone suitable to oversee a nonaudit service?",
-        "What is a self-review threat?"
+        "Which threats are common to GAGAS and the AICPA Code?",
+        "How does the SEC's reach to partners differ from the DOL's?",
+        "What does the DOL say about a former plan employee?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00052.tbs-concept": 1,
-    "TBS-AUD-00052.tbs-steps": 2,
-    "TBS-AUD-00052.tbs-exhibits": 1
+    "TBS-AUD-00052.tbs-concept": 2,
+    "TBS-AUD-00052.tbs-steps": 3,
+    "TBS-AUD-00052.tbs-exhibits": 2
   }
 }

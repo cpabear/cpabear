@@ -3,33 +3,33 @@
   "hash": "4f199e260db6",
   "answers": [
     {
-      "id": "MCQ-AUD-00065.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00065.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is yes, since it meets the more-likely-than-not threshold. A firm-recommended transaction with a significant purpose of tax avoidance is aggressive unless its tax treatment is at least more likely than not to be allowed.\n\n**No, because the firm initially recommended the transaction.** That is only one part of the definition, and the more-likely-than-not exception applies.\n\n**No, because tax avoidance is a significant purpose.** This too is only one part. The exception still applies.\n\n**Yes, since it meets the more-likely-than-not threshold.** This is the answer. It is also not a listed or confidential transaction, so Rule 3522 does not bar it. Rule 3524 preapproval is still needed.\n\n**Yes, because the audit committee may preapprove any tax service.** \"Yes\" is right, but the reason is wrong. Preapproval cannot cure a Rule 3522 violation.",
+      "text": "The answer is yes, since it meets the more-likely-than-not threshold. A transaction the firm initially recommended, with a significant purpose of tax avoidance, is an aggressive tax position transaction unless the proposed tax treatment is at least more likely than not to be allowed, and this one meets that threshold.\n\n**No, because the firm initially recommended the transaction.** Being recommended by the firm is only one part of the definition. A firm-recommended transaction with a significant purpose of tax avoidance escapes the definition if its proposed treatment is at least more likely than not to be allowed.\n\n**No, because tax avoidance is a significant purpose.** A significant purpose of tax avoidance does not by itself make the transaction aggressive. It is a second element of the definition, and the more-likely-than-not exception still applies.\n\n**Yes, since it meets the more-likely-than-not threshold.** This is the answer. The transaction is not listed, so it is not aggressive for that reason, and it is not confidential. It was initially recommended by the firm and has a significant tax avoidance purpose, but the firm concludes the treatment is at least more likely than not to be allowed. So it is not an aggressive tax position transaction, and Rule 3522 does not bar the firm from planning it.\n\n**Yes, because the audit committee may preapprove any tax service.** Preapproval is required for every tax service, but it cannot cure a Rule 3522 violation. If the transaction were an aggressive tax position transaction, planning it would impair independence whatever the committee approved. The reasoning in this choice is wrong even though its \"yes\" matches the answer.\n\nWith the more-likely-than-not threshold met, the firm may plan the transaction once the audit committee preapproves it after the Rule 3524 written description and discussion.",
       "followups": [
         "What makes a transaction a listed transaction?",
         "What if the treatment fell short of more likely than not?",
         "Is a confidential transaction always barred under Rule 3522?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00065.mcq-concept.v2",
+      "id": "MCQ-AUD-00065.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under Rule 3522, a firm is not independent if it markets, plans, or opines in favor of the tax treatment of a **confidential transaction** or an **aggressive tax position transaction**.\n\nAn aggressive tax position transaction is either:\n\n1. a **listed transaction**, one the IRS has identified as tax avoidance; or\n2. a transaction the firm **initially recommended**, with a **significant purpose of tax avoidance**, **unless** the proposed tax treatment is at least more likely than not to be allowed.\n\nGrizzly's transaction meets the threshold, so the exception applies. It still needs audit committee preapproval after the Rule 3524 description and discussion.\n\nSee [PCAOB Rules on Tax Services](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#pcaob-rules-on-tax-services).",
+      "text": "This question tests the definition of an aggressive tax position transaction under PCAOB Rule 3522.\n\nThe idea: an issuer's auditor may provide tax services, but not ones that would have it promote risky tax positions to its own audit client. Rule 3522 makes a firm not independent if it markets, plans, or opines in favor of the tax treatment of a **confidential transaction** or an **aggressive tax position transaction**.\n\nAn aggressive tax position transaction is either:\n\n1. a **listed transaction**, one the IRS has identified as tax avoidance; or\n2. a transaction the firm **initially recommended**, with a **significant purpose of tax avoidance**, **unless** the proposed tax treatment is at least more likely than not to be allowed.\n\nEvery element of the second branch has to be present, and the exception has to be absent:\n\n| Element | Grizzly's transaction |\n|---|---|\n| Listed transaction? | No |\n| Confidential transaction? | No |\n| Initially recommended by the firm? | Yes |\n| Significant purpose of tax avoidance? | Yes |\n| Treatment at least more likely than not to be allowed? | Yes, so the exception applies |\n\nBecause the treatment clears the more-likely-than-not threshold, the transaction is not an aggressive tax position transaction, and Rule 3522 does not apply. The service still needs audit committee preapproval after the written description and discussion that Rule 3524 requires, which the stem says will happen. So the firm may plan the transaction. See [PCAOB Rules on Tax Services](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#pcaob-rules-on-tax-services).",
       "followups": [
         "Can preapproval cure a Rule 3522 violation?",
         "What must the firm tell the committee under Rule 3524?",
         "Does the exception apply to a listed transaction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00065.mcq-explain-choices": 2,
-    "MCQ-AUD-00065.mcq-concept": 2,
+    "MCQ-AUD-00065.mcq-explain-choices": 3,
+    "MCQ-AUD-00065.mcq-concept": 3,
     "MCQ-AUD-00065.mcq-remember": 1
   }
 }

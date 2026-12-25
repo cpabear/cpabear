@@ -3,33 +3,33 @@
   "hash": "02c34d1fecd8",
   "answers": [
     {
-      "id": "MCQ-BAR-00180.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00180.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"The $20,000 favorable volume variance reflects unneeded inventory.\" Output exceeded the denominator, but the extra units are not selling.\n\n**The $20,000 favorable volume variance shows good use of capacity.** The amount is right, but building unwanted inventory is not good performance.\n\n**The volume variance is unfavorable, since sales fell short of output.** It compares output with the denominator, not sales. Output was higher, so it is favorable.\n\n**Fixed overhead spending was $20,000 below budget for the year.** The volume variance says nothing about spending, and actual fixed overhead is not given.\n\n**The $20,000 favorable volume variance reflects unneeded inventory.** This is the answer. The 3,000 unsold units carry $30,000 of fixed overhead to the balance sheet, raising the income the bonus depends on.",
+      "text": "The answer is \"The $20,000 favorable volume variance reflects unneeded inventory.\" The production volume variance compares output with the denominator level, and here the extra output went into inventory that customers do not want.\n\n**The $20,000 favorable volume variance shows good use of capacity.** The amount and direction are right: (14,000 - 12,000) × $10 = $20,000 F. But favorable is an arithmetic label. The extra units absorbed more fixed overhead than budgeted only because they went into inventory, with demand not expected to grow. Using capacity to build unwanted inventory is not good performance.\n\n**The volume variance is unfavorable, since sales fell short of output.** The production volume variance compares output with the denominator level, not with sales. Output of 14,000 units exceeded the 12,000-unit denominator, so the variance is favorable.\n\n**Fixed overhead spending was $20,000 below budget for the year.** The volume variance says nothing about spending. The spending variance compares actual fixed overhead with the budget, and the facts do not give actual fixed overhead at all.\n\n**The $20,000 favorable volume variance reflects unneeded inventory.** This is the answer. Bear produced 14,000 units and sold 11,000, so 3,000 units went into inventory, which started the year empty. Under absorption costing, they carry 3,000 × $10 = $30,000 of fixed overhead to the balance sheet instead of to expense, which raises the operating income the plant manager's bonus depends on.\n\nThe bonus is the reason to look closely: the plant manager gains from producing more than customers want.",
       "followups": [
         "What makes a favorable variance bad news in general?",
         "Why does producing more raise absorption costing income?",
         "Who usually answers for the production volume variance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00180.mcq-concept.v2",
+      "id": "MCQ-BAR-00180.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The production volume variance compares actual output with the denominator level, at the fixed overhead rate. It says nothing about sales or spending.\n\nUnder absorption costing, each unit carries fixed overhead into inventory. Overproducing therefore raises operating income, because fixed cost sits on the balance sheet until the units sell.\n\nA manager paid on that income has a reason to overproduce, and the favorable variance makes it look like good use of capacity.\n\nSee [Favorable Variances That Are Bad News](/bar/business-analysis-historical/mix-yield-and-sales-variances#favorable-variances-that-are-bad-news).",
+      "text": "This question tests why a favorable production volume variance can be bad news, and what the variance does and does not measure.\n\nThe production volume variance compares the output a plant achieved with the denominator level its fixed overhead rate assumed, priced at the fixed overhead rate. It is favorable when output exceeds the denominator, because more fixed overhead is applied than budgeted. It says nothing about sales, and nothing about spending.\n\n| Item | Bear Co., Year 2 |\n|---|---|\n| Production volume variance | (14,000 - 12,000) × $10 = $20,000 F |\n| Units added to inventory | 14,000 produced - 11,000 sold = 3,000 |\n| Fixed overhead carried to inventory | 3,000 × $10 = $30,000 |\n\nUnder absorption costing, each unit produced carries $10 of fixed overhead, so the 3,000 unsold units move $30,000 of fixed cost from the income statement to the balance sheet, and operating income rises. A plant manager paid on absorption costing income has a reason to overproduce, and the favorable variance makes it look like good use of capacity. With demand not expected to grow, the extra units are inventory Bear may not be able to sell. That is why the statement best supported is that the $20,000 favorable volume variance reflects unneeded inventory. See [Favorable Variances That Are Bad News](/bar/business-analysis-historical/mix-yield-and-sales-variances#favorable-variances-that-are-bad-news).",
       "followups": [
         "How would the variance look if Bear made 11,000 units?",
         "Does the volume variance change the fixed overhead spent?",
         "What other favorable variances can signal a problem?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00180.mcq-explain-choices": 2,
-    "MCQ-BAR-00180.mcq-concept": 2,
+    "MCQ-BAR-00180.mcq-explain-choices": 3,
+    "MCQ-BAR-00180.mcq-concept": 3,
     "MCQ-BAR-00180.mcq-remember": 1
   }
 }

@@ -3,45 +3,45 @@
   "hash": "7f83844f61af",
   "answers": [
     {
-      "id": "TBS-ISC-00006.tbs-concept.v1",
+      "id": "TBS-ISC-00006.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "First ask whether a control could meet the commitment if it ran perfectly. Then ask whether it actually ran.\n\n- **Design deficiency.** Even run as described, the control would not meet the commitment.\n- **Operating deviation.** A suitably designed control was not performed as described.\n- **Not tested.** The event that triggers the control never happened, so there was nothing to test.\n- **Availability criteria.** A1.1 covers capacity, A1.2 covers protections, backups, and recovery infrastructure, and A1.3 covers testing recovery.\n\nHere, hold each of Fairhaven's controls against its commitments and test results. See [Design and Operation](/isc/soc-engagements/evaluating-soc-2-controls#design-and-operation).",
+      "text": "Every control in a SOC 2 examination gets two questions, in this order. If it worked perfectly, would it meet the commitment? And did it actually work that way for the whole period? The order matters, because good test results cannot rescue a control that is not good enough by design.\n\n- **Design deficiency.** Even if performed exactly as described, the control would not meet the commitment. Compare its timing, its frequency, and its reach with what was promised. That nothing went wrong this year does not show that the design is suitable.\n- **Operating deviation.** The design is suitable, but the control was skipped, late, or left without evidence. A reason explains the miss without removing it. When a control operates only a few times a year, one miss is enough to say that it did not operate effectively.\n- **Not tested.** Some controls act only when a certain event happens. If the system's records for the whole period show that it never did, there was nothing to test. The report says so, since \"No exceptions noted\" would claim a test that never took place.\n- **No exception noted.** The control is suitable, and every instance tested was performed as described.\n\nThe availability criteria divide the work into three parts. **A1.1** is about having enough capacity. **A1.2** is about the protections, backups, and recovery sites themselves. **A1.3** is about testing that recovery works. Having a backup and proving that it can be restored belong to different criteria.\n\nFor Fairhaven, take each control's timing to the commitments first, and read the test result second. See [Design and Operation](/isc/soc-engagements/evaluating-soc-2-controls#design-and-operation).",
       "followups": [
-        "How do Type 1 and Type 2 engagements differ?",
-        "When a control never operates, what does the report say?",
-        "Can a control with no deviations still be deficient?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-ISC-00006.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **AV-1 (B2, C2).** In Controls and Test Results, storage use grew 5 percentage points a day at peak. An alert at 85% therefore leaves (100 - 85) ÷ 5 = 3 days of warning, but new storage takes 5 days. Even run perfectly it can fail, so it is a Design deficiency. Watching and adding capacity is A1.1.\n2. **AV-2 (B3, C3).** A copy every 2 hours can lose up to 2 hours of data, and the commitment is 1 hour. Running on schedule cannot fix that: Design deficiency. Copying backups to another region is A1.2.\n3. **AV-3 (B4, C4).** The history for the whole period shows no failed copies, so nothing triggered the rerun: Not tested: the circumstances did not occur. Rerunning copies keeps backups complete, which is A1.2.\n4. **AV-4 (B5, C5).** The monthly generator run is sound, but August's was skipped. The fuel delay explains the miss but does not remove it: Operating deviation. A generator is an environmental protection, so A1.2.\n5. **AV-5 (B6, C6).** Both sampled quarters had complete, matching, signed records: No exception noted. Restoring data and checking it tests recovery, so A1.3.\n6. **AV-6 (B7, C7).** The yearly exercise did not happen in Year 2, so it is an Operating deviation. The February, Year 3, date does not cover Year 2. Failing over to test recovery is A1.3.",
-      "followups": [
-        "Why doesn't the fuel delay excuse the missed generator run?",
-        "Why is AV-6 not classed as untested?",
-        "Storage never filled, so why is AV-1 still deficient?"
+        "How does a Type 1 report treat operating effectiveness?",
+        "Which opinions does a design deficiency affect?",
+        "When does an operating deviation modify the opinion?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00006.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Availability Commitments.** These are the yardsticks for judging design. Note the monthly availability, the restore time, and the data loss limit, and match each control to the commitment it serves.\n\n**Availability Criteria.** This gives the choices for column C. For each control, ask whether it manages capacity, provides protection or backup, or tests that recovery works.\n\n**Controls and Test Results.** For each control, first check the description against the commitments, doing any timing arithmetic. For AV-1, the growth rate and delivery time are in the test column. Then read what the test found. Check whether the control ran, how often it should have run, and whether anything happened that would trigger it.",
+      "id": "TBS-ISC-00006.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **AV-1, storage alert (B2, C2): Design deficiency, A1.1.** The test column says that storage use grew 5 percentage points a day at peak, and that new storage takes 5 days. An alert at 85% leaves (100 - 85) ÷ 5 = **3 days**. Even when the team orders the same day, as it did for all 25 alerts tested, storage could be full 2 days before the new storage is in place. That use never reached 100% was luck, not control. Watching use and adding capacity is A1.1.\n2. **AV-2, snapshot copies (B3, C3): Design deficiency, A1.2.** The commitment is to lose no more than 1 hour of data. With a copy every 2 hours, a failure just before the next one loses almost 2 hours. Every copy ran on schedule, so it is tempting to note no exception, but the schedule itself is the problem. Copying backups to another region belongs to A1.2.\n3. **AV-3, rerun of failed copies (B4, C4): Not tested, A1.2.** This control acts only after a copy fails. The backup system's history for the whole period, agreed to the scheduler's logs, shows no failure. Nothing was left unhandled, so there is no deviation, and nothing suggests a poor design. Rerunning copies keeps the backups complete, which is A1.2.\n4. **AV-4, generator test (B5, C5): Operating deviation, A1.2.** A monthly run under load is a suitable design, but August's was skipped. The delayed fuel delivery explains that and does not excuse it. With only 2 months tested, one miss means that the control did not operate effectively. A generator is an environmental protection, which A1.2 covers.\n5. **AV-5, restore test (B6, C6): No exception noted, A1.3.** Both quarters tested had complete, signed records with matching row counts and checksums. Restoring data and checking that it is complete tests recovery, so this is A1.3 and not A1.2.\n6. **AV-6, failover exercise (B7, C7): Operating deviation, A1.3.** An annual control has one chance in the period, and it was not performed. The February, Year 3, exercise falls in another period. The not-tested answer does not fit, because this control runs on a calendar, not on an event. Comparing the restore time with the 4-hour commitment tests the recovery plan, which is A1.3.",
       "followups": [
-        "What does A1.3 cover?",
-        "How does design differ from operating effectiveness?",
-        "Why test whether a population is complete?"
+        "What if one of the 25 snapshot copies had run late?",
+        "How should the results for AV-4 be worded?",
+        "Could another control make up for the missed failover exercise?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-ISC-00006.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Availability Commitments.** These are the promises that each control's design is measured against. Match every control to the one it serves.\n\n- **99.9% available each month.** This is the commitment for anything that could take the platform down.\n- **Restored within 4 hours.** Compare it with controls about recovery time.\n- **No more than 1 hour of data lost.** Compare it with how often data is copied.\n\n**Availability Criteria.** This supplies the choices for column C. Ask what kind of work the control is: managing capacity, putting protections and backups in place, or testing that recovery works. The last two are easy to mix up, so look at whether the control creates something or checks it.\n\n**Controls and Test Results.** Read each row in two passes.\n\n- **The control as described.** Do this first, and ignore the test result for a moment. Is it fast enough and frequent enough for the commitment? For AV-1, the growth of storage use and the delivery time are in the test column, so work out how much warning the alert gives and compare it with the time needed.\n- **The test and what it found.** Now ask whether the control ran every time it should have. Note how many instances were tested, whether any was missed, and whether evidence exists.\n- **What sets the control off.** Some controls run on a schedule and others only when something happens. Decide which kind each is before you interpret an instance that is absent.\n- **Reasons given.** Explanations from staff help you understand a finding. Consider whether they change what happened during the period.\n\nThe fact that nothing failed for customers settles no row by itself.",
+      "followups": [
+        "Why test whether a population is complete?",
+        "Why is one test often enough for an automated control?",
+        "Who chooses the items to be tested?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00006.tbs-concept": 1,
-    "TBS-ISC-00006.tbs-steps": 2,
-    "TBS-ISC-00006.tbs-exhibits": 1
+    "TBS-ISC-00006.tbs-concept": 2,
+    "TBS-ISC-00006.tbs-steps": 3,
+    "TBS-ISC-00006.tbs-exhibits": 2
   }
 }

@@ -3,45 +3,45 @@
   "hash": "120bc4274a93",
   "answers": [
     {
-      "id": "TBS-AUD-00023.tbs-concept.v1",
+      "id": "TBS-AUD-00023.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Audit evidence must be both appropriate, meaning relevant and reliable, and sufficient, meaning enough of it.\n\n- **Source.** Evidence from an independent outside party, obtained directly by the auditor, usually beats internal evidence or evidence that passed through the entity.\n- **Form and controls.** Originals beat copies, documents beat oral statements, and internal data is more reliable when its controls are effective.\n- **Relevance.** A procedure supports only the assertion it addresses. Existence evidence does not prove valuation.\n- **Coverage and conflicts.** Testing selected large items says nothing about the rest, and contradictory evidence must be resolved.\n\nJudge each of Fenwick's conclusions against these points. See [Appropriateness: Relevance and Reliability](/aud/audit-evidence-and-procedures/audit-evidence#appropriateness-relevance-and-reliability).",
+      "text": "A conclusion in an audit is only as good as the evidence under it. Evidence can fall short in four different ways, and the cure is different for each, so it helps to ask the questions in order.\n\n- **Does it bear on the assertion?** This is relevance. Every procedure answers one kind of question. Working from the records to the documents asks whether recorded items are real. Working from the documents to the records asks whether real items were recorded. Seeing goods on a shelf shows that they exist, not what they are worth. Strong evidence for one assertion never makes up for a gap in another.\n- **Can it be trusted?** This is reliability. Prefer an independent outside source to the company, evidence that comes straight to the auditor to evidence that passed through the company's hands, a document to a spoken answer, and an original to a copy. When every choice is internal, look at which one has effective controls behind it. Output from a tool nobody has evaluated has the same weakness as any other untested report.\n- **Is there enough of it?** This is sufficiency. Picking the largest items is a sound way to start, but the results describe only those items. If the rest could hold a material misstatement, they need evidence of their own.\n- **Does anything contradict it?** The auditor weighs all the evidence, wherever it was gathered. When two sources disagree, neither can be used until the auditor finds out why.\n\nFor Fenwick, name the assertion in each row before you judge the work, and read what the team saw and heard on the tour. See [Appropriateness: Relevance and Reliability](/aud/audit-evidence-and-procedures/audit-evidence#appropriateness-relevance-and-reliability).",
       "followups": [
-        "Why is inquiry alone usually not enough?",
-        "How does an assertion affect which evidence is relevant?",
-        "What makes evidence from an outside party more reliable?"
+        "Can last year's evidence support this year's balances?",
+        "Is cost a valid reason to skip a procedure?",
+        "Must the auditor authenticate documents?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00023.tbs-steps.v1",
+      "id": "TBS-AUD-00023.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Kegs at Ironside (first table, B2).** Choose the confirmation Ironside returns directly to the team. It is outside, written evidence that never passes through Fenwick.\n2. **Bottling line cost (B3).** Choose Velmar's original invoice and signed contract. An outsider prepared them, and they are originals.\n3. **December hours (B4).** Choose the timekeeping system records, because the team found its IT general controls effective.\n4. **Lease terms (B5).** Choose the signed contracts. They are the original source, and the AI tool has not been evaluated.\n5. **E-1 (second table, B2).** Direct confirmations and January cash support existence: Sufficient appropriate evidence: no further work needed.\n6. **E-2 (B3).** A customer can confirm a debt it cannot pay, so the work is Not relevant: the procedure does not address the assertion of valuation.\n7. **E-3 (B4).** Vouching listed balances tests existence, not completeness: Not relevant: the procedure does not address the assertion.\n8. **E-4 (B5).** The CFO's oral statement and Fenwick's own ledger are Not reliable enough: obtain more reliable evidence, such as a bank confirmation.\n9. **E-5 (B6).** The tour notes say the trucks were traded in, despite the titles. Contradicted by other evidence: resolve the inconsistency.\n10. **E-6 (B7).** The untested eight items total $1,690,000 - $1,280,000 = $410,000, above $90,000 performance materiality. Not enough coverage: obtain evidence about the items not tested.",
+      "text": "1. **Kegs at Ironside (first table, B2).** Ironside is an unrelated warehouse. Choose **A confirmation of kegs held, sent by the audit team to Ironside and returned by Ironside directly to the audit team**. The December statement is also from Ironside, but it passed through the controller's hands. The phone call was oral, and the controller arranged it.\n2. **Bottling line (B3).** Choose **Velmar's original invoice and the signed purchase contract, in Fenwick's files**. An outside party prepared them, and they are originals. The scan is a copy, and the capital request shows what was approved, not what was paid.\n3. **December hours (B4).** All four sources are internal, so controls decide. The background notes say the team tested the IT general controls over timekeeping and found them effective. Choose **Time records from Fenwick's timekeeping system**. Anyone in the brewery office can edit the spreadsheet.\n4. **Lease terms (B5).** Choose **The signed lease contracts, inspected by the audit team**. The other three are drawn from the contracts by someone else, or by an AI tool that the team has not evaluated.\n5. **E-1 (second table, B2).** Replies came directly to the team for 84% of the balance, and January receipts paid the other 74 balances in full. Both show that the receivables existed. Choose **Sufficient appropriate evidence: no further work needed**.\n6. **E-2 (B3).** The assertion is now valuation. A customer can agree that it owes money and still be unable to pay. Choose **Not relevant: the procedure does not address the assertion**.\n7. **E-3 (B4).** The 40 balances came from the payables listing, so an unrecorded payable could never be picked. That tests existence, not completeness. Choose **Not relevant: the procedure does not address the assertion**.\n8. **E-4 (B5).** The support is the CFO's spoken word and Fenwick's own ledger. Neither is independent, although the bank could easily be asked. Choose **Not reliable enough: obtain more reliable evidence**.\n9. **E-5 (B6).** Titles are the right evidence for ownership. But the shipping supervisor said that both trucks were traded in during November, and the team saw only leased trucks. Choose **Contradicted by other evidence: resolve the inconsistency**. The titles may simply be out of date.\n10. **E-6 (B7).** The three largest additions were chosen on purpose, so they say nothing about the other eight. Those total $1,690,000 - $1,280,000 = $410,000, against performance materiality of $90,000. Choose **Not enough coverage: obtain evidence about the items not tested**.",
       "followups": [
-        "How would you test payables for completeness?",
-        "What evidence shows receivables are collectible?",
-        "How should the auditor resolve conflicting truck evidence?"
+        "How would the team test payables for completeness?",
+        "How should the eight untested additions be tested?",
+        "What if the truck evidence can never be reconciled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00023.tbs-exhibits.v1",
+      "id": "TBS-AUD-00023.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Engagement Background.** Use these facts to judge reliability in the first table: who Ironside is, the AI tool's evaluation status, and which time records have tested controls. Note too that Velmar sold Fenwick the line, and that supervisors keep their own spreadsheet of hours. Performance materiality helps you judge the untested equipment additions in E-6.\n\n**Evidence Summary (Draft).** For each row, compare the work performed with the assertion named in the first column. Then check where the evidence came from, whether it is written or oral, and how much of the balance it covers.\n\n**Notes from Brewery Tour.** Compare each observation with the draft conclusions, especially what was said and seen about trucks. Then decide whether it changes your evaluation.",
+      "text": "**Engagement Background.** Most of the facts that decide the first table are here.\n\n- **Ironside and Velmar.** Note which of Fenwick's records come from outside parties, and whether each party is related to Fenwick.\n- **The AI contract tool.** Read what the team has and has not done about it before you rely on its schedule.\n- **Timekeeping.** Two records of hours exist. Compare the controls over each.\n- **Performance materiality.** You need the $90,000 in the second table, to judge how much could be wrong in items nobody tested.\n- **The $250,000 certificate and the receivables total.** They identify the balances behind two rows of the draft and settle nothing by themselves.\n\n**Evidence Summary (Draft).** This is what you are reviewing in the second table. For each row, compare three things.\n\n- **The assertion in the second column.** Ask whether the work could ever reveal a problem with that assertion. E-1 and E-2 rest on the same confirmations but claim different things.\n- **The work performed.** Ask where the items were selected from, who supplied the evidence, and whether it was written or oral.\n- **The staff conclusion.** Watch for conclusions that go beyond the items tested. For E-6, work out how many additions were not tested and what they cost.\n\n**Notes from Brewery Tour.** Hold each observation against the draft conclusions, because evidence gathered for one purpose can bear on another.\n\n- **The shipping supervisor's comment and the yard.** Compare them with the row on delivery trucks.\n- **The serial plate.** It supports one of the additions already tested.\n- **Ironside's monthly statement.** Notice whose hands it passes through on its way to the audit team.\n- **December overtime.** It says that hours were high, not how many there were.",
       "followups": [
-        "What is the difference between sufficiency and appropriateness?",
-        "How do controls affect the reliability of internal data?",
-        "What should an auditor do with contradictory evidence?"
+        "What are the seven types of audit procedures?",
+        "When is testing every item the best choice?",
+        "Who outside accounting should the auditor talk to?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00023.tbs-concept": 1,
-    "TBS-AUD-00023.tbs-steps": 1,
-    "TBS-AUD-00023.tbs-exhibits": 1
+    "TBS-AUD-00023.tbs-concept": 2,
+    "TBS-AUD-00023.tbs-steps": 2,
+    "TBS-AUD-00023.tbs-exhibits": 2
   }
 }

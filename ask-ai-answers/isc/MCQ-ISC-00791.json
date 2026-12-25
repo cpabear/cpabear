@@ -3,33 +3,33 @@
   "hash": "c08d727d5564",
   "answers": [
     {
-      "id": "MCQ-ISC-00791.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00791.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a qualified opinion, for the possible effects of the missing records. The destroyed records are a scope limitation, material but confined to CC8.1.\n\n**An unmodified opinion, with the missing records described in the results.** A note in the results cannot replace missing evidence. A material gap calls for a modified opinion.\n\n**A qualified opinion, for the possible effects of the missing records.** This is the answer. A confined scope limitation qualifies the opinion. A paragraph before the opinion explains the destroyed records, and the opinion is \"except for the possible effects\" of that matter.\n\n**An adverse opinion, since CC8.1 was not met for three months.** There is no evidence the changes went unapproved, only no evidence either way. Adverse needs proven, pervasive failures.\n\n**A disclaimer of opinion, since evidence could not be obtained.** The cause is right, but a disclaimer needs pervasive effects. Every other test is clean.",
+      "text": "The answer is a qualified opinion, for the possible effects of the missing records. The destroyed approval records are a scope limitation, and its possible effects are material but confined to CC8.1.\n\n**An unmodified opinion, with the missing records described in the results.** The results column reports what the tests found; it cannot stand in for evidence that does not exist. For three months the service auditor has no way to know whether changes were approved, and it concluded that the possible effects on CC8.1 are material. A material gap in the evidence calls for a modified opinion, not a note.\n\n**A qualified opinion, for the possible effects of the missing records.** This is the answer. A scope limitation, an inability to obtain sufficient appropriate evidence, leads to a qualified opinion when its possible effects are material but confined. A paragraph before the opinion explains that the approval records for March through May were destroyed, and the opinion says that, except for the possible effects of that matter, the controls operated effectively.\n\n**An adverse opinion, since CC8.1 was not met for three months.** This overstates what the service auditor knows. It has no evidence that the changes went unapproved, only no evidence either way. An adverse opinion rests on evidence that controls failed, with pervasive effects, and this matter is neither proven nor pervasive.\n\n**A disclaimer of opinion, since evidence could not be obtained.** The cause is right, but the reach is wrong. A disclaimer is for a scope limitation whose possible effects are pervasive. Every other test is complete with no exceptions, so the problem is confined to one criterion.",
       "followups": [
         "How would the answer change if all records were lost?",
         "What does the paragraph before the opinion say here?",
         "Why isn't missing evidence the same as a failed control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00791.mcq-concept.v2",
+      "id": "MCQ-ISC-00791.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A scope limitation is the inability to obtain sufficient appropriate evidence. It differs from finding that controls failed: the service auditor cannot say a criterion was not met, only that it does not know.\n\n- Possible effects material but confined, such as to one criterion: **qualified**.\n- Possible effects material and pervasive: **disclaimer**.\n\nEvidence of failed controls leads to qualified or adverse instead. So \"adverse\" never answers a scope limitation. A qualified opinion here reads \"except for the possible effects of the matter,\" because the effects are unknown.\n\nPolar's lost approval records affect only CC8.1.\n\nSee [Types of Opinions and Report Modifications](/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications).",
+      "text": "This question tests how a scope limitation affects a SOC 2® opinion.\n\nA scope limitation is the service auditor's inability to obtain sufficient appropriate evidence. It is different from finding that controls failed. When records are destroyed, the service auditor does not learn that the control broke down; it learns nothing at all about those months. So it cannot say the criterion was not met. It can only say it does not know.\n\nThe rule for a scope limitation turns on pervasiveness:\n\n- If the possible effects are material but confined to a specific part of the report, such as one criterion, the opinion is **qualified**.\n- If the possible effects are material and pervasive, the service auditor cannot form an opinion and **disclaims**.\n\nEvidence that controls failed follows a different path, to a qualified or adverse opinion. That is why \"adverse\" never answers a scope limitation.\n\nThe wording shows the difference. A qualified opinion for a scope limitation reads \"except for the possible effects of the matter,\" because the effects are unknown. One for a control failure speaks of the effects themselves.\n\nApplied here, the database failure destroyed the approval records for March through May, no other evidence exists, and the service auditor judges the possible effects on CC8.1 material but confined to that criterion. Every other test came back clean. A confined scope limitation gives a qualified opinion, with a paragraph before the opinion explaining the lost records. See [Types of Opinions and Report Modifications](/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications).",
       "followups": [
         "What if the lost records covered nearly every control?",
         "Does a disclaimer still describe deficiencies found?",
         "Which causes lead to an adverse opinion instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00791.mcq-explain-choices": 2,
-    "MCQ-ISC-00791.mcq-concept": 2,
+    "MCQ-ISC-00791.mcq-explain-choices": 3,
+    "MCQ-ISC-00791.mcq-concept": 3,
     "MCQ-ISC-00791.mcq-remember": 1
   }
 }

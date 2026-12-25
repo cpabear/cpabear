@@ -3,33 +3,33 @@
   "hash": "2c3d1248bce2",
   "answers": [
     {
-      "id": "MCQ-REG-00847.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00847.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a fund one family set up to make grants to schools. A §501(c)(3) organization is a private foundation unless it shows it is a public charity, and this fund cannot.\n\n**A church supported by weekly gifts from its many members.** Churches are public charities because of what they do, whatever their sources of support.\n\n**A fund one family set up to make grants to schools.** This is the answer. One family funds and controls it, and it makes grants rather than running programs. The schools' public status does not pass to the fund.\n\n**A food bank supported by gifts from many donors.** Substantial support from the general public makes it a public charity.\n\n**A university with a faculty and enrolled students.** Schools carrying on their own educational activity are public charities by the nature of their work.",
+      "text": "The answer is a fund one family set up to make grants to schools. Every §501(c)(3) organization is a private foundation unless it shows that it qualifies as a public charity, and a grant-making fund financed and controlled by one family has none of the features that make an organization a public charity.\n\n**A church supported by weekly gifts from its many members.** Churches qualify as public charities by the nature of their activity, whatever their sources of support. The many members' gifts would point the same way, but the church does not need them.\n\n**A fund one family set up to make grants to schools.** This is the answer. One family provides the money and controls it, and the fund's main activity is making grants to other organizations rather than running programs itself. That is the typical private foundation, subject to the excise tax on net investment income, the minimum distribution requirement, and the self-dealing rules. The schools that receive its grants are public charities, but their status does not pass to the fund.\n\n**A food bank supported by gifts from many donors.** An organization that receives a substantial part of its support from the general public is a public charity. Gifts from many donors are that broad support.\n\n**A university with a faculty and enrolled students.** Schools that carry on their own educational activity are public charities by the nature of what they do, like churches and hospitals.",
       "followups": [
         "Which rules does a public charity avoid?",
         "Could the family fund qualify as an operating foundation?",
         "What does a family get by using a donor-advised fund instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00847.mcq-concept.v3",
+      "id": "MCQ-REG-00847.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Private foundation status is the default for a §501(c)(3) organization. It escapes only by qualifying as a public charity, in one of two ways:\n\n| Route | Examples |\n|---|---|\n| What it does | Churches, schools, hospitals |\n| Who supports it | Substantial support from the public or government |\n\nA private foundation is typically funded by one person, family, or company and mostly makes grants. It faces an excise tax on net investment income, minimum distributions, and self-dealing rules. A family grant fund meets neither route.\n\nSee [Public charities](/reg/taxation-of-entities/tax-exempt-organizations#public-charities).",
+      "text": "This question tests the split of every §501(c)(3) organization into public charities and private foundations, and which side is the default.\n\nIn plain English, a public charity answers to the public: either the public pays for it, or it runs charitable activity the public uses directly. A private foundation answers to a small group: one individual, family, or company funds it, and its main activity is usually making grants.\n\nThe rule is that private foundation status is the default. An organization avoids it only by showing that it qualifies as a public charity, in one of two ways:\n\n| Route to public charity status | Examples |\n|---|---|\n| What it does | Churches, schools, hospitals and medical research organizations, organizations that support government units |\n| Who supports it | Organizations that receive a substantial part of their support from the general public or government |\n\nThe label matters. A private foundation pays the excise tax on net investment income, must meet the minimum distribution requirement, faces the strict self-dealing rules, and gives its donors lower deduction limits.\n\nApply it to the four organizations. The church and the university qualify by their activity, and the food bank by its many donors. The family fund has a single source of money and runs no program itself; it writes grants to schools. With neither route open, it stays in the default category, a private foundation. See [Public charities](/reg/taxation-of-entities/tax-exempt-organizations#public-charities).",
       "followups": [
         "What deduction limits apply to gifts to a private foundation?",
         "What is the tax on a foundation's investment income?",
         "Is a hospital always a public charity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00847.mcq-explain-choices": 3,
-    "MCQ-REG-00847.mcq-concept": 3,
+    "MCQ-REG-00847.mcq-explain-choices": 4,
+    "MCQ-REG-00847.mcq-concept": 4,
     "MCQ-REG-00847.mcq-remember": 1
   }
 }

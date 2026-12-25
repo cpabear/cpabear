@@ -6,46 +6,47 @@
       "hash": "fc2f361d5fa9",
       "answers": [
         {
-          "id": "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You buy a car for $24,000 in cash. How much did driving cost you this year? Your bank account says $24,000. But the car will last for years, so the honest cost of this year's driving is only a slice of that.\n\nThe General Fund answers like the bank account: $240,000 of spendable money left, so $240,000 is the figure. The government-wide statements answer the other question. One year of an eight-year life was used up, so one eighth of the cost counts.\n\nNeither is wrong. One tracks money going out, and the other tracks value being used.",
+          "id": "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two statements measure different things, so one purchase gives two numbers.\n\n**The General Fund** follows current financial resources, the money available to spend in the near term. Buying equipment uses $240,000 of it at once. The full amount is an **expenditure**, classified as capital outlay. The fund does not report the equipment as an asset, because equipment cannot be spent, and so it has nothing to depreciate.\n\n**The government-wide statements** follow all economic resources, as a business does. On the day of the purchase, the city is no poorer. It has equipment in place of cash. The cost becomes an **expense** as the equipment is used: $240,000 ÷ 8 = $30,000 a year.\n\n**Over the eight years,** both record $240,000. The difference is timing. The fund reports it all in the first year, and the government-wide statements spread it out.\n\n**Which one a question wants.** \"General Fund\" or \"governmental fund\" means expenditure. \"Government-wide,\" \"statement of activities,\" or \"enterprise fund\" means expense. An enterprise fund that bought this equipment would report $30,000 of depreciation in the fund itself, since proprietary funds use accrual.\n\nThe words are the first test on the exam. A choice that says \"the General Fund reports depreciation expense of $30,000\" is wrong twice: governmental funds report neither expenses nor depreciation. Another common wrong choice has the government-wide statements expense the full cost in the first year.",
           "followups": [
-            "What do the two statements show next year?",
-            "Where does the equipment appear on a balance sheet?",
-            "What if an enterprise fund had bought it?"
+            "How is repaying bond principal treated on each basis?",
+            "What if the equipment were bought at midyear?",
+            "How does the conversion adjust for this purchase?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-steps.v2",
+          "id": "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **General Fund.** The purchase uses current financial resources, so record the full **$240,000** as an expenditure. No asset or depreciation appears.\n2. **Government-wide.** Buying the asset swaps cash for equipment. The expense is one year's depreciation: ($240,000 - $0) ÷ 8 = **$30,000**.\n3. **Gap this year:** $240,000 - $30,000 = $210,000. Later years show $30,000 of expense only in the government-wide statements.",
+          "text": "1. **General Fund.** The purchase uses current financial resources: a capital outlay **expenditure of $240,000**.\n\n```journal\nDr. Expenditures (Capital Outlay)[xp] 240,000\nCr. Cash[a] 240,000\n```\n\n2. **Government-wide, at purchase.** Cash becomes equipment, so there is no expense yet.\n3. **Government-wide, for the year.** Depreciation: ($240,000 - $0) ÷ 8 = **$30,000 expense**.\n\n```journal\nDr. Depreciation Expense[x] 30,000\nCr. Accumulated Depreciation[ca] 30,000\n```\n\n4. **Compare.** The fund reports $240,000 - $30,000 = $210,000 more this year. In each of the next seven years, it reports nothing, and the government-wide statements report $30,000. Since 7 × $30,000 = $210,000, the two totals agree after eight years.\n\nAn easy mistake is to use one number for both. Reporting $240,000 as a government-wide expense makes it $210,000 too high and leaves the equipment off the statement of net position. Reporting $30,000 in the General Fund hides $210,000 of cash that has left.",
           "followups": [
-            "What are the two journal entries at purchase?",
-            "What if it had been bought halfway through the year?",
-            "How is the gap handled in the reconciliation?"
+            "What is the carrying amount at the end of Year 1?",
+            "What if the equipment had a $40,000 salvage value?",
+            "How would an enterprise fund record the purchase?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-matters.v1",
+          "id": "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-matters.v2",
           "preset": "card-matters",
-          "text": "A resident comparing two years of General Fund spending could think that costs exploded in the year of the purchase and collapsed the year after. Nothing of the kind happened: the same equipment served the public in both years.\n\nEach measure guards against a different failure. Without the expenditure, a council could approve purchases without seeing that $240,000 of cash is gone and cannot also pay salaries. Without the expense, services look free in the seven years after the purchase. Nobody is reminded that the equipment is wearing out, and there is no plan when it finally does.",
+          "text": "A council needs both numbers, because each protects it from a mistake that the other would allow.\n\n**Only the expense.** Suppose Bear City's council sees that the equipment \"costs $30,000 this year\" and approves it without looking at the cash. The General Fund had $250,000 to spare. It now has $10,000. When a storm requires $100,000 of overtime, the city has to borrow or delay payments to vendors.\n\n**Only the expenditure.** Suppose the council looks at the fund statements alone. The parks department spends $240,000 more this year and nothing on equipment for the next seven. In Year 2, a member praises the department for \"cutting costs.\" Nobody sets money aside. In Year 9, the equipment fails, and the council has to find perhaps $300,000 in one budget.\n\nLenders and taxpayers are misled too. Someone who compares the cost of parks in Bear City and a neighboring city, using expenditures, may simply be comparing the years in which each bought its equipment.\n\nSo the fund tells the council whether it can afford the purchase now, and the government-wide statements tell it what the service costs each year. Trouble comes from using one of them to answer the other's question.",
           "followups": [
-            "Which statements report expenditures?",
-            "How is depreciation assigned to functions?",
-            "What does the reconciliation do with the $240,000?"
+            "What does the reconciliation between the two levels show?",
+            "Which funds report expenses rather than expenditures?",
+            "How does borrowing for the equipment change the picture?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-plain": 1,
-        "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-steps": 2,
-        "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-matters": 1
+        "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-steps": 4,
+        "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-matters": 2,
+        "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "c439c6544d38",
       "answers": [
         {
-          "id": "bar-expenditures-and-expenses.expenditure-recognition.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The spending counts when the city owes for something it has received, not when it orders it and not when it finally pays.\n\nIf the plow arrives in December and the bill is paid in January, December is when the city took on the debt, so December gets the expenditure. An order that has not been delivered is only a plan. A check written later only settles what was already owed.\n\nFor everyday costs, this is the same rule that a business follows. Modified accrual parts ways with accrual on other things, such as buildings, bonds, and promises to employees.",
+          "id": "bar-expenditures-and-expenses.expenditure-recognition.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An expenditure belongs to the period in which the fund comes to owe for something it has received. That is the moment the fund liability is **incurred**.\n\n**Three moments to keep apart:**\n\n- **The order.** The city has only made a commitment. It records an encumbrance, which is budgetary and is not an expenditure.\n- **The receipt.** Goods arrive, or the work is done. The city owes the money, so this is the expenditure.\n- **The payment.** Cash settles the liability. Nothing new is recognized.\n\n**Why receipt.** Governmental funds report what has been spent or is already owed out of current money. An order can still be canceled, but goods already received have to be paid for.\n\n**The same as accrual, up to a point.** For salaries, utilities, and services, a business would use the same date. That surprises candidates who expect modified accrual to wait for the cash. It does not.\n\n**Where the rule stops.** Some liabilities are not normally paid from current resources: general long-term debt, compensated absences, pensions and other postemployment benefits (OPEB), claims, and landfill care. For these, the fund waits until the amount matures, which means that it is due and payable.\n\n**Supplies** have a choice. Under the purchase method, they are an expenditure when received, and under the consumption method, when used.\n\nOn the exam, look for the delivery date. A stem will often give an order date, a delivery date, and a payment date in three different periods.",
           "followups": [
-            "What does the city record when it places an order?",
-            "Which liabilities do not follow this rule?",
-            "How are supplies treated?"
+            "How is an unfilled order reported at year-end?",
+            "When is bond interest an expenditure?",
+            "What are the character classes of expenditures?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-expenditures-and-expenses.expenditure-recognition.card-example.v1",
+          "id": "bar-expenditures-and-expenses.expenditure-recognition.card-example.v2",
           "preset": "card-example",
-          "text": "Cub City's year ends December 31. Three things happen near the end:\n\n1. On December 20 it orders $9,000 of road signs, delivered January 8. **No expenditure this year**, because nothing has been received.\n2. A plumber fixes a pipe at City Hall on December 28 and bills $4,000, paid in January. **$4,000 expenditure this year**, because the work is done.\n3. Employees work the last week of December for $60,000 of wages, paid January 5. **$60,000 expenditure this year**.\n\nThe total is $64,000, although no cash has left the General Fund for any of the three:\n\n```journal\nDr. Expenditures[xp] 64,000\nCr. Accounts and Wages Payable[l] 64,000\n```",
+          "text": "Koala City's year ends December 31, Year 2. Its General Fund has four items near the end of the year.\n\n1. **Gravel ordered December 5,** delivered and spread on the roads December 19, paid in January: $12,000. Received this year, so it is a **Year 2** expenditure.\n2. **Computers ordered December 10,** delivered January 9: $25,000. Nothing has been received, so there is **no** expenditure. The order is an encumbrance.\n3. **Electricity used in December,** billed January 4: $7,000. The service was received, so it is a **Year 2** expenditure.\n4. **Gravel delivered and used in Year 1,** paid in Year 2: $5,000. It was a Year 1 expenditure. The payment only reduces a liability.\n\nYear 2 expenditures from these items: $12,000 + $7,000 = **$19,000**. Cash paid in Year 2 for them was $5,000.\n\n**Change one fact.** The computers arrive on December 30. The city now owes for them, so the $25,000 is a Year 2 expenditure even though the invoice comes in January, and the total is $44,000.",
           "followups": [
-            "How is the outstanding sign order shown?",
-            "What if the city had prepaid for the signs?",
-            "Would the government-wide statements differ here?"
+            "What if the city had paid for the computers in advance?",
+            "How would the government-wide statements treat the computers?",
+            "Would unpaid December wages be included?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-expenditures-and-expenses.expenditure-recognition.card-matters.v1",
+          "id": "bar-expenditures-and-expenses.expenditure-recognition.card-matters.v2",
           "preset": "card-matters",
-          "text": "If spending counted only when checks went out, any department could stay within its budget by leaving bills in a drawer until January. The council would believe that money was left, and next year's budget would open with last year's debts in it. Vendors and employees would be the ones waiting.\n\nCounting orders as spending would be wrong in the other direction. A department would seem to have spent money on signs that may never arrive. Tying the expenditure to delivery shows the council what the city truly owes at year-end, which is what the money on hand has to cover.",
+          "text": "The date of an expenditure decides which year's budget it uses. If the rule were the payment date, a department could choose its own year.\n\nSuppose Cub City's roads department has $20,000 left in its Year 2 budget and receives and lays $90,000 of asphalt in December. The director holds the invoice until January 3.\n\n- **By cash,** Year 2 shows $20,000 unspent. The council moves that money to the library.\n- **In fact,** the department has overspent by $90,000 - $20,000 = $70,000.\n- **In January,** the Year 3 budget opens with a $90,000 bill for last year's roads. The supplier waits, and the library has already hired someone.\n\nRecording the expenditure at delivery shows the problem in December, when the council can still do something about it.\n\nCounting **orders** would be a mistake of the other kind. A department that ordered $90,000 of asphalt in December for delivery in April would seem to have used this year's money for roads that no one has worked on. If the supplier failed to deliver, the spending would have to be taken back.\n\nA lender or resident who reads the fund's balance needs to know that the bills for everything received have been counted. This rule gives that assurance.",
           "followups": [
-            "How are construction contracts recorded as work progresses?",
-            "What is a retained percentage?",
-            "How does an encumbrance differ from an expenditure?"
+            "What does an encumbrance tell the council?",
+            "How are construction progress billings recorded?",
+            "Which liabilities wait until they are due?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-expenditures-and-expenses.expenditure-recognition.card-plain": 1,
-        "bar-expenditures-and-expenses.expenditure-recognition.card-example": 1,
-        "bar-expenditures-and-expenses.expenditure-recognition.card-matters": 1
+        "bar-expenditures-and-expenses.expenditure-recognition.card-example": 2,
+        "bar-expenditures-and-expenses.expenditure-recognition.card-matters": 2,
+        "bar-expenditures-and-expenses.expenditure-recognition.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "67a1b4d1e84d",
       "answers": [
         {
-          "id": "bar-expenditures-and-expenses.recognized-when-matured.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Some debts are real but far off. A police officer hired today has begun to earn a pension that will be paid decades from now. This year's taxes will not pay it, so the General Fund does not count it against this year's money.\n\nWhen a piece of it comes due, that is different. The officer who retired in December and is owed for unused vacation needs a check now, and that check comes out of current money. So it counts.\n\n\"Matured\" simply means that the payment date has come. The government-wide statements show the whole debt in the meantime.",
+          "id": "bar-expenditures-and-expenses.recognized-when-matured.card-detail.v1",
+          "preset": "card-detail",
+          "text": "These are debts that will be paid years from now, out of future budgets. A governmental fund reports only current resources, so it leaves them out until a payment falls due.\n\n**What \"mature\" means for each group:**\n\n- **Bonds:** the date on which a principal or interest payment is due. Interest is not accrued between dates.\n- **Compensated absences:** leave that must be paid now, such as unused vacation of an employee who has retired.\n- **Pensions and other postemployment benefits (OPEB):** contributions actually due to the plan.\n- **Claims, judgments, and landfill care:** the part of a settlement or cost that is due and payable.\n\n**Where the rest goes.** The unmatured part is a general long-term liability. It appears only in the government-wide statements, where the full cost is an expense as it is incurred.\n\n**Matured is not the same as paid.** If an installment is due on December 31 and the city has not paid it, the fund still has an expenditure and a liability. Many exam questions turn on this. The expenditure is the amount paid **plus** the matured amount still unpaid.\n\n**What is not on the list.** Salaries, utilities, and supplies are normally paid from current money, so they follow the general rule and count when the goods or services are received.\n\n**Proprietary funds are different.** They use accrual and report the whole liability in the fund itself. The list applies only to governmental funds.",
           "followups": [
-            "Is there an exception for interest due early next year?",
-            "How is the pension expenditure computed?",
-            "Do proprietary funds wait for maturity too?"
+            "Can bond interest ever be accrued early in the fund?",
+            "How do these items affect the conversion to government-wide?",
+            "What rule applies to employees' unpaid salaries?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-expenditures-and-expenses.recognized-when-matured.card-example.v1",
+          "id": "bar-expenditures-and-expenses.recognized-when-matured.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak City loses a lawsuit during the year. The settlement is $900,000: $100,000 is due by December 31, though not yet paid, and the rest is due in eight yearly installments of $100,000.\n\n**General Fund at December 31:** only the matured installment.\n\n```journal\nDr. Expenditures (Claims and Judgments)[xp] 100,000\nCr. Claims Payable[l] 100,000\n```\n\n**Government-wide:** the full obligation is a liability, and its cost is an expense of this year. If the later installments were discounted, the amount would be somewhat below $900,000, but it would still include all of them.\n\nEach later installment becomes a General Fund expenditure in the year it falls due.",
+          "text": "Grizzly City has three long-term items at December 31, Year 2.\n\n1. **Bonds.** A principal payment of $400,000 was due and paid on October 1. The other $3,600,000 is due in later years. Expenditure: **$400,000**.\n2. **Pension.** The city's contribution for the year was $700,000. It paid $620,000, and $80,000 was due on December 31 but not paid. Expenditure: $620,000 + $80,000 = **$700,000**.\n3. **A legal settlement of $250,000.** By agreement, $50,000 was due and paid in December, and the rest is due over four years. Expenditure: **$50,000**.\n\nTotal: $400,000 + $700,000 + $50,000 = $1,150,000. The $3,600,000 of bonds and the unpaid $200,000 of the settlement are liabilities only in the government-wide statements.\n\n**Change one fact.** The settlement calls for the whole $250,000 by December 31, and the city has not paid it. All of it has matured, so the fund reports a $250,000 expenditure and a liability for it.",
           "followups": [
-            "How does this difference appear in the reconciliation?",
-            "What if the case were still undecided?",
-            "What about claims incurred but not reported?"
+            "What would the government-wide statements report for the settlement?",
+            "Is the pension expenditure the same as pension expense?",
+            "What if Grizzly's water fund had owed the settlement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-expenditures-and-expenses.recognized-when-matured.card-matters.v1",
+          "id": "bar-expenditures-and-expenses.recognized-when-matured.card-matters.v2",
           "preset": "card-matters",
-          "text": "If the General Fund had to show every future pension check and bond payment, its balance would be hugely negative, and a council could not tell whether there was enough for next month's payroll. Waiting for maturity keeps the fund's figure useful for that purpose.\n\nThe danger is stopping there. A city can promise generous leave and pensions, and its fund statements will not flinch for years. Someone who reads only those pages will think that the promises were free. The unmatured amounts are in the government-wide statements, and that is where the taxpayers who will pay them should look.",
+          "text": "Waiting for maturity keeps the fund statements useful for this year's budget. It also means that they say nothing about some of the largest promises a city makes.\n\nSuppose Polar City wants to avoid raises this year. It offers its employees better pensions instead, which will cost $30,000,000 over the coming decades.\n\n- **The General Fund** shows no change. No contribution is due yet, so there is no expenditure.\n- **The council** reports that it reached an agreement \"at no cost to the budget.\"\n- **Fifteen years later,** the contributions have risen by $2,000,000 a year, and the city has to raise taxes or close fire stations.\n\nPeople who were children when the promise was made will pay for it. The government-wide statements showed the liability from the start, for anyone who looked there.\n\nThe opposite design would fail as well. If the General Fund carried every bond and pension that the city owes, its balance would be a huge negative number every year. A council could no longer tell whether it had enough for payroll next month, which is the question that the fund is meant to answer.\n\nA lender who is deciding on a 20-year loan should therefore start with the government-wide liabilities, not with the General Fund's balance.",
           "followups": [
-            "Where are landfill closure costs reported?",
-            "Why are ordinary salaries not on this list?",
-            "When does unused leave mature?"
+            "Where does the reconciliation explain these differences?",
+            "How is the full leave liability measured?",
+            "Why do proprietary funds report the whole liability?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-expenditures-and-expenses.recognized-when-matured.card-plain": 1,
-        "bar-expenditures-and-expenses.recognized-when-matured.card-example": 1,
-        "bar-expenditures-and-expenses.recognized-when-matured.card-matters": 1
+        "bar-expenditures-and-expenses.recognized-when-matured.card-example": 2,
+        "bar-expenditures-and-expenses.recognized-when-matured.card-matters": 2,
+        "bar-expenditures-and-expenses.recognized-when-matured.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "94c03bddfec6",
       "answers": [
         {
-          "id": "bar-expenditures-and-expenses.purchase-vs-consumption.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You fill the pantry with $90,000 of supplies and eat all but $12,000 worth. What did you spend? There are two sensible answers.\n\nThe purchase method says $90,000, because that much money went out the door. The consumption method says $78,000, because that much was used. The General Fund may follow either one.\n\nThe government-wide statements have no choice. They measure what was used up, so the answer there is $78,000. The $12,000 still on the shelf is something the city has, not a cost yet.",
+          "id": "bar-expenditures-and-expenses.purchase-vs-consumption.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two fund methods differ on one question: does spending happen when supplies are bought, or when they are used?\n\n**Purchase method.** Everything bought is an expenditure at once, $90,000. That suits a fund that measures the use of spendable money.\n\n**Consumption method.** The purchase is first an asset. The expenditure is what was used: $90,000 - $12,000 = $78,000.\n\n**Government-wide.** There is no choice. Accrual counts resources when they are used up, so the expense is $78,000 whichever method the fund follows. If the fund uses the purchase method, the conversion has to remove the $12,000 increase in supplies.\n\n**The balance sheet is nearly the same.** Under both methods, a significant inventory at year-end is reported as an asset, with an equal $12,000 of **nonspendable** fund balance, because supplies cannot be used to pay for something else. Many candidates expect the purchase method to show no inventory at all.\n\n**Prepaid items** follow the same two methods, with one difference. Under the purchase method, prepaid insurance does not have to be shown as an asset.\n\n**When supplies fall during the year,** the result reverses. The city used more than it bought, so the consumption figure is the larger one.\n\nOn the exam, do not forget the opening inventory. Use beginning supplies plus purchases minus ending supplies. This card starts at zero, and most questions do not.",
           "followups": [
-            "What appears on the balance sheet under each method?",
-            "Does the choice affect total fund balance?",
-            "Do prepaid items follow the same two methods?"
+            "What are the year-end entries under each method?",
+            "How would beginning supplies change the answer?",
+            "How is prepaid insurance treated government-wide?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-expenditures-and-expenses.purchase-vs-consumption.card-steps.v1",
+          "id": "bar-expenditures-and-expenses.purchase-vs-consumption.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Purchase method.** Everything bought is an expenditure when bought: **$90,000**.\n2. **Consumption method.** Only what was used counts. The beginning supplies plus purchases less what is left: $0 + $90,000 - $12,000 = **$78,000**.\n3. **Government-wide.** Accrual always follows use, whichever method the fund chose: **$78,000**.\n4. **The year-end shelf.** The $12,000 is reported as inventory under both fund methods, with $12,000 of nonspendable fund balance.\n\nThe mistake to avoid is carrying the fund's method into the government-wide statements and reporting $90,000 there. If the fund uses the purchase method, the conversion removes the $12,000 increase in supplies: $90,000 - $12,000 = $78,000.",
+          "text": "1. **Purchase method.** All purchases count when bought: **$90,000**.\n2. **Consumption method.** Count what was used. Beginning supplies plus purchases minus ending supplies: $0 + $90,000 - $12,000 = **$78,000**.\n3. **Government-wide.** Always the amount used: **$78,000**.\n4. **Tie the two together.** Supplies on hand rose by $12,000 - $0 = $12,000, and $90,000 - $12,000 = $78,000. This is the adjustment that the conversion makes if the fund uses the purchase method.\n5. **Balance sheet.** Inventory of $12,000 and nonspendable fund balance of $12,000, under both methods.\n\nAn easy mistake is to carry the fund's $90,000 into the government-wide statements because the fund uses the purchase method. That overstates expense by $12,000. Another is to adjust in the wrong direction, $90,000 + $12,000 = $102,000. An increase in supplies means that some purchases were **not** used, so it comes off.",
           "followups": [
-            "What if the year had started with $5,000 of supplies?",
-            "What are the entries under the purchase method?",
-            "What if inventory had fallen during the year?"
+            "What if $10,000 had been on hand at the start?",
+            "What if supplies had fallen by $3,000?",
+            "What entry records the purchase under each method?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-expenditures-and-expenses.purchase-vs-consumption.card-matters.v1",
+          "id": "bar-expenditures-and-expenses.purchase-vs-consumption.card-matters.v2",
           "preset": "card-matters",
-          "text": "Two neighboring cities could buy and use exactly the same supplies and report spending that differs by $12,000. A council member who compares them without checking the method might scold the wrong public works director.\n\nThe purchase method also lets timing in. A department with money left in December can stock up, and the whole purchase counts as this year's spending even though it will be used next year. Next year then looks thrifty. The government-wide figure cannot be moved that way, so it is the better guide to what a service costs to run from one year to the next.",
+          "text": "The choice of method changes the spending that a council sees, although nothing about the supplies is different.\n\nSuppose Panda City's schools department has $80,000 left in December. The director fears that an unspent budget will be cut, so the department buys $80,000 of paper and cleaning supplies, enough for the next year.\n\n- **Purchase method:** this year's expenditures rise by $80,000. Next year's look low, because the closets are full.\n- **The council** reads this year as expensive and next year as a success, and cuts the budget to the lower level.\n- **The year after,** the closets are empty and the money is not there.\n\nUnder the consumption method, the purchase would have become an asset, and each year would show what the schools used.\n\nComparisons between cities suffer in the same way. Two cities that use $78,000 of supplies can report $90,000 and $78,000. A resident who does not read the note on accounting policies may think that one of them is wasteful.\n\nThe government-wide figure cannot be moved by a December purchase. That makes it the safer one for judging what a service costs. The fund's figure still answers a question of its own: how much money left this year.",
           "followups": [
-            "How does the conversion adjust for supplies?",
-            "Why is year-end inventory nonspendable?",
-            "How is prepaid insurance treated under the purchase method?"
+            "Does the choice change total cash paid?",
+            "Why is supplies inventory nonspendable fund balance?",
+            "Which other costs differ between the two levels?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-expenditures-and-expenses.purchase-vs-consumption.card-plain": 1,
-        "bar-expenditures-and-expenses.purchase-vs-consumption.card-steps": 1,
-        "bar-expenditures-and-expenses.purchase-vs-consumption.card-matters": 1
+        "bar-expenditures-and-expenses.purchase-vs-consumption.card-steps": 3,
+        "bar-expenditures-and-expenses.purchase-vs-consumption.card-matters": 2,
+        "bar-expenditures-and-expenses.purchase-vs-consumption.card-detail": 1
       }
     },
     {
@@ -194,37 +198,37 @@
       "hash": "1de6c235ddbe",
       "answers": [
         {
-          "id": "bar-expenditures-and-expenses.interest-not-yet-due.card-plain.v1",
-          "preset": "card-plain",
-          "text": "By December 31 the city has used the lenders' money for four months, and it will have to pay for that. But the bill does not come until March 1.\n\nThe debt service fund deals in bills. No bill is due this year, so it records nothing, and next year's money will pay the whole $60,000.\n\nThe government-wide statements deal in costs. Four months of borrowing have a price, $10,000 a month, and this year's residents had the benefit of the money. So $40,000 goes into this year, and the other $20,000 waits for next year.",
+          "id": "bar-expenditures-and-expenses.interest-not-yet-due.card-detail.v1",
+          "preset": "card-detail",
+          "text": "By December 31, four months of interest have built up, but nothing has to be paid until March 1. Each level cares about only one of those facts.\n\n**Debt service fund: $0.** Interest on general long-term debt is an expenditure when it is **due**. The March payment will come from next year's resources, so it counts next year. The fund does not accrue interest between payment dates, and that is a clear break from the general rule for expenditures.\n\n**Government-wide: $40,000.** Under accrual, the cost of borrowing builds up with time. September through December is four of the six months, and $60,000 × 4/6 = $40,000. It is an expense, with interest payable as the liability.\n\n**Next year,** the fund reports the whole $60,000 as an expenditure on March 1. The government-wide statements report only the last two months, $20,000, as expense, and the rest of the payment clears the liability.\n\n**The one exception** lets a fund accrue debt service at year-end if it has already received the resources and the payment is due within one month after year-end. March 1 is two months away, so it does not apply here.\n\n**If an enterprise fund** had issued the bonds, it would report the $40,000 itself, because proprietary funds use accrual. An exam question can change the answer by naming a different fund, so check which one owes the debt before you compute anything.",
           "followups": [
-            "What does each level record on March 1?",
-            "Can the fund ever accrue interest at year-end?",
-            "How does this look in the reconciliation?"
+            "What would change if interest were due January 20?",
+            "How is the principal on these bonds treated?",
+            "How does the conversion adjust for accrued interest?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-expenditures-and-expenses.interest-not-yet-due.card-steps.v1",
+          "id": "bar-expenditures-and-expenses.interest-not-yet-due.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Debt service fund.** Interest on general long-term debt is an expenditure when it is due. The due date is March 1, next year, so this year's amount is **$0**.\n2. **Interest per month:** $60,000 ÷ 6 = $10,000.\n3. **Months passed by December 31:** September, October, November, and December, which is 4.\n4. **Government-wide accrual:** 4 × $10,000 = **$40,000**.\n\n```journal\nDr. Interest Expense[x] 40,000\nCr. Interest Payable[l] 40,000\n```\n\nThe usual slip is to accrue the $40,000 in the fund too. Even the optional year-end accrual is not open here, since March 1 is more than one month after year-end.",
+          "text": "1. **Debt service fund.** Look for payments due this year. The next one is March 1, so the expenditure for this interest is **$0**.\n2. **Monthly interest.** $60,000 ÷ 6 = $10,000.\n3. **Months from September 1 to December 31.** September, October, November, December: 4.\n4. **Government-wide.** 4 × $10,000 = **$40,000** of expense and a liability.\n\n```journal\nDr. Interest Expense[x] 40,000\nCr. Interest Payable[l] 40,000\n```\n\n5. **Check with the rest.** January and February add $20,000 next year, and $40,000 + $20,000 = $60,000, the payment due March 1.\n\nAn easy mistake is to accrue the $40,000 in the debt service fund as well, which overstates its expenditures by $40,000. Another is to count the months wrong. Including only three gives $30,000, and it usually comes from leaving out September, although the interest runs from the first day of that month.",
           "followups": [
-            "What if the interest were due January 15?",
-            "What is next year's interest expense from this payment?",
-            "What if the bonds had a premium?"
+            "What are the two entries on March 1?",
+            "What if the interest period had started October 1?",
+            "What if the bonds belonged to an enterprise fund?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-expenditures-and-expenses.interest-not-yet-due.card-matters.v2",
+          "id": "bar-expenditures-and-expenses.interest-not-yet-due.card-matters.v3",
           "preset": "card-matters",
-          "text": "A city that borrows late in the year shows no interest at all in its debt service fund. Someone looking there for the cost of the new bonds would conclude that borrowing was free, and might support another issue.\n\nThe government-wide accrual prevents that. It also tells next year's budget writers something: on January 1 the city already owes $40,000 of a $60,000 payment for time that has passed. The fund's silence has its own purpose, since it keeps the council from raising taxes this year for a bill that next year's budget is supposed to cover.",
+          "text": "A reader who looks for the cost of debt in the debt service fund alone can miss it completely in the year the city borrows.\n\nSuppose Koala City issues $10,000,000 of bonds at 6% on July 1, Year 1, with the first interest payment due January 1, Year 2. Its year ends December 31.\n\n- **The debt service fund** has no expenditure for interest in Year 1.\n- **The mayor** says that the new library was built \"without adding a dollar to debt costs this year.\"\n- **The government-wide statements** show $10,000,000 × 6% × 6/12 = $300,000 of interest expense for Year 1.\n\nA council that accepts the mayor's statement may approve a second issue, and then face interest on both in Year 2. The taxpayers get the bill for a decision based on a zero that meant only \"not due yet.\"\n\nThe fund's treatment still has a purpose. The money for the January payment comes from the Year 2 budget. If the fund charged it to Year 1, the council would have to raise taxes a year early for a payment that was not yet due.\n\nReading both levels gives the full answer: how much must be paid this year, and how much this year's borrowing has cost.",
           "followups": [
-            "When may the debt service fund accrue interest early?",
-            "Is accrued interest part of long-term debt?",
-            "How does an enterprise fund treat bond interest?"
+            "Could Koala City's fund accrue the January 1 payment?",
+            "What does the government-wide statement show for the principal?",
+            "Is accrued interest a liability of the debt service fund?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -232,8 +236,9 @@
       ],
       "versions": {
         "bar-expenditures-and-expenses.interest-not-yet-due.card-plain": 1,
-        "bar-expenditures-and-expenses.interest-not-yet-due.card-steps": 1,
-        "bar-expenditures-and-expenses.interest-not-yet-due.card-matters": 2
+        "bar-expenditures-and-expenses.interest-not-yet-due.card-steps": 3,
+        "bar-expenditures-and-expenses.interest-not-yet-due.card-matters": 3,
+        "bar-expenditures-and-expenses.interest-not-yet-due.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "725346251a25",
       "answers": [
         {
-          "id": "bar-expenditures-and-expenses.early-next-year-exception.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Normally the debt service fund ignores a payment until the day it is due. But suppose the payment is due on January 5, and the city has already put the money for it into the fund in December.\n\nWithout any adjustment, the fund would end the year looking flush, with cash that everyone knows is leaving in five days. So the rules let the city count the payment this year, beside the money set aside for it.\n\nIt is allowed only when the money is already there and the date is very close. And the city may choose not to.",
+          "id": "bar-expenditures-and-expenses.early-next-year-exception.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The normal rule makes debt service an expenditure only when it is due. This exception lets a government move a payment into the year before, when that year has already supplied the money.\n\n**Condition 1: the resources are already there.** The government has provided the debt service fund with money for the payment by year-end, for example by a transfer from the General Fund. A plan or a budget for next year is not enough.\n\n**Condition 2: the date is close.** The payment is due early in the next year, no more than **one month** after year-end. For a December 31 year-end, that means by January 31.\n\n**Both are required.** Money set aside in December for a payment due on March 1 fails the second. A payment due January 10 with no money provided fails the first.\n\n**It is a choice.** The word is \"may.\" A government that meets both conditions can still wait until the due date. An exam choice that says \"must accrue\" is wrong.\n\n**What is accrued.** Principal and interest alike, as expenditures and a liability of the debt service fund.\n\n**Why it exists.** Without it, the fund would report money that looks available at year-end, although it is meant for a payment only days away.\n\n**Government-wide statements are not affected.** They accrue interest as time passes in every case, and principal is already a liability there.",
           "followups": [
-            "Does the exception cover principal as well as interest?",
-            "What is the year-end entry if the city accrues?",
-            "What changes government-wide?"
+            "What entry records the accrual?",
+            "How does the choice affect the fund's balance?",
+            "What happens if the payment is due in February?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-expenditures-and-expenses.early-next-year-exception.card-example.v2",
+          "id": "bar-expenditures-and-expenses.early-next-year-exception.card-example.v3",
           "preset": "card-example",
-          "text": "Three cities with December 31 year-ends each owe $300,000 of debt service early next year.\n\n- **Polar City** funded its debt service fund in December, and payment is due January 20. It **may** accrue the $300,000.\n- **Panda City** funded it too, but payment is due February 15, more than one month out. It may not.\n- **Koala City** will not send the money until January, so it may not.",
+          "text": "Bear City's debt service fund must pay $200,000 of principal and $30,000 of interest on January 15, Year 3. On December 20, Year 2, the General Fund transferred $230,000 to it for that purpose. The year ends December 31.\n\n1. **Resources provided?** Yes, on December 20.\n2. **Due within one month of year-end?** Yes, in 15 days.\n3. **Result.** The city may accrue the payment in Year 2, and it decides to.\n\n```journal\nDr. Expenditures (Debt Service, Principal)[xp] 200,000\nDr. Expenditures (Debt Service, Interest)[xp] 30,000\nCr. Matured Bonds and Interest Payable[l] 230,000\n```\n\nThe fund ends Year 2 with $230,000 of cash and a $230,000 liability, so it does not look richer than it is. In January, the payment clears the liability, and Year 3 has no expenditure for it.\n\n**Change one fact.** The payment is due on February 15. It is more than one month after year-end, so the city may not accrue it, even though the cash is already in the fund.",
           "followups": [
-            "What would Polar City's accrual entry be?",
-            "How does accruing affect fund balance?",
-            "Does the government-wide interest expense depend on the choice?"
+            "What would the fund show if the city did not accrue?",
+            "What if only $30,000 had been transferred?",
+            "How does the transfer appear in the two funds?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-expenditures-and-expenses.early-next-year-exception.card-matters.v1",
+          "id": "bar-expenditures-and-expenses.early-next-year-exception.card-matters.v2",
           "preset": "card-matters",
-          "text": "A debt service fund that has just received $300,000 seems to have resources to spare. A council looking for savings could be tempted by a balance that is already promised to bondholders. Accruing the payment removes that illusion.\n\nThe limits are there so that the exception does not swallow the rule. If a government could accrue any payment in the coming year, it could move spending between years at will, making one year look tight and the next look easy. Because the accrual is optional, a reader comparing two cities should also check whether both use it before deciding that one spends more on its debt.",
+          "text": "A fund that holds money for a payment due in a few days can look as if it had money to spare.\n\nSuppose Kodiak City moves $600,000 into its debt service fund on December 28 for bonds due January 5. It does not accrue the payment, and does not explain the balance.\n\n- The Year 2 statements show $600,000 of fund balance in the debt service fund.\n- A council member, looking for money in February, proposes using \"the unused $600,000\" to fill potholes.\n- The money went to bondholders on January 5. If the plan had been written into the budget, the city would be $600,000 short.\n\nWith the accrual, the liability stands beside the cash, and nobody can misread it.\n\nThe limits protect readers from a different problem. Suppose a city could accrue any payment due in the next twelve months. In a good year, it would pull next year's debt service forward to make next year look easier, and in a bad year, it would not. Spending would go where the mayor wanted it.\n\nOne month and money already in hand leave little room for that. Since the accrual is still optional, a lender comparing two cities should check whether each uses it before deciding which one pays more for its debt.",
           "followups": [
-            "What if the payment were due exactly one month later?",
-            "How does the transfer into the fund appear?",
-            "What if only the interest was provided in advance?"
+            "Does the exception cover both principal and interest?",
+            "When is debt service normally an expenditure?",
+            "Does the option change government-wide interest expense?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-expenditures-and-expenses.early-next-year-exception.card-plain": 1,
-        "bar-expenditures-and-expenses.early-next-year-exception.card-example": 2,
-        "bar-expenditures-and-expenses.early-next-year-exception.card-matters": 1
+        "bar-expenditures-and-expenses.early-next-year-exception.card-example": 3,
+        "bar-expenditures-and-expenses.early-next-year-exception.card-matters": 2,
+        "bar-expenditures-and-expenses.early-next-year-exception.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "0e08172fa4a9",
       "answers": [
         {
-          "id": "bar-expenditures-and-expenses.leave-two-bases.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Employees earned $200,000 of leave this year, but the General Fund asks a narrower question: how much had to be paid out of this year's money?\n\nIt paid $150,000 to people who took time off. It also owes $10,000 to people who have retired and are waiting for their last check. That makes $160,000.\n\nThe remaining $40,000 belongs to people who are still working and have not taken the days. No check is due to them now. The city still owes it, and the government-wide statements say so.",
+          "id": "bar-expenditures-and-expenses.leave-two-bases.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The General Fund counts leave only when it has to be paid out of current money. That covers two amounts: leave paid this year, and leave that has matured but is not yet paid.\n\n**Paid, $150,000.** Employees took time off and were paid for it.\n\n**Matured, $10,000.** The retirees have left, and their unused leave is due to them now. The check will be written in January, but the debt belongs to this year.\n\n**Not counted, $40,000.** It was earned by employees who are still working. No payment is due, so it is not a claim on this year's resources. The rule is the same one that governs bonds and pensions in a governmental fund: wait until the amount matures.\n\n**Government-wide,** the picture is complete. The full $200,000 that employees earned is an expense, assuming that all of it meets the recognition rules of GASB 101, and the $40,000 is part of the liability for compensated absences.\n\n**What to look for on the exam:**\n\n- \"Earned\" or \"liability increased\" describes the accrual figure.\n- \"Resigned,\" \"retired,\" or \"due and payable\" describes leave that has matured.\n- \"Expected to be used next year\" is **not** matured. Candidates often add it, because it sounds current.\n\nIf the city also paid leave that was already a fund liability at the end of last year, take that out of the cash paid. It was last year's expenditure.",
           "followups": [
-            "What is the government-wide expense for this leave?",
-            "What happens when the retirees are paid?",
-            "Why does a retiree's leave count as matured?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-expenditures-and-expenses.leave-two-bases.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Leave paid during the year** used current resources: $150,000.\n2. **Leave that has matured but is unpaid.** The retirees' $10,000 is due now, so it is a fund liability and an expenditure.\n3. **Add them:** $150,000 + $10,000 = **$160,000**.\n4. **What is left out:** $200,000 - $160,000 = $40,000, earned by current employees and not yet used. It is reported only government-wide, where the year's expense is the full $200,000.\n\nThere are two usual slips. One is reporting $200,000, which is the accrual answer. The other is stopping at $150,000 of cash paid, which leaves out a bill that is already due.",
-          "followups": [
-            "What entry records the $10,000?",
-            "What if $5,000 of last year's payouts were paid this year?",
-            "How does the $40,000 appear in the reconciliation?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-expenditures-and-expenses.leave-two-bases.card-matters.v1",
-          "preset": "card-matters",
-          "text": "A manager can make this year's General Fund look better by asking staff to put off vacation. Paid leave falls, the expenditure falls, and the budget balances. The days are still owed, and they cost more each time pay goes up.\n\nThe $40,000 left out here is this year's addition to that pile. When a large group of long-time employees retires, the leave matures together and can blow a hole in one year's budget. A council that has watched only the expenditure will be caught off guard, while one that follows the government-wide liability will have seen it building.",
-          "followups": [
-            "Which leave counts toward the full liability?",
-            "Are payroll taxes on leave included?",
+            "How does the conversion adjust for the $40,000?",
+            "What would an enterprise fund report for this leave?",
             "Do pensions follow the same pattern?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-expenditures-and-expenses.leave-two-bases.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Leave paid.** $150,000 used current resources during the year.\n2. **Matured and unpaid.** The retirees' $10,000 is due now, so it is also an expenditure, with a fund liability.\n3. **Add.** $150,000 + $10,000 = **$160,000**.\n\n```journal\nDr. Expenditures[xp] 160,000\nCr. Cash[a] 150,000\nCr. Compensated Absences Payable[l] 10,000\n```\n\n4. **Leave the rest out.** $200,000 - $160,000 = $40,000 was earned by people still at work and is reported only government-wide.\n5. **Check.** The fund amount plus the unmatured part should equal the leave earned: $160,000 + $40,000 = $200,000.\n\nWatch for two mistakes. Answering $200,000 uses the accrual rule and overstates the expenditure by $40,000. Answering $150,000 uses cash and leaves out a bill that is already due. The correct figure lies between them whenever some leave has matured but not all of it.",
+          "followups": [
+            "What if $5,000 paid this year was owed last year-end?",
+            "What is the entry when the retirees are paid?",
+            "What is the government-wide expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-expenditures-and-expenses.leave-two-bases.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Leave that nobody has to pay yet does not appear in the General Fund. It keeps growing, and it comes due when people leave, often many at once.\n\nSuppose Grizzly City hired most of its police officers in the same few years. Each has built up unused leave worth $30,000. For a decade, the General Fund reported only the leave taken.\n\n- In Year 11, 40 officers retire. The matured leave is 40 × $30,000 = $1,200,000, all in one year.\n- The police budget had $200,000 for it.\n- The city leaves positions open and cancels the purchase of new cars to find the other $1,000,000.\n\nResidents get less protection because of a debt that was no secret. The government-wide statements had shown the liability growing every year.\n\nThere is a temptation here too. A city manager who wants a balanced budget can ask staff to put off their vacations. Paid leave falls, and so does the expenditure. But the days are still owed, and they will be paid at whatever the employee earns when they are finally taken. A council that looks only at the fund sees a saving. One that also reads the government-wide liability sees that the cost has moved to a later year and grown.",
+          "followups": [
+            "Which leave counts in the government-wide liability?",
+            "When does unused leave mature?",
+            "What other liabilities build up outside the fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-expenditures-and-expenses.leave-two-bases.card-plain": 1,
-        "bar-expenditures-and-expenses.leave-two-bases.card-steps": 1,
-        "bar-expenditures-and-expenses.leave-two-bases.card-matters": 1
+        "bar-expenditures-and-expenses.leave-two-bases.card-steps": 3,
+        "bar-expenditures-and-expenses.leave-two-bases.card-matters": 2,
+        "bar-expenditures-and-expenses.leave-two-bases.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "6762a8d3a8e6",
       "answers": [
         {
-          "id": "bar-expenditures-and-expenses.expenditures-to-expenses.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The General Fund's $1,000,000 is money that went out. Some of it did not cost the city anything in the wider sense. Buying $150,000 of equipment left the city with $150,000 of equipment. Paying off $80,000 of debt left it owing $80,000 less. So both come out.\n\nOne cost never passed through the fund at all: the wear on buildings and equipment the city already uses. No check is written for wear, so the fund did not see it. That $60,000 goes in.\n\nWhat remains is the cost of running the city for the year.",
+          "id": "bar-expenditures-and-expenses.expenditures-to-expenses.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Expenditures measure money that left the fund. Expenses measure resources used up. To go from one to the other, take out payments that used nothing up, and add costs that no payment showed.\n\n**Remove capital outlay, $150,000.** The city has equipment in place of cash. The equipment is an asset, and its cost will be charged over its life.\n\n**Remove principal, $80,000.** Repaying a loan lowers cash and debt by the same amount. The city is no worse off.\n\n**Add depreciation, $60,000.** This is the year's use of all capital assets, those bought this year and those bought earlier. The fund does not record it, because it takes no money.\n\n**Leave interest alone.** Interest paid to lenders is a true cost, so it is both an expenditure and an expense. Removing it along with principal is a common error, since the two are paid together.\n\n**Other adjustments a fuller question may add:**\n\n- an increase in accrued interest or compensated absences: add it;\n- an increase in supplies, if the fund uses the purchase method: remove it;\n- a decrease in any of these: do the reverse.\n\n**A test for any item.** Ask what the city has after the payment. If it has a new asset or a smaller debt, the payment is not an expense. If it has neither, it is.\n\nNet effect here: down $230,000, up $60,000, for $830,000.",
           "followups": [
-            "Why does interest stay in the total?",
-            "What other adjustments could be needed?",
-            "Does the depreciation include the new equipment?"
+            "Why would an increase in supplies be removed?",
+            "How do lease payments fit into this?",
+            "Where does the adjusted total appear?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-expenditures-and-expenses.expenditures-to-expenses.card-steps.v1",
+          "id": "bar-expenditures-and-expenses.expenditures-to-expenses.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take out the capital outlay.** It bought an asset: $1,000,000 - $150,000 = $850,000.\n2. **Take out the principal.** It reduced a liability: $850,000 - $80,000 = $770,000.\n3. **Add depreciation,** the year's cost of using capital assets, which the fund never records: $770,000 + $60,000 = **$830,000**.\n\nThe usual slip is to stop at $770,000, or to leave the principal in and take out the interest instead. Interest is the cost of borrowing, so it stays an expense. Principal is the return of what was borrowed. In a fuller problem, you would also adjust for changes in accrued interest, compensated absences, and supplies.",
+          "text": "1. **Remove capital outlay.** It bought an asset: $1,000,000 - $150,000 = $850,000.\n2. **Remove principal.** It reduced a liability: $850,000 - $80,000 = $770,000.\n3. **Add depreciation.** It is a cost that the fund never recorded: $770,000 + $60,000 = **$830,000**.\n4. **Check with the net change.** -$150,000 - $80,000 + $60,000 = -$170,000, and $1,000,000 - $170,000 = $830,000.\n\nAn easy mistake is to stop at $770,000 and forget the depreciation. Capital assets then seem to cost nothing. A second is to subtract the depreciation: $770,000 - $60,000 = $710,000. It is not in the $1,000,000, so there is nothing to take out. A third is to replace the $150,000 outlay with depreciation on the new equipment alone. The $60,000 covers every capital asset in use, and the question gives it as a total.",
           "followups": [
-            "How would a $10,000 rise in accrued interest change this?",
-            "What if supplies on hand had increased?",
-            "What are the worksheet entries for these three items?"
+            "What if accrued interest had risen by $10,000?",
+            "What if supplies had risen by $5,000 under the purchase method?",
+            "What if the compensated absences liability had fallen?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-expenditures-and-expenses.expenditures-to-expenses.card-matters.v1",
+          "id": "bar-expenditures-and-expenses.expenditures-to-expenses.card-matters.v2",
           "preset": "card-matters",
-          "text": "A city that uses its raw spending to price its services will get them wrong. In a year of heavy purchases, garbage collection seems to cost a fortune. In the next, it looks like a bargain. A council deciding whether to hire a private hauler could switch, or refuse to, on the strength of the year it happened to look at.\n\nExpenses of $830,000 are the fairer basis, because they include the use of the trucks and leave out the repayment of old loans. Skip the depreciation, and the city's own service looks cheaper than any contractor's price, since the contractor must charge for its trucks.",
+          "text": "A city that uses its fund spending as the cost of a service can make a poor decision with an accurate number.\n\nSuppose the figures on the card are for Sloth City's trash service, and a private company offers to take it over for $900,000 a year.\n\n- **By expenditures,** the city spends $1,000,000. The council signs, expecting to save $100,000 a year.\n- **By expenses,** the service costs $830,000. The contract costs $70,000 a year **more**.\n- The council has sold the trucks and let the drivers go before anyone sees this, and going back would take a large new purchase.\n\nThe $1,000,000 was high because the city bought trucks and repaid a loan that year. Neither is a yearly cost of collecting trash.\n\nThe mistake can also run the other way. In a year with no purchases and no principal due, expenditures would be $1,000,000 - $150,000 - $80,000 = $770,000. An offer of $800,000 looks too expensive, although the true cost, with wear on the trucks, is $830,000. The city turns down a saving of $30,000 a year.\n\nResidents pay in both cases. The conversion puts every year on the same footing, so that a decision does not depend on which year the council happened to examine.",
           "followups": [
-            "How are expenses assigned to functions?",
-            "How do lease payments convert?",
-            "Which reconciliation shows these adjustments?"
+            "What does the fund figure tell the council instead?",
+            "Which statement reports the $830,000?",
+            "What if interest expense differed from interest paid?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-expenditures-and-expenses.expenditures-to-expenses.card-plain": 1,
-        "bar-expenditures-and-expenses.expenditures-to-expenses.card-steps": 1,
-        "bar-expenditures-and-expenses.expenditures-to-expenses.card-matters": 1
+        "bar-expenditures-and-expenses.expenditures-to-expenses.card-steps": 3,
+        "bar-expenditures-and-expenses.expenditures-to-expenses.card-matters": 2,
+        "bar-expenditures-and-expenses.expenditures-to-expenses.card-detail": 1
       }
     }
   ]

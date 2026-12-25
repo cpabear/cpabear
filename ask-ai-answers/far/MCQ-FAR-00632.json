@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00632.mcq-concept.v2",
+      "id": "MCQ-FAR-00632.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A company expenses its own research as incurred. In a business combination, though, the acquirer has bought the project. So it records IPR&D as an intangible asset at acquisition-date fair value, whatever the acquiree spent.\n\nUntil the project is completed or abandoned, the asset is indefinite-lived: not amortized, but tested for impairment. Once completed, it is amortized over the product's useful life.\n\nSpending after the acquisition, like the $120,000 here, is research and development expense.\n\nSee [Identifiable Intangible Assets](/far/special-topics-and-transactions/business-combinations#identifiable-intangible-assets).",
+      "text": "This question tests how in-process research and development (IPR&D) acquired in a business combination is treated, which differs sharply from an entity's own research.\n\n**Own research versus acquired IPR&D.** A company that does its own research expenses the costs as incurred. In a business combination, though, the acquirer has bought the project, and the acquisition method recognizes the assets acquired at fair value. So acquired IPR&D is recognized as an intangible asset at its acquisition-date fair value, whatever the acquiree spent or expensed.\n\n**Indefinite-lived while in process.** Until the project is completed or abandoned, the asset is an indefinite-lived intangible: not amortized, and tested for impairment instead. When the project is completed, the acquirer begins amortizing it over the product's useful life.\n\n**Later spending.** Costs the group incurs on the project after the acquisition are its own research, so they are research and development expense.\n\n| Item | Amount | Treatment |\n|---|---:|---|\n| Acquisition-date fair value | $300,000 | Intangible asset, not amortized while in process |\n| Sloth's spending before the acquisition | 150,000 | Already expensed by Sloth; not used |\n| Spending during Year 1 | 120,000 | Research and development expense |\n\nAt December 31, Year 1, the project is still in process, so Panda reports $300,000 of IPR&D. See [Identifiable Intangible Assets](/far/special-topics-and-transactions/business-combinations#identifiable-intangible-assets).",
       "followups": [
         "How will Panda amortize the IPR&D once the project is completed?",
         "Where does IPR&D appear in the consolidated balance sheet?",
         "Does the $120,000 of Year 1 spending affect goodwill?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00632.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00632.mcq-explain-choices": 1,
-    "MCQ-FAR-00632.mcq-concept": 2,
+    "MCQ-FAR-00632.mcq-concept": 3,
     "MCQ-FAR-00632.mcq-steps": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "e62d9f0b1441",
   "answers": [
     {
-      "id": "MCQ-ISC-00940.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00940.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $120,500. Each inner join keeps only matched rows, so an invoice that fails either join drops out.\n\n**$120,500.** This is the answer. The first join drops invoice 5007, since customer 199 is not in Customers. The second drops 5006, since Kodiak's RepID is NULL. $131,500 - $4,000 - $7,000 = $120,500.\n\n**$124,500.** This drops Kodiak's invoice but keeps 5007, although the first join has already removed invoice 5007.\n\n**$127,500.** This is the total after the join to Customers only. The second join also drops Kodiak's $7,000.\n\n**$131,500.** This is every invoice, as left joins would give. Inner joins drop unmatched rows.",
+      "text": "The answer is $120,500. Each inner join keeps only the rows that find a match, so a query with two inner joins drops any invoice that fails either one.\n\n**$120,500.** This is the answer. The join to Customers drops invoice 5007, because customer 199 has no row there. The join to SalesReps then drops invoice 5006, because Kodiak Partners' RepID is NULL, and a comparison with NULL is unknown, never true. $131,500 - $4,000 - $7,000 = $120,500.\n\n**$124,500.** This drops Kodiak's invoice but keeps invoice 5007. The orphan never gets as far as the second join: the first inner join already drops it, because no customer matches 199.\n\n**$127,500.** This is what the two-table join of Invoices and Customers returns. It forgets that the second join can drop rows too. Kodiak's invoice reaches the join to SalesReps with a NULL RepID and finds no rep, so it goes.\n\n**$131,500.** This is the total of every invoice, as if an inner join kept rows with no match. That is what left joins would do: with `LEFT JOIN` in both places, all eight invoices would stay, with NULLs where the customer or the rep is missing.\n\n| Invoices | Customer | RepID | Survives both joins? |\n|---|---|---|---|\n| 5001, 5003 | Polar Inc. | R1 | Yes |\n| 5002, 5005 | Grizzly Inc. | R2 | Yes |\n| 5004, 5008 | Panda Industries | R1 | Yes |\n| 5006 | Kodiak Partners | NULL | No |\n| 5007 | Customer 199 | None | No |\n\nCal Ward (R3), who has no customers, and Sun Bear Sporting, which has no invoices, do not affect the total.",
       "followups": [
         "How would I keep invoices that have no rep?",
         "Why does a NULL RepID fail to match anything?",
         "How would reconciling the total catch the missing invoices?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-ISC-00940.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00940.mcq-steps.v2",
+      "id": "MCQ-ISC-00940.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with the source.** Invoices has 8 rows totaling $131,500.\n2. **Join to Customers.** Invoice 5007 ($4,000) has no match: $131,500 - $4,000 = $127,500.\n3. **Join to SalesReps.** Kodiak's RepID is NULL, so invoice 5006 drops: $127,500 - $7,000 = **$120,500**.\n4. **Check the rest.** Polar, Grizzly, and Panda all have valid reps.",
+      "text": "1. **Start from the source.** Invoices holds eight invoices totaling $131,500.\n2. **Apply the first join.** `INNER JOIN Customers` keeps invoices whose CustomerID exists. Invoice 5007 (customer 199) has no match: $131,500 - $4,000 = $127,500.\n3. **Apply the second join.** `INNER JOIN SalesReps` keeps rows whose RepID matches a rep. Kodiak Partners' RepID is NULL, so invoice 5006 has no match: $127,500 - $7,000 = $120,500.\n4. **Check the rest.** Polar and Panda (R1) and Grizzly (R2) all match, so their six invoices stay. Rep R3 and Sun Bear Sporting add no rows to an inner join.\n5. **Reconcile.** Six rows and $120,500 against eight rows and $131,500: $11,000 is missing.\n\nThe answer is $120,500. On the exam, walk through each join in turn and ask which rows find no partner.",
       "followups": [
         "What if Kodiak's RepID were R3 instead of NULL?",
         "How would COUNT(*) differ from SUM here?",
         "Which join type keeps every invoice regardless of rep?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00940.mcq-explain-choices": 2,
+    "MCQ-ISC-00940.mcq-explain-choices": 3,
     "MCQ-ISC-00940.mcq-concept": 1,
-    "MCQ-ISC-00940.mcq-steps": 2
+    "MCQ-ISC-00940.mcq-steps": 3
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00058.mcq-concept.v2",
+      "id": "MCQ-FAR-00058.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The U.S. dollar value of a foreign currency receivable changes with the exchange rate. GAAP records that change in the period it happens:\n\n- Record the transaction at the spot rate on the transaction date.\n- At each balance sheet date, remeasure monetary items, such as receivables and payables, at the current spot rate. The change is a gain or loss in net income.\n- At settlement, record any change since the last balance sheet date.\n\nA receivable loses when the currency weakens and gains when it strengthens. The Canadian dollar weakened by December 31, so Panda has a Year 1 loss. Its recovery in Year 2 is a separate Year 2 gain. See [Foreign Currency Transactions](/far/financial-statement-presentation/income-statement#foreign-currency-transactions).",
+      "text": "This question tests how a receivable in a foreign currency is measured over time.\n\nWhen Panda sells for Canadian dollars, it records the sale at the spot rate on that date. From then on, the number of U.S. dollars the receivable will bring in moves with the exchange rate. GAAP recognizes that movement period by period:\n\n- Record the transaction at the spot rate on the transaction date.\n- At each balance sheet date, remeasure monetary items denominated in a foreign currency, such as receivables and payables, at the current spot rate. The change is a foreign currency transaction gain or loss in net income.\n- At settlement, recognize any further change since the last balance sheet date.\n\nThe direction follows the currency: a receivable in a currency that weakens is worth fewer dollars, a loss; one in a currency that strengthens is worth more, a gain.\n\n| Date | Rate | Receivable in U.S. dollars | Gain (loss) |\n|---|---:|---:|---:|\n| November 1, Year 1 | $0.74 | $148,000 | |\n| December 31, Year 1 | 0.71 | 142,000 | ($6,000) in Year 1 |\n| February 1, Year 2 | 0.73 | 146,000 | $4,000 in Year 2 |\n\nThe Year 1 loss is $6,000, and sales revenue stays at $148,000 throughout. See [Foreign Currency Transactions](/far/financial-statement-presentation/income-statement#foreign-currency-transactions).",
       "followups": [
         "How does this differ for a foreign-currency payable?",
         "Why isn't the receivable left at the original rate?",
         "Where do transaction gains and losses appear on the income statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00058.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00058.mcq-explain-choices": 1,
-    "MCQ-FAR-00058.mcq-concept": 2,
+    "MCQ-FAR-00058.mcq-concept": 3,
     "MCQ-FAR-00058.mcq-steps": 1
   }
 }

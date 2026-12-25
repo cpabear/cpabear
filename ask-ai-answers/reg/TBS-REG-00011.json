@@ -3,45 +3,45 @@
   "hash": "d102e95ff2b6",
   "answers": [
     {
-      "id": "TBS-REG-00011.tbs-concept.v1",
+      "id": "TBS-REG-00011.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A principal is bound by an agent's contract if the agent had authority, or if the principal later ratifies it.\n\n- **Actual authority.** The principal gives it to the agent, either in words (express) or as what is reasonably necessary to carry out those words (implied).\n- **Apparent authority.** The principal's own conduct leads a third party reasonably to believe the agent has authority. The agent's claims never create it.\n- **Ratification.** A principal who knows all the terms approves the contract, by words or by accepting its benefit. The third party may withdraw before that happens.\n- **Lingering apparent authority.** After an agency ends, past dealers need actual notice. Others who knew of the agency need only constructive notice, such as a trade journal notice.\n\nFor each Harwick order, compare the signer's authority on that date with what the supplier knew. See [Types of Authority](/reg/business-law/agency#types-of-authority).",
+      "text": "A company acts only through people, so the law needs a test for when a person's signature binds it. The test looks at what the principal did, not at what the agent claimed. A principal is bound if the agent had authority, or if the principal later approves the deal.\n\n- **Actual authority.** The principal gives it to the agent. It is express when stated in words, and implied when it is reasonably necessary to carry out those words. The principal can cut it back at any time by telling the agent.\n- **Apparent authority.** The principal's own words or conduct lead a third party reasonably to believe the agent has authority. A private limit does not end it, because the third party cannot know of a limit that no one has mentioned.\n- **Ratification.** A principal who knows the material facts can approve an unauthorized contract, in words or by accepting its benefits. Approval covers the whole deal. Until then the third party is not bound either, and may withdraw.\n- **After the agency ends.** Actual authority stops at once, but apparent authority can outlast it. When the parties end the agency, third parties who dealt with the agent need actual notice. Those who only knew of the agency need constructive notice, such as a notice in a trade journal.\n\nWork through the tests in that order for each order or contract. For Harwick, the results turn on what was bought and for how much, what each supplier had seen Harwick do, what the CEO did and when, and which kind of notice each supplier was owed. See [Types of Authority](/reg/business-law/agency#types-of-authority).",
       "followups": [
-        "What is the difference between implied and apparent authority?",
-        "How can a principal ratify a contract?",
-        "Who is liable when an agent has no authority?"
+        "When must an agent's authority be in writing?",
+        "What happens to an agency when the principal dies?",
+        "What is an agency coupled with an interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00011.tbs-steps.v1",
+      "id": "TBS-REG-00011.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Resin order (B2).** The Board Resolution lets Ruiz buy resin, and the CFO memo lowers her limit to $25,000. This $18,500 order is within it, so Harwick is bound by express actual authority.\n2. **Freight (B3).** The resolution does not mention freight. Hauling the resin is reasonably necessary to carry out the purchase, so the authority is implied actual authority.\n3. **Calder order (B4).** The $42,000 order exceeds Ruiz's $25,000 limit. Harwick had paid Calder's large orders for years and never told Calder about the new limit. Harwick is bound by apparent authority.\n4. **Granulator (B5).** Only the CEO may buy equipment, and Ostby had no reason from Harwick to think otherwise. The CEO read the contract and put the machine to use. Accepting its benefit is ratification.\n5. **Box truck (B6).** Ruiz had no authority to buy a vehicle. Fenner withdrew on May 26, before the CEO's May 28 ratification. A third party may withdraw until then, so Harwick is not bound.\n6. **Cartons (B7).** Pike is a warehouse clerk. His own claim and homemade card create no apparent authority, and Harwick did not ratify. Harwick is not bound.\n7. **Kellerman order (B8).** Price left April 30, but Kellerman had dealt with him in 2025. The Email from Human Resources shows that letters went only to this year's suppliers. Kellerman got no actual notice, so apparent authority binds Harwick.\n8. **Norvale order (B9).** Norvale knew of Price but had never dealt with him. The May 8 trade journal notice is enough for such a party, even unread, so Harwick is not bound.",
+      "text": "1. **Tessaro resin, $18,500 (B2).** The Board Resolution says in words that Ruiz may buy resins. The CFO's memo cut her limit to $25,000 on March 2, and this order is under it: **Bound by express actual authority**.\n2. **Lakeside Freight (B3).** The resolution never mentions freight, so the authority is not express. But resin she may buy has to reach the plant, so arranging the haul is reasonably necessary to her job: **Bound by implied actual authority**.\n3. **Calder colorant, $42,000 (B4).** This is above $25,000, so Ruiz had no actual authority. Harwick had paid Calder for orders of $40,000 to $50,000 for years, and the memo asked her to keep the new limit from suppliers. Calder's belief was reasonable and came from Harwick's own conduct: **Bound by apparent authority**.\n4. **Ostby granulator (B5).** Only the CEO may buy equipment, and Harwick had never dealt with Ostby, so there was no authority of either kind. On May 20 the CEO read the contract and put the machine to work. Accepting the benefit with knowledge of the terms approves the whole contract, even in silence: **Bound by ratification**.\n5. **Fenner truck (B6).** Ruiz had no authority to buy a vehicle. Fenner withdrew on May 26, and the CEO tried to ratify on May 28. A third party may withdraw at any time before ratification, so the approval came too late: **Not bound**.\n6. **Brightline cartons (B7).** Pike is a clerk with no purchasing duties. His statement and the card he printed are his own claims, and an agent's claims never create apparent authority. Harwick did nothing toward Brightline and approved nothing: **Not bound**.\n7. **Kellerman film (B8).** Price's actual authority ended on April 30. Kellerman had filled four of his orders in 2025, so it was owed actual notice. The email shows that letters went only to suppliers he used this year, and a journal notice is not enough for a past dealer: **Bound by apparent authority**.\n8. **Norvale dividers (B9).** Norvale knew of Price but had never dealt with him, so constructive notice was enough. The May 8 notice in the trade journal gave it, whether or not Norvale read it: **Not bound**.",
       "followups": [
-        "Why did the published notice not protect Harwick against Kellerman?",
-        "Would Fenner be bound if ratification had come first?",
-        "What must a principal know before ratifying?"
+        "Can Harwick recover from Ruiz for the Calder order?",
+        "Is Pike personally liable to Brightline?",
+        "What if the CEO had not known the granulator's price?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00011.tbs-exhibits.v1",
+      "id": "TBS-REG-00011.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Board Resolution.** This is each person's starting authority. Note who may buy which goods, the dollar limit per order, and who alone may buy equipment, vehicles, or real property. Check each April to June transaction against it. You can skip the credit line renewal.\n\n**Memo from CFO.** Use this for Ruiz's transactions. Note the effective date, the new limit per order, and whether suppliers were to be told. That matters for what a supplier could reasonably believe.\n\n**Email from Human Resources.** This is for Price's two orders. Note the date he left, who was sent a letter, and where the notice was published. Then compare each supplier's history with him: had it dealt with him before, and in which year?",
+      "text": "**Board Resolution.** This is the starting authority for everyone, and every row begins with it.\n\n- **Ruiz and Price.** For each, note the kinds of goods and the dollar limit for an order. A purchase has to pass both tests. If the goods or service are not named, ask whether the purchase was still needed to do what is named.\n- **The last paragraph.** It says who alone may buy equipment, vehicles, and real property. Use it for the granulator and the truck.\n- **The credit line.** The renewal changes no answer.\n\n**Memo from CFO.** This is only for Ruiz's transactions.\n\n- **Date and new limit.** Compare both with the date and amount of each of her orders. The memo changes the dollar limit, not the kinds of goods.\n- **The second paragraph.** It says what suppliers were to be told. Set it beside what the supplier in each row had seen Harwick do in the past, and decide what that supplier could reasonably believe.\n\n**Email from Human Resources.** This is only for Price's two orders.\n\n- **The date he left.** Compare it with the date of each order to see whether he still had actual authority.\n- **The letters.** Check who received one, and which year's suppliers the list was drawn from.\n- **The journal notice.** Decide which kind of supplier this type of notice is enough for. Then, for each of the two suppliers, find out whether it had dealt with Price or only knew of him.\n- **The personnel file.** It changes no answer.\n\nNo exhibit mentions Owen Pike, so his row holds all the facts you need. Look there for anything Harwick itself said or did.",
       "followups": [
-        "What limits can a principal put on an agent's authority?",
-        "When does an agent's actual authority end?",
-        "What notice ends an agent's apparent authority?"
+        "How does an agency by estoppel arise?",
+        "Does an agency agreement need consideration?",
+        "Can a principal ratify only part of a contract?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00011.tbs-concept": 1,
-    "TBS-REG-00011.tbs-steps": 1,
-    "TBS-REG-00011.tbs-exhibits": 1
+    "TBS-REG-00011.tbs-concept": 2,
+    "TBS-REG-00011.tbs-steps": 2,
+    "TBS-REG-00011.tbs-exhibits": 2
   }
 }

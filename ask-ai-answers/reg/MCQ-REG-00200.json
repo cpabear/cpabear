@@ -3,33 +3,33 @@
   "hash": "d72a63940bc3",
   "answers": [
     {
-      "id": "MCQ-REG-00200.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00200.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Grizzly is not bound, because Polar knew Ben lacked authority. An ordinary purchase, like kitchen equipment, does not bind the partnership if the other party knew the partner had no authority.\n\n**Grizzly is bound, because buying kitchen equipment is in the ordinary course.** This states only half the rule. Polar's sales manager had seen the limit, so the exception applies.\n\n**Grizzly is bound for $20,000.** The $20,000 is a limit on Ben's authority, not a cap that splits a contract. Grizzly is bound for all $30,000 or for none of it.\n\n**Grizzly is not bound, because Polar knew Ben lacked authority.** This is the answer. Ben could not sign over $20,000 without consent, and Polar had been shown that clause.\n\n**Grizzly is bound, but Ben must repay Grizzly for any loss.** That would be the result if Polar had no notice of the limit. Polar did, so Grizzly is not bound at all.",
+      "text": "The answer is that Grizzly is not bound, because Polar knew Ben lacked authority. Buying kitchen equipment for a restaurant is apparently in the ordinary course, so it would normally bind Grizzly. But RUPA's exception applies: Ben had no authority to sign a $30,000 contract without consent, and Polar knew it.\n\n**Grizzly is bound, because buying kitchen equipment is in the ordinary course.** This states only half the rule. An ordinary-course act binds the partnership unless the partner lacked authority and the third party knew or had notice of that. Polar's sales manager had seen the clause a month earlier, so Polar knew.\n\n**Grizzly is bound for $20,000.** The $20,000 figure is a condition on Ben's authority, not a cap that splits a contract in two. Either Grizzly is bound to the whole $30,000 contract or it is not bound at all, and Polar's knowledge of the limit means it is not.\n\n**Grizzly is not bound, because Polar knew Ben lacked authority.** This is the answer. Both conditions of the exception are met: Ben in fact had no authority to sign a contract over $20,000 without the other partners' consent, and Polar knew of the limit from the clause its sales manager had seen.\n\n**Grizzly is bound, but Ben must repay Grizzly for any loss.** This is the result when the third party has no notice of the limit, such as a supplier that never saw the clause. Grizzly would then be bound, and Ben would be liable to it for breaking the agreement. Polar knew, so Grizzly is not bound in the first place.\n\nThe earlier, smaller order matters only as the moment Polar learned of the limit.",
       "followups": [
         "What if Polar had never seen the clause?",
         "Does \"had notice\" mean the same as \"knew\"?",
         "Who can change the $20,000 limit in the agreement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00200.mcq-concept.v2",
+      "id": "MCQ-REG-00200.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A limit in the partnership agreement is a private arrangement among partners. It protects the partnership only against outsiders who know of it.\n\nUnder RUPA, a partner's act apparently in the ordinary course binds the partnership unless both of these are true:\n\n1. The partner in fact had no authority in the matter.\n2. The third party knew it or had received notice of it.\n\nIf Polar had not known, Grizzly would be bound, and Ben would owe Grizzly for any loss. But Ben showed Polar's sales manager the clause, so both conditions are met and Grizzly is not bound on any part of the contract. See [Partners' Authority to Bind the Partnership](/reg/business-law/business-structures#partners-authority-to-bind-the-partnership).",
+      "text": "This question tests the exception to a partner's power to bind the partnership: the third party's knowledge that the partner lacked authority.\n\nIn plain English, a limit in the partnership agreement is a private arrangement among the partners. It protects the partnership only against outsiders who know about it. Against everyone else, an ordinary-course act still binds the partnership, and the partner who broke the limit answers to the partnership.\n\nUnder RUPA, a partner's act that is apparently for carrying on the partnership's business in the ordinary course binds the partnership, except when both of these are true:\n\n1. The partner in fact had no authority in the matter.\n2. The third party knew it or had received notice of it.\n\n| The third party | Is Grizzly bound on Ben's $30,000 contract? |\n|---|---|\n| Knew of the $20,000 limit | No |\n| Had no notice of the limit | Yes, and Ben is liable to Grizzly for any loss |\n\nBen's contract is in the ordinary course, since a restaurant buys kitchen equipment. But the agreement denied him authority to sign for more than $20,000 without consent, so he had none, and he had shown Polar's sales manager the clause. Both conditions are met, so Grizzly is not bound. The result is all or nothing: the limit does not leave Grizzly bound for the first $20,000. See [Partners' Authority to Bind the Partnership](/reg/business-law/business-structures#partners-authority-to-bind-the-partnership).",
       "followups": [
         "Why does the partnership agreement not bind outsiders?",
         "What acts are outside the ordinary course of business?",
         "Is a partner an agent of the partnership?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00200.mcq-explain-choices": 2,
-    "MCQ-REG-00200.mcq-concept": 2,
+    "MCQ-REG-00200.mcq-explain-choices": 3,
+    "MCQ-REG-00200.mcq-concept": 3,
     "MCQ-REG-00200.mcq-remember": 1
   }
 }

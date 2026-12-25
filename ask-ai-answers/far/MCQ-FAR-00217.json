@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00217.mcq-concept.v2",
+      "id": "MCQ-FAR-00217.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Once inventory is written down, the lower amount is its new cost. Each year, compare that cost with the current NRV and carry the lower.\n\nGAAP does not allow a later price recovery to be recorded, except within the same fiscal year in interim reports.\n\nSo Panda stays at $52,000. The recovery shows up as more gross profit when the lanterns are sold. See [Lower of Cost and Net Realizable Value](/far/assets/inventory#lower-of-cost-and-net-realizable-value).",
+      "text": "This question tests what happens after an inventory write-down. When inventory is written down to NRV, the written-down amount becomes its new cost. The old cost is gone for good, so a later price recovery is not a gain to record; it only means no further write-down is needed.\n\nThe rule: under lower of cost and NRV, each year compare the current cost basis, after any earlier write-down, with the current NRV, and carry the lower. GAAP does not allow a write-down to be reversed if prices later recover, other than a recovery within the same fiscal year in interim reports.\n\nFor Panda's lanterns:\n\n| Date | Cost basis | NRV | Carried at |\n|---|---:|---:|---:|\n| December 31, Year 1 | $60,000 | $52,000 | $52,000, after an $8,000 write-down |\n| December 31, Year 2 | 52,000 | 58,000 | 52,000, with no entry |\n\nThe $50,000 replacement cost plays no part: Panda uses FIFO, so it applies lower of cost and NRV, not lower of cost or market. The lanterns are reported at $52,000, and the higher NRV will show up as a larger gross profit when they are sold. See [Lower of Cost and Net Realizable Value](/far/assets/inventory#lower-of-cost-and-net-realizable-value).",
       "followups": [
         "What does a new cost basis mean in practice?",
         "Can an interim write-down be reversed later that year?",
         "How is net realizable value computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00217.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00217.mcq-explain-choices": 1,
-    "MCQ-FAR-00217.mcq-concept": 2,
+    "MCQ-FAR-00217.mcq-concept": 3,
     "MCQ-FAR-00217.mcq-steps": 1
   }
 }

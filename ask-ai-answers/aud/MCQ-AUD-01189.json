@@ -3,33 +3,33 @@
   "hash": "8c8a495c4e93",
   "answers": [
     {
-      "id": "MCQ-AUD-01189.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01189.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a review of subject matter under the SSAEs. The report gives negative assurance, covers a schedule of statistics measured against criteria, and compares itself with an examination (AT-C 210).\n\n**A review of financial statements under the SSARSs.** The conclusion wording fits, but AR-C 90 covers historical financial statements, compares itself with an audit, and measures against GAAP.\n\n**A review of subject matter under the SSAEs.** This is the answer. The \"substantially less in scope than an examination\" sentence and negative conclusion fit.\n\n**An examination of subject matter under the SSAEs.** An examination gives an opinion (\"In our opinion ...\") and reasonable assurance.\n\n**An agreed-upon procedures engagement under the SSAEs.** Its report lists procedures and findings, with no conclusion, so \"Based on our review\" could not appear.",
+      "text": "The answer is a review of subject matter under the SSAEs. The report gives negative assurance, which marks a review, and it covers a schedule of statistics measured against criteria and compares itself with an examination, which marks an attestation review under AT-C 210.\n\n**A review of financial statements under the SSARSs.** The sentence \"we are not aware of any material modifications\" fits, since a review under AR-C 90 uses it too. But AR-C 90 governs reviews of historical financial statements, and its report says a review is substantially less in scope than an audit and measures the statements against GAAP. This report covers a schedule of on-time delivery statistics measured against criteria in Note 1, and it compares itself with an examination.\n\n**A review of subject matter under the SSAEs.** This is the answer. A review under AT-C 210 gives limited assurance on a subject matter measured against criteria, states that a review is substantially less in extent than an examination, and ends with a negative-form conclusion, exactly as Kodiak's report does.\n\n**An examination of subject matter under the SSAEs.** An examination under AT-C 205 gives reasonable assurance and ends with an opinion: \"In our opinion, the schedule ... is presented in accordance with the criteria ..., in all material respects.\" It never says the CPA is unaware of needed modifications.\n\n**An agreed-upon procedures engagement under the SSAEs.** An agreed-upon procedures report under AT-C 215 lists the procedures and the associated findings and expresses no opinion or conclusion of any kind. A sentence beginning \"Based on our review\" could not appear in it.",
       "followups": [
         "Which subject matters can't be reviewed under the SSAEs?",
         "How would the examination report on this schedule be worded?",
         "Does an attestation review require independence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01189.mcq-concept.v2",
+      "id": "MCQ-AUD-01189.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Find the assurance sentence, then check what the report covers.\n\n| Sentence | Assurance | Engagement |\n|---|---|---|\n| \"We do not express an opinion, a conclusion, nor provide any assurance\" | None | Compilation |\n| \"We are not aware of any material modifications\" | Limited | Review |\n| \"In our opinion ... in all material respects\" | Reasonable | Examination (or audit) |\n| \"The procedures and the associated findings are as follows\" | None | Agreed-upon procedures |\n\nKodiak's report is a review. A review of historical financial statements (AR-C 90) is measured against GAAP and compared with an audit. A review of other subject matter (AT-C 210) is compared with an examination, like this delivery schedule. SSAEs do not permit reviews of prospective information, internal control, or compliance. See [Comparing the Reports](/aud/attestation-and-review-engagements/sample-accountant-reports#comparing-the-reports).",
+      "text": "This question tests how to identify an engagement from its report. Every one of the chapter's reports turns on one sentence that states the level of assurance, so the method is to find that sentence first, then check what the report covers.\n\n**Step 1: the assurance sentence.**\n\n| Sentence | Assurance | Engagement |\n|---|---|---|\n| \"We do not express an opinion, a conclusion, nor provide any assurance\" | None | Compilation |\n| \"We are not aware of any material modifications\" | Limited | Review |\n| \"In our opinion ... in all material respects\" | Reasonable | Examination (or audit) |\n| \"The procedures and the associated findings are as follows\" | None | Agreed-upon procedures |\n\nKodiak's report says \"not aware of any material modifications,\" so it is a review.\n\n**Step 2: which review.** Two kinds of review use that sentence. A review of a nonissuer's historical financial statements falls under the SSARSs (AR-C 90), measures the statements against GAAP, and compares itself with an audit. A review of other subject matter falls under the SSAEs (AT-C 210), measures the subject matter against stated criteria, and compares itself with an examination.\n\nKodiak's report covers a schedule of on-time delivery statistics, measured against criteria in Note 1, and calls the engagement substantially less in scope than an examination. So it is a review of subject matter under the SSAEs. Keep in mind that the SSAEs do not permit a review of prospective financial information, internal control, or compliance. See [Comparing the Reports](/aud/attestation-and-review-engagements/sample-accountant-reports#comparing-the-reports).",
       "followups": [
         "What title does an attestation review report carry?",
         "Why can't a forecast be reviewed?",
         "Which engagements may a CPA perform without independence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01189.mcq-explain-choices": 2,
-    "MCQ-AUD-01189.mcq-concept": 2,
+    "MCQ-AUD-01189.mcq-explain-choices": 3,
+    "MCQ-AUD-01189.mcq-concept": 3,
     "MCQ-AUD-01189.mcq-remember": 1
   }
 }

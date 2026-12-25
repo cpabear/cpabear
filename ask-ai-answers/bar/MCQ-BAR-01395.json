@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01395.mcq-concept.v2",
+      "id": "MCQ-BAR-01395.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "NPVs of projects with unequal lives cover different time spans. When the job continues indefinitely, the longer project's NPV looks bigger partly because it runs longer.\n\nSo convert each NPV into an **equivalent annual annuity**, the level yearly amount with the same present value:\n\n$$EAA = \\frac{\\text{NPV}}{\\text{Annuity factor for the project's life}}$$\n\nChoose the higher one. Here A adds more per year, although its NPV is lower. See [Mutually Exclusive Projects with Unequal Lives](/bar/business-analysis-prospective/investment-alternatives#mutually-exclusive-projects-with-unequal-lives).",
+      "text": "The question tests how to compare mutually exclusive projects with unequal lives. Comparing NPVs assumes the alternatives cover the same span of time. When Cub will run the theater indefinitely and replace whichever system it picks, an eight-year system's NPV looks bigger partly because it runs twice as long. That is not a fair comparison.\n\nThe rule: convert each NPV into an equivalent annual annuity, the level amount received every year of the project's own life whose present value equals the NPV. EAA = NPV ÷ annuity factor for the project's life. Choose the higher EAA. When alternatives differ only in cost, the same idea gives an equivalent annual cost, and the lower one wins.\n\nApplied to Cub, at 10%:\n\n| System | NPV | Life | Annuity factor | EAA |\n|---|---:|---:|---:|---:|\n| A | $30,000 | 4 years | 3.169865 | $9,464 |\n| B | $48,000 | 8 years | 5.334926 | $8,997 |\n\nSystem A adds more value per year, so Cub should choose it even though its NPV is lower. Buying A twice over eight years confirms this: $30,000 + $30,000 × 0.683013 = $50,490, more than B's $48,000.\n\nThe chapter's section on [Mutually Exclusive Projects with Unequal Lives](/bar/business-analysis-prospective/investment-alternatives#mutually-exclusive-projects-with-unequal-lives) works a similar example.",
       "followups": [
         "What is an equivalent annual cost?",
         "Does EAA matter if the system will not be replaced?",
         "What if both systems lasted four years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01395.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01395.mcq-explain-choices": 1,
-    "MCQ-BAR-01395.mcq-concept": 2,
+    "MCQ-BAR-01395.mcq-concept": 3,
     "MCQ-BAR-01395.mcq-steps": 1
   }
 }

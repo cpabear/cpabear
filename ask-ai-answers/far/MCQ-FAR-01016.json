@@ -3,16 +3,16 @@
   "hash": "9f189fce03c1",
   "answers": [
     {
-      "id": "MCQ-FAR-01016.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01016.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $130,000; $239,000. Logan's personal costs and withdrawals reduce capital, not net income. The equipment he puts in raises capital but is not income.\n\n**$124,000; $239,000.** This expenses the $6,000 car loan payments. They are Logan's, so they are a withdrawal.\n\n**$130,000; $224,000.** Capital leaves out the $15,000 of equipment, an investment by the owner.\n\n**$130,000; $239,000.** This is the answer. Net income is $320,000 - $190,000. Capital is $150,000 + $130,000 + $15,000 - $6,000 - $50,000.\n\n**$145,000; $239,000.** This counts the equipment as income. It is an investment.",
+      "text": "The answer is $130,000; $239,000. The business is accounted for apart from Logan, so his personal costs and withdrawals reduce his capital but not net income, and the equipment he contributes increases his capital but is not income.\n\n**$124,000; $239,000.** This deducts the $6,000 of car loan payments as a business expense. The car loan is Logan's, so paying it from the business account is a withdrawal. Net income is understated by $6,000, though capital still ends at $239,000 because the payments reduce it either way.\n\n**$130,000; $224,000.** Net income is right, but capital leaves out the $15,000 of equipment Logan moved into the business. An asset the owner contributes is an investment by the owner, which increases capital.\n\n**$130,000; $239,000.** This is the answer. Net income is $320,000 - $190,000 = $130,000. Capital is $150,000 + $130,000 + $15,000 - $6,000 - $50,000 = $239,000.\n\n**$145,000; $239,000.** This counts the $15,000 of equipment as revenue or a gain. A contribution by the owner is an investment, not income. Capital again comes out at $239,000, because the $15,000 increases it whichever way it is labeled.\n\n| Item | Net income | Capital |\n|---|---:|---:|\n| Opening balance | | $150,000 |\n| Revenue less business expenses | $130,000 | 130,000 |\n| Equipment invested | | 15,000 |\n| Car loan payments (withdrawal) | | (6,000) |\n| Cash withdrawn | | (50,000) |\n| Total | $130,000 | $239,000 |\n\nThree of the four choices show the right capital. Misclassifying a transaction with the owner distorts net income even when the ending balance comes out the same.",
       "followups": [
         "How are withdrawals recorded in a drawing account?",
         "What if Logan paid a business bill from personal funds?",
         "Why is a sole proprietorship a separate accounting entity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01016.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01016.mcq-steps.v1",
+      "id": "MCQ-FAR-01016.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort each item: business or owner?** Revenue and business expenses belong to the business. The car loan payments and the cash withdrawn are withdrawals. The equipment is an investment by the owner.\n2. **Net income.** $320,000 - $190,000 = $130,000.\n3. **Withdrawals.** $6,000 + $50,000 = $56,000.\n4. **Ending capital.** $150,000 + $130,000 + $15,000 - $56,000 = $239,000.\n\nThe answer is $130,000; $239,000. Exam habit: compute net income from business items only, then roll capital forward with net income, investments by the owner, and withdrawals.",
+      "text": "1. **Business or owner?** The business is accounted for apart from Logan, even though a sole proprietorship is not a separate legal entity. So sort each item before computing anything.\n2. **Net income.** Only business revenue and expenses count: $320,000 - $190,000 = $130,000.\n3. **Withdrawals.** The car loan is Logan's personal cost. Paying it from the business account is the same as handing Logan the cash: $6,000 + $50,000 = $56,000.\n4. **Investment by the owner.** The equipment adds its $15,000 fair value to capital. It is not income, because the business did not earn it.\n5. **Ending capital.** $150,000 + $130,000 + $15,000 - $56,000 = $239,000.\n6. **Answer in the order asked.** **$130,000; $239,000**.\n\nThe most common slip is to deduct the car payments as an expense, which gives net income of $124,000. Capital still ends at $239,000, so checking capital will not reveal the mistake. Counting the equipment as income gives $145,000.",
       "followups": [
         "How would the business record the contributed equipment?",
         "What if Logan had withdrawn $80,000 instead?",
-        "Does the opening capital balance affect net income?"
+        "Would the answer change if Logan had incorporated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-01016.mcq-explain-choices": 2,
+    "MCQ-FAR-01016.mcq-explain-choices": 3,
     "MCQ-FAR-01016.mcq-concept": 1,
-    "MCQ-FAR-01016.mcq-steps": 1
+    "MCQ-FAR-01016.mcq-steps": 2
   }
 }

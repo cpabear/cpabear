@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01143.mcq-concept.v2",
+      "id": "MCQ-BAR-01143.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Money a government cannot take back from a trust belongs to the plan. So the government reports only the shortfall.\n\nA trust qualifies only if contributions are **irrevocable**, the assets are **dedicated** to providing OPEB, and they are **legally protected** from creditors of the employer, administrator, and members.\n\nThe **net OPEB liability** is the total liability less the plan's fiduciary net position, at the measurement date. That date may be no earlier than the end of the prior fiscal year. Contributions made after the measurement date are deferred outflows.\n\nSee [OPEB Liabilities (GASB 75)](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#opeb-liabilities-gasb-75).",
+      "text": "This question tests how GASB 75 measures the OPEB liability of a plan administered through a qualifying trust.\n\nThe idea: when a government puts money into a trust it cannot take back, the money is really the plan's, and it will pay the retirees' benefits. So the government reports only the shortfall: what it owes retirees less what the trust already holds for them. A trust counts only if all three criteria are met: contributions are **irrevocable**, the assets are **dedicated** to providing OPEB, and the assets are **legally protected** from the creditors of the employer, the plan administrator, and the plan members.\n\nThe rule: with a qualifying trust, the employer reports a **net OPEB liability**, the total OPEB liability less the plan's fiduciary net position, both as of the measurement date. The measurement date may be no earlier than the end of the employer's prior fiscal year.\n\n| Item | Effect on the June 30, Year 2, statement of net position |\n|---|---|\n| Total OPEB liability at June 30, Year 1 | $12,000,000 liability |\n| Fiduciary net position at June 30, Year 1 | Subtracted: ($4,500,000) |\n| $300,000 contributed after the measurement date | Deferred outflow of resources |\n| $1,000,000 general fund reserve | An ordinary asset; no effect on the liability |\n\nSo Polar reports a net OPEB liability of $7,500,000. See [OPEB Liabilities (GASB 75)](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#opeb-liabilities-gasb-75).",
       "followups": [
         "What discount rate does a trust plan use?",
         "How do the governmental funds report OPEB?",
         "What happens to the $300,000 deferred outflow next year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01143.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01143.mcq-explain-choices": 1,
-    "MCQ-BAR-01143.mcq-concept": 2,
+    "MCQ-BAR-01143.mcq-concept": 3,
     "MCQ-BAR-01143.mcq-steps": 1
   }
 }

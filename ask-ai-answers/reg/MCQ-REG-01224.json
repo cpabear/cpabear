@@ -3,45 +3,45 @@
   "hash": "fce6da7a61c7",
   "answers": [
     {
-      "id": "MCQ-REG-01224.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01224.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $194,000. Start with book income, add back federal tax and what the return disallows, and subtract what the return excludes or deducts beyond the books.\n\n**$187,000.** This deducts the $19,000 - $12,000 = $7,000 net capital loss. A corporation's capital losses offset only capital gains, so add it back.\n\n**$194,000.** This is the answer. Add $64,000 tax and the $7,000 loss, $71,000. Subtract $100,000 proceeds, $15,000 interest, and $12,000 of warranty payments above the accrual, $127,000: $250,000 + $71,000 - $127,000 = $194,000.\n\n**$218,000.** This adds the $12,000 for warranties. Claims paid ($42,000) exceed the accrual ($30,000), so the return deducts more and it is subtracted.\n\n**$294,000.** This leaves the life insurance proceeds taxable. Death proceeds are excluded.",
+      "text": "The answer is $194,000. Schedule M-1 starts with net income per books after tax, adds back federal income tax and what the return disallows, and subtracts what the books include but the return excludes or what the return deducts beyond the books.\n\n**$187,000.** This lets the $7,000 excess of capital losses over capital gains reduce taxable income. A corporation's capital losses offset only capital gains; the excess is carried back 3 years and forward 5, so it is added back this year.\n\n**$194,000.** This is the answer. Add federal income tax ($64,000) and the net capital loss ($7,000). Subtract the life insurance proceeds ($100,000), the municipal bond interest ($15,000), and the $12,000 by which warranty claims paid exceed the accrual. $250,000 + $71,000 - $127,000 = $194,000.\n\n**$218,000.** This adds $12,000 for the warranties instead of subtracting it, applying the usual pattern in which accruals exceed payments. Here Bear paid $42,000 of claims but accrued only $30,000, so the return deducts $12,000 more than the books. That is a subtraction, which reverses accruals added back in earlier years.\n\n**$294,000.** This leaves the $100,000 of life insurance proceeds in taxable income. Proceeds received because the insured died are excluded under §101, so they come out of book income.\n\nThe state income tax of $18,000 needs no adjustment: the books and the return both deduct it.\n\n| Item | Adjustment |\n|---|---:|\n| Net income per books | $250,000 |\n| Federal income tax expense | +64,000 |\n| Excess of capital losses over gains | +7,000 |\n| Life insurance proceeds | -100,000 |\n| Municipal bond interest | -15,000 |\n| Warranty claims paid over accrual | -12,000 |\n| Taxable income | $194,000 |",
       "followups": [
         "Which of these differences are temporary?",
         "What happens to the $7,000 capital loss later?",
         "Why are warranty costs deducted only when paid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01224.mcq-concept.v2",
+      "id": "MCQ-REG-01224.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The reconciliation is net income per books + additions - subtractions = taxable income.\n\nFederal tax is added back because book net income is after it. A net capital loss is added back because a corporation can use capital losses only against capital gains. Life insurance death proceeds and municipal interest are excluded, so subtract them. Warranty costs are deductible when paid, so claims paid above the accrual are subtracted. State income tax is deductible on both sides.\n\nThe capital loss and warranties are temporary differences. The others are permanent.\n\nSee [Walkthrough Example](/reg/taxation-of-entities/book-tax-differences#walkthrough-example).",
+      "text": "The question tests a complete Schedule M-1 reconciliation. The idea: each item on the books either matches the return, differs permanently, or differs only in timing, and each difference moves book income toward taxable income in one direction.\n\nThe rule is taxable income = net income per books + additions - subtractions. Additions are federal income tax expense, expenses the return does not allow this year, and income taxed before the books recognize it. Subtractions are book income the return does not tax and deductions the return takes beyond the books.\n\nBear's items sort as follows. Federal income tax ($64,000) is added back, because the starting point is after it. The excess of capital losses over capital gains ($7,000) is added back, because a corporation can use capital losses only against capital gains. Life insurance proceeds ($100,000) and municipal bond interest ($15,000) are excluded from taxable income, so they are subtracted. Warranty costs are deductible when paid, and the $42,000 of claims paid exceeds the $30,000 accrued by $12,000, a subtraction. State income tax is deductible on both sides. The result is $250,000 + $71,000 - $127,000 = $194,000.\n\nThree of these are permanent (the federal tax, the proceeds, and the interest) and two are temporary (the capital loss and the warranties).\n\nThe chapter's [Walkthrough Example](/reg/taxation-of-entities/book-tax-differences#walkthrough-example) works a similar reconciliation for Polar Co.",
       "followups": [
         "What if the starting point were income before federal tax?",
         "How would officer life insurance premiums be handled?",
         "When will the capital loss difference reverse?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01224.mcq-steps.v1",
+      "id": "MCQ-REG-01224.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with net income per books.** $250,000, after federal income tax.\n2. **Add back federal income tax.** $250,000 + $64,000 = $314,000.\n3. **Add back the net capital loss.** $19,000 - $12,000 = $7,000: $314,000 + $7,000 = $321,000.\n4. **Subtract the life insurance proceeds.** $321,000 - $100,000 = $221,000.\n5. **Subtract the municipal bond interest.** $221,000 - $15,000 = $206,000.\n6. **Subtract the warranty difference.** Paid $42,000 - accrued $30,000 = $12,000: $206,000 - $12,000 = $194,000.\n7. **Skip state income tax.** It is deductible for both.\n\nTaxable income is $194,000. On the exam, for warranties and bad debts, compare the book amount with the tax amount before deciding the direction.",
+      "text": "1. **Federal income tax.** The books deducted it, but the return never does: $250,000 + $64,000 = $314,000.\n2. **State income tax.** The books and the return both deduct the $18,000, so leave it alone.\n3. **Capital losses.** A corporation may use capital losses only against capital gains. The excess, $19,000 - $12,000 = $7,000, reduced book income but not taxable income: $314,000 + $7,000 = $321,000.\n4. **Life insurance proceeds.** Proceeds received because the insured died are not taxed: $321,000 - $100,000 = $221,000.\n5. **Municipal bond interest.** It is tax-exempt: $221,000 - $15,000 = $206,000.\n6. **Warranties.** The return deducts claims when they are paid, not when they are accrued. Bear paid $42,000 - $30,000 = $12,000 more than it accrued, so the return deducts more: $206,000 - $12,000 = **$194,000**.\n\nThe most common slip is to add the warranty difference out of habit, which gives $218,000. That is right only when the accrual is larger than the payments. Letting the $7,000 capital loss stand gives $187,000, and leaving the insurance proceeds in gives $294,000.",
       "followups": [
         "How would a net capital gain change step 3?",
         "What if warranty payments had been only $25,000?",
         "Would officer life insurance premiums be added back?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-01224.mcq-explain-choices": 2,
-    "MCQ-REG-01224.mcq-concept": 2,
-    "MCQ-REG-01224.mcq-steps": 1
+    "MCQ-REG-01224.mcq-explain-choices": 3,
+    "MCQ-REG-01224.mcq-concept": 3,
+    "MCQ-REG-01224.mcq-steps": 2
   }
 }

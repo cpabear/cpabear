@@ -3,45 +3,45 @@
   "hash": "0d565ce210c8",
   "answers": [
     {
-      "id": "TBS-TCP-00069.tbs-concept.v1",
+      "id": "TBS-TCP-00069.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An S corporation that was once a C corporation can still owe tax at the corporate level.\n\n- **Built-in gains tax.** Gain that existed at conversion is taxed if recognized within five years. Each year it is capped at taxable income figured as a C corporation and at the net unrealized gain not yet used. Gain above the income cap carries forward.\n- **Passive income tax.** It applies with C corporation earnings and profits when passive income exceeds 25% of gross receipts.\n- **Staying eligible.** Partnerships cannot be shareholders. Voting differences alone do not create a second class of stock.\n\nHere, the warehouse sale date matters because the period is ending. See [How the Tax Works](/tcp/entity-tax-planning/tax-planning-for-s-corporations#how-the-tax-works).",
+      "text": "An S election moves tax from the company to its shareholders, but it does not erase the company's years as a C corporation. Two corporate-level taxes, each at 21%, reach what those years left behind, and the election itself lasts only while the company still qualifies.\n\n- **Built-in gains tax.** It reaches gain that existed on conversion day and is recognized in the first 5 S years. Each asset counts only up to its own gain or loss on that day. Three amounts then compete, and the smallest is taxed: the year's net recognized gain, taxable income figured as if for a C corporation, and the part of net unrealized built-in gain not yet used. Gain held back by the taxable income limit is not forgiven. It counts again in the next year of the period.\n- **Excess net passive income tax.** It applies when the company ends the year with earnings and profits from C years and its passive investment income is more than 25% of gross receipts. Rent is passive unless the company provides significant services. The base is a fraction of net passive income, not the whole excess.\n- **Pay for an owner who works.** A shareholder who works in the business must be paid reasonable compensation, because wages bear employment taxes and distributions do not.\n- **Staying eligible.** Every shareholder must be an eligible person or trust, and there can be only one class of stock. What matters for the second test is rights to distributions and liquidation proceeds.\n\nFor Blakemore, carry the running balance of net unrealized built-in gain from one year to the next, and mark the last day of the 5-year period before you compare the two closing dates. See [How the Tax Works](/tcp/entity-tax-planning/tax-planning-for-s-corporations#how-the-tax-works).",
       "followups": [
-        "When does the built-in gains recognition period end?",
-        "What counts as passive investment income?",
-        "What can terminate an S election?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-TCP-00069.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Net unrealized gain (B2).** From the Conversion Appraisal, add each asset's gain at conversion and subtract the trucks' loss: $30,000 + $120,000 + $80,000 + $210,000 - $35,000 = $405,000.\n2. **Patent (B3).** Built-in gain is limited to what existed at conversion, the patent's value less its basis: $250,000 - $40,000 = $210,000.\n3. **Net built-in gain and tax (B4, B5).** Subtract the trucks' $20,000 loss to get $190,000. Taxable income caps it at $145,000, so the tax is 21% × $145,000 = $30,450.\n4. **Carryover (B6).** The gain above the taxable income cap, $190,000 - $145,000 = $45,000, is treated as recognized in 2027.\n5. **Passive income (B7, B8).** Net-lease rent, interest, and dividends total $250,000. Less $50,000 of expenses, that is $200,000 net. The excess over 25% of receipts is $250,000 - 25% × $870,000 = $32,500. So $200,000 × $32,500 ÷ $250,000 = $26,000, taxed at 21% as $5,460.\n6. **2027 sale (B9).** The land and building had $120,000 + $80,000 = $200,000 of gain at conversion. With the $45,000 carryover, that is $245,000. It is capped by the net unrealized gain not yet used: $405,000 - $30,000 - $145,000 = $230,000. The tax is 21% × $230,000 = $48,300.\n7. **January 2028 sale (second table, B2).** The five-year period ends on December 31, 2027, so the sale escapes the tax. Only the $45,000 carryover is taxed in 2027: 21% × $45,000 = $9,450. The tax falls by $48,300 - $9,450 = $38,850.\n8. **No salary (B3).** Theron works full time, so the IRS may treat part of the distributions as wages.\n9. **Termination (B4).** The sale to Sackville, a partnership, ends the election.",
-      "followups": [
-        "Why is the equipment rent not passive?",
-        "Can too much passive income end the S election?",
-        "Why don't nonvoting shares end the election?"
+        "How long must a company wait to elect S status again?",
+        "What happens to income in the year an election ends?",
+        "Can unused C corporation losses reduce the built-in gains tax?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00069.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Conversion Appraisal.** Compare value and basis for each asset at conversion, including any that lost value. This sets the net unrealized gain and caps each later sale. The note on 2023 tells you how much of that total was already used.\n\n**2026 Results.** Use taxable income as the cap. Test each revenue line for passive income, noting whether services come with it. The earnings and profits and gross receipts figures are for the passive income tax.\n\n**Email from CEO.** The warehouse dates, price, basis, and 2027 income drive the last table row and the 2028 question. The salary facts and each ownership proposal are for the other two questions.",
+      "id": "TBS-TCP-00069.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Net unrealized built-in gain (first table, B2).** From the appraisal, inventory $30,000 + land $120,000 + building $80,000 + patent $210,000 - trucks $35,000 = **$405,000**. Leaving out the trucks' loss gives $440,000.\n2. **Patent (B3).** The gain is $265,000, but only the part built in at conversion counts: $250,000 - $40,000 = **$210,000**.\n3. **2026 net recognized built-in gain (B4).** The trucks lost $20,000, less than the $35,000 built in, so all of it counts: $210,000 - $20,000 = $190,000. Compare that with taxable income of $145,000 and with the unused balance, $405,000 - $30,000 taxed in 2023 = $375,000. The smallest is **$145,000**.\n4. **2026 built-in gains tax (B5).** 21% × $145,000 = **$30,450**.\n5. **Carried to 2027 (B6).** $190,000 - $145,000 = **$45,000**.\n6. **Excess net passive income (B7).** The equipment rent comes with operators and maintenance, so it is not passive. The rest is: $180,000 + $30,000 + $40,000 = $250,000. The limit is 25% × $870,000 = $217,500, so the excess is $32,500. Net passive income is $250,000 - $50,000 = $200,000. The taxed part is $200,000 × $32,500 ÷ $250,000 = **$26,000**, under taxable income.\n7. **Tax on it (B8).** 21% × $26,000 = **$5,460**. It is due because $310,000 of C corporation earnings and profits remain.\n8. **December 2027 sale (B9).** Built-in gain on the land and building is $120,000 + $80,000 = $200,000. With the $45,000 carryover, that is $245,000. Taxable income would be $60,000 + $420,000 = $480,000. The unused balance is $375,000 - $145,000 = $230,000, the smallest. The tax is 21% × $230,000 = **$48,300**.\n9. **January 2028 sale (second table, B2).** The period ends on December 31, 2027. In 2027, only the $45,000 carryover is taxed: 21% × $45,000 = $9,450. Choose **It falls by $38,850**, which is $48,300 - $9,450. The $48,300 choice forgets the carryover.\n10. **No salary (B3).** Theron works full time, so choose **The IRS may treat part of the distributions as wages for his services, subject to employment taxes**. The distributions are not dividends, because the accumulated adjustments account covers them and is used first.\n11. **Termination (B4).** Choose **The sale of 10% of the shares to Sackville Partners LLC**. A partnership cannot be a shareholder. The employees' shares would differ only in voting rights, which does not create a second class of stock.",
       "followups": [
-        "How is net unrealized built-in gain measured?",
-        "Who can be an S corporation shareholder?",
-        "What is reasonable compensation?"
+        "What if 2026 taxable income had been $200,000?",
+        "What if the trucks had sold for only $5,000?",
+        "What if passive income also passes 25% in 2027 and 2028?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00069.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Conversion Appraisal.** This fixes the built-in amounts for every year of the period.\n\n- **Basis and value.** Compare them for each asset, and include any that lost value. The total is the overall cap. The amount for each asset limits what a later sale of it can count for.\n- **The paragraph below the table.** It gives the built-in gain already taxed in 2023, which uses up part of the cap. The accrual method tells you why receivables add nothing.\n\n**2026 Results.** This is for the two 2026 taxes.\n\n- **The two sales.** Compare each gain or loss here with the amount built in at conversion. The basis has changed since then, so do not mix the two sets of figures.\n- **Taxable income.** Use it as a limit on both taxes. If a limit holds back some built-in gain, ask what happens to the rest.\n- **Revenue lines.** Mark each as passive or not. For the two rents, read who provides the services. The directly connected expenses come in only after the 25% test.\n- **Gross receipts and accumulated earnings and profits.** Use the controller's total as given. The second figure tells you whether the passive income tax can apply. The note on 2024 and 2025 shows whether termination is near.\n\n**Email from CEO.** Each numbered item feeds a different question.\n\n- **Item 1.** Find the last day of the recognition period and put the two closing dates on either side of it. For 2027, test the built-in gain on the warehouse and anything carried over against all the limits, using the projected taxable income.\n- **Item 2.** Compare Theron's work with what he was paid. The size of the accumulated adjustments account tells you where the distributions came from.\n- **Item 3.** Test the first proposal by who the buyer is, and the second by what rights the new shares carry.",
+      "followups": [
+        "How does the built-in gains tax affect shareholders' income?",
+        "How can a company get rid of old earnings and profits?",
+        "Can the IRS forgive an accidental end of the election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00069.tbs-concept": 1,
-    "TBS-TCP-00069.tbs-steps": 2,
-    "TBS-TCP-00069.tbs-exhibits": 1
+    "TBS-TCP-00069.tbs-concept": 2,
+    "TBS-TCP-00069.tbs-steps": 3,
+    "TBS-TCP-00069.tbs-exhibits": 2
   }
 }

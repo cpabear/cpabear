@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01115.mcq-concept.v2",
+      "id": "MCQ-BAR-01115.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Repair estimates are in today's prices, but the building is carried at historical cost. So the government asks what share of the building was damaged, in today's prices, and applies that share to the carrying amount.\n\nThis is the **restoration cost approach** for physical damage: restoration cost ÷ current replacement cost, times the carrying amount. It applies when the decline in service utility is significant and unexpected.\n\nAn insurance recovery is netted against the loss if recognized in the same year. Otherwise it is revenue when realized or realizable.\n\nSee [Impairment](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#impairment).",
+      "text": "This question tests how a government measures an impairment caused by physical damage under GASB 42.\n\nThe idea: a capital asset is carried at historical cost, but repair estimates come in today's prices. To find how much of the building's recorded cost the fire destroyed, the government asks what share of the whole building the damage represents, measured in today's prices, and applies that share to the carrying amount.\n\nThe rules:\n\n- An impairment is recognized when the decline in service utility is significant and unexpected, as here.\n- Physical damage is measured with the **restoration cost approach**: the ratio of restoration cost to current replacement cost, applied to the carrying amount.\n- An insurance recovery is netted against the loss if it is recognized in the same year; otherwise it is reported as revenue when it is realized or realizable.\n\n| Step | Amount |\n|---|--:|\n| Restoration cost ÷ replacement cost: $1,500,000 ÷ $10,000,000 | 15% |\n| Impairment loss: 15% × $6,000,000 carrying amount | $900,000 |\n| Less: insurance recovery received in Year 2 | (400,000) |\n| Impairment loss, net | $500,000 |\n\nIn one entry:\n\n```journal\nDr. Impairment Loss[lo] 500,000\nDr. Cash[a] 400,000\nCr. Accumulated Depreciation (Buildings)[ca] 900,000\n```\n\nSee [Impairment](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#impairment).",
       "followups": [
         "Why not just use the $1,500,000 restoration cost as the loss?",
         "When is a decline in service utility not an impairment?",
         "What events signal that an asset may be impaired?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01115.mcq-steps.v1",
+      "id": "MCQ-BAR-01115.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the cause and approach.** Fire damage is physical damage, so use the restoration cost approach.\n2. **Compute the ratio.** $1,500,000 ÷ $10,000,000 = 15%.\n3. **Apply it to the carrying amount.** 15% × $6,000,000 = $900,000 impairment loss.\n4. **Check the insurance timing.** The $400,000 recovery was received in Year 2, the same year as the loss, so it is netted.\n5. **Net the recovery.** $900,000 - $400,000 = $500,000.\n\nThe answer is $500,000.\n\nOn the exam, never use the restoration cost itself as the loss. Divide it by replacement cost, then apply that percentage to the carrying amount.",
+      "text": "1. **Approach.** The cause of an impairment decides how the loss is measured. A fire is physical damage, so use the restoration cost approach.\n2. **Share of the building damaged.** Restoration and replacement costs are in today's prices, but the books hold historical cost. A ratio of the two bridges the gap: $1,500,000 ÷ $10,000,000 = 15%.\n3. **Impairment loss.** Apply that share to the carrying amount: 15% × $6,000,000 = $900,000.\n4. **Insurance recovery.** Polar received the $400,000 in the same year as the loss, so the two are netted: $900,000 - $400,000 = **$500,000**. A recovery recognized in a later year would be reported as revenue then.\n\nThe most common slip is to treat the cost of repairs as the loss. That gives $1,100,000 after the recovery, or $1,500,000 before it, and mixes today's prices with historical cost. Forgetting the recovery gives $900,000.",
       "followups": [
         "What would the loss be if the carrying amount were $4,000,000?",
         "How would the loss be recorded with no insurance at all?",
         "How is a construction stoppage impairment measured instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01115.mcq-explain-choices": 1,
-    "MCQ-BAR-01115.mcq-concept": 2,
-    "MCQ-BAR-01115.mcq-steps": 1
+    "MCQ-BAR-01115.mcq-concept": 3,
+    "MCQ-BAR-01115.mcq-steps": 2
   }
 }

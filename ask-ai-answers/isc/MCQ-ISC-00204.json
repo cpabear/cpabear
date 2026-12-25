@@ -3,33 +3,33 @@
   "hash": "3b980148eb09",
   "answers": [
     {
-      "id": "MCQ-ISC-00204.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00204.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is third normal form, because DepartmentName depends on DepartmentID. EmployeeID determines DepartmentID, which in turn determines DepartmentName. That chain is a transitive dependency.\n\n**None, because DepartmentName is a foreign key and may repeat.** DepartmentName is not a foreign key; DepartmentID is. The name describes the department, so repeating it on employee rows is redundant.\n\n**First normal form, because DepartmentName repeats on many rows.** First normal form asks for one value per field. Every field here holds one value, and repeating down rows does not break it.\n\n**Second normal form, because DepartmentName depends on part of the key.** That needs a key made of two or more fields. EmployeeID is a single field.\n\n**Third normal form, because DepartmentName depends on DepartmentID.** This is the answer. A non-key field depends on another non-key field. The fix is a Departments table keyed by DepartmentID, with DepartmentID kept in Employees as a foreign key.",
+      "text": "The answer is third normal form, because DepartmentName depends on DepartmentID. EmployeeID determines DepartmentID, and DepartmentID determines DepartmentName, so DepartmentName depends on the key only through another non-key field: a transitive dependency.\n\n**None, because DepartmentName is a foreign key and may repeat.** Only DepartmentID is a foreign key; it repeats by design, linking each employee to a department. DepartmentName describes the department, not the employee, so storing it on every employee row is redundancy.\n\n**First normal form, because DepartmentName repeats on many rows.** First normal form is about each row: one value per field and no repeating groups. Every field here holds one value, so the table is in 1NF. Repetition down the rows is a question for the higher forms.\n\n**Second normal form, because DepartmentName depends on part of the key.** A partial dependency needs a composite key. EmployeeID is a single field, so the table is in 2NF as soon as it is in 1NF.\n\n**Third normal form, because DepartmentName depends on DepartmentID.** This is the answer. Renaming a department would mean changing every one of its employees' rows, and missing one would leave two names. The fix moves DepartmentName to a Departments table keyed by DepartmentID and keeps DepartmentID in Employees as a foreign key.\n\nEmployeeName and HireDate describe the employee and depend on EmployeeID directly, so they stay where they are.",
       "followups": [
         "What anomaly would renaming a department cause here?",
         "Why does DepartmentID stay in Employees after the fix?",
         "Could this table break 2NF with a composite key?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00204.mcq-concept.v2",
+      "id": "MCQ-ISC-00204.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A table is in **third normal form (3NF)** when it is in second normal form and no non-key field depends on another non-key field. A chain from the key to one non-key field to another is a **transitive dependency**.\n\nHere DepartmentName describes a department, not an employee. It reaches the employee only through DepartmentID.\n\nCheck the forms in order. Every field holds one value, so 1NF passes. The key is one field, so 2NF passes. The chain fails 3NF. Moving the name to a Departments table stores it once. See [Third Normal Form](/isc/data-management/normalization-and-database-review#third-normal-form).",
+      "text": "This question tests third normal form (3NF), the transitive dependency it removes, and the habit of working up the forms in order.\n\nThe idea: every non-key field should describe the thing the key identifies. A field that describes something else, reached through another field, is a fact about that other thing. DepartmentName describes a department, and it reaches the employee only through DepartmentID.\n\nThe rule: a table is in third normal form when it is in 2NF and no non-key field depends on another non-key field. A chain like EmployeeID determining DepartmentID, and DepartmentID determining DepartmentName, is a transitive dependency.\n\nWork up the forms for Kodiak's Employees table:\n\n1. **1NF.** Every field holds one value, and EmployeeID identifies each row. Passes.\n2. **2NF.** A partial dependency needs a composite key, and EmployeeID is a single field. Passes.\n3. **3NF.** DepartmentName depends on DepartmentID, a non-key field. Fails.\n\nThis is the pattern of Bear Co.'s 2NF Invoices table, where CustomerName and CreditLimit depended on CustomerID, and the fix is the same: move DepartmentName to a Departments table keyed by DepartmentID, and keep DepartmentID in Employees as a foreign key. Each department's name is then stored once, and renaming a department changes one row.\n\nSo the table violates third normal form, because DepartmentName depends on DepartmentID. See [Third Normal Form](/isc/data-management/normalization-and-database-review#third-normal-form).",
       "followups": [
         "What tables does the design have after the 3NF fix?",
         "Is HireDate a transitive dependency too?",
         "How did Bear's Invoices table show the same chain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00204.mcq-explain-choices": 2,
-    "MCQ-ISC-00204.mcq-concept": 2,
+    "MCQ-ISC-00204.mcq-explain-choices": 3,
+    "MCQ-ISC-00204.mcq-concept": 3,
     "MCQ-ISC-00204.mcq-remember": 1
   }
 }

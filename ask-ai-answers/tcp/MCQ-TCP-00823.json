@@ -3,16 +3,16 @@
   "hash": "0993a023b7ac",
   "answers": [
     {
-      "id": "MCQ-TCP-00823.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00823.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $30,000; $4,000. A restricted stock unit (RSU) is only a promise, so ordinary income arises when the shares are delivered. That income becomes their basis.\n\n**$0; $34,000.** This waits until the sale, as for an ISO. Delivered RSU shares are compensation.\n\n**$12,000; $22,000.** This taxes the $12 grant value, as a §83(b) election would. RSUs cannot make that election.\n\n**$30,000; $4,000.** This is the answer. Delivery is worth 1,000 × $30 = $30,000. Selling for $34,000 gives $4,000 of short-term gain.\n\n**$30,000; $34,000.** This gives the shares no basis and taxes the $30,000 twice.",
+      "text": "The answer is $30,000; $4,000. An RSU is only a promise to deliver shares later, so the employee has ordinary income when the shares are delivered, and that income becomes the shares' basis.\n\n**$0; $34,000.** This treats the units like incentive stock options: no income until the sale, and the whole gain capital. RSUs get no such treatment. When Bear delivers the shares, their value is compensation.\n\n**$12,000; $22,000.** This taxes the units at their $12 grant-date value, which is what a §83(b) election would do for restricted stock. The election is available only for restricted stock, which the employee actually receives at grant. An RSU holder receives nothing at grant, so there is nothing to elect on, and income waits for delivery.\n\n**$30,000; $4,000.** This is the answer. The 1,000 shares are worth $30,000 at delivery on February 1, 2028, and Taylor paid nothing, so $30,000 is ordinary income. Basis is $30,000, so the sale for $34,000 produces $4,000 of capital gain, short-term because Taylor held the shares only nine months after delivery.\n\n**$30,000; $34,000.** This reports the compensation but then gives the shares a zero basis, so the $30,000 is taxed again in the gain. Income reported at delivery becomes part of basis.\n\nIn total Taylor reports $34,000, the sale price, of which $30,000 is ordinary income and $4,000 is capital gain.",
       "followups": [
         "How would a §83(b) election change things for restricted stock?",
         "Why is Taylor's gain short-term rather than long-term?",
         "What if the shares were worth less at sale than at delivery?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00823.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00823.mcq-explain-choices": 2,
+    "MCQ-TCP-00823.mcq-explain-choices": 3,
     "MCQ-TCP-00823.mcq-concept": 1,
     "MCQ-TCP-00823.mcq-steps": 1
   }

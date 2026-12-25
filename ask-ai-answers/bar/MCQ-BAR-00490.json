@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00490.mcq-concept.v2",
+      "id": "MCQ-BAR-00490.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "ASC 985-20 capitalizes the cost of producing the product master: the finished software with its documentation and training materials, ready for copying. Capitalization runs from technological feasibility to general release.\n\nCosts before feasibility are research and development. Copies and packaging are inventory. Maintenance and support after release are expensed.\n\nHere feasibility is the March 31 working model. See [Which Costs Are Capitalized](/bar/technical-accounting-assets-and-revenue/internally-developed-software#which-costs-are-capitalized-1).",
+      "text": "This question tests which costs of software to be sold are capitalized. ASC 985-20 capitalizes the cost of building the finished original, the product master, once the product is shown to be feasible, and treats every other cost by its nature: research before feasibility, inventory for the copies, and period expense for support.\n\nThe rule: between technological feasibility and general release, the costs of producing the product masters are capitalized. A product master is the completed version of the software, documentation, and training materials, ready for copying, and coding and testing after feasibility are part of its cost. Three kinds of cost are not capitalized as software: costs before feasibility, duplicating and packaging, and maintenance and customer support after release.\n\n| Cost | Kodiak's amount | Treatment |\n|---|--:|---|\n| Before feasibility: planning, and coding and testing the working model | $200,000 | R&D expense |\n| Coding, testing, documentation, and training materials, March 31 to September 30 | $370,000 | Capitalize as software |\n| Duplicating and packaging copies | $40,000 | Inventory, then cost of sales |\n| Customer support after release | $35,000 | Expense |\n\nWithout a detailed program design, Kodiak reached feasibility with the tested working model on March 31, so capitalized software costs are $250,000 + $90,000 + $30,000 = $370,000. See [Which Costs Are Capitalized](/bar/technical-accounting-assets-and-revenue/internally-developed-software#which-costs-are-capitalized-1).",
       "followups": [
         "What if Kodiak had used a detailed program design?",
         "Are purchased components treated the same way?",
         "How do these rules compare with internal-use software?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00490.mcq-steps.v2",
+      "id": "MCQ-BAR-00490.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the window.** Feasibility is March 31, the tested working model. Release is September 30.\n2. **Expense the early work.** The $120,000 of planning and $80,000 of model work are research and development.\n3. **Capitalize the master costs.** $250,000 + $90,000 + $30,000 = **$370,000**.\n4. **Treat the rest.** Copies are inventory, and support is expensed.",
+      "text": "1. **Find technological feasibility.** Kodiak has no detailed program design, so feasibility is the tested working model, March 31.\n2. **Find the end of capitalization.** General release, September 30.\n3. **Place each cost.**\n   - Planning and concept design, before March 31: R&D expense, $120,000.\n   - Coding and testing the working model, before March 31: R&D expense, $80,000.\n   - Coding after March 31: capitalize $250,000.\n   - Testing after March 31, before release: capitalize $90,000.\n   - Documentation and training materials for the product masters, before release: capitalize $30,000.\n   - Duplicating and packaging, after release: inventory, $40,000.\n   - Customer support, after release: expense $35,000.\n4. **Add the capitalized costs.** $250,000 + $90,000 + $30,000 = $370,000.\n\nThe answer is $370,000.\n\nOn the exam, look for the words \"product masters\": documentation and training materials made for the masters are capitalized, while copies made from the masters are inventory.",
       "followups": [
         "What entry records Kodiak's Year 1 costs?",
         "How much R&D expense does Kodiak report?",
         "When do the packaged copies reach cost of sales?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00490.mcq-explain-choices": 1,
-    "MCQ-BAR-00490.mcq-concept": 2,
-    "MCQ-BAR-00490.mcq-steps": 2
+    "MCQ-BAR-00490.mcq-concept": 3,
+    "MCQ-BAR-00490.mcq-steps": 3
   }
 }

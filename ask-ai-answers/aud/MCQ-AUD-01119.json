@@ -3,33 +3,33 @@
   "hash": "35cef2a09fdc",
   "answers": [
     {
-      "id": "MCQ-AUD-01119.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01119.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a description of the purpose for which the statements are prepared. Regulatory and contractual reports describe it, or refer to a note that does.\n\n**A description of the purpose for which the statements are prepared.** This is the answer. These are contractual-basis statements, prepared to comply with the loan agreement with First National Bank.\n\n**An opinion that refers to the framework the statements follow, not GAAP.** Every special-purpose report does this, tax-basis reports included, so it is no difference.\n\n**An emphasis-of-matter paragraph stating that the basis is not GAAP.** This Basis of Accounting paragraph appears in tax-basis reports as well.\n\n**A separate opinion on whether the statements conform to GAAP.** It is added only for regulatory-basis statements intended for general use.",
+      "text": "The answer is a description of the purpose for which the statements are prepared. For a regulatory or contractual basis, the report describes the purpose of the statements, or refers to a note that does; a report on tax-basis statements does not.\n\n**A description of the purpose for which the statements are prepared.** This is the answer. Polar's statements follow its loan agreement's own accounting provisions, a contractual basis. Contractual-basis statements are written for a particular agreement, so the report tells readers why they were prepared: to comply with the loan agreement with First National Bank.\n\n**An opinion that refers to the framework the statements follow, not GAAP.** Every report on special-purpose statements expresses its opinion in terms of the special-purpose framework. A tax-basis report says the statements are presented fairly in accordance with the income tax basis of accounting described in a note, so this is not a difference.\n\n**An emphasis-of-matter paragraph stating that the basis is not GAAP.** The Basis of Accounting paragraph appears in reports on all five special-purpose frameworks, the tax basis included. The only exception is regulatory-basis statements intended for general use, which do not arise here.\n\n**A separate opinion on whether the statements conform to GAAP.** A GAAP opinion is added only when regulatory-basis statements are intended for general use. Contractual-basis statements do not get one, and neither do tax-basis statements.\n\nThe stem sets the alert aside because it is the other feature that contractual-basis reports have and tax-basis reports lack. With it gone, the description of purpose is the one left.",
       "followups": [
         "Who would the alert in Polar's report name?",
         "Can the report refer to a note for the purpose?",
         "Does a cash-basis report describe the statements' purpose?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01119.mcq-concept.v2",
+      "id": "MCQ-AUD-01119.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "All special-purpose reports share a core: an opinion on the framework rather than GAAP, and a \"Basis of Accounting\" emphasis-of-matter paragraph. If management chose the framework, its responsibilities include determining that it is acceptable.\n\nRegulatory and contractual statements are written for a particular regulator or agreement, so they add more.\n\n| Report feature | Tax basis | Contractual basis |\n|---|---|---|\n| Opinion on the framework | Yes | Yes |\n| Basis of Accounting paragraph | Yes | Yes |\n| Purpose of the statements | No | Yes |\n| Restricted-use alert | No | Yes |\n\nSetting aside the alert, only the purpose description differs. See [What the Report Includes](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#what-the-report-includes).",
+      "text": "This question tests which parts of an AU-C 800 report depend on the framework.\n\nAll special-purpose reports share a core. The opinion refers to the special-purpose framework rather than GAAP, and an emphasis-of-matter paragraph, usually headed \"Basis of Accounting,\" refers to the note that describes the framework and states that it is a basis of accounting other than GAAP. When management chose the framework, the description of its responsibilities also covers determining that the framework is acceptable.\n\nRegulatory and contractual bases add more, because their statements are written for a particular regulator or agreement:\n\n| Report feature | Tax basis | Contractual basis |\n|---|---|---|\n| Opinion on the framework, not GAAP | Yes | Yes |\n| Basis of Accounting paragraph | Yes | Yes |\n| Description of the statements' purpose, or a reference to a note that gives it | No | Yes |\n| Restricted-use alert | No | Yes |\n\nPolar's statements follow the accounting provisions of its loan agreement with First National Bank, so they are on a contractual basis. Set the alert aside, as the question does, and the remaining difference from a tax-basis report is the description of the purpose for which the statements are prepared. A separate GAAP opinion belongs only to regulatory-basis statements intended for general use. See [What the Report Includes](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#what-the-report-includes).",
       "followups": [
         "Why do contractual-basis statements need a stated purpose?",
         "What must the statements say about contract interpretations?",
         "Does a regulatory-basis report describe the purpose too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01119.mcq-explain-choices": 2,
-    "MCQ-AUD-01119.mcq-concept": 2,
+    "MCQ-AUD-01119.mcq-explain-choices": 3,
+    "MCQ-AUD-01119.mcq-concept": 3,
     "MCQ-AUD-01119.mcq-remember": 1
   }
 }

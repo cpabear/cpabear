@@ -3,33 +3,33 @@
   "hash": "b2f5733755f4",
   "answers": [
     {
-      "id": "MCQ-AUD-01246.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01246.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a qualified opinion on the food program and an unmodified opinion on housing. AU-C 935 sets materiality for each major program and gives each its own opinion.\n\n**Unmodified opinions on both, since $45,000 is immaterial to total federal awards.** Wrong base: $45,000 ÷ $600,000 = 7.5% of the food program, and the auditor judged it material there.\n\n**A qualified opinion on the food program and an unmodified opinion on housing.** This is the answer. The noncompliance is material but not pervasive, and housing has no reportable noncompliance.\n\n**A qualified opinion covering both programs.** There is no single combined opinion. Each major program gets its own, so housing is not affected.\n\n**An adverse opinion on the food program and an unmodified opinion on housing.** Adverse is for material and pervasive noncompliance. This is not pervasive.",
+      "text": "The answer is a qualified opinion on the food program and an unmodified opinion on housing. Under AU-C 935, materiality is set for each major program, and the auditor expresses a separate opinion on compliance for each one.\n\n**Unmodified opinions on both, since $45,000 is immaterial to total federal awards.** This measures against the wrong base. Materiality in a compliance audit is judged for each major program separately, not against total federal awards expended or the financial statements. Against the $600,000 food assistance program, $45,000 is $45,000 ÷ $600,000 = 7.5% of the program, and the auditor judged it material to that program.\n\n**A qualified opinion on the food program and an unmodified opinion on housing.** This is the answer. The noncompliance is material but not pervasive to the food assistance program, so that program's opinion is qualified. The housing program is evaluated on its own, has no reportable noncompliance, and receives an unmodified opinion.\n\n**A qualified opinion covering both programs.** A compliance audit produces a separate opinion for each major program, not one opinion for all of them. Noncompliance in the food program does not modify the opinion on housing.\n\n**An adverse opinion on the food program and an unmodified opinion on housing.** An adverse opinion is for noncompliance that is material and pervasive. The auditor judged this noncompliance material but not pervasive.\n\nThe $45,000 of unallowable costs is also reported as a finding in the schedule of findings and questioned costs.",
       "followups": [
         "How is this report different from the GAGAS compliance report?",
         "What if the $45,000 were pervasive to the food program?",
         "Does the finding affect the financial statement opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01246.mcq-concept.v2",
+      "id": "MCQ-AUD-01246.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A compliance audit under a governmental audit requirement, such as a single audit, follows AU-C 935 with GAGAS and the requirement. Two features decide this question:\n\n- **Materiality is set for each major program**, not the financial statements or total federal awards.\n- **Each major program gets its own opinion**, along with a report on internal control over compliance.\n\nMaterial but not pervasive noncompliance gives a qualified opinion, and material and pervasive gives adverse. So the $45,000 is tiny overall but material to the food program, which gets a qualified opinion, while housing stays unmodified. See [Compliance Audits of Government Programs (AU-C 935)](/aud/attestation-and-review-engagements/reporting-on-compliance#compliance-audits-of-government-programs-au-c-935).",
+      "text": "This question tests how AU-C 935 structures a compliance audit of government programs. When a governmental audit requirement, such as the Uniform Guidance, calls for an audit of compliance in addition to the financial statement audit, the auditor follows AU-C 935 together with GAGAS and the governmental requirement. The single audit is the main example.\n\nTwo features decide this question:\n\n- **Materiality is set for each major program**, not for the financial statements as a whole or for total federal awards.\n- **The result is a separate compliance opinion for each major program**, along with a report on internal control over compliance.\n\nModified opinions follow the usual logic: material noncompliance that is not pervasive gives a qualified opinion, and material and pervasive noncompliance an adverse one.\n\n| Program | Expended | Noncompliance | Opinion |\n|---|---:|---|---|\n| Housing | $4,000,000 | None reportable | Unmodified |\n| Food assistance | $600,000 | $45,000 of unallowable costs, material but not pervasive | Qualified |\n\nThe $45,000 is immaterial to total federal awards and to the financial statements, but that is the wrong yardstick. Measured against the food assistance program, it is material. The chapter's Grizzly Foundation example works the same way: a qualified opinion for the research grant only, with each major program evaluated on its own.\n\nSo the auditor gives a qualified opinion on the food program and an unmodified opinion on housing. See [Compliance Audits of Government Programs (AU-C 935)](/aud/attestation-and-review-engagements/reporting-on-compliance#compliance-audits-of-government-programs-au-c-935).",
       "followups": [
         "What does the auditor obtain from management in a compliance audit?",
         "Where are the questioned costs reported?",
         "How does the auditor identify each program's compliance requirements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01246.mcq-explain-choices": 2,
-    "MCQ-AUD-01246.mcq-concept": 2,
+    "MCQ-AUD-01246.mcq-explain-choices": 3,
+    "MCQ-AUD-01246.mcq-concept": 3,
     "MCQ-AUD-01246.mcq-remember": 1
   }
 }

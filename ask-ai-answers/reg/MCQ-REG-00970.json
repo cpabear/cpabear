@@ -3,16 +3,16 @@
   "hash": "0570fa9fe9b9",
   "answers": [
     {
-      "id": "MCQ-REG-00970.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00970.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $5,000. The limits total $80,000, so Panda's share of the $60,000 loss is 25%, or $15,000. Panda paid $20,000 and recovers the excess.\n\n**$0.** Paying exactly its $20,000 limit does not mean Panda paid only its share. The limit caps what the bank can collect. Panda's share is $15,000.\n\n**$5,000.** This is the answer. $20,000 - $15,000 = $5,000. Grizzly paid $40,000 against a $45,000 share, so paying this brings it to its share.\n\n**$15,000.** This is Panda's own share, which it must bear, not what it recovers.\n\n**$20,000.** This is everything Panda paid. Panda could claim that from Kodiak as reimbursement, but from a co-surety it recovers only the excess over its share.",
+      "text": "The answer is $5,000. Co-sureties share a loss in proportion to the maximum each guaranteed, and a co-surety that pays more than its share recovers the excess from the others.\n\nThe limits total $60,000 + $20,000 = $80,000, so Grizzly's share is 75% and Panda's 25%. Of the $60,000 loss, Panda's share is $15,000 and Grizzly's $45,000.\n\n**$0.** This assumes that because Panda paid exactly its $20,000 limit, it paid only its share. A limit is the most the creditor can collect from a surety; it is not the surety's share of the loss. Panda's share is $15,000, so it overpaid.\n\n**$5,000.** This is the answer. Panda paid $20,000 against a $15,000 share, so it recovers the $5,000 excess from Grizzly. Grizzly paid $40,000 against a $45,000 share, so paying Panda $5,000 brings it to its share too.\n\n**$15,000.** This is Panda's own share of the loss, the part Panda must bear itself, not the amount it recovers.\n\n**$20,000.** This is everything Panda paid. Panda could claim that full amount from Kodiak through reimbursement, but Kodiak has no assets. From a co-surety, contribution reaches only the excess over Panda's own share.\n\n| | Grizzly | Panda |\n|---|---:|---:|\n| Limit | $60,000 | $20,000 |\n| Share of the loss | $45,000 | $15,000 |\n| Paid to Polar Bank | $40,000 | $20,000 |\n| Contribution | Pays $5,000 | Receives $5,000 |",
       "followups": [
         "Could Polar Bank have collected all $60,000 from Grizzly?",
         "What if Polar Bank released Panda without Grizzly's consent?",
         "Can Panda still pursue Kodiak for reimbursement later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00970.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00970.mcq-explain-choices": 2,
+    "MCQ-REG-00970.mcq-explain-choices": 3,
     "MCQ-REG-00970.mcq-concept": 1,
     "MCQ-REG-00970.mcq-steps": 1
   }

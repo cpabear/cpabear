@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00527.mcq-concept.v2",
+      "id": "MCQ-TCP-00527.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "OBBBA made 100% bonus depreciation permanent for property acquired after January 19, 2025. When the deduction exceeds the year's income, the result depends on the entity:\n\n| Entity | A deduction larger than the year's income |\n|---|---|\n| Partnership or S corporation | Flows to the owners, subject to basis, at-risk, passive activity, and excess business loss limits |\n| C corporation | Becomes an NOL that can offset only 80% of a later year's taxable income |\n\nGrizzly is a C corporation, so its unused deduction became a $500,000 NOL. In 2027 the NOL can offset only 80% × $400,000 = $320,000. That leaves $80,000 taxable even though the loss is larger than the income. The other $180,000 of NOL carries forward. See [How OBBBA Changed the Comparison](/tcp/entity-tax-planning/formation-and-liquidation#how-obbba-changed-the-comparison).",
+      "text": "This question tests how 100% bonus depreciation plays out in a C corporation compared with a pass-through, one of the OBBBA changes that move the choice of entity.\n\nThe idea: OBBBA made 100% bonus depreciation permanent for property acquired after January 19, 2025, so a capital-intensive business can deduct the full cost of most equipment at once. Who benefits, and when, depends on the entity:\n\n| Entity | A deduction larger than the year's income |\n|---|---|\n| Partnership or S corporation | Flows to the owners, subject to basis, at-risk, passive activity, and excess business loss limits |\n| C corporation | Becomes an NOL that can offset only 80% of a later year's taxable income |\n\nGrizzly is a C corporation, so the part of the $900,000 deduction that its 2026 income could not absorb becomes a $500,000 NOL carryforward. In 2027, the NOL deduction is capped at 80% of taxable income before the deduction:\n\n| Grizzly, 2027 | Amount |\n|---|---:|\n| Taxable income before the NOL | $400,000 |\n| NOL deduction: 80% × $400,000 | (320,000) |\n| Taxable income | $80,000 |\n| Tax at 21% | $16,800 |\n| NOL carried to 2028: $500,000 - $320,000 | $180,000 |\n\nEven with a loss carryforward far larger than its income, Grizzly pays tax on 20% of its 2027 income. See [How OBBBA Changed the Comparison](/tcp/entity-tax-planning/formation-and-liquidation#how-obbba-changed-the-comparison).",
       "followups": [
         "Does the 80% limit apply to S corporations?",
         "Which property qualifies for permanent bonus depreciation?",
         "Why does bonus depreciation favor pass-throughs here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00527.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00527.mcq-explain-choices": 1,
-    "MCQ-TCP-00527.mcq-concept": 2,
+    "MCQ-TCP-00527.mcq-concept": 3,
     "MCQ-TCP-00527.mcq-steps": 1
   }
 }

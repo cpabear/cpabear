@@ -3,45 +3,45 @@
   "hash": "74c3e8a44835",
   "answers": [
     {
-      "id": "TBS-REG-00018.tbs-concept.v2",
+      "id": "TBS-REG-00018.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Under Article 9, priority among secured parties depends mostly on who perfected, when, and on what kind of collateral.\n\n- **Classification.** The debtor's use decides it: goods held for sale are inventory, goods used in business are equipment, and household goods are consumer goods.\n- **Basic priority.** A perfected interest beats an unperfected one.\n- **Purchase money in equipment.** It wins if perfected within 20 days after delivery.\n- **Purchase money in inventory.** It wins only if perfected by delivery and the earlier filer was notified.\n- **Buyers.** A buyer in the ordinary course of the seller's business takes free of the seller's lender. A consumer who buys from another consumer takes free of an interest the consumer did not know of, unless it was filed.\n\nClassify each item in Pemberton's case first, because the priority rule depends on it. See [Priority](/reg/business-law/debtor-creditor-relationships#priority).",
+      "text": "Article 9 decides who gets the collateral when several claimants want the same goods, and the answer depends on what the goods are, who gave public notice, and when.\n\n- **Class of collateral.** It depends on how the debtor uses or holds the goods, not on what they are. Goods held for sale are inventory, goods used in a business are usually equipment, and goods bought mainly for the home are consumer goods. One item can change class when it changes hands.\n- **Basic priority.** A perfected interest beats an unperfected one, whichever attached first. Between two perfected interests, the first to file or perfect wins. Filing warns later lenders, so the law rewards it.\n- **Purchase money interests.** A seller or lender whose credit bought the goods can move ahead of an earlier filer. For equipment, it must perfect within 20 days after the debtor receives the goods. For inventory, it must perfect by the time the debtor receives them and also notify the earlier filer, who may be lending against that inventory. In consumer goods, it is perfected automatically.\n- **Buyers.** One who buys in the ordinary course of the seller's business takes free of an interest the seller created. A consumer who buys from another consumer for personal use, without knowing of an automatically perfected interest, takes free of it unless the secured party filed.\n- **After default.** Sale proceeds pay the costs of repossession and sale, then the debt of the secured party that sold, then a junior secured party that sent a signed demand in time. The debtor keeps a surplus and owes a deficiency.\n\nFor Pemberton, classify each item first, then line up its dates of filing, notice, and delivery. See [Priority](/reg/business-law/debtor-creditor-relationships#priority).",
       "followups": [
-        "What is a purchase money security interest?",
-        "How can a security interest be perfected?",
-        "Who counts as a buyer in the ordinary course of business?"
+        "What does it take for a security interest to attach?",
+        "What does an after-acquired property clause reach?",
+        "When must a creditor sell consumer goods it repossesses?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00018.tbs-steps.v1",
+      "id": "TBS-REG-00018.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "The first table, classified by each owner's use:\n\n1. **Desks (B2).** Pemberton held them for sale, so they are inventory.\n2. **Copier (B3).** Pemberton uses it in its office, so it is equipment.\n3. **Okafor's desk (B4).** She bought it for home use, so it is consumer goods.\n\nThe second table:\n\n4. **Ridgeway desks (B2).** Ridgeway filed on April 25 and First Harbor got notice on April 28, both before May 3 delivery. Ridgeway Furniture Mfg. has priority.\n5. **Copier (B3).** Ventro filed on June 20, within 20 days of June 5, so Ventro Business Machines has priority.\n6. **Forklift (B4).** Delmar never filed, so perfected First Harbor Bank wins.\n7. **Brandt's desk (B5).** Okafor bought from Pemberton in the ordinary course, free of First Harbor's lien. Brandt, a consumer buying without knowledge, beats Pemberton's unfiled interest. He takes free of every security interest.\n\nThe third table, from the Controller's Notes:\n\n8. **Copier proceeds (B2).** Sale costs come first, then Ventro's debt. First Harbor, which sent a signed demand, gets the rest: $16,500 - $1,200 - $14,000 = $1,300.\n9. **Desk deficiency (B3).** The sale netted $15,000 - $1,000 = $14,000 after Ridgeway's costs. Pemberton still owes the rest of the debt: $19,500 - $14,000 = $5,500.",
+      "text": "The first table, by each owner's use of the goods:\n\n1. **Desks in the warehouse (B2).** The Controller's Notes say that they were held for sale: **Inventory**.\n2. **Copier (B3).** Pemberton used it in its own billing office: **Equipment**.\n3. **Okafor's desk (B4).** She bought it for her home: **Consumer goods**. It was inventory only while Pemberton held it.\n\nThe second table, from the dates in the Secured Parties Summary:\n\n4. **The 32 desks (B2).** First Harbor filed first, on February 10, and its agreement covers later inventory. Ridgeway's purchase money interest in inventory still wins, because it met both conditions before delivery on May 3: it filed on April 25, and First Harbor had its notice on April 28. Choose **Ridgeway Furniture Mfg.**\n5. **The copier (B3).** This is equipment, so no notice was needed, only perfection within 20 days after delivery. The copier came on June 5 and Ventro filed on June 20, day 15. Choose **Ventro Business Machines**.\n6. **The forklift (B4).** Pemberton has had it since 2024, so both lenders' agreements cover it. Delmar's interest attached first, on January 15, but Delmar never filed. First Harbor did, and perfected beats unperfected. Choose **First Harbor Bank**.\n7. **Brandt's desk (B5).** Two interests could have followed it. First Harbor's ended when Okafor bought the desk in the ordinary course of Pemberton's business. Pemberton's own purchase money interest was perfected automatically, but Brandt is a consumer who bought from a consumer, for home use, without knowing of it, and Pemberton did not file. Choose **The buyer, free of every security interest**.\n\nThe third table, from the two repossession sales in the Controller's Notes:\n\n8. **Copier proceeds for First Harbor (B2).** Pay the costs first, then Ventro's own debt: $16,500 - $1,200 - $14,000 = **$1,300**. First Harbor holds a junior interest in the copier and sent its signed demand before the money was distributed, so the rest goes to it and not to Pemberton.\n9. **Pemberton's deficiency on the desks (B3).** After costs, $15,000 - $1,000 = $14,000 is left for Ridgeway's $19,500 debt: $19,500 - $14,000 = **$5,500**. Taking the full $15,000 off the debt would give $4,500 and leave Ridgeway to bear the costs, which the debtor owes.",
       "followups": [
-        "What if Ridgeway's notice had arrived after delivery?",
-        "Why did Pemberton's interest in Okafor's desk need no filing?",
-        "What if the copier sale had left no surplus?"
+        "What if Ventro had filed on June 30?",
+        "What if First Harbor had not sent a demand?",
+        "How does strict foreclosure differ from a sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00018.tbs-exhibits.v1",
+      "id": "TBS-REG-00018.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Secured Parties Summary.** For each lender or seller, note what its security agreement covers, whether and when it filed, and when goods were delivered. Look for after-acquired property wording. The note below the table gives the date First Harbor received Ridgeway's notice.\n\n**Controller's Notes.** The first four points show how each item is used, which classifies it. The Okafor point drives the desk rows: note her purpose, the missing filing, and what Brandt knew. The default balances and the two repossession sales supply the amounts in the third table. Check who sent a demand for leftover proceeds, and when.",
+      "text": "**Secured Parties Summary.** This is for the second table, and it is mostly about dates.\n\n- **Transaction.** It separates the lenders from the sellers on credit. Only a creditor whose credit bought the goods can use the purchase money exceptions. Note each delivery date.\n- **Collateral described.** For each item, check whose description reaches it. Look for words that cover property acquired later, and compare them with words that cover only what Pemberton owns now.\n- **Financing statement filed.** Put each filing date beside the delivery date for the same goods, and notice who has none.\n- **The paragraph below the table.** It gives the date that First Harbor received Ridgeway's notice. Decide for which kind of collateral such a notice matters. The original loan amounts change no answer.\n\n**Controller's Notes.** This serves all three tables.\n\n- **The first four points.** They say how Pemberton held or used the desks, the copier, and the forklift, which classifies them. The forklift's 2024 date tells you whose agreements cover it. The eight desks sold in the summer are not in any row.\n- **The Okafor point.** For the classification, note what she wanted the desk for. For priority, ask two questions: what kind of sale Pemberton made to her, and what Brandt bought it for, knew, and could have found in a public filing. The two prices change no answer.\n- **The default point.** Take the balances of the two creditors that repossessed goods. Delmar's balance changes no answer, and First Harbor's only shows that it is owed more than any surplus.\n- **The two repossession points.** For each sale, note the price, the costs, and the debt, and apply them in the order Article 9 sets. The last sentence, on First Harbor's demand and its timing, decides who gets anything left over from the copier.",
       "followups": [
-        "How does Article 9 classify collateral?",
-        "Which perfected interest has priority?",
-        "How are repossession sale proceeds applied?"
+        "What counts as a commercially reasonable sale?",
+        "Which kinds of collateral are perfected automatically?",
+        "Can Pemberton get repossessed goods back before a sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00018.tbs-concept": 2,
-    "TBS-REG-00018.tbs-steps": 1,
-    "TBS-REG-00018.tbs-exhibits": 1
+    "TBS-REG-00018.tbs-concept": 3,
+    "TBS-REG-00018.tbs-steps": 2,
+    "TBS-REG-00018.tbs-exhibits": 2
   }
 }

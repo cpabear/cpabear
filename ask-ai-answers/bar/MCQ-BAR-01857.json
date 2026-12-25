@@ -3,16 +3,16 @@
   "hash": "afa7b88b4453",
   "answers": [
     {
-      "id": "MCQ-BAR-01857.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01857.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $720,000: the unpaid $600,000 December billing plus $120,000 of retainage on the earlier billings.\n\n**$120,000.** This counts only the retainage. It misses the December billing, which is owed because the contractor has done the work.\n\n**$600,000.** This forgets the $120,000 held back from the paid billings. Retainage delays payment but is still owed.\n\n**$720,000.** This is the answer: $600,000 + $120,000 = $720,000.\n\n**$1,400,000.** This is the part not yet billed: $3,200,000 less $1,800,000 of billings. It is still an encumbrance, not a liability.",
+      "text": "The answer is $720,000. A progress billing is a liability once the work is billed, and retainage stays a liability until the project is accepted.\n\n**$120,000.** This counts only the retainage, 10% of the $1,200,000 of billings already paid. It misses the $600,000 December billing. The contractor has done that work, so the township owes it, paid or not.\n\n**$600,000.** This counts only the unpaid December billing and forgets the retainage. When the township paid the earlier billings, it held back $120,000. Retainage does not reduce what the township owes, it only delays payment, so the $120,000 stays a liability, Contracts Payable (Retained Percentage), until the center is accepted.\n\n**$720,000.** This is the answer: the $600,000 unpaid billing plus the $120,000 of retainage.\n\n**$1,400,000.** This is the part of the contract not yet billed: $3,200,000 - $1,800,000. That amount is still an outstanding encumbrance, a budgetary commitment. The contractor has not done that work, so nothing is owed for it yet.\n\n| Piece of the contract | Amount | Liability? |\n|---|---:|---|\n| Billings paid, net of retainage | $1,080,000 | No, paid |\n| Retainage on paid billings | 120,000 | Yes |\n| December billing, unpaid | 600,000 | Yes |\n| Contract not yet billed | 1,400,000 | No, encumbered |\n| Total contract | $3,200,000 | |",
       "followups": [
         "What are the capital projects fund's Year 2 expenditures?",
         "What entry records paying a billing less retainage?",
         "When is the retainage paid and removed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01857.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01857.mcq-steps.v1",
+      "id": "MCQ-BAR-01857.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the retainage on billings already paid.** $1,200,000 × 10% = $120,000, still owed.\n2. **Add billings not yet paid.** The December billing of $600,000 is owed in full.\n3. **Total the amounts owed.** $120,000 + $600,000 = $720,000.\n4. **Leave out the unbilled contract.** $3,200,000 - $1,800,000 = $1,400,000 is an outstanding encumbrance, not a liability.\n\nContracts payable, including retainage, total $720,000. On the exam, split every construction contract into three pieces: paid, billed but still owed (including retainage), and not yet billed (encumbered).",
+      "text": "1. **What creates a liability.** Each progress billing covers work already done, so the township owes it in full. Look for what is unpaid on each billing.\n2. **Billings already paid.** The township held back 10%: $1,200,000 × 10% = $120,000. Retainage delays payment, but it does not cancel the debt.\n3. **December billing.** None of the $600,000 has been paid, so all of it is owed.\n4. **Contracts payable.** $120,000 + $600,000 = **$720,000**.\n5. **Work not yet billed.** $3,200,000 - $1,800,000 = $1,400,000 stays out. That work has not been done, so it is an outstanding encumbrance, not a liability.\n\nThe most common slip is to report only the December billing, $600,000, and treat the first billings as fully settled. Another is to report the $1,400,000 left on the contract, which confuses a commitment with a debt.",
       "followups": [
         "How much cash has the township paid the contractor?",
         "What entry records the December billing?",
         "What are the township's Year 2 capital outlay expenditures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01857.mcq-explain-choices": 2,
+    "MCQ-BAR-01857.mcq-explain-choices": 3,
     "MCQ-BAR-01857.mcq-concept": 1,
-    "MCQ-BAR-01857.mcq-steps": 1
+    "MCQ-BAR-01857.mcq-steps": 2
   }
 }

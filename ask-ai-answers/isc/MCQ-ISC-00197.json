@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00197.mcq-concept.v2",
+      "id": "MCQ-ISC-00197.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each element of a data dictionary entry answers a different question. Type and size say how a value is stored. Allowed values say which values are valid. Source says where it comes from. **Description** says what it means.\n\nWhether an amount includes sales tax is a matter of meaning, so only the description settles it. The system catalog records names and types but not meaning, so someone must maintain descriptions. A field with no description leaves an auditor unsure which basis to use. See [What a Data Dictionary Records](/isc/data-management/relational-databases#what-a-data-dictionary-records).",
+      "text": "This question tests what each element of a data dictionary entry answers, and why the description, the plainest-looking element, often matters most to an auditor.\n\nA dictionary entry records metadata about a field. Each element answers a different question about Invoices.Amount:\n\n| Element | Question it answers | Bear's entry |\n|---|---|---|\n| Description | What does the amount mean? | Invoice total before sales tax, in U.S. dollars |\n| Type and size | How is it stored? | Decimal, 12 digits, 2 after the point |\n| Allowed values | Which values are valid? | Greater than 0; required |\n| Key status | Is it a key? | None |\n| Source | Where does it come from? | Sum of the invoice's lines |\n| Owner | Who is accountable? | Controller |\n\nWhether the amount includes sales tax is a question of meaning, so only the description answers it. Every other element fits an amount with tax just as well as one without.\n\nThe description also sits in the business half of the dictionary, which someone has to maintain, rather than in the system catalog, which records names, types, keys, and constraints but not meaning. A field with no description is one whose meaning nobody has written down, and an auditor comparing invoice totals with sales tax returns would not know which basis to use. See [What a Data Dictionary Records](/isc/data-management/relational-databases#what-a-data-dictionary-records).",
       "followups": [
         "Why does a passive dictionary drift from the schema?",
         "What else do many dictionaries record beyond these elements?",
         "How would the comparison go wrong without the description?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00197.mcq-explain-choices": 1,
-    "MCQ-ISC-00197.mcq-concept": 2,
+    "MCQ-ISC-00197.mcq-concept": 3,
     "MCQ-ISC-00197.mcq-remember": 1
   }
 }

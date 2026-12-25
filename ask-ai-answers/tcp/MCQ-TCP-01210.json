@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01210.mcq-steps.v2",
+      "id": "MCQ-TCP-01210.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with direct ownership.** Kai owns 200 of 1,000 Sloth shares, or 20%.\n2. **Attribute Cub's shares proportionately.** Cub owns 500 shares, and Kai owns 60% of Cub: 60% × 500 = 300 shares.\n3. **Total Kai's shares.** 200 + 300 = 500 shares, and 500 ÷ 1,000 = 50%.\n4. **Apply the test.** Related requires more than 50%. Exactly 50% is not more than 50%, so Kai and Sloth are not related.\n5. **Compute the loss.** $150,000 - $190,000 = ($40,000), recognized in full.\n\nThe answer is 50%; $40,000. On the exam, read the threshold literally: more than 50% means exactly 50% fails.",
+      "text": "1. **Direct ownership.** 200 ÷ 1,000 = 20%.\n2. **Through Cub.** Stock a corporation owns is attributed in proportion to each shareholder's stake: 500 × 60% = 300 shares, or 30%. Kai controls Cub, but the rest of Cub's stake belongs to its other owners.\n3. **Total.** 20% + 30% = 50%.\n4. **Related?** The test is more than 50%. Exactly 50% does not meet it, so Kai and Sloth are not related.\n5. **Loss.** Nothing disallows it: $190,000 - $150,000 = $40,000 loss, recognized in full. The answer is **50%; $40,000**.\n\nThe most common slip is to read the test as 50% or more, which gives 50%; $0. Attributing all of Cub's shares to Kai gives 70%; $0. Counting only his own shares gives 20%; $40,000, the right loss from the wrong percentage.",
       "followups": [
-        "What if Kai held the land for only six months?",
+        "What is the character of Kai's loss?",
         "How would the answer change if Cub were a partnership?",
         "What is Sloth's basis in the land here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01210.mcq-explain-choices": 2,
     "MCQ-TCP-01210.mcq-concept": 2,
-    "MCQ-TCP-01210.mcq-steps": 2
+    "MCQ-TCP-01210.mcq-steps": 3
   }
 }

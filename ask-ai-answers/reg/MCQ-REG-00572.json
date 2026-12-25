@@ -3,16 +3,16 @@
   "hash": "29203550bbf0",
   "answers": [
     {
-      "id": "MCQ-REG-00572.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00572.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Ana, whose husband has no SSN. The $2,200 credit needs a child under 17 with an SSN and a taxpayer with an SSN. On a joint return, one spouse's SSN is enough.\n\n**Ana, filing jointly; she and her son have SSNs.** This is the answer. Her SSN satisfies the joint return, and her son meets both child tests.\n\n**Bo, head of household with only an ITIN; his son has an SSN.** The taxpayer needs an SSN; an ITIN does not count.\n\n**Cy, head of household with an SSN; her daughter has only an ITIN.** The child needs an SSN valid for employment, issued by the return's due date. An ITIN is not enough.\n\n**Di, head of household with an SSN; her daughter turned 17 in November.** The child must be under 17 at year-end. She gets only the $500 credit for other dependents.",
+      "text": "The answer is Ana, filing jointly with a husband who has no SSN, where Ana and their son, age 9, have SSNs. The $2,200 child tax credit needs a child under 17 at year-end with an SSN valid for employment, and a taxpayer with an SSN; on a joint return, one spouse's SSN is enough.\n\n**Ana, filing jointly; she and her son have SSNs.** This is the answer. Her husband's lack of an SSN does not matter, because at least one spouse on the joint return has one. Her son is 9 and has an SSN valid for employment.\n\n**Bo, head of household with only an ITIN; his son has an SSN.** The taxpayer must have an SSN, and an ITIN does not count. Bo's son meets the child's tests, but Bo fails the taxpayer's.\n\n**Cy, head of household with an SSN; her daughter has only an ITIN.** The child must have an SSN valid for employment, issued by the return's due date. An ITIN is not enough.\n\n**Di, head of household with an SSN; her daughter turned 17 in November.** The child must be under 17 at the end of the year. Di's daughter is 17 at year-end, so she brings only the $500 credit for other dependents.\n\nEach of the four turns on a single test: the taxpayer's SSN, the child's SSN, or the child's age.",
       "followups": [
         "What if Di's daughter turned 17 next January?",
         "What if the son's SSN came after the due date?",
         "Does the phase-out ever affect Ana's credit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00572.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00572.mcq-explain-choices": 2,
+    "MCQ-REG-00572.mcq-explain-choices": 3,
     "MCQ-REG-00572.mcq-concept": 1,
     "MCQ-REG-00572.mcq-remember": 1
   }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00204.mcq-steps.v1",
+      "id": "MCQ-BAR-00204.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Collect from August sales.** 70% × $350,000 = $245,000.\n2. **Collect from July sales.** 28% × $300,000 = $84,000. Total collections: $245,000 + $84,000 = $329,000.\n3. **Find purchases paid in August.** August buys for September: 60% × $400,000 = $240,000.\n4. **Find cash operating expenses.** $70,000 - $10,000 of depreciation = $60,000.\n5. **Compute ending cash.** $40,000 + $329,000 - $240,000 - $60,000 = $69,000.\n\nThe answer is $69,000.\n\nOn the exam, label each percentage with the month it comes from before multiplying. \"Next month's sales\" for purchases and \"the following month\" for collections point in opposite directions.",
+      "text": "1. **Collected from August sales.** 70% comes in during the month of sale: 70% × $350,000 = $245,000.\n2. **Collected from July sales.** 28% comes in the month after: 28% × $300,000 = $84,000. The last 2% is never collected, so it never appears as a receipt.\n3. **Paid for merchandise.** Panda buys in August for September's sales and pays at once: 60% × $400,000 = $240,000.\n4. **Paid for operating expenses.** Depreciation is an expense that uses no cash, so take it out: $70,000 - $10,000 = $60,000.\n5. **Ending cash.** $40,000 + $245,000 + $84,000 - $240,000 - $60,000 = **$69,000**.\n\nThe most common slip is to base August's purchases on August's sales, $210,000, which gives $99,000. Collections look back a month, but purchases look ahead. Deducting the full $70,000 of operating expenses gives $59,000.",
       "followups": [
-        "What if depreciation were $15,000 of the $70,000?",
         "Would a $75,000 minimum balance require borrowing?",
+        "What would Panda collect in September?",
         "How would August look in a cash budget summary?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00204.mcq-explain-choices": 1,
     "MCQ-BAR-00204.mcq-concept": 1,
-    "MCQ-BAR-00204.mcq-steps": 1
+    "MCQ-BAR-00204.mcq-steps": 2
   }
 }

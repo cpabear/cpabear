@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01265.mcq-steps.v1",
+      "id": "MCQ-BAR-01265.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Pick the right output.** Both measures use units produced: 60,000 tents. The 55,000 sold is a distraction.\n2. **Compute labor productivity.** Output ÷ labor hours = 60,000 ÷ 24,000 = 2.5 tents per labor hour.\n3. **Compute the defect rate.** Defective units ÷ units produced × 100 = 900 ÷ 60,000 × 100 = 1.5%.\n4. **Ignore the extra measure.** The 12% turnover rate is not part of either formula.\n\nThe plant's labor productivity is 2.5 tents per labor hour and its defect rate 1.5%. On the exam, check which number goes on top: productivity puts output over input.",
+      "text": "1. **Which output.** Both measures judge how well the plant makes tents, so use the 60,000 it produced. The 55,000 sold depends on customers, not on the plant.\n2. **Labor productivity.** It shows what each hour of work yields, so output goes on top: 60,000 ÷ 24,000 = 2.5 tents per labor hour.\n3. **Defect rate.** Inspectors looked at the tents produced, so those are the base: 900 ÷ 60,000 = 1.5%.\n4. **Answer.** **2.5 tents per labor hour; 1.5%**.\n5. **Turnover rate.** The 12% stays out. It is a separate employee measure and enters neither formula.\n\nThe most common slip is to turn productivity upside down: 24,000 ÷ 60,000 = 0.4 is hours per tent, not tents per hour. Another is to divide the defects by the 55,000 tents sold, which gives 1.6%. Using sales for productivity too gives 2.3 tents per hour.",
       "followups": [
         "What would productivity be if labor hours fell to 20,000?",
         "How would Moon Bear benchmark its defect rate?",
-        "What does a rising defect rate signal for future results?"
+        "Why can labor productivity rise without total productivity rising?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01265.mcq-explain-choices": 1,
     "MCQ-BAR-01265.mcq-concept": 1,
-    "MCQ-BAR-01265.mcq-steps": 1
+    "MCQ-BAR-01265.mcq-steps": 2
   }
 }

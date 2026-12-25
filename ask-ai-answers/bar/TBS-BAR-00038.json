@@ -3,45 +3,45 @@
   "hash": "3db016a470a6",
   "answers": [
     {
-      "id": "TBS-BAR-00038.tbs-concept.v1",
+      "id": "TBS-BAR-00038.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The key question after an acquisition is whether new information describes the acquisition date or something that happened later.\n\n- **Consideration.** Include every earn-out at fair value on the acquisition date. Expense the acquisition fees.\n- **Measurement period.** New facts about conditions at that date, learned within one year, adjust goodwill.\n- **Later events.** Changes from events after the date go to earnings, not goodwill.\n- **Earn-outs.** A liability is remeasured to fair value at each reporting date. An equity earn-out is never remeasured.\n\nEach event in Stanwick's log falls on one side of that line. See [Measurement Period Adjustments](/bar/technical-accounting-combinations-and-reporting/business-combinations#measurement-period-adjustments).",
+      "text": "After a deal closes, one question sorts almost everything: does the new information tell you more about the acquisition date, or did something happen afterward? The purchase is measured as of one day. Learning more about that day corrects the measurement. A later event belongs to the period in which it occurs.\n\n- **Consideration transferred.** Include every earn-out at its fair value on the acquisition date, however likely payment is and however it is classified. The buyer's own legal and advisory fees are expensed.\n- **Provisional amounts.** An appraisal may not be finished at closing, so the buyer records its best figures and refines them during the measurement period. The period ends when the information is in hand, and never later than one year after the acquisition.\n- **Measurement period adjustments.** New facts about conditions that existed at the acquisition date change the asset or liability, with the other side to goodwill. They are recorded in the period they are determined. Any related amortization is computed as if the final amount had been known from the start.\n- **Later events.** Losses, new sales, and changes in expectations go to earnings when they occur. They never touch goodwill.\n- **Earn-outs after closing.** Classification decides. A liability, such as a promise of cash, is remeasured to fair value at every reporting date and at settlement, through earnings. An earn-out classified in equity, such as a promise of a fixed number of shares, is not remeasured.\n\nFor Stanwick, read each entry in the event log and ask when the underlying fact came into being, not when Stanwick heard of it. Those dates can be months apart. Earn-out A needs the most care, because its value changes more than once, and not always for the same kind of reason. See [Measurement Period Adjustments](/bar/technical-accounting-combinations-and-reporting/business-combinations#measurement-period-adjustments).",
       "followups": [
-        "How long can the measurement period last?",
-        "How is an earn-out classified as liability or equity?",
-        "Why are acquisition fees expensed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00038.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Provisional goodwill (B2).** Consideration includes both earn-outs: $6,000,000 + $600,000 + $360,000 = $6,960,000. Subtract net assets of $5,200,000 to get $1,760,000. Fees are expensed.\n2. **Appraisal (entry 1).** The appraisal is new information about April 1, so it adjusts goodwill. Customer relationships rise by $1,500,000 - $1,200,000 = $300,000. Debit Customer relationships and credit Goodwill for that amount.\n3. **Hospital contract (entry 2).** It existed on April 1, so the change in Earn-out A's value at that date also adjusts goodwill: $680,000 - $600,000 = $80,000. Debit Goodwill and credit Contingent consideration liability.\n4. **Year-end goodwill (B3).** $1,760,000 - $300,000 + $80,000 = $1,540,000. The fire and later value changes do not affect it.\n5. **Amortization (B4).** Amortize the appraised value over 10 years for the nine months owned: $1,500,000 ÷ 10 × 9/12 = $112,500.\n6. **Earn-out A (entry 3, B5).** Sales after acquisition raised its value from $680,000 to $850,000. Debit Loss on contingent consideration and credit the liability for $170,000. The year-end liability is $850,000.\n7. **Earn-out B (entry 4).** It is equity, so it is not remeasured: No Entry Required.\n8. **Payment (entry 5).** Stanwick pays $1,000,000 to settle a liability carried at $850,000. The $150,000 difference is a further change in value after the acquisition date, so it goes to earnings. Debit Contingent consideration liability for $850,000 and Loss on contingent consideration for $150,000, and credit Cash for $1,000,000.",
-      "followups": [
-        "Why doesn't the warehouse fire change goodwill?",
-        "What if new facts surface after the measurement period ends?",
-        "What if Earn-out B's clearance never happens?"
+        "What if an error is found after the measurement period ends?",
+        "When is a payment to former owners really compensation?",
+        "How is the fair value of an earn-out affected by probability?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00038.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Purchase Agreement Summary.** Use the cash and both earn-outs' April 1 fair values to build the consideration transferred. Note how each earn-out is classified, since that decides its later treatment.\n\n**Provisional Purchase Price Allocation.** The identifiable net assets feed provisional goodwill. The provisional customer relationships figure is what the appraisal is compared with, and the 10-year life drives amortization. Note that no statements were issued before year-end.\n\n**Controller's Event Log.** For each event, decide whether it reveals a fact that existed on April 1 or arose afterward. That choice drives goodwill, the entries, and the earn-out amounts. Also decide how the fees and the fire affect the accounting.",
+      "id": "TBS-BAR-00038.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Provisional goodwill (B2).** The Purchase Agreement Summary has three elements, and all count at their April 1 fair values: $6,000,000 + $600,000 + $360,000 = $6,960,000. Subtract the provisional net assets of $5,200,000: **$1,760,000**. The $210,000 of fees is expensed.\n2. **The appraisal (entry 1).** It was finished on August 20 but tells what the customer relationships were worth on April 1. That makes it a measurement period adjustment of $1,500,000 - $1,200,000 = $300,000. Net assets rise, so goodwill falls.\n\n```journal\nDr. Customer relationships[a] 300,000\nCr. Goodwill[a] 300,000\n```\n\n3. **The hospital contract (entry 2).** It was signed before April 1, and Stanwick learned of it within a year. Earn-out A was therefore worth $680,000 - $600,000 = $80,000 more on the acquisition date. The price was higher, so goodwill rises.\n\n```journal\nDr. Goodwill[a] 80,000\nCr. Contingent consideration liability[l] 80,000\n```\n\n4. **Goodwill at December 31 (B3).** $1,760,000 - $300,000 + $80,000 = **$1,540,000**. The June fire happened after the acquisition, so its $120,000 is a loss in earnings and not an adjustment.\n5. **Amortization (B4).** Treat the final value as if it had been known on April 1, and count nine months: $1,500,000 ÷ 10 × 9/12 = **$112,500**. Using $1,200,000 for the months before August would be wrong.\n6. **Earn-out A at year-end (entry 3 and B5).** Its value rose from $680,000 to $850,000 because of sales since the acquisition. That is a later event, and Earn-out A is a liability, so the $170,000 goes to earnings. The liability is now $600,000 + $80,000 + $170,000 = **$850,000**.\n\n```journal\nDr. Loss on contingent consideration[lo] 170,000\nCr. Contingent consideration liability[l] 170,000\n```\n\n7. **Earn-out B (entry 4).** Check **No Entry Required**. It is a fixed number of shares, classified in equity, so the rise from $360,000 to $450,000 is ignored.\n8. **Payment (entry 5).** Pell beat the $9,000,000 target, so Stanwick owes $1,000,000. The liability is carried at $850,000. The other $150,000 is a further change in value after the acquisition, so it is a Year 2 loss. The measurement period ended by April 1, Year 2, but goodwill would not change even within it, because the cause is later revenue.\n\n```journal\nDr. Contingent consideration liability[l] 850,000\nDr. Loss on contingent consideration[lo] 150,000\nCr. Cash[a] 1,000,000\n```",
       "followups": [
-        "What is a measurement period adjustment?",
-        "When is contingent consideration remeasured?",
-        "How does goodwill arise in an acquisition?"
+        "What would the entry on April 1, Year 1, look like?",
+        "What if the appraisal had arrived in May, Year 2?",
+        "What if Pell's revenue had missed the $9,000,000 target?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00038.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Purchase Agreement Summary.** This is for provisional goodwill, and it sets the rules for both earn-outs.\n\n- **The fair value column.** These are April 1 amounts. Decide which of the three elements belong in the consideration transferred.\n- **Earn-out A and Earn-out B.** Read the last sentence of each. How an earn-out is classified decides whether its value is updated later, so take that wording to the December 31 entries.\n- **The targets.** The $1,000,000 maximum and the $9,000,000 revenue test matter when Earn-out A is settled. They do not replace its fair value at closing.\n\n**Provisional Purchase Price Allocation.** This is the other half of goodwill.\n\n- **Identifiable net assets.** Use this total with the consideration.\n- **Customer relationships.** The words \"appraisal in progress\" say that this figure may change. Set it beside the result in the event log.\n- **The notes below the table.** The life and method are for amortization. Count the months Stanwick owned Pell in Year 1. Because no statements were issued on the provisional figures, there is no reported amount to catch up.\n\n**Controller's Event Log.** This drives all five entries. Two dates matter for each event: when Stanwick learned of it, and when the underlying fact came to exist.\n\n- **April 1 fees.** Decide whether they are part of the price.\n- **June 5 fire.** Ask whether the inventory was there, undamaged, on the acquisition date.\n- **August 20 appraisal.** Notice the date as of which the value is stated.\n- **October 10 contract.** Notice when the contract was signed.\n- **December 31 values.** Look for the reason behind each change, then go back to each earn-out's classification.\n- **April 15 payment.** Compare the cash paid with the amount at which the liability was last carried. No update was made in between, which is why the last sentence is there.",
+      "followups": [
+        "What ends the measurement period early?",
+        "Why isn't a prior period restated for these adjustments?",
+        "How are the shares issued under an equity earn-out recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00038.tbs-concept": 1,
-    "TBS-BAR-00038.tbs-steps": 2,
-    "TBS-BAR-00038.tbs-exhibits": 1
+    "TBS-BAR-00038.tbs-concept": 2,
+    "TBS-BAR-00038.tbs-steps": 3,
+    "TBS-BAR-00038.tbs-exhibits": 2
   }
 }

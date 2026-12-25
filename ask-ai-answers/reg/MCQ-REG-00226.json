@@ -3,33 +3,33 @@
   "hash": "e4a3611d546b",
   "answers": [
     {
-      "id": "MCQ-REG-00226.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00226.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that a contract was formed, at a reasonable price at the time of each delivery. A sales contract does not fail for missing terms if the parties intended to contract and there is a reasonably certain basis for a remedy.\n\n**No contract was formed, because the agreement states no quantity.** A requirements contract sets quantity by the buyer's needs, in good faith.\n\n**No contract was formed, because the parties never agreed on a price.** An open price does not defeat the contract. The UCC supplies a reasonable one.\n\n**A contract was formed, at the market price on the day the agreement was signed.** The gap-filler price is set at delivery, not signing.\n\n**A contract was formed, at a reasonable price at the time of each delivery.** This is the answer. A rise in market price does not free Kodiak.",
+      "text": "The answer is that a contract was formed, at a reasonable price at the time of each delivery. A contract for the sale of goods does not fail for indefiniteness if the parties intended to contract and there is a reasonably certain basis for a remedy, and the UCC fills the terms Kodiak and Grizzly left open.\n\n**No contract was formed, because the agreement states no quantity.** Quantity is the one term that generally must be stated, but requirements contracts are the exception. Grizzly agreed to buy all the packing foam it requires for 12 months, so the quantity is whatever Grizzly needs in good faith.\n\n**No contract was formed, because the parties never agreed on a price.** This treats price as a term the parties must settle themselves. Under the UCC, an open price does not defeat a contract the parties intended to make. The UCC supplies a reasonable price.\n\n**A contract was formed, at the market price on the day the agreement was signed.** This gets the contract right but fills the price at the wrong time. The UCC's gap-filler is a reasonable price at the time of delivery, so each shipment is priced when it is delivered, not when the agreement was signed.\n\n**A contract was formed, at a reasonable price at the time of each delivery.** This is the answer. The signed written agreement shows that the parties intended to contract, and the requirements term supplies the quantity. The UCC fills the open price with a reasonable price at delivery, and its gap-fillers supply the place of delivery and the time of payment.\n\nThe rise in the market price explains why Kodiak wants out, but it does not let Kodiak escape the contract.",
       "followups": [
         "How is an output contract different from a requirements contract?",
         "When is payment due if the contract is silent?",
         "Where must Kodiak deliver if no place is stated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00226.mcq-concept.v2",
+      "id": "MCQ-REG-00226.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Common law wants offers to be definite. Article 2 lets a contract form whenever the parties intended one, even with terms missing, if there is a reasonably certain basis for a remedy. The UCC fills gaps:\n\n| Missing term | How the UCC fills it |\n|---|---|\n| Price | A reasonable price at the time of delivery |\n| Place of delivery | The seller's place of business, unless agreed otherwise |\n| Time of payment | When and where the buyer receives the goods |\n| Quantity | Not filled: it generally must be stated, except in output and requirements contracts |\n\nGrizzly agreed to buy all the foam it requires, which supplies the quantity. So the open price, place, and payment time do not stop a contract. See [Open Terms](/reg/business-law/sales-article-of-the-ucc#open-terms).",
+      "text": "This question tests how the UCC treats a sales contract with missing terms.\n\nThe common law requires an offer to be definite in its terms. Article 2 was written to make trade easier, so it lets a contract form whenever the parties show they intended one, even if some terms are missing. The rule: a contract for the sale of goods does not fail for indefiniteness if the parties intended to contract and there is a reasonably certain basis for a remedy. The UCC then fills the gaps.\n\n| Missing term | How the UCC fills it |\n|---|---|\n| Price | A reasonable price at the time of delivery |\n| Place of delivery | The seller's place of business, unless the parties agree otherwise |\n| Time of payment | At the time and place the buyer receives the goods |\n| Quantity | Not filled: it must generally be stated, except in output and requirements contracts |\n\nKodiak and Grizzly signed a written agreement, so they intended a contract. Their agreement names no number, but it is a requirements contract: Grizzly buys all the foam it needs, in good faith, for 12 months. That supplies the quantity. Price, place of delivery, and time of payment come from the gap-fillers, with the price set at a reasonable level when each delivery is made.\n\nSo a contract was formed, at a reasonable price at the time of each delivery, and a rising market does not undo it. See [Open Terms](/reg/business-law/sales-article-of-the-ucc#open-terms).",
       "followups": [
         "What does good faith require of Grizzly's requirements?",
         "Does this contract need a writing under the Statute of Frauds?",
         "Would the same open-price rule apply to a services contract?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00226.mcq-explain-choices": 2,
-    "MCQ-REG-00226.mcq-concept": 2,
+    "MCQ-REG-00226.mcq-explain-choices": 3,
+    "MCQ-REG-00226.mcq-concept": 3,
     "MCQ-REG-00226.mcq-remember": 1
   }
 }

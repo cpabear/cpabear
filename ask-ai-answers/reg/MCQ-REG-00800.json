@@ -3,33 +3,33 @@
   "hash": "f8f8aca21dd8",
   "answers": [
     {
-      "id": "MCQ-REG-00800.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00800.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the election ends on January 1, 2027. A former C corporation with accumulated E&P loses its S election after three straight years of passive investment income above 25% of gross receipts. The years were 2024 to 2026.\n\n**The election ends on January 1, 2027.** This is the answer. Polar has C corporation E&P and failed the test three years running, so it is a C corporation from the start of the fourth year.\n\n**The election ends on December 31, 2026.** This ends it on the last day of the third year. It ends at the start of the next year, so all of 2026 stays an S year.\n\n**The election ends on January 1, 2028.** This waits for a fourth year of excess passive income. Three are enough.\n\n**The election continues, with a tax due.** The tax on excess net passive income can apply while the test is failed, but it does not replace termination.",
+      "text": "The answer is that the election ends on January 1, 2027. A former C corporation with accumulated E&P loses its S election when its passive investment income exceeds 25% of gross receipts for three consecutive tax years, and the election ends at the start of the fourth year. Polar's three years are 2024, 2025, and 2026, so the fourth begins on January 1, 2027.\n\n**The election ends on January 1, 2027.** This is the answer. Polar meets both conditions: it still has accumulated E&P from its C corporation years, and its passive investment income exceeded 25% of gross receipts three years running. Polar is a C corporation for 2027.\n\n**The election ends on December 31, 2026.** This ends the election on the last day of the third year. The rule ends it at the start of the following year, so all of 2026 remains an S year. Do not confuse this with a disqualifying event, such as a sale to a nonresident alien, which ends the election on the date of the event.\n\n**The election ends on January 1, 2028.** This waits for a fourth year of excess passive income. Three consecutive years are enough. Polar's expectation for 2027 is there to distract: the election has ended before any of 2027's income is earned.\n\n**The election continues, with a tax due.** The corporate tax on excess net passive income can apply in each year the 25% test is failed, but it does not replace termination. After the third consecutive year, the election ends.\n\nThat the shareholders have not revoked the election does not matter either. Revocation is a separate way to end an election; termination for excess passive investment income needs no action by the shareholders.",
       "followups": [
         "What counts as passive investment income?",
         "What if Polar's 2025 passive income had been under 25%?",
         "When can Polar elect S status again?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00800.mcq-concept.v3",
+      "id": "MCQ-REG-00800.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "This way of losing S status applies only to corporations that still have earnings and profits (E&P) from C corporation years. All of these must be true:\n\n1. The corporation has **accumulated E&P** from C corporation years.\n2. Its **passive investment income** (such as interest, dividends, rents, and royalties) exceeds **25%** of gross receipts.\n3. That happens for **three consecutive tax years**.\n\nThe election then ends at the start of the **fourth** year, with no action by the shareholders. A corporate tax on excess net passive income may also apply.\n\nPolar's third year was 2026, so it is a C corporation from January 1, 2027. See [Excess passive investment income](/reg/taxation-of-entities/s-corporation#3-excess-passive-investment-income-former-c-corporations-only).",
+      "text": "This question tests one of the three ways an S election ends: excess passive investment income, which applies only to former C corporations.\n\nIn plain English, a corporation that still carries earnings and profits (E&P) from its C corporation years cannot spend three years in a row earning mostly passive income and keep its S status. The rule has three parts:\n\n1. The corporation has **accumulated E&P** from years when it was a C corporation.\n2. Its **passive investment income** (interest, dividends, rents, royalties, and similar income) exceeds **25%** of gross receipts.\n3. That happens for **three consecutive tax years**.\n\nWhen all three are met, the election ends at the start of the **fourth** year. In each year the 25% test is failed, the corporation may also owe the corporate tax on any excess net passive income, but that tax comes in addition to termination, not in place of it.\n\n| Polar's year | Passive income over 25%? | Status |\n|---|---|---|\n| 2024 | Yes, first year | S corporation |\n| 2025 | Yes, second year | S corporation |\n| 2026 | Yes, third year | S corporation |\n| 2027 | Fourth year begins | C corporation from January 1 |\n\nPolar converted in 2020 and still has C corporation E&P, so it meets every part of the rule, and its election ends on January 1, 2027. A corporation that has always been an S corporation has no C corporation E&P and cannot lose its election this way. See [Excess passive investment income](/reg/taxation-of-entities/s-corporation#3-excess-passive-investment-income-former-c-corporations-only).",
       "followups": [
         "What is the tax on excess net passive income?",
         "What other events end an S election?",
         "Does the built-in gains tax apply to Polar too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00800.mcq-explain-choices": 3,
-    "MCQ-REG-00800.mcq-concept": 3,
+    "MCQ-REG-00800.mcq-explain-choices": 4,
+    "MCQ-REG-00800.mcq-concept": 4,
     "MCQ-REG-00800.mcq-remember": 2
   }
 }

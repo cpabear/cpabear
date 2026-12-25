@@ -3,33 +3,33 @@
   "hash": "1d92d74b6c9a",
   "answers": [
     {
-      "id": "MCQ-AUD-00671.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00671.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a stake in a private company valued with a discounted cash flow model. It is Level 3, relying on unobservable inputs that are open to bias.\n\n**Shares listed on a national stock exchange.** Level 1: quantity times a closing price the auditor can verify.\n\n**Treasury notes priced from quotes in an active dealer market.** Quoted prices in an active market make these Level 1 too, with little judgment.\n\n**Corporate bonds priced by a pricing service from trades of similar bonds.** Level 2: observable inputs, checkable against a second source.\n\n**A private company stake valued with a DCF model.** This is the answer. The auditor tests the method, assumptions, and data, often with a specialist. Small assumption changes can move the value greatly.",
+      "text": "The answer is a stake in a private company valued with a discounted cash flow model. It is a Level 3 measurement, resting on unobservable inputs such as projected cash flows and a discount rate. Small changes in those assumptions can move the value a great deal, and they are open to management bias, so it carries the most risk.\n\n**Shares listed on a national stock exchange.** These are Level 1. The fair value is the quantity times a closing price that the auditor can agree to an independent source and recalculate, so the risk is low.\n\n**Treasury notes priced from quotes in an active dealer market.** Quoted prices in an active market make these Level 1 too. The measurement involves little judgment.\n\n**Corporate bonds priced by a pricing service from trades of similar bonds.** These are Level 2. The inputs are observable, which limits the judgment involved, and the auditor can compare the prices with a second pricing source.\n\n**A private company stake valued with a DCF model.** This is the answer. It is the only Level 3 measurement of the four, and the auditor would test management's method, significant assumptions, and data, often with a valuation specialist, paying close attention to sensitivity and bias.\n\nAll four carrying amounts are about $2,000,000, so size does not separate them. The risk comes from how much judgment each value needs.",
       "followups": [
         "How would the auditor test the private company's DCF model?",
         "Why are pricing service prices usually Level 2?",
         "When would a specialist be needed for fair value?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00671.mcq-concept.v2",
+      "id": "MCQ-AUD-00671.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The more judgment a fair value needs, the more room for error and bias.\n\n| Level | Inputs | Typical audit response |\n|---|---|---|\n| 1 (low risk) | Quoted prices in active markets | Agree prices to an independent source |\n| 2 (moderate) | Other observable inputs | Evaluate the pricing source; compare with a second |\n| 3 (highest) | Unobservable inputs in a model | Test method, assumptions, and data, or develop an estimate, often with a specialist |\n\nOf Kodiak's four, only the private company stake is Level 3. Their similar size does not change the ranking. See [Fair Value: Audit Considerations](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#fair-value-audit-considerations).",
+      "text": "This question tests how the fair value hierarchy guides the auditor's assessment of risk. Fair value is an accounting estimate, and what changes from one security to the next is how much judgment the measurement involves. The more judgment, the more room for error and for bias.\n\n| Level | Inputs | Risk | Typical audit response |\n|---|---|---|---|\n| 1 | Quoted prices in active markets | Low | Agree prices to an independent source; recalculate quantity times price |\n| 2 | Observable inputs other than quoted prices | Moderate | Evaluate the pricing source; compare a sample with a second source |\n| 3 | Unobservable inputs, in a model | Highest | Test method, significant assumptions, and data, or develop an independent estimate, often with a specialist |\n\nLevel 3 values are the most sensitive to assumptions: a small change in the discount rate or the projected cash flows can move a DCF value a great deal, and management chooses those inputs.\n\nFor Kodiak, the listed shares and the Treasury notes are Level 1, and the corporate bonds priced from trades of similar bonds are Level 2. The private company stake valued with a discounted cash flow model is the only Level 3 measurement, so it carries the highest risk of material misstatement. With all four at about $2,000,000, size does not change that ranking. See [Fair Value: Audit Considerations](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#fair-value-audit-considerations).",
       "followups": [
         "What fair value disclosures does the auditor check?",
         "How does the auditor watch for bias in Level 3 assumptions?",
         "Can a price from a dealer market be Level 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00671.mcq-explain-choices": 2,
-    "MCQ-AUD-00671.mcq-concept": 2,
+    "MCQ-AUD-00671.mcq-explain-choices": 3,
+    "MCQ-AUD-00671.mcq-concept": 3,
     "MCQ-AUD-00671.mcq-remember": 1
   }
 }

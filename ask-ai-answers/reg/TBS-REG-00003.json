@@ -3,45 +3,45 @@
   "hash": "95ce03612fb9",
   "answers": [
     {
-      "id": "TBS-REG-00003.tbs-concept.v2",
+      "id": "TBS-REG-00003.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Late filing, late payment, and an understated return bring three separate penalties, each with its own base.\n\n- **Failure to file.** 5% a month, or part of one, on tax unpaid at the due date, less the failure-to-pay penalty for the same months. A return more than 60 days late has a minimum penalty.\n- **Failure to pay.** 0.5% a month, or part of one, on the unpaid balance. A filing extension does not extend the time to pay, but reasonable cause is presumed if the balance paid with the return is no more than 10% of the tax.\n- **Substantial understatement.** 20% on the underpayment. An individual's must exceed the greater of $5,000 or 10% of the correct tax (5% if the return claims the qualified business income deduction). Adequately disclosed items with a reasonable basis drop out.\n\nHolt and Ferro raise the first two, and Vance the third. See [Taxpayer Penalties](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#taxpayer-penalties).",
+      "text": "Filing late, paying late, and reporting too little tax are three separate failures, and each penalty has its own base. Most mistakes come from using the wrong base or the wrong number of months.\n\n- **Failure to pay.** It is 0.5% for each month or part of a month, on the tax still unpaid. A payment lowers the base for the months that follow.\n- **Failure to file.** It is 5% for each month or part of a month the return is late, up to 25%, on the tax unpaid at the due date. For a month when both penalties run, this one is reduced by the other. A return more than 60 days late owes at least a minimum amount.\n- **Extensions.** Form 4868 gives more time to file, not more time to pay. For the extension period, reasonable cause for paying late is presumed only if at least 90% of the tax was paid by the original due date and the rest comes with the return.\n- **Substantial understatement.** An individual's understatement is substantial if it exceeds the greater of $5,000 or 10% of the correct tax. The 10% becomes 5% for someone who claims the qualified business income deduction. Before testing, take out items that have substantial authority, or that were adequately disclosed and have a reasonable basis. If what remains is substantial, the 20% applies to all of it.\n\nHolt and Ferro raise the first three rules. For them, line up the due date, any extension, the filing date, and each payment. Vance raises the last, so sort the two adjustments first. See [Taxpayer Penalties](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#taxpayer-penalties).",
       "followups": [
-        "How much extension time does Form 4868 give?",
-        "What counts as reasonable cause for filing late?",
-        "What is adequate disclosure of a return position?"
+        "When does the failure-to-pay rate rise to 1%?",
+        "How is interest on late tax different from a penalty?",
+        "When does the 75% civil fraud penalty apply?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00003.tbs-steps.v2",
+      "id": "TBS-REG-00003.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Holt, failure to pay (C2).** From Filing and Payment Records, the balance unpaid at April 15 is $62,000 - $24,000 - $8,000 = $30,000. It accrues 0.5% a month, or $150, for months 1 to 4: 4 × $150 = $600. The August $10,000 payment lowers it to $20,000 for months 5 to 7, through October 20: 3 × $100 = $300. Total $900.\n2. **Holt, failure to file (C3).** Filing on August 3 is 3 months and 19 days late, which counts as 4 months. The penalty is 5% × 4 × $30,000 = $6,000. Subtract the $600 failure-to-pay penalty for those months: $5,400.\n3. **Ferro, failure to file (C4).** Form 4868 moved the deadline to October 15, and she filed September 2. Enter 0.\n4. **Ferro, failure to pay (C5).** The extension did not extend payment. The $10,000 balance is 12.5% of $80,000, over the 10% limit for presumed reasonable cause. April 15 to September 2 counts as 5 months: 0.5% × 5 × $10,000 = $250.\n5. **Vance, understatement (C6).** From the Examination Report Summary, the understatement is $104,000 - $93,000 = $11,000. Remove the $2,600 settlement item, because it was disclosed and has a reasonable basis: $11,000 - $2,600 = $8,400.\n6. **Vance, threshold (C7).** Vance claimed the qualified business income deduction, so use 5%: 5% × $104,000 = $5,200, which exceeds $5,000.\n7. **Vance, penalty (C8).** $8,400 exceeds $5,200, so the 20% applies to all of it: 20% × $8,400 = $1,680.",
+      "text": "1. **Holt's failure-to-pay penalty (C2).** The filing and payment records show the tax unpaid on April 15: $62,000 - $24,000 - $8,000 = $30,000. Each month costs 0.5% × $30,000 = $150. Months 1 to 4 run to August 15, and the $10,000 paid on August 3 lowers the base only from month 5: 4 × $150 = $600. Months 5 to 7 run on $20,000, the last one a part month that ends with the October 20 payment: 3 × 0.5% × $20,000 = $300. The total is $600 + $300 = **$900**.\n2. **Holt's failure-to-file penalty (C3).** There was no extension. August 3 is 3 months and 19 days after April 15, which counts as 4 months. The base stays at the $30,000 unpaid on the due date: 5% × 4 × $30,000 = $6,000. Take off the failure-to-pay penalty for the same 4 months: $6,000 - $600 = **$5,400**. Taking off all $900 would be wrong, because months 5 to 7 came after the return was filed. The result is above the $535 minimum.\n3. **Ferro's failure-to-file penalty (C4).** Form 4868 moved the filing deadline to October 15, 2027, and she filed on September 2. Enter **0**.\n4. **Ferro's failure-to-pay penalty (C5).** On April 15 she still owed $80,000 - $52,000 - $18,000 = $10,000. She had paid $70,000 ÷ $80,000 = 87.5%, short of 90%, so reasonable cause is not presumed. April 15 to September 2 is 4 months and 18 days, or 5 months: 0.5% × 5 × $10,000 = **$250**.\n5. **Vance's understatement (C6).** The report shows $104,000 - $93,000 = $11,000. The settlement deduction was disclosed on Form 8275 and has a reasonable basis, so its $2,600 comes out: $11,000 - $2,600 = **$8,400**. The home office deduction was neither disclosed nor backed by substantial authority, so it stays in.\n6. **Vance's threshold (C7).** Vance claimed the qualified business income deduction, so use 5% of the correct tax: 5% × $104,000 = **$5,200**, which is more than $5,000. At 10%, the threshold would be $10,400, and it would look as if no penalty applied.\n7. **Vance's penalty (C8).** $8,400 exceeds $5,200, so the 20% applies to the whole amount, not only to the excess: 20% × $8,400 = **$1,680**.",
       "followups": [
-        "Why are the two monthly penalties netted?",
-        "What is the most each monthly penalty can reach?",
-        "Why does the QBI deduction lower the threshold?"
+        "What if Ferro had paid $4,000 more by April 15?",
+        "What if Holt had filed Form 4868 on time?",
+        "What if Vance's home office deduction had been disclosed?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00003.tbs-exhibits.v1",
+      "id": "TBS-REG-00003.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Filing and Payment Records.** This feeds the four Holt and Ferro rows. For each, note whether Form 4868 was filed and when the return was filed. Find the tax shown and the amounts paid by April 15, then the dates of later payments. For Ferro, compare the balance paid with the return with the tax shown. Adjusted gross income does not matter. The line below the table rules out reasonable cause, installment agreements, and levy notices.\n\n**Examination Report Summary.** This is for the three Vance rows. Note the tax shown and the correct tax. For each adjustment, check disclosure and support to decide whether it counts. The note about the qualified business income deduction affects the threshold. The minimum failure-to-file penalty belongs to the late-filing rows.",
+      "text": "**Filing and Payment Records.** This feeds the four rows for Holt and Ferro.\n\n- **Extension and filing date.** They decide each client's filing deadline and whether the return missed it. If it did, count the months, and treat part of a month as a month.\n- **Total tax, withholding, and estimated payments.** Subtract the last two from the first to find what was unpaid on April 15. For Ferro, also work out what share of the tax had been paid by then.\n- **Later payments.** Match each one to its date. Decide which penalty's base it changes, and from which month.\n- **Adjusted gross income.** It changes no answer.\n- **The note below the table.** It rules out reasonable cause, and it tells you that the usual monthly rate applies, with no higher rate after a levy notice and no lower one under an installment agreement.\n\n**Examination Report Summary.** This is for the three Vance rows, with one line for the others.\n\n- **Tax shown and correct tax.** Their difference is where the understatement starts. Decide which of the two the threshold percentage is taken on.\n- **The two adjustments.** Check each for disclosure and level of support, then decide whether it stays in the understatement.\n- **The first note.** The deduction Vance claimed on the return affects the threshold.\n- **The second note.** With no tax shelter, no negligence, and no reasonable cause, the ordinary rules apply, and the substantial understatement is the only ground for the penalty.\n- **The last note.** The minimum failure-to-file penalty has nothing to do with Vance. Test it where a return was more than 60 days late.",
       "followups": [
-        "How is a part of a month counted?",
-        "What makes an understatement substantial for an individual?",
-        "Does an extension to file extend the time to pay?"
+        "How long can the failure-to-file penalty keep growing?",
+        "What makes a position adequately disclosed?",
+        "Does a C corporation use the same understatement threshold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00003.tbs-concept": 2,
-    "TBS-REG-00003.tbs-steps": 2,
-    "TBS-REG-00003.tbs-exhibits": 1
+    "TBS-REG-00003.tbs-concept": 3,
+    "TBS-REG-00003.tbs-steps": 3,
+    "TBS-REG-00003.tbs-exhibits": 2
   }
 }

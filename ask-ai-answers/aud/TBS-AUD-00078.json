@@ -3,45 +3,45 @@
   "hash": "ebdb84d5c3d7",
   "answers": [
     {
-      "id": "TBS-AUD-00078.tbs-concept.v1",
+      "id": "TBS-AUD-00078.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Year-end cash is right only if each receipt and payment is recorded in the year it happened, so the auditor compares the books with evidence from the bank.\n\n- **Cutoff bank statement.** The bank sends it straight to the auditor. It shows whether deposits in transit and outstanding checks were real, and whether a December check is missing from the list.\n- **Held checks.** A check that has not been released has not paid anyone. The cash and the payable both remain.\n- **Kiting.** A transfer counts twice when its receipt is recorded before year end and its payment after. The dates in the books decide this, not the bank's dates.\n\nKirkwhistle's bookkeeper handles receipts, payments, and the reconciliation, so errors and theft are easier to hide. See [Testing the Bank Reconciliation](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#testing-the-bank-reconciliation).",
+      "text": "Year-end cash is right only when every receipt and payment is recorded in the year it happened, and the client's own reconciliation cannot prove that. The auditor needs evidence that the client could not change, and has to look for what is missing as well as check what is listed.\n\n- **Cutoff bank statement.** It covers the days after year-end, and the bank sends it straight to the auditor. Tracing the listed items to it shows whether they were real. Then the auditor works the other way, from the checks the bank paid back to the list. Only that direction can find a check that was left off.\n- **Receipts.** A customer's payment becomes the company's cash when the company receives it. Until then the customer still owes the money, whatever the books say.\n- **Payments.** A check pays a bill only once it has left the company's hands. Writing it and recording it are not enough.\n- **Transfers.** Moving cash between the company's own accounts cannot change the total, so both sides belong in the same year. If only the receipt is recorded before year-end, the cash is counted twice, which is how kiting works. If only the payment is, the cash is counted nowhere. The dates in the books decide this, because the bank's dates only create reconciling items.\n- **Duties.** Someone who handles receipts, payments, and the reconciliation can hide a shortage, so a gap in the reconciliation deserves more suspicion.\n\nFor Kirkwhistle, follow each item through the bank's record, the books, and the notes, and compare the dates. See [Testing the Bank Reconciliation](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#testing-the-bank-reconciliation).",
       "followups": [
         "How is lapping different from kiting?",
         "What does a proof of cash show?",
-        "Why does holding checks raise the current ratio?"
+        "Which banks should receive confirmation requests?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00078.tbs-steps.v1",
+      "id": "TBS-AUD-00078.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Deposit A and checks 5098 and 5105 (first table, B2, B4).** The bank credited the deposit on January 2 and paid both checks by January 5. They are supported and need no correction.\n2. **Deposit B (B3, entry 1).** The customer's check arrived on January 8, so cash is overstated and accounts receivable is understated. Debit Accounts receivable and credit Cash - Operating for $22,400.\n3. **Checks 5110 to 5113 (B5, entry 2).** The treasurer still held them, so cash and accounts payable are both understated. Debit Cash - Operating and credit Accounts payable for $38,700.\n4. **Check 4987 (B6).** It has been outstanding since June and is not explained yet. Ask why it has not cleared and whether the amount is still owed.\n5. **Check 5102 (B7).** It is dated December 27 and cleared on January 4, but the reconciliation omits it. That may hide a cash shortage, so find out why.\n6. **Transfers 1 and 3 (second table, B2, B4).** Both sides are in the books in December, so enter 0 for each.\n7. **Transfer 2 (B3).** The payment is in December and the receipt in January, so the cash is in neither account. Enter -$8,000.\n8. **Transfer 4 (B5, entry 3).** The receipt is in December and the payment in January, so $15,000 is counted twice. Check 5116 was written on December 31, so record its payment then. Debit Other income and credit Cash - Operating for $15,000.\n9. **Actual cash (third table, B2).** Add only Deposit A to the bank's balance: $214,560 + $18,350 = $232,910. The outstanding checks, now with 5102 and 5116, total $1,275 + $6,830 + $9,640 + $11,920 + $15,000 = $44,665. Kirkwhistle had $232,910 - $44,665 = $188,245.",
+      "text": "1. **Deposit A (first table, B2).** The mailroom received the checks on December 31, and the bank credited $18,350 on January 2: **Supported by the evidence; no correction needed**.\n2. **Deposit B (first table, B3).** Hobbledown's check is dated January 6 and arrived on January 8, so at year-end the customer still owed $22,400: **Cash is overstated and accounts receivable is understated**. The bank's credit on January 9 does not make it a December receipt.\n3. **Checks 5098 and 5105 (first table, B4).** The bank paid both by January 5 for the listed amounts: **Supported by the evidence; no correction needed**.\n4. **Checks 5110 to 5113 (first table, B5).** The treasurer kept them in a safe, and the vendors received them in late January. The bills were unpaid at year-end: **Cash and accounts payable are both understated**.\n5. **Check 4987 (first table, B6).** It dates from June, had not cleared by January 12, and nobody can say why: **Not explained yet: ask why it has not cleared and whether the amount is still owed**.\n6. **Check 5102 (first table, B7).** The books show it on December 27 and the bank paid it on January 4, but the list omits it: **Possible cash shortage: find out why the reconciliation omits it**.\n7. **Transfers 1 and 3 (second table, B2 and B4).** The books have both sides in December: **0** for each. The bank handled transfer 3 in January, but that does not misstate the books.\n8. **Transfer 2 (second table, B3).** The payment is recorded on December 31 and the receipt on January 2, so the cash is in neither account: **-8,000**.\n9. **Transfer 4 (second table, B5).** The receipt is recorded on December 31 and the payment on January 3, so the cash is in both accounts: **15,000**.\n10. **Deposit B (entry 1).** Reverse the collection:\n\n```journal\nDr. Accounts receivable[a] 22,400\nCr. Cash - Operating[a] 22,400\n```\n\n11. **Checks 5110 to 5113 (entry 2).** Reverse the payments:\n\n```journal\nDr. Cash - Operating[a] 38,700\nCr. Accounts payable[l] 38,700\n```\n\n12. **Transfer 4 (entry 3).** Check 5116 was written and deposited on December 31, so its payment belongs in December. Moving cash earns nothing, so the credit to Other income comes out. The payroll account did receive the money and stays as it is:\n\n```journal\nDr. Other income[r] 15,000\nCr. Cash - Operating[a] 15,000\n```\n\n13. **Actual cash (third table, B2).** Start with the bank's balance and add only Deposit A: $214,560 + $18,350 = $232,910. The checks outstanding are 4987, 5098, 5102, 5105, and 5116: $1,275 + $6,830 + $9,640 + $11,920 + $15,000 = $44,665. The held checks are not outstanding. Kirkwhistle had $232,910 - $44,665 = **$188,245**. After the three entries the books show $196,585 - $22,400 + $38,700 - $15,000 = $197,885, which is still $9,640 more than the cash it had. That is the amount of check 5102.",
       "followups": [
-        "How do the books get to $188,245?",
-        "What should the auditor do about check 5102?",
-        "Why does the entry for transfer 4 reduce Other income?"
+        "How did holding the checks affect the current ratio?",
+        "How would the auditor test for lapping here?",
+        "What if transfer 2's receipt had been recorded in December?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00078.tbs-exhibits.v1",
+      "id": "TBS-AUD-00078.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Client's Bank Reconciliation.** This gives the items for the first table and the balance per bank for the last question. The bookkeeper prepared it, so check each item elsewhere.\n\n**Cutoff Bank Statement.** Match each deposit and check with the reconciliation. Then go the other way: take every check dated in December and see whether the reconciliation lists it. The opening and closing balances add nothing to the task.\n\n**Interbank Transfer Schedule.** For the second table, compare the two dates recorded in the books. Ask whether each side falls before or after December 31. The bank's dates do not decide whether total cash is misstated. The paragraph below the table explains how transfer 4 was made and recorded, which you need for entry 3 and for the last question.\n\n**Notes on Reconciling Items.** These show when customers' checks arrived and when Kirkwhistle's own checks were released. Use them for the first table and for entries 1 and 2. The last paragraph, on the bookkeeper's duties, helps you judge how serious a gap in the reconciliation may be. The January items were recorded in the right year, so they need nothing.",
+      "text": "**Client's Bank Reconciliation.** This lists most of the items in the first table and gives the balance per bank, where the last computation starts. The bookkeeper prepared it, so treat each line as a claim to test. The note below it says that the arithmetic and the two balances have been checked already.\n\n**Cutoff Bank Statement.** This is the bank's own record, so use it to test the client's list, in both directions.\n\n- **From the reconciliation to the statement.** Find each deposit and check, and compare the amount and the date.\n- **From the statement to the reconciliation.** Take each check that is dated in December and look for it on the client's list.\n- **Items dated in January.** The deposit of January 6 and check 5121 belong to Year 3 in the bank's records and in the books, so they change nothing. The opening and closing balances add nothing either.\n\n**Interbank Transfer Schedule.** This is for the second table and the third entry.\n\n- **The two \"recorded in books\" columns.** For each transfer, ask on which side of December 31 each date falls, and what that does to the total of all three accounts.\n- **The two bank columns.** They explain reconciling items. Decide whether they matter to recorded cash.\n- **The paragraph on transfer 4.** It says when the check was written and which account was credited. You need both for the entry, and the first again for the last question.\n\n**Notes on Reconciling Items.** These give the dates that the bank cannot know.\n\n- **Deposits A and B.** Compare the date each payment arrived with the date it was recorded.\n- **Checks 5110 to 5113.** Ask who held them on December 31.\n- **Checks 4987 and 5102.** Note what is known about each one and what is not.\n- **The bookkeeper's duties.** They help you judge how seriously to take a gap.",
       "followups": [
-        "What makes a deposit in transit suspicious?",
-        "How does a bank transfer schedule reveal kiting?",
-        "Why does the bank send the cutoff statement to the auditor?"
+        "What does a bank confirm besides deposit balances?",
+        "How long does a cutoff bank statement usually cover?",
+        "Which duties should be separated to prevent lapping?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00078.tbs-concept": 1,
-    "TBS-AUD-00078.tbs-steps": 1,
-    "TBS-AUD-00078.tbs-exhibits": 1
+    "TBS-AUD-00078.tbs-concept": 2,
+    "TBS-AUD-00078.tbs-steps": 2,
+    "TBS-AUD-00078.tbs-exhibits": 2
   }
 }

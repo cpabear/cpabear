@@ -3,16 +3,16 @@
   "hash": "f7347893312b",
   "answers": [
     {
-      "id": "MCQ-FAR-01134.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01134.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $3,075,000. The mine is carried at full cost, including the restoration obligation, less depletion on all ore extracted.\n\nFull cost is $3,000,000 + $400,000 + $200,000 = $3,600,000. Less the $100,000 residual value, the depletion base is $3,500,000, or $3.50 a ton. Depletion on 150,000 tons is $525,000.\n\n**$2,905,000.** This leaves the $200,000 obligation out of cost. It is part of the mine.\n\n**$2,975,000.** This also subtracts residual value from cost. Residual value only lowers the depletion base.\n\n**$3,060,000.** This depletes the full $3,600,000 at $3.60 a ton. Residual value must come out of the base.\n\n**$3,075,000.** This is the answer: $3,600,000 - $525,000 = $3,075,000.",
+      "text": "The answer is $3,075,000. The mine is carried at its full cost, including the ARO, less accumulated depletion on all the ore extracted. Residual value reduces the depletion base, not the asset's cost.\n\n**$2,905,000.** This leaves out the $200,000 asset retirement obligation, recording the mine at $3,400,000 and depleting $3,300,000 at $3.30 a ton ($495,000). The present value of required restoration costs is part of the mine's cost and is depleted with it.\n\n**$2,975,000.** This depletes correctly ($525,000) but also subtracts the $100,000 residual value from the mine's cost: $3,500,000 - $525,000. Residual value lowers the amount to be depleted; the asset itself is recorded at its full $3,600,000 cost.\n\n**$3,060,000.** This depletes the full $3,600,000 cost at $3.60 a ton, for $540,000. Only the cost Polar will not recover is depleted, so the $100,000 residual value comes out of the base first.\n\n**$3,075,000.** This is the answer. Cost is $3,000,000 + $400,000 + $200,000 = $3,600,000. The rate is ($3,600,000 - $100,000) ÷ 1,000,000 tons = $3.50. Accumulated depletion is 150,000 tons × $3.50 = $525,000, and $3,600,000 - $525,000 = $3,075,000.\n\nA note on the 120,000 tons sold: depletion is computed on ore extracted, not ore sold. The $525,000 goes first to ore inventory; $420,000 moves to cost of goods sold for the ore sold, and $105,000 stays in inventory. The mine's accumulated depletion reflects all 150,000 tons either way.",
       "followups": [
         "What journal entry records Year 1 depletion?",
         "How much depletion goes to Year 1 cost of goods sold?",
         "Why is depletion a product cost rather than an expense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01134.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01134.mcq-steps.v1",
+      "id": "MCQ-FAR-01134.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the mine's cost.** Rights, development, and the ARO at present value: $3,000,000 + $400,000 + $200,000 = $3,600,000.\n2. **Find the depletion base.** Subtract the residual value: $3,600,000 - $100,000 = $3,500,000.\n3. **Compute the rate per ton.** $3,500,000 ÷ 1,000,000 tons = $3.50.\n4. **Deplete the tons extracted.** 150,000 × $3.50 = $525,000. Tons sold do not matter here.\n5. **Compute the carrying amount.** $3,600,000 - $525,000 = $3,075,000.\n\nThe carrying amount is $3,075,000. On the exam, use tons extracted for the balance sheet and tons sold for cost of goods sold.",
+      "text": "1. **Cost of the mine.** It includes everything needed to get the ore out, and the restoration Polar must do is part of that, at present value: $3,000,000 + $400,000 + $200,000 = $3,600,000.\n2. **Depletion base.** The land will still be worth $100,000 after mining, so that part is not used up: $3,600,000 - $100,000 = $3,500,000.\n3. **Rate per ton.** $3,500,000 ÷ 1,000,000 tons = $3.50.\n4. **Year 1 depletion.** The mine shrinks when ore leaves the ground, so use the tons extracted: 150,000 × $3.50 = $525,000. The 120,000 tons sold only decide how much of this has moved from inventory to cost of goods sold.\n5. **Carrying amount.** $3,600,000 - $525,000 = **$3,075,000**.\n\nThe most common slip is to subtract the residual value from the mine's cost as well as from the base, which gives $2,975,000. Another is to leave the restoration obligation out of the cost, which gives $2,905,000.",
       "followups": [
         "What if the land had no residual value?",
         "How is accumulated depletion classified on the balance sheet?",
         "How would development costs in Year 2 change the rate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-01134.mcq-explain-choices": 2,
+    "MCQ-FAR-01134.mcq-explain-choices": 3,
     "MCQ-FAR-01134.mcq-concept": 1,
-    "MCQ-FAR-01134.mcq-steps": 1
+    "MCQ-FAR-01134.mcq-steps": 2
   }
 }

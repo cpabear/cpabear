@@ -3,45 +3,45 @@
   "hash": "05b94a6a4736",
   "answers": [
     {
-      "id": "TBS-ISC-00017.tbs-concept.v2",
+      "id": "TBS-ISC-00017.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A query answers an audit question only if it returns the right rows, all of them and no others.\n\n- **Unmatched records.** A left join keeps every row of the first table. Then test the other table's key for NULL. An inner join drops the unmatched rows.\n- **ON and WHERE.** A filter on the joined table belongs in ON when rows without a match must survive.\n- **Totals.** HAVING tests each group. WHERE tests single rows.\n- **NULL.** Test it with IS NULL, never with an equals sign.\n- **Counting.** COUNT(*) counts rows. COUNT of a field skips NULLs.\n\nEach audit question here turns on one of these choices. See [Examining a Query for Relevance and Completeness](/isc/data-management/sql-joins-and-query-review#examining-a-query-for-relevance-and-completeness).",
+      "text": "A query answers an audit question only if it returns the right rows, all of them and no others. A query that runs without an error can still answer a different question. So put the question into words first (which records, which period, one row for each what?) and then read the query against it.\n\n- **Inner join or left join.** An inner join keeps only the rows that match in both tables. A left join keeps every row of the first table and fills the second table's columns with NULL where nothing matches. A left join followed by a test for NULL on the second table's key is the standard way to find what is missing.\n- **ON or WHERE.** A condition in ON decides which rows match. A condition in WHERE decides which rows survive. A test on the second table placed in WHERE throws out the unmatched rows, because a comparison with NULL is unknown.\n- **WHERE or HAVING.** WHERE tests single rows before they are grouped. HAVING tests a group's total or count afterward.\n- **Testing for NULL.** NULL means unknown, so nothing equals it, not even another NULL. Only IS NULL finds it.\n- **COUNT(\\*) or COUNT of a field.** The first counts rows. The second skips NULLs, so the two differ when a row had no match.\n- **Exact matching.** Grouping puts together only values that are identical, so it is reliable only when the data is stored in one format.\n\nFor Wrenfield, decide for each question which table must be complete, whether the year applies, and whether the test is on one payment or on a vendor's total. See [Examining a Query for Relevance and Completeness](/isc/data-management/sql-joins-and-query-review#examining-a-query-for-relevance-and-completeness).",
       "followups": [
-        "When is an inner join the right choice?",
-        "Why can't an equals sign test for NULL?",
-        "What is an orphan record?"
+        "How can a join repeat rows and inflate a total?",
+        "When is NOT EXISTS safer than NOT IN?",
+        "How do I check a result against its source table?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00017.tbs-steps.v1",
+      "id": "TBS-ISC-00017.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **No Year 2 payment (B2).** In the Query Library, Query H keeps every vendor, limits matches to Year 2 in ON, then keeps the unmatched ones. Choose Query H.\n2. **Totals over $250,000 (B3).** Query D totals each vendor's Year 2 payments and tests the total with HAVING.\n3. **Single large payments (B4).** This question is about single payments, so Query G tests each Year 2 payment in WHERE.\n4. **Unknown VendorID (B5).** Query F keeps all payments in every year and returns those with no vendor match.\n5. **Paid twice (B6).** Query B groups by vendor and invoice number and keeps groups with more than one payment.\n6. **No Tax ID (B7).** Query E compares TaxID with NULL using an equals sign, which is never true. It misses those rows, so choose None of the queries.\n7. **Inactive vendors (B8).** Query I joins payments to vendor records and keeps Year 2 payments to Inactive vendors.\n8. **Payments per vendor (B9).** Query J keeps all vendors, and COUNT of PaymentID gives zero where there is no payment. Query K's COUNT(*) would show 1.",
+      "text": "1. **Vendors with no Year 2 payment (B2).** Start from Vendors and keep them all, so a left join is needed. **Query H** matches only Year 2 payments in ON and then keeps the vendors with no match. Query A looks almost the same, but it tests the year in WHERE. An unmatched vendor has a NULL year, which fails that test, so Query A returns nothing.\n2. **Vendors paid more than $250,000 in total (B3).** The test is on a vendor's total. **Query D** keeps Year 2 payments, groups them by vendor, and tests the sum in HAVING. Query G would miss a vendor paid three times at $100,000, which totals $300,000.\n3. **Single payments over $250,000 (B4).** Now the test is on each payment, so it belongs in WHERE together with the year. That is **Query G**.\n4. **Payments with an unknown VendorID (B5).** The Database Schema says the foreign key is not enforced, so such payments can exist. **Query F** keeps every payment and returns those with no vendor. Query C uses an inner join, which drops exactly those payments before WHERE looks for them. It can never return a row. Neither query limits the year, and the question says \"in any year\".\n5. **Invoices paid more than once (B6).** **Query B** groups by vendor and invoice number and keeps the groups with more than one payment. Grouping by vendor matters, because different vendors can use the same number. Exact matching is safe here, because the schema says the numbers are stored in one format.\n6. **Missing Tax IDs (B7).** Query E looks right, but TaxID = NULL is never true. It finds only the blank ones, and the question asks for both. A correct test would be TaxID IS NULL OR TRIM(TaxID) = ''. No query in the library has it, so choose **None of the queries**.\n7. **Payments to inactive vendors (B8).** **Query I** joins each payment to its vendor and keeps Year 2 payments where Status is 'Inactive'. An inner join is right this time, because a payment with no vendor record has no status to test.\n8. **Year 2 payments for every vendor (B9).** The left join must keep all vendors, and the count must be able to reach zero. **Query J** counts p.PaymentID, which is NULL for a vendor with no payment, so it shows 0. Query K uses COUNT(*), which counts the vendor's own row and shows 1.",
       "followups": [
-        "Why does Query A return nothing?",
-        "Why can Query C never return a row?",
-        "How would you fix the Tax ID query?"
+        "How would I show each vendor's Year 2 total, including zeros?",
+        "How would I find duplicates if clerks keyed the invoice numbers?",
+        "What if an invoice was paid under two vendor records?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00017.tbs-exhibits.v1",
+      "id": "TBS-ISC-00017.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Database Schema.** Use it for the facts that affect the joins and tests. TaxID can be NULL or blank text, and the database does not enforce Payments.VendorID as a foreign key. Invoice numbers can repeat across vendors, and are stored in one format. Status marks Inactive vendors. You can skip the row counts.\n\n**Query Library.** For each question, compare each query's join type, where the year test sits, whether it filters rows or groups, how it tests for missing values, and what it counts.",
+      "text": "**Database Schema.** This tells you what the data can look like, which decides whether a query that seems right really is. Take these facts to the queries.\n\n- **Vendors.TaxID.** Note the two ways it can be missing. A query must catch both to answer that question.\n- **Vendors.Status.** Note the exact values and the fact that vendors are never deleted.\n- **Payments.VendorID.** The note on the foreign key tells you which kind of payment could exist, and which question is looking for it.\n- **Payments.InvoiceNumber.** Two facts matter: how the numbers are stored, and whether a number belongs to one vendor only.\n- **Payments.FiscalYear.** Check which questions name a year and which do not.\n- **The number of vendors and payments.** It changes no answer.\n\n**Query Library.** Several queries come in pairs that differ by one detail, and the detail decides the answer. Compare them side by side on five points.\n\n- **The first table and the join.** Which rows are certain to appear, and which can drop out?\n- **Where the year test sits.** ON and WHERE do different work in a left join.\n- **WHERE or HAVING.** Is the amount tested for each payment or for each vendor?\n- **How missing values are tested.** Read every test that involves NULL, character by character.\n- **What COUNT counts.** Work out what it would show for a vendor with no payments.\n\nA question may match no query. When one looks right, run through every condition in it before you settle on it, and ask what rows it would leave out.",
       "followups": [
-        "What is the difference between ON and WHERE?",
-        "When should I use HAVING instead of WHERE?",
-        "What does a foreign key enforce?"
+        "When does an inner join drop rows?",
+        "What does a foreign key enforce?",
+        "What does a full outer join return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00017.tbs-concept": 2,
-    "TBS-ISC-00017.tbs-steps": 1,
-    "TBS-ISC-00017.tbs-exhibits": 1
+    "TBS-ISC-00017.tbs-concept": 3,
+    "TBS-ISC-00017.tbs-steps": 2,
+    "TBS-ISC-00017.tbs-exhibits": 2
   }
 }

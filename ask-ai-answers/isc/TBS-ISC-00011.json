@@ -3,45 +3,45 @@
   "hash": "8a1ea56f1551",
   "answers": [
     {
-      "id": "TBS-ISC-00011.tbs-concept.v2",
+      "id": "TBS-ISC-00011.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A query returns exactly what its wording asks for, so trace which rows each clause keeps before you add or count.\n\n- **NULL.** A comparison with a missing value is unknown, so WHERE drops the row. SUM and AVG skip NULLs.\n- **AND and OR.** Without parentheses, AND is applied before OR.\n- **Joins.** An inner join keeps only matching rows. A left join keeps every row of the first table. A test in its ON clause limits the matches, not those rows.\n- **Grouping.** HAVING tests each group's total. WHERE tests single rows.\n\nThese queries run on a small extract with a missing status, a missing credit limit, and an invoice for an unlisted customer. See [Missing Values: NULL](/isc/data-management/sql-queries#missing-values-null).",
+      "text": "A query returns exactly what its words ask for, which may not be what the reader assumes. To predict the result, follow the rows through each clause: which tables are joined, which rows `WHERE` keeps, how they are grouped, and only then what is counted or added.\n\n- **Missing values.** NULL means unknown, so a comparison with it is unknown too, even with `<>`. `WHERE` keeps only rows whose condition is true. Functions such as `SUM` and `AVG` skip NULLs, while `COUNT(*)` counts every row that is left.\n- **AND and OR.** `AND` is applied before `OR`, as multiplication comes before addition. Without parentheses, a condition may cover less than it seems to.\n- **Ranges and repeats.** `BETWEEN` includes both ends. `DISTINCT` counts each different value once.\n- **Joins.** An inner join keeps only rows that match in both tables. A left join keeps every row of the first table. A test in its `ON` clause limits what can match and removes none of those rows.\n- **Groups.** `WHERE` tests single rows before grouping, and `HAVING` tests each group's total afterward.\n\nThese points matter in an audit because a query gives no warning about the rows it leaves out. A total can look complete and still miss the very records that point to a weak control.\n\nFor Ravenhurst, the extract holds invoices from three fiscal years, some values are missing, and the billing system does not check every link between the tables. Keep all three in mind for each query. See [Missing Values: NULL](/isc/data-management/sql-queries#missing-values-null).",
       "followups": [
-        "Why is NULL different from zero?",
-        "When should I use parentheses with AND and OR?",
-        "How does COUNT(*) treat rows that hold NULLs?"
+        "What does COALESCE do with a missing value?",
+        "What does SUM return when no rows match?",
+        "How does GROUP BY treat rows with a NULL?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00011.tbs-steps.v2",
+      "id": "TBS-ISC-00011.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Not-paid count (C2).** In the Invoices table, take the Year 2 rows. WHERE drops the Paid rows 7102 and 7104. It also drops 7109, because comparing its NULL status with 'Paid' is unknown. Invoices 7103, 7105, 7106, 7107, 7108, 7110, and 7111 remain: 7.\n2. **Open or disputed sum (C3).** AND is applied first, so every Open invoice of any year counts, plus Disputed invoices over $10,000. The Open ones total $22,000 + $4,500 + $18,000 + $6,200 + $27,000 + $5,000 = $82,700. Only 7110 qualifies as Disputed, so $82,700 + $11,000 = $93,700.\n3. **West sales (C4).** The West customers are 320 and 350. Their Year 2 invoices, of any status, total $12,500 + $15,000 + $4,500 = $32,000.\n4. **Customers without invoices (C5).** The left join keeps every customer and matches only Year 2 invoices. Only Fenwick Hospitality has no match, so the count is 1.\n5. **Large customers (C6).** HAVING tests each customer's Year 2 total. Customer 310 has $22,000 + $11,000 + $27,000 = $60,000, and customer 340 has $31,000 + $18,000 = $49,000. No other customer exceeds $30,000, so the query returns 2 rows.\n6. **Average limit (C7).** AVG ignores Corliss Contracting's NULL limit. The other five limits total $40,000 + $25,000 + $60,000 + $15,000 + $30,000 = $170,000, so the average is $170,000 ÷ 5 = $34,000.\n7. **Late-year customers (C8).** BETWEEN includes periods 10 and 12. DISTINCT counts customers 390, 320, and 310 once each: 3.\n8. **Joined total (C9).** All Year 2 invoices total $156,200. The inner join drops invoice 7108, billed to unlisted customer 390, which leaves $156,200 - $6,200 = $150,000.",
+      "text": "1. **Not-paid count (C2).** The Year 2 rows are invoices 7102 to 7111, which is 10. `WHERE` drops 7102 and 7104, which are Paid. It also drops 7109, because its status is NULL and comparing NULL with 'Paid' is unknown: 10 - 3 = **7**. Counting 7109 as not paid gives 8, the usual mistake.\n2. **Open or disputed sum (C3).** `AND` is applied first, so the $10,000 test covers only Disputed invoices. There is no test on the year, so every Open invoice counts: 22,000 + 4,500 + 18,000 + 6,200 + 27,000 + 5,000 = 82,700. Of the Disputed ones, 7110 is over $10,000 and 7105, at $9,000, is not. The sum is 82,700 + 11,000 = **93,700**. Applying the $10,000 test to both statuses gives 78,000.\n3. **West sales (C4).** The Customers table puts 320 and 350 in the West. Their Year 2 invoices are 7102, 7109, and 7106: 12,500 + 15,000 + 4,500 = **32,000**. The query does not test Status, so the NULL on 7109 does no harm. Invoice 7112 belongs to Year 3, and adding it gives 37,000.\n4. **Customers with no match (C5).** The left join keeps all six customers and matches only Year 2 invoices. Fenwick Hospitality, customer 360, has just one invoice, 7101, from Year 1. It has no match, so its InvoiceID is NULL: **1**. Customer 390 is not counted, because the query starts from Customers.\n5. **Totals over $30,000 (C6).** Add each customer's Year 2 invoices.\n   - 310: 22,000 + 11,000 + 27,000 = 60,000\n   - 320: 12,500 + 15,000 = 27,500\n   - 330: 9,000\n   - 340: 31,000 + 18,000 = 49,000\n   - 350: 4,500\n   - 390: 6,200\n\n   Customers 310 and 340 pass, so **2** rows return. Testing single invoices instead would find only 7104.\n6. **Average limit (C7).** `AVG` skips Corliss Contracting's NULL in both the total and the count: (40,000 + 25,000 + 60,000 + 15,000 + 30,000) ÷ 5 = 170,000 ÷ 5 = **34,000**. Dividing by all 6 customers gives about 28,333.\n7. **Customers billed in periods 10 to 12 (C8).** `BETWEEN` includes both ends, so invoices 7108, 7109, 7110, and 7111 qualify. They belong to customers 390, 320, 310, and 310. `DISTINCT` counts 310 once: **3**. Customer 390 counts, because this query never looks at Customers.\n8. **Joined total (C9).** The totals in step 5 add up to 60,000 + 27,500 + 9,000 + 49,000 + 4,500 + 6,200 = 156,200. The inner join drops invoice 7108, since customer 390 is not in Customers: 156,200 - 6,200 = **150,000**.",
       "followups": [
-        "What would parentheses change in the status query?",
-        "Why does unlisted customer 390 count in the late-year query?",
-        "How would WHERE differ from HAVING in the grouping query?"
+        "How could the first query include invoices with no status?",
+        "What should the auditor do about customer 390's invoice?",
+        "Would COALESCE change the average credit limit?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00011.tbs-exhibits.v1",
+      "id": "TBS-ISC-00011.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Database Tables.** Every result comes from these rows. Filter on FiscalYear wherever a query asks for it, since the extract also holds Year 1 and Year 3 invoices. Watch for the NULL in Status and in CreditLimit. Check whether every invoice's CustomerID appears in Customers, which matters for the joins. Note which customers are in the West region, and Period values near the ends of the BETWEEN range.\n\n**Data Dictionary Excerpt.** Use it for what the fields mean. NULL means no limit set or no status assigned. The billing system does not enforce CustomerID as a foreign key, so an invoice may point to no customer. Period is the month, and FiscalYear is a number such as 2. You can skip the backup note and the sales tax remark.",
+      "text": "**Database Tables.** Every result comes from these rows. The tables are short enough to tick off by hand, so list the invoices each query keeps before you count or add.\n\n- **Customers.** Use Region for the query on the West and CreditLimit for the average. Look for a limit that is missing, and decide what the function does with it.\n- **CustomerID.** Compare the numbers in the two tables in both directions. Is every customer billed, and is every customer billed on file? What you find matters only in the queries that join the tables, and the type of join decides how.\n- **FiscalYear.** The extract covers three years. Some queries test the year and some do not, so check before you leave a row out.\n- **Period.** Look at the invoices at both ends of the range in the query that uses it.\n- **Amount and Status.** Read them together in the query that mixes `AND` with `OR`. Note any status that is missing, and ask how each condition treats it.\n- **CustomerName and the extract date.** Neither changes an answer.\n\n**Data Dictionary Excerpt.** This explains the fields and tells you how far to trust them.\n\n- **Invoices.CustomerID.** Read what the billing system does and does not enforce. That tells you what kind of invoice an inner join could lose.\n- **Status and CreditLimit.** Read when each one is NULL. A NULL is a gap in the data, so ask what each query does with it.\n- **FiscalYear and Period.** They confirm that year 2 means Year 2 and that a period is a month, so the numbers in the queries mean what they seem to.\n- **The sales tax remark and the backup note.** Neither changes an answer.",
       "followups": [
-        "How does SQL compare a NULL with a value?",
-        "What is a foreign key that is not enforced?",
-        "Does BETWEEN include both of its endpoints?"
+        "How can LIKE search for part of a name?",
+        "What does CASE do in a query?",
+        "How do I exclude several values correctly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00011.tbs-concept": 2,
-    "TBS-ISC-00011.tbs-steps": 2,
-    "TBS-ISC-00011.tbs-exhibits": 1
+    "TBS-ISC-00011.tbs-concept": 3,
+    "TBS-ISC-00011.tbs-steps": 3,
+    "TBS-ISC-00011.tbs-exhibits": 2
   }
 }

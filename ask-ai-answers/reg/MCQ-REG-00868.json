@@ -3,33 +3,33 @@
   "hash": "cee0dd34dd7a",
   "answers": [
     {
-      "id": "MCQ-REG-00868.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00868.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is interest on installment sales to its customers. Business income arises in the regular course of the business, and Grizzly regularly sells equipment on installment terms.\n\n**Interest on installment sales to its customers.** This is the answer. The interest comes from Grizzly's own sales. Interest is not automatically nonbusiness; its source decides.\n\n**Rent from an apartment building held as an investment.** The building is unrelated to the business, so the rent is allocated to the building's state.\n\n**Dividends on a stock portfolio unrelated to its business.** These are nonbusiness income, allocated to the state of commercial domicile.\n\n**Gain on the sale of land it held only as an investment.** The land was never used in the business, so the gain is allocated to the land's state.",
+      "text": "The answer is interest on installment sales to its customers. Business income arises from transactions in the regular course of the taxpayer's trade or business, and Grizzly regularly sells its equipment on installment terms, so the interest on those sales is business income, divided among the states by formula.\n\n**Interest on installment sales to its customers.** This is the answer. The interest comes from Grizzly's own sales to customers, part of its regular business. Interest is not automatically nonbusiness income; what matters is where it comes from.\n\n**Rent from an apartment building held as an investment.** The building has nothing to do with making or selling equipment, so the rent is nonbusiness income. It is allocated to the state where the building is located.\n\n**Dividends on a stock portfolio unrelated to its business.** Dividends on investments unrelated to the business are nonbusiness income, allocated to the state of commercial domicile.\n\n**Gain on the sale of land it held only as an investment.** The land was never used in the business, so the gain is nonbusiness income, allocated to the state where the land is located.\n\nThe trap is the label \"interest.\" Nonbusiness interest goes to the commercial domicile, which makes it easy to assume all interest is nonbusiness. Grizzly's installment interest is earned in its regular sales, so it is apportioned.",
       "followups": [
         "What is the functional test for business income?",
         "Where are the investment dividends allocated?",
         "What makes a state the commercial domicile?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00868.mcq-concept.v2",
+      "id": "MCQ-REG-00868.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under UDITPA, business income arises from transactions in the regular course of the taxpayer's trade or business, including income from property that is an integral part of it. It is apportioned among states by formula. Everything else is nonbusiness income, allocated to one state.\n\nInvestment income unrelated to the business, such as rent, dividends, or gain on idle land, is nonbusiness. Grizzly sells much of its equipment on installments, so financing those sales is part of its regular business.\n\nSee [Allocation vs. Apportionment](/reg/taxation-of-entities/state-and-local-taxation#allocation-vs-apportionment).",
+      "text": "This question tests the line between business income and nonbusiness income under UDITPA, which decides whether an item is apportioned or allocated.\n\nIn plain English, income the company earns by doing what it does, in many states, is shared among those states by formula. Income from side investments that have nothing to do with the business has a single home and goes entirely to one state.\n\nThe rule: business income arises from transactions in the regular course of the taxpayer's trade or business, including income from property that is an integral part of the business. Everything else is nonbusiness income.\n\n| Grizzly's item | Source | Treatment |\n|---|---|---|\n| Interest on installment sales to customers | Its regular sales | Business income: apportioned |\n| Rent from an investment apartment building | Investment unrelated to the business | Nonbusiness: allocated to the building's state |\n| Dividends on an unrelated portfolio | Investment unrelated to the business | Nonbusiness: allocated to the commercial domicile |\n| Gain on investment land | Investment unrelated to the business | Nonbusiness: allocated to the land's state |\n\nGrizzly sells much of its equipment on installment terms, so financing those sales is part of how it does business. The interest arises from that regular activity and is the apportionable business income. See [Allocation vs. Apportionment](/reg/taxation-of-entities/state-and-local-taxation#allocation-vs-apportionment).",
       "followups": [
         "How is business income divided among the states?",
         "What if the dividends came from stock held for business purposes?",
         "Are royalties from real property allocated too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00868.mcq-explain-choices": 2,
-    "MCQ-REG-00868.mcq-concept": 2,
+    "MCQ-REG-00868.mcq-explain-choices": 3,
+    "MCQ-REG-00868.mcq-concept": 3,
     "MCQ-REG-00868.mcq-remember": 1
   }
 }

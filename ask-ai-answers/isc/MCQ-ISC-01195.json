@@ -3,16 +3,16 @@
   "hash": "ee7d6dd7f7a1",
   "answers": [
     {
-      "id": "MCQ-ISC-01195.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-01195.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Unmodified; adverse.\" Grizzly's controls were suitably designed but stopped being performed. That affects only operating effectiveness, and a pervasive effect makes that opinion adverse.\n\n**Unmodified; adverse.** This is the answer. Performed as described, the controls would meet the criteria, as they did from January through March. Most of CC6 was unmet for nine months and the effect is pervasive, so the operating effectiveness opinion is adverse.\n\n**Unmodified; qualified.** The design half is right. A qualified opinion, though, is for a problem confined to one or a few criteria. Here the effect is pervasive.\n\n**Qualified; adverse.** This modifies the design opinion for a failure of operation. A design deficiency is a needed control that is missing or would fail even if performed perfectly. Controls left unperformed after staff leave have failed to operate.\n\n**Adverse; adverse.** The design opinion would be adverse for a pervasive design deficiency. Grizzly's design was suitable.",
+      "text": "The answer is \"Unmodified; adverse.\" Grizzly's controls were suitably designed but stopped being performed, which affects only the opinion on operating effectiveness, and a pervasive effect makes that opinion adverse.\n\n**Unmodified; adverse.** This is the answer. Operating deviations that leave criteria unmet modify only the opinion on operating effectiveness. The controls worked as designed from January through March, and performed as described they would meet the criteria. Because most of CC6 was unmet for nine months and the effect is pervasive, the opinion on operating effectiveness is adverse rather than qualified.\n\n**Unmodified; qualified.** The design half is right. A qualified opinion, though, is for a problem confined to one or a few criteria. Here the failures reach most of the logical access criteria, and the service auditor judged the effect pervasive.\n\n**Qualified; adverse.** This modifies the design opinion for a failure of operation. A design deficiency exists when a needed control is missing or would fail even if performed perfectly; controls that go unperformed after staff leave have failed to operate.\n\n**Adverse; adverse.** Both opinions are modified when controls are not suitably designed, as with a pervasive design deficiency. Grizzly's design was suitable.\n\n| Problem | Opinion on Design | Opinion on Operating Effectiveness |\n|---|---|---|\n| Design deficiency, criterion unmet | Modified | Modified (Type 2) |\n| Operating deviations, criterion unmet | Unmodified | Modified |\n\nEither way, the modified opinion is qualified when the problem is confined and adverse when it is pervasive.",
       "followups": [
         "What if only CC6.2 had been unmet?",
         "Would a system incident change the opinion on the description?",
         "How does a Type 1 report handle a design deficiency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-ISC-01195.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-01195.mcq-explain-choices": 2,
+    "MCQ-ISC-01195.mcq-explain-choices": 3,
     "MCQ-ISC-01195.mcq-concept": 1
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00616.mcq-concept.v2",
+      "id": "MCQ-REG-00616.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Inherited property takes a basis equal to its value at the date of death, and its holding period is always long-term. A gift generally keeps the donor's basis and holding period instead.\n\nA broker reports basis only for covered securities, generally stock acquired in 2011 or later. These shares were bought in 2009, so Form 1099-B leaves basis blank, and the draft treated it as zero.\n\nSo Lena uses the $40,000 value, not her uncle's $12,000 cost, and reports the sale on Form 8949 as long-term. See [Sales Reported on Form 1099-B](/reg/taxation-of-individuals/how-to-review-form-1040#sales-reported-on-form-1099-b).",
+      "text": "This question tests the basis and holding period of inherited shares, and why a broker's Form 1099-B often cannot be relied on for them.\n\nForm 1099-B reports the proceeds of each sale and, for a covered security (generally stock acquired in 2011 or later), the basis as well. Lena's uncle bought these shares in 2009, so they are noncovered, and the broker left the basis blank. A draft that treats the blank as zero taxes the whole proceeds.\n\nBrokers also may not know the basis rules that apply to the taxpayer:\n\n| How the shares were acquired | Basis | Holding period |\n|---|---|---|\n| Inherited | Fair market value at the date of death | Always long-term |\n| Gift | Generally the donor's basis | Generally the donor's, tacked on |\n\nLena inherited, so her basis is the $40,000 value on March 3, 2026, and her gain is $43,000 - $40,000 = $3,000. It is long-term automatically, even though she sold within six months.\n\nShe reports the sale on Form 8949 as a long-term sale with basis not reported to the IRS, entering the $40,000 basis herself. The correction cuts the draft's $43,000 gain by $40,000 and changes its character from short-term to long-term. See [Sales Reported on Form 1099-B](/reg/taxation-of-individuals/how-to-review-form-1040#sales-reported-on-form-1099-b).",
       "followups": [
         "What is a covered security?",
         "What if the broker had reported a wrong basis?",
         "Would the answer change if the uncle had paid $50,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00616.mcq-steps.v2",
+      "id": "MCQ-REG-00616.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Identify the source.** Lena inherited the shares.\n2. **Find the basis.** The date-of-death value, $40,000. The uncle's $12,000 does not carry over.\n3. **Compute the gain.** $43,000 - $40,000 = $3,000.\n4. **Set the holding period.** Inherited property is automatically long-term, even held only March to August.\n5. **Report it.** Form 8949, long-term, basis not reported to the IRS.\n\nThe answer is **$3,000; long-term**.",
+      "text": "1. **Identify how Lena acquired the shares.** By inheritance from her uncle, who died on March 3, 2026.\n2. **Find the basis.** Fair market value at the date of death: $40,000. The uncle's $12,000 cost does not carry over.\n3. **Compute the gain.** $43,000 proceeds - $40,000 basis = $3,000.\n4. **Find the holding period.** Inherited property is treated as held more than one year, so the gain is long-term, even though Lena held the shares only from March to August.\n5. **Answer in the order asked.** $3,000; long-term.\n6. **Report it.** Form 8949, long-term with basis not reported to the IRS (box E), with Lena entering the $40,000 basis herself.\n\nOn the exam, the word \"inherited\" settles the holding period before you look at a single date. The dates in such a question are there to tempt a short-term answer.",
       "followups": [
         "What if Lena had sold for $38,000?",
         "Who supplies the basis for a noncovered security?",
         "How much does the correction reduce Lena's gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00616.mcq-explain-choices": 1,
-    "MCQ-REG-00616.mcq-concept": 2,
-    "MCQ-REG-00616.mcq-steps": 2
+    "MCQ-REG-00616.mcq-concept": 3,
+    "MCQ-REG-00616.mcq-steps": 3
   }
 }

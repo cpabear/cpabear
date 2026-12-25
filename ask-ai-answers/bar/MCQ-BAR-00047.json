@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00047.mcq-concept.v2",
+      "id": "MCQ-BAR-00047.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Benchmarking compares your measures with a reference point. The type depends on the reference point:\n\n| Type | Compared with |\n|---|---|\n| Internal | Your own divisions, locations, or past periods |\n| External (competitive) | Competitors or industry averages |\n| Functional | The best at one process, in any industry |\n\nFunctional benchmarking works because the best way to run a process, such as a call center, may come from a very different business.\n\nSee [Benchmarking](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#benchmarking).",
+      "text": "Benchmarking compares an entity's measures with a reference point. The three types differ only in what that reference point is:\n\n| Type | Reference point | Bear Co. example |\n|---|---|---|\n| Internal | Divisions, locations, or periods within the same entity | Defect rates across three plants; retention this year against last year |\n| External (competitive) | Direct competitors or industry averages | EBITDA margin against the main rival's |\n| Functional | Best-in-class performers at one function or process, even in other industries | Call center against a top hotel chain's |\n\nFunctional benchmarking rests on a simple idea: the best way to run a call center, a warehouse, or a billing department may have been worked out by a company in a completely different business. A hotel chain known for service may answer calls faster and resolve more problems on the first call than anyone in Bear's industry. Because the comparison is about the process, not the company's overall results, the other company does not need to be a competitor.\n\nThe chapter's own example is Polar Inc. studying a leading online retailer's warehouse operations to improve its order fulfillment. Bear's call center study follows the same pattern, which is why it is the example of functional benchmarking. See [Benchmarking](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#benchmarking).",
       "followups": [
         "What should Bear normalize before comparing with its rival?",
         "What measures would Bear compare for its call center?",
         "How would Bear act on a gap it finds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00047.mcq-explain-choices": 1,
-    "MCQ-BAR-00047.mcq-concept": 2,
+    "MCQ-BAR-00047.mcq-concept": 3,
     "MCQ-BAR-00047.mcq-remember": 1
   }
 }

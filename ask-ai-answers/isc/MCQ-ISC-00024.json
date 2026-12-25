@@ -3,33 +3,33 @@
   "hash": "366a6023e283",
   "answers": [
     {
-      "id": "MCQ-ISC-00024.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00024.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is private cloud. The environment is dedicated to Bear alone, and that makes a cloud private, wherever it is hosted.\n\n**Private cloud.** This is the answer. The hosting company runs the data center, but the model turns on who shares the environment, not who owns the hardware.\n\n**Public cloud.** A public cloud is shared by many unrelated customers. A third party runs this one, but it serves only Bear.\n\n**Community cloud.** A community cloud is shared by several organizations with common requirements. Only Bear uses this one.\n\n**Hybrid cloud.** A hybrid cloud combines public and private clouds. All of Bear's systems run in this one dedicated environment.",
+      "text": "The answer is private cloud. Bear's environment is dedicated to Bear and used by no other customer, and a cloud dedicated to one organization is private, whether it sits on the organization's premises or is hosted by a third party.\n\n**Private cloud.** This is the answer. The servers and storage are Bear's alone. The hosting company runs the data center, but that does not change the deployment model, which turns on who shares the environment, not on who owns the building or runs the hardware. The self-service portal, on-demand self-service in NIST's terms, is one of the marks of a cloud, and the single tenant makes it a private one.\n\n**Public cloud.** A public cloud is shared by many unrelated customers. A third party runs this environment, as a provider runs a public cloud, but it serves Bear alone.\n\n**Community cloud.** A community cloud is shared by several organizations with common requirements, such as government agencies with shared compliance needs. Only Bear uses this one.\n\n**Hybrid cloud.** A hybrid cloud combines public and private clouds, with data and applications moving between them. All of Bear's systems run in this one dedicated environment, and there is no public cloud in the mix.\n\nThe hosting company's data center is the distractor. It makes the arrangement look like a public cloud, but location and operator do not decide the model.",
       "followups": [
         "What would make Bear's arrangement hybrid?",
         "Why choose a private cloud over a public one?",
         "Which other NIST characteristics does Bear's environment show?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00024.mcq-concept.v2",
+      "id": "MCQ-ISC-00024.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A deployment model describes who shares the cloud environment. A private cloud is dedicated to one organization, whether on its own premises or hosted by a third party.\n\n| Model | Who uses the environment |\n|---|---|\n| Public | Many unrelated customers |\n| Private | One organization |\n| Community | Several organizations with common requirements |\n| Hybrid | A combination of public and private clouds |\n\nBear is the only tenant, so it is private even though the hosting company runs the hardware. Organizations often choose a private cloud for strict security or regulatory requirements. Ask who else uses it before asking where it is. See [Cloud Deployment Models](/isc/information-systems/it-infrastructure#cloud-deployment-models).",
+      "text": "This question tests the private cloud, and in particular that a private cloud does not have to sit on the organization's own premises.\n\nThe deployment model describes who shares the cloud environment. The chapter defines a private cloud as infrastructure dedicated to one organization, on its premises or hosted by a third party. So the test is the number of tenants, not the address or the operator:\n\n| Model | Who uses the environment |\n|---|---|\n| Public | Many unrelated customers |\n| Private | One organization |\n| Community | Several organizations with common requirements |\n| Hybrid | A combination of public and private clouds |\n\nBear's environment has one tenant: its servers and storage are dedicated to Bear and used by no other customer. That makes it private, even though the hosting company owns the data center and runs the hardware. With all of Bear's systems in this one environment and no public cloud involved, it is not hybrid either.\n\nOrganizations typically choose a private cloud for strict security or regulatory requirements. The hosted version keeps the environment dedicated to one organization while letting someone else run the facilities.\n\nThe answer is private cloud. On the exam, ask \"Who else uses it?\" before asking \"Where is it?\" See [Cloud Deployment Models](/isc/information-systems/it-infrastructure#cloud-deployment-models).",
       "followups": [
         "How does a community cloud differ from a private cloud?",
         "Does Bear still need assurance over the hosting company's controls?",
         "Why is a public cloud more cost-effective?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00024.mcq-explain-choices": 2,
-    "MCQ-ISC-00024.mcq-concept": 2,
+    "MCQ-ISC-00024.mcq-explain-choices": 3,
+    "MCQ-ISC-00024.mcq-concept": 3,
     "MCQ-ISC-00024.mcq-remember": 1
   }
 }

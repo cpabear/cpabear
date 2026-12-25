@@ -3,33 +3,33 @@
   "hash": "7b63951b93de",
   "answers": [
     {
-      "id": "MCQ-AUD-01052.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01052.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to decline, because the statement could be read as assurance on controls. AU-C 265 does not allow a written communication stating that no significant deficiencies were identified.\n\n**Issue the letter, with an alert restricting its use to the lender.** Restricting use does not help. The statement itself is prohibited, because any reader could take it as assurance.\n\n**Issue the letter, since no material weaknesses were identified either.** A statement that no material weaknesses were identified is sometimes permitted, but the lender asked about significant deficiencies.\n\n**Decline, because the statement could be read as assurance on controls.** This is the answer. The audit is not designed to find every significant deficiency, so \"none identified\" says little.\n\n**Issue the letter as a report expressing limited assurance on controls.** A financial statement audit gives no assurance on internal control.",
+      "text": "The answer is to decline, because the statement could be read as assurance on controls. AU-C 265 does not allow the auditor to issue a written communication stating that no significant deficiencies were identified during the audit.\n\n**Issue the letter, with an alert restricting its use to the lender.** Restricting use does not solve the problem. The prohibition is on the statement itself, whoever receives it, because any reader could take it as assurance on internal control.\n\n**Issue the letter, since no material weaknesses were identified either.** A communication stating that no material weaknesses were identified is permitted in some cases, for example when a regulator asks for one. But the lender asked about significant deficiencies, and a statement that none were identified is not allowed.\n\n**Decline, because the statement could be read as assurance on controls.** This is the answer. An audit of financial statements is not designed to find every significant deficiency, so \"none identified\" says little, yet a reader could mistake it for a clean bill of health on Grizzly's controls.\n\n**Issue the letter as a report expressing limited assurance on controls.** An audit of financial statements provides no assurance on internal control, limited or otherwise. The auditor considers controls to plan the audit, not to express an opinion on them, so the audit gives no basis for such a report.",
       "followups": [
         "When can an auditor say no material weaknesses were found?",
         "What does the deficiency letter say about the audit's design?",
         "Why isn't an audit designed to find every deficiency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01052.mcq-concept.v2",
+      "id": "MCQ-AUD-01052.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An audit of financial statements looks at internal control only as far as needed to plan the audit. It is not designed to find every deficiency and gives no opinion on controls. So finding none does not show that none exist.\n\nUnder AU-C 265:\n\n- The auditor communicates significant deficiencies and material weaknesses in writing, saying the audit was not designed to give an opinion on internal control.\n- It may **not** state in writing that no significant deficiencies were identified.\n- It may state that no **material weaknesses** were identified, for example when a regulator asks.\n\nSo the firm declines. Restricting the letter's use does not cure the problem. See [Communicating Deficiencies](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#communicating-deficiencies).",
+      "text": "This question tests a limit on what the auditor may say about internal control after a financial statement audit.\n\nAn audit of financial statements looks at internal control only as far as needed to plan and perform the audit. It is not designed to find every deficiency, and it does not express an opinion on internal control. So when the auditor finds no significant deficiencies, that is not evidence that none exist.\n\nThe rules in AU-C 265 follow from that:\n\n- The auditor communicates significant deficiencies and material weaknesses in writing, with a statement that the audit was not designed to express an opinion on internal control.\n- The auditor may **not** issue a written statement that no significant deficiencies were identified, because readers could mistake it for assurance on internal control.\n- A communication stating that no **material weaknesses** were identified is permitted, for example when a regulator asks for one.\n\n| Written statement | Allowed? |\n|---|---|\n| \"No significant deficiencies were identified\" | No, in any form or to any reader |\n| \"No material weaknesses were identified\" | Permitted in some cases, such as a regulator's request |\n\nGrizzly's lender asked for the first kind. Restricting the letter's use does not cure it, and an audit gives no basis for limited assurance on controls either. So Honeycomb & Hollow declines. The several lesser deficiencies it found are not significant deficiencies or material weaknesses, so the written-communication requirement does not reach them; deficiencies that merit management's attention go to management, orally or in writing. See [Communicating Deficiencies](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#communicating-deficiencies).",
       "followups": [
         "What does the written deficiency communication include?",
         "Who may receive the communication of deficiencies?",
         "Do issuers' auditors face the same prohibition?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01052.mcq-explain-choices": 2,
-    "MCQ-AUD-01052.mcq-concept": 2,
+    "MCQ-AUD-01052.mcq-explain-choices": 3,
+    "MCQ-AUD-01052.mcq-concept": 3,
     "MCQ-AUD-01052.mcq-remember": 1
   }
 }

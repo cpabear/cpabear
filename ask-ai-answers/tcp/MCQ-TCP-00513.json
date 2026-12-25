@@ -3,45 +3,45 @@
   "hash": "832096609696",
   "answers": [
     {
-      "id": "MCQ-TCP-00513.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00513.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $366,000. Grizzly pays its tax on the land out of the cash, so Alex's gain is the land plus the cash left, less stock basis.\n\n**$350,000.** This counts only the land, $600,000 - $250,000, and omits the $16,000 of cash left.\n\n**$366,000.** This is the answer. Grizzly's tax is 21% × ($600,000 - $200,000) = $84,000. Alex receives $600,000 + $16,000 = $616,000, less $250,000.\n\n**$400,000.** This is Grizzly's gain on the land. Alex's gain is measured by what Alex receives less stock basis.\n\n**$450,000.** This ignores the corporate tax paid before the distribution: $600,000 + $100,000 - $250,000.",
+      "text": "The answer is $366,000. Grizzly's tax on the land comes out of the cash first, so Alex receives the land and only the cash that is left, and his gain is that total less his stock basis.\n\n**$350,000.** This counts only the land: $600,000 - $250,000 = $350,000. Alex also receives the $100,000 - $84,000 = $16,000 of cash left after Grizzly pays its tax, and that cash is part of his amount realized.\n\n**$366,000.** This is the answer. Grizzly recognizes $600,000 - $200,000 = $400,000 of gain on distributing the land, as if it sold it, and pays 21% × $400,000 = $84,000 of tax. That leaves $16,000 of cash. Alex receives $600,000 + $16,000 = $616,000 for stock with a $250,000 basis, a capital gain of $616,000 - $250,000 = $366,000.\n\n**$400,000.** This is Grizzly's gain on the land, which Grizzly itself is taxed on. Alex's gain is a second level of tax, measured by what he receives less his stock basis.\n\n**$450,000.** This ignores Grizzly's tax, as if Alex received all $100,000 of cash: $600,000 + $100,000 - $250,000 = $450,000. The corporate tax is paid before the distribution, so it reduces what Alex receives.\n\nAlex's basis in the land is its $600,000 FMV. The same appreciation has been taxed twice, once to Grizzly and again to Alex.",
       "followups": [
         "Why is the same appreciation taxed twice?",
         "What if Grizzly's land had a basis above its value?",
         "What if Alex were a corporation owning 80% or more?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00513.mcq-concept.v2",
+      "id": "MCQ-TCP-00513.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A C corporation's liquidation is taxed twice.\n\n- **Corporation (§336).** It recognizes gain or loss on distributed assets as if sold at fair market value, taxed at 21%.\n- **Shareholder (§331).** The gain or loss is the value received less stock basis, and the property takes a fair market value basis.\n\nThe corporate tax comes first and shrinks the distribution. Grizzly pays $84,000, so Alex receives $616,000 and recognizes $366,000. See [C Corporation](/tcp/entity-tax-planning/formation-and-liquidation#c-corporation).",
+      "text": "This question tests the two levels of tax in a C corporation's liquidation.\n\nThe idea: a liquidation is the C corporation's last chance to tax its appreciation, so the law treats the corporation as if it sold every asset it distributes, and then treats each shareholder as if he sold his stock for whatever he received.\n\n- **Corporate level (§336).** The corporation recognizes gain or loss on each distributed asset as if it sold it at FMV, and pays tax at 21%.\n- **Shareholder level (§331).** Each shareholder recognizes capital gain or loss equal to the FMV received minus stock basis, and takes an FMV basis in the property.\n\nThe order matters: the corporation's tax is paid before the distribution, so it shrinks what the shareholder receives.\n\n| Grizzly's liquidation | Amount |\n|---|---:|\n| Grizzly's gain on the land: $600,000 - $200,000 | $400,000 |\n| Grizzly's tax: 21% × $400,000 | $84,000 |\n| Cash left: $100,000 - $84,000 | $16,000 |\n| Alex receives: $600,000 land + $16,000 cash | $616,000 |\n| Alex's gain: $616,000 - $250,000 | $366,000 |\n\nAlex's gain of $366,000 is the second level of tax on the same appreciation. See [C Corporation](/tcp/entity-tax-planning/formation-and-liquidation#c-corporation).",
       "followups": [
         "Are losses allowed when a corporation liquidates?",
         "How would an S corporation liquidation differ?",
         "What basis does Alex take in the land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00513.mcq-steps.v1",
+      "id": "MCQ-TCP-00513.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find Grizzly's gain on the land.** $600,000 FMV - $200,000 basis = $400,000.\n2. **Find Grizzly's tax.** 21% × $400,000 = $84,000.\n3. **Find the cash left to distribute.** $100,000 - $84,000 = $16,000.\n4. **Find what Alex receives.** Land at $600,000 + $16,000 of cash = $616,000.\n5. **Find Alex's gain.** $616,000 - $250,000 stock basis = $366,000, a capital gain.\n\nAnswer: $366,000.\n\nOn the exam, when the corporation pays its tax out of the assets it distributes, take the tax out first. The shareholder's amount realized is what is left after the corporation settles its own bill.",
+      "text": "1. **Grizzly's gain.** A liquidating C corporation is taxed as if it sold its assets at FMV: $600,000 - $200,000 = $400,000 on the land.\n2. **Grizzly's tax.** $400,000 × 21% = $84,000.\n3. **Cash left.** The tax is paid before anything reaches Alex: $100,000 - $84,000 = $16,000.\n4. **What Alex receives.** The land counts at its FMV, and the remaining cash comes with it: $600,000 + $16,000 = $616,000.\n5. **Alex's gain.** A liquidation is taxed to the shareholder like a sale of the stock, so subtract his stock basis: $616,000 - $250,000 = **$366,000**, a capital gain.\n\nThe most common slip is to give Alex all $100,000 of cash, as if there were no corporate tax, which gives $450,000. Leaving the cash out altogether gives $350,000. Answering $400,000 reports Grizzly's gain, the first level of tax. Alex's gain is a second level, measured from his own basis in the stock.",
       "followups": [
+        "What is Alex's basis in the land?",
         "What if Alex's stock basis were $700,000?",
-        "How much tax would Alex pay at 23.8%?",
         "What if Grizzly also had a $50,000 liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00513.mcq-explain-choices": 2,
-    "MCQ-TCP-00513.mcq-concept": 2,
-    "MCQ-TCP-00513.mcq-steps": 1
+    "MCQ-TCP-00513.mcq-explain-choices": 3,
+    "MCQ-TCP-00513.mcq-concept": 3,
+    "MCQ-TCP-00513.mcq-steps": 2
   }
 }

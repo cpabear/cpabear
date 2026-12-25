@@ -3,33 +3,33 @@
   "hash": "83bce6c5d3a5",
   "answers": [
     {
-      "id": "MCQ-ISC-00494.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00494.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is account restrictions allowing sign-ins only in working hours. Clerks are supposed to have access, so the risk is a stolen password used when no one is watching.\n\n**An access control list on the payroll system's data files.** An ACL states who may access a resource. Clerks are on it, so an attacker using a clerk's password gets through.\n\n**A badge reader on the door of the payroll office.** This keeps people out of the room, but the system can be reached over the network and VPN.\n\n**Discretionary access control, with the payroll manager granting access.** An attacker with an approved clerk's password still gets in, and central control is weakened.\n\n**Account restrictions allowing sign-ins only in working hours.** This is the answer. Account restrictions limit when an account can be used. A stolen password would be useless overnight and on weekends.",
+      "text": "The answer is account restrictions allowing sign-ins only in working hours. The clerks are supposed to have access, so the risk is a stolen password used at a time when no one is watching. Limiting when the account can be used closes that window.\n\n**An access control list on the payroll system's data files.** An ACL states who may access a resource and how. The clerks are on that list by design, so an attacker signing in with a clerk's password passes it. An ACL cannot tell a clerk from someone holding the clerk's password.\n\n**A badge reader on the door of the payroll office.** A physical barrier keeps people out of the room. But the payroll system can be reached from anywhere on the corporate network, including over the VPN, so an attacker would never need to enter the office.\n\n**Discretionary access control, with the payroll manager granting access.** Switching to a model in which an owner grants access does not stop an attacker who holds a password the owner has already approved. It also gives up the central control of the role-based model, a step toward less control, not more.\n\n**Account restrictions allowing sign-ins only in working hours.** This is the answer. Account restrictions limit when and how an account can be used: login hours, session limits, lockout after failed attempts. Blocking clerk sign-ins outside 8 a.m. to 6 p.m. on weekdays means a stolen password cannot be used overnight or on weekends, which is exactly when Polar fears it would be.\n\nThe role-based model already decides what a clerk may do. The question asks about when, and only one choice controls timing.",
       "followups": [
         "What other account restrictions could Polar add?",
         "Would MFA also address the stolen-password risk?",
         "Is a rule blocking weekend sign-ins rule-based access control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00494.mcq-concept.v2",
+      "id": "MCQ-ISC-00494.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An authorization model, such as role-based access control, decides what each user may access and do. Specific controls put it into effect:\n\n| Control | Description | Example |\n|---|---|---|\n| Access control list (ACL) | A list attached to a resource stating who may access it and how | A file share that gives the finance group read access |\n| Account restrictions | Limits on accounts to reduce risk | Login hours, session limits, lockout after failed attempts |\n| Physical barriers | Physical controls on sensitive areas | Badge readers, mantraps, locked server rooms |\n\nAn ACL judges by identity, so it cannot tell a real user from an attacker with that user's password. A physical barrier does not protect a system reached over the network. Account restrictions narrow the hours in which any password works, stolen or not.\n\nPolar's risk is after-hours use, so sign-in hours address it. See [Authorization Models](/isc/security/mitigation#authorization-models).",
+      "text": "This question tests the controls that put an authorization model into effect.\n\nAn authorization model, such as role-based access control (RBAC), decides what each user may access and do. Specific controls then implement it, and they decide how, when, and where:\n\n| Control | Description | Example |\n|---|---|---|\n| Access control list (ACL) | A list attached to a resource stating who may access it and how | A file share that gives the finance group read access |\n| Account restrictions | Limits on accounts to reduce risk | Login hours, session limits, lockout after failed attempts |\n| Physical barriers | Physical controls on sensitive areas | Badge readers, mantraps, locked server rooms |\n\nEach answers a different risk. An ACL keeps the wrong people away from a resource, but it judges by identity, so it cannot tell a real user from an attacker using that user's password. A physical barrier protects a place, so it does nothing for a system reached over the network. Account restrictions narrow the window in which any credential works, stolen or not.\n\nPolar's payroll clerks legitimately can change bank details from 8 a.m. to 6 p.m. on weekdays. The system, though, accepts their sign-ins at any hour, including over the VPN, so a stolen password works overnight and on weekends when no one is watching. Restricting clerk sign-ins to working hours shuts that window. Switching to discretionary access control would only weaken central control. So account restrictions allowing sign-ins only in working hours best address the concern. See [Authorization Models](/isc/security/mitigation#authorization-models).",
       "followups": [
         "How does an account lockout reduce risk?",
         "When is a physical barrier the right control?",
         "Should clerks' sign-ins be logged and reviewed too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00494.mcq-explain-choices": 2,
-    "MCQ-ISC-00494.mcq-concept": 2,
+    "MCQ-ISC-00494.mcq-explain-choices": 3,
+    "MCQ-ISC-00494.mcq-concept": 3,
     "MCQ-ISC-00494.mcq-remember": 1
   }
 }

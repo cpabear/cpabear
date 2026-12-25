@@ -3,33 +3,33 @@
   "hash": "2b8919e54633",
   "answers": [
     {
-      "id": "MCQ-AUD-00499.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00499.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"During the count, the only time the controls operate.\" Count tags, paired counting, and recounts exist only while the count is taken.\n\n**During the count, the only time the controls operate.** This is the answer. The auditor watches the teams, accounts for tag numbers, and notes recounts. Polar adjusts its records to this count, so that moment covers all the reliance.\n\n**Throughout Year 1, using samples drawn from each quarter.** That suits controls that run all year, such as receiving and shipping. The count controls do not operate in earlier quarters.\n\n**At an interim date, with a roll-forward to December 31.** A roll-forward extends evidence about a control that runs all year. The count controls have no earlier operation.\n\n**Before the count, by inspecting the written count instructions.** This helps evaluate design. It does not show that the teams followed the instructions.",
+      "text": "The answer is during the count, the only time the controls operate. Controls over a year-end physical count, such as prenumbered tags, counting in pairs, and supervisors' recounts, operate only while the count is taken, so evidence from that point in time covers the whole period in which the auditor relies on them.\n\n**During the count, the only time the controls operate.** This is the answer. The auditor watches teams count in pairs, accounts for the tag numbers, and notes the supervisors' recounts. Polar adjusts its records to the December 31 count, so the count controls matter only for that count, and testing them while it happens covers all the reliance there is.\n\n**Throughout Year 1, using samples drawn from each quarter.** Testing across the year suits controls that operate over a period, such as Polar's receiving and shipping controls. The count controls operate only on December 31, so there is nothing to sample in the earlier quarters. The receiving and shipping controls are in the stem to tempt this choice.\n\n**At an interim date, with a roll-forward to December 31.** A roll-forward extends interim evidence about a control that operates throughout the year to the rest of that year. Controls over a year-end count have no earlier operation to test, so there is nothing to roll forward.\n\n**Before the count, by inspecting the written count instructions.** Reading the instructions helps evaluate the design of the controls, which is part of risk assessment. It does not show that the teams followed them. Operating effectiveness is tested while the count is under way.",
       "followups": [
         "What evidence does the auditor gather while observing the count?",
         "Why do the receiving controls need tests across the year?",
         "Why is watching the count better than asking about it?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00499.mcq-concept.v2",
+      "id": "MCQ-AUD-00499.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A test must cover the time the auditor relies on a control, and that depends on when the control operates.\n\nA control that operates only at one point, such as a year-end count, needs evidence only about that point. A control relied on over a period must be tested at relevant times throughout it, with interim results rolled forward.\n\nPolar's count controls operate only on December 31, so the auditor tests them then. Its receiving and shipping controls run all year, and would need tests across the year if relied on.\n\nSee [Testing for the Period of Reliance](/aud/audit-evidence-and-procedures/tests-of-controls#testing-for-the-period-of-reliance).",
+      "text": "This question tests how much of the year a test of controls must cover.\n\nThe idea is that a test has to cover the time the auditor relies on the control, and that depends on when the control operates. Some controls run all year; others exist only for a moment.\n\n| Kind of control | When it operates | What the test must cover |\n|---|---|---|\n| Point in time, such as controls over a year-end physical count | Only while the count is taken | That point in time; there is no earlier operation to test |\n| Over a period, such as most controls over the flow of transactions | Throughout the year | Relevant times throughout the period of reliance |\n\nThe chapter's rule: evidence about a single point in time can be enough for a control that operates only then. A control the auditor relies on over a period must be tested at relevant times throughout that period, and if it is tested at an interim date, the results are rolled forward.\n\nPolar counts all of its inventory on December 31 and adjusts its records to the count. Its tags, paired counting, and supervisors' recounts operate only during that count, so the auditor tests them then, by watching the teams, accounting for the tag numbers, and noting the recounts. The receiving and shipping controls are a different matter: they run all year and would need tests across the period if the auditor relied on them. See [Testing for the Period of Reliance](/aud/audit-evidence-and-procedures/tests-of-controls#testing-for-the-period-of-reliance).",
       "followups": [
         "Would receiving controls tested in September need a roll-forward?",
         "Why can't a roll-forward apply to count controls?",
         "How does the period of reliance change when a control changes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00499.mcq-explain-choices": 2,
-    "MCQ-AUD-00499.mcq-concept": 2,
+    "MCQ-AUD-00499.mcq-explain-choices": 3,
+    "MCQ-AUD-00499.mcq-concept": 3,
     "MCQ-AUD-00499.mcq-remember": 1
   }
 }

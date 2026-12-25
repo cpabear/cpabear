@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00280.mcq-steps.v1",
+      "id": "MCQ-BAR-00280.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the current portion of the note.** Five equal installments of $200,000, the first due in one year: $200,000 is current, and $800,000 is long-term.\n2. **Update current liabilities.** $450,000 + $200,000 = $650,000.\n3. **Update current assets.** The $1,000,000 of cash came in and went straight out for equipment, a long-term asset: $900,000 + $1,000,000 - $1,000,000 = $900,000.\n4. **Compute the ratio.** $900,000 ÷ $650,000 = 1.38.\n\nThe answer is 1.38.\n\nOn the exam, trace both sides of each transaction. The borrowing raises current assets and, through its current maturity, current liabilities; spending the cash on equipment lowers current assets only.",
+      "text": "1. **Current portion of the note.** A debt is split by when it is due. The first $200,000 installment falls within a year, so it is current. The other $800,000 is long-term.\n2. **Current liabilities.** $450,000 + $200,000 = $650,000.\n3. **Current assets.** The borrowed cash came in and went straight out for equipment, a long-term asset, so nothing is left in current assets: $900,000 + $1,000,000 - $1,000,000 = $900,000.\n4. **Current ratio.** $900,000 ÷ $650,000 = **1.38**.\n5. **Meaning.** The ratio was $900,000 ÷ $450,000 = 2.00. It fell even though most of the debt is long-term, because current liabilities rose and current assets did not.\n\nThe most common slip is to leave the ratio at 2.00 by missing the installment due within a year. Calling the whole note current gives 0.62. Keeping the spent cash in current assets gives 2.92.",
       "followups": [
         "What was the current ratio before the equipment purchase?",
         "What would the ratio be if half the cash were kept?",
         "Will the current portion stay at $200,000 next year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00280.mcq-explain-choices": 1,
     "MCQ-BAR-00280.mcq-concept": 1,
-    "MCQ-BAR-00280.mcq-steps": 1
+    "MCQ-BAR-00280.mcq-steps": 2
   }
 }

@@ -3,45 +3,45 @@
   "hash": "fa2fd75691c2",
   "answers": [
     {
-      "id": "TBS-AUD-00035.tbs-concept.v1",
+      "id": "TBS-AUD-00035.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The accounting for a claim depends on how likely a loss is, and the lawyer's response is the auditor's key corroboration of management's view.\n\n- **Probable and estimable.** Accrue and disclose. In a range with no better estimate, accrue the minimum.\n- **Reasonably possible.** Disclose, with no accrual.\n- **Remote.** Neither accrue nor disclose.\n- **Unasserted claim.** If assertion is probable, the same likelihood tests apply.\n- **Timing.** What matters is whether the underlying event happened by year-end, not when suit was filed.\n\nFor Coldbrook, weigh counsel's wording matter by matter and watch for matters the schedule omits. See [Reading the Lawyer's Evaluation](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#reading-the-lawyers-evaluation).",
+      "text": "A lawsuit is a loss that may or may not happen, so the accounting follows how likely the loss is. The auditor cannot take management's word for that. Management is close to the matter and has reasons to be hopeful, so the lawyer's reply, sent directly to the auditor, is the main corroboration.\n\n- **Probable, and the amount can be estimated.** Accrue the loss and disclose the matter. If the estimate is a range and no amount in it is better than another, accrue the minimum and disclose the possible additional loss.\n- **Reasonably possible.** Disclose the matter and the possible loss, with no accrual.\n- **Remote.** Generally, neither accrue nor disclose.\n- **Unasserted claim.** First ask whether it is probable that someone will make the claim. If so, apply the same three levels. If not, nothing is recorded or disclosed.\n- **Which year.** The event that caused the claim decides the period, not the date the suit was filed.\n\nReading the lawyer's words takes care. Only a clear statement that no liability will result supports treating a loss as remote. A reassuring phrase about the company's defenses may not say how likely a loss is. When the evaluation is unclear, the auditor asks the lawyer to clarify it.\n\nThe list of matters has to be complete as well. Legal expense accounts often name a lawyer or a dispute that management left out, and each outside lawyer consulted about a claim gets its own letter.\n\nFor Coldbrook, compare management's view with counsel's exact words for every matter, check when each underlying event happened, and compare the firms paid with the firms that replied. See [Reading the Lawyer's Evaluation](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#reading-the-lawyers-evaluation).",
       "followups": [
-        "What does a letter of audit inquiry contain?",
-        "What wording from counsel supports a remote loss?",
-        "How are unasserted claims handled?"
+        "What if a probable loss cannot be estimated?",
+        "When may a company record a gain from a lawsuit?",
+        "What if the case settles before the statements are issued?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00035.tbs-steps.v1",
+      "id": "TBS-AUD-00035.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Harlan (B2, C2).** The Response From Outside Counsel says a loss is probable, with a range in which no amount is a better estimate than another. Accrue and disclose the $400,000 minimum.\n2. **Tri-County (B3, C3).** Counsel says the action will not result in liability, so the loss is remote. No accrual or disclosure is required, and the accrual is 0.\n3. **Department of Labor (B4, C4).** A loss is only reasonably possible. Disclose the matter, with no accrual, and enter 0.\n4. **Marston (B5, C5).** The collision happened on December 18, Year 2, and counsel finds the $150,000 loss probable. Accrue $150,000 and disclose, even though suit came in January.\n5. **Fertilizer spill (B6, C6).** The insurer's records request makes a claim probable to be asserted, and the outcome is reasonably possible. Disclose with no accrual, and enter 0.\n6. **Rhodes (B2 of the second table).** \"Meritorious defenses\" does not say how likely a loss is. Ask counsel to clarify its evaluation, and document the result.\n7. **Pruitt invoices (B3).** The Legal Expense Detail shows advice on a state notice of violation that the schedule omits. Ask management, and have management prepare a letter of inquiry to Pruitt, which replies to the auditor.",
+      "text": "The first table compares management's schedule with counsel's response.\n\n1. **Harlan (B2, C2).** Counsel says that an unfavorable outcome is probable and puts the loss between $400,000 and $700,000, with no better estimate in the range. Accrue a loss and disclose the matter, at the minimum: **$400,000**. Management's $250,000 is below the range, so its accrual is short by $400,000 - $250,000 = $150,000. The further possible loss to disclose is $700,000 - $400,000 = $300,000. The $900,000 sought is only what the plaintiff asks for.\n2. **Tri-County (B3, C3).** Counsel's opinion is that the action \"will not result in any liability to the Company\". That is clear enough to treat the loss as remote, as management did. No accrual or disclosure is required: **$0**.\n3. **Department of Labor (B4, C4).** Counsel calls an unfavorable outcome reasonably possible, with a loss of $90,000 to $180,000 if the appeal fails. Disclose the matter and that range, with no accrual: **$0**. The assessment has been issued, but counsel's view of the appeal is what decides the likelihood.\n4. **Marston (B5, C5).** Management left this out of Year 2 because the suit was filed on January 12, Year 3. But the collision happened on December 18, Year 2, so the obligation arose in Year 2. Counsel says that a loss is probable and estimates it at $150,000, and the insurer has denied coverage. Accrue a loss and disclose the matter: **$150,000**.\n5. **Fertilizer spill (B6, C6).** No one has made a claim, so ask first whether one is probable. Management thinks so, the customer's insurer has asked for the incident records, and counsel agrees. The outcome is reasonably possible, not probable, so disclose the matter and its $150,000 to $300,000 range, with no accrual: **$0**.\n\nThe second table asks what the team does next.\n\n6. **Rhodes (B2).** Counsel says that Coldbrook \"will be able to assert meritorious defenses\". That means the defenses are substantial, not that they will win, and it gives no likelihood of loss. Ask counsel to clarify its evaluation, and document the result. Counsel did reply, so this is not a refusal, and management's own view is what the letter was meant to test.\n7. **Pruitt's invoices (B3).** The Legal Expense Detail shows two payments, for a notice of violation from a state agency at the Riverside facility. Neither the matter nor the firm is in management's schedule. Ask management about it, and seek direct communication with Pruitt through a letter of audit inquiry that management prepares. Whitford & Lane replied only on the matters it handles, and a representation cannot replace a lawyer's reply.",
       "followups": [
-        "How much of the Harlan range is disclosed?",
-        "Why can't a representation replace a lawyer's letter?",
-        "What if counsel cannot evaluate the Rhodes outcome?"
+        "What if counsel still cannot evaluate the Rhodes claim?",
+        "What if no one were likely to claim for the spill?",
+        "What does the omitted matter say about management's representations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00035.tbs-exhibits.v1",
+      "id": "TBS-AUD-00035.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Management's Schedule of Legal Matters.** This lists management's view of each matter, its damages sought, and what it accrued. Test those views rather than adopting them, and note event dates, especially for matters 4 and 6. The list also lets you spot what is missing.\n\n**Response From Outside Counsel.** This drives Part 1 and the Rhodes response. For each matter, read counsel's exact likelihood wording and any estimate. Note the materiality limit and date it covers.\n\n**Legal Expense Detail.** Compare each vendor and description with the schedule. This is for the question about Pruitt Environmental Law Group, so decide what those invoices suggest. Other vendors' entries matter only as a completeness check.",
+      "text": "**Management's Schedule of Legal Matters.** This is the position you are testing, not the answer.\n\n- **Dates.** For each matter, find the date of the event that caused it as well as the date of the suit. Compare the event with December 31, Year 2.\n- **Damages sought.** These are the claimant's demands. Do not use them as estimates of the loss.\n- **Evaluation and accrual.** Set management's view and its accrued amount beside what counsel says. Read the reason management gives for matter 4, and test it against the dates.\n- **Matter 6.** The details are here rather than in counsel's reply. Separate two likelihoods: that a claim will be made, and that Coldbrook would lose.\n\n**Response From Outside Counsel.** This decides the first table and the question on Rhodes. For each matter, look for two things.\n\n- **The likelihood.** Copy counsel's exact words and match them to probable, reasonably possible, or remote. The replies on matters 2 and 5 both sound favorable, so compare what each one actually says about liability.\n- **The estimate.** Note whether it is one amount or a range, and whether counsel prefers any amount within the range.\n- **Matter 4.** Counsel adds two facts, about fault and about insurance. Decide what each one does to the loss.\n- **The first and last paragraphs.** The first tells you which matters the reply covers and as of when. The last is the usual statement about unasserted claims and changes no response.\n\n**Legal Expense Detail.** This is for the question on Pruitt. Read it as a check on whether the schedule is complete.\n\n- **Vendors.** Compare each law firm paid with the firm that replied.\n- **Descriptions.** Ask whether each one points to a claim or assessment that the schedule names.\n- **What to ignore.** The dollar amounts paid change no response. They are fees, not estimates of a loss.",
       "followups": [
-        "How do auditors search for unlisted claims?",
-        "What limits can a lawyer place on a response?",
-        "When must management's accrual be challenged?"
+        "Which other procedures reveal unlisted legal matters?",
+        "Why isn't a lawyer asked to list unasserted claims?",
+        "Who prepares and who sends the inquiry letter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00035.tbs-concept": 1,
-    "TBS-AUD-00035.tbs-steps": 1,
-    "TBS-AUD-00035.tbs-exhibits": 1
+    "TBS-AUD-00035.tbs-concept": 2,
+    "TBS-AUD-00035.tbs-steps": 2,
+    "TBS-AUD-00035.tbs-exhibits": 2
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00474.mcq-concept.v2",
+      "id": "MCQ-BAR-00474.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When an integrated business is sold from a reporting unit, it takes goodwill in proportion to relative fair values. That goodwill reduces the gain.\n\nThe goodwill left behind is then tested: the retained unit's carrying amount, including goodwill, against its fair value, with the loss capped at goodwill.\n\nHere 40% of goodwill goes with the sale. The $600,000 left produces a $300,000 loss. See [Disposal of Part of a Reporting Unit](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#disposal-of-part-of-a-reporting-unit).",
+      "text": "This question combines two rules: allocating goodwill to a business sold from a reporting unit, and testing the goodwill that stays behind.\n\n**The sale.** When a business that was integrated into a reporting unit is sold, part of the unit's goodwill goes with it, based on the relative fair values of the business sold and the part kept. That goodwill is part of the carrying amount disposed of, so it reduces the gain.\n\n**The test.** The goodwill left with the unit is then tested for impairment with the single-step test: the retained unit's carrying amount, including goodwill, against its fair value, with the loss capped at goodwill.\n\n| Step | Computation | Result |\n|---|---|---:|\n| Business's share of fair value | $2,000,000 ÷ ($2,000,000 + $3,000,000) | 40% |\n| Goodwill sold | 40% × $1,000,000 | $400,000 |\n| Gain on sale | $2,000,000 - $1,500,000 - $400,000 | $100,000 |\n| Goodwill kept | $1,000,000 - $400,000 | $600,000 |\n| Retained unit's carrying amount | $2,700,000 + $600,000 | $3,300,000 |\n| Impairment loss | $3,300,000 - $3,000,000, below the $600,000 cap | $300,000 |\n\n```journal\nJun 30, Year 2\nDr. Cash[a] 2,000,000\nCr. Net Assets of Business Sold[a] 1,500,000\nCr. Goodwill[a] 400,000\nCr. Gain on Disposal[g] 100,000\n```\n\n```journal\nDr. Goodwill Impairment Loss[lo] 300,000\nCr. Goodwill[a] 300,000\n```\n\nGoodwill ends at $300,000. See [Disposal of Part of a Reporting Unit](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#disposal-of-part-of-a-reporting-unit).",
       "followups": [
         "Would selling a warehouse instead change the allocation?",
         "How would Bear disclose these goodwill changes?",
         "Where do the gain and the loss appear?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00474.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00474.mcq-explain-choices": 1,
-    "MCQ-BAR-00474.mcq-concept": 2,
+    "MCQ-BAR-00474.mcq-concept": 3,
     "MCQ-BAR-00474.mcq-steps": 1
   }
 }

@@ -3,45 +3,45 @@
   "hash": "24805a6b8c31",
   "answers": [
     {
-      "id": "MCQ-REG-01322.mcq-explain-choices.v3",
+      "id": "MCQ-REG-01322.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $12,600. Under §527(f), a §501(c) organization that spends on campaigns is taxed at 21% on the lesser of that spending or its net investment income.\n\n**$0.** Keeping its exemption does not avoid the tax. A union may campaign if that is not its primary activity, but the spending is taxed.\n\n**$10,500.** This omits the $10,000 of capital gains: 21% × ($30,000 + $25,000 - $5,000) = $10,500. Gains are investment income.\n\n**$12,600.** This is the answer. Net investment income is $60,000 and political spending is $80,000. The lesser is taxed: 21% × $60,000 = $12,600.\n\n**$16,800.** This taxes the $80,000 of political spending, the larger amount.",
+      "text": "The answer is $12,600. Under §527(f), a §501(c) organization that spends money on political campaigns includes in income the lesser of its political expenditures or its net investment income, and that amount is taxed at 21%.\n\n**$0.** This treats the political spending as untaxed because the union keeps its exemption. Keeping the exemption and owing the §527(f) tax go together: a labor union may spend on campaigns as long as that is not its primary activity, but the spending brings the tax.\n\n**$10,500.** This leaves out the $10,000 of net capital gains: 21% × ($30,000 + $25,000 - $5,000) = 21% × $50,000. Net investment income includes gains on sales of investments, so it is $60,000.\n\n**$12,600.** This is the answer. Net investment income is $60,000, political expenditures are $80,000, and the lesser, $60,000, is taxed at 21%.\n\n**$16,800.** This taxes the political expenditures: 21% × $80,000. The amount included in income is the lesser of the two amounts, and net investment income is the smaller one here.\n\n| Item | Amount |\n|---|---:|\n| Interest | $30,000 |\n| Dividends | 25,000 |\n| Net capital gains | 10,000 |\n| Investment expenses | (5,000) |\n| Net investment income | $60,000 |\n| Political expenditures ($50,000 + $30,000) | $80,000 |\n| Lesser amount | $60,000 |\n| Tax at 21% | $12,600 |\n\nThe $40,000 of lobbying is not a political expenditure, and the $2,400,000 of dues is not investment income, so neither enters the computation.",
       "followups": [
         "What if the union's political spending were only $40,000?",
         "Could a §501(c)(3) charity run these advertisements?",
         "Why doesn't lobbying count as a political expenditure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01322.mcq-concept.v3",
+      "id": "MCQ-REG-01322.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A §527 political organization pays tax on its investment income. Without §527(f), a union or social welfare group could avoid that tax by paying for campaigns from its own untaxed investment income.\n\nSo a §501(c) organization other than a charity includes in income the lesser of its political expenditures or its net investment income, taxed at 21%. It keeps its exemption if campaigning is not its primary activity. Lobbying on legislation and membership dues stay out of the computation.\n\nHere the candidate ads and mailings total $80,000, more than the $60,000 of net investment income.\n\nSee [Political spending by other exempt organizations](/reg/taxation-of-entities/tax-exempt-organizations#political-spending-by-other-exempt-organizations).",
+      "text": "This question tests the §527(f) tax on political spending by exempt organizations other than charities. The idea: a §527 political organization pays tax on its investment income. If a union or social welfare group could pay for campaigns out of its own untaxed investment income, it would avoid the tax a §527 organization pays on the same income. Section 527(f) closes that gap.\n\nThe rule: a §501(c) organization other than a charity, such as a §501(c)(4) social welfare organization, a §501(c)(5) labor union, or a §501(c)(6) business league, may spend money supporting or opposing candidates without losing its exemption, as long as that is not its primary activity. It includes in income the lesser of those political expenditures or its net investment income for the year, taxed at the highest corporate rate, 21%. Lobbying for or against legislation is not a political expenditure.\n\nApplied to the union: the advertisements and mailings supporting candidates are political expenditures of $80,000; the lobbying is not. Net investment income is $30,000 + $25,000 + $10,000 - $5,000 = $60,000; dues are not investment income. The lesser, $60,000, is taxed at 21%, for $12,600, and the union keeps its exemption.\n\nSee [Political spending by other exempt organizations](/reg/taxation-of-entities/tax-exempt-organizations#political-spending-by-other-exempt-organizations).",
       "followups": [
         "Would the union lose its exemption if politics became primary?",
         "How is a §527 organization's own investment income taxed?",
         "Does the union owe tax on its membership dues?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01322.mcq-steps.v2",
+      "id": "MCQ-REG-01322.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Identify the political expenditures.** Advertisements and mailings supporting candidates: $50,000 + $30,000 = $80,000. Lobbying for a bill is not included.\n2. **Compute net investment income.** Interest, dividends, and net capital gains, less the expenses of producing them: $30,000 + $25,000 + $10,000 - $5,000 = $60,000. Dues are not investment income.\n3. **Take the lesser.** The lesser of $80,000 and $60,000 is $60,000.\n4. **Apply the 21% rate.** 21% × $60,000 = $12,600.\n\nThe union's §527(f) tax is $12,600. On the exam, compute both amounts before choosing, and strike lobbying and dues before you add anything.",
+      "text": "1. **Political expenditures.** The advertisements and mailings support candidates: $50,000 + $30,000 = $80,000.\n2. **Lobbying.** The $40,000 was spent on a bill, not on an election, so it is not a political expenditure.\n3. **Net investment income.** Take interest, dividends, and gains, less the cost of earning them: $30,000 + $25,000 + $10,000 - $5,000 = $60,000.\n4. **Dues.** The $2,400,000 comes from members, not from investments, so it stays out.\n5. **Taxable amount.** Section 527(f) taxes the lesser of the two totals. Its aim is to keep untaxed investment income from paying for campaigns, so it never reaches more than that income: $60,000.\n6. **Tax.** 21% × $60,000 = **$12,600**. The union keeps its exemption, because politics is not its primary activity.\n\nThe most common slip is to tax the political spending itself, which gives $16,800. Leaving the capital gains out of investment income gives $10,500.",
       "followups": [
-        "What if net investment income exceeded the political spending?",
+        "What if net investment income were $90,000?",
         "Would a §501(c)(6) business league compute it the same way?",
-        "Would the answer change if lobbying were $100,000?"
+        "What if a §501(c)(3) charity ran these advertisements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-01322.mcq-explain-choices": 3,
-    "MCQ-REG-01322.mcq-concept": 3,
-    "MCQ-REG-01322.mcq-steps": 2
+    "MCQ-REG-01322.mcq-explain-choices": 4,
+    "MCQ-REG-01322.mcq-concept": 4,
+    "MCQ-REG-01322.mcq-steps": 3
   }
 }

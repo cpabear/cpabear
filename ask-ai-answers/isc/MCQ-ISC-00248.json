@@ -3,33 +3,33 @@
   "hash": "e73880f6e037",
   "answers": [
     {
-      "id": "MCQ-ISC-00248.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00248.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to reconcile its record count and amount total to Invoices. An inner join silently drops unmatched rows, so only comparing with the source reveals one.\n\n**Reconcile its record count and amount total to Invoices.** This is the answer. The join returns 7 rows totaling $127,500, but Invoices has 8 rows totaling $131,500. The gap is invoice 5007, billed to a customer not in Customers.\n\n**Scan the result for invoices with a NULL customer name.** That works for a left join, which keeps unmatched invoices with a NULL name. An inner join leaves the row out entirely, so there is nothing to find.\n\n**Run the query a second time and compare the two results.** The second run drops the same invoice. Matching results show consistency, not completeness.\n\n**Confirm that each customer name in the result is in Customers.** Every name came from Customers, so this always passes. The problem is a missing row, not a wrong one.",
+      "text": "The answer is to reconcile its record count and amount total to Invoices. An inner join drops an unmatched row without any warning, and only a comparison with the source shows that something is gone.\n\n**Reconcile its record count and amount total to Invoices.** This is the answer. The inner join returns seven rows totaling $127,500, while Invoices holds eight rows totaling $131,500. The gap of one row and $4,000 points straight to invoice 5007, billed to customer 199, who has no row in Customers.\n\n**Scan the result for invoices with a NULL customer name.** This would work for a left join, which keeps every invoice and shows a NULL name where no customer matches. An inner join does not show the orphan with a NULL; it leaves the row out, so there is nothing to scan for.\n\n**Run the query a second time and compare the two results.** The second run drops invoice 5007 exactly as the first did. Two identical results show that the query is consistent, not that it is complete.\n\n**Confirm that each customer name in the result is in Customers.** Every name in the result came from Customers through the join, so this check always passes. It tests the rows that are there, and the problem is a row that is not.\n\nThe stem's remark that the query runs without an error is part of the lesson: a join that silently drops rows never raises one. Once the reconciliation shows the gap, a left join from Invoices with `WHERE c.CustomerID IS NULL` identifies the missing invoice.",
       "followups": [
         "How do I write the left join that finds invoice 5007?",
         "Why is invoice 5007 the one most worth investigating?",
         "Would a referential integrity constraint have prevented this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00248.mcq-concept.v2",
+      "id": "MCQ-ISC-00248.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An inner join returns only rows that match in both tables. An unmatched row is not flagged or shown with blanks. It is simply gone, so reading the output cannot reveal it: every row you see looks fine.\n\nThe control is to **reconcile the record count and control total** to the source, here the Invoices table. The result is one invoice and $4,000 short. That is invoice 5007, billed to customer 199, who has no master record. It deserves investigating: a receivable from a customer the system does not know.\n\nSee [Inner Joins](/isc/data-management/sql-joins-and-query-review#inner-joins).",
+      "text": "This question tests why the result of an inner join has to be reconciled to its source.\n\nAn inner join returns only rows that match in both tables. A row with no partner is not flagged, shown with blanks, or reported as an error; it is simply not there. That makes it a completeness problem you cannot find by reading the output, because every row you can see is a good row.\n\nThe control the chapter teaches is to **reconcile the record count and control total** of the result to an independent source, here the Invoices table itself:\n\n| | Rows | Amount total |\n|---|---:|---:|\n| Invoices table | 8 | $131,500 |\n| Inner join result | 7 | $127,500 |\n| Difference | 1 | $4,000 |\n\nThe difference is invoice 5007, billed to customer 199, who has no master record because the database is not enforcing referential integrity. The missing invoice is exactly the one most worth investigating: a receivable from a customer the system does not know.\n\nThe other three procedures look only at the rows the query returned, or repeat the same query, so none of them can reveal a row the join removed. That is why reconciling the count and total to Invoices is the best procedure. See [Inner Joins](/isc/data-management/sql-joins-and-query-review#inner-joins).",
       "followups": [
         "What independent sources can a control total be reconciled to?",
         "Can an inner join ever add rows instead of dropping them?",
         "Why does the database accept an invoice for customer 199?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00248.mcq-explain-choices": 2,
-    "MCQ-ISC-00248.mcq-concept": 2,
+    "MCQ-ISC-00248.mcq-explain-choices": 3,
+    "MCQ-ISC-00248.mcq-concept": 3,
     "MCQ-ISC-00248.mcq-remember": 1
   }
 }

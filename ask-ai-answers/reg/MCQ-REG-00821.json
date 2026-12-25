@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00821.mcq-concept.v2",
+      "id": "MCQ-REG-00821.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A partnership owes no income tax, so the late-filing penalty is a flat charge for each partner for each month.\n\n- Form 1065 is due the 15th day of the 3rd month after year end (March 15 for a calendar year). Form 7004 extends it six months.\n- The charge applies for each **month or part of a month** late, up to 12.\n- It counts everyone who was a **partner at any time during the year**.\n- Only **reasonable cause** excuses it.\n\nThe base amount in the statute is indexed; this question gives $250. Here there are five partners and three months. See [Small returns, due dates, and late filing](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#small-returns-due-dates-and-late-filing).",
+      "text": "This question tests the penalty for filing a partnership return late.\n\nIn plain English, a partnership pays no income tax, so a penalty based on tax due would be zero. Instead, the penalty is a flat charge per owner per month: the more owners and the longer the delay, the larger it gets.\n\nThe rules, as the chapter states them:\n\n- Form 1065 is due on the 15th day of the 3rd month after the tax year ends: **March 15** for a calendar year. Form 7004 extends it by six months.\n- The penalty applies for each **month or part of a month** the failure continues, up to 12 months.\n- It is multiplied by the number of persons who were **partners at any time during the year**.\n- The base amount, $195 per person per month in the statute, is indexed for inflation; this question gives $250.\n- It applies even though the entity owes no tax, and only **reasonable cause** excuses it.\n\n| Factor | Grizzly |\n|---|---|\n| Due date | March 15, 2027 |\n| Filed | May 20, 2027, no extension |\n| Months late | March 16 to May 20: 2 full months and part of a third = 3 |\n| Partners counted | 4 at January 1 + 1 admitted July 1 = 5 |\n| Penalty | 5 × 3 × $250 = $3,750 |\n\nThe same structure applies to an S corporation, counting shareholders instead of partners. See [Small returns, due dates, and late filing](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#small-returns-due-dates-and-late-filing).",
       "followups": [
         "Is the $250 a month fixed by statute?",
         "What if a partner had left the firm in March?",
         "Does filing an incomplete return trigger the penalty too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00821.mcq-steps.v2",
+      "id": "MCQ-REG-00821.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the due date.** March 15, 2027, with no extension.\n2. **Count the months.** Filing on May 20 is two full months and part of a third: 3.\n3. **Count the partners.** Four plus one admitted July 1: 5.\n4. **Multiply.** 5 × 3 × $250 = **$3,750**.",
+      "text": "1. **Find the due date.** A calendar-year Form 1065 is due March 15, so the 2026 return was due March 15, 2027. No extension was requested.\n2. **Count the months late.** March 16 to April 15 is one month, April 16 to May 15 is a second, and May 16 to May 20 is part of a third. Each part of a month counts as a month: 3 months.\n3. **Count the partners.** Four on January 1, plus the fifth admitted July 1. Anyone who was a partner at any time during the year counts: 5.\n4. **Check for an excuse.** No reasonable cause, so the penalty applies. Owing no tax does not matter.\n5. **Multiply.** 5 partners × 3 months × $250 = $3,750.\n\nThe answer is $3,750. On the exam, round any partial month up to a full month, and count every partner who was in the partnership at any point in the year, not only those at the start or end.",
       "followups": [
         "What if the return had been filed on May 15?",
         "What would the penalty be at 14 months late?",
         "How do I count months from an extended due date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00821.mcq-explain-choices": 1,
-    "MCQ-REG-00821.mcq-concept": 2,
-    "MCQ-REG-00821.mcq-steps": 2
+    "MCQ-REG-00821.mcq-concept": 3,
+    "MCQ-REG-00821.mcq-steps": 3
   }
 }

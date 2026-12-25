@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00745.mcq-concept.v3",
+      "id": "MCQ-TCP-00745.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "For an individual, the gain on a building that reflects straight-line depreciation is **unrecaptured §1250 gain**, taxed at up to 25%. On an installment sale, the first payments carry it (Reg. §1.453-12). Only after it is used up is gain taxed at 0%, 15%, or 20%. Each year it is still limited by that year's net §1231 gain and any lookback.\n\nHere the layer is $120,000 and half of each payment is gain. 2025 uses $50,000, so $70,000 of 2026's $100,000 gain is 25% gain. See [Unrecaptured §1250 Gain Comes Out First](/tcp/property-transactions/how-to-review-asset-disposition-schedules#unrecaptured-1250-gain-comes-out-first).",
+      "text": "This question tests how unrecaptured §1250 gain is spread over an installment sale.\n\nFor an individual, the part of a building's gain that reflects straight-line depreciation is unrecaptured §1250 gain, taxed at up to 25%. On an installment sale, the question is which payments carry it, and the regulations (Reg. §1.453-12) answer: the first ones. Each year's installment gain is unrecaptured §1250 gain until the whole amount computed for the sale has been reported, and only then is gain taxed at 0%, 15%, or 20%.\n\n| Year | Principal | Gain at 50% | Up to 25% | Lower rates |\n|---|---:|---:|---:|---:|\n| 2025 | $100,000 | $50,000 | $50,000 | $0 |\n| 2026 | 200,000 | 100,000 | 70,000 | 30,000 |\n| 2027 | 300,000 | 150,000 | 0 | 150,000 |\n| Total | $600,000 | $300,000 | $120,000 | $180,000 |\n\nThe gross profit percentage is $300,000 ÷ $600,000 = 50%, and the 25% layer is the $120,000 of depreciation, less than the $300,000 gain. Form 6252 shows the gain but not the layer, so the reviewer carries the remaining 25% gain from year to year in the workpapers. Each year the 25% gain is still limited to that year's net §1231 gain and reduced first by any lookback, and Emerson has neither issue.\n\nAfter 2025, $70,000 of the layer remains, and 2026's $100,000 gain uses it up. The answer is $70,000. See [Unrecaptured §1250 Gain Comes Out First](/tcp/property-transactions/how-to-review-asset-disposition-schedules#unrecaptured-1250-gain-comes-out-first).",
       "followups": [
         "Why is a software conversion risky for the 25% layer?",
         "Would a C corporation track a 25% layer here?",
         "How does the lookback interact with installment gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00745.mcq-steps.v3",
+      "id": "MCQ-TCP-00745.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Compute gain and percentage.** $600,000 - $300,000 = $300,000, and $300,000 ÷ $600,000 = 50%.\n2. **Find the 25% layer.** The $120,000 of depreciation.\n3. **Use it in 2025.** 50% × $100,000 = $50,000, leaving $120,000 - $50,000 = $70,000.\n4. **Apply it to 2026.** 50% × $200,000 = $100,000 of gain, of which **$70,000** is unrecaptured §1250 gain.\n\nKeep a running balance of the layer.",
+      "text": "1. **Compute the gain.** $600,000 - $300,000 = $300,000. With straight-line depreciation, there is no §1250 recapture up front.\n2. **Compute the gross profit percentage.** $300,000 ÷ $600,000 = 50%.\n3. **Find the 25% layer.** Lesser of the $300,000 gain or the $120,000 of depreciation: $120,000.\n4. **Report 2025.** 50% × $100,000 = $50,000, all of it 25% gain. Layer remaining: $120,000 - $50,000 = $70,000.\n5. **Report 2026.** 50% × $200,000 = $100,000 of gain.\n6. **Apply the layer first.** The first $70,000 of the 2026 gain is unrecaptured §1250 gain; the other $100,000 - $70,000 = $30,000 is taxed at lower rates.\n7. **Check the limits.** No other §1231 transactions and no prior losses, so neither the net §1231 limit nor the lookback cuts it.\n\nAnswer: $70,000.\n\nKeep a running balance of the 25% layer, year by year, the way the reviewer's workpapers do. Each year's question is how much of the layer is left.",
       "followups": [
         "What if the 2026 payment had been only $100,000?",
         "What if Emerson had received $250,000 in 2025?",
         "Does the interest Emerson received affect the layer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00745.mcq-explain-choices": 2,
-    "MCQ-TCP-00745.mcq-concept": 3,
-    "MCQ-TCP-00745.mcq-steps": 3
+    "MCQ-TCP-00745.mcq-concept": 4,
+    "MCQ-TCP-00745.mcq-steps": 4
   }
 }

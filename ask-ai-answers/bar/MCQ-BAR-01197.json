@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01197.mcq-concept.v2",
+      "id": "MCQ-BAR-01197.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Both kinds of transactions are recognized when **all eligibility requirements** are met. GASB lists four:\n\n| Requirement | Meaning | Mandated | Voluntary |\n|---|---|---|---|\n| Required characteristics of recipients | The recipient must have the characteristics the provider specifies | Yes | Yes |\n| Time requirements | The resources must be used in, or not before, a specified period | Yes | Yes |\n| Reimbursements | The provider pays only after allowable costs are incurred | Yes | Yes |\n| Contingencies | The provider gives only after the recipient takes a specified action | No | Yes |\n\nState-required programs are government-mandated. Grants and donations applied for are voluntary. So only the voluntary ones can have a contingency. Until it is met, there is no receivable or revenue.\n\nSee [Recognition on the Accrual Basis](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#recognition-on-the-accrual-basis).",
+      "text": "This question tests the four eligibility requirements for government-mandated and voluntary nonexchange transactions, and which one belongs to voluntary transactions alone.\n\nBoth kinds of transactions are recognized when **all eligibility requirements** are met. GASB lists four:\n\n| Requirement | Meaning | Mandated | Voluntary |\n|---|---|---|---|\n| Required characteristics of recipients | The recipient must have the characteristics the provider specifies | Yes | Yes |\n| Time requirements | The resources must be used in, or not before, a specified period | Yes | Yes |\n| Reimbursements | The provider pays only after allowable costs are incurred | Yes | Yes |\n| Contingencies | The provider gives only after the recipient takes a specified action | No | Yes |\n\nGrizzly's state-required programs are government-mandated: state law requires the county to carry them out, and the state provides the money. Its grants and donations it applies for are voluntary: given by agreement, with no legal mandate. A contingency, such as a donor's promise to give only after the county raises matching funds, can attach to the voluntary ones only.\n\nUntil a contingency is met, the recipient has no receivable and no revenue. That sets it apart from a purpose restriction, which never delays revenue and is not an eligibility requirement at all. See [Recognition on the Accrual Basis](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#recognition-on-the-accrual-basis).",
       "followups": [
         "How do I tell mandated transactions from voluntary ones?",
         "What if cash arrives before a contingency is met?",
         "What does the provider record when a contingency is met?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01197.mcq-explain-choices": 1,
-    "MCQ-BAR-01197.mcq-concept": 2,
+    "MCQ-BAR-01197.mcq-concept": 3,
     "MCQ-BAR-01197.mcq-remember": 1
   }
 }

@@ -3,45 +3,45 @@
   "hash": "d277fe0c1be8",
   "answers": [
     {
-      "id": "TBS-REG-00010.tbs-concept.v2",
+      "id": "TBS-REG-00010.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Costs paid around the start of a business are treated by what they are for.\n\n- **Organizational costs.** Costs of creating the corporation.\n- **Start-up costs.** Costs of investigating the business or getting it ready, that an operating business could deduct.\n- **First-year rule.** Each of those two types gets $5,000 up front, reduced dollar for dollar above $50,000. The rest is amortized over 180 months from the month business begins.\n- **Others.** Stock-selling costs are never deducted. Equipment is depreciated. Loan fees are amortized over the loan.\n\nSort each cost, then watch the date business began. See [Organizational and Start-Up Costs](/reg/property-transactions/determination-of-basis#organizational-and-start-up-costs).",
+      "text": "What a new company may deduct depends on what each cost was for and on the day the business began. Before that day there is no business yet, so its spending is not an ordinary business expense. The law treats it as an investment, with a small allowance up front.\n\n- **Organizational costs.** These create the legal entity, such as drafting its charter or paying the state to form it.\n- **Start-up costs.** These are for investigating the business or getting it ready to open. They must be costs that a business already operating could deduct.\n- **The first-year allowance.** Each of the two groups is totaled and treated by itself. Up to $5,000 is deducted in the year business begins, less each dollar of the group's total above $50,000. The rest is amortized over 180 months, beginning with the month business begins.\n- **Costs of selling stock.** They reduce what the stock brings in. They are never deducted or amortized, although the company needed the money to start.\n- **Costs of borrowing.** They are spread over the term of the loan, because that is how long the money is used.\n- **Equipment.** It has a life of its own and is recovered through depreciation, even if it was bought before opening.\n- **After opening.** Everyday costs are deducted when they are incurred.\n\nFor Saltmarsh, sort each cost by its purpose first, then check its date against August 1, 2026, the day it made its first sales, not the day it was incorporated. See [Organizational and Start-Up Costs](/reg/property-transactions/determination-of-basis#organizational-and-start-up-costs).",
       "followups": [
-        "When does a business begin?",
-        "Why are stock-selling costs never deducted?",
-        "What happens to loan costs if the loan is repaid early?"
+        "What happens to unamortized loan costs if the loan is repaid?",
+        "Do partnerships follow the same rules for organizational costs?",
+        "How are freight and installation on equipment treated?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00010.tbs-steps.v2",
+      "id": "TBS-REG-00010.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Legal fees (first table, B2).** Drafting the charter and bylaws is part of creating the corporation, so choose Organizational cost.\n2. **Market study and training wages (B3, B4).** The study investigates the business, and the training happens before opening. Choose Start-up cost for both.\n3. **Stock commissions (B5).** Costs of selling stock only reduce what the stock brings in. Choose Neither deductible nor amortizable.\n4. **Press and tanks (B6).** Equipment is recovered through depreciation, so choose Capitalized as part of the basis of a depreciable asset.\n5. **Loan fees (B7).** They pay for borrowing money, so choose Loan cost, amortized over the term of the loan.\n6. **Radio advertising (B8).** It was paid after business began on August 1. Choose Deductible as an ordinary business expense when incurred.\n7. **Organizational deduction (second table, B2).** Add the legal, filing, and accounting fees for organizing: $4,500 + $810 + $1,850 = $7,160. Deduct $5,000 now. Amortize the other $2,160 over 180 months from August, when business began: $2,160 ÷ 180 × 5 = $60. The total is $5,060.\n8. **Start-up deduction (B3).** Add the market study, rent, training wages, and opening advertising: $8,900 + $16,800 + $18,800 + $6,400 = $50,900. The $5,000 allowance drops by the $900 above $50,000, to $4,100. The other $46,800 ÷ 180 is $260 a month, or $1,300 for five months. The total is $5,400.\n9. **Loan cost amortization (B4).** Spread the $9,000 over the 60-month loan, which is $150 a month. September through December gives $600.\n10. **2027 start-up deduction (B5).** The first-year allowance is gone, so only amortization remains. A full year is $260 × 12 = $3,120.",
+      "text": "1. **Legal fees (first table, B2).** The articles and bylaws create the corporation itself: **Organizational cost**.\n2. **Market study (B3).** It investigates whether the business is worth starting: **Start-up cost**.\n3. **Training wages (B4).** Wages are normally deductible, but these were paid in July, before the August 1 opening: **Start-up cost**.\n4. **Stock commissions (B5).** Raising capital is not organizing the entity. The commissions only reduce the proceeds of the stock: **Neither deductible nor amortizable**.\n5. **Press and tanks (B6).** An operating business could not deduct equipment as an expense, so it cannot be a start-up cost: **Capitalized as part of the basis of a depreciable asset**.\n6. **Loan fees (B7).** They paid for borrowing: **Loan cost, amortized over the term of the loan**.\n7. **October advertising (B8).** Saltmarsh was open by then: **Deductible as an ordinary business expense when incurred**. The July advertising for the grand opening is different, because it came before the business began.\n8. **Organizational deduction (second table, B2).** Add the three costs of forming the corporation from the ledger: $4,500 + $810 + $1,850 = $7,160. That is under $50,000, so deduct $5,000. Amortize the other $2,160 from August, the month business began, for 5 months: $2,160 ÷ 180 × 5 = $60. The total is $5,000 + $60 = **$5,060**.\n9. **Start-up deduction (B3).** Add the market study, the rent and utilities before opening, the training wages, and the opening advertising: $8,900 + $16,800 + $18,800 + $6,400 = $50,900. That is $900 above $50,000, so the allowance is $5,000 - $900 = $4,100. The rest is $50,900 - $4,100 = $46,800, or $46,800 ÷ 180 = $260 a month. Five months give $1,300, for a total of $4,100 + $1,300 = **$5,400**.\n10. **Loan amortization (B4).** The loan runs 60 months from September 1: $9,000 ÷ 60 = $150 a month. September through December is 4 months: $150 × 4 = **$600**. Using 180 months would treat the fees as start-up costs.\n11. **2027 start-up deduction (B5).** The allowance is only for the year business begins, so 2027 has a full year of amortization and nothing else: $260 × 12 = **$3,120**.",
       "followups": [
-        "Why is the press not a start-up cost?",
-        "What if start-up costs had been more than $55,000?",
-        "What if Saltmarsh had begun business in December instead?"
+        "What if start-up costs had totaled $56,000?",
+        "What if Saltmarsh had begun business on December 1?",
+        "How would loan fees be treated if the loan ran 10 years?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00010.tbs-exhibits.v2",
+      "id": "TBS-REG-00010.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Company Facts.** The date business began splits pre-opening from operating costs and starts amortization. The default rules apply, so both the first-year deduction and amortization are available in the second table. The incorporation date changes no answer.\n\n**Cost Ledger (Excerpt).** This feeds both tables. For each entry, check its date and purpose: creating the corporation, getting the business ready, selling stock, buying equipment, borrowing, or running the business. The first table asks about only some entries, but the totals in the second also need others that belong in the same groups.",
+      "text": "**Company Facts.** This gives the date and the rules that everything else depends on.\n\n- **When business began.** Compare every date in the ledger with it. It separates costs of getting ready from costs of running the business, and amortization is counted from its month.\n- **The incorporation date.** It is not the date business began. Do not count months from it.\n- **The default rules.** Saltmarsh made no election to capitalize, so both the first-year deduction and the amortization are available in the second table.\n\n**Cost Ledger (Excerpt).** This feeds both tables. The first table asks about seven entries, but the second needs others too, so sort the whole ledger.\n\n- **February and March entries.** For each, ask whether it paid for creating the corporation itself. Total the ones that did.\n- **April commissions.** Decide whether raising money from shareholders is part of organizing the corporation, or something else.\n- **May through July entries.** Ask whether each one investigated the business or got it ready, and whether an operating business could have deducted it. Total the ones that pass, then compare the total with $50,000 before you take the allowance.\n- **August 1 equipment.** Ask what kind of cost it is, not only when it was bought.\n- **September loan fees.** Note the purpose, the term of the loan, and the month it began. You need the last two for the amortization row.\n- **October advertising.** Set its date beside the opening date, and do not mix it up with the advertising in July.",
       "followups": [
-        "What are organizational costs?",
-        "What counts as a start-up cost?",
-        "Over how long are loan fees amortized?"
+        "What kinds of costs help organize a corporation?",
+        "At what total does the $5,000 allowance disappear?",
+        "Are market research costs deductible once a business is open?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00010.tbs-concept": 2,
-    "TBS-REG-00010.tbs-steps": 2,
-    "TBS-REG-00010.tbs-exhibits": 2
+    "TBS-REG-00010.tbs-concept": 3,
+    "TBS-REG-00010.tbs-steps": 3,
+    "TBS-REG-00010.tbs-exhibits": 3
   }
 }

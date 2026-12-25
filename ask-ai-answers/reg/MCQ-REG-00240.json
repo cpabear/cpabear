@@ -3,33 +3,33 @@
   "hash": "31ab9b28f56a",
   "answers": [
     {
-      "id": "MCQ-REG-00240.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00240.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Grizzly breached the implied warranty of title. Every seller warrants good title and a rightful transfer, and Grizzly, having bought from a thief, had no title to pass.\n\n**Grizzly made no warranty of title, because the sale was \"as is.\"** \"As is\" does not reach title. That takes specific language or circumstances showing the seller claims no full title, such as a sheriff's sale.\n\n**Grizzly breached the implied warranty of title.** This is the answer. Polar could reclaim the generator, and Kodiak's remedy is against Grizzly.\n\n**Grizzly made no warranty of title, because it did not know of the theft.** The warranty does not depend on what the seller knew.\n\n**Grizzly made no warranty of title, because it does not deal in generators.** Every sale carries it. Only the infringement warranty is limited to merchants.",
+      "text": "The answer is that Grizzly breached the implied warranty of title. In every sale, the seller warrants that it has good title and that the transfer is rightful. Grizzly bought the generator from a thief, so it had no title to pass.\n\n**Grizzly made no warranty of title, because the sale was \"as is.\"** \"As is\" disclaims the implied warranties of quality, merchantability and fitness. The warranty of title can be disclaimed only by specific language or by circumstances that show the seller does not claim full title, such as a sheriff's sale.\n\n**Grizzly breached the implied warranty of title.** This is the answer. A thief has no title, so Grizzly received none from the stranger and could pass none to Kodiak, which is why Polar could reclaim the generator. Kodiak's remedy is against Grizzly.\n\n**Grizzly made no warranty of title, because it did not know of the theft.** The warranty does not depend on what the seller knew. A seller who sells in good faith without title still breaches it.\n\n**Grizzly made no warranty of title, because it does not deal in generators.** Grizzly is a software company, so it is not a merchant in generators. But only the warranty against infringement is limited to merchant sellers. The warranty of title arises in every sale.\n\nThe $6,000 price plays no part in the answer.",
       "followups": [
         "What wording would disclaim the warranty of title?",
         "What does the warranty against infringement cover?",
         "Would Polar's claim win against a good-faith buyer from a dealer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00240.mcq-concept.v2",
+      "id": "MCQ-REG-00240.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The warranty of title is the seller's promise that the goods are really theirs to sell. Every seller, merchant or not, warrants good title, a rightful transfer, and freedom from liens or claims unknown to the buyer. A merchant also warrants no infringement.\n\n| Warranty | Who gives it | Disclaimed by \"as is\"? |\n|---|---|---|\n| Title | Every seller | No |\n| Merchantability | Merchants who deal in goods of the kind | Yes |\n| Fitness for a particular purpose | Any seller | Yes |\n\nA thief has no title, so none reached Grizzly or Kodiak, whatever Grizzly's good faith. See [Implied Warranty of Title](/reg/business-law/sales-article-of-the-ucc#implied-warranty-of-title).",
+      "text": "This question tests the implied warranty of title, the most basic promise a seller makes: that the thing is really its to sell.\n\nIn every sale, merchant or not, the seller warrants three things:\n\n- It has **good title**.\n- The transfer is **rightful**.\n- The goods are free of **liens or claims** the buyer does not know about.\n\nA merchant seller also warrants that the goods do not infringe a third party's patent, trademark, or copyright.\n\nThe warranty is hard to disclaim. General language such as \"as is\" disclaims only the implied warranties of quality, merchantability and fitness. The warranty of title can be disclaimed only by specific language or by circumstances that tell the buyer the seller does not claim full title, such as a sheriff's sale.\n\n| Warranty | Who gives it | Disclaimed by \"as is\"? |\n|---|---|---|\n| Title | Every seller | No |\n| Merchantability | Merchants who deal in goods of the kind | Yes |\n| Fitness for a particular purpose | Any seller | Yes |\n\nApply it: the generator was stolen from Polar, a thief has no title, and so Grizzly got none and passed none. Polar reclaimed the generator, and Kodiak lost what it paid for. Grizzly's good faith, its status as a software company, and the \"as is\" clause do not matter. Grizzly breached the warranty of title. See [Implied Warranty of Title](/reg/business-law/sales-article-of-the-ucc#implied-warranty-of-title).",
       "followups": [
         "What if the generator had an undisclosed bank lien instead?",
         "Do non-merchant sellers warrant against infringement?",
         "Does a sheriff's sale carry a warranty of title?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00240.mcq-explain-choices": 2,
-    "MCQ-REG-00240.mcq-concept": 2,
+    "MCQ-REG-00240.mcq-explain-choices": 3,
+    "MCQ-REG-00240.mcq-concept": 3,
     "MCQ-REG-00240.mcq-remember": 1
   }
 }

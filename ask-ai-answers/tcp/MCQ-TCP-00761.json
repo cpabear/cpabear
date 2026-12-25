@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00761.mcq-steps.v2",
+      "id": "MCQ-TCP-00761.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Set Blair's starting basis.** Inherited: FMV at death, $40,000. Her father's cost and depreciation drop out.\n2. **Subtract her depreciation.** $40,000 - $8,000 = $32,000.\n3. **Compute the gain.** $45,000 - $32,000 = $13,000.\n4. **Find the depreciation subject to recapture.** Only what Blair claimed after the death: $8,000.\n5. **Apply the §1245 limit.** Lesser of the $13,000 gain or $8,000: $8,000 of ordinary income.\n6. **The rest.** $13,000 - $8,000 = $5,000 of §1231 gain.\n\nAnswer: $8,000.\n\nFor inherited property, start the depreciation history at the date of death. For gifted property, start it when the donor placed the asset in service.",
+      "text": "1. **Starting basis.** Blair inherited the forklift, so her basis is its FMV at her father's death, $40,000. His $70,000 cost and his zero basis stay out.\n2. **Her father's depreciation.** A transfer at death triggers no recapture and wipes out his $70,000 of depreciation. Only Blair's own can be recaptured.\n3. **Adjusted basis.** $40,000 - $8,000 = $32,000.\n4. **Gain.** $45,000 - $32,000 = $13,000.\n5. **Recapture.** The lesser of the $13,000 gain and her $8,000 of depreciation: **$8,000** of ordinary income.\n6. **The rest.** $13,000 - $8,000 = $5,000 is §1231 gain, the rise above the value she inherited.\n\nThe most common slip is to count her father's depreciation too, which makes the whole $13,000 ordinary. Carrying over his zero basis, as if the forklift were a gift, gives $45,000. Answering $0 assumes that inherited property is never subject to recapture.",
       "followups": [
         "What if Blair's own depreciation had been $20,000?",
         "Where is the recapture computed on Form 4797?",
         "What if the value at death had been $50,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00761.mcq-explain-choices": 2,
     "MCQ-TCP-00761.mcq-concept": 2,
-    "MCQ-TCP-00761.mcq-steps": 2
+    "MCQ-TCP-00761.mcq-steps": 3
   }
 }

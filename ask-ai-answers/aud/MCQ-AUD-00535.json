@@ -3,33 +3,33 @@
   "hash": "344bc3800019",
   "answers": [
     {
-      "id": "MCQ-AUD-00535.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00535.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is reasonableness test; yes. The auditor estimates revenue from operating data, units leased times rent, and rental revenue is predictable enough to suit substantive analytics.\n\n**Ratio analysis; yes.** Ratio analysis compares ratios, such as gross margin, over time or with the industry. Here the auditor estimates the amount itself. The \"yes\" is right.\n\n**Reasonableness test; yes.** This is the answer. A reasonableness test builds an independent estimate, such as units times price. Tested lease records and fixed rents make it reliable and predictable.\n\n**Reasonableness test; no.** The procedure is right, but the second half is backward. Income statement accounts with predictable relationships suit analytics well. Balance sheet accounts often suit them less.\n\n**Regression analysis; yes.** Regression uses a statistical model linking an account to its drivers. Multiplying units by rent is a plain computation.",
+      "text": "The answer is reasonableness test; yes. The auditor builds an independent estimate of rental revenue from operating data, units leased times monthly rent, and rental revenue is an income statement account with a stable, predictable relationship, the kind that suits a substantive analytical procedure.\n\n**Ratio analysis; yes.** Ratio analysis compares ratios, such as gross margin or receivables turnover, with prior periods, budgets, or the industry. Multiplying units by rent builds an estimate of the amount itself, which is a different technique. The second half is right.\n\n**Reasonableness test; yes.** This is the answer. A reasonableness test builds an independent estimate from operating data, such as headcount times average pay or units times price, and typically gives moderate to high precision. Bear's units leased come from lease records the auditor tested, and the rents are fixed by the leases, so the relationship is plausible and predictable. That is why rental revenue suits a substantive analytical procedure.\n\n**Reasonableness test; no.** The first half is right, but the second is backward. Income statement accounts driven by predictable relationships, such as interest expense, payroll, and rental revenue, are among the best suited to substantive analytical procedures. Balance sheet accounts are the ones that often suit them less well, because they are snapshots that a few unusual transactions can move.\n\n**Regression analysis; yes.** A regression uses a statistical model of the relationship between an account and one or more drivers. Multiplying units leased by each lease's rent is a direct computation, not a statistical model.\n\nThat tenants pay by the fifth of each month is there to distract. It is about when cash comes in, and it does not change the revenue the auditor expects.",
       "followups": [
         "When would a regression be worth the extra effort?",
         "Why do balance sheet accounts suit analytics less well?",
         "What threshold would suit this rental revenue test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00535.mcq-concept.v2",
+      "id": "MCQ-AUD-00535.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Analytical procedures come in four types, from least to most precise:\n\n| Type | What the auditor does | Typical precision |\n|---|---|---|\n| Trend analysis | Compares the current balance with prior periods | Lowest |\n| Ratio analysis | Compares ratios with prior periods, budgets, or the industry | Low to moderate |\n| Reasonableness test | Builds an independent estimate from operating data | Moderate to high |\n| Regression analysis | Uses a statistical model of the account and its drivers | Highest |\n\nIf the auditor builds an estimate from \"how many times how much,\" it is a reasonableness test.\n\nAnalytics suit large volumes of transactions with predictable relationships, often income statement accounts. Balance sheet snapshots can be moved by a few unusual transactions. Bear's tested lease records and fixed rents make rental revenue a good fit.\n\nSee [Types of Analytical Procedures](/aud/audit-evidence-and-procedures/analytical-procedures#types-of-analytical-procedures).",
+      "text": "This question combines two ideas from the chapter: the types of analytical procedures, and which accounts suit a substantive analytical procedure.\n\n**Types.** The chapter ranks four types by how precise they typically are:\n\n| Type | What the auditor does | Typical precision |\n|---|---|---|\n| Trend analysis | Compares the current balance with prior periods | Lowest |\n| Ratio analysis | Compares ratios with prior periods, budgets, or the industry | Low to moderate |\n| Reasonableness test | Builds an independent estimate from operating data | Moderate to high |\n| Regression analysis | Uses a statistical model of the account and its drivers | Highest |\n\nA quick way to tell them apart is to ask what the auditor produces. An estimate of the amount, built from \"how many times how much,\" is a reasonableness test.\n\n**Suitability.** Analytical procedures work best for large volumes of transactions whose relationships are plausible and predictable over time. That is why they often suit income statement accounts, such as interest expense, payroll, and rental revenue, better than balance sheet accounts, which are snapshots that a few unusual transactions can affect.\n\nApplied to Bear: units leased each month, taken from tested lease records, times each lease's fixed monthly rent is an independent estimate of rental revenue, so the procedure is a reasonableness test. Fixed rents on one-year leases make the relationship predictable, so rental revenue is well suited. Reasonableness test; yes. See [Types of Analytical Procedures](/aud/audit-evidence-and-procedures/analytical-procedures#types-of-analytical-procedures).",
       "followups": [
         "How would a trend analysis of rental revenue compare?",
         "Why does testing the lease records matter here?",
         "Can a reasonableness test be the only substantive procedure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00535.mcq-explain-choices": 2,
-    "MCQ-AUD-00535.mcq-concept": 2,
+    "MCQ-AUD-00535.mcq-explain-choices": 3,
+    "MCQ-AUD-00535.mcq-concept": 3,
     "MCQ-AUD-00535.mcq-remember": 1
   }
 }

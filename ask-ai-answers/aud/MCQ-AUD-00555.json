@@ -3,33 +3,33 @@
   "hash": "809675959973",
   "answers": [
     {
-      "id": "MCQ-AUD-00555.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00555.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is store traffic counts, which the auditor tested, with an R² of 0.91. A regression is judged on fit, independence of the driver, and reliable data. Only this model passes all three.\n\n**Receivables from Bear's own sales ledger, with an R² of 0.97.** It fits best but is not independent. A fictitious sale raises receivables and sales together, so the model would hide it.\n\n**Store traffic counts, which the auditor tested, with an R² of 0.45.** The driver is sound, but it explains less than half the variation, so it is too imprecise.\n\n**Sales staff headcount from an untested spreadsheet, with an R² of 0.93.** The close fit is tempting, but if the data are wrong, the expectation is wrong too.\n\n**Store traffic counts, which the auditor tested, with an R² of 0.91.** This is the answer. These tested nonfinancial data explain 91% of the variation in sales.",
+      "text": "The answer is store traffic counts, which the auditor tested, with an R² of 0.91. A regression model is judged on three questions: how well it fits, whether its drivers are independent of the amount being audited, and whether the drivers' data are reliable. Only this model passes all three.\n\n**Receivables from Bear's own sales ledger, with an R² of 0.97.** This model fits best, which is what makes it tempting, but it fails independence. Receivables come from the same sales entries being audited, so a fictitious sale would raise both. The model would predict the misstatement instead of revealing it.\n\n**Store traffic counts, which the auditor tested, with an R² of 0.45.** The driver is independent and the data are reliable, but traffic explains less than half of the variation in sales in this model. A prediction that can miss by a wide margin is too imprecise to detect much.\n\n**Sales staff headcount from an untested spreadsheet, with an R² of 0.93.** The fit is close, but the driver's data are untested, and a close fit built on untested data proves nothing. An expectation is only as good as the data behind it.\n\n**Store traffic counts, which the auditor tested, with an R² of 0.91.** This is the answer. Traffic counts are nonfinancial operating data from outside the accounting records, the auditor tested them, and they explain 91% of the month-to-month variation in sales. Fit, independence, and reliability are all there.",
       "followups": [
         "Why is nonfinancial data the best kind of driver?",
         "Why does a low R² make the expectation imprecise?",
         "Could two drivers together improve the traffic model?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00555.mcq-concept.v2",
+      "id": "MCQ-AUD-00555.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Before relying on a regression, the auditor asks three questions:\n\n| Question | What a good answer looks like | What goes wrong |\n|---|---|---|\n| How well does the model fit? | A high R², the share of the variation the drivers explain | A low R² means the prediction can miss widely, too imprecise to detect much |\n| Are the drivers independent of the amount audited? | Nonfinancial operating data from outside the accounting records | A driver built from the same records moves with any misstatement |\n| Are the drivers' data reliable? | Data the auditor has tested | A close fit on untested data proves nothing |\n\nIndependence is the subtle one. A credit sale creates both revenue and a receivable, so a model built on receivables would predict a fictitious sale and show no difference. Its high fit is no comfort. Only the tested traffic counts with an R² of 0.91 pass all three.\n\nSee [Judging a Regression Model](/aud/audit-evidence-and-procedures/audit-data-analytics#judging-a-regression-model).",
+      "text": "This question tests how the auditor judges a regression model before relying on its prediction. The idea: a regression's prediction is only as good as the model behind it, so the auditor asks three questions.\n\n| Question | What a good answer looks like | What goes wrong |\n|---|---|---|\n| How well does the model fit? | A high R², the share of the variation the drivers explain | A low R² means the prediction can miss widely, too imprecise to detect much |\n| Are the drivers independent of the amount audited? | Nonfinancial operating data from outside the accounting records | A driver built from the same records moves with any misstatement |\n| Are the drivers' data reliable? | Data the auditor has tested | A close fit on untested data proves nothing |\n\nThe independence question is the subtle one. Receivables are created by recording sales on credit, so a fictitious sale raises sales and receivables together. A model of sales built on receivables would predict the fictitious sale and show no difference, which is the opposite of what a substantive analytical procedure is for. That is why the 0.97 fit is no comfort: a driver built from the same entries as the account will track it closely whether or not the account is right.\n\nApplied to Bear's four models, the receivables model fails independence, the headcount model fails reliability, and the traffic model with an R² of 0.45 fails fit. The traffic model with an R² of 0.91 passes all three, so it gives the most reliable expectation. See [Judging a Regression Model](/aud/audit-evidence-and-procedures/audit-data-analytics#judging-a-regression-model).",
       "followups": [
         "What does an R² of 0.91 mean in plain terms?",
         "What drivers did the Cub Entertainment model use?",
         "Why is regression more precise than a simple trend?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00555.mcq-explain-choices": 2,
-    "MCQ-AUD-00555.mcq-concept": 2,
+    "MCQ-AUD-00555.mcq-explain-choices": 3,
+    "MCQ-AUD-00555.mcq-concept": 3,
     "MCQ-AUD-00555.mcq-remember": 1
   }
 }

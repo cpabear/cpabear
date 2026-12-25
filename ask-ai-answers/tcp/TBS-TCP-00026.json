@@ -3,45 +3,45 @@
   "hash": "5c1670995c9d",
   "answers": [
     {
-      "id": "TBS-TCP-00026.tbs-concept.v1",
+      "id": "TBS-TCP-00026.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A trust acts as a conduit: income it distributes is generally taxed to the beneficiaries, and income it keeps is taxed to the trust.\n\n- **Accounting income.** The trust instrument decides what counts as income and what counts as principal.\n- **DNI.** Distributable net income caps the distribution deduction and what beneficiaries report. Gains kept in principal are left out.\n- **Tiers.** Required distributions of income carry out DNI first, then discretionary ones.\n- **Character.** Each beneficiary's share keeps the mix of items in DNI. Tax-exempt income stays exempt and is not deducted by the trust.\n\nCalloway has a required beneficiary, a discretionary one, and a capital gain. See [Distributable Net Income](/tcp/entity-tax-compliance/trusts#distributable-net-income).",
+      "text": "A trust is taxed as a partial conduit. Income that it pays out is taxed to the beneficiary who receives it, and income that it keeps is taxed to the trust, so that each dollar is taxed once. Three different measures of income make this work.\n\n- **Trust accounting income.** This is what belongs to the income beneficiaries. The trust instrument decides which receipts and fees go to income and which to principal. It includes tax-exempt interest, because the beneficiary is entitled to that too.\n- **Distributable net income (DNI).** This is the most that distributions can carry out to beneficiaries and the ceiling on the trust's deduction. It is close to taxable income before the distribution deduction and the exemption, but it includes tax-exempt interest net of its share of expenses. It leaves out capital gains allocated to principal, unless they are distributed or have to be.\n- **Taxable income.** The trust deducts the smaller of its distributions and DNI, less the tax-exempt income included. It never reported that income, so it gets no deduction for paying it out.\n\nWhen distributions are more than DNI, the order matters. Income that must be paid currently is the first tier and takes DNI first. Discretionary payments are the second tier and share what is left. Anything beyond DNI is a tax-free payment of principal.\n\nEach beneficiary's part of DNI contains the same mix of interest, dividends, and exempt interest as DNI itself.\n\nFor Calloway, decide which distribution is required and which is a choice, and keep income and principal apart when you read the fees and the gain. See [Distributable Net Income](/tcp/entity-tax-compliance/trusts#distributable-net-income).",
       "followups": [
-        "How does accounting income differ from taxable income?",
-        "What makes a trust complex rather than simple?",
-        "When are capital gains included in DNI?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-TCP-00026.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Accounting income (first table, B2).** Add the income receipts and charge half the trustee's fees and all the preparation fee: $34,000 + $38,000 + $18,000 - $4,000 - $2,000 = $84,000.\n2. **DNI (B3).** Taxable interest less the deductible fees is $34,000 - $8,000 = $26,000. Tax-exempt interest less its share of the fees is $18,000 - $2,000 = $16,000. Add the dividends: $26,000 + $38,000 + $16,000 = $80,000. The capital gain stays out, because it belongs to principal.\n3. **Theo's DNI (B4).** Lena's required $42,000, half of accounting income, takes DNI first, so Theo's discretionary payment gets only what is left: $80,000 - $42,000 = $38,000.\n4. **Distribution deduction (B5).** Distributions of $92,000 exceed DNI, so start with $80,000 and remove the tax-exempt $16,000: $64,000.\n5. **Taxable income (B6).** The trust has $34,000 + $38,000 + $30,000 - $8,000 - $100 exemption = $93,900. After the $64,000 deduction, it is $29,900.\n6. **Lena's character (B7, B8).** Her share is $42,000 of $80,000, or 52.5%. Qualified dividends are 52.5% × $38,000 = $19,950, and tax-exempt interest is 52.5% × $16,000 = $8,400.\n7. **Theo's taxable interest (B9).** Theo holds the other 47.5% of DNI, so apply that share to the net interest: 47.5% × $26,000 = $12,350.\n8. **Capital gain (second table, B2).** The trust is taxed, because the gain is allocated to principal, not distributed, and left out of DNI.",
-      "followups": [
-        "Why is Theo's extra principal tax-free?",
-        "How are trustee's fees allocated against tax-exempt income?",
-        "What is the 65-day election for trust distributions?"
+        "Which three conditions make a trust simple?",
+        "How does a trust deduct gifts to charity?",
+        "When must a trust file Form 1041?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00026.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Trust Instrument Excerpts.** Articles 4.1 and 4.2 show which distribution is required and which is discretionary, for the order of DNI. Articles 6.1 and 6.2 decide what is income or principal, for accounting income and the capital gain.\n\n**Fiduciary Accounting Summary.** Use the receipts and fees for accounting income, DNI, and taxable income. Note which interest is tax-exempt. Theo's distribution amount matters for the deduction. Lena's line points back to Article 4.1, so you must work it out.\n\n**Preparer's Notes.** These give the trust type, which sets the exemption, the split of deductible and nondeductible fees, and which income the deductible fees are charged against. The notes on charity and the 2027 election mean neither changes anything.",
+      "id": "TBS-TCP-00026.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Trust accounting income (first table, B2).** Articles 6.1 and 6.2 decide. Add the three kinds of income, then subtract half of the trustee's fees and all of the preparation fee: $34,000 + $38,000 + $18,000 - $4,000 - $2,000 = **$84,000**. The gain and the other $4,000 of fees belong to principal. Lena's required half is $42,000.\n2. **DNI (B3).** The Preparer's Notes charge the $8,000 of deductible fees to taxable interest: $34,000 - $8,000 = $26,000. The $2,000 of nondeductible fees reduces tax-exempt interest: $18,000 - $2,000 = $16,000. With the dividends, $26,000 + $38,000 + $16,000 = **$80,000**. The capital gain stays out. All $10,000 of fees counts here, although only $6,000 was charged to accounting income.\n3. **DNI carried out to Theo (B4).** Lena's $42,000 is required, so it takes DNI first. Theo's payment is at the trustee's discretion and gets what is left: $80,000 - $42,000 = **$38,000**. The other $12,000 of his $50,000 is tax-free principal. Sharing DNI in proportion to the payments would ignore the tiers.\n4. **Income distribution deduction (B5).** Distributions are $42,000 + $50,000 = $92,000, more than DNI, so start from $80,000. Take out the exempt interest: $80,000 - $16,000 = **$64,000**.\n5. **Trust's taxable income (B6).** Income is $34,000 + $38,000 + $30,000 = $102,000. Subtract the $8,000 of deductible fees, the $100 exemption for this complex trust, and the $64,000 deduction: **$29,900**. That is the gain less the exemption, because all of DNI went out.\n6. **Lena's qualified dividends (B7).** Her share of DNI is $42,000 ÷ $80,000 = 52.5%. 52.5% × $38,000 = **$19,950**.\n7. **Lena's tax-exempt interest (B8).** 52.5% × $16,000 = **$8,400**. Use the net amount, not $18,000.\n8. **Theo's taxable interest (B9).** His share is the other 47.5%. 47.5% × $26,000 = **$12,350**. The interest is net of the fees that the trustee charged against it.\n9. **Capital gain (second table, B2).** Choose **The trust**. The gain is allocated to principal, was not distributed, and is not in DNI, so no payment carries it out. Theo's extra $12,000 is principal, but it is not the gain. Being principal does not make a gain tax-free either.",
       "followups": [
-        "Which distributions are first tier?",
-        "What goes into trust accounting income?",
-        "How does a beneficiary's share keep its character?"
+        "What if Theo's payment had been required by the instrument?",
+        "What if the trust had paid Theo only $20,000?",
+        "What if the fees had been charged against dividends?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00026.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Trust Instrument Excerpts.** This sets the rules that the tax computation has to follow.\n\n- **Articles 4.1 and 4.2.** Compare \"shall\" with \"may\". That difference decides the order in which the two beneficiaries take DNI. Article 4.1 also gives the fraction for Lena's payment, which you have to compute.\n- **Article 6.1.** Use it to place the capital gain, first for accounting income, then for DNI, and then for the question in the second table.\n- **Article 6.2.** It charges the two kinds of fees differently. Use it for accounting income only, because the tax treatment of fees follows other rules.\n\n**Fiduciary Accounting Summary.** This has the amounts.\n\n- **Receipts.** Label each line twice: income or principal under the instrument, and taxable or exempt for tax. The four lines do not all enter the same totals.\n- **Fees.** You need them for accounting income under the instrument, and again for DNI and taxable income under the notes.\n- **Distributions.** Lena's amount depends on your first answer. Add Theo's payment to it, and compare the total with DNI before you compute the deduction. The date of the payments changes no answer.\n\n**Preparer's Notes.** This has the tax facts that the accounting does not show.\n\n- **Complex trust.** This sets the exemption. With no charitable gifts, there is no other deduction to consider.\n- **Fees tied to tax-exempt interest.** Decide what a nondeductible fee does to the tax-exempt interest in DNI and to the trust's deductions.\n- **Deductible fees allocated to one kind of income.** This changes the mix of income inside DNI, so use it before you work out each beneficiary's share of any one kind.\n- **No election for 2027 payments.** Only the 2026 distributions count.",
+      "followups": [
+        "When does a capital gain become part of DNI?",
+        "Which expenses of a trust are never deductible?",
+        "What happens to DNI in a trust's final year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00026.tbs-concept": 1,
-    "TBS-TCP-00026.tbs-steps": 2,
-    "TBS-TCP-00026.tbs-exhibits": 1
+    "TBS-TCP-00026.tbs-concept": 2,
+    "TBS-TCP-00026.tbs-steps": 3,
+    "TBS-TCP-00026.tbs-exhibits": 2
   }
 }

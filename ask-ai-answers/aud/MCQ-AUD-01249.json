@@ -3,33 +3,33 @@
   "hash": "94a89be1c599",
   "answers": [
     {
-      "id": "MCQ-AUD-01249.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01249.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to decline, because negative assurance is unavailable. AU-C 806 permits it only after an unmodified or qualified opinion, and Panda's opinion was adverse.\n\n**Give negative assurance in a separate report on compliance.** The format is permitted, but the assurance is not after an adverse opinion.\n\n**Give negative assurance in an other-matter paragraph.** This is the other permitted place, again only after an unmodified or qualified opinion.\n\n**Give negative assurance on covenants unaffected by the misstatement.** The condition applies to the opinion as a whole, not covenant by covenant.\n\n**Decline, because negative assurance is unavailable.** This is the answer. Panda meeting the debt-to-equity covenant on its own balance sheet does not matter.",
+      "text": "The answer is to decline, because negative assurance is unavailable. AU-C 806 negative assurance is available only when the auditor has expressed an unmodified or qualified opinion on the financial statements, and Honeycomb & Hollow expressed an adverse opinion.\n\n**Give negative assurance in a separate report on compliance.** The form of the report is not the problem. A separate report is one permitted place for AU-C 806 negative assurance, but the assurance itself is not available after an adverse opinion, in a separate report or anywhere else.\n\n**Give negative assurance in an other-matter paragraph.** An other-matter paragraph of the auditor's report is the other permitted place, but again only when the opinion on the statements is unmodified or qualified.\n\n**Give negative assurance on covenants unaffected by the misstatement.** The condition applies to the opinion as a whole, not covenant by covenant. After an adverse opinion, the statements as a whole cannot support a statement that nothing came to the auditor's attention, so the auditor gives no negative assurance on any covenant.\n\n**Decline, because negative assurance is unavailable.** This is the answer. The adverse opinion, given because Panda did not consolidate a material subsidiary, rules out the AU-C 806 report.\n\nThe fact that Panda's own balance sheet meets the debt-to-equity covenant is there to distract. Whatever that balance sheet shows, the adverse opinion decides the question.",
       "followups": [
         "Would a qualified opinion allow the negative assurance?",
         "What about after a disclaimer of opinion?",
         "Could the lender get assurance through an AT-C 315 examination?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01249.mcq-concept.v2",
+      "id": "MCQ-AUD-01249.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Negative assurance, saying nothing came to the auditor's attention indicating noncompliance, rests only on the audit evidence. So the audit's opinion must be able to support it. AU-C 806 requires:\n\n- An **unmodified or qualified opinion**, not adverse or a disclaimer\n- Covenants relating to **accounting matters** subjected to audit procedures\n\nWhen both hold, it goes in a separate report or an other-matter paragraph. Panda's adverse opinion for not consolidating a material subsidiary fails the first condition for the whole report, so the auditor declines. See [Reports in Connection With an Audit (AU-C 806)](/aud/attestation-and-review-engagements/reporting-on-compliance#reports-in-connection-with-an-audit-au-c-806).",
+      "text": "This question tests the first condition for an AU-C 806 report on compliance. Negative assurance, a statement that nothing came to the auditor's attention indicating noncompliance, rests entirely on the evidence from the financial statement audit, so it is only available when the audit's conclusion on the statements can support it.\n\nAU-C 806 negative assurance is available only when both conditions hold:\n\n- The auditor has issued an **unmodified or qualified opinion** on the financial statements. It is **not available after an adverse opinion or a disclaimer**.\n- The covenants relate to **accounting matters** subjected to audit procedures.\n\nWhen the conditions are met, the assurance can appear in a separate report or in an other-matter paragraph of the auditor's report.\n\n| Opinion on the financial statements | AU-C 806 negative assurance? |\n|---|---|\n| Unmodified | Available |\n| Qualified | Available |\n| Adverse | Not available |\n| Disclaimer | Not available |\n\nPanda's statements received an adverse opinion because a material subsidiary was not consolidated. The debt-to-equity covenant is an accounting matter, and Panda's own balance sheet meets it, but the first condition fails, and it fails for the report as a whole. No choice of format and no narrowing to unaffected covenants gets around it.\n\nSo the auditor declines. See [Reports in Connection With an Audit (AU-C 806)](/aud/attestation-and-review-engagements/reporting-on-compliance#reports-in-connection-with-an-audit-au-c-806).",
       "followups": [
         "What does an AU-C 806 report include when available?",
         "Can a covenant violation lead to an adverse opinion?",
         "Which covenants count as accounting matters?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01249.mcq-explain-choices": 2,
-    "MCQ-AUD-01249.mcq-concept": 2,
+    "MCQ-AUD-01249.mcq-explain-choices": 3,
+    "MCQ-AUD-01249.mcq-concept": 3,
     "MCQ-AUD-01249.mcq-remember": 1
   }
 }

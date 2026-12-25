@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00195.mcq-concept.v2",
+      "id": "MCQ-TCP-00195.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under §127, an employer's educational assistance program can pay an employee's student loan principal or interest tax-free, up to **$5,250 a year**. Anything more is wages. OBBBA made this permanent and indexes the limit after 2026 ($5,400 for 2027).\n\nInterest the employee pays personally is a separate benefit, an above-the-line deduction of up to $2,500, subject to its own limits. It does not change the exclusion.\n\nSo only Bear's payment above the 2026 limit is taxable.\n\nSee [Student Loans](/tcp/personal-financial-planning/#student-loans).",
+      "text": "This question tests the exclusion for student loan payments made through an employer's educational assistance program under §127.\n\nIn plain English, an employer can help pay off an employee's student loans as a tax-free fringe benefit, but only up to a yearly dollar cap. Anything above the cap is simply more pay.\n\nThe rules from the chapter:\n\n1. An employer's educational assistance program can pay up to **$5,250 a year** of an employee's student loan principal or interest tax-free under §127.\n2. OBBBA made this permanent and indexes the $5,250 **after 2026** ($5,400 for 2027).\n3. Interest the employee pays personally is a separate benefit: deductible above the line, up to $2,500 a year, phased out at higher MAGI, and not available to married taxpayers filing separately or to someone claimed as a dependent.\n\n| Jordan, 2026 | Amount |\n|---|---:|\n| Bear's payment of loan principal | $6,000 |\n| §127 exclusion for 2026 | (5,250) |\n| Taxable wages | $750 |\n\nBear gave Jordan no other educational assistance, so the full $5,250 is available for the loan payment. The year matters: $5,400 applies only from 2027. So Jordan includes $750. The $1,800 of interest Jordan paid personally is a possible above-the-line deduction and does not change the exclusion. See [Student Loans](/tcp/personal-financial-planning/#student-loans).",
       "followups": [
         "What if Bear's payment had been made in 2027?",
         "Can Jordan deduct all $1,800 of interest?",
         "Does the $5,250 cover loan interest as well as principal?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00195.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00195.mcq-explain-choices": 1,
-    "MCQ-TCP-00195.mcq-concept": 2,
+    "MCQ-TCP-00195.mcq-concept": 3,
     "MCQ-TCP-00195.mcq-steps": 1
   }
 }

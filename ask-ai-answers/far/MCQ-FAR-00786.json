@@ -3,33 +3,33 @@
   "hash": "de943d3ed782",
   "answers": [
     {
-      "id": "MCQ-FAR-00786.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00786.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A parking garage financed by bonds secured only by its fees.\" An enterprise fund **may** be used for any activity that charges outside users. It **must** be used if debt is secured only by net fee revenue, the law requires fees to recover costs including capital costs, or pricing policy sets fees to recover them.\n\n**A golf course whose fees are set to cover only its operating costs.** The pricing test requires recovering capital costs too. The city may choose an enterprise fund but need not.\n\n**A print shop that charges city departments for the cost of its work.** Serving the city's own departments makes it an internal service fund.\n\n**A parking garage financed by bonds secured only by its fees.** This is the answer. It meets the debt test.\n\n**A swimming pool whose admission fees cover half of its costs.** It meets no test, so an enterprise fund is optional.",
+      "text": "The answer is \"A parking garage financed by bonds secured only by its fees.\" Any activity that charges external users for goods or services may be reported in an enterprise fund, but it must be if it meets any one of three criteria:\n\n1. It is financed with debt secured solely by a pledge of the net revenues from its fees and charges.\n2. Laws or regulations require its costs, including capital costs, to be recovered through fees.\n3. Its pricing policies set fees to recover its costs, including capital costs.\n\n**A golf course whose fees are set to cover only its operating costs.** This looks like the pricing-policy criterion, but that criterion requires fees set to recover costs including capital costs. Operating costs alone do not trigger it. Because the golf course charges the public, Bear City may still choose an enterprise fund; it just is not required to.\n\n**A print shop that charges city departments for the cost of its work.** Its customers are other departments of the city, on a cost-reimbursement basis. That is an internal service fund, the proprietary fund type for in-house services, not an enterprise fund.\n\n**A parking garage financed by bonds secured only by its fees.** This is the answer. Debt secured solely by a pledge of the net revenues from the garage's fees meets the first criterion, so an enterprise fund is required.\n\n**A swimming pool whose admission fees cover half of its costs.** The pool relies on taxes for the other half of its costs and meets none of the three criteria. Bear City may report it in the General Fund or, because it charges the public, choose an enterprise fund.",
       "followups": [
         "What if law required the golf course to recover capital costs?",
         "Could the golf course still use an enterprise fund?",
         "How would the garage's bonds be reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00786.mcq-concept.v2",
+      "id": "MCQ-FAR-00786.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An **enterprise fund** reports services sold to the public for a fee. Any activity charging outside users **may** use one. It **must** if any one of these applies:\n\n| Criterion | What it looks for |\n|---|---|\n| Revenue-backed debt | Debt secured solely by a pledge of the net revenues from the activity's fees and charges |\n| Legal requirement | Laws or regulations require costs, including capital costs, to be recovered through fees |\n| Pricing policy | Fees are set to recover costs, including capital costs |\n\nSo the key is whether the activity's own fees must carry its costs, including capital costs. Only the garage meets a test. The print shop serves the city itself, so it is an internal service fund. See [Proprietary Funds (SE)](/far/specialized-reporting/governmental-accounting#proprietary-funds-se).",
+      "text": "This question tests when an enterprise fund is optional and when it is required.\n\nAn **enterprise fund** reports an activity that provides goods or services to the general public for a fee, such as a water utility, an airport, or a toll road. Any activity that charges external users **may** be reported in one. It **must** be when any one of three criteria is met:\n\n| Criterion | What it looks for |\n|---|---|\n| Revenue-backed debt | Debt secured solely by a pledge of the net revenues from the activity's fees and charges |\n| Legal requirement | Laws or regulations require costs, including capital costs, to be recovered through fees |\n| Pricing policy | Fees are set to recover costs, including capital costs |\n\nEach criterion points to an activity whose own fees, rather than taxes, are expected to carry its costs, the facilities included. When bonds are secured only by a garage's fees, the lenders look to those fees alone, so the garage is treated as a self-supporting business and must be reported in an enterprise fund.\n\nApply that to Bear City's four activities. The parking garage meets the first criterion. The golf course recovers only operating costs, not capital costs, and the pool covers only half its costs, so neither must use an enterprise fund, though either may because each charges the public. The print shop serves the city's own departments, so it belongs in an internal service fund, the other proprietary fund type. See [Proprietary Funds (SE)](/far/specialized-reporting/governmental-accounting#proprietary-funds-se).",
       "followups": [
         "How does an internal service fund differ from an enterprise fund?",
         "What measurement focus does an enterprise fund use?",
         "Where do enterprise funds appear in the government-wide statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00786.mcq-explain-choices": 2,
-    "MCQ-FAR-00786.mcq-concept": 2,
+    "MCQ-FAR-00786.mcq-explain-choices": 3,
+    "MCQ-FAR-00786.mcq-concept": 3,
     "MCQ-FAR-00786.mcq-remember": 1
   }
 }

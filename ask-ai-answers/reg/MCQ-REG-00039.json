@@ -3,33 +3,33 @@
   "hash": "26232cce35cc",
   "answers": [
     {
-      "id": "MCQ-REG-00039.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00039.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is both the State A board and the State B board. A CPA who practices in another state under the mobility privilege accepts that state board's authority, and the home board keeps its own.\n\n**Only the State A board, because it issued her license.** State A can act, but Priya also accepted State B's authority by practicing there.\n\n**Only the State B board, because the services were performed there.** State B can act, but State A keeps its authority over its licensee wherever the misconduct took place.\n\n**Neither board, because the AICPA handles complaints about CPAs.** The AICPA can act only on membership. State boards discipline CPAs under state law.\n\n**Both the State A board and the State B board.** This is the answer. State A can act on her license, and State B on her privilege to practice there.",
+      "text": "The answer is both the State A board and the State B board. A CPA who practices in another state under the mobility privilege consents to the jurisdiction of that state's board, and her home board keeps its authority over her license.\n\n**Only the State A board, because it issued her license.** State A's board can discipline Priya, for her gross negligence and for any discipline State B imposes, but it is not the only one. Practicing in State B under the privilege subjected her to State B's board too.\n\n**Only the State B board, because the services were performed there.** State B's board can act, but State A's board keeps its authority over its own licensee wherever the misconduct took place. Gross negligence in performing professional services is a ground for discipline whether the client is in State A or elsewhere.\n\n**Neither board, because the AICPA handles complaints about CPAs.** The AICPA can act only on membership in the AICPA, and the stem does not even say Priya is a member. State boards discipline licensees under state law, whether or not they belong to the AICPA.\n\n**Both the State A board and the State B board.** This is the answer. Mobility let Priya serve the State B client without a second license, but the privilege came with consent to State B's jurisdiction, so she answers to both boards. Their powers differ: only State A can suspend or revoke the license itself, while State B can act on her privilege to practice in State B.",
       "followups": [
         "What does a CPA need to qualify for the practice privilege?",
         "Does Priya have to notify State B before practicing there?",
         "What if Priya moved her office to State B?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00039.mcq-concept.v2",
+      "id": "MCQ-REG-00039.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Mobility lets a CPA licensed in one state serve clients in another without a second license, usually without notice or fees. The license must be in good standing, and the CPA's qualifications must meet the UAA's standards.\n\nIn return, the CPA consents to the authority of the other state's board. So the CPA answers to two boards:\n\n| Board | Why it has authority over Priya | What it can act on |\n|---|---|---|\n| State A | It issued her license | The license itself, up to revocation |\n| State B | She consented by practicing there | Her privilege to practice in State B |\n\nDiscipline by State B would itself be a ground for discipline by State A. See [Practicing in Other States](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#practicing-in-other-states).",
+      "text": "This question tests the practice privilege, or mobility, and the condition that comes with it.\n\nIn plain English, mobility lets a CPA licensed in one state cross a state line to serve clients without getting a second license. The price is accountability: by practicing in the other state, the CPA agrees to answer to that state's board as well as her own.\n\nThe rules:\n\n- Under the UAA approach most states follow, a CPA who holds a license in good standing can practice across state lines without notice or fees, as long as the CPA's qualifications meet the model's standards.\n- By practicing in a state, the CPA consents to the jurisdiction of that state's board, so the CPA answers to both the home state board and the board of any state where the CPA practices.\n- Discipline by another authority, including another state board, is itself a ground for discipline by the home board.\n\n| Board | Why it has authority over Priya | What it can act on |\n|---|---|---|\n| State A | It issued her license | The license itself, up to revocation |\n| State B | She consented by practicing there | Her privilege to practice in State B |\n\nApplied to Priya: she prepared returns for a State B client under the privilege, and the client alleges gross negligence, a ground for discipline. State B's board can act because she consented to its jurisdiction, and State A's board can act because she is its licensee, including on any discipline State B imposes. So both the State A board and the State B board may discipline her. See [Practicing in Other States](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#practicing-in-other-states).",
       "followups": [
         "What changed for mobility in the 2025 model legislation?",
         "What is the safe harbor for CPAs licensed before 2025?",
         "Can State B revoke Priya's State A license?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00039.mcq-explain-choices": 2,
-    "MCQ-REG-00039.mcq-concept": 2,
+    "MCQ-REG-00039.mcq-explain-choices": 3,
+    "MCQ-REG-00039.mcq-concept": 3,
     "MCQ-REG-00039.mcq-remember": 1
   }
 }

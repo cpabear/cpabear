@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00367.mcq-concept.v2",
+      "id": "MCQ-FAR-00367.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "With no best estimate in a range, the accrual is the **minimum**. A probable recovery is a separate asset, but it cannot exceed the loss recognized. Anything expected above that is a gain contingency, not recorded until realized.\n\nSo the cap follows the accrual: Grizzly records $400,000 of each, shown gross, for a net loss of $0. See [Insurance and Other Recoveries](/far/liabilities/contingencies-and-commitments#insurance-and-other-recoveries).",
+      "text": "Two rules combine in this question: how a range of loss is measured, and how much of a recovery can be recognized.\n\n**Measuring the loss.** When a probable loss comes as a range with no amount better than any other, the accrual is the minimum of the range, and the possible excess is disclosed.\n\n**Capping the recovery.** A probable recovery is a separate asset, but only up to the amount of the loss recognized. Anything expected above that amount is a gain contingency, and gain contingencies are not recognized until realized.\n\nThe cap follows the accrual. Because Grizzly accrues only $400,000, the receivable can be no more than $400,000, even though the insurer would pay more if the loss grew:\n\n| Item | Amount |\n|---|---|\n| Litigation liability (minimum of range) | $400,000 |\n| Insurance receivable (capped at loss recognized) | $400,000 |\n| Net loss | $0 |\n\n```journal\nDec 31, Year 1\nDr. Insurance receivable[a] 400,000\nCr. Litigation liability[l] 400,000\n```\n\nThe liability and receivable stay gross on the balance sheet. If the loss recognized later grows, the receivable can grow with it, up to the policy limit, as long as the recovery stays probable. That is why the receivable is $400,000. See [Insurance and Other Recoveries](/far/liabilities/contingencies-and-commitments#insurance-and-other-recoveries).",
       "followups": [
         "What if the insurer had not accepted the claim yet?",
         "Could the net loss ever be negative?",
         "How would a settlement before issuance change this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00367.mcq-steps.v2",
+      "id": "MCQ-FAR-00367.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Accrue the minimum:** $400,000, since no amount is a better estimate.\n2. **Check the recovery:** probable, with no deductible.\n3. **Cap it** at the loss recorded. The receivable is **$400,000**, within the $2,000,000 limit.\n\nShow it separately from the liability. Grizzly also discloses up to $1,000,000 - $400,000 = $600,000 of additional loss.",
+      "text": "1. **Measure the liability.** The loss is probable, and the range is $400,000 to $1,000,000 with no best estimate, so accrue the minimum: $400,000.\n2. **Decide whether to recognize a recovery.** The insurer accepted coverage in writing before year-end, so recovery is probable.\n3. **Compute what the insurer covers.** There is no deductible, so the insurer covers the whole recognized loss: $400,000.\n4. **Apply the caps.** The receivable cannot exceed the $400,000 loss recognized, and $400,000 is well under the $2,000,000 policy limit. Receivable: $400,000.\n5. **Treat the rest as a gain contingency.** If the loss reaches $1,000,000, the insurer would pay more, but any recovery above the loss recognized is not recorded now.\n6. **Answer.** Insurance receivable: $400,000, reported separately from the $400,000 liability.\n\nThe net loss is $400,000 - $400,000 = $0, and Grizzly discloses up to $600,000 of reasonably possible additional loss. On the exam, size the receivable from the liability actually recorded, never from the top of the range.",
       "followups": [
         "What if the policy limit were only $300,000?",
         "What does Grizzly disclose about the possible extra loss?",
         "What if counsel later raised the estimate to $600,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00367.mcq-explain-choices": 1,
-    "MCQ-FAR-00367.mcq-concept": 2,
-    "MCQ-FAR-00367.mcq-steps": 2
+    "MCQ-FAR-00367.mcq-concept": 3,
+    "MCQ-FAR-00367.mcq-steps": 3
   }
 }

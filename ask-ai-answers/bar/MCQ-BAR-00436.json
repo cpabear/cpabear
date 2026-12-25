@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00436.mcq-concept.v2",
+      "id": "MCQ-BAR-00436.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Opportunity cost** is the benefit of the **best** alternative you give up. It never appears in the books, but it counts in decisions.\n\nCompare the chosen use with the single best other use. Do not add the alternatives together, since only one was possible.\n\nHere the best alternative is renting, $60,000. The added fixed costs count because the product line creates them. The $400,000 book value is sunk and does not count. See [Opportunity Cost](/bar/business-analysis-prospective/economic-and-market-influences#opportunity-cost).",
+      "text": "This question tests opportunity cost: the benefit given up by choosing one alternative over the next best one.\n\nThe idea: owning the warehouse makes it feel free, and the accounting records show no cost for using it. But the space could earn something, so using it for one purpose gives up what it could have earned in another. Opportunity cost never appears in the books, yet ignoring it leads to poor choices.\n\nThe rule: opportunity cost = benefit of the best alternative not chosen. Compare the chosen option with the **best** alternative, not the worst, and not with all of them added together.\n\n| Use | Annual benefit |\n|---|---:|\n| Make the new product line ($90,000 - $20,000) | $70,000 |\n| Rent it to another company | $60,000 |\n| Store Grizzly's own inventory | $45,000 |\n\nChoosing the product line gives up the best other use, renting, so its opportunity cost is $60,000. The net advantage is $70,000 - $60,000 = $10,000, which is why that is the answer. Storage is not added in, because Grizzly could have chosen only one of the other uses anyway.\n\nThe $20,000 of added fixed costs counts because the product line creates it. The $400,000 book value does not, because it is a sunk cost that no choice changes. See [Opportunity Cost](/bar/business-analysis-prospective/economic-and-market-influences#opportunity-cost).",
       "followups": [
         "How does opportunity cost apply to make-or-buy decisions?",
         "What is the opportunity cost of renting the space?",
         "When does a special order carry an opportunity cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00436.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00436.mcq-explain-choices": 1,
-    "MCQ-BAR-00436.mcq-concept": 2,
+    "MCQ-BAR-00436.mcq-concept": 3,
     "MCQ-BAR-00436.mcq-steps": 1
   }
 }

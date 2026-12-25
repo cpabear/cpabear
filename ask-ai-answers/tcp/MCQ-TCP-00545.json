@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00545.mcq-concept.v2",
+      "id": "MCQ-TCP-00545.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A C corporation deducts its state income taxes in full. An S corporation or partnership owner pays tax on the business's income personally, and it falls under the individual cap on state and local taxes, along with property tax.\n\n- The cap is $40,400 for 2026.\n- It drops by 30% of modified AGI above $505,000, but not below $10,000.\n- A PTET election has the entity pay and deduct the state tax, outside the cap.\n\nPolar made no election, so Kim's $45,000 and $5,000 both face the cap: $40,400 - 30% × ($605,000 - $505,000) = $10,400. See [Pass-Through Entity Taxes](/tcp/entity-tax-planning/tax-planning-for-c-corporations#pass-through-entity-taxes).",
+      "text": "This question tests the SALT cap on an individual's itemized deduction for state and local taxes, its income phase-down, and why owners of pass-through entities care about PTET elections.\n\nIn plain English, a C corporation deducts its state income taxes in full. An owner of an S corporation or partnership pays state tax on the entity's income personally, and that tax runs into the cap on her itemized deduction for state and local taxes, along with her property tax. For high-income owners, the cap itself shrinks.\n\nThe rules under OBBBA, as the chapter gives them:\n\n- The cap is $40,400 for 2026.\n- It is reduced by 30% of modified AGI above $505,000 for 2026, but not below $10,000.\n- A PTET election lets the entity pay the state tax and deduct it federally, so the owner's share never runs into the cap.\n\n| Kim's 2026 SALT deduction | Amount |\n|---|---:|\n| Cap before the phase-down | $40,400 |\n| Reduction: 30% × ($605,000 - $505,000) | (30,000) |\n| Reduced cap (above the $10,000 floor) | $10,400 |\n| Taxes paid ($45,000 + $5,000) | $50,000 |\n| Deduction: the smaller | $10,400 |\n\nPolar has not made the election, so Kim deducts only $10,400 of the $50,000 she paid. Owners whose income phases them down toward the $10,000 floor gain the most from a PTET election. See [Pass-Through Entity Taxes](/tcp/entity-tax-planning/tax-planning-for-c-corporations#pass-through-entity-taxes).",
       "followups": [
         "When does the SALT cap return to $10,000?",
         "Did OBBBA restrict PTET elections?",
         "Does the cap rise after 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00545.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00545.mcq-explain-choices": 1,
-    "MCQ-TCP-00545.mcq-concept": 2,
+    "MCQ-TCP-00545.mcq-concept": 3,
     "MCQ-TCP-00545.mcq-steps": 1
   }
 }

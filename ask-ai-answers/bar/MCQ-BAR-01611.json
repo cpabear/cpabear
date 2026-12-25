@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01611.mcq-concept.v2",
+      "id": "MCQ-BAR-01611.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A sales-type lease is a sale on credit. The lessor earns two things:\n\n- a **selling profit** at commencement: revenue (fair value or, if lower, the lease receivable) less cost of goods sold\n- **interest** on the net investment, by the effective interest method\n\nOver the whole lease, total interest is total cash collected less the initial net investment. So total income is simply the cash collected less what the asset cost.\n\nSee [Example: Bear Co. Sales-Type Lease](/bar/technical-accounting-combinations-and-reporting/leases#example-bear-co-sales-type-lease).",
+      "text": "The question tests how a sales-type lease's income is spread over time.\n\nThe idea: a sales-type lease is a sale on credit. The lessor earns two things: a profit on the sale itself, recognized when the asset is handed over, and interest for letting the customer pay over time, earned as the payments come in. Add them up and you get everything the lessor collects less what the asset cost it.\n\nThe rule: at commencement, the lessor recognizes a selling profit equal to revenue (the fair value, or the lease receivable if lower) less cost of goods sold. Afterward, it earns interest on the net investment with the effective interest method: each payment covers that year's interest, and the rest reduces the net investment. Over the lease, total interest equals the total cash collected less the initial net investment.\n\nApplied to Panda: the term equals the economic life, so the lease is sales-type. The selling profit is $101,616 - $85,000 = $16,616. Total interest is 4 × $30,000 - $101,616 = $18,384. Together they are $35,000, the same as the $120,000 collected less the $85,000 cost. The chapter's Bear Co. example shows the same split: $14,590 of selling profit plus $13,410 of interest.\n\nSee [Example: Bear Co. Sales-Type Lease](/bar/technical-accounting-combinations-and-reporting/leases#example-bear-co-sales-type-lease).",
       "followups": [
         "Why does interest income fall each year?",
         "What entry records Polar's first payment?",
         "How would an unguaranteed residual change total income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01611.mcq-steps.v1",
+      "id": "MCQ-BAR-01611.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Confirm the classification.** The term equals the economic life: sales-type.\n2. **Selling profit at commencement.** Revenue $101,616 - cost of goods sold $85,000 = $16,616.\n3. **Total cash collected.** 4 × $30,000 = $120,000.\n4. **Total interest.** $120,000 - $101,616 net investment = $18,384.\n5. **Add them.** $16,616 + $18,384 = $35,000.\n6. **Check.** $120,000 collected - $85,000 cost = $35,000.\n\nTotal income is $35,000. On the exam, when a question asks for income over the whole lease, skip the amortization table: total interest is cash collected less the initial net investment.",
+      "text": "1. **Classification.** The lease lasts for the machine's entire economic life, so Polar has in effect bought it. The lease is sales-type, and Panda earns income in two ways: a profit on the sale and interest for financing it.\n2. **Selling profit.** Recognized at commencement: $101,616 - $85,000 = $16,616.\n3. **Cash collected.** 4 × $30,000 = $120,000.\n4. **Interest.** Whatever Panda collects beyond its net investment is interest: $120,000 - $101,616 = $18,384. No amortization table is needed for a total.\n5. **Total income.** $16,616 + $18,384 = **$35,000**.\n6. **Check.** Panda gives up a machine that cost $85,000 and collects $120,000: $120,000 - $85,000 = $35,000.\n\nThe most common slip is to stop at one of the two parts, $16,616 or $18,384. Another is to charge 7% on the original $101,616 every year, which gives $45,068. The balance falls with each payment, so the interest does too.",
       "followups": [
         "How much of the interest is earned in Year 2?",
         "What if Polar paid at the start of each year?",
-        "What is the net investment at the end of Year 1?"
+        "How would an operating lease spread Panda's income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01611.mcq-explain-choices": 1,
-    "MCQ-BAR-01611.mcq-concept": 2,
-    "MCQ-BAR-01611.mcq-steps": 1
+    "MCQ-BAR-01611.mcq-concept": 3,
+    "MCQ-BAR-01611.mcq-steps": 2
   }
 }

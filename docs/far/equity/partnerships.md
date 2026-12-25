@@ -590,7 +590,7 @@ Grizzly's capital is now \$70,000, which the partnership pays out. Bear's capita
 3. **Pay the liabilities** to outside creditors.
 4. **Distribute the remaining cash** to the partners according to their **capital balances**.
 
-The last step is the most commonly tested point. After gains and losses have been allocated, each capital balance is exactly what that partner is owed, so the profit-and-loss ratio no longer matters.
+The last step is the one to remember. After gains and losses have been allocated, each capital balance is exactly what that partner is owed, so the profit-and-loss ratio no longer matters.
 
 ### A Simple Liquidation {/* #a-simple-liquidation */}
 

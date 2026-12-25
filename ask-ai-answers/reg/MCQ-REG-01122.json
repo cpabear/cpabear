@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01122.mcq-steps.v1",
+      "id": "MCQ-REG-01122.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the dollar limit.** $7,500 + $1,100 catch-up (Gus is 54) = $8,600.\n2. **Find compensation.** Wages of $8,000. The $25,000 pension is not earned income.\n3. **Take the lesser.** The lesser of $8,600 or $8,000 = $8,000.\n4. **Check deductibility.** Gus is not an active participant, so all $8,000 is deductible.\n5. **Compute the excess.** $8,600 contributed - $8,000 allowed = $600.\n\nThe answer is $8,000; $600. On the exam, cap the contribution at the lesser of the dollar limit or earned income before looking at deductibility.",
+      "text": "1. **Dollar limit.** Gus is 54, so he adds the catch-up: $7,500 + $1,100 = $8,600.\n2. **Compensation limit.** An IRA contribution also may not exceed the year's earned income. His $8,000 of wages counts. The $25,000 pension does not, because he is not working for it now.\n3. **Allowed contribution.** The lesser of $8,600 or $8,000 is $8,000.\n4. **Deduction.** He is not an active participant in an employer plan, so the full $8,000 is deductible.\n5. **Excess contribution.** $8,600 - $8,000 = $600. The amounts are **$8,000; $600**.\n\nThe most common slip is to count the pension as compensation, which gives $8,600; $0. Another is to call the extra $600 a nondeductible contribution, which gives $8,000; $0. A nondeductible contribution must still be within the limit. This one is over it, so it carries a 6% excise tax for each year it stays in the IRA.",
       "followups": [
-        "What excise tax applies if the $600 stays in?",
+        "How can Gus avoid the excise tax on the $600?",
         "What if Gus had $20,000 of wages instead?",
         "Does interest income count as compensation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01122.mcq-explain-choices": 1,
     "MCQ-REG-01122.mcq-concept": 1,
-    "MCQ-REG-01122.mcq-steps": 1
+    "MCQ-REG-01122.mcq-steps": 2
   }
 }

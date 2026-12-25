@@ -3,33 +3,33 @@
   "hash": "694a172f6f4c",
   "answers": [
     {
-      "id": "MCQ-ISC-00480.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00480.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is verification of the user's identity and device health on each request. Zero trust trusts no user, device, or network location by default.\n\n**Strong VPN encryption, so that remote users can be trusted like users in the office.** This keeps the old idea of a trusted inside. Being on the network earns no trust.\n\n**A hardened perimeter firewall, with fewer checks on traffic already inside the network.** This is the \"castle and moat\" approach that zero trust replaces. An attacker who crossed the perimeter could move freely.\n\n**Permanent administrator rights for IT staff, so that they can respond quickly.** Least privilege grants administrator rights only while needed. A stolen account with standing rights exposes everything.\n\n**Verification of the user's identity and device health on each request.** This is the answer. Zero trust says to \"verify explicitly\" every request, in the office or at home.",
+      "text": "The answer is verification of the user's identity and device health on each request. Zero trust trusts no user, device, or network location by default, so every request is checked on its own merits, whether it comes from the office or from home.\n\n**Strong VPN encryption, so that remote users can be trusted like users in the office.** Encryption protects the traffic, but the reason given keeps the old idea of a trusted inside: get remote users onto the network, and then trust them like everyone else there. Zero trust trusts no network location, inside or out.\n\n**A hardened perimeter firewall, with fewer checks on traffic already inside the network.** This is the \"castle and moat\" approach that zero trust replaces. Once an attacker crossed the perimeter, traffic inside would face little scrutiny, and the attacker could move freely.\n\n**Permanent administrator rights for IT staff, so that they can respond quickly.** Zero trust uses least privilege: the minimum access, for the minimum time. Standing administrator rights give an attacker who steals an IT account everything at once. Administrative access should be granted only for the time it is needed.\n\n**Verification of the user's identity and device health on each request.** This is the answer. \"Verify explicitly\" means authenticating and authorizing every request using all available signals, such as identity, device health, location, and the resource requested, whether the user is in the office or at home.\n\nEach wrong choice trusts something that zero trust does not: a network location, the perimeter, or an account that keeps broad rights it needs only occasionally.",
       "followups": [
         "What does \"assume breach\" mean in practice?",
         "Is zero trust a product Grizzly can buy?",
         "How does segmentation support a zero trust design?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00480.mcq-concept.v2",
+      "id": "MCQ-ISC-00480.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Traditional security built a hard perimeter and trusted everyone inside it, called the \"castle and moat\" approach. An attacker who got in, say with a stolen password, could move freely. Zero trust drops the idea of a trusted inside. It rests on three ideas:\n\n| Idea | What it means |\n|---|---|\n| Verify explicitly | Authenticate and authorize every request using all available signals: identity, device health, location, and the resource requested |\n| Use least privilege | Grant the minimum access, for the minimum time |\n| Assume breach | Design as if an attacker is already inside, using segmentation, encryption, and continuous monitoring to limit the damage |\n\nGrizzly's design should check identity and device health on every request. Trusting VPN users keeps a trusted inside, and permanent administrator rights ignore least privilege. See [Zero Trust](/isc/security/mitigation#zero-trust).",
+      "text": "This question tests zero trust and how it differs from traditional perimeter security.\n\nTraditional security drew a hard perimeter and trusted everyone inside it, sometimes called the \"castle and moat\" approach. Once an attacker crossed the moat, by stealing a password or infecting one laptop, they could move freely. Zero trust drops the idea of a trusted inside altogether. It rests on three ideas:\n\n| Idea | What it means |\n|---|---|\n| Verify explicitly | Authenticate and authorize every request using all available signals: identity, device health, location, and the resource requested |\n| Use least privilege | Grant the minimum access, for the minimum time |\n| Assume breach | Design as if an attacker is already inside, using segmentation, encryption, and continuous monitoring to limit the damage |\n\nZero trust is an approach to architecture, not a product. The chapter's test for a scenario: if it describes verifying every access request regardless of whether the user is inside or outside the corporate network, the principle is zero trust.\n\nGrizzly's staff work in the office and from home, and its IT staff administer servers. A zero trust design would treat both groups of users alike, checking identity and device health on every request, which is the answer. The other practices each break one of the three ideas: trusting remote users once they are on the VPN and relaxing checks inside the perimeter both keep a trusted inside, and permanent administrator rights ignore least privilege. See [Zero Trust](/isc/security/mitigation#zero-trust).",
       "followups": [
         "Why does attribute-based access control suit zero trust?",
         "Can a zero trust design still use a VPN?",
         "How should IT staff get administrator rights under zero trust?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00480.mcq-explain-choices": 2,
-    "MCQ-ISC-00480.mcq-concept": 2,
+    "MCQ-ISC-00480.mcq-explain-choices": 3,
+    "MCQ-ISC-00480.mcq-concept": 3,
     "MCQ-ISC-00480.mcq-remember": 1
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01331.mcq-concept.v2",
+      "id": "MCQ-BAR-01331.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An investigation pays off only if the process is out of control and fixing it saves money. So investigate when:\n\np × net saving from correction > cost of investigating\n\nHere p is the probability of a problem, and net saving is future savings less the correction cost. The left side is the most worth paying to investigate.\n\nThe $4,500 variance may shape the controller's 40% estimate, but it does not enter the calculation.\n\nSee [Weighing the Cost of an Investigation](/bar/business-analysis-historical/mix-yield-and-sales-variances#weighing-the-cost-of-an-investigation).",
+      "text": "The question tests the expected-value model for deciding whether a variance is worth investigating.\n\nThe idea: an investigation costs money whether or not it finds anything, and it pays off only if the process really is out of control and fixing it saves money. So its value is a probability-weighted saving.\n\nThe rule: investigate if p × net saving from correction > cost of investigating. The net saving is the future savings less the cost of making the correction. Setting the two sides equal gives the break-even probability, the cost of investigating divided by the net saving. Turned around, p × net saving is the most worth paying for an investigation.\n\nApplied to Polar: if the packing process is out of control, fixing it costs $3,000 and saves $18,000, a net saving of $15,000. At the controller's 40% probability, the expected benefit is 40% × $15,000 = $6,000. Any investigation costing less than $6,000 is worth doing, and one costing more is not. The probability is a judgment, often guided by the size and trend of the variance or by statistical control limits; the $4,500 variance feeds that judgment but does not enter the formula.\n\nSee [Weighing the Cost of an Investigation](/bar/business-analysis-historical/mix-yield-and-sales-variances#weighing-the-cost-of-an-investigation).",
       "followups": [
         "What if the probability were only 15%?",
         "Why subtract the correction cost from the savings?",
         "Should Polar investigate if it costs $5,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01331.mcq-steps.v1",
+      "id": "MCQ-BAR-01331.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the net saving from correction.** $18,000 - $3,000 = $15,000.\n2. **Weight it by the probability.** 40% × $15,000 = $6,000.\n3. **Read the result.** The expected benefit of investigating is $6,000, so that is the most worth spending.\n4. **Set aside the variance's size.** The $4,500 informs the 40% judgment but does not enter the computation.\n5. **Check the decision rule.** If the investigation costs $5,000, then $6,000 > $5,000 and Polar should investigate; at $7,000 it should not.\n\nThe answer is $6,000. On the exam, net the correction cost against the savings before you apply the probability.",
+      "text": "1. **What an investigation is worth.** It pays only if something is wrong and fixing it saves money, so find the saving first and then the chance of getting it.\n2. **Net saving from a correction.** Polar has to pay for the fix to get the saving: $18,000 - $3,000 = $15,000.\n3. **Expected benefit.** The process is out of control only 40% of the time: 40% × $15,000 = **$6,000**.\n4. **Decision rule.** Polar should investigate if it costs less than $6,000. Beyond that, it would expect to lose money.\n5. **Size of the variance.** The $4,500 stays out. It helps the controller judge the 40%, but it is not what a correction would save.\n\nThe most common slip is to treat the $3,000 as certain: 40% × $18,000 - $3,000 gives $4,200. Polar pays it only if it finds a problem, so it carries the same 40%. Another is to ignore the $3,000, which gives $7,200.",
       "followups": [
         "What is the break-even probability at a $4,800 cost?",
-        "What if the correction cost $6,000 instead?",
-        "What if the probability were 25%?"
+        "What if the probability were 25%?",
+        "When does a favorable variance deserve investigation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01331.mcq-explain-choices": 1,
-    "MCQ-BAR-01331.mcq-concept": 2,
-    "MCQ-BAR-01331.mcq-steps": 1
+    "MCQ-BAR-01331.mcq-concept": 3,
+    "MCQ-BAR-01331.mcq-steps": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "9f0d9b8fd4a3",
   "answers": [
     {
-      "id": "MCQ-AUD-00098.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00098.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is SSAEs; the procedures performed and their findings. A royalty calculation is not historical financial statements, so the SSAEs apply. An agreed-upon procedures report gives no opinion or conclusion.\n\n**SSARSs; a conclusion that no material modifications are needed.** SSARSs cover financial statements, and that wording is a review conclusion.\n\n**SSAEs; an opinion on whether the royalties were calculated correctly.** The standards are right, but the report is not. Opinions come from examinations, and only procedures were requested.\n\n**GAAS; an opinion on the royalties as a specific element.** That is a different engagement. Here the parties agreed the procedures themselves.\n\n**SSAEs; the procedures performed and their findings.** This is the answer (AT-C 215). Grizzly draws its own conclusion.",
+      "text": "The answer is SSAEs; the procedures performed and their findings. A royalty calculation is subject matter other than historical financial statements, so the SSAEs apply, and in an agreed-upon procedures engagement the report gives the procedures and findings without an opinion or conclusion.\n\n**SSARSs; a conclusion that no material modifications are needed.** Both halves are wrong. The SSARSs cover preparation, compilation, and review of financial statements, and a royalty calculation is not a set of financial statements. \"Not aware of any material modifications\" is a review's conclusion, and the parties asked for procedures, not a review.\n\n**SSAEs; an opinion on whether the royalties were calculated correctly.** The standards are right, but the report is wrong. An opinion comes from an examination, which gives reasonable assurance. Polar and Grizzly asked only for specified procedures, so the report gives no opinion.\n\n**GAAS; an opinion on the royalties as a specific element.** An audit of a specific element under GAAS is a different engagement that leads to an opinion. Here the parties chose the procedures and agreed they suit their purpose, which makes it an agreed-upon procedures engagement under the attestation standards.\n\n**SSAEs; the procedures performed and their findings.** This is the answer. Agreed-upon procedures engagements follow the SSAEs (AT-C 215). The CPA reports each procedure and what it found, and Grizzly draws its own conclusion about whether Polar calculated the royalties correctly.\n\nThat another firm audits Polar's financial statements is there to distract; who audits the statements does not decide this engagement's standards.",
       "followups": [
         "Does an agreed-upon procedures engagement require independence?",
         "What would an examination of the royalties report?",
         "Who issues the SSAEs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00098.mcq-concept.v2",
+      "id": "MCQ-AUD-00098.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Standards follow the subject matter.** Historical financial statements fall under GAAS or the SSARSs. Other subjects, like a royalty calculation, fall under the SSAEs.\n\n**The report follows the level of service:**\n\n| Attestation engagement | Assurance | Report |\n|---|---|---|\n| Examination (AT-C 205 or 206) | Reasonable | An opinion |\n| Review (AT-C 210) | Limited | A conclusion |\n| Agreed-upon procedures (AT-C 215) | None | The procedures performed and the findings |\n\nIn agreed-upon procedures, the practitioner performs what the engaging party agreed is appropriate and reports the findings. Users draw their own conclusions. Here Polar engages the CPA, and both parties agree the procedures suit their purpose.\n\nSee [Other Engagements: Attestation and Accounting and Review Services](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#other-engagements-attestation-and-accounting-and-review-services).",
+      "text": "This question combines two choices the chapter teaches separately: which standards apply, and what each kind of engagement reports.\n\n**Standards follow the subject matter.** Historical financial statements are covered by GAAS for audits and by the SSARSs for preparation, compilation, and review. Subject matter other than historical financial statements, such as compliance with a contract or a royalty calculation, is covered by the SSAEs, issued by the Auditing Standards Board.\n\n**The report follows the level of service.** The SSAEs apply three levels of service to that subject matter:\n\n| Attestation engagement | Assurance | Report |\n|---|---|---|\n| Examination (AT-C 205 or 206) | Reasonable | An opinion |\n| Review (AT-C 210) | Limited | A conclusion |\n| Agreed-upon procedures (AT-C 215) | None | The procedures performed and the findings |\n\nIn an agreed-upon procedures engagement, the practitioner performs the specific procedures that the engaging party agreed are appropriate and reports what it found. Users draw their own conclusions. The chapter's example is Grizzly's lender, which receives findings on a debt-to-equity covenant and decides for itself whether the covenant was met.\n\nHere Polar engages the CPA, Polar and Grizzly agree the procedures suit their purpose, and the subject is a royalty calculation. That makes the standards the SSAEs and the report a list of procedures and findings. See [Other Engagements: Attestation and Accounting and Review Services](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#other-engagements-attestation-and-accounting-and-review-services).",
       "followups": [
         "How does an attestation review's conclusion differ from an opinion?",
         "What other subject matter falls under the SSAEs?",
         "Why doesn't an agreed-upon procedures report give a conclusion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00098.mcq-explain-choices": 2,
-    "MCQ-AUD-00098.mcq-concept": 2,
+    "MCQ-AUD-00098.mcq-explain-choices": 3,
+    "MCQ-AUD-00098.mcq-concept": 3,
     "MCQ-AUD-00098.mcq-remember": 1
   }
 }

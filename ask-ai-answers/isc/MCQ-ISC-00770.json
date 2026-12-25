@@ -3,33 +3,33 @@
   "hash": "fcc59202e07e",
   "answers": [
     {
-      "id": "MCQ-ISC-00770.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00770.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the opinions on the description and operating effectiveness. The deviations leave CC6.2 unmet, and the description omits a system incident.\n\n**The opinion on operating effectiveness only.** This misses the download. A former employee taking 5,000 records is a system incident the description must disclose.\n\n**The opinions on design and operating effectiveness.** The control is suitably designed; it failed to operate. The description, though, is affected.\n\n**The opinions on the description, design, and operating effectiveness.** Nothing suggests a design deficiency. The control would have worked had it operated.\n\n**The opinions on the description and operating effectiveness.** This is the answer. Operating effectiveness is qualified for CC6.2. The download is a significant failure of a commitment, so DC4 requires disclosure.",
+      "text": "The answer is the opinions on the description and operating effectiveness. The operating deviations that left CC6.2 unmet modify the opinion on operating effectiveness, and the undisclosed system incident modifies the opinion on the description.\n\n**The opinion on operating effectiveness only.** The deviations do qualify operating effectiveness, since CC6.2 was not met and the problem is confined to that criterion. But that misses the download. A former employee using an account that should have been disabled to take 5,000 customer records is a system incident, and the description must disclose it. It does not.\n\n**The opinions on design and operating effectiveness.** The stem says the control is suitably designed; it failed to operate. Design is not affected. Meanwhile, the description, which omits the incident, is.\n\n**The opinions on the description, design, and operating effectiveness.** The description and operating effectiveness are affected, but nothing suggests a design deficiency. The control would have worked had it operated, so the design opinion stays unmodified.\n\n**The opinions on the description and operating effectiveness.** This is the answer. Operating deviations that leave a criterion unmet modify only the opinion on operating effectiveness, here qualified for CC6.2. Separately, the download is a system incident: a significant failure to achieve a commitment, caused by controls that did not operate effectively. Description criterion DC4 requires the description to disclose it, so its omission modifies the opinion on the description as well.\n\nThe systematic cause, six weeks with no other control in place, is why CC6.2 was not met. The download is what makes it a system incident as well.",
       "followups": [
         "What if Panda's description had disclosed the download?",
         "Is a system incident always caused by an operating failure?",
         "Would the deviations be reported in the results too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00770.mcq-concept.v2",
+      "id": "MCQ-ISC-00770.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "One failure can produce two findings that reach different opinions.\n\nA criterion not met through operating deviations modifies only the operating effectiveness opinion; a design deficiency also modifies the design opinion. The modification is qualified when confined and adverse when pervasive.\n\nSeparately, if a deficiency or deviation caused a system incident, a significant failure to achieve a commitment or requirement, DC4 requires the description to disclose it. Omitting it modifies the description opinion.\n\nPanda's control is well designed, left CC6.2 unmet for six weeks, and led to an undisclosed download.\n\nSee [When the Opinion Is Modified](/isc/soc-engagements/evaluating-soc-2-controls#when-the-opinion-is-modified).",
+      "text": "This question tests how two separate consequences of one control failure reach different parts of a Type 2 opinion.\n\nThe idea: a SOC 2 Type 2 opinion answers three questions: is the description fairly presented, were the controls suitably designed, and did they operate effectively? Each finding is matched to the question it affects. Here one failure, late access removal, produced two findings: a criterion that was not met, and a serious incident the description left out.\n\nThe rule: the opinion is modified only when, considering all controls that address it, a criterion is not met:\n\n- a design deficiency modifies the opinion on design and, in a Type 2 report, operating effectiveness too;\n- operating deviations that leave a criterion unmet modify only the opinion on operating effectiveness;\n- the opinion is qualified when the problem is confined to one or a few criteria, adverse when pervasive.\n\nSeparately, if a deficiency or deviation caused a **system incident**, a significant failure to achieve a commitment or requirement, description criterion DC4 requires the description to disclose it. If it does not, the opinion on the description is modified too.\n\nApplied to Panda:\n\n| Opinion | Affected? | Why |\n|---|---|---|\n| Description | Yes | The download, a system incident, is not disclosed as DC4 requires |\n| Suitability of design | No | The control is suitably designed |\n| Operating effectiveness | Yes, qualified | Systematic deviations for six weeks left CC6.2 unmet, confined to that criterion |\n\nSo the opinions on the description and operating effectiveness are modified. See [When the Opinion Is Modified](/isc/soc-engagements/evaluating-soc-2-controls#when-the-opinion-is-modified).",
       "followups": [
         "What counts as a significant failure to achieve a commitment?",
         "When would the operating opinion be adverse?",
         "Where does the paragraph explaining the modification go?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00770.mcq-explain-choices": 2,
-    "MCQ-ISC-00770.mcq-concept": 2,
+    "MCQ-ISC-00770.mcq-explain-choices": 3,
+    "MCQ-ISC-00770.mcq-concept": 3,
     "MCQ-ISC-00770.mcq-remember": 1
   }
 }

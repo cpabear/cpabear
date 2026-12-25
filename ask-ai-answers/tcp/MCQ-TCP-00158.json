@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00158.mcq-concept.v2",
+      "id": "MCQ-TCP-00158.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Portability** lets a surviving spouse use the exclusion the first spouse left unused. The executor must elect it on a timely estate tax return.\n\nThe unused amount is the **deceased spousal unused exclusion (DSUE)**:\n\n1. It is the lesser of the basic exclusion at the first death, or what the estate and lifetime taxable gifts did not use.\n2. It is fixed at that death and never indexed.\n3. The survivor adds it to their own exclusion and uses it first.\n4. Only the most recently deceased spouse's amount counts.\n\nSo Pat's husband's amount is measured in 2025, and Pat's own in 2026.\n\nSee [One Rate Schedule, One Credit](/tcp/gift-taxation/#one-rate-schedule-one-credit).",
+      "text": "This question tests portability, the rule that lets a surviving spouse use the exclusion a deceased spouse left unused.\n\nEach person has a basic exclusion amount that shelters taxable gifts and the taxable estate combined. If the first spouse to die does not use all of it, the executor can elect, on a timely estate tax return, to pass the unused part to the survivor. That amount is the **deceased spousal unused exclusion (DSUE)**.\n\nThe rules:\n\n1. The DSUE amount is the lesser of the basic exclusion amount at the first spouse's death or the part of it that the taxable estate and adjusted taxable gifts did not use.\n2. It is **fixed at that death** and not indexed afterward.\n3. The survivor adds it to the survivor's own basic exclusion amount and uses it first, for gifts or at death.\n4. Only the most recently deceased spouse's DSUE amount counts.\n\n| Item | Amount |\n|---|---:|\n| Husband's exclusion at his 2025 death | $13,990,000 |\n| Used by his taxable estate and adjusted taxable gifts | (5,990,000) |\n| DSUE amount | $8,000,000 |\n| Pat's own 2026 basic exclusion amount | 15,000,000 |\n| Pat's total exclusion | $23,000,000 |\n| Pat's 2026 taxable gifts | $25,000,000 |\n| Excess, taxed at 40% | $2,000,000 |\n\nGift tax is 40% × $2,000,000 = $800,000. See [One Rate Schedule, One Credit](/tcp/gift-taxation/#one-rate-schedule-one-credit).",
       "followups": [
         "Why isn't the DSUE amount indexed after 2025?",
         "How does the unified credit relate to the exclusion?",
         "Could Pat use the DSUE amount at her death instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00158.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00158.mcq-explain-choices": 1,
-    "MCQ-TCP-00158.mcq-concept": 2,
+    "MCQ-TCP-00158.mcq-concept": 3,
     "MCQ-TCP-00158.mcq-steps": 1
   }
 }

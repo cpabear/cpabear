@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01354.mcq-concept.v2",
+      "id": "MCQ-FAR-01354.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "For a nonfinancial asset, fair value assumes market participants' **highest and best use**: physically possible, legally permissible, financially feasible, and worth the most. That use may be alone or with other assets.\n\nThe current use is presumed best unless factors suggest otherwise. Value that only the owner could get does not count. Here use with complementary equipment wins. See [Highest and Best Use](/far/special-topics-and-transactions/fair-value-measurement#highest-and-best-use).",
+      "text": "The question tests highest and best use, the assumption that the fair value of a nonfinancial asset reflects the most valuable use market participants could make of it.\n\nThe idea: a buyer of a machine, a building, or land pays for what it can do with the asset. If market participants could get more from the asset by using it a particular way, the price reflects that use, whatever the current owner plans.\n\nThe rule: for a nonfinancial asset, fair value assumes the use by market participants that is physically possible, legally permissible, and financially feasible and that produces the highest value. That use may be on its own or in combination with other assets. The entity's current use is presumed to be the highest and best use unless market or other factors suggest a different use would be worth more. The concept does not apply to financial assets or liabilities.\n\nApplied here: the machine is worth $260,000 on its own and $340,000 to market participants who would use it with complementary equipment, so use in combination is the highest and best use, and it is also Grizzly's current use. Fair value is $340,000. The $400,000 depends on a process only Grizzly can use, so it is entity-specific, and the $220,000 carrying amount is historical.\n\nSee [Highest and Best Use](/far/special-topics-and-transactions/fair-value-measurement#highest-and-best-use).",
       "followups": [
         "How does highest and best use apply to land?",
         "What if Grizzly planned to scrap the machine?",
         "Why isn't an entity-specific value fair value?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01354.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-01354.mcq-explain-choices": 1,
-    "MCQ-FAR-01354.mcq-concept": 2,
+    "MCQ-FAR-01354.mcq-concept": 3,
     "MCQ-FAR-01354.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "ff376aef3300",
   "answers": [
     {
-      "id": "MCQ-ISC-00644.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00644.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to discuss it with management and determine its effect on the report. These are subsequently discovered facts, and the first step is to find out whether they are true and would have changed the report.\n\n**Nothing, since its responsibility ended when the report was dated and issued.** There is no duty to search for facts, but facts that come to light must be addressed.\n\n**Notify all users at once that the report should no longer be relied on.** This skips ahead. The claim is unverified, and notice comes only if the report would change and management does not inform users.\n\n**Discuss it with management and determine its effect on the report.** This is the answer.\n\n**Perform new tests of the access reviews for the first quarter of Year 2.** A later quarter cannot show whether the Year 1 report was wrong.",
+      "text": "The answer is to discuss it with management and determine its effect on the report. If the former employee is right, the facts existed at the March 3 report date and became known afterward, which makes them subsequently discovered facts. The first step is to find out whether they are reliable and whether they would have changed the report.\n\n**Nothing, since its responsibility ended when the report was dated and issued.** The service auditor has no duty to search for facts after the report date. But once facts like these come to its attention, it must act on them. Fabricated sign-offs for access reviews the service auditor inspected go straight to whether the opinion was right.\n\n**Notify all users at once that the report should no longer be relied on.** This skips ahead. Notifying users comes later, and only if the facts would have changed the report and management does not inform users itself. So far the claim comes from one former employee, and it may or may not be accurate.\n\n**Discuss it with management and determine its effect on the report.** This is the answer. The service auditor discusses the matter with Polar's management and determines whether the facts are reliable, whether they existed at the report date, and whether the report would have been different had they been known. Only then does it decide what else to do: work with management to inform users and consider revising the report, or, if management will not cooperate, take its own steps.\n\n**Perform new tests of the access reviews for the first quarter of Year 2.** Year 2's controls are outside the reported period. The question is whether the Year 1 report, which covered the fourth-quarter reviews, would have been different had the facts been known. Testing a later quarter cannot answer that.",
       "followups": [
         "What if Polar's management refuses to inform users?",
         "How does this differ from a subsequent event?",
         "Would the report need to be revised if the claim is true?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00644.mcq-concept.v2",
+      "id": "MCQ-ISC-00644.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Subsequently discovered facts** become known after the report date and might have changed the report had they been known then. (Events between period end and report date are subsequent events.) The service auditor has no duty to look for them. If they come to light, it:\n\n1. Discusses them with management and determines whether the report would have been affected.\n2. If so, works with management to inform users who may rely on the report.\n3. If management will not cooperate, takes action, often with legal advice, to keep users from continuing to rely on the report.\n\nFabricated fourth-quarter review sign-offs would bear on the opinion, so the first step is discussion with management. See [Subsequent Events and Subsequently Discovered Facts](/isc/soc-engagements/planning-and-performing-soc-engagements#subsequent-events-and-subsequently-discovered-facts).",
+      "text": "This question tests the service auditor's duty when facts surface after the report date.\n\nThe idea: once a report is issued, the service auditor does not keep examining. But if it learns something that might mean the report was wrong, it cannot ignore it. It first finds out whether the news is true and whether it matters, and only then decides who needs to be told.\n\nThe rule: subsequently discovered facts become known to the service auditor after the report date, and had they been known at that date, they might have caused the service auditor to revise the report. The service auditor has no duty to look for them. If they come to light, it:\n\n1. Discusses them with management and determines whether the report would have been affected.\n2. If so, works with management to inform users who may rely on the report.\n3. If management will not cooperate, takes action, often with legal advice, to keep users from continuing to rely on the report.\n\nThey differ from subsequent events by when they become known:\n\n| Window | Name |\n|---|---|\n| End of the period to the report date | Subsequent events |\n| After the report date | Subsequently discovered facts |\n\nApplied to Polar: the report was dated March 3, Year 2, and the claim arrived in May, Year 2. If the fourth-quarter access reviews were never performed, that condition existed at the report date and would bear on the opinion on operating effectiveness. The first step is the discussion with management and the determination of the effect; informing users, or acting alone, comes only after that. See [Subsequent Events and Subsequently Discovered Facts](/isc/soc-engagements/planning-and-performing-soc-engagements#subsequent-events-and-subsequently-discovered-facts).",
       "followups": [
         "Who informs users when the report would have changed?",
         "Must the facts have existed at the report date?",
         "Why does the service auditor often seek legal advice here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00644.mcq-explain-choices": 2,
-    "MCQ-ISC-00644.mcq-concept": 2,
+    "MCQ-ISC-00644.mcq-explain-choices": 3,
+    "MCQ-ISC-00644.mcq-concept": 3,
     "MCQ-ISC-00644.mcq-remember": 1
   }
 }

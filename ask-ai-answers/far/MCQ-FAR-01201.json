@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01201.mcq-concept.v2",
+      "id": "MCQ-FAR-01201.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Ask these questions in order:\n\n1. **Is a loss probable?** If it can also be reasonably estimated, accrue it. If it cannot, disclose it.\n2. **If not probable, is it reasonably possible?** Then disclose it.\n3. **If remote, is it a guarantee of another's debt?** Then disclose it. Otherwise do nothing.\n\nA range is a reasonable estimate. Accrue the best estimate in it, or the minimum if there is none.\n\nOnly the first suit is both probable and estimable, so only it is accrued, at $80,000.\n\nSee [Decision Framework for Loss Contingencies](/far/liabilities/contingencies-and-commitments#decision-framework-for-loss-contingencies).",
+      "text": "This question tests the decision framework for loss contingencies: the order of questions that leads to accrual, disclosure, or nothing.\n\nThe idea: a loss is recorded only when the company knows enough to record it. If it knows a loss is likely but not how big, or knows only that a loss could happen, readers still deserve to hear about it in the notes.\n\nThe framework:\n\n1. **Is a loss probable?** If yes, ask whether the amount can be reasonably estimated. If so, accrue it; if not, disclose it.\n2. **If not probable, is it reasonably possible?** If yes, disclose it.\n3. **If remote, is it a guarantee of another's debt?** If yes, disclose it; otherwise, do nothing.\n\nA range satisfies the estimate test. With a best estimate in the range, accrue that amount; with none, accrue the minimum.\n\nApplied to Bear's four suits:\n\n- Probable with an $80,000 to $200,000 range: accrue $80,000 and disclose up to $120,000 more.\n- Reasonably possible with a $120,000 estimate: disclose only.\n- Probable but inestimable: disclose, stating that no estimate can be made.\n- Remote, seeking $2,000,000: nothing, since it is not a guarantee.\n\nOnly the first suit is accrued. The flowchart is in [Decision Framework for Loss Contingencies](/far/liabilities/contingencies-and-commitments#decision-framework-for-loss-contingencies).",
       "followups": [
         "Why are remote guarantees the exception?",
         "What if the reasonably possible suit became probable later?",
         "How does an unasserted claim fit the framework?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01201.mcq-explain-choices": 1,
-    "MCQ-FAR-01201.mcq-concept": 2,
+    "MCQ-FAR-01201.mcq-concept": 3,
     "MCQ-FAR-01201.mcq-remember": 1
   }
 }

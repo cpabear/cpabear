@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00624.mcq-concept.v2",
+      "id": "MCQ-REG-00624.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Form 1099-G boxes are treated differently. Unemployment compensation (box 1) is fully taxable. Withholding (box 4) is a tax payment, already inside box 1.\n\nA state income tax refund (box 2) is taxable only under the **tax benefit rule**: to the extent the earlier deduction reduced federal tax. Someone who took the standard deduction got no benefit, so none is income. Someone who itemized includes only the part that saved tax.\n\nHal took the standard deduction, so only his unemployment counts. See [Unemployment and Tax Refunds on Form 1099-G](/reg/taxation-of-individuals/how-to-review-form-1040#unemployment-and-tax-refunds-on-form-1099-g).",
+      "text": "This question tests the three boxes of Form 1099-G that most often reach Form 1040, each with its own treatment:\n\n| Box | What it is | Treatment |\n|---|---|---|\n| 1 | Unemployment compensation | Fully taxable, on Schedule 1 |\n| 2 | Refund of state or local income tax | Taxable only under the tax benefit rule |\n| 4 | Federal income tax withheld | A payment credited against the tax; already included in box 1 |\n\nThe tax benefit rule asks whether the earlier deduction did any good. A refund of state income tax is income only to the extent the tax, deducted in the earlier year, reduced federal tax. A taxpayer who took the standard deduction in the year the tax was paid got no benefit from it, so the refund is not income at all. A taxpayer who itemized includes the refund only to the extent the earlier deduction reduced tax.\n\nHal took the standard deduction on his 2025 return, so none of the $900 refund is taxable. The $600 in box 4 was withheld from the $6,000 and goes on the return as a payment, not as income. Gross income from the form is $6,000, and the draft's $7,500 overstated it by $1,500. See [Unemployment and Tax Refunds on Form 1099-G](/reg/taxation-of-individuals/how-to-review-form-1040#unemployment-and-tax-refunds-on-form-1099-g).",
       "followups": [
         "How is the taxable refund figured if Hal itemized?",
         "Why does a reviewer need last year's return?",
         "Is the $600 withheld credited against 2026 tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00624.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00624.mcq-explain-choices": 1,
-    "MCQ-REG-00624.mcq-concept": 2,
+    "MCQ-REG-00624.mcq-concept": 3,
     "MCQ-REG-00624.mcq-steps": 1
   }
 }

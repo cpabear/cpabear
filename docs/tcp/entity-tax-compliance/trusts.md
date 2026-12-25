@@ -331,7 +331,12 @@ DNI leaves out capital gains allocated to corpus because the income beneficiarie
 2. The gains are allocated to corpus, but the trustee, using discretion that the instrument or state law gives it, actually **distributes** them to a beneficiary or consistently treats them as part of a distribution.
 3. The trust **terminates** and distributes everything it holds, so the gains realized in its final year are actually distributed.
 
-> **Example:** The Polar Income Trust must distribute all of its accounting income currently to Dana, and its instrument allocates capital gains to income. For 2026 it has \$30,000 of taxable interest and a \$20,000 long-term capital gain, and it pays Dana its \$50,000 of accounting income. It is still a simple trust, because the gain is income, not corpus. Taxable income before the distribution deduction is \$50,000 - \$300 = \$49,700, and DNI is \$49,700 + \$300 = **\$50,000**, with nothing subtracted for the gain. The distribution deduction is \$50,000, so the trust has no taxable income, and Dana reports \$30,000 of interest and a \$20,000 long-term capital gain.
+> **Example:** The Polar Income Trust must distribute all of its accounting income currently to Dana, and its instrument allocates capital gains to income. For 2026 it has \$30,000 of taxable interest and a \$20,000 long-term capital gain, and it pays Dana its \$50,000 of accounting income. It is still a simple trust, because the gain is income, not corpus.
+>
+> 1. **Taxable income before the distribution deduction:** \$50,000 - \$300 = \$49,700
+> 2. **DNI:** \$49,700 + \$300 = **\$50,000**, with nothing subtracted for the gain
+> 3. **Distribution deduction:** \$50,000, so the trust has no taxable income
+> 4. **Dana's income:** \$30,000 of interest and a \$20,000 long-term capital gain
 
 <MultipleChoice id="MCQ-TCP-00450">
 

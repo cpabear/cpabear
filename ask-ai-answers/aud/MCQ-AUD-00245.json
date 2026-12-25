@@ -3,33 +3,33 @@
   "hash": "1f6231c75ef5",
   "answers": [
     {
-      "id": "MCQ-AUD-00245.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00245.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to consider whether an audit can be performed, and whether to withdraw. The officers who control the records have falsified documents given to the auditor.\n\n**Assess control risk at the maximum and rely on substantive tests.** Those tests would use records the same officers control. More testing does not make falsified evidence reliable.\n\n**Assign more experienced staff and increase the supervision of the work.** These overall responses suit risks that careful work can address. Better staffing cannot fix this.\n\n**Consider whether an audit can be performed, and whether to withdraw.** This is the answer. Integrity concerns may be so serious that an audit cannot be conducted. The auditor then looks to AU-C 705, which points to a disclaimer, or withdrawal where possible.\n\n**Obtain written representations that no further invoices were altered.** They would come from the same officers, so they are not reliable.",
+      "text": "The answer is to consider whether an audit can be performed, and whether to withdraw. When the officers who control the records have falsified documents given to the auditor, the question is no longer how much to test but whether the statements can be audited at all.\n\n**Assess control risk at the maximum and rely on substantive tests.** Substantive tests would draw on records and documents controlled by the same CEO and CFO who altered invoices last year. Raising control risk does not fix evidence that may itself be falsified. The problem is auditability, not the level of control risk.\n\n**Assign more experienced staff and increase the supervision of the work.** These are overall responses, and they suit a financial statement level risk that more careful work can address. Doubts about management's integrity this serious may mean that an audit cannot be conducted, and better staffing does not make the officers' documents trustworthy.\n\n**Consider whether an audit can be performed, and whether to withdraw.** This is the answer. The guidance in AU-C 315 recognizes that concerns about management's integrity may be so serious that the risk of management misrepresentation means an audit cannot be conducted. The auditor then looks to AU-C 705, which points toward a disclaimer of opinion, or withdrawal from the engagement where withdrawal is possible.\n\n**Obtain written representations that no further invoices were altered.** The representations would come from the same officers who falsified documents given to the auditor. Their word provides no reliable evidence.\n\nKodiak's 8% revenue growth is there to distract. It has no bearing on whether management can be trusted.",
       "followups": [
         "What if the records were destroyed instead of falsified?",
         "How do ordinary overall responses differ from this one?",
         "Does AU-C 705 always lead to withdrawal?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00245.mcq-concept.v2",
+      "id": "MCQ-AUD-00245.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Most financial statement level risks can be met with overall responses, such as more skepticism and supervision. A few cannot, because they taint the evidence itself:\n\n- **Management's integrity:** the risk of management misrepresentation may be so serious that an audit cannot be conducted.\n- **The records:** their condition may mean that sufficient appropriate evidence is unlikely to be available to support an unmodified opinion.\n\nMore testing cures neither. The auditor considers AU-C 705: a qualified opinion, a disclaimer, or in some cases withdrawal where possible.\n\nKodiak's officers altered invoices and still control the records, which raises the first concern.\n\nSee [When the Risks Raise Doubts About Auditability](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#when-the-risks-raise-doubts-about-auditability).",
+      "text": "This question tests the rare financial statement level risks that call the whole audit into question.\n\nMost financial statement level risks can be handled with overall responses: more skepticism, more experienced staff, more supervision, more unpredictability. A few cannot, because the evidence the auditor would gather comes from the same doubtful people or records. The guidance in AU-C 315 gives two examples:\n\n- **Management's integrity.** Concerns may be so serious that the auditor concludes the risk of management misrepresenting the financial statements is such that an audit cannot be conducted.\n- **The condition of the records.** Concerns about the condition and reliability of the records may lead the auditor to conclude that sufficient appropriate evidence is unlikely to be available to support an unmodified opinion.\n\nMore testing does not cure either problem. Instead, the auditor looks to AU-C 705 to decide whether to express a qualified opinion or disclaim an opinion or, in some cases, to withdraw from the engagement where withdrawal is possible.\n\nKodiak fits the first example. Its CEO and CFO altered vendor invoices they gave the auditor last year, and they still control the accounting records and the documents the auditor would examine. Any evidence that passes through them is suspect, so the auditor considers whether an audit can be performed, and whether to withdraw. See [When the Risks Raise Doubts About Auditability](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#when-the-risks-raise-doubts-about-auditability).",
       "followups": [
         "How did lost records raise doubts at Sloth Security?",
         "Why can't written representations help in this case?",
         "How is this different from a weak control environment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00245.mcq-explain-choices": 2,
-    "MCQ-AUD-00245.mcq-concept": 2,
+    "MCQ-AUD-00245.mcq-explain-choices": 3,
+    "MCQ-AUD-00245.mcq-concept": 3,
     "MCQ-AUD-00245.mcq-remember": 1
   }
 }

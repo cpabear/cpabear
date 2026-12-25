@@ -91,7 +91,7 @@ AICPA Code: contingent fee for an amended return allowed?
 
 ???
 
-**No, whoever the client is.** A contingent fee is never allowed for preparing an original or amended tax return or a claim for a tax refund.
+**No, whoever the client is.** A contingent fee is not allowed for preparing an original or amended tax return or a claim for a tax refund. (Narrow exceptions exist, such as a refund claim on an issue already in a test case.)
 
 ## client-records-unpaid-fees
 title: Client records when fees are unpaid
@@ -336,7 +336,7 @@ Direct vs. indirect interest in an attest client
 
 ???
 
-**Direct** (stock, bonds, or a partnership interest held by the member or immediate family): always, no matter how small.
+**Direct** (stock, bonds, or a partnership interest held by the member or immediate family): it impairs independence, no matter how small.
 
 **Indirect** (held through an intermediary, such as a diversified mutual fund): only if material to the covered member.
 
@@ -363,7 +363,7 @@ Bank attest client: four loans a covered member may get
 1. **Auto loans** collateralized by the vehicle.
 2. Loans secured by an insurance policy's **cash surrender value**.
 3. Loans secured by **cash deposits**.
-4. **Credit cards** paid down to \$10,000 or less by the due date.
+4. **Credit cards** and other consumer loans, with a combined balance of \$10,000 or less by the due date.
 
 ## grandfathered-mortgage
 title: Home mortgage from a bank client
@@ -373,7 +373,7 @@ Keeping a mortgage from a bank attest client: two conditions
 
 ???
 
-1. It was obtained **before** the bank became an attest client.
+1. It was obtained **before** the bank became an attest client, or before the borrower became a covered member.
 2. It stays **current** under its original terms.
 
 ## family-in-key-position
@@ -506,13 +506,13 @@ AICPA Code: which may the auditor value, a material pension or intangibles?
 title: Unpaid fees
 section: fees
 
-AICPA Code: Koala owes its auditor \$40,000 from February, Year 2. Report due April 10, Year 3.
+AICPA Code: Koala owes its auditor a significant \$40,000 from February, Year 2. Report due April 10, Year 3.
 
 What must happen first?
 
 ???
 
-**Koala must pay the \$40,000 before the report is issued.** The services were rendered more than one year before the report date, so leaving them unpaid impairs independence. The overdue balance starts to look like a loan to the client.
+**The firm must collect it or apply other safeguards**, such as an agreed payment schedule. A significant unpaid fee for work done more than one year before the report date looks like a loan to the client. Without enough safeguards, independence is impaired.
 
 ## fee-dependency
 title: Dependence on one client's fees
@@ -554,11 +554,11 @@ A shareholder class action that names both the client and the firm does not by i
 title: Conflict of interest between clients
 section: integrity-and-objectivity-responding-to-noncompliance-with-laws-and-regulations
 
-Significant conflict of interest between two clients: member's duty
+Conflict of interest between two clients: member's duty
 
 ???
 
-**Disclose** it to the affected clients and **obtain their consent**.
+**Disclose** it to the affected clients and **obtain their consent**, even if the threat is at an acceptable level.
 
 If safeguards cannot reduce the threat to an acceptable level, the member declines or ends the service, consent or not.
 

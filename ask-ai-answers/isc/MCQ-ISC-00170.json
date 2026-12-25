@@ -3,33 +3,33 @@
   "hash": "0647b5701d56",
   "answers": [
     {
-      "id": "MCQ-ISC-00170.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00170.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a vendor with no payment terms entered. That value is NULL, and a `CHECK` rejects only a false condition, not an unknown one.\n\n**A vendor with payment terms of 120 days.** 120 is outside 0 to 90, so the database rejects it.\n\n**A vendor with no payment terms entered.** This is the answer. The comparison with NULL is unknown, so it passes, and there is no `NOT NULL` to stop it. The dictionary requires a term.\n\n**A vendor with payment terms of 0 days.** It is accepted, and it is within the dictionary's range, so it breaks nothing.\n\n**A vendor with payment terms of 90 days.** `BETWEEN` includes both endpoints, so 90 is valid and accepted.",
+      "text": "The answer is a vendor with no payment terms entered. A missing value is NULL, and a `CHECK` condition on NULL is unknown rather than false, so the record passes. Only a `NOT NULL` constraint would stop it.\n\n**A vendor with payment terms of 120 days.** 120 is outside 0 to 90, so `PaymentDays BETWEEN 0 AND 90` is false, and the database rejects the record. The constraint does its job here.\n\n**A vendor with no payment terms entered.** This is the answer. With nothing entered, PaymentDays is NULL. A comparison with NULL gives unknown, and a `CHECK` rejects a value only when its condition is false, so the NULL passes. The field has no `NOT NULL`, so nothing else stops it. The record breaks the dictionary's rule that every vendor must have a payment term, and the database accepts it.\n\n**A vendor with payment terms of 0 days.** Zero is within the range, so the record is accepted, and it meets the dictionary's rule too. It breaks nothing.\n\n**A vendor with payment terms of 90 days.** `BETWEEN` includes both endpoints, so 90 meets the condition and the dictionary's rule.\n\nThe fix is to write the \"required\" half of the dictionary's rule into the schema: `PaymentDays INTEGER NOT NULL CHECK (PaymentDays BETWEEN 0 AND 90)`. Until then, vendors can be saved with no payment term, and anything that schedules payments from the term has nothing to work with.",
       "followups": [
         "Would CHECK (PaymentDays >= 0) stop a NULL either?",
         "How would an auditor find vendors missing payment terms?",
         "What is a field's domain, exactly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00170.mcq-concept.v2",
+      "id": "MCQ-ISC-00170.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Domain integrity means every value belongs to its field's allowed set. A `CHECK` constraint limits values or ranges, and `NOT NULL` requires that a value exist. They do different jobs.\n\nA `CHECK` rejects a value only when the condition is false. For a NULL, it is unknown, so the NULL passes. Polar's schema therefore refuses a term of 120 but lets in a vendor with no term. The dictionary requires a term from 0 to 90, so the field needs `INTEGER NOT NULL CHECK (PaymentDays BETWEEN 0 AND 90)`. See [Domain Integrity](/isc/data-management/relational-databases#domain-integrity).",
+      "text": "This question tests how `CHECK` and `NOT NULL` divide the work of domain integrity.\n\nEvery value must belong to its field's **domain**: the values that make sense for it, defined by data type, size, format, allowed values or range, and whether it may be empty. Beyond the data type, two constraints apply the rule, and each covers a different part:\n\n| Constraint | Applies | Rejects |\n|---|---|---|\n| `CHECK (condition)` | Allowed values or range | A value for which the condition is false |\n| `NOT NULL` | Whether the field may be empty | A missing value |\n\nThe rule the question turns on: a `CHECK` rejects a value only when its condition is false. For a NULL, the condition is unknown, so the value passes. The chapter's example is `CHECK (CreditLimit >= 0)`, which stops a negative credit limit but lets Sun Bear Sporting's NULL through.\n\nPolar's dictionary states two rules: every vendor must have a payment term (required), and the term is 0 to 90 days (range). The schema declares only the range, with `CHECK (PaymentDays BETWEEN 0 AND 90)`. So 120 is refused, 0 and 90 are accepted as valid, and a vendor with no payment terms entered is accepted even though it breaks the rule. The schema should read `PaymentDays INTEGER NOT NULL CHECK (PaymentDays BETWEEN 0 AND 90)`. See [Domain Integrity](/isc/data-management/relational-databases#domain-integrity).",
       "followups": [
         "What else besides NOT NULL and CHECK applies domain integrity?",
         "Why does an invoice with no date escape cutoff tests?",
         "Would a status of \"Pd\" pass a CHECK on statuses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00170.mcq-explain-choices": 2,
-    "MCQ-ISC-00170.mcq-concept": 2,
+    "MCQ-ISC-00170.mcq-explain-choices": 3,
+    "MCQ-ISC-00170.mcq-concept": 3,
     "MCQ-ISC-00170.mcq-remember": 1
   }
 }

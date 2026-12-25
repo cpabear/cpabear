@@ -3,45 +3,45 @@
   "hash": "2c209f8e0029",
   "answers": [
     {
-      "id": "TBS-ISC-00008.tbs-concept.v2",
+      "id": "TBS-ISC-00008.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A change control works only if each change is authorized, tested, and deployed the way the policy says for its type.\n\n- **Normal.** Approved and tested before deployment, and deployed by someone other than the developer.\n- **Emergency.** For outages or active attacks. Approval and testing may be completed after, by a set deadline.\n- **Standard.** Only listed, pre-authorized types skip approval.\n- **CI/CD pipeline.** Independent review before merging and required tests act as gates, and the gates' settings need protection.\n\nHere, compare each change's dates, people, and records with its real type, and each setting with section 4.4. See [Testing Change Control Policies](/isc/information-systems/change-management#testing-change-control-policies).",
+      "text": "A change policy sets different rules for different kinds of change, so testing one takes two questions. Was the change really the kind it was logged as? If so, does the evidence show each step that kind requires, by the right person and at the right time?\n\n- **Normal change.** It gets the full process: approval before deployment, testing with results on file, and deployment by someone other than its developer. Approval after the fact does not authorize anything, because the change is already running.\n- **Emergency change.** It is reserved for a system that is down or a flaw under attack. The order is allowed to change, but the steps are not dropped. Testing and formal approval must follow by a set deadline.\n- **Standard change.** A type is assessed and approved once, in advance, and listed in a catalog. Each instance then needs only a ticket and the written procedure. The label counts only if the type is in the catalog.\n- **Pipelines.** When code goes live automatically, the controls move earlier and into the tool. An independent developer reviews a change before it is merged, a failed test stops it, and the settings that enforce this need protection too. Ask whether every gate the policy names is really in force.\n\nA single exception can be harmless in effect and still be an exception, because the control did not work for that change.\n\nFor Lindqvist, compare the type, dates, names, and test records on each ticket with the policy, then ask what each pipeline setting would let through. See [Testing Change Control Policies](/isc/information-systems/change-management#testing-change-control-policies).",
       "followups": [
-        "What makes a change an emergency?",
-        "Who decides which change types count as standard?",
-        "Where do controls sit in a CI/CD pipeline?"
+        "What does a change advisory board do?",
+        "What does a high share of emergency changes suggest?",
+        "How would an auditor find changes that have no ticket?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00008.tbs-steps.v2",
+      "id": "TBS-ISC-00008.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **CHG-2214 (first table, B2).** The Sample of Changes shows deployment on April 16 but approval on April 20: Approved only after deployment.\n2. **CHG-2222 (B3).** A developer's note is not a staging test with results: No evidence of testing in staging.\n3. **CHG-2231 (B4).** L. Brandt wrote and deployed it: Deployed by its own developer.\n4. **CHG-2240 (B5).** Checkout was down, and testing and approval arrived the next business day: No exception.\n5. **CHG-2247 (B6).** The August 10 fix needed testing and approval by August 11 but got them August 18: Emergency change not completed by the next business day.\n6. **CHG-2252 (B7).** A tolerance change is not in the standard catalog: Normal change logged as a standard change.\n7. **CHG-2258 (B8).** Adding storage is catalog item SC-01: No exception.\n8. **Merge approvals (second table, B2).** The Customer Portal Pipeline Settings require one independent approval with no bypass, which is Consistent with the policy.\n9. **Regression stage (B3).** The policy says no test stage may be skipped, but this one is set to allow failure, so the pipeline deploys a change even when its regression tests fail. The setting Lets a change that fails a test reach production.\n10. **Automatic deployment (B4).** The policy provides for it once every test passes: Consistent with the policy.\n11. **Configuration file (B5).** All 14 developers can edit it unreviewed: Lets the pipeline's gates be changed without approval.",
+      "text": "1. **CHG-2214 (first table, B2).** Policy 4.1 wants the application owner's approval before deployment. The Sample of Changes shows deployment on Thursday, April 16, and approval on Monday, April 20: **Approved only after deployment**. The emergency rule cannot excuse it, because a new field on a screen is no emergency.\n2. **CHG-2222 (B3).** Approval and deployment are in order, but nothing is attached except the note \"Tested on my machine.\" That is neither staging nor a documented result: **No evidence of testing in staging**.\n3. **CHG-2231 (B4).** It was approved two days ahead and tested in staging, but L. Brandt wrote it and deployed it. Section 4.1 leaves that to the release manager: **Deployed by its own developer**.\n4. **CHG-2240 (B5).** Checkout was down, so it was a true emergency. The phone approval and the emergency account on Tuesday, and the testing and ticket approval on Wednesday, are what 4.2 requires: **No exception**. The developer may deploy here, because 4.2 says so.\n5. **CHG-2247 (B6).** An exploited flaw also qualifies. The change was made on Monday, August 10, so the paperwork was due on Tuesday, August 11. It came on August 18: **Emergency change not completed by the next business day**.\n6. **CHG-2252 (B7).** The catalog has three types, and a match tolerance is not one of them. Going from 2% to 5% weakens a payment control for every invoice, so it needed the owner's approval: **Normal change logged as a standard change**. The staging test does not make up for that.\n7. **CHG-2258 (B8).** Adding storage to a virtual server is SC-01, and the procedure was followed. It needs no approval or staging test of its own: **No exception**.\n8. **Approvals to merge (second table, B2).** The Customer Portal Pipeline Settings require one approval from a developer other than the author, and administrators cannot bypass it. That is what 4.4 asks for: **Consistent with the policy**.\n9. **Regression stage (B3).** It is set to allow failure, so a change that breaks something still goes on to production: **Lets a change that fails a test reach production**. The note says \"temporary,\" but the setting has stood since March.\n10. **Deployment (B4).** Section 4.4 has the pipeline deploy whatever passes: **Consistent with the policy**. The problem lies in the test stage, not here.\n11. **Configuration file (B5).** All 14 developers can edit it with no review, but 4.4 requires the information security lead's approval. Any of them could switch a gate off: **Lets the pipeline's gates be changed without approval**.",
       "followups": [
-        "Why can't a later approval fix CHG-2214?",
-        "Why does raising a match tolerance need approval?",
-        "Is automatic deployment a weakness in itself?"
+        "Are these design deficiencies or operating deviations?",
+        "How should an auditor follow up on CHG-2252?",
+        "What would the emergency account's log show an auditor?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00008.tbs-exhibits.v1",
+      "id": "TBS-ISC-00008.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Change Control Policy.** This is your yardstick for every response. Note who approves and who deploys each type of change, what testing each type needs, when emergency paperwork is due, which three standard types exist, and the pipeline rules in section 4.4.\n\n**Sample of Changes.** It feeds the first table. For each ticket, check that the logged type fits the change described. Then compare the approval and deployment dates, the testing record, and whether the developer also deployed it.\n\n**Customer Portal Pipeline Settings.** Use the settings on approvals, the regression stage, deployment, and the configuration file for the second table. Compare each with section 4.4. The build history setting changes no response.",
+      "text": "**Change Control Policy.** This is the yardstick for both tables.\n\n- **4.1.** Note the order of approval and deployment, where the testing takes place and what must be attached, and who deploys.\n- **4.2.** Note the two situations that count as an emergency, who may approve at first, and what is due by the end of the next business day.\n- **4.3.** The catalog is a complete list. A change either matches one of its three lines or it does not.\n- **4.4.** List its requirements one by one, because each setting in the second table answers to one of them.\n\n**Sample of Changes.** This is for the first table. Take one ticket at a time.\n\n- **Logged as, and Change.** Start here. Decide whether the description fits the type before you apply that type's rules.\n- **Developer and Deployment.** Compare the names, then ask whether that kind of change allows the same person to do both.\n- **Approval, Testing, and Deployment dates.** Put them in order. For emergencies, count business days from the deployment.\n- **Testing.** Read what was attached, and where the test was run.\n\n**Customer Portal Pipeline Settings.** This is for the second table.\n\n- **Main branch.** Read the two settings together: who approves, and whether anyone can go around it.\n- **The test stages.** Compare how each one treats a failure.\n- **Deployment to production.** Ask whether 4.4 expects a person to release the change.\n- **Pipeline configuration file.** Read both rows, and think about what an editor of this file could switch off.\n- **Build history.** It changes no answer.",
       "followups": [
-        "What is a standard change?",
-        "How should emergency changes be documented?",
-        "What protects a pipeline's configuration?"
+        "What should an auditor check in a change control policy?",
+        "What does continuous integration mean?",
+        "Why keep rollback procedures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00008.tbs-concept": 2,
-    "TBS-ISC-00008.tbs-steps": 2,
-    "TBS-ISC-00008.tbs-exhibits": 1
+    "TBS-ISC-00008.tbs-concept": 3,
+    "TBS-ISC-00008.tbs-steps": 3,
+    "TBS-ISC-00008.tbs-exhibits": 2
   }
 }

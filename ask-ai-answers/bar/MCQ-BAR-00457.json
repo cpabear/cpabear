@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00457.mcq-concept.v2",
+      "id": "MCQ-BAR-00457.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Goodwill cannot be valued on its own, so it is tested through its reporting unit. The test has one step: compare the unit's fair value with its carrying amount, including goodwill.\n\nThe loss is the lesser of:\n\n- carrying amount minus fair value, and\n- the unit's goodwill.\n\nThe old Step 2, which derived an \"implied\" goodwill value from the fair value of identifiable net assets, no longer exists. So the $4,100,000 is unused.\n\nHere the $600,000 shortfall is less than $1,000,000, so it is all recognized. See [Impairment of Goodwill](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-goodwill).",
+      "text": "This question tests the quantitative goodwill impairment test under current U.S. GAAP.\n\nGoodwill cannot be sold or valued on its own, so it is tested through the reporting unit it was assigned to. If the whole unit is worth less than its carrying amount, the shortfall is charged to goodwill, up to the amount of goodwill there is:\n\nGoodwill impairment loss = the lesser of (carrying amount of the unit - fair value of the unit) and the unit's goodwill\n\nThe carrying amount includes goodwill. Since ASU 2017-04 the test has one step. The old Step 2, which computed an \"implied fair value\" of goodwill from the fair value of the unit's identifiable net assets, no longer exists, so that fair value plays no part.\n\n| | Amount |\n|---|---:|\n| Carrying amount of the unit, including goodwill | $5,000,000 |\n| Fair value of the unit | 4,400,000 |\n| Shortfall | $600,000 |\n| Goodwill, the cap | $1,000,000 |\n| Loss: the lesser of the two | $600,000 |\n\n```journal\nDr. Goodwill Impairment Loss[lo] 600,000\nCr. Goodwill[a] 600,000\n```\n\nGoodwill falls to $400,000. Because Kodiak skipped the optional qualitative assessment, it went straight to this comparison. See [Impairment of Goodwill](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-goodwill).",
       "followups": [
         "What is a reporting unit, exactly?",
         "Where is the goodwill impairment loss reported?",
         "How would the qualitative assessment have worked here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00457.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00457.mcq-explain-choices": 1,
-    "MCQ-BAR-00457.mcq-concept": 2,
+    "MCQ-BAR-00457.mcq-concept": 3,
     "MCQ-BAR-00457.mcq-steps": 1
   }
 }

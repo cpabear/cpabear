@@ -3,33 +3,33 @@
   "hash": "0bc945cfa066",
   "answers": [
     {
-      "id": "MCQ-ISC-00168.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00168.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it accepts the order, since the vendor's row exists. A foreign key checks only for a matching parent row, and a deactivated vendor is still there.\n\n**It accepts the order but sets the order's VendorID to NULL.** `SET NULL` applies only when a parent is deleted. Nothing is deleted here, and VendorID is `NOT NULL`.\n\n**It accepts the order, since the vendor's row exists.** This is the answer. The foreign key never reads InactiveDate.\n\n**It refuses the order, because the vendor is marked inactive.** That needs a rule that reads InactiveDate, such as an application check or a trigger. Neither exists.\n\n**It refuses the order under the foreign key's `RESTRICT` rule.** `ON DELETE RESTRICT` only stops deleting a vendor that has orders. It does not affect new orders.",
+      "text": "The answer is that it accepts the order, since the vendor's row exists. A foreign key checks only that the value matches a parent row. A deactivated vendor's row is still in Vendors, so the order passes.\n\n**It accepts the order but sets the order's VendorID to NULL.** This resembles `SET NULL`, a referential action that applies only when a parent row is deleted. Nothing here deletes the vendor, and VendorID is `NOT NULL` in any case, so it could never be blanked.\n\n**It accepts the order, since the vendor's row exists.** This is the answer. Polar retires vendors by filling in InactiveDate, which keeps the vendor's row, and its history, in the table. The foreign key asks one question, \"Is there a Vendors row with this VendorID?\", and the answer is yes. It never reads InactiveDate.\n\n**It refuses the order, because the vendor is marked inactive.** This is the outcome deactivation is meant to produce, but nothing in this design produces it. Refusing orders to inactive vendors takes a rule that reads InactiveDate: a check in the purchasing application, or a trigger, a routine the database runs automatically when a row is inserted or changed. The stem says neither exists.\n\n**It refuses the order under the foreign key's `RESTRICT` rule.** `ON DELETE RESTRICT` governs deleting a vendor that orders still point to. It has no effect on adding an order.\n\nDeactivating keeps history intact, but it does not stop new transactions. Because an application check or a trigger can be bypassed or switched off, the auditor would also query for orders and payments dated after each vendor's InactiveDate. A dormant vendor nobody watches is a convenient place to send a fraudulent payment.",
       "followups": [
         "How would a trigger refuse orders to inactive vendors?",
         "Why can't Polar just delete retired vendors?",
         "What query finds payments made after deactivation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00168.mcq-concept.v2",
+      "id": "MCQ-ISC-00168.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Deactivating a record keeps its row, so its history stays joined to it. But a foreign key tests only whether the parent row exists, not whether it is active. So the database still accepts new orders and payments for a retired vendor.\n\nSomething else must refuse them: an application check or a trigger that reads InactiveDate. Since either can be bypassed or switched off, the auditor also queries for transactions dated after each vendor's InactiveDate. See [Deactivating Instead of Deleting](/isc/data-management/relational-databases#deactivating-instead-of-deleting).",
+      "text": "This question tests the gap between deactivating a master record and stopping transactions against it.\n\n`RESTRICT` keeps a vendor with history from being deleted, so the master file needs another way to retire a record. The usual design adds a field that marks it inactive, such as an InactiveDate that is NULL while the vendor is in use. The record stays, its history still joins to it, and screens and reports simply select the active records.\n\nThe rule this question turns on: a foreign key does not look at that field. It tests only whether the parent row exists, and an inactive vendor's row still exists, so the database accepts a new purchase order or payment for it. Something else has to refuse new transactions:\n\n| Control | Reads InactiveDate? | Stops an order to a retired vendor? |\n|---|---|---|\n| Foreign key with `ON DELETE RESTRICT` | No | No: it checks existence and governs deletes |\n| Application check | Yes | Yes, for orders entered through the application |\n| Trigger | Yes | Yes, while it is switched on |\n\nPolar has only the first. The buyer's order names a vendor whose row is in Vendors, so the foreign key is satisfied, and the database accepts the order, since the vendor's row exists.\n\nBecause application checks and triggers can be bypassed or switched off, the examiner also tests the data, joining orders or payments to Vendors and keeping those dated after the vendor's InactiveDate. See [Deactivating Instead of Deleting](/isc/data-management/relational-databases#deactivating-instead-of-deleting).",
       "followups": [
         "Why does an active vendor drop out of that query?",
         "What is a trigger, in plain terms?",
         "Can an import bypass an application check?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00168.mcq-explain-choices": 2,
-    "MCQ-ISC-00168.mcq-concept": 2,
+    "MCQ-ISC-00168.mcq-explain-choices": 3,
+    "MCQ-ISC-00168.mcq-concept": 3,
     "MCQ-ISC-00168.mcq-remember": 1
   }
 }

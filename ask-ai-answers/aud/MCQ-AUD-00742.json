@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00742.mcq-concept.v2",
+      "id": "MCQ-AUD-00742.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Payables confirmations are not required. Auditors use them less than receivable confirmations because vendor invoices and statements usually give reliable outside evidence. The main risk is unrecorded bills, and the search for unrecorded liabilities usually addresses it well.\n\nA confirmation adds most where that evidence is weak: controls are weak, vendor statements are unavailable, or the auditor suspects the client is holding back invoices. When confirming, the auditor picks major and regular vendors from all vendors used during the year, including small or zero balances, and usually sends a blank form asking for the amount owed.\n\nPolar's weak purchasing controls and missing statements are two of these triggers. See [Confirming Accounts Payable](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#confirming-accounts-payable).",
+      "text": "This question tests when an auditor confirms accounts payable. Payables confirmations are not required, and auditors use them less often than receivable confirmations, because the auditor can usually get reliable outside evidence from vendor invoices and statements.\n\nThe reason lies in the risk. For payables, the concern is understatement: bills the client left unrecorded. Outside documents the vendors send, and procedures such as the search for unrecorded liabilities, usually address that well. A confirmation adds most where that ordinary evidence is weak. The chapter names three situations:\n\n- Controls are weak.\n- Vendor statements are not available.\n- The auditor suspects the client is holding back invoices.\n\nWhen the auditor does confirm, the design follows the completeness risk: it selects major and regular vendors from a list of every vendor the client used during the year, including those with small or zero recorded balances, and usually sends a blank form asking the vendor to fill in the amount owed.\n\nFor Polar, only one choice matches the triggers, and it matches two of the three at once: weak purchasing controls and no vendor statements. Strong controls with statements that reconcile, balances paid in January, or confirmations of receivables all point to evidence the auditor already has or to a different assertion. See [Confirming Accounts Payable](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#confirming-accounts-payable).",
       "followups": [
         "Why are receivable confirmations used more often than payables?",
         "What makes a zero-balance vendor worth confirming?",
         "How do vendor statements reveal unrecorded invoices?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00742.mcq-explain-choices": 1,
-    "MCQ-AUD-00742.mcq-concept": 2,
+    "MCQ-AUD-00742.mcq-concept": 3,
     "MCQ-AUD-00742.mcq-remember": 1
   }
 }

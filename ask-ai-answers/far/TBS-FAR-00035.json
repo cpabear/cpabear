@@ -3,45 +3,45 @@
   "hash": "90407730db85",
   "answers": [
     {
-      "id": "TBS-FAR-00035.tbs-concept.v1",
+      "id": "TBS-FAR-00035.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An asset retirement obligation is a duty to dismantle or restore an asset at the end of its life. Record it at present value when it arises, and add the same amount to the asset.\n\n- **Measurement.** Use the probability-weighted expected cost, discounted at the credit-adjusted risk-free rate.\n- **After recording.** Accretion raises the liability each year as an operating expense. The added asset cost is depreciated.\n- **Revisions.** An increase in the cash flows forms a new layer at the current rate. Each layer accretes at its own rate.\n- **Settlement.** Any gap between the liability and the actual cost is a gain or loss.\n\nSaltmarsh's station goes through every one of these stages. See [Asset Retirement Obligations (ASC 410-20)](/far/liabilities/current-liabilities-and-contingencies#asset-retirement-obligations-asc-410-20).",
+      "text": "Some assets come with a duty to take them apart. A lease, a law, or a contract may require a company to remove a structure and restore the land when it is retired. That duty exists from the day the asset is in place, so the company records an **asset retirement obligation** then, not when the bill arrives years later.\n\n- **First measurement.** The liability is recorded at fair value, the present value of the expected cost. When several outcomes are possible, weight each by its probability. Discount at the company's credit-adjusted risk-free rate, which reflects its own credit standing.\n- **The other side of the entry.** The same amount is added to the asset. Retiring the asset is part of the cost of using it, so depreciation spreads that cost over the years that benefit.\n- **Accretion.** Each year the payment is a year closer, so the liability grows by the discount rate times its balance. This is an operating expense, not interest expense.\n- **Changes in the estimate.** An increase in the expected cost is a new layer, measured at the rate on the date of the change. A decrease uses the original rate, because it removes part of a layer already measured. The asset changes by the same amount as the liability.\n- **Settlement.** The liability is an estimate, so the final bill may differ. The difference is a gain or loss when the work is done.\n\nSaltmarsh's station passes through all five stages. For each date, ask how many years are left, which rate applies, and whether the asset, the liability, or both should move. When the estimate changes, look at its direction first, and keep a separate balance for each layer. See [Asset Retirement Obligations (ASC 410-20)](/far/liabilities/current-liabilities-and-contingencies#asset-retirement-obligations-asc-410-20).",
       "followups": [
-        "Why not use the most likely cost?",
-        "Which rate applies to a decrease in the estimate?",
-        "How is accretion different from interest?"
+        "What is a conditional asset retirement obligation?",
+        "What if the retirement date cannot be estimated?",
+        "How do changes in exit cost liabilities differ from these?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00035.tbs-steps.v2",
+      "id": "TBS-FAR-00035.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Initial obligation (entry 1).** Weight the Engineering Estimate: 25% × $1,000,000 + 50% × $1,200,000 + 25% × $1,600,000 = $1,250,000. Discount it 10 periods at 7%, the credit-adjusted risk-free rate on January 1, Year 1: $1,250,000 × 0.508349 = $635,436. Debit Compression station and credit Asset retirement obligation.\n2. **Year 1 expenses (entry 2).** Accretion is $635,436 × 7% = $44,481. Debit Accretion expense and credit the obligation. Depreciation of the added cost is $635,436 ÷ 10 = $63,544. Debit Depreciation expense and credit Accumulated depreciation.\n3. **Upward revision (entry 3).** The $200,000 increase in the Email from Regulatory Affairs is a separate layer with 8 years left. An increase takes the current credit-adjusted risk-free rate, which is 8% on January 1, Year 3: $200,000 × 0.540269 = $108,054. Debit Compression station and credit the obligation.\n4. **December 31, Year 2 (B2).** The balance at the end of Year 1 is $635,436 + $44,481 = $679,917. Year 2 accretion is $679,917 × 7% = $47,594, so the balance becomes $727,511.\n5. **Year 3 accretion (B3).** Each layer keeps its own rate. The original layer accretes $727,511 × 7% = $50,926, and the new one $108,054 × 8% = $8,644, for $59,570.\n6. **End of Year 3 (B4).** Start with the Year 2 balance, then add the new layer and the year's accretion: $727,511 + $108,054 + $59,570 = $895,135.\n7. **Settlement (entry 4).** The liability of $1,450,000 is paid off with $1,410,000, so record a $40,000 gain.\n\n```journal\nDr. Asset retirement obligation[l] 1,450,000\nCr. Cash[a] 1,410,000\nCr. Gain on settlement of asset retirement obligation[g] 40,000\n```",
+      "text": "1. **Initial obligation (entry 1).** Weight the three costs in the engineering estimate: 25% × $1,000,000 + 50% × $1,200,000 + 25% × $1,600,000 = $1,250,000. The most likely cost, $1,200,000, would ignore the chance of the higher one. Discount over 10 years at 7%, the credit-adjusted rate on January 1, Year 1: $1,250,000 × 0.508349 = $635,436. The 4% risk-free rate leaves out Saltmarsh's own credit standing. The debit goes to the station and not to expense, because the duty comes with having the asset.\n\n```journal\nJan 1, Year 1\nDr. Compression station[a] 635,436\nCr. Asset retirement obligation[l] 635,436\n```\n\n2. **Year 1 expenses (entry 2).** Accretion is the balance times the rate that measured it: $635,436 × 7% = $44,481. It goes to accretion expense, not interest expense. The added cost is depreciated like the station: $635,436 ÷ 10 = $63,544. Leave out the $840,000 on the construction cost ($8,400,000 ÷ 10), which is already recorded.\n\n```journal\nDec 31, Year 1\nDr. Accretion expense[x] 44,481\nDr. Depreciation expense[x] 63,544\nCr. Asset retirement obligation[l] 44,481\nCr. Accumulated depreciation[ca] 63,544\n```\n\n3. **Higher estimate (entry 3).** The email adds $200,000 to the final cost. An increase is a new layer at the current credit-adjusted rate, 8% on January 1, Year 3, with 8 years left: $200,000 × 0.540269 = $108,054. The 7% factor for 8 periods would be right only for a decrease. The station's cost rises by the same amount, to be depreciated over the 8 years that remain.\n\n```journal\nJan 1, Year 3\nDr. Compression station[a] 108,054\nCr. Asset retirement obligation[l] 108,054\n```\n\n4. **Obligation, end of Year 2 (B2).** After Year 1 it is $635,436 + $44,481 = $679,917. Year 2 accretion is $679,917 × 7% = $47,594, and $679,917 + $47,594 = **$727,511**. The new layer is not in it, because the rule took effect the next day.\n5. **Year 3 accretion (B3).** Each layer keeps its own rate. The first is $727,511 × 7% = $50,926, and the second is $108,054 × 8% = $8,644. $50,926 + $8,644 = **$59,570**. The new layer was added on January 1, so it accretes for the full year. One rate on the whole balance would mix the two.\n6. **Obligation, end of Year 3 (B4).** Take the balance before the change, then add the new layer and the year's accretion on both: $727,511 + $108,054 + $59,570 = **$895,135**.\n7. **Settlement (entry 4).** The obligation has grown to $1,450,000, and the contractor was paid $1,410,000. The difference is a gain: $1,450,000 - $1,410,000 = $40,000. The asset side needs nothing, because the retirement cost is fully depreciated.\n\n```journal\nDec 31, Year 10\nDr. Asset retirement obligation[l] 1,450,000\nCr. Cash[a] 1,410,000\nCr. Gain on settlement of asset retirement obligation[g] 40,000\n```",
       "followups": [
-        "How is the added $108,054 of cost depreciated?",
-        "Why is the risk-free rate not used?",
-        "What if the contractor cost more than the obligation?"
+        "What is Year 3 depreciation on the asset retirement cost?",
+        "What if the contractor had charged $1,500,000?",
+        "Why does the obligation reach exactly $1,450,000 by Year 10?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00035.tbs-exhibits.v2",
+      "id": "TBS-FAR-00035.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Engineering Estimate.** Use the three costs and their probabilities for the initial measurement. The station's cost and 10-year life are for depreciation, though entry 2 notes that the construction cost's depreciation is already recorded. The costs are already in Year 10 dollars and include the contractor's charge for uncertainty.\n\n**Discount Rates and Factors.** Each date has two rates. Decide which type applies to an asset retirement obligation, and which date's rate fits the first estimate and the later added cost. Then pick the factor that matches the years remaining.\n\n**Email from Regulatory Affairs.** This drives entry 3 and the Year 3 rows. Note the added cost, the effective date, and that nothing else in the estimate changed.",
+      "text": "**Engineering Estimate.** This gives the first measurement and the depreciation.\n\n- **The three scenarios.** Decide whether fair value rests on one of these costs or on all of them. The amounts are in Year 10 dollars and already include the contractor's charge for uncertainty, so add nothing for inflation or risk.\n- **The planned retirement date.** It sets the number of years to discount, both at the start and when the estimate changes.\n- **The depreciation sentence.** Use the life and the method for the retirement cost. The $8,400,000 construction cost is there to be left out, since the task says its depreciation is already recorded.\n\n**Discount Rates and Factors.** Two choices have to be made here, and then a third.\n\n- **Which column.** Each date has two rates. Decide which one an asset retirement obligation uses.\n- **Which date.** One set of rates is from when the station went into service, and the other is from when the estimate changed. Decide which set each measurement calls for, and which rate each later year's accretion should use.\n- **Which factor.** Match the periods to the years left until the work is done, not to the years since the station opened. One or more of the four factors will not be needed.\n\n**Email from Regulatory Affairs.** This is for the third entry and for the Year 3 rows of the table.\n\n- **The effective date.** Compare it with the date of each row, so that you know which balances it affects.\n- **The amount.** It is a cost at the end of Year 10, not today, so it needs discounting. Note whether it raises or lowers the estimate, because that bears on the rate.\n- **The last sentence.** Nothing else in the estimate changed, so only this amount needs a new measurement.",
       "followups": [
-        "How is an asset retirement obligation first measured?",
-        "How are changes in estimated cash flows handled?",
-        "What is a credit-adjusted risk-free rate?"
+        "Which assets commonly have retirement obligations?",
+        "Why is the retirement cost added to the asset?",
+        "Can accretion be capitalized as interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00035.tbs-concept": 1,
-    "TBS-FAR-00035.tbs-steps": 2,
-    "TBS-FAR-00035.tbs-exhibits": 2
+    "TBS-FAR-00035.tbs-concept": 2,
+    "TBS-FAR-00035.tbs-steps": 3,
+    "TBS-FAR-00035.tbs-exhibits": 3
   }
 }

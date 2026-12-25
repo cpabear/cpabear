@@ -280,8 +280,8 @@ Section 736(b) vs. Section 736(a) payments
 
 ???
 
-- **736(b):** for the partner's share of partnership **property**. Treated as a **distribution**: capital gain or loss to the partner, no deduction for the partnership.
-- **736(a):** **everything else**. Treated as a guaranteed payment or distributive share: **ordinary income** to the partner, which reduces the remaining partners' income.
+- **736(b):** for the partner's share of partnership **property**. A **distribution**: capital gain or loss to the partner, except for hot assets. No deduction for the partnership.
+- **736(a):** **everything else**. A guaranteed payment or distributive share: **ordinary income** to the partner, which reduces the remaining partners' income.
 
 ## retirement-payments-for-goodwill
 title: Goodwill in a retiring partner's buyout

@@ -3,45 +3,45 @@
   "hash": "ba97aa137e91",
   "answers": [
     {
-      "id": "TBS-FAR-00060.tbs-concept.v2",
+      "id": "TBS-FAR-00060.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A lessee records a right-of-use asset and a lease liability at the present value of the remaining lease payments, unless a short-term election applies.\n\n- **Index payments.** Measure them at the index in effect at commencement. A later change in the index alone does not remeasure the liability, and the extra rent is expensed.\n- **Lease term changes.** If renewal becomes reasonably certain, remeasure with an updated rate and index, and adjust the asset by the same amount.\n- **Short-term leases.** The term is 12 months or less, including reasonably certain renewals. The election is made by asset class.\n\nHalden's warehouse tests remeasurement, and its equipment tests the exemption. See [Lease Term](/far/special-topics-and-transactions/lease-accounting#lease-term).",
+      "text": "A lessee owes rent for as long as it is committed to the asset, so it records a lease liability at the present value of the remaining lease payments, and a right-of-use asset for what it gets in return. After that, the liability runs like a loan. It is measured afresh only when the lease itself changes.\n\n- **Lease term.** Count the noncancelable period plus any renewal the lessee is reasonably certain to exercise. A wish to stay is not enough. There has to be an economic reason, such as something valuable the lessee would lose by leaving.\n- **Rent tied to an index.** Include it at the index in effect at commencement, with no forecast. If the index alone moves later, the difference in rent is a cost of the period, and the liability stays as it was.\n- **Change in lease term.** Something the lessee does can change the answer on renewal. The liability is then remeasured: the payments left in the new term, at the current index, and at a discount rate updated to that date. The right-of-use asset moves by the same amount, so the income statement shows no gain or loss.\n- **Operating lease cost.** Fixed payments are spread straight-line over the term. Variable rent is added in the period it is incurred.\n- **Short-term leases.** A lessee may keep a lease off the balance sheet, with straight-line cost, if the term is 12 months or less and there is no purchase option it is reasonably certain to use. The election covers a whole class of asset, and the term includes renewals that are reasonably certain.\n\nFor the warehouse, look at what management concludes about renewal on each date, and why. For the equipment, test each lease's term, options, and class election. See [Lease Term](/far/special-topics-and-transactions/lease-accounting#lease-term).",
       "followups": [
-        "What makes a renewal reasonably certain?",
-        "How is operating lease cost recorded?",
-        "Why are index changes not remeasured?"
+        "How is rent based on a percentage of sales treated?",
+        "How does an option to terminate affect the lease term?",
+        "Which lessees may use a risk-free discount rate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00060.tbs-steps.v2",
+      "id": "TBS-FAR-00060.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Commencement (B2, B3).** Five advance payments at 6%, without renewal: $300,000 × 4.465106 = $1,339,532. After the first payment, the liability is $1,339,532 - $300,000 = $1,039,532.\n2. **Year 2 cost (B4).** Straight-line cost is $300,000. The Year 2 rent is $300,000 × 123.6 ÷ 120.0 = $309,000, so add the $9,000 excess: $309,000.\n3. **Before remeasurement (B5).** Three payments remain, still $300,000 each because the index alone does not remeasure: $300,000 × 2.833393 = $850,018.\n4. **After remeasurement (B6).** The freezers make renewal reasonably certain. Use 7% and the current index: $300,000 × 127.2 ÷ 120.0 = $318,000. Six advance payments give $318,000 × 5.100197 = $1,621,863.\n5. **Entry (entry 1).** The increase is $1,621,863 - $850,018 = $771,845. Debit Right-of-use asset and credit Lease liability, with no gain or loss.\n6. **Forklifts and trailers (second table, B2, B3).** The Equipment Lease Schedule shows that the forklifts' term is 11 months and that Halden elected the short-term exemption for their class. Choose Short-term lease: lease cost straight-line, with no right-of-use asset or lease liability. Trailers run 9 + 6 = 15 months, too long for the exemption, so choose Recognize a right-of-use asset and a lease liability.\n7. **Copiers (second table, B4).** A 12-month term could qualify, but Halden did not elect the exemption for office equipment. Choose Recognize a right-of-use asset and a lease liability.\n8. **Forklift cost (second table, B5).** Ten paid months total $40,000, spread over 11 months. Three fall in Year 1: $40,000 × 3 ÷ 11 = $10,909.",
+      "text": "1. **Right-of-use asset (B2).** The Warehouse Lease Summary gives five yearly payments of $300,000, the first at commencement. The renewal years stay out, because the memo says renewal was not reasonably certain then. Payments in advance are an annuity due, so use five periods at the 6% borrowing rate: $300,000 × 4.465106 = **$1,339,532**. There are no direct costs or incentives to adjust for.\n2. **Liability after the first payment (B3).** That payment settles part of the total: $1,339,532 - $300,000 = **$1,039,532**. The four payments left, the next one a year away, agree: $300,000 × 3.465106 = $1,039,532.\n3. **Year 2 lease cost (B4).** Straight-line cost is 5 × $300,000 ÷ 5 = $300,000. With the index at 123.6, the Year 2 rent is $300,000 × 123.6 ÷ 120.0 = $309,000. The extra $9,000 is variable rent, expensed as incurred: $300,000 + $9,000 = **$309,000**.\n4. **Liability before the remeasurement (B5).** Payments remain for Years 3, 4, and 5, the first due the next day. A change in the index alone does not remeasure them, so they stay at $300,000: $300,000 × 2.833393 = **$850,018**.\n5. **Liability after the remeasurement (B6).** The freezers cost $1,400,000, last 10 years, and cannot be removed cheaply, so renewal is now reasonably certain. The new term updates three things: six payments remain (Years 3 to 8), the rate is 7%, and the index is 127.2. The rent is $300,000 × 127.2 ÷ 120.0 = $318,000, and $318,000 × 5.100197 = **$1,621,863**.\n6. **Remeasurement (entry 1).** The liability rises by $1,621,863 - $850,018 = $771,845. The asset takes the same amount, because Halden has gained the right to three more years, not suffered a loss:\n\n```journal\nDr. Right-of-use asset[a] 771,845\nCr. Lease liability[l] 771,845\n```\n\n7. **Forklifts (second table, B2).** The Equipment Lease Schedule shows an 11-month term, an extension that is not reasonably certain, and an election for the class. Choose **Short-term lease: lease cost straight-line, with no right-of-use asset or lease liability**. Expensing rent as paid would leave the free month with no cost.\n8. **Refrigerated trailers (B3).** The renewal is reasonably certain, so the term is 9 + 6 = 15 months. The election cannot cover a lease longer than 12 months. Choose **Recognize a right-of-use asset and a lease liability**.\n9. **Copiers (B4).** Twelve months would qualify, but Halden did not elect the exception for office equipment. Choose **Recognize a right-of-use asset and a lease liability**.\n10. **Forklift cost for Year 1 (B5).** Ten paid months cost 10 × $4,000 = $40,000, spread over all 11. October through December take three: $40,000 × 3 ÷ 11 = **$10,909**. The $8,000 paid in Year 1 is not the cost.",
       "followups": [
-        "Why does the free month still carry cost?",
-        "Why use the 7% rate at remeasurement?",
-        "What happens to lease cost after remeasurement?"
+        "Over how many years are the blast freezers amortized?",
+        "How would a broker's commission have changed the asset?",
+        "What if the warehouse rent rose by a fixed amount yearly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00060.tbs-exhibits.v1",
+      "id": "TBS-FAR-00060.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Warehouse Lease Summary.** Use the term, rent formula, payment timing, renewal option, and index values. The warehouse's fair value and remaining life bear only on classification, which the memo already settles.\n\n**Lease Accounting Memo.** This gives the rates and the judgments on renewal. For each date, decide which rate and term apply, and whether the blast freezers change anything.\n\n**Present Value Factors.** Choose the column by rate and payment timing, and the row by the number of payments remaining.\n\n**Equipment Lease Schedule.** Use it for the second table. For each lease, find the term including any renewal, check the class election, and note free months.",
+      "text": "**Warehouse Lease Summary.** This gives the payments for every row of the first table.\n\n- **Rent.** Note the amount, the formula, and when in the year it is paid. The day of payment decides which kind of annuity you need.\n- **Term and renewal option.** Count the payments left on each date the table asks about. Whether the option adds any depends on the memo.\n- **Index table.** The index is published once a year, so find the latest figure at each date. Then decide whether a new index changes the liability, the year's cost, or both.\n- **Fair value and economic life.** They matter only for classification, which the memo settles, so they change no answer.\n\n**Lease Accounting Memo.** This tells you what management believed, and when.\n\n- **Item 1.** It gives the conclusion on renewal and the borrowing rate at commencement. The operating classification sets the pattern of lease cost.\n- **Item 2.** Read what was installed, how long it lasts, and what removing it would take. Decide what the new conclusion on renewal does to the lease term. The cost of the freezers is not a lease payment.\n- **Item 3.** It gives a second borrowing rate. Decide which rows are measured before the change and which after.\n\n**Present Value Factors.** For each row, settle three things first: how many payments remain, which rate applies on that date, and whether the next payment is due at once or a year later. Together they point to one factor. The other factors are there for readers who get one of the three wrong.\n\n**Equipment Lease Schedule.** This is for the second table. Take the columns in turn for each lease.\n\n- **Term and options.** Work out the lease term, adding an extension only if it is reasonably certain, and compare it with 12 months. The trailer customer's contract explains the judgment on that renewal.\n- **Class election.** Check it for each class, since a lease must pass both tests. The note under the table settles the purchase option question for all three.\n- **Payments.** Only the forklifts need an amount. Note the free month, the number of months that are paid, and how many months fall in Year 1. The rents on the trailers and the copiers change no answer.",
       "followups": [
-        "What is an annuity due?",
-        "What counts as a short-term lease?",
-        "When is a lease liability remeasured?"
+        "How is a lease liability split between current and noncurrent?",
+        "What must a lessee disclose about its leases?",
+        "When is a right-of-use asset tested for impairment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00060.tbs-concept": 2,
-    "TBS-FAR-00060.tbs-steps": 2,
-    "TBS-FAR-00060.tbs-exhibits": 1
+    "TBS-FAR-00060.tbs-concept": 3,
+    "TBS-FAR-00060.tbs-steps": 3,
+    "TBS-FAR-00060.tbs-exhibits": 2
   }
 }

@@ -3,45 +3,45 @@
   "hash": "82f96cc3b93d",
   "answers": [
     {
-      "id": "TBS-ISC-00035.tbs-concept.v1",
+      "id": "TBS-ISC-00035.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Data loss prevention (DLP) can stop only what it can see and has been told to recognize. It starts with classifying data by the harm disclosure would cause.\n\n- **Rules.** Content that matches no rule passes, however sensitive it is.\n- **Encryption.** Protected attachments and uninspected HTTPS traffic cannot be read.\n- **Images.** Without optical character recognition, text in a picture is invisible.\n- **Coverage.** Each tool watches only certain channels.\n- **Approved channels.** A transfer that policy permits needs no alert.\n\nClassify each item against Quillon's standard, then match each event to the tool settings. See [What DLP Cannot See](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#what-dlp-cannot-see).",
+      "text": "Data loss prevention (DLP) watches the ways data can leave a company and stops what should not go. It works by inspecting content, so it can stop only what it can read and what one of its rules describes. That is why a quiet DLP log is not proof that nothing sensitive left.\n\nThe program starts with **classification**. A company sorts its data by the harm that disclosure would cause, because the level decides how the data must be handled and what the DLP rules should look for. The level comes from the definitions and examples in the standard, not from how ordinary the document looks.\n\nA sensitive file can then pass without an alert for several different reasons:\n\n- **Rules.** Each rule describes one kind of content, such as numbers in a certain format. Sensitive data of another kind goes through until someone writes a rule for it.\n- **Encryption.** A tool cannot inspect what it cannot open. With HTTPS traffic it sees the destination but not the content, unless TLS inspection decrypts the traffic first. A file the sender locks with a password is just as closed to it.\n- **Images.** A scan is a picture of text. Reading it takes optical character recognition.\n- **Coverage.** Network DLP works where traffic leaves the network, and endpoint DLP works on the device. Each checks only the actions it has been set to check.\n- **Approved channels.** Some sensitive data has to go outside, by a secure route that policy names. Silence there is expected.\n\nFor Quillon, each level turns on what the item contains. Each event turns on four facts: the channel, the form of the file, the type of data, and the recipient. See [What DLP Cannot See](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#what-dlp-cannot-see).",
       "followups": [
-        "What are network DLP and endpoint DLP?",
-        "Why does TLS inspection matter for DLP?",
-        "How does data classification guide DLP rules?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-ISC-00035.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Patient spreadsheet (B2).** Restricted, because Standard DS-1 counts names with diagnosis codes or record numbers as protected health information.\n2. **Draft financial statements (B3).** Confidential, because DS-1 lists unreleased financial results as Confidential information.\n3. **Training schedule (B4).** Internal, because it is for the workforce and disclosure would cause minor harm.\n4. **Services agreement (B5).** Confidential, because DS-1 lists client contracts and fee terms there.\n5. **Web upload (second table, B2).** Network DLP could not read the encrypted web traffic, since TLS inspection was off. Endpoint DLP does not check uploads.\n6. **Zip file (B3).** The gateway could not open the protected attachment, so it delivered it uninspected.\n7. **Diagnosis spreadsheet (B4).** No DLP rule covers this data, because the active rules look only for Social Security and card numbers.\n8. **Scanned list (B5).** The data was in an image, which the DLP tools do not read. None of them uses optical character recognition, so the 60 numbers in the PDF were only a picture to the gateway.\n9. **Claims file (B6).** The transfer used the approved channel, which policy permits. DS-1 allows Restricted data to go to insurers by SFTP.",
-      "followups": [
-        "How could Quillon catch protected attachments?",
-        "What new DLP rule would catch diagnosis data?",
-        "Would turning on TLS inspection have stopped E-1?"
+        "What does cloud DLP watch?",
+        "How does DLP use context as well as content?",
+        "Why are some websites exempt from TLS inspection?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00035.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Data Classification Standard.** Use the definitions and examples to set each level in the first table. The handling rules below the table matter when you judge what was allowed to leave Quillon, and by which channel. Weigh them against the level of the data in each transfer.\n\n**DLP Configuration.** For each event, find the tool on that channel. Then check its active rules, what it cannot open or read, and which traffic bypasses it.\n\n**October Event Review.** For the second table, note each event's channel, file format, type of data and recipient. The DLP result column shows whether anything was flagged. The sentence about how the team learned of events changes no answer.",
+      "id": "TBS-ISC-00035.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Patient spreadsheet (first table, B2): Restricted.** Standard DS-1 names this very example. Protected health information includes patient names with medical record numbers or diagnosis codes, so the file reaches the top level even with no Social Security number in it.\n2. **Draft financial statements (B3): Confidential.** DS-1 lists unreleased financial results there, as business information whose disclosure would cause significant harm. Restricted is tempting because the draft is sensitive, but that level is for data such as health information, account numbers, and passwords.\n3. **Training schedule (B4): Internal.** It is a listed example, made for the workforce, and disclosure would do minor harm. Public would require that someone had approved it for release.\n4. **Services agreement (B5): Confidential.** DS-1 lists client contracts and fee terms. A competitor could use the 4.5% fee against Quillon, so the harm is more than minor.\n5. **E-1, web upload (second table, B2): network DLP could not read the encrypted web traffic.** Rule N-1 blocks 10 or more Social Security numbers, and the file held 2,000. But the DLP Configuration exhibit says that TLS inspection is off, so the proxy saw only the destination of the HTTPS upload. The desktop's endpoint DLP does not inspect web uploads.\n6. **E-2, zip file (B3): the gateway could not open the protected attachment.** The 300 Social Security numbers would have met rule N-1, but the gateway delivers password-protected files without inspection.\n7. **E-3, diagnosis spreadsheet (B4): no DLP rule covers the type of data sent.** The gateway could read this file. Its two rules look only for Social Security numbers and card numbers, and the file had neither, although the first step shows that it is Restricted.\n8. **E-4, scanned list (B5): the data was in an image, which the DLP tools do not read.** The list held 60 Social Security numbers, enough for rule N-1. In an image-only PDF they are only a picture, and none of the tools applies optical character recognition. The file was not password-protected, so the attachment answer does not fit.\n9. **E-5, claims file (B6): the transfer used the approved channel, which policy permits.** DS-1 lets Restricted information leave by the SFTP server to insurers, and that server does not pass through the network DLP. The 12,000 records make it look like the worst event, but it is the only proper one.",
       "followups": [
-        "What separates Confidential from Restricted data?",
-        "What can a DLP tool not inspect?",
-        "Which channels can network DLP watch?"
+        "Would turning on TLS inspection have stopped E-1?",
+        "What should a DLP rule for health data look for?",
+        "How should Quillon destroy patient files it no longer needs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-ISC-00035.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Data Classification Standard.** This decides the first table and helps with the second.\n\n- **The table of levels.** Look for each item among the examples first, since several are named there almost word for word. Where two levels seem possible, compare the harm in the definitions: minor, significant, or severe with legal duties.\n- **Handling outside Quillon.** This says which level may leave, by which route, and to whom. Hold it beside each event, because the question is not only whether data left but whether it was allowed to.\n\n**DLP Configuration.** This explains the results in the second table. Read it as a list of what each tool can and cannot see.\n\n- **Email gateway.** Note the two active rules and the exact kind of number each one looks for. Then note which attachments the gateway cannot open and what it does with them.\n- **Web proxy.** It has the same rules, so check what the TLS setting leaves it able to see.\n- **Endpoint DLP.** Note the actions it blocks and the ones it leaves to the network tools.\n- **Images and SFTP server.** Each is one sentence, and each can explain a result by itself.\n\n**October Event Review.** This gives the facts for each row of the second table. For every event, write down the channel, the form of the file, the type of data, and the recipient.\n\n- Start with the channel, which tells you which tool should have seen the transfer. Next ask whether that tool could read the file, and only then whether a rule matched what was inside.\n- Compare the count of numbers with the threshold in the rule, so that you can rule the threshold in or out as the reason.\n- The dates, and the sentence on how the team learned of the events, change no answer.",
+      "followups": [
+        "What can endpoint DLP catch that network DLP misses?",
+        "What three steps does a DLP tool work through?",
+        "How do DLP rules stay in step with classification?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00035.tbs-concept": 1,
-    "TBS-ISC-00035.tbs-steps": 2,
-    "TBS-ISC-00035.tbs-exhibits": 1
+    "TBS-ISC-00035.tbs-concept": 2,
+    "TBS-ISC-00035.tbs-steps": 3,
+    "TBS-ISC-00035.tbs-exhibits": 2
   }
 }

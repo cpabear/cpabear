@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00224.mcq-concept.v2",
+      "id": "MCQ-TCP-00224.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Section 351 defers gain when transferors of property receive stock and have at least 80% control. Gain is still taxed to the extent the shareholder takes out more than stock:\n\n- **Boot** (cash or other property) triggers gain up to the lesser of the boot or the realized gain.\n- **Liabilities** the corporation assumes are normally not boot. But under **§357(c)**, any excess over the total basis transferred is gain. (With no business purpose, §357(b) treats the whole liability as boot.)\n\nThe corporation's basis is the shareholder's basis plus the gain recognized, so that gain is not taxed twice. Casey has both kinds of gain: cash and excess mortgage. See [Contributions of Property (§351)](/tcp/entity-tax-compliance/c-corporations#contributions-of-property-351).",
+      "text": "This question tests how boot and liabilities change a §351 exchange, and how the shareholder's recognized gain flows into the corporation's basis.\n\nSection 351 defers gain when transferors of property receive stock and have at least 80% control. Deferral is not complete when the shareholder takes something other than stock out of the deal:\n\n- **Boot** (cash or other property) triggers gain up to the lesser of the boot or the realized gain.\n- **Liabilities** the corporation assumes are normally not boot, but under **§357(c)** the amount by which they exceed the total basis of the property transferred is gain. (Under §357(b), a liability assumed without a business purpose is boot in full.)\n\nThe corporation's basis is the shareholder's basis plus the gain the shareholder recognized, so gain taxed now is not taxed again when the corporation sells the property.\n\n| Casey's exchange | Amount |\n|---|---:|\n| Realized gain: $120,000 received - $50,000 basis | $70,000 |\n| Gain from the cash boot | 10,000 |\n| Gain under §357(c): $70,000 - $50,000 | 20,000 |\n| Total gain recognized | 30,000 |\n| Grizzly's basis: $50,000 + $30,000 | 80,000 |\n\nCasey is in control with all of the stock, and the mortgage assumption had a business purpose, so only the cash and the excess liability are taxed. Grizzly's basis in the land is $80,000. See [Contributions of Property (§351)](/tcp/entity-tax-compliance/c-corporations#contributions-of-property-351).",
       "followups": [
         "How is Casey's stock basis computed here?",
         "Why doesn't the mortgage count as boot?",
         "What if Casey owned only 70% afterward?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00224.mcq-steps.v2",
+      "id": "MCQ-TCP-00224.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Check control:** Casey receives all the stock, so §351 applies.\n2. **Find realized gain:** $40,000 stock + $10,000 cash + $70,000 mortgage = $120,000, less $50,000 basis = $70,000.\n3. **Gain from cash boot:** $10,000.\n4. **Gain under §357(c):** $70,000 mortgage - $50,000 basis = $20,000.\n5. **Total recognized:** $30,000, within the realized gain.\n6. **Grizzly's basis:** $50,000 + $30,000 = **$80,000**.",
+      "text": "1. **Check control.** Casey receives all of Grizzly's stock, so she has at least 80% control, and §351 applies.\n2. **Compute the realized gain.** Amount realized: $40,000 of stock + $10,000 of cash + $70,000 of mortgage assumed = $120,000. Realized gain: $120,000 - $50,000 = $70,000.\n3. **Gain from boot.** The $10,000 of cash is boot, less than the realized gain, so Casey recognizes $10,000.\n4. **Gain under §357(c).** The $70,000 liability exceeds the $50,000 basis by $20,000, which is gain.\n5. **Total recognized gain.** $10,000 + $20,000 = $30,000, within the $70,000 realized.\n6. **Grizzly's basis in the land.** Casey's $50,000 basis + $30,000 of gain recognized = $80,000.\n\nAnswer: $80,000.\n\nCheck the liabilities against basis on every §351 question with a mortgage. Liabilities over basis are gain even when no cash changes hands.",
       "followups": [
         "What is Casey's basis in the Grizzly stock?",
         "What if Grizzly paid no cash?",
         "Does §357(c) compare the mortgage with FMV or basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00224.mcq-explain-choices": 1,
-    "MCQ-TCP-00224.mcq-concept": 2,
-    "MCQ-TCP-00224.mcq-steps": 2
+    "MCQ-TCP-00224.mcq-concept": 3,
+    "MCQ-TCP-00224.mcq-steps": 3
   }
 }

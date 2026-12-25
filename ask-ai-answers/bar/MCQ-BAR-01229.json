@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01229.mcq-concept.v2",
+      "id": "MCQ-BAR-01229.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When part of an order arrives, reverse the encumbrance for the **estimated cost of the part received**. Leave the rest open at the estimate.\n\nThe expenditure is the **actual invoice** for what arrived. It does not change the open encumbrance.\n\nGrizzly is still waiting for 80 laptops, so they stay encumbered at $1,100 each. See [Partial Deliveries and Canceled Orders](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#partial-deliveries-and-canceled-orders).",
+      "text": "This question tests how a partial delivery is handled: the encumbrance comes off for the estimated cost of the part received, and the rest stays open.\n\nThe idea: an encumbrance holds back part of the appropriation for an order. When some of the goods arrive, that part of the promise has been kept, so its hold comes off. The hold was placed at the estimate, so it comes off at the estimate. The goods actually received are recorded as an expenditure at what they cost. The goods still on order keep their hold, still at the estimate.\n\nThe rule: when only part of an order is received, reverse the encumbrance for the **estimated cost of the part received** and leave the rest open. The expenditure is the **actual invoice** for what arrived.\n\nFor Grizzly's 120 laptops:\n\n```journal\nDr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 132,000\nCr. Encumbrances[bud] 132,000\n```\n\n```journal\nDr. Expenditures[xp] 129,600\nCr. Vouchers Payable[l] 129,600\n```\n\n| | Laptops | At $1,100 estimate |\n|---|--:|--:|\n| Encumbered | 200 | $220,000 |\n| Reversed on receipt | 120 | (132,000) |\n| Still encumbered | 80 | $88,000 |\n\nOutstanding encumbrances for the order are $88,000. See [Partial Deliveries and Canceled Orders](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#partial-deliveries-and-canceled-orders).",
       "followups": [
         "Is the $88,000 a liability at year-end?",
         "What if the last 80 laptops cost $1,150 each?",
         "How is the open order reported if appropriations lapse?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01229.mcq-steps.v1",
+      "id": "MCQ-BAR-01229.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Encumber the whole order.** 200 × $1,100 = $220,000.\n2. **Reverse the part received at its estimate.** 120 × $1,100 = $132,000.\n3. **Record the expenditure at actual.** The invoices of $129,600 are the expenditure. This does not change the encumbrance.\n4. **Compute what remains encumbered.** $220,000 - $132,000 = $88,000.\n5. **Check it directly.** 80 laptops still on order × $1,100 = $88,000.\n\nThe answer is $88,000.\n\nOn the exam, the invoice amount in a partial-delivery question is there for the expenditure. For anything about encumbrances, use units × the estimated price.",
+      "text": "1. **Whole order.** The purchase order sets aside its full estimated cost: 200 × $1,100 = $220,000.\n2. **Part received.** When some of an order arrives, the county reverses the encumbrance for that part at the estimate, because that is the amount recorded: 120 × $1,100 = $132,000.\n3. **Invoices.** The $129,600 is the expenditure. It goes in a separate entry and does not touch the encumbrance, so it stays out of this answer.\n4. **Outstanding encumbrances.** $220,000 - $132,000 = **$88,000**.\n5. **Check.** 80 laptops are still on order: 80 × $1,100 = $88,000.\n\nThe most common slip is to subtract the invoices from the original encumbrance: $220,000 - $129,600 = $90,400. Another is to price the open laptops at the $1,080 paid for the first ones: 80 × $1,080 = $86,400.",
       "followups": [
-        "What if 150 laptops had arrived instead?",
         "How much of the appropriation does this order use so far?",
-        "What entry cancels the rest of the order?"
+        "What entry cancels the rest of the order?",
+        "How would the $88,000 appear in fund balance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01229.mcq-explain-choices": 1,
-    "MCQ-BAR-01229.mcq-concept": 2,
-    "MCQ-BAR-01229.mcq-steps": 1
+    "MCQ-BAR-01229.mcq-concept": 3,
+    "MCQ-BAR-01229.mcq-steps": 2
   }
 }

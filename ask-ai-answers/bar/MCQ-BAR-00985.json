@@ -3,33 +3,33 @@
   "hash": "78c88db529f4",
   "answers": [
     {
-      "id": "MCQ-BAR-00985.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00985.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"The general fund and the Street Fund.\" A comparison is required for the general fund and each major special revenue fund with a legally adopted annual budget.\n\n**The general fund only.** This misses the Street Fund, a major special revenue fund with an annual budget.\n\n**The general fund and the Street Fund.** This is the answer. The general fund is always required, and the Street Fund is the only other fund that qualifies. The Parks Fund is nonmajor, so its comparison is optional and outside RSI.\n\n**The general fund, the Street Fund, and the Grants Fund.** The Grants Fund is major but has no legally adopted annual budget.\n\n**The general fund, the Street Fund, and the Debt Service Fund.** The rule covers only the general fund and major special revenue funds, not debt service funds.",
+      "text": "The answer is \"The general fund and the Street Fund.\" A budgetary comparison is required for the general fund and for each major special revenue fund that has a legally adopted annual budget. Besides the general fund, only the Street Fund is a special revenue fund that is both major and budgeted.\n\n**The general fund only.** This misses the Street Fund. It is a special revenue fund, it is major, and it has a legally adopted annual budget, so it meets every condition.\n\n**The general fund and the Street Fund.** This is the answer. The general fund always needs a comparison, and the Street Fund is the one other fund that qualifies. The Parks Fund has a budget but is nonmajor, so a comparison for it is optional and, if Bear City presents one, falls outside RSI.\n\n**The general fund, the Street Fund, and the Grants Fund.** This treats major status as enough. The Grants Fund has no legally adopted annual budget, so there is no annual budget to compare its actual amounts with.\n\n**The general fund, the Street Fund, and the Debt Service Fund.** This extends the requirement to any major fund with a budget. The requirement covers only the general fund and major special revenue funds, so a debt service fund needs no comparison, even when it is major and has an annual budget.",
       "followups": [
         "How should Bear City present a Parks Fund comparison voluntarily?",
         "Why aren't capital projects funds included?",
         "Do proprietary funds ever need a budgetary comparison?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00985.mcq-concept.v2",
+      "id": "MCQ-BAR-00985.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A budgetary comparison shows whether a government stayed within its legally adopted budget. GASB requires it for the main operating funds:\n\n- The general fund, always\n- Each major special revenue fund with a legally adopted annual budget\n\nA fund with no annual budget has nothing to compare, and other fund types are outside the rule. Comparisons for other budgeted funds may be presented voluntarily, but they are not RSI. In Bear City, only the Street Fund joins the general fund. See [Which Funds Require a Comparison](/bar/governmental-financial-statements/budgetary-comparison-reporting#which-funds-require-a-comparison).",
+      "text": "This question tests which funds need a budgetary comparison schedule as required supplementary information.\n\nThe idea: the comparison shows whether a government kept within a legally adopted budget, and GASB requires it for the main operating funds: the general fund and the special revenue funds big enough to be major. A fund with no annual budget has nothing to compare with, and other fund types fall outside the requirement.\n\nThe rule: a comparison is required for the general fund, always, and for each major special revenue fund that has a legally adopted annual budget. Applied to Bear City:\n\n| Fund | Test | Required? |\n|---|---|---|\n| General fund | Always required | Yes |\n| Street Fund | Major special revenue fund with an annual budget | Yes |\n| Grants Fund | Major, but no legally adopted annual budget | No |\n| Parks Fund | Budgeted, but nonmajor | No |\n| Debt Service Fund | Not a special revenue fund | No |\n\nBear City may present comparisons for other budgeted funds voluntarily, but those are not RSI. Debt service funds are outside the requirement even when budgeted, and capital projects funds usually have project-length budgets rather than annual ones. That is why the answer is the general fund and the Street Fund. See [Which Funds Require a Comparison](/bar/governmental-financial-statements/budgetary-comparison-reporting#which-funds-require-a-comparison).",
       "followups": [
         "Is the Street Fund schedule covered by the audit opinion?",
         "What if the Grants Fund adopted an annual budget next year?",
         "Must the comparison for the Street Fund show variance columns?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00985.mcq-explain-choices": 2,
-    "MCQ-BAR-00985.mcq-concept": 2,
+    "MCQ-BAR-00985.mcq-explain-choices": 3,
+    "MCQ-BAR-00985.mcq-concept": 3,
     "MCQ-BAR-00985.mcq-remember": 1
   }
 }

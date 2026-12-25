@@ -6,46 +6,47 @@
       "hash": "65ab0ec6abfd",
       "answers": [
         {
-          "id": "bar-proprietary-funds-financial-statements.enterprise-vs-internal-service.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Both are parts of a city that send bills. The difference is who opens the envelope.\n\nAn enterprise fund sells to the public, like a shop with its doors on the street. Your water bill comes from one.\n\nAn internal service fund sells only behind the counter, to the city's other departments, much as a company's own print shop charges marketing for its brochures. It is not out to make money, just to get back what the service costs. Since it exists to serve the rest of the city, readers do not need a separate column for each one.",
+          "id": "bar-proprietary-funds-financial-statements.enterprise-vs-internal-service.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Both kinds of fund charge for what they do, and both keep their books like a business, with depreciation and long-term debt in the fund. What separates them is who the customer is.\n\n**Enterprise fund.** It sells to the public: households that buy water, airlines that rent gates, golfers who pay for a round. Its bondholders and customers care about that one activity, so the fund statements give each major enterprise fund a column. A fund is major when an element, such as its revenues, is at least 10% of the enterprise total **and** at least 5% of the combined governmental and enterprise total. Government-wide, enterprise funds are business-type activities.\n\n**Internal service fund.** It sells to the government's own departments, or sometimes to other governments, to recover its cost. Examples are a motor pool, central printing, and self-insurance. It is never required. Management chooses it to gather the cost of a shared service and bill it to the users. All internal service funds share one column in the fund statements, whatever their size.\n\n**Government-wide, the internal service fund moves.** It usually serves departments such as police and parks, so its balances go into **governmental** activities. If it mainly serves enterprise funds, it goes into business-type activities.\n\nThat last point is a trap to watch for. \"Proprietary\" describes how the fund measures its results. It does not decide which government-wide column the fund lands in.",
           "followups": [
             "When is an enterprise fund mandatory?",
-            "Where do internal service funds go government-wide?",
-            "Can an internal service fund bill another government?"
+            "Which three statements do both kinds of fund present?",
+            "What if an internal service fund charges too much for insurance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.enterprise-vs-internal-service.card-example.v1",
+          "id": "bar-proprietary-funds-financial-statements.enterprise-vs-internal-service.card-example.v2",
           "preset": "card-example",
-          "text": "Bear City runs an airport and an IT department, and each has its own fund.\n\nThe airport charges airlines and travelers $9,000,000 a year. Its customers are outsiders, so it is an **enterprise fund**. It passes the major fund test and has a column of its own.\n\nIT bills the police, the library, and City Hall $2,000,000 a year for computers and support, just enough to cover its costs. Its customers are inside, so it is an **internal service fund**. Its column also includes the motor pool and the print shop. Even if IT grew larger than the airport, it could never be a major fund.",
+          "text": "Bear City runs an airport and an IT department, and each has its own fund.\n\n**The airport** charges airlines and travelers $9,000,000 a year. Its customers are outsiders, so it is an **enterprise fund**. It passes the major fund test, so it has a column of its own.\n\n**IT** bills the police, the library, and City Hall $2,000,000 a year for computers and support, just enough to cover its costs. Its customers are inside the city, so it is an **internal service fund**. Its figures are combined with those of the motor pool and the print shop in one column.\n\nSize does not matter for IT. Even if it billed more than the airport, it could not be a major fund.\n\n**Change one fact.** IT begins hosting systems for local businesses, and in time those outside customers bring in most of its $2,000,000. Its main customers are now external users, so the activity belongs in an enterprise fund. It is then tested as a possible major fund, and government-wide it is reported with business-type activities instead of being folded into governmental activities.",
           "followups": [
-            "What if IT also sold services to the public?",
-            "Which statements would both funds present?",
-            "How is the police department's IT bill recorded?"
+            "What entry does IT make when it bills the police?",
+            "What are the exact major fund percentages?",
+            "Would IT record depreciation on its servers?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.enterprise-vs-internal-service.card-matters.v1",
+          "id": "bar-proprietary-funds-financial-statements.enterprise-vs-internal-service.card-matters.v2",
           "preset": "card-matters",
-          "text": "Mix the two up, and people misread who is paying. An enterprise fund that loses money may need higher rates from its customers. An internal service fund that loses money is undercharging the city's own departments, so the departments look cheaper to run than they are, and taxpayers will make up the difference later.\n\nThe separate columns follow from that. Bondholders of the airport depend on the airport's own fees, so they need its figures alone. No outside investor depends on the motor pool, so combining it with the print shop hides nothing they need.",
+          "text": "The type of fund tells a reader who is paying and what a loss means. An enterprise fund that loses money may need higher rates from the public. An internal service fund that loses money is undercharging the city's own departments.\n\nSuppose Kodiak City's motor pool costs $1,200,000 a year to run but bills departments only $1,000,000. In the fund statements, police, fire, and parks together show $200,000 less spending than they really cause. The council compares the cost of city police cars with a private leasing offer and keeps the city's cars, because the bill looks low. The motor pool's deficit grows, and taxpayers cover it later, when nobody connects it to that decision.\n\nIf the motor pool were labeled an enterprise fund, a reader would take the same deficit to mean that outside customers are paying too little, and might look for a rate increase that could never happen, because there are no outside customers.\n\nThe separate columns follow the same logic. Investors in the airport's bonds are repaid from airport fees, so they need the airport's figures alone. No outside investor depends on the motor pool, so combining it with the print shop hides nothing they need.",
           "followups": [
-            "What are the major fund tests for enterprise funds?",
-            "What happens when an internal service fund overcharges for insurance?",
+            "What is segment information in an enterprise fund?",
+            "How are internal service funds adjusted government-wide?",
             "Is an internal service fund ever required?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-proprietary-funds-financial-statements.enterprise-vs-internal-service.card-plain": 1,
-        "bar-proprietary-funds-financial-statements.enterprise-vs-internal-service.card-example": 1,
-        "bar-proprietary-funds-financial-statements.enterprise-vs-internal-service.card-matters": 1
+        "bar-proprietary-funds-financial-statements.enterprise-vs-internal-service.card-example": 2,
+        "bar-proprietary-funds-financial-statements.enterprise-vs-internal-service.card-matters": 2,
+        "bar-proprietary-funds-financial-statements.enterprise-vs-internal-service.card-detail": 2
       }
     },
     {
@@ -53,37 +54,37 @@
       "hash": "a4b5b4e1b1ba",
       "answers": [
         {
-          "id": "bar-proprietary-funds-financial-statements.enterprise-fund-required.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A city may treat any service that charges the public as a business. In three situations it has to, because the service has already been set up to stand on its own feet.\n\nLenders have agreed to be paid only from the service's own earnings. Or the law says that fees, not taxes, must cover the cost, including the cost of the pipes and buildings. Or the city itself sets its prices to do that.\n\nIf any one is true, somebody needs to know whether the fees really cover the full cost, and only business-style accounts can show it.",
+          "id": "bar-proprietary-funds-financial-statements.enterprise-fund-required.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A government **may** use an enterprise fund for any activity that charges fees to outside users. It **must** use one when the activity has been set up to pay its own way, and each criterion is a sign of that.\n\n1. **Debt secured solely by the activity's net revenues.** Lenders have agreed to look only to the fees, so they need to see those fees and costs by themselves. \"Solely\" is the key word. If the city also pledges its full faith and credit, taxes stand behind the bonds, and this test is not met.\n2. **Laws or regulations that require cost recovery.** The rule must say that fees, not taxes, cover the costs, **including capital costs** such as depreciation or debt service. Recovering only daily running costs is not enough.\n3. **Pricing policies that aim at cost recovery.** Here the government set the goal itself. The same condition applies: fees must be meant to cover capital costs too.\n\n**Any one is enough.** Failing the first test does not end the analysis. Bonds with a full faith and credit pledge may still sit in an activity whose rates are set to recover all costs, and the third test then requires the fund.\n\n**What does not matter.** The activity's size and whether it earned a profit this year are not criteria. A subsidized service with token fees fails all three and may stay in the general fund.",
           "followups": [
-            "What if the city also guarantees the bonds?",
-            "What are capital costs in this test?",
-            "May a city use an enterprise fund by choice?"
+            "What if fees cover operating costs but not depreciation?",
+            "When must an internal service fund be used?",
+            "What information do bondholders get about one segment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.enterprise-fund-required.card-example.v1",
+          "id": "bar-proprietary-funds-financial-statements.enterprise-fund-required.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak City looks at two services that charge fees.\n\n**Sewer.** Its revenue bonds are backed by sewer fees and also by the city's full faith and credit, so the first test fails: the pledge is not **solely** of the fees. But the council's policy sets sewer rates to cover all costs, including depreciation. The third test is met, so an enterprise fund is required.\n\n**Swimming pool.** It has no debt. No law governs its prices, and the council sets tickets at about a third of the cost, with taxes paying the rest. None of the tests is met, so the pool can stay in the general fund.",
+          "text": "Kodiak City looks at two services that charge fees.\n\n**Sewer.** Its revenue bonds are backed by sewer fees and also by the city's full faith and credit.\n\n1. Debt secured solely by the fees? No, because taxes also stand behind the bonds.\n2. A law that requires cost recovery? None applies.\n3. A pricing policy that recovers all costs? Yes. The council sets sewer rates to cover every cost, including depreciation.\n\nOne yes is enough, so an enterprise fund is **required**.\n\n**Swimming pool.** It has no debt, and no law governs its prices. The council sets tickets at about a third of the cost, and taxes pay the rest. All three answers are no, so the pool may stay in the general fund. Kodiak could still choose an enterprise fund, because the pool charges outside users.\n\n**Change one fact.** The council decides that pool tickets must cover all costs from next year, including the wear on the building. The pool now meets the third test, and the choice disappears: an enterprise fund is required.",
           "followups": [
-            "Could Kodiak still choose an enterprise fund for the pool?",
-            "What if a state law required sewer fees to cover costs?",
-            "How would the pool's fees appear in the general fund?"
+            "What if the sewer bonds were backed only by fees?",
+            "What changes in the accounts when the pool becomes an enterprise fund?",
+            "Would the sewer fund qualify as a major fund?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.enterprise-fund-required.card-matters.v2",
+          "id": "bar-proprietary-funds-financial-statements.enterprise-fund-required.card-matters.v3",
           "preset": "card-matters",
-          "text": "Keep a self-supporting service in the general fund, and its true cost drops out of sight. That fund records no depreciation and leaves out long-term debt, so a water system whose pipes are wearing out can appear to break even while its rates are far too low. The bill arrives years later, when the pipes fail and customers face a sudden, steep increase.\n\nLenders are hurt sooner. Someone who bought bonds payable only from sewer fees needs to see those fees and costs by themselves. With property taxes and police pay mixed in, no bondholder could tell whether fees are enough.",
+          "text": "Keep a self-supporting service in the general fund, and its true cost drops out of sight. That fund measures only current financial resources. It records no depreciation and leaves out long-term debt.\n\nSuppose Panda City's sewer system cost $10,000,000 and will last 40 years. It costs $900,000 a year in wages, power, and repairs, and customers pay $900,000 in fees.\n\n- **In the general fund,** the service seems to break even.\n- **In an enterprise fund,** depreciation of $10,000,000 ÷ 40 = $250,000 appears, and the service shows a loss of $250,000 a year.\n\nCouncil members who see the first picture leave rates alone. The pipes wear out with nothing charged for them, and one day customers face a sudden, steep increase to replace a system that earlier customers used up at a discount.\n\nLenders are hurt sooner. Someone who bought bonds payable only from sewer fees needs to know whether the fees cover the costs and the debt. With property taxes, police pay, and park maintenance in the same fund, the answer cannot be found.\n\nRequiring the fund in these three cases protects the people who were promised that fees would be enough: the lenders, the regulator, or the customers themselves.",
           "followups": [
-            "What is segment information about?",
             "How does an enterprise fund report its bonds?",
-            "Which column holds enterprise funds government-wide?"
+            "Which government-wide column holds enterprise funds?",
+            "What does net investment in capital assets show?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -91,8 +92,9 @@
       ],
       "versions": {
         "bar-proprietary-funds-financial-statements.enterprise-fund-required.card-plain": 1,
-        "bar-proprietary-funds-financial-statements.enterprise-fund-required.card-example": 1,
-        "bar-proprietary-funds-financial-statements.enterprise-fund-required.card-matters": 2
+        "bar-proprietary-funds-financial-statements.enterprise-fund-required.card-example": 2,
+        "bar-proprietary-funds-financial-statements.enterprise-fund-required.card-matters": 3,
+        "bar-proprietary-funds-financial-statements.enterprise-fund-required.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "4580117cecc0",
       "answers": [
         {
-          "id": "bar-proprietary-funds-financial-statements.three-proprietary-statements.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A city water utility works like a business, so it shows what it owns and owes, its results, and its cash flows. It reports **expenses**: a new pump's cost spreads over its life instead of counting all at once, as it would in a governmental fund. Cash flows matter because profit is not the same as cash.",
+          "id": "bar-proprietary-funds-financial-statements.three-proprietary-statements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Proprietary funds use the economic resources measurement focus and the accrual basis, like a company. Their statements resemble a company's, with differences that an exam question may test.\n\n1. **Statement of net position.** Assets plus deferred outflows, less liabilities and deferred inflows, equals net position. It must be **classified** into current and noncurrent. Net position has three parts instead of stock and retained earnings: net investment in capital assets, restricted, and unrestricted.\n2. **Statement of revenues, expenses, and changes in fund net position.** It moves from operating income, through noncapital subsidies, to other nonoperating items. GASB 103 sets the order and the subtotals.\n3. **Statement of cash flows.** It uses the direct method and has four categories rather than three.\n\n**Why expenses and not expenditures.** An expenditure records the use of current financial resources, so a new pump would count in full when bought. An expense records a cost as it is used up, so the pump is an asset first and becomes depreciation over its life. If \"expenditures\" appears on a proprietary fund statement, something is wrong.\n\n**Why a cash flow statement.** On the accrual basis, results and cash move apart, so readers need a bridge between them. Governmental funds already measure flows of current financial resources, and they present no such statement.\n\nBoth kinds of proprietary fund, enterprise and internal service, present all three.",
           "followups": [
-            "How do these differ from a company's statements?",
-            "Why do governmental funds have no cash flow statement?",
-            "Must the statement of net position be classified?"
+            "What are the four categories of cash flows?",
+            "What does restricted net position mean?",
+            "Which subtotals did GASB 103 add or change?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.three-proprietary-statements.card-example.v1",
+          "id": "bar-proprietary-funds-financial-statements.three-proprietary-statements.card-example.v2",
           "preset": "card-example",
-          "text": "Polar City's transit fund buys buses for $1,200,000 on the first day of Year 2, paying cash. They will last ten years. Each statement tells part of the story:\n\n- **Net position** at year-end shows the buses at $1,200,000 - $120,000 = $1,080,000.\n- **Revenues, expenses, and changes in fund net position** shows depreciation of $1,200,000 ÷ 10 = $120,000.\n- **Cash flows** shows $1,200,000 paid, under capital and related financing activities.\n\nHad the General Fund bought the buses, it would show a $1,200,000 expenditure, no buses, and no cash flow statement at all.",
+          "text": "Polar City's transit fund buys buses for $1,200,000 on the first day of Year 2, paying cash. They will last ten years with no salvage value. Each statement tells part of the story.\n\n- **Statement of revenues, expenses, and changes in fund net position:** depreciation of $1,200,000 ÷ 10 = $120,000, an operating expense.\n- **Statement of net position:** buses at $1,200,000 - $120,000 = $1,080,000 at year-end.\n- **Statement of cash flows:** $1,200,000 paid, under capital and related financing activities.\n\nIf the General Fund had bought the buses, it would report a $1,200,000 expenditure, no buses, no depreciation, and no cash flow statement.\n\n**Change one fact.** The transit fund issues $1,200,000 of bonds at par to pay for the buses. Depreciation and the buses' carrying amount stay the same. Bonds payable of $1,200,000 now appear on the statement of net position, and interest expense appears among the other nonoperating items. The cash flow statement shows $1,200,000 of proceeds beside the $1,200,000 purchase in the same category.",
           "followups": [
-            "Where would bonds used to buy the buses appear?",
-            "What are the four cash flow categories?",
-            "Is the depreciation operating or nonoperating?"
+            "What would the buses' carrying amount be after Year 3?",
+            "Where would interest paid on the bonds go?",
+            "What if a developer donated the buses?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.three-proprietary-statements.card-matters.v1",
+          "id": "bar-proprietary-funds-financial-statements.three-proprietary-statements.card-matters.v2",
           "preset": "card-matters",
-          "text": "A utility sets its rates from its costs. If it reported expenditures, a year with a new treatment plant would show a huge loss, and the years after would look wildly profitable. Rates based on that would jump up and down, and the families using water today would pay for a plant that will serve others for 40 years.\n\nExpenses spread the cost over the years of use, so rates can be steady and fair. The cash flow statement guards against the other blind spot: a utility that earns enough on paper but collects so slowly that it cannot make its bond payment.",
+          "text": "A utility sets its rates from its costs, so the way costs are measured reaches every customer's bill.\n\nSuppose Grizzly City's water fund builds a $40,000,000 treatment plant that will last 40 years. If the fund reported expenditures, the year of construction would show a huge loss and the next 39 would show nothing for the plant. Rates based on that would leap for one year and then fall. Families who buy water this year would pay for a plant that serves others for decades.\n\nReported as an expense, the plant costs $1,000,000 a year. Rates can be steady, and each year's customers pay for what they use.\n\nThe other two statements guard against different blind spots. A fund may show healthy operating income while collecting so slowly that it cannot make its bond payment, and only the cash flow statement shows that. It may also show a good year while carrying heavy debt, and only the statement of net position shows that.\n\nTake one statement away, and somebody is misled: customers about the fairness of the rates, lenders about the cash to repay them, or the council about what the fund owes. That is why an exam question may ask for all three from one trial balance.",
           "followups": [
-            "What measurement focus do proprietary funds use?",
-            "What is operating income and noncapital subsidies?",
+            "Why must the statement of net position be classified?",
+            "How does net position differ from fund balance?",
             "Which method must the cash flow statement use?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-proprietary-funds-financial-statements.three-proprietary-statements.card-plain": 2,
-        "bar-proprietary-funds-financial-statements.three-proprietary-statements.card-example": 1,
-        "bar-proprietary-funds-financial-statements.three-proprietary-statements.card-matters": 1
+        "bar-proprietary-funds-financial-statements.three-proprietary-statements.card-example": 2,
+        "bar-proprietary-funds-financial-statements.three-proprietary-statements.card-matters": 2,
+        "bar-proprietary-funds-financial-statements.three-proprietary-statements.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "69fc5d551901",
       "answers": [
         {
-          "id": "bar-proprietary-funds-financial-statements.landfill-expense-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When a landfill is full, somebody must cover it and watch over it for decades. That will cost a fortune at a time when no trash trucks are paying to come in. So the city builds up the cost while the landfill is in use, a slice for each ton buried.\n\nAfter two years a quarter of the space is gone, so a quarter of the cleanup cost should be on the books: $2,100,000. Year 1 already covered $800,000 of it. Year 2 covers the rest.\n\nThe estimate can change every year, and each year simply catches up to the new figure.",
+          "id": "bar-proprietary-funds-financial-statements.landfill-expense-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A full landfill must be capped and then watched for years, often 30. The money goes out when no trucks are paying to come in. So the fund builds up the cost while the landfill is in use, in step with the space that is filled.\n\n**What the cost estimate is.** Total current cost is what closure and postclosure care would cost at **today's** prices. It is not discounted, though the payments are far away. It is updated every year for inflation and for changes in plans, technology, or regulations.\n\n**Why the calculation is cumulative.** The formula first asks what the liability should be now: the latest estimate times the share of capacity used so far. The year's expense is whatever moves the books from the old balance to that amount. No separate correction is needed when the estimate changes, because the year of the change absorbs it.\n\n**Why capacity and not years.** Each ton buried uses up space that will have to be covered and monitored. A busy year uses more of the landfill, so it bears more of the cost.\n\n**What the entry does not do.** Recording the liability sets no cash aside. The fund still has to plan how to pay.\n\n**The fund type matters.** This is an enterprise fund on the accrual basis. In a governmental fund, only the part payable from current financial resources would appear, and the full liability would show only government-wide.",
           "followups": [
-            "Why is the estimated cost not discounted?",
-            "What entry records the Year 2 expense?",
-            "What if the landfill were in a governmental fund?"
+            "What journal entry records the Year 2 expense?",
+            "What happens if the cost estimate falls next year?",
+            "What will the liability be when the landfill is full?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.landfill-expense-computation.card-steps.v1",
+          "id": "bar-proprietary-funds-financial-statements.landfill-expense-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find total use to date:** 100,000 + 150,000 = 250,000 tons.\n2. **Turn it into a share of capacity:** 250,000 ÷ 1,000,000 = 25%.\n3. **Find what the liability should be now,** using this year's cost estimate: $8,400,000 × 25% = $2,100,000.\n4. **Take off what was already recognized:** $2,100,000 - $800,000 = **$1,300,000**.\n\nThe usual slip is to use only Year 2's tons: $8,400,000 × 15% = $1,260,000. It is close, but wrong. The estimate rose from $8,000,000 to $8,400,000, and Year 1's 10% of capacity has to catch up too. That is the missing $400,000 × 10% = $40,000.",
+          "text": "1. **Find total use to date,** because the liability covers all the space filled so far: 100,000 + 150,000 = 250,000 tons.\n2. **Turn it into a share of capacity:** 250,000 ÷ 1,000,000 = 25%.\n3. **Find what the liability should be now,** using this year's cost estimate: $8,400,000 × 25% = $2,100,000.\n4. **Take off what was already recognized,** since Year 1 expense is on the books: $2,100,000 - $800,000 = **$1,300,000**.\n\nAn easy mistake is to apply only Year 2's tons to the new estimate: $8,400,000 × 15% = $1,260,000. That is $40,000 too low. The estimate rose from $8,000,000 ($800,000 ÷ 10%) to $8,400,000, and the 10% of capacity used in Year 1 has to catch up with the increase: $400,000 × 10% = $40,000. Another mistake is to stop at $2,100,000, which is the liability at year-end and not the year's expense.",
           "followups": [
-            "What if the estimate had fallen in Year 2?",
-            "What will the liability be when the landfill is full?",
-            "What if total capacity were revised upward?"
+            "What if Year 3 uses another 200,000 tons?",
+            "What if total capacity were revised to 1,250,000 tons?",
+            "What if the estimate had stayed at $8,000,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.landfill-expense-computation.card-matters.v1",
+          "id": "bar-proprietary-funds-financial-statements.landfill-expense-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "If the fund waited until it paid, today's residents would get cheap trash service, and people 20 years from now would pay to cover trash that was never theirs. By then the landfill has no income, so the money would have to come from taxes or from other services.\n\nRecording the cost as space is used pushes the dumping fee toward its true level now. The liability also warns the city council and its lenders about a bill that is certain to come. A city that ignores it could spend the fees on something else and reach closing day with a full landfill and an empty account.",
+          "text": "If the fund waited until it paid, today's residents would get cheap trash service, and people 20 years from now would pay to cover trash that was never theirs. By then the landfill has no income, so the money would come from taxes or from other services.\n\nThe effect on fees is easy to see. With a total cost of $8,400,000 and 1,000,000 tons of space, each ton will cost $8.40 to close and monitor. Suppose Bear City charges haulers $30 a ton and spends $27 on daily operations.\n\n- **Closure cost ignored:** the fund appears to make $3 a ton, and the council may even lower the fee.\n- **Closure cost included:** each ton costs $35.40, so the fund loses $35.40 - $30 = $5.40 on every ton it accepts.\n\nWithout the accrual, liabilities are understated and net position overstated, by more each year. The city may spend the apparent surplus on something else and reach closing day with a full landfill, a multimillion-dollar obligation, and an empty account.\n\nThe liability also warns lenders. A buyer of the city's bonds can see that a large bill is certain to come, though nobody has sent an invoice for it.",
           "followups": [
             "What do closure and postclosure care costs include?",
-            "How is a change in the estimate handled?",
-            "Does recognizing the liability set aside any cash?"
+            "Does recognizing the liability set aside any cash?",
+            "Why is the estimate not discounted?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-proprietary-funds-financial-statements.landfill-expense-computation.card-plain": 1,
-        "bar-proprietary-funds-financial-statements.landfill-expense-computation.card-steps": 1,
-        "bar-proprietary-funds-financial-statements.landfill-expense-computation.card-matters": 1
+        "bar-proprietary-funds-financial-statements.landfill-expense-computation.card-steps": 3,
+        "bar-proprietary-funds-financial-statements.landfill-expense-computation.card-matters": 2,
+        "bar-proprietary-funds-financial-statements.landfill-expense-computation.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "0a8a61a6d13a",
       "answers": [
         {
-          "id": "bar-proprietary-funds-financial-statements.refunding-difference.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Like paying a fee to refinance a mortgage, a government may pay more than the books show to retire old bonds, to get cheaper interest later. So the extra is not this year's loss. It is deferred and added to interest over time. A saving is spread the same way.",
-          "followups": [
-            "What is included in the net carrying amount?",
-            "How is a deferred outflow shown on the statement?",
-            "Why use the shorter of the two lives?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-proprietary-funds-financial-statements.refunding-difference.card-example.v1",
-          "preset": "card-example",
-          "text": "On January 1, Year 2, Koala City's water fund pays $4,240,000 from new bonds to retire old bonds carried at $4,000,000. The old bonds had 8 years left, and the new ones run for 12.\n\nThe price is higher, so the difference is a deferred outflow: $4,240,000 - $4,000,000 = $240,000.\n\nIt is spread over the shorter period, 8 years: $240,000 ÷ 8 = $30,000 a year, added to interest expense.\n\nAt December 31, Year 2, a deferred outflow of $210,000 is left. If a company had done the same thing, it would have reported the whole $240,000 as a loss in Year 2.",
-          "followups": [
-            "What entry records this refunding?",
-            "What if the price had been $3,900,000?",
-            "Does the deferred outflow affect net investment in capital assets?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-proprietary-funds-financial-statements.refunding-difference.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Suppose a utility refinances to save $50,000 of interest a year for 12 years, and has to pay $240,000 extra to do it. Booked as a loss, the best decision of the year would look like the worst. A manager might avoid it to protect this year's results, and customers would go on paying for expensive debt.\n\nSpreading the difference puts the cost beside the savings it bought. It also stops the reverse trick. Old bonds can sometimes be retired for less than their carrying amount, and a one-time gain would make the water rates look high enough when they are not.",
+          "id": "bar-proprietary-funds-financial-statements.refunding-difference.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A refunding replaces old bonds with new ones, usually to get a lower interest rate. The government still owes money, only on better terms. So GASB treats the difference as part of the cost of borrowing, not as an event that made the year good or bad.\n\n**The two amounts compared.** The reacquisition price is what the government pays to retire the old bonds, directly or through an escrow agent. The net carrying amount is the bonds' face amount, adjusted for any unamortized premium or discount.\n\n**Which way it goes.**\n\n- Paying **more** than the carrying amount creates a deferred **outflow**. It is a cost that belongs to later years, so amortizing it **raises** interest expense.\n- Paying **less** creates a deferred **inflow**. It is a benefit that belongs to later years, so amortizing it **lowers** interest expense.\n\n**Why the shorter life.** The difference relates to the old debt, which would have ended on its own date, and to the new debt that replaced it. Spreading it past the end of either one would leave a balance with nothing behind it.\n\n**Where the balance sits.** Not among assets or liabilities, but in its own section of the statement of net position. If the bonds financed capital assets, it also counts in net investment in capital assets.\n\nThe trap is a business habit. A company reports a gain or loss on extinguishment at once. A proprietary fund, and the government-wide statements, do not.",
           "followups": [
             "What does it mean to defease bonds?",
-            "How do governmental funds report a refunding?",
-            "Does the same rule apply government-wide?"
+            "What if the old bonds had an unamortized premium?",
+            "How does a refunding affect the cash flow statement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-proprietary-funds-financial-statements.refunding-difference.card-example.v2",
+          "preset": "card-example",
+          "text": "On January 1, Year 2, Koala City's water fund pays $4,240,000 from new bonds to retire old bonds carried at $4,000,000. The old bonds had 8 years left, and the new ones run for 12.\n\n1. **Compare.** The price is higher, so the difference is a deferred outflow: $4,240,000 - $4,000,000 = $240,000.\n2. **Choose the period.** The shorter of 8 and 12 years is 8.\n3. **Amortize:** $240,000 ÷ 8 = $30,000 a year, added to interest expense.\n\n```journal\nJan 1\nDr. Revenue Bonds Payable[l] 4,000,000\nDr. Deferred Outflow (Loss on Refunding)[do] 240,000\nCr. Cash[a] 4,240,000\n```\n\nAt December 31, Year 2, a deferred outflow of $210,000 is left. A company would have reported the whole $240,000 as a loss in Year 2.\n\n**Change one fact.** Koala pays only $3,900,000. The $100,000 difference is now a deferred **inflow**. It is spread over the same 8 years, $12,500 a year, and it reduces interest expense.",
+          "followups": [
+            "What if the new bonds ran for only 5 years?",
+            "What entry records the Year 2 amortization?",
+            "Where does the $210,000 appear on the statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-proprietary-funds-financial-statements.refunding-difference.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Accounting should not punish a government for refinancing on better terms, or reward it for a one-time paper gain. Deferring the difference prevents both.\n\nSuppose Panda City's sewer fund can save $50,000 of interest a year for the 12 years its old bonds have left, $600,000 in all. To do it, the city must pay $240,000 more than the old bonds' carrying amount.\n\n- **Booked as a loss,** the change in net position falls by $240,000 in the year of the refunding. The best financing decision of the year looks like the worst.\n- **Deferred,** interest expense includes $240,000 ÷ 12 = $20,000 a year against $50,000 of savings. Each year shows a net benefit of $30,000.\n\nA manager judged on this year's results might turn the first version down, and customers would go on paying for expensive debt through their rates.\n\nThe opposite case protects customers too. If old bonds could be retired for less than their carrying amount, an immediate gain would make rates look high enough when they are not. The council might hold them down, and the fund would come up short once the gain was gone. Spreading the amount keeps interest expense close to the true cost of borrowing in every year.",
+          "followups": [
+            "Does the same rule apply in the government-wide statements?",
+            "Would a saving in total interest always justify a refunding?",
+            "Is the amortization an operating expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-proprietary-funds-financial-statements.refunding-difference.card-plain": 2,
-        "bar-proprietary-funds-financial-statements.refunding-difference.card-example": 1,
-        "bar-proprietary-funds-financial-statements.refunding-difference.card-matters": 1
+        "bar-proprietary-funds-financial-statements.refunding-difference.card-example": 2,
+        "bar-proprietary-funds-financial-statements.refunding-difference.card-matters": 2,
+        "bar-proprietary-funds-financial-statements.refunding-difference.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "8475f7f2b298",
       "answers": [
         {
-          "id": "bar-proprietary-funds-financial-statements.nonoperating-categories.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Ask what a water utility does all day. It treats and delivers water, pays its crew, and sends bills. All of that is operating.\n\nThe five categories hold what happens around that work. Someone helps the utility out, or it helps someone else. A donor gives money to be kept. It pays interest on what it borrowed. It sells an old truck. It earns something on spare cash.\n\nThe list is closed: if an item is not on it, it is operating. So depreciation is operating, even though no cash moves, because wearing out the pipes is part of delivering water.",
+          "id": "bar-proprietary-funds-financial-statements.nonoperating-categories.card-detail.v1",
+          "preset": "card-detail",
+          "text": "GASB 103 defines operating items by what is left over. The five nonoperating categories are a closed list, and everything not on it is operating. That is why depreciation, salaries, and repairs need no rule of their own.\n\n1. **Subsidies.** Help received from someone who gets no goods or services in return and that keeps fees lower than they would be. Also help the fund gives on similar terms, and **all other transfers**. A transfer to the general fund therefore counts.\n2. **Contributions to endowments.** Money given to be kept, permanently or for a term, not to run the service.\n3. **Financing.** Mainly interest expense, even when the debt paid for the fund's main plant.\n4. **Disposals.** Gains and losses on selling capital assets and inventory, since a utility is not in business to sell its trucks.\n5. **Investment income and expenses.** What the fund earns on spare cash.\n\n**The exception.** An item on the list is operating when it is part of the fund's principal ongoing operations. A housing loan fund earns interest as its business, so interest on its loans is operating revenue.\n\n**Two sections, not one.** Noncapital subsidies come right after operating income and have their own subtotal. The other categories, and subsidies restricted for capital assets, come below it.\n\nOn the exam, the tempting wrong answers move depreciation out of operating because it is noncash, or keep interest in operating because the bonds built the plant.",
           "followups": [
-            "When is interest income operating?",
-            "What counts as a subsidy?",
-            "Is a transfer to the general fund on this list?"
+            "Where do capital grants appear on this statement?",
+            "How are connection fees classified?",
+            "What are unusual or infrequent items?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.nonoperating-categories.card-example.v1",
+          "id": "bar-proprietary-funds-financial-statements.nonoperating-categories.card-example.v2",
           "preset": "card-example",
-          "text": "Cub City's parking fund had these items in Year 2:\n\n- Parking fees of $900,000: operating\n- Depreciation of $200,000 on the garage: operating\n- A $50,000 gain on selling an old lot: nonoperating, a disposal\n- Interest expense of $70,000: nonoperating, financing\n- $100,000 from the General Fund to keep fees low: nonoperating, a subsidy\n- $4,000 earned on its bank deposits: nonoperating, investment income\n\nNow suppose that the city also has a fund whose whole purpose is lending to home buyers. Interest on those loans is **operating** revenue, because lending is that fund's business. The same kind of income changes place with the work the fund does.",
+          "text": "Koala City's parking fund had these items in Year 2:\n\n| Item | Amount | Class |\n|---|---:|---|\n| Parking fees | $900,000 | Operating |\n| Wages and repairs | ($600,000) | Operating |\n| Depreciation on the garage | ($200,000) | Operating |\n| From the General Fund, to keep fees low | $100,000 | Subsidy |\n| Gain on selling an old lot | $50,000 | Disposal |\n| Interest expense on garage bonds | ($70,000) | Financing |\n| Interest on bank deposits | $4,000 | Investment income |\n\n**Operating income** is $900,000 - $600,000 - $200,000 = $100,000. The last four items are nonoperating. The $100,000 from the General Fund is a noncapital subsidy, so it comes first and brings the next subtotal to $200,000. The other three net to $50,000 - $70,000 + $4,000 = -$16,000.\n\n**Change one fact.** The $4,000 of interest is earned by the city's housing loan fund, on loans it makes to home buyers. It is now **operating** revenue, because lending is that fund's principal ongoing operation. The income is the same kind. What changed is the business of the fund that earns it.",
           "followups": [
-            "In what order do these items appear?",
-            "What is the parking fund's operating income?",
-            "Where would a capital grant for a new garage go?"
+            "What is the parking fund's increase in net position?",
+            "Where would a grant for a new garage go?",
+            "What if the parking fund sent money to the General Fund?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.nonoperating-categories.card-matters.v1",
+          "id": "bar-proprietary-funds-financial-statements.nonoperating-categories.card-matters.v2",
           "preset": "card-matters",
-          "text": "Governments once chose their own meaning of \"operating,\" so two identical utilities could report very different operating income. One might count a grant as operating revenue and look as if it paid its own way, while the other left it out and looked like a drain on the city.\n\nWith one closed list, the line answers the same question everywhere: do the fees cover the cost of the service? Someone buying revenue bonds, which are repaid from those fees, can compare one utility with another. And a council cannot dress up a transit system that depends on tax money by moving the subsidy up a few lines.",
+          "text": "Governments once chose their own meaning of \"operating\", so two similar utilities could report very different operating income. With one closed list, the line answers the same question everywhere: do the fees cover the cost of the service?\n\nSuppose Bear City and Polar City each run a transit system that collects $5,000,000 in fares, costs $8,000,000 to operate, and receives $3,000,000 of tax support.\n\n- **If Bear counted the support as operating revenue,** it would report operating income of $0.\n- **If Polar left it out,** it would report an operating loss of $3,000,000.\n\nThe systems are the same, but Bear seems to pay its own way and Polar looks like a drain on its taxpayers. An investor comparing revenue bonds, which are repaid from fares, would prefer the wrong one for no reason. Bear's council might even cut the support, believing the system no longer needed it, and bus service would shrink.\n\nUnder GASB 103 both report the $3,000,000 loss, then the subsidy, then a subtotal of zero. The need for tax money is in plain view, and so is the fact that the city meets it. Nobody can improve the result by moving a subsidy up a few lines.",
           "followups": [
-            "Which standard created the closed list?",
-            "What subtotal comes right after noncapital subsidies?",
-            "Is a gain on selling inventory nonoperating?"
+            "What is the subtotal after noncapital subsidies called?",
+            "What kinds of transfers are not noncapital subsidies?",
+            "How did the older format treat transfers?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-proprietary-funds-financial-statements.nonoperating-categories.card-plain": 1,
-        "bar-proprietary-funds-financial-statements.nonoperating-categories.card-example": 1,
-        "bar-proprietary-funds-financial-statements.nonoperating-categories.card-matters": 1
+        "bar-proprietary-funds-financial-statements.nonoperating-categories.card-example": 2,
+        "bar-proprietary-funds-financial-statements.nonoperating-categories.card-matters": 2,
+        "bar-proprietary-funds-financial-statements.nonoperating-categories.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "ba4286cf4f2a",
       "answers": [
         {
-          "id": "bar-proprietary-funds-financial-statements.required-subtotals-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The statement answers one question at a time. Did the service pay for itself? Yes, by $1,500,000.\n\nHow did it do once outside help with running costs is counted? The city sent $200,000 to support operations, so the figure becomes $1,700,000.\n\nAnd after everything else? Interest took $300,000, and a grant for building something brought $500,000. The fund ended the year $1,900,000 better off.\n\nThe two kinds of help are kept apart on purpose. Money for daily operations and money for construction say different things about how the fund is doing.",
+          "id": "bar-proprietary-funds-financial-statements.required-subtotals-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The statement answers one question at a time, and each subtotal is an answer.\n\n**Did customers pay for the service?** Operating income says yes, with $1,500,000 to spare. It holds only fees and the costs of providing the service.\n\n**What happens once outside help with running costs is counted?** The transfer in of $200,000 supports operations, so it is a noncapital subsidy. Adding it gives the subtotal that GASB 103 introduced, **operating income (loss) and noncapital subsidies**. A transfer **out** to the general fund would be subtracted here.\n\n**What about everything else?** Interest of $300,000 and the capital grant of $500,000 are other nonoperating items. They bring the total to $1,900,000. With no unusual or infrequent items, such as flood damage, that is both income before such items and the increase in fund net position.\n\n**Why the two kinds of help are separated.** Money for daily operations can cover this year's wages. Money restricted for construction cannot. If they were added together, a fund that is building something would seem to be running well. For the same reason, a transfer restricted for capital assets moves down to the other nonoperating items.\n\nOlder materials show a line called \"income before contributions, transfers, and special and extraordinary items\". That is the superseded format. In the current one, transfers and capital contributions sit higher up, and special and extraordinary items no longer exist.",
           "followups": [
-            "What if the transfer were restricted to buying equipment?",
-            "Where would flood damage appear?",
-            "What is a noncapital subsidy?"
+            "How would flood damage of $100,000 be shown?",
+            "Is the $300,000 of interest ever an operating expense?",
+            "How does the statement end after the increase?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.required-subtotals-computation.card-steps.v1",
+          "id": "bar-proprietary-funds-financial-statements.required-subtotals-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with operating income:** $1,500,000.\n2. **Add the noncapital subsidy.** The transfer in supports operations, so it comes next: $1,500,000 + $200,000 = **$1,700,000**, operating income and noncapital subsidies.\n3. **Work out the other nonoperating items.** Interest is a financing expense, and the grant is a capital contribution: $500,000 - $300,000 = $200,000.\n4. **Add them:** $1,700,000 + $200,000 = **$1,900,000**, the increase in net position.\n\nThe usual slip is to put the capital grant in the subtotal with the transfer, giving $2,200,000. A grant that must be spent on capital assets does not help pay this year's running costs, so it waits for the next section.",
+          "text": "1. **Start with operating income:** $1,500,000. It already includes fees and operating expenses such as depreciation.\n2. **Add the noncapital subsidy.** The transfer in supports operations, so it comes next: $1,500,000 + $200,000 = **$1,700,000**, operating income and noncapital subsidies.\n3. **Net the other nonoperating items.** Interest is a financing expense, and the capital grant is a capital contribution: $500,000 - $300,000 = $200,000.\n4. **Add them to the subtotal:** $1,700,000 + $200,000 = **$1,900,000**. There are no unusual or infrequent items, so this is the increase in net position.\n5. **Check in one line:** $1,500,000 + $200,000 - $300,000 + $500,000 = $1,900,000.\n\nAn easy mistake is to put the capital grant into the first subtotal with the transfer: $1,500,000 + $200,000 + $500,000 = $2,200,000. The bottom line still comes out right, so a check of the total does not catch it. The subtotal is overstated by $500,000, because a grant that must be spent on capital assets does not help pay running costs.",
           "followups": [
-            "What if the operating transfer had gone out instead?",
-            "Where would investment income go?",
-            "How would beginning net position be used?"
+            "What if the $200,000 transfer had gone out instead?",
+            "Where would $20,000 of investment income go?",
+            "What if the transfer were restricted for buying equipment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.required-subtotals-computation.card-matters.v1",
+          "id": "bar-proprietary-funds-financial-statements.required-subtotals-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "A fund that is $1,900,000 better off sounds as if it could lower its fees. The subtotals show whether that is wise. Take away the building grant, which may never come again, and the picture changes. Take away the city's $200,000 as well, and you see what customers alone support.\n\nFor a transit system whose operating income is deeply negative, the subtotal is even more useful. It shows whether the city's support is enough to cover the gap or the system is still sinking after it. Rate setters, taxpayers, and bond buyers each need a different one of these lines.",
+          "text": "A fund whose net position rose by $1,900,000 sounds as if it could lower its fees. The subtotals show whether that would be wise. Part of the increase is a construction grant that may never come again, and part is support that the city could withdraw.\n\nThe subtotal matters even more when the first line is negative. Suppose Sloth City's bus system has these results:\n\n- Operating loss: $4,000,000\n- City subsidy for operations: $2,500,000\n- Federal grant for new buses: $3,000,000\n\nNet position rises by $1,500,000, and a headline could call it a good year. But operating loss and noncapital subsidies come to a loss of $4,000,000 - $2,500,000 = $1,500,000. The city's support does not cover the cost of running the buses, and the grant can buy vehicles but cannot pay drivers.\n\nIf the council reads only the bottom line, it may freeze fares and hold the subsidy level. The system then drains its cash year after year, until it has new buses and no money to run them, and riders lose routes.\n\nRate setters, taxpayers, and bond buyers each need a different line. The required order puts each one in the same place on every fund's statement.",
           "followups": [
-            "What did the older format look like?",
+            "What did the superseded format show instead?",
             "Are capital contributions always nonoperating?",
-            "What comes after income before unusual or infrequent items?"
+            "What makes a resource inflow a subsidy?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-proprietary-funds-financial-statements.required-subtotals-computation.card-plain": 1,
-        "bar-proprietary-funds-financial-statements.required-subtotals-computation.card-steps": 1,
-        "bar-proprietary-funds-financial-statements.required-subtotals-computation.card-matters": 1
+        "bar-proprietary-funds-financial-statements.required-subtotals-computation.card-steps": 3,
+        "bar-proprietary-funds-financial-statements.required-subtotals-computation.card-matters": 2,
+        "bar-proprietary-funds-financial-statements.required-subtotals-computation.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "848f8bf48c47",
       "answers": [
         {
-          "id": "bar-proprietary-funds-financial-statements.four-cash-flow-categories.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A company sorts its cash into three piles: running the business, investing, and financing. A government cuts them differently, because its lenders and grantors care about what the money was for.\n\nOne pile is for running the service. One is for everything about pipes and buildings: buying them, borrowing for them, and paying that debt back. One is for other borrowing and for help with daily costs. The last is for investments.\n\nThe direct method means showing the real flows, such as cash from customers and cash to employees. It does not start with income and work backward.",
+          "id": "bar-proprietary-funds-financial-statements.four-cash-flow-categories.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A company sorts cash into operating, investing, and financing. A proprietary fund splits financing in two, because its lenders and grantors care about what the money was for.\n\n1. **Operating.** Cash from customers, and cash paid to employees and suppliers. Interest is normally not here, in or out.\n2. **Noncapital financing.** Operating grants and subsidies, transfers not for capital, and debt that is not tied to capital assets, with its principal and interest.\n3. **Capital and related financing.** Everything about pipes and buildings: buying and selling them, capital grants, the debt that financed them, and that debt's principal and interest.\n4. **Investing.** Only investments: buying and selling them, and the interest and dividends they pay. Buying equipment is **not** here, which surprises anyone used to business accounting.\n\n**Direct method.** The operating section must list actual flows, such as cash received from customers. A company may choose the indirect method, and most do.\n\n**The reconciliation.** GASB also requires a schedule that starts from **operating income**, not from the change in net position, and works to operating cash. In effect the fund prepares both methods.\n\n**Noncash items.** Assets donated by a developer or acquired by lease go in a separate schedule, since no cash moved.\n\nTo sort any item, ask first whether it relates to a capital asset or to debt that paid for one. If so, it is the third category, whatever a company would do.",
           "followups": [
-            "Where does the purchase of equipment go?",
-            "What does the reconciliation start from?",
-            "Which category holds operating grants received?"
+            "Where does an operating grant received go?",
+            "What counts as a cash equivalent for this statement?",
+            "How are program loans to home buyers classified?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.four-cash-flow-categories.card-example.v1",
+          "id": "bar-proprietary-funds-financial-statements.four-cash-flow-categories.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly City's sewer fund has these cash flows in Year 2:\n\n- $4,000,000 from customers, $2,900,000 to staff and suppliers: **operating**, $1,100,000 in\n- $300,000 from the General Fund to keep fees low: **noncapital financing**, $300,000 in\n- $2,000,000 from revenue bonds, $2,500,000 spent on a treatment plant: **capital and related financing**, $500,000 out\n- $20,000 of interest on its deposits: **investing**, $20,000 in\n\nNet change: $1,100,000 + $300,000 - $500,000 + $20,000 = **$920,000** increase.\n\nA company would have put the treatment plant under investing. Here it sits beside the bonds that paid for it.",
+          "text": "Grizzly City's sewer fund has these cash flows in Year 2:\n\n- **Operating:** $4,000,000 from customers less $2,900,000 to staff and suppliers = $1,100,000 in.\n- **Noncapital financing:** $300,000 from the General Fund to keep fees low.\n- **Capital and related financing:** $2,000,000 from revenue bonds, and $2,500,000 spent on a treatment plant. That is $2,500,000 - $2,000,000 = $500,000 out.\n- **Investing:** $20,000 of interest on its deposits.\n\nNet change: $1,100,000 + $300,000 - $500,000 + $20,000 = **$920,000** increase.\n\nA company would have put the treatment plant under investing. Here it sits beside the bonds that paid for it, so a reader sees the whole project in one place.\n\n**Change one fact.** The General Fund's $300,000 is restricted to building the plant. It moves to capital and related financing, which becomes $200,000 out, and noncapital financing drops to zero. The total stays at $920,000. The purpose of the money, not its source, decides the category.",
           "followups": [
-            "Where would interest on the bonds go?",
+            "Where would interest paid on the bonds go?",
             "What if a developer donated the plant instead?",
-            "Is restricted cash part of the total?"
+            "Would cash restricted for debt service be included?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.four-cash-flow-categories.card-matters.v1",
+          "id": "bar-proprietary-funds-financial-statements.four-cash-flow-categories.card-matters.v2",
           "preset": "card-matters",
-          "text": "A lender wants to know whether customers' payments cover the running costs with enough left for the debt. Four categories make that easy to see. If a city's operating subsidy were mixed with bond money in one financing pile, a fund kept alive by the General Fund could look like one that is borrowing to build.\n\nThe direct method helps in the same way. \"Cash received from customers\" can be compared with the amounts billed, and a growing gap means that people are not paying. An indirect statement would only hint at it through a change in receivables.",
+          "text": "A lender to a utility wants to know one thing above all: do customers' payments cover the running costs, with enough left for the debt? The four categories and the direct method are built to answer that.\n\nSuppose Kodiak City's harbor fund reports these flows: operations use $800,000, the city sends $1,000,000 to keep it running, and $5,000,000 of bonds pay for a new pier.\n\nIf subsidies and bonds were in one financing total of $6,000,000, a reader would see a fund that borrows to build. With two categories, the $1,000,000 stands alone. The harbor does not support itself, and its new bonds will have to be repaid from operations that lose cash. An investor who missed that could buy bonds on the strength of fees that do not exist, and the city could end up paying.\n\nThe direct method helps in the same way. \"Cash received from customers\" can be compared with the amount billed. If the fund billed $3,000,000 and collected $2,400,000, the $600,000 gap is plain, and management can act while the accounts are fresh. An indirect statement would show only a change in receivables among other adjustments, and it would be easier to pass over.",
           "followups": [
-            "What are cash equivalents for this statement?",
-            "How are program loans classified?",
-            "Which funds present this statement?"
+            "How do I find cash received from customers?",
+            "Which funds present a statement of cash flows?",
+            "Is moving restricted cash between accounts a cash flow?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-proprietary-funds-financial-statements.four-cash-flow-categories.card-plain": 1,
-        "bar-proprietary-funds-financial-statements.four-cash-flow-categories.card-example": 1,
-        "bar-proprietary-funds-financial-statements.four-cash-flow-categories.card-matters": 1
+        "bar-proprietary-funds-financial-statements.four-cash-flow-categories.card-example": 2,
+        "bar-proprietary-funds-financial-statements.four-cash-flow-categories.card-matters": 2,
+        "bar-proprietary-funds-financial-statements.four-cash-flow-categories.card-detail": 1
       }
     },
     {
@@ -382,37 +390,37 @@
       "hash": "f37182cae87c",
       "answers": [
         {
-          "id": "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Ask what the interest was for.\n\nIf the fund earned it on savings, it belongs with investing. If the fund paid it on money borrowed for pipes and buildings, it stays with those pipes and buildings, since it is part of what they cost to finance. If it paid interest on a loan taken for everyday bills, it goes with that loan.\n\nA company puts all three in operating, so habits from business accounting lead you wrong. In a government fund, operating holds almost nothing but customers, employees, and suppliers.",
+          "id": "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Ask what the interest was for. GASB sorts it by the activity behind it, and none of the three ordinary cases is operating.\n\n- **Interest received** comes from investments, so it goes with them. Dividends follow the same rule.\n- **Interest paid on capital debt** is part of the cost of financing pipes and buildings. It stays with the purchase, the bond proceeds, and the principal payments in capital and related financing.\n- **Interest paid on other debt,** such as a loan taken to cover payroll, goes with that loan in noncapital financing.\n\n**Why this differs from a business.** Companies report interest in operating activities because it enters net income. For a government, operating cash flow is meant to show how the service itself performs: what customers paid, and what employees and suppliers were paid. How the fund borrowed or invested is a separate question.\n\n**It matches the operating statement.** Interest expense and investment income are nonoperating there too. That is why the reconciliation, which starts from operating income, needs no adjustment for interest.\n\n**The exception.** A fund whose business is lending, such as a housing loan fund, reports the interest it collects on those program loans as **operating**. Interest the same fund earns on Treasury bills is still investing.\n\nOn the exam, first ask who is reporting. The same $80,000 of bond interest is an operating outflow for a company and a capital and related financing outflow for a city utility.",
           "followups": [
             "Where does the principal on each kind of debt go?",
-            "Are dividends received treated like interest?",
-            "What if the fund's business is making loans?"
+            "Is accrued but unpaid interest on this statement?",
+            "How are bond proceeds classified?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-example.v1",
+          "id": "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-example.v3",
           "preset": "card-example",
-          "text": "In Year 2, Panda City's airport fund:\n\n- receives $40,000 of interest on its Treasury bills: **investing**, an inflow\n- pays $750,000 of interest on bonds that built a terminal: **capital and related financing**, an outflow\n- pays $15,000 of interest on a short loan that covered payroll in a slow month: **noncapital financing**, an outflow\n\nOperating activities have none of these. A private airport under business rules would put all three in operating, and its operating cash flow would be lower by $750,000 + $15,000 - $40,000 = **$725,000**. A comparison of the two airports would need to adjust for it.",
+          "text": "In Year 2, Panda City's airport fund:\n\n- receives $40,000 of interest on its Treasury bills: an **investing** inflow\n- pays $750,000 of interest on bonds that built a terminal: a **capital and related financing** outflow\n- pays $15,000 of interest on a short loan that covered payroll in a slow month: a **noncapital financing** outflow\n\nOperating activities contain none of these. A private airport under FASB rules would put all three in operating, and its operating cash flow would be lower by $750,000 + $15,000 - $40,000 = **$725,000**. To compare the two airports, an analyst would have to adjust for that.\n\n**Change one fact.** The short loan was taken to buy baggage carts, not to cover payroll. The carts are capital assets, so the interest moves to capital and related financing, which now has $765,000 of interest paid. Noncapital financing has none. The lender, the amount, and the date are the same. Only the use of the money changed.",
           "followups": [
             "Where would buying more Treasury bills go?",
-            "How does interest appear in the operating statement?",
-            "What if the terminal bonds were refunded?"
+            "How does the terminal interest appear on the operating statement?",
+            "What if the airport also repaid bond principal?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-matters.v2",
+          "id": "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-matters.v3",
           "preset": "card-matters",
-          "text": "Someone comparing a city's water utility with a private water company could conclude that the city's is far better run, because its operating cash flow is so much higher. Part of the gap may be nothing but interest that sits somewhere else on the statement. An analyst who misses this will compare two different things.\n\nWithin the government, the rule helps. When an airport borrows for a terminal, interest sits beside the terminal's cost and the loan, so a reader can see in one place what building cost the airport in cash this year, and what is still left from operations to pay for it.",
+          "text": "Operating cash flow is the figure people use to compare utilities, so a difference in where interest sits can look like a difference in management.\n\nSuppose Bear City's water fund and a private water company are twins. Each collects $10,000,000 from customers, pays $7,000,000 to staff and suppliers, and pays $1,200,000 of interest on the debt that built its system.\n\n- **The city's fund** reports $3,000,000 of operating cash flow.\n- **The company** reports $1,800,000.\n\nA consultant who sets the two side by side may conclude that the city runs its system far better. The reverse error is just as easy: someone may use the city's $3,000,000 to argue that customers are overcharged, forgetting that $1,200,000 of it is already owed to bondholders. If the council cuts rates on that advice, the fund may not be able to pay its interest.\n\nWithin the government, the rule helps the reader. Bond interest sits beside the plant and the principal payments, so one section shows what the plant cost in cash this year. Operating cash flow then shows what the service produced to pay for it. Comparing the two answers the bondholder's question directly.",
           "followups": [
             "What else differs from a company's cash flow statement?",
-            "Is interest expense operating on the income statement?",
-            "Does accrued interest affect this statement?"
+            "Is interest expense operating on the fund's operating statement?",
+            "What does the reconciliation schedule start from?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -420,8 +428,9 @@
       ],
       "versions": {
         "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-plain": 1,
-        "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-example": 1,
-        "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-matters": 2
+        "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-example": 3,
+        "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-matters": 3,
+        "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "39ff15a84a6e",
       "answers": [
         {
-          "id": "bar-proprietary-funds-financial-statements.capital-financing-cash-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Gather everything that has to do with getting the buses: the money raised for them and the money spent because of them.\n\nThe fund raised $850,000, partly borrowed and partly given by a grantor. It spent $980,000, for the buses and for interest on the bonds. So $130,000 more went out than came in, and the fund had to find it somewhere else, perhaps from fares or savings.\n\n\"Used\" is just the statement's word for a negative figure. Building things often uses cash. It is not a sign of trouble by itself.",
+          "id": "bar-proprietary-funds-financial-statements.capital-financing-cash-computation.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Capital and related financing gathers every cash flow tied to capital assets, whichever direction it goes. All four items qualify, each for its own reason.\n\n- **Buses, $900,000 out.** They are capital assets. A company would call this investing, but a government's investing category is only for investments.\n- **Bonds, $600,000 in.** They were issued to acquire capital assets, so the proceeds follow the assets.\n- **Capital grant, $250,000 in.** It must be spent on capital assets. A grant for fuel or wages would be noncapital financing.\n- **Bond interest, $80,000 out.** Interest follows the debt, and this debt is capital. So would any principal repaid.\n\n**What the net figure means.** Outflows were $130,000 more than inflows, so the project took cash from elsewhere, such as fares or savings. \"Used\" is the statement's word for a negative total. It is common in a year of building and is not a sign of trouble by itself.\n\n**What would be left out.** An operating subsidy from the city, a short loan for payroll, and depreciation, which is not a cash flow at all. Buses given by another government would also be left out of the body and disclosed as a noncash capital activity.\n\n**How an exam question may test it.** The question may add one item that belongs elsewhere, or move the interest. Decide item by item whether it concerns a capital asset, before you add anything.",
           "followups": [
-            "Where would the $130,000 come from?",
-            "Which item would a company classify differently?",
-            "What if the grant could be spent on fuel?"
+            "Where would cash from selling an old bus go?",
+            "Which of these items would a company classify differently?",
+            "How would the grant appear on the operating statement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.capital-financing-cash-computation.card-steps.v1",
+          "id": "bar-proprietary-funds-financial-statements.capital-financing-cash-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the inflows for capital purposes:** $600,000 of bonds + $250,000 of capital grant = $850,000.\n2. **Add the outflows for capital purposes.** The buses, and the interest on debt that financed capital assets: $900,000 + $80,000 = $980,000.\n3. **Net them:** $850,000 - $980,000 = -$130,000, so **$130,000 used**.\n\nThe common slip is to send the $80,000 to operating activities, as a business would. That leaves $850,000 - $900,000 = -$50,000 here and understates what the buses cost in cash. Another is to call the buses an investing activity. For a government, investing is only about investments.",
+          "text": "1. **Add the inflows for capital purposes.** The bonds and the grant were both raised for capital assets: $600,000 + $250,000 = $850,000.\n2. **Add the outflows for capital purposes.** The buses are capital assets, and the interest is on the debt that financed them: $900,000 + $80,000 = $980,000.\n3. **Net them.** Outflows are larger: $980,000 - $850,000 = $130,000, so the fund reports **$130,000 used**.\n\nAn easy mistake is to send the $80,000 of interest to operating activities, as a business would. That gives $900,000 - $850,000 = $50,000 used here. It understates the cash cost of the bus program and makes daily operations look $80,000 worse.\n\nAnother easy mistake is to treat the buses as an investing activity. Then this category would show $850,000 - $80,000 = $770,000 **provided**, as if the fund had raised money for buses and bought none.",
           "followups": [
             "What if the fund also repaid $100,000 of principal?",
-            "Where would the sale of an old bus go?",
-            "How are leased buses shown?"
+            "What if $50,000 of the grant could be spent on fuel?",
+            "What if an old bus were sold for $30,000 cash?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.capital-financing-cash-computation.card-matters.v1",
+          "id": "bar-proprietary-funds-financial-statements.capital-financing-cash-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Move the $80,000 to operating activities, and the transit system's daily service seems to cost more cash than it does, while its bus program seems cheaper. A council deciding whether to raise fares would be looking at an operating shortfall that includes the cost of borrowing.\n\nThe category also shows how the fund pays for what it builds. This year grants and bonds covered most of the bill, but not all of it. If such a gap appears every year, the fund is using fares or reserves to buy buses, and its riders and lenders should know how long that can last.",
+          "text": "A transit system has two money questions: can it run the buses it has, and can it afford the ones it is buying? Keeping capital flows together keeps the answers apart.\n\nSuppose Koala City's transit fund has these four flows, and its fares and running costs leave $60,000 of operating cash. Reported correctly, daily service brings in a little cash, and the bus program uses $130,000.\n\nNow move the $80,000 of bond interest into operating activities. Operations show $20,000 **used**, as if fares no longer covered the cost of daily service. The council responds by raising fares or cutting routes. But the shortfall came from the cost of borrowing for new buses, not from the drivers or the fuel. Riders pay for a misclassified line.\n\nThe category also shows how a fund pays for what it builds. This year, bonds and a grant covered most of the bill, and the remaining $130,000 came from other cash. Once is no problem. If the same gap appears every year, the fund is using its reserves to buy buses, and its riders and lenders should know how long that can last.",
           "followups": [
-            "What are the other three categories?",
-            "Why is the operating transfer not included here?",
-            "How are noncash capital contributions reported?"
+            "What are the other three cash flow categories?",
+            "Why is an operating transfer not included here?",
+            "How are donated capital assets reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-proprietary-funds-financial-statements.capital-financing-cash-computation.card-plain": 1,
-        "bar-proprietary-funds-financial-statements.capital-financing-cash-computation.card-steps": 1,
-        "bar-proprietary-funds-financial-statements.capital-financing-cash-computation.card-matters": 1
+        "bar-proprietary-funds-financial-statements.capital-financing-cash-computation.card-steps": 3,
+        "bar-proprietary-funds-financial-statements.capital-financing-cash-computation.card-matters": 2,
+        "bar-proprietary-funds-financial-statements.capital-financing-cash-computation.card-detail": 2
       }
     },
     {
@@ -476,37 +486,37 @@
       "hash": "14cd9742307b",
       "answers": [
         {
-          "id": "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The fund's operating income is $600,000, but its bank account grew by more. Why?\n\nPart of its expense was depreciation. The pipes got older, but no one wrote a check for that, so $250,000 goes back in. Customers owe $70,000 more than before, and money still owed is not money received, so that comes off. The fund also owes suppliers $30,000 more, which means it held on to that cash, so it goes back in.\n\nInterest is not part of the puzzle. It comes later on the operating statement, so the $600,000 never had it taken out.",
+          "id": "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The reconciliation explains why cash from operations differs from operating income. Each adjustment undoes one place where the accrual basis and cash part ways.\n\n- **Depreciation, add $250,000.** It lowered operating income, but nobody wrote a check for it this year.\n- **Receivables up, subtract $70,000.** The fund counted this as revenue, but customers have not paid yet.\n- **Payables up, add $30,000.** The fund counted the expense, but it has not paid suppliers yet, so it still holds the cash.\n\nA decrease in either account would reverse the sign.\n\n**Why start from operating income?** The schedule is meant to explain operating cash flow, so it begins with the matching line on the operating statement. The change in net position also contains subsidies, interest, and capital grants, which belong to other cash flow categories. Starting there would mean taking all of them out again.\n\n**Why interest is left alone.** Interest expense is below operating income on the statement, so the $600,000 was never reduced by it. The cash paid for interest is in one of the two financing categories. The same goes for investment income and gains on selling equipment.\n\n**Where the schedule sits.** The body of the statement uses the direct method and reaches the same total from cash received and paid. The two must agree. A question that gives you interest expense, or a gain on a disposal, is testing whether you know what operating income leaves out.",
           "followups": [
-            "What if inventories had gone down?",
-            "Why does GASB start from operating income?",
-            "Where does the interest paid appear?"
+            "What if inventories had decreased during the year?",
+            "How would an increase in accrued salaries be treated?",
+            "Does a company's reconciliation start at the same place?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-steps.v1",
+          "id": "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start from operating income:** $600,000.\n2. **Add back depreciation,** an expense with no cash behind it: $600,000 + $250,000 = $850,000.\n3. **Subtract the rise in receivables.** It was counted as revenue but not collected: $850,000 - $70,000 = $780,000.\n4. **Add the rise in payables.** It was counted as expense but not paid: $780,000 + $30,000 = **$810,000**.\n5. **Leave the $90,000 of interest alone.** It is nonoperating, so operating income was never reduced by it.\n\nThe usual slip is to adjust for the interest, giving $900,000 or $720,000. A business starts from net income, where interest is already inside. This schedule starts higher up.",
+          "text": "1. **Start from operating income:** $600,000. GASB requires this starting point.\n2. **Add back depreciation,** an expense with no cash behind it: $600,000 + $250,000 = $850,000.\n3. **Subtract the rise in receivables,** which was counted as revenue but not collected: $850,000 - $70,000 = $780,000.\n4. **Add the rise in payables,** which was counted as expense but not paid: $780,000 + $30,000 = **$810,000**.\n5. **Leave the $90,000 of interest alone.** It is nonoperating, so operating income was never reduced by it.\n\nAn easy mistake is to adjust for the interest. Subtracting it gives $810,000 - $90,000 = $720,000, and adding it back gives $900,000. Someone who subtracts it treats it as an operating outflow, as a business would. Someone who adds it back assumes that it was already taken out, as it is in net income. Neither is true here.",
           "followups": [
-            "How does this tie to the direct method figures?",
-            "What if the fund sold equipment at a gain?",
-            "Would a decrease in accrued salaries be added or subtracted?"
+            "What if receivables had fallen by $70,000?",
+            "What if the fund had a $20,000 gain on equipment?",
+            "How would a $15,000 rise in inventories change this?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-matters.v2",
+          "id": "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-matters.v3",
           "preset": "card-matters",
-          "text": "The two starting points give two different answers, and people act on them. Subtract the $90,000 interest, and you get $720,000, not $810,000. A lender could decide that the fund cannot carry another bond issue, or the council could raise rates without needing to.\n\nThe schedule also tells customers and managers why cash and income part ways. A utility that shows good operating income but little operating cash may have a stack of unpaid bills. Here receivables grew by $70,000. If that repeats each year, the fund has a collection problem that income alone would not reveal.",
+          "text": "Two readers can start from the same records and reach different figures for operating cash, and each may act on the one they have.\n\nSuppose Polar City's water fund has these results, and a new bond issue would require $750,000 a year from operating cash. The correct figure of $810,000 covers it. An analyst who subtracts the $90,000 of interest reports $720,000, and the fund seems to fall $30,000 short. The bonds are delayed, or the council raises rates to close a gap that does not exist. The interest is a real payment, but it belongs with debt service, and the analyst has mixed it into the cash that is supposed to pay for it.\n\nThe schedule also shows **why** cash and income differ, which the direct method does not. Here receivables rose by $70,000. In one year that may be only a cold December with high bills. If it happens every year, customers are not paying, and income keeps counting money that may never arrive.\n\nA rise in payables deserves the same look. The $30,000 improved this year's cash, but suppliers still have to be paid. A fund that produces its operating cash by paying its bills later is borrowing from its suppliers.",
           "followups": [
-            "Is this reconciliation required with the direct method?",
-            "What kinds of accounts appear in the adjustments?",
-            "How do I find cash received from customers?"
+            "How do I find cash received from customers?",
+            "Is this schedule required with the direct method?",
+            "Where on the statement does the interest paid appear?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -514,8 +524,9 @@
       ],
       "versions": {
         "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-plain": 1,
-        "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-steps": 1,
-        "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-matters": 2
+        "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-steps": 3,
+        "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-matters": 3,
+        "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "4df7651751d5",
       "answers": [
         {
-          "id": "bar-proprietary-funds-financial-statements.revenue-bond-issue-entry.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When a business borrows, it has more cash and more debt, and it is no richer. A sewer system run like a business records it the same way.\n\nThe surprise is only for someone used to a city's general fund. That fund looks at this year's money alone, so a long-term loan shows up there as a source of cash, and the debt is reported somewhere else.\n\nThe sewer fund looks at everything it owns and owes. It will repay these bonds out of sewer fees, so the debt belongs right there, beside the plant it paid for.",
+          "id": "bar-proprietary-funds-financial-statements.revenue-bond-issue-entry.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When a business borrows, it has more cash and more debt, and it is no richer. A sewer fund records its bonds the same way. Assets and liabilities each rise by $2,000,000, and net position does not change.\n\n**Why the liability is in the fund.** The economic resources focus covers everything the fund owns and owes, long-term items included. The bonds will be repaid from sewer fees, so the debt belongs beside the plant it paid for. The part due within a year is a current liability, because the statement must be classified.\n\n**Why there is no other financing source.** Governmental funds, such as the general fund, measure current financial resources only. For them, bond proceeds are money that becomes available to spend, so the inflow is reported on the operating statement as an other financing source. The debt itself appears only government-wide. A proprietary fund has no such category.\n\n**What follows.** Interest is accrued as an expense and shown as nonoperating. Principal payments reduce the liability and are not an expense. On the cash flow statement, the proceeds are capital and related financing if the bonds pay for capital assets.\n\n**The trap.** Questions often describe two bond issues by the same city, one for a utility and one for a public building. The entry depends on the **fund** that issues the bonds, not on the bonds or the purpose.",
           "followups": [
-            "How would a premium change this entry?",
             "What entry records the first interest payment?",
-            "What makes these revenue bonds?"
+            "How would selling the bonds at a premium change this?",
+            "When does an activity with revenue bonds need an enterprise fund?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.revenue-bond-issue-entry.card-example.v1",
+          "id": "bar-proprietary-funds-financial-statements.revenue-bond-issue-entry.card-example.v2",
           "preset": "card-example",
-          "text": "Bear City borrows $3,000,000 at par twice in Year 2.\n\nIts **transit enterprise fund** borrows to buy buses:\n\n```journal\nDr. Cash[a] 3,000,000\nCr. Revenue Bonds Payable[l] 3,000,000\n```\n\nIts **capital projects fund** borrows to build a library:\n\n```journal\nDr. Cash[a] 3,000,000\nCr. Other Financing Sources: Bond Proceeds[ofs] 3,000,000\n```\n\nNet position in the transit fund does not change. Fund balance in the capital projects fund rises by $3,000,000, although that debt is just as real. It appears only on the government-wide statement of net position.",
+          "text": "Bear City's **transit enterprise fund** borrows $3,000,000 at par in Year 2 to buy buses:\n\n```journal\nDr. Cash[a] 3,000,000\nCr. Revenue Bonds Payable[l] 3,000,000\n```\n\nCash and debt rise together, so the fund's net position stays the same. When the fund buys the buses, cash turns into a capital asset, and again net position does not move. It falls only as interest and depreciation are recorded.\n\n**Change one fact.** The borrower is the city's **capital projects fund**, which will build a library:\n\n```journal\nDr. Cash[a] 3,000,000\nCr. Other Financing Sources: Bond Proceeds[ofs] 3,000,000\n```\n\nFund balance rises by $3,000,000, although the city owes just as much as before. The library debt appears only on the government-wide statement of net position. Later, when the library is built, the capital projects fund reports expenditures, not a building.\n\nThe cash is the same in both cases. The measurement focus of the fund decides what sits on the other side.",
           "followups": [
             "How does each fund record repayment of principal?",
             "Where do the transit bonds appear government-wide?",
-            "Where is the cash from these bonds on the cash flow statement?"
+            "Which cash flow category holds the $3,000,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.revenue-bond-issue-entry.card-matters.v1",
+          "id": "bar-proprietary-funds-financial-statements.revenue-bond-issue-entry.card-matters.v2",
           "preset": "card-matters",
-          "text": "If the sewer fund called the $2,000,000 a financing source, its net position would jump by $2,000,000 for taking on debt. The council might think that the fund was rich and hold down rates, just when the fund needs more to cover its new payments.\n\nPeople who hold these bonds are counting on sewer fees to repay them. They need to find the debt, the fees, and the plant in one set of figures. If the liability appeared only in some city-wide statement, they could not tell whether this fund, which made the promise, can keep it.",
+          "text": "Borrowing must not look like earning. The entry keeps the two apart, and rate decisions depend on that.\n\nSuppose Grizzly City's sewer fund credited the $2,000,000 to a financing source instead of a liability. Its net position would jump by $2,000,000 for taking on debt. The council, seeing a fund that looks rich, holds down sewer rates. But the fund now owes payments of about $160,000 a year for 20 years (at 5%). It needs more revenue, not less, and within a few years it must raise rates sharply or miss a payment.\n\nThe bondholders are misled in the same way. They were promised repayment from sewer fees, so they look to this fund's statements to find the debt, the fees, and the plant together. If the liability appeared only in some city-wide statement, they could not tell whether the fund that made the promise can keep it.\n\nThere is a harm for the auditor and the city as well. Liabilities understated by $2,000,000 in a major fund can be a material misstatement of that fund's own column. Since each major fund is reported on separately, correct totals elsewhere in the report would not repair it.",
           "followups": [
             "How do the bonds affect net investment in capital assets?",
-            "When must an activity with revenue bonds use an enterprise fund?",
-            "What if some bond proceeds are unspent at year-end?"
+            "What if some bond proceeds are unspent at year-end?",
+            "What is a segment, and when must it be disclosed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-proprietary-funds-financial-statements.revenue-bond-issue-entry.card-plain": 1,
-        "bar-proprietary-funds-financial-statements.revenue-bond-issue-entry.card-example": 1,
-        "bar-proprietary-funds-financial-statements.revenue-bond-issue-entry.card-matters": 1
+        "bar-proprietary-funds-financial-statements.revenue-bond-issue-entry.card-example": 2,
+        "bar-proprietary-funds-financial-statements.revenue-bond-issue-entry.card-matters": 2,
+        "bar-proprietary-funds-financial-statements.revenue-bond-issue-entry.card-detail": 1
       }
     }
   ]

@@ -100,11 +100,12 @@ The report says other auditors audited the component and indicates the portion o
 title: Dividing responsibility, issuer audit
 section: issuers
 
-Issuer's report dividing responsibility: two statements
+Issuer's report dividing responsibility: three things it states
 
 ???
 
 1. The **division of responsibility**.
-2. The **magnitude of the portion** that the referred-to auditor audited.
+2. The referred-to auditor's **name**, with a reference to its report.
+3. The **magnitude of the portion** that the referred-to auditor audited.
 
 If the lead auditor instead supervises the other firm's work, it does not make reference to that firm.

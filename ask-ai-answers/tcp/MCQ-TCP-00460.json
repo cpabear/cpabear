@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00460.mcq-concept.v2",
+      "id": "MCQ-TCP-00460.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When a trust terminates, it can no longer use its unused tax benefits, so §642(h) passes them to the beneficiaries who receive the property, by share:\n\n- **Capital loss and net operating loss carryovers** keep their character. The beneficiaries can use them in the year the trust ends and later.\n- **Final-year deductions in excess of gross income** pass through, but can be used only in the year the trust ends. The exemption and the charitable deduction are not part of the excess.\n\nSam takes half: $16,000 ÷ 2 = $8,000 of capital loss and $6,000 ÷ 2 = $3,000 of excess deductions, for $11,000. The $100 exemption does not pass. See [Terminating a Trust](/tcp/entity-tax-compliance/trusts#terminating-a-trust).",
+      "text": "This question tests what happens to a trust's unused tax benefits when it terminates. A trust that ends can no longer use its losses or deductions, so §642(h) passes them to the beneficiaries who receive its property, in proportion to their shares.\n\n| Item | Passes to beneficiaries? | When they can use it |\n|---|---|---|\n| Unused capital loss carryover | Yes, keeping its character | The year the trust ends and later years |\n| Unused net operating loss carryover | Yes, keeping its character | The year the trust ends and later years |\n| Final-year deductions in excess of gross income | Yes, each keeping its character | Only the year the trust ends |\n| Exemption | No | Not counted in the excess |\n| Charitable deduction | No | Not counted in the excess |\n\nThe Sun Bear Family Trust has a $16,000 long-term capital loss carryover and $6,000 of excess deductions. Its $100 exemption is left out. Sam and Pat each receive half the property, so each takes half:\n\n- Capital loss carryover: $16,000 / 2 = $8,000, long-term, usable in 2026 and carried forward after that.\n- Excess deductions: $6,000 / 2 = $3,000, usable only on the 2026 return. Trustee fees of a kind incurred only because property is held in trust are deducted in arriving at adjusted gross income.\n\nIn total, $8,000 + $3,000 = $11,000 passes to Sam. See [Terminating a Trust](/tcp/entity-tax-compliance/trusts#terminating-a-trust).",
       "followups": [
         "What if Pat had received all of the property?",
         "How are final-year capital gains taxed on termination?",
         "Where does Sam deduct his share of the trustee fees?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00460.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00460.mcq-explain-choices": 1,
-    "MCQ-TCP-00460.mcq-concept": 2,
+    "MCQ-TCP-00460.mcq-concept": 3,
     "MCQ-TCP-00460.mcq-steps": 1
   }
 }

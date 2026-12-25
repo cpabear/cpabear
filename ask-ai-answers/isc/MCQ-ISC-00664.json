@@ -3,33 +3,33 @@
   "hash": "da053188ddcf",
   "answers": [
     {
-      "id": "MCQ-ISC-00664.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00664.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the change is acceptable if every required disclosure still appears. The description criteria say what to disclose, not how to organize it.\n\n**As a misstatement, since the order of DC1 to DC9 is required.** DC section 200 prescribes no format or order. Following that order in earlier years does not make it a requirement.\n\n**As acceptable only if the service auditor reorganizes the final draft.** The service auditor should not draft or rearrange what it reports on. That is management's job, and doing it would threaten independence.\n\n**As a change in presentation that requires a qualified opinion.** A new format is not a misstatement. The opinion turns on whether the content meets the criteria.\n\n**As acceptable if every required disclosure still appears.** This is the answer. Management may organize by the components of internal control, the components of the system, or a framework.",
+      "text": "The answer is that the change is acceptable if every required disclosure still appears. The description criteria say what a description must disclose, not how it is organized.\n\n**As a misstatement, since the order of DC1 to DC9 is required.** DC section 200 does not prescribe a format or an order. The criteria are numbered so each can be referred to, not so the description must follow them in sequence. Bear Co. following that order in earlier years does not turn it into a requirement.\n\n**As acceptable only if the service auditor reorganizes the final draft.** The service auditor does not draft or rearrange the description. Doing so would make it the author of what it reports on, which is a management responsibility and a threat to independence. Management organizes its own description.\n\n**As a change in presentation that requires a qualified opinion.** A new format is not a misstatement, and nothing in it calls for a modified opinion. The opinion on the description depends on whether its content is presented in accordance with the criteria.\n\n**As acceptable if every required disclosure still appears.** This is the answer. Management may organize the description by the components of internal control, by the components of the system, or by a framework, as long as every required disclosure appears somewhere. The commitments, incidents, CUECs, and subservice organization disclosures can each sit where they fit best.\n\nThe service auditor's work changes only in where it looks. Its comparison maps each criterion to the passage that answers it, wherever that passage sits, and checks that no criterion is left without one.",
       "followups": [
         "How does the service auditor map criteria to passages?",
         "What are the five components of internal control here?",
         "Can management leave out the invoicing process entirely?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00664.mcq-concept.v2",
+      "id": "MCQ-ISC-00664.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The description criteria are a checklist of content, not a format. DC1 through DC9 name things readers need, such as the services, commitments, incidents, and CUECs, but not where they must appear.\n\nManagement may organize the description by the components of internal control, the components of the system, or a framework. Every required disclosure must still appear, and the description must otherwise meet the criteria. The familiar order in most reports is a habit, not a rule.\n\nThe service auditor maps each criterion to the passage that answers it. A criterion with no passage would be the problem, not a new order.\n\nSee [Common Sections of a Description](/isc/soc-engagements/the-system-description#common-sections-of-a-description).",
+      "text": "This question tests the rule that a system description has no prescribed format.\n\nThe idea: the description criteria work like a checklist of content. DC1 through DC9 each name something a reader needs, such as the services, the commitments, the incidents, or the CUECs, but none of them says where in the description it must appear. Management chooses the structure that explains its system best.\n\nThe rule: management may organize the description by the components of internal control, by the components of the system, or by a framework, as long as every required disclosure appears somewhere and the description is otherwise presented in accordance with the criteria. In practice most descriptions follow a familiar order (an overview of the services, then commitments, components and boundaries, the flow of service activities, the control environment and other components, controls, subservice organizations, CUECs, incidents, criteria not relevant, and changes), but that order is a habit, not a requirement.\n\nHow the service auditor evaluates it: it compares the description with the criteria one criterion at a time, mapping each to the passage that answers it. A reorganized description simply means the map points to different pages. What would be a problem is a criterion with no passage at all.\n\nFor Bear Co., moving from the DC1-to-DC9 order to the components of internal control is acceptable, provided the commitments, incidents, CUECs, and subservice organization disclosures all still appear. See [Common Sections of a Description](/isc/soc-engagements/the-system-description#common-sections-of-a-description).",
       "followups": [
         "Which typical sections have no SOC 1® counterpart?",
         "Can a disclosure appear only in a Section IV table?",
         "What makes a description not in accordance with the criteria?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00664.mcq-explain-choices": 2,
-    "MCQ-ISC-00664.mcq-concept": 2,
+    "MCQ-ISC-00664.mcq-explain-choices": 3,
+    "MCQ-ISC-00664.mcq-concept": 3,
     "MCQ-ISC-00664.mcq-remember": 1
   }
 }

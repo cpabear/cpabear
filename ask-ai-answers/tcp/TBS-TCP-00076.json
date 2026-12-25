@@ -3,45 +3,45 @@
   "hash": "53e0dd2a97bc",
   "answers": [
     {
-      "id": "TBS-TCP-00076.tbs-concept.v1",
+      "id": "TBS-TCP-00076.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Distributable net income (DNI) limits how much of a trust's income its beneficiaries are taxed on, and the tiers decide whose income it is.\n\n- **First tier.** Income that the instrument requires the trustee to pay out takes DNI first.\n- **Second tier.** All other payments share the DNI that is left, in proportion to their amounts. Anything a beneficiary receives beyond DNI is not taxed.\n- **Character.** Each beneficiary's DNI has the same mix of interest, dividends, and tax-exempt interest as the whole.\n- **65-day election.** The trustee can treat payments made in the first 65 days of a year as made on the last day of the year before.\n\nThe Nettleby trust pays Jocasta under both sections of the instrument, so sort every payment by section and by date.\n\nSee [Character of Distributions](/tcp/entity-tax-compliance/trusts#character-of-distributions).",
+      "text": "Distributable net income (DNI) is a fixed pool of income for the year, and the tier system decides which beneficiary's payments draw on it first. A trust can pay out more cash than it earned, so the law needs an order.\n\n- **What is in the pool.** DNI takes in the year's income, tax-exempt interest included, less the trust's expenses, whichever account bears them. Capital gains that belong to corpus and are not distributed stay out.\n- **First tier.** Income that the instrument requires the trustee to distribute currently takes DNI first. The words of the instrument put it there, not a decision by the trustee.\n- **Second tier.** Every payment that the trustee was free to make shares what is left, in proportion to the amounts. A person can be in both tiers.\n- **Above DNI.** Payments that no DNI is left to cover carry out no income, so the recipient is not taxed on them.\n- **Character.** Each beneficiary's DNI has the same mix of interest, dividends, and exempt interest as the pool. Exempt interest stays exempt for the beneficiary, and the trust gets no deduction for it.\n- **65-day election.** The trustee may treat second-tier payments made in the first 65 days of a year as made on the last day of the year before. That can change who shares the pool for each year.\n\nFor Nettleby, the two sections on payments create the two tiers, and one beneficiary appears under both. Sort the payments by section and by date before you compute anything. Then work out the mix of DNI once, because all three beneficiaries use it. See [Character of Distributions](/tcp/entity-tax-compliance/trusts#character-of-distributions).",
       "followups": [
-        "Why are capital gains usually left out of DNI?",
-        "When would a trustee want the 65-day election?",
-        "What makes a trust simple instead of complex?"
+        "Why would a trustee want to make the 65-day election?",
+        "How is a gift to charity treated before the tiers?",
+        "When do capital gains become part of DNI?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00076.tbs-steps.v1",
+      "id": "TBS-TCP-00076.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **DNI (B2).** Add the three kinds of income and subtract the trustee's fee, whichever account it is charged to: $53,000 + $27,000 + $20,000 - $10,000 = $90,000. The gain belongs to corpus, so it stays out.\n2. **Second tier (B3).** These are the Section 3.2 payments. The 65th day of 2027 is March 6, so the February 24 payment counts for 2026 and the March 10 payment does not: $16,000 + $14,000 + $10,000 = $40,000.\n3. **Distribution deduction (B4).** Total distributions of $100,000 are more than DNI, so start from $90,000. Tax-exempt interest is 20% of the income and bears $2,000 of the fee, so $18,000 of it is in DNI. The deduction is $90,000 - $18,000 = $72,000.\n4. **The mix.** DNI is 50% taxable interest, 30% dividends, and 20% tax-exempt interest. So 80% of each beneficiary's DNI is taxable.\n5. **Marisela (second table, B2, C2, D2).** The required $40,000 carries out $40,000 of DNI. Taxable income is 80% × $40,000 = $32,000, and dividends are 30% × $40,000 = $12,000. DNI covers the whole payment, so the last amount is 0.\n6. **Jocasta (B3, C3, D3).** The required $20,000 is all DNI. The $30,000 of DNI left covers three-fourths of the second tier, so the $16,000 payment carries out $12,000. Taxable income is 80% × $32,000 = $25,600, and dividends are 30% × $32,000 = $9,600. The other $4,000 is above DNI and not taxed.\n7. **Emeric (B4, C4, D4).** Three-fourths of the $24,000 is DNI, or $18,000. Taxable income is 80% × $18,000 = $14,400, and dividends are 30% × $18,000 = $5,400. The other $6,000 is above DNI and not taxed.\n8. **No election (third table, B2).** The second tier would be $30,000, which still uses all of the DNI left. The trust's taxable income would stay the same, but all $16,000 of Jocasta's payment would be DNI, so Jocasta would be taxed on more.\n9. **Late payment to Marisela (B3).** The answer is still $40,000, because the income had to be paid for 2026.",
+      "text": "1. **DNI (first table, B2).** Add the three kinds of income and subtract the whole fee, even though Section 5.4 charges it to corpus: $53,000 + $27,000 + $20,000 - $10,000 = **$90,000**. The gain is corpus and was not paid out, so it stays out.\n2. **Second tier (B3).** Take the Section 3.2 payments from the log. The 65th day of 2027 is March 6, so February 24 counts for 2026 and March 10 does not: $16,000 + $14,000 + $10,000 = **$40,000**.\n3. **Distribution deduction (B4).** Payments of $60,000 + $40,000 = $100,000 are more than DNI, so start from $90,000. The fee is 10% of the $100,000 of income, so exempt interest bears 10% × $20,000 = $2,000 of it and $18,000 is left in DNI. $90,000 - $18,000 = **$72,000**.\n4. **The mix.** The other $8,000 of the fee comes off taxable interest: $53,000 - $8,000 = $45,000. DNI is therefore 50% interest, 30% dividends, and 20% exempt interest, so 80% of it is taxable.\n5. **Marisela (second table, B2, C2, D2).** The first tier totals $60,000, under $90,000, so the full $40,000 is DNI. Taxable: 80% × $40,000 = **$32,000**. Dividends: 30% × $40,000 = **$12,000**. Above DNI: **0**.\n6. **Jocasta (B3, C3, D3).** The required $20,000 is all DNI. The $30,000 left covers three-fourths of the $40,000 second tier, so the $16,000 payment brings $12,000 more. Taxable: 80% × $32,000 = **$25,600**. Dividends: 30% × $32,000 = **$9,600**. Above DNI: $16,000 - $12,000 = **$4,000**.\n7. **Emeric (B4, C4, D4).** Three-fourths of $24,000 is $18,000. Taxable: 80% × $18,000 = **$14,400**. Dividends: 30% × $18,000 = **$5,400**. Above DNI: $24,000 - $18,000 = **$6,000**. The three taxable amounts add up to the $72,000 deduction.\n8. **No election (third table, B2).** The second tier falls to $30,000, exactly the DNI left, so the trust's deduction does not move. All $16,000 of Jocasta's payment would now be DNI. Choose **The trust's taxable income would stay the same, and Jocasta would be taxed on more**.\n9. **Late payment (B3).** Choose **$40,000, because the income had to be paid for 2026**. Required income is taxed to the beneficiary for the year it is due, paid or not, so the 65-day rule does not matter here.",
       "followups": [
-        "How is a gift to charity treated in these tiers?",
-        "What does the trust itself pay tax on?",
-        "When is the trust's exemption $300 instead of $100?"
+        "What if Emeric's February payment had been $20,000?",
+        "What if the trustee had paid nothing under Section 3.2?",
+        "What if the fee had been charged against dividends?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00076.tbs-exhibits.v1",
+      "id": "TBS-TCP-00076.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Trust Instrument Excerpts.** Section 3.1 tells you which payments are required, and Section 3.2 which ones the trustee may choose to make. That difference sorts the payments into tiers. Section 5.4 decides whether the gain is part of distributable net income (DNI). It also says where the trustee's fee is charged, so ask whether that matters for DNI.\n\n**2026 Receipts and Expenses.** Use the three kinds of income and the fee for DNI. Find each kind's share of the total income, because the fee is divided that way and because each beneficiary's income has the same mix as DNI. The note says which income the deductible part of the fee reduces.\n\n**Payment Log.** Sort each payment by its section and its date. Compare the two 2027 dates with the time limit for treating a payment as made in the year before. The notes on roofs, tuition, and medical bills change no answer.",
+      "text": "**Trust Instrument Excerpts.** This decides the tier of each payment and what belongs to corpus.\n\n- **Section 3.1.** Read the verb and the source of the money, and note the amount for each beneficiary.\n- **Section 3.2.** Compare its verb with the one in Section 3.1. Notice who can be paid under it, and whether anyone is named in both.\n- **Section 5.4.** The first sentence is about the capital gain and DNI. The second is about the fee. Ask whether the account that bears an expense matters for a tax figure.\n\n**2026 Receipts and Expenses.** This gives you DNI and its mix.\n\n- **The three kinds of income.** Find each one's share of their total. The fee is divided by those shares.\n- **The capital gain.** Decide whether it enters DNI. The note keeps it out of the division of the fee.\n- **The note on the fee.** Follow its two steps in order: divide the fee among the kinds of income, then take the deductible part against the income named. Work out each kind's share of DNI only after that.\n- **No gifts to charity.** Nothing comes ahead of the beneficiaries.\n\n**Payment Log.** This has the amounts for every row on the beneficiaries.\n\n- **Date paid.** Count 65 days from January 1, 2027, and compare the 2027 dates with the result.\n- **Trustee's note.** The section number gives the tier. The purposes, such as a roof or tuition, change no answer.\n- **The paragraph on the election.** Use it for the main computation. For the question about not electing, sort the log again without it, and compare both the trust's deduction and each beneficiary's share.",
       "followups": [
-        "How do I tell a first-tier payment from a second-tier one?",
-        "How is a trustee's fee divided among kinds of income?",
-        "By when must the trustee make the election?"
+        "How does property given in kind count as a distribution?",
+        "What exemption does a complex trust deduct?",
+        "When is the trust's own return due?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00076.tbs-concept": 1,
-    "TBS-TCP-00076.tbs-steps": 1,
-    "TBS-TCP-00076.tbs-exhibits": 1
+    "TBS-TCP-00076.tbs-concept": 2,
+    "TBS-TCP-00076.tbs-steps": 2,
+    "TBS-TCP-00076.tbs-exhibits": 2
   }
 }

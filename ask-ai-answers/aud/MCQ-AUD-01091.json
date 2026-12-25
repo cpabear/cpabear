@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01091.mcq-concept.v2",
+      "id": "MCQ-AUD-01091.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Who does the review mostly decides the standards. A review built on inquiry and analysis works only if the reviewer already knows the entity, as its auditor does. So AU-C 930 applies only when:\n\n- the latest annual statements have been audited, by the auditor or a predecessor;\n- the reviewer is engaged to audit the current year, or audited the latest statements and no other auditor's appointment takes effect before the interim period begins; and\n- the interim information uses the same reporting framework.\n\n| Reviewer | Standards |\n|---|---|\n| Auditor of an issuer | PCAOB AS 4105 |\n| Auditor of a nonissuer, conditions met | AU-C 930 |\n| A CPA who is not the nonissuer's auditor | SSARSs |\n\nHoneycomb & Hollow never audited Kodiak, so the SSARSs apply. See [The Standards and When They Apply](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#the-standards-and-when-they-apply).",
+      "text": "This question tests which standards govern a review of interim financial information. The answer depends mostly on who the reviewer is.\n\nThe idea behind AU-C 930 is that a review built mainly on inquiry and analysis means something only when the reviewer already knows the entity, its accounting, and its internal control, which the annual auditor does. So AU-C 930 applies only when:\n\n- the entity's latest annual financial statements have been audited, by the auditor or a predecessor;\n- the auditor has been engaged to audit the current year's statements, or audited the latest ones with no other auditor's appointment for the current year taking effect before the interim period being reviewed begins; and\n- the interim information uses the same financial reporting framework as the annual statements.\n\n| Reviewer | Standards |\n|---|---|\n| The auditor of an issuer | PCAOB AS 4105 |\n| The auditor of a nonissuer, with the conditions met | AU-C 930 (the SASs) |\n| A CPA who is not the nonissuer's auditor | The SSARSs |\n\nKodiak's annual statements are audited, but by another firm. Honeycomb & Hollow has never audited Kodiak and is not engaged to, so the second condition fails and AU-C 930 does not apply. Kodiak is a nonissuer, so AS 4105 does not apply either. Honeycomb & Hollow performs the review under the SSARSs. See [The Standards and When They Apply](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#the-standards-and-when-they-apply).",
       "followups": [
         "Does a predecessor's audit satisfy the first condition?",
         "Why does the framework have to match the annual statements?",
         "Must issuers have their quarterly statements reviewed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01091.mcq-explain-choices": 1,
-    "MCQ-AUD-01091.mcq-concept": 2,
+    "MCQ-AUD-01091.mcq-concept": 3,
     "MCQ-AUD-01091.mcq-remember": 1
   }
 }

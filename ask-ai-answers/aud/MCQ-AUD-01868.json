@@ -3,28 +3,28 @@
   "hash": "70eadee188e4",
   "answers": [
     {
-      "id": "MCQ-AUD-01868.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01868.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $850,000. Bruin counts the direct grant and its spending under the state's subaward, where it is a subrecipient, but not the fees from Bear County, where it is a contractor.\n\n**$200,000.** This counts only the direct grant. Spending as a subrecipient of the state also counts.\n\n**$500,000.** This reverses the roles: $200,000 + $300,000. Selecting participants under the program's rules makes the state award a subaward. Selling training to many organizations makes Bear County's payments fees.\n\n**$850,000.** This is the answer: $200,000 + $650,000.\n\n**$1,150,000.** This adds the $300,000 of fees. Contractor payments are not federal awards to the seller, even if the money began as a grant.",
+      "text": "The answer is $850,000. Bruin counts the direct grant and its expenditures under the state's subaward, because it is a subrecipient there, but not the fees from Bear County, because it is a contractor there.\n\n**$200,000.** This counts only the grant Bruin received directly from a federal agency. Federal awards also include awards received as a subrecipient through a pass-through entity, such as the state, so the $650,000 spent under the subaward counts too.\n\n**$500,000.** This reverses the two roles: $200,000 + $300,000. Under the state's subaward, Bruin selects the participants and must follow the program's compliance requirements, the marks of a subrecipient. Under Bear County's agreement, Bruin sells training services it provides to many organizations, the marks of a contractor. The subaward counts and the fees do not, not the other way around.\n\n**$850,000.** This is the answer: $200,000 + $650,000. The direct grant and the subrecipient expenditures are federal awards expended.\n\n**$1,150,000.** This adds the $300,000 of fees. Payments an organization earns as a contractor, selling goods or services under someone else's award, are not federal awards to it, even though the money started as a federal grant.\n\n| Activity | Bruin's role | Counts for Bruin? |\n|---|---|---|\n| Direct federal grant | Recipient | Yes, $200,000 |\n| State subaward | Subrecipient | Yes, $650,000 |\n| Bear County training fees | Contractor | No |\n\nWith $850,000 of federal awards expended, Bruin is below the $1,000,000 threshold and needs no single audit this year. Bear County, as the entity spending the grant, counts the $300,000 it paid Bruin as an expenditure of its own award.",
       "followups": [
         "Who decides whether Bruin is a subrecipient or a contractor?",
         "Does the state count the $650,000 it passed to Bruin?",
         "Can the form of the agreement settle the classification?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01868.mcq-concept.v2",
+      "id": "MCQ-AUD-01868.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Federal money stays a federal award when passed on only if the receiver carries out part of the program.\n\n- A **subrecipient** determines eligibility, is measured against program objectives, makes program decisions, and follows program compliance requirements. It counts what it spends.\n- A **contractor** sells goods or services in its normal business to many buyers in a competitive market. It counts nothing.\n\nSubstance decides, and one organization can be both under different agreements. Bruin is a subrecipient under the state's subaward and a contractor for Bear County. So it counts $850,000, below the $1,000,000 threshold. See [Subrecipients and Contractors](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#subrecipients-and-contractors).",
+      "text": "The question tests the difference between a subrecipient and a contractor, and what each counts toward the single audit threshold.\n\nThe idea: when federal money passes from one organization to another, it stays a federal award only if the receiving organization carries out part of the program. An organization that simply sells goods or services is paid for them, and the payment is ordinary revenue.\n\nThe rule: a subrecipient determines who is eligible, has its performance measured against the program's objectives, makes programmatic decisions, and must follow the program's compliance requirements. A contractor provides goods or services in its normal business, to many purchasers, in a competitive environment, and is not subject to the program's requirements. A subrecipient counts what it spends from the subaward as federal awards expended; a contractor counts nothing. The pass-through entity decides which it is, by the substance of the relationship, and one organization can be a subrecipient under one agreement and a contractor under another.\n\nApplied to Bruin: under the state's subaward it selects participants and follows the program's rules, so it is a subrecipient and its $650,000 counts. Under Bear County's agreement it sells training services it offers to many organizations, so it is a contractor and the $300,000 does not count. With the $200,000 direct grant, Bruin has $850,000 of federal awards expended, below the $1,000,000 threshold.\n\nSee [Subrecipients and Contractors](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#subrecipients-and-contractors).",
       "followups": [
         "Does Bear County count the fees it paid Bruin?",
         "What if Bruin decided who qualified for Bear County's training?",
         "Which characteristics mark a contractor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-01868.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01868.mcq-explain-choices": 2,
-    "MCQ-AUD-01868.mcq-concept": 2,
+    "MCQ-AUD-01868.mcq-explain-choices": 3,
+    "MCQ-AUD-01868.mcq-concept": 3,
     "MCQ-AUD-01868.mcq-steps": 1
   }
 }

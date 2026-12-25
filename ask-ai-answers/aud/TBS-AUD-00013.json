@@ -3,45 +3,45 @@
   "hash": "5feb6e42c549",
   "answers": [
     {
-      "id": "TBS-AUD-00013.tbs-concept.v2",
+      "id": "TBS-AUD-00013.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A control deficiency is classified by how likely a misstatement is and how large it could be.\n\n- **Likelihood.** First ask whether a misstatement is reasonably possible. A compensating control that was tested and found effective may mean it is not.\n- **Magnitude.** Then ask how large the misstatement could be, looking at all the amounts exposed and not only at errors found. If it could be material, the deficiency is a material weakness. Otherwise, under this firm's guidance, it is a significant deficiency if above the clearly trivial amount.\n- **Indicators.** Senior management fraud and a material misstatement the controls missed point to a material weakness.\n- **Design or operation.** Design means the needed control is missing or could not work. Operation means a sound control was not performed properly.\n\nWeigh each Ostrander item alone, then combine related ones. See [Evaluating Severity](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-severity).",
+      "text": "A control deficiency is rated by what it could let through, not by what it has let through so far. The rating decides who must be told, so the auditor asks two questions in order.\n\n- **Likelihood.** Is there a reasonable possibility that a misstatement gets through? Another control may stand behind the weak one. It counts only if the team tested it and found it effective.\n- **Magnitude.** How large could that misstatement be? Look at the whole balance or all the transactions exposed, not only at the errors found. If it could be material, the deficiency is a material weakness.\n- **The middle level.** A significant deficiency is less severe but important enough to merit the attention of those charged with governance. This firm uses that level when a misstatement is reasonably possible and would be more than clearly trivial, but could not be material.\n- **Indicators.** AU-C 265 names findings that point to a material weakness, such as fraud of any size by senior management, or a material misstatement that the auditor found and the controls would not have. This firm then presumes a material weakness unless a tested control rebuts it.\n- **Combinations.** Deficiencies that affect the same balance are judged together as well as alone, because each may remove the safeguard the other relied on.\n\nDesign and operation is a separate question. A deficiency in design means that the needed control is missing, or would not work even if followed. A deficiency in operation means that a sound control was not carried out properly.\n\nFor Ostrander, look in each row for a control behind the weak one, the amounts exposed, and who was involved. See [Evaluating Severity](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-severity).",
       "followups": [
-        "What is a compensating control?",
-        "Which deficiencies must be communicated in writing?",
-        "Why combine deficiencies affecting the same account?"
+        "By when must significant deficiencies be communicated?",
+        "Can the auditor report that there were no significant deficiencies?",
+        "What does a deficiency change in the remaining audit work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00013.tbs-steps.v1",
+      "id": "TBS-AUD-00013.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "The facts come from the Summary of Deficiencies.\n\n1. **D-1 (B2, C2).** Choose Deficiency: the tested May through year-end reconciliations caught the missed differences. The control was sound but not performed, so it is a Deficiency in operation.\n2. **D-2 (B3, C3).** Choose Deficiency, because the plant controller's tested monthly review would catch an unsupported purchase. Skipping a required approval is a Deficiency in operation.\n3. **D-3 (B4, C4).** Choose Material weakness. The team found $410,000 of misdated sales, above $300,000 materiality, that controls missed. No period-end comparison exists, so it is a Deficiency in design.\n4. **D-4 (B5, C5).** Choose Significant deficiency. A misstatement is reasonably possible, but the $180,000 of sales is below materiality and above the $15,000 trivial amount. Segregation is missing: Deficiency in design.\n5. **D-5 (B6, C6).** Choose Material weakness, because senior management fraud is an indicator, even at $9,600, and no tested control rebuts it. The CFO skipped the examination: Deficiency in operation.\n6. **D-6 and D-7 (B7).** Choose Material weakness. Neither the aging data nor the loss rates is checked, and the allowance of $1,850,000 is far above materiality.",
+      "text": "The facts come from the Summary of Deficiencies and the tests from the firm's guidance.\n\n1. **D-1, inventory reconciliations (B2, C2).** Two months were skipped, but the May reconciliation covered the cumulative balance and corrected the $4,200 that arose in March and April. The team tested May through December, including year end, and all were done properly. A misstatement of the annual statements is not reasonably possible: Deficiency. A monthly reconciliation with review is a sound control that was not performed, so it is a Deficiency in operation.\n2. **D-2, second approvals (B3, C3).** Three of 40 orders lacked the manager's approval. The plant controller's monthly review checks every purchase against orders and contracts, and the team tested it and found it effective. That compensating control would catch an unsupported purchase: Deficiency. The approval rule is sound but was not followed, so it is a Deficiency in operation.\n3. **D-3, cutoff (B4, C4).** January shipments of $410,000 were recorded as Year 2 sales, more than the $300,000 of materiality, and the team found them, not Ostrander. That is also one of the indicators: Material weakness. Management's correction fixes the statements, not the control. No one compares shipping records with invoices, so the needed control is missing: Deficiency in design.\n4. **D-4, the Canadian office (B5, C5).** One employee does everything and no one reviews it, so a misstatement is reasonably possible. The most exposed is $180,000 of sales and $42,000 of receivables, below $300,000 but above the clearly trivial $15,000: Significant deficiency. Separation of duties and review do not exist there: Deficiency in design.\n5. **D-5, officers' expenses (B6, C6).** The vice president of sales claimed $9,600 of personal travel. The amount is below clearly trivial, but fraud by senior management is an indicator, whether or not material. The firm presumes a material weakness, and no other control covers these reports to rebut it: Material weakness. Repayment changes nothing. The policy to examine receipts is sound, but the CFO only initials a cover sheet: Deficiency in operation.\n6. **D-6 and D-7 together (B7).** The senior judged each alone to be a deficiency, but both affect the allowance for credit losses. D-6 leaves the aging data unchecked, and D-7 leaves the loss rates unchecked, so nothing would catch an error in either. The $1,850,000 allowance is more than six times materiality. A material misstatement is reasonably possible: Material weakness.",
       "followups": [
-        "Why doesn't the small fraud amount matter?",
-        "Would correcting the cutoff error change D-3's classification?",
-        "How is a significant deficiency different from a material weakness?"
+        "What if D-2's monthly review had not been tested?",
+        "Which of these must be reported in writing?",
+        "Who should be told if management is involved in the problem?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00013.tbs-exhibits.v1",
+      "id": "TBS-AUD-00013.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Firm Guidance on Deficiencies.** Use its likelihood, magnitude, indicator, and combination steps for column B. Its opening definitions of design and operation decide column C.\n\n**Summary of Deficiencies.** Take materiality and the clearly trivial amount from the top. For each row, look for any other control that the team tested, the amounts exposed, any misstatement or fraud found, and who was involved. Ask whether the needed control exists at all or simply was not performed properly. For the combined row, check what D-6 and D-7 each leave unchecked and the size of the allowance.",
+      "text": "**Firm Guidance on Deficiencies.** This is the rule for both columns.\n\n- **The opening definitions.** Use them for column C. Ask whether the needed control exists at all. If it does, ask whether it was carried out by the right person in the right way.\n- **Steps 1 and 2.** Take them in order for every row. Step 1 can end the matter. Step 2 tells you to measure what is exposed, not what was found.\n- **Step 3.** This is the firm's line between the two lower levels. It needs the clearly trivial amount.\n- **Step 4.** Compare the four indicators with each row. When one is present, read what it takes to conclude otherwise.\n- **Step 5.** This is for the last row of the table.\n\n**Summary of Deficiencies.** Take materiality and the clearly trivial amount from the top, then go through the rows.\n\n- **D-1.** Note what the later reconciliations covered and whether they were tested.\n- **D-2.** Look for another control over the same purchases, and for what the team did with it.\n- **D-3.** Compare the amount with materiality, and note who found it. Decide whether the correction has any bearing on the rating.\n- **D-4.** Find the largest amount that could be wrong at this office. The daily sweep of its bank account and the lack of inventory help set that limit.\n- **D-5.** Look at who was reimbursed, what the claim was, and whether any other control covers these reports. Then decide how much the dollar amount matters.\n- **D-6 and D-7.** The senior's two judgments are about each one alone. Write down what each leaves unchecked in the allowance, and compare the size of the allowance with materiality.",
       "followups": [
-        "What makes a misstatement reasonably possible?",
-        "What are the indicators of a material weakness?",
-        "How is magnitude estimated for a deficiency?"
+        "What goes into the written communication on control deficiencies?",
+        "How do the rules differ for an issuer?",
+        "What counts as ineffective oversight by governance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00013.tbs-concept": 2,
-    "TBS-AUD-00013.tbs-steps": 1,
-    "TBS-AUD-00013.tbs-exhibits": 1
+    "TBS-AUD-00013.tbs-concept": 3,
+    "TBS-AUD-00013.tbs-steps": 2,
+    "TBS-AUD-00013.tbs-exhibits": 2
   }
 }

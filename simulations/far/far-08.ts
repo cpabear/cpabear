@@ -623,7 +623,7 @@ const cashBalances: TbsQuestion = {
           ["Operating account", "Hexworth National Bank", "Balance per the general ledger", "186,400"],
           ["Payroll account", "Hexworth National Bank", "Overdrawn; covered on January 3, Year 3", "(12,300)"],
           ["Savings account", "Hexworth National Bank", "Withdrawals allowed at any time, subject to the loan agreement", "100,000"],
-          ["Disbursement account", "Delamere Trust Bank", "Overdrawn; Ulverdale has no other account at this bank", "(9,500)"],
+          ["Disbursement account", "Delamere Trust Bank", "Overdrawn; Ulverdale has no other cash account at this bank", "(9,500)"],
           ["Money market fund", "Yelland Funds", "Shares can be redeemed for cash on any day", "75,000"],
           ["U.S. Treasury bill", "Yelland Funds", "Bought November 20, Year 2; matures February 15, Year 3", "49,600"],
           ["Certificate of deposit", "Delamere Trust Bank", "Bought July 31, Year 2; matures January 31, Year 3", "60,000"],
@@ -690,7 +690,7 @@ const cashBalances: TbsQuestion = {
         cell("Disbursement account at Delamere Trust Bank"),
         num(
           0,
-          "An overdraft is money owed to the bank, so it is a current liability. It cannot be netted against accounts at a different bank, and Ulverdale has no other account at Delamere.",
+          "An overdraft is money owed to the bank, so it is a current liability. It cannot be netted against accounts at a different bank, and Ulverdale has no other cash account at Delamere. The certificate of deposit there is an investment.",
         ),
       ],
       [

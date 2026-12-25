@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01286.mcq-steps.v1",
+      "id": "MCQ-FAR-01286.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Year 1 interest.** $210,618 × 6% = $12,637.08, or $12,637.\n2. **Year 1 ending liability.** $210,618 + $12,637 - $50,000 = $173,255.\n3. **Year 2 interest.** $173,255 × 6% = $10,395.30, or $10,395.\n4. **Year 2 ending liability.** $173,255 + $10,395 - $50,000 = $133,650.\n5. **Leave the asset aside.** The right-of-use asset's straight-line amortization does not touch the liability.\n\nThe lease liability is $133,650. On the exam, roll the liability forward one year at a time: beginning balance, plus interest, less the payment.",
+      "text": "1. **Year 1 interest.** The liability works like a loan, so interest comes first, on the balance owed during the year: $210,618 × 6% = $12,637.\n2. **Liability after Year 1.** Interest adds to the debt, and the payment reduces it: $210,618 + $12,637 - $50,000 = $173,255.\n3. **Year 2 interest.** The balance is smaller, so the interest is too: $173,255 × 6% = $10,395.\n4. **Liability after Year 2.** $173,255 + $10,395 - $50,000 = **$133,650**.\n5. **Facts not used.** The seven-year useful life and the straight-line method concern the machine, not the debt. The right-of-use asset is amortized on its own schedule.\n\nThe most common slip is to subtract the payments in full and forget that part of each one is interest, which gives $110,618. Doing it for Year 2 only gives $123,255. Reporting the balance of the right-of-use asset, three-fifths of $210,618, gives $126,371.",
       "followups": [
         "What is the current portion at December 31, Year 2?",
         "What journal entry records the Year 2 payment?",
         "How would payments at the start of each year change this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01286.mcq-explain-choices": 1,
     "MCQ-FAR-01286.mcq-concept": 1,
-    "MCQ-FAR-01286.mcq-steps": 1
+    "MCQ-FAR-01286.mcq-steps": 2
   }
 }

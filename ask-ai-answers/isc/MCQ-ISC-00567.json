@@ -3,16 +3,16 @@
   "hash": "04de05d6f92e",
   "answers": [
     {
-      "id": "MCQ-ISC-00567.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00567.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Destruction, by shredding or disintegrating the media. One method must work on solid-state drives and tapes, defeat laboratory recovery, and need no earlier encryption.\n\n**Clearing, by overwriting all of the stored data with zeros.** Clearing defeats ordinary tools, not laboratory techniques. Overwriting is also unreliable on solid-state drives, which spread data across spare blocks.\n\n**Crypto-shredding, by destroying the encryption keys.** The data was never encrypted, so there are no keys to destroy.\n\n**Degaussing, by exposing the media to a strong magnetic field.** It erases the tapes but not the solid-state drives.\n\n**Destruction, by shredding or disintegrating the media.** This is the answer. It defeats recovery on both kinds of media, and Kingfisher owns all of it and will reuse none. Document each item.",
+      "text": "The answer is destruction, by shredding or disintegrating the media. Kingfisher needs one method that works on both solid-state drives and magnetic tapes, defeats laboratory recovery, and needs no prior encryption. Only destruction meets all three, and it suits media that will not be reused.\n\n**Clearing, by overwriting all of the stored data with zeros.** Clearing defeats ordinary recovery tools, not laboratory techniques, so it fails Kingfisher's standard on its own terms. Overwriting is also unreliable on solid-state drives, which spread data across spare memory blocks that ordinary overwriting cannot reach.\n\n**Crypto-shredding, by destroying the encryption keys.** Crypto-shredding makes data unreadable by destroying the keys for data that was always stored encrypted. Kingfisher's data was never encrypted, so there are no keys to destroy.\n\n**Degaussing, by exposing the media to a strong magnetic field.** Degaussing would erase the 60 magnetic backup tapes, but it does nothing to the 300 solid-state drives, which store data electronically. It fails the requirement of a single method for every item.\n\n**Destruction, by shredding or disintegrating the media.** This is the answer. Physical destruction defeats every recovery technique on every kind of media, solid-state and magnetic alike. Destroying the media costs Kingfisher nothing it needs, because it owns all of it and will reuse none of it. Kingfisher should document the destruction of each item.\n\nEach detail in the stem closes off one method: \"never encrypted\" rules out crypto-shredding, the solid-state drives rule out degaussing, and \"laboratory techniques\" rules out clearing.",
       "followups": [
         "What is the difference between purging and clearing?",
         "When would crypto-shredding be the better choice?",
         "Why does degaussing fail on solid-state drives?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-ISC-00567.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00567.mcq-explain-choices": 2,
+    "MCQ-ISC-00567.mcq-explain-choices": 3,
     "MCQ-ISC-00567.mcq-concept": 1,
     "MCQ-ISC-00567.mcq-remember": 1
   }

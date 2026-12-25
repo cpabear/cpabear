@@ -3,45 +3,45 @@
   "hash": "19a5787c8313",
   "answers": [
     {
-      "id": "TBS-ISC-00001.tbs-concept.v1",
+      "id": "TBS-ISC-00001.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Moving a system to the cloud does not move all of its security to the provider. The customer still secures what it installs, writes, or sets up.\n\n- **IaaS.** The customer patches and configures the operating system and software it puts on rented servers.\n- **PaaS.** The customer secures the application code it writes and watches for attacks on it.\n- **SaaS.** The customer still manages its users, their sign-in settings, and review of their activity.\n\nControls are also classed by main purpose. Preventive controls stop an event, detective controls find it, and corrective controls fix its cause or restore operations.\n\nHere, start each finding by asking what Ostrander itself controls under that system's service model. See [Preventive, Detective, and Corrective Controls](/isc/security/mitigation#preventive-detective-and-corrective-controls).",
+      "text": "Moving a system to the cloud moves some of its security work to the provider, never all of it. Each side secures what it controls, so the first question about any weakness is who has the power to change it.\n\n- **Infrastructure as a service (IaaS).** The provider runs the data center, the network, and the layer that hosts virtual servers. The customer looks after everything it puts on those servers.\n- **Platform as a service (PaaS).** The provider also runs the operating system and the database engine. The customer looks after the application it writes, its data, and its users.\n- **Software as a service (SaaS).** The provider runs the application too. The customer still decides who gets in, how they sign in, and what they may do, and it still has to watch what they did.\n\nA provider's SOC 2 report covers the provider's part. It says nothing about the customer's own settings, code, or people.\n\nThe second question is what a control does about a security event:\n\n- **Preventive** controls keep it from happening.\n- **Detective** controls show that it is happening or has happened.\n- **Corrective** controls limit the damage, remove the cause, or restore normal operations.\n\nClassify by the control's main purpose, not by the day it was put in place. New controls often follow an attack, and that alone does not make them corrective.\n\nA good control also fits the gap. If one safeguard is already there, adding it again does nothing for what is missing. Something that blocks some attacks but leaves the weakness is second best to removing the weakness.\n\nFor Ostrander, take the service model first, then the exact gap in each finding. See [Preventive, Detective, and Corrective Controls](/isc/security/mitigation#preventive-detective-and-corrective-controls).",
       "followups": [
-        "Why are patches classed as corrective rather than preventive?",
-        "What does a SIEM system do with logs?",
-        "Can one control be both preventive and detective?"
+        "What does a CVSS score tell you?",
+        "Which risk response does outsourcing represent under COSO?",
+        "What is defense in depth?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00001.tbs-steps.v1",
+      "id": "TBS-ISC-00001.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **F-1, missing patch (B2, C2).** The Cloud Migration Plan shows that Ostrander's staff installed the operating system on rented servers, so patching is Ostrander's job. Apply the vendor's security patch to the operating system. It removes a known flaw that was already used, so it is Corrective.\n2. **F-2, default settings (B3, C3).** Unneeded services and a default password are fixed by hardening, which Ostrander controls under IaaS. Harden the servers to a secure configuration baseline. This closes ways in before an attack, so it is Preventive.\n3. **F-3, SQL injection (B4, C4).** Ostrander's developers wrote the quoting code, so Quenby cannot fix it. Correct the flaw in the application's code. The fix removes a weakness already exploited in production, so it is Corrective.\n4. **F-4, unreviewed logs (B5, C5).** A log detects nothing until someone reviews it. Feed the system's logs into a SIEM (a central log analysis system) with alert rules. It finds attacks during or after they happen, so it is Detective.\n5. **F-5, captured password (B6, C6).** The attacker needed only the password, and Brindmoor lets each customer switch on a second factor. Turn on multi-factor authentication for the users. It stops unauthorized sign-ins, so it is Preventive.\n6. **F-6, bank account changes (B7, C7).** The application cannot require a second approver. Review a bank account change report before each payroll, using someone other than the clerks. It finds bad changes already made, before money is paid, so it is Detective.",
+      "text": "1. **F-1, missing patch (B2, C2): Apply the vendor's security patch to the operating system, Corrective.** The Cloud Migration Plan shows that Ostrander's own staff installed the operating system on servers rented from Sablecrest, so patching is Ostrander's job. Sablecrest's part stops at the virtualization layer. The patch came out on July 30 and was due within 30 days, by August 29. It removes a known flaw that an attacker used on September 10, so it is corrective. An intrusion prevention system might block some attempts but would leave the flaw.\n2. **F-2, default settings (B3, C3): Harden the servers to a secure configuration baseline, Preventive.** Hardening turns off services the system does not need, disables the default administrator account, and changes default passwords. These are settings on servers that Ostrander configures. It closes ways in before anyone uses them, so it is preventive.\n3. **F-3, SQL injection (B4, C4): Correct the flaw in the application's code, Corrective.** Quenby runs the platform, but Ostrander's developers wrote the quoting code, so Quenby cannot fix it. The flaw was used on August 22 in software already in production, and the fix removes the cause. An intrusion prevention system is not even possible, because customers may not install network devices on the platform.\n4. **F-4, unreviewed logs (B5, C5): Feed the system's logs into a SIEM with alert rules, Detective.** The logs exist and can be exported. What is missing is anyone, or anything, that reads them. A SIEM gathers the logs and raises an alert when a rule is met, so attacks come to light. Multi-factor authentication is tempting but is already required there.\n5. **F-5, captured password (B6, C6): Turn on multi-factor authentication for the users, Preventive.** The attacker got in with a password alone. Brindmoor offers the setting, and each customer controls it. It stops the next sign-in before it succeeds, so it is preventive even though it comes after the August attack.\n6. **F-6, bank account changes (B7, C7): Review a bank account change report before each payroll, Detective.** The application cannot require a second approver, so Ostrander cannot stop the change itself. Someone other than the four clerks can find a bad one before money goes out. Multi-factor authentication would not help, because the clerks use their own valid accounts.",
       "followups": [
-        "Why won't an intrusion prevention system solve F-3?",
-        "Why doesn't multi-factor authentication address F-6?",
-        "Why is relying on a provider's SOC 2 report not enough?"
+        "Which kinds of multi-factor authentication resist phishing?",
+        "Could a web application firewall reduce the risk in F-3?",
+        "Why should logs be sent to a central store?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00001.tbs-exhibits.v1",
+      "id": "TBS-ISC-00001.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Cloud Migration Plan.** This decides who is responsible for each finding. For each system, note the service model and which parts Ostrander installs, writes, or sets up. Note too that Quenby's customers may not install devices or security software on its platform. You can skip the contract length and the availability commitment.\n\n**Security Assessment Findings.** Each row is one row of your response table. Ask what exactly is missing or weak, and whether something is already in place. The dates and the 30-day patch standard matter for F-1. The note on SOC 2 reports tells you what Sablecrest's report covers.\n\n**Email from Controller.** It sets the task: name the control Ostrander itself will operate, then classify it. Test the IT director's view against each system's service model before accepting it.",
+      "text": "**Cloud Migration Plan.** This tells you who can fix each finding.\n\n- **Service model.** Note the model for each of the three systems, and what it leaves to the customer.\n- **Arrangement.** This is more exact than the model. Mark every verb with Ostrander as its subject: what its people install, write, enter, or set up. Then mark what the provider supplies.\n- For the quoting system, note what customers may not install. It rules out some choices.\n- The length of the contracts and the availability commitment change no answer.\n\n**Security Assessment Findings.** Each finding is one row of the response table. For each one, ask:\n\n- **What exactly is missing?** Look past the attack to the gap that allowed it. It may be in software, in settings, in code, or in what people do or fail to do.\n- **What is already in place?** A finding may mention a control that works, or a limit in the application. Either one narrows the choices.\n- **Has the weakness been used, and what would the control change?** Use this for the classification. Dates help you see the order of events, and for F-1 you can compare the release date with Ostrander's own patch standard.\n\nThe note under the table says what Sablecrest's SOC 2 report covers. Compare that with the layer each cost accounting finding is about.\n\n**Email from Controller.** This sets the task: a control that Ostrander itself will put in place, and its class. It also passes on the IT director's view of who is responsible. Treat that as a claim to test against the plan, one system at a time. The date of the committee meeting changes no answer.",
       "followups": [
-        "What security duties stay with a SaaS customer?",
-        "How do IaaS and PaaS divide security work?",
-        "What makes a control detective?"
+        "How do vulnerability scans and penetration tests differ?",
+        "What does a credentialed scan show that others miss?",
+        "Why does dividing a network into zones limit an attacker?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00001.tbs-concept": 1,
-    "TBS-ISC-00001.tbs-steps": 1,
-    "TBS-ISC-00001.tbs-exhibits": 1
+    "TBS-ISC-00001.tbs-concept": 2,
+    "TBS-ISC-00001.tbs-steps": 2,
+    "TBS-ISC-00001.tbs-exhibits": 2
   }
 }

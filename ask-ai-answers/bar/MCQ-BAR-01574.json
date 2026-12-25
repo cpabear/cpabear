@@ -3,45 +3,45 @@
   "hash": "769959738493",
   "answers": [
     {
-      "id": "MCQ-BAR-01574.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01574.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $5,580,000. Revenue takes the rates when it was earned, so the average used must be weighted to match the timing.\n\n**$5,300,000.** This applies the $1.06 January 1 rate. No income item takes the opening rate.\n\n**$5,580,000.** This is the answer. Winter revenue of $4,400,000, at $1.10, plus the rest of $1,180,000, at $1.18, totals $5,580,000.\n\n**$5,800,000.** This uses the $1.16 simple average. It gives the winter, with 80% of revenue, too little weight.\n\n**$6,000,000.** This applies the $1.20 year-end rate, which is for assets and liabilities.",
+      "text": "The answer is $5,580,000. Revenues are translated at the rates when they are recognized, and an average stands in for those rates only if it is weighted to match when the revenue was earned.\n\n**$5,300,000.** This is CHF 5,000,000 × $1.06, the January 1 rate. The opening rate applies to nothing in the income statement. Revenues take the rates on the dates they were earned.\n\n**$5,580,000.** This is the answer. CHF 4,000,000 was earned in the first quarter, when the franc averaged $1.10, and CHF 1,000,000 over the rest of the year, when it averaged $1.18: $4,400,000 + $1,180,000 = $5,580,000.\n\n**$5,800,000.** This is CHF 5,000,000 × $1.16, the simple average for the year. A simple average works for items spread evenly over the period. Polar Ski earned 80% of its revenue in the first quarter, when the franc was cheaper, so a simple average gives that quarter too little weight and overstates revenues by $220,000.\n\n**$6,000,000.** This is CHF 5,000,000 × $1.20, the year-end rate. The current rate at the balance sheet date is for assets and liabilities, not for revenues earned during the year.\n\n| Period | Revenue | Rate | Dollars |\n|---|--:|--:|--:|\n| January to March | CHF 4,000,000 | $1.10 | $4,400,000 |\n| April to December | CHF 1,000,000 | $1.18 | $1,180,000 |\n| Year 2 | CHF 5,000,000 | about $1.116 | $5,580,000 |",
       "followups": [
         "When is a simple average rate good enough?",
         "How would Polar Ski's expenses be translated?",
         "What rate would a one-day gain take here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01574.mcq-concept.v2",
+      "id": "MCQ-BAR-01574.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each revenue belongs at the rate on the day it was earned. A weighted average is a practical stand-in, but only when it reflects when the revenue came in.\n\nA simple average does not fit a single-date item, or revenue bunched into one season. Those need the date's rate or a weighted average. Polar Ski earned mostly in winter, so weight by volume. See [Reading and Choosing Exchange Rates](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#reading-and-choosing-exchange-rates).",
+      "text": "The question tests the rate for revenues and expenses under translation, and when a simple average rate is not good enough.\n\nThe idea in plain English: each revenue belongs at the exchange rate of the day it was earned. Translating thousands of sales one by one is impractical, so companies use an average rate, but an average only works if it reflects when the revenue actually came in.\n\nThe rule: revenues, expenses, gains, and losses are translated at the exchange rates on the dates they are recognized. A weighted-average rate is a practical stand-in for many items spread across the period. It does not fit an item recognized on a single date, which takes that date's rate, or revenue bunched into one season, which needs an average weighted to match its timing.\n\nApplied here: Polar Ski is a ski business, and 80% of its revenue came in January through March, when the franc averaged $1.10. The simple average of $1.16 assumes revenue came in evenly and gives the winter months too little weight. Weighting by volume, CHF 4,000,000 × $1.10 + CHF 1,000,000 × $1.18 = $5,580,000, an effective rate of about $1.116. The simple average would overstate revenues by $220,000.\n\nSee [Reading and Choosing Exchange Rates](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#reading-and-choosing-exchange-rates).",
       "followups": [
         "Would seasonal revenue affect the translation adjustment too?",
         "How is a gain on selling land translated?",
         "Do cash flows need the same kind of weighted average?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01574.mcq-steps.v1",
+      "id": "MCQ-BAR-01574.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check whether revenue was earned evenly.** It was not: CHF 4,000,000 of the CHF 5,000,000 came in from January through March.\n2. **Translate the winter revenue at its own average.** CHF 4,000,000 × $1.10 = $4,400,000.\n3. **Translate the rest of the year at its average.** CHF 1,000,000 × $1.18 = $1,180,000.\n4. **Add.** $4,400,000 + $1,180,000 = $5,580,000.\n5. **Set aside the other rates.** The $1.16 simple average, the $1.06 opening rate, and the $1.20 year-end rate do not apply.\n\nRevenues are $5,580,000. On the exam, before using a given average rate, ask whether the items were really spread evenly over the period.",
+      "text": "1. **Rule.** Revenues are translated at the rates on the dates they are recognized. An average rate is allowed only as a stand-in for those daily rates, so it must reflect when the revenue was earned.\n2. **Timing.** The revenue was not spread evenly: CHF 4,000,000 of the CHF 5,000,000 came in the first three months. Give each season its own average.\n3. **Winter revenue.** CHF 4,000,000 × $1.10 = $4,400,000.\n4. **Rest of the year.** CHF 1,000,000 × $1.18 = $1,180,000.\n5. **Revenues in dollars.** $4,400,000 + $1,180,000 = **$5,580,000**.\n6. **What stays out.** The $1.06 and $1.20 rates belong to single days, January 1 and December 31.\n\nThe most tempting slip is the simple average: CHF 5,000,000 × $1.16 = $5,800,000. It gives every month the same weight, although most of the revenue was earned while the franc was cheap. Using the year-end rate gives $6,000,000, as if revenue were a balance sheet amount.",
       "followups": [
-        "How much would the simple average overstate revenues?",
+        "What effective average rate did Polar Ski's revenues take?",
         "What rate applies to Polar Ski's year-end receivables?",
         "Would cost of sales follow the same seasonal weighting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01574.mcq-explain-choices": 2,
-    "MCQ-BAR-01574.mcq-concept": 2,
-    "MCQ-BAR-01574.mcq-steps": 1
+    "MCQ-BAR-01574.mcq-explain-choices": 3,
+    "MCQ-BAR-01574.mcq-concept": 3,
+    "MCQ-BAR-01574.mcq-steps": 2
   }
 }

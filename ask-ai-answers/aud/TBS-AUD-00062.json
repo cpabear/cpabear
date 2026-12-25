@@ -3,45 +3,45 @@
   "hash": "55152d75ac61",
   "answers": [
     {
-      "id": "TBS-AUD-00062.tbs-concept.v1",
+      "id": "TBS-AUD-00062.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The auditor tells those charged with governance what the audit does and does not do, and both sides share information.\n\n- **Responsibilities.** The audit gives reasonable, not absolute, assurance. It does not relieve management or the committee of their responsibilities.\n- **Scope and timing.** Give an overview, including how significant risks will be addressed. Avoid detail that would make procedures predictable.\n- **Findings.** Communicate significant findings, in writing when oral communication would not be adequate.\n- **Two-way exchange.** Ask what the committee knows about fraud and risks.\n\nBrindlewood is a nonissuer, so requirements that apply only to issuer audits do not belong in this overview. See [Planned Scope and Timing](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#planned-scope-and-timing).",
+      "text": "An overview of the audit has to tell the committee enough to do its job and nothing that would weaken the audit. Each sentence should pass two tests: is it true of this audit under the standards that apply, and is it safe to say?\n\n- **What an audit promises.** Management prepares the statements, and the committee oversees that work. The auditor gives an opinion on them. The assurance is reasonable, which is high but not absolute, because fraud can be hidden and auditors test samples. The opinion adds to the work of management and the committee and does not take its place.\n- **Scope and timing.** Tell the committee the significant risks, the general approach to them, the use of specialists, and the timetable.\n- **How much detail is too much.** Procedures lose their force when people can prepare for them. That is why the overview explains how materiality is applied, meaning the factors considered, and stops short of anything that would show someone what will escape notice.\n- **Significant findings.** These include difficulties, disagreements with management, and uncorrected misstatements. Two cutoffs are often confused: materiality, and the much lower point below which an amount is clearly trivial. Ask which one governs what the committee hears.\n- **Written or oral.** Most findings may be told in person and documented. Some matters always go in writing, and the auditor writes when talking would not be adequate.\n- **Two-way exchange.** The committee may know of fraud or risks that management has not mentioned, so the auditor asks.\n- **Which standards apply.** Some requirements exist only for issuers. Check the type of company before you accept a sentence about what the standards require.\n\nFor Brindlewood, hold each passage against the planning memo and then against these rules. See [Planned Scope and Timing](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#planned-scope-and-timing).",
       "followups": [
-        "Who are those charged with governance?",
-        "Which findings count as significant?",
-        "How do AICPA and PCAOB requirements differ here?"
+        "What happens if the audit plan changes after this overview?",
+        "What practical matters does the auditor arrange with management?",
+        "How does an issuer's audit differ in what it communicates?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00062.tbs-steps.v1",
+      "id": "TBS-AUD-00062.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"Once we have audited\".** Replace it: the audit does not relieve management or the audit committee of their responsibilities.\n2. **\"Absolute assurance\".** Replace it with reasonable, rather than absolute, assurance about material misstatement, whether due to fraud or error. An audit may not detect every fraud.\n3. **\"We have identified three\".** Keep the original text. It matches the Planning Memo Excerpt and gives only a general response to each risk.\n4. **\"So that your community directors\".** Delete the text. Naming places and a date would make an unannounced count predictable.\n5. **\"Overall materiality\".** Replace it with the sentence saying we apply materiality using judgment about users' needs. Disclosing thresholds would show management which errors escape notice.\n6. **\"Any disagreements\".** Choose any disagreements with management, whether or not they are satisfactorily resolved. Resolved ones also inform the committee.\n7. **\"Uncorrected misstatements\".** Choose the uncorrected misstatements we accumulate, other than clearly trivial ones, and their effect on our opinion. Materiality is not the cutoff.\n8. **\"We will communicate significant findings\".** Keep the original text. Writing is required when oral communication would not be adequate, and oral matters are documented.\n9. **\"As generally accepted auditing standards require\".** Delete the text. GAAS does not require a yearly written independence confirmation for a nonissuer.\n10. **\"Please tell us\".** Keep the original text. The committee's knowledge of fraud and risks helps the audit, and sharing views runs both ways.",
+      "text": "1. **\"Once we have audited the financial statements...\"** The chair's email assumes that the committee can rely on the auditor instead of management. An audit relieves nobody. Choose **Our audit of the financial statements does not relieve management or the audit committee of their responsibilities**.\n2. **\"absolute assurance...\"** The email also expects the audit to catch any fraud. Choose **reasonable, rather than absolute, assurance**, because an audit may miss a misstatement, especially one that someone has hidden. Limited assurance describes a review.\n3. **\"We have identified three significant risks...\"** Keep **[Original text]**. It matches the planning memo's risks, its procedures, and its use of the firm's own specialist, and it stays general. The other versions rely on internal audit or Brindlewood's own actuary, but the memo says that internal audit's work will not be used.\n4. **\"So that your community directors can prepare...\"** Choose **[Delete Text]**. The memo says that the directors are not to know which communities or when. A count that people prepare for cannot show whether the trust funds are normally there, and warning all nine communities is no better.\n5. **\"Overall materiality for the audit is $1,100,000...\"** Choose the version that begins **We apply the concept of materiality in planning and performing the audit**. It explains the idea without amounts. The $55,000 threshold would tell management which errors get no attention, and firm practice is not to disclose it. The committee does not approve materiality either, because that is the auditor's judgment.\n6. **\"any disagreements with management that are not satisfactorily resolved.\"** Choose **any disagreements with management, whether or not they are satisfactorily resolved**. A settled one still shows how management approaches its reporting.\n7. **\"the uncorrected misstatements that individually exceed overall materiality.\"** Choose **the uncorrected misstatements we accumulate, other than clearly trivial ones, and their effect on our opinion**. The cutoff is clearly trivial, not material. Several small ones may matter together.\n8. **\"We will communicate significant findings in writing when...\"** Keep **[Original text]**. This is the rule for significant findings. The 60-day limit in another version belongs to significant deficiencies and material weaknesses.\n9. **\"As generally accepted auditing standards require in every audit...\"** Choose **[Delete Text]**. The memo says that Brindlewood is a nonissuer, and GAAS has no such requirement. PCAOB Rule 3526 and preapproval by the audit committee are for issuers.\n10. **\"Please tell us about any fraud you know of or suspect...\"** Keep **[Original text]**. The committee may know things that management has not said. Asking it to approve the audit program would make the procedures predictable.",
       "followups": [
-        "Why is naming the count locations a problem?",
-        "What goes in writing about internal control deficiencies?",
-        "Can the auditor still discuss independence with the committee?"
+        "What if Brindlewood were an issuer?",
+        "What if the committee's answers to the auditor were inadequate?",
+        "How should the partner answer the chair about unannounced visits?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00062.tbs-exhibits.v1",
+      "id": "TBS-AUD-00062.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Planning Memo Excerpt.** Check the sentence about significant risks against the listed risks and planned responses. Check the count sentence against the plan for unannounced counts. Check the materiality sentence against the materiality bullet, including firm practice on disclosure. The timing bullet supports the dates. The first bullet tells you Brindlewood is a nonissuer, which matters for the independence sentence.\n\n**Email from Audit Committee Chair.** The chair's three requests relate to the count sentence, the responsibility and assurance sentences, and the independence sentence. These show what the chair wants and believes. Check each request against the standards and the planning memo before acting on it.",
+      "text": "**Planning Memo Excerpt.** This tells you what the firm really plans, so use it to test the facts in the draft.\n\n- **The first bullet.** It gives the type of company, which decides whose rules apply, and says who sits on the committee.\n- **Significant risks.** Compare the three risks and the planned responses with the draft and with each alternative version. Look for anything added, dropped, or handed to someone else.\n- **Unannounced counts.** Note what the memo says about who may know. Then ask what each version of that sentence would do to the counts.\n- **Materiality.** Read the firm's practice as well as the amounts. The two amounts do different jobs, so keep them apart when you reach the passage on misstatements.\n- **Timing.** The dates agree with a sentence that is not underlined, so they change no answer.\n- **Internal audit.** Check this bullet against any version that relies on that department.\n\n**Email from Audit Committee Chair.** This shows what the reader believes and wants. Treat each request as something to test, not as an instruction.\n\n- **First request.** It is about the count. Weigh what the directors would do with the information.\n- **Second request.** It holds two beliefs, one about who is responsible for the statements and one about what an audit can catch. The draft has a passage on each.\n- **Third request.** It says that the auditing standards require something every year. Ask which standards do, and for which companies.\n\nSome passages, such as those on disagreements and on written communication, have no fact in either exhibit. Test them against the standards alone.",
       "followups": [
-        "What does reasonable assurance mean?",
-        "How much detail about procedures is too much?",
-        "What should the auditor ask the audit committee?"
+        "What can the auditor tell the committee about materiality?",
+        "What does the auditor document after an oral communication?",
+        "Why can an audit miss a material fraud?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00062.tbs-concept": 1,
-    "TBS-AUD-00062.tbs-steps": 1,
-    "TBS-AUD-00062.tbs-exhibits": 1
+    "TBS-AUD-00062.tbs-concept": 2,
+    "TBS-AUD-00062.tbs-steps": 2,
+    "TBS-AUD-00062.tbs-exhibits": 2
   }
 }

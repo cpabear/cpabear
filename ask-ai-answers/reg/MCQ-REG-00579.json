@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00579.mcq-steps.v1",
+      "id": "MCQ-REG-00579.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the earnings for this tax.** Wages of $150,000 and net earnings from self-employment of $80,000. Leave out the dividends.\n2. **Reduce the threshold by wages.** $200,000 - $150,000 = $50,000 left.\n3. **Measure self-employment income above what is left.** $80,000 - $50,000 = $30,000.\n4. **Apply the rate.** $30,000 × 0.9% = $270.\n5. **Check withholding.** Her wages are under $200,000, so Bear Co. withheld none, and she pays all $270 with her return.\n\nKeep the two surtax rates paired with their income: 0.9% for wages and self-employment income, 3.8% for investment income. A choice built on the other rate is a trap.",
+      "text": "1. **What counts.** The tax falls on wages and self-employment income together. The $10,000 of dividends stays out, because investment income has its own tax.\n2. **Threshold left after wages.** Kira files single, so the threshold is $200,000. Wages use it up first: $200,000 - $150,000 = $50,000.\n3. **Income above it.** The $80,000 already includes the 92.35% factor, so use it as given: $80,000 - $50,000 = $30,000.\n4. **Tax.** $30,000 × 0.9% = **$270**.\n5. **Who pays it.** An employer withholds this tax only on wages above $200,000. Bear Co. withheld none, so Kira pays all of it with her return.\n\nThe most common slip is to test the wages and the business income separately. Each is under $200,000, which gives $0. Taxing all $80,000 of self-employment income gives $720. Using 3.8%, the rate for net investment income, gives $1,140.",
       "followups": [
         "What if Kira's SE earnings were $40,000?",
         "Is the additional Medicare tax deductible?",
         "Should Kira cover this tax with estimated payments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00579.mcq-explain-choices": 1,
     "MCQ-REG-00579.mcq-concept": 1,
-    "MCQ-REG-00579.mcq-steps": 1
+    "MCQ-REG-00579.mcq-steps": 2
   }
 }

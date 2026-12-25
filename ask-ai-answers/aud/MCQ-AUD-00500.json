@@ -3,33 +3,33 @@
   "hash": "f54fbc7a777e",
   "answers": [
     {
-      "id": "MCQ-AUD-00500.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00500.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Test the manual approval for January through June.\" A replaced control and its replacement are different controls, and each is tested for the time it operated.\n\n**Nothing more, since the workflow was effective at year-end.** The workflow did not exist before July 1. It says nothing about approvals in the first half.\n\n**Extend the results for the workflow back to January 1.** Results can cover only a period when that control operated. The manual approval was a different control, performed by a person.\n\n**Test the manual approval for January through June.** This is the answer. For example, the auditor inspects a sample of purchase orders over $5,000 from those months for the manager's approval.\n\n**Obtain a written representation about the manual approval.** A representation is not evidence that a control operated.",
+      "text": "The answer is test the manual approval for January through June. When a control changes during the year, the old and new versions are different controls, and each is tested for the time it operated.\n\n**Nothing more, since the workflow was effective at year-end.** Reliance for the whole year needs evidence for the whole year. The workflow did not exist before July 1, so its effectiveness says nothing about how purchase orders were approved from January through June.\n\n**Extend the results for the workflow back to January 1.** Results can be extended only over a period when the tested control operated. The workflow began on July 1, and the manual approval in effect before it is a different control, performed by a person rather than enforced by the system. Its effectiveness has to be shown on its own.\n\n**Test the manual approval for January through June.** This is the answer. The manual approval was the control in place for the first six months, so reliance for the full year requires evidence that it operated effectively during that time, for example by inspecting a sample of purchase orders over $5,000 from those months for the manager's approval. The workflow and its IT general controls, already tested, cover July through December.\n\n**Obtain a written representation about the manual approval.** A written representation is not evidence that a control operated. The manual approval must be tested like any other control the auditor relies on.\n\nIf the auditor chose not to test the manual approval, control risk for purchases in the first half would be at the maximum, and substantive procedures for those months would be designed accordingly.",
       "followups": [
         "What if the manual approval had too many deviations?",
         "Why does the workflow need IT general controls tested too?",
         "Could the workflow be tested on just a few orders?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00500.mcq-concept.v2",
+      "id": "MCQ-AUD-00500.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A test of controls supports reliance only for the time the tested control was in place. When an entity replaces a control midyear, the old and new versions are different controls, and each needs its own evidence.\n\nGrizzly's tested workflow covers July through December. To rely on approvals for all of Year 1, the auditor must also test the manual approval for January through June. Without that test, control risk for the first half stays at the maximum.\n\nSee [Testing for the Period of Reliance](/aud/audit-evidence-and-procedures/tests-of-controls#testing-for-the-period-of-reliance).",
+      "text": "This question tests what happens to the period of reliance when a control changes during the year.\n\nThe idea is that a test of controls supports reliance only for the time the tested control was in place. When an entity replaces a control midyear, the old and new versions are different controls, so each is tested for the time it operated. Testing only the new one supports reliance for the second half; for the first half, control risk stays at the maximum, and substantive procedures for transactions in those months are designed accordingly.\n\n| Period | Control in place | Evidence for reliance |\n|---|---|---|\n| January 1 to June 30 | Manager's manual approval of purchase orders over $5,000 | Must be tested, such as by inspecting a sample of those months' orders for approval |\n| July 1 to December 31 | Automated workflow requiring approval in the system | Already tested, with its IT general controls |\n\nThe chapter's example works the same way: Cub Entertainment replaced a supervisor's manual approval of refunds with an automated limit on July 1, and the auditor tests the manual approval for January through June and the automated limit, with its IT general controls, for July through December.\n\nGrizzly's auditor plans to rely on approval controls for all of Year 1 but has tested only the workflow. So it must also test the manual approval for January through June. See [Testing for the Period of Reliance](/aud/audit-evidence-and-procedures/tests-of-controls#testing-for-the-period-of-reliance).",
       "followups": [
         "Could the auditor rely on the workflow alone instead?",
         "How do count controls differ from controls over a period?",
         "What inquiry would reveal a control change during the year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00500.mcq-explain-choices": 2,
-    "MCQ-AUD-00500.mcq-concept": 2,
+    "MCQ-AUD-00500.mcq-explain-choices": 3,
+    "MCQ-AUD-00500.mcq-concept": 3,
     "MCQ-AUD-00500.mcq-remember": 1
   }
 }

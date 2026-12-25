@@ -3,33 +3,33 @@
   "hash": "ea1e2c7f64bf",
   "answers": [
     {
-      "id": "MCQ-AUD-01125.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01125.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is unmodified, with a Basis of Accounting paragraph. The statements follow the cash basis with no departures, and differing from GAAP is not a misstatement.\n\n**Qualified, for the receivables and payables it omits.** The cash basis records neither the $90,000 nor the $30,000, so leaving them out is correct.\n\n**Qualified, because a Basis of Accounting paragraph is added.** It is an emphasis-of-matter paragraph, which says the opinion is not modified.\n\n**Adverse, because the cash basis is not GAAP.** Adverse opinions on GAAP are for general-use regulatory statements. The cash basis is acceptable.\n\n**Unmodified, with a Basis of Accounting paragraph.** This is the answer. The paragraph refers to Note 1 and says the basis is not GAAP.",
+      "text": "The answer is unmodified, with a Basis of Accounting paragraph. Sloth Bear's statements follow the cash basis with no departures, and differences from GAAP are not misstatements in special-purpose statements.\n\n**Qualified, for the receivables and payables it omits.** The cash basis records no receivables or payables, so leaving out the $90,000 of unpaid invoices and the $30,000 owed to vendors is what the framework requires. The amounts would be material in accrual-basis statements, but these are not accrual-basis statements, and Note 1 tells readers about the difference.\n\n**Qualified, because a Basis of Accounting paragraph is added.** The Basis of Accounting paragraph is an emphasis-of-matter paragraph, and it says so: \"Our opinion is not modified with respect to this matter.\" A required paragraph that draws attention to the basis does not qualify the opinion.\n\n**Adverse, because the cash basis is not GAAP.** An adverse opinion on GAAP is given only when regulatory-basis statements are intended for general use. Cash-basis statements are judged against the cash basis, which is an acceptable framework.\n\n**Unmodified, with a Basis of Accounting paragraph.** This is the answer. The auditor found no departures from the cash basis, so the opinion is unmodified, and the required emphasis-of-matter paragraph refers to Note 1 and states that the cash basis is a basis of accounting other than GAAP.\n\nThe $90,000 and $30,000, and the remark that they would be material in accrual-basis statements, are there to distract. Whether something is a misstatement is judged against the framework the statements follow.",
       "followups": [
         "Where does the Basis of Accounting paragraph refer readers?",
         "When would cash-basis statements get a qualified opinion?",
         "Would a modified cash basis record these items?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01125.mcq-concept.v2",
+      "id": "MCQ-AUD-01125.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A difference from GAAP is not a departure. A special-purpose framework is allowed to differ, so cash statements with no receivables are not wrong.\n\nThe rules:\n\n- The opinion is measured against the framework. It is modified for a material misstatement against it, or for insufficient evidence.\n- The Basis of Accounting paragraph says, \"Our opinion is not modified with respect to this matter.\"\n- An adverse GAAP opinion belongs only to general-use regulatory statements.\n\nSloth Bear's unpaid invoices and vendor balances are GAAP differences only, so the opinion is unmodified. See [Modified Opinions on Special-Purpose Statements](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#modified-opinions-on-special-purpose-statements).",
+      "text": "This question tests the difference between a difference and a departure in special-purpose statements.\n\nA special-purpose framework is allowed to differ from GAAP; that is the point of it. So an item GAAP would record but the framework does not is not an error. Cash-basis statements that report no receivables are not wrong, because their framework has no receivables, and the note describing the basis tells readers about the difference.\n\nThe precise rules:\n\n- The opinion is measured against the special-purpose framework. It is modified, under AU-C 705, for a material misstatement measured against that framework or an inability to obtain sufficient appropriate evidence.\n- The Basis of Accounting paragraph is an emphasis-of-matter paragraph and says, \"Our opinion is not modified with respect to this matter.\"\n- An adverse opinion on GAAP belongs only to regulatory-basis statements intended for general use.\n\nSloth Bear's $90,000 of unpaid invoices and $30,000 owed to vendors are differences from GAAP, not misstatements, and the auditor found no departures from the cash basis. So the opinion is unmodified, and the report includes the Basis of Accounting paragraph, which refers to Note 1 and states that the cash basis is a basis of accounting other than GAAP. See [Modified Opinions on Special-Purpose Statements](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#modified-opinions-on-special-purpose-statements).",
       "followups": [
         "Is the restricted-use alert an emphasis-of-matter paragraph too?",
         "What would count as a departure from the cash basis?",
         "How should Sloth Bear's statements be titled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01125.mcq-explain-choices": 2,
-    "MCQ-AUD-01125.mcq-concept": 2,
+    "MCQ-AUD-01125.mcq-explain-choices": 3,
+    "MCQ-AUD-01125.mcq-concept": 3,
     "MCQ-AUD-01125.mcq-remember": 1
   }
 }

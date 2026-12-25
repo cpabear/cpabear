@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00111.mcq-concept.v2",
+      "id": "MCQ-BAR-00111.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "ABC costs more to design and run than a plantwide rate. It is worth it only when it changes product costs enough to change decisions. That is most likely when:\n\n- **Overhead is a large share** of total cost.\n- **Products differ** in batch size, complexity, or support needed, so their activity use is out of proportion to volume.\n- **Decisions rest on product cost,** such as pricing, product mix, or outsourcing.\n\nBatches ranging from 20 to 20,000 units are a clear case of products that differ.\n\nSee [When ABC Is Worth It](/bar/business-analysis-historical/activity-based-and-variable-costing#when-abc-is-worth-it).",
+      "text": "This question tests when activity-based costing is worth what it costs. ABC is more expensive to design and run than a single plantwide rate: someone has to define the activities, track the drivers, and update the rates. It pays off only when it changes product costs enough to change decisions.\n\nThe chapter names three conditions:\n\n- **Overhead is a large share of total cost.** Otherwise, more precise overhead barely moves product costs.\n- **Products differ** in batch sizes, complexity, or the support they need, so they consume activities in proportions that differ from their volumes.\n- **Decisions rest on product cost:** pricing, product mix, or outsourcing.\n\nThe second condition is the heart of it. If every product used every activity in proportion to its volume, a volume-based rate and ABC would assign the same costs. The maker of many products in batches of 20 to 20,000 is the opposite case: a batch of 20 and a batch of 20,000 need the same setup, so the small batches cause far more batch-level cost per unit than a volume-based rate charges them.\n\nEach wrong choice fails a condition. The bottler has one product, so there is nothing to misallocate between products. The plant with small overhead fails the first condition, and the plant whose products use activities in proportion to volume fails the second. See [When ABC Is Worth It](/bar/business-analysis-historical/activity-based-and-variable-costing#when-abc-is-worth-it).",
       "followups": [
         "What is the telltale symptom of distorted product costs?",
         "Can ABC results mislead a keep-or-drop decision?",
         "How does ABC treat facility-level costs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00111.mcq-explain-choices": 1,
-    "MCQ-BAR-00111.mcq-concept": 2,
+    "MCQ-BAR-00111.mcq-concept": 3,
     "MCQ-BAR-00111.mcq-remember": 1
   }
 }

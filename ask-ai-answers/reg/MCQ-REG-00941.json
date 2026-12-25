@@ -3,32 +3,32 @@
   "hash": "d4f4a3b2e2c4",
   "answers": [
     {
-      "id": "MCQ-REG-00941.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00941.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Yes; no. Section 7525 protects a CPA's tax advice only in noncriminal tax matters, before the IRS or in federal court.\n\n**No; no.** This limits the privilege to matters before the IRS. It also applies in noncriminal federal tax proceedings in federal court, and a refund suit against the United States in district court is one.\n\n**No; yes.** This reverses the rule. The privilege works in the civil suit, not the criminal case.\n\n**Yes; no.** This is the answer. The letter is tax advice from a CPA. It is protected in the refund suit as advice from an attorney would be, but §7525 does not apply to a criminal case.\n\n**Yes; yes.** This forgets the criminal limit on §7525.\n\nA taxpayer facing a criminal matter has to rely on the attorney-client privilege. It reaches a CPA only when the taxpayer's attorney engages the CPA to help give legal advice.",
+      "text": "The answer is Yes; no. Section 7525 protects tax advice from a CPA in noncriminal tax matters before the IRS and in noncriminal federal tax proceedings in federal court, but never in criminal matters.\n\n**No; no.** This reads §7525 as limited to matters before the IRS itself. The privilege also applies in noncriminal federal tax proceedings in federal court, and a refund suit against the United States in district court is one.\n\n**No; yes.** This reverses the rule. The privilege is available in the civil refund suit and unavailable in the criminal case, not the other way around.\n\n**Yes; no.** This is the answer. The letter is tax advice from a federally authorized tax practitioner, protected to the same extent as advice from an attorney. In the refund suit, a noncriminal federal tax proceeding, it is protected. In the criminal case, §7525 does not apply at all.\n\n**Yes; yes.** This forgets the criminal limit. The §7525 privilege ends when a matter becomes criminal, so it gives the letter no protection when prosecutors seek it.\n\n| Setting | Does §7525 apply? |\n|---|---|\n| Civil IRS examination | Yes |\n| Noncriminal federal tax case in federal court, such as a refund suit | Yes |\n| Criminal tax investigation or prosecution | No |\n\nA taxpayer who needs protection in a criminal matter has to rely on the attorney-client privilege, which can reach a CPA only when the taxpayer's attorney engages the CPA to help give legal advice.",
       "followups": [
         "Does §7525 cover the CPA's return preparation workpapers?",
         "How can a CPA's work be protected in a criminal case?",
         "Does §7525 protect advice from an enrolled agent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00941.mcq-concept.v3",
+      "id": "MCQ-REG-00941.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Congress gave a CPA's tax advice the same protection as an attorney's, but with limits. This is the privilege under IRC §7525, which also covers enrolled agents and attorneys giving tax advice.\n\nIt applies only in:\n\n- noncriminal tax matters before the IRS, and\n- noncriminal federal tax proceedings in federal court.\n\nIt does not cover return preparation or written communications that promote a tax shelter, and it never applies in a criminal matter. Federal law has no general accountant-client privilege.\n\nSo Polar's letter is protected in the civil refund suit but not in a criminal case. A taxpayer with possible criminal exposure should work through an attorney.\n\nSee [Privileged Communications](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#privileged-communications).",
+      "text": "The question tests where the federally authorized tax practitioner privilege applies. In plain English: Congress gave tax advice from a CPA the same protection as advice from an attorney, but only in noncriminal tax matters.\n\nThe rule, under IRC §7525: tax advice from a CPA, enrolled agent, or attorney is protected to the same extent it would be if it came from an attorney. It applies only in:\n\n- noncriminal tax matters before the IRS, and\n- noncriminal federal tax proceedings in federal court.\n\nIt does not cover return preparation or written communications that promote participation in a tax shelter, and it never applies in a criminal matter. Federal law has no general accountant-client privilege beyond it.\n\nApplied to Polar: the CPA's letter on whether the payment was deductible is tax advice. Polar's refund suit against the United States in district court is a noncriminal federal tax proceeding in federal court, so the letter is protected there. A criminal tax case is outside §7525 entirely, so the letter has no protection under it when prosecutors seek it. That gap is why a taxpayer facing possible criminal exposure works through an attorney, whose privilege does apply in criminal matters.\n\nSee [Privileged Communications](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#privileged-communications) in the chapter.",
       "followups": [
         "Does a state accountant-client privilege help in federal cases?",
         "Is a letter promoting a tax shelter ever privileged?",
         "What is a Kovel arrangement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00941.mcq-explain-choices": 3,
-    "MCQ-REG-00941.mcq-concept": 3
+    "MCQ-REG-00941.mcq-explain-choices": 4,
+    "MCQ-REG-00941.mcq-concept": 4
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00676.mcq-concept.v3",
+      "id": "MCQ-TCP-00676.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Under both §1031 and §1033, your investment has changed form rather than ended. Neither forgives the gain. Each gives the replacement a lower basis, so the gain is taxed when the replacement is sold.\n\n| Feature | §1031 like-kind exchange | §1033 involuntary conversion (proceeds received) |\n|---|---|---|\n| Applies | Automatically when requirements are met | Only if the owner elects |\n| Losses | Deferred | Not covered |\n| Replacement | Like-kind real property | Similar or related in service or use (like kind for condemned business or investment real property) |\n| Gain recognized | To the extent of net boot received | To the extent proceeds are not reinvested |\n| Basis of new property | Old basis - boot received + boot given + gain recognized (FMV - deferred gain) | Cost - deferred gain |\n| Holding period | Tacks | Tacks when gain is deferred |\n\nSee [Comparing the Three Outcomes](/tcp/property-transactions/nontaxable-disposition-of-assets#comparing-the-three-outcomes).",
+      "text": "This review question tests what §1031 and §1033 have in common and where they part ways.\n\nBoth rules rest on the same idea: the taxpayer's investment has changed form rather than ended, so taxing the gain now would be premature. Neither forgives the gain. Each pushes it into the future by giving the replacement a lower basis, so the gain comes back when the replacement is sold.\n\n| Feature | §1031 like-kind exchange | §1033 involuntary conversion (proceeds received) |\n|---|---|---|\n| Applies | Automatically when requirements are met | Only if the owner elects |\n| Losses | Deferred | Not covered |\n| Replacement | Like-kind real property | Similar or related in service or use (like kind for condemned business or investment real property) |\n| Gain recognized | To the extent of net boot received | To the extent proceeds are not reinvested |\n| Basis of new property | Old basis - boot received + boot given + gain recognized (FMV - deferred gain) | Cost - deferred gain |\n| Holding period | Tacks | Tacks when gain is deferred |\n\nThe chapter's Bear Co. warehouse fire shows the shared feature: $500,000 of insurance reinvested in full defers a $200,000 gain, and the new warehouse's basis is $500,000 - $200,000 = $300,000. If Bear later sells it for $500,000, the $200,000 gain is taxed then. See [Comparing the Three Outcomes](/tcp/property-transactions/nontaxable-disposition-of-assets#comparing-the-three-outcomes).",
       "followups": [
         "What happens to the deferred gain when the replacement is sold?",
         "Which rule covers a sale under threat of condemnation?",
         "How do boot and unreinvested proceeds compare?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00676.mcq-explain-choices": 2,
-    "MCQ-TCP-00676.mcq-concept": 3,
+    "MCQ-TCP-00676.mcq-concept": 4,
     "MCQ-TCP-00676.mcq-remember": 1
   }
 }

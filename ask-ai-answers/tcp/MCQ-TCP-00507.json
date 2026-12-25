@@ -3,16 +3,16 @@
   "hash": "67ba3fa03f7b",
   "answers": [
     {
-      "id": "MCQ-TCP-00507.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00507.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is March 15, 2027. An S election covers the current year if filed within 2 months and 15 days after the year begins.\n\n**December 31, 2026.** Filing during the preceding year is allowed but not required.\n\n**March 15, 2027.** This is the answer. Form 2553, with all shareholders' consent, filed by then is effective January 1, 2027.\n\n**April 15, 2027.** This uses the 2026 return's due date, which does not control the election.\n\n**October 15, 2027.** This uses the extended due date. Extending a return does not extend the election deadline.",
+      "text": "The answer is March 15, 2027. An S election takes effect for the current year if it is filed no later than 2 months and 15 days after that year begins, and for a calendar year that is March 15.\n\n**December 31, 2026.** This assumes the election must be filed before the year it covers. Filing at any time during the preceding year is allowed, but it is not required: an election filed early in 2027 can still take effect for 2027.\n\n**March 15, 2027.** This is the answer. Counting 2 months and 15 days from January 1, 2027, the year the election is to cover, gives March 15, 2027. Form 2553, with every shareholder's consent, filed by then makes Panda an S corporation from January 1, 2027.\n\n**April 15, 2027.** This ties the deadline to the due date of Panda's 2026 corporate return. The election deadline runs from the start of the year the election covers, not from any return's due date.\n\n**October 15, 2027.** This uses the extended due date of the 2026 return. Extending a return does not extend the time to make an S election.\n\nThe return due dates and the plan to extend are in the stem to distract. Without relief for a late election, a Form 2553 filed after March 15, 2027, takes effect on January 1, 2028.",
       "followups": [
         "Who must consent to the S election?",
         "What if Panda filed Form 2553 in November 2026?",
         "Is forming an S corporation taxed differently from a C corporation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00507.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00507.mcq-explain-choices": 2,
+    "MCQ-TCP-00507.mcq-explain-choices": 3,
     "MCQ-TCP-00507.mcq-concept": 1,
     "MCQ-TCP-00507.mcq-remember": 1
   }

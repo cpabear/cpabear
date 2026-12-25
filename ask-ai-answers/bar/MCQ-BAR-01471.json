@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01471.mcq-steps.v1",
+      "id": "MCQ-BAR-01471.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Test each trademark separately.** They serve unrelated product lines, so there is no combining.\n2. **Ignore the undiscounted cash flows.** The indefinite-lived test compares carrying amount with fair value directly.\n3. **Alpine.** Fair value $680,000 - carrying amount $600,000 = $80,000 above. No loss, and no write-up.\n4. **Brook.** Use its current carrying amount, $450,000, not its $500,000 cost. $450,000 - $320,000 = $130,000 loss.\n5. **Add the losses.** $0 + $130,000 = $130,000.\n\nThe impairment loss is $130,000. On the exam, cross out undiscounted cash flows when the asset is indefinite-lived, and always start from the current carrying amount.",
+      "text": "1. **Unit of testing.** The trademarks serve separate product lines that are managed apart, so test each one alone.\n2. **Which test.** For an indefinite-lived asset, compare carrying amount with fair value in one step. A test of undiscounted cash flows makes no sense here: with no end to its life, the cash flows would almost always be enough. Both cash flow figures stay out.\n3. **Alpine.** Fair value of $680,000 is above the $600,000 carrying amount. No loss is recognized, and the asset is not written up.\n4. **Brook.** Start from today's carrying amount. The Year 1 write-down made $450,000 the new basis: $450,000 - $320,000 = $130,000.\n5. **Total loss.** $0 + $130,000 = **$130,000**.\n\nThe most common slip is to apply the undiscounted cash flow test first. Both trademarks pass it, which gives $0. Measuring Brook from its $500,000 cost counts the Year 1 loss again and gives $180,000. Netting Alpine's $80,000 excess against Brook's loss gives $50,000.",
       "followups": [
-        "What are Brook's and Alpine's carrying amounts after the test?",
+        "What are the two carrying amounts after the test?",
         "What if Brook's fair value were $460,000?",
         "How would a finite-lived trademark be tested instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01471.mcq-explain-choices": 1,
     "MCQ-BAR-01471.mcq-concept": 1,
-    "MCQ-BAR-01471.mcq-steps": 1
+    "MCQ-BAR-01471.mcq-steps": 2
   }
 }

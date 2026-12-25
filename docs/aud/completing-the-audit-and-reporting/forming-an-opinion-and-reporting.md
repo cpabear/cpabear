@@ -337,7 +337,7 @@ Under SAS 149, the group auditor addresses aggregation risk, the risk that small
 
 ### Issuers {/* #issuers */}
 
-For issuer audits, PCAOB AS 1201 governs how the **lead auditor** plans and supervises the work of other auditors whose work it uses without making reference. AS 1206, effective for fiscal years ending on or after December 15, 2024, governs **dividing responsibility** with a referred-to auditor: the lead auditor's report states the division of responsibility and the magnitude of the portion audited by the referred-to auditor.
+For issuer audits, PCAOB AS 1201 governs how the **lead auditor** plans and supervises the work of other auditors whose work it uses without making reference. AS 1206, effective for fiscal years ending on or after December 15, 2024, governs **dividing responsibility** with a referred-to auditor: the lead auditor's report states the division of responsibility, names the referred-to auditor and refers to its report, and gives the magnitude of the portion that firm audited.
 
 #### Serving as Lead Auditor {/* #serving-as-lead-auditor */}
 

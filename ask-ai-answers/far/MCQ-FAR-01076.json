@@ -3,16 +3,16 @@
   "hash": "304edbb655c0",
   "answers": [
     {
-      "id": "MCQ-FAR-01076.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01076.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the probable loss that cannot be reasonably estimated. A loss is accrued only when it is both probable and reasonably estimable. If it is at least reasonably possible but not accrued, it is disclosed.\n\n**Probable loss that cannot be estimated.** This is the answer. Panda describes the claim and says that no estimate can be made.\n\n**Probable loss estimated at $90,000.** Both accrual conditions are met, so Panda records the $90,000 and also describes the claim.\n\n**Probable loss between $50,000 and $80,000.** A range counts as an estimate. Panda accrues the best amount in it, or $50,000 if none is better.\n\n**Remote chance of loss on a $300,000 claim.** A remote loss generally needs neither accrual nor disclosure, however large the claim.",
+      "text": "The answer is the lawsuit with a probable loss whose amount cannot be reasonably estimated. Accrual needs two things, a probable loss and a reasonable estimate. When one is missing but a loss is at least reasonably possible, the contingency is disclosed only.\n\n**Probable loss that cannot be estimated.** This is the answer. The loss is probable, but without a reasonable estimate there is nothing to accrue. Panda discloses the nature of the claim and states that an estimate cannot be made.\n\n**Probable loss estimated at $90,000.** Both conditions are met, so Panda accrues $90,000 and also discloses the nature of the claim. It is accrued and disclosed, not disclosed only.\n\n**Probable loss between $50,000 and $80,000.** A range is a reasonable estimate, not a lack of one. Panda accrues the best estimate within the range, or the $50,000 minimum if no amount is better than any other, and discloses the possible additional loss up to $80,000. The mistake here is treating a range as an amount that cannot be estimated.\n\n**Remote chance of loss on a $300,000 claim.** A remote loss contingency generally needs neither accrual nor disclosure, however large the claim. Guarantees are the exception, and this is a lawsuit.\n\n| Lawsuit | Accrue? | Disclose? |\n|---|---|---|\n| Probable, not estimable | No | Yes |\n| Probable, $90,000 | Yes | Yes |\n| Probable, $50,000 to $80,000 | Yes, best estimate or minimum | Yes |\n| Remote | No | No |",
       "followups": [
         "What would Panda accrue if $65,000 were the best estimate?",
         "What if the first lawsuit's loss were only reasonably possible?",
         "How are gain contingencies from lawsuits treated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01076.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01076.mcq-explain-choices": 2,
+    "MCQ-FAR-01076.mcq-explain-choices": 3,
     "MCQ-FAR-01076.mcq-concept": 1,
     "MCQ-FAR-01076.mcq-remember": 1
   }

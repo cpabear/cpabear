@@ -3,33 +3,33 @@
   "hash": "93f4bc888af1",
   "answers": [
     {
-      "id": "MCQ-AUD-00278.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00278.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a failure to keep the injury logs that workplace safety rules require. Acts far from the transactions in the statements are the least likely to be detected.\n\n**A failure to keep the required injury logs.** This is the answer. A missing log leaves no trace in the accounting records.\n\n**An underpayment of withheld payroll taxes.** Payroll tax law directly affects amounts, so payroll tests should find an underpayment.\n\n**Unallowable costs charged to a federal research grant.** Grant terms have a direct effect, so the auditor tests whether costs are allowable.\n\n**Income tax expense at a rate other than the enacted rate.** The auditor recalculates the tax provision, which would reveal the wrong rate.",
+      "text": "The answer is a failure to keep the injury logs that workplace safety rules require. The question asks which instance the auditor is least likely to detect, and the further an act is from the events and transactions reflected in the statements, the less likely the auditor is to become aware of it.\n\n**A failure to keep the required injury logs.** This is the answer. Safety recordkeeping rules govern operations, and a missing log leaves no trace in the accounting records or in the information system that produces the statements. No procedure on Bear's amounts would turn it up. The auditor would learn of it only through inquiry, regulatory correspondence, or by chance.\n\n**An underpayment of withheld payroll taxes.** Payroll tax law has a direct effect: it determines withholdings and the related liabilities. The auditor tests compliance as part of its payroll procedures, for example by recalculating withholdings under the tax law, so an underpayment is the kind of thing it expects to find.\n\n**Unallowable costs charged to a federal research grant.** Grant terms that determine revenue have a direct effect. The auditor tests whether costs charged to the grant are allowable under its terms, as it would any other material amount.\n\n**Income tax expense at a rate other than the enacted rate.** Tax law determines income tax expense directly. The auditor recalculates the provision under the law, and a wrong rate would show up in that recalculation.\n\nThree of the four choices sit inside amounts the auditor tests anyway. Only the injury logs are outside the accounting records, so they are the least likely to be detected.",
       "followups": [
         "Which procedures might still surface the missing injury logs?",
         "How could concealment hide a payroll tax underpayment?",
         "Does this limitation excuse the auditor from any procedures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00278.mcq-concept.v2",
+      "id": "MCQ-AUD-00278.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An audit may miss even material noncompliance, for three reasons:\n\n- Many laws concern operations and leave no trace in the information system.\n- Noncompliance can be concealed, for example through collusion or forgery.\n- Whether an act is noncompliance is ultimately a legal determination.\n\nThe further an act is from the events and transactions in the statements, the less likely the auditor is to notice it. A missing injury log creates no transaction or balance to test.\n\nSee [Noncompliance and the Limits of an Audit](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#noncompliance-and-the-limits-of-an-audit).",
+      "text": "This question tests the inherent limitations on detecting noncompliance, and why they weigh more heavily on some laws than on others.\n\nEven a well-run audit may not detect material noncompliance. AU-C 250 gives three reasons:\n\n- Many laws relate to operations, do not affect the statements, and leave no trace in the information system that produces them.\n- Noncompliance may be concealed through collusion, forgery, deliberate failure to record transactions, management override of controls, or misrepresentations to the auditor.\n- Whether an act is noncompliance is ultimately a legal determination.\n\nThe rule that follows: the further an act is from the events and transactions reflected in the statements, the less likely the auditor is to become aware of it or to recognize it as noncompliance.\n\nAt Bear Co., three choices involve direct-effect laws whose effects run through accounts the auditor tests in any case: payroll withholdings and the payroll tax liability, costs charged to a federal grant, and the income tax provision. Errors there surface in the auditor's normal recalculations and tests of allowable costs. A missing injury log is different. Workplace safety rules are other laws that govern how Bear operates, and a log that was never kept creates no transaction, balance, or disclosure for the auditor to test.\n\nSo the failure to keep the required injury logs is the instance the auditor is least likely to detect. See [Noncompliance and the Limits of an Audit](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#noncompliance-and-the-limits-of-an-audit).",
       "followups": [
         "Who is responsible for preventing noncompliance at Bear?",
         "What indicators might point to safety violations?",
         "Why is noncompliance ultimately a legal question?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00278.mcq-explain-choices": 2,
-    "MCQ-AUD-00278.mcq-concept": 2,
+    "MCQ-AUD-00278.mcq-explain-choices": 3,
+    "MCQ-AUD-00278.mcq-concept": 3,
     "MCQ-AUD-00278.mcq-remember": 1
   }
 }

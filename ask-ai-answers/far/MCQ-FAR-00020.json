@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00020.mcq-concept.v2",
+      "id": "MCQ-FAR-00020.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "- **Comparability** lets users see similarities and differences between entities or periods. It is an enhancing characteristic.\n- **Consistency** is using the same methods for the same items, over time or across entities. It helps achieve comparability.\n- **Uniformity** is not required. Like things should look alike, and different things different.\n\nBecause consistency matters, a principle may be changed only when a new standard requires it or the new one is preferable.\n\nPanda and Kodiak each follow an acceptable method, but double-declining-balance front-loads depreciation, so a comparison needs adjusting.\n\nSee [Comparability and Consistency](/far/introduction-and-conceptual-framework/conceptual-framework#comparability-and-consistency).",
+      "text": "This question tests how comparability, consistency, and uniformity relate.\n\n- **Comparability** is an enhancing characteristic: users can identify similarities and differences between entities or between periods. It never applies to a single item, because a comparison needs at least two.\n- **Consistency** means using the same methods for the same items, either from period to period within one entity or in a single period across entities. Comparability is the goal, and consistency helps achieve it.\n- **Uniformity** is not required. For information to be comparable, like things must look alike and different things must look different, and forcing unlike items into one method would hide real differences. But permitting different methods for the same kind of item makes comparison harder.\n\nBecause consistency serves comparability, an entity may change an accounting principle only when a new standard requires it or the new principle is preferable.\n\nPanda's unchanged straight-line policy makes its own statements consistent from year to year. Kodiak depreciates similar vehicles on the double-declining-balance method, which charges more depreciation in a vehicle's early years than straight-line does. A reader comparing the two must adjust for that, yet neither company has to change, since both methods are acceptable. That is why the answer is that Panda is consistent, but its statements are harder to compare with Kodiak's. See [Comparability and Consistency](/far/introduction-and-conceptual-framework/conceptual-framework#comparability-and-consistency).",
       "followups": [
         "How does double-declining-balance change early-year depreciation?",
         "Is consistency a qualitative characteristic itself?",
         "How do accounting policy notes help comparability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00020.mcq-explain-choices": 1,
-    "MCQ-FAR-00020.mcq-concept": 2,
+    "MCQ-FAR-00020.mcq-concept": 3,
     "MCQ-FAR-00020.mcq-remember": 1
   }
 }

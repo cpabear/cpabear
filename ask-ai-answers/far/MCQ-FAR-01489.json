@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01489.mcq-steps.v1",
+      "id": "MCQ-FAR-01489.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the unremitted payrolls.** Only December 31.\n2. **Compute the correct balance.** Both shares sit in the account: $7,650 + $7,650 = $15,300.\n3. **Compare with the ledger.** $45,900 - $15,300 = $30,600 too much in the account.\n4. **Find where it went.** The fourth-quarter remittances were debited to payroll tax expense, so the $30,600 is reclassified from that expense.\n5. **Record the entry.** Debit FICA taxes payable $30,600; credit payroll tax expense $30,600.\n\nThe answer is $30,600. Exam habit: compute the balance the account should hold first, then subtract it from the ledger balance to get the correction.",
+      "text": "1. **What the account should hold.** FICA taxes payable is what Grizzly still owes the government, so it should cover only payrolls not yet remitted. That is the December 31 payroll alone.\n2. **Correct balance.** Grizzly keeps both shares in this account, and neither has been sent in: $7,650 + $7,650 = $15,300.\n3. **Excess in the account.** $45,900 - $15,300 = $30,600 has already been paid but never came off the books.\n4. **Correction.** The remittances were debited to payroll tax expense instead of the liability. Grizzly debits FICA taxes payable for **$30,600** and credits the expense for the same amount.\n5. **Gross wages.** The $100,000 stays out, because the tax on it is already given.\n\nThe most common slip is to report the balance the account should have, $15,300, as the correction. Another is to leave only the employees' $7,650 in the account, which gives $38,250. The employer's matching share is owed too.",
       "followups": [
         "What if two payrolls were unremitted at year-end?",
         "How does this error affect Year 2 net income?",
         "Is the employees' share ever an expense of Grizzly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01489.mcq-explain-choices": 1,
     "MCQ-FAR-01489.mcq-concept": 1,
-    "MCQ-FAR-01489.mcq-steps": 1
+    "MCQ-FAR-01489.mcq-steps": 2
   }
 }

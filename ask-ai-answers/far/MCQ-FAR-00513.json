@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00513.mcq-concept.v2",
+      "id": "MCQ-FAR-00513.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A seller's payment to its own customer is usually a discount, so it **reduces the transaction price**. Shelf placement fees are a classic example.\n\n| Payment | Treatment |\n|---|---|\n| For nothing distinct | Reduces revenue |\n| For a distinct good or service, up to fair value | Expense |\n| Above its fair value | Excess reduces revenue |\n| Fair value cannot be reasonably estimated | All reduces revenue |\n\nBear's shelf fee buys nothing distinct. Its advertising payment is partly a purchase and partly a price cut.\n\nSee [Consideration Payable to a Customer](/far/special-topics-and-transactions/revenue-recognition#consideration-payable-to-a-customer).",
+      "text": "When a seller pays its own customer, the payment usually amounts to a discount on what the customer buys. It is **consideration payable to a customer**, and it **reduces the transaction price**. Slotting fees and shelf placement fees are the classic examples: the retailer gives the seller nothing it could buy separately.\n\nThe exception is a payment for a **distinct good or service** the seller receives from the customer, such as advertising the retailer performs for it. That part is a purchase, recorded as an expense, but only up to the fair value of what is received:\n\n| Payment | Treatment |\n|---|---|\n| For nothing distinct | Reduces revenue in full |\n| For a distinct good or service, up to its fair value | Expense |\n| For a distinct good or service, above its fair value | Excess reduces revenue |\n| For a distinct good or service whose fair value cannot be reasonably estimated | Reduces revenue in full |\n\nFor Bear:\n\n- Shelf placement, $30,000: nothing distinct, so it reduces revenue.\n- In-store advertising, $20,000: distinct, with a fair value of $12,000. Bear expenses $12,000, and the $8,000 excess reduces revenue.\n\nRevenue is $600,000 - $30,000 - $8,000 = $562,000. See [Consideration Payable to a Customer](/far/special-topics-and-transactions/revenue-recognition#consideration-payable-to-a-customer).",
       "followups": [
         "What journal entry records the shelf placement fee?",
         "Do cooperative advertising allowances always reduce revenue?",
         "How do warrants issued to a customer affect revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00513.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00513.mcq-explain-choices": 1,
-    "MCQ-FAR-00513.mcq-concept": 2,
+    "MCQ-FAR-00513.mcq-concept": 3,
     "MCQ-FAR-00513.mcq-steps": 1
   }
 }

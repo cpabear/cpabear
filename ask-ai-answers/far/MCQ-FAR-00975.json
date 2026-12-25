@@ -3,33 +3,33 @@
   "hash": "26aadb4aa622",
   "answers": [
     {
-      "id": "MCQ-FAR-00975.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00975.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Deduct it from the balance per books; debit the payroll tax liabilities $14,200.\" Panda recorded these liabilities when it ran payroll, so paying them creates no new expense.\n\n**Add it back to the balance per bank as a bank error.** The bank made no error. It processed Panda's own payment, which the books have not recorded.\n\n**Deduct it from the balance per books; debit payroll tax expense $14,200.** The $9,000 withheld was already in wages expense, and the $5,200 of employer FICA was already expensed. This counts both twice.\n\n**Deduct it from the balance per books; debit payroll tax expense $5,200 and the liabilities $9,000.** The employer's $5,200 was accrued as an expense at payroll, so this expenses it again.\n\n**Deduct it from the balance per books; debit the payroll tax liabilities $14,200.** This is the answer. Cash and liabilities each fall:\n\n```journal\nDec 31, Year 2\nDr. Payroll taxes payable[l] 14,200\nCr. Cash[a] 14,200\n```",
+      "text": "The answer is \"Deduct it from the balance per books; debit the payroll tax liabilities $14,200.\" The bank processed a payment Panda has not recorded, so it is a book-side item. The payment settles liabilities Panda already recorded when it ran the payroll, so no new expense arises.\n\n**Add it back to the balance per bank as a bank error.** The payment is Panda's own, made from its account to the Internal Revenue Service. It is a book-side item that Panda has not yet recorded, not a mistake by the bank.\n\n**Deduct it from the balance per books; debit payroll tax expense $14,200.** This charges the whole payment to expense. The $9,000 of withholdings is part of the gross wages already expensed, and the $5,200 of employer FICA was expensed when the payroll was recorded. Charging them again would count them twice and leave $14,200 in the liability accounts for taxes already paid.\n\n**Deduct it from the balance per books; debit payroll tax expense $5,200 and the liabilities $9,000.** This handles the withholdings correctly but charges the employer's FICA to expense a second time. Panda accrued it as an expense and a liability when it ran the payroll, so the payment only settles the liability.\n\n**Deduct it from the balance per books; debit the payroll tax liabilities $14,200.** This is the answer. Cash and the liabilities each fall by $14,200:\n\n```journal\nDec 31, Year 2\nDr. Payroll taxes payable[l] 14,200\nCr. Cash[a] 14,200\n```",
       "followups": [
         "What entry recorded the employer FICA at payroll?",
         "What if Panda had not accrued its own FICA?",
         "What should the payroll tax accounts show after this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00975.mcq-concept.v2",
+      "id": "MCQ-FAR-00975.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A payment the bank processed but the books have not recorded is a book-side item. Deduct it from the balance per books and make an entry.\n\nPayroll costs are recorded when payroll is run, not when taxes are paid:\n\n| When | What is recorded |\n|---|---|\n| Payroll is run | Gross wages to wages expense, including the $9,000 withheld, which becomes a liability. Employer FICA, $5,200, to payroll tax expense and a liability |\n| Taxes are remitted | Liabilities settled; cash falls; no new expense |\n\nSo the payment only clears the $14,200 of liabilities. Expensing any of it would count the cost twice. See [Payroll Liabilities](/far/accounting-basics/reconciling-inventory-ppe-and-payables#payroll-liabilities).",
+      "text": "This question combines a bank reconciliation with payroll liabilities.\n\n**The bank reconciliation side.** A payment the bank processed but the books have not recorded is a book-side item: it is deducted from the balance per books, and the books need an entry. The bank did nothing wrong.\n\n**The payroll side.** Payroll creates its costs and liabilities when it is run, not when taxes are paid:\n\n| When | What is recorded |\n|---|---|\n| Payroll is run | Gross wages to wages expense, including the $9,000 withheld, which becomes a liability. Employer FICA, $5,200, to payroll tax expense and a liability |\n| Taxes are remitted | Liabilities settled; cash falls; no new expense |\n\nSo by December 31, Panda had already expensed everything this payment covers and carried $14,200 of liabilities for it. The remittance clears those liabilities.\n\nThe chapter's rule for withholding accounts is that each should equal the amounts withheld, plus the employer's matching taxes where they share the account, for pay periods not yet remitted. Charging any of the payment to expense would expense it twice and leave a balance in the liability accounts that the payroll records cannot support, the same kind of error as the misposted health insurance remittances in the chapter. See [Payroll Liabilities](/far/accounting-basics/reconciling-inventory-ppe-and-payables#payroll-liabilities).",
       "followups": [
         "How is a payroll liability account reconciled?",
         "What does a growing withholding balance usually mean?",
         "What would a debit balance in payroll taxes payable mean?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00975.mcq-explain-choices": 2,
-    "MCQ-FAR-00975.mcq-concept": 2,
+    "MCQ-FAR-00975.mcq-explain-choices": 3,
+    "MCQ-FAR-00975.mcq-concept": 3,
     "MCQ-FAR-00975.mcq-remember": 1
   }
 }

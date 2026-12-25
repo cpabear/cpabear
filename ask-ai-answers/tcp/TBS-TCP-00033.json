@@ -3,45 +3,45 @@
   "hash": "bdd47de33433",
   "answers": [
     {
-      "id": "TBS-TCP-00033.tbs-concept.v1",
+      "id": "TBS-TCP-00033.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A nongrantor trust is taxed on the income it keeps, while distributed income generally passes to the beneficiary. The trust instrument shapes how much is which.\n\n- **Simple or complex.** A trust is simple only if it must distribute all income currently and makes no charitable gift or principal distribution.\n- **Accounting income.** The instrument decides what belongs to income and what to principal.\n- **Capital gains.** Gains added to principal usually stay out of distributable net income.\n- **Deductions.** Costs that arise only because property is in trust are deductible, apart from the share tied to tax-exempt income.\n\nThe memo on the Ashgrove trust is checked against each rule in turn. See [Simple and Complex Trusts](/tcp/entity-tax-compliance/trusts#simple-and-complex-trusts).",
+      "text": "A trust that is not a grantor trust is a separate taxpayer. What it may deduct, and who is taxed on its income, starts with the words of its instrument, not with what happened to be paid during the year.\n\n- **Simple or complex.** A trust is simple for a year only if its instrument requires all accounting income to be distributed currently and it makes no charitable contribution and no distribution of corpus. All three conditions must hold. The exemption is $300 for a trust that must distribute all of its income currently, and $100 for any other trust.\n- **Accounting income.** The instrument divides receipts and charges between income and principal. Tax-exempt interest is part of accounting income even though it is not taxed.\n- **Capital gains.** Gains allocated to principal stay out of distributable net income unless they are distributed, must be distributed, or are regularly treated as part of a distribution.\n- **Deductions.** Under §67(e), a trust deducts a cost that arises only because the property is held in trust. A cost that individuals commonly pay too is a miscellaneous itemized deduction, which is no longer allowed. Which account the trustee charges makes no difference. The part of any cost that is allocable to tax-exempt income is lost.\n- **After year-end.** A complex trust may elect to treat payments made in the first 65 days of the next year as made on the last day of this one.\n\nFor each cost in the Ashgrove memo, ask whether someone who owned the same investments directly would pay it, then whether part of it relates to the municipal bonds. For the trust's type, read what the trustee must do. See [Simple and Complex Trusts](/tcp/entity-tax-compliance/trusts#simple-and-complex-trusts).",
       "followups": [
-        "Why can a trust's accounting income differ from taxable income?",
-        "What is the 65-day election?",
-        "When do capital gains enter distributable net income?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-TCP-00033.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **\"The trust is a simple trust\".** The Trust Instrument Excerpt lets Northvale accumulate income, so the trust is complex.\n2. **\"It therefore deducts a $300 exemption\".** Replace it, because a complex trust deducts an exemption of only $100.\n3. **\"The trust's accounting income\".** Keep it. From the 2026 Trust Accounting Summary, add the interest and dividends, then subtract the fees charged to income: $40,000 + $30,000 + $10,000 - $4,000 - $2,000 = $74,000.\n4. **\"The $25,000 capital gain\".** The instrument adds the gain to principal, and none of it was paid to Celia. The trust is therefore taxed on it.\n5. **\"Only the $4,000\".** The whole fee is a trust administration cost, whichever account pays it. Only the tax-exempt share is disallowed: $8,000 - 12.5% × $8,000 = $7,000.\n6. **\"The $2,000 fee\".** Individuals file no trust return, so the fee is deductible, less the 12.5% tax-exempt share: $2,000 - $250 = $1,750.\n7. **\"Ridgeway Advisors' $3,000\".** Individuals commonly pay for investment advice, and Ridgeway charges its standard fee, so none of it is deductible.\n8. **\"Because the trust is complex\".** Keep it. A complex trust may elect to treat a distribution made in the first 65 days of the next year as made on the last day of this one. In 2027, the 65th day is March 6.\n9. **\"Northvale must file\".** The return is due April 15, 2027, and the automatic extension of 5½ months runs to September 30, 2027.\n10. **\"She must also attach Form 7203\".** Delete it. Form 7203 figures an S corporation shareholder's basis, which has nothing to do with a trust beneficiary.",
-      "followups": [
-        "Why is the investment advisory fee treated differently?",
-        "Why is part of a fee lost to tax-exempt income?",
-        "How is the 65th day counted?"
+        "What limits the amount covered by the 65-day election?",
+        "Why is income kept in a trust taxed so heavily?",
+        "Which kept powers would make this a grantor trust?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00033.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Trust Instrument Excerpt.** Check the passages on trust type and exemption against paragraph 2, and accounting income against paragraphs 2 to 4. Paragraph 3 matters for the capital gain, and paragraph 1 for grantor status.\n\n**2026 Trust Accounting Summary.** Use the amounts and the income or principal column for accounting income and the deduction passages. The text below the table gives the tax-exempt allocation, the facts on Ridgeway's fee, and whether gains were ever distributed.\n\n**Email from Trust Officer.** It bears on the passages about a payment after year end and the filing dates. The planned amount and late-February timing matter for the first. The expected extension matters for the second.",
+      "id": "TBS-TCP-00033.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **\"The trust is a simple trust ...\"** Paragraph 2 of the instrument lets Northvale pay Celia what it considers advisable and add the rest to principal. Income does not have to be distributed, so choose **a complex trust, because its instrument lets the trustee accumulate income**. The draft's two reasons are true but not enough.\n2. **\"It therefore deducts a $300 exemption.\"** Choose **$100**. The $300 is for a trust that must distribute all of its income, and the $600 is for an estate.\n3. **\"The trust's accounting income ...\"** Keep the original text. Interest and dividends, exempt interest included, less the fees charged to income: $40,000 + $30,000 + $10,000 - $4,000 - $2,000 = $74,000. The $25,000 gain would make it $99,000, but the instrument puts gains in principal.\n4. **\"The $25,000 capital gain ...\"** Choose **taxed to the trust**. The gain is principal, none of it went to Celia, and Northvale has never treated gains as part of a distribution. Her $45,000 cannot carry it out. The tax is due for 2026, not when the trust ends.\n5. **\"Only the $4,000 of Northvale's fee ...\"** The whole fee is a cost of trust administration, whichever account bears it. The accounting summary ties 12.5% to tax-exempt interest: 12.5% × $8,000 = $1,000. Choose **$7,000 is deductible**.\n6. **\"The $2,000 fee ...\"** An individual owner would never file a Form 1041, so this cost exists only because of the trust. It is deducted in 2026, when paid, less the exempt share: $2,000 - 12.5% × $2,000 = $2,000 - $250 = **$1,750**.\n7. **\"Ridgeway Advisors' $3,000 fee ...\"** Choose **not deductible, because an individual holding the same investments would commonly pay it**. Ridgeway charges its standard individual fee, and the trust has no unusual objective, so there is no extra trust cost to deduct. The 2% floor in one revision is from older law.\n8. **\"Because the trust is complex ...\"** Keep the original text. January has 31 days and February 2027 has 28, or 59, so the 65th day is March 6. A late-February payment is in time.\n9. **\"Northvale must file Form 1041 ...\"** The April 15 due date is right. The automatic extension for a trust is 5½ months, not 6, so choose **September 30, 2027**.\n10. **\"She must also attach Form 7203 ...\"** Choose **[Delete Text]**. That form is for an S corporation shareholder's basis. Celia only reports what her Schedule K-1 shows, so the at-risk and passive activity forms do not belong either.",
       "followups": [
-        "Which trusts are simple and which are complex?",
-        "Which trust costs are fully deductible?",
-        "When is Form 1041 due?"
+        "What if the instrument required all income to be paid out?",
+        "What if Northvale had paid the gain to Celia?",
+        "What if Celia had received the whole $74,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00033.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Trust Instrument Excerpt.** This decides the passages on classification, accounting income, and the capital gain.\n\n- **Paragraph 1.** It shows what Harold gave up, which is why the memo treats the trust as a separate taxpayer.\n- **Paragraph 2.** Read whether the trustee must pay out the income or may choose. That is the first test for a simple trust, and it matters for the exemption too.\n- **Paragraph 3.** It says which account gains belong to. Compare that with what the memo says about the gain.\n- **Paragraph 4.** Use it to decide how much of each fee reduces accounting income. What is deductible is a separate question.\n\n**2026 Trust Accounting Summary.** This has the amounts, and the paragraph below the table matters as much as the table.\n\n- **Charged to.** Use only the lines, or parts of lines, charged to income when you check the accounting income figure.\n- **The fees.** Take the three separately. Ask what each one pays for and whether an individual investor would pay it.\n- **Ridgeway's terms.** Whether its fee is the standard one and whether the trust's objective is unusual both bear on that fee.\n- **The 12.5%.** Apply it to each fee that passes the first test.\n- **How gains were treated.** The facts about past and present distributions tell you whether a gain could be part of what Celia received. Her citizenship changes no answer.\n\n**Email from Trust Officer.** This is for the last two parts of the memo.\n\n- **The possible payment.** Count the days from January 1, 2027, yourself, and compare the result with the date in the memo. The $10,000 changes no answer.\n- **The extension.** Find the length of the automatic extension for a trust, and count it from the regular due date.",
+      "followups": [
+        "Who receives a Schedule K-1 from a trust?",
+        "What does an estate's separate exemption depend on?",
+        "How is tax-exempt interest treated in distributable net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00033.tbs-concept": 1,
-    "TBS-TCP-00033.tbs-steps": 2,
-    "TBS-TCP-00033.tbs-exhibits": 1
+    "TBS-TCP-00033.tbs-concept": 2,
+    "TBS-TCP-00033.tbs-steps": 3,
+    "TBS-TCP-00033.tbs-exhibits": 2
   }
 }

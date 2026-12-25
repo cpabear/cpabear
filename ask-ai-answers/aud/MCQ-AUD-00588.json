@@ -3,33 +3,33 @@
   "hash": "c79f9375704f",
   "answers": [
     {
-      "id": "MCQ-AUD-00588.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00588.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the form of the report Den & Ridge will provide to Honeycomb. AU-C 620 has the auditor agree with its specialist, in writing when appropriate, on the work's scope, both sides' roles, communication (including the report's form), and confidentiality.\n\n**Den & Ridge's acceptance of part of the responsibility for the opinion.** Honeycomb keeps sole responsibility. Agreeing on roles is about who does what, not about the opinion.\n\n**Den & Ridge's consent to be named in the report.** An unmodified report does not mention a specialist, so there is nothing to consent to.\n\n**The form of the report Den & Ridge will provide.** This is the answer. It is part of agreeing how the two will communicate.\n\n**Panda management's approval of the scope of work.** This is Honeycomb's specialist, so Honeycomb sets the scope with it.",
+      "text": "The answer is the form of the report Den & Ridge will provide to Honeycomb. Den & Ridge is an auditor's specialist, and AU-C 620 requires Honeycomb to agree with it, in writing when appropriate, on four matters: the nature, scope, and objectives of the work; the respective roles and responsibilities of Honeycomb and the specialist; the nature, timing, and extent of communication between them, including the form of any report; and, for an outside specialist, the need to keep Panda's information confidential.\n\n**Den & Ridge's acceptance of part of the responsibility for the opinion.** Using a specialist never divides responsibility. Honeycomb keeps sole responsibility for the opinion, so no agreement can share it. The agreement on roles and responsibilities is about who does what in the work, not about the opinion.\n\n**Den & Ridge's consent to be named in the report.** Honeycomb does not refer to its specialist in a report with an unmodified opinion, so there is nothing to consent to. Naming with permission belongs to a referred-to auditor in a group audit.\n\n**The form of the report Den & Ridge will provide.** This is the answer. It is part of the agreement on the nature, timing, and extent of communication between the auditor and its specialist.\n\n**Panda management's approval of the scope of work.** Den & Ridge is Honeycomb's specialist, so Honeycomb, not Panda's management, sets the nature, scope, and objectives of the work and agrees them with the specialist.\n\nPanda's own engineers, whose estimate Panda recorded, are management's specialists. Honeycomb evaluates their work separately under AU-C 501.",
       "followups": [
         "Why must an outside specialist agree to confidentiality?",
         "What does Honeycomb do when the specialist's report arrives?",
         "How does Honeycomb evaluate Panda's own engineers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00588.mcq-concept.v2",
+      "id": "MCQ-AUD-00588.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An auditor's specialist is an expert outside accounting and auditing who helps the auditor get evidence. AU-C 620 has the auditor agree with the specialist, in writing when appropriate, on:\n\n1. The nature, scope, and objectives of the work\n2. Each side's roles and responsibilities\n3. The nature, timing, and extent of communication, including the form of any report\n4. For an outside specialist, keeping client information confidential\n\nSharing responsibility for the opinion and naming the specialist in an unmodified report are never part of this. Den & Ridge is an outside firm, so all four apply. See [Working With an Auditor's Specialist](/aud/audit-evidence-and-procedures/using-the-work-of-others#working-with-an-auditors-specialist).",
+      "text": "This question tests the agreement an auditor makes with its own specialist.\n\nAn auditor's specialist is an expert in a field other than accounting or auditing, employed by the firm or engaged from outside it, who helps the auditor obtain evidence. Because the specialist works for the auditor, the auditor shapes the work, and AU-C 620 has it agree with the specialist, in writing when appropriate, on four matters:\n\n1. The nature, scope, and objectives of the specialist's work\n2. The respective roles and responsibilities of the auditor and the specialist\n3. The nature, timing, and extent of communication between them, including the form of any report the specialist will provide\n4. For a specialist from outside the firm, the need to keep the client's information confidential\n\nBefore that, the auditor decides how much work to do on the specialist's work, considering the nature of the matter and its risks, the significance of the specialist's work, the auditor's experience with the specialist, and whether the specialist is subject to the firm's quality management policies. Afterward, it evaluates whether the work is adequate.\n\nTwo things are never part of the agreement: sharing responsibility for the opinion, which stays with the auditor alone, and naming the specialist in an unmodified report, which the auditor does not do.\n\nApplied to Honeycomb: Den & Ridge is an outside firm engaged as Honeycomb's specialist, so all four matters apply, and the form of Den & Ridge's report to Honeycomb is part of the third. See [Working With an Auditor's Specialist](/aud/audit-evidence-and-procedures/using-the-work-of-others#working-with-an-auditors-specialist).",
       "followups": [
         "Does a specialist employed by the firm need the same agreement?",
         "When should the agreement be in writing?",
         "What makes the specialist's work adequate for the audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00588.mcq-explain-choices": 2,
-    "MCQ-AUD-00588.mcq-concept": 2,
+    "MCQ-AUD-00588.mcq-explain-choices": 4,
+    "MCQ-AUD-00588.mcq-concept": 3,
     "MCQ-AUD-00588.mcq-remember": 1
   }
 }

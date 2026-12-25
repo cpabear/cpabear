@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01016.mcq-concept.v2",
+      "id": "MCQ-BAR-01016.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The ACFR's financial section runs in this order:\n\n1. MD&A (RSI)\n2. Government-wide statements, fund statements, and notes (basic financial statements)\n3. Other RSI, such as budgetary comparisons and pension, OPEB, and modified approach schedules\n4. Other supplementary information, such as combining statements\n\nThe introductory section precedes the financial section, and the statistical section follows it. Under GASB 103, budgetary comparisons are always RSI. See [Where RSI Fits](/bar/governmental-financial-statements/required-supplementary-information#where-rsi-fits).",
+      "text": "This question tests the fixed order of the ACFR's financial section and where each item falls in it.\n\nThe idea: the financial section is arranged around the audited core. MD&A introduces it, the basic financial statements and notes are the core, the rest of the RSI supports it, and other supplementary information adds detail at the end.\n\n| Position | Content | Status |\n|---|---|---|\n| First | MD&A | RSI |\n| Middle | Government-wide statements, fund statements, and notes | Basic financial statements |\n| After the notes | Budgetary comparison schedules, pension and OPEB schedules, modified approach schedules | RSI |\n| Last | Combining and individual fund statements and other schedules | Other supplementary information |\n\nThe introductory section comes before the financial section and the statistical section after it; neither is RSI.\n\nThe budgetary comparison once had two possible homes, because a government could present it as a basic financial statement instead of RSI. GASB 103 removed that option, so it is always RSI and sits in the block right after the notes. In Bear City's report, the item immediately after the notes is the general fund's budgetary comparison schedule; the combining statements follow the RSI, and the statistical section comes after the whole financial section. See [Where RSI Fits](/bar/governmental-financial-statements/required-supplementary-information#where-rsi-fits).",
       "followups": [
         "Why does MD&A come before the statements?",
         "What does the auditor do with combining statements?",
         "Which section holds the transmittal letter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01016.mcq-explain-choices": 1,
-    "MCQ-BAR-01016.mcq-concept": 2,
+    "MCQ-BAR-01016.mcq-concept": 3,
     "MCQ-BAR-01016.mcq-remember": 1
   }
 }

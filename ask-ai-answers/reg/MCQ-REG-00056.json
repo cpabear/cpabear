@@ -3,33 +3,33 @@
   "hash": "02045f71c33c",
   "answers": [
     {
-      "id": "MCQ-REG-00056.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00056.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the IRS has 3 years, because the disclosed payment does not count as omitted. An adequately disclosed amount is left out of the 25% test.\n\n**The IRS has 6 years, because the payment is more than 25% of the gross income reported.** The payment is $150,000 ÷ $400,000 = 37.5% of reported income. But it was disclosed, so it does not count as omitted.\n\n**The IRS has 6 years, but only to assess the tax on the settlement payment.** Because the payment was disclosed, the 6-year period does not apply. When it does, it covers the whole return.\n\n**The IRS has no time limit, because Bear knew the IRS might disagree with its position.** There is no time limit only for fraud or when no return is filed. Disclosing a position is neither.\n\n**The IRS has 3 years, because the disclosed payment does not count as omitted.** This is the answer. Bear disclosed it, so the period ends April 15, 2030, even if the payment is taxable.",
+      "text": "The answer is that the IRS has 3 years, because the disclosed payment does not count as omitted. An amount left out of gross income is not counted toward the 25% test if the return, or a statement attached to it, discloses the item in a way adequate to tell the IRS its nature and amount. Bear's statement did exactly that.\n\n**The IRS has 6 years, because the payment is more than 25% of the gross income reported.** The arithmetic is right: $150,000 ÷ $400,000 = 37.5%. But it counts the settlement as omitted, and a disclosed item is left out of the test. With nothing omitted, the 6-year period never comes into play.\n\n**The IRS has 6 years, but only to assess the tax on the settlement payment.** This is wrong twice. The 6-year period does not apply here, because the payment was disclosed. And when the 6-year period does apply, it covers the whole return, not only the omitted item.\n\n**The IRS has no time limit, because Bear knew the IRS might disagree with its position.** An unlimited period applies to a fraudulent return or a year with no return filed. Taking a position the IRS may challenge, and telling the IRS about it, is the opposite of concealment, and Bear did not act fraudulently.\n\n**The IRS has 3 years, because the disclosed payment does not count as omitted.** This is the answer. Bear described the settlement and its $150,000 amount in an attached statement and explained why it treated the payment as nontaxable. It keeps the general 3-year period even though the IRS later decides the payment was taxable, so the IRS has until April 15, 2030.",
       "followups": [
         "What makes a disclosure adequate for this rule?",
         "What if the settlement had been $90,000?",
         "Can the IRS still challenge the settlement within 3 years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00056.mcq-concept.v2",
+      "id": "MCQ-REG-00056.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The IRS gets 6 years instead of 3 when a return omits more than 25% of the gross income stated in it.\n\n**The disclosure exception:** an amount does not count as omitted if the return, or an attached statement, discloses the item well enough to tell the IRS its nature and amount. This holds even if the IRS later decides the amount was taxable.\n\nBear's $150,000 would be well over 25% of its $400,000. But the attached statement described the settlement and its amount, so the period stays 3 years. See [Measuring an Omission of Gross Income](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#measuring-an-omission-of-gross-income).",
+      "text": "This question tests the disclosure exception to the 6-year assessment period.\n\nIn plain English, the longer period is aimed at income a return leaves out without a word. When the taxpayer tells the IRS about an item on the return, the IRS can see it, and the item is not treated as omitted.\n\nThe rule has two parts:\n\n1. **The 6-year period** applies when a return omits more than 25% of the gross income stated in it.\n2. **The disclosure exception:** an amount left out of gross income does not count as omitted if the return, or a statement attached to it, discloses the item in a way adequate to tell the IRS its nature and amount.\n\nA taxpayer who describes a receipt and explains why it treated the receipt as nontaxable keeps the 3-year period, even if the IRS later decides the receipt was taxable. The IRS had 3 years to read the statement and challenge the position.\n\nBear left out $150,000, which would be $150,000 ÷ $400,000 = 37.5% of the gross income it reported, well over 25%. But Bear's attached statement described the settlement and gave its amount, so the payment is not counted as omitted. The general 3-year period applies, ending April 15, 2030. Fraud would remove any limit, but Bear disclosed its position rather than hiding it. See [Measuring an Omission of Gross Income](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#measuring-an-omission-of-gross-income).",
       "followups": [
         "What if Bear had not attached the statement?",
         "Does the 6-year period reach items Bear reported correctly?",
         "How is gross income measured for a business here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00056.mcq-explain-choices": 2,
-    "MCQ-REG-00056.mcq-concept": 2,
+    "MCQ-REG-00056.mcq-explain-choices": 3,
+    "MCQ-REG-00056.mcq-concept": 3,
     "MCQ-REG-00056.mcq-remember": 1
   }
 }

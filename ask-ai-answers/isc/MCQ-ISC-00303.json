@@ -3,33 +3,33 @@
   "hash": "3057c0403ddf",
   "answers": [
     {
-      "id": "MCQ-ISC-00303.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00303.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a data store, drawn as two parallel lines, read by a process. A flowchart's cylinder is a database, and a DFD draws data at rest as a data store.\n\n**As an external entity, drawn as a rectangle, that sends vendor data.** An external entity is outside the process. The vendor master is data kept inside it.\n\n**As a process, drawn as a rounded rectangle, that supplies vendor data.** A process transforms data. The vendor master only holds it.\n\n**As a data store, drawn as two parallel lines, read by a process.** This is the answer. In the chapter's diagram, \"D1 Vendor master\" sends vendor data to \"1 Record invoice.\"\n\n**As a data flow, drawn as an arrow labeled with vendor data.** The arrow is data moving. The vendor master is where the data is kept.",
+      "text": "The answer is a data store, drawn as two parallel lines, read by a process. The cylinder on the flowchart is a database, data at rest, and a DFD draws data at rest as a data store.\n\n**As an external entity, drawn as a rectangle, that sends vendor data.** External entities are people, organizations, or systems outside the process that send or receive data. The vendor master is data kept inside Polar's process, not a party outside it.\n\n**As a process, drawn as a rounded rectangle, that supplies vendor data.** A process does work that transforms data. The vendor master holds data at rest and does no work.\n\n**As a data store, drawn as two parallel lines, read by a process.** This is the answer. In the chapter's level 0 diagram, \"D1 Vendor master\" sends vendor data to \"1 Record invoice,\" the process that reads it. Because every data flow starts or ends at a process, the store connects to the recording process, never directly to the vendor or to another store.\n\n**As a data flow, drawn as an arrow labeled with vendor data.** The arrow from the store to the process is a data flow, but the vendor master itself is where the data is kept. The flow is the data moving; the store is the data at rest.\n\nThe two notations draw the same thing differently: a flowchart's cylinder becomes a DFD's two parallel lines.",
       "followups": [
         "Why does the vendor master matter to whom Polar pays?",
         "How would the clerk's keying step appear on the DFD?",
         "Can the vendor master send data straight to D2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00303.mcq-concept.v2",
+      "id": "MCQ-ISC-00303.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A flowchart and a DFD can describe the same process, each with its own symbols. A DFD has only four elements, so every flowchart item must become one of them.\n\n| DFD element | What it is | Drawn as |\n|---|---|---|\n| External entity | A person, organization, or system outside the process | Rectangle |\n| Process | Work that transforms data | Rounded rectangle |\n| Data store | Data at rest: a file, table, or database | Two parallel lines |\n| Data flow | Data moving between the other elements | Arrow labeled with what moves |\n\nA flowchart's database cylinder is data at rest, so on a DFD it becomes a data store. Here that is \"D1 Vendor master,\" sending vendor data to \"1 Record invoice\" through a labeled data flow. Every data flow starts or ends at a process.\n\nSee [Data Flow Diagrams](/isc/data-management/business-process-models#data-flow-diagrams).",
+      "text": "This question tests translating between two notations: the same thing drawn as a flowchart symbol and as a DFD element.\n\nThe idea: a flowchart and a DFD can describe the same process, but each has its own vocabulary. A DFD has only four elements, so every item on the flowchart has to land on one of them.\n\n| DFD element | What it is | Drawn as |\n|---|---|---|\n| External entity | A person, organization, or system outside the process | Rectangle |\n| Process | Work that transforms data | Rounded rectangle |\n| Data store | Data at rest: a file, table, or database | Two parallel lines |\n| Data flow | Data moving between the other elements | Arrow labeled with what moves |\n\nThe rule: a flowchart's database cylinder is data at rest, so on a DFD it becomes a data store. It connects to a process with a labeled data flow, since every data flow starts or ends at a process.\n\nApplied to Polar, the cylinder labeled \"Vendor master\" holds vendor data that the invoice-keying step reads. On the level 0 DFD it is \"D1 Vendor master,\" sending vendor data to \"1 Record invoice,\" as in the chapter's diagram. It is not outside the process, so it is not an entity; it does no work, so it is not a process; and it is the data kept, not the data moving, so it is not a flow. See [Data Flow Diagrams](/isc/data-management/business-process-models#data-flow-diagrams).",
       "followups": [
         "How would the ERP's match step appear on the DFD?",
         "What does a DFD leave out that a flowchart shows?",
         "Who can change the vendor master, and why does it matter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00303.mcq-explain-choices": 2,
-    "MCQ-ISC-00303.mcq-concept": 2,
+    "MCQ-ISC-00303.mcq-explain-choices": 3,
+    "MCQ-ISC-00303.mcq-concept": 3,
     "MCQ-ISC-00303.mcq-remember": 1
   }
 }

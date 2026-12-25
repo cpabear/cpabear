@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00881.mcq-steps.v1",
+      "id": "MCQ-REG-00881.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort the payments.** Wages and salaries are compensation to employees: payroll. Fees to independent contractors are not.\n2. **Compute the payroll factor.** $500,000 ÷ $2,000,000 = 25%.\n3. **List the three factors.** Property 40%, payroll 25%, sales 25%.\n4. **Average them with equal weights.** (40% + 25% + 25%) ÷ 3 = 90% ÷ 3 = 30%.\n5. **Apportion the business income.** 30% × $3,000,000 = $900,000.\n\nThe answer is $900,000.\n\nOn the exam, when a payroll table includes contractors, drop their line from both columns before you divide. Leaving them in the numerator only, or in both, gives a wrong factor either way.",
+      "text": "1. **What payroll includes.** The payroll factor measures compensation paid to employees. Independent contractors are not employees, so their $500,000 of fees comes out of both columns.\n2. **Payroll factor.** Compare wages in State A with wages everywhere: $500,000 ÷ $2,000,000 = 25%.\n3. **Apportionment percentage.** With equal weights, it is the plain average of the property, payroll, and sales factors: (40% + 25% + 25%) ÷ 3 = 30%.\n4. **Income for State A.** The percentage applies to business income, and the question says that all $3,000,000 is apportionable: 30% × $3,000,000 = **$900,000**.\n\nThe most common slip is to count the contractors' fees as payroll. The factor becomes $1,000,000 ÷ $2,500,000 = 40%, the average becomes 35%, and the answer becomes $1,050,000. Another is to use the sales factor alone, as many states now do, which gives $750,000. State A's formula counts property and payroll too.",
       "followups": [
         "What if State A's employee wages were $800,000?",
-        "What if Kodiak's sales factor were 40%?",
-        "What if the property factor were 55%?"
+        "Does it matter where Kodiak's employees live?",
+        "How would nonbusiness income enter State A's computation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00881.mcq-explain-choices": 1,
     "MCQ-REG-00881.mcq-concept": 1,
-    "MCQ-REG-00881.mcq-steps": 1
+    "MCQ-REG-00881.mcq-steps": 2
   }
 }

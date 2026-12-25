@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00427.mcq-concept.v2",
+      "id": "MCQ-FAR-00427.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each interest date pays a full coupon, whoever holds the bond. So a buyer between dates pays the accrued interest and gets it back in the next payment.\n\n- Cash received = price (percent of face) + interest accrued since the last interest date.\n- The accrued interest is interest payable, not part of the carrying amount.\n\nPolar receives $515,000 for the bonds plus $7,500 for January 1 to April 1.\n\nSee [Bonds Issued Between Interest Dates](/far/liabilities/long-term-liabilities-and-bonds#bonds-issued-between-interest-dates).",
+      "text": "This question tests bonds issued between interest dates. Bonds pay a full coupon on each interest date, no matter when the holder bought them. So that each buyer ends up with interest only for the time it held the bonds, the buyer pays the issuer the interest accrued since the last interest date and gets it back in the next full payment.\n\nThe rule: cash received = price of the bonds (a percentage of face) + interest accrued from the last interest date to the sale date. The accrued interest is a liability, interest payable, and not part of the bonds' carrying amount.\n\nFor Polar:\n\n- Price: $500,000 × 103% = $515,000, which is $500,000 of face plus a $15,000 premium\n- Accrued interest, January 1 to April 1: $500,000 × 6% × 3/12 = $7,500\n- Cash received: $515,000 + $7,500 = $522,500\n\nOn July 1, Polar pays the full six months, $15,000. Of that, $7,500 settles the interest payable from the sale, and the other $7,500 is the cash interest for April through June. Amortizing the premium makes that period's interest expense a little less than $7,500.\n\nThat is why the answer is $522,500. The chapter's Kodiak Partners example in [Bonds Issued Between Interest Dates](/far/liabilities/long-term-liabilities-and-bonds#bonds-issued-between-interest-dates) follows the same steps for bonds sold at par.",
       "followups": [
         "Why is the accrued interest credited to interest payable?",
         "What if the bonds were sold on May 1 instead?",
         "Does the premium reduce interest expense on July 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00427.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00427.mcq-explain-choices": 1,
-    "MCQ-FAR-00427.mcq-concept": 2,
+    "MCQ-FAR-00427.mcq-concept": 3,
     "MCQ-FAR-00427.mcq-steps": 1
   }
 }

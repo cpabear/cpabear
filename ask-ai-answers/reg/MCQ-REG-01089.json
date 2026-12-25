@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01089.mcq-steps.v1",
+      "id": "MCQ-REG-01089.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the excess coverage.** $200,000 - $50,000 = $150,000, or 150 units of $1,000.\n2. **Pick the rate.** Nell is 57 at year-end: $0.43 per $1,000 per month.\n3. **Count the months.** March 1 through December 31 = 10 months.\n4. **Multiply.** 150 × $0.43 × 10 = $645.\n5. **Subtract employee payments.** Nell paid nothing: $645 - $0 = $645.\n6. **Check the spouse coverage.** A $2,000 death benefit is de minimis: $0.\n\nThe answer is $645. On the exam, ignore the employer's premium cost and build the amount from units, rate, and months.",
+      "text": "1. **Excess coverage.** The cost of the first $50,000 is excluded, so only the rest is priced: $200,000 - $50,000 = $150,000, or 150 units of $1,000.\n2. **Rate.** Table I goes by the employee's age at the end of the year. Nell is 57, so the cost is $0.43 a unit each month.\n3. **Months.** Coverage began on March 1, so it had a cost only from March through December, 10 months.\n4. **Amount included.** 150 × $0.43 × 10 = **$645**. Nell paid nothing toward the coverage, so nothing comes off.\n5. **Husband's coverage.** Coverage on a spouse with a death benefit of $2,000 or less is a de minimis fringe, so its $20 cost is excluded.\n6. **Premiums.** The $1,400 Grizzly paid stays out, because the table measures the benefit.\n\nThe most common slip is to use twelve months, which gives $774. Applying the rate to all $200,000 of coverage gives $860, and adding the husband's $20 gives $665.",
       "followups": [
         "What if coverage had started on July 1?",
         "How would $60 of after-tax payments change it?",
         "What if Nell had only $50,000 of coverage?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01089.mcq-explain-choices": 1,
     "MCQ-REG-01089.mcq-concept": 1,
-    "MCQ-REG-01089.mcq-steps": 1
+    "MCQ-REG-01089.mcq-steps": 2
   }
 }

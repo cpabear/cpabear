@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00467.mcq-concept.v3",
+      "id": "MCQ-TCP-00467.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A complex trust deducts, with no percentage limit, a charitable gift that its instrument authorizes and that is paid from gross income. The deduction comes before the distribution deduction, so it reduces DNI. A charity is not a beneficiary: the gift carries out no DNI and takes no part in the tiers.\n\nThere is no tax-exempt income here, so all $10,000 is deductible. DNI is $80,000 of interest and dividends, less $5,000 of fees and the $10,000 gift, or $65,000. The $15,000 corpus gain is left out. See [Charitable Contributions From Gross Income](/tcp/entity-tax-compliance/trusts#charitable-contributions-from-gross-income).",
+      "text": "This question tests where a charitable contribution fits in the DNI computation.\n\nA complex trust deducts, with no percentage limit, a charitable contribution its instrument authorizes and that it pays out of gross income. That deduction is taken in figuring taxable income before the distribution deduction, so it flows into DNI and reduces it. Income the trust gives to charity is not available to its beneficiaries, so it does not belong in the income measured for them.\n\nA charity is not treated as a beneficiary, though. The gift carries out no DNI and takes no part in the tier rules.\n\n| Step | Amount |\n|---|---:|\n| Taxable interest and qualified dividends: $60,000 + $20,000 | $80,000 |\n| Long-term capital gain | 15,000 |\n| Trustee fees | (5,000) |\n| Charitable deduction | (10,000) |\n| Exemption, complex trust | (100) |\n| Taxable income before the distribution deduction | $79,900 |\n| Add: exemption | 100 |\n| Subtract: capital gain allocated to corpus | (15,000) |\n| DNI | $65,000 |\n\nThe trust has no tax-exempt income, so no part of the gift is treated as paid from it, and the full $10,000 is deductible.\n\nDNI is $65,000. See [Charitable Contributions From Gross Income](/tcp/entity-tax-compliance/trusts#charitable-contributions-from-gross-income).",
       "followups": [
         "What if a beneficiary then received $70,000?",
         "Can a simple trust make a charitable gift?",
         "How is a gift split when some income is tax-exempt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00467.mcq-steps.v3",
+      "id": "MCQ-TCP-00467.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Compute gross income.** $60,000 + $20,000 + $15,000 = $95,000.\n2. **Subtract the fees.** $95,000 - $5,000 = $90,000.\n3. **Subtract the gift.** The instrument permits it and there is no tax-exempt income: $90,000 - $10,000 = $80,000.\n4. **Subtract the exemption.** A complex trust gets $100: $80,000 - $100 = $79,900.\n5. **Add back the exemption.** $79,900 + $100 = $80,000.\n6. **Subtract the corpus gain.** $80,000 - $15,000 = **$65,000**.",
+      "text": "1. **Compute gross income.** $60,000 + $20,000 + $15,000 = $95,000.\n2. **Subtract the trustee fees.** $95,000 - $5,000 = $90,000. With no tax-exempt income, all of the fees are deductible.\n3. **Subtract the charitable deduction.** The instrument permits the gift, it is paid from the year's income, and there is no tax-exempt income to prorate, so all $10,000 is deductible: $90,000 - $10,000 = $80,000.\n4. **Subtract the exemption.** It is a complex trust, so $100: $80,000 - $100 = $79,900, taxable income before the distribution deduction.\n5. **Add back the exemption.** $79,900 + $100 = $80,000.\n6. **Subtract the capital gain allocated to corpus.** $80,000 - $15,000 = $65,000.\n\nDNI is $65,000.\n\nA charitable gift and a distribution to a beneficiary enter at different points. The gift reduces DNI itself. A distribution leaves DNI alone and is limited by it.",
       "followups": [
         "Does the gift alone make the trust complex?",
         "What if the gain were allocated to income?",
         "How much of a $70,000 distribution could the trust deduct?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00467.mcq-explain-choices": 2,
-    "MCQ-TCP-00467.mcq-concept": 3,
-    "MCQ-TCP-00467.mcq-steps": 3
+    "MCQ-TCP-00467.mcq-concept": 4,
+    "MCQ-TCP-00467.mcq-steps": 4
   }
 }

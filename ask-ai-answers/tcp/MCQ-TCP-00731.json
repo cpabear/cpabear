@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00731.mcq-steps.v2",
+      "id": "MCQ-TCP-00731.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Take basis from the tax ledger.** $120,000 cost - $96,000 of tax depreciation = $24,000. Set aside the $36,000 of book depreciation.\n2. **Compute the gain.** $90,000 - $24,000 = $66,000.\n3. **Find the recapture limit.** Section 1245 recaptures the lesser of the gain or the depreciation, §179 included: lesser of $66,000 or $96,000 = $66,000.\n4. **Split the gain.** $66,000 of §1245 ordinary income, and $66,000 - $66,000 = $0 of §1231 gain.\n\nAnswer: $66,000.\n\nA quick check for equipment: when the price is below the original cost, the whole gain is recapture. Here $90,000 is below the $120,000 cost.",
+      "text": "1. **Which depreciation.** Gain on a tax return comes from tax basis, so use the tax ledger's $96,000. The $36,000 on the books stays out.\n2. **Adjusted basis.** $120,000 - $96,000 = $24,000.\n3. **Gain.** $90,000 - $24,000 = $66,000.\n4. **Recapture.** Section 1245 takes back depreciation deductions, Section 179 expensing included, as ordinary income, but never more than the gain. The lesser of $66,000 and $96,000 is **$66,000**.\n5. **Check.** The machine sold for less than its $120,000 cost, so all of the gain comes from depreciation. Nothing is left over as §1231 gain.\n\nThe most common slip is the draft's own: it uses the book basis, $120,000 - $36,000 = $84,000, which gives a gain of only $6,000. Finding the right gain but limiting recapture to book depreciation gives $36,000. Recapturing all of the tax depreciation, without comparing it with the gain, gives $96,000.",
       "followups": [
         "How does depreciation the client missed affect the gain?",
         "What if the machine had been held one year or less?",
         "Where does Part III recapture end up on Form 4797?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00731.mcq-explain-choices": 2,
     "MCQ-TCP-00731.mcq-concept": 2,
-    "MCQ-TCP-00731.mcq-steps": 2
+    "MCQ-TCP-00731.mcq-steps": 3
   }
 }

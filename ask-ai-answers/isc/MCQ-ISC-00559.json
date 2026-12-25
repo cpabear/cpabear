@@ -3,33 +3,33 @@
   "hash": "4750072953cd",
   "answers": [
     {
-      "id": "MCQ-ISC-00559.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00559.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Disclosure and notification (P6). P6 covers disclosing personal information only as permitted and reporting breaches to affected people, and Polar did not tell its customers.\n\n**Notice (P1).** P1 is the privacy notice, which describes the entity's practices. Polar's is clear. A breach notification is something else.\n\n**Use, retention, and disposal (P4).** P4 covers using, keeping, and disposing of information properly. Nothing shows misuse or over-retention.\n\n**Disclosure and notification (P6).** This is the answer. Polar committed to tell customers within 30 days and told only its regulator, so the 8,000 customers never learned of the exposure.\n\n**Monitoring and enforcement (P8).** P8 covers monitoring compliance and handling inquiries and complaints, not sending breach notices.",
+      "text": "The answer is disclosure and notification (P6). P6 covers disclosing personal information to third parties only as permitted and reporting breaches to the people affected, and the customers are exactly the people Polar left out.\n\n**Notice (P1).** P1 covers the privacy notice, which tells people about the entity's privacy practices. The stem says Polar's notice clearly describes how it collects and uses personal information, so P1 is met. A breach notification is a different thing from a privacy notice, even though the words sound alike.\n\n**Use, retention, and disposal (P4).** P4 covers using personal information only for the stated purposes, keeping it only as long as needed, and disposing of it securely. Nothing in the facts shows misuse or over-retention; the records were exposed in an intrusion, and the failure came afterward.\n\n**Disclosure and notification (P6).** This is the answer. P6 includes notifying the people affected when their personal information is breached, as the entity has committed to do. Polar committed to tell customers within 30 days and told only its regulator, so the 8,000 customers never learned their records were exposed.\n\n**Monitoring and enforcement (P8).** P8 covers monitoring compliance with privacy commitments and handling privacy inquiries and complaints. The finding is about a notice to customers that was never sent, which falls under P6, not about how Polar monitors its program or answers complaints.\n\nNotifying the regulator on time is a partial distraction: it shows Polar acted, but the commitment in question was to the customers.",
       "followups": [
         "What else does P6 cover besides breach notices?",
         "Would a vague privacy notice fall under P1?",
         "Can encryption remove the duty to notify customers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00559.mcq-concept.v2",
+      "id": "MCQ-ISC-00559.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The privacy criteria follow personal information through its life. P1 covers notice, P5 access, P6 disclosure and breach notification, and P8 monitoring and complaints.\n\nP1's notice and P6's notification differ. The privacy notice is a standing statement of practices, given before anything goes wrong. A breach notification goes to affected people afterward.\n\nPolar met P1 but did not tell 8,000 customers about the breach as committed. Telling the regulator did not meet that commitment, so the finding falls under P6.\n\nSee [Privacy (P1-P8)](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#privacy-p1-p8).",
+      "text": "This question tests the privacy criteria, P1 through P8, and how to place a finding in the right group.\n\nThe privacy criteria follow personal information through its life, from telling people what will happen to it to answering their complaints:\n\n| Criteria | Topic | Focus |\n|---|---|---|\n| P1 | Notice | Telling people about the entity's privacy practices |\n| P2 | Choice and consent | Offering choices and obtaining consent where required |\n| P3 | Collection | Collecting only for the purposes identified |\n| P4 | Use, retention, and disposal | Using only for stated purposes, keeping only as long as needed, disposing securely |\n| P5 | Access | Letting people see and correct their information |\n| P6 | Disclosure and notification | Disclosing to third parties only as permitted, and reporting breaches to the people affected |\n| P7 | Quality | Keeping information accurate, complete, and relevant |\n| P8 | Monitoring and enforcement | Monitoring compliance and handling inquiries and complaints |\n\nTwo of these use similar words for different things. P1's notice is the privacy notice, a standing statement of practices that people see before anything goes wrong. P6's notification is the message sent to affected people after a breach.\n\nPolar's privacy notice is clear, so P1 is met. What Polar failed to do was tell 8,000 customers about the breach of their records, as it had committed to do within 30 days. Telling the regulator did not satisfy a commitment to the customers. The finding relates to disclosure and notification (P6). See [Privacy (P1-P8)](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#privacy-p1-p8).",
       "followups": [
         "Which criterion covers a customer asking to correct data?",
         "How would a missed notification deadline be classified?",
         "Which criteria make up the confidentiality category?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00559.mcq-explain-choices": 2,
-    "MCQ-ISC-00559.mcq-concept": 2,
+    "MCQ-ISC-00559.mcq-explain-choices": 3,
+    "MCQ-ISC-00559.mcq-concept": 3,
     "MCQ-ISC-00559.mcq-remember": 1
   }
 }

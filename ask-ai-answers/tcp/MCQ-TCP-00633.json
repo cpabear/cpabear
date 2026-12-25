@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00633.mcq-concept.v3",
+      "id": "MCQ-TCP-00633.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "In a liquidation, a partner's whole outside basis moves into what the partner receives, in a set order:\n\n1. **Cash** reduces outside basis first.\n2. **Unrealized receivables and inventory** take the partnership's basis, never more.\n3. **Other property** takes the rest, even if more than the partnership's basis.\n\nFor Pat, $100,000 less $20,000 of cash leaves $80,000. Inventory takes $15,000, so the land takes $65,000, more than its value. Pat has no loss. A loss arises only if the distribution holds nothing but cash, receivables, and inventory. See [Contributions, Distributions, and Sales](/tcp/entity-tax-planning/tax-planning-for-partnerships#contributions-distributions-and-sales).",
+      "text": "This question tests how outside basis is spread over the assets in a **liquidating distribution**.\n\nIn plain English, when a partner's whole interest is paid out, her outside basis does not disappear; it moves into what she receives. The rules fill the assets in a set order. Cash and the ordinary-income assets get fixed amounts, so they cannot be used to shift ordinary income into capital gain or loss. Other property is the flexible container that takes whatever is left, up or down.\n\nThe order:\n\n1. **Cash** reduces outside basis first.\n2. **Unrealized receivables and inventory** take the partnership's basis, never more.\n3. **Other property** takes the rest, even if that is more than the partnership's basis.\n\n| Pat's liquidation | Outside basis left | Basis taken |\n|---|---:|---:|\n| Before the distribution | $100,000 | |\n| Cash | 80,000 | $20,000 |\n| Inventory, at Kodiak's basis | 65,000 | 15,000 |\n| Land, the rest | 0 | 65,000 |\n\nPat's land takes $65,000, more than Kodiak's $30,000 basis and more than its $50,000 value. Because land and other property can absorb any amount, Pat recognizes no loss; she would have a loss only if the distribution held nothing but cash, receivables, and inventory. See [Contributions, Distributions, and Sales](/tcp/entity-tax-planning/tax-planning-for-partnerships#contributions-distributions-and-sales).",
       "followups": [
         "Why can't the inventory take more than Kodiak's basis?",
         "How would a nonliquidating distribution treat the land?",
         "Does the land keep Kodiak's holding period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00633.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00633.mcq-explain-choices": 2,
-    "MCQ-TCP-00633.mcq-concept": 3,
+    "MCQ-TCP-00633.mcq-concept": 4,
     "MCQ-TCP-00633.mcq-steps": 2
   }
 }

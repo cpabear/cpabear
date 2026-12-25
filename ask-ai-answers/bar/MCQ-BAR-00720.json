@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00720.mcq-concept.v2",
+      "id": "MCQ-BAR-00720.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A purchased option is recorded at its premium. Its fair value has two parts:\n\n- **Intrinsic value:** what it is worth if exercised now. For a put, the strike price minus the market price, never below zero.\n- **Time value:** the rest, which shrinks to zero by expiration.\n\nIf the option is not designated as a hedge, every change in fair value goes to earnings, time value included. Panda's $20,000 rise in intrinsic value is partly offset by a $6,000 fall in time value. See [Options: Intrinsic Value and Time Value](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#options-intrinsic-value-and-time-value).",
+      "text": "This question tests how a purchased option is measured, and what happens to its value when it is not designated as a hedge.\n\nA purchased option is recorded at the premium paid, its fair value that day. That fair value has two parts:\n\n- **Intrinsic value:** what the option would be worth if exercised now. For a put, the amount by which the strike price exceeds the underlying's price, never less than zero.\n- **Time value:** the rest. It reflects the chance that the option will gain intrinsic value before it expires, and it shrinks to zero by expiration.\n\nWhen Panda bought the put, corn sold at the $4.50 strike, so the option had no intrinsic value and the whole $12,000 was time value. At year-end, intrinsic value is ($4.50 - $4.30) × 100,000 = $20,000, and time value is $26,000 - $20,000 = $6,000:\n\n| | October 1 | December 31 | Change |\n|---|--:|--:|--:|\n| Intrinsic value | $0 | $20,000 | $20,000 |\n| Time value | 12,000 | 6,000 | (6,000) |\n| Fair value | $12,000 | $26,000 | $14,000 |\n\nAn option that is not designated as a hedge is carried at fair value, with every change in earnings, including the change in time value. So Panda reports a $14,000 gain:\n\n```journal\nDec 31, Year 1\nDr. Put Option[a] 14,000\nCr. Gain on Put Option[g] 14,000\n```\n\nSee [Options: Intrinsic Value and Time Value](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#options-intrinsic-value-and-time-value).",
       "followups": [
         "Why does time value shrink as expiration approaches?",
         "How is a call option's intrinsic value computed?",
         "What is the most Panda can lose on this put?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00720.mcq-steps.v2",
+      "id": "MCQ-BAR-00720.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Take the starting value.** The option was recorded at its premium of $12,000.\n2. **Take the year-end fair value,** $26,000.\n3. **Compute the gain.** With no hedge designation, the whole change goes to earnings: $26,000 - $12,000 = **$14,000**.",
+      "text": "1. **Record the starting value.** The option was recorded at the $12,000 premium.\n2. **Split the year-end fair value.** Intrinsic value: ($4.50 - $4.30) × 100,000 = $20,000. Time value: $26,000 - $20,000 = $6,000.\n3. **Find each part's change.** Intrinsic value: $0 to $20,000, up $20,000, since the option was at the money when bought. Time value: $12,000 to $6,000, down $6,000.\n4. **Combine, since the option is not a hedge.** Both changes go to earnings: $20,000 - $6,000 = $14,000.\n5. **Check with the fair values.** $26,000 - $12,000 = $14,000.\n\nThe answer is $14,000.\n\nOn the exam, an undesignated option needs only its two fair values: the gain is the change from the premium. The split into intrinsic and time value matters when the option is a hedge and its time value is excluded.",
       "followups": [
         "What would intrinsic value be if corn fell to $4.00?",
         "Where would the time value change go in a hedge?",
         "What entry records the option's purchase?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00720.mcq-explain-choices": 1,
-    "MCQ-BAR-00720.mcq-concept": 2,
-    "MCQ-BAR-00720.mcq-steps": 2
+    "MCQ-BAR-00720.mcq-concept": 3,
+    "MCQ-BAR-00720.mcq-steps": 3
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00818.mcq-concept.v2",
+      "id": "MCQ-REG-00818.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A partner's tax capital is equity measured in tax dollars. Market values and partnership debt play no part.\n\n| Item | Effect |\n|---|---|\n| Cash and adjusted basis of property contributed (less liabilities assumed) | Increase |\n| Share of income, including tax-exempt income | Increase |\n| Share of losses, deductions, and nondeductible expenses | Decrease |\n| Cash and the partnership's basis in property distributed | Decrease |\n\nSo the equipment counts at $20,000, not $32,000, and the rise in Jordan's liability share affects only outside basis. See [Partners' capital accounts](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#partners-capital-accounts).",
+      "text": "This question tests what goes into a partner's tax capital account, the figure reported in item L of the Schedule K-1.\n\nIn plain English, tax capital measures the partner's equity in tax dollars: what he put in, at its tax basis, plus his share of what the partnership earned, minus his share of what it spent or lost and what it paid out to him. Market values play no part, and neither does partnership debt.\n\n| Item | Effect on tax capital | Jordan |\n|---|---|---:|\n| Beginning capital | | $50,000 |\n| Cash and adjusted basis of property contributed (less liabilities assumed) | Increase | 20,000 |\n| Share of income, including tax-exempt income | Increase | 30,000 + 2,000 |\n| Share of losses, deductions, and nondeductible expenses | Decrease | (1,000) |\n| Cash and the partnership's basis in property distributed | Decrease | (25,000) |\n| Ending capital | | $76,000 |\n\nTwo items in the stem stay out. The equipment's $32,000 fair market value would matter in a book capital account but not on the tax basis. And the $15,000 rise in Jordan's share of liabilities belongs to outside basis only.\n\nThat second point is why a reviewer expects tax capital and outside basis to differ, for most partners by about the partner's share of liabilities. So item L should report $76,000. See [Partners' capital accounts](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#partners-capital-accounts).",
       "followups": [
         "Can a partner's tax capital account be negative?",
         "How does a property distribution reduce tax capital?",
         "What if Jordan's liability share had fallen instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00818.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00818.mcq-explain-choices": 1,
-    "MCQ-REG-00818.mcq-concept": 2,
+    "MCQ-REG-00818.mcq-concept": 3,
     "MCQ-REG-00818.mcq-steps": 1
   }
 }

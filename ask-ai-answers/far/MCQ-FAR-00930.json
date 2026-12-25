@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00930.mcq-concept.v2",
+      "id": "MCQ-FAR-00930.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The size and direction of a difference are clues:\n\n| The difference equals | It suggests |\n|---|---|\n| A single transaction | A posting made in one record and not the other |\n| Twice an item | An item added when it should have been subtracted, or the reverse |\n| An amount evenly divisible by 9 | A transposition |\n\nHere the control account is higher, so the ledger has too much debit or too little credit.\n\nA credit memo posted as a debit raises the ledger by $850 instead of lowering it by $850, a difference of $1,700. The fix is a $1,700 credit in the ledger.\n\nSee [Investigating an Unexplained Difference](/far/accounting-basics/reconciliations-and-rollforwards#investigating-an-unexplained-difference).",
+      "text": "When a reconciliation leaves a difference, the chapter treats it as work not yet done and offers clues to narrow the search. The size of the difference suggests what kind of error to look for:\n\n| The difference equals | It suggests |\n|---|---|\n| A single transaction | A posting made in one record and not the other |\n| Twice an item | An item added when it should have been subtracted, or the reverse |\n| An amount evenly divisible by 9 | A transposition |\n\nThen the direction narrows it further. Here the control account exceeds the subledger, so the ledger has too much debit or too little credit.\n\nTesting each choice:\n\n- A $1,700 credit memo only in the ledger would make the ledger lower. Wrong direction.\n- An $850 invoice entered twice in the subledger makes the subledger higher, by $850. Wrong direction and wrong size.\n- An $850 payment only in the ledger makes the ledger lower, by $850. Wrong direction and wrong size.\n- An $850 credit memo posted as a debit raises the ledger by $850 instead of lowering it by $850. That is $1,700, twice the item, with the ledger higher.\n\nSo the answer is the credit memo posted as a debit. The fix is in the ledger, which is the record that is wrong: credit receivables $1,700, reversing the $850 debit and recording the $850 credit the memo called for. See [Investigating an Unexplained Difference](/far/accounting-basics/reconciliations-and-rollforwards#investigating-an-unexplained-difference).",
       "followups": [
         "Where should I look first for an unexplained difference?",
         "Why are manual entries to the control account suspect?",
         "What if the difference had grown every month?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00930.mcq-explain-choices": 1,
-    "MCQ-FAR-00930.mcq-concept": 2,
+    "MCQ-FAR-00930.mcq-concept": 3,
     "MCQ-FAR-00930.mcq-remember": 1
   }
 }

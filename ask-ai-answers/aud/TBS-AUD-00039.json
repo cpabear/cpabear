@@ -3,45 +3,45 @@
   "hash": "6fe276b7b04e",
   "answers": [
     {
-      "id": "TBS-AUD-00039.tbs-concept.v1",
+      "id": "TBS-AUD-00039.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The right opinion depends on two questions: what is the problem, and how far does it spread?\n\n- **Misstatement.** Material but not pervasive means a qualified opinion. Pervasive means adverse.\n- **Missing evidence.** Material but not pervasive possible effects mean a qualified opinion. Pervasive ones mean a disclaimer.\n- **No modification.** Adequately disclosed going concern doubt and immaterial misstatements leave the opinion unmodified.\n- **Piecemeal opinions.** An adverse opinion may not come with an unmodified opinion on one account in the same report.\n\nClassify each client's matter first, then judge its spread. See [Modified Opinions](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#modified-opinions).",
+      "text": "Two questions decide the opinion. What is wrong: the statements themselves, or the auditor's evidence about them? And how far does it reach?\n\n- **Misstatement or missing evidence.** If the auditor knows that an amount departs from GAAP, the statements are misstated. If the auditor cannot find out, the evidence is limited. The two lead to different opinions, because a report must not claim to know more than the auditor does.\n- **Material or pervasive.** An effect confined to a few accounts calls for a qualified opinion, which says the statements are fair except for one matter. A pervasive effect spreads through the statements, or covers a substantial part of them, and then \"except for\" no longer works. A pervasive misstatement leads to an adverse opinion, and pervasive missing evidence leads to a disclaimer.\n- **Immaterial amounts.** An opinion speaks of material respects, so small uncorrected errors with no special significance leave it alone.\n- **Going concern.** Doubt about the future is not a misstatement. What the auditor judges is whether the notes tell readers about it.\n- **Representations.** Some evidence has no substitute. When management will not accept responsibility for the statements, that puts everything else it said in question, not only one account.\n- **One statement at a time.** A problem can touch some statements and not others, so ask where the amount in doubt ends up.\n- **No piecemeal opinions.** A report must not undo its own conclusion by reassuring readers about one account.\n\nFor each client, name the problem first, and then use the team's own words about how far it reaches. See [Modified Opinions](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#modified-opinions).",
       "followups": [
-        "What makes an effect pervasive?",
-        "How does a disclaimer differ from an adverse opinion?",
-        "Can different statements get different opinions?"
+        "What if management limits the scope before the audit starts?",
+        "Does pending litigation lead to a modified opinion?",
+        "Are key audit matters reported with a disclaimer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00039.tbs-steps.v2",
+      "id": "TBS-AUD-00039.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Alder Ridge (B2).** Refusing the write-down leaves a material misstatement confined to inventory. Give a qualified opinion for misstatement.\n2. **Brookvale (B3).** No alternative procedure exists, and the possible effects are material but not pervasive. Give a qualified opinion for inability to obtain evidence.\n3. **Cinder Lane (B4).** Failing to consolidate the controlled subsidiary is a material and pervasive GAAP departure, so the opinion is adverse.\n4. **Dunmore (B5; B2 of the second table).** Missing records have pervasive possible effects: disclaim. Use the \"Disclaimer of Opinion\" heading with \"We were engaged to audit.\"\n5. **Elmswood and Hollis (B6, B9).** Both get unmodified opinions. Elmswood adequately discloses its going concern doubt, and Hollis's $38,000 is below the $150,000 materiality.\n6. **Fairhaven (B7).** Management refuses the representations about its own responsibilities, which calls for a disclaimer of opinion.\n7. **Glenrock (B8).** Opening inventory affects Year 2 results and cash flows, not the closing balance sheet. Give an unmodified opinion on the balance sheet and a qualified one on the other statements.\n8. **Cash request (B3 of the second table).** The Email from the Cinder Lane Engagement Partner asks for a cash sentence. Decline, because it would be a piecemeal opinion beside an adverse one.",
+      "text": "1. **Alder Ridge (first table, B2).** The team has fully supported the $310,000 write-down, so its absence is a known misstatement, above materiality of $120,000. It is confined to inventory and cost of sales. Choose **Qualified opinion, because of a material misstatement**.\n2. **Brookvale (B3).** Nobody knows whether the $2,100,000 of inventory is right, because the count was missed and no alternative procedure works. The possible effects are not pervasive. Choose **Qualified opinion, because of an inability to obtain sufficient appropriate evidence**.\n3. **Cinder Lane (B4).** Leaving out a controlled subsidiary with about 60% of the group's assets changes most captions. That is a pervasive misstatement: **Adverse opinion**. A disclaimer would be wrong, because the team knows what the problem is.\n4. **Dunmore (B5).** Eight months of records are gone, and no other evidence exists. The possible effects are pervasive: **Disclaimer of opinion**. It does not matter that an attack, not management, caused the loss.\n5. **Elmswood (B6).** Substantial doubt remains, but Note 2 discloses it adequately, so nothing is misstated: **Unmodified opinion**. The report adds a separate going concern section, which does not modify the opinion.\n6. **Fairhaven (B7).** The refused representations are the ones the whole audit rests on. The firm must disclaim or withdraw, and it will issue a report: **Disclaimer of opinion**. A qualified opinion would treat the refusal as one isolated gap.\n7. **Glenrock (B8).** Opening inventory becomes part of Year 2 cost of sales, so an error in it would carry into income and cash flows. Every balance at the end of Year 2 is supported. Choose **Unmodified opinion on the balance sheet; qualified opinion on the statements of income, changes in stockholders' equity and cash flows**.\n8. **Hollis (B9).** Misstatements of $38,000 are well under materiality of $150,000, and no qualitative factor changes that: **Unmodified opinion**.\n9. **Dunmore's opening words (second table, B2).** Choose **Under the heading \"Disclaimer of Opinion\": \"We were engaged to audit the financial statements of Dunmore Textiles Inc., which comprise ...\"** The firm could not complete an audit that supports an opinion, so \"We have audited\" would be untrue, even with the eight months carved out.\n10. **Cinder Lane's request (second table, B3).** The email asks for a sentence saying that cash is fairly presented. Choose **Decline: a report that expresses an adverse opinion on the financial statements may not also express an unmodified opinion on cash**. That would be a piecemeal opinion, and the bank might rely on it instead of the adverse opinion. Moving it to an other-matter paragraph changes nothing.",
       "followups": [
-        "Why does a disclaimer change the opening wording?",
-        "Why is Glenrock's balance sheet unmodified?",
-        "Why would a cash sentence mislead the bank?"
+        "What would Alder Ridge's basis section have to say?",
+        "Must the board be told before a modified report is issued?",
+        "What if Elmswood's note had left out the doubt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00039.tbs-exhibits.v1",
+      "id": "TBS-AUD-00039.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Engagement Summaries.** Read each client alone. Decide whether the problem is a known misstatement or missing evidence, then use the team's view or the facts to judge how widely it spreads. For Elmswood, check the disclosure; for Fairhaven, which representations are refused; for Hollis, the amounts and qualitative factors. For Glenrock, ask which statements the missing count touches.\n\n**Email from the Cinder Lane Engagement Partner.** This is for the question about the bank's request. Compare what the bank wants added with the opinion you chose for Cinder Lane. The confirmation of accounts and the covenant are background.",
+      "text": "**Engagement Summaries.** Each summary decides one row of the first table. Judge it alone, because the task says to consider only the matter described.\n\n- **The opening paragraph.** Unless a summary says otherwise, the evidence is sufficient and the statements are free of material misstatement. Whatever a summary does say is the whole problem.\n- **Alder Ridge and Brookvale.** Both involve inventory. Ask what the team knows about the amount in each case.\n- **Cinder Lane and Dunmore.** Read the team's words about how far the effects reach, and then ask whether the trouble lies in the accounting or in the evidence. Dunmore also decides the question about how the report begins.\n- **Elmswood.** Look at what Note 2 discloses, not only at how serious the doubt is.\n- **Fairhaven.** Notice which representations are refused. Weigh what an audit is worth without them.\n- **Glenrock.** The missing count was at the start of the year. Follow opening inventory through the accounts and see which Year 2 statements it reaches.\n- **Hollis.** Compare the total with materiality, and check the sentence about qualitative factors.\n- **Total assets at Alder Ridge and Brookvale.** They give a sense of scale, but the team has already reached its conclusions, so no percentage is needed.\n\n**Email from the Cinder Lane Engagement Partner.** This is for the last question. Start with the opinion you chose for Cinder Lane, and ask what a reader would make of the new sentence beside it.\n\n- **What was confirmed.** The evidence about cash is good. Decide whether that is really the issue.\n- **Who is asking.** The bank's covenant explains the request and changes no answer.",
       "followups": [
-        "What decides between a qualified and adverse opinion?",
-        "What is a piecemeal opinion?",
-        "How does a scope limitation differ from a misstatement?"
+        "What does an unmodified opinion actually promise?",
+        "What does \"except for\" mean in a qualified opinion?",
+        "When can an effect in one area still be pervasive?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00039.tbs-concept": 1,
-    "TBS-AUD-00039.tbs-steps": 2,
-    "TBS-AUD-00039.tbs-exhibits": 1
+    "TBS-AUD-00039.tbs-concept": 2,
+    "TBS-AUD-00039.tbs-steps": 3,
+    "TBS-AUD-00039.tbs-exhibits": 2
   }
 }

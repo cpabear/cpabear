@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00114.mcq-concept.v2",
+      "id": "MCQ-TCP-00114.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A health FSA lets an employee set aside pay, free of income tax and FICA, for medical costs. Money not spent on eligible costs for the plan year is generally forfeited.\n\nA plan may soften this in one of two ways, not both:\n\n| Plan feature | How it works |\n|---|---|\n| Grace period | Up to two and a half months after the plan year to incur expenses against the old balance |\n| Carryover | Up to a set amount of unused balance ($680 from 2026) rolls into the next plan year |\n| Neither | Every unused dollar is forfeited |\n\nNoel's plan uses the carryover, so only the unused balance above $680 is lost. See [Retirement and Health Accounts](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#retirement-and-health-accounts).",
+      "text": "This question tests the use-it-or-lose-it rule for a health FSA and its two exceptions.\n\nThe idea: a health FSA lets an employee set aside pay, free of income tax and FICA, to cover medical costs. In return, money elected for a plan year and not spent on eligible costs is generally forfeited. A plan can soften that in one of two ways:\n\n| Plan feature | How it works |\n|---|---|\n| Grace period | Up to two and a half months after the plan year to incur expenses against the old balance |\n| Carryover | Up to a set amount of unused balance ($680 from 2026) rolls into the next plan year |\n| Neither | Every unused dollar is forfeited |\n\nNoel's plan has no grace period and the largest carryover allowed for 2026, $680. Noel elected $3,000 and was reimbursed for $2,100, leaving $900. The first $680 carries over to pay for 2027 expenses; the $220 above the cap is forfeited.\n\nThat is why the chapter says to check the balance in December, while there is still time to spend it on eligible costs. Noel's $220 also shows the cost of overestimating an election: each dollar used saves income tax and FICA, but a dollar forfeited is lost in full. See [Retirement and Health Accounts](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#retirement-and-health-accounts).",
       "followups": [
         "How should Noel size the 2027 election?",
         "What if Noel had spent only $2,500?",
         "How much tax does each FSA dollar used save?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00114.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00114.mcq-explain-choices": 1,
-    "MCQ-TCP-00114.mcq-concept": 2,
+    "MCQ-TCP-00114.mcq-concept": 3,
     "MCQ-TCP-00114.mcq-steps": 1
   }
 }

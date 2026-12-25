@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00625.mcq-concept.v2",
+      "id": "MCQ-REG-00625.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A state tax refund is income only if deducting the tax saved federal tax. With the standard deduction, none is taxable. With itemizing, only the part that reduced tax counts, here the lesser of the refund or the itemized deductions above the standard deduction.\n\nIvy itemized $17,000 against a $15,750 standard deduction, so only $17,000 - $15,750 = $1,250 of the $1,800 refund helped her. Unemployment compensation is fully taxable. See [Unemployment and Tax Refunds on Form 1099-G](/reg/taxation-of-individuals/how-to-review-form-1040#unemployment-and-tax-refunds-on-form-1099-g).",
+      "text": "This question tests the tax benefit rule for a refund of state income tax, the box 2 amount on Form 1099-G.\n\nIn plain English: a refund is income only if deducting the tax in the earlier year actually saved federal tax. If it did not, the refund just returns money that never helped the return, and there is nothing to take back.\n\n| Prior-year return | Taxable part of the refund |\n|---|---|\n| Standard deduction | None |\n| Itemized deductions | Only the part that reduced tax: here, the lesser of the refund or the excess of itemized deductions over the standard deduction |\n\nIvy itemized $17,000 when her standard deduction was $15,750. Itemizing lowered her taxable income by $17,000 - $15,750 = $1,250 compared with the standard deduction, so that is the most of the refund that can have produced a benefit. The refund was $1,800, so the taxable part is the lesser, $1,250. The other $550 is excluded, because without that much of the deduction she would simply have taken the standard deduction.\n\nUnemployment compensation in box 1 is fully taxable, so gross income from the form is $4,000 + $1,250 = $5,250. Her $9,000 of taxes was far below the SALT cap, so the cap plays no part. See [Unemployment and Tax Refunds on Form 1099-G](/reg/taxation-of-individuals/how-to-review-form-1040#unemployment-and-tax-refunds-on-form-1099-g).",
       "followups": [
         "What if Ivy's standard deduction had been $16,500?",
         "What happens to the $550 that is excluded?",
         "Why does a reviewer need Ivy's 2025 return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00625.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00625.mcq-explain-choices": 1,
-    "MCQ-REG-00625.mcq-concept": 2,
+    "MCQ-REG-00625.mcq-concept": 3,
     "MCQ-REG-00625.mcq-steps": 1
   }
 }

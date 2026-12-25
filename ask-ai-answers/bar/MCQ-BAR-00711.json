@@ -3,33 +3,33 @@
   "hash": "279e5ed784f8",
   "answers": [
     {
-      "id": "MCQ-BAR-00711.mcq-explain-choices.v3",
+      "id": "MCQ-BAR-00711.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A group of probable fuel purchases that share a similar risk exposure.\" It is the only relationship that meets every requirement.\n\n**A forecasted fuel purchase that is reasonably possible but not probable.** A forecasted transaction must be probable to be a hedged item.\n\n**A group of probable fuel purchases that share a similar risk exposure.** This is the answer. ASU 2025-09 lets grouped forecasted transactions share a similar risk, not the same one.\n\n**A probable fuel purchase hedged with a swap expected to offset about 60%.** That is not highly effective, which means an offset of about 80% to 125%.\n\n**A probable fuel purchase hedged with a fixed-rate note payable.** A hedging instrument must generally be a derivative. Only some foreign currency hedges may use other instruments.",
+      "text": "The answer is \"A group of probable fuel purchases that share a similar risk exposure.\" It is the only relationship that meets every requirement: documentation at inception, an eligible hedged item, an eligible hedging instrument, and an expectation of high effectiveness.\n\n**A forecasted fuel purchase that is reasonably possible but not probable.** This fails the hedged item test. A forecasted transaction can be the hedged item in a cash flow hedge only if it is probable and specifically identified. \"Reasonably possible\" is a lower likelihood, so the purchase is not an eligible hedged item, however good the swap is.\n\n**A group of probable fuel purchases that share a similar risk exposure.** This is the answer. ASU 2025-09 lets a group of forecasted transactions be hedged together if they share a similar risk exposure, rather than the same one, as long as each is probable and specifically identified. Bear documented the hedge at inception and uses a fuel swap expected to be highly effective, so every requirement is met.\n\n**A probable fuel purchase hedged with a swap expected to offset about 60%.** The hedged item and the instrument are fine, but the hedge must be expected to be highly effective, which in practice means offsetting about 80% to 125% of the changes in the hedged cash flows. An expected offset of 60% falls well short, so the relationship does not qualify.\n\n**A probable fuel purchase hedged with a fixed-rate note payable.** This fails the instrument test. The hedging instrument must generally be a derivative. Only a few foreign currency hedges may use nonderivative instruments, and a fixed-rate note does nothing to offset changes in fuel prices in any case.\n\nBecause Bear is a public business entity, it gets no relief on timing: it must document each hedge at inception, which the stem says it does.",
       "followups": [
         "What happens to the swap's gains if hedge accounting fails?",
         "How often must Bear reassess the hedge's effectiveness?",
         "What if a probable purchase later becomes only reasonably possible?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00711.mcq-concept.v3",
+      "id": "MCQ-BAR-00711.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Hedge accounting is optional, and every requirement must be met:\n\n| Requirement | What it means |\n|---|---|\n| Documentation at inception | Instrument, hedged item, risk, strategy, and effectiveness method |\n| Eligible hedged item | A forecasted transaction must be probable and specifically identified |\n| Eligible instrument | Generally a derivative; a few foreign currency hedges may use nonderivatives |\n| Highly effective | Expected to offset about 80% to 125% |\n\nASU 2025-09 lets forecasted transactions be hedged as a group if they share a similar risk exposure, not necessarily the same one. See [Qualifying for Hedge Accounting](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#qualifying-for-hedge-accounting).",
+      "text": "This question tests the four requirements for hedge accounting, and one recent change to them.\n\nThe idea: hedge accounting is a privilege. It lets an entity match the timing of a derivative's gains and losses with the item it hedges, instead of running the derivative's fair value changes through earnings on their own. Because it changes the timing of earnings, it is elective and must be earned, and every requirement must be met:\n\n| Requirement | What it involves |\n|---|---|\n| Documentation at inception | The instrument, the hedged item, the risk, the strategy, and how effectiveness will be assessed |\n| Eligible hedged item | For a cash flow hedge, a forecasted transaction must be probable and specifically identified |\n| Eligible hedging instrument | Generally a derivative; a few foreign currency hedges may use nonderivatives |\n| Highly effective | Expected to offset about 80% to 125% of the hedged changes |\n\nApplied to Bear's four relationships:\n\n| Relationship | Fails |\n|---|---|\n| Reasonably possible purchase | Eligible hedged item (not probable) |\n| Group of probable purchases, similar risk | Nothing: it qualifies |\n| Swap offsetting about 60% | Highly effective |\n| Fixed-rate note payable | Eligible hedging instrument |\n\nThe change: ASU 2025-09 makes targeted improvements to hedge accounting. One of them lets a group of forecasted transactions be hedged together when they share a similar risk exposure, rather than requiring the same exposure. Bear's group of probable fuel purchases fits that rule, so it is the relationship that qualifies. See [Qualifying for Hedge Accounting](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#qualifying-for-hedge-accounting).",
       "followups": [
         "What else did ASU 2025-09 change?",
         "When may a private company document a hedge late?",
         "How is a cash flow hedge different from a fair value hedge?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00711.mcq-explain-choices": 3,
-    "MCQ-BAR-00711.mcq-concept": 3,
+    "MCQ-BAR-00711.mcq-explain-choices": 4,
+    "MCQ-BAR-00711.mcq-concept": 4,
     "MCQ-BAR-00711.mcq-remember": 2
   }
 }

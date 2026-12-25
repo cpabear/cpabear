@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00334.mcq-concept.v2",
+      "id": "MCQ-BAR-00334.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "After assessing a risk, management picks a response that keeps the remaining (residual) risk within its appetite:\n\n| Response | What the entity does |\n|---|---|\n| Accept | Takes no action, because the risk is within appetite |\n| Avoid | Exits the activity that creates the risk |\n| Pursue | Accepts more risk to achieve better performance |\n| Reduce | Acts to lower the likelihood or impact |\n| Share | Transfers part of the risk to another party |\n\nSharing usually means insurance, hedging, or outsourcing. The other party takes on the risk for a premium or fee. In a forward, the price is the gain given up if the rate moves in your favor. See [Risk Responses](/bar/business-analysis-prospective/risk-management#risk-responses).",
+      "text": "This question tests COSO's five risk responses, and in particular where hedging fits among them.\n\nOnce a risk is assessed, management chooses a response that brings the residual risk within its appetite:\n\n| Response | What the entity does |\n|---|---|\n| Accept | Takes no action, because the risk is within appetite |\n| Avoid | Exits the activity that creates the risk |\n| Pursue | Accepts more risk to achieve better performance |\n| Reduce | Acts to lower the likelihood or impact |\n| Share | Transfers part of the risk to another party |\n\nSharing usually means insurance, hedging, or outsourcing. The risk does not vanish: a counterparty bears it in exchange for a premium or fee, or, in a forward contract, the gain the entity gives up if the rate moves in its favor.\n\nKodiak owes 5,000,000 Canadian dollars in six months. If the Canadian dollar rises, the order costs more in U.S. dollars, beyond the CFO's tolerance. Kodiak keeps the purchase, so it has not avoided the risk, and it has acted, so it has not accepted it. The forward contract fixes the rate by having the bank take the other side of the exchange, which transfers the currency risk to the bank. That is sharing. See [Risk Responses](/bar/business-analysis-prospective/risk-management#risk-responses).",
       "followups": [
         "When would COSO's pursue response fit?",
         "What does Kodiak give up by using a forward?",
         "How would a currency option differ from the forward?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00334.mcq-explain-choices": 1,
-    "MCQ-BAR-00334.mcq-concept": 2,
+    "MCQ-BAR-00334.mcq-concept": 3,
     "MCQ-BAR-00334.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00730.mcq-concept.v2",
+      "id": "MCQ-FAR-00730.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A ticket to a fundraising event is partly a purchase and partly a gift.\n\n| Component | Measured at | Reported as |\n|---|---|---|\n| What the donor receives | Fair value of the benefit | Exchange (special event) revenue |\n| Payment above that | Price minus fair value | Contribution revenue |\n| Cost of providing the benefit | The NFP's cost | Expense: costs of direct benefits to donors |\n\nThe split uses the value to the donor, never the NFP's cost. A $90 concert is $90 of value, whatever it cost Bruin to put on.\n\nSee [Fundraising Events](/far/specialized-reporting/not-for-profit-accounting#fundraising-events).",
+      "text": "This question tests how an NFP splits a payment for a fundraising event. A donor who buys a gala or concert ticket is doing two things at once: buying an evening out and making a gift.\n\n| Component | Measured at | Reported as |\n|---|---|---|\n| What the donor receives | Fair value of the benefit | Exchange (special event) revenue |\n| Payment above that | Price minus fair value | Contribution revenue |\n| Cost of providing the benefit | The NFP's cost | Expense: costs of direct benefits to donors |\n\nThe split uses fair value, the value to the donor, never the NFP's cost. A concert and reception worth $90 is $90 of value received whether it cost Bruin $60 or $120 to put on.\n\nFor Bruin's concert, $90 of each ticket is special event revenue and $250 - $90 = $160 is a contribution. For 400 tickets:\n\n- Special event revenue: 400 × $90 = $36,000\n- Contribution revenue: 400 × $160 = $64,000\n- Costs of direct benefits to donors: 400 × $60 = $24,000\n\nThe cost is an expense of its own, neither fundraising nor a reduction of revenue: it is the cost of what the donors bought. The costs of promoting the event, such as invitations, would be fundraising expense. See [Fundraising Events](/far/specialized-reporting/not-for-profit-accounting#fundraising-events).",
       "followups": [
         "Why does fair value, not cost, set the split?",
         "Is special event revenue without donor restrictions?",
         "Can the concert cost be netted against the ticket revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00730.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00730.mcq-explain-choices": 1,
-    "MCQ-FAR-00730.mcq-concept": 2,
+    "MCQ-FAR-00730.mcq-concept": 3,
     "MCQ-FAR-00730.mcq-steps": 1
   }
 }

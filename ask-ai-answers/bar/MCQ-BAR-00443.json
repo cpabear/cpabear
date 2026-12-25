@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00443.mcq-concept.v2",
+      "id": "MCQ-BAR-00443.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Take it in two steps.\n\n**Supply:** a higher input cost decreases supply. With demand unchanged, equilibrium price rises and quantity falls.\n\n**Revenue** (price × quantity) then depends on elasticity:\n\n| Demand | Absolute value of PED | When price rises, total revenue |\n|---|---|---|\n| Elastic | Greater than 1 | Decreases |\n| Inelastic | Less than 1 | Increases |\n| Unit elastic | Equal to 1 | Unchanged |\n\nNotebook demand is inelastic, so revenue rises. That is also why makers can pass much of the cost on to customers. See [Price Elasticity of Demand](/bar/business-analysis-prospective/economic-and-market-influences#price-elasticity-of-demand).",
+      "text": "This question combines two ideas from the chapter: how a cost increase shifts supply, and how elasticity decides what happens to total revenue.\n\n**Step 1: the supply shift.** Input costs are one of the things that shift supply. When paper gets more expensive, every notebook maker is willing to supply fewer notebooks at every price, so supply decreases. With demand unchanged, the equilibrium price rises and the equilibrium quantity falls. The chapter uses this very example: a rise in the cost of paper raises the market price of notebooks and lowers the quantity sold.\n\n**Step 2: elasticity and revenue.** Total revenue is price × quantity, and the two have moved in opposite directions, so the result depends on which moved more. Price elasticity of demand answers that:\n\n| Demand | Absolute value of PED | When price rises, total revenue |\n|---|---|---|\n| Elastic | Greater than 1 | Decreases |\n| Inelastic | Less than 1 | Increases |\n| Unit elastic | Equal to 1 | Unchanged |\n\nWith inelastic demand, quantity falls by a smaller percentage than price rises. For example, if price rises 10% and quantity falls 5%, revenue becomes 1.10 × 0.95 = 1.045 times what it was, 4.5% higher. So the equilibrium price rises and total revenue rises, which is why the answer is rises; rises. How much of a cost increase a maker can pass on depends on how sensitive its customers are to price. See [Price Elasticity of Demand](/bar/business-analysis-prospective/economic-and-market-influences#price-elasticity-of-demand).",
       "followups": [
         "Which companies face inelastic demand, according to the chapter?",
         "What would an increase in demand do to revenue?",
         "How is the midpoint method used to measure elasticity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00443.mcq-explain-choices": 1,
-    "MCQ-BAR-00443.mcq-concept": 2,
+    "MCQ-BAR-00443.mcq-concept": 3,
     "MCQ-BAR-00443.mcq-remember": 1
   }
 }

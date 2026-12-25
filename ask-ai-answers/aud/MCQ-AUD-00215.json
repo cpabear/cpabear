@@ -3,33 +3,33 @@
   "hash": "c4b85960cd87",
   "answers": [
     {
-      "id": "MCQ-AUD-00215.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00215.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Section 402, on loans to executives. It generally bars an issuer from making personal loans to directors and executive officers.\n\n**Section 302, on officers' certifications.** This covers what the CFO signs, not what the CFO borrows.\n\n**Section 402, on loans to executives.** This is the answer. Consumer credit exceptions for loans made to the public on the same terms do not apply, since Kodiak is not a lender. A market rate and board approval do not help.\n\n**Section 404, on internal control reports.** This covers management's report and the auditor's attestation on internal control.\n\n**Section 406, on codes of ethics.** This only requires disclosure about a code of ethics. It bans no loans.",
+      "text": "The answer is Section 402, on loans to executives. Section 402 of the Sarbanes-Oxley Act generally prohibits an issuer from making personal loans to its directors and executive officers, and a loan from Kodiak to its CFO to buy a house is exactly that.\n\n**Section 302, on officers' certifications.** Section 302 requires the CEO and CFO to certify each annual and quarterly report. The CFO is involved here, which makes the choice tempting, but the section is about what he signs, not what he borrows.\n\n**Section 402, on loans to executives.** This is the answer. The loan is personal (to help buy a house), it goes to an executive officer, and Kodiak is an issuer. Section 402's narrow exceptions, such as consumer credit an issuer extends in the ordinary course of its business on the terms it offers the public, do not apply, because Kodiak is not a bank or other lender.\n\n**Section 404, on internal control reports.** Section 404 requires management's report on internal control over financial reporting and, for larger public companies, the auditor's attestation. It does not address loans.\n\n**Section 406, on codes of ethics.** Section 406 requires disclosure of whether the company has a code of ethics for its senior financial officers, and if not, why not. A loan to an officer might raise ethical questions, but Section 406 is a disclosure rule; it does not itself prohibit loans.\n\nTwo facts are there to distract. The market rate of interest does not make the loan acceptable, because Section 402 is a prohibition, not a rule about fair terms. And the board's approval does not help either: the prohibition applies whoever approves the loan.",
       "followups": [
         "Is a loan to an officer a related party matter?",
         "Would a loan to a director be treated the same way?",
         "What do the CEO and CFO certify under Section 302?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00215.mcq-concept.v2",
+      "id": "MCQ-AUD-00215.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "| Section | What it does | Kind of rule |\n|---|---|---|\n| 301 | Audit committee of independent directors appoints, compensates, and oversees the auditor | Requirement |\n| 302 | CEO and CFO certify each annual and quarterly report | Requirement |\n| 402 | Personal loans to directors and executive officers are generally prohibited | Prohibition |\n| 404 | Management reports on internal control; for larger public companies, the auditor attests | Requirement |\n| 406 | Disclose whether there is a code of ethics for senior financial officers, and if not, why not | Disclosure |\n| 407 | Disclose whether the audit committee has a financial expert, and if not, why not | Disclosure |\n\nSection 402 has narrow exceptions, such as consumer credit an issuer gives in its ordinary business on public terms. Kodiak has no such exception, whatever the rate or approval. See [Corporate Governance Under the Sarbanes-Oxley Act](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#corporate-governance-under-the-sarbanes-oxley-act).",
+      "text": "This question tests Section 402 of the Sarbanes-Oxley Act and how it fits among the Act's governance provisions. For issuers, part of the auditor's understanding of the entity is how the company meets those provisions.\n\n| Section | What it does | Kind of rule |\n|---|---|---|\n| 301 | Audit committee of independent directors appoints, compensates, and oversees the auditor | Requirement |\n| 302 | CEO and CFO certify each annual and quarterly report | Requirement |\n| 402 | Personal loans to directors and executive officers are generally prohibited | Prohibition |\n| 404 | Management reports on internal control; for larger public companies, the auditor attests | Requirement |\n| 406 | Disclose whether there is a code of ethics for senior financial officers, and if not, why not | Disclosure |\n| 407 | Disclose whether the audit committee has a financial expert, and if not, why not | Disclosure |\n\nSection 402 is a flat prohibition with narrow exceptions, such as consumer credit that an issuer extends in the ordinary course of its business on the terms it offers the public. A lender that makes ordinary consumer loans to the public can make the same kind of loan to an officer on the same terms. A company that is not in the lending business has no such exception to use.\n\nKodiak is an issuer, not a bank or other lender, and it made a personal loan to its CFO to buy a house. The market rate of interest and the board's approval do not matter, because the prohibition does not turn on the terms or on who approved it. The loan most directly violates Section 402. See [Corporate Governance Under the Sarbanes-Oxley Act](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#corporate-governance-under-the-sarbanes-oxley-act).",
       "followups": [
         "Does Section 402 apply to nonissuers?",
         "Who must disclose a missing code of ethics?",
         "What does Section 404(a) require of management?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00215.mcq-explain-choices": 2,
-    "MCQ-AUD-00215.mcq-concept": 2,
+    "MCQ-AUD-00215.mcq-explain-choices": 3,
+    "MCQ-AUD-00215.mcq-concept": 3,
     "MCQ-AUD-00215.mcq-remember": 1
   }
 }

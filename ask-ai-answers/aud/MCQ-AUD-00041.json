@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00041.mcq-concept.v2",
+      "id": "MCQ-AUD-00041.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Skepticism raises questions, and judgment decides what to do about them. Skepticism is a questioning mind, alertness to possible misstatement, and critical assessment of evidence. Judgment applies training, knowledge, and experience, within the standards, to choose a course of action.\n\nThey work in a cycle:\n\n1. **Skepticism** spots the issue, such as deferred revenue rising while sales are flat.\n2. **Judgment** designs the response.\n3. **Skepticism** evaluates the results.\n4. **Judgment** forms the conclusion.\n\nSampling contracts and asking box office staff is step 2. See [How Skepticism and Judgment Work Together](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#how-skepticism-and-judgment-work-together).",
+      "text": "This question tests how professional skepticism and professional judgment divide the work on an engagement.\n\nIn plain English: skepticism raises questions, and judgment decides what to do about them. Skepticism is the mindset (a questioning mind, alertness to possible misstatement, and a critical assessment of evidence). Judgment is the application of training, knowledge, and experience, within the standards, to make informed decisions about the appropriate course of action.\n\nThe chapter describes them working in a cycle, using this very example of Honey Entertainment's deferred revenue:\n\n1. **Skepticism identifies the issue.** A questioning mind notices the unexpected jump.\n2. **Judgment designs the response.** The auditor decides how to investigate: examine contracts, test a sample of transactions, or inquire of people outside accounting.\n3. **Skepticism evaluates the results.** The auditor critically assesses whether the evidence is sufficient and whether management's explanations hold up.\n4. **Judgment forms the conclusion.** The auditor decides whether a misstatement exists and, if so, whether it is material.\n\nMatching the choices to the cycle: noticing the increase is step 1, questioning whether the explanation agrees with the contracts and doubting an altered contract are step 3, and choosing to sample contracts and inquire of box office staff is step 2. That design step is the one that is primarily professional judgment. See [How Skepticism and Judgment Work Together](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#how-skepticism-and-judgment-work-together).",
       "followups": [
         "Is deciding whether a misstatement is material judgment too?",
         "Is setting materiality also a matter of judgment?",
         "How do the definitions of skepticism and judgment differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00041.mcq-explain-choices": 1,
-    "MCQ-AUD-00041.mcq-concept": 2,
+    "MCQ-AUD-00041.mcq-concept": 3,
     "MCQ-AUD-00041.mcq-remember": 1
   }
 }

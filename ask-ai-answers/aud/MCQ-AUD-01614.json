@@ -3,16 +3,16 @@
   "hash": "06857910573d",
   "answers": [
     {
-      "id": "MCQ-AUD-01614.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01614.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $250,000; overstated. A margin that is too high points to overstated ending inventory, which understates cost of sales.\n\n**$162,500; overstated.** This takes 5% of recorded cost of sales, $3,250,000. The margin is measured on sales: 5% × $5,000,000 = $250,000.\n\n**$250,000; understated.** Understatement would lower the margin, but it rose from 30% to 35%.\n\n**$250,000; overstated.** This is the answer. Cost of sales should be 70% × $5,000,000 = $3,500,000. So ending inventory should be $600,000 + $3,600,000 - $3,500,000 = $700,000, not $950,000.\n\n**$350,000; overstated.** This takes the year's inventory increase, $950,000 - $600,000. Inventory can rise legitimately.",
+      "text": "The answer is $250,000; overstated. Cost of sales is beginning inventory plus purchases minus ending inventory, so a gross margin that is too high points to ending inventory that is too high.\n\n**$162,500; overstated.** This applies the 5-point margin change to the recorded cost of sales: 5% × $3,250,000. Gross margin is measured against sales, so the 5 points are 5% of $5,000,000, or $250,000. The direction is right, but the base is wrong.\n\n**$250,000; understated.** The amount is right, but the direction is reversed. Understated ending inventory would raise cost of sales and lower the margin. Kodiak's margin rose from 30% to 35%, so cost of sales is too low and ending inventory too high.\n\n**$250,000; overstated.** This is the answer. At the usual 30% margin, cost of sales should be 70% × $5,000,000 = $3,500,000. Ending inventory should then be $600,000 + $3,600,000 - $3,500,000 = $700,000. Kodiak reports $950,000, which is $250,000 too much, and cost of sales of $3,250,000, which is $250,000 too little.\n\n**$350,000; overstated.** This takes the year's increase in inventory, $950,000 - $600,000, as the misstatement. Inventory can rise for legitimate reasons. The misstatement is the gap between recorded ending inventory and the ending inventory the usual margin implies.\n\n| | Recorded | Expected at a 30% margin |\n|---|---:|---:|\n| Cost of sales | $3,250,000 | $3,500,000 |\n| Ending inventory | $950,000 | $700,000 |\n| Gross margin | 35% | 30% |\n\nOperating expenses of $1,100,000 sit below gross margin and play no part.",
       "followups": [
         "Why does it matter that beginning inventory was audited?",
         "What if the margin had fallen to 25%?",
         "How would inventory turnover show the same problem?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-01614.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01614.mcq-explain-choices": 2,
+    "MCQ-AUD-01614.mcq-explain-choices": 3,
     "MCQ-AUD-01614.mcq-concept": 1,
     "MCQ-AUD-01614.mcq-steps": 1
   }

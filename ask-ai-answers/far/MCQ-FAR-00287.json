@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00287.mcq-concept.v2",
+      "id": "MCQ-FAR-00287.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Credit risk** is the risk that a counterparty does not pay. When much of it sits with one party, one failure could do serious harm, and the balance sheet does not show that.\n\nSo the notes disclose **significant concentrations of credit risk**, including the **maximum exposure to loss**, even with no loss. This is separate from recording a credit loss, which needs cash the investor does not expect to collect. See [Disclosures](/far/assets/investments#disclosures).",
+      "text": "This question tests the disclosure of concentrations of credit risk.\n\nCredit risk is the risk that a counterparty fails to pay. Spread across many issuers, a single failure does limited damage; concentrated in one, it could do serious harm. The balance sheet does not show that, since it reports the bonds at one amount with no expected loss. So the notes must disclose **significant concentrations of credit risk**, including the **maximum exposure to loss**, even if no loss has occurred. The potential for loss is enough.\n\nThis is different from recognizing a loss:\n\n| | Concentration of credit risk | Credit loss |\n|---|---|---|\n| What it is | Exposure to one counterparty | Cash the investor does not expect to collect |\n| How it is reported | A note, with the maximum loss | A loss in the financial statements |\n| Present for Panda? | Yes, about 40% of the portfolio | No, Panda expects none |\n\nPanda holds $3,000,000 of one company's bonds, about 40% of its portfolio. That is a significant concentration, so Panda discloses it and the $3,000,000 it could lose if the issuer failed to pay, even though the issuer has never missed a payment. That is why the answer is the concentration and the maximum loss it could cause. See [Disclosures](/far/assets/investments#disclosures).",
       "followups": [
         "Does the bonds' category affect this disclosure?",
         "What do investment notes say about fair value methods?",
         "Would the disclosure change if the issuer missed a payment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00287.mcq-explain-choices": 1,
-    "MCQ-FAR-00287.mcq-concept": 2,
+    "MCQ-FAR-00287.mcq-concept": 3,
     "MCQ-FAR-00287.mcq-remember": 1
   }
 }

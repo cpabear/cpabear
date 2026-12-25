@@ -3,33 +3,33 @@
   "hash": "568371837bf7",
   "answers": [
     {
-      "id": "MCQ-REG-00726.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00726.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it is not passive, because of Lee's earlier participation. A limited partner materially participates after doing so in any 5 of the 10 prior years.\n\n**It is passive, because a limited partner's losses are always passive.** They are only generally passive. A limited partner can still show material participation under three tests.\n\n**It is passive, because Lee worked fewer than 500 hours in 2026.** The 500-hour test is only one of three open tests.\n\n**It is not passive, because Lee worked more than 100 hours in 2026.** That test is closed to limited partners, and another individual worked more anyway.\n\n**It is not passive, because of Lee's participation in earlier years.** This is the answer. Lee worked full time from 2016 through 2023, 8 of the 10 years.",
+      "text": "The answer is that Lee's loss is not passive, because of his participation in earlier years. A limited partner materially participates if he materially participated in any 5 of the 10 years before the current year, and Lee did in 8 of them.\n\n**It is passive, because a limited partner's losses are always passive.** A limited partner's losses are generally passive, not always. A limited partner can show material participation under three tests, and one of them, material participation in any 5 of the 10 preceding years, fits Lee.\n\n**It is passive, because Lee worked fewer than 500 hours in 2026.** The 500-hour test is only one of the three tests open to a limited partner. Failing it does not end the inquiry.\n\n**It is not passive, because Lee worked more than 100 hours in 2026.** Working more than 100 hours is a test only when no one else works more, and another individual did. In any case, a limited partner cannot use that test.\n\n**It is not passive, because of Lee's participation in earlier years.** This is the answer. The 10 years before 2026 are 2016 through 2025. Lee worked full time in Sun Bear's business, and so materially participated, from 2016 through 2023: 8 years, more than the 5 required. He materially participates in 2026 even though he is now a limited partner working about 120 hours a year, so his share of the loss is not passive.\n\nSun Bear is not a personal service activity, so the 3-prior-years test does not apply, but Lee does not need it.",
       "followups": [
         "In what year would Lee's losses turn passive?",
         "What if Sun Bear were a personal service activity?",
         "Does Lee's new status change his self-employment tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00726.mcq-concept.v2",
+      "id": "MCQ-REG-00726.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A limited partner is presumed not to participate, so only three tests are open:\n\n1. More than 500 hours in the current year\n2. Material participation in any 5 of the 10 prior years\n3. For a personal service activity, material participation in any 3 prior years\n\nLee fails the first with about 120 hours and cannot use the third. But the second is met: full time from 2016 through 2023. So the loss is not passive, even though Lee is now a limited partner.\n\nSee [Passive activity treatment](/reg/taxation-of-entities/limited-partnership#passive-activity-treatment).",
+      "text": "This question tests material participation for a limited partner, and in particular the test that looks back over prior years.\n\nIn plain English, the passive activity rules ask whether a taxpayer really works in the business. A limited partner is presumed not to, so only three of the seven material participation tests are open to one. Two of the three look back in time, so a partner who ran the business for years does not lose that history just by becoming a limited partner.\n\nThe three tests a limited partner can use:\n\n1. More than 500 hours of participation in the current year\n2. Material participation in any 5 of the 10 years immediately before the current year\n3. For a personal service activity, material participation in any 3 prior years\n\nApplied to Lee for 2026:\n\n| Test | Lee | Met? |\n|---|---|---|\n| More than 500 hours in 2026 | About 120 hours | No |\n| Any 5 of the 10 years from 2016 through 2025 | Full time from 2016 through 2023, 8 years | Yes |\n| Personal service activity, any 3 prior years | Sun Bear is not one | Not available |\n\nMeeting any one test is enough, so Lee materially participates, and his share of the loss is not passive. That is why the answer points to his participation in earlier years. See [Passive activity treatment](/reg/taxation-of-entities/limited-partnership#passive-activity-treatment).",
       "followups": [
         "Which tests are closed to a limited partner?",
         "Can Lee's nonpassive loss offset his wages?",
         "Do the 5 prior years have to be consecutive?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00726.mcq-explain-choices": 2,
-    "MCQ-REG-00726.mcq-concept": 2,
+    "MCQ-REG-00726.mcq-explain-choices": 3,
+    "MCQ-REG-00726.mcq-concept": 3,
     "MCQ-REG-00726.mcq-remember": 1
   }
 }

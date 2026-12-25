@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01216.mcq-steps.v1",
+      "id": "MCQ-BAR-01216.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the method.** Consumption: the expenditure is supplies used.\n2. **Compute supplies used.** Beginning $30,000 + purchases $150,000 - ending $18,000 = $162,000.\n3. **Check the direction.** Inventory fell by $30,000 - $18,000 = $12,000, so the fund used more than it bought: $150,000 + $12,000 = $162,000.\n4. **Find nonspendable fund balance.** It equals the supplies on hand at year-end: $18,000.\n\nThe answer is $162,000; $18,000.\n\nOn the exam, nonspendable fund balance equals ending inventory under both methods. Only the expenditure depends on which method the fund uses.",
+      "text": "1. **Supplies available.** The fund could use what it had at the start and what it bought: $30,000 + $150,000 = $180,000.\n2. **Supplies used.** Under the consumption method, purchases go into inventory first and become an expenditure only when used. Take out what is still on the shelf: $180,000 - $18,000 = $162,000.\n3. **Check.** Inventory fell by $30,000 - $18,000 = $12,000, so the fund used $12,000 more than the $150,000 it bought.\n4. **Nonspendable fund balance.** Supplies on hand are an asset, but not one in spendable form, so an equal part of fund balance is nonspendable: $18,000.\n5. **Both amounts, in the order asked.** Expenditures first, then fund balance: **$162,000; $18,000**.\n\nThe most common slip is to report the $150,000 bought, which is the purchase method. Another is to subtract the $12,000 fall in inventory instead of adding it, which gives $138,000. Reporting $0 for fund balance overlooks that inventory is not spendable.",
       "followups": [
         "What if ending inventory had been $45,000 instead?",
         "What would government-wide supplies expense be here?",
         "How would the purchase method's year-end entry look?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01216.mcq-explain-choices": 1,
     "MCQ-BAR-01216.mcq-concept": 1,
-    "MCQ-BAR-01216.mcq-steps": 1
+    "MCQ-BAR-01216.mcq-steps": 2
   }
 }

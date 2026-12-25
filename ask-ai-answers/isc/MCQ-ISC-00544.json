@@ -3,33 +3,33 @@
   "hash": "aa3a016f3c94",
   "answers": [
     {
-      "id": "MCQ-ISC-00544.mcq-explain-choices.v3",
+      "id": "MCQ-ISC-00544.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Replace the key now and re-encrypt the data under the new key. A contractor who may hold a copy is a suspected compromise, which calls for rotation at once.\n\n**Keep the key until its scheduled rotation in 16 months.** Routine rotation assumes the key is still secret. Waiting would leave data exposed to the contractor if he can reach it.\n\n**Replace the key now and re-encrypt the data under the new key.** This is the answer. A copy of the old key then no longer opens the current database. Generate the new one inside the HSM.\n\n**Copy the key to a second module so that it cannot be lost.** Backups protect against loss. The problem is that someone else may have the key, and a copy stays compromised.\n\n**Rely on the removal of the contractor's access to Polar's systems.** A copied key works outside Polar's systems, for example on a stolen backup.",
+      "text": "The answer is to replace the key now and re-encrypt the data under the new key. Keys are rotated on a schedule, and also at once whenever a compromise is suspected. A contractor who may hold a copy of the key is a suspected compromise.\n\n**Keep the key until its scheduled rotation in 16 months.** The two-year schedule governs routine rotation, which limits how much data any one key protects. It assumes the key is still secret. Anyone holding a copy can read data encrypted under it, so waiting 16 months leaves the database open to the contractor for that long, wherever he can get at the encrypted data.\n\n**Replace the key now and re-encrypt the data under the new key.** This is the answer. A suspected compromise calls for rotation at once, and re-encrypting the data means a copy of the old key no longer opens the current database. Polar should generate the new key inside the HSM, so that it never exists outside the module in readable form, as the old key did on the laptop, then re-encrypt the data and retire the old key.\n\n**Copy the key to a second module so that it cannot be lost.** This answers a different risk. Keys are backed up securely and separately because data encrypted under a lost key cannot be recovered. The risk here is not losing the key but someone else having it, and a second copy of a compromised key is still compromised.\n\n**Rely on the removal of the contractor's access to Polar's systems.** Removing his access keeps him out of Polar's systems, but the key is not tied to them. A copied key opens the encrypted data wherever it turns up, such as in a stolen backup.\n\nThe eight months since the key was created and the 16 months left on the schedule are there to distract. A suspected compromise overrides the schedule, whatever its timing.",
       "followups": [
         "Why should the new key be generated inside the HSM?",
         "Why must key backups be stored separately from the data?",
         "How do split knowledge and dual control protect keys?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00544.mcq-concept.v3",
+      "id": "MCQ-ISC-00544.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Encrypted data is only as safe as its key is secret. Keys are rotated for two reasons:\n\n- **On a schedule**, to limit how much data one key protects. This assumes the key is still secret.\n- **At once when compromise is suspected**, re-encrypting the data under the new key.\n\nPolar's key was generated on a laptop and then imported into the HSM, so the contractor may have copied it. Removing his access does not help, because a copy of the key still works on any copy of the encrypted data. So Polar should replace it now, re-encrypt the database, and retire the old key.\n\nSee [Key Management](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#key-management).",
+      "text": "This question tests key rotation, one stage in a key's life. Encryption turns the problem of protecting data into the problem of protecting keys: whoever holds a key can read the data. Encrypted data is only as safe as its key is secret.\n\nKey management covers the whole life of a key:\n\n| Stage | What sound practice requires |\n|---|---|\n| Generate | Randomly, at the length the algorithm calls for |\n| Distribute | Only through protected channels |\n| Store | Apart from the data, in a key management system or an HSM |\n| Rotate | On a schedule, and at once when a compromise is suspected, re-encrypting the data |\n| Back up | Securely and separately, since data under a lost key is lost |\n| Destroy | When no longer needed, with every backup copy |\n\nThe rotation row has two triggers. A schedule limits how much data any one key protects, on the assumption that the key is still secret. A suspected compromise removes that assumption, so the key is replaced at once and the data re-encrypted under the new one.\n\nPolar's key was generated on a laptop and then imported into the HSM, so it existed outside the module in readable form, and the contractor may have copied it there. Removing his access does not help, because the key works on the encrypted data wherever a copy of that data ends up. A backup copy protects against loss, not disclosure.\n\nSo Polar should replace the key now, ideally generating the new one inside the HSM so that it never leaves in readable form, re-encrypt the database, and retire the old key. See [Key Management](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#key-management).",
       "followups": [
         "Why should database administrators not control the encryption keys?",
         "What does a hardware security module do?",
         "Why rotate keys on a schedule at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00544.mcq-explain-choices": 3,
-    "MCQ-ISC-00544.mcq-concept": 3,
+    "MCQ-ISC-00544.mcq-explain-choices": 4,
+    "MCQ-ISC-00544.mcq-concept": 4,
     "MCQ-ISC-00544.mcq-remember": 2
   }
 }

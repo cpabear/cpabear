@@ -3,16 +3,16 @@
   "hash": "d085d6b57a11",
   "answers": [
     {
-      "id": "MCQ-REG-01091.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01091.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $2,250; $2,000. Interest accrued while the seller owned a bond is the seller's interest income, not sale proceeds.\n\n**$1,500; $2,000.** This reports only the June 30 payment. It leaves out the $750 the buyer paid Vera for interest accrued from July through September.\n\n**$1,500; $2,750.** This adds the $750 to the price. It is interest, not proceeds.\n\n**$2,250; $2,000.** This is the answer: $1,500 + $750 = $2,250 of interest, and $52,000 - $50,000 = $2,000 of gain.\n\n**$3,000; $2,000.** This reports a full year, as if Vera got the December 31 payment. The buyer receives that payment.",
+      "text": "The answer is $2,250; $2,000. When a bond is sold between interest dates, the interest that accrued while the seller owned it is the seller's interest income, and it is not part of the amount realized.\n\n**$1,500; $2,000.** This reports only the June 30 payment and leaves out the $750 the buyer paid Vera for interest accrued from July 1 to October 1. That interest built up while she owned the bond, so it is hers.\n\n**$1,500; $2,750.** This treats the $750 of accrued interest as part of the sale price, so the amount realized becomes $52,750 and the gain $2,750. The seller reports accrued interest received from the buyer as interest income, not as sale proceeds.\n\n**$2,250; $2,000.** This is the answer. Interest is $1,500 + $750 = $2,250, nine months at $250 a month. The gain is $52,000 - $50,000 = $2,000.\n\n**$3,000; $2,000.** This reports a full year of interest, as if Vera had received the December 31 payment. The buyer receives that payment; only the $750 that accrued before October 1 belongs to Vera, and she has already received it from the buyer.\n\n| Period | Interest | Reported by |\n|---|---:|---|\n| January to June | $1,500 | Vera |\n| July to September | $750 | Vera |\n| October to December | $750 | Buyer |",
       "followups": [
         "How does the buyer report the December 31 payment?",
         "Does the buyer add the $750 to basis?",
         "Is Vera's $2,000 gain a capital gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01091.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01091.mcq-steps.v1",
+      "id": "MCQ-REG-01091.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the monthly interest.** $50,000 × 6% ÷ 12 = $250.\n2. **Count the June payment.** $1,500 received June 30, for January to June.\n3. **Count the accrued interest.** July 1 to October 1 is 3 months: 3 × $250 = $750, received from the buyer.\n4. **Total the interest.** $1,500 + $750 = $2,250.\n5. **Compute the amount realized.** $52,000, the price without the accrued interest.\n6. **Compute the gain.** $52,000 - $50,000 = $2,000.\n\nThe answer is $2,250; $2,000. On the exam, pull the accrued interest out of the sale proceeds first, then compute the gain.",
+      "text": "1. **Monthly interest.** $50,000 × 6% ÷ 12 = $250.\n2. **June payment.** Vera received $1,500 for January through June, while she owned the bond.\n3. **Accrued interest.** Interest belongs to whoever owned the bond while it built up. Vera owned it from July through September, so the $750 the buyer paid her is interest too: 3 × $250 = $750.\n4. **Interest income.** $1,500 + $750 = $2,250.\n5. **Gain.** The amount realized is the $52,000 price alone, because the $750 has already been counted. She bought at par, so her basis is $50,000: $52,000 - $50,000 = $2,000. The answer is **$2,250; $2,000**.\n\nThe most common slip is to add the accrued interest to the sale price, which gives $1,500 of interest and a $2,750 gain. The total is the same, but ordinary income has been reported as capital gain. Reporting a full year's interest, $3,000, counts October through December, which belongs to the buyer.",
       "followups": [
         "What if Vera's basis were $53,000?",
         "How much interest does the buyer report for 2026?",
         "What if Vera sold the bond on November 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-01091.mcq-explain-choices": 2,
+    "MCQ-REG-01091.mcq-explain-choices": 3,
     "MCQ-REG-01091.mcq-concept": 1,
-    "MCQ-REG-01091.mcq-steps": 1
+    "MCQ-REG-01091.mcq-steps": 2
   }
 }

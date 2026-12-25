@@ -3,33 +3,33 @@
   "hash": "4d2f82678ada",
   "answers": [
     {
-      "id": "MCQ-AUD-00348.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00348.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is alerting IT to failed jobs and confirming each complete rerun. The job failed and nobody noticed, so Panda needs to detect failures and finish the work.\n\n**Restricting the job scheduler to authorized staff.** This limits who can change the schedule. Nobody changed it; the job ran on time and failed.\n\n**Approval and testing of changes to the posting program.** This guards against bad program changes. Nothing suggests the program was changed.\n\n**Alerting IT to failed jobs and confirming each complete rerun.** This is the answer. Failures would surface at once, not at month-end, and the ledger would stay complete.\n\n**Backing up the general ledger to a second site.** A backup copies the ledger as it is, missing postings included. It does not reveal a failed job.",
+      "text": "The answer is alerting IT to failed jobs and confirming each complete rerun. Panda's job failed while running exactly as scheduled, and nobody found out for weeks. The control that fits is one that detects the failure at once and makes sure the work is finished.\n\n**Restricting the job scheduler to authorized staff.** This is an access control over who can change the schedule. Nobody changed Panda's schedule; the job ran when it was supposed to and failed. Restricting access would not have detected a single one of the three failures.\n\n**Approval and testing of changes to the posting program.** This is change management, which keeps the program from being altered without authorization. The failures happened in a program nobody had changed, so change controls do not reach the risk.\n\n**Alerting IT to failed jobs and confirming each complete rerun.** This is the answer. Monitoring that alerts staff to failures is an IT operations control, and so is a procedure that requires IT to confirm a failed job was rerun completely before the next business day. Panda's failures would have surfaced the next morning instead of at the month-end close, and the general ledger would have stayed complete.\n\n**Backing up the general ledger to a second site.** Backups let Panda recover data that is lost or corrupted. They copy whatever is in the ledger, including a ledger that is missing three nights of postings, and they do not reveal that a job never ran.\n\nThe risk here is to the completeness of the general ledger: a whole day's activity missing until someone notices.",
       "followups": [
         "What else do IT operations controls cover?",
         "How do weak IT operations controls affect the audit?",
         "What assertion is at risk when a posting job fails?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00348.mcq-concept.v2",
+      "id": "MCQ-AUD-00348.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "IT operations controls keep systems running as intended day to day. They include:\n\n- **job scheduling**, so batch jobs run on time and in order;\n- **monitoring** that alerts staff to failures;\n- **backup and recovery** procedures that are tested periodically; and\n- **incident management** to identify and resolve problems.\n\nEach addresses a different risk. Panda's job ran but failed, and nothing told anyone, so it needs monitoring plus confirmation that failed jobs are rerun completely. See [Managing IT Operations](/aud/internal-control/information-technology-controls#managing-it-operations).",
+      "text": "This question tests IT operations controls, the third of the three IT processes that general IT controls address. Where access controls decide who can use systems and change management controls what programs do, operations controls keep systems running as intended day to day.\n\nThe chapter lists four kinds:\n\n- **Job scheduling**, so that batch processes run on time and in the right order.\n- **Monitoring** that alerts staff to failures.\n- **Backup and recovery** procedures that are periodically tested.\n- **Incident management** for identifying and resolving problems.\n\nEach targets a different risk, so the right control depends on what went wrong. Panda's nightly posting job ran on schedule but failed, three times, and nothing told anyone. The ledger stayed short of the subledgers until the month-end close revealed the difference. That is a monitoring failure, and the fix is the pairing the chapter's own example describes for Bear Co.: an automated alert to IT whenever the job fails, plus a requirement that IT confirm the failed job was rerun completely before the next business day.\n\nThe other choices belong to other processes. Restricting the scheduler is access, approving changes to the posting program is change management, and backups protect data against loss. None of them would have noticed that a job failed. See [Managing IT Operations](/aud/internal-control/information-technology-controls#managing-it-operations).",
       "followups": [
         "What does incident management involve?",
         "Why must backup and recovery be periodically tested?",
         "How do operations controls support automated controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00348.mcq-explain-choices": 2,
-    "MCQ-AUD-00348.mcq-concept": 2,
+    "MCQ-AUD-00348.mcq-explain-choices": 3,
+    "MCQ-AUD-00348.mcq-concept": 3,
     "MCQ-AUD-00348.mcq-remember": 1
   }
 }

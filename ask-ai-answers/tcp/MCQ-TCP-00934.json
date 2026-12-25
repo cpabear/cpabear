@@ -3,16 +3,16 @@
   "hash": "0a100b040704",
   "answers": [
     {
-      "id": "MCQ-TCP-00934.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00934.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $50,000; $170,000. In a nonliquidating distribution of property, a corporation recognizes gain as if it sold it, but never a loss. The shareholder's distribution is measured at FMV.\n\n**$0; $170,000.** This treats the distribution as tax-free to Polar. Under §311(b), Polar recognizes the $120,000 - $70,000 = $50,000 gain on Parcel 1.\n\n**$20,000; $170,000.** This nets Parcel 2's $30,000 loss against the gain. A corporation recognizes no loss on a nonliquidating distribution. To deduct it, Polar would have to sell the parcel.\n\n**$50,000; $150,000.** This measures the dividend with Polar's bases, $70,000 + $80,000. The amount distributed is the property's FMV.\n\n**$50,000; $170,000.** This is the answer. The gain is $50,000. Riley receives $120,000 + $50,000 = $170,000, all a dividend because E&P (earnings and profits) covers it.",
+      "text": "The answer is $50,000; $170,000. A corporation that distributes property is treated as if it sold it at FMV, but only gains are recognized, and the shareholder's distribution is measured at FMV.\n\n**$0; $170,000.** This treats a distribution of property as tax-free to the corporation. Under §311(b), Polar recognizes gain on appreciated property as if it sold it: $120,000 - $70,000 = $50,000 on Parcel 1.\n\n**$20,000; $170,000.** This nets Parcel 2's $30,000 loss ($50,000 FMV - $80,000 basis) against Parcel 1's gain. A corporation recognizes no loss on a nonliquidating distribution of property that has declined in value. To get the loss, Polar would have had to sell the parcel and distribute the cash.\n\n**$50,000; $150,000.** This recognizes the gain correctly but measures Riley's distribution by Polar's adjusted bases, $70,000 + $80,000. The amount distributed is the FMV of the property she receives, $170,000.\n\n**$50,000; $170,000.** This is the answer. Polar recognizes the $50,000 gain and not the loss. Riley's amount distributed is $120,000 + $50,000 = $170,000, all a dividend because Polar's E&P covers it, and she takes an FMV basis in each parcel.\n\n| Effect | Parcel 1 | Parcel 2 |\n|---|---:|---:|\n| Polar's recognized gain | $50,000 | $0 |\n| Riley's amount distributed | $120,000 | $50,000 |\n| Riley's basis | $120,000 | $50,000 |\n| Reduction in Polar's E&P | $120,000 | $80,000 |",
       "followups": [
         "How would a mortgage on Parcel 1 change the result?",
         "Why does Polar's E&P fall by $80,000 for Parcel 2?",
         "Would the loss be allowed in a liquidation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00934.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00934.mcq-steps.v1",
+      "id": "MCQ-TCP-00934.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute each parcel's gain or loss.** Parcel 1: $120,000 - $70,000 = $50,000 gain. Parcel 2: $50,000 - $80,000 = $30,000 loss.\n2. **Apply §311.** Recognize the gain; do not recognize the loss. Net recognized gain: $50,000.\n3. **Measure the distribution.** Total FMV: $120,000 + $50,000 = $170,000. There are no liabilities, so nothing is subtracted.\n4. **Test against E&P.** Polar's E&P exceeds $170,000, so the whole amount is a dividend.\n\nThe answer is $50,000; $170,000. On the exam, handle each property separately: gains count, losses vanish, and the shareholder always uses FMV.",
+      "text": "1. **Rule for Polar.** A corporation that distributes property is treated as if it sold the property at FMV, but only for gains (§311(b)). Test each parcel by itself.\n2. **Parcel 1.** $120,000 - $70,000 = $50,000 gain, recognized.\n3. **Parcel 2.** The $80,000 basis is above the $50,000 value, a loss of $30,000. No loss is allowed on a nonliquidating distribution, and the loss cannot reduce the gain on Parcel 1. Polar's net recognized gain is $50,000.\n4. **Amount distributed.** Riley receives the land's value, whatever Polar paid for it: $120,000 + $50,000 = $170,000. No liability comes with it, so nothing is subtracted.\n5. **Dividend.** A distribution is a dividend up to the corporation's E&P, which is well above $170,000, so all of it is. The answer is **$50,000; $170,000**.\n\nThe most common slip is to net the loss against the gain, which gives $20,000. Measuring Riley's dividend by Polar's bases, $70,000 + $80,000, gives $150,000.",
       "followups": [
         "What is Riley's basis in Parcel 2?",
         "How much does Polar's E&P change in total?",
         "What if Riley assumed a $20,000 mortgage on Parcel 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00934.mcq-explain-choices": 2,
+    "MCQ-TCP-00934.mcq-explain-choices": 3,
     "MCQ-TCP-00934.mcq-concept": 1,
-    "MCQ-TCP-00934.mcq-steps": 1
+    "MCQ-TCP-00934.mcq-steps": 2
   }
 }

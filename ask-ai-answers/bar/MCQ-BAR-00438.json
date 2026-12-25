@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00438.mcq-concept.v2",
+      "id": "MCQ-BAR-00438.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "At **full capacity**, each unit of a special order takes the place of a regular sale. The margin lost on that sale is an opportunity cost of the order:\n\nMinimum price = incremental cost per unit + contribution margin lost per unit\n\nThe commission matters in two ways. The order does not pay it, so it is left out of the order's cost. A regular sale does pay it, so it reduces the regular margin. Fixed overhead is irrelevant. See [Special Orders and Capacity](/bar/business-analysis-prospective/economic-and-market-influences#special-orders-and-capacity).",
+      "text": "This question tests special order pricing when the plant is already full.\n\nThe idea: at full capacity, a special order does not use spare resources. Every unit it takes is a unit that would have gone to a regular customer at the regular price. The margin lost on those regular sales is a real cost of the order, an opportunity cost, even though it never appears in the accounting records.\n\nThe rule: minimum price per unit = incremental cost per unit + contribution margin lost per unit.\n\n| | Idle capacity | Full capacity (this question) |\n|---|---:|---:|\n| Incremental cost per unit ($24 - $4 commission) | $20 | $20 |\n| Contribution margin lost per unit ($40 - $24) | $0 | $16 |\n| Minimum price per unit | $20 | $36 |\n\nThe commission enters in two different ways. The order does not pay it, so it is left out of the order's $20 cost. A regular sale does pay it, so it is deducted in the regular sale's $16 margin.\n\nAt $36, the 8,000-unit order earns 8,000 × ($36 - $20) = $128,000, exactly the 8,000 × $16 = $128,000 lost on the displaced sales. Any lower price would cost Grizzly income, which is why $36 is the answer. The $8 of fixed overhead does not change either way. See [Special Orders and Capacity](/bar/business-analysis-prospective/economic-and-market-influences#special-orders-and-capacity).",
       "followups": [
         "How did the chapter's Bear Co. example turn out at capacity?",
         "Is lost contribution margin an opportunity cost?",
         "Would the order make sense at $34?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00438.mcq-steps.v2",
+      "id": "MCQ-BAR-00438.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the order's variable cost.** Remove the commission, which the order does not pay: $24 - $4 = $20.\n2. **Find the margin given up.** Each displaced regular sale earns $40 - $24 = $16.\n3. **Add them.** The lowest acceptable price is $20 + $16 = **$36**.\n4. **Ignore fixed overhead.** The $8 a unit is incurred either way.",
+      "text": "1. **Check capacity.** Grizzly is at full capacity, and each order unit replaces a regular sale.\n2. **Find the order's own variable cost.** $24 - $4 commission = $20.\n3. **Find the margin lost per displaced sale.** $40 - $24 = $16.\n4. **Add them.** $20 + $16 = $36.\n5. **Set aside fixed overhead.** The $8 a unit is incurred either way.\n6. **Check the totals.** The order earns 8,000 × ($36 - $20) = $128,000, and the lost regular sales would have earned 8,000 × $16 = $128,000. Operating income is unchanged.\n\nThe answer is $36.\n\nOn the exam, watch for a cost like the commission that the regular sale carries but the order does not. Leave it out of the order's cost, but keep it in the regular margin.",
       "followups": [
         "What if the order still paid the $4 commission?",
         "What is the total effect at a $38 price?",
         "How would idle capacity change each step?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00438.mcq-explain-choices": 1,
-    "MCQ-BAR-00438.mcq-concept": 2,
-    "MCQ-BAR-00438.mcq-steps": 2
+    "MCQ-BAR-00438.mcq-concept": 3,
+    "MCQ-BAR-00438.mcq-steps": 3
   }
 }

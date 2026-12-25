@@ -3,33 +3,33 @@
   "hash": "aa850e732536",
   "answers": [
     {
-      "id": "MCQ-ISC-00608.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00608.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a SOC 3® report. It is the only one listed that is general use, so anyone can read it on a public website.\n\n**SOC 1® Type 2.** It covers controls relevant to financial reporting, not security and availability. Its use is also restricted.\n\n**SOC 3®.** This is the answer. It covers the same Trust Services categories as SOC 2® but leaves out the detailed description and tests of controls, so anyone can read it.\n\n**SOC 2® Type 1.** The subject fits, but it is restricted to management, user entities, and other specified parties with enough knowledge to understand it.\n\n**SOC 2® Type 2.** Testing operating effectiveness adds information, not audience. The report is still restricted.",
+      "text": "The answer is a SOC 3® report. Posting on a public website means anyone can read the report, and of the reports listed, only a SOC 3® report is general use.\n\n**SOC 1® Type 2.** Wrong subject and wrong audience. A SOC 1® report addresses controls relevant to user entities' financial reporting, not security and availability, and its use is restricted to Polar's management, its user entities, and their auditors.\n\n**SOC 3®.** This is the answer. A SOC 3® report covers the same Trust Services categories as a SOC 2® report, so it can address Polar Ledger's security and availability. It leaves out the detailed description and the tests of controls, which is what lets it be a general-use report that Polar can post for prospective customers and anyone else to read.\n\n**SOC 2® Type 1.** Right subject, wrong audience. A SOC 2® report does address security and availability, but it is a restricted-use report for management, user entities, and other specified parties with enough knowledge to understand it. Anyone who happens to visit a website is not a specified party.\n\n**SOC 2® Type 2.** Adding operating effectiveness makes the report more informative, not more public. With its detailed description and tests of controls, a SOC 2® Type 2 report is still meant only for specified parties. It is tempting because it gives the most assurance of the four, but the question asks what can be posted for everyone.\n\nProspective customers who want the detail can ask to be specified parties of Polar's SOC 2® report. The public at large cannot.",
       "followups": [
         "Can a prospective customer receive Polar's SOC 2® report?",
         "Does a SOC 3® report include tests of controls?",
         "Is a SOC for Cybersecurity report also general use?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00608.mcq-concept.v2",
+      "id": "MCQ-ISC-00608.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The audience decides which SOC report fits as much as the subject does. SOC 1® and SOC 2® reports are detailed, so they are restricted to readers who can understand them. A SOC 3® report leaves the detail out, so anyone may read it.\n\n| Report | Subject | Intended users |\n|---|---|---|\n| SOC 1® | Controls relevant to user entities' ICFR | Restricted: service organization management, user entities, and user auditors |\n| SOC 2® | Security, availability, processing integrity, confidentiality, or privacy | Restricted: management, user entities, and other specified parties with enough knowledge, such as prospective customers |\n| SOC 3® | Same as SOC 2®, without the detailed description or tests | General use: anyone, often posted on a website |\n\nPolar wants a report on security and availability that any website visitor can read, which points to SOC 3®.",
+      "text": "This question tests the intended users of each kind of SOC report. The audience decides the report as much as the subject does.\n\nSOC 1® and SOC 2® reports are detailed: they contain management's full system description and, for Type 2, the service auditor's tests of controls and their results. That detail is meant for readers with enough knowledge of the system to understand it, so both reports are restricted. A SOC 3® report takes the same subject as a SOC 2® report and leaves the detail out, which makes it suitable for anyone.\n\n| Report | Subject | Intended users |\n|---|---|---|\n| SOC 1® | Controls relevant to user entities' ICFR | Restricted: service organization management, user entities, and user auditors |\n| SOC 2® | Security, availability, processing integrity, confidentiality, or privacy | Restricted: management, user entities, and other specified parties with enough knowledge, such as prospective customers |\n| SOC 3® | Same as SOC 2®, without the detailed description or tests | General use: anyone, often posted on a website |\n\nPolar's sales team wants a report on security and availability that anyone visiting its website can read. The subject rules out SOC 1®, and the audience rules out both types of SOC 2® report. A SOC 3® report covers the Trust Services categories and is general use, so it fits.",
       "followups": [
         "Why must SOC 2® readers have enough knowledge to understand it?",
         "Can Polar have both a SOC 2® and a SOC 3® report?",
         "Would a SOC 3® report help a user auditor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00608.mcq-explain-choices": 2,
-    "MCQ-ISC-00608.mcq-concept": 2,
+    "MCQ-ISC-00608.mcq-explain-choices": 3,
+    "MCQ-ISC-00608.mcq-concept": 3,
     "MCQ-ISC-00608.mcq-remember": 1
   }
 }

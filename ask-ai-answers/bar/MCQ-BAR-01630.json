@@ -3,16 +3,16 @@
   "hash": "5fc344b6de52",
   "answers": [
     {
-      "id": "MCQ-BAR-01630.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01630.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is calculation relationships. They are the part of the taxonomy that records which elements add up to which totals.\n\n**Dimensions.** These break one element into parts, such as revenue by segment or area. They do not say that separate items add to a total.\n\n**Calculation relationships.** This is the answer. Software uses them to check that cash, receivables, inventories, and prepaid expenses equal total current assets.\n\n**Presentation relationships.** These set the order and grouping for display. Listing items under the Current assets caption does not say that they add up.\n\n**References.** These link an element to the accounting literature, such as an ASC paragraph. They say where a concept comes from, not how it combines.",
+      "text": "The answer is calculation relationships. A taxonomy does more than list elements: it records how they relate, and the calculation relationships are the part that says which elements add up to which totals.\n\n**Dimensions.** Dimensions are axes for breaking one concept down, such as revenue by segment or by geographic area. They let one element carry several values, one for each member of the axis, but they do not say that cash, receivables, inventories, and prepaid expenses sum to total current assets.\n\n**Calculation relationships.** This is the answer. Calculation relationships state how elements add up, such as current assets summing to total current assets. Software reads them to check that Polar's tagged line items agree with its tagged total.\n\n**Presentation relationships.** These set how elements are ordered and grouped for display, such as listing the four current assets under the caption Current assets. The question mentions that order, which makes this tempting, but presentation is about layout. Items can be grouped under a caption without any statement that they add up to a total.\n\n**References.** References link an element to the authoritative literature, such as the ASC paragraph behind it. They tell a user where a concept comes from, not how it combines with other concepts.\n\n| Component | What it tells software |\n|---|---|\n| Labels | What the element is called |\n| References | Where in the literature it comes from |\n| Calculation relationships | What it adds up to |\n| Presentation relationships | Where it appears and in what order |\n| Dimensions | How it is broken down |",
       "followups": [
         "What is the difference between XBRL and Inline XBRL?",
         "Who maintains the U.S. GAAP Financial Reporting Taxonomy?",
         "When may a filer create an extension element?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01630.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01630.mcq-explain-choices": 2,
+    "MCQ-BAR-01630.mcq-explain-choices": 3,
     "MCQ-BAR-01630.mcq-concept": 1
   }
 }

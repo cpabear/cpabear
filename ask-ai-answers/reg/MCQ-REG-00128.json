@@ -3,33 +3,33 @@
   "hash": "c161f9f696ad",
   "answers": [
     {
-      "id": "MCQ-REG-00128.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00128.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the agreement to employ a plant manager for 18 months, starting next week. A contract that cannot possibly be performed within one year of its making needs a writing.\n\n**An agreement to have its offices painted for $40,000 within 6 months.** It will finish within a year. The price does not matter, since the $500 rule covers only goods.\n\n**An agreement to sell 9 used office chairs for $450.** Chairs are goods, but the writing rule starts at $500.\n\n**An agreement to employ a consultant until a project ends, expected in 2 years.** An expectation is not a term. The project could end within a year.\n\n**An agreement to employ a plant manager for 18 months, starting next week.** This is the answer. From the day of agreement, it runs a week plus 18 months, so it needs a writing signed by the party against whom it is enforced.",
+      "text": "The answer is the agreement to employ a plant manager for 18 months, starting next week. The one-year category of the Statute of Frauds covers only contracts that cannot possibly be performed within one year from the date they are made, and this is the only one of the four that cannot.\n\n**An agreement to have its offices painted for $40,000 within 6 months.** This is a contract for services that will be finished well within a year, so no category applies. The $40,000 price does not matter: the $500 threshold applies only to sales of goods.\n\n**An agreement to sell 9 used office chairs for $450.** Chairs are goods, so the UCC applies, but its writing requirement starts at $500. A $450 sale needs no writing.\n\n**An agreement to employ a consultant until a project ends, expected in 2 years.** An expectation is not a term. The project could possibly end within a year, and the contract would then be fully performed. A contract that could be completed within a year falls outside the rule, however long it is likely to run.\n\n**An agreement to employ a plant manager for 18 months, starting next week.** This is the answer. Measured from the day the agreement is made, the job runs a week plus 18 months. By its own terms it cannot be fully performed within one year, so it needs a writing signed by the party against whom enforcement is sought. Without one, it is unenforceable.",
       "followups": [
         "Does a lifetime employment contract need a writing?",
         "What if the plant manager's term were 11 months?",
         "Which other contracts fall under MY LEGS?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00128.mcq-concept.v2",
+      "id": "MCQ-REG-00128.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Most contracts may be oral. One exception under the Statute of Frauds is a contract that **cannot** be performed within one year from the date it is made. The test is whether performance within a year is impossible under the contract's terms, not whether it is likely.\n\nSo a job \"for life\" or until a project ends needs no writing, even if expected to last longer, because either could end within a year. A fixed 18-month term starting next week cannot, so it needs a signed writing.\n\nSee [The Statute of Frauds](/reg/business-law/contracts#the-statute-of-frauds).",
+      "text": "This question tests the \"Y\" in MY LEGS, the one-year category of the Statute of Frauds.\n\nMost contracts may be oral. The Statute of Frauds lists the exceptions, contracts that are unenforceable unless evidenced by a writing signed by the party against whom enforcement is sought. One is a contract that cannot be performed within one year from the date it is made. The key word is \"cannot.\" The rule asks whether performance within a year is impossible under the contract's own terms, not whether it is likely.\n\n| Employment contract | Could it be fully performed within a year of the agreement? | Writing needed? |\n|---|---|---|\n| \"For life\" (the chapter's example) | Yes, the employee could die within a year | No |\n| Until a project ends, expected in 2 years | Yes, the project could end sooner | No |\n| For 18 months, starting next week | No | Yes |\n\nThe other two choices fall outside the Statute of Frauds for different reasons. Painting is a service that will be done within 6 months, and the $500 rule for goods does not apply to services. The chairs are goods, but $450 is below the UCC's $500 threshold.\n\nSo only the plant manager's 18-month term, which ends more than a year after the agreement, must be in writing. See [The Statute of Frauds](/reg/business-law/contracts#the-statute-of-frauds).",
       "followups": [
         "What if the 18 months had started today?",
         "What does the M in MY LEGS cover?",
         "Are oral contracts under the statute ever enforced anyway?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00128.mcq-explain-choices": 2,
-    "MCQ-REG-00128.mcq-concept": 2,
+    "MCQ-REG-00128.mcq-explain-choices": 3,
+    "MCQ-REG-00128.mcq-concept": 3,
     "MCQ-REG-00128.mcq-remember": 1
   }
 }

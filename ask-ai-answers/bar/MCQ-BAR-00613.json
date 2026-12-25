@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00613.mcq-steps.v1",
+      "id": "MCQ-BAR-00613.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the new basis for the net assets.** Identifiable net assets at fair value: $1,700,000.\n2. **Compute Bear's goodwill.** $2,000,000 - $1,700,000 = $300,000.\n3. **Push the goodwill down too.** Net assets in Panda's statements: $1,700,000 + $300,000 = $2,000,000.\n4. **Decide on the loan.** Panda is not obligated on Bear's $1,500,000 loan, so it stays out.\n5. **Equity equals net assets.** Total equity: $2,000,000.\n\nThe answer is $2,000,000.\n\nOn the exam, remember that pushdown brings the goodwill along but leaves the acquirer's own debt behind unless the acquiree is obligated on it.",
+      "text": "1. **Identifiable net assets.** Pushdown accounting carries Bear's new basis into Panda's own statements. Panda's net assets therefore move from their $1,200,000 carrying amount to their $1,700,000 fair value.\n2. **Goodwill.** Bear paid more than that: $2,000,000 - $1,700,000 = $300,000. This goodwill is pushed down to Panda too.\n3. **Total equity.** Equity equals net assets: $1,700,000 + $300,000 = **$2,000,000**, the price Bear paid.\n4. **Bank loan.** Debt belongs to whoever owes it. Panda did not borrow the $1,500,000 or guarantee it, so the loan stays in Bear's statements and does not reduce Panda's equity.\n\nThe most common slip is to write up the identifiable net assets and forget the goodwill, which gives $1,700,000. Another is to push the loan down along with the assets, which gives $500,000. That would be right only if Panda were itself obligated to repay it.",
       "followups": [
         "When can Panda make the pushdown election?",
-        "How much goodwill does Bear report in consolidation?",
-        "What if Panda's net assets were worth $2,100,000?"
+        "What if Panda's identifiable net assets were worth $2,100,000?",
+        "Can Panda later reverse its pushdown election?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00613.mcq-explain-choices": 1,
     "MCQ-BAR-00613.mcq-concept": 1,
-    "MCQ-BAR-00613.mcq-steps": 1
+    "MCQ-BAR-00613.mcq-steps": 2
   }
 }

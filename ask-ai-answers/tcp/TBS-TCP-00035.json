@@ -3,45 +3,45 @@
   "hash": "7e2e25a8e593",
   "answers": [
     {
-      "id": "TBS-TCP-00035.tbs-concept.v1",
+      "id": "TBS-TCP-00035.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A consolidated return taxes an affiliated group much as one corporation. Items between members are deferred or eliminated, and some items are figured on group totals.\n\n- **Membership.** Members together must own at least 80% of both the voting power and the value.\n- **Timing.** A corporation's income counts only while it is a member.\n- **Intercompany items.** Profit is deferred until it is taken into account, such as by a sale outside the group. Dividends between members are excluded.\n- **Group items.** Capital gains, the dividends-received deduction, and the NOL deduction are computed for the group as a whole.\n\nFor Tamsin, membership comes first, because it decides which items count. See [Computing Consolidated Taxable Income](/tcp/entity-tax-compliance/consolidated-returns#computing-consolidated-taxable-income).",
+      "text": "A consolidated return taxes a parent and its subsidiaries almost as if they were divisions of one company. The group pays tax on what it earned from outsiders, so what the members did with one another has to be deferred, removed, or allowed to cancel. Four questions lead to consolidated taxable income.\n\n- **Who is a member?** Members together must own stock with at least 80% of a corporation's voting power and at least 80% of its value. Both tests count, and the holdings of several members are added. Only plain nonvoting preferred stock is left out. Once in, a member is included in full, however much of it outsiders own.\n- **For how long?** A corporation joins at the end of the day its ownership changes, and its tax year ends then. What it earned before goes on its own return. Its books are closed on that day unless an election is made to spread the year's items by the day.\n- **What happened inside the group?** A profit or loss on property sold between members waits until the property, or what it was made into, leaves the group. A dividend from one member to another is excluded. When one member charges another for a service, the income and the deduction are both in the group's total, so check whether they already offset.\n- **What is figured once, on totals?** Capital gains and losses are netted for the whole group. The dividends-received deduction (DRD) applies to dividends from outside. The net operating loss (NOL) deduction comes last, and it is limited to 80% of the income before it.\n\nFor Tamsin, settle membership and dates first. They decide whether each item in the controller's email was between members or with an outsider. See [Computing Consolidated Taxable Income](/tcp/entity-tax-compliance/consolidated-returns#computing-consolidated-taxable-income).",
       "followups": [
-        "When is deferred intercompany profit taken into account?",
-        "Which items are computed on a group basis?",
-        "What happens when a corporation joins mid-year?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-TCP-00035.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Quillon (B2).** Group Structure shows Tamsin's 60% and Kerrow's 25%, or 85% together, which meets the 80% test. Include all of Quillon's income for the year.\n2. **Marrow Creek (B3).** Tamsin bought it at the end of June 30, so include only its income while a member.\n3. **Ashgrove (B4).** Its 75% value fails the 80% test. Only its dividend to Tamsin counts, with a DRD.\n4. **Marrow Creek's income (second table, B2).** The Separate Taxable Income Worksheet shows books closed on June 30. Subtract the first half from the full year: $352,000 - $138,000 = $214,000.\n5. **Components (B3).** From the controller's email, Kerrow's margin is ($640,000 - $480,000) ÷ $640,000 = 25%. Defer 25% × $160,000 = $40,000 on the components still in inventory. Last year's deferred $52,000 comes into income, because those components were sold to customers in 2026. The net is $52,000 - $40,000 = $12,000.\n6. **Freight (B4).** After June, Tamsin's deduction and Marrow Creek's income offset. Before July, Marrow Creek was an outsider. Enter 0.\n7. **Dividends (B5).** Dividends between members are excluded. Remove Kerrow's $120,000 and Marrow Creek's November $50,000 by entering -170,000.\n8. **Capital gains (B6).** Net Tamsin's $60,000 gain with Quillon's $25,000 loss, giving $35,000. The land loss is deferred while Quillon, a member, holds the land, and Marrow Creek's March gain is on its separate return.\n9. **DRD (B7).** Only Ashgrove's dividend comes from outside the group, and it qualifies for 65%: 65% × $60,000 = $39,000.\n10. **NOL (B8).** Income before the deduction is $1,046,000 + $310,000 + $95,000 + $214,000 + $12,000 - $170,000 + $35,000 - $39,000 = $1,503,000. The loss deduction is limited to 80% of that: 80% × $1,503,000 = $1,202,400.\n11. **Taxable income (B9).** Subtract the allowed loss from income before it: $1,503,000 - $1,202,400 = $300,600.",
-      "followups": [
-        "When will Tamsin's land loss be recognized?",
-        "How would a ratable allocation change Marrow Creek's income?",
-        "What happens to the unused part of the NOL?"
+        "What happens to deferred items when a member leaves the group?",
+        "Which corporations can never join a consolidated group?",
+        "What are the drawbacks of filing a consolidated return?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00035.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Group Structure.** Use the ownership percentages, both vote and value, and the acquisition date to decide each corporation's treatment. Look at every holder of each corporation's stock. The note below the Group Structure table says which corporations the group includes.\n\n**Separate Taxable Income Worksheet.** These are the starting incomes. The notes say what each figure leaves out or includes, and give Marrow Creek's half-year split.\n\n**Email from Group Controller.** It supplies the adjustments. For each item, check whether both sides were members at the time, and whether goods or land have left the group. Use it for capital gains, dividends, and the loss carryforward, including the dates and holding periods.",
+      "id": "TBS-TCP-00035.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Quillon (first table, B2).** Group Structure shows Tamsin with 60% and Kerrow, itself a member, with 25%. Together that is 85%, so Quillon is a **member for all of 2026**, with all of its income. The outside 15% does not reduce it.\n2. **Marrow Creek (B3).** Tamsin bought all of it at the end of June 30: **member for part of 2026**, with only its income while a member.\n3. **Ashgrove (B4).** Tamsin has 85% of the votes but only 75% of the value, and both must reach 80%. Nonvoting common stock counts. Ashgrove is **not a member**: include only its dividends to Tamsin, with a DRD.\n4. **Marrow Creek's income (second table, B2).** The worksheet says that the books were closed on June 30 and no ratable election will be made: $352,000 - $138,000 = **$214,000**.\n5. **Components (B3).** Kerrow's profit rate is ($640,000 - $480,000) ÷ $640,000 = 25%. Defer 25% × $160,000 = $40,000 on the parts still in inventory. The $52,000 deferred in 2025 now counts, because those parts went to customers: $52,000 - $40,000 = **$12,000**.\n6. **Freight (B4).** From July on, Tamsin's $48,000 deduction and Marrow Creek's $48,000 of income offset. Before that, Marrow Creek was an outsider, so Tamsin's deduction stands. Enter **0**.\n7. **Dividends (B5).** Remove the two paid by one member to another, Kerrow's $120,000 and Marrow Creek's $50,000 in November: **-$170,000**. Ashgrove's $60,000 is from outside and stays. The $30,000 paid in May went to the founders.\n8. **Capital gain net income (B6).** Tamsin's $60,000 gain less Quillon's $25,000 loss is **$35,000**. The $80,000 loss on the land is deferred while Quillon holds it. Marrow Creek's March gain came before it joined.\n9. **DRD (B7).** Only Ashgrove's dividend qualifies. Tamsin owns at least 20%, so the rate is 65%: 65% × $60,000 = **$39,000**.\n10. **NOL deduction (B8).** First find income before it: $1,046,000 + $310,000 + $95,000 + $214,000 + $12,000 - $170,000 + $35,000 - $39,000 = $1,503,000. The limit is 80% × $1,503,000 = **$1,202,400**, less than the $1,400,000 available.\n11. **Consolidated taxable income (B9).** $1,503,000 - $1,202,400 = **$300,600**.",
       "followups": [
-        "How is affiliated group ownership tested?",
-        "How are intercompany sales of inventory handled?",
-        "How is the consolidated NOL deduction limited?"
+        "What if Marrow Creek had its own NOL when it joined?",
+        "When would Tamsin's loss on the land be recognized?",
+        "Could the group leave Quillon off its consolidated return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00035.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Group Structure.** This decides the first table, and it sets the boundary between inside and outside for everything else.\n\n- **Owners.** For each corporation, add the holdings of every owner that is itself a member. Then ask whether the total meets the test on both votes and value.\n- **Ashgrove's row.** It gives two percentages and mentions a class of nonvoting common stock. Decide whether that class counts.\n- **Since.** One date falls within 2026. Mark it, because every item for that company has to be placed before or after it.\n- **Tamsin's own shareholders.** Who owns the parent changes no answer.\n\n**Separate Taxable Income Worksheet.** This is the starting point for the second table.\n\n- **The first note.** It says that capital items, the DRD, and any NOL are not in these figures, so you add them yourself. The intercompany items are in them, so you adjust.\n- **Tamsin's figure.** It includes dividends from several payers. Match them to the email before you take any out.\n- **Marrow Creek.** Use the half-year figure and the sentence about elections to decide how its year is split.\n\n**Email from Group Controller.** This supplies each adjustment. For every item, ask who was on the other side and whether both were members on that date.\n\n- **Item 1.** Work out the profit rate from the 2026 sales, then use the inventory at year-end. Decide what happens to last year's deferred amount.\n- **Item 2.** Take each half of the year separately.\n- **Item 3.** Sort the dividends by payer, recipient, and date.\n- **Items 4 and 5.** Keep the sale of land inside the group apart from the sales to outsiders, and check the month of Marrow Creek's sale.\n- **Item 6.** Compare the loss available with the limit. The statement that none of it is Marrow Creek's means that no separate limit on a new member's losses applies.",
+      "followups": [
+        "Which preferred stock is ignored in the 80% tests?",
+        "Which forms go with a consolidated return?",
+        "How does the ratable election treat extraordinary items?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00035.tbs-concept": 1,
-    "TBS-TCP-00035.tbs-steps": 2,
-    "TBS-TCP-00035.tbs-exhibits": 1
+    "TBS-TCP-00035.tbs-concept": 2,
+    "TBS-TCP-00035.tbs-steps": 3,
+    "TBS-TCP-00035.tbs-exhibits": 2
   }
 }

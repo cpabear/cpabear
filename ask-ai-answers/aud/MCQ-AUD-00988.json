@@ -1,35 +1,35 @@
 {
   "question": "MCQ-AUD-00988",
-  "hash": "c007d215d43c",
+  "hash": "833a5aec81c7",
   "answers": [
     {
-      "id": "MCQ-AUD-00988.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00988.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to inform governance and describe the inability in the RSI paragraph. The difficulty with management goes to those charged with governance, and the RSI paragraph says which procedures could not be applied, and why.\n\n**Qualify the opinion on the basic statements for the scope limitation.** The blocked procedures were on RSI, not the statements. The evidence on the statements is complete.\n\n**Disclaim an opinion on the basic financial statements as a whole.** A disclaimer answers a pervasive lack of evidence on the statements. Nothing limited their audit.\n\n**Drop the RSI paragraph, because no limited procedures were applied.** A nonissuer's report always includes it. It is expanded, not dropped.\n\n**Inform governance and describe the inability in the RSI paragraph.** This is the answer. The opinion on the basic statements stays unmodified.",
+      "text": "The answer is to inform governance and describe the inability in the RSI section. The difficulty with management is reported to those charged with governance, and the report's section on RSI is expanded to say that the auditor was unable to apply certain limited procedures, and why.\n\n**Qualify the opinion on the basic statements for the scope limitation.** The procedures that could not be completed were on the RSI, which is not part of the basic financial statements. The auditor's evidence on the statements themselves is complete, so there is no scope limitation on the statements to qualify for.\n\n**Disclaim an opinion on the basic financial statements as a whole.** A disclaimer answers a pervasive inability to obtain evidence on the financial statements. Nothing limited the audit of Grizzly County's statements.\n\n**Drop the RSI section, because no limited procedures were applied.** A nonissuer's report always includes the RSI section. When the limited procedures cannot be completed, the section is expanded to say so, not dropped.\n\n**Inform governance and describe the inability in the RSI section.** This is the answer. AU-C 730 asks the auditor to consider whether management contributed to the inability. Because the cause is a significant difficulty in dealing with management, the auditor informs those charged with governance, as it would any other significant difficulty it meets during the audit. The RSI section states that the auditor was unable to apply certain limited procedures to the pension schedule, gives the reasons, and repeats that the auditor does not express an opinion or provide any assurance on it. The opinion on the basic financial statements stays unmodified.",
       "followups": [
-        "What does the RSI paragraph say when nothing goes wrong?",
+        "What does the RSI section say when nothing goes wrong?",
         "How would an issuer's report handle this inability?",
         "What if the auditor had unresolved doubts instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00988.mcq-concept.v2",
+      "id": "MCQ-AUD-00988.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "The limited procedures depend on management's answers. If management will not explain how it prepared the RSI, the report must say so, but the problem stays confined to the RSI.\n\nUnder AU-C 730, the auditor:\n\n1. **Considers the cause**, including whether management contributed to the inability.\n2. **Informs governance** if the cause is a significant difficulty in dealing with management.\n3. **Expands the RSI paragraph** to state that certain limited procedures could not be applied, give the reasons, and repeat that no opinion or assurance is expressed.\n\nThe opinion on the basic financial statements is not affected.\n\nSee [When the Limited Procedures Cannot Be Completed](/aud/completing-the-audit-and-reporting/supplementary-information#when-the-limited-procedures-cannot-be-completed).",
+      "text": "This question tests what happens when the auditor cannot finish the limited procedures on RSI. The idea: the limited procedures depend on management's answers. If management will not explain how it prepared the RSI, the auditor cannot finish even these modest steps, and the report has to say so, but the problem stays confined to the RSI.\n\nUnder AU-C 730, the response has three parts:\n\n1. **Consider the cause.** The auditor considers whether management contributed to the inability.\n2. **Tell governance.** If the auditor concludes that the cause is a significant difficulty in dealing with management, it informs those charged with governance.\n3. **Expand the RSI section.** The section states that the auditor was unable to apply certain limited procedures to the information, gives the reasons, and repeats that the auditor does not express an opinion or provide any assurance on it.\n\nThe opinion on the basic financial statements is not affected. The auditor's evidence on the statements is complete, and RSI is not part of them, so there is no scope limitation on the statements to qualify for.\n\nFor Grizzly County, the finance director's refusal to explain the pension schedule is a significant difficulty in dealing with management. The auditor informs those charged with governance, the RSI section describes the inability and its reasons, and the opinion on the basic statements stays unmodified. See [When the Limited Procedures Cannot Be Completed](/aud/completing-the-audit-and-reporting/supplementary-information#when-the-limited-procedures-cannot-be-completed).",
       "followups": [
         "Which limited procedures did the finance director block?",
         "Who are those charged with governance for a county?",
-        "Does the RSI paragraph still say no assurance is given?"
+        "Does the RSI section still say no assurance is given?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00988.mcq-explain-choices": 2,
-    "MCQ-AUD-00988.mcq-concept": 2,
+    "MCQ-AUD-00988.mcq-explain-choices": 4,
+    "MCQ-AUD-00988.mcq-concept": 4,
     "MCQ-AUD-00988.mcq-remember": 1
   }
 }

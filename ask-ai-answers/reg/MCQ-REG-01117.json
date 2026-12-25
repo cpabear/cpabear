@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01117.mcq-steps.v1",
+      "id": "MCQ-REG-01117.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Test each spouse for eligibility.** Lucy is a teacher with 1,300 hours, at least 900: eligible. Ben is an aide with 600 hours, under 900: not eligible.\n2. **Apply the cap to each eligible educator.** Lucy: the lesser of $500 or $350 = $350. Ben: $0.\n3. **Deal with the excess.** Lucy's $500 - $350 = $150 could only be itemized, and the couple takes the standard deduction, so it gives no benefit.\n4. **Add the adjustments.** $350 + $0 = $350.\n\nThe answer is $350. On the exam, check the hours test and the cap for each spouse separately before adding.",
+      "text": "1. **Lucy's eligibility.** An eligible educator works in a K-12 school for at least 900 hours during the school year. Lucy teaches third grade and works 1,300 hours, so she qualifies.\n2. **Ben's eligibility.** A classroom aide can qualify too, but only with the same 900 hours. Ben worked 600, so his $200 is not an adjustment.\n3. **Cap.** Each eligible educator may deduct up to $350. Lucy spent $500, so her adjustment stops at $350.\n4. **Excess.** The other $500 - $350 = $150 is an itemized deduction starting in 2026. They take the standard deduction, so it gives them nothing.\n5. **Adjustment.** $350 for Lucy + $0 for Ben = **$350**.\n\nThe most common slip is to add Ben's $200, which gives $550. A joint return does not make him eligible, because the hours test applies to each spouse. Ignoring the cap gives $500, and ignoring both rules gives $700.",
       "followups": [
         "What if both spouses had worked over 900 hours?",
         "Would itemizing change the amount of the adjustment?",
         "Can a principal claim the educator adjustment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01117.mcq-explain-choices": 1,
     "MCQ-REG-01117.mcq-concept": 1,
-    "MCQ-REG-01117.mcq-steps": 1
+    "MCQ-REG-01117.mcq-steps": 2
   }
 }

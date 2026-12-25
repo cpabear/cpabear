@@ -10,7 +10,7 @@ SOX ICFR: who must assess vs. who needs attestation
 
 ???
 
-- **Management assessment, Section 404(a):** every public company.
+- **Management assessment, Section 404(a):** every public company, from its second annual report.
 - **Auditor attestation, Section 404(b):** only **accelerated filers and large accelerated filers**. Non-accelerated filers and emerging growth companies are exempt.
 
 A nonissuer can also engage its auditor for an integrated audit.

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01036.mcq-steps.v1",
+      "id": "MCQ-FAR-01036.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the change in total equity.** $1,820,000 - $1,500,000 = $320,000.\n2. **Remove the investment by owners.** $320,000 - $150,000 = $170,000.\n3. **Add back the distribution to owners.** $170,000 + $60,000 = $230,000.\n4. **Remove the prior period adjustment.** $230,000 - $20,000 = $210,000 of comprehensive income.\n5. **Ignore the stock split.** It does not change total equity.\n6. **Subtract net income.** $210,000 - $180,000 = $30,000.\n\nOCI is $30,000. On the exam, list every change in equity that is not from this period's nonowner activity, then reverse each one.",
+      "text": "1. **Change in equity.** $1,820,000 - $1,500,000 = $320,000. Comprehensive income is the part that comes from nonowner sources in the current period, so remove everything else.\n2. **Stock issued.** This is an investment by owners: $320,000 - $150,000 = $170,000.\n3. **Dividends.** A distribution to owners lowered equity, so add it back: $170,000 + $60,000 = $230,000.\n4. **Error correction.** The $20,000 belongs to Year 1 and went straight to beginning retained earnings: $230,000 - $20,000 = $210,000. This is comprehensive income.\n5. **Other comprehensive income.** It is the part of comprehensive income that is not net income: $210,000 - $180,000 = **$30,000**.\n6. **Stock split.** It changes the number of shares, not total equity, so it needs no adjustment.\n\nThe most common slip is to leave the error correction in, which gives $50,000. Stopping one step early reports comprehensive income, $210,000, instead of OCI.",
       "followups": [
         "What if the error correction had reduced retained earnings?",
         "How would a 10% stock dividend affect this calculation?",
         "Can OCI be negative under this approach?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01036.mcq-explain-choices": 1,
     "MCQ-FAR-01036.mcq-concept": 1,
-    "MCQ-FAR-01036.mcq-steps": 1
+    "MCQ-FAR-01036.mcq-steps": 2
   }
 }

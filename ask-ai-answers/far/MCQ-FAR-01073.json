@@ -3,16 +3,16 @@
   "hash": "b216bf6fbedc",
   "answers": [
     {
-      "id": "MCQ-FAR-01073.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01073.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $440,000. The LIFO reserve is how much higher inventory would be under FIFO than under LIFO. To restate the year-end balance, add the reserve at that same date: $370,000 + $70,000.\n\n**$300,000.** This subtracts the reserve from LIFO inventory. FIFO cost is the higher figure here, so the reserve is added.\n\n**$390,000.** This adds only the $20,000 rise in the reserve during Year 2. The rise is used to restate cost of goods sold, not inventory.\n\n**$420,000.** This adds the $50,000 reserve from December 31, Year 1. The inventory being restated is a year later.\n\n**$440,000.** This is the answer. It adds the full $70,000 reserve at December 31, Year 2, to the LIFO amount.",
+      "text": "The answer is $440,000. The LIFO reserve is the excess of FIFO cost over LIFO cost, so FIFO inventory is LIFO inventory plus the reserve at the same date.\n\n**$300,000.** This subtracts the reserve: $370,000 - $70,000. The reserve measures how much higher FIFO cost is than LIFO cost, so going from LIFO to FIFO means adding it. Subtracting moves in the wrong direction.\n\n**$390,000.** This adds only the $20,000 increase in the reserve during Year 2 ($70,000 - $50,000). The change in the reserve is what converts cost of goods sold from LIFO to FIFO. Inventory at a point in time is converted with the balance at that date.\n\n**$420,000.** This adds the $50,000 reserve at December 31, Year 1, the prior year-end. Inventory at December 31, Year 2, must be paired with the reserve at December 31, Year 2.\n\n**$440,000.** This is the answer: $370,000 + $70,000. It is what Grizzly's inventory would have been under FIFO, which lets a reader compare Grizzly with FIFO companies.\n\n| Converting to FIFO | Use |\n|---|---|\n| Ending inventory | Add the ending reserve |\n| Beginning inventory | Add the beginning reserve |\n| Cost of goods sold | Subtract the increase in the reserve |\n\nThe $1,300,000 of cost of goods sold is not needed for inventory. On a FIFO basis it would be $1,300,000 - $20,000 = $1,280,000.",
       "followups": [
         "What else does the inventory note disclose besides the LIFO reserve?",
         "Why does a rising reserve lower FIFO cost of goods sold?",
         "Does a FIFO company ever disclose a LIFO reserve?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01073.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01073.mcq-explain-choices": 2,
+    "MCQ-FAR-01073.mcq-explain-choices": 3,
     "MCQ-FAR-01073.mcq-concept": 1,
     "MCQ-FAR-01073.mcq-steps": 1
   }

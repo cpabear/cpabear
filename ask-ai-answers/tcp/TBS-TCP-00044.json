@@ -3,45 +3,45 @@
   "hash": "372dee5a1749",
   "answers": [
     {
-      "id": "TBS-TCP-00044.tbs-concept.v1",
+      "id": "TBS-TCP-00044.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Depreciation claimed on property changes how the gain on its sale is taxed, and the rule depends on the property and the seller.\n\n- **Equipment (§1245).** Gain is ordinary up to all depreciation, including bonus and §179.\n- **Buildings (§1250).** Only depreciation above straight-line is recaptured as ordinary income.\n- **Individuals.** Building gain that comes from depreciation but is not recaptured is taxed at a maximum 25%.\n- **C corporations (§291).** 20% of the lesser of the gain or depreciation on real property is ordinary income.\n- **Land.** It is not depreciated, so none of these rules reach it.\n\nHere one seller is an individual and one a C corporation, so the building rules differ. See [Unrecaptured Section 1250 Gain](/tcp/property-transactions/gains-and-losses-on-asset-disposition#unrecaptured-section-1250-gain).",
+      "text": "Depreciation is deducted against ordinary income while property is used. When the property is sold at a gain, much of that gain exists only because depreciation lowered the basis. The recapture rules decide how much of it goes back into ordinary income, and the answer depends on what was sold and who sold it.\n\n- **Equipment (§1245).** Gain is ordinary up to all of the depreciation taken, whatever the method. Bonus depreciation and §179 expensing count too. Only gain above that is §1231 gain.\n- **Buildings (§1250).** Only depreciation above the straight-line amount is recaptured as ordinary income. A building put into service after 1986 is depreciated straight-line, so check the method before anything else.\n- **Buildings sold by an individual.** The part of the gain that comes from depreciation, but was not recaptured, is unrecaptured §1250 gain. It is still §1231 gain, but it has its own maximum rate, higher than the one on gain from a rise in value.\n- **Buildings sold by a C corporation (§291).** A corporation pays the same rate on every kind of income, so a special rate would mean nothing. Instead, 20% of the lesser of the gain or the straight-line depreciation is ordinary, and the rest is §1231 gain.\n- **Land.** It is never depreciated, so there is nothing to recapture.\n\nIn every rule, compare gain with depreciation and take the smaller. Gain above original cost comes from a rise in value and is never recapture.\n\nHere the same kinds of property are sold by Desmond Achebe, an individual, and by Achebe Metalworks, a C corporation. Settle the type of property and the type of seller before you test each draft amount. See [Unrecaptured Section 1250 Gain](/tcp/property-transactions/gains-and-losses-on-asset-disposition#unrecaptured-section-1250-gain).",
       "followups": [
-        "Why is equipment treated differently from buildings?",
-        "Does the 25% rate apply to corporations?",
-        "What happens if equipment sells at a loss?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-TCP-00044.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Building ordinary income (first table, C2).** Depreciation was straight-line, so there is no excess to recapture. Enter 0.\n2. **Unrecaptured gain (C3).** The gain is $760,000 - $432,000 = $328,000. The 25% layer is the lesser of that gain or the $192,000 depreciation, so enter 192,000.\n3. **Other §1231 gain (C4).** Take the $192,000 out of the building gain, leaving $136,000. Add that to the land gain of $40,000, for $176,000.\n4. **Scanner (C5).** All depreciation is recaptured, including bonus. The $70,000 gain is below the $95,000 claimed, so all of it is ordinary.\n5. **Factory §291 (C6).** The gain is $1,070,000 - $750,000 = $320,000. It is less than the $420,000 depreciation, so take 20% × $320,000 = $64,000.\n6. **Factory §1231 gain (C7).** Whatever §291 does not turn into ordinary income stays §1231 gain: $320,000 - $64,000 = $256,000.\n7. **Machining center (C8).** Its gain is $200,000 - $90,000 = $110,000, below the $150,000 depreciation. All is ordinary, so the draft's 110,000 stands.\n8. **Top rate (second table, B2).** Choose 25%, because that is the most an individual pays on unrecaptured §1250 gain.\n9. **Software message (B3).** A C corporation must apply §291, so choose the answer that enters the §291 amount: 20% of the lesser of gain or depreciation.",
-      "followups": [
-        "What if the scanner had sold for more than its cost?",
-        "Why is land gain never in the 25% layer?",
-        "When does an individual have ordinary recapture on a building?"
+        "What happens to recapture when property is given away or inherited?",
+        "How is bonus depreciation on building improvements recaptured?",
+        "What if the buyer were a corporation that Desmond owned?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00044.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Fixed Asset Ledger Extracts.** Use each asset's cost, depreciation, method, and adjusted basis to find gains and test recapture. Note who owns each asset, since an individual and a corporation get different building rules. Land is listed on its own line, apart from the building. The notes on the scanner's bonus depreciation matter for Desmond's scanner line.\n\n**Closing Statements Summary.** These give the prices, already net of selling expenses. The separate land price matters for Desmond's §1231 line. The buyers are all unrelated.\n\n**Draft Form 4797 Summary.** These are the lines to check, one by one. Test the software messages and the staff note against the ledger and your recapture rules before relying on either.",
+      "id": "TBS-TCP-00044.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Office building, ordinary income (first table, C2).** The ledger shows straight-line depreciation over 39 years, so there is no excess to recapture. Enter **0**. The draft is right.\n2. **Unrecaptured §1250 gain (C3).** Using the price from the closing statement, the gain is $760,000 - $432,000 = $328,000. The 25% layer is the lesser of that and the $192,000 of depreciation: **$192,000**. The staff note put the whole gain in this layer, but $760,000 - $624,000 = $136,000 of it is a rise in value above cost.\n3. **Desmond's other §1231 gain (C4).** Take the $136,000 of building gain and add the land's gain, $150,000 - $110,000 = $40,000: **$176,000**. The task says that there are no other sales and no earlier §1231 losses, so nothing else changes it.\n4. **Scanner (C5).** Its basis is 0, so the gain is $70,000. That is less than the $95,000 of depreciation, so all **$70,000** is ordinary. The staff note is wrong that bonus depreciation is different: §1245 reaches every kind.\n5. **Factory building, §291 (C6).** The gain is $1,070,000 - $750,000 = $320,000, and depreciation was $420,000. A C corporation treats 20% of the lesser as ordinary: 20% × $320,000 = **$64,000**. Using the depreciation, 20% × $420,000 = $84,000, would tax more than the gain allows.\n6. **Factory building, §1231 gain (C7).** The rest of the gain: $320,000 - $64,000 = **$256,000**.\n7. **CNC machining center (C8).** The gain is $200,000 - $90,000 = $110,000, less than the $150,000 of depreciation, so all **$110,000** is ordinary. The draft is right.\n8. **Maximum rate (second table, B2).** Choose **25%**. The 28% rate is for collectibles and some small business stock, and 37% is the top rate on ordinary income.\n9. **Software message (2) (B3).** Choose the answer that enters the §291 amount. \"Leave it\" would be right for an individual with straight-line depreciation, but §291 applies to a corporation. The 25% rate is not for corporations, and §1245 does not reach an ordinary building.",
       "followups": [
-        "How is adjusted basis figured?",
-        "Which property is §1245 property?",
-        "Why does straight-line depreciation matter for buildings?"
+        "What if Desmond had sold the scanner for $110,000?",
+        "What if Desmond had §1231 losses from earlier years?",
+        "How would an S corporation have reported the factory building?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00044.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Fixed Asset Ledger Extracts.** This gives the basis and depreciation for each asset, sorted by owner.\n\n- **Owner.** The headings separate Desmond's assets from the corporation's. A building is not taxed alike in the two sets, so keep them apart.\n- **Depreciation allowed and method.** For a building, the method tells you whether there was any excess depreciation. For equipment, use the total.\n- **Cost.** Compare it with the selling price to see whether any gain is a rise in value rather than depreciation.\n- **The paragraph below the table.** The scanner's bonus depreciation bears directly on a claim in the staff note. The election on the 2023 machine explains why it was depreciated over several years, and it changes no answer. The contract date supports the scanner's 100% rate.\n\n**Closing Statements Summary.** This gives the prices that go with those bases.\n\n- **Price.** It is already net of selling expenses, so subtract only the adjusted basis.\n- **41 Linden Avenue.** The building and the land have separate prices. Compute two gains, and ask whether the same rules apply to both.\n- **Buyers.** All are unrelated, so the special rule for sales to a controlled entity does not apply.\n- **Dates.** Every asset had been held more than a year. The dates change nothing else.\n\n**Draft Form 4797 Summary.** These are the amounts you are testing. Some may be right, so recompute each before you change it.\n\n- **Desmond's lines.** Check that the lines for the building and the land add up to the gains from the closing statements, and that each part is in the right layer.\n- **The corporation's lines.** Do the same for the two parts of the factory building's gain.\n- **Software messages.** Treat each as a question to settle, not as proof of an error.\n- **The staff note.** It gives a reason for two of the draft amounts. Test each reason against the rule for that kind of property.",
+      "followups": [
+        "Which intangible assets count as §1245 property?",
+        "Can recapture create or increase a loss?",
+        "Where does each kind of gain go on Form 4797?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00044.tbs-concept": 1,
-    "TBS-TCP-00044.tbs-steps": 2,
-    "TBS-TCP-00044.tbs-exhibits": 1
+    "TBS-TCP-00044.tbs-concept": 2,
+    "TBS-TCP-00044.tbs-steps": 3,
+    "TBS-TCP-00044.tbs-exhibits": 2
   }
 }

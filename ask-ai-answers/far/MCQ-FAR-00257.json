@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00257.mcq-steps.v1",
+      "id": "MCQ-FAR-00257.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the depreciable base.** $90,000 - $10,000 = $80,000.\n2. **Compute the rate per mile.** $80,000 / 200,000 miles = $0.40.\n3. **Use only Year 2's miles.** 45,000 miles.\n4. **Compute Year 2 depreciation.** 45,000 × $0.40 = $18,000.\n\nThe answer is $18,000. As a check, Year 1 was 30,000 × $0.40 = $12,000, and book value at the end of Year 2 is $90,000 - $12,000 - $18,000 = $60,000.\n\nWhen a units-of-production question also gives a life in years, the years are almost always a distractor.",
+      "text": "1. **Depreciable base.** Kodiak expects to get $10,000 back at the end, so only the rest is used up: $90,000 - $10,000 = $80,000.\n2. **Rate per mile.** The method ties cost to use, so spread the base over the miles expected in the truck's whole life: $80,000 ÷ 200,000 miles = $0.40 a mile.\n3. **Year 2 depreciation.** Charge only the miles driven in Year 2: 45,000 × $0.40 = **$18,000**.\n4. **Five-year life.** It stays out. Under this method the truck wears out by the mile, so the years play no part in the rate.\n5. **Check.** Year 1 was 30,000 × $0.40 = $12,000, so book value at the end of Year 2 is $90,000 - $12,000 - $18,000 = $60,000.\n\nThe most common slip is to forget the salvage value and use $90,000 ÷ 200,000 = $0.45 a mile, which gives $20,250. Another is to charge both years' 75,000 miles, which gives $30,000, the accumulated depreciation.",
       "followups": [
         "How many more miles until the truck is fully depreciated?",
         "What would straight-line give for Year 2?",
         "How would a revised mileage estimate be handled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00257.mcq-explain-choices": 1,
     "MCQ-FAR-00257.mcq-concept": 1,
-    "MCQ-FAR-00257.mcq-steps": 1
+    "MCQ-FAR-00257.mcq-steps": 2
   }
 }

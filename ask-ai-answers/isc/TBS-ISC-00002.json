@@ -3,45 +3,45 @@
   "hash": "2d604d525c16",
   "answers": [
     {
-      "id": "TBS-ISC-00002.tbs-concept.v1",
+      "id": "TBS-ISC-00002.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A process narrative should describe the process as management has approved it to operate. When a walkthrough finds that practice differs, the reason for the difference decides what to do.\n\n- **Approved change, risks still covered.** Revise the narrative to current practice.\n- **Documented control skipped, late, or done by the wrong person.** Keep the control as written and report a deviation.\n- **Step that adds no control, with approval to stop it.** Remove it.\n- **Control that is not in place.** Do not describe it. Report a control gap, and add it once it exists.\n\nEach marked passage here needs that test, using what internal audit saw and who approved it. See [Deciding What Each Difference Means](/isc/data-management/reconciling-and-improving-processes#deciding-what-each-difference-means).",
+      "text": "A process narrative should say how the process works with management's approval. It should not copy whatever people happen to do, and it should not go on describing steps that management has replaced. So when a walkthrough finds that practice and paper disagree, the first question is why.\n\nHalloway's standard gives four treatments, and each rests on a different reason.\n\n- **An approved change that still covers the risk.** Rewrite the narrative to match current practice. Both conditions count: someone with authority approved the change, and the risk that the old step dealt with is still controlled.\n- **A control that was skipped, late, or done by someone else.** Keep the control in the narrative as written and report a deviation. If the narrative were changed to fit the lapse, the weakness would become the rule.\n- **A step that controls nothing.** Remove it, once management has approved stopping it.\n- **A control that does not exist.** Do not describe it. Report a gap, and add the control when it is in place. A narrative that claims a missing control gives false comfort to everyone who relies on it.\n\nSystem access has a rule of its own: describe what the system allows, not what people say they do with it. An unused right can still be used tomorrow.\n\nBehind these rules is segregation of duties. A comparison protects cash only if the person who makes it did not handle or record that cash.\n\nFor each marked passage, find what internal audit saw, who approved it, and whether the risk is still covered, then pick the treatment. See [Deciding What Each Difference Means](/isc/data-management/reconciling-and-improving-processes#deciding-what-each-difference-means).",
       "followups": [
-        "How does a deviation differ from a control gap?",
-        "What can a walkthrough not show?",
-        "Why should a narrative not simply copy current practice?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-ISC-00002.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **\"Customers mail payments to a lockbox\".** Keep the original text. The CFO approved the lockbox, and employees no longer handle these checks, covering the theft risk.\n2. **\"Checks that still arrive at the office\".** Keep the original text. The Walkthrough Notes confirm this procedure, with a log and weekly agreements that internal audit inspected.\n3. **\"The AR clerk applies each payment\".** Use \"The ERP system applies each payment whose invoice number and amount match an open invoice, and the AR clerk applies the rest from the check images and payment details.\" The controller approved the change, so the narrative should describe current practice. The system applied 181 of 212 payments on November 12.\n4. **\"Each day, the AR clerk compares\".** Use the version where the general accountant compares daily and does not handle cash or post receivables. The AR clerk posts the receipts, so she cannot check them independently. Her doing it is a deviation, so report it and keep the control.\n5. **\"The AR clerk prints\".** Delete the text. Nobody uses the printout, the journal is in the ERP system, and the controller approved stopping it.\n6. **\"Each week, the AR manager reviews\".** Keep the original text. The walkthrough found the review performed as written.\n7. **\"Only the AR manager can issue\".** Say that the AR manager issues credit memos and that both the AR manager's and AR clerk's ERP roles allow it. The restriction is not in place, so report a control gap, even though the clerk has never used the access.\n8. **\"The general accountant prepares\".** Use the version with 10 business days. Finishing late in September was a deviation, and the requirement remains, so do not loosen it to 20.",
-      "followups": [
-        "Why is the clerk's unused credit memo access a problem?",
-        "How does a lockbox reduce the risk of stolen checks?",
-        "Why is automatic cash application an acceptable change?"
+        "Can a compensating control excuse a gap?",
+        "Why is asking people about a process not enough?",
+        "How could process mining add to a walkthrough?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00002.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Cash Receipts Narrative.** This is the approved process before any changes. Compare each marked passage with the matching paragraph, watching for who performs each step, how often, and any time limit.\n\n**Walkthrough Notes.** Check the lockbox passages against the row for paragraphs 1 and 2, and each later passage against its own paragraph's row. For each difference, note who performs the step now, who approved any change, whether the old risk is still covered, and what internal audit inspected. For credit memos, compare what the access listing allows with what has actually happened.\n\n**Process Documentation Standard.** Section 3.1 covers how to describe steps and system access. Section 3.2 gives four treatments, (a) to (d). Pick one for each difference you find, and it tells you whether to revise, keep, remove, or leave out the step.",
+      "id": "TBS-ISC-00002.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **\"Customers mail payments to a lockbox\": keep the original text.** The Walkthrough Notes say that the CFO approved the lockbox in May. The bank now deposits the checks, so the old risk of theft in the office is still covered. Section 3.2(a) calls for current practice, and the draft states it correctly.\n2. **\"Checks that still arrive at the office\": keep the original text.** The controller set up this procedure, and internal audit inspected the log and the weekly agreements. The mailroom steps have ended, and giving checks to the clerk who posts receipts would be unsafe.\n3. **\"The AR clerk applies each payment\": choose \"The ERP system applies each payment whose invoice number and amount match an open invoice, and the AR clerk applies the rest from the check images and payment details.\"** The controller approved change ticket CHG-0412. On November 12 the system applied 181 of 212 payments and the clerk applied 31, so neither \"by hand\" nor \"every payment\" is true.\n4. **\"Each day, the AR clerk compares\": choose the version in which the general accountant, who does not handle cash or post to accounts receivable, makes the daily comparison.** The clerk has done it since August, but she posts the receipts, so she is checking herself. The controller says an independent person must still do it. That is a deviation under 3.2(b): report it and keep the control as written.\n5. **\"The AR clerk prints\": choose Delete the text.** No one has opened the binder since Year 1, the journal is in the ERP system, and the controller approved stopping the printout. Section 3.2(c) removes it. A monthly review by the controller would be a control that no one performs.\n6. **\"Each week, the AR manager reviews\": keep the original text.** The walkthrough found this review done as documented.\n7. **\"Only the AR manager can issue\": choose \"The AR manager issues credit memos. The ERP roles of both the AR manager and the AR clerk allow credit memos to be issued.\"** Sections 3.1 and 3.2(d) apply. The access listing shows that the restriction was never set up. Adding that the clerk has never issued one does not help, since she applies payments and could hide a stolen one with a credit memo. Report the gap.\n8. **\"The general accountant prepares\": choose the version with 10 business days.** September's reconciliation was signed on October 27, which was late. The controller confirmed that the deadline stands, so this is another deviation. Changing it to 20 days would make the lapse the rule.",
       "followups": [
-        "What does a walkthrough involve?",
-        "When should a narrative be revised to current practice?",
-        "How should system access be described in a narrative?"
+        "Who could do the daily comparison until January?",
+        "How should Halloway fix the clerk's access?",
+        "When may the narrative say that only the manager issues credit memos?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-ISC-00002.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Cash Receipts Narrative.** This is the version management approved in Year 1. Use it as the starting point for each marked passage.\n\n- Match each passage to its paragraph, and note three details: who performs the step, how often, and by when.\n- Pay attention to the words that say what a person does not do. They show why that person was chosen.\n\n**Walkthrough Notes.** This is the evidence. The rows follow the narrative's paragraphs, though the draft has fewer steps, so match by topic and not by number.\n\n- For each difference, look for an approval: who gave it, and for what.\n- Then ask whether the risk that the old step dealt with is still covered by something internal audit saw or inspected.\n- Separate a change that management chose from one that simply happened. The controller's comments help here.\n- **Credit memos.** There are three kinds of evidence: the access listing, the register, and what the clerk said. Decide which of them the standard tells you to describe.\n- **Payments on November 12.** The counts show how the work is now divided.\n\n**Process Documentation Standard.** This decides the wording, whatever you might think best.\n\n- **3.1** says what a narrative describes, with a separate sentence on system access.\n- **3.2** has four treatments. For each passage where practice and paper differ, find the one whose conditions are all met. Notice which treatments change the narrative and which also call for a report to management.\n- A choice may describe a sensible control that no one performs. Check it against (d).\n\nWhere the draft already agrees with both the walkthrough and the standard, no revision is needed.",
+      "followups": [
+        "What steps make up a walkthrough?",
+        "What belongs in a reconciliation table?",
+        "When should an auditor test a new control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00002.tbs-concept": 1,
-    "TBS-ISC-00002.tbs-steps": 2,
-    "TBS-ISC-00002.tbs-exhibits": 1
+    "TBS-ISC-00002.tbs-concept": 2,
+    "TBS-ISC-00002.tbs-steps": 3,
+    "TBS-ISC-00002.tbs-exhibits": 2
   }
 }

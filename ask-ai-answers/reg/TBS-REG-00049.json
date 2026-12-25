@@ -3,45 +3,45 @@
   "hash": "5931fd5871ba",
   "answers": [
     {
-      "id": "TBS-REG-00049.tbs-concept.v1",
+      "id": "TBS-REG-00049.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An S corporation's page 1 holds only its trade or business. Items that each shareholder must treat separately go to Schedule K.\n\n- **Rental real estate.** Rent and its related expenses go on Form 8825, not page 1.\n- **Section 1231 gain.** It is separately stated. Recapture on equipment is ordinary income and stays on page 1.\n- **Owners' health premiums.** For more-than-2% shareholders, they are deducted as compensation, not as an employee benefit.\n- **Nondeductible items.** Political gifts and half of meals go to line 16c and reduce stock basis.\n\nHere, test each software message against the source data before changing the draft. See [Classification reference](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#classification-reference).",
+      "text": "Page 1 of an S corporation's return holds only the results of its trade or business, and only the items that every shareholder treats the same way. Everything else is reported on Schedule K, so that each owner can apply his or her own rules. A diagnostic message says where to look. It does not say that the draft is wrong, so trace each amount to the source data and classify it.\n\n- **Rental real estate.** Renting out part of a building is an activity separate from the business, and generally a passive one, with a form of its own. An activity has expenses as well as income, so look for both.\n- **Sales of business property.** Gain on equipment up to the depreciation taken is recapture, which is ordinary income. The remaining gain on business property held more than a year is Section 1231 gain, which each owner nets with his or her own. Property that was never depreciated has nothing to recapture.\n- **Benefits for owners.** A shareholder with more than 2% of the stock is treated like a partner for fringe benefits. Health premiums paid for that person count as part of his or her pay and go on the W-2.\n- **Nondeductible costs.** Political contributions, penalties, and the disallowed half of business meals reduce no one's taxable income. They are still reported to the shareholders, because they lower stock basis.\n\nWhen you correct an item, ask whether it leaves page 1 or only changes lines there. Only the first changes ordinary business income.\n\nFor Larkspur, the notes under the source data give what each message needs: how long property was held, what depreciation was taken, what the second floor costs, and who was covered. See [Classification reference](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#classification-reference).",
       "followups": [
-        "Why is rental activity kept off page 1?",
-        "Why do nondeductible expenses reduce stock basis?",
-        "What makes gain on equipment ordinary income?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-REG-00049.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Rent (first table, B2).** Move the rent and the related expenses to Form 8825, because renting the floor is a separate activity.\n2. **Land gain (B3).** Move the amount to a separately stated income line of Schedule K. It is section 1231 gain, and land has no recapture.\n3. **Owners' premiums (B4).** Premiums for shareholders who own more than 2% are deducted as compensation, not as an employee benefit. Reclassify them to another line of page 1. Ordinary business income does not change, because both lines are deductions.\n4. **Political gift (B5).** No one may deduct a political contribution. Move the amount to nondeductible expenses on Schedule K, line 16c.\n5. **Machine gain (B6).** The Source Data give a basis of $40,000 - $30,000 = $10,000. The $6,000 gain is less than the $30,000 of depreciation taken, so all of it is recapture, which is ordinary income and stays on page 1. No change: the draft is correct.\n6. **Officer pay (second table, B2).** The owners' health premiums are treated as officer compensation. Add them to the officer salaries: $230,000 + $15,000 + $11,000 = $256,000.\n7. **Ordinary income (B3).** Second-floor expenses total $9,000 + $4,000 + $2,000 = $15,000, so net rent is $36,000 - $15,000 = $21,000. From the Draft Form 1120-S figure of $313,000, remove that rent and the $25,000 land gain, and add back the $3,000 political gift: $270,000.\n8. **Rental income (B4).** The second floor's net rent of $21,000 is a rental real estate result, so it goes on this line.\n9. **Section 1231 gain (B5).** Only the land's $25,000 gain belongs here, because the machine gain is recapture.\n10. **Nondeductible (B6).** The draft already shows $5,000 for half of the meals. Adding the $3,000 political gift gives $8,000.",
-      "followups": [
-        "What would change if the machine sold above cost?",
-        "How are owners' premiums reported for tax?",
-        "What if Larkspur provided services to its tenant?"
+        "Why must a reviewer never override a computed amount?",
+        "How is interest on borrowed money classified for the owners?",
+        "Why is Section 179 separately stated but bonus depreciation is not?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00049.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Source Data.** This is the fact base for every message and line. Use note 1 for the land, note 2 for the machine's cost and depreciation, note 3 for the second-floor expenses, and note 4 for who the premiums cover. The distributions change none of the lines you enter.\n\n**Draft Form 1120-S.** Start each corrected amount from the draft figure. Check line 20's description to see which items are bundled there, and compare line 16c and Schedule K lines 2 and 9 with the source data.\n\n**Software Messages.** Each message is one row of the first table. Check what it flags against the source data, then choose whether the draft needs a change. A message alone does not prove an error.",
+      "id": "TBS-REG-00049.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Rent (first table, B2).** Note 3 says that Larkspur leases its second floor to an unrelated tenant. That is a separate rental real estate activity. Choose **\"Move the rent and the related expenses to Form 8825.\"** Moving the rent alone would leave the floor's costs reducing business income.\n2. **Land (B3).** Note 1 says that the lot was used in the business since 2019, and land is not depreciated, so there is no recapture. The gain is Section 1231 gain. Choose **\"Move the amount to a separately stated income or deduction line of Schedule K.\"**\n3. **Health premiums (B4).** Mira and Joel each own more than 2% and are officers, so their premiums belong in officer compensation. Both lines are deductions. Choose **\"Reclassify to another line of page 1; ordinary business income does not change.\"**\n4. **Political contribution (B5).** No one may deduct it. Choose **\"Move the amount to nondeductible expenses on Schedule K, line 16c.\"**\n5. **Milling machine (B6).** Note 2 gives a basis of $40,000 - $30,000 = $10,000 and a price of $16,000. The $6,000 gain is less than the $30,000 of depreciation, so all of it is recapture and stays on page 1. Choose **\"No change: the draft is correct.\"**\n6. **Officer compensation (second table, B2).** Add the two owners' premiums from note 4: $230,000 + $15,000 + $11,000 = **$256,000**.\n7. **Net rental income (B4).** Second-floor costs are $9,000 + $4,000 + $2,000 = $15,000, so net rent is $36,000 - $15,000 = **$21,000**.\n8. **Ordinary business income (B3).** Start from the draft's $313,000 and make each correction that changes it:\n   - Net rent leaves: $313,000 - $21,000 = $292,000\n   - The land gain leaves: $292,000 - $25,000 = $267,000\n   - The political contribution is no longer deducted: $267,000 + $3,000 = **$270,000**\n\n   The premiums and the machine change nothing here. Subtracting the gross rent of $36,000 would give $255,000, which is too low.\n9. **Section 1231 gain (B5).** Only the land belongs here: **$25,000**.\n10. **Nondeductible expenses (B6).** The draft already reports half of the meals, $5,000. Add the political contribution: $5,000 + $3,000 = **$8,000**.",
       "followups": [
-        "Which items must an S corporation state separately?",
-        "When is rental real estate reported on Form 8825?",
-        "How are meals treated on an S corporation return?"
+        "What if the milling machine had sold for $45,000?",
+        "What if Joel owned only 1% of the stock?",
+        "Do these corrections change the shareholders' stock basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-REG-00049.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Source Data.** This is the evidence for every message and every corrected line.\n\n- **Note 1, land.** Check how long it was held and how it was used, then ask whether land can have depreciation to recapture.\n- **Note 2, milling machine.** Work out its adjusted basis and gain, and compare the gain with the depreciation taken.\n- **Note 3, second floor.** This describes the rental and lists the costs that belong to it. Those costs are inside three of the draft's page 1 lines.\n- **Note 4, premiums.** Divide them by who was covered, and compare the owners' percentages in the task with the 2% line.\n- **The other accounts.** Meals and the campaign contribution bear on line 16c. The distributions change no line you are asked for.\n\n**Draft Form 1120-S.** This is where each corrected amount starts.\n\n- **Page 1, lines 4 and 5.** Both hold amounts that a message questions. See what each is made of.\n- **Page 1, lines 7 and 18.** Compare these with the salaries and the premiums in the source data.\n- **Page 1, line 20.** Its description lists what is bundled together. Look for anything that should not be deducted.\n- **Page 1, line 22.** Begin with this total and adjust it only for items that leave page 1.\n- **Schedule K, lines 2, 9, and 16c.** Compare each with the source data, and note what line 16c already includes, so that you do not add it twice.\n\n**Software Messages.** Each message is a row of the first table. It names an amount and a line, and nothing more.\n\n- **How to use them.** Trace each amount to its note, classify it, and only then pick a resolution. One wording asks you to confirm a treatment, which is not the same as reporting an error.",
+      "followups": [
+        "What is the difference between a diagnostic and a validation check?",
+        "What is unrecaptured Section 1250 gain?",
+        "Does a business gain count as self-employment income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00049.tbs-concept": 1,
-    "TBS-REG-00049.tbs-steps": 2,
-    "TBS-REG-00049.tbs-exhibits": 1
+    "TBS-REG-00049.tbs-concept": 2,
+    "TBS-REG-00049.tbs-steps": 3,
+    "TBS-REG-00049.tbs-exhibits": 2
   }
 }

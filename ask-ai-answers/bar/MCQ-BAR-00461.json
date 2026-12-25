@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00461.mcq-concept.v2",
+      "id": "MCQ-BAR-00461.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A private company may elect to amortize goodwill and test it only when a triggering event occurs. Public business entities may not.\n\n| | Public business entity | Private company alternative |\n|---|---|---|\n| Amortization | None | Straight-line over 10 years, or less if a shorter life is more appropriate |\n| When tested | At least annually, plus on triggering events | Only when a triggering event occurs |\n| Level | Reporting unit | Entity or reporting unit, by policy election |\n| Loss | Carrying amount less fair value, capped at goodwill | Same, at the chosen level |\n\nLosing a major customer is a triggering event, so Grizzly tests. It uses amortized goodwill, $840,000, not the original $1,200,000. See [The Private Company Alternative for Goodwill](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#the-private-company-alternative-for-goodwill).",
+      "text": "This question tests the private company alternative for goodwill.\n\nA private company may elect a simpler model: amortize goodwill and test it for impairment only when something suggests a problem. Public business entities may not elect it.\n\n| | Public business entity | Private company alternative |\n|---|---|---|\n| Amortization | None | Straight-line over 10 years, or less if a shorter life is more appropriate |\n| When tested | At least annually, plus on triggering events | Only when a triggering event occurs |\n| Level | Reporting unit | Entity or reporting unit, by policy election |\n| Loss | Carrying amount less fair value, capped at goodwill | Same, at the chosen level |\n\nTwo things follow for Grizzly. First, losing a major customer is a triggering event, so Grizzly must test. Second, the test uses goodwill as amortized, not as first recognized: $1,200,000 - 3 × $120,000 = $840,000.\n\nAt the entity level, the carrying amount is $5,000,000 + $840,000 = $5,840,000. That exceeds the $5,600,000 fair value by $240,000, which is below the $840,000 cap, so the loss is $240,000.\n\n```journal\nDec 31, Year 3\nDr. Goodwill Impairment Loss[lo] 240,000\nCr. Goodwill[a] 240,000\n```\n\nGoodwill of $600,000 remains, to be amortized over the remaining seven years. See [The Private Company Alternative for Goodwill](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#the-private-company-alternative-for-goodwill).",
       "followups": [
         "Could Grizzly look for triggering events only at year-end?",
         "Does the alternative change how a trade name is tested?",
         "Can a not-for-profit entity elect this alternative?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00461.mcq-steps.v1",
+      "id": "MCQ-BAR-00461.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute annual amortization.** $1,200,000 ÷ 10 = $120,000.\n2. **Find goodwill at December 31, Year 3.** Three years: $1,200,000 - 3 × $120,000 = $840,000.\n3. **Compute the entity's carrying amount.** $5,000,000 of other net assets + $840,000 of goodwill = $5,840,000.\n4. **Compute the shortfall.** $5,840,000 - $5,600,000 = $240,000.\n5. **Apply the cap.** $240,000 is less than the $840,000 of goodwill, so the loss is $240,000.\n\nThe answer is $240,000.\n\nOn the exam, when a private company amortizes goodwill, bring the amortization up to the test date before comparing carrying amount with fair value.",
+      "text": "1. **Goodwill at the test date.** The alternative amortizes goodwill, so bring it up to date first: $1,200,000 ÷ 10 = $120,000 a year, and $1,200,000 - 3 × $120,000 = $840,000.\n2. **Carrying amount of the entity.** Grizzly tests at the entity level, and the test covers everything the entity carries, goodwill included: $5,000,000 + $840,000 = $5,840,000.\n3. **Shortfall.** The loss is the amount by which carrying amount exceeds fair value: $5,840,000 - $5,600,000 = $240,000.\n4. **Limit.** A goodwill loss cannot be more than the goodwill on the books. $240,000 is less than $840,000, so the full **$240,000** is recognized.\n\nThe most common slip is to use the original $1,200,000 of goodwill, as if it had never been amortized. The carrying amount is then $6,200,000 and the loss $600,000. Comparing fair value with the $5,000,000 of other net assets shows no shortfall and gives $0. Writing off all $840,000 treats the triggering event as the loss, when it is only the reason to test.",
       "followups": [
-        "What would the loss be if fair value were $5,000,000?",
+        "What would the loss be if fair value were $4,900,000?",
         "How is the remaining $600,000 amortized after the loss?",
         "Could Grizzly test at the reporting unit level instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00461.mcq-explain-choices": 1,
-    "MCQ-BAR-00461.mcq-concept": 2,
-    "MCQ-BAR-00461.mcq-steps": 1
+    "MCQ-BAR-00461.mcq-concept": 3,
+    "MCQ-BAR-00461.mcq-steps": 2
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00880.mcq-concept.v2",
+      "id": "MCQ-FAR-00880.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **contra-liability**, such as a discount on bonds or notes payable, has a debit balance and reduces its liability. A bond **premium** has a credit balance and adds to the bonds, so it is called an adjunct account.\n\n| Liability | Face amount | Related account | Carrying amount |\n|---|---:|---|---:|\n| Bonds payable | $200,000 | Premium, adds $6,000 | $206,000 |\n| Note payable | 50,000 | Discount, subtracts $4,000 | 46,000 |\n\nWith accounts payable and unearned revenue, total liabilities are $306,000. A credit balance alone does not make a liability: the allowance for credit losses is a contra-asset. Treasury stock is contra-equity.\n\nSee [Contra-Liabilities](/far/accounting-basics/types-of-accounts#contra-liabilities).",
+      "text": "This question tests contra and adjunct liability accounts, and which credit balances are liabilities at all.\n\nA liability's carrying amount can be built from more than one account. A **contra-liability** has a debit balance and reduces the liability it belongs to. A discount on bonds payable is the usual example, arising when bonds are issued for less than their face value, and a discount on a note payable works the same way. A **premium** on bonds payable is not a contra account: it has a credit balance and adds to the bonds, so it is sometimes called an adjunct account.\n\n| Liability | Face amount | Related account | Carrying amount |\n|---|---:|---|---:|\n| Bonds payable | $200,000 | Premium, adds $6,000 | $206,000 |\n| Note payable | 50,000 | Discount, subtracts $4,000 | 46,000 |\n\nAdd the two other liabilities, accounts payable of $45,000 and unearned revenue of $9,000 (an obligation to perform for customers who paid in advance), and total liabilities are $45,000 + $9,000 + $206,000 + $46,000 = $306,000.\n\nA credit balance alone does not make an account a liability. The allowance for credit losses has a credit balance, but it is a contra-asset that reduces receivables. Treasury stock, with its debit balance, is contra-equity and has nothing to do with liabilities. See [Contra-Liabilities](/far/accounting-basics/types-of-accounts#contra-liabilities).",
       "followups": [
         "How do contra-liabilities fit the accounting equation?",
         "What makes the allowance for credit losses a contra-asset?",
         "Why are premiums called adjunct accounts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00880.mcq-steps.v2",
+      "id": "MCQ-FAR-00880.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Pick out the liabilities.** Skip the allowance for credit losses (contra-asset) and treasury stock (contra-equity).\n2. **Add the premium to the bonds.** $200,000 + $6,000 = $206,000.\n3. **Subtract the discount from the note.** $50,000 - $4,000 = $46,000.\n4. **Add everything.** $45,000 + $9,000 + $206,000 + $46,000 = $306,000.",
+      "text": "1. **Pick out the liabilities and their related accounts.** Accounts payable, unearned revenue, bonds payable with its premium, and note payable with its discount. The allowance for credit losses (a contra-asset) and treasury stock (contra-equity) are not liabilities.\n2. **Carry the bonds with their premium.** The premium is an adjunct account with a credit balance: $200,000 + $6,000 = $206,000.\n3. **Carry the note net of its discount.** The discount is a contra-liability with a debit balance: $50,000 - $4,000 = $46,000.\n4. **Add everything.** $45,000 + $9,000 + $206,000 + $46,000 = $306,000.\n5. **Answer.** Total liabilities are $306,000.\n\nOn the exam, tag each account in a trial balance with its type and normal balance before adding anything. A premium adds, a discount subtracts, and an account's name (\"revenue,\" \"allowance\") is not its type.",
       "followups": [
         "What if the bonds had been issued at a discount instead?",
         "Where does treasury stock appear on the balance sheet?",
         "Which of these accounts carry debit balances?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00880.mcq-explain-choices": 1,
-    "MCQ-FAR-00880.mcq-concept": 2,
-    "MCQ-FAR-00880.mcq-steps": 2
+    "MCQ-FAR-00880.mcq-concept": 3,
+    "MCQ-FAR-00880.mcq-steps": 3
   }
 }

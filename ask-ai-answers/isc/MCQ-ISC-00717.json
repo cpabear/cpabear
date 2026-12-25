@@ -3,33 +3,33 @@
   "hash": "fcf00af21a21",
   "answers": [
     {
-      "id": "MCQ-ISC-00717.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00717.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the late reviews in the test results, but not the misstatements. Corrected description misstatements leave no trace, but deviations stay in the results even after a fix.\n\n**The late reviews in the test results, but not the misstatements.** This is the answer. The description opinion covers the final description, so the corrected items are not mentioned. The late reviews happened, so the results report them.\n\n**The late reviews and the corrected misstatements, each with Polar's fix.** Corrected misstatements are not reported. Polar's fix may go in its other information, not in the auditor's results.\n\n**Neither the late reviews nor the misstatements, since both were fixed.** Fixing a control does not erase its earlier deviations.\n\n**The corrected misstatements in a paragraph before an unmodified opinion.** Such a paragraph explains a material misstatement still in the description, and it modifies the opinion. This choice also omits the late reviews.",
+      "text": "The answer is the late reviews in the test results, but not the misstatements. Corrected description misstatements leave no trace in the report, while deviations stay in the results even after the control is fixed.\n\n**The late reviews in the test results, but not the misstatements.** This is the answer. The opinion on the description addresses the description as finally presented, so the \"bank-grade\" claim and the omitted CUEC, both corrected before the report was issued, are not mentioned anywhere in the service auditor's report. The two late access reviews happened during the period, so the description of tests and results reports them, even though Polar added a reminder in November and the service auditor concluded the related criteria were met.\n\n**The late reviews and the corrected misstatements, each with Polar's fix.** This reports too much, in the wrong voice. A corrected misstatement is not reported, because users read the corrected description and have no need to know what the draft said. And Polar's November reminder is management's own statement: Polar may describe it as other information, which the opinion does not cover, but it does not belong in the service auditor's tests and results.\n\n**Neither the late reviews nor the misstatements, since both were fixed.** This treats the two kinds of problem alike. Fixing a control does not erase its deviations: a review performed late earlier in the year did not operate as designed then, whatever happened in November. Only the corrected description misstatements go unmentioned.\n\n**The corrected misstatements in a paragraph before an unmodified opinion.** A paragraph before the opinion explains a material misstatement that remains in the description and modifies the opinion. Once corrected, a misstatement is not mentioned at all, and the late reviews are left out of this choice entirely.",
       "followups": [
         "Where would Polar's explanation of the November reminder appear?",
         "What if Polar had refused to remove \"bank-grade\"?",
         "Would the late reviews have changed the opinion here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00717.mcq-concept.v2",
+      "id": "MCQ-ISC-00717.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The report treats the two problems differently because they cover different things. The description can be revised until the report is issued, and users read only the final version. The tests and results record what happened during the period, which cannot be changed.\n\nSo a corrected description misstatement leaves no trace in the report. A deviation is still reported even if the control was fixed. Management may explain the fix in other information, which the opinion does not cover.\n\nPolar's \"bank-grade\" claim and omitted CUEC were corrected, so the report does not mention them. Its late reviews happened, so they are listed.\n\nSee [When Management Corrects the Description](/isc/soc-engagements/evaluating-the-system-description#when-management-corrects-the-description).",
+      "text": "This question tests why corrected description misstatements and fixed control deviations are treated so differently in the report.\n\nThe idea: the two parts of the report look at different things. The description is a document management can revise until the report is issued, and users only ever read the final version. The tests and results are a record of what happened during the period, and that cannot be revised after the fact.\n\n| | Description misstatement | Control deviation |\n|---|---|---|\n| What it is | A difference between the draft description and the criteria | An instance in which a control did not operate as designed |\n| If fixed before the report | Leaves no trace: not in the opinion, a paragraph before it, or anywhere else | Still reported in the results of tests |\n| Why | The opinion addresses the description as finally presented | The results describe what happened during the period |\n| Management's fix | Shows only as the corrected description | May be explained as other information, which the opinion does not cover |\n\nApplied to Polar: the \"bank-grade\" claim and the omitted CUEC were corrected before issue, so the report says nothing about them. Two of the four quarterly access reviews were performed late. Polar added a reminder in November and the criteria were still met, but the late reviews happened, so the results list them. The chapter's Honeycomb & Hollow example lands in the same place: nothing about the advertising claim or the CUEC, and the two late reviews in the results. See [When Management Corrects the Description](/isc/soc-engagements/evaluating-the-system-description#when-management-corrects-the-description).",
       "followups": [
         "How would the results entry describe the late reviews?",
         "Why do users not need to know what the draft said?",
         "Is a deviation reported even if the criterion is met?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00717.mcq-explain-choices": 2,
-    "MCQ-ISC-00717.mcq-concept": 2,
+    "MCQ-ISC-00717.mcq-explain-choices": 3,
+    "MCQ-ISC-00717.mcq-concept": 3,
     "MCQ-ISC-00717.mcq-remember": 1
   }
 }

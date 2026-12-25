@@ -122,7 +122,13 @@ The tax falls on **net** recognized built-in gain, so built-in losses work in th
 
 The same rule reaches income and deductions that belong to C years but are reported in S years (§1374(d)(5)). The common case is a corporation that used the cash method. Its receivables on the conversion date have a zero basis, so collecting them during the recognition period produces recognized built-in gain, and paying expenses it had already incurred produces recognized built-in loss. Both items also count in figuring NUBIG.
 
-> **Example:** Kodiak Corp., a cash-method consulting firm, became an S corporation on January 1, 2026, with NUBIG of \$300,000. That day it had \$90,000 of uncollected receivables and owed \$25,000 of expenses it had incurred in 2025. In 2026, it collects the receivables, pays the expenses, and sells land it held at conversion (basis \$100,000, FMV then \$70,000) for \$60,000. The land's \$40,000 loss counts only up to its \$30,000 built-in loss, so net recognized built-in gain is \$90,000 - \$25,000 - \$30,000 = **\$35,000**. If taxable income does not limit it, the BIG tax is 21% × \$35,000 = **\$7,350**.
+> **Example:** Kodiak Corp., a cash-method consulting firm, became an S corporation on January 1, 2026, with NUBIG of \$300,000. That day it had \$90,000 of uncollected receivables and owed \$25,000 of expenses it had incurred in 2025. In 2026, it collects the receivables, pays the expenses, and sells land it held at conversion (basis \$100,000, FMV then \$70,000) for \$60,000.
+>
+> 1. **Receivables collected:** a built-in gain of \$90,000
+> 2. **Expenses paid:** a built-in loss of \$25,000
+> 3. **Land sold:** the loss is \$40,000, but it counts only up to the land's \$30,000 built-in loss
+> 4. **Net recognized built-in gain:** \$90,000 - \$25,000 - \$30,000 = **\$35,000**
+> 5. **BIG tax, if taxable income does not limit it:** 21% × \$35,000 = **\$7,350**
 
 <MultipleChoice id="MCQ-TCP-00575">
 
@@ -464,7 +470,13 @@ A loss year looks like a bad year for distributions from a corporation with AE&P
 
 The rule matches the stock basis order, in which distributions reduce basis before losses, with one difference: it disregards the whole net adjustment, so when losses exceed income, the year's income does not raise AAA for the distributions either. A corporation with AE&P can therefore distribute up to its beginning AAA in a loss year without paying a dividend, as long as stock basis covers the distribution.
 
-> **Example:** Grizzly Inc., an S corporation with AE&P of \$40,000, starts the year with AAA of \$50,000. For the year, it has \$10,000 of interest income and a \$70,000 ordinary loss, a \$60,000 net negative adjustment, and it distributes \$50,000 to its sole shareholder, Kim, whose stock basis is \$120,000. AAA for the distribution is \$50,000, so all of it comes from AAA, tax-free. AAA then ends the year at \$50,000 - \$50,000 - \$60,000 = (\$60,000), and Kim's basis is \$120,000 + \$10,000 - \$50,000 - \$70,000 = \$10,000. Without the rule, AAA would have been negative, and \$40,000 of the distribution would have been a dividend.
+> **Example:** Grizzly Inc., an S corporation with AE&P of \$40,000, starts the year with AAA of \$50,000. For the year, it has \$10,000 of interest income and a \$70,000 ordinary loss, a \$60,000 net negative adjustment. It distributes \$50,000 to its sole shareholder, Kim, whose stock basis is \$120,000.
+>
+> 1. **Distribution:** AAA for the distribution is \$50,000, so all of it comes from AAA, tax-free
+> 2. **AAA at year-end:** \$50,000 - \$50,000 - \$60,000 = **(\$60,000)**
+> 3. **Kim's stock basis:** \$120,000 + \$10,000 - \$50,000 - \$70,000 = **\$10,000**
+>
+> Without the rule, AAA would have been negative, and \$40,000 of the distribution would have been a dividend.
 
 <MultipleChoice id="MCQ-TCP-00588">
 

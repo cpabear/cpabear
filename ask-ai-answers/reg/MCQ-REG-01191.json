@@ -3,45 +3,45 @@
   "hash": "62d36c7b86d1",
   "answers": [
     {
-      "id": "MCQ-REG-01191.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01191.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $70,400. AGI is total income less Schedule 1 adjustments. Excluded items stay out, and deductions taken after AGI do not reduce it.\n\n**$65,400.** This also subtracts the $5,000 tips deduction. It is on Schedule 1-A and comes after AGI.\n\n**$70,400.** This is the answer. Wages $70,000 + interest $1,500 + capital gain distribution $900 = $72,400. Her own HSA contribution of $2,000 is an adjustment: $72,400 - $2,000 = $70,400.\n\n**$72,400.** This is total income without the HSA adjustment. Contributions Nina made herself are an adjustment on Schedule 1.\n\n**$73,400.** This adds the $3,000 of state bond interest. It is excluded, and line 2a sits outside total income.",
+      "text": "The answer is $70,400. AGI is total income less the adjustments on Schedule 1: excluded items stay out, and deductions taken after AGI do not reduce it.\n\n**$65,400.** This also subtracts the $5,000 deduction for qualified tips. That deduction is claimed on Schedule 1-A and subtracted after AGI, on line 13a, so it reduces taxable income, not AGI. The mistake is treating a Schedule 1-A deduction as a Schedule 1 adjustment.\n\n**$70,400.** This is the answer. Total income is $70,000 of wages + $1,500 of taxable interest + $900 of capital gain distribution = $72,400. The $2,000 HSA contribution Nina made herself is an adjustment on Schedule 1, so AGI is $72,400 - $2,000 = $70,400.\n\n**$72,400.** This is total income, with the HSA adjustment left out. Contributions the taxpayer makes to an HSA are an adjustment to income, figured on Form 8889.\n\n**$73,400.** This adds the $3,000 of state bond interest. Municipal bond interest is excluded from gross income. It is reported on line 2a, but that line is outside total income, so it never reaches AGI.\n\n| Item | Treatment | Effect on AGI |\n|---|---|---:|\n| Wages, including tips | Included, line 1a | $70,000 |\n| Taxable interest | Included, line 2b | $1,500 |\n| State bond interest | Excluded, line 2a | $0 |\n| Capital gain distribution | Included, line 7a | $900 |\n| Inheritance | Excluded, not reported | $0 |\n| HSA contribution | Adjustment, Schedule 1 | -$2,000 |\n| Tips deduction | After AGI, line 13a | $0 |\n| AGI | | $70,400 |",
       "followups": [
         "Why is municipal bond interest reported if it is excluded?",
         "What is Nina's taxable income after the tips deduction?",
         "Would an HSA contribution through payroll be an adjustment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01191.mcq-concept.v2",
+      "id": "MCQ-REG-01191.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Form 1040 works in stages. Total income collects included items. Schedule 1 adjustments come off to reach **AGI**. Then the standard or itemized deduction, the non-itemizer charitable deduction, the Schedule 1-A deductions, and the QBI deduction come off to reach taxable income.\n\nExcluded items stay out of total income. Tax-exempt interest is still reported on line 2a because it counts in provisional income.\n\nSo Nina's HSA contribution lowers AGI, while the tips deduction comes later, and the inheritance is not reported. See [Where Items Go on the 2026 Form 1040](/reg/taxation-of-individuals/how-to-review-form-1040#where-items-go-on-the-2026-form-1040).",
+      "text": "The question tests where items land on the 2026 Form 1040, and in particular the line between AGI and taxable income.\n\nForm 1040 builds taxable income in stages. Total income on line 9 collects the included items: wages on line 1a, taxable interest on line 2b, dividends, capital gains on line 7a, and Schedule 1 income. The adjustments on Schedule 1 come off next to reach AGI on line 11a. Then the deductions on lines 12e through 13b come off to reach taxable income: the standard or itemized deduction, the non-itemizer charitable deduction, the Schedule 1-A deductions, and the QBI deduction. Excluded items stay out of total income altogether; tax-exempt interest is the one reported anyway, on line 2a, because it counts in provisional income.\n\nWhere an item sits matters because AGI drives the medical and charitable floors, the SALT cap phase-down, and other limits. A deduction entered on the wrong side of AGI changes all of them.\n\nApplied to Nina: the wages, taxable interest, and capital gain distribution total $72,400. Her own HSA contribution is a Schedule 1 adjustment, so AGI is $70,400. The state bond interest is reported on line 2a but excluded, and the inheritance is not reported. The $5,000 tips deduction, on Schedule 1-A, comes after AGI and lowers only taxable income.\n\nSee [Where Items Go on the 2026 Form 1040](/reg/taxation-of-individuals/how-to-review-form-1040#where-items-go-on-the-2026-form-1040).",
       "followups": [
         "Which deductions are on Schedule 1-A?",
         "Is half of self-employment tax an adjustment or a deduction?",
         "Where does the non-itemizer charitable deduction go?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01191.mcq-steps.v1",
+      "id": "MCQ-REG-01191.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Add the included income.** Wages $70,000 + taxable interest $1,500 + capital gain distribution $900 = $72,400 of total income.\n2. **Leave out excluded items.** The $3,000 of state bond interest goes on line 2a only, and the $25,000 inheritance is not reported.\n3. **Subtract the Schedule 1 adjustments.** Nina's own HSA contribution: $72,400 - $2,000 = $70,400.\n4. **Stop at AGI.** The $5,000 tips deduction is on Schedule 1-A and comes off after AGI, so it does not change this figure.\n\nAGI is $70,400. On the exam, sort each item into included, excluded, adjustment, or deduction after AGI before you add anything.",
+      "text": "1. **Income that counts.** Wages, taxable interest, and the capital gain distribution: $70,000 + $1,500 + $900 = $72,400. The $5,000 of tips is already in the wages, so do not add it again.\n2. **Income that does not.** Interest on state bonds is shown on line 2a but excluded, and an inheritance is not income, so neither the $3,000 nor the $25,000 enters the total.\n3. **Adjustment.** Nina made the HSA contributions herself, so she deducts them on Schedule 1 in reaching AGI: $72,400 - $2,000 = **$70,400**.\n4. **Tips deduction.** AGI is settled before this deduction. It is claimed on Schedule 1-A and lowers taxable income only.\n\nThe most common slip is to subtract the $5,000 tips deduction as well, which gives $65,400. Leaving out the HSA deduction gives $72,400, and adding the state bond interest gives $73,400.",
       "followups": [
         "What if Nina's employer had made the HSA contribution?",
-        "Why is the tips deduction taken after AGI?",
+        "Would itemizing deductions change Nina's AGI?",
         "Where does the capital gain distribution go without Schedule D?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-01191.mcq-explain-choices": 2,
-    "MCQ-REG-01191.mcq-concept": 2,
-    "MCQ-REG-01191.mcq-steps": 1
+    "MCQ-REG-01191.mcq-explain-choices": 3,
+    "MCQ-REG-01191.mcq-concept": 3,
+    "MCQ-REG-01191.mcq-steps": 2
   }
 }

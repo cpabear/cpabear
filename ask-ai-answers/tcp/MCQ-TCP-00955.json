@@ -3,28 +3,28 @@
   "hash": "6093b7dd8bbc",
   "answers": [
     {
-      "id": "MCQ-TCP-00955.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00955.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $136,000. Under the ratable election, ordinary items are spread by day, but extraordinary items go to the day they occur.\n\n**$96,000.** This is only the ordinary income: $292,000 ÷ 365 is $800 a day, for 120 days. It drops the $40,000 §1231 gain of February 20, when Kodiak Realty was a member.\n\n**$120,000.** This spreads everything, including the extraordinary §1231 gain and tort settlement, which are not spread.\n\n**$136,000.** This is the answer: $96,000 of ordinary income plus the $40,000 February gain.\n\n**$169,000.** This adds the $33,000 settlement. It was received September 9, after Kodiak Realty left on April 30, so it goes on the separate return.",
+      "text": "The answer is $136,000. With the ratable election, ordinary items are spread evenly over the year by day, but extraordinary items are not spread: each goes on the return that covers the day it occurs.\n\n**$96,000.** This spreads the ordinary income correctly, 120 days × $800, but leaves out the §1231 gain. Not spreading an extraordinary item does not mean dropping it. The February 20 gain occurred while Kodiak Realty was a member, so it belongs on the group's return.\n\n**$120,000.** This spreads everything: ($292,000 + $40,000 + $33,000) / 365 = $1,000 a day, × 120 days. Gains from selling §1231 property and items from settling a tort claim are extraordinary items, so neither is spread.\n\n**$136,000.** This is the answer: $96,000 of ordinary income for the 120 days Kodiak Realty was a member, plus the $40,000 §1231 gain from February 20.\n\n**$169,000.** This assigns both extraordinary items to the group, including the $33,000 tort settlement on September 9. Kodiak Realty left at the end of the day on April 30, so the settlement goes on its separate return.\n\n| Item | Treatment | Group's return | Separate return |\n|---|---|---|---|\n| Ordinary income, $292,000 | Spread at $800 a day | $96,000 | $196,000 |\n| §1231 gain, February 20 | Extraordinary, to its day | $40,000 | $0 |\n| Tort settlement, September 9 | Extraordinary, to its day | $0 | $33,000 |\n| Total | | $136,000 | $229,000 |",
       "followups": [
         "What if no ratable election had been made?",
         "Could a member with a June 30 year make this election?",
         "Is discharge of debt income spread under the election?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00955.mcq-concept.v3",
+      "id": "MCQ-TCP-00955.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "When a member leaves mid-year, its year is split between the group's return and its own. Normally each part uses actual results. The irrevocable ratable election instead spreads items evenly by day. It is available only if the member keeps its tax year and accounting method.\n\nExtraordinary items are never spread. They include capital and §1231 gains and losses, discharge of debt income, tort settlements, and compensation deductions tied to the change. Each stays on the day it occurs.\n\nHere the group gets 120 days of the $292,000 ordinary income, or $96,000, plus February's $40,000 gain. September's settlement is excluded.\n\nSee [Allocating the Year Ratably](/tcp/entity-tax-compliance/consolidated-returns#allocating-the-year-ratably).",
+      "text": "The question tests the ratable allocation election for a member that leaves a group during the year, and the extraordinary items it does not reach.\n\nThe idea: when a member leaves, its year has to be split between the group's return and its own. Closing the books on the day it leaves gives actual results for each part. The ratable election is the simpler alternative: spread the year's items evenly by day. But a few large, one-time items are tied to a specific day, and spreading them would move them between returns, so they stay on their own day.\n\nThe rule: the member and the common parent may make an irrevocable election to allocate the member's items ratably, available only if the member does not have to change its tax year or accounting method. Extraordinary items are never spread: gains and losses from selling capital assets and §1231 property, discharge of debt income, items from settling a tort claim, and compensation deductions connected with the change in membership each go to the day they occur.\n\nApplied here: Kodiak Realty keeps the calendar year, so the election is available. It was a member for 120 days. Ordinary income of $292,000 spreads at $800 a day, giving the group $96,000. The §1231 gain on February 20 falls in the group's period and adds $40,000. The tort settlement on September 9 falls after Kodiak Realty left and goes on its separate return. The group includes $136,000.\n\nSee [Allocating the Year Ratably](/tcp/entity-tax-compliance/consolidated-returns#allocating-the-year-ratably).",
       "followups": [
         "Can the ratable election be revoked later?",
         "Who must agree to make the ratable election?",
         "What if Kodiak Realty had to change its tax year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00955.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00955.mcq-explain-choices": 3,
-    "MCQ-TCP-00955.mcq-concept": 3,
+    "MCQ-TCP-00955.mcq-explain-choices": 4,
+    "MCQ-TCP-00955.mcq-concept": 4,
     "MCQ-TCP-00955.mcq-steps": 2
   }
 }

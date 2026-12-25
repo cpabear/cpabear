@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00235.mcq-concept.v2",
+      "id": "MCQ-ISC-00235.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "NULL means \"not known yet\". Zero means \"known to be nothing\". Every aggregate except `COUNT(*)` ignores NULLs, so `AVG` leaves a NULL out of both the total and the count. A zero stays in both.\n\nSo here `AVG` divides by three of the four Sales rows.\n\n`COUNT(*)` would give 4 and `COUNT(Bonus)` 3, which flags the missing value. See [COUNT, SUM, AVG, MIN, and MAX](/isc/data-management/sql-queries#count-sum-avg-min-and-max).",
+      "text": "This question tests how aggregate functions treat NULL, and how that differs from how they treat zero.\n\nIn plain English, NULL means \"not known yet\" and zero means \"known to be nothing.\" SQL takes that difference seriously. The rule: every aggregate function except `COUNT(*)` ignores NULLs. `AVG` adds the values present and divides by how many values there are, so a NULL leaves both the total and the count. A zero is a value, so it stays in both.\n\n| Employee | Bonus | Counted by `AVG`? |\n|---:|---:|---|\n| 21 | $4,500 | Yes |\n| 22 | NULL | No, unknown |\n| 23 | $1,500 | Yes |\n| 24 | $0 | Yes, a known amount |\n\nThe query first keeps the Sales rows with `WHERE`, so employee 25 in Finance never reaches the average. Then `AVG` works on the three values: $6,000 ÷ 3 = $2,000. That is why the answer is $2,000.\n\nWhether $2,000 is the right figure for a procedure is a separate question. It is the average of the bonuses that have been set. If the analyst wanted to treat the unset bonus as zero, `COALESCE(Bonus, 0)` would make it count, and the average would be $6,000 ÷ 4 = $1,500. Either way, comparing `COUNT(*)` (4) with `COUNT(Bonus)` (3) shows at once that one bonus is missing. See [COUNT, SUM, AVG, MIN, and MAX](/isc/data-management/sql-queries#count-sum-avg-min-and-max).",
       "followups": [
         "What would MAX(Bonus) return for the Sales rows?",
         "Why is COUNT(*) the only aggregate that counts NULLs?",
         "How would I list the employees with no bonus set?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-ISC-00235.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-ISC-00235.mcq-explain-choices": 1,
-    "MCQ-ISC-00235.mcq-concept": 2,
+    "MCQ-ISC-00235.mcq-concept": 3,
     "MCQ-ISC-00235.mcq-steps": 1
   }
 }

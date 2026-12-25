@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01174.mcq-steps.v2",
+      "id": "MCQ-BAR-01174.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Count the billings.** The general fund's departments were billed $520,000 and the water utility $80,000. Both bought the motor pool's services.\n2. **Keep the billings in.** Eliminations happen only in the government-wide statements, not in the motor pool's own.\n3. **Leave out the other inflows.** The $300,000 transfer is nonoperating revenue, and the $100,000 loan is a liability.\n4. **Add.** $520,000 + $80,000 = **$600,000**.",
+      "text": "1. **Classify each inflow.** Billings to the general fund's departments and to the water utility are interfund services. The $300,000 from the general fund for vehicles is a transfer restricted for capital assets. The $100,000 from the water utility, repayable in Year 3, is an interfund loan.\n2. **Stay at the fund level.** Government-wide eliminations do not reach the motor pool's own statements, so the $520,000 stays in.\n3. **Remove the transfer.** Restricted for capital assets, it goes with the other nonoperating revenues.\n4. **Remove the loan.** It is a liability, due to the water utility fund.\n5. **Add the services.** $520,000 + $80,000 = $600,000.\n\nThe answer is $600,000.\n\nOn the exam, check which statement the question names. The statement of revenues, expenses, and changes in fund net position is the fund's own, where nothing is eliminated; the statement of activities is government-wide.",
       "followups": [
         "What does the general fund report for the $520,000?",
         "How does the water utility report its $80,000 bill?",
         "Which column holds the motor pool government-wide?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01174.mcq-explain-choices": 1,
     "MCQ-BAR-01174.mcq-concept": 1,
-    "MCQ-BAR-01174.mcq-steps": 2
+    "MCQ-BAR-01174.mcq-steps": 3
   }
 }

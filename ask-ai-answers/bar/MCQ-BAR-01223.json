@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01223.mcq-concept.v2",
+      "id": "MCQ-BAR-01223.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A government records its budget in the ledger to check spending against the legal limit. But a budget is only a plan.\n\nEstimated Revenues, Appropriations, and Budgetary Fund Balance are **budgetary accounts**. They are recorded when the budget is adopted and reversed at year-end. Only **actual** revenues, expenditures, and other flows change reported fund balance.\n\nSo Bear adds its actual $350,000 excess to $1,000,000. See [Example: Original Budget With a Surplus](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#example-original-budget-with-a-surplus).",
+      "text": "This question tests the difference between budgetary accounts and actual accounts, and which of them changes reported fund balance.\n\nThe idea: a government writes its budget into the ledger so that each expenditure can be checked against the legal limit. But a budget is a plan. Expecting to collect $5,000,000 does not put $5,000,000 in the bank, and permission to spend $4,800,000 does not spend it. So the budget is recorded in separate accounts that never mix with the real ones.\n\nThe rule: Estimated Revenues, Appropriations, and Budgetary Fund Balance are budgetary accounts. The budget entry records them, and the year-end closing entry reverses them, so they never reach the fund balance reported in the statements. Actual revenues and expenditures are closed to fund balance, and only they change it.\n\nFor Bear City:\n\n| | Budget | Actual |\n|---|--:|--:|\n| Revenues | $5,000,000 | $5,100,000 |\n| Expenditures or appropriations | 4,800,000 | 4,750,000 |\n| Excess | $200,000 | $350,000 |\n| Effect on reported fund balance | None | Increase |\n\nThe budget entry and its reversal:\n\n```journal\nDr. Estimated Revenues[bud] 5,000,000\nCr. Appropriations[bud] 4,800,000\nCr. Budgetary Fund Balance[bud] 200,000\n```\n\n```journal\nDec 31, Year 2\nDr. Appropriations[bud] 4,800,000\nDr. Budgetary Fund Balance[bud] 200,000\nCr. Estimated Revenues[bud] 5,000,000\n```\n\nReported fund balance is $1,000,000 + $350,000 = $1,350,000. See [Example: Original Budget With a Surplus](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#example-original-budget-with-a-surplus).",
       "followups": [
         "How are actual revenues and expenditures closed?",
         "Why are budgetary accounts given different names?",
         "What is the budget-to-actual variance for revenues?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01223.mcq-steps.v1",
+      "id": "MCQ-BAR-01223.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Set aside the budget.** Estimated revenues of $5,000,000, appropriations of $4,800,000, and the $200,000 planned surplus are budgetary amounts. They are reversed at year-end and do not affect reported fund balance.\n2. **Find the actual excess.** Actual revenues less actual expenditures: $5,100,000 - $4,750,000 = $350,000. There are no other financing sources or uses and no encumbrances to consider.\n3. **Add it to beginning fund balance.** $1,000,000 + $350,000 = $1,350,000.\n\nThe answer is $1,350,000.\n\nOn the exam, when a stem gives both budget and actual figures, fund balance uses only the actual ones. The budget figures matter only for budget-to-actual comparisons.",
+      "text": "1. **Budget amounts.** Estimated revenues, appropriations, and the $200,000 planned surplus are plans, not transactions. The city reverses them at year-end, so they never reach reported fund balance.\n2. **Actual revenues.** The $5,100,000 the fund recognized increases fund balance.\n3. **Actual expenditures.** The $4,750,000 spent reduces it. The $4,800,000 of appropriations was only authority to spend.\n4. **Change for the year.** $5,100,000 - $4,750,000 = $350,000. There are no other financing sources or uses to add.\n5. **Ending fund balance.** $1,000,000 + $350,000 = **$1,350,000**.\n\nThe most common slip is to add the planned surplus on top of the actual results, which gives $1,550,000. The credit to Budgetary Fund Balance looks like an increase, but it is a budgetary account. Subtracting appropriations in place of actual expenditures gives $1,300,000.",
       "followups": [
-        "What if actual expenditures had been $5,200,000?",
+        "What entry closes the actual revenues and expenditures?",
         "How would a transfer in change fund balance?",
         "What if the budget had planned a deficit instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01223.mcq-explain-choices": 1,
-    "MCQ-BAR-01223.mcq-concept": 2,
-    "MCQ-BAR-01223.mcq-steps": 1
+    "MCQ-BAR-01223.mcq-concept": 3,
+    "MCQ-BAR-01223.mcq-steps": 2
   }
 }

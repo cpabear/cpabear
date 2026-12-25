@@ -3,45 +3,45 @@
   "hash": "d927eadc1d0b",
   "answers": [
     {
-      "id": "TBS-BAR-00074.tbs-concept.v1",
+      "id": "TBS-BAR-00074.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A single ratio can mislead, so break return on equity into its parts before you say why one company's is higher.\n\n- **DuPont analysis.** Return on equity is net profit margin × asset turnover × equity multiplier. The first two describe operations. The third describes financing, and debt can raise return on equity even when operations are no better.\n- **Economic value added.** This is operating income after tax, less a charge for all of the capital used. Net income deducts interest but nothing for the owners' capital.\n- **Multiples.** A price-earnings ratio prices only the shares. Enterprise value also counts the debt that a buyer takes on.\n\nGarthwaite would take on each target's debt, so its analysis has to look past the share price and net income. See [DuPont Analysis](/bar/business-analysis-historical/financial-statement-analysis#dupont-analysis).",
+      "text": "One measure rarely settles which company is the better buy. Return on equity, net income, and the price-earnings ratio all look at a business from the shareholders' side, after its financing. A buyer who takes on the debt as well needs measures that also show how the business earns and what the whole of it costs.\n\n- **DuPont analysis.** Return on equity equals net profit margin × asset turnover × equity multiplier. The first two come from operations, and the third shows how far assets are financed with debt. A higher return can come from any of them, so find the source before you name a cause.\n- **Operating margin.** Operating income over sales leaves out interest and taxes, so companies that are financed differently can be compared.\n- **Economic value added.** Net income deducts the cost of debt but nothing for the owners' money. Economic value added starts with operating income after tax and charges the weighted average cost of capital on debt and equity together. A profitable company can still fall short of that charge.\n- **Two ways to state a price.** The price-earnings ratio covers the shares alone. Enterprise value adds the debt a buyer takes on and subtracts the cash that comes with it. Comparing it with EBITDA, which is before interest, sets the whole price against the earnings of the whole business.\n\nFor Garthwaite, compute the measures first. Then test each sentence of the memo in two parts: is the figure right, and does the reason given really explain it? A true number with a wrong cause still needs revising. See [DuPont Analysis](/bar/business-analysis-historical/financial-statement-analysis#dupont-analysis).",
       "followups": [
         "What does the five-component DuPont model add?",
-        "What does residual income measure?",
-        "How does the interest burden affect return on equity?"
+        "How do I get the equity multiplier from debt-to-equity?",
+        "Why might a stock have a low price-earnings ratio?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00074.tbs-steps.v1",
+      "id": "TBS-BAR-00074.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Return on equity (B2, C2).** Divide each company's net income by its average equity. Saxelby earns $6,750,000 ÷ $45,000,000 = 15.0%, and Rushwick earns $4,050,000 ÷ $22,500,000 = 18.0%.\n2. **Equity multiplier (B3, C3).** Divide average total assets by average equity. Saxelby has $64,000,000 ÷ $45,000,000 = 1.42, and Rushwick has $75,000,000 ÷ $22,500,000 = 3.33.\n3. **Economic value added (B4, C4).** Take operating income after 25% tax, then subtract the cost of capital on debt plus equity. Saxelby has $7,200,000 - 10% × $57,000,000 = $1,500,000. Rushwick has $6,075,000 - 9.5% × $67,500,000 = -$337,500.\n4. **Enterprise value to EBITDA (B5, C5).** Add debt to the market value of the shares and subtract cash. Saxelby is worth $94,500,000 + $12,000,000 - $3,000,000 = $103,500,000, and dividing by EBITDA of $12,300,000 gives 8.41. Rushwick is worth $48,600,000 + $45,000,000 - $900,000 = $92,700,000, and dividing by $10,300,000 gives 9.00.\n5. **\"Rushwick has the higher return\".** Replace the reason. Rushwick has a lower margin and slower turnover, so only its multiplier explains the gap: it finances more of its assets with debt than Saxelby.\n6. **\"Before interest and income taxes\".** Keep it. Operating income is 12.0% of sales at Saxelby and 9.0% at Rushwick.\n7. **\"Both companies earn more\".** Replace it. Only Saxelby earns more than its capital costs, because its economic value added is positive and Rushwick's is negative.\n8. **\"Rushwick is the cheaper\".** Replace it. The price-earnings ratio leaves out debt. Rushwick is not cheaper once its debt is counted, because a buyer would pay more than at Saxelby for each dollar of EBITDA, 9.00 against 8.41.\n9. **\"Because Rushwick has the larger sales\".** Delete it. Rushwick's enterprise value is the smaller one, so every version is wrong.\n10. **\"On these measures, Saxelby\".** Keep it. Saxelby is the stronger candidate, because its returns come from its operations rather than from borrowing. Rushwick leads only in return on equity.",
+      "text": "1. **Return on equity (B2 and C2).** From the Financial Data, net income over average equity. Saxelby: $6,750,000 ÷ $45,000,000 × 100 = **15.0**. Rushwick: $4,050,000 ÷ $22,500,000 × 100 = **18.0**.\n2. **Equity multiplier (B3 and C3).** Average assets over average equity. Saxelby: $64,000,000 ÷ $45,000,000 = **1.42**. Rushwick: $75,000,000 ÷ $22,500,000 = **3.33**.\n3. **Economic value added, Saxelby (B4).** After tax, operating income is $9,600,000 × 75% = $7,200,000. Capital is $12,000,000 + $45,000,000 = $57,000,000, and the Market Data gives a 10.0% cost: $7,200,000 - $5,700,000 = **$1,500,000**. Do not deduct interest, because the charge already covers the lenders.\n4. **Economic value added, Rushwick (C4).** $8,100,000 × 75% = $6,075,000. The charge is 9.5% × ($45,000,000 + $22,500,000) = $6,412,500. Then $6,075,000 - $6,412,500 = **-$337,500**.\n5. **Enterprise value to EBITDA, Saxelby (B5).** Shares are 3,000,000 × $31.50 = $94,500,000, and enterprise value is $94,500,000 + $12,000,000 - $3,000,000 = $103,500,000. EBITDA is $9,600,000 + $2,700,000 = $12,300,000. The multiple is $103,500,000 ÷ $12,300,000 = **8.41**.\n6. **Enterprise value to EBITDA, Rushwick (C5).** Shares are 2,500,000 × $19.44 = $48,600,000, and enterprise value is $48,600,000 + $45,000,000 - $900,000 = $92,700,000. EBITDA is $8,100,000 + $2,200,000 = $10,300,000. The multiple is $92,700,000 ÷ $10,300,000 = **9.00**.\n7. **\"Rushwick has the higher return on equity\".** The figures are right and the reason is wrong. Net margin is 4.5% against 8.4%, and turnover is 1.20 against 1.25, so Rushwick trails on both. Only its multiplier is higher. Choose the version that ends **because it finances more of its assets with debt than Saxelby**.\n8. **\"Before interest and income taxes\".** $9,600,000 ÷ $80,000,000 = 12.0% and $8,100,000 ÷ $90,000,000 = 9.0%. Keep the **original text**.\n9. **\"Both companies earn more\".** Net income ignores the cost of equity. Choose **Only Saxelby earns more than its capital costs, because its economic value added is positive and Rushwick's is negative**.\n10. **\"Rushwick is the cheaper company\".** The price-earnings ratio leaves out the debt that Garthwaite would take on. Choose **Rushwick is not cheaper once its debt is counted, because a buyer would pay more than at Saxelby for each dollar of EBITDA**.\n11. **\"Because Rushwick has the larger sales\".** Its enterprise value is the smaller one, $92,700,000 against $103,500,000, so every version is false. Choose **Delete Text**.\n12. **\"On these measures, Saxelby\".** It leads in margin, turnover, economic value added, and price for each dollar of EBITDA. Rushwick's one lead comes from debt. Keep the **original text**.",
       "followups": [
-        "Why isn't interest deducted in economic value added?",
-        "Why is cash subtracted from enterprise value?",
-        "How would paying down debt change Rushwick's return on equity?"
+        "What if Rushwick had Saxelby's equity multiplier?",
+        "What cost of capital would bring Rushwick's value added to zero?",
+        "How would a purchase premium change the multiples?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00074.tbs-exhibits.v1",
+      "id": "TBS-BAR-00074.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Financial Data on the Targets.** Most of the table of measures comes from here: net income, operating income, depreciation and amortization, and the average balances. For the memo's sentences on returns, also work out each company's net profit margin, operating margin, and asset turnover. The growth in sales changes no answer, so you can skip it.\n\n**Market Data.** The shares, market price, and cash are for enterprise value. The cost of capital is for economic value added. The price-earnings ratios are given, so check the memo's sentence on price against them and against your own multiples. Earnings per share is not needed.\n\n**Email from Corporate Development.** This defines each measure, so follow its wording. Note which balances make up invested capital, and what enterprise value adds to and takes from the value of the shares. The remark about taking on the debt matters for the memo's sentence on price. The email also says to leave the purchase premium out.",
+      "text": "**Financial Data on the Targets.** Most of the measures start here, and so do several checks of the memo.\n\n- **Income lines.** Net income is for return on equity. Operating income, with depreciation and amortization, is for the other earnings measures. Interest is already reflected in net income, so think about whether it belongs in the rest.\n- **Average balances.** Use equity, total assets, and debt as the email defines them. Accounts payable and accrued liabilities bear no interest, so check whether the definition of invested capital includes them.\n- **Sales.** You need them for the memo, not for the table. Work out net margin, operating margin, and asset turnover for each company before you judge the sentences on returns.\n- **The growth rates.** They change no answer.\n\n**Market Data.** This is for enterprise value and the charge for capital.\n\n- **Shares, price, cash.** Use these to go from the price of one share to the price of the whole company. The debt comes from the other exhibit.\n- **Weighted average cost of capital.** Each company has its own rate.\n- **Price-earnings ratios.** The memo quotes them. Ask what they leave out, then compare them with your own multiples. Earnings per share changes no answer.\n\n**Email from Corporate Development.** This defines every measure, so follow its wording even if you have seen another version.\n\n- **The three definitions.** Note the tax rate, what counts as invested capital, and what is added and subtracted in enterprise value.\n- **The remark about debt.** It tells you what Garthwaite would really be paying for. Keep it in mind for the memo's paragraph on price.\n- **The remark about the premium.** It explains why no premium is in the figures.",
       "followups": [
-        "What does asset turnover measure?",
-        "What does a high equity multiplier tell me?",
-        "Why use average balances in these ratios?"
+        "What does asset turnover tell a buyer?",
+        "How does economic value added relate to residual income?",
+        "Why are averages used for balance sheet amounts in these ratios?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00074.tbs-concept": 1,
-    "TBS-BAR-00074.tbs-steps": 1,
-    "TBS-BAR-00074.tbs-exhibits": 1
+    "TBS-BAR-00074.tbs-concept": 2,
+    "TBS-BAR-00074.tbs-steps": 2,
+    "TBS-BAR-00074.tbs-exhibits": 2
   }
 }

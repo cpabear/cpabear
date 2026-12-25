@@ -3,33 +3,33 @@
   "hash": "20dd15662dc6",
   "answers": [
     {
-      "id": "MCQ-ISC-00262.mcq-explain-choices.v3",
+      "id": "MCQ-ISC-00262.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is `WHERE UPPER(Description) LIKE '%REVERS%'`. The database is case sensitive, so the search needs one case and a `%` on both sides of the stem.\n\n**`WHERE Description LIKE '%revers%'`.** With no change of case, only small letters match. It finds only entry 902.\n\n**`WHERE UPPER(Description) LIKE 'REVERS%'`.** With no leading `%`, the text must begin with the stem. It misses 902, which begins with \"ACCRUAL\".\n\n**`WHERE LOWER(Description) LIKE '%REVERS%'`.** The text is now small letters but the pattern is capitals, so nothing matches.\n\n**`WHERE UPPER(Description) LIKE '%REVERS%'`.** This is the answer. Entries 901 through 904 all contain REVERS once capitalized. 905 (REVENUE) does not, and 906's NULL makes the test unknown.",
+      "text": "The answer is `WHERE UPPER(Description) LIKE '%REVERS%'`. Kodiak's database compares text with case sensitivity, so the search needs both a change of case and `%` on both sides of the stem.\n\n**`WHERE Description LIKE '%revers%'`.** With no change of case, the small-letter pattern matches only small letters. It finds entry 902, \"Accrual reversal, rent\", and nothing else: the capital R in 901 (\"Reversal\") and 904 (\"Reverse\") and the capitals in 903 (\"REVERSING\") do not match. One row instead of four.\n\n**`WHERE UPPER(Description) LIKE 'REVERS%'`.** `UPPER` fixes the case, but with no `%` in front, the pattern matches only descriptions that begin with the stem. It returns 901, 903, and 904, and misses 902, whose description begins with \"ACCRUAL\".\n\n**`WHERE LOWER(Description) LIKE '%REVERS%'`.** `LOWER` turns every description into small letters, and the pattern is in capitals, so nothing can match. It returns no rows. The case of the converted text and of the pattern must agree.\n\n**`WHERE UPPER(Description) LIKE '%REVERS%'`.** This is the answer. After `UPPER`, the descriptions read REVERSAL OF ACCRUED BONUS, ACCRUAL REVERSAL, RENT, REVERSING ENTRY, and REVERSE SALE TO POLAR INC., and each contains REVERS somewhere, so 901 through 904 match. Entry 905's REVENUE ADJUSTMENT shares only REVE before it turns to N, and entry 906's NULL description makes the comparison unknown, so neither is returned.\n\nEntry 906 points to the limit of any keyword search: an entry with a blank or NULL description can never match, so it needs a test of its own.",
       "followups": [
         "How would I also catch entries with no description?",
         "Why search for REVERS rather than REVERSAL?",
         "Would '%ADJ%' make a good second keyword?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00262.mcq-concept.v3",
+      "id": "MCQ-ISC-00262.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A keyword search with `LIKE` must be complete without sweeping in noise. Three things matter:\n\n- **Same case.** `UPPER()` on the column with a capital pattern removes differences in how people typed.\n- **`%` on both sides.** This finds the stem anywhere. Without the leading `%`, the text must start with it.\n- **A good stem.** REVERS catches Reversal, Reverse, and REVERSING. A full word misses variants, and a short stem catches unrelated words.\n\nNo keyword search finds a blank or NULL description, so also test by amount, account, user, and timing. See [Searching Descriptions for Keywords](/isc/data-management/sql-joins-and-query-review#searching-descriptions-for-keywords).",
+      "text": "This question tests how to write a keyword search on a text column so that it is complete without sweeping in noise.\n\nJournal entry testing often searches descriptions for words such as \"reverse\" or \"adjust\", which can point to top-side adjustments or management override. In SQL, that search is a `LIKE` pattern, and each part of the pattern decides which rows are found:\n\n```sql\nSELECT EntryID, Description, Amount\nFROM JournalEntries\nWHERE UPPER(Description) LIKE '%REVERS%'\n```\n\n| Part | What it does | If it is missing or wrong |\n|---|---|---|\n| `UPPER()` on the column | Removes differences in capitals | In a case-sensitive database, matches depend on how each person typed |\n| Pattern in the same case | Compares capitals with capitals | `LOWER` text against a capital pattern matches nothing |\n| `%` on both sides of the stem | Finds the stem anywhere in the text | Without the leading `%`, only descriptions that begin with the stem match, so \"Accrual reversal\" is missed |\n| The stem REVERS | Catches Reversal, Reverse, REVERSING | A whole word misses the variants; a short stem sweeps in unrelated words |\n\nApplied to Kodiak's table, the correct clause returns entries 901 through 904. Entry 905's REVENUE does not contain REVERS, and entry 906's NULL description makes the test unknown, so it is never returned. That is the other lesson: no keyword search finds an entry whose description is blank or NULL, so keyword tests supplement tests based on amounts, accounts, users, and timing. See [Searching Descriptions for Keywords](/isc/data-management/sql-joins-and-query-review#searching-descriptions-for-keywords).",
       "followups": [
         "What does LIKE do with a NULL description?",
         "Does a case-insensitive database still need UPPER?",
         "What other journal entry tests complement keyword searches?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00262.mcq-explain-choices": 3,
-    "MCQ-ISC-00262.mcq-concept": 3,
+    "MCQ-ISC-00262.mcq-explain-choices": 4,
+    "MCQ-ISC-00262.mcq-concept": 4,
     "MCQ-ISC-00262.mcq-remember": 2
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00032.mcq-concept.v2",
+      "id": "MCQ-BAR-00032.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Free cash flow is the cash left after capital spending, available to lenders and owners.\n\n**Free cash flow = Cash flow from operations - Capital expenditures**\n\nIt starts from operating cash flow, not net income, because net income includes noncash items and ignores working capital. Debt repayments and distributions are uses of free cash flow, so they are not subtracted. Comparing distributions with free cash flow shows whether payouts can last.\n\nSee [Free Cash Flow (FCF)](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#free-cash-flow-fcf).",
+      "text": "Free cash flow answers one question: after the business pays for the capital spending it needs to maintain and expand its assets, how much cash is left for the people who financed it?\n\nThe formula is short:\n\n$$\n\\text{FCF} = \\text{Cash Flow from Operations} - \\text{Capital Expenditures}\n$$\n\nTwo things about it matter for this question. First, it starts from cash flow from operations, not net income, because net income includes noncash items and ignores changes in working capital. Second, it stops after capital expenditures. Payments to lenders and owners, such as debt repayments and distributions, come out of free cash flow. They are what free cash flow is available for.\n\n| Kodiak, Year 2 | Amount |\n|---|---:|\n| Cash flow from operations | $560,000 |\n| Less: capital expenditures | (210,000) |\n| **Free cash flow** | **$350,000** |\n| Less: repayment of long-term debt | (90,000) |\n| Less: distributions to partners | (120,000) |\n| Cash left after paying lenders and owners | $140,000 |\n\nThe answer is $350,000. The lower part of the table shows how an analyst uses free cash flow: comparing it with distributions is how the chapter judges whether payouts can be sustained. See [Free Cash Flow (FCF)](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#free-cash-flow-fcf).",
       "followups": [
         "Why does free cash flow start from operating cash flow?",
         "What if Kodiak's capital spending were mostly for expansion?",
         "How does free cash flow differ from EBITDA?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00032.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00032.mcq-explain-choices": 1,
-    "MCQ-BAR-00032.mcq-concept": 2,
+    "MCQ-BAR-00032.mcq-concept": 3,
     "MCQ-BAR-00032.mcq-steps": 1
   }
 }

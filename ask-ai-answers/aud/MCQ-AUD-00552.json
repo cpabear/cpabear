@@ -3,33 +3,33 @@
   "hash": "596a474cec27",
   "answers": [
     {
-      "id": "MCQ-AUD-00552.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00552.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a scatter plot of amount against days to pay. You want invoices that were slow for their size, outliers from a relationship between two variables.\n\n**A scatter plot of amount against days to pay.** This is the answer. Each invoice is a point, so a normal-sized invoice that took unusually long stands apart and can be investigated.\n\n**A line chart of total collections by month.** It shows trends over time, and monthly totals hide individual invoices.\n\n**A bar chart of total receivables by customer.** Customer totals hide each invoice's size and collection time.\n\n**A histogram of days to payment for every invoice.** It shows that some were slow, but not whether slow for their size, since amount is missing.",
+      "text": "The answer is a scatter plot of amount against days to pay. The objective is to find invoices that were slow to collect for their size, which is an outlier from a relationship between two variables. That is exactly what a scatter plot shows.\n\n**A scatter plot of amount against days to pay.** This is the answer. Each invoice becomes one point, placed by its amount and its days to payment. Most points form a pattern, and an ordinary-sized invoice that took far longer than others of its size sits visibly apart from it. The auditor then investigates those outliers, for example by reading correspondence with the customers.\n\n**A line chart of total collections by month.** Line charts show trends over time, such as seasonal collections. Monthly totals hide individual invoices and their size, so a single slow invoice disappears into the total.\n\n**A bar chart of total receivables by customer.** Bar charts compare categories, such as customers. Totals by customer hide the relationship between an invoice's size and how long it took to collect.\n\n**A histogram of days to payment for every invoice.** A histogram shows how one variable is distributed. It can show that some invoices were slow, but not whether an invoice was slow for its size, because the amount is not on the chart.\n\nThe customer and invoice date fields are not needed for this objective. They would matter for other questions, such as which customers pay slowly or how collections trend through the year.",
       "followups": [
         "What might the auditor find in the slow invoices' correspondence?",
         "When would a histogram be the better choice?",
         "How would a heat map differ from a scatter plot?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00552.mcq-concept.v2",
+      "id": "MCQ-AUD-00552.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each chart answers one kind of question, so start from the question:\n\n| Visualization | Best used for |\n|---|---|\n| Bar or column chart | Comparing categories |\n| Line chart | Trends over time |\n| Scatter plot | Relationships and outliers |\n| Heat map | Concentrations of activity |\n| Histogram | Frequency distributions |\n\nA scatter plot is the natural choice for spotting outliers, and a line chart for trends. Grizzly wants invoices slow \"for their size,\" which involves two variables. Outliers far from the usual pattern may signal a dispute or a fictitious sale.\n\nSee [Visualizations](/aud/audit-evidence-and-procedures/audit-data-analytics#visualizations).",
+      "text": "This question tests matching a visualization to an audit objective. The idea: each kind of chart is built to answer one kind of question, so the auditor starts from the question and picks the chart that answers it.\n\n| Visualization | Best used for |\n|---|---|\n| Bar or column chart | Comparing categories |\n| Line chart | Trends over time |\n| Scatter plot | Relationships and outliers |\n| Heat map | Concentrations of activity |\n| Histogram | Frequency distributions |\n\nThe chapter puts it simply: a scatter plot is the natural choice for spotting outliers, and a line chart for trends over time. Its own scatter plot example is close to this one: invoice amount against days to payment.\n\nGrizzly's auditor wants invoices that took unusually long to collect for their size. That phrase, \"for their size,\" makes it a relationship between two variables, amount and days to pay. The outliers worth investigating are the points far from that relationship, because slow payment of an otherwise ordinary invoice may point to a dispute or a fictitious sale. Charts that show one variable (a histogram) or totals (a line or bar chart) cannot show where an individual invoice sits against the pattern.\n\nSo the best visualization is a scatter plot of amount against days to pay. See [Visualizations](/aud/audit-evidence-and-procedures/audit-data-analytics#visualizations).",
       "followups": [
         "Which chart would show departures from seasonal sales?",
         "What chart shows leading-digit patterns in payments?",
         "What does the auditor do with outliers on the plot?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00552.mcq-explain-choices": 2,
-    "MCQ-AUD-00552.mcq-concept": 2,
+    "MCQ-AUD-00552.mcq-explain-choices": 3,
+    "MCQ-AUD-00552.mcq-concept": 3,
     "MCQ-AUD-00552.mcq-remember": 1
   }
 }

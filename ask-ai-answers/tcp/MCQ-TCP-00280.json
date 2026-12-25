@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00280.mcq-concept.v2",
+      "id": "MCQ-TCP-00280.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The CNOL belongs to the group, but it is tagged to the members whose losses created it, in proportion to their separate losses. A member with income gets no share. A departing member takes its share that the group has not used by the end of the year it leaves.\n\nHere the CNOL is $120,000 - $300,000 - $100,000, a $280,000 loss. 2026 is the loss year, and a post-2017 CNOL cannot be carried back, so Cub Supply leaves with all $210,000. See [The CNOL and the 80% Limit](/tcp/entity-tax-compliance/consolidated-returns#the-cnol-and-the-80-limit).",
+      "text": "This question tests how a CNOL is attributed to the members, and what happens when a loss member leaves.\n\nThe idea: the CNOL belongs to the group, but it is also tagged to the members whose losses produced it. While everyone stays, the tag does not matter. When a member leaves, it takes the part of the CNOL tagged to it that the group has not used.\n\nThe rules:\n\n- The CNOL is attributed to the members in proportion to their separate NOLs, each computed from that member's own items as if it were the only member.\n- A member with income gets no share. Its income reduces the CNOL as a whole, not any one member's portion.\n- A departing member takes the part of its share that the group has not used by the end of the year it leaves.\n\n| Member | Separate result | Share of separate losses | Share of the $280,000 CNOL |\n|---|---:|---:|---:|\n| Bear Co. | $120,000 income | None | $0 |\n| Cub Supply | $300,000 loss | 75% | 210,000 |\n| Kodiak Realty | $100,000 loss | 25% | 70,000 |\n| Group | $280,000 loss | | $280,000 |\n\n2026 is the loss year, so the group has no 2026 income to absorb any of it, and a post-2017 CNOL cannot be carried back. Cub Supply leaves at the end of 2026 with its full $210,000. See [The CNOL and the 80% Limit](/tcp/entity-tax-compliance/consolidated-returns#the-cnol-and-the-80-limit).",
       "followups": [
         "Why does the CNOL belong to the group while members stay?",
         "How is a member's separate NOL computed?",
         "What if Cub Supply had left at the end of 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00280.mcq-steps.v2",
+      "id": "MCQ-TCP-00280.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **CNOL.** $120,000 - $300,000 - $100,000 = a $280,000 loss.\n2. **Loss members.** Cub Supply ($300,000) and Kodiak Realty ($100,000).\n3. **Total losses.** $300,000 + $100,000 = $400,000.\n4. **Cub Supply's share.** $300,000 / $400,000 = 75%, and 75% × $280,000 = $210,000.\n5. **Usage.** Nothing is used or carried back, so it all leaves with Cub Supply.\n\nThe answer is $210,000.",
+      "text": "1. **Compute the CNOL.** $120,000 - $300,000 - $100,000 = a $280,000 loss.\n2. **Identify the loss members.** Cub Supply ($300,000) and Kodiak Realty ($100,000). Bear Co. has income, so it gets no share.\n3. **Total the separate losses.** $300,000 + $100,000 = $400,000.\n4. **Compute Cub Supply's share.** $300,000 / $400,000 = 75%, and 75% × $280,000 = $210,000. (Kodiak Realty: 25% × $280,000 = $70,000.)\n5. **Check what the group used.** None: 2026 is the loss year, and a post-2017 CNOL cannot be carried back.\n6. **Send Cub Supply's share with it.** Cub Supply leaves at the end of the day on December 31, 2026, and carries $210,000 to its 2027 separate return.\n\nThe answer is $210,000.\n\nOn the exam, compute the CNOL first and only then divide it. Never subtract the income member's income from one loss member's loss.",
       "followups": [
         "Can Cub Supply carry the $210,000 back to earlier years?",
         "What if Kodiak Realty had income instead of a loss?",
         "Does Cub Supply take any deferred intercompany items too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00280.mcq-explain-choices": 1,
-    "MCQ-TCP-00280.mcq-concept": 2,
-    "MCQ-TCP-00280.mcq-steps": 2
+    "MCQ-TCP-00280.mcq-concept": 3,
+    "MCQ-TCP-00280.mcq-steps": 3
   }
 }

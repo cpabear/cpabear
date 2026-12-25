@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-01044.mcq-steps.v1",
+      "id": "MCQ-TCP-01044.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Deduct the fees.** $40,000 - $4,000 = $36,000.\n2. **Deduct the allowable capital loss.** Only $3,000 this year: $36,000 - $3,000 = $33,000.\n3. **Deduct the exemption.** Complex trust, $100: taxable income before the distribution deduction is $32,900.\n4. **Add back the exemption.** $32,900 + $100 = $33,000.\n5. **Add back the net capital loss deducted.** It was allocated to corpus: $33,000 + $3,000 = $36,000.\n6. **Check for other adjustments.** There is no tax-exempt interest and no capital gain, so DNI is $36,000.\n\nDNI is $36,000. On the exam, write out the DNI steps in order every time; the add-backs are where points are lost.",
+      "text": "1. **Taxable income before the distribution deduction.** DNI starts here: $40,000 of interest - $4,000 of fees - $3,000 of capital loss - $100 exemption = $32,900.\n2. **Exemption.** DNI measures the income available to beneficiaries, and the exemption is only a tax allowance that uses no cash. Add it back: $32,900 + $100 = $33,000.\n3. **Capital loss.** The instrument charges the loss to corpus, so it does not reduce what an income beneficiary could receive. Add back what was deducted: $33,000 + $3,000 = **$36,000**.\n4. **Fees.** They stay deducted, because they were really paid out.\n5. **What stays out.** The $2,000 carried forward was never deducted, so there is nothing to add back. The $20,000 paid to Sam does not affect DNI. DNI limits the deduction for it.\n\nThe most common slip is to stop after the exemption, which gives $33,000. Subtracting the whole $5,000 loss gives $31,000.",
       "followups": [
         "How much of the $20,000 does Sam report?",
         "What is the trust's taxable income for 2026?",
-        "Can the trust use the $2,000 carryover next year?"
+        "What if the stock had been sold at a gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01044.mcq-explain-choices": 1,
     "MCQ-TCP-01044.mcq-concept": 1,
-    "MCQ-TCP-01044.mcq-steps": 1
+    "MCQ-TCP-01044.mcq-steps": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "ff6b835318b6",
   "answers": [
     {
-      "id": "MCQ-AUD-00135.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00135.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to ask the committee about its knowledge of fraud and its view of risks. Planning communication goes both ways: the auditor gives an overview and asks about risks, fraud, regulators, and other matters.\n\n**Ask the committee to approve the materiality amount the team will use.** Materiality is the auditor's judgment, and specific amounts are usually not shared.\n\n**Ask the committee about its knowledge of fraud and its view of risks.** This is the answer. The partner has spoken; now the partner should listen.\n\n**Give the committee the detailed audit program to review in advance.** Sharing detailed procedures would make them predictable and easier to get around.\n\n**Ask the committee to prepare the schedules on the client assistance list.** Management prepares these. The senior already sent the list to the controller.",
+      "text": "The answer is asking the committee about its knowledge of fraud and its view of risks. The communication of planned scope and timing runs both ways: the auditor gives those charged with governance an overview of the audit and asks them about their views on risks, known or suspected fraud, significant communications with regulators, and other matters relevant to the audit.\n\n**Ask the committee to approve the materiality amount the team will use.** Materiality is the auditor's judgment. The auditor explains how it applies the concept of materiality, focusing on the factors considered, and usually does not share specific amounts, let alone ask the committee to set or approve them.\n\n**Ask the committee about its knowledge of fraud and its view of risks.** This is the answer. The partner has already covered the significant risks and the timing, which is the auditor's half of the conversation. The other half is listening: the committee oversees financial reporting and may know about fraud, concerns about management, or dealings with regulators that the auditor needs to hear.\n\n**Give the committee the detailed audit program to review in advance.** The overview is meant for coordination, not a detailed audit program. Sharing detailed procedures would make them predictable and easier to circumvent.\n\n**Ask the committee to prepare the schedules on the client assistance list.** The client assistance (PBC) list is a practical matter the auditor coordinates with management, which prepares the schedules and documents. The senior has already sent it to Kodiak's controller, the right recipient. It is not part of the communication with those charged with governance.",
       "followups": [
         "What else should the overview cover besides risks and timing?",
         "Why isn't the materiality amount usually shared?",
         "What practical matters does the auditor arrange with management?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00135.mcq-concept.v2",
+      "id": "MCQ-AUD-00135.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The planning meeting is two-way.\n\n- **Auditor to those charged with governance:** an overview of scope and timing, including significant risks, internal control, the materiality concept, specialists and other auditors, and timing. No details that would make procedures predictable.\n- **Those charged with governance to auditor:** views on risks, known or suspected fraud, significant communications with regulators, and other relevant matters.\n- **Management, separately:** fieldwork schedule, the client assistance list, access, and draft statement timing.\n\nSo the partner still needs to ask about fraud and risks.\n\nSee [Planned Scope and Timing](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#planned-scope-and-timing).",
+      "text": "This question tests the two-way nature of the planning communication. In plain English, the planning meeting is not a lecture. The auditor tells the committee how the audit will work, and then asks the committee what it knows.\n\n**From the auditor to those charged with governance:** an overview of the planned scope and timing, including how the auditor will address significant risks, its approach to internal control, how it applies the concept of materiality, its planned use of specialists, internal auditors, and other auditors, and the expected timing. It leaves out details, such as specific materiality amounts or the audit program, that would make its procedures predictable.\n\n**From those charged with governance to the auditor:** their views on risks, any known or suspected fraud, significant communications with regulators, and other matters relevant to the audit.\n\n**With management, separately:** the practical arrangements, such as the fieldwork schedule, the client assistance (PBC) list, access to people, facilities, and systems, and the timing of the draft statements.\n\n| Party | The auditor gives | The auditor asks for |\n|---|---|---|\n| Those charged with governance | Overview of scope and timing | Views on risks, fraud, regulators |\n| Management | Fieldwork schedule, PBC list | Schedules, documents, access |\n\nAt Kodiak, the partner has covered the risks and timing, and the senior has handled the PBC list with the controller. What remains for the meeting is the auditor's inquiry, so the partner should ask the committee about its knowledge of fraud and its view of risks. See [Planned Scope and Timing](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#planned-scope-and-timing).",
       "followups": [
         "Who are those charged with governance in a small company?",
         "Does the auditor ask about communications with regulators?",
         "Is the committee told about the planned use of specialists?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00135.mcq-explain-choices": 2,
-    "MCQ-AUD-00135.mcq-concept": 2,
+    "MCQ-AUD-00135.mcq-explain-choices": 3,
+    "MCQ-AUD-00135.mcq-concept": 3,
     "MCQ-AUD-00135.mcq-remember": 1
   }
 }

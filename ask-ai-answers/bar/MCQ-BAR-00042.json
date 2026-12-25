@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00042.mcq-steps.v1",
+      "id": "MCQ-BAR-00042.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find average headcount.** (180 + 220) ÷ 2 = 400 ÷ 2 = 200.\n2. **Identify separations.** 30 employees left. The 70 hires are not separations.\n3. **Divide.** 30 ÷ 200 = 0.15.\n4. **Express as a percentage.** 0.15 × 100 = 15.0%.\n5. **Check the headcount.** 180 + 70 - 30 = 220, which matches the year-end count, so the facts are consistent.\n\nThe answer is 15.0%.\n\nOn the exam, when a question says turnover is measured against average headcount, average the opening and closing counts before dividing. Choices built on the opening or closing count alone are the usual distractors.",
+      "text": "1. **What to measure.** Turnover shows how many employees left in relation to the size of the workforce during the year.\n2. **Average headcount.** The workforce grew over the year, so neither end alone represents it: (180 + 220) ÷ 2 = 200.\n3. **Separations.** Only departures count: 30.\n4. **Turnover rate.** 30 ÷ 200 = **15.0%**.\n5. **Hires.** The 70 stay out of the formula. They explain the change in headcount, 180 + 70 - 30 = 220, but hiring is not turnover.\n\nThe most common slip is to divide by the headcount at one end of the year: 220 gives 13.6%, and 180 gives 16.7%. The question says that Polar uses the average. Another is to divide the 70 hires by the average, which gives 35.0%. Watch also for the net change of 40. A growing workforce can hide many departures, which is why the rate counts the people who left.",
       "followups": [
         "What if 30 left but no one was hired?",
-        "How would this compare with Grizzly's quarterly turnover?",
-        "What turnover rate would a 15% annual target allow per quarter?"
+        "How would I annualize a quarterly turnover rate?",
+        "What costs does high turnover bring?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00042.mcq-explain-choices": 1,
     "MCQ-BAR-00042.mcq-concept": 1,
-    "MCQ-BAR-00042.mcq-steps": 1
+    "MCQ-BAR-00042.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00622.mcq-steps.v1",
+      "id": "MCQ-BAR-00622.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the consideration transferred.** $1,000,000 cash + $50,000 earn-out = $1,050,000. The $30,000 of advisory fees is expensed.\n2. **Add the NCI at fair value.** $1,050,000 + $250,000 = $1,300,000.\n3. **Compute identifiable net assets at fair value.** $400,000 + $240,000 + $600,000 + $80,000 - $300,000 = $1,020,000.\n4. **Compute goodwill.** $1,300,000 - $1,020,000 = $280,000.\n\nThe answer is $280,000.\n\nOn the exam, set the book value column aside before you start, and scan the stem for unrecorded intangibles to add.",
+      "text": "1. **Consideration transferred.** The earn-out counts at its acquisition-date fair value, even though it may never be paid: $1,000,000 + $50,000 = $1,050,000. The $30,000 of advisory fees is expensed.\n2. **Value of the whole company.** Add the 20% Polar did not buy, at fair value: $1,050,000 + $250,000 = $1,300,000.\n3. **Identifiable net assets.** Polar controls all of them, so it records 100% at fair value, including the customer relationships Sun Bear never recorded: $400,000 + $240,000 + $600,000 + $80,000 - $300,000 = $1,020,000.\n4. **Goodwill.** $1,300,000 - $1,020,000 = **$280,000**.\n\nThe most common slip is to use the book value column, where net assets are only $800,000, which gives $500,000. Another is to leave out the earn-out because it is uncertain, which gives $230,000. Its fair value already reflects the chance that nothing is paid.",
       "followups": [
         "What if Sun Bear's liabilities were $350,000?",
-        "What if the NCI's fair value were $200,000?",
+        "How much of the goodwill belongs to the noncontrolling interest?",
         "Would a private company recognize the customer relationships?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00622.mcq-explain-choices": 1,
     "MCQ-BAR-00622.mcq-concept": 1,
-    "MCQ-BAR-00622.mcq-steps": 1
+    "MCQ-BAR-00622.mcq-steps": 2
   }
 }

@@ -3,16 +3,16 @@
   "hash": "8b4c1e2a848e",
   "answers": [
     {
-      "id": "MCQ-AUD-00802.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00802.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that management disclosed all related parties it is aware of. Management represents that it has disclosed every related party and transaction it knows of, and has accounted for and disclosed them properly.\n\n**That management disclosed all related parties it is aware of.** This is the answer. Management puts its full knowledge on record.\n\n**That all related party transactions were on arm's-length terms.** These often are not at arm's length, and such a claim needs evidence, not just management's word. It is not a standard representation.\n\n**That the auditor's procedures found every related party.** Management represents its own knowledge and statements. It cannot vouch for the auditor's work.\n\n**That each related party is able to pay the balance it owes.** The auditor evaluates ability to pay with evidence, such as the party's financial statements, not with Bear's representation.\n\nTesting two identified parties does not narrow the representation. It covers every one management knows of.",
+      "text": "The answer is that management disclosed all related parties it is aware of. Because the risk with related parties is that management leaves something out, the written representations include management's statement that it has disclosed to the auditor the identity of all related parties and all related party relationships and transactions of which it is aware, and that they are appropriately accounted for and disclosed.\n\n**That management disclosed all related parties it is aware of.** This is the answer. Management puts on the record that it has told the auditor everything it knows about its related parties.\n\n**That all related party transactions were on arm's-length terms.** Related party transactions often are not at arm's length, and a claim that they were needs evidence, not just management's word. It is not a standard representation.\n\n**That the auditor's procedures found every related party.** Representations are management's statements about its own knowledge and the financial statements. Management cannot vouch for the results of the auditor's work.\n\n**That each related party is able to pay the balance it owes.** A related party's ability to pay is evaluated with evidence, such as the party's financial statements, not with a representation from Bear's management.\n\nThat the auditor has already tested the two identified related parties does not change the representation. It covers every related party management is aware of, not just the two on the list.",
       "followups": [
         "What does the auditor tell those charged with governance?",
         "Can a representation replace testing related party transactions?",
         "How does the auditor assess a related party's ability to pay?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-00802.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00802.mcq-explain-choices": 2,
+    "MCQ-AUD-00802.mcq-explain-choices": 3,
     "MCQ-AUD-00802.mcq-concept": 1,
     "MCQ-AUD-00802.mcq-remember": 1
   }

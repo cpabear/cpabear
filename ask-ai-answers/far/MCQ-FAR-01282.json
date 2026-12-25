@@ -3,16 +3,16 @@
   "hash": "c553dafdd5c0",
   "answers": [
     {
-      "id": "MCQ-FAR-01282.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01282.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $182,171. Grizzly is reasonably certain to extend, so the lease term is six years: four payments of $40,000, then two of $30,000.\n\n**$138,604.** This stops at the four noncancelable years, $40,000 × 3.465106. A reasonably certain extension is part of the term.\n\n**$182,171.** This is the answer. Add to $138,604 the Year 5 and 6 payments, $30,000 × (4.917324 - 3.465106) = $43,567.\n\n**$193,606.** This uses the two-period factor for the extension, as if those payments came in Years 1 and 2.\n\n**$196,693.** This uses $40,000 for all six years. The rent in the extension is $30,000.",
+      "text": "The answer is $182,171. The lease term includes the two extension years, because Grizzly is reasonably certain to extend, so the liability is the present value of six payments: four of $40,000 and two of $30,000.\n\n**$138,604.** This discounts only the four noncancelable payments: $40,000 × 3.465106. The lease term also includes periods covered by an option to extend that the lessee is reasonably certain to exercise, and rent well below market gives Grizzly a strong reason to extend.\n\n**$182,171.** This is the answer. The first four payments are worth $138,604. The extension payments come at the end of Years 5 and 6, so their factor is the six-period factor less the four-period factor: 4.917324 - 3.465106 = 1.452218, and $30,000 × 1.452218 = $43,567. The total is $138,604 + $43,567 = $182,171.\n\n**$193,606.** This discounts the extension payments with the two-period factor: $30,000 × 1.833393 = $55,002. That factor treats them as if they were paid at the end of Years 1 and 2. They are paid at the end of Years 5 and 6, so they must be discounted further.\n\n**$196,693.** This discounts six payments of $40,000: $40,000 × 4.917324. The lease term is six years, but the rent drops to $30,000 in the extension years, and the liability uses the payments Grizzly will actually make.\n\nThe warehouse's 30-year economic life matters for classification, not for measuring the liability.",
       "followups": [
         "What if Grizzly were not reasonably certain to extend?",
         "How does a termination option affect the lease term?",
         "Would the extension change the lease's classification here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01282.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01282.mcq-explain-choices": 2,
+    "MCQ-FAR-01282.mcq-explain-choices": 3,
     "MCQ-FAR-01282.mcq-concept": 1,
     "MCQ-FAR-01282.mcq-steps": 1
   }

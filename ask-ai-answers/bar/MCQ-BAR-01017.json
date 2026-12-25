@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01017.mcq-concept.v2",
+      "id": "MCQ-BAR-01017.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A budgetary comparison shows whether a government lived within its legal spending limits. Under GASB 103, it is RSI and is required for:\n\n1. The **general fund**\n2. Each **major special revenue fund with a legally adopted annual budget**\n\nAll parts of the second test matter: fund type, major status, and annual budget. Nonmajor funds may show comparisons elsewhere, not as RSI. See [Budgetary Comparison Schedules](/bar/governmental-financial-statements/required-supplementary-information#budgetary-comparison-schedules).",
+      "text": "This question tests the scope of the budgetary comparison requirement.\n\nThe idea: the budgetary comparison shows whether a government lived within its legal spending limits. GASB requires it only for the general fund and for the major special revenue funds whose annual budgets are legally adopted.\n\nThe rule: a budgetary comparison schedule, presented as RSI under GASB 103, is required for:\n\n1. The **general fund**, and\n2. Each **major special revenue fund that has a legally adopted annual budget**.\n\nEvery part of the second test matters:\n\n| Fund | Special revenue? | Major? | Annual budget? | RSI comparison? |\n|---|---|---|---|---|\n| Major capital projects fund, project-length budget | No | Yes | No | No |\n| Major special revenue fund, legally adopted annual budget | Yes | Yes | Yes | Yes |\n| Nonmajor special revenue fund, legally adopted annual budget | Yes | No | Yes | No |\n| Major enterprise fund, council-adopted annual budget | No | Yes | Yes | No |\n\nOnly the major special revenue fund passes. A nonmajor fund's comparison may appear elsewhere in the annual report, but not as RSI, and proprietary funds such as the enterprise fund are outside the requirement however they are budgeted. See [Budgetary Comparison Schedules](/bar/governmental-financial-statements/required-supplementary-information#budgetary-comparison-schedules).",
       "followups": [
         "Can a budgetary comparison be a basic statement now?",
         "Does the comparison use GAAP or budgetary amounts?",
         "What must the notes to RSI explain for these funds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01017.mcq-explain-choices": 1,
-    "MCQ-BAR-01017.mcq-concept": 2,
+    "MCQ-BAR-01017.mcq-concept": 3,
     "MCQ-BAR-01017.mcq-remember": 1
   }
 }

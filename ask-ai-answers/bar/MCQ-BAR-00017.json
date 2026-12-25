@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00017.mcq-concept.v2",
+      "id": "MCQ-BAR-00017.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Name the accounts a transaction changes, then check which ratios count them. Here inventory and accounts payable both rise by $50,000.\n\n- **Current ratio** counts both. Adding equal amounts to the top and bottom pulls a ratio toward 1.0, so a ratio above 1.0 falls.\n- **Quick ratio** excludes inventory. Only the bottom grows, so the ratio falls.\n- **Working capital** is current assets minus current liabilities, so equal increases cancel.\n\nSee [Impact of Transactions on Financial Statements](/bar/business-analysis-historical/financial-statement-analysis#impact-of-transactions-on-financial-statements).",
+      "text": "This question tests how one transaction moves two liquidity ratios, depending on which items each ratio counts.\n\nThe idea: a ratio and a difference respond differently to equal changes on both sides. Working capital, current assets minus current liabilities, does not change when both rise by the same amount. A ratio does change, unless it is exactly 1.0: adding equal amounts to the numerator and denominator pulls any ratio toward 1.0, so a ratio above 1.0 falls and one below 1.0 rises.\n\nThe chapter's routine: name the accounts, the direction, and then the effect on each measure. Bear's purchase debits inventory and credits accounts payable, both for $50,000.\n\n| Measure | Before | After | Effect |\n|---|---:|---:|---|\n| Current ratio | $400,000 ÷ $200,000 = 2.0 | $450,000 ÷ $250,000 = 1.8 | Decrease |\n| Quick ratio | $240,000 ÷ $200,000 = 1.2 | $240,000 ÷ $250,000 = 0.96 | Decrease |\n| Working capital | $200,000 | $200,000 | No effect |\n\nThe current ratio falls because it started above 1.0. The quick ratio falls for a different reason: inventory is not a quick asset, so the numerator stays at $240,000 while the payable enlarges the denominator. Any new current liability that brings no quick asset with it lowers the quick ratio. So the answer is \"Decrease; decrease.\" See [Impact of Transactions on Financial Statements](/bar/business-analysis-historical/financial-statement-analysis#impact-of-transactions-on-financial-statements).",
       "followups": [
         "How would paying the $50,000 payable later affect the ratios?",
         "Why does an equal change pull a ratio toward 1.0?",
         "Which current assets count as quick assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00017.mcq-explain-choices": 1,
-    "MCQ-BAR-00017.mcq-concept": 2,
+    "MCQ-BAR-00017.mcq-concept": 3,
     "MCQ-BAR-00017.mcq-remember": 1
   }
 }

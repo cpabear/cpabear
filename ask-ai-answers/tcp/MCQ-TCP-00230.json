@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00230.mcq-concept.v2",
+      "id": "MCQ-TCP-00230.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When a corporation makes several distributions, the two kinds of E&P are allocated differently:\n\n- **Current E&P** is measured at year-end and shared by all of the year's distributions in proportion to their size.\n- **Accumulated E&P** was already on hand when the year began, so it goes to distributions in date order.\n- Anything beyond E&P is a return of basis, then capital gain.\n\nHere the two payments are equal, so each gets half the current E&P. Dana's comes first and uses all the accumulated E&P. The July sale of stock does not matter: each distribution is tested on its own date. See [Nonliquidating Distributions](/tcp/entity-tax-compliance/c-corporations#nonliquidating-distributions).",
+      "text": "This question tests how E&P is allocated when a corporation makes more than one distribution in a year.\n\nThe idea: current E&P is the whole year's earnings, measured at year-end, so it is shared by all of the year's distributions in proportion to their size. Accumulated E&P is earnings already on hand when the year begins, so it is paid out first come, first served.\n\nThe rule:\n\n1. Allocate current E&P to each distribution: current E&P × the distribution / total distributions.\n2. Apply accumulated E&P to the distributions in date order, to cover what current E&P did not.\n3. Whatever is left of each distribution is a return of basis, then capital gain.\n\n| | Dana (March 31) | Jordan (September 30) |\n|---|---:|---:|\n| Distribution | $100,000 | $100,000 |\n| Current E&P, pro rata | 30,000 | 30,000 |\n| Accumulated E&P, in date order | 20,000 | 0 |\n| Dividend | 50,000 | 30,000 |\n| Rest of the distribution | 50,000 | 70,000 |\n\nDana's distribution comes first, so it uses all $20,000 of accumulated E&P, and none is left for Jordan. The change of ownership on July 1 does not matter: each distribution is tested on its own date. See [Nonliquidating Distributions](/tcp/entity-tax-compliance/c-corporations#nonliquidating-distributions).",
       "followups": [
         "How is the rest of Jordan's $100,000 taxed?",
         "What if accumulated E&P had been $90,000?",
         "How is current E&P computed from taxable income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00230.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00230.mcq-explain-choices": 1,
-    "MCQ-TCP-00230.mcq-concept": 2,
+    "MCQ-TCP-00230.mcq-concept": 3,
     "MCQ-TCP-00230.mcq-steps": 1
   }
 }

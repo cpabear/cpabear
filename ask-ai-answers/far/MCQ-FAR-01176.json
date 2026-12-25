@@ -3,16 +3,16 @@
   "hash": "54a345b94964",
   "answers": [
     {
-      "id": "MCQ-FAR-01176.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01176.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $106,025. Net pay is gross pay less everything withheld from employees. Taxes that Grizzly pays on its own account do not reduce it.\n\n**$94,550.** This also subtracts Grizzly's matching FICA of $11,475. That is an extra cost to the employer, not a deduction from anyone's pay.\n\n**$106,025.** This is the answer. Employee FICA is 7.65% of $150,000, or $11,475. So $150,000 - $22,000 - $6,000 - $4,500 - $11,475 = $106,025.\n\n**$110,525.** This forgets the $4,500 of health premiums. Premiums withheld reduce take-home pay just as taxes do.\n\n**$117,500.** This forgets the employees' own FICA of $11,475. They pay their share through withholding, and Grizzly separately matches it.",
+      "text": "The answer is $106,025. Net pay is gross pay less everything withheld from employees. The employer's own payroll taxes are paid on top of wages and never reduce the employees' pay.\n\n**$94,550.** This subtracts Grizzly's matching FICA of $11,475 as well as the employees' FICA. The match is an added cost Grizzly pays from its own funds, recorded as payroll tax expense. It does not come out of employees' paychecks.\n\n**$106,025.** This is the answer: $150,000 less $22,000 of federal income tax, $6,000 of state income tax, $4,500 of health insurance premiums, and $11,475 of employee FICA ($150,000 × 7.65%).\n\n**$110,525.** This forgets the $4,500 of health insurance premiums. Withholdings are not limited to taxes: premiums deducted from pay also reduce the cash employees receive, and Grizzly owes them to the insurer until it pays them.\n\n**$117,500.** This forgets the employee FICA of $11,475. FICA is shared: employees pay 7.65% through withholding, and the employer matches it. Leaving out the employee half treats FICA as if it were only an employer tax.\n\n| Item | Reduces net pay? | Grizzly's expense? |\n|---|---|---|\n| Income taxes withheld | Yes | No, part of wages |\n| Employee FICA | Yes | No, part of wages |\n| Health insurance withheld | Yes | No, part of wages |\n| Employer FICA, FUTA, SUTA | No | Yes, payroll tax expense |\n\nFUTA ($900) and SUTA ($3,000) are employer taxes, so they do not affect net pay at all.",
       "followups": [
         "What is Grizzly's payroll tax expense for January?",
         "What total payroll liabilities does Grizzly report before remitting?",
         "What happens to FUTA once wages pass $7,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01176.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01176.mcq-steps.v1",
+      "id": "MCQ-FAR-01176.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute employee FICA.** $150,000 × 7.65% = $11,475.\n2. **Add up the withholdings.** $22,000 + $6,000 + $4,500 + $11,475 = $43,975.\n3. **Subtract them from gross pay.** $150,000 - $43,975 = $106,025.\n4. **Leave out the employer's taxes.** Matching FICA ($11,475), FUTA ($150,000 × 0.6% = $900), and SUTA ($150,000 × 2.0% = $3,000) are Grizzly's own cost and do not reduce pay.\n\nNet pay is $106,025. Exam habit: sort every payroll item into \"comes out of the employee's pay\" or \"employer pays on top\" before computing anything.",
+      "text": "1. **Employee FICA.** No employee has reached a wage base, so all of the pay is subject to it: $150,000 × 7.65% = $11,475.\n2. **Total withheld.** Add everything Grizzly takes out of employees' pay, whether it is a tax or not: $22,000 + $6,000 + $4,500 + $11,475 = $43,975. The insurance premiums count, because Grizzly passes them on to the insurer instead of paying them to employees.\n3. **Net pay.** $150,000 - $43,975 = **$106,025**.\n4. **Employer's taxes.** Matching FICA of $11,475, FUTA of $150,000 × 0.6% = $900, and SUTA of $150,000 × 2.0% = $3,000 stay out. Grizzly pays them on top of wages, as its own expense, so they never touch an employee's check.\n\nThe most common slip is to subtract Grizzly's matching FICA as well, which gives $94,550. Another is to leave out the insurance premiums because they are not a tax, which gives $110,525. Leaving out the employee FICA gives $117,500.",
       "followups": [
         "What is the total cost of this payroll to Grizzly?",
         "How much does Grizzly owe the government after paying wages?",
-        "Where do the withheld health insurance premiums go?"
+        "What entry records Grizzly's own payroll taxes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-01176.mcq-explain-choices": 2,
+    "MCQ-FAR-01176.mcq-explain-choices": 3,
     "MCQ-FAR-01176.mcq-concept": 1,
-    "MCQ-FAR-01176.mcq-steps": 1
+    "MCQ-FAR-01176.mcq-steps": 2
   }
 }

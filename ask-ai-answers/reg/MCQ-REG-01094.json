@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01094.mcq-steps.v1",
+      "id": "MCQ-REG-01094.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Confirm the ratio.** $72,000 / ($500 × 12 × 16) = $72,000 / $96,000 = 75%, or $375 a payment.\n2. **Find the investment left.** $72,000 - $69,750 = $2,250.\n3. **Count the payments it covers.** $2,250 / $375 = 6 payments.\n4. **Compute the 2026 exclusion.** 6 × $375 = $2,250; the last six payments exclude nothing.\n5. **Compute the payments received.** 12 × $500 = $6,000.\n6. **Compute the taxable amount.** $6,000 - $2,250 = $3,750.\n\nThe answer is $3,750. On the exam, whenever an annuitant has lived a long time, check how much investment is left before applying the ratio.",
+      "text": "1. **Excluded part of a payment.** The exclusion ratio returns Bo's own $72,000 to him tax free, a little with each payment: $500 × 75% = $375.\n2. **Investment left.** The exclusion ends once he has recovered all of it, so find what remains: $72,000 - $69,750 = $2,250.\n3. **Payments that use it up.** $2,250 ÷ $375 = 6. The first six payments of 2026 are split, and the last six are fully taxable.\n4. **Payments received.** 12 × $500 = $6,000.\n5. **Taxable amount.** $6,000 - $2,250 = **$3,750**.\n6. **Check.** Six payments with $125 taxable and six with $500 taxable: $750 + $3,000 = $3,750.\n\nThe most common slip is to apply the 75% ratio to all twelve payments, which gives $1,500 and excludes more than Bo ever invested. Treating nothing as left to recover gives $6,000. The $2,250 is the excluded part, not the taxable part.",
       "followups": [
         "What if Bo had excluded only $66,000 by 2025?",
         "How much would be taxable in 2027?",
         "What if Bo had died in March 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01094.mcq-explain-choices": 1,
     "MCQ-REG-01094.mcq-concept": 1,
-    "MCQ-REG-01094.mcq-steps": 1
+    "MCQ-REG-01094.mcq-steps": 2
   }
 }

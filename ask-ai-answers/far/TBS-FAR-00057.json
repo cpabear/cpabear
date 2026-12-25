@@ -3,45 +3,45 @@
   "hash": "a5985a4ca23c",
   "answers": [
     {
-      "id": "TBS-FAR-00057.tbs-concept.v2",
+      "id": "TBS-FAR-00057.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Revenue follows what the customer gets and when, so licenses, warranties, and contract changes each have their own test.\n\n- **Licenses.** Functional intellectual property, like standalone software, is recognized at a point in time. Symbolic property, like a brand, is recognized over time.\n- **Royalties.** A sales-based royalty on a license waits for the licensee's sales and satisfaction of the obligation.\n- **Warranties.** An assurance warranty promises only that the product works as agreed, so its expected cost is accrued at the sale. A service warranty gives something more, so it is a separate performance obligation.\n- **Modifications.** Added distinct services at standalone price form a separate contract. Otherwise, the change is applied prospectively if the remaining services are distinct from those already provided, and with a cumulative catch-up if they are not.\n\nCorbett's contracts each need one of these tests. See [Licenses of Intellectual Property](/far/special-topics-and-transactions/revenue-recognition#licenses-of-intellectual-property).",
+      "text": "Licenses, warranties, and contract changes look like separate topics, but each asks the same thing: what does the customer get, and when? The answer decides whether there is a separate performance obligation and when its revenue is recognized.\n\n- **Licenses.** Functional property, such as software or a patented process, works on its own. The customer gets the right to use it as it is, so revenue comes when the customer can first use it. Symbolic property, such as a brand, has value because the owner keeps supporting it. The customer gets access over the whole license, so revenue is spread over that time.\n- **Royalties.** A royalty based on the customer's sales is not estimated in advance. It is recognized at the later of the sale and the satisfaction of the obligation it relates to.\n- **Warranties.** An assurance-type warranty promises only that the product works as agreed. It is part of the sale, so its expected cost is accrued when the product is sold. A service-type warranty gives something more, or is sold separately. It is its own obligation, with its own revenue.\n- **Modifications.** If the change adds distinct services at their standalone selling price, it is a separate contract. If not, look at what remains to be provided. When it is distinct from what came before, treat the old contract as ended and spread the remaining price over the remaining services. When it is not distinct, update the price and the progress and record a cumulative catch-up.\n\nFor Corbett, look at whether it does anything more after each license begins, what each warranty covers, and the price of each addition compared with its standalone price. See [Contract Modifications](/far/special-topics-and-transactions/revenue-recognition#contract-modifications).",
       "followups": [
-        "What makes intellectual property functional?",
-        "Which signs point to a service-type warranty?",
-        "How is a cumulative catch-up adjustment computed?"
+        "When are two contracts combined into one?",
+        "How are franchise rights recognized as revenue?",
+        "How is a nonrefundable setup fee recognized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00057.tbs-steps.v2",
+      "id": "TBS-FAR-00057.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **FieldSense (B2, B3).** From the License Agreements, the software works alone and gets no updates. Recognize At a point in time, when the customer can first use and benefit from the license: $360,000 in Year 2.\n2. **GreenRow timing (B4, B5).** The brand depends on Corbett's ongoing support, so the fixed fee is Over time, evenly over the license period. The royalty follows As the licensee's sales occur.\n3. **GreenRow revenue (B6).** Take a fifth of the fee, $50,000, plus 3% × $1,400,000 = $42,000. The total is $92,000, including fourth-quarter sales reported later.\n4. **Warranties (second table, B2, B3).** The standard warranty only assures quality, so choose Assurance-type: accrue the expected cost of repairs when the controllers are sold. ProCare is sold separately and covers any damage, so it is Service-type, recognized over the coverage period.\n5. **Warranty amounts (second table, B4, B5).** The liability is 600 × $40 = $24,000 less $3,100 paid, or $20,900. ProCare's 200 × $450 = $90,000 is earned over 36 months, three in Year 2: $7,500.\n6. **Weller (third table, B2, C2).** The added orchard is distinct and priced at standalone selling price, so it is As a separate contract. Revenue is 12 × $15,000 + 6 × $9,000 = $234,000.\n7. **Ashby (third table, B3, C3).** The added months are distinct but discounted, so end the old contract and start a new one, prospectively. The price left is 18 × $10,000 + 12 × $7,000 = $264,000, or $8,800 a month for 30 months. Year 2 revenue is 6 × $10,000 + 6 × $8,800 = $112,800.\n8. **Delacroix (third table, B4, C4).** The pump station is not distinct, so use a cumulative catch-up on the existing contract. Progress is $544,000 ÷ $680,000 = 80%, so cumulative revenue is 80% × $900,000 = $720,000. Year 1 recognized 40% × $800,000 = $320,000, leaving $400,000.",
+      "text": "1. **FieldSense (first table, B2 and B3).** The license summary says the software works on its own, with no updates or support, so it is functional. Choose **At a point in time, when the customer can first use and benefit from the license**. That was January 1, so the whole fee is Year 2 revenue: **$360,000**. A yearly share of $90,000 would treat it like a brand.\n2. **GreenRow timing (B4 and B5).** The value of the name depends on Corbett's advertising and research, so it is symbolic. The fixed fee is recognized **Over time, evenly over the license period**. The royalty is recognized **As the licensee's sales occur**, not when Pomeroy reports or pays.\n3. **GreenRow revenue (B6).** The fee gives $250,000 ÷ 5 = $50,000, and the royalty $1,400,000 × 3% = $42,000, for **$92,000**. Fourth-quarter sales were made in Year 2, so they count although Pomeroy reported them in February.\n4. **Standard warranty (second table, B2 and B4).** It promises only that the controller works as specified. Choose **Assurance-type: accrue the expected cost of repairs when the controllers are sold**. The accrual was 600 × $40 = $24,000, and repairs have used $3,100: $24,000 - $3,100 = **$20,900**.\n5. **ProCare (B3 and B5).** It is sold separately and covers storms, accidents, and recalibration. Choose **Service-type: a separate performance obligation, with revenue recognized over the coverage period**. The price is 200 × $450 = $90,000 for 36 months, three of them in Year 2: $90,000 × 3/36 = **$7,500**.\n6. **Weller (third table, B2 and C2).** The south orchard is a distinct service at its standalone price, so choose **As a separate contract**. Revenue is $15,000 × 12 + $9,000 × 6 = **$234,000**.\n7. **Ashby (B3 and C3).** The added months are distinct but cost $7,000 against a standalone price of $10,000, so this is not a separate contract. The months left are distinct from those provided. Choose **As the end of the existing contract and the start of a new one, prospectively**. The remaining price is 18 × $10,000 + 12 × $7,000 = $264,000, and $264,000 ÷ 30 = $8,800 a month. Year 2 is 6 × $10,000 + 6 × $8,800 = **$112,800**.\n8. **Delacroix (B4 and C4).** The pump station is part of one system, so it is not distinct. Choose **As part of the existing contract, with a cumulative catch-up adjustment**. Progress is $544,000 ÷ $680,000 = 80%, and cumulative revenue is 80% × $900,000 = $720,000. Year 1 recognized $240,000 ÷ $600,000 = 40%, or 40% × $800,000 = $320,000. Year 2 is $720,000 - $320,000 = **$400,000**.",
       "followups": [
-        "Why is Ashby's extension not a separate contract?",
-        "Why is the fourth-quarter royalty counted in Year 2?",
-        "Why does Delacroix's change need a catch-up?"
+        "What if Delacroix's expected costs rose above the contract price?",
+        "What if the pump station were a distinct, fairly priced addition?",
+        "What if Corbett had promised Hollin regular software updates?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00057.tbs-exhibits.v1",
+      "id": "TBS-FAR-00057.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**License Agreements.** Use this for the first table. For each license, ask what the customer receives, and whether Corbett's later activities change its value. For the royalty, check when sales happened, as against when they were reported.\n\n**Controller Sales and Warranties.** This is for the second table. For each warranty, note whether it is sold separately and what it covers. Then use units, prices, expected repair cost, repairs paid, sale date, and coverage period.\n\n**Contract Modifications.** Use this for the third table. For each customer, check whether the added work is distinct and priced at standalone selling price. Then use the dates, prices, and costs incurred.",
+      "text": "**License Agreements.** This is for the whole first table.\n\n- **FieldSense.** Read whether the software needs anything more from Corbett after January 1, and what the license leaves out. Then decide whether the four-year term affects the timing of the fee.\n- **GreenRow, fixed fee.** Look at what Corbett goes on doing for the brand and what Pomeroy expects. The license term and the fee give the amount.\n- **GreenRow, royalty.** Three things happen at different times: Pomeroy sells, reports, and pays. Decide which one triggers revenue before you handle the fourth-quarter sales. The $1,400,000 covers the whole year, the fourth quarter included.\n\n**Controller Sales and Warranties.** This is for the second table.\n\n- **Units and dates.** Use the units sold for the standard warranty and the number of ProCare buyers for the plan. The October 1 date starts both.\n- **The standard warranty.** Compare its promise with what the customer was told the product would do. For the liability, set the expected cost beside the repairs already paid.\n- **ProCare.** Look at what it covers and how it is sold. Count the months of coverage that fell in Year 2.\n- **The $2,400 price.** No row asks for controller revenue, so it changes no answer.\n\n**Contract Modifications.** This is for the third table. For each customer, ask two questions in order: is the addition distinct, and is it priced at its standalone selling price?\n\n- **Weller and Ashby.** Set the price of the added months beside the standalone price given for them. Mark how many months had been provided by July 1 and how many were left.\n- **Delacroix.** Note the sentence on how the pump station fits the system. Then collect the old and new prices, the old and new cost estimates, and the costs incurred to each year-end. Use cumulative costs, not one year's.",
       "followups": [
-        "What is a performance obligation?",
-        "What is a standalone selling price?",
-        "How does cost-based progress measure revenue?"
+        "Does a warranty required by law count as a separate service?",
+        "How is standalone selling price estimated when it is not observable?",
+        "What if progress could not be reasonably measured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00057.tbs-concept": 2,
-    "TBS-FAR-00057.tbs-steps": 2,
-    "TBS-FAR-00057.tbs-exhibits": 1
+    "TBS-FAR-00057.tbs-concept": 3,
+    "TBS-FAR-00057.tbs-steps": 3,
+    "TBS-FAR-00057.tbs-exhibits": 2
   }
 }

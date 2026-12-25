@@ -3,45 +3,45 @@
   "hash": "17bda36d8efc",
   "answers": [
     {
-      "id": "TBS-FAR-00051.tbs-concept.v1",
+      "id": "TBS-FAR-00051.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A year-end balance sheet includes what the company owned and owed on December 31, whatever date the paperwork was recorded.\n\n- **Shipping terms.** Under FOB shipping point, ownership passes when the goods ship. Under FOB destination, it passes when they arrive. This decides both purchases and sales.\n- **Accruals.** Services received by year-end are liabilities, even if the invoice comes later. A mere order for goods is not.\n- **Prepayments.** A premium paid in advance becomes expense as its coverage period passes.\n- **Retained earnings.** Each adjustment to Year 2 income also changes retained earnings.\n\nHere, compare each January document and each year-end record with what had actually happened by December 31. See [Review Checklist](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-checklist).",
+      "text": "A balance sheet shows what a company owned and owed at the end of one day. The records rarely match that day exactly. Invoices arrive weeks later, trucks are on the road at midnight, and estimates were made before the facts were known. Finishing the balance sheet means asking of each document what was true on December 31, not when the paper was recorded.\n\n- **Goods in transit.** The shipping terms decide who owns them. Under FOB shipping point, ownership passes when the goods leave the seller. Under FOB destination, it passes when they arrive. The buyer's payable and the seller's sale follow the same line, so one cutoff error usually touches two or more accounts.\n- **Services.** A cost is owed once the service has been received, even if the bill comes in January. An order for something not yet delivered creates no liability.\n- **Accruals.** An estimate stands in for an invoice that has not come. When the invoice comes before the books close, use the real amount. Ashgrove also moves the item to accounts payable, so take care not to count it twice.\n- **Prepayments.** Cost paid in advance becomes expense as the period it covers goes by.\n- **Retained earnings.** Every correction to Year 2 revenue or expense also changes retained earnings. A correction that swaps an asset for a liability does not.\n\nFor Ashgrove, compare each shipping date and delivery date with year-end, then look at what has already been recorded. Do the same with the month each January invoice covers, the days in the payroll period, and the months of insurance used. See [Review Checklist](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-checklist).",
       "followups": [
-        "Who owns goods in transit at year-end?",
-        "How is an accrual different from a prepayment?",
-        "Why does a perpetual record still need a cutoff check?"
+        "Who owns goods held on consignment at year-end?",
+        "How are goods received without an invoice recorded?",
+        "What if an invoice arrives after the statements are issued?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00051.tbs-steps.v1",
+      "id": "TBS-FAR-00051.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Cash, note, and stock (C2, C10, C11).** No adjustment involves cash at December 31. The note's principal and the common stock are also unaffected. Enter 0 in each.\n2. **Receivables (C3).** From the Receiving and Shipping Log, Fairhaven's goods arrived January 3 under FOB destination, so remove that $31,000 sale. Halvard's goods shipped December 31 under FOB shipping point, so add $24,000. The two changes together lower receivables: $24,000 - $31,000 = -$7,000.\n3. **Inventory (C4).** Add Pelletier's goods, which shipped in December under FOB shipping point. Remove Brannock's, still the vendor's under FOB destination. Restore Fairhaven's cost and remove Halvard's: $22,600 - $15,800 + $19,500 - $15,000 = $11,300.\n4. **Prepaid expenses (C5).** The Insurance Policy Declarations show a September start, so four of twelve months have expired: $36,000 × 4/12 = $12,000. Enter -12,000. The software subscription covers Year 3 and stays prepaid.\n5. **Property and equipment (C6).** The forklift arrived January 12, so it belongs to Year 3. Enter 0.\n6. **Accounts payable (C8).** Add the Pelletier, Henley & Marsh, and Tri-County invoices, which cover goods owned or services received. Remove Brannock: $22,600 + $9,400 + $3,850 - $15,800 = $20,050. The forklift and February rent are Year 3 costs.\n7. **Accrued liabilities (C9).** Seven of ten payroll days fell in Year 2: $42,000 × 7/10 = $29,400, or $8,400 more than recorded. Remove the $3,500 electricity estimate, because the invoice replaces it: $8,400 - $3,500 = $4,900.\n8. **Retained earnings (C12).** Combine the income effects. Fairhaven removes $11,500 of profit and Halvard adds $9,000. Legal fees cost $9,400, the extra electricity $350, the extra wages $8,400, and insurance $12,000. The net change is -$32,650.",
+      "text": "1. **Lines with no adjustment (C2, C6, C10, and C11).** No item involves cash at December 31, so cash is **0**. The forklift was delivered on January 12, and an order alone creates neither an asset nor a liability, so property and equipment is **0**. The note's principal has not changed, and its $9,000 of accrued interest is right: $600,000 × 6% × 3/12 = $9,000. Nothing affects common stock. Enter **0** for both.\n2. **Accounts receivable (C3).** From the log, Fairhaven's goods went FOB destination and arrived January 3, so take out the $31,000 sale recorded in December. Halvard's goods left December 31 FOB shipping point, so add the $24,000 sale recorded in January. The net is $24,000 - $31,000 = **-$7,000**. Ridley's sale was recorded in the right year.\n3. **Inventory (C4).** Correct four shipments at cost. Pelletier's goods shipped December 29 FOB shipping point, so they are Ashgrove's: add $22,600. Brannock's were FOB destination and arrived in January: remove $15,800. Fairhaven's still belonged to Ashgrove: put back $19,500. Halvard's did not: remove $15,000. The net is $22,600 - $15,800 + $19,500 - $15,000 = **$11,300**.\n4. **Prepaid expenses (C5).** The policy began September 1, so four of its twelve months had passed: $36,000 × 4/12 = $12,000, entered as **-$12,000**. The software subscription covers Year 3 and stays prepaid.\n5. **Accounts payable (C8).** Add invoices for goods owned or services received by December 31: Pelletier $22,600, Henley & Marsh $9,400, and Tri-County Power $3,850. Remove Brannock's $15,800, recorded too early. The net is $22,600 + $9,400 + $3,850 - $15,800 = **$20,050**. The forklift and the February rent belong to Year 3.\n6. **Accrued liabilities (C9).** Seven of the ten workdays fell in Year 2, so wages should be $42,000 × 7/10 = $29,400, which is $8,400 more than the $21,000 recorded. The electricity invoice has arrived, so its $3,500 estimate comes out: $8,400 - $3,500 = **$4,900**. The repair accrual stays, because no invoice has come.\n7. **Retained earnings (C12).** Add up the effects on income. Fairhaven takes away $31,000 - $19,500 = $11,500 of profit, and Halvard adds $24,000 - $15,000 = $9,000. Extra expenses are legal fees of $9,400, electricity of $3,850 - $3,500 = $350, wages of $8,400, and insurance of $12,000. So -$11,500 + $9,000 - $9,400 - $350 - $8,400 - $12,000 = **-$32,650**. Pelletier and Brannock changed inventory and payables together, so they had no effect on income.\n8. **Check.** Assets change by -$7,000 + $11,300 - $12,000 = -$7,700, and liabilities by $20,050 + $4,900 = $24,950. Then -$7,700 - $24,950 = -$32,650, which agrees.",
       "followups": [
-        "Why does the repair accrual stay in accrued liabilities?",
-        "How can I check the retained earnings adjustment?",
-        "Why is the forklift order not a liability?"
+        "What if some of the goods counted were damaged?",
+        "How would a check held until January be treated?",
+        "How are goods returned to a vendor recorded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00051.tbs-exhibits.v1",
+      "id": "TBS-FAR-00051.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Receiving and Shipping Log.** Use this for receivables, inventory, and accounts payable. For each line, compare the shipping terms with the ship and delivery dates, then with the recording date.\n\n**January Vendor Invoices.** This is for accounts payable, and for the accrual or asset behind each invoice. Decide for each whether Ashgrove owned the goods or received the service by December 31. Check what is already posted.\n\n**Accrued Liabilities Detail.** Test each basis against the facts. The payroll days and gross wages matter, as does whether an invoice has since arrived. The interest line bears on the note and accrued liabilities.\n\n**Insurance Policy Declarations.** Use the policy period, premium, and payment date for prepaid expenses. Read the bookkeeper's note, including the software subscription. You can skip the policy limit and deductible.",
+      "text": "**Receiving and Shipping Log.** This is for receivables, inventory, and most of accounts payable.\n\n- **Terms, shipping date, and delivery date.** For each line, find the day ownership passed and set it against December 31.\n- **The recording column.** Compare the year each item belongs to with the year it was recorded. A line needs an adjustment only when the two differ.\n- **Sales price and cost.** A sale recorded in the wrong year affects two lines of the balance sheet, one at the price and the other at cost.\n- **The note below the tables.** The draft inventory comes from perpetual records, so it follows whatever was recorded, right or wrong.\n\n**January Vendor Invoices.** This is for accounts payable, and it affects accruals and property too. For each invoice, ask when the goods became Ashgrove's or in which month the service was received. The invoice date does not settle it. Then check whether an estimate for the same cost already sits in accrued liabilities. One invoice also appears in the log, so adjust for it only once.\n\n**Accrued Liabilities Detail.** Test the basis of each accrual against the facts.\n\n- **Wages.** The basis gives the workdays in the payroll period, how many fell in Year 2, and the gross wages. Compare a figure built from those with the controller's estimate.\n- **Electricity and repairs.** Ask of each whether an invoice has come. The policy in the task says what happens when one does.\n- **Interest.** Count the months since the last payment, and check the amount.\n- **Property taxes and vacation pay.** Both relate to Year 2, and nothing in the exhibits contradicts them.\n\n**Insurance Policy Declarations.** This is for prepaid expenses.\n\n- **Policy period and premium.** Count the months used by December 31 and the months left.\n- **The bookkeeper's note.** It tells you what is still in the account and what the other $5,600 covers.\n- **The limit, the deductible, and the policy number.** These change no answer.",
       "followups": [
-        "What does FOB destination mean?",
-        "When should a company accrue an expense?",
-        "How does a prepaid premium become expense?"
+        "How does a vendor statement help find missing invoices?",
+        "Why does a reconciliation miss items absent from both records?",
+        "How is accrued vacation pay checked at year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00051.tbs-concept": 1,
-    "TBS-FAR-00051.tbs-steps": 1,
-    "TBS-FAR-00051.tbs-exhibits": 1
+    "TBS-FAR-00051.tbs-concept": 2,
+    "TBS-FAR-00051.tbs-steps": 2,
+    "TBS-FAR-00051.tbs-exhibits": 2
   }
 }

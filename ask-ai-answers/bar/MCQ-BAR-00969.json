@@ -3,33 +3,33 @@
   "hash": "e4acc0f197d0",
   "answers": [
     {
-      "id": "MCQ-BAR-00969.mcq-explain-choices.v3",
+      "id": "MCQ-BAR-00969.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Condensed government-wide data for this year and last year.\" Under GASB 103, the financial summary condenses the government-wide statements and compares the current year with the prior year.\n\n**Condensed government-wide data for this year and last year.** This is the answer. It covers governmental and business-type activities, drawing on the statement of net position and the statement of activities.\n\n**Condensed balance sheets and operating statements for each major fund.** These are the wrong statements. The summary uses government-wide statements only. Major funds are covered in the detailed analyses.\n\n**Government-wide net position for each of the last ten years.** The span is wrong. Ten-year trends belong in the financial trends schedules of the statistical section.\n\n**Projected government-wide revenues and expenses for next year.** MD&A does not present forecasts. It may describe the expected effects of decisions already made, but the financial summary holds only actual amounts.",
+      "text": "The answer is \"Condensed government-wide data for this year and last year.\" Under GASB 103, the financial summary presents condensed information from the government-wide statements, with the current year beside the prior year, for governmental and business-type activities.\n\n**Condensed government-wide data for this year and last year.** This is the answer. From the statement of net position, the summary shows total assets (separating capital assets from other assets), deferred outflows, total liabilities (separating long-term liabilities), deferred inflows, and net position by component. From the statement of activities, it shows program and general revenues by major source, expenses at least by function, transfers, and beginning net position, the change in it, and ending net position.\n\n**Condensed balance sheets and operating statements for each major fund.** This draws on the wrong statements. Each major fund is covered in the detailed analyses, which explain why its fund balance or net position and its results changed. The financial summary comes from the government-wide statements only.\n\n**Government-wide net position for each of the last ten years.** This is the right kind of data over the wrong span. Ten-year trends, such as net position and changes in net position, belong in the financial trends schedules of the statistical section. MD&A compares only the current year with the prior year.\n\n**Projected government-wide revenues and expenses for next year.** This is a forecast, and MD&A does not present forecasts. Its final section may describe the expected effects of decisions already made, such as next year's adopted budget and the change in fund balance or net position it plans, but it does not project next year's government-wide results, and the financial summary holds only actual amounts for two years.",
       "followups": [
         "What does the detailed analyses section add to the summary?",
         "Does the summary show net position by component?",
         "Are business-type activities shown apart from governmental ones?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00969.mcq-concept.v3",
+      "id": "MCQ-BAR-00969.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "The financial summary shows readers the numbers that changed, before management explains why. It is MD&A's second section.\n\nUnder GASB 103, it presents condensed information from the government-wide statements, comparing the current year with the prior year, for governmental and business-type activities. It includes:\n\n- From the statement of net position: assets, deferred outflows, liabilities, deferred inflows, and net position by component.\n- From the statement of activities: revenues by major source, expenses at least by function, transfers, and the change in net position.\n\nMajor fund details, ten-year trends, and forecasts do not belong here. See [Section 2: Financial Summary](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-2-financial-summary).",
+      "text": "This question tests what the second of MD&A's five sections contains.\n\nThe idea: before management explains why things changed, it shows the reader the numbers that changed. The financial summary is that starting point: a compact, side-by-side view of the government as a whole, this year against last year, so the reader can see at a glance whether net position grew or shrank.\n\nThe rule: under GASB 103, the financial summary presents condensed information derived from the government-wide statements, comparing the current year with the prior year for governmental and business-type activities. It condenses the statement of net position (assets, deferred outflows, liabilities, deferred inflows, and net position by component) and the statement of activities (revenues by major source, expenses by function, transfers, and the change in net position).\n\nEach choice belongs somewhere, but only one belongs in the summary:\n\n| Item | Where it belongs |\n|---|---|\n| Condensed government-wide data, current and prior year | MD&A: financial summary |\n| Each major fund's changes | MD&A: detailed analyses |\n| Ten years of net position | Statistical section: financial trends |\n| Projected results for next year | Nowhere in MD&A; it is a forecast |\n\nSo the financial summary should present condensed government-wide data for this year and last year. See [Section 2: Financial Summary](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-2-financial-summary).",
       "followups": [
         "What does the summary take from the statement of activities?",
         "Is the financial summary covered by the audit opinion?",
         "How does the summary differ from the overview section?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00969.mcq-explain-choices": 3,
-    "MCQ-BAR-00969.mcq-concept": 3,
+    "MCQ-BAR-00969.mcq-explain-choices": 4,
+    "MCQ-BAR-00969.mcq-concept": 4,
     "MCQ-BAR-00969.mcq-remember": 2
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-01027.mcq-concept.v2",
+      "id": "MCQ-TCP-01027.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Basis cannot fall below zero, but the amount at risk can. This happens when cash comes out of an activity financed with debt that counts for basis but not at risk, such as a seller's nonrecourse note.\n\nA year-end deficit is included in income, limited to losses deducted in earlier years less earlier recaptures (§465(e)). The amount included becomes a deduction from the activity the next year, subject to the at-risk limit again.\n\nKim's deficit exceeds her earlier losses, so those losses cap the recapture. See [When the Amount at Risk Goes Negative](/tcp/entity-tax-compliance/how-to-review-basis-schedules#when-the-amount-at-risk-goes-negative).",
+      "text": "The question tests at-risk recapture. Basis can never go below zero, but the amount at risk can. The two part ways when cash comes out of an activity financed with debt that counts for basis but not at risk, such as a nonrecourse note to the seller. A distribution reduces both, and basis may still cover it while the amount at risk falls below zero. The owner has then deducted losses with money that is no longer at risk.\n\nThe rule: if the amount at risk is less than zero at year-end, the owner includes the deficit in gross income, limited to the losses from the activity deducted in earlier years, less any amounts recaptured before (§465(e)). The amount included is treated as a deduction from the same activity in the next year, where it must clear the at-risk limit again.\n\nApplied here, Kim's outside basis of $34,000 covers the $15,000 distribution, so it is tax-free under §731, and her basis falls to $19,000. Her amount at risk, $4,000, falls to $11,000 below zero. She deducted only $6,000 of Cub losses in earlier years, so she includes $6,000, not $11,000, and carries a $6,000 deduction to 2027.\n\nSee [When the Amount at Risk Goes Negative](/tcp/entity-tax-compliance/how-to-review-basis-schedules#when-the-amount-at-risk-goes-negative).",
       "followups": [
         "How does a contribution next year affect the carried deduction?",
         "Would qualified nonrecourse financing change the result?",
         "Does the passive activity limit apply to Kim too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01027.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-01027.mcq-explain-choices": 1,
-    "MCQ-TCP-01027.mcq-concept": 2,
+    "MCQ-TCP-01027.mcq-concept": 3,
     "MCQ-TCP-01027.mcq-steps": 1
   }
 }

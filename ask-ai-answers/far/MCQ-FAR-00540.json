@@ -3,33 +3,33 @@
   "hash": "bcf14ffad62f",
   "answers": [
     {
-      "id": "MCQ-FAR-00540.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00540.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A custom machine with no other use and a right to payment to date.\" Grizzly's machines meet neither of the first two over-time tests. The third needs no alternative use and an enforceable right to payment for work done so far.\n\n**A standard machine for which the customer has paid a 30% deposit.** Grizzly could sell a standard machine to someone else. A deposit does not change that.\n\n**A standard machine that the customer will pick up at Grizzly's plant.** Pickup affects when control transfers at a point in time, not whether revenue is over time.\n\n**A custom machine with no other use, paid for only on delivery.** There is no alternative use, but no right to payment for work done so far.\n\n**A custom machine with no other use and a right to payment to date.** This is the answer. It meets both requirements.",
+      "text": "The answer is \"A custom machine with no other use and a right to payment to date.\" An obligation is satisfied over time if any one of three criteria is met: the customer simultaneously receives and consumes the benefits, the customer controls the asset as it is built, or the asset has no alternative use to the entity and the entity has an enforceable right to payment for performance to date. The stem rules out the first two, so only the third can apply, and it needs both halves.\n\n**A standard machine for which the customer has paid a 30% deposit.** A standard machine has an alternative use: Grizzly could sell it to another customer. A deposit does not change that, so revenue is recognized at the point control transfers.\n\n**A standard machine that the customer will pick up at Grizzly's plant.** Where the customer takes delivery may affect when control transfers at a point in time, not whether revenue is recognized over time. The machine still has an alternative use.\n\n**A custom machine with no other use, paid for only on delivery.** No alternative use meets the first half of the third criterion, but payment only on delivery gives Grizzly no enforceable right to payment for work done so far. Both halves are required.\n\n**A custom machine with no other use and a right to payment to date.** This is the answer. Grizzly cannot redirect the machine to anyone else, and it can enforce payment for the work it has done, so the customer is effectively buying the work as it happens.",
       "followups": [
         "What does alternative use mean for a custom asset?",
         "How would Grizzly measure progress on the custom machine?",
         "When is the deposit machine's revenue recognized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00540.mcq-concept.v2",
+      "id": "MCQ-FAR-00540.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Revenue is recognized **over time** if **any one** of these is met:\n\n1. The customer receives and consumes the benefits as the entity performs, as with cleaning services.\n2. The work creates or improves an asset the customer controls, such as a building on the customer's land.\n3. The asset has **no alternative use** to the entity, **and** the entity has an **enforceable right to payment** for work done to date.\n\nOtherwise, revenue is recognized when control transfers. For a machine built in Grizzly's plant, only the third can apply, and only the last choice meets both halves. See [Satisfaction Over Time](/far/special-topics-and-transactions/revenue-recognition#satisfaction-over-time).",
+      "text": "Step 5 starts by asking whether control transfers **over time** or at a **point in time**. An obligation is satisfied over time if **any one** of three criteria is met:\n\n1. The customer simultaneously receives and consumes the benefits as the entity performs (cleaning services, for example).\n2. The entity's performance creates or enhances an asset the customer controls (a building on the customer's land).\n3. The entity's performance creates an asset with **no alternative use** to the entity, **and** the entity has an **enforceable right to payment** for performance completed to date.\n\nIf none is met, revenue is recognized at the point in time control transfers.\n\nThe third criterion covers assets built in the seller's own plant, like Grizzly's machines. The idea: if Grizzly cannot sell the machine to anyone else, and the customer must pay for the work done so far, the customer is effectively buying the work as it happens.\n\n| Machine | No alternative use? | Right to payment to date? | Over time? |\n|---|---|---|---|\n| Standard, 30% deposit | No | Not needed | No |\n| Standard, customer picks up | No | Not needed | No |\n| Custom, paid on delivery | Yes | No | No |\n| Custom, right to payment to date | Yes | Yes | Yes |\n\nOnly the last machine meets both halves. See [Satisfaction Over Time](/far/special-topics-and-transactions/revenue-recognition#satisfaction-over-time).",
       "followups": [
         "How is progress measured once revenue is over time?",
         "What indicators show control transfers at a point in time?",
         "Which criterion fits a service like cleaning?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00540.mcq-explain-choices": 2,
-    "MCQ-FAR-00540.mcq-concept": 2,
+    "MCQ-FAR-00540.mcq-explain-choices": 3,
+    "MCQ-FAR-00540.mcq-concept": 3,
     "MCQ-FAR-00540.mcq-remember": 1
   }
 }

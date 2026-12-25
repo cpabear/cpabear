@@ -3,33 +3,33 @@
   "hash": "0d3403095fb7",
   "answers": [
     {
-      "id": "MCQ-ISC-00443.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00443.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is cross-site scripting. The attacker planted a script in a forum comment, and other customers' browsers ran it.\n\n**Buffer overflow.** This sends more data to a memory buffer than it can hold, overwriting adjacent memory. Nothing overflowed here.\n\n**Cross-site scripting.** This is the answer. XSS injects malicious script into a web page that other users' browsers run. Here the script sent their session tokens to the attacker.\n\n**Return-oriented programming.** ROP chains together short pieces of code already in memory, called gadgets. This attacker brought a new script.\n\n**SQL injection.** This inserts commands into an input field so the database query does something unintended. Its target is the database, not users' browsers.",
+      "text": "The answer is cross-site scripting. The attacker planted a script in a forum comment, and other customers' browsers ran it when they opened the page.\n\n**Buffer overflow.** A buffer overflow sends more data to a memory buffer than it can hold, overwriting adjacent memory in a program. Nothing overflowed here. The script ran exactly as written, in other users' browsers.\n\n**Cross-site scripting.** This is the answer. XSS injects malicious script into a web page that other users' browsers then run. The forum page showed the attacker's comment to every customer who opened it, the script ran in each customer's browser, and it sent their session tokens to the attacker. Stolen sessions are a typical impact of XSS.\n\n**Return-oriented programming.** ROP chains together short pieces of code already in a program's memory, called gadgets, to get around defenses that block injected code. This attacker brought new code, a script, and delivered it through the forum.\n\n**SQL injection.** SQL injection also exploits software that trusts its input, but it inserts commands into an input field so that the application's database query does something unintended. Its target is the database. Here the target was other users' browsers.\n\nUsing the stolen tokens to act as the customers is session hijacking, a later step. The question asks about the technique that planted the script, which is XSS. The defenses are input validation and encoding user-supplied content before displaying it, so the browser shows a script as text instead of running it.",
       "followups": [
         "How does encoding user content stop cross-site scripting?",
         "How does XSS differ from cross-site request forgery?",
         "How does SQL injection let an attacker bypass login?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00443.mcq-concept.v2",
+      "id": "MCQ-ISC-00443.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Buffer overflows, SQL injection, and XSS share a root cause: the program treats whatever input it gets as safe. They differ in where the input does harm:\n\n| Technique | Where the attacker's input does its work | Typical impact |\n|---|---|---|\n| Buffer overflow | In the program's memory, past the end of a buffer | Crashes or execution of the attacker's code |\n| SQL injection | In the application's database query | Reading, changing, or deleting data; bypassing login |\n| Cross-site scripting | In other users' browsers | Stolen sessions or credentials, defaced pages |\n\nSo XSS attacks a site's users through the site. Polar's forum showed the comment without making it harmless, so each visitor's browser ran the script. Using the stolen tokens later is session hijacking.\n\nThe defenses are input validation and encoding user content before display.\n\nSee [Cyber-Attack Techniques](/isc/security/threats-and-attacks#cyber-attack-techniques).",
+      "text": "This question tests cross-site scripting and how it differs from the other attacks on software that trusts its input.\n\nBuffer overflows, SQL injection, and XSS share a root cause: the program accepts whatever input it is given and treats it as safe. What differs is where the attacker's input ends up doing harm:\n\n| Technique | Where the attacker's input does its work | Typical impact |\n|---|---|---|\n| Buffer overflow | In the program's memory, past the end of a buffer | Crashes or execution of the attacker's code |\n| SQL injection | In the application's database query | Reading, changing, or deleting data; bypassing login |\n| Cross-site scripting | In other users' browsers | Stolen sessions or credentials, defaced pages |\n\nSo XSS is an attack on the site's users, carried out through the site. The site takes in content, such as a forum comment, and shows it to others without making it harmless, so each visitor's browser treats the hidden script as part of the page and runs it.\n\nAt Polar, the attacker posted a comment with a hidden script in the product forum. Each customer who opened the page ran the script, which sent the customer's session token to the attacker. The script was injected into a web page and run by other users' browsers, so the technique is cross-site scripting. Using the tokens afterward is session hijacking, but that came after the script was planted.\n\nThe defenses are input validation and encoding user-supplied content before displaying it, so the browser shows the script as text instead of running it. See [Cyber-Attack Techniques](/isc/security/threats-and-attacks#cyber-attack-techniques).",
       "followups": [
         "What is session hijacking, and how does it follow here?",
         "How do parameterized queries prevent SQL injection?",
         "What does return-oriented programming get around?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00443.mcq-explain-choices": 2,
-    "MCQ-ISC-00443.mcq-concept": 2,
+    "MCQ-ISC-00443.mcq-explain-choices": 3,
+    "MCQ-ISC-00443.mcq-concept": 3,
     "MCQ-ISC-00443.mcq-remember": 1
   }
 }

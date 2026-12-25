@@ -3,45 +3,45 @@
   "hash": "d2a205fa59f3",
   "answers": [
     {
-      "id": "TBS-REG-00016.tbs-concept.v1",
+      "id": "TBS-REG-00016.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Contract damages aim to give the injured party what performance would have given, but not losses it could have avoided.\n\n- **Goods.** A buyer who covers gets the extra cost over the contract price. A seller who resells gets the shortfall. Both add incidental damages and subtract expenses saved.\n- **Consequential damages.** Only losses reasonably foreseeable when the contract was made count.\n- **Liquidated damages.** An agreed sum holds if harm was hard to estimate and the sum is reasonable.\n- **Mitigation.** Avoidable losses are not recoverable.\n- **Specific performance.** Courts order it only when money is inadequate, as for land or unique goods, and never to force personal services.\n\nMarlow's contracts each turn on a different one of these. See [Remedies for Breach](/reg/business-law/contracts#remedies-for-breach).",
+      "text": "Contract damages aim to put the injured party where performance would have put it, no worse and no better. Every rule in this case follows from that aim.\n\n- **Goods bought elsewhere (cover).** A buyer who covers in good faith and without unreasonable delay recovers the extra cost over the contract price. The market price is the measure for a buyer who does not cover.\n- **Goods resold.** A seller who resells in a commercially reasonable way recovers the shortfall below the contract price.\n- **Adjustments to both.** Add incidental damages, which are the reasonable costs of dealing with the breach. Subtract any expense that the breach saved.\n- **Consequential damages.** Losses beyond the contract itself count only if the other party could reasonably foresee them when the contract was made. A party can price a risk only if it knows of it.\n- **Liquidated damages.** The parties may fix the sum in advance if the harm is hard to estimate and the amount is reasonable. An excessive sum is a penalty and is void.\n- **Mitigation.** The injured party must take reasonable steps to limit the loss, and cannot recover what it could have avoided.\n- **Specific performance.** A court orders performance only when money is not an adequate remedy, because the subject matter is unique. It will not force a person to perform personal services.\n\nFor each of Marlow's contracts, find what it was promised, what it did after the breach, and which costs came from the breach and not from a choice of its own. For the lawsuits, ask whether money could buy the same thing from someone else. See [Remedies for Breach](/reg/business-law/contracts#remedies-for-breach).",
       "followups": [
-        "What are incidental damages?",
-        "When is a liquidated damages clause a penalty?",
-        "What makes a loss foreseeable?"
+        "What do rescission and restitution do?",
+        "When can a breach lead to punitive damages?",
+        "When is a breach serious enough to excuse the other party?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00016.tbs-steps.v1",
+      "id": "TBS-REG-00016.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "The first table, from the Breached Contracts exhibit:\n\n1. **Danforth (B2).** Marlow covered, so ignore the market price. The extra cost is $27,000 - $24,000 = $3,000. Add the $600 freight Danforth would have paid: $3,600.\n2. **Hadley (B3).** Marlow resold, so use the resale price, not market. Take the $40,000 price less the $34,500 resale, add the $900 commission, and subtract the $400 freight saved: $6,000.\n3. **Ostrander (B4).** The Sterling order was foreseeable, so the rental counts: 20 days × $250 = $5,000. The later, unknown Quarry bonus does not.\n4. **Bayview (B5).** The clause was a reasonable estimate, so it applies despite the actual loss: 12 days × $750 = $9,000.\n5. **Kessler (B6).** Marlow had to mitigate with Apex's lower bid: $53,500 - $48,000 = $5,500.\n\nThe second table, from the Memo from General Counsel:\n\n6. **Delgado lot (B2).** Land is unique, so specific performance is available.\n7. **Chandelier (B3).** It is one of a kind, so specific performance is available because the subject matter is unique.\n8. **Calloway (B4).** A court will not force personal services, so it is not available.\n9. **Voss drivers (B5).** Substitutes are readily available, so money damages are adequate.",
+      "text": "The first table, from the Breached Contracts exhibit:\n\n1. **Danforth Metals (B2).** Marlow bought the same tubing two days after the breach, so its cover price is the measure: $27,000 - $24,000 = $3,000. Danforth was to pay the freight, so the $600 Marlow paid is an added cost of the breach: $3,000 + $600 = **$3,600**. The $13.00 market price plays no part once a buyer covers.\n2. **Hadley Builders (B3).** Marlow gave notice and resold in a commercially reasonable sale, so use the resale price, not the $72 market price:\n   - Shortfall: $40,000 - $34,500 = $5,500\n   - Broker's commission, an incidental cost: + $900\n   - Freight that Marlow no longer had to pay: - $400\n\n   The total is **$6,000**.\n3. **Ostrander Machine Services (B4).** The contract told Ostrander that Marlow needed the press for the Sterling order, so the rental was foreseeable: 20 × $250 = **$5,000**. The Quarry contract was signed on February 10, after the January 20 repair contract, and Ostrander never knew of it. The $7,500 bonus is therefore not recoverable.\n4. **Bayview Hotel Partners (B5).** The loss could not be measured in advance, and $750 a day was a reasonable estimate, so the clause is valid. It fixes the amount: 12 × $750 = **$9,000**. The actual loss of $5,200 does not replace it.\n5. **Kessler Roofing (B6).** Apex offered the same work on the same schedule for $53,500, so that is what the breach had to cost: $53,500 - $48,000 = **$5,500**. The other $61,000 - $53,500 = $7,500 came from Marlow's choice of a friend's firm.\n\nThe second table, from the Memo from General Counsel:\n\n6. **Delgado lot (B2).** The law treats every parcel of land as unique: **Available: the subject matter is unique**.\n7. **Brass chandelier (B3).** It is the only one of its design ever made, so no sum of money buys another: **Available: the subject matter is unique**.\n8. **Inez Calloway (B4).** A court will not order a person to do creative work: **Not available: the contract is for personal services**. Marlow may claim the extra cost of another designer.\n9. **Voss drivers (B5).** Identical drivers are sold by others, so Marlow can cover and claim the difference: **Not available: money damages are adequate**. Bad faith would not change this.",
       "followups": [
-        "Why does the market price not matter after cover?",
-        "Would Ostrander owe the Quarry bonus if told of it?",
-        "Does a seller's bad faith allow specific performance?"
+        "What if Marlow had never replaced the tubing?",
+        "What if the daily charge to Bayview had been $10,000?",
+        "What if Ostrander had known about the Quarry contract?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00016.tbs-exhibits.v1",
+      "id": "TBS-REG-00016.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Breached Contracts.** For each contract, note whether Marlow is buying or selling, and goods or services. For contracts 1 and 2, find the contract price, the replacement or resale figure, who pays freight, and extra costs. For contract 3, check what Ostrander knew on January 20. For contract 4, check whether the daily sum was a reasonable estimate. For contract 5, compare the two bids. The market prices matter only if you decide they set the measure.\n\n**Memo from General Counsel.** Each item is one row of the second table. Ask what is being sold or done, and whether Marlow could get the same thing elsewhere with money. Note which promise is a person's own work.",
+      "text": "**Breached Contracts.** Each row gives one amount for the first table. In every row, note first whether Marlow is the injured party or the one in breach.\n\n- **Contract 1.** Marlow is the buyer. Find the contract price, what the replacement cost, and who was to pay the freight. The row also gives a market price, so decide whether it or the replacement sets the measure.\n- **Contract 2.** Marlow is the seller. Find the contract price and the resale price, then look for one cost the breach added and one it saved. Again, a market price is there to be tested.\n- **Contract 3.** There are two losses, the rental and the bonus. For each, ask what Ostrander knew on the day it signed, and compare the dates of the two contracts.\n- **Contract 4.** Read what the parties could and could not measure when they signed. Then decide whether the daily charge or the actual loss sets the amount.\n- **Contract 5.** Two bids promise the same work. Ask what a reasonable owner needed to spend, and why Marlow chose as it did.\n- **The note below the table.** It tells you which contracts are for goods, where the cover and resale rules apply.\n\n**Memo from General Counsel.** Each numbered item is one row of the second table.\n\n- **What was promised.** Sort the four into land, goods, and a person's own work.\n- **Whether a substitute exists.** Look for words that say the thing is one of a kind, or that others sell it.\n- **What to ignore.** The prices and the fee change no answer. All four parties refused to perform, so ask whether the reason for a refusal matters to this remedy.",
       "followups": [
-        "What is the difference between cover and resale?",
-        "When are consequential damages recoverable?",
-        "When will a court order specific performance?"
+        "What is a quasi-contract?",
+        "What can an unlicensed contractor recover for finished work?",
+        "Can a court enforce an oral contract to buy land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00016.tbs-concept": 1,
-    "TBS-REG-00016.tbs-steps": 1,
-    "TBS-REG-00016.tbs-exhibits": 1
+    "TBS-REG-00016.tbs-concept": 2,
+    "TBS-REG-00016.tbs-steps": 2,
+    "TBS-REG-00016.tbs-exhibits": 2
   }
 }

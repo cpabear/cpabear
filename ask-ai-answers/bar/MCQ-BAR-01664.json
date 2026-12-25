@@ -3,16 +3,16 @@
   "hash": "12186543f851",
   "answers": [
     {
-      "id": "MCQ-BAR-01664.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01664.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $950,000. Start with the $1,000,000 change in fund balances and undo each item the two bases treat differently.\n\n**$950,000.** This is the answer: $1,000,000 + $4,000,000 - $2,500,000 + $1,500,000 - $3,000,000 - $50,000. Capital outlay and principal are added back; depreciation, bond proceeds, and accrued interest are subtracted.\n\n**$1,050,000.** This adds the $50,000 rise in accrued interest. Unpaid interest is an expense, so subtract it.\n\n**$3,450,000.** This capitalizes capital outlay but never records the $2,500,000 of depreciation.\n\n**$3,950,000.** This leaves the $3,000,000 of bond proceeds as an inflow. Borrowing creates a liability.",
+      "text": "The answer is $950,000. Converting the governmental funds' net change in fund balances to the change in net position means undoing every item the two bases treat differently.\n\n**$950,000.** This is the answer: $1,000,000 + $4,000,000 - $2,500,000 + $1,500,000 - $3,000,000 - $50,000. Capital outlay is capitalized, depreciation is added, the principal payment comes out, the bond proceeds become a liability, and the increase in accrued interest is expensed.\n\n**$1,050,000.** This adds the $50,000 increase in accrued interest instead of subtracting it. On the full accrual basis, interest that has built up by year-end is an expense even though it is not yet due, so it reduces the change in net position.\n\n**$3,450,000.** This capitalizes the capital outlay but never records depreciation. Once capital outlay becomes a capital asset, its cost reaches expense through depreciation, here $2,500,000 for all of governmental activities' capital assets.\n\n**$3,950,000.** This leaves the $3,000,000 of bond proceeds as an inflow. In the government-wide statements, borrowing creates a liability and does not increase net position, so the proceeds must come out.\n\n| Adjustment | Effect |\n|---|---:|\n| Capitalize capital outlay | +$4,000,000 |\n| Record depreciation | -$2,500,000 |\n| Remove principal payment | +$1,500,000 |\n| Remove bond proceeds | -$3,000,000 |\n| Accrue interest increase | -$50,000 |\n| Net adjustment | -$50,000 |",
       "followups": [
         "Which worksheet entries make these adjustments?",
         "Why does a principal payment increase net position here?",
         "How much did bonds payable change during the year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01664.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01664.mcq-steps.v1",
+      "id": "MCQ-BAR-01664.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the funds' result.** Net change in fund balances: $1,000,000.\n2. **Capitalize capital outlay.** $1,000,000 + $4,000,000 = $5,000,000.\n3. **Record depreciation.** $5,000,000 - $2,500,000 = $2,500,000.\n4. **Remove the principal payment.** It reduces the bond liability: $2,500,000 + $1,500,000 = $4,000,000.\n5. **Remove the bond proceeds.** They become a liability: $4,000,000 - $3,000,000 = $1,000,000.\n6. **Accrue the interest increase.** $1,000,000 - $50,000 = $950,000.\n\nThe change in net position is $950,000. On the exam, run the same five-item checklist every time, and give each adjustment its sign before adding.",
+      "text": "1. **Starting point.** The funds' $1,000,000 leaves out long-term items, so adjust for each one.\n2. **Capital outlay.** The funds spent the cash, but government-wide the county still has the asset. Add it back: $1,000,000 + $4,000,000 = $5,000,000.\n3. **Depreciation.** This is the asset's real cost for the year: $5,000,000 - $2,500,000 = $2,500,000.\n4. **Principal paid.** Paying debt lowers a liability and is not an expense: $2,500,000 + $1,500,000 = $4,000,000.\n5. **Bond proceeds.** Borrowed money must be repaid, so it is a liability and not an inflow: $4,000,000 - $3,000,000 = $1,000,000.\n6. **Accrued interest.** The funds record interest only when due, so add this year's increase to expense: $1,000,000 - $50,000 = **$950,000**.\n\nThe most common slip is the sign of the interest. Adding the $50,000 gives $1,050,000. Forgetting depreciation gives $3,450,000, and keeping the bond proceeds as an inflow gives $3,950,000.",
       "followups": [
         "What if accrued interest had fallen by $50,000?",
-        "What would total expenses of governmental activities include?",
+        "What would net position be if the beginning balance were $20,000,000?",
         "Would unspent bond proceeds change this answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01664.mcq-explain-choices": 2,
+    "MCQ-BAR-01664.mcq-explain-choices": 3,
     "MCQ-BAR-01664.mcq-concept": 1,
-    "MCQ-BAR-01664.mcq-steps": 1
+    "MCQ-BAR-01664.mcq-steps": 2
   }
 }

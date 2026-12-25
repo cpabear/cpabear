@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00935.mcq-steps.v1",
+      "id": "MCQ-TCP-00935.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Salary.** Deductible up to reasonable compensation: $250,000. Excess: $400,000 - $250,000 = $150,000, a constructive dividend.\n2. **Interest.** Deductible at the market rate: 7% × $100,000 = $7,000. Excess: $12,000 - $7,000 = $5,000, a constructive dividend.\n3. **Legal fees.** Personal to Morgan: $0 deductible, $6,000 constructive dividend.\n4. **Add the deductible amounts.** $250,000 + $7,000 + $0 = $257,000.\n5. **Check the total.** Payments of $418,000 = $257,000 deductible + $161,000 of constructive dividends.\n\nThe answer is $257,000. On the exam, split every payment to a shareholder into the part the business paid for and the part that benefits the owner.",
+      "text": "1. **The test.** Grizzly can deduct a payment only as far as it buys something for the business. Any part that serves Morgan as an owner is a constructive dividend, and a dividend is never deductible.\n2. **Salary.** Her services are worth $250,000, so that much is deductible. The excess is $400,000 - $250,000 = $150,000.\n3. **Interest.** The market rate sets the limit: $100,000 × 7% = $7,000. The excess is $12,000 - $7,000 = $5,000.\n4. **Legal fees.** The divorce is personal, so none of the $6,000 is deductible, whatever account Grizzly used.\n5. **Deduction.** $250,000 + $7,000 = **$257,000**.\n6. **Check.** The dividends are $150,000 + $5,000 + $6,000 = $161,000, and $257,000 + $161,000 = $418,000, everything Grizzly paid.\n\nThe most common slip is to accept the label \"legal expense\", which gives $263,000. Deducting all of the interest gives $262,000, and deducting the whole salary gives $407,000.",
       "followups": [
-        "How much dividend income does Morgan report?",
+        "What if Grizzly had only $100,000 of E&P?",
         "What if the market interest rate were 12%?",
         "How would rent above fair rental value be treated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00935.mcq-explain-choices": 1,
     "MCQ-TCP-00935.mcq-concept": 1,
-    "MCQ-TCP-00935.mcq-steps": 1
+    "MCQ-TCP-00935.mcq-steps": 2
   }
 }

@@ -3,28 +3,28 @@
   "hash": "5dfedeffdd6f",
   "answers": [
     {
-      "id": "MCQ-REG-01226.mcq-explain-choices.v3",
+      "id": "MCQ-REG-01226.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $6,000. Only the bad debts and the capital loss are temporary.\n\n**$6,000.** This is the answer. Book bad debt expense is $22,000 - $30,000 + $18,000 = $10,000, but the return deducts the $18,000 written off, so subtract $8,000. Add back the $14,000 capital loss: $14,000 - $8,000 = $6,000.\n\n**$21,000.** This includes the permanent differences, the $9,000 of interest on the municipal bond loan and the $6,000 fine. They never reverse.\n\n**$22,000.** This adds the $8,000 instead of subtracting it. The allowance fell, so the return deducts more than the books.\n\n**$24,000.** This adds back all $10,000 of book expense and forgets that the $18,000 written off is deductible.",
+      "text": "The answer is $6,000. Temporary differences reverse in later years; permanent ones never do. Here two of the four items are temporary: the bad debts and the capital loss.\n\n**$6,000.** This is the answer. Book bad debt expense is $22,000 - $30,000 + $18,000 = $10,000, and the return deducts the $18,000 written off, so Bear subtracts $8,000. The $14,000 capital loss cannot offset ordinary income, so Bear adds it back. Net: $14,000 - $8,000 = $6,000.\n\n**$21,000.** This includes the permanent differences: the $9,000 of interest on the loan used to buy municipal bonds, which §265 disallows, and the $6,000 fine. Both are added back on Schedule M-1, but they never reverse, so they are not temporary differences. $6,000 + $9,000 + $6,000 = $21,000.\n\n**$22,000.** This adds the $8,000 bad debt difference instead of subtracting it, following the usual pattern of an allowance that grows. Bear's allowance fell, which means write-offs exceeded book expense, so the return deducts more than the books this year: $14,000 + $8,000 = $22,000.\n\n**$24,000.** This adds back the whole $10,000 of book bad debt expense and forgets that the $18,000 of accounts written off is deductible. The return deducts specific accounts when they are written off: $14,000 + $10,000 = $24,000.\n\n| Item | Type | M-1 adjustment |\n|---|---|---:|\n| Bad debts (write-offs over book expense) | Temporary | -$8,000 |\n| Net capital loss | Temporary | +14,000 |\n| Interest on debt used to buy municipal bonds | Permanent | +9,000 |\n| Fine | Permanent | +6,000 |",
       "followups": [
         "How is book bad debt expense found from the allowance?",
         "What happens to the $14,000 capital loss later?",
         "When would interest expense create a temporary difference?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01226.mcq-concept.v3",
+      "id": "MCQ-REG-01226.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Certain trial balance accounts signal a book-tax difference.\n\nBad debts are temporary, because books estimate and the return deducts only write-offs. A net capital loss is temporary, since a corporation carries it back 3 years and forward 5. Interest over the §163(j) limit is temporary, but interest on debt to buy or carry tax-exempt bonds is permanent. Fines are permanent.\n\nBear's temporary differences are a $14,000 capital loss added back and $8,000 of bad debts subtracted, netting $6,000.\n\nSee [Reviewing a Trial Balance for Book-Tax Differences](/reg/taxation-of-entities/book-tax-differences#reviewing-a-trial-balance-for-book-tax-differences).",
+      "text": "The question tests how to find and classify book-tax differences while reviewing a trial balance. The idea: certain accounts signal a difference, and each signal points to either a timing difference or a permanent one.\n\nThe chapter's checklist pairs accounts with what to check. Bad debt expense and the allowance signal a temporary difference: the books use estimates, and the return deducts only specific accounts written off. Capital gains and losses signal a temporary difference when there is a net capital loss, which a corporation carries back 3 years and forward 5 instead of deducting. Interest expense can go either way: interest over the §163(j) limit is temporary, and interest on debt used to buy or carry tax-exempt bonds is permanent. Fines are permanent.\n\nFor Bear, book bad debt expense is the change in the allowance plus write-offs: $22,000 - $30,000 + $18,000 = $10,000. The return deducts the $18,000 written off, so Bear subtracts $8,000. The $14,000 capital loss is added back. The $9,000 of interest on the municipal bond loan and the $6,000 fine are added back too, but as permanent differences, so they are left out of the answer. The temporary differences net to $14,000 - $8,000 = $6,000.\n\nThe chapter's section on [Reviewing a Trial Balance for Book-Tax Differences](/reg/taxation-of-entities/book-tax-differences#reviewing-a-trial-balance-for-book-tax-differences) lists the accounts to check and the type of difference each produces.",
       "followups": [
         "What if the allowance had increased instead?",
         "Which trial balance accounts usually show permanent differences?",
         "How does the §163(j) limit create a temporary difference?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01226.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01226.mcq-explain-choices": 3,
-    "MCQ-REG-01226.mcq-concept": 3,
+    "MCQ-REG-01226.mcq-explain-choices": 4,
+    "MCQ-REG-01226.mcq-concept": 4,
     "MCQ-REG-01226.mcq-steps": 2
   }
 }

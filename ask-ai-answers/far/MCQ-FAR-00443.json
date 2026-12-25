@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00443.mcq-concept.v2",
+      "id": "MCQ-FAR-00443.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under the effective interest method, each period's expense is a constant market rate on what is owed at the start of that period. The cash coupon differs from the expense, and the difference amortizes the premium or discount.\n\nFor a premium bond, expense is less than cash paid. So the carrying amount falls toward face, and expense falls each period. A discount bond does the reverse.\n\nGrizzly pays semiannually, so use 4% per half-year and add two periods: $16,539 + $16,480 = $33,019. See [Amortizing a Discount or Premium](/far/liabilities/long-term-liabilities-and-bonds#amortizing-a-discount-or-premium).",
+      "text": "This question tests the effective interest method for a premium bond with semiannual payments. A bond sold at a premium costs its issuer less than its coupon: Grizzly received $413,465 but repays only $400,000, and that $13,465 reduces its interest cost over the four years. The effective interest method spreads the premium so that each period's expense is a constant rate on what Grizzly owes at the time.\n\nThe rule, each period:\n\n- Interest expense = carrying amount at the start of the period × market rate per period\n- Premium amortized = cash interest - interest expense\n- New carrying amount = old carrying amount - premium amortized\n\nWith semiannual payments, the 8% yield becomes 4% per period, and each coupon is $18,000.\n\n| Period | Beginning carrying amount | Interest expense (4%) | Cash paid | Premium amortized | Ending carrying amount |\n|---|--:|--:|--:|--:|--:|\n| January to June, Year 1 | $413,465 | $16,539 | $18,000 | $1,461 | $412,004 |\n| July to December, Year 1 | 412,004 | 16,480 | 18,000 | 1,520 | 410,484 |\n\nYear 1 interest expense is $16,539 + $16,480 = $33,019. Because the carrying amount of a premium bond falls toward face, interest expense falls each period, the reverse of a discount bond.\n\nThat is why the answer is $33,019. See [Amortizing a Discount or Premium](/far/liabilities/long-term-liabilities-and-bonds#amortizing-a-discount-or-premium).",
       "followups": [
         "How would a discount bond's schedule differ?",
         "What would straight-line expense be each year?",
         "Where is the unamortized premium reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00443.mcq-steps.v2",
+      "id": "MCQ-FAR-00443.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Convert to half-years.** The rate is 4% per period, and each coupon is $400,000 × 9% ÷ 2 = $18,000.\n2. **Compute the first period's expense.** $413,465 × 4% = $16,539.\n3. **Roll the carrying amount forward.** The extra cash paid reduces the premium: $413,465 - ($18,000 - $16,539) = $412,004.\n4. **Compute the second period's expense.** $412,004 × 4% = $16,480.\n5. **Add the two periods.** $16,539 + $16,480 = **$33,019**.",
+      "text": "1. **Convert to half-years.** Market rate per period: 8% ÷ 2 = 4%. Coupon: $400,000 × 9% ÷ 2 = $18,000.\n2. **Compute the first period's expense.** $413,465 × 4% = $16,539.\n3. **Compute the first period's amortization.** $18,000 - $16,539 = $1,461 of premium.\n4. **Find the new carrying amount.** $413,465 - $1,461 = $412,004.\n5. **Compute the second period's expense.** $412,004 × 4% = $16,480.\n6. **Add the two periods.** $16,539 + $16,480 = $33,019. That is below the $36,000 of cash interest, as it should be for a premium bond.\n\nGrizzly reports $33,019 of interest expense for Year 1.\n\nOn the exam, a semiannual bond asked about for a full year needs two rows of the schedule. Roll the carrying amount forward between them: down for a premium, up for a discount.",
       "followups": [
         "What is the first period's interest expense in Year 2?",
         "How much cash interest does Grizzly pay in Year 1?",
         "What if the bonds had sold at par?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00443.mcq-explain-choices": 1,
-    "MCQ-FAR-00443.mcq-concept": 2,
-    "MCQ-FAR-00443.mcq-steps": 2
+    "MCQ-FAR-00443.mcq-concept": 3,
+    "MCQ-FAR-00443.mcq-steps": 3
   }
 }

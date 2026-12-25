@@ -3,33 +3,33 @@
   "hash": "cd673f7bdf35",
   "answers": [
     {
-      "id": "MCQ-AUD-00127.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00127.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is listing significant findings in an engagement completion document. AS 1215 requires this for issuers. AU-C 230 does not.\n\n**Recording the identifying characteristics of the specific items tested.** Both standards require this, so another auditor can find the same items.\n\n**Recording who reviewed the work and the date of the review.** Both standards require it, so it applies to Panda too.\n\n**Listing significant findings in an engagement completion document.** This is the answer. Both require documenting significant findings, but only the PCAOB pulls them into one document, cross-referenced to workpapers.\n\n**Recording how information inconsistent with a final conclusion was addressed.** Both standards require this for significant matters, so it is not unique to Polar.",
+      "text": "The answer is listing significant findings in an engagement completion document. AS 1215 requires the auditor of an issuer to identify all significant findings or issues in an engagement completion document, cross-referenced to the supporting workpapers. AU-C 230 has no such requirement, so it applies to Polar's audit but not to Panda's.\n\n**Recording the identifying characteristics of the specific items tested.** Both standards require it. Under AU-C 230 and AS 1215 alike, the file must identify the items tested so that another auditor could find them.\n\n**Recording who reviewed the work and the date of the review.** Both standards require the file to show who performed the work and who reviewed it, and when. This is part of the content the two standards share.\n\n**Listing significant findings in an engagement completion document.** This is the answer. Both standards require the auditor to document significant findings or issues, with the basis for the conclusions, the alternatives considered, and any consultation. Only the PCAOB adds the requirement to pull all of them together in one engagement completion document, with cross-references to the workpapers that support each.\n\n**Recording how information inconsistent with a final conclusion was addressed.** Both standards require it. When the auditor identifies information that is inconsistent with its final conclusion on a significant matter, the file must show how the inconsistency was addressed.\n\nThe question is a test of the short list of PCAOB extras. The two standards share the experienced auditor test and most of the content requirements, so three of the four choices describe common ground.",
       "followups": [
         "What other documentation rules apply only to issuer audits?",
         "What does the PCAOB presume about undocumented work?",
         "Does AU-C 230 require any summary of significant findings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00127.mcq-concept.v2",
+      "id": "MCQ-AUD-00127.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The two standards largely agree. **Shared by AU-C 230 and AS 1215:** the experienced auditor test, identifying items tested, who performed and reviewed the work and when, conclusions and significant findings, and how inconsistent information was addressed.\n\n**Added by AS 1215 for issuers:**\n\n- completion within 14 days of release, and retention for 7 years;\n- a presumption that work not shown in the file was not done, overcome only by persuasive other evidence;\n- an **engagement completion document** of all significant findings, cross-referenced to workpapers; and\n- rules on keeping or accessing other auditors' documentation.\n\nOnly the engagement completion document applies to Polar but not Panda.\n\nSee [PCAOB Requirements Beyond AU-C 230](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#pcaob-requirements-beyond-au-c-230).",
+      "text": "This question tests where the PCAOB's documentation standard goes beyond the AICPA's. In plain English, the two standards agree on what a good file looks like, and the PCAOB adds a handful of features suited to audits of public companies under regulatory inspection.\n\n**Shared by AU-C 230 and AS 1215:**\n\n- the experienced auditor test;\n- the identifying characteristics of the items tested;\n- who performed and who reviewed the work, and when;\n- the conclusions reached and the documentation of significant findings or issues; and\n- how information inconsistent with a final conclusion on a significant matter was addressed.\n\n**Added by AS 1215 for issuers:**\n\n- a documentation completion date 14 days after the report release date, and retention for 7 years;\n- a presumption that work the file does not show was not performed, which only persuasive other evidence can overcome;\n- an **engagement completion document** identifying all significant findings or issues, with cross-references to the supporting workpapers; and\n- requirements for the office issuing the report to obtain and retain, or have access to, documentation of work performed by other auditors.\n\nHoneycomb & Hollow audits both Polar, an issuer, and Panda, a nonissuer. Three of the choices fall in the shared list, so they apply to both audits. The engagement completion document is in the PCAOB list only, so it is the requirement that applies to Polar but not to Panda. See [PCAOB Requirements Beyond AU-C 230](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#pcaob-requirements-beyond-au-c-230).",
       "followups": [
         "What goes into the engagement completion document?",
         "How must Polar's audit firm handle other auditors' work?",
         "Do both standards require documenting discussions with management?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00127.mcq-explain-choices": 2,
-    "MCQ-AUD-00127.mcq-concept": 2,
+    "MCQ-AUD-00127.mcq-explain-choices": 3,
+    "MCQ-AUD-00127.mcq-concept": 3,
     "MCQ-AUD-00127.mcq-remember": 1
   }
 }

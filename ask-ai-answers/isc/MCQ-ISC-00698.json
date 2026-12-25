@@ -3,33 +3,33 @@
   "hash": "d2c729130ed1",
   "answers": [
     {
-      "id": "MCQ-ISC-00698.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00698.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a business deciding whether to become a customer. It is not yet a user entity, so it cannot be an intended user of a SOC 1® report, but it can be a specified party of a SOC 2® report.\n\n**The external auditor of a company that uses the service.** A user auditor is an intended user of a SOC 1® report.\n\n**A business deciding whether to become a customer.** This is the answer. SOC 2® specified parties can include prospective customers who know enough about the service to understand the report.\n\n**A company that used the service during the period.** A user entity during the period is an intended user of SOC 1®, and likely a specified party of SOC 2® too.\n\n**The management of the service organization itself.** Management is an intended user of its own SOC 1® report.",
+      "text": "The answer is a business deciding whether to become a customer. A prospective customer is not a user entity, so it cannot be an intended user of a SOC 1® report, but it can be a specified party of a SOC 2® report.\n\n**The external auditor of a company that uses the service.** A user auditor is an intended user of a SOC 1® report. It uses the description to understand the part of its client's information system that runs at the service organization, as AU-C section 402 requires. So this reader fits Bear Co.'s report.\n\n**A business deciding whether to become a customer.** This is the answer. Use of a SOC 1® report is restricted to the service organization's management, user entities of the system during some or all of the period, and those user entities' auditors. A business that has not yet bought the service is none of these. A SOC 2® report's specified parties can be broader, including prospective customers who know enough about the service to understand the report and use the description to judge the risks of doing business with Polar.\n\n**A company that used the service during the period.** A user entity of the system during the period is an intended user of a SOC 1® report, and likely a specified party of a SOC 2® report too. It fits both, so it does not answer the question.\n\n**The management of the service organization itself.** A SOC 1® report is intended for the service organization's management as well as for user entities and their auditors. Bear Co.'s management is an intended user of its own report.\n\nThe question asks for a reader who fits only the SOC 2® side, and only the prospective customer does.",
       "followups": [
         "What do user auditors use a SOC 1® description for?",
         "What must a SOC 2® specified party know?",
         "Could a regulator be a specified party of Polar's report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00698.mcq-concept.v2",
+      "id": "MCQ-ISC-00698.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A SOC 1® report supports financial statement audits, so its readers are limited. A SOC 2® report covers commitments that matter to a wider circle.\n\n**SOC 1®** is restricted to service organization management, user entities during some or all of the period, and their auditors, who use it under AU-C section 402.\n\n**SOC 2®** specified parties can also include prospective customers, business partners, and regulators, if they know enough about the service to understand the report.\n\nA business still deciding is not yet a user entity, so only Polar's SOC 2® report can reach it.\n\nSee [What the Description Is and Who Relies on It](/isc/soc-engagements/the-system-description#what-the-description-is-and-who-relies-on-it).",
+      "text": "This question tests who relies on each kind of report, and why the SOC 1® group is narrower.\n\nThe idea: a SOC 1® report exists to support financial statement audits. Its description explains the part of a user entity's information system that runs at the service organization, and its readers are the people who need that for financial reporting. A SOC 2® report is about the service organization's commitments on security, availability, and the other categories, which matter to a wider circle of people dealing with the service organization.\n\nThe rule:\n\n| Reader | SOC 1® intended user? | SOC 2® specified party? |\n|---|---|---|\n| Service organization management | Yes | Yes |\n| User entities during the period | Yes | Yes |\n| Auditors of user entities' financial statements | Yes | Possible |\n| Prospective customers, business partners, regulators | No | Yes, if they know enough about the service to understand the report |\n\nUser auditors rely on a SOC 1® description under AU-C section 402 to understand their client's information system. Other specified parties of a SOC 2® report, such as business partners, prospective customers, and regulators, use its description to judge the risks of dealing with the service organization.\n\nA business still deciding whether to buy the service is not yet a user entity, so it falls outside Bear Co.'s SOC 1® group, but it can be a specified party of Polar's SOC 2® report. See [What the Description Is and Who Relies on It](/isc/soc-engagements/the-system-description#what-the-description-is-and-who-relies-on-it).",
       "followups": [
         "Why is a SOC 1® report restricted to user entities?",
         "What do prospective customers learn from a SOC 2® description?",
         "Does a user entity need to use the service all period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00698.mcq-explain-choices": 2,
-    "MCQ-ISC-00698.mcq-concept": 2,
+    "MCQ-ISC-00698.mcq-explain-choices": 3,
+    "MCQ-ISC-00698.mcq-concept": 3,
     "MCQ-ISC-00698.mcq-remember": 1
   }
 }

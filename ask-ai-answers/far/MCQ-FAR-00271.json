@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00271.mcq-steps.v2",
+      "id": "MCQ-FAR-00271.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Keep trading bonds and listed stock,** whose changes reach net income.\n2. **Trading gain.** $108,000 - $100,000 = $8,000.\n3. **Stock gain.** $92,000 - $80,000 = $12,000.\n4. **Add.** $8,000 + $12,000 = **$20,000**.\n\nThe available-for-sale gain goes to OCI, and the held-to-maturity decline is ignored.",
+      "text": "1. **Sort each investment by category.** Trading bonds, available-for-sale bonds, held-to-maturity bonds, and an equity security without significant influence.\n2. **Keep those whose changes go to net income.** Trading debt securities and equity securities with readily determinable fair values. The listed stock qualifies, since it has a market price.\n3. **Compute the trading gain.** The bonds were bought at par during Year 2, so cost is the starting carrying amount: $108,000 - $100,000 = $8,000.\n4. **Compute the stock gain.** $92,000 - $80,000 = $12,000.\n5. **Add them.** $8,000 + $12,000 = $20,000.\n6. **Set aside the rest.** The $15,000 available-for-sale gain goes to OCI, and the $9,000 held-to-maturity decline is not recognized.\n\nNet unrealized holding gains in Year 2 net income are $20,000.\n\nOn the exam, sort first and compute second. Most wrong answers in mixed-portfolio questions come from adding a line that belongs in OCI or nowhere.",
       "followups": [
         "What total does Bear report for these investments on its balance sheet?",
         "How would the stock be measured with 25% ownership?",
         "Is the held-to-maturity bonds' decline a credit loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00271.mcq-explain-choices": 1,
     "MCQ-FAR-00271.mcq-concept": 1,
-    "MCQ-FAR-00271.mcq-steps": 2
+    "MCQ-FAR-00271.mcq-steps": 3
   }
 }

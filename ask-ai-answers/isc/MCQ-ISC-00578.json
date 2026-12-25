@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00578.mcq-concept.v2",
+      "id": "MCQ-ISC-00578.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An incident response plan sets out how to detect, respond to, contain, and recover from incidents. Its components are:\n\nPurpose and scope, roles and responsibilities, classification and escalation, methods, response steps, communication, timelines, documentation and evidence, and post-incident review.\n\nGrizzly's plan has scope, roles, classification, and response steps. It never says how the team will spot or investigate an incident, such as which alerts and logs it uses. That is **methods**, the tools and techniques for detection and analysis.\n\nSee [The Incident Response Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#the-incident-response-plan).",
+      "text": "This question tests what a complete incident response plan contains.\n\nAn incident response plan documents how the organization will detect, respond to, contain, and recover from incidents. The blueprint lists roles, responsibilities, methods, steps, and timelines as typical contents, and the chapter breaks a plan into nine components:\n\n| Component | Question it answers |\n|---|---|\n| Purpose and scope | What counts as an incident, and what systems are covered? |\n| Roles and responsibilities | Who is on the team, and who does what? |\n| Classification and escalation | How serious is it, and when is it escalated? |\n| Methods | How will the team detect and analyze an incident? |\n| Response steps | How will it contain, eradicate, and recover? |\n| Communication | Who must be told, inside and outside, and how? |\n| Timelines | How fast must each step happen, and what are the legal deadlines? |\n| Documentation and evidence | What is recorded, and how is evidence preserved? |\n| Post-incident review | How are lessons captured and the plan updated? |\n\nGrizzly's plan has scope, roles, classification, and response steps. The reviewer's note says it never explains how the team will spot or investigate an incident, such as which SIEM alerts it watches or which logs it analyzes. That is the methods component: the tools and techniques for detecting and analyzing incidents. Without it, the plan starts at the moment someone already knows there is an incident, and detection is left to chance. So the missing component is methods. See [The Incident Response Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#the-incident-response-plan).",
       "followups": [
         "How often should an incident response plan be tested?",
         "How does a SIEM use correlation rules to find incidents?",
         "What happens to the plan after a significant incident?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00578.mcq-explain-choices": 1,
-    "MCQ-ISC-00578.mcq-concept": 2,
+    "MCQ-ISC-00578.mcq-concept": 3,
     "MCQ-ISC-00578.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "76d1e87b26fb",
   "answers": [
     {
-      "id": "MCQ-AUD-00993.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00993.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Honey posts the audited statements on its public website. Statements are readily available when a third party can get them without any further action by the entity.\n\n**Honey posts the audited statements on its public website.** This is the answer. The licensor can get them on its own.\n\n**Honey will send the statements to the licensor if asked.** The licensor would need Honey to act before seeing them, so they are not readily available.\n\n**Honey has filed the statements with its bank under a loan agreement.** The bank has them, but the licensor, who uses the schedule, cannot get them from it.\n\n**Honey will include the auditor's report, but not the statements, with the schedule.** The report is not a substitute for the statements.",
+      "text": "The answer is Honey posts the audited statements on its public website. Statements are readily available when a third-party user can obtain them without any further action by the entity, and statements on the entity's website meet that test.\n\n**Honey posts the audited statements on its public website.** This is the answer. The licensor can get the statements on its own, whenever it wants, so they are readily available and the firm can report on the schedule in relation to the financial statements as a whole.\n\n**Honey will send the statements to the licensor if asked.** Statements available only on request are not readily available, because the licensor would need Honey to act before it could see them.\n\n**Honey has filed the statements with its bank under a loan agreement.** The bank has the statements, but the licensor cannot obtain them from it. Readily available means available to the intended users of the schedule.\n\n**Honey will include the auditor's report, but not the statements, with the schedule.** The auditor's report on the statements is not a substitute for the statements themselves, which readers need in order to judge the schedule in relation to them.\n\nBecause the statements will not accompany the schedule, Honey's management also represents in writing that it will make the audited statements readily available to the intended users no later than the date it issues the schedule and the firm's report on it.",
       "followups": [
         "What must the separate report say about the audit?",
         "How is the separate report dated?",
         "What if Honey's statements had received a qualified opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00993.mcq-concept.v2",
+      "id": "MCQ-AUD-00993.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An \"in relation to\" opinion makes sense only if the reader can see what the information relates to.\n\nUnder AU-C 725, the information must accompany the audited statements, or they must be readily available, meaning a third-party user can get them without further action by the entity. When the information will not accompany them, management also represents in writing that it will make them readily available no later than the date it issues the information and the report.\n\nA public website meets the test; sending on request does not.\n\nSee [Reporting Separately From the Financial Statements](/aud/completing-the-audit-and-reporting/supplementary-information#reporting-separately-from-the-financial-statements).",
+      "text": "This question tests the \"readily available\" condition for reporting on supplementary information apart from the financial statements. The idea: an \"in relation to\" opinion only makes sense if the reader can see what the information is in relation to. When the statements do not travel with the schedule, the reader must be able to get them independently.\n\nUnder AU-C 725, the supplementary information must accompany the audited statements, or the audited statements must be readily available. They are readily available when a third-party user can obtain them without any further action by the entity. When the information will not accompany the statements, management represents in writing that it will make the audited statements readily available to the intended users no later than the date it issues the supplementary information and the auditor's report on it.\n\n| Honey's arrangement | Readily available? |\n|---|---|\n| Posted on its public website | Yes: the licensor gets them without Honey acting |\n| Sent to the licensor on request | No: Honey must act first |\n| Filed with its bank | No: the licensor cannot get them from the bank |\n| Only the auditor's report sent with the schedule | No: the report is not the statements |\n\nSo posting the audited statements on Honey's website makes them readily available, and the firm can issue its separate report on the royalty schedule. See [Reporting Separately From the Financial Statements](/aud/completing-the-audit-and-reporting/supplementary-information#reporting-separately-from-the-financial-statements).",
       "followups": [
         "When would an auditor report on information separately?",
         "Does a separate report need the statements attached?",
         "What other conditions apply to an \"in relation to\" opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00993.mcq-explain-choices": 2,
-    "MCQ-AUD-00993.mcq-concept": 2,
+    "MCQ-AUD-00993.mcq-explain-choices": 3,
+    "MCQ-AUD-00993.mcq-concept": 3,
     "MCQ-AUD-00993.mcq-remember": 1
   }
 }

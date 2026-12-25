@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01261.mcq-concept.v2",
+      "id": "MCQ-BAR-01261.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Adjusted net income removes items not expected to recur, to show lasting earning power. Net income is after tax, so remove each item after tax:\n\n**After-tax amount = Pretax amount × (1 - Tax rate)**\n\n- Add back a nonrecurring loss.\n- Subtract a nonrecurring gain.\n\nTreat gains and losses alike, or the measure is one-sided. Adjusted earnings per share divides the result by the weighted-average shares. Dividends play no part.\n\nSee [Core Earnings and Adjusted Net Income](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#core-earnings-and-adjusted-net-income).",
+      "text": "The question tests adjusted net income, a non-GAAP measure that tries to show sustainable earning power as a bottom-line figure. It starts from GAAP net income and removes items that are not expected to recur, such as gains on asset sales, impairment charges, and litigation settlements. Because net income is an after-tax figure, each item comes out at its after-tax amount.\n\nThe rule:\n\n- A nonrecurring loss reduced net income by the pretax loss × (1 - tax rate), so add that amount back.\n- A nonrecurring gain raised net income by the pretax gain × (1 - tax rate), so subtract that amount.\n- Remove gains and losses alike, so the adjustments are not one-sided.\n\nFor Polar, at a 25% tax rate:\n\n| Item | Amount |\n|---|--:|\n| GAAP net income | $900,000 |\n| Add: lawsuit loss, after tax ($200,000 × 75%) | 150,000 |\n| Less: warehouse gain, after tax ($80,000 × 75%) | (60,000) |\n| Adjusted net income | $990,000 |\n\nDivided by 300,000 weighted-average shares, adjusted earnings per share is $3.30, against GAAP earnings per share of $3.00. The chapter's Kodiak Partners example in [Core Earnings and Adjusted Net Income](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#core-earnings-and-adjusted-net-income) works the same way.",
       "followups": [
         "What if Polar settled lawsuits every year?",
         "Is adjusted earnings per share allowed in SEC filings?",
         "Why not make the adjustments at their pretax amounts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01261.mcq-steps.v1",
+      "id": "MCQ-BAR-01261.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the after-tax rate.** 1 - 25% = 75%.\n2. **Convert the loss.** $200,000 × 75% = $150,000 after tax. A loss reduced net income, so add it back.\n3. **Convert the gain.** $80,000 × 75% = $60,000 after tax. A gain raised net income, so subtract it.\n4. **Compute adjusted net income.** $900,000 + $150,000 - $60,000 = $990,000.\n5. **Divide by the weighted-average shares.** $990,000 ÷ 300,000 = $3.30.\n\nAdjusted earnings per share is $3.30. On the exam, tax-effect every adjustment to net income, and move gains and losses in opposite directions.",
+      "text": "1. **Why adjust for tax.** Net income is after tax, so each item changed it only by its after-tax amount. The part that remains is 1 - 25% = 75%.\n2. **Lawsuit loss.** It lowered net income by $200,000 × 75% = $150,000, so add that back.\n3. **Warehouse gain.** It raised net income by $80,000 × 75% = $60,000, so take that out. Polar's definition excludes gains as well as losses.\n4. **Adjusted net income.** $900,000 + $150,000 - $60,000 = $990,000.\n5. **Per share.** $990,000 ÷ 300,000 = **$3.30**.\n6. **Dividends.** The $0.80 a share stays out. Dividends are paid out of earnings and do not reduce them.\n\nThe most common slip is to use the pretax amounts, which gives $1,020,000 and $3.40 a share. Another is to add back the loss and leave the gain in, which gives $3.50 and makes the year look better than it was.",
       "followups": [
-        "What is Polar's GAAP earnings per share?",
         "How would a higher tax rate change the answer?",
-        "What if Polar excluded only the loss?"
+        "What if the lawsuit loss were not tax deductible?",
+        "What must Polar show beside this measure in SEC filings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01261.mcq-explain-choices": 1,
-    "MCQ-BAR-01261.mcq-concept": 2,
-    "MCQ-BAR-01261.mcq-steps": 1
+    "MCQ-BAR-01261.mcq-concept": 3,
+    "MCQ-BAR-01261.mcq-steps": 2
   }
 }

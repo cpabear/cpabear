@@ -3,33 +3,33 @@
   "hash": "dc3da3e00f9c",
   "answers": [
     {
-      "id": "MCQ-FAR-00571.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00571.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Rent collected in advance, taxed when it is received.\" A difference that will lower future taxable income creates a deferred tax asset.\n\n**Depreciation that is larger on the tax return than in the books.** Tax deductions will be smaller later, so this creates a deferred tax liability.\n\n**Interest earned on municipal bonds held as an investment.** It is never taxed. A permanent difference creates no deferred tax.\n\n**Gross profit on an installment sale, taxed as the cash is collected.** It will be taxed later, creating a deferred tax liability.\n\n**Rent collected in advance, taxed when it is received.** This is the answer. Tax is paid now, so later book rent will not be taxed again.",
+      "text": "The answer is \"Rent collected in advance, taxed when it is received.\" Classify each item by what it will do when it reverses: a difference that will lower future taxable income creates a deferred tax asset, and one that will raise it creates a deferred tax liability.\n\n**Depreciation that is larger on the tax return than in the books.** Deducting more for tax now leaves smaller tax deductions later, when book depreciation catches up. In those years taxable income will be higher than book income, a future taxable amount, so this creates a deferred tax liability.\n\n**Interest earned on municipal bonds held as an investment.** This interest is book income that is never taxable. It never reverses, so it is a permanent difference: it lowers the effective tax rate but creates no deferred taxes at all.\n\n**Gross profit on an installment sale, taxed as the cash is collected.** The profit is book income now and taxable later, as Panda collects. That future taxable amount creates a deferred tax liability.\n\n**Rent collected in advance, taxed when it is received.** This is the answer. The rent is taxed this year but becomes book income later, when Panda earns it. In those years the rent will be book income that has already been taxed, so taxable income will be lower than book income: a future deductible amount, which creates a deferred tax asset. In effect, Panda has prepaid the tax on income it will report later.",
       "followups": [
         "How is the deferred tax asset on unearned rent measured?",
         "Why does accelerated tax depreciation create a liability?",
         "What other items create deferred tax assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00571.mcq-concept.v2",
+      "id": "MCQ-FAR-00571.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Look ahead to when a temporary difference **reverses**:\n\n- If it will raise future taxable income, it is a **deferred tax liability** (pay later).\n- If it will lower future taxable income, it is a **deferred tax asset** (paid early).\n\n| Item | What happens now | Creates |\n|---|---|---|\n| Rent collected in advance | Taxed now, book income later | DTA |\n| Accelerated tax depreciation | Larger tax deduction now | DTL |\n| Installment sale profit | Book income now, taxed later | DTL |\n| Municipal bond interest | Never taxed | Neither (permanent) |\n\nUnearned rent is taxed now and earned for books later, so it gives a future deduction. See [Temporary Differences](/far/special-topics-and-transactions/accounting-for-income-taxes#temporary-differences).",
+      "text": "This question tests how to classify a temporary difference. A temporary difference is a gap between book income and taxable income that reverses in later years. It creates a deferred tax asset or a deferred tax liability depending on what the reversal will do.\n\nThe rule: look ahead to the reversal. If it will **increase** future taxable income (a future taxable amount), the difference creates a deferred tax liability: tax postponed now, to be paid later. If it will **decrease** future taxable income (a future deductible amount), it creates a deferred tax asset: tax paid early, to be recovered later.\n\n| Item | What happens now | Creates |\n|---|---|---|\n| Rent collected in advance | Taxed now, book income later | DTA |\n| Accelerated tax depreciation | Larger tax deduction now | DTL |\n| Installment sale profit | Book income now, taxed later | DTL |\n| Municipal bond interest | Never taxed | Neither (permanent) |\n\nUnearned rent is the classic deferred tax asset that does not come from an expense. Panda pays tax on the rent when it collects it. When it later earns the rent, the books report income that the tax return has already counted, so taxable income in those years will be lower than book income. That future deduction is worth the tax rate times the rent, and Panda records it now as a deferred tax asset. See [Temporary Differences](/far/special-topics-and-transactions/accounting-for-income-taxes#temporary-differences).",
       "followups": [
         "Does unearned revenue always create a deferred tax asset?",
         "How do warranty accruals create a deferred tax asset?",
         "Can a deferred tax asset need a valuation allowance here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00571.mcq-explain-choices": 2,
-    "MCQ-FAR-00571.mcq-concept": 2,
+    "MCQ-FAR-00571.mcq-explain-choices": 3,
+    "MCQ-FAR-00571.mcq-concept": 3,
     "MCQ-FAR-00571.mcq-remember": 1
   }
 }

@@ -3,45 +3,45 @@
   "hash": "51be859a405d",
   "answers": [
     {
-      "id": "TBS-FAR-00008.tbs-concept.v1",
+      "id": "TBS-FAR-00008.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Notes explain the accounting policies and disclose what the statements alone do not show, such as related parties.\n\n- **Policies.** State the methods actually used, without repeating figures shown in other notes.\n- **Estimates.** Say that actual results could differ.\n- **Related parties.** Disclose the relationship, the transaction amounts, and the balances owed. Claim arm's-length terms only if it can be proven.\n- **Common control.** Disclose it even with no transactions, if it could significantly change results.\n- **Eliminated transactions.** They need no disclosure in consolidated statements.\n\nCheck each of Ashgrove's passages against its manual and the Controller's facts. See [Related Parties](/far/financial-statement-presentation/notes-to-financial-statements#related-parties).",
+      "text": "Notes are part of the financial statements, so a wrong sentence in a note is as much an error as a wrong number. They tell readers how the amounts were measured and point out what the amounts cannot show, such as who the company deals with.\n\n- **Policies.** The policies note describes methods, not amounts, and does not repeat what another note presents. Each policy must follow GAAP and be what the company actually does.\n- **Cash equivalents.** These are highly liquid investments so close to maturity that a change in interest rates hardly matters. Their maturity is measured from the date of purchase.\n- **Inventory.** The measurement rule depends on the cost method. A market test based on replacement cost is only for LIFO and the retail method.\n- **Estimates.** Every set of GAAP statements must say that it rests on estimates. No one can promise how close they will prove to be.\n- **Related parties.** Disclose the relationship, the transactions and their dollar amounts, and what is owed at the balance sheet date. A claim that the terms were arm's-length needs support.\n- **Common control.** When one owner controls two companies, ask what that control could do to the reporting company's results. The rule does not depend on whether the two traded.\n- **Eliminated transactions.** Consolidated statements treat a parent and its subsidiary as one company, so dealings between them need no disclosure there.\n\nFor Ashgrove, test each policy sentence against what the company does and what GAAP allows. For the related party note, sort out who owns each company and what it did with Ashgrove. See [Related Parties](/far/financial-statement-presentation/notes-to-financial-statements#related-parties).",
       "followups": [
-        "What makes someone a related party?",
-        "What belongs in the summary of accounting policies?",
-        "Why can't a note claim arm's-length terms?"
+        "Are officers' salaries a related party disclosure?",
+        "Can a note fix an item left off the statements?",
+        "When is a major customer disclosed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00008.tbs-steps.v2",
+      "id": "TBS-FAR-00008.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **\"Because these estimates\".** Nothing can promise that estimates will prove right. Replace it with \"Actual results could differ from those estimates.\"\n2. **\"with original maturities\".** Section 2.1 of the Accounting Policies Manual sets a limit of three months from purchase. Choose \"purchased with original maturities of three months or less\".\n3. **\"the lower of cost and market\".** Section 3.1 costs inventory by FIFO, and inventory costed that way is not compared with market. Choose \"the lower of cost and net realizable value\", as the section says.\n4. **\"At December 31\".** Note 4 already presents these inventory components, and a policy note describes methods, not amounts. Delete the text.\n5. **\"Property and equipment are\".** Stating them at cost, depreciated straight-line over 5 to 30 years with no depreciation of land, matches Section 4.1: keep the original text.\n6. **\"The Company recognizes\".** Section 5.1 says control passes on delivery to the distribution center, which the passage states. Keep the original text.\n7. **\"Payments to Cedar Hollow\".** A related party note reports the transactions and the year-end balance, not the cash paid. Choose \"Purchases from Cedar Hollow were $1,860,000 in Year 2, and the Company owed Cedar Hollow $148,000 at December 31, Year 2.\"\n8. **\"Prices paid\".** Martin set the prices and nobody compared them with other suppliers' prices. The arm's-length claim cannot be supported, so delete the text.\n9. **\"During Year 2\".** The delivery charges are between the Company and its subsidiary and are eliminated. They need no disclosure here, so delete the text.\n10. **\"The majority stockholder\".** The Email from Controller says Martin controls Brookfield and could steer orders. Choose the version saying that this control could significantly affect results, despite no transactions.",
+      "text": "1. **\"Because these estimates reflect ...\"** No one can promise that results will be close to the estimates. Choose **Actual results could differ from those estimates.** A later difference is a change in estimate, not a prior period adjustment.\n2. **\"with original maturities of one year ...\"** Section 2.1 of the Accounting Policies Manual sets the limit at three months from purchase. Choose **purchased with original maturities of three months or less**. An older investment does not qualify just because three months remain at year-end.\n3. **\"the lower of cost and market\".** Section 3.1 says that Ashgrove uses FIFO, and the market test is for LIFO and the retail method. Choose **the lower of cost and net realizable value**.\n4. **\"At December 31, Year 2, inventories ...\"** The amounts are right, but the Email from Controller says that Note 4 already presents them. A policies note describes methods, so choose **[Delete Text]**.\n5. **\"Property and equipment are stated ...\"** This matches section 4.1: cost, straight-line, 5 to 30 years, and no depreciation of land. Keep the **original text**.\n6. **\"The Company recognizes revenue when ...\"** This matches section 5.1. Control passes on delivery, not when an order is accepted, goods are shipped, or cash is collected. Keep the **original text**.\n7. **\"Payments to Cedar Hollow were ...\"** The note needs the transactions and the year-end balance, not the cash paid. Invoices were $1,860,000 and payments $1,712,000, so $1,860,000 - $1,712,000 = $148,000 was still owed. Choose **Purchases from Cedar Hollow were $1,860,000 in Year 2, and the Company owed Cedar Hollow $148,000 at December 31, Year 2.**\n8. **\"Prices paid to Cedar Hollow ...\"** Ostrander set the prices, and no one has compared them with other suppliers' prices. The claim has no support, and adding \"Management believes\" gives it none. Choose **[Delete Text]**.\n9. **\"During Year 2, Ashgrove Logistics ...\"** Logistics is a consolidated subsidiary, so its charges are eliminated and need no disclosure here. Choose **[Delete Text]**.\n10. **\"The majority stockholder also owns ...\"** Ostrander controls both Ashgrove and Brookfield and could steer orders to either. That relationship is disclosed even without transactions. Choose **The majority stockholder also controls Brookfield Kitchens, a competitor selling to the same grocery chains; although the two companies had no transactions in Year 2, this control could significantly affect the Company's results.** Common control alone does not mean that Brookfield's results are combined with Ashgrove's.",
       "followups": [
-        "How does a change in estimate get accounted for?",
-        "When is inventory measured at lower of cost and market?",
-        "What must be disclosed about amounts due to related parties?"
+        "Would Logistics disclose the charges in its own statements?",
+        "What would the inventory note add under LIFO?",
+        "When would the tomato supplier need a note?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00008.tbs-exhibits.v1",
+      "id": "TBS-FAR-00008.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Accounting Policies Manual.** Check the passages in Note 1 against it: cash equivalents against section 2.1, inventories against 3.1, property against 4.1, and revenue against 5.1. Consolidation is in section 6.1.\n\n**Email from Controller.** Use this for Note 9. Compare the Cedar Hollow invoices, payments, year-end balance, and pricing with that note's claims. Check which charges are eliminated, and what Martin's Brookfield ownership means. The last bullet tells you what Note 4 already shows. You can skip the tomato supplier, since no passage mentions it.",
+      "text": "**Accounting Policies Manual.** This is the standard for the policy passages in Note 1. Match each passage to its section and compare them word by word.\n\n- **2.1 Cash equivalents.** Compare the length of time and the date from which it is counted.\n- **3.1 Inventories.** It gives both the cost method and the measurement rule. Check that the draft's two halves fit together.\n- **4.1 Property and equipment.** Compare the basis, the method, the range of lives, and what it says about land.\n- **5.1 Revenue.** Find the moment when control passes, and hold each choice against it.\n- **6.1 Consolidation.** It has no marked passage in Note 1, but it helps you decide how to treat one company in Note 9.\n\n**Email from Controller.** This is mostly for Note 9. For each company named, ask who controls it and whether it is part of the consolidated group.\n\n- **Cedar Hollow.** There are three amounts: invoices, payments, and the balance at year-end. Decide which ones a related party note reports. Then read how the prices were set and whether anyone has tested them.\n- **Brookfield Kitchens.** Note who controls it, whom it sells to, and what the owner could do with orders.\n- **Ashgrove Logistics.** Look at what happens to its charges when the statements are consolidated.\n- **Note 4.** The last bullet is for a passage in Note 1. Compare the two, and ask whether both notes need the same facts.\n- **Harlan Farms.** Being a large supplier does not make a company a related party, and no passage mentions it, so it changes no answer.\n\nOne passage in Note 1 has no support in either exhibit. For the sentence about estimates, rely on what every set of GAAP statements must say.",
       "followups": [
-        "What must a related party note include?",
-        "Which transactions need no disclosure in consolidated statements?",
-        "How is the use of estimates disclosed?"
+        "In what order do the notes usually appear?",
+        "What does the property note show?",
+        "How do the notes tie to the balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00008.tbs-concept": 1,
-    "TBS-FAR-00008.tbs-steps": 2,
-    "TBS-FAR-00008.tbs-exhibits": 1
+    "TBS-FAR-00008.tbs-concept": 2,
+    "TBS-FAR-00008.tbs-steps": 3,
+    "TBS-FAR-00008.tbs-exhibits": 2
   }
 }

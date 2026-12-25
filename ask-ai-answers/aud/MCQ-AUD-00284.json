@@ -3,33 +3,33 @@
   "hash": "be2f915e4a05",
   "answers": [
     {
-      "id": "MCQ-AUD-00284.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00284.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to furnish a copy of its report to the SEC within one business day. The board had one business day to notify the SEC and send the auditor a copy, and no copy arrived.\n\n**Furnish a copy of its report to the SEC within one business day.** This is the answer. The report is the auditor's report of its conclusions to the board, not the audit opinion.\n\n**Notify the PCAOB within one business day.** Section 10A sends the escalation to the SEC, not the PCAOB.\n\n**Report to the audit committee again and wait for a response.** That step has passed. Section 10A provides no going back.\n\n**Resign, with no further duty to notify the SEC.** The auditor may resign, but must still furnish its report to the SEC within one business day.",
+      "text": "The answer is to furnish a copy of its report to the SEC within one business day. The board had one business day after receiving the auditor's report on Monday to notify the SEC and send the auditor a copy. No copy had arrived by the end of Tuesday, so the auditor must now furnish its own report to the SEC, no later than one business day after that failure.\n\n**Furnish a copy of its report to the SEC within one business day.** This is the answer. \"Its report\" is the auditor's report of its conclusions to the board, not the opinion on the financial statements. Section 10A puts the auditor at the end of the chain, so the SEC learns of the illegal act even when the board stays silent.\n\n**Notify the PCAOB within one business day.** The PCAOB oversees auditors, but Section 10A runs the escalation to the SEC. The PCAOB is not where the auditor reports a client's illegal act.\n\n**Report to the audit committee again and wait for a response.** The audit committee was informed at the first step. The auditor has since gone past it to the full board, and the board has missed its deadline. Going back down the chain and waiting is not a step Section 10A provides.\n\n**Resign, with no further duty to notify the SEC.** The auditor may resign, but resigning does not end the duty. A resigning auditor must still furnish its report to the SEC within one business day.\n\nEvery condition for reporting to the board was already met: the act is material, remedial action has not been taken, and that failure is expected to lead to a modified report.",
       "followups": [
         "What starts the Section 10A process in the first place?",
         "What if the board had sent the SEC notice on time?",
         "Does Section 10A apply to audits of nonissuers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00284.mcq-concept.v2",
+      "id": "MCQ-AUD-00284.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "For issuers, Section 10A builds a chain so the SEC hears of a material illegal act the company will not address:\n\n1. The auditor informs management and the audit committee, unless the act is clearly inconsequential.\n2. If the act is material, remedial action is not timely and appropriate, and that is expected to cause a modified report or resignation, the auditor reports to the board.\n3. The board must notify the SEC within one business day and copy the auditor.\n4. If no copy arrives in that time, the auditor furnishes its report to the SEC within one business day, and may resign.\n\nPanda's board missed step 3.\n\nSee [Section 10A for Issuer Audits](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#section-10a-for-issuer-audits).",
+      "text": "This question tests the Section 10A sequence for illegal acts found in an audit of an issuer.\n\nThe idea: when an issuer will not deal with a material illegal act, the SEC should hear about it, first from the board and, failing that, from the auditor. Section 10A of the Securities Exchange Act of 1934 builds that chain:\n\n1. The auditor informs management and the audit committee, unless the act is clearly inconsequential.\n2. If the act is material, senior management and the board fail to take timely and appropriate remedial action, and that failure is expected to lead to a modified report or the auditor's resignation, the auditor reports its conclusions directly to the board of directors.\n3. The board must notify the SEC within one business day and give the auditor a copy of the notice.\n4. If the auditor does not receive that copy within one business day, the auditor must furnish its report to the SEC itself, and may also resign.\n\nApplied to Panda:\n\n| Day | Event |\n|---|---|\n| Monday | The auditor reports its conclusions to the board (step 2) |\n| Tuesday | The board's one business day to notify the SEC and copy the auditor runs out with no copy received (step 3) |\n| Wednesday | The auditor's one business day to furnish its report to the SEC (step 4) |\n\nThe PCAOB is not part of the chain, the audit committee was step 1, and resigning does not end the duty. So the auditor must furnish a copy of its report to the SEC within one business day. See [Section 10A for Issuer Audits](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#section-10a-for-issuer-audits).",
       "followups": [
         "Which illegal acts can the auditor leave out of step one?",
         "Why does the auditor go to the board before the SEC?",
         "Which PCAOB standard covers illegal acts by clients?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00284.mcq-explain-choices": 2,
-    "MCQ-AUD-00284.mcq-concept": 2,
+    "MCQ-AUD-00284.mcq-explain-choices": 3,
+    "MCQ-AUD-00284.mcq-concept": 3,
     "MCQ-AUD-00284.mcq-remember": 1
   }
 }

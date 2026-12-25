@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00694.mcq-concept.v3",
+      "id": "MCQ-TCP-00694.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "An individual pays up to 25% on the part of a building gain that reflects depreciation. A C corporation has no capital gain rate preference, so §291 instead turns part of that gain into ordinary income.\n\n§291 income is 20% of the excess of what §1245 would have recaptured (the lesser of gain or depreciation) over the actual §1250 recapture. A straight-line building has none, so it is 20% of the lesser of gain or depreciation. The rest is §1231 gain.\n\nFor Grizzly, depreciation of $200,000 is less than the $300,000 gain, so $40,000 is ordinary. See [Corporations: The §291 Add-On](/tcp/property-transactions/gains-and-losses-on-asset-disposition#corporations-the-291-add-on).",
+      "text": "This question tests §291, the corporate add-on to §1250 recapture.\n\nIn plain English, individuals pay up to 25% on the part of a building gain that reflects depreciation, a middle rate between ordinary income and regular capital gain. A C corporation has no capital gain rate preference, so that 25% layer means nothing to it. Instead, §291 converts a slice of the depreciation-related gain into ordinary income.\n\nThe rule: a C corporation treats as ordinary income **20%** of the excess of what §1245 would have recaptured (the lesser of the gain or the depreciation) over the §1250 recapture actually taken. For a straight-line building, §1250 recapture is zero, so this is simply 20% of the lesser of the gain or the depreciation. The rest of the gain is §1231 gain.\n\n| Seller | Ordinary income on a straight-line building | Rest of the gain |\n|---|---|---|\n| Individual | None | §1231 gain; depreciation portion at up to 25% |\n| C corporation | 20% of the lesser of gain or depreciation (§291) | §1231 gain |\n\nFor Grizzly: the gain is $700,000 - $400,000 = $300,000, the lesser of the gain or the $200,000 of depreciation is $200,000, and §291 income is 20% × $200,000 = $40,000. The remaining $260,000 is §1231 gain. That is why the answer is $260,000. See [Corporations: The §291 Add-On](/tcp/property-transactions/gains-and-losses-on-asset-disposition#corporations-the-291-add-on).",
       "followups": [
         "Why doesn't the 25% rate apply to corporations?",
         "How would accelerated depreciation change the §291 amount?",
         "Is land ever part of the §291 computation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00694.mcq-steps.v2",
+      "id": "MCQ-TCP-00694.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Compute the adjusted basis.** $600,000 - $200,000 = $400,000.\n2. **Compute the gain.** $700,000 - $400,000 = $300,000.\n3. **Check §1250 recapture.** Straight-line depreciation, so $0.\n4. **Find the §291 base.** The lesser of the $300,000 gain or the $200,000 of depreciation, minus the $0 of §1250 recapture: $200,000.\n5. **Apply 20%.** 20% × $200,000 = $40,000 of ordinary income.\n6. **Find the §1231 gain.** $300,000 - $40,000 = $260,000.\n\nAnswer: $260,000.\n\nWhen the seller is a C corporation, the first question about a building is §291, not unrecaptured §1250 gain. Compare the gain with the depreciation before you take the 20%.",
+      "text": "1. **Gain.** The adjusted basis is $600,000 - $200,000 = $400,000, so the gain is $700,000 - $400,000 = $300,000.\n2. **§1250 recapture.** A building is §1250 property, which gives back only depreciation above straight-line. This building was depreciated straight-line, so there is $0.\n3. **§291 base.** A C corporation has a further rule. Find what §1245 would have recaptured, the lesser of the $300,000 gain and the $200,000 of depreciation, and subtract the §1250 recapture: $200,000 - $0 = $200,000.\n4. **Ordinary income.** §291 makes 20% of that ordinary: $200,000 × 20% = $40,000.\n5. **§1231 gain.** $300,000 - $40,000 = **$260,000**.\n\nThe most common slip is to take 20% of the whole gain, which gives $240,000. The $100,000 above original cost has nothing to do with depreciation. Missing §291 gives $300,000, the answer for an individual. Recapturing all of the depreciation, as for equipment, gives $100,000.",
       "followups": [
         "How much is §291 income if the gain is $150,000?",
-        "What if Grizzly had claimed $350,000 of depreciation?",
+        "How would an individual's gain on this building be taxed?",
         "Does the lookback rule apply to Grizzly's §1231 gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00694.mcq-explain-choices": 2,
-    "MCQ-TCP-00694.mcq-concept": 3,
-    "MCQ-TCP-00694.mcq-steps": 2
+    "MCQ-TCP-00694.mcq-concept": 4,
+    "MCQ-TCP-00694.mcq-steps": 3
   }
 }

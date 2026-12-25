@@ -3,45 +3,45 @@
   "hash": "508ee38200bf",
   "answers": [
     {
-      "id": "TBS-ISC-00028.tbs-concept.v2",
+      "id": "TBS-ISC-00028.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Vulnerability management turns each finding into a priority, a deadline, and proof that the fix worked.\n\n- **Priority.** Start with the CVSS base severity, then adjust for exposure. Ostrova's standard raises it one level, only once, for internet reach or a listing in the Known Exploited Vulnerabilities (KEV) catalog. It lowers it one level in an isolated test lab.\n- **Deadline.** The priority sets the number of days, counted from the scan that first reported the finding.\n- **Proof.** A closed ticket is not evidence. A later scan must stop reporting the finding.\n- **Risk acceptance.** Under the standard, a finding is not overdue if the CIO accepts its risk in writing before the deadline.\n\nOstrova's standard supplies every limit, so apply it rather than your own judgment of severity. See [Vulnerability Management](/isc/security/mitigation#vulnerability-management).",
+      "text": "A company cannot fix every weakness at once, so vulnerability management decides what to fix first, by when, and how to prove it was fixed. The purpose is to shorten the time during which an attacker could use a known weakness.\n\n- **Base severity.** The Common Vulnerability Scoring System (CVSS) rates how serious a flaw is from 0.0 to 10.0. The score describes the flaw itself, not the company that has it. Bands turn the score into Low, Medium, High, or Critical, and a score belongs to the band its exact figure falls in.\n- **Exposure.** The same flaw is more dangerous on a system that strangers can reach, or when attackers are known to be using it already. It is less dangerous on a system cut off from everything else. A company's standard says how far to move the rating and where the movement stops.\n- **Deadline.** The priority sets how many days are allowed. The clock starts when the scan first reports the flaw, not when someone opens a ticket.\n- **Proof.** A ticket records that someone believes the work is done. Only a later scan that no longer finds the flaw shows that it is gone.\n- **Risk acceptance.** Management may decide to live with a risk, if the right person does so in writing and in time. It is a decision, not an extension granted afterward.\n\nThe answers here come from Ostrova's own standard, not from your view of how alarming a flaw sounds. For each new finding, look at the score, where the asset sits, and the Known Exploited Vulnerabilities (KEV) column. For each old one, compare dates. See [Vulnerability Management](/isc/security/mitigation#vulnerability-management).",
       "followups": [
-        "What is the KEV catalog?",
-        "Why isn't a closed ticket proof of remediation?",
-        "How does a credentialed scan differ from an uncredentialed one?"
+        "How does a penetration test differ from a vulnerability scan?",
+        "Why does a credentialed scan find more flaws?",
+        "What is a CVE identifier?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00028.tbs-steps.v2",
+      "id": "TBS-ISC-00028.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **V-01 and V-02 (first table, B2, B3).** V-01 scores 8.1, High, and is internet-reachable, so it rises to Critical. V-02 scores 9.8, already Critical, and stays Critical.\n2. **V-03 and V-06 (B4, B7).** Both are internal and not in KEV, so the base score decides. 6.9 is Medium, and 7.0 is High.\n3. **V-04 (B5).** It scores 9.1, Critical, but sits in the isolated lab, so it drops to High.\n4. **V-05 (B6).** It scores 6.1, Medium. Internet reach and KEV together raise it only one level, to High.\n5. **R-1 (second table, B2).** Critical is 7 days from March 4, so it was due March 11. The April 1 scan still showed it, and April 22 is the first clean scan. Count 20 days left in March and 22 in April: 20 + 22 = 42.\n6. **R-2 (B3).** High is 30 days, so it was due April 3. The CIO accepted the risk in writing on March 30, before the deadline, so it is not overdue: enter 0.\n7. **R-3 (B4).** Medium is 90 days, so it was due June 2. It is still open with no acceptance. Count from June 2 to June 30: 30 - 2 = 28.\n8. **R-4 (B5).** Low is 180 days, so it is not due until August 31. Enter 0.",
+      "text": "1. **V-01, customer ordering website (first table, B2): Critical.** The score of 8.1 is High under 7.2.2. The website can be reached from the internet, so 7.2.3 raises it one level.\n2. **V-02, ERP database server (B3): Critical.** The score of 9.8 is already Critical. The KEV listing would raise it, but there is no higher level.\n3. **V-03, payroll file server (B4): Medium.** The score of 6.9 is the top of the Medium band, and it is not rounded up to 7.0. The server is internal and the flaw is not in the KEV catalog, so nothing moves it. Payroll data is sensitive, but the standard makes no adjustment for that.\n4. **V-04, test server TL-03 (B5): High.** The score of 9.1 is Critical, and the isolated test lab lowers it one level.\n5. **V-05, email gateway console (B6): High.** The score of 6.1 is Medium. The console is reachable from the internet and the flaw is in the KEV catalog, but the standard raises a finding only one level even when both apply. Counting both would wrongly give Critical.\n6. **V-06, warehouse workstations (B7): High.** The score of 7.0 is the bottom of the High band, and neither adjustment applies. The number of workstations, 42, does not matter.\n7. **R-1, VPN appliance (second table, B2): 42.** Critical allows 7 days, so March 4 + 7 days = March 11. The ticket was closed on March 9, but the April 1 scan still found the flaw, and 7.2.5 says a closed ticket is not evidence. The first clean scan was April 22: 20 days left in March + 22 in April = **42**.\n8. **R-2, label printer server (B3): 0.** High allows 30 days, so it was due April 3. The CIO accepted the risk in writing on March 30, before the deadline, so under 7.2.6 it is not overdue although it is still open.\n9. **R-3, intranet portal (B4): 28.** Medium allows 90 days: 27 left in March + 30 in April + 31 in May = 88, and two more reach June 2. The flaw is still open with no acceptance, so count to June 30: 30 - 2 = **28**.\n10. **R-4, intranet server (B5): 0.** Low allows 180 days, which runs to August 31. On June 30 it is open but not late.",
       "followups": [
-        "What if the CIO accepted risk after the deadline?",
-        "What would V-04's priority be outside the test lab?",
-        "How is the CVSS base score grouped into severity levels?"
+        "What should Ostrova do if no patch exists for V-01?",
+        "Could a web application firewall protect the ordering website meanwhile?",
+        "What compensating control could protect the label printer server?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00028.tbs-exhibits.v1",
+      "id": "TBS-ISC-00028.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Vulnerability Management Standard.** Use 7.2.2 and 7.2.3 for the first table: the score bands and the exposure adjustments, including their limits. Use 7.2.4 to 7.2.6 for the second table: deadlines, what counts as remediation, and risk acceptance. The scanning schedule in 7.2.1 changes no number.\n\n**Scan Results.** For each finding, note the base score, where the asset sits, and the KEV column. These feed the first table. The Vulnerability descriptions do not change the priority rule.\n\n**Remediation Tracker.** For the second table, use the priority, the first clean scan date, and any CIO acceptance date. The March 4 scan starts each clock. Note the status date of June 30, and check what the Ticket closed column proves.",
+      "text": "**Vulnerability Management Standard.** This holds every rule for both tables.\n\n- **7.2.2 and 7.2.3** are for the first table. Read the edges of the score bands carefully. Then note what raises a priority, what lowers it, and the limit on how far it can move.\n- **7.2.4** gives the days allowed for each priority and the date the count starts.\n- **7.2.5 and 7.2.6** decide when a finding stops being late. One says what proves a fix, and the other says who may accept a risk, in what form, and by when.\n- **7.2.1** describes how often scans run. It changes no answer.\n\n**Scan Results.** This has the facts for the first table. For each finding, use three columns in this order.\n\n- **CVSS v3.1 base score.** Find its band before you look at anything else.\n- **Where the asset sits.** Look for internet access or the isolated test lab. An internal production system gets no adjustment for its location.\n- **In KEV catalog.** Decide whether a Yes can still move the priority once location has been counted.\n- **The vulnerability descriptions and the names of the assets.** Some sound worse than others, but the standard gives them no weight.\n\n**Remediation Tracker.** This has the facts for the second table. The priorities are already set, so do not work them out again.\n\n- **March 4** starts the clock for all four findings. Count the days allowed to get each deadline.\n- **Ticket closed.** Before you use this date, check what 7.2.5 says about it.\n- **First later scan that no longer reports the finding.** Compare it with the deadline. Where there is none, compare the deadline with the June 30 status date.\n- **CIO risk acceptance.** Compare the date it was signed with that finding's deadline.",
       "followups": [
-        "When is a finding considered remediated?",
-        "What raises a finding's priority?",
-        "Who can accept the risk of a finding?"
+        "Why is an uncredentialed scan still useful?",
+        "Why does verification come after remediation in the cycle?",
+        "Who should be able to use the scanner's account?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00028.tbs-concept": 2,
-    "TBS-ISC-00028.tbs-steps": 2,
-    "TBS-ISC-00028.tbs-exhibits": 1
+    "TBS-ISC-00028.tbs-concept": 3,
+    "TBS-ISC-00028.tbs-steps": 3,
+    "TBS-ISC-00028.tbs-exhibits": 2
   }
 }

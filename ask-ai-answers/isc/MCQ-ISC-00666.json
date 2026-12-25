@@ -3,33 +3,33 @@
   "hash": "e6428d0f5342",
   "answers": [
     {
-      "id": "MCQ-ISC-00666.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00666.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is no, because the description serves the common needs of a broad range of users. It need not cover every detail one user wants.\n\n**Yes, because the description must cover every report prepared for user entities.** AT-C 320.15 asks for the process of preparing reports, not a catalog of them. Describing how the standard reports are prepared meets it.\n\n**No, because it serves the common needs of a broad range of users.** This is the answer. The description still must not omit or distort information relevant to the system, but a report made only for Grizzly is not a common need.\n\n**Yes, because Grizzly Inc.'s auditor is one of the report's intended users.** The description serves all user auditors together. One auditor's request does not set its content.\n\n**No, because a SOC 1® description never describes reports for user entities.** The rule is false. The process for preparing those reports is a minimum element in AT-C 320.15.",
+      "text": "The answer is no, because the description serves the common needs of a broad range of users. A SOC 1® description need not include every aspect of the system that one user entity or its auditor considers important.\n\n**Yes, because the description must cover every report prepared for user entities.** AT-C 320.15 asks for the process used to prepare reports and other information for user entities, described for the common needs of users. That is a process, not a catalog of every report. Bear Co. meets it by describing how it prepares the standard reports all clients receive.\n\n**No, because it serves the common needs of a broad range of users.** This is the answer. A SOC 1® description is prepared for the common needs of a broad range of user entities and their auditors, so it may leave out aspects of the system that a single user entity considers important in its own environment. It still must not omit or distort information relevant to the system, but a report made only for Grizzly is Grizzly's concern, not the user group's.\n\n**Yes, because Grizzly Inc.'s auditor is one of the report's intended users.** User auditors are intended users, but the description serves all of them together. One user auditor's request does not set its content, any more than one reader's need would set the content of financial statements.\n\n**No, because a SOC 1® description never describes reports for user entities.** This reaches the right conclusion with a false rule. The process used to prepare reports and other information for user entities is one of the minimum elements in AT-C 320.15 (item 5), so Bear Co.'s standard reports belong in the description.\n\nThat Grizzly is Bear Co.'s largest client does not change the answer. Grizzly's auditor can learn about the custom report in other ways, such as through Grizzly itself.",
       "followups": [
         "How else could Grizzly's auditor learn about the custom report?",
         "What does \"omit or distort\" information mean for a description?",
         "Which AT-C 320.15 element covers reports for user entities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00666.mcq-concept.v2",
+      "id": "MCQ-ISC-00666.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "One SOC 1® report serves all of Bear Co.'s employers and their auditors, so the description is written for what they need in common.\n\nIt must include the elements in AT-C 320.15, including the process used to prepare reports for user entities. It must not omit or distort information relevant to the system. But it need not include every aspect that one user entity or its auditor considers important in its own environment.\n\nThe standard reports every client gets must be explained. A report prepared only for Grizzly need not be, and Grizzly's auditor can learn about it through Grizzly.\n\nSee [The SOC 1® Criteria in AT-C Section 320](/isc/soc-engagements/the-system-description#the-soc-1-criteria-in-at-c-section-320).",
+      "text": "This question tests the balance a SOC 1® description strikes between completeness and the needs of its many readers.\n\nThe idea: Bear Co. issues one SOC 1® report for all 640 employers and their auditors. Each of them would like the description to answer its own questions, but a description that tried to answer every one would be unreadable and endless. So the description is written for what those readers need in common.\n\nThe rule has two sides, and both apply at once:\n\n| The description must | The description need not |\n|---|---|\n| Include the elements in AT-C 320.15, among them the process used to prepare reports and other information for user entities | Include every aspect of the system that one user entity or its auditor considers important in its own environment |\n| Not omit or distort information relevant to the system | Answer one user auditor's request for a client-specific detail |\n\nApplied here, Bear Co.'s standard reports, which every client receives, fall on the left side: the description must explain how they are prepared, and it already does. A custom labor-cost report prepared only for Grizzly falls on the right. It matters to Grizzly's auditor, but not to the broad range of users the report serves, and Grizzly's auditor can find out about it through Grizzly.\n\nSo the description need not include the custom report, because it serves the common needs of a broad range of users. See [The SOC 1® Criteria in AT-C Section 320](/isc/soc-engagements/the-system-description#the-soc-1-criteria-in-at-c-section-320).",
       "followups": [
         "What other elements must SOC 1® criteria include?",
         "Would a report sent to every client need describing?",
         "How do user auditors use a SOC 1® description?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00666.mcq-explain-choices": 2,
-    "MCQ-ISC-00666.mcq-concept": 2,
+    "MCQ-ISC-00666.mcq-explain-choices": 3,
+    "MCQ-ISC-00666.mcq-concept": 3,
     "MCQ-ISC-00666.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00274.mcq-concept.v2",
+      "id": "MCQ-FAR-00274.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The equity method gives the investor its share of what belongs to the investee's **common** stockholders.\n\n- **Cumulative preferred:** deduct the year's dividend whether or not declared, since it must be paid before common stockholders get anything.\n- **Noncumulative preferred:** deduct only declared dividends.\n- **Investee's OCI:** the investor records its share in its own OCI, not in equity in earnings.\n\nHere 25% of $440,000 is $110,000. See [Investee Preferred Stock and Other Comprehensive Income](/far/assets/investments#investee-preferred-stock-and-other-comprehensive-income).",
+      "text": "This question tests two refinements of the equity method: an investee's preferred stock and its other comprehensive income.\n\n**Preferred stock.** The equity method gives the investor its share of what belongs to the investee's common stockholders. Cumulative preferred stockholders have a claim that comes first: a dividend that is not declared this year is not lost, it still has to be paid before the common stockholders get anything. So the investor deducts the year's cumulative preferred dividend before taking its share, whether or not the board declared it. For noncumulative preferred stock, only declared dividends are deducted.\n\n**OCI.** The investor also picks up its share of the investee's OCI, in its own OCI rather than in equity in earnings.\n\nFor Bear:\n\n| Item | Polar | Bear's 25% | Where Bear reports it |\n|---|---:|---:|---|\n| Net income | $500,000 | | |\n| Less cumulative preferred dividend | (60,000) | | |\n| Income available to common | $440,000 | $110,000 | Equity in earnings |\n| OCI from AFS bonds | $40,000 | $10,000 | Bear's own OCI |\n\n```journal\nDec 31, Year 2\nDr. Investment in Polar[a] 120,000\nCr. Equity in earnings of investee[r] 110,000\nCr. Share of investee's OCI[oci] 10,000\n```\n\nThat is why equity in earnings is $110,000. See [Investee Preferred Stock and Other Comprehensive Income](/far/assets/investments#investee-preferred-stock-and-other-comprehensive-income).",
       "followups": [
         "What does cumulative mean for preferred dividends?",
         "What if Polar's OCI were a $40,000 loss?",
         "What if Polar had reported a net loss instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00274.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00274.mcq-explain-choices": 1,
-    "MCQ-FAR-00274.mcq-concept": 2,
+    "MCQ-FAR-00274.mcq-concept": 3,
     "MCQ-FAR-00274.mcq-steps": 1
   }
 }

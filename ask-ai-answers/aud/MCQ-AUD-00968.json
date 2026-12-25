@@ -3,33 +3,33 @@
   "hash": "b80d5736749d",
   "answers": [
     {
-      "id": "MCQ-AUD-00968.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00968.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to management, either orally or in writing. That is how lesser deficiencies that still merit management's attention are communicated.\n\n**In writing to those charged with governance, within 60 days.** This applies to significant deficiencies and material weaknesses. This deficiency is less severe.\n\n**In the written letter as a significant deficiency, so the board sees it.** The auditor concluded it is not significant, so reporting it that way would be wrong.\n\n**To management, either orally or in writing.** This is the answer. Missing petty cash receipts are worth fixing but do not need the board's attention.\n\n**Not at all, because only significant deficiencies are reported.** Other deficiencies meriting management's attention must also be communicated.",
+      "text": "The answer is to management, either orally or in writing. Deficiencies less severe than significant deficiencies that still merit management's attention are communicated to management, and the communication may be oral or written.\n\n**In writing to those charged with governance, within 60 days.** This is the treatment for significant deficiencies and material weaknesses: AU-C 265 requires them in writing to management and those charged with governance, no later than 60 days after the report release date. The petty cash deficiency is less severe than that, so the written requirement does not apply.\n\n**In the written letter as a significant deficiency, so the board sees it.** The auditor classifies each deficiency by its severity, and here it has concluded the deficiency is not a significant deficiency. Reporting it as one would misstate the auditor's own evaluation, whatever the motive.\n\n**To management, either orally or in writing.** This is the answer. AU-C 265 also requires the auditor to communicate other deficiencies identified during the audit that, in its judgment, are important enough to merit management's attention. Those go to management, and the auditor may do it orally or in writing. Missing receipts for small petty cash purchases fit here: worth fixing, but not important enough to merit the board's attention.\n\n**Not at all, because only significant deficiencies are reported.** Significant deficiencies and material weaknesses are the only ones that must be reported in writing, but they are not the only ones reported. The auditor concluded this deficiency merits management's attention, so it must tell management.",
       "followups": [
         "What makes a deficiency significant rather than merely worth noting?",
         "Who decides how severe a deficiency is?",
         "Should Bear's audit committee hear about the petty cash issue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00968.mcq-concept.v2",
+      "id": "MCQ-AUD-00968.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "AU-C 265 matches the severity of a deficiency to how it is communicated:\n\n| Severity | To whom | How |\n|---|---|---|\n| Material weakness | Management and those charged with governance | Writing, within 60 days after report release |\n| Significant deficiency | Management and those charged with governance | Writing, same deadline |\n| Other, meriting management's attention | Management | Oral or written |\n\nThe auditor reports a deficiency as what it is. The missing receipts are in the last group. See [Communication of Internal Control Deficiencies](/aud/completing-the-audit-and-reporting/sample-audit-letters#communication-of-internal-control-deficiencies).",
+      "text": "This question tests how the auditor communicates control deficiencies of different severity.\n\nNot every control problem is serious enough for the board. AU-C 265 sorts deficiencies by severity and matches each level with a way of communicating it:\n\n| Severity | Who hears about it | How |\n|---|---|---|\n| Material weakness: a reasonable possibility that a material misstatement will not be prevented, or detected and corrected, on a timely basis | Management and those charged with governance | In writing, no later than 60 days after the report release date |\n| Significant deficiency: less severe than a material weakness, yet important enough to merit the attention of those charged with governance | Management and those charged with governance | In writing, same deadline |\n| Other deficiency that merits management's attention | Management | Orally or in writing |\n\nThe middle line is the one the sample letter uses for the vendor master file problem. The last line is what this question tests.\n\nThe auditor's judgment about severity drives the treatment, and the auditor reports deficiencies as what they are: a lesser deficiency is not dressed up as a significant one so the board sees it.\n\nHoneycomb & Hollow concluded that the petty cash custodian's missing receipts are neither a material weakness nor a significant deficiency but do merit management's attention. That puts the deficiency on the last line: the auditor tells management, orally or in writing, and does not include it in the written letter as a significant deficiency. See [Communication of Internal Control Deficiencies](/aud/completing-the-audit-and-reporting/sample-audit-letters#communication-of-internal-control-deficiencies).",
       "followups": [
         "Can a material weakness be communicated orally first?",
         "What must the written deficiency letter include?",
         "Why is the sample's vendor file issue a significant deficiency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00968.mcq-explain-choices": 2,
-    "MCQ-AUD-00968.mcq-concept": 2,
+    "MCQ-AUD-00968.mcq-explain-choices": 3,
+    "MCQ-AUD-00968.mcq-concept": 3,
     "MCQ-AUD-00968.mcq-remember": 1
   }
 }

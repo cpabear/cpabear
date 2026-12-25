@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01269.mcq-steps.v1",
+      "id": "MCQ-FAR-01269.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the new expected price.** Grizzly now expects Polar to pass 1,000 units, so every unit in the year is priced at $90.\n2. **Compute cumulative revenue at the new price.** 200 + 500 = 700 units × $90 = $63,000.\n3. **Subtract revenue already recognized.** First quarter: 200 × $100 = $20,000.\n4. **Compute second-quarter revenue.** $63,000 - $20,000 = $43,000.\n5. **Cross-check by pieces.** New units: 500 × $90 = $45,000; catch-up on old units: 200 × $10 = $2,000 reduction; $45,000 - $2,000 = $43,000.\n\nRevenue is $43,000. On the exam, compute the cumulative amount at the new estimate and subtract what earlier periods already recognized.",
+      "text": "1. **New expected price.** The rebate makes the price variable, so Grizzly updates its estimate each quarter. It now expects Polar to pass 1,000 units, and the lower price applies to every unit in the year: $90.\n2. **Second-quarter units.** 500 × $90 = $45,000.\n3. **First-quarter units.** Those 200 units were already delivered and recognized at $100. The $10 cut on each is recognized now, in the period the estimate changed: 200 × $10 = $2,000.\n4. **Second-quarter revenue.** $45,000 - $2,000 = **$43,000**.\n5. **Check with cumulative revenue.** By the end of the second quarter, 700 units at $90 is $63,000. Less the $20,000 already recognized, that is $43,000 again.\n\nThe most common slip is to price the new units at $90 but forget the units already delivered, which gives $45,000. Another is to keep the $100 price until Polar passes 1,000 units, which gives $50,000. Grizzly goes by what it expects, not by what has happened so far.",
       "followups": [
         "What entry records the $2,000 catch-up?",
         "What if Grizzly expected the threshold from the start?",
         "How would third-quarter revenue be computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01269.mcq-explain-choices": 1,
     "MCQ-FAR-01269.mcq-concept": 1,
-    "MCQ-FAR-01269.mcq-steps": 1
+    "MCQ-FAR-01269.mcq-steps": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "f863e5566f21",
   "answers": [
     {
-      "id": "MCQ-BAR-00729.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00729.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Report it in earnings as part of the gain or loss on sale.\" Net investment hedge gains stay in AOCI until the foreign operation is sold or liquidated.\n\n**Keep it in AOCI, since the hedge ended when the forwards settled.** Settlement does not release it, but the sale of Sun Bear does.\n\n**Move it directly to retained earnings, bypassing net income.** The gain does not skip earnings. It is reclassified through them, along with the translation adjustment.\n\n**Report it in earnings as part of the gain or loss on sale.** This is the answer, together with Sun Bear's other translation adjustments.\n\n**Amortize it into earnings over the original terms of the forwards.** Amortization applies to fair value hedge adjustments, not net investment hedges.",
+      "text": "The answer is \"Report it in earnings as part of the gain or loss on sale.\" Gains on a net investment hedge stay in AOCI, in the cumulative translation adjustment, until the foreign operation is sold or liquidated, and Bear's sale of Sun Bear is that event.\n\n**Keep it in AOCI, since the hedge ended when the forwards settled.** Settling the forwards ended the hedge, but the gains were never waiting for the forwards. They were waiting for the sale or liquidation of the foreign operation, and the sale has now happened.\n\n**Move it directly to retained earnings, bypassing net income.** Gains on a net investment hedge are reclassified through earnings, not transferred directly to retained earnings. They sit in OCI so that they reach earnings at the same time as the translation adjustments they offset.\n\n**Report it in earnings as part of the gain or loss on sale.** This is the answer. When Bear sells all of Sun Bear, the $45,000, together with the rest of Sun Bear's cumulative translation adjustment, is reclassified into earnings as part of the gain or loss on the sale.\n\n**Amortize it into earnings over the original terms of the forwards.** Amortization over a remaining life applies to fair value hedge adjustments to a hedged item. Net investment hedge gains are not amortized; they wait in AOCI for the sale or liquidation of the foreign operation.",
       "followups": [
         "Why do net investment hedge gains go to the translation adjustment?",
         "What else is in Sun Bear's cumulative translation adjustment?",
         "How would a fair value hedge's leftover adjustment be treated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00729.mcq-concept.v2",
+      "id": "MCQ-BAR-00729.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A net investment in a foreign subsidiary moves in dollars with the foreign currency. Those translation adjustments go to OCI. A net investment hedge offsets that exposure, so its gains and losses go to the same place, the cumulative translation adjustment.\n\nThey stay there **until the foreign operation is sold or liquidated**. Then they are reclassified into earnings as part of the gain or loss. So the hedge and the exposure reach earnings together. See [Where Gains and Losses Go](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#where-gains-and-losses-go).",
+      "text": "This question tests where gains and losses on a net investment hedge go, and when they come out.\n\nA company with a foreign subsidiary has a **net investment** in it, which rises and falls in dollars as the foreign currency moves. Those translation adjustments go to OCI, in the cumulative translation adjustment. A net investment hedge, such as Bear's euro forwards, offsets that exposure, so its gains and losses go to the same place: OCI, as part of the cumulative translation adjustment, where they offset the translation adjustments on the investment.\n\nThe rule: they stay there **until the foreign operation is sold or liquidated**. Then the cumulative translation adjustment for that operation, including the hedge gains and losses, is reclassified into earnings as part of the gain or loss on the sale.\n\n| Event | Effect on the $45,000 |\n|---|---|\n| Forwards settled | None: it stays in AOCI |\n| Sun Bear still owned | None: it stays in AOCI |\n| Sun Bear sold in Year 4 | Reclassified into earnings as part of the gain or loss on the sale |\n\nThis keeps the hedge and the hedged exposure together. The translation gains or losses on Sun Bear reach earnings only when Bear sells it, and the hedge's $45,000 reaches earnings at the same moment. See [Where Gains and Losses Go](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#where-gains-and-losses-go).",
       "followups": [
         "How is a net investment hedge different from a cash flow hedge?",
         "What if the forwards had produced net losses?",
         "Where would the forwards' gains go without a hedge designation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00729.mcq-explain-choices": 2,
-    "MCQ-BAR-00729.mcq-concept": 2,
+    "MCQ-BAR-00729.mcq-explain-choices": 3,
+    "MCQ-BAR-00729.mcq-concept": 3,
     "MCQ-BAR-00729.mcq-remember": 1
   }
 }

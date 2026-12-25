@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01446.mcq-steps.v1",
+      "id": "MCQ-BAR-01446.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Daily purchases.** $14,600,000 ÷ 365 = $40,000.\n2. **Days gained.** Moving payment from day 18 to day 30 delays each payment by 30 - 18 = 12 days.\n3. **Borrowing avoided.** Each day's purchases stay off the line 12 days longer: 12 × $40,000 = $480,000.\n4. **Interest saved.** $480,000 × 8% = $38,400.\n5. **Set the tax rate aside.** The question asks for pretax income, so the 25% rate does not enter.\n\nThe answer is $38,400 a year before tax. On the exam, count only the days between the current payment day and the new one, and use the amount actually paid.",
+      "text": "1. **Purchases a day.** $14,600,000 ÷ 365 = $40,000. There is no discount, so this is also the cash paid each day.\n2. **Days gained.** Polar already waits 18 days, so paying on day 30 adds 30 - 18 = 12 days of free credit.\n3. **Borrowing avoided.** At any time, 12 more days of purchases are still unpaid: 12 × $40,000 = $480,000 less drawn on the bank line.\n4. **Interest saved.** $480,000 × 8% = **$38,400** a year.\n5. **Tax rate.** The 25% stays out, because the question asks for pretax income.\n\nThe most common slip is to count all 30 days, which gives $96,000. That would be right only if Polar now paid on the day it bought. Counting the 18 days it already waits gives $57,600. Answering $0 because there is no discount overlooks the interest that Polar pays on cash sent out early.",
       "followups": [
         "What would the saving be after tax?",
         "What if the bank line cost 10%?",
         "How would a discount change the right payment day?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01446.mcq-explain-choices": 1,
     "MCQ-BAR-01446.mcq-concept": 1,
-    "MCQ-BAR-01446.mcq-steps": 1
+    "MCQ-BAR-01446.mcq-steps": 2
   }
 }

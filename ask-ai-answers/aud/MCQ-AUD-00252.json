@@ -3,33 +3,33 @@
   "hash": "5dced069cc45",
   "answers": [
     {
-      "id": "MCQ-AUD-00252.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00252.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the auditor assesses inherent risk and control risk and sets detection risk. The first two belong to the entity. Only detection risk is the auditor's to control.\n\n**The auditor sets inherent risk and control risk and then assesses detection risk.** This reverses the roles. Inherent and control risk exist with or without an audit.\n\n**Detection risk can be reduced to zero by testing larger samples of items.** Larger samples lower it, but the choice of procedures and human error always leave some.\n\n**The risk of material misstatement is the risk that the auditor's procedures fail.** That is detection risk. The risk of material misstatement exists before the audit.\n\n**The auditor assesses inherent risk and control risk and sets detection risk.** This is the answer. The auditor sets detection risk so that audit risk is acceptably low.",
+      "text": "The answer is that the auditor assesses inherent risk and control risk and sets detection risk. Inherent risk and control risk belong to the entity; detection risk is the one component the auditor controls.\n\n**The auditor sets inherent risk and control risk and then assesses detection risk.** This reverses the roles. Inherent risk and control risk exist whether or not an audit is performed, so the auditor can only assess them. Detection risk is the part it sets.\n\n**Detection risk can be reduced to zero by testing larger samples of items.** Larger samples reduce sampling risk, and so lower detection risk, but they cannot eliminate it. The choice of procedures and human error in performing or evaluating them always leave some risk. Detection risk can be lowered but never brought to zero.\n\n**The risk of material misstatement is the risk that the auditor's procedures fail.** That describes detection risk. The risk of material misstatement is the entity's risk that the statements are materially misstated before the audit, made up of inherent risk and control risk.\n\n**The auditor assesses inherent risk and control risk and sets detection risk.** This is the answer. The auditor assesses the risk of material misstatement, then sets detection risk by choosing the nature, timing, and extent of its procedures, so that audit risk, the risk of material misstatement times detection risk, is acceptably low.",
       "followups": [
         "How does the auditor lower detection risk in practice?",
         "What does audit risk mean in plain terms?",
         "Why does detection risk move opposite to the RMM?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00252.mcq-concept.v2",
+      "id": "MCQ-AUD-00252.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Audit risk is the risk of giving an inappropriate opinion on materially misstated statements.\n\nAudit risk = RMM × Detection risk, where RMM = Inherent risk × Control risk\n\n| Component | Whose risk | What the auditor does |\n|---|---|---|\n| Inherent risk | The entity's | Assesses it |\n| Control risk | The entity's | Assesses it |\n| Detection risk | The auditor's | Sets it, through the nature, timing, and extent of procedures |\n\nThe entity's risks exist before the audit, so the auditor can only judge them. It sets detection risk through more or less reliable procedures, timing, and sample size. Detection risk can be lowered but never eliminated.\n\nSee [The Audit Risk Model](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#the-audit-risk-model).",
+      "text": "This question tests who owns each component of the audit risk model.\n\nAudit risk is the risk that the auditor expresses an inappropriate opinion when the financial statements are materially misstated. The model splits it in two:\n\nAudit risk = RMM × Detection risk, where RMM = Inherent risk × Control risk\n\n| Component | Whose risk | What the auditor does |\n|---|---|---|\n| Inherent risk | The entity's | Assesses it |\n| Control risk | The entity's | Assesses it |\n| Detection risk | The auditor's | Sets it, through the nature, timing, and extent of procedures |\n\nThe risk of material misstatement exists before the audit begins. It comes from the entity's transactions and circumstances (inherent risk) and from how well its internal control works (control risk). The auditor cannot change either one; it can only judge how high it is.\n\nDetection risk is different: it is the risk that the auditor's own procedures fail to detect a misstatement that exists and could be material. The auditor sets it by choosing more or less reliable procedures, testing closer to or further from year-end, and testing more or fewer items. It can be lowered but never eliminated.\n\nSo the correct statement is that the auditor assesses inherent risk and control risk and sets detection risk. See [The Audit Risk Model](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#the-audit-risk-model).",
       "followups": [
         "Can testing controls lower control risk itself?",
         "How do the inherent risk factors feed the assessment?",
         "What leaves some detection risk even with large samples?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00252.mcq-explain-choices": 2,
-    "MCQ-AUD-00252.mcq-concept": 2,
+    "MCQ-AUD-00252.mcq-explain-choices": 3,
+    "MCQ-AUD-00252.mcq-concept": 3,
     "MCQ-AUD-00252.mcq-remember": 1
   }
 }

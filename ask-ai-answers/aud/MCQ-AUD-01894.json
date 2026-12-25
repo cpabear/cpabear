@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01894",
+  "hash": "2b59e0530f23",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01894.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is in a separate section headed \"Supplementary Information.\" When the auditor reports on supplementary information in its report on the financial statements, AU-C 725 calls for a section of its own, which states whether the information is fairly stated, in all material respects, in relation to the statements as a whole.\n\n**In an emphasis-of-matter paragraph that refers to the schedule.** An emphasis-of-matter paragraph points to a matter disclosed in the financial statements and expresses no opinion. The consolidating schedule accompanies the statements but is not part of them, and the lender wants an opinion.\n\n**In the opinion section, as part of the opinion on the statements.** The opinion on the schedule is a second, narrower opinion. The schedule is not part of the basic financial statements, so the main opinion does not extend to it.\n\n**In the Other Information section, with the letter to shareholders.** The Other Information section covers what the auditor reads but gives no opinion on. Supplementary information that the auditor is engaged to report on is a different category with a different result.\n\n**In a separate section headed \"Supplementary Information.\"** This is the answer. Besides the opinion, the section says that the schedule is presented for additional analysis and is not a required part of the statements, that it is management's responsibility, and that the auditor applied procedures to it in addition to those of the audit.\n\nOlder study materials describe this section as an other-matter paragraph. SAS 140 gave it its own heading, but the \"in relation to\" opinion did not change.",
+      "followups": [
+        "Could the opinion on the schedule go in a separate report?",
+        "What if the schedule were materially misstated?",
+        "How does the section on RSI differ from this one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "MCQ-AUD-01894.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where an \"in relation to\" opinion on supplementary information sits in the auditor's report. A consolidating schedule travels with the statements but is not part of them, so the auditor's opinion on it is a second, narrower opinion that needs a place of its own.\n\nUnder AU-C 725, the auditor has two ways to give that opinion: in a separate section of its report on the financial statements, with the heading \"Supplementary Information\" or another appropriate heading, or in a separate report.\n\nEach place the question offers has a different job:\n\n| Place in the report | What goes there | Opinion? |\n|---|---|---|\n| Opinion section | The opinion on the financial statements | Yes, on the statements only |\n| Emphasis-of-matter paragraph | A properly disclosed matter in the statements | No |\n| Supplementary Information section | Supplementary information the auditor reports on | Yes, in relation to the statements as a whole |\n| Other Information section | Other information in an annual report, such as a letter to shareholders | No |\n\nThe separate heading keeps readers from taking too much from the opinion. It says that the schedule is fairly stated in relation to the consolidated statements, not that each subsidiary's column could stand alone.\n\nKodiak's lender wants the opinion, and the firm has chosen to give it in the auditor's report, so it goes in the Supplementary Information section. See [Reporting](/aud/completing-the-audit-and-reporting/supplementary-information#reporting).",
+      "followups": [
+        "What procedures support an \"in relation to\" opinion?",
+        "Does this section change the opinion on the statements?",
+        "Is required supplementary information reported the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01894.mcq-explain-choices": 1,
+    "MCQ-AUD-01894.mcq-concept": 1
+  }
+}

@@ -3,33 +3,33 @@
   "hash": "295fab3eaf0e",
   "answers": [
     {
-      "id": "MCQ-ISC-00311.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00311.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a control gap, because the review would fail even when performed. Department totals cannot show an added employee or a changed pay rate.\n\n**A deviation, because the review does not work as the narrative intends.** A deviation is a good control not performed as designed. The supervisor performed this one as described, so the flaw is in its design.\n\n**A control gap, because the review would fail even when performed.** This is the answer. One extra employee or raised rate disappears inside a department total, so careful review still misses it.\n\n**A documentation update, because the register's format has changed.** Nothing says the format changed, and the risk is not covered.\n\n**An inefficiency, because the review takes time and adds no control.** An inefficiency is a step with no control purpose. This is meant to be a control, so redesign it.",
+      "text": "The answer is a control gap, because the review would fail even when performed. The supervisor does exactly what the narrative says, but a register of department totals cannot show the problems the review is meant to catch.\n\n**A deviation, because the review does not work as the narrative intends.** A deviation is a well-designed control that is not performed, or not performed as designed. The auditor watched the supervisor review the register as described, so the control was performed as designed. The weakness is in the design itself.\n\n**A control gap, because the review would fail even when performed.** This is the answer. The review is meant to catch errors and fraud in the payroll before it is released, such as an added employee or a changed pay rate. A register that shows only total hours and total pay for each department buries one extra employee or one raised rate inside a department total. A control that would fail even when performed perfectly is a deficiency in design, which is a control gap.\n\n**A documentation update, because the register's format has changed.** Nothing in the question says the format changed. And a documentation update applies only when the process changed for an acceptable reason and the risk is still covered. Here the risk of a ghost employee or a raised rate is not covered.\n\n**An inefficiency, because the review takes time and adds no control.** An inefficiency is a step with no control purpose. The supervisor's review is meant to be a control. It is designed badly, which calls for a redesign, not removal.\n\nThe fix is a redesign: a report each period of changes to employee master data and pay rates, reviewed by someone independent of payroll.",
       "followups": [
         "Would a register showing each employee's pay fix the review?",
         "Who should review the report of pay rate changes?",
         "Why is this not treated as an inefficiency to eliminate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00311.mcq-concept.v2",
+      "id": "MCQ-ISC-00311.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A control gap exists when no control addresses a risk. That covers three cases: none was designed, the documented one was never put in place, or it would fail even if performed perfectly. A deviation is a well-designed control not performed as designed.\n\nBear's supervisor performs the review, but department totals hide an added employee or changed rate. Performing it carefully changes nothing, so it is a control gap.\n\nThe fix is a redesign, such as a report each period of employee master and pay rate changes, reviewed by someone independent of payroll.\n\nSee [Deciding What Each Difference Means](/isc/data-management/reconciling-and-improving-processes#deciding-what-each-difference-means).",
+      "text": "This question tests the third kind of control gap: a control that exists and is performed, but would fail even if performed perfectly.\n\nThe chapter's two sorting questions are: does the difference affect a control, and would the control as documented address the risk if people performed it? Most people think of a control gap as a missing control. The chapter's definition is wider. A control gap exists when no control addresses a risk, and that includes three situations: none was designed, the documented one was never put in place, or it would fail even if performed perfectly. A deviation, by contrast, is a well-designed control that is not performed, or not as designed.\n\n| Question | Bear's payroll review |\n|---|---|\n| Does it affect a control? | Yes, it is meant to catch payroll errors and fraud before release |\n| Was it performed as designed? | Yes, the auditor watched it |\n| Would it address the risk if performed perfectly? | No, department totals hide an added employee or a changed rate |\n\nThe answer to the last question decides the case. Because the review is too coarse to detect the risk, performing it carefully changes nothing. That is a deficiency in design, a control gap, not a deviation in operation.\n\nThe response to a control gap is to add or redesign a control. Here the chapter suggests a report each period of changes to employee master data and pay rates, reviewed by someone independent of payroll, which looks directly at the changes that would create a ghost employee or a raised rate. See [Deciding What Each Difference Means](/isc/data-management/reconciling-and-improving-processes#deciding-what-each-difference-means).",
       "followups": [
         "What are the other two kinds of control gap?",
         "How does precision affect whether a control works?",
         "Would the review be a deviation if she skipped one payroll?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00311.mcq-explain-choices": 2,
-    "MCQ-ISC-00311.mcq-concept": 2,
+    "MCQ-ISC-00311.mcq-explain-choices": 3,
+    "MCQ-ISC-00311.mcq-concept": 3,
     "MCQ-ISC-00311.mcq-remember": 1
   }
 }

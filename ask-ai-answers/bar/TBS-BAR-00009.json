@@ -3,45 +3,45 @@
   "hash": "0ec00a3c5e9f",
   "answers": [
     {
-      "id": "TBS-BAR-00009.tbs-concept.v1",
+      "id": "TBS-BAR-00009.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A company may report non-GAAP measures, but they must not mislead or overshadow GAAP results.\n\n- **Prominence.** The comparable GAAP measure gets equal or greater prominence, with a reconciliation and a reason the measure is useful.\n- **Titles.** EBITDA must be exactly what its name says. Other adjustments need a title such as Adjusted EBITDA.\n- **Labels.** A charge cannot be called non-recurring if a similar one occurred within two years or is reasonably likely to recur within two.\n- **Liquidity.** A liquidity measure cannot be shown per share.\n\nCalderline's own definitions also have to be applied consistently to gains and charges. See [SEC Rules on Non-GAAP Measures](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#sec-rules-on-non-gaap-measures).",
+      "text": "A non-GAAP measure starts from a GAAP amount and leaves some items out, to show a side of the business that the GAAP total hides. The SEC allows this as long as investors can see what was changed, compare the result with GAAP, and are not misled. The rules follow from that purpose.\n\n- **Definitions.** A company defines most non-GAAP measures itself, so compute each one item by item from the company's own words, and apply those words the same way every year. EBITDA is the exception. The name fixes the formula, starting from net income, and any further adjustment needs another title, such as Adjusted EBITDA.\n- **Prominence and reconciliation.** In a filing, the most directly comparable GAAP measure gets equal or greater prominence, and a table reconciles the two. The comparable measure is the one closest in nature: an earnings amount for a measure of performance, a cash flow amount for a measure of liquidity.\n- **Purpose.** The filing says why management believes the measure is useful to investors. It may not suggest that the measure replaces GAAP.\n- **Labels.** An item may not be described as non-recurring, infrequent, or unusual if a similar one occurred within the prior two years or is reasonably likely within the next two. The bar is on the description. The company may still leave the item out.\n- **Even treatment.** Removing charges but keeping gains of the same period tilts the measure in management's favor and can make it misleading.\n- **Per-share amounts.** A liquidity measure may not be shown per share. It could look like cash that shareholders are about to receive, when debt and other commitments may claim it first.\n\nFor Calderline, set each figure and passage beside the policy's own definitions, check what happened in Year 1 as well as Year 2, and decide whether each measure describes performance or liquidity. See [SEC Rules on Non-GAAP Measures](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#sec-rules-on-non-gaap-measures).",
       "followups": [
-        "Why can't free cash flow be shown per share?",
-        "What makes non-GAAP adjustments misleading?",
-        "Where may non-GAAP measures not appear?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00009.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **EBITDA (B2).** Add interest, taxes, depreciation, and amortization to net income. In thousands, $23,180 + $9,600 + $7,320 + $24,800 + $5,200 = 70,100.\n2. **Adjusted EBITDA (B3).** Start from EBITDA. Add restructuring of $7,500, impairment of $2,100, and stock-based compensation of $6,400, then subtract the $4,300 gain: 81,800.\n3. **Free cash flow (B4).** The policy takes operating cash flow less property purchases, in thousands: $58,900 - $21,400 = 37,500.\n4. **\"Year 2 was a record year\".** Choose the revision starting with net income, because GAAP results need equal or greater prominence.\n5. **\"EBITDA is net income before interest\".** Choose the version without restructuring charges. EBITDA must match its title and Calderline's definition.\n6. **\"non-recurring restructuring charges\".** Choose plain \"restructuring charges\". Year 1 had a similar charge, so the label is not allowed.\n7. **\"In Year 2, Adjusted EBITDA excluded\".** Choose the version that also excludes the warehouse gain. The definition removes gains as well as charges.\n8. **\"We also present free cash flow per\".** Delete the text. A liquidity measure cannot be shown per share, whatever the share count.\n9. **\"We present these measures because\".** Keep the original text. It explains usefulness without claiming the measures beat GAAP.\n10. **\"Reconciliations of EBITDA\".** Keep the original text. Each measure ties to its closest GAAP figure, net income or operating cash flow.",
-      "followups": [
-        "How does EBITDA differ from Adjusted EBITDA?",
-        "Why is restructuring still excluded from Adjusted EBITDA?",
-        "Which GAAP measure does free cash flow reconcile to?"
+        "How does Regulation G differ from Item 10(e)?",
+        "Is same-store sales a non-GAAP measure?",
+        "What disclosures go with a key performance indicator in MD&A?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00009.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Consolidated Statement of Operations.** Use net income and the items your measures add or remove, including stock-based compensation shown inside one expense line. The note on Year 1 restructuring matters for how the draft describes these charges. Keep net income and earnings per share in mind when you review the opening passage.\n\n**Selected Cash Flow Data.** Free cash flow needs operating cash and property purchases. Check the definition before using the warehouse proceeds. The policy does not subtract debt repayments or dividends.\n\n**Non-GAAP Disclosure Policy.** Check every passage against it. The definitions govern the EBITDA and exclusion passages. The Item 10(e) summary and staff positions govern the opening, labeling, per-share, usefulness, and reconciliation passages.",
+      "id": "TBS-BAR-00009.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **EBITDA (B2).** The policy adds interest, taxes, depreciation, and amortization back to net income. All five amounts are on the statement of operations, in thousands: $23,180 + $9,600 + $7,320 + $24,800 + $5,200 = **70,100**. Adding back restructuring too would give $77,600, which is no longer EBITDA.\n2. **Adjusted EBITDA (B3).** The policy excludes four more items. Charges are added back, and the warehouse gain is subtracted because it had raised net income. Stock-based compensation is inside the selling, general and administrative line: $70,100 + $7,500 + $2,100 + $6,400 - $4,300 = **81,800**. Leaving the gain in would give $86,100.\n3. **Free cash flow (B4).** From the cash flow data, take operating cash flow less purchases of property and equipment: $58,900 - $21,400 = **37,500**. The warehouse proceeds, debt repayments, and dividends are not in the definition.\n4. **\"Year 2 was a record year\".** Choose the revision that opens with **net income of $23.2 million, or $0.93 per diluted share**. GAAP needs equal or greater prominence, and the draft leads with a non-GAAP record and no GAAP figure at all. Adding EBITDA to the sentence only makes that worse.\n5. **\"EBITDA is net income before interest\".** Choose the version that ends with **depreciation and amortization**. Restructuring and impairment belong in a measure with a different title, and the version that starts from operating income has the wrong starting point.\n6. **\"non-recurring restructuring charges,\".** Choose plain **\"restructuring charges,\"**. The note under the statement of operations shows $4,900 of similar charges in Year 1, within the prior two years, so the label is barred. Do not delete the words, because the definition still excludes the charges.\n7. **\"In Year 2, Adjusted EBITDA excluded\".** Choose the version that excludes the three charges **and the Millbrook gain**. The definition covers gains as well as losses. Keeping only the gain would be one-sided and would break with earlier years.\n8. **\"We also present free cash flow per\".** Choose **[Delete Text]**. Free cash flow is a liquidity measure, so no per-share version is allowed, whether the shares are basic or diluted.\n9. **\"We present these measures because\".** Keep the **[Original text]**. It gives the required statement of usefulness. The other versions claim that the measures are more reliable than GAAP or replace it.\n10. **\"Reconciliations of EBITDA\".** Keep the **[Original text]**. Calderline uses EBITDA and Adjusted EBITDA to judge performance, so they tie to net income. Free cash flow ties to operating cash flow.",
       "followups": [
-        "Why must EBITDA start from net income?",
-        "When may a charge be called non-recurring?",
-        "What does equal or greater prominence mean?"
+        "What if Calderline had changed its Adjusted EBITDA definition this year?",
+        "Why do lenders care which EBITDA definition a loan uses?",
+        "How do operating leases distort EBITDA comparisons?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00009.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Consolidated Statement of Operations.** This supplies the amounts for the first two measures and the facts behind several passages.\n\n- **Net income, interest, income taxes, depreciation, and amortization.** Decide which of these the policy's EBITDA definition names.\n- **Restructuring, impairment, and the warehouse gain.** Check each against both definitions, and watch the direction. An expense and a gain moved net income in opposite ways.\n- **Selling, general and administrative.** The caption gives the amount of stock-based compensation inside the line. Only that part matters.\n- **Net income and earnings per share.** Keep these beside you when you read how the draft opens.\n- **The note on Year 1 restructuring.** Use it to test the words the draft uses to describe the Year 2 charges.\n- **Revenue and cost of services.** These change no answer.\n\n**Selected Cash Flow Data.** This is for the third measure. Take only the lines the policy's definition names. The other lines are real cash flows, so ask of each whether the definition mentions it before you let it in.\n\n**Non-GAAP Disclosure Policy.** This decides every passage and tells you how to build every measure.\n\n- **Definitions.** Compare the draft's descriptions with these word for word. Look for anything the draft adds or leaves out, and note that the definitions have not changed since Year 1.\n- **Item 10(e) summary.** Use the prominence rule for the opening sentence, the usefulness rule for the sentence on why the measures are presented, and the reconciliation rule for the sentence on the table. The two-year test goes with the label on the restructuring charges.\n- **SEC staff positions.** The first is about the title EBITDA. The second is about per-share amounts, so decide what kind of measure free cash flow is. The third separates how a charge is described from whether it may be excluded, which matters when you choose among the revisions.",
+      "followups": [
+        "What does EBITDA leave out that operating cash flow includes?",
+        "Do auditors give assurance on non-GAAP measures?",
+        "Why do critics object to excluding stock-based compensation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00009.tbs-concept": 1,
-    "TBS-BAR-00009.tbs-steps": 2,
-    "TBS-BAR-00009.tbs-exhibits": 1
+    "TBS-BAR-00009.tbs-concept": 2,
+    "TBS-BAR-00009.tbs-steps": 3,
+    "TBS-BAR-00009.tbs-exhibits": 2
   }
 }

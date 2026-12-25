@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00517.mcq-concept.v2",
+      "id": "MCQ-BAR-00517.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Counting a costly item as progress when the customer controls it long before installation would make the job look further along than it is. So recognize the item at cost, with no margin, and measure progress on the rest without it. This applies when all four hold:\n\n1. The item is not distinct.\n2. The customer is expected to control it significantly before receiving the related services.\n3. Its cost is significant relative to total expected costs.\n4. The seller is not significantly involved in designing or making it.\n\nGrizzly's boiler meets all four. Take it out of price and costs, leaving $8,000,000 of price and $6,000,000 of costs for the rest.\n\nSee [Costs That Do Not Depict Progress](/bar/technical-accounting-assets-and-revenue/revenue-recognition#costs-that-do-not-depict-progress).",
+      "text": "This question tests uninstalled materials, the second adjustment ASC 606 makes to cost-to-cost.\n\nThe idea: when a seller buys an expensive item from a supplier and the customer takes control of it long before installation, counting its full cost as progress would make the job look much further along than it is. The seller has done little of its own work on the item. So the item is recognized at cost, with no margin, and progress on the rest of the contract is measured without it.\n\nThe rule applies when all four conditions hold:\n\n1. The item is not distinct.\n2. The customer is expected to obtain control of it significantly before receiving the services related to it.\n3. Its cost is significant relative to the total expected costs.\n4. The seller is not significantly involved in designing or manufacturing it.\n\nGrizzly's boiler meets all four: it is not distinct, Polar controls it months before installation, $2,000,000 of $8,000,000 is significant, and Grizzly neither designed nor made it.\n\n| | Price | Expected costs | Year 1 revenue |\n|---|--:|--:|--:|\n| Boiler, at cost | $2,000,000 | $2,000,000 | $2,000,000 |\n| Rest of the contract | 8,000,000 | 6,000,000 | 2,400,000 |\n| Total | $10,000,000 | $8,000,000 | $4,400,000 |\n\nProgress on the rest is $1,800,000 ÷ $6,000,000 = 30%, and 30% × $8,000,000 = $2,400,000. The whole $2,000,000 margin on the contract sits in the rest of the work and is earned as Grizzly does its own work. That is why Year 1 revenue is $4,400,000. See [Costs That Do Not Depict Progress](/bar/technical-accounting-assets-and-revenue/revenue-recognition#costs-that-do-not-depict-progress).",
       "followups": [
         "How do wasted costs differ from uninstalled materials?",
         "What if the boiler cost only $200,000?",
         "When does the boiler's installation work count as progress?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00517.mcq-steps.v2",
+      "id": "MCQ-BAR-00517.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Recognize the boiler at cost.** $2,000,000.\n2. **Carve it out.** Price: $10,000,000 - $2,000,000 = $8,000,000. Costs: $8,000,000 - $2,000,000 = $6,000,000.\n3. **Measure progress.** $1,800,000 ÷ $6,000,000 = 30%.\n4. **Revenue on the rest.** 30% × $8,000,000 = $2,400,000.\n5. **Add.** $2,000,000 + $2,400,000 = **$4,400,000**.",
+      "text": "1. **Test the boiler.** Not distinct, controlled by Polar months before installation, significant in cost, and not designed or made by Grizzly: recognize it at cost.\n2. **Recognize the boiler.** $2,000,000 of revenue, equal to its cost.\n3. **Carve the boiler out of the rest of the contract.** Price: $10,000,000 - $2,000,000 = $8,000,000. Expected costs: $8,000,000 - $2,000,000 = $6,000,000.\n4. **Measure progress on the rest.** Other costs incurred, $1,800,000 ÷ $6,000,000 = 30%.\n5. **Compute revenue on the rest.** 30% × $8,000,000 = $2,400,000.\n6. **Add.** $2,000,000 + $2,400,000 = $4,400,000.\n\nThe answer is $4,400,000.\n\nOn the exam, once an item is recognized at cost, take it out of the price and out of both cost figures. This stem gave the other costs already net of the boiler; a stem that gives total costs incurred including the item needs one more subtraction.",
       "followups": [
         "What gross profit does Grizzly report for Year 1?",
         "What if Grizzly's other costs to date were $3,000,000?",
         "How does Polar's control of the boiler affect the timing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00517.mcq-explain-choices": 1,
-    "MCQ-BAR-00517.mcq-concept": 2,
-    "MCQ-BAR-00517.mcq-steps": 2
+    "MCQ-BAR-00517.mcq-concept": 3,
+    "MCQ-BAR-00517.mcq-steps": 3
   }
 }

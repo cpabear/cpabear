@@ -3,33 +3,33 @@
   "hash": "64058c6ee562",
   "answers": [
     {
-      "id": "MCQ-ISC-00057.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00057.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the bot has more access than its task requires. It only needs to match invoices, but the supervisor's ID can also approve payments and change vendor records.\n\n**The bot's matching rules are not under change management.** The rules were approved and tested, so this control is in place.\n\n**The bot's exceptions are not reviewed by a person.** A clerk works the exceptions every day, so the bot's output is being monitored.\n\n**The bot has more access than its task requires.** This is the answer. A bot needs its own credentials with only the access it needs. Sharing the supervisor's ID also hides which actions the bot took.\n\n**Invoice matching is too judgmental a task for a bot.** It is repetitive and rule-based, a good task for a bot.",
+      "text": "The answer is that the bot has more access than its task requires. The bot needs to match invoices and route exceptions, but under the supervisor's ID it can also approve payments and change vendor master records.\n\n**The bot's matching rules are not under change management.** The stem says the rules were approved and tested before the bot went live, which is what change management requires. This control is in place.\n\n**The bot's exceptions are not reviewed by a person.** A clerk works the exception queue every day, so the bot's output is monitored.\n\n**The bot has more access than its task requires.** This is the answer. A bot needs its own credentials, carrying only the access its task requires. Running under the supervisor's ID gives the bot, and anyone who can control or alter it, the power to approve payments and change vendor records. That combination is exactly what master data controls keep apart: whoever can change vendor records should not also process the payments that use them. And because the bot signs in as the supervisor, its actions are logged under the supervisor's name, so the log cannot show which actions the bot took.\n\n**Invoice matching is too judgmental a task for a bot.** Matching invoices to purchase orders and receiving reports is repetitive and rule-based, the chapter's own example of a good RPA task.\n\nThe fix is a separate bot account that can match invoices and route exceptions but cannot approve payments or change vendor records.",
       "followups": [
         "Why does logging under the supervisor's ID matter?",
         "Which rights should the bot's own account have?",
         "Does a bot need change management after it goes live?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00057.mcq-concept.v2",
+      "id": "MCQ-ISC-00057.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A bot acts like a user: it signs in, reads data, and takes actions. So it needs controls: change management over its rules, monitoring of output, and **least privilege**, meaning its own account with only the access its task requires.\n\nBear has the first two, but the bot uses the supervisor's ID. That gives it payment approval and vendor changes, rights that should be kept apart, and its actions are logged as the supervisor's. A separate account that can only match and route exceptions would fix this. See [Improving the Performance of an AIS](/isc/information-systems/enterprise-and-accounting-information-systems#improving-the-performance-of-an-ais).",
+      "text": "This question tests the controls an RPA bot needs, and least-privilege access in particular.\n\nIn the system, a bot acts like a user. It signs in, reads data, and takes actions, and it automates whatever it is given, flaws included. So the chapter says RPA needs controls of its own:\n\n| Control | Purpose | At Bear |\n|---|---|---|\n| Change management over the bot's logic | Rules are approved and tested before use | In place |\n| Monitoring of its output | Errors and exceptions are caught quickly | In place: a clerk works exceptions daily |\n| Least-privilege access | The bot's own credentials carry only the access its task requires | Missing |\n\nLeast privilege fails twice at Bear. First, the bot runs under the accounts payable supervisor's ID, which can also approve payments and change vendor master records, rights that should be separated even for people. The bot, or anyone who can control it, now holds matching, payment approval, and vendor maintenance in one place. Second, the bot has no identity of its own, so its actions are logged as the supervisor's, and no one can tell which actions the bot took.\n\nThe chapter's Grizzly Inc. example names the right setup: a bot account that can match invoices but cannot approve payments. That is why the weakness is that the bot has more access than its task requires. See [Improving the Performance of an AIS](/isc/information-systems/enterprise-and-accounting-information-systems#improving-the-performance-of-an-ais).",
       "followups": [
         "What happens when a system the bot reads changes?",
         "Why separate vendor maintenance from payment approval?",
         "Does monitoring the output make up for excess access?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00057.mcq-explain-choices": 2,
-    "MCQ-ISC-00057.mcq-concept": 2,
+    "MCQ-ISC-00057.mcq-explain-choices": 3,
+    "MCQ-ISC-00057.mcq-concept": 3,
     "MCQ-ISC-00057.mcq-remember": 1
   }
 }

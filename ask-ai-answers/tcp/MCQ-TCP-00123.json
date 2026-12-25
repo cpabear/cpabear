@@ -3,33 +3,33 @@
   "hash": "97fb826b3095",
   "answers": [
     {
-      "id": "MCQ-TCP-00123.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00123.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the retired owner who worked there full time from 2018 until retiring in 2024. Test 5 is met by material participation in any 5 of the past 10 years.\n\n**A limited partner who works 400 hours in his first year.** A limited partner can generally use only tests 1, 5, or 6. He has no prior years, and 400 hours is not over 500.\n\n**An investor who spends 90 hours reviewing reports.** Investor-type review does not count without day-to-day management, and 90 hours is too few anyway.\n\n**An owner who works exactly 100 hours, as does the only employee.** Test 3 needs more than 100 hours, and half the work is not substantially all for test 2.\n\n**A retired owner who worked full time from 2018 until 2024.** This is the answer. Seven of the years 2016 through 2025 qualify, so the business is nonpassive with no hours now.",
+      "text": "The answer is the retired owner who worked there full time from 2018 until retiring in 2024. Test 5 looks back 10 years, so material participation in earlier years can carry a business through a year with no hours at all.\n\n**A limited partner who works 400 hours in his first year.** A limited partner can generally qualify only under tests 1, 5, or 6. He has no prior years for tests 5 and 6, and 400 hours is not more than 500 for test 1.\n\n**An investor who spends 90 hours reviewing reports.** Reviewing financial reports as an investor does not count as participation unless the owner is involved in day-to-day management. Even counted, 90 hours falls short of every test that needs more than 100 hours.\n\n**An owner who works exactly 100 hours, as does the only employee.** Test 3 needs more than 100 hours, not exactly 100, and no one else participating more. Test 2 needs substantially all of the participation by all individuals, and half is not substantially all.\n\n**A retired owner who worked full time from 2018 until 2024.** This is the answer. Test 5 asks whether the taxpayer materially participated in any 5 of the 10 preceding years, here 2016 through 2025. Full-time work in 2018 through 2024 gives seven of those years, more than five, so the business is nonpassive for 2026 even though the owner works no hours.\n\nFor the other three owners, income or loss from the business is passive.",
       "followups": [
         "How long will the retired owner stay nonpassive?",
         "Would the limited partner ever qualify at 400 hours a year?",
         "What if the 100-hour owner had worked 101 hours?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00123.mcq-concept.v2",
+      "id": "MCQ-TCP-00123.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Material participation means regular, continuous, and substantial involvement. Meeting any one of seven tests is enough. These matter here:\n\n| Test | Looks at | Requirement |\n|---|---|---|\n| 1 | This year | More than 500 hours |\n| 2 | This year | Substantially all of the participation by all individuals |\n| 3 | This year | More than 100 hours, and no other individual more |\n| 5 | Past years | Material participation in any 5 of the 10 preceding years |\n| 6 | Past years | Personal service activity: material participation in any 3 prior years |\n\nA limited partner can generally use only tests 1, 5, or 6. Only the retired owner qualifies, through test 5. See [Material Participation Tests](/tcp/passive-activity-and-at-risk-loss-limitations/#material-participation-tests).",
+      "text": "This question tests material participation, the line between a passive and a nonpassive business, and in particular the tests that look back to earlier years.\n\nMaterial participation means involvement in the operations on a regular, continuous, and substantial basis. A taxpayer materially participates by meeting any one of seven tests. Most look at the current year's hours, but two look back. The ones this question turns on:\n\n| Test | Looks at | Requirement |\n|---|---|---|\n| 1 | This year | More than 500 hours |\n| 2 | This year | Substantially all of the participation by all individuals |\n| 3 | This year | More than 100 hours, and no other individual more |\n| 5 | Past years | Material participation in any 5 of the 10 preceding years |\n| 6 | Past years | Personal service activity: material participation in any 3 prior years |\n\nA limited partner can generally qualify only under tests 1, 5, or 6.\n\nApply them. The retired owner has no 2026 hours but materially participated in seven of the years 2016 through 2025, so test 5 makes the business nonpassive. The limited partner's 400 hours miss test 1, and he has no history for tests 5 or 6. The investor's 90 hours are too few, and investor-type work does not count anyway. The owner with exactly 100 hours misses test 3, which needs more than 100, and test 2, since the employee worked as much. Only the retired owner materially participates. See [Material Participation Tests](/tcp/passive-activity-and-at-risk-loss-limitations/#material-participation-tests).",
       "followups": [
         "How does the significant participation test work?",
         "Must the 5 years under test 5 be consecutive?",
         "Does the facts and circumstances test help the investor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00123.mcq-explain-choices": 2,
-    "MCQ-TCP-00123.mcq-concept": 2,
+    "MCQ-TCP-00123.mcq-explain-choices": 3,
+    "MCQ-TCP-00123.mcq-concept": 3,
     "MCQ-TCP-00123.mcq-remember": 1
   }
 }

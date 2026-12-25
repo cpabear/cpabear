@@ -3,33 +3,33 @@
   "hash": "c70f13785fdd",
   "answers": [
     {
-      "id": "MCQ-AUD-00209.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00209.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to evaluate their design and determine whether they are implemented. AU-C 315 (SAS 145) requires this on every audit for identified controls, even with no planned reliance.\n\n**Test their operating effectiveness throughout the period.** This is required only when the auditor plans to rely on controls, or substantive procedures alone are not enough.\n\n**Test them only if they address a significant risk.** A significant risk alone does not require testing. It does require evaluating design and implementation.\n\n**Document them without evaluating them, because no reliance is planned.** Planning no reliance does not turn the job into listing controls. Each identified control must still be evaluated.\n\n**Evaluate their design and determine whether they are implemented.** This is the answer. Ask whether the control could prevent or detect a material misstatement, and whether it is actually in use. Inquiry alone is not enough.",
+      "text": "The answer is to evaluate their design and determine whether they are implemented. Under AU-C 315, as revised by SAS 145, the auditor identifies the controls that address risks at the assertion level, including controls over journal entries and over significant risks, and for each one evaluates its design and determines whether it has been implemented. That is required on every audit, whether or not the auditor plans to rely on the controls.\n\n**Test their operating effectiveness throughout the period.** Testing operating effectiveness is required only when the auditor plans to rely on controls or when substantive procedures alone cannot provide sufficient appropriate evidence. Grizzly's auditor plans a fully substantive approach, so neither condition is met.\n\n**Test them only if they address a significant risk.** A significant risk does not by itself require testing controls. Controls over a significant risk must be tested in the current period only if the auditor plans to rely on them. What a significant risk does require is identifying the related controls and evaluating their design and implementation.\n\n**Document them without evaluating them, because no reliance is planned.** The understanding of internal control is required on every audit, and for identified controls it includes evaluating their design and implementation. Planning no reliance does not reduce the understanding to a list.\n\n**Evaluate their design and determine whether they are implemented.** This is the answer. Design asks whether the control, as described, could prevent or detect a material misstatement. Implementation asks whether it actually exists and is being used. Both take more than inquiry: observation, inspection, or a walkthrough.\n\nThe point of the question is that \"no reliance\" removes testing of operating effectiveness, not the evaluation of design and implementation.",
       "followups": [
         "Which controls must the auditor identify under SAS 145?",
         "Is inquiry enough to show a control is implemented?",
         "How does a walkthrough evaluate design and implementation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00209.mcq-concept.v2",
+      "id": "MCQ-AUD-00209.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The auditor must understand internal control on every audit. Under SAS 145, the auditor identifies controls that address assertion-level risks: controls over significant risks and journal entries, controls it plans to test, and others it judges appropriate. Each gets a design and implementation evaluation using more than inquiry, such as observation, inspection, or a walkthrough.\n\n| Step | Question | When required |\n|---|---|---|\n| Design and implementation | Could it work, and is it in place? | Every audit, for every identified control |\n| Operating effectiveness | Did it work all period? | When the auditor plans to rely on it, or substantive procedures alone are not enough |\n\nA fully substantive approach skips only the second step. See [Internal Control and the IT Environment](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#internal-control-and-the-it-environment).",
+      "text": "This question tests the difference between understanding controls and testing them. The auditor obtains an understanding of the entity's system of internal control on every audit, organized around the five COSO components. For control activities, SAS 145 requires the auditor to identify the controls that address risks at the assertion level:\n\n- Controls over significant risks\n- Controls over journal entries\n- Controls the auditor plans to test\n- Any others the auditor judges appropriate\n\nFor each identified control, the auditor **evaluates its design** and **determines whether it has been implemented**. That takes more than inquiry: observation, inspection, or a walkthrough.\n\nTesting operating effectiveness is a separate step:\n\n| Step | Question | When required |\n|---|---|---|\n| Design and implementation | Could the control work, and is it in place? | Every audit, for every identified control |\n| Operating effectiveness | Did it work throughout the period? | Only when the auditor plans to rely on it, or when substantive procedures alone cannot provide sufficient appropriate evidence |\n\nGrizzly's auditor plans a fully substantive approach and will not rely on any controls, so it need not test operating effectiveness. But controls over journal entries are on the list the auditor must identify, and identifying a control brings the requirement to evaluate its design and determine its implementation. The chapter's caution says it plainly: evaluating design and implementation is not the same as testing operating effectiveness. See [Internal Control and the IT Environment](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#internal-control-and-the-it-environment).",
       "followups": [
         "What were identified controls called before SAS 145?",
         "Do IT general controls also need design and implementation work?",
         "What does the auditor evaluate for the control environment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00209.mcq-explain-choices": 2,
-    "MCQ-AUD-00209.mcq-concept": 2,
+    "MCQ-AUD-00209.mcq-explain-choices": 3,
+    "MCQ-AUD-00209.mcq-concept": 3,
     "MCQ-AUD-00209.mcq-remember": 1
   }
 }

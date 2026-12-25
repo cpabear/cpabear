@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00165.mcq-concept.v2",
+      "id": "MCQ-BAR-00165.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The market size variance shows the effect of the whole market growing or shrinking. A company that only keeps its share sells more in a growing market, without competing any better.\n\nMarket size variance = (actual market units - budgeted market units) × budgeted share × budgeted average CM\n\nThe market share variance applies the change in share to the actual market. Together they equal the sales quantity variance.\n\nPanda beat its sales budget only because the market grew. It lost share.",
+      "text": "This question tests the market size variance, the part of the sales quantity variance that comes from the whole market growing or shrinking.\n\nThe idea is to separate the tide from the swimming. When the market grows, a company that merely keeps its share sells more, and that gain owes nothing to how it competed. The market size variance measures it by holding the company's share at budget:\n\nMarket size variance = (Actual market units - Budgeted market units) × Budgeted share × Budgeted average CM per unit\n\nIts partner, the market share variance, applies the change in share to the actual market, so the two add up to the sales quantity variance.\n\n| Variance | Computation | Amount |\n|---|---|---:|\n| Market size | (300,000 - 250,000) × 12% × $20 | $120,000 F |\n| Market share | (11% - 12%) × 300,000 × $20 | $60,000 U |\n| Sales quantity | (33,000 - 30,000) × $20 | $60,000 F |\n\nPanda's sales beat budget by 3,000 crates, which looks like good news. The split shows a market that grew enough to bring Panda 6,000 extra crates, and a loss of share that gave half of them back. The market size variance is $120,000 favorable.",
       "followups": [
         "Who answers for the $60,000 unfavorable share variance?",
         "What data does a company need to compute these?",
         "How would a shrinking market change the signs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00165.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00165.mcq-explain-choices": 1,
-    "MCQ-BAR-00165.mcq-concept": 2,
+    "MCQ-BAR-00165.mcq-concept": 3,
     "MCQ-BAR-00165.mcq-steps": 1
   }
 }

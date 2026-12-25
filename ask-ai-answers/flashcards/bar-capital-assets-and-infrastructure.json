@@ -6,37 +6,37 @@
       "hash": "1fea0dd87e14",
       "answers": [
         {
-          "id": "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Depreciation spreads cost over use. These five are not being used up.\n\nLand does not wear out, and preserved art and permanent rights do not expire. Unfinished construction is not yet in use. Modified-approach infrastructure is kept in condition, with upkeep expensed instead.",
+          "id": "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Depreciation spreads an asset's cost over the years that use it up. All five kinds escape it, but not for the same reason.\n\n- **Land** does not wear out. The same goes for land improvements that last indefinitely, such as filling and grading a site. An improvement that does wear out, such as a parking lot or a fence, belongs to a different class and is depreciated.\n- **Construction in progress** is not serving anyone yet. The exemption ends when the project is placed in service. The cost moves to its proper class, such as buildings, and depreciation starts.\n- **Works of art and historical treasures** escape only if they are inexhaustible, like a famous painting kept in good condition. Being capitalized and being depreciated are separate questions here.\n- **Infrastructure under the modified approach** does wear, but the government repairs it as fast as it wears and expenses that upkeep. Depreciation on top would count the same cost twice. This is a choice with conditions, so roads and bridges are depreciated unless the government qualifies.\n- **Intangible assets with indefinite lives** have no legal, contractual, technological, or other limit on their use. A permanent right-of-way easement is the usual example. Software and a water right granted for a fixed term have a limit, so they are amortized.\n\nAn exam question may put one of the first two in a list with buildings and equipment and ask for depreciation expense. Take land and unfinished projects out of the base first.",
           "followups": [
-            "When does depreciation of a finished project begin?",
-            "Are parking lots depreciated?",
-            "When does an intangible asset have an indefinite life?"
+            "What makes a collection of art eligible to stay uncapitalized?",
+            "Can renewal periods lengthen an intangible asset's useful life?",
+            "What must a government do to use the modified approach?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-example.v2",
+          "id": "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-example.v3",
           "preset": "card-example",
-          "text": "Kodiak City pays $800,000 for land and spends $3,000,000 building a museum, which opens in Year 2 with a 50-year life and no salvage.\n\nIn Year 1, neither is depreciated. From Year 2, the museum depreciates $3,000,000 ÷ 50 = $60,000 a year. The land is never depreciated.",
+          "text": "Kodiak City buys a site for $800,000 and spends $3,000,000 on a museum building, which opens at the start of Year 2. The building has a 50-year life and no salvage value. The city also pays $500,000 for a permanent right-of-way easement.\n\n1. **Year 1.** The land, the easement, and the unfinished building are all reported at cost, a total of $800,000 + $500,000 + $3,000,000 = $4,300,000. Depreciation is $0, because the building is still construction in progress.\n2. **Year 2.** The $3,000,000 moves to buildings, and depreciation begins: $3,000,000 ÷ 50 = $60,000 a year.\n3. **Every later year.** The land and the easement stay at $800,000 and $500,000.\n\n**Change one fact.** The easement runs for 25 years and cannot be renewed. Its life now has a contractual limit, so the city amortizes it: $500,000 ÷ 25 = $20,000 a year. The word \"easement\" does not decide the matter. The term does.",
           "followups": [
             "What entry moves the museum out of construction in progress?",
-            "Is the museum's art collection depreciated?",
-            "What if the site had needed grading first?"
+            "Is a painting bought for the museum depreciated?",
+            "What if the easement could be renewed for a small fee?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-matters.v2",
+          "id": "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-matters.v3",
           "preset": "card-matters",
-          "text": "Depreciation goes straight into what a service is said to cost. Depreciate land, and the parks department is charged every year for ground that will be there forever. Depreciate a half-built school, and today's budget debate includes the cost of rooms no child has sat in.\n\nThe mistake in the other direction does more harm. If a finished building is left in construction in progress, no depreciation starts, so services look cheaper and net position higher than they are. Residents then see no sign that the building is wearing out until its roof leaks.",
+          "text": "Depreciation is part of what each service is reported to cost, so charging it on the wrong assets misstates both the service and the government's net position. Depreciate a park's land, and the parks department looks more expensive every year for ground that will always be there.\n\nThe opposite mistake is easier to make and harder to see. Suppose Polar City finishes a $12,000,000 school with a 40-year life and no salvage value but leaves it in construction in progress. No depreciation starts, though the building is losing $12,000,000 ÷ 40 = $300,000 of cost a year. After five years:\n\n- Net capital assets and net position are overstated by 5 × $300,000 = $1,500,000.\n- Education has looked $300,000 cheaper each year than it was.\n- The note still lists a school full of students as an unfinished project.\n\nResidents and the council pay for this later. They see no sign that the building is aging, so nobody plans for its replacement, and the cost arrives as a surprise. Bondholders have been reading a net position that was $1,500,000 too high.",
           "followups": [
-            "Where is depreciation charged in the statement of activities?",
-            "What does construction in progress include?",
-            "Is a finite-term easement amortized?"
+            "Where does the statement of activities show depreciation?",
+            "What costs belong in construction in progress?",
+            "Does the governmental fund that built it record any depreciation?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -44,8 +44,9 @@
       ],
       "versions": {
         "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-plain": 2,
-        "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-example": 2,
-        "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-matters": 2
+        "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-example": 3,
+        "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-matters": 3,
+        "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "acf8e6a4f5b2",
       "answers": [
         {
-          "id": "bar-capital-assets-and-infrastructure.where-capital-assets-reported.card-plain.v1",
-          "preset": "card-plain",
-          "text": "It comes down to what each statement is trying to show. Governmental funds follow money available to spend soon, and a fire station is not money. Once the city has paid for it, the fund records only that the money went out.\n\nThe other statements ask a wider question: what does the government have, and what does it cost to use? There, the station is something the city owns and wears out over time. Water utilities and other proprietary funds work like businesses, so they show their pipes and trucks too.\n\nThe station is the same in both places. Only the question changes.",
+          "id": "bar-capital-assets-and-infrastructure.where-capital-assets-reported.card-detail.v2",
+          "preset": "card-detail",
+          "text": "What a statement reports depends on what it measures. Governmental funds, such as the General Fund and capital projects funds, measure current financial resources: cash and things that will soon become cash. A fire station pays no bills, so it has no place on their balance sheet. The fund reports only that money was spent, as an expenditure. With no asset, there is nothing to depreciate, so governmental funds report no depreciation either.\n\nThe other statements measure economic resources, which means everything the government or fund has and owes:\n\n- **Government-wide statements** report the capital assets of the whole primary government, in a column for governmental activities and one for business-type activities.\n- **Proprietary funds** (enterprise and internal service funds) are run much like businesses, so they carry their own plants, pipes, and vehicles and charge depreciation.\n- **Fiduciary funds** hold resources for others. Most have no capital assets, but one that does reports and depreciates them. These assets are left out of the government-wide statements, because they do not belong to the government.\n\nAn asset bought by a governmental fund therefore reaches the government-wide statements only through a conversion entry, which removes the expenditure and adds the asset.\n\nOn the exam, find the fund first and the asset second. \"The city bought a truck\" has no single answer. A trap to watch for is an asset or depreciation expense in the General Fund.",
           "followups": [
-            "How does the asset get into the government-wide statements?",
-            "Which funds count as proprietary?",
-            "Does a governmental fund record depreciation?"
+            "What is the conversion entry for a General Fund purchase?",
+            "Which column shows an enterprise fund's assets?",
+            "How is a donated asset treated in a governmental fund?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.where-capital-assets-reported.card-example.v1",
+          "id": "bar-capital-assets-and-infrastructure.where-capital-assets-reported.card-example.v2",
           "preset": "card-example",
-          "text": "Polar City buys two identical trucks for $80,000 each, one through the General Fund for the parks department and one through the Water Fund, an enterprise fund.\n\nThe General Fund records spending:\n\n```journal\nDr. Expenditures (Capital Outlay)[xp] 80,000\nCr. Cash[a] 80,000\n```\n\nThe Water Fund records an asset:\n\n```journal\nDr. Machinery and Equipment[a] 80,000\nCr. Cash[a] 80,000\n```\n\nThe Water Fund depreciates its truck in its own statements. In the government-wide statements both trucks appear and both are depreciated, one under governmental activities and the other under business-type activities.",
+          "text": "Polar City buys two identical trucks at the start of the year for $80,000 each. One is bought through the General Fund for the parks department. The other is bought by the Water Fund, an enterprise fund. Each truck has an 8-year life and no salvage value.\n\nThe General Fund records spending:\n\n```journal\nDr. Expenditures (Capital Outlay)[xp] 80,000\nCr. Cash[a] 80,000\n```\n\nThe Water Fund records an asset:\n\n```journal\nDr. Machinery and Equipment[a] 80,000\nCr. Cash[a] 80,000\n```\n\nAt year-end, the Water Fund charges $80,000 ÷ 8 = $10,000 of depreciation and shows its truck at $70,000. The General Fund shows no truck and no depreciation. The government-wide statements show both trucks at $70,000 each, one under governmental activities and one under business-type activities.\n\n**Change one fact.** A capital projects fund buys the parks truck instead of the General Fund. Nothing changes, because a capital projects fund is a governmental fund too, and it also reports an $80,000 expenditure.",
           "followups": [
             "What if an internal service fund bought the truck?",
-            "What happens when the parks truck is sold?",
-            "When would a fiduciary fund hold capital assets?"
+            "Which function is charged for the parks truck's depreciation?",
+            "What if the parks truck were leased instead of bought?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.where-capital-assets-reported.card-matters.v1",
+          "id": "bar-capital-assets-and-infrastructure.where-capital-assets-reported.card-matters.v2",
           "preset": "card-matters",
-          "text": "Someone reading only the General Fund could conclude that a city with hundreds of miles of streets owns nothing, and that a year with a big purchase was a disaster. Neither is true.\n\nThe split also carries a warning in the other direction. Because the governmental funds never show assets wearing out, a council can balance its budget every year by skipping repairs, and those statements will look fine. The government-wide statements catch it: net capital assets shrink as depreciation outpaces new spending. A reader needs to know which statement to open to see the problem.",
+          "text": "Each set of statements answers a different question, and a reader who opens the wrong one gets the wrong answer. The funds show whether this year's money covered this year's spending. The government-wide statements show whether the government is keeping up what it owns.\n\nTake Grizzly City, which balances its General Fund every year by putting off repairs and replacements. In the fund statements, the plan looks like good management: spending is low and fund balance holds steady. The government-wide statements tell the rest. If depreciation is $9,000,000 a year and the city spends only $2,000,000 on new assets, net capital assets shrink by $7,000,000 each year. After ten years, $70,000,000 of streets and buildings has been used up without being replaced.\n\nIf a preparer put capital assets in the General Fund, the damage would run the other way. Fund balance would include fire stations, and the council might think it had money to spend when it had only buildings.\n\nResidents bear both mistakes. In the first case they inherit worn streets and a large bill. In the second, their council adopts a budget that the cash cannot support.",
           "followups": [
-            "Which reconciliation line adds the capital assets?",
-            "What do the notes show about capital assets?",
-            "Why do proprietary funds use the accrual basis?"
+            "What does the capital asset note add to these statements?",
+            "How do capital assets affect net position?",
+            "Why might depreciation exceed new spending for one year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-capital-assets-and-infrastructure.where-capital-assets-reported.card-plain": 1,
-        "bar-capital-assets-and-infrastructure.where-capital-assets-reported.card-example": 1,
-        "bar-capital-assets-and-infrastructure.where-capital-assets-reported.card-matters": 1
+        "bar-capital-assets-and-infrastructure.where-capital-assets-reported.card-example": 2,
+        "bar-capital-assets-and-infrastructure.where-capital-assets-reported.card-matters": 2,
+        "bar-capital-assets-and-infrastructure.where-capital-assets-reported.card-detail": 2
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "a0a935a79a5a",
       "answers": [
         {
-          "id": "bar-capital-assets-and-infrastructure.construction-interest.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A company that borrows to build a factory can say, \"The interest was part of what it took to get this factory,\" and add it to the factory's cost. Governments cannot. For them, interest is the price of having borrowed money for a period, and it is charged to that period whether the money built a water plant or not.\n\nSo two identical plants can sit on the books at different costs. The government's plant shows only what it took to build. Its borrowing cost shows up during the construction years instead of being spread over the plant's life.",
+          "id": "bar-capital-assets-and-infrastructure.construction-interest.card-detail.v1",
+          "preset": "card-detail",
+          "text": "GASB and FASB disagree about what construction interest is. Under FASB, it is one of the costs of getting the asset ready, like freight or site work, so a business adds it to the asset and lets it reach expense through depreciation. Under GASB 89, it is the price of having borrowed money for a period, so it is charged to that period. The building would be the same building if the government had paid cash.\n\nHow each part of a government reports the interest:\n\n- **Enterprise and other proprietary funds:** an expense as it is incurred, during construction as well as after.\n- **Government-wide statements:** an expense too, for governmental and business-type activities alike.\n- **Governmental funds:** an expenditure when it is due. They report no capital asset, so there is nothing to add it to.\n\nThe rule covers interest only. Other costs that put the asset in its intended place and condition are still capitalized: design fees, site preparation, and freight, for example. A question may mix them in one list, so take out the interest and keep the rest.\n\nThe trap is the words \"enterprise fund\". Enterprise funds use full accrual accounting and look like businesses, so it is tempting to give them the business rule. They follow GASB. An investor-owned water company capitalizes the interest, and a city's water fund does not, even if the two plants are identical.",
           "followups": [
-            "How do governmental funds report the interest?",
-            "What costs can be included in the asset?",
-            "Does the rule change once construction ends?"
+            "How does a donated plant's cost get measured?",
+            "Is construction in progress depreciated while interest accrues?",
+            "What other lease or asset rules differ from FASB's?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.construction-interest.card-example.v1",
+          "id": "bar-capital-assets-and-infrastructure.construction-interest.card-example.v2",
           "preset": "card-example",
-          "text": "Bear City's Water Fund spends $10,000,000 building a treatment plant and pays $400,000 of interest on the construction loan while it is being built.\n\n- **Water Fund, under GASB:** the plant is recorded at $10,000,000, and the $400,000 is interest expense of the construction period.\n- **Bear Co., an investor-owned utility, with the same facts under FASB** (assume that all of the interest qualifies): the plant is recorded at $10,000,000 + $400,000 = $10,400,000, and the interest reaches expense through depreciation.\n\nOver a 40-year life, Bear Co. records $400,000 ÷ 40 = $10,000 a year more depreciation than the Water Fund.",
+          "text": "Bear City's Water Fund spends $10,000,000 building a treatment plant and incurs $400,000 of interest on the construction loan before the plant opens. The $10,000,000 includes $600,000 of engineering fees.\n\n1. **Engineering fees.** They were needed to put the plant into working condition, so they stay in its cost.\n2. **Interest.** It is expensed in the construction period.\n3. **Plant.** The Water Fund records $10,000,000. With a 40-year life and no salvage value, depreciation is $10,000,000 ÷ 40 = $250,000 a year.\n\n**Change one fact.** The builder is Bear Co., an investor-owned utility that follows FASB, and all of the interest qualifies for capitalization. Its plant costs $10,000,000 + $400,000 = $10,400,000, and depreciation is $10,400,000 ÷ 40 = $260,000 a year. The extra $10,000 a year is the interest reaching expense over 40 years ($10,000 × 40 = $400,000). Total expense over the plant's life is the same for both. Only the timing differs.",
           "followups": [
-            "Which entity reports higher income during construction?",
-            "How is the Water Fund's plant shown government-wide?",
-            "What if a capital projects fund had built the plant?"
+            "Which entity shows the higher net position when the plant opens?",
+            "What if a capital projects fund had built the plant?",
+            "How are the plant's costs reported before it opens?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.construction-interest.card-matters.v1",
+          "id": "bar-capital-assets-and-infrastructure.construction-interest.card-matters.v2",
           "preset": "card-matters",
-          "text": "Water rates are often set to cover the utility's reported costs. Capitalize interest that should be expensed, and the plant is carried too high, depreciation is too high for decades, and customers who had nothing to do with the construction period keep paying for its interest.\n\nIt also trips up anyone comparing a city utility with an investor-owned one. The city's plant looks cheaper and its construction years look worse, only because of the accounting. An analyst who does not adjust might praise the city for building at a bargain, or blame its managers for a loss that a private company would not have reported.",
+          "text": "GASB 89 keeps the cost of borrowing apart from the cost of the asset, so that a reader can see each one and similar assets are recorded at similar amounts whether or not they were financed with debt.\n\nSuppose Kodiak City's electric fund capitalizes $3,000,000 of construction interest by mistake, on a plant with a 30-year life and no salvage value:\n\n- **In the construction years,** interest expense is $3,000,000 too low, so the fund's change in net position is $3,000,000 too high.\n- **When the plant opens,** capital assets and net position are both overstated by $3,000,000.\n- **For the next 30 years,** depreciation is overstated by $3,000,000 ÷ 30 = $100,000 a year.\n\nIf the city sets electric rates to cover reported costs, customers in Year 25 are still paying for the interest of a construction period long past, while customers of the time paid rates based on a cost that was too low.\n\nIt also misleads anyone who compares the fund with a private utility. An analyst who does not know that the rules differ may praise the city for building cheaply, or criticize it for a construction-period loss that a private company would not have shown.",
           "followups": [
-            "What else differs between GASB and FASB for capital assets?",
-            "Is interest expense part of a function's cost?",
-            "Are design fees capitalized?"
+            "Which costs may be added to a plant under construction?",
+            "Is interest after the plant opens treated differently?",
+            "How would a governmental fund report this interest?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-capital-assets-and-infrastructure.construction-interest.card-plain": 1,
-        "bar-capital-assets-and-infrastructure.construction-interest.card-example": 1,
-        "bar-capital-assets-and-infrastructure.construction-interest.card-matters": 1
+        "bar-capital-assets-and-infrastructure.construction-interest.card-example": 2,
+        "bar-capital-assets-and-infrastructure.construction-interest.card-matters": 2,
+        "bar-capital-assets-and-infrastructure.construction-interest.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "ed6014e9972c",
       "answers": [
         {
-          "id": "bar-capital-assets-and-infrastructure.donated-land-entry.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two values are given, and they answer different questions. Fair value is what the city could get by selling the land. Acquisition value is what it would have to pay to get land like it. The city is receiving land to use, not to sell, so the second question fits: the gift saved it $500,000.\n\nIn the city-wide picture, the city now has something it did not have, so it is better off by that amount.\n\nThe governmental funds count only spendable money. Land cannot pay a bill, and no cash came in, so for them nothing happened.",
+          "id": "bar-capital-assets-and-infrastructure.donated-land-entry.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two amounts look at the land from opposite sides of a sale. Fair value is an exit price: what the city would receive for selling the land. Acquisition value is an entry price: what the city would pay, on the date of the gift, for land that provides the same service. A city that receives a park site means to use it, so the useful question is what the gift saved it, and that is $500,000. The $520,000 is there to tempt you, and so would be whatever the donor once paid.\n\n**Government-wide.** The city has more resources than before, and it gave nothing up, so it reports revenue. The credit goes to capital grants and contributions, which is program revenue, because the gift is a capital asset given for a particular function, such as culture and recreation for a park. The land is then left alone: it is not depreciated.\n\n**Governmental funds.** These report current financial resources. Land is not one, and no cash arrived, so there is no asset, no revenue, and no expenditure. Compare a purchase of land, where cash leaves and the fund does record an expenditure.\n\nBecause the government-wide statements show revenue and the funds show nothing, the gift becomes a reconciling item between the two.\n\nIf the land went to an enterprise fund, that fund would record it at $500,000 itself, since proprietary funds report capital assets.",
           "followups": [
-            "Which function reports the donation as program revenue?",
-            "Is the donated land depreciated?",
-            "What if the donor had given cash for land?"
+            "What if the donor gave cash to buy land?",
+            "Are assets from service concession arrangements measured the same way?",
+            "What if the city later decides to sell the land?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.donated-land-entry.card-example.v1",
+          "id": "bar-capital-assets-and-infrastructure.donated-land-entry.card-example.v2",
           "preset": "card-example",
-          "text": "A builder gives Panda County a finished storm drain system. It cost the builder $260,000. A comparable system would cost the county $310,000 to acquire on the date of the gift.\n\nGovernment-wide, the county uses what it would pay, not what the builder spent:\n\n```journal\nDr. Infrastructure[a] 310,000\nCr. Capital Grants and Contributions[r] 310,000\n```\n\nThe General Fund and the capital projects fund record nothing. Unlike land, the drains wear out. With a 31-year life and no salvage value, the county records $310,000 ÷ 31 = $10,000 of depreciation expense each year after that.",
+          "text": "A builder gives Panda County a finished storm drain system. It cost the builder $260,000. On the date of the gift, the county would have to pay $310,000 for a system with the same capacity.\n\n1. **Choose the amount.** The county uses its own entry price, $310,000. The builder's cost is not what the county would pay.\n2. **Record the gift government-wide:**\n\n```journal\nDr. Infrastructure[a] 310,000\nCr. Capital Grants and Contributions[r] 310,000\n```\n\n3. **Record nothing in the governmental funds,** because no financial resources came in.\n4. **Depreciate it.** Unlike land, drains wear out. With a 31-year life and no salvage value, depreciation is $310,000 ÷ 31 = $10,000 a year.\n\n**Change one fact.** The builder gives $310,000 in cash that must be spent on drains, and the county spends it. Now the governmental fund does have something to report: revenue when it may recognize the gift, and a $310,000 expenditure when it builds the drains. The government-wide asset is still $310,000.",
           "followups": [
             "What if the drains went to an enterprise fund?",
-            "How does the gift appear in the reconciliation?",
-            "Why does the builder's cost not matter?"
+            "Could the county use the modified approach for these drains?",
+            "Why is a donated asset not recorded at zero?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.donated-land-entry.card-matters.v1",
+          "id": "bar-capital-assets-and-infrastructure.donated-land-entry.card-matters.v2",
           "preset": "card-matters",
-          "text": "Growing cities receive a great deal this way: streets, drains, and parkland from developers. Leave the gifts off the government-wide statements, and the city is maintaining miles of road that its own balance sheet does not show.\n\nBook one as revenue in the General Fund, and the damage is worse. The council would see $500,000 of resources and might budget it, but nobody can pay a police officer with a park. Using fair value here instead of acquisition value would also overstate both the land and the year's revenue by $20,000.",
+          "text": "Growing cities receive a large share of their streets, drains, and parks from developers, so the treatment of gifts can move the statements a long way. The rule records what the city now has, without pretending that it can spend it.\n\nSuppose Koala City receives land with an acquisition value of $2,000,000 for a park, and three things could go wrong:\n\n- **It is left out.** Capital assets, program revenue, and net position are all $2,000,000 too low. The city maintains a park that its own balance sheet does not show.\n- **It is recorded at a higher fair value,** say $2,300,000. Assets and the year's revenue are overstated by $300,000.\n- **It is recorded as General Fund revenue.** This does the most harm. Fund balance rises by $2,000,000, and the council sees money that it might budget for salaries.\n\nFollow the last one. The council adds $2,000,000 of spending on the strength of the reported balance. When payroll comes due there is a park and no cash, and the city has to cut services or raise taxes in the middle of the year. Residents pay for a balance that was never spendable.",
           "followups": [
-            "What other assets are recorded at acquisition value?",
-            "Why is it program revenue and not general revenue?",
-            "How are donated works of art handled?"
+            "How are donated works of art recorded?",
+            "What if the gift joins a collection that is not capitalized?",
+            "Which function would report a gift of street improvements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-capital-assets-and-infrastructure.donated-land-entry.card-plain": 1,
-        "bar-capital-assets-and-infrastructure.donated-land-entry.card-example": 1,
-        "bar-capital-assets-and-infrastructure.donated-land-entry.card-matters": 1
+        "bar-capital-assets-and-infrastructure.donated-land-entry.card-example": 2,
+        "bar-capital-assets-and-infrastructure.donated-land-entry.card-matters": 2,
+        "bar-capital-assets-and-infrastructure.donated-land-entry.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "af6728055b33",
       "answers": [
         {
-          "id": "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-plain.v2",
-          "preset": "card-plain",
-          "text": "The lease asset is what it costs the county to get the right to use the property. Start with the $200,000 promise of payments. Add the $15,000 paid on day one and the $5,000 of initial direct costs. Subtract the $10,000 incentive, which works like a rebate. That gives $210,000. A government uses this one method, apart from short-term leases.",
+          "id": "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The lease asset is the full cost of getting the right to use the property, whichever way the county pays for it. The liability is only the part it still owes, so the two amounts match only when there is nothing else to add or subtract.\n\n- **Lease liability, $200,000.** The present value of the payments expected during the lease term.\n- **Payments at or before commencement, $15,000.** Already paid, so they are not in the liability, but they bought the same right.\n- **Initial direct costs, $5,000.** Costs needed to place the asset into service. They are capitalized for the same reason that freight is part of the cost of a machine.\n- **Lease incentive received, $10,000.** Money back from the lessor. It works like a rebate and lowers the cost.\n\nAfter that, the asset is amortized over the shorter of the lease term or the useful life of the underlying asset.\n\n**Single model** means that the county does not test whether the lease is a finance or an operating lease. FASB makes that test, and the answer changes the pattern of expense. Under GASB 87, every lease that is not exempt gets the same treatment: amortization of the asset, plus interest on the liability. The main exemption is a short-term lease, with a maximum possible term of 12 months or less.\n\nGASB also calls it a \"lease asset\", not a \"right-of-use asset\". An answer choice with FASB's words or FASB's split is usually wrong for a government.",
           "followups": [
-            "Over what period is the lease asset amortized?",
-            "Which leases are exempt from this?",
-            "Why is the $15,000 not in the liability?"
+            "What would annual amortization be over a five-year term?",
+            "How are subscription-based IT arrangements measured?",
+            "Where does the capital asset note show lease assets?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-steps.v1",
+          "id": "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the lease liability,** the present value of the payments still to come: $200,000.\n2. **Add the payment made at commencement.** It is already paid, so it is not in the liability, but it is part of the cost of the right: $200,000 + $15,000 = $215,000.\n3. **Add the initial direct costs** of placing the asset into service: $215,000 + $5,000 = $220,000.\n4. **Subtract the incentive received,** which lowers the county's cost: $220,000 - $10,000 = **$210,000**.\n\nThe usual slip is to record the asset at $200,000 because the entry seems to need equal sides. The other $10,000 is the net cash paid out: $15,000 + $5,000 - $10,000.",
+          "text": "1. **Start with the lease liability:** $200,000. It is the present value of the payments still to be made, and usually the largest part of the cost.\n2. **Add the payment made at commencement.** It is part of the price of the right, but it was paid on day one, so the liability leaves it out: $200,000 + $15,000 = $215,000.\n3. **Add the initial direct costs.** The county had to spend them to place the asset into service: $215,000 + $5,000 = $220,000.\n4. **Subtract the incentive received,** because it lowers what the right cost: $220,000 - $10,000 = **$210,000**.\n5. **Check the entry.** Debit the lease asset for $210,000 and credit the lease liability for $200,000. The $10,000 difference is the net cash paid: $15,000 + $5,000 - $10,000 = $10,000. The entry balances.\n\nAn easy mistake is to set the asset equal to the liability, **$200,000**, since many examples have no other costs. Adding the incentive instead of subtracting it is the next: $220,000 + $10,000 = $230,000.",
           "followups": [
-            "What is the full entry at commencement?",
-            "What is annual amortization over five years?",
-            "How would a governmental fund record this lease?"
+            "How would a governmental fund record this lease at commencement?",
+            "What if the lease term were only 12 months?",
+            "What happens to the lease liability after the first payment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-matters.v1",
+          "id": "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-matters.v2",
           "preset": "card-matters",
-          "text": "The asset is charged to the county's services as amortization. Leave out the $15,000 and the $5,000, and the cost of the department using the space is understated for the whole lease. Miss the incentive, and it is overstated.\n\nRecording leases at all has a larger purpose. A county that rents its offices for 20 years owes that rent as surely as it would owe a mortgage. When rents were just paid year by year, two counties with the same obligations could look very different: one showed its debt, and the other mentioned it only in a note.",
+          "text": "GASB 87 puts leases on the statement of net position because a long lease is a way of borrowing. A county that must pay rent for 20 years owes that money as surely as it would owe a mortgage, and readers should see both the obligation and what it bought.\n\nMeasuring the asset correctly then decides what each service appears to cost. Suppose Grizzly County signs a 10-year lease with a liability of $900,000. It pays $80,000 at commencement and $40,000 of initial direct costs, and it receives a $20,000 incentive. The asset is $900,000 + $80,000 + $40,000 - $20,000 = $1,000,000, amortized at $100,000 a year.\n\nIf the accountant records only the $900,000 and expenses the other $100,000 at once:\n\n- Year 1 expenses are too high by $90,000 ($100,000 expensed less the $10,000 of extra amortization that belonged there).\n- Each of the next nine years is too low by $10,000.\n- Capital assets and net position are too low by $90,000 at the end of Year 1.\n\nThe department that uses the space looks costly in one year and cheap in the next nine. A council that sets fees from those figures sets them wrong every time.",
           "followups": [
-            "How does this lease affect net investment in capital assets?",
-            "How are software subscriptions measured?",
-            "What does the lease liability include?"
+            "Do lease assets count in net capital assets?",
+            "What happens if the asset's useful life is shorter?",
+            "Why did GASB drop the operating lease category?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-plain": 2,
-        "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-steps": 1,
-        "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-matters": 1
+        "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-steps": 3,
+        "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-matters": 2,
+        "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "813f483c7efc",
       "answers": [
         {
-          "id": "bar-capital-assets-and-infrastructure.lease-in-governmental-fund.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Signing a four-year lease is much like taking out a loan and buying four years' use of the equipment with it. The General Fund records it just that way: money borrowed on one side, money spent on the other.\n\nNo cash moved on the first day, and the two amounts cancel, so fund balance does not change. The entry is there so that readers can see both halves of what the government did.\n\nThe asset and the debt last beyond the current year, and the General Fund does not track such things. They go in the government-wide statements.",
-          "followups": [
-            "How does the fund record the yearly payments?",
-            "What is the government-wide entry at commencement?",
-            "What if the lease lasted only 10 months?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-capital-assets-and-infrastructure.lease-in-governmental-fund.card-example.v1",
-          "preset": "card-example",
-          "text": "Grizzly County's General Fund leases police radios for five years. The present value of the payments is $90,000.\n\nGeneral Fund at commencement:\n\n```journal\nDr. Expenditures (Capital Outlay)[xp] 90,000\nCr. Other Financing Sources (Lease)[ofs] 90,000\n```\n\nGovernment-wide:\n\n```journal\nDr. Lease Asset (Equipment)[a] 90,000\nCr. Lease Liability[l] 90,000\n```\n\nFund balance and net position are both unchanged that day. Afterward, the government-wide statements amortize the asset by $90,000 ÷ 5 = $18,000 a year, while the General Fund reports each payment as a debt service expenditure.",
-          "followups": [
-            "What if the county also paid $5,000 at commencement?",
-            "What if the lease were in an enterprise fund?",
-            "Which statements amortize the lease asset?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-capital-assets-and-infrastructure.lease-in-governmental-fund.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Without this entry, a department could take on $150,000 of equipment and the General Fund would show nothing but small yearly payments. The council would not see, in the year of the decision, that it had in effect borrowed.\n\nRecord only the expenditure, and fund balance drops by $150,000 for a deal in which no money left. Record only the financing source, and the fund looks $150,000 richer with nothing to spend. And if the asset is put on the General Fund's balance sheet, its fund balance includes radios or copiers that cannot pay a single bill.",
+          "id": "bar-capital-assets-and-infrastructure.lease-in-governmental-fund.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Economically, a four-year lease is a loan used to buy four years of equipment use. The General Fund records it in those terms, as two events on the same day:\n\n- **Borrowing.** The lessor's financing is an other financing source of $150,000. It is not revenue, because it has to be paid back.\n- **Spending.** The right to the equipment is a capital outlay expenditure of $150,000.\n\nThe two amounts are equal, so fund balance does not change, and no cash has moved. The entry exists to show the size of the commitment in the year the government made it.\n\nNeither the lease asset nor the lease liability goes on the General Fund's balance sheet. Governmental funds report current financial resources. The equipment cannot be spent, and most of the debt is not due for years. Both appear government-wide, where the asset is amortized over the shorter of the lease term or the equipment's useful life.\n\nLater payments in the General Fund are debt service expenditures, part principal and part interest, as on a bond.\n\nTwo limits matter. A short-term lease, with a maximum possible term of 12 months or less, skips all of this, and the payments are simply reported as they are made. And the rule belongs to **governmental** funds. An enterprise fund that signs the same lease records the asset and the liability itself, with no other financing source.\n\nA trap to watch for is an entry that debits a lease asset in the General Fund.",
           "followups": [
             "Do software subscriptions follow the same pattern?",
-            "How is this lease shown in the reconciliation?",
-            "Is the financing source ever revenue?"
+            "How does a bond-financed purchase compare with this entry?",
+            "What happens if the county pays extra at commencement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-capital-assets-and-infrastructure.lease-in-governmental-fund.card-example.v2",
+          "preset": "card-example",
+          "text": "Grizzly County's General Fund leases police radios for five years. The present value of the payments is $90,000, and there are no other costs.\n\n**General Fund at commencement:**\n\n```journal\nDr. Expenditures (Capital Outlay)[xp] 90,000\nCr. Other Financing Sources (Lease)[ofs] 90,000\n```\n\n**Government-wide at commencement:**\n\n```journal\nDr. Lease Asset (Equipment)[a] 90,000\nCr. Lease Liability[l] 90,000\n```\n\nNeither fund balance nor net position changes that day. From then on they part ways. The government-wide statements amortize the asset at $90,000 ÷ 5 = $18,000 a year and charge interest on the liability. The General Fund reports each payment as principal and interest expenditures, so its fund balance falls as cash goes out.\n\n**Change one fact.** The lease can run for no more than 10 months. It is now a short-term lease, so no asset, liability, or other financing source is recorded anywhere, and the payments are simply charged as they come.",
+          "followups": [
+            "What if the Water Fund had leased the radios?",
+            "Which function is charged with the amortization?",
+            "What if the radios wear out in three years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-capital-assets-and-infrastructure.lease-in-governmental-fund.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Without this entry, a department could commit the government to years of payments, and the General Fund would show only a small bill each year. Recording the full amount on both sides brings the decision into view in the year it is made, just as it would be if the county had issued debt to buy the equipment.\n\nEach way of getting it wrong misleads the council. Take a $400,000 lease of snowplows, signed by a General Fund with a fund balance of $1,000,000:\n\n- **Only the expenditure is recorded.** Fund balance falls to $600,000, though no cash has left. The council may cut services to rebuild a balance that was never spent.\n- **Only the financing source is recorded.** Fund balance rises to $1,400,000. The council may budget $400,000 that does not exist.\n- **The asset is recorded in place of the expenditure.** Fund balance again reads $1,400,000, part of it now in plows that cannot pay a salary.\n- **Both halves are recorded.** Fund balance stays at $1,000,000, which is right.\n\nThe second and third mistakes hurt residents most. Money is promised to programs, the cash is not there, and the cuts come in the middle of the year.",
+          "followups": [
+            "How are the yearly lease payments reported in the fund?",
+            "What conversion entry does this lease need government-wide?",
+            "Would the entry differ in a capital projects fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-capital-assets-and-infrastructure.lease-in-governmental-fund.card-plain": 1,
-        "bar-capital-assets-and-infrastructure.lease-in-governmental-fund.card-example": 1,
-        "bar-capital-assets-and-infrastructure.lease-in-governmental-fund.card-matters": 1
+        "bar-capital-assets-and-infrastructure.lease-in-governmental-fund.card-example": 2,
+        "bar-capital-assets-and-infrastructure.lease-in-governmental-fund.card-matters": 2,
+        "bar-capital-assets-and-infrastructure.lease-in-governmental-fund.card-detail": 2
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "f6dff018e10d",
       "answers": [
         {
-          "id": "bar-capital-assets-and-infrastructure.net-capital-assets.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Add up what everything cost, then take off the part that has been used up so far. What remains is the cost still waiting to serve the public.\n\nLand and the unfinished project belong in the pile even though nothing has been taken off them. Land does not wear out, and the project has not started working. All of the $2,150,000 of wear belongs to the other $7,200,000 of assets.\n\nThe answer is not what the assets would sell for. It is unused cost, based on prices from the years they were bought.",
+          "id": "bar-capital-assets-and-infrastructure.net-capital-assets.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Net capital assets is the cost that has not yet been charged to the public as depreciation or amortization. To find it, add the historical cost of every class, then subtract the total depreciation and amortization recorded so far.\n\n**What goes into cost.** Everything that is a capital asset, whether or not it is depreciated: land, buildings, improvements, equipment, infrastructure, construction in progress, lease assets, and other intangible assets. Here, land and the unfinished project add $400,000 + $300,000 = $700,000 to the $7,200,000 of other assets.\n\n**What comes off.** Accumulated depreciation, and accumulated amortization on lease and other intangible assets. The $2,150,000 belongs entirely to the $7,200,000 group, so none of it is a reduction in land or construction in progress.\n\n**What the figure is not.**\n\n- It is not market value. It rests on prices paid in past years and says little about what a sale would bring.\n- It is not **net investment in capital assets**, a part of net position. That starts from net capital assets and then subtracts the debt used to acquire them, so it is usually smaller.\n\nOn the exam, the errors may be omissions. Candidates leave out construction in progress because the project is unfinished, infrastructure because it is listed apart, or lease assets because the government does not own the property. All three count. Read the whole list and ask what each item is, not whether it has depreciation beside it.",
           "followups": [
-            "Are lease assets part of this total?",
-            "What happens to the total when the project is finished?",
-            "How does this figure feed into net position?"
+            "Does moving a finished project to buildings change the total?",
+            "How does an impairment loss affect this figure?",
+            "How does the note present capital assets by class?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.net-capital-assets.card-steps.v1",
+          "id": "bar-capital-assets-and-infrastructure.net-capital-assets.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the cost of every class,** including the ones that are not depreciated: $400,000 + $300,000 + $7,200,000 = $7,900,000.\n2. **Subtract accumulated depreciation:** $7,900,000 - $2,150,000 = **$5,750,000**.\n\nA useful check is to work by group. The depreciable assets are $7,200,000 - $2,150,000 = $5,050,000, and $5,050,000 + $400,000 + $300,000 = $5,750,000.\n\nThe usual slip is to leave out construction in progress because it is not a finished asset. That gives $5,450,000. The city has already spent the $300,000, and what it paid for is a capital asset from the start.",
+          "text": "1. **Add the cost of every class.** Capital assets are recorded at historical cost, and that includes the classes with no depreciation: $400,000 land + $300,000 construction in progress + $7,200,000 other = $7,900,000.\n2. **Subtract accumulated depreciation.** This is the cost already charged to past years: $7,900,000 - $2,150,000 = **$5,750,000**.\n3. **Check it by group.** Depreciation belongs only to the $7,200,000 of other assets, so their net amount is $7,200,000 - $2,150,000 = $5,050,000. Add the two classes that stay at full cost: $5,050,000 + $400,000 + $300,000 = $5,750,000. The two routes agree.\n\nAn easy mistake is leaving out construction in progress because the project is not finished. That gives $5,750,000 - $300,000 = **$5,450,000**. The government has already spent the $300,000, and what it bought is a capital asset from the start. Leaving out land as well, on the idea that only depreciable assets count, gives $5,050,000.",
           "followups": [
-            "What if some assets were leased?",
-            "What if part of the construction was paid with bonds?",
-            "Would a year of depreciation change both figures?"
+            "How would a $210,000 lease asset change this computation?",
+            "What would another year of depreciation do to the total?",
+            "Where does infrastructure under the modified approach fit in?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.net-capital-assets.card-matters.v1",
+          "id": "bar-capital-assets-and-infrastructure.net-capital-assets.card-matters.v2",
           "preset": "card-matters",
-          "text": "This figure begins the calculation of net investment in capital assets, so an error here carries straight into net position. Drop the $300,000 project, and the government's equity in its assets is $300,000 too low, while any bonds that paid for the project still count against it.\n\nThe comparison between cost and accumulated depreciation says something too. When depreciation has eaten up most of the cost, the buildings and vehicles are old. A council that sees it early can plan replacements, and one that does not will face them all at once, usually with borrowed money.",
+          "text": "Net capital assets is often the largest number on a government's statement of net position, and other figures are built on it. Net investment in capital assets starts from it, so an error here goes straight into net position.\n\nSuppose Koala County has $40,000,000 of net capital assets, including a $6,000,000 bridge still under construction, and $25,000,000 of debt that paid for them. Net investment in capital assets is $40,000,000 - $25,000,000 = $15,000,000. If a preparer leaves out the bridge because it is not open yet, the figure becomes $34,000,000 - $25,000,000 = $9,000,000. The bonds that paid for the bridge are still counted, but the bridge is not. Net position is understated by $6,000,000, and a lender could take the county for a weaker borrower and ask for a higher rate.\n\nThe gap between cost and net amount also carries news. If buildings cost $50,000,000 and only $8,000,000 is left after depreciation, 84% of their cost has been used up, and replacements are probably coming. A council that sees this can save in advance. One that never looks meets all the bills at once, and taxpayers cover the new debt.",
           "followups": [
-            "What does the capital asset note show?",
-            "Does high accumulated depreciation always mean trouble?",
-            "Does an impairment change net capital assets?"
+            "Do governmental funds report net capital assets?",
+            "Which classes are never reduced by depreciation?",
+            "What does the note say about assets held for sale?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-capital-assets-and-infrastructure.net-capital-assets.card-plain": 1,
-        "bar-capital-assets-and-infrastructure.net-capital-assets.card-steps": 1,
-        "bar-capital-assets-and-infrastructure.net-capital-assets.card-matters": 1
+        "bar-capital-assets-and-infrastructure.net-capital-assets.card-steps": 3,
+        "bar-capital-assets-and-infrastructure.net-capital-assets.card-matters": 2,
+        "bar-capital-assets-and-infrastructure.net-capital-assets.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "022cd5a7faaf",
       "answers": [
         {
-          "id": "bar-capital-assets-and-infrastructure.modified-approach-costs.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Suppose a county promises to keep its roads in good shape every year and really does. Then the roads are not wearing out, so charging depreciation makes little sense. The true yearly cost of the roads is what the county spends to keep them that way.\n\nThat is why the upkeep, even heavy resurfacing, is charged as an expense right away. It takes the place of depreciation.\n\nAdding a lane is another matter. The county now has more road than before, not the same road kept in shape, so that cost becomes part of the asset.",
+          "id": "bar-capital-assets-and-infrastructure.modified-approach-costs.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The modified approach swaps one measure of a road's yearly cost for another. Depreciation assumes that the road is being used up. If the government really keeps it in the same condition, it is not being used up, and the true cost of the year is what was spent to keep it that way. Each treatment follows from that idea.\n\n- **Preservation and maintenance** are expensed at once, however large. A major resurfacing that other governments might capitalize is an expense here, because it only holds the road at its level.\n- **Additions and improvements** are capitalized, because they leave the government with more than it had. The test is whether the work adds **capacity or efficiency**: a new lane, a wider bridge, a new stretch of road.\n- **Depreciation** is not recorded. Upkeep is already being expensed, so depreciation as well would charge the same wear twice.\n\nThe approach is an option for eligible infrastructure that is part of a network or subsystem, such as roads or a water system. Buildings and vehicles do not qualify. The government must also keep meeting the requirements, and if it stops, it depreciates the network from then on as a change in estimate.\n\nTo sort a cost on the exam, ignore its size and ask what changed. Can the road now carry more, or do it better? Capitalize. Is it the same road in good order? Expense. The trap is a large resurfacing project offered as a capital asset.",
           "followups": [
-            "What if the county skips the upkeep one year?",
-            "How is resurfacing treated when roads are depreciated?",
-            "Can the modified approach be used for buildings?"
+            "What requirements must the government keep meeting?",
+            "Where are estimated and actual preservation costs reported?",
+            "How do governmental funds report these costs?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.modified-approach-costs.card-example.v1",
+          "id": "bar-capital-assets-and-infrastructure.modified-approach-costs.card-example.v2",
           "preset": "card-example",
-          "text": "Koala County uses the modified approach for its road network. This year it spends:\n\n- $1,800,000 to resurface existing roads. This preserves them, so it is an **expense**.\n- $2,500,000 to widen a highway from two lanes to four. This adds capacity, so it is **capitalized**.\n\nIt records no depreciation on the network. The statement of activities is charged $1,800,000, and the network's carrying amount rises by $2,500,000.\n\nA neighboring county that depreciates its roads would also capitalize the widening. But it would charge depreciation every year, whether it resurfaced anything or not.",
+          "text": "Koala County uses the modified approach for its road network, carried at $60,000,000. This year it spends $1,800,000 to resurface existing roads and $2,500,000 to widen a highway from two lanes to four.\n\n1. **Resurfacing.** The roads carry the same traffic as before, so the $1,800,000 is an expense.\n2. **Widening.** The highway can now carry more traffic, so the $2,500,000 is capitalized.\n3. **Depreciation.** None is recorded.\n\nThe year's cost of roads is $1,800,000, and the network ends the year at $60,000,000 + $2,500,000 = $62,500,000.\n\n**Change one fact.** The county fails to document the condition of its roads, so it can no longer use the approach. From then on it depreciates the network. If the $62,500,000 has an estimated remaining life of 50 years and no salvage value, that is $62,500,000 ÷ 50 = $1,250,000 a year. Past years are not restated, because this is a change in accounting estimate.",
           "followups": [
-            "How do the governmental funds report both costs?",
-            "Does the $2,500,000 ever get depreciated?",
-            "What if a project does both at once?"
+            "What if one project both resurfaces and widens a road?",
+            "How often must the county assess road condition?",
+            "Would a county that depreciates its roads capitalize the widening?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.modified-approach-costs.card-matters.v1",
+          "id": "bar-capital-assets-and-infrastructure.modified-approach-costs.card-matters.v2",
           "preset": "card-matters",
-          "text": "Capitalize the resurfacing, and the county reports no road cost at all: no depreciation and no upkeep. The statement of activities would show roads as free, and the network's carrying amount would climb each year without a single new lane.\n\nResidents would lose the one figure that tells them what good roads cost. That figure drives real choices, such as the fuel tax rate or whether to delay resurfacing. Expense a widening instead, and the year of the project looks wildly expensive, while the added lanes never show up among the things the county owns.",
+          "text": "Under the modified approach, preservation cost is the only charge for using the roads. If it goes to the wrong place, nothing else in the statement of activities shows what the roads cost.\n\nSuppose Sloth County spends $4,000,000 on resurfacing and capitalizes it:\n\n- **Expenses** are $4,000,000 too low. With no depreciation either, the roads appear to have cost nothing.\n- **Infrastructure and net position** are $4,000,000 too high, and the error grows each year that the county repeats it.\n- **The network's carrying amount** climbs year after year, though not one lane has been added.\n\nThe harm shows when the council sets the fuel tax. It sees roads that cost nothing and finds no reason to raise money for them, so the next resurfacing is delayed and the roads decline. Drivers pay for it in damage and delay, and taxpayers pay later for rebuilding, which costs far more than upkeep.\n\nThe reverse mistake distorts one year instead of many. If the county expenses a $9,000,000 widening, that year looks $9,000,000 worse than it was, and the new lanes never appear among the county's assets.",
           "followups": [
-            "Where are estimated and actual upkeep costs compared?",
-            "Which governments benefit from the modified approach?",
-            "Is the modified approach required?"
+            "Which kinds of assets are eligible for this approach?",
+            "Is a government required to use the modified approach?",
+            "What happens to net position when upkeep is skipped?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-capital-assets-and-infrastructure.modified-approach-costs.card-plain": 1,
-        "bar-capital-assets-and-infrastructure.modified-approach-costs.card-example": 1,
-        "bar-capital-assets-and-infrastructure.modified-approach-costs.card-matters": 1
+        "bar-capital-assets-and-infrastructure.modified-approach-costs.card-example": 2,
+        "bar-capital-assets-and-infrastructure.modified-approach-costs.card-matters": 2,
+        "bar-capital-assets-and-infrastructure.modified-approach-costs.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "729bc581ca6b",
       "answers": [
         {
-          "id": "bar-capital-assets-and-infrastructure.modified-approach-requirements.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A government that wants to skip depreciation is making a claim: \"our roads are not wearing out\". These two requirements make it prove that.\n\nFirst, it needs a real system for looking after the roads: a current list of what it has, regular inspections with scores, and a yearly estimate of what upkeep will cost. Second, the scores have to show that it is keeping the promise, at or near the level that it set for itself in public.\n\nGood intentions do not count. If the proof stops, so does the exception, and the roads are depreciated from then on.",
+          "id": "bar-capital-assets-and-infrastructure.modified-approach-requirements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A government that skips depreciation is claiming that its roads are not being used up. The two requirements make it prove the claim, first with a system and then with results.\n\n**1. An asset management system.** It has to do three things:\n\n- Keep an up-to-date inventory of the eligible assets.\n- Assess their condition at least every three years, and summarize the results on a measurement scale.\n- Estimate each year what it will cost to maintain and preserve the assets at the chosen condition level.\n\n**2. Documented results.** The assessments must show that the assets are being kept approximately at or above the condition level the government has established and disclosed. The government chooses that level itself, but it has to state it openly, so it cannot quietly lower the bar after a bad inspection. \"Approximately\" allows a small shortfall, not a steady decline.\n\nBoth are needed all the time. A fine system with falling scores fails the second requirement, and good roads with no records fail the first. Either way, the government begins to depreciate the network prospectively, as a change in accounting estimate.\n\nThe approach is available only for eligible infrastructure that is part of a network or subsystem. The condition assessments, and a comparison of estimated with actual preservation costs, are presented as required supplementary information.\n\nExam choices may change a detail: assessments every year, a condition level set by GASB, or a restatement of past years when the approach ends. All three are wrong.",
           "followups": [
-            "How often must condition assessments be done?",
-            "Who chooses the condition level?",
-            "Is stopping the approach a change in estimate?"
+            "How are preservation costs treated under this approach?",
+            "Why is the condition level disclosed to the public?",
+            "Which costs are still capitalized?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.modified-approach-requirements.card-example.v1",
+          "id": "bar-capital-assets-and-infrastructure.modified-approach-requirements.card-example.v2",
           "preset": "card-example",
-          "text": "Polar County tells readers that it will keep its bridges at a condition score of at least 70 out of 100. It keeps an up-to-date inventory, estimates its preservation costs each year, and inspects the bridges every two years, within the three-year limit. The latest average is 74. It may use the modified approach.\n\nA few lean years follow, and the next inspection shows an average of 55. The county still has its system, so it meets the first requirement, but it can no longer document the second. It begins to depreciate the bridges **prospectively**. Earlier years are not restated.",
+          "text": "Polar County has disclosed that it will keep its bridges at a condition score of at least 70 out of 100. It keeps a current inventory, estimates preservation costs each year, and inspects the bridges every two years, which is within the three-year limit. The latest average score is 74.\n\n1. **System.** Inventory, assessments, and yearly estimates are all in place, so the first requirement is met.\n2. **Results.** The score of 74 is above the disclosed level of 70, so the second is met too.\n\nThe county may expense its preservation costs and record no depreciation.\n\n**Change one fact.** After several lean years, the next inspection shows an average of 55. The system still works, so the first requirement is met. But 55 is not approximately 70, so the second is not. The county starts to depreciate the bridges **prospectively**. If they are carried at $24,000,000 with an estimated 30 years left and no salvage value, that is $24,000,000 ÷ 30 = $800,000 a year. Earlier years stay as reported.",
           "followups": [
-            "What life would the county use for the depreciation?",
-            "What does the county report as supplementary information?",
-            "What if the score had slipped only to 69?"
+            "What if the average score had slipped only to 69?",
+            "What would the county report as supplementary information?",
+            "What if the county skipped inspections for four years?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.modified-approach-requirements.card-matters.v1",
+          "id": "bar-capital-assets-and-infrastructure.modified-approach-requirements.card-matters.v2",
           "preset": "card-matters",
-          "text": "Skipping depreciation is a generous exception. A county that used it without proof could let its bridges rust, record neither depreciation nor repairs, and report rising net position while drivers crossed weaker spans each year.\n\nThe published condition level gives residents something to hold officials to. If the county said 70 and the inspections say 55, the gap is visible before a bridge has to be closed. The comparison of estimated and actual upkeep spending tells the same story earlier still, in the first year that the council decides to spend less than its engineers asked for.",
+          "text": "These requirements stop a government from using the modified approach to hide decay. Depreciation is a blunt signal, but it is automatic. Give it up without proof of upkeep, and nothing in the statements would show that roads and bridges were failing.\n\nTake a Grizzly County that stopped depreciating a $90,000,000 bridge network without meeting either requirement. Depreciation had been $3,000,000 a year, and the county also cut preservation spending from $2,500,000 to $500,000. Its reported cost for bridges is now $500,000 a year. Over five years:\n\n- Expenses are understated by 5 × $3,000,000 = $15,000,000 of depreciation.\n- Capital assets and net position are overstated by the same $15,000,000.\n- No published condition score warns that the bridges are getting worse.\n\nDrivers cross weaker spans, and taxpayers meet a rebuilding bill that nobody told them was coming.\n\nWith the requirements in place, the warning comes early. Residents can compare the disclosed level with the latest scores, and the engineers' estimate with what the council spent. The second comparison turns bad first, in the year the money is cut, when a repair still costs less than a new bridge.",
           "followups": [
-            "Which assets are eligible for this approach?",
-            "Can a county use it for only some of its roads?",
-            "Where are the condition assessments presented?"
+            "What happens to past years when the approach ends?",
+            "Does meeting the requirements force a government to use it?",
+            "Who sets the condition level?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-capital-assets-and-infrastructure.modified-approach-requirements.card-plain": 1,
-        "bar-capital-assets-and-infrastructure.modified-approach-requirements.card-example": 1,
-        "bar-capital-assets-and-infrastructure.modified-approach-requirements.card-matters": 1
+        "bar-capital-assets-and-infrastructure.modified-approach-requirements.card-example": 2,
+        "bar-capital-assets-and-infrastructure.modified-approach-requirements.card-matters": 2,
+        "bar-capital-assets-and-infrastructure.modified-approach-requirements.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "07a2992ef8fb",
       "answers": [
         {
-          "id": "bar-capital-assets-and-infrastructure.impairment-trigger.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Depreciation covers normal wear. Impairment covers something unplanned, such as a flood or new technology, that leaves the asset much less able to do its job. \"Service utility\" means how much useful service it can give, such as how many students a school can hold. The drop must be both large and outside the normal life cycle.",
+          "id": "bar-capital-assets-and-infrastructure.impairment-trigger.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Service utility is how much useful service the asset can give: students a school can seat, gallons a plant can treat, traffic a bridge can carry. Governments use it as the test because most of their assets earn no cash. A business asks whether cash flows will cover the carrying amount. A public road would fail that test on its first day.\n\nThe decline must pass both parts of the test:\n\n- **Large.** A small loss of capacity is not enough.\n- **Unexpected,** meaning outside the asset's normal life cycle. A building that grows shabby near the end of its life is doing what depreciation assumed it would.\n\nGASB 42 lists signs that call for a closer look:\n\n- physical damage\n- a change in law or in environmental factors\n- technological obsolescence\n- a change in how, or for how long, the asset is used\n- construction stoppage\n\nAn indicator is a reason to evaluate the asset. It is not an impairment by itself.\n\n**Temporary declines** are left alone. The government has to be able to show that the decline is temporary, as with a school closed for a few years until enrollment recovers. Hoping that things will improve does not count.\n\nThe cause then decides how the loss is measured, such as restoration cost for physical damage or service units for a new law. The exam trap is the FASB test: any choice that compares undiscounted cash flows with the carrying amount belongs to a business, not a government.",
           "followups": [
-            "How is the loss measured for physical damage?",
-            "What if the decline is only temporary?",
-            "What are common signs of impairment?"
+            "How does the service units approach measure a loss?",
+            "What happens when construction stops for lack of funding?",
+            "How is an insurance recovery reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.impairment-trigger.card-example.v1",
+          "id": "bar-capital-assets-and-infrastructure.impairment-trigger.card-example.v2",
           "preset": "card-example",
-          "text": "Three schools in Bear County, a county that runs its own schools:\n\n1. **East School** loses half of its classrooms in a fire. The drop is large and unexpected, so it is **impaired**.\n2. **West School** is 38 years into a 40-year life, and its rooms are shabby. That is normal aging, already covered by depreciation. Not impaired.\n3. **North School** is closed for three years while enrollment is low, and the county has solid projections that the students will return. The decline is temporary, so nothing is written down.\n\nOnly East School goes on to the next step, measuring the loss.",
+          "text": "Bear County runs its own schools. Three of them have a problem this year.\n\n1. **East School** loses half of its classrooms in a fire. The drop is large and nobody planned for it, so the school is **impaired**.\n2. **West School** is in Year 38 of a 40-year life, and its rooms are worn. The decline is large, but it is normal aging that depreciation has already covered. **Not impaired.**\n3. **North School** is closed for three years because enrollment is low, and the county has solid projections that students will return. The decline is temporary, so there is **no write-down**.\n\nEast School moves on to measurement. A fire is physical damage, so the county uses the restoration cost approach.\n\n**Change one fact.** New projections show that North School's students will not come back, and the county decides to use the building for storage. The change in use is an indicator, the loss of service is large, and it is no longer temporary. North School is now impaired too, and its loss is measured by service units or deflated depreciated replacement cost.",
           "followups": [
-            "Which measurement approach fits East School?",
-            "What if North School's students never return?",
-            "How is insurance money for the fire reported?"
+            "What if the county stopped using North School for good?",
+            "What entry records East School's loss?",
+            "What if only one of East School's classrooms had burned?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.impairment-trigger.card-matters.v1",
+          "id": "bar-capital-assets-and-infrastructure.impairment-trigger.card-matters.v2",
           "preset": "card-matters",
-          "text": "A water plant that a new law has made half useless still sits on the books at full carrying amount until someone recognizes the change. Readers would think that the city had capacity it does not have, and might vote down the bonds needed to replace it.\n\nBorrowing the business test would hide nearly everything. Companies look for cash flows that no longer cover the asset, but a school or a road never had cash flows of its own. Asking about usefulness instead brings the loss to light in the year of the event, when residents can still ask who will pay to put it right.",
+          "text": "Depreciation follows a schedule, and it cannot react when something happens to the asset. Without an impairment rule, a flooded or outdated facility would stay on the books as if it still did its whole job.\n\nSuppose a new environmental law cuts the amount that Kodiak City's water plant may treat from 10,000,000 gallons a day to 6,000,000. The plant is carried at $20,000,000. It has lost 4,000,000 ÷ 10,000,000 = 40% of its service units, so the loss is 40% × $20,000,000 = $8,000,000. If the city says nothing:\n\n- Capital assets and net position are overstated by $8,000,000.\n- The year's expenses leave out the largest event of the year.\n- Residents believe the city has water capacity that it can no longer use.\n\nThe last point does the lasting harm. Voters who think the plant is sound may turn down the bonds for a new one, and the shortage arrives before the replacement does.\n\nBorrowing the business test would lead to the same silence. If water fees still covered the plant's carrying amount, a cash flow test would report no impairment at all.",
           "followups": [
+            "Which causes call for the service units approach?",
             "When is an impaired asset carried at fair value?",
-            "What is the entry for an impairment loss?",
-            "Do governmental funds record impairments?"
+            "Do governmental funds report an impairment loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-capital-assets-and-infrastructure.impairment-trigger.card-plain": 2,
-        "bar-capital-assets-and-infrastructure.impairment-trigger.card-example": 1,
-        "bar-capital-assets-and-infrastructure.impairment-trigger.card-matters": 1
+        "bar-capital-assets-and-infrastructure.impairment-trigger.card-example": 2,
+        "bar-capital-assets-and-infrastructure.impairment-trigger.card-matters": 2,
+        "bar-capital-assets-and-infrastructure.impairment-trigger.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "7b20ba8efd2b",
       "answers": [
         {
-          "id": "bar-capital-assets-and-infrastructure.restoration-cost-approach.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The storm did not cost the county $900,000 of what is on its books. The books hold old prices, and repairs are paid in new ones.\n\nSo ask what share of the building was lost. Putting it right would take 15% of what a whole new building costs today, so about 15% of the building is gone. Apply that share to the $5,000,000 on the books, and $750,000 of the recorded cost went with the storm.\n\nToday's prices are used only to find the percentage. The loss itself is stated in the same old dollars as the asset.",
+          "id": "bar-capital-assets-and-infrastructure.restoration-cost-approach.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The restoration cost approach finds what share of the building the storm destroyed and writes off that share of the carrying amount. It takes two steps because two price levels are involved. The building is on the books at prices from the year it was built, less depreciation. The repair will be paid for at today's prices. Taking one straight from the other mixes the two.\n\n- **The ratio, 15%.** Restoration cost and replacement cost are both in today's prices, so dividing one by the other cancels the price level and leaves a pure share of the building.\n- **The loss, $750,000.** Applying that share to the $5,000,000 carrying amount states the loss in the same terms as the asset.\n\nThis approach is for **physical damage**, such as storm, fire, or flood. Other causes have their own methods. A new law or new technology calls for the service units approach, and a halted construction project is carried at the lower of its carrying amount or fair value.\n\nFirst there must be an impairment at all: a decline in service utility that is both large and unexpected. Minor storm damage is repaired and expensed, with no impairment loss.\n\nAn insurance recovery recognized in the same year is netted against the loss. One realized later is reported as revenue of that later year.\n\nIf a question gives restoration cost, replacement cost, and carrying amount, all three are needed. An answer that uses only one or two of them is a trap.",
           "followups": [
-            "What entry records the loss?",
-            "How is the $900,000 repair recorded?",
-            "What if insurance covers part of the damage?"
+            "What journal entry records the $750,000 loss?",
+            "What makes a decline in service utility an impairment?",
+            "What is the deflated depreciated replacement cost approach used for?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.restoration-cost-approach.card-steps.v1",
+          "id": "bar-capital-assets-and-infrastructure.restoration-cost-approach.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the share of the building that was lost,** with both amounts in today's prices: $900,000 ÷ $6,000,000 = 15%.\n2. **Apply that share to the carrying amount,** which is in the older prices at which the building was recorded: 15% × $5,000,000 = **$750,000**.\n3. **The building is then carried at** $5,000,000 - $750,000 = $4,250,000.\n\nThere are two slips. One is reporting the $900,000 repair cost, which mixes today's prices with old ones. The other is dividing by the carrying amount, $900,000 ÷ $5,000,000 = 18%, which mixes them again and simply leads back to $900,000.",
+          "text": "1. **Find the share of the building that was lost.** Compare two amounts at today's prices, so that the price level cancels: $900,000 restoration ÷ $6,000,000 replacement = 15%.\n2. **Apply the share to the carrying amount.** This states the loss in the same historical-cost terms as the building: 15% × $5,000,000 = **$750,000**.\n3. **Find the new carrying amount,** which later depreciation is based on: $5,000,000 - $750,000 = $4,250,000.\n\nAn easy mistake is reporting the repair cost itself, **$900,000**. That is $150,000 too much, because it sets a cost in today's prices against a building recorded at older ones.\n\nAnother slip is dividing by the wrong base. $900,000 ÷ $5,000,000 = 18% puts a current cost over a historical one, and 18% × $5,000,000 leads right back to $900,000. The replacement cost must be the denominator, and the carrying amount comes in only at step 2.",
           "followups": [
-            "When would the service units approach be used instead?",
-            "What if the building's replacement cost were lower?",
-            "Is the loss charged to a function?"
+            "What if the county received insurance money in the same year?",
+            "What if a new law, not a storm, had caused the loss?",
+            "Which account does the impairment entry credit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.restoration-cost-approach.card-matters.v1",
+          "id": "bar-capital-assets-and-infrastructure.restoration-cost-approach.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppose the building were older, carried at $800,000, with the same $900,000 repair. Reporting the repair cost as the loss would write off more than the whole building, though most of it is still standing. The ratio prevents that. Here it gives 15% × $800,000 = $120,000.\n\nIt also keeps the later numbers sensible. The county will spend about $900,000 to restore the building and will add that cost to the asset. If it had written off the wrong amount first, the building's carrying amount, and the depreciation charged to its department for decades, would be wrong too.",
+          "text": "The method keeps the loss in proportion to the damage. Without it, the size of the loss would depend on how much prices had risen since the building was built.\n\nAn old building shows why. Suppose Panda County has a library carried at $800,000, because it is old and mostly depreciated. A storm causes the same kind of damage: $900,000 to restore, against $6,000,000 to replace. The ratio gives 15% × $800,000 = $120,000. If the county reported the repair cost instead, the loss would be $900,000, more than the whole carrying amount of a building that is 85% intact.\n\nFollow that mistake through the statements:\n\n- The year's loss is overstated by $900,000 - $120,000 = $780,000 (or by $680,000 if the write-off stops at the carrying amount).\n- The library disappears from capital assets, though people still borrow books there.\n- Later depreciation is too low, because the remaining cost was written off early, so the library looks free to run.\n\nResidents see a disaster in one year and a bargain in the rest. Neither is true, and the council plans repairs and fees from both.",
           "followups": [
-            "Which causes call for the restoration cost approach?",
-            "Does the governmental fund report this loss?",
-            "What if the county decides not to repair it?"
+            "How is the cost of restoring the building recorded later?",
+            "How does insurance change the reported loss?",
+            "When is no impairment recorded despite damage?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-capital-assets-and-infrastructure.restoration-cost-approach.card-plain": 1,
-        "bar-capital-assets-and-infrastructure.restoration-cost-approach.card-steps": 1,
-        "bar-capital-assets-and-infrastructure.restoration-cost-approach.card-matters": 1
+        "bar-capital-assets-and-infrastructure.restoration-cost-approach.card-steps": 3,
+        "bar-capital-assets-and-infrastructure.restoration-cost-approach.card-matters": 2,
+        "bar-capital-assets-and-infrastructure.restoration-cost-approach.card-detail": 1
       }
     }
   ]

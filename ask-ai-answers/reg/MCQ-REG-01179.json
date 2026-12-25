@@ -3,16 +3,16 @@
   "hash": "38104d668bd3",
   "answers": [
     {
-      "id": "MCQ-REG-01179.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01179.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $1,071. Rosa's wages have used up the Social Security wage base, but the 2.9% Medicare part of SE tax has no cap.\n\n**$0.** The $184,500 wage base limits only the 12.4% Social Security part. The 2.9% Medicare part still applies to all net earnings from self-employment.\n\n**$1,071.** This is the answer. Net earnings are $40,000 × 92.35% = $36,940. Her $190,000 of wages already exceed the base, so only Medicare applies: $36,940 × 2.9% = $1,071.\n\n**$1,160.** This skips the 92.35% factor: $40,000 × 2.9% = $1,160. SE tax is always figured on 92.35% of Schedule C net profit.\n\n**$5,652.** This applies the full 15.3% to $36,940, ignoring her wages. It would be right only for someone with no wages.",
+      "text": "The answer is $1,071. Wages use up the Social Security wage base first, and the 12.4% Social Security portion stops at the base, but the 2.9% Medicare portion of SE tax has no cap.\n\n**$0.** This assumes that once wages pass the $184,500 wage base, no SE tax is due. The wage base limits only the 12.4% Social Security portion. The 2.9% Medicare portion applies to every dollar of net earnings from self-employment, whatever the taxpayer's wages.\n\n**$1,071.** This is the answer. Net earnings from self-employment are $40,000 × 92.35% = $36,940. Rosa's $190,000 of wages already exceed the $184,500 wage base, so none of the $36,940 bears the 12.4%. The Medicare portion is $36,940 × 2.9% = $1,071.\n\n**$1,160.** This skips the 92.35% factor: $40,000 × 2.9% = $1,160. SE tax is always computed on 92.35% of Schedule C net profit, which stands in for the deduction an employer would get for its half of FICA.\n\n**$5,652.** This ignores Rosa's wages and applies the full 15.3% rate: $36,940 × 15.3% = $5,652. That would be right for someone with no wages, but her wages have used up the whole Social Security wage base.\n\n| Portion | Earnings taxed | Rate | Tax |\n|---|---:|---:|---:|\n| Social Security | $0 | 12.4% | $0 |\n| Medicare | $36,940 | 2.9% | $1,071 |\n\nThe $3,000 of interest is not self-employment income. Rosa also owes the separate 0.9% additional Medicare tax on Form 8959, because her wages and SE earnings together exceed $200,000, but that tax is not part of SE tax.",
       "followups": [
         "What is Rosa's deduction for half of her SE tax?",
         "How much additional Medicare tax does Rosa owe?",
         "What if Rosa's wages were $160,000 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01179.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01179.mcq-steps.v1",
+      "id": "MCQ-REG-01179.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find net earnings from self-employment.** $40,000 × 92.35% = $36,940.\n2. **Find the wage base left after wages.** $184,500 - $190,000 is below zero, so nothing is left for the Social Security portion.\n3. **Compute the Social Security portion.** $0 × 12.4% = $0.\n4. **Compute the Medicare portion.** It has no cap: $36,940 × 2.9% = $1,071.26, or $1,071.\n5. **Add the two.** $0 + $1,071 = $1,071.\n\nRosa's SE tax is $1,071. On the exam, always check wages against the wage base before applying 12.4%, and never drop the 2.9%.",
+      "text": "1. **Net earnings.** Only the design business counts. The $3,000 of interest is investment income. $40,000 × 92.35% = $36,940.\n2. **Two parts of the tax.** The 15.3% rate is 12.4% for Social Security plus 2.9% for Medicare. Work them separately, because only the first has a cap.\n3. **Social Security part.** Wages use up the $184,500 wage base first. Rosa's $190,000 of wages already exceed it, so no room is left and this part is $0.\n4. **Medicare part.** It has no cap, so it applies to every dollar of net earnings: $36,940 × 2.9% = $1,071.\n5. **Self-employment tax.** $0 + $1,071 = **$1,071**.\n\nThe most common slip is to ignore the wages and apply the full 15.3%, which gives $5,652. The opposite slip is to think that passing the wage base ends the tax altogether, which gives $0. Skipping the 92.35% factor gives $1,160.",
       "followups": [
         "How would the answer change with $150,000 of wages?",
         "Where does Rosa deduct half of her SE tax?",
         "Is the additional Medicare tax added to Schedule SE?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-01179.mcq-explain-choices": 2,
+    "MCQ-REG-01179.mcq-explain-choices": 3,
     "MCQ-REG-01179.mcq-concept": 1,
-    "MCQ-REG-01179.mcq-steps": 1
+    "MCQ-REG-01179.mcq-steps": 2
   }
 }

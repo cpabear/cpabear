@@ -3,33 +3,33 @@
   "hash": "73df89c9e8d9",
   "answers": [
     {
-      "id": "MCQ-ISC-00027.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00027.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the error will flow at once into receivables, revenue, and margin reports. The ERP modules share one database and post entries as transactions are entered.\n\n**A general ledger clerk will catch it while rekeying the day's sales.** That was the old setup. The ERP system removed the rekeying, so no one looks at the price again.\n\n**It will stay in the sales module until a month-end posting run.** Nothing waits for month-end, because entries post as transactions are entered.\n\n**It will flow at once into receivables, revenue, and margin reports.** This is the answer. One entry updates every module it touches, so the low price becomes the invoice, receivable, revenue, and margin figures.\n\n**It will affect only the sales module's own copy of the price list.** ERP modules do not keep separate copies. They all use the same records.",
+      "text": "The answer is that the error will flow at once into receivables, revenue, and margin reports. Bear's ERP modules share one database and post entries as transactions are entered, so the underpriced sales order becomes the invoice, the receivable, and the revenue entry without anyone touching it again.\n\n**A general ledger clerk will catch it while rekeying the day's sales.** This describes Bear's old setup. The nightly rekeying was a second pass through the data, and the ERP system removed it. No one reenters the sale, so no one sees the price a second time.\n\n**It will stay in the sales module until a month-end posting run.** This treats the ERP system as if it posted in batches. The stem says the modules post entries as transactions are entered, so the sale reaches the ledger right away, not at month-end.\n\n**It will flow at once into receivables, revenue, and margin reports.** This is the answer. Integration means one entry updates every module it touches. The order at 40% below list produces an invoice at that price, a receivable for the lower amount, revenue at the lower price, and margin reports that include it, all from the clerk's one entry.\n\n**It will affect only the sales module's own copy of the price list.** ERP modules do not keep their own copies of the data; that was the world of separate programs. In an ERP system, every module reads from and writes to the same records.\n\nIntegration is both the strength and the risk here. It removes rekeying errors and keeps the ledger current, but a weak input control in one module, a price override with no approval, sends its error to every module downstream. That is why the fix belongs at the point of entry: approval of price overrides.",
       "followups": [
         "What control should stop an unapproved price override?",
         "Does an ERP system ever post to the ledger in batches?",
         "Why is a master data error even more far-reaching?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00027.mcq-concept.v2",
+      "id": "MCQ-ISC-00027.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An ERP system runs core processes from one shared database, so one entry updates every module it touches. When Polar Inc. enters a sales order in the chapter's example, the system records the receivable, reduces inventory, and posts the journal entries.\n\nThe benefit is no rekeying. The cost is that nobody looks at the data a second time, so a weak control in one module spreads its error to every module downstream. That makes the point of entry, such as approving price overrides, the place to control. See [Enterprise Resource Planning (ERP) Systems](/isc/information-systems/enterprise-and-accounting-information-systems#enterprise-resource-planning-erp-systems).",
+      "text": "This question tests integration, the defining feature of an ERP system, and the risk that comes with it.\n\nIn plain English: an ERP system runs a company's core processes from one shared database. Instead of separate programs for sales, inventory, and the general ledger, each with its own copy of the data, every module reads from and writes to the same records. So one entry does the work of many. In the chapter's example, when Polar Inc. enters a sales order, its ERP system creates the receivable, reduces inventory, records cost of goods sold, and posts the related journal entries, all from that entry.\n\nThe benefit is that nobody rekeys anything, so transcription errors disappear and the ledger is current. The cost is that nobody looks at the data a second time. A weakness in one module does not stay there: the error travels to every module the transaction feeds. The chapter's rule is to follow a control weakness downstream to every module it feeds.\n\n| | Bear's old programs | Bear's ERP system |\n|---|---|---|\n| Copies of the data | One per program | One shared database |\n| When sales reach the ledger | Nightly, after rekeying | As each order is entered |\n| A wrong price on an order | Passed through a second person's hands | Flows straight into the invoice, receivable, revenue, and margins |\n\nAt Bear, the clerk's override sets a price 40% below list, and the ERP system posts the sale as it is entered. Nothing holds it in the sales module and nothing rekeys it, so the error reaches receivables, revenue, and margin reports at once. That is why the answer is that it flows at once into those records, and why the control that matters is at the point of entry. See [Enterprise Resource Planning (ERP) Systems](/isc/information-systems/enterprise-and-accounting-information-systems#enterprise-resource-planning-erp-systems).",
       "followups": [
         "What are the main modules of an ERP system?",
         "What does one sales order post to the general ledger?",
         "Why are input controls so important in an ERP system?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00027.mcq-explain-choices": 2,
-    "MCQ-ISC-00027.mcq-concept": 2,
+    "MCQ-ISC-00027.mcq-explain-choices": 3,
+    "MCQ-ISC-00027.mcq-concept": 3,
     "MCQ-ISC-00027.mcq-remember": 1
   }
 }

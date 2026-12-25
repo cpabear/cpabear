@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00804.mcq-concept.v2",
+      "id": "MCQ-FAR-00804.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Cash paid differs from expense incurred because some costs are still owed (accrued liabilities) and some are paid ahead (prepaids).\n\n| Change during the year | What it means | Adjustment to cash paid |\n|---|---|---|\n| Accrued liabilities increase | Incurred but not yet paid | Add |\n| Accrued liabilities decrease | Paid this year for last year's expense | Subtract |\n| Prepaids increase | Paid this year for a later year's expense | Subtract |\n| Prepaids decrease | An earlier payment used up this year | Add |\n\nHere both changes lower the expense below cash paid. Receivables affect revenue, not expense. See [Converting Cash Basis to Accrual Basis](/far/specialized-reporting/modified-cash-basis#converting-cash-basis-to-accrual-basis).",
+      "text": "This question tests converting cash payments to accrual expense, the mirror image of the revenue conversion. Cash paid in a year and expense incurred that year differ for two reasons: some costs are still owed (accrued liabilities), and some were paid ahead (prepaids).\n\nThe rule: accrual expense = cash paid + ending accrued liabilities - beginning accrued liabilities + beginning prepaids - ending prepaids.\n\n| Change during the year | What it means | Adjustment to cash paid |\n|---|---|---|\n| Accrued liabilities increase | Incurred but not yet paid | Add |\n| Accrued liabilities decrease | Paid this year for last year's expense | Subtract |\n| Prepaids increase | Paid this year for a later year's expense | Subtract |\n| Prepaids decrease | An earlier payment used up this year | Add |\n\nPanda's accrued operating expenses fell $8,000, from $26,000 to $18,000: $8,000 of the cash it paid settled Year 1 expenses, so subtract it. Its prepaid operating expenses rose $6,000, from $9,000 to $15,000: $6,000 of the cash paid covers Year 3, so subtract that too.\n\n$420,000 - $8,000 - $6,000 = $406,000. Both adjustments pull the expense below the cash paid. See [Converting Cash Basis to Accrual Basis](/far/specialized-reporting/modified-cash-basis#converting-cash-basis-to-accrual-basis).",
       "followups": [
         "How do I convert cost of goods sold from cash payments?",
         "What if a question gives only cash basis net income?",
         "Would accrued interest be handled the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00804.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00804.mcq-explain-choices": 1,
-    "MCQ-FAR-00804.mcq-concept": 2,
+    "MCQ-FAR-00804.mcq-concept": 3,
     "MCQ-FAR-00804.mcq-steps": 1
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00165.mcq-concept.v2",
+      "id": "MCQ-TCP-00165.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A gift is valued as **what was actually transferred**, not as the donor's share of the whole business.\n\nA small block cannot control salaries, distributions, or a sale, and it is hard to sell. So an appraiser applies a **discount for lack of control** and a **discount for lack of marketability**. Each gift is valued separately, even if the family together keeps control.\n\nA qualified appraisal must support the discount, and the IRS often challenges large ones.\n\nSee [Gifts of Minority Interests in a Family Business](/tcp/gift-taxation/#gifts-of-minority-interests-in-a-family-business).",
+      "text": "This question tests how a gift of a minority interest in a family business is valued.\n\nA gift is valued at what a willing buyer would pay a willing seller for the interest actually given, not at the donor's share of the whole business. A minority holder cannot set salaries or distributions or force a sale, and there is no ready market for the interest, so an appraiser applies a **discount for lack of control** and a **discount for lack of marketability**. Each gift is valued on its own: a minority block given to each child is valued as a minority block, even though the family as a whole keeps control (Rev. Rul. 93-12).\n\n| Step | Amount |\n|---|---:|\n| Pro rata value of 150 shares (15% × $6,000,000) | $900,000 |\n| Less 20% combined discount | (180,000) |\n| Value of each gift | $720,000 |\n| Less annual exclusion | (19,000) |\n| Taxable gift per child | $701,000 |\n| Three children | $2,103,000 |\n\nThat is why such gifts are an efficient way to shrink an estate: more of the business passes for each dollar of exclusion used, and the shares' future growth leaves the estate with them. The discount must be supported by a qualified appraisal, and the IRS often challenges large ones. See [Gifts of Minority Interests in a Family Business](/tcp/gift-taxation/#gifts-of-minority-interests-in-a-family-business).",
       "followups": [
         "What is the difference between the two discounts?",
         "Does the same discount apply to an LLC interest?",
         "How do these gifts shrink Jordan's future estate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00165.mcq-steps.v1",
+      "id": "MCQ-TCP-00165.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find each block's pro rata share.** 150 ÷ 1,000 = 15%, and 15% × $6,000,000 = $900,000.\n2. **Apply the discount.** $900,000 × (1 - 20%) = $720,000 per block.\n3. **Subtract each child's exclusion.** $720,000 - $19,000 = $701,000.\n4. **Multiply by three children.** $701,000 × 3 = $2,103,000.\n\nAnswer: $2,103,000.\n\nApply the discount before the exclusion: the discount sets the value of the gift, and the exclusion comes off that value. Each child is a separate donee, so take the exclusion three times.",
+      "text": "1. **Pro rata share.** Each child receives 150 of 1,000 shares, or 15%: $6,000,000 × 15% = $900,000.\n2. **Value of each gift.** A gift is worth what a buyer would pay for the interest given. A 15% block cannot control the company and has no ready market, so the 20% discount applies: $900,000 × 80% = $720,000. It applies even though the family as a whole owns every share.\n3. **Exclusion.** Each child is a separate donee, and shares given outright are a present interest: $720,000 - $19,000 = $701,000 for each child.\n4. **Total.** $701,000 × 3 = **$2,103,000**.\n5. **What stays out.** Jordan's remaining 550 shares. Keeping control does not add value to the blocks he gave away.\n\nThe most common slip is to value each block at its $900,000 pro rata share, which gives $2,643,000. Allowing only one exclusion for all three gifts gives $2,141,000, and allowing none gives $2,160,000.",
       "followups": [
-        "How much would the taxable gifts be without the discount?",
         "What if Jordan were married and split the gifts?",
-        "Does Jordan keep control after these gifts?"
+        "What support does the discount need?",
+        "Will the shares' future growth be in Jordan's estate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00165.mcq-explain-choices": 1,
-    "MCQ-TCP-00165.mcq-concept": 2,
-    "MCQ-TCP-00165.mcq-steps": 1
+    "MCQ-TCP-00165.mcq-concept": 3,
+    "MCQ-TCP-00165.mcq-steps": 2
   }
 }

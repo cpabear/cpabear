@@ -3,45 +3,45 @@
   "hash": "2ba4a78652a4",
   "answers": [
     {
-      "id": "TBS-REG-00069.tbs-concept.v2",
+      "id": "TBS-REG-00069.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "An S corporation figures ordinary business income, then reports items with their own tax treatment separately, so each shareholder can apply that treatment on their own return.\n\n- **Separately stated.** Capital and Section 1231 gains, portfolio income, contributions, and Section 179 expense stay out of ordinary business income.\n- **Allocation.** Each item is split per share, per day, unless an election to close the books is made.\n- **Fringe benefits.** Health premiums for a more-than-2% shareholder-employee are wages the corporation deducts.\n- **Accumulated adjustments account (AAA).** It rises with taxable income and falls with deductions, nondeductible expenses, and distributions. Tax-exempt interest goes to the other adjustments account instead.\n\nHere, Clementine's April sale splits the year's shares. See [Ordinary business income and separately stated items](/reg/taxation-of-entities/s-corporation#ordinary-business-income-and-separately-stated-items).",
+      "text": "An S corporation's income is taxed on its shareholders' returns, so its own return has to do two jobs. It sorts the year's items by how they are taxed, and it divides each one among the people who owned stock.\n\n- **Ordinary business income.** This nets everything that every shareholder treats alike, such as sales, wages, rent, and regular depreciation.\n- **Separately stated items.** An item is reported by itself when the shareholder must net it, limit it, or tax it at a special rate. Portfolio income, capital gains, charitable contributions, and the Section 179 deduction are examples.\n- **Nondeductible expenses.** Some costs reduce no one's taxable income, or do so only in part. The disallowed part is still reported, because it lowers stock basis.\n- **Benefits for owners.** Health premiums paid for an employee who owns more than 2% of the stock are treated as wages to that person.\n- **Per share, per day.** Each item is spread evenly over the days of the year, then over the shares outstanding each day. It does not matter when in the year the income was really earned. The seller counts the day of the sale. Only an election, with the consent of the shareholders affected, lets the corporation close its books on that date instead.\n- **Accumulated adjustments account (AAA).** It follows taxable income, separately stated items included, less deductions, nondeductible expenses, and distributions. Tax-exempt income goes to a different account.\n\nFor Ashgill, classify each line first, since the total and both shareholders' parts rest on it. Then count the days on each side of the April sale. See [Ordinary business income and separately stated items](/reg/taxation-of-entities/s-corporation#ordinary-business-income-and-separately-stated-items).",
       "followups": [
-        "Why are some items separately stated?",
-        "How does the per-share, per-day method work?",
-        "Why does the AAA matter when distributions are made?"
+        "When must an S corporation close its books?",
+        "How does each item affect a shareholder's stock basis?",
+        "Can a distribution make AAA negative?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00069.tbs-steps.v2",
+      "id": "TBS-REG-00069.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Health premiums (first table, B2).** The premiums are wages for Clementine, a more-than-2% shareholder, so they are deducted in ordinary business income (loss).\n2. **Kiln gain (B3).** Each shareholder must net Section 1231 gain with their own items, so it is separately stated on Schedule K.\n3. **Meals (B4).** Only half of the meals is deductible, so the other half is reported as a nondeductible expense.\n4. **Ordinary income (second table, B2).** Subtract cost of goods sold, wages, premiums, rent, depreciation, and half the meals: $1,480,000 - $610,000 - $385,000 - $12,000 - $60,000 - $45,000 - $3,000 = $365,000.\n5. **Kaia's income (B3).** There are 1,000 × 365 = 365,000 share-days, so each carries $1 of ordinary income. Kaia held 200 shares from May 1 to December 31, which is 245 days: 200 × 245 = 49,000 share-days, or $49,000.\n6. **Clementine's income (B4).** Clementine held 600 shares for the 120 days through April 30, counting the day of the sale, and 400 for the other 245 days. That is 72,000 + 98,000 = 170,000 share-days, or $170,000.\n7. **Kaia's capital gain (B5).** The long-term capital gain is split by the same share-days, so multiply the total by Kaia's part of them: $7,300 × 49,000 ÷ 365,000 = $980.\n8. **Accumulated adjustments account (B6).** Start at $120,000 and add ordinary income of $365,000, interest of $3,650, dividends of $2,190, and gains of $7,300 and $10,950. Subtract Section 179 of $29,200, contributions of $8,030, $3,000 of meals, and the $2,000 fine, giving $466,860. Less the $90,000 distributed, the balance is $376,860.",
+      "text": "1. **Health premiums (first table, B2).** Clementine owns far more than 2%, so the premiums count as wages, and the corporation deducts them like any other pay. Choose **Ordinary business income (loss)**.\n2. **Kiln gain (B3).** Shareholders must net this gain with their own Section 1231 gains and losses. Choose **Separately stated on Schedule K**.\n3. **Meals (B4).** Half of business meals is deductible. The other half is a **Nondeductible expense**.\n4. **Ordinary business income (second table, B2).** From the Income and Expense Summary, take sales less cost of goods sold, wages, premiums, rent, depreciation, and half of the meals: $1,480,000 - $610,000 - $385,000 - $12,000 - $60,000 - $45,000 - $3,000 = **$365,000**. The premiums are on their own line, so they come off in addition to the $385,000. The Section 179 expense, contributions, fine, interest, dividends, and gains stay out.\n5. **Kaia's share (B3).** Total share-days are 1,000 × 365 = 365,000, so each carries $365,000 ÷ 365,000 = $1. Clementine counts the day of the sale, so Kaia's 200 shares run from May 1 through December 31, which is 245 days: 200 × 245 = 49,000 share-days, or **$49,000**. Taking 20% of the income, $73,000, would give Kaia income from before the purchase.\n6. **Clementine's share (B4).** January 1 through April 30 is 120 days at 600 shares, and the other 245 days are at 400 shares: 600 × 120 + 400 × 245 = 72,000 + 98,000 = 170,000 share-days, or **$170,000**.\n7. **Kaia's capital gain (B5).** Separately stated items are divided the same way, whatever day the stock was sold: $7,300 × 49,000 ÷ 365,000 = **$980**.\n8. **AAA at year end (B6).** Work from $120,000:\n   - Add taxable income: $120,000 + $365,000 + $3,650 + $2,190 + $7,300 + $10,950 = $509,090\n   - Subtract Section 179, contributions, the disallowed meals, and the fine: $509,090 - $29,200 - $8,030 - $3,000 - $2,000 = $466,860\n   - Subtract the distributions: $466,860 - $90,000 = **$376,860**\n\n   The $1,825 of municipal bond interest goes to the other adjustments account.",
       "followups": [
-        "Why is municipal interest left out of the accumulated adjustments account?",
-        "Can shareholders close the books on a sale date?",
-        "Where does Clementine deduct the health insurance?"
+        "How much ordinary business income goes to Jonas?",
+        "What if the shareholders had elected to close the books?",
+        "Can Clementine deduct the health premiums personally?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00069.tbs-exhibits.v1",
+      "id": "TBS-REG-00069.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Shareholder Records.** These drive the allocations to Kaia and Clementine. Note who held how many shares and for which dates, how the day of the sale is treated, that the books were not closed, and that Clementine works as an employee.\n\n**Income and Expense Summary.** Use this for both tables. Sort each item into ordinary income, separately stated items, or nondeductible expenses. Note whether the premiums are within the wages line or listed separately, and look closely at the meals.\n\n**Equity Accounts.** This is for the accumulated adjustments account row. Use the opening balance and the distributions, and note that there are no accumulated earnings and profits. The note on the other adjustments account tells you where tax-exempt income goes.",
+      "text": "**Shareholder Records.** This sets each shareholder's part of every item.\n\n- **Shares and dates.** List who held how many shares before and after the sale. Turn each holding into share-days, using the number of days it lasted.\n- **The day of the sale.** The exhibit says who counts it. That moves one day from one side to the other.\n- **No election to close the books.** This tells you which of the two methods to use.\n- **Clementine's job and holding.** Compare the percentage owned with the 2% line for fringe benefits.\n- **The $210,000 price and Jonas's shares.** The price changes no answer. Jonas's shares count in the total outstanding, but no row asks for Jonas's part.\n\n**Income and Expense Summary.** This feeds both tables. Sort every line into one of four groups before you add anything: ordinary business income, separately stated, nondeductible, or tax-exempt.\n\n- **Salaries and health premiums.** Read both descriptions, and check whether the premiums are inside the salary line or in addition to it.\n- **Depreciation and Section 179.** Both recover the cost of property, but decide whether both are treated alike.\n- **Business meals.** Split the amount before you use it. Each part goes to a different place.\n- **The gains, interest, and dividends.** Decide where each goes on Form 1120-S, and then separately whether it affects AAA.\n\n**Equity Accounts.** This is for the last row.\n\n- **Opening balance and distributions.** These are the start and the end of the computation.\n- **No accumulated E&P.** The distribution comes from no other layer that you need to track.\n- **Other adjustments account.** This note tells you where one of the summary's items belongs.",
       "followups": [
-        "What reduces the AAA?",
-        "How do nondeductible expenses affect shareholder basis?",
-        "When does accumulated E&P change distribution treatment?"
+        "Why is Section 179 separately stated but MACRS depreciation is not?",
+        "What is the difference between AAA and stock basis?",
+        "Who counts as a more-than-2% shareholder?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00069.tbs-concept": 2,
-    "TBS-REG-00069.tbs-steps": 2,
-    "TBS-REG-00069.tbs-exhibits": 1
+    "TBS-REG-00069.tbs-concept": 3,
+    "TBS-REG-00069.tbs-steps": 3,
+    "TBS-REG-00069.tbs-exhibits": 2
   }
 }

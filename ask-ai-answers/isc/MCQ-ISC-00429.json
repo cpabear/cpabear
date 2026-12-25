@@ -3,33 +3,33 @@
   "hash": "3d7b660a3bae",
   "answers": [
     {
-      "id": "MCQ-ISC-00429.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00429.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is external, because the attacker never had authorized access. The label follows the person behind the activity, not the account used.\n\n**Internal, because the changes ran under an employee's user ID.** The log shows the manager's ID only because the attacker signed in with her password. The attacker never had any authorized relationship with Kodiak.\n\n**Internal, because the payroll manager reused her password.** Her carelessness could make her an unintentional internal threat, but the question asks about the person who changed the accounts.\n\n**External, because the attacker never had authorized access.** This is the answer. An outsider using a stolen password is still an external threat agent.\n\n**External and nation-state sponsored, because it was planned.** Planning is not state sponsorship. Buying leaked passwords is well within the reach of ordinary criminals.",
+      "text": "The answer is external, because the attacker never had authorized access. The internal or external label follows the person behind the activity, not the account the activity runs under.\n\n**Internal, because the changes ran under an employee's user ID.** This reads the activity log instead of the facts. The log shows the payroll manager's ID because the attacker signed in with her password, but the attacker bought that password from a breach list and never had any authorized relationship with Kodiak.\n\n**Internal, because the payroll manager reused her password.** The reuse is what made the attack possible, and an employee whose carelessness lets a password go can be an unintentional internal threat. But the question asks about the person who changed the accounts. That is the attacker, not the payroll manager, and she changed nothing.\n\n**External, because the attacker never had authorized access.** This is the answer. An outsider who gets in with a stolen password is an external threat agent, even though every change in the log carries an employee's user ID.\n\n**External and nation-state sponsored, because it was planned.** The first half is right, but planning is not state sponsorship. Buying leaked passwords and trying them is well within the reach of ordinary criminals, and nothing in the facts suggests a government is behind it.\n\nThe number of employees affected, 12, does not affect the classification. The fact that the payroll system asks only for a password points to the control: multi-factor authentication would have kept the leaked password from opening the system on its own.",
       "followups": [
         "Which controls answer stolen credentials rather than insiders?",
         "Is the payroll manager an unintentional internal threat here?",
         "What is a recruited insider, and how is it classified?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00429.mcq-concept.v2",
+      "id": "MCQ-ISC-00429.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A threat agent is classified by who the person is, not by which account is used. Internal threats are people who have, or had, authorized access.\n\nAn attacker who signs in with a stolen password can look like an insider in the logs, but never had authorized access. So the attacker is external.\n\nThe label points to controls. Stolen credentials call for multi-factor authentication and alerts on unfamiliar sign-ins. Legitimate insiders call for background checks, least privilege, and segregation of duties.\n\nSee [Stolen Credentials and Recruited Insiders](/isc/security/threats-and-attacks#stolen-credentials-and-recruited-insiders).",
+      "text": "This question tests a point that trips up many candidates: a threat agent is classified by who the person is, not by which account the activity runs under.\n\nMany attacks look like insider activity because the attacker signs in with a real employee's username and password, stolen by phishing or bought after a breach somewhere else. The logs then show the employee's ID on every action. But internal threats are people who have, or had, authorized access. An attacker using a stolen password never had an authorized relationship with the organization, so the attacker is an external threat agent. The employee whose password was taken did not attack anyone, though an employee whose carelessness let the password go, by reusing it or typing it into a phishing page, is also an unintentional internal threat.\n\nAt Kodiak, the attacker bought the payroll manager's password from a list leaked by an online retailer. Because she reused it, it opened Kodiak's payroll system, which asks for nothing more. The log shows her ID on all 12 changes, but the person behind them is an outsider, so the classification is external. Nothing suggests government backing.\n\nThe label matters because it points to the controls. Stolen credentials are answered by multi-factor authentication and alerts on sign-ins from unfamiliar devices or places. People who hold access legitimately are answered by background checks, least privilege, and segregation of duties. See [Stolen Credentials and Recruited Insiders](/isc/security/threats-and-attacks#stolen-credentials-and-recruited-insiders).",
       "followups": [
         "How would multi-factor authentication have stopped this attack?",
         "What if a criminal group paid the payroll manager instead?",
         "Why does password reuse make breaches elsewhere dangerous?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00429.mcq-explain-choices": 2,
-    "MCQ-ISC-00429.mcq-concept": 2,
+    "MCQ-ISC-00429.mcq-explain-choices": 3,
+    "MCQ-ISC-00429.mcq-concept": 3,
     "MCQ-ISC-00429.mcq-remember": 1
   }
 }

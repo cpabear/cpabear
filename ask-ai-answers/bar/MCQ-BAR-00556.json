@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00556.mcq-concept.v2",
+      "id": "MCQ-BAR-00556.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Classification depends on who controls whether cash goes out.\n\n- If the employee can demand cash, the award is a liability.\n- If the employer chooses, it is normally equity.\n- But an employer that usually pays cash, or pays it whenever asked, has a **substantive liability**.\n\nA liability award is remeasured at each reporting date until settled, at fair value for a public company. An equity award would stay at the $5 grant-date value. So Kodiak uses $8. See [Settlement Choices and Share Withholding](/bar/technical-accounting-assets-and-revenue/stock-compensation#settlement-choices-and-share-withholding).",
+      "text": "This question tests how an award's settlement terms, and the employer's actual practice, decide whether it is equity or a liability.\n\nThe idea: classification follows who controls whether cash goes out. If the employee can demand cash, the employer cannot avoid paying it, so the award is a liability. If the employer chooses, the award is normally equity, because the employer can always issue shares. But a choice the employer never uses does not count: an employer that nominally may settle in shares but usually settles in cash, or pays cash whenever an employee asks, has a **substantive liability**.\n\n| Settlement terms | Classification |\n|---|---|\n| Employee may demand cash | Liability |\n| Employer chooses and settles in shares | Equity |\n| Employer chooses but its practice is to pay cash | Liability (substantive) |\n\nClassification then drives measurement. An equity award would be fixed at the $5 grant-date fair value. A liability award is remeasured at each reporting date until settlement, at fair value for a public company like Kodiak.\n\nAt December 31, Year 1, Kodiak's liability is the $8 fair value × 6,000 SARs × 1/3 of the service period = $16,000, which is also the Year 1 cost. See [Settlement Choices and Share Withholding](/bar/technical-accounting-assets-and-revenue/stock-compensation#settlement-choices-and-share-withholding).",
       "followups": [
         "What if Kodiak were a nonpublic entity?",
         "Does share withholding for taxes make an award a liability?",
         "What happens to the liability after the SARs vest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00556.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00556.mcq-explain-choices": 1,
-    "MCQ-BAR-00556.mcq-concept": 2,
+    "MCQ-BAR-00556.mcq-concept": 3,
     "MCQ-BAR-00556.mcq-steps": 1
   }
 }

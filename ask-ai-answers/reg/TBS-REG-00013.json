@@ -3,45 +3,45 @@
   "hash": "968465fdff53",
   "answers": [
     {
-      "id": "TBS-REG-00013.tbs-concept.v2",
+      "id": "TBS-REG-00013.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A contract needs an offer, an acceptance that matches it, and something bargained for in return.\n\n- **Offer and acceptance.** A call for bids only invites offers. A reply that changes a term is a counteroffer, which ends the original offer.\n- **Timing.** An acceptance sent by the invited means counts when sent. A revocation counts only when received.\n- **Options.** In a service contract, an offeror may revoke before acceptance, even after promising to wait, unless the other side paid to hold the offer open.\n- **Consideration.** Past acts and duties already owed are not enough. Reasonable reliance can still make a promise enforceable.\n- **Minors.** A minor may usually cancel a contract.\n\nThe bids test timing, and the Controller's four items test consideration and capacity. See [Formation](/reg/business-law/contracts#formation).",
+      "text": "A contract forms when two parties agree to the same terms and each gives something for the other's promise. Both halves of that sentence are tested here: the letters and emails test agreement, and the controller's items test whether a promise is one the law will enforce.\n\n- **Offer or invitation.** An offer shows intent to be bound as soon as the other side says yes. Ask whether the sender kept the right to say no.\n- **Matching terms.** At common law, an acceptance must match the offer exactly. A reply that changes a term is a counteroffer. It rejects the first offer, and an offer that has ended cannot be accepted later.\n- **When messages count.** An acceptance sent by an authorized means takes effect when it is sent. Everything else, including a revocation, takes effect when it is received.\n- **Promises to wait.** An offeror may generally revoke before acceptance, even after promising to hold the offer open, unless the other party paid for that promise. The merchant's firm offer rule is for goods only.\n- **Consideration.** Each side must give something in exchange. An act already done was not given for a later promise. Doing what is already owed adds nothing new. A promise without consideration can still be enforced if the other party relied on it, as the promisor should have expected, and only enforcement avoids injustice.\n- **Capacity.** A minor may cancel most contracts, but owes the reasonable value of necessaries received.\n\nFor Corvane, put each bidder's messages in date order and ask whether an offer was still open at each step. Then ask of each of the four items what was given, and when. See [Formation](/reg/business-law/contracts#formation).",
       "followups": [
-        "What is the mirror image rule?",
-        "How does an option contract differ from a firm offer?",
-        "When does promissory estoppel apply?"
+        "Which contracts must be in writing?",
+        "How long does an offer last if no time is stated?",
+        "When does fraud make a contract void?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00013.tbs-steps.v1",
+      "id": "TBS-REG-00013.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "The first table, from the Correspondence Log:\n\n1. **Website notice (B2).** It asks for bids and reserves the right to reject them, so it is an invitation to negotiate.\n2. **March 12 email (B3).** Changing completion to May 1 makes it a counteroffer, which ends Halverson's offer.\n3. **March 13 email (B4).** The ended offer cannot be revived, so this \"acceptance\" is a new offer.\n4. **Grant's withdrawal (B5).** Painting is a service, and Corvane paid nothing for the promise to wait. Corvane read the email before accepting, so it is an effective revocation.\n5. **Dunmore's call (B6).** Corvane mailed its acceptance on March 18, as invited, forming a contract then. The revocation is ineffective.\n6. **Pell's email (B7).** Corvane paid $500 to keep the offer open until April 15, so this revocation is ineffective.\n\nThe second table, from the Email from Controller:\n\n7. **Ebner (B2).** The bonus rewards work already done, so it is not enforceable: past consideration.\n8. **Rowan (B3).** Rowan paid only part of an undisputed $12,000 debt then due. The agreement is not enforceable: preexisting duty.\n9. **Pantry (B4).** The pantry gave nothing back, but relied as Corvane expected. The promise is enforceable under promissory estoppel.\n10. **Laptop (B5).** Pratt is 17, so the sale is voidable at the minor's option.",
+      "text": "The first table, from the Correspondence Log:\n\n1. **Website notice, March 2 (B2).** It asks for bids and says that Corvane may reject any of them, so Corvane did not intend to be bound: **Invitation to negotiate**. The bids are the offers.\n2. **Email to Halverson, March 12 (B3).** Halverson offered to finish by May 15, and Corvane answered with May 1. A changed term makes the reply a **Counteroffer**, although it says \"we accept.\"\n3. **Email to Halverson, March 13 (B4).** The counteroffer ended Halverson's offer the day before, so there was nothing left to accept, and \"disregard our email\" cannot bring it back. The message is a new **Offer**, which Halverson turned down on March 16.\n4. **Grant's email, March 15 (B5).** Grant promised to wait until March 31, but Corvane paid nothing for that, and painting is a service, so no firm offer rule applies. Corvane read the withdrawal two days before it tried to accept: **Effective revocation**.\n5. **Dunmore's call, March 20 (B6).** Dunmore had asked for a reply by mail, and Corvane mailed its acceptance on March 18. The contract formed that day, not on March 23, when the letter arrived: **Ineffective revocation**.\n6. **Pell's email, March 20 (B7).** Corvane paid $500 to keep the offer open until April 15. That is an option contract: **Ineffective revocation**.\n\nThe second table, from the Email from Controller:\n\n7. **Walt Ebner (B2).** The bonus was promised for 31 years of work already done, so he gave nothing in exchange for it: **Not enforceable: past consideration**.\n8. **Rowan Foods (B3).** The $12,000 was due and undisputed. Paying $9,000 on the due date was only part of what Rowan owed: **Not enforceable: preexisting duty**. Corvane can still collect $3,000.\n9. **Eastside Food Pantry (B4).** The pantry gave nothing for the promise. But as Corvane expected, it ended its lease and spent $18,000 because of it: **Enforceable under promissory estoppel**.\n10. **Jonah Pratt (B5).** He is 17, and a used laptop is not a necessary: **Voidable at the minor's option**. He may return it and recover the $600.",
       "followups": [
-        "Could Corvane still collect the rest from Rowan?",
-        "What if Corvane had not paid Pell the $500?",
-        "Would a dispute over the debt change Rowan's result?"
+        "What if Rowan had paid the $9,000 before the due date?",
+        "What if Corvane's letter to Dunmore had been lost?",
+        "What if the firm offer had been for paint, not painting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00013.tbs-exhibits.v1",
+      "id": "TBS-REG-00013.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Correspondence Log.** Read each company's messages in date order, since each one depends on what came before. For each, note the terms compared with the earlier offer, how it was sent, and when it arrived or was read. Check whether anyone was paid to keep an offer open. These are service contracts, so common law applies.\n\n**Email from Controller.** Each item is one row of the second table. For Ebner, note when the work was done. For Rowan, note whether the debt was disputed and when it was due. For the pantry, look for what it gave and what it did because of the promise. For the laptop, note Pratt's age.",
+      "text": "**Correspondence Log.** This decides the whole first table. Group the messages by company, and read each group in date order.\n\n- **Corvane's notice.** Read the last sentence and ask whether Corvane is bound to anyone yet.\n- **Halverson.** Compare the completion date in the bid with the one in Corvane's reply. Then ask what was left of the bid on the next day.\n- **Grant.** Note the promise to keep the offer open, whether Corvane gave anything for it, and which came first, the withdrawal or the acceptance.\n- **Dunmore.** Note how it asked for a reply. For Corvane's letter, the log gives a mailing date and a date of receipt. Decide which one counts, and compare it with the date of the call.\n- **Pell.** Compare its March 9 message with Grant's promise. One difference between them decides the row.\n- **Prices.** The bid amounts change no answer.\n\n**Email from Controller.** Each numbered item is one row of the second table.\n\n- **Item 1.** Compare the date of the promise with the time when the work was done.\n- **Item 2.** Three facts matter: whether the debt was disputed, when it was due, and when and how much Rowan paid. Ask whether Rowan gave anything it did not already owe.\n- **Item 3.** Look first for something the pantry gave in exchange. Then list what it did because of the promise, and whether Corvane expected it.\n- **Item 4.** Pratt's age today decides the row. Ask also whether the item is a necessary.",
       "followups": [
-        "When does an acceptance take effect?",
-        "What counts as consideration?",
-        "Which contracts can a minor cancel?"
+        "When does settling a disputed debt end the whole claim?",
+        "Does the UCC follow the mirror image rule?",
+        "What is a unilateral contract?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00013.tbs-concept": 2,
-    "TBS-REG-00013.tbs-steps": 1,
-    "TBS-REG-00013.tbs-exhibits": 1
+    "TBS-REG-00013.tbs-concept": 3,
+    "TBS-REG-00013.tbs-steps": 2,
+    "TBS-REG-00013.tbs-exhibits": 2
   }
 }

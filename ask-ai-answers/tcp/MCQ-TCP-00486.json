@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00486.mcq-steps.v2",
+      "id": "MCQ-TCP-00486.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with gross unrelated business income.** Garage revenue: $120,000.\n2. **Subtract the directly connected expenses.** Wages $40,000 + depreciation $15,000 = $55,000, and $120,000 - $55,000 = $65,000.\n3. **Leave out the unconnected items.** The $12,000 of fundraising serves the exempt programs, and the $25,000 of bank interest is excluded passive income.\n4. **Subtract the specific deduction.** $65,000 - $1,000 = $64,000 of UBTI.\n5. **Apply the corporate rate.** Grizzly is a nonprofit corporation: 21% × $64,000 = $13,440.\n\nAnswer: $13,440.\n\nOn the exam, ask of each expense what it helped earn. Only costs that earned the unrelated income come off.",
+      "text": "1. **Gross unrelated business income.** A public garage has nothing to do with Grizzly's exempt purpose, so its $120,000 of revenue is taxable.\n2. **Directly connected expenses.** Tax falls on the profit of the business, so the costs of running it come off: $40,000 of wages + $15,000 of depreciation = $55,000, and $120,000 - $55,000 = $65,000.\n3. **What stays out.** The $12,000 of fundraising supports the exempt programs, not the garage. The $25,000 of bank interest is passive investment income, which is excluded from UBTI.\n4. **Specific deduction.** Every organization gets $1,000 off its total UBTI: $65,000 - $1,000 = $64,000.\n5. **Tax.** Grizzly is a corporation, so it pays the corporate rate: 21% × $64,000 = **$13,440**.\n\nThe most common slip is to forget the specific deduction, which gives $13,650. Deducting the fundraising costs gives $10,920. They are real expenses, but they did not help to earn the garage's income.",
       "followups": [
         "What would the tax be with $25,000 of depreciation?",
         "Must Grizzly file Form 990-T for the garage?",
         "Would the bank interest be taxed at a social club?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00486.mcq-explain-choices": 2,
     "MCQ-TCP-00486.mcq-concept": 2,
-    "MCQ-TCP-00486.mcq-steps": 2
+    "MCQ-TCP-00486.mcq-steps": 3
   }
 }

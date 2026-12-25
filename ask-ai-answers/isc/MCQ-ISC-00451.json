@@ -3,33 +3,33 @@
   "hash": "7be2b03f26df",
   "answers": [
     {
-      "id": "MCQ-ISC-00451.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00451.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is certificate-based sign-in so laptops can verify the real network. The attacker knows the shared password, so it cannot prove which access point is real.\n\n**Certificate-based sign-in so laptops can verify the real network.** This is the answer. With 802.1X, each laptop checks the network's certificate before connecting. The fake access point can copy the name and password but not the certificate.\n\n**Hiding the network's name so that it is no longer broadcast.** Laptops still call out the name when looking for a hidden network, so the attacker can learn it.\n\n**Changing the shared Wi-Fi password every 90 days instead of yearly.** All 300 employees still know it, and it can leak again. A password proves nothing about which access point is real.\n\n**Placing the office Wi-Fi on its own network segment.** Segmentation limits what devices on the real network reach. The fake network is not on it.",
+      "text": "The answer is certificate-based sign-in so laptops can verify the real network. The attacker knows the shared password, so the password cannot prove which access point is real; a certificate the attacker does not have can.\n\n**Certificate-based sign-in so laptops can verify the real network.** This is the answer. With enterprise authentication with certificates (802.1X), each laptop checks the network's certificate before it connects. The evil twin can copy the network's name and its password, but not its certificate, so it fails the check and the laptops refuse to join.\n\n**Hiding the network's name so that it is no longer broadcast.** Laptops set up for a hidden network keep calling out its name as they look for it, so the attacker can still learn it. Anyone with the name and the password can still set up a twin.\n\n**Changing the shared Wi-Fi password every 90 days instead of yearly.** A new shared password is still known to all 300 employees and can leak again, the way this one leaked through a former employee. And a password, however fresh, proves only that both sides know it; it proves nothing about which access point is the real one.\n\n**Placing the office Wi-Fi on its own network segment.** Segmentation limits what devices on the real network can reach. The twin is not on Polar's network at all, so segmentation does nothing to stop laptops from joining it.\n\nThe encrypted hard drives are a distraction: disk encryption protects a lost laptop, not traffic over the air. An always-on VPN would protect traffic sent through a twin, but it would not keep laptops from joining one, which is what the question asks. Wireless intrusion detection could also spot a twin broadcasting Polar's network name.",
       "followups": [
         "How does an always-on VPN protect traffic through an evil twin?",
         "How does wireless intrusion detection spot an evil twin?",
         "Why do devices join familiar network names automatically?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00451.mcq-concept.v2",
+      "id": "MCQ-ISC-00451.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An **evil twin** is a fake access point using a real network's name. Devices drawn to it send their traffic through the attacker.\n\nA shared password proves only that both sides know it, so the controls are:\n\n| Control | What it does |\n|---|---|\n| Enterprise authentication with certificates (802.1X) | Each device verifies the network's certificate before connecting, so a twin without it cannot pass |\n| Always-on VPN, required through MDM | Encrypts traffic from the device to the company over any network |\n| Settings that stop automatic joining of open networks | Keeps devices off unknown networks |\n| Wireless intrusion detection | Spots an access point broadcasting the company's network name where none should be |\n\nAt Polar, only certificates let laptops tell which network is real.\n\nSee [Evil Twin Access Points](/isc/security/threats-and-attacks#evil-twin-access-points).",
+      "text": "This question tests the evil twin attack and why a shared Wi-Fi password does not stop it.\n\nAn evil twin is a fake wireless access point that broadcasts the same network name as a real one, such as an airport's, a hotel's, or the company's own. Devices often join a familiar name automatically, and a stronger signal can draw them away from the real access point. Once a device connects, all its traffic passes through the attacker's equipment, a man-in-the-middle position from which the attacker can capture passwords, show fake sign-in pages, or alter downloads.\n\nThe rule to remember: a shared password proves only that both sides know it. When the attacker knows it, as with a hotel's posted password or an office password shared by every employee, the twin uses the same password and looks just like the real network. So the controls protect the traffic and the choice of network instead:\n\n| Control | What it does |\n|---|---|\n| Enterprise authentication with certificates (802.1X) | Each device verifies the network's certificate before connecting, so a twin without it cannot pass |\n| Always-on VPN, required through MDM | Encrypts traffic from the device to the company over any network |\n| Settings that stop automatic joining of open networks | Keeps devices off unknown networks |\n| Wireless intrusion detection | Spots an access point broadcasting the company's network name where none should be |\n\nAt Polar, an attacker outside the building broadcast the office network's name with its shared password, learned from a former employee, and several laptops joined the stronger signal. Of the choices, only certificate-based sign-in keeps the laptops from connecting, because it lets each laptop check which network is real. See [Evil Twin Access Points](/isc/security/threats-and-attacks#evil-twin-access-points).",
       "followups": [
         "What can an attacker do from a man-in-the-middle position?",
         "Why doesn't disk encryption help against evil twins?",
         "How did the VPN protect the Grizzly accountant at the airport?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00451.mcq-explain-choices": 2,
-    "MCQ-ISC-00451.mcq-concept": 2,
+    "MCQ-ISC-00451.mcq-explain-choices": 3,
+    "MCQ-ISC-00451.mcq-concept": 3,
     "MCQ-ISC-00451.mcq-remember": 1
   }
 }

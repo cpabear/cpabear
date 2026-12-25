@@ -3,28 +3,28 @@
   "hash": "3f812df7c6a9",
   "answers": [
     {
-      "id": "MCQ-FAR-00932.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00932.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $90,000. A check with a stop payment will never clear, so it is not outstanding. Outstanding checks are $14,500 - $5,500 = $9,000.\n\n**$79,000.** $84,500 - $5,500 treats the void as another reduction of cash. A void reverses the check, so it adds cash back.\n\n**$84,500.** This accepts the draft. It agrees only because two $5,500 errors offset: the bank side lists the stopped check, and the books lack the void.\n\n**$90,000.** This is the answer. The bank side is $96,000 + $3,000 - $9,000 = $90,000. The books agree once the void is recorded: $84,500 + $5,500 = $90,000.\n\n**$95,500.** This adds $5,500 to the bank balance as well as removing the check from the list. The bank never paid it, so only the list changes.",
+      "text": "The answer is $90,000. A check on which payment was stopped will never clear, so it comes off the outstanding check list: $14,500 - $5,500 = $9,000 of outstanding checks, and $96,000 + $3,000 - $9,000 = $90,000.\n\n**$79,000.** This records the void as a further reduction of cash: $84,500 - $5,500. A void reverses the original check's entry, which adds the $5,500 back to cash.\n\n**$84,500.** This accepts the draft. It agrees with the ledger only because two errors offset: the stopped check is listed as outstanding, which understates the bank side by $5,500, and the ledger is missing the void, which understates the book side by the same $5,500.\n\n**$90,000.** This is the answer. The bank side is $96,000 + $3,000 - $9,000 = $90,000. The books reach the same figure once the void is recorded: $84,500 + $5,500 = $90,000.\n\n**$95,500.** This adds the $5,500 to the balance per bank as well as removing it from the outstanding checks: $90,000 + $5,500. The bank never paid the stopped check, so its balance needs no correction; only the list does.\n\nGrizzly records the void. The lost check and its replacement both debited accounts payable, so the invoice was paid twice on the books; the void credits payables back:\n\n```journal\nDec 31, Year 2\nDr. Cash[a] 5,500\nCr. Accounts payable[l] 5,500\n```",
       "followups": [
         "How is a stopped check different from a stale check?",
         "What if the replacement check had not yet cleared?",
         "Why does the void credit accounts payable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00932.mcq-concept.v2",
+      "id": "MCQ-FAR-00932.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Outstanding checks are those the books deducted and the bank has yet to pay, but will. A stopped check will never be paid, so it is not outstanding.\n\nAgreement is not proof. Grizzly's draft balanced only because the same error sat on both sides:\n\n| Side | Error | Effect |\n|---|---|---|\n| Bank | Stopped check listed as outstanding | Adjusted bank balance $5,500 too low |\n| Books | Lost check recorded, void not recorded | Book balance $5,500 too low |\n\nCorrected, both sides are $90,000. The void puts the cash back, with a credit to accounts payable, not income, because the replacement had already paid the invoice.\n\nSee [Certified and Stale Checks](/far/accounting-basics/reconciliations-and-rollforwards#certified-and-stale-checks).",
+      "text": "Two ideas meet here. The first is what belongs on the outstanding check list: checks the books have deducted and the bank has not yet paid but will. A check on which payment was stopped will never be paid, so it is not outstanding. Listing it subtracts from the bank side an amount the bank will never charge.\n\nThe second is the chapter's warning that agreement is not proof. Grizzly's draft balanced, but only because the same $5,500 error sat on both sides:\n\n| Side | Error | Effect |\n|---|---|---|\n| Bank | Stopped check listed as outstanding | Adjusted bank balance $5,500 too low |\n| Books | Lost check recorded, void not recorded | Book balance $5,500 too low |\n\nCorrected, the bank side is $96,000 + $3,000 - ($14,500 - $5,500) = $90,000, and the book side is $84,500 + $5,500 = $90,000. The $90,000 is the cash reported.\n\nThe void works the way the chapter describes for stale checks. Voiding takes the check off the outstanding list and puts the cash back on the books, and the credit goes back to the liability, not to income. Here the replacement check has already paid the invoice, so crediting accounts payable for the voided check simply undoes the duplicate payment on the books, leaving the invoice paid once. See [Certified and Stale Checks](/far/accounting-basics/reconciliations-and-rollforwards#certified-and-stale-checks).",
       "followups": [
         "Why can offsetting errors make a reconciliation balance?",
         "How is a certified check treated on the list?",
         "What if Grizzly had not issued a replacement check?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00932.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00932.mcq-explain-choices": 2,
-    "MCQ-FAR-00932.mcq-concept": 2,
+    "MCQ-FAR-00932.mcq-explain-choices": 3,
+    "MCQ-FAR-00932.mcq-concept": 3,
     "MCQ-FAR-00932.mcq-steps": 1
   }
 }

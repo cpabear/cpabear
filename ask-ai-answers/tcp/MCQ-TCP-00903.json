@@ -3,45 +3,45 @@
   "hash": "62c7f029e892",
   "answers": [
     {
-      "id": "MCQ-TCP-00903.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00903.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $408,000. Gift tax is cumulative. Credit already used is gone, but an increase in the exclusion gives new credit.\n\n**$0.** This tests the $1,500,000 of 2027 gifts alone against the exclusion. The earlier $15,500,000 counts too.\n\n**$408,000.** This is the answer. The new gifts add $600,000 of tentative tax. The credit rose from $5,945,800 to $6,137,800, or $192,000. $600,000 - $192,000 = $408,000.\n\n**$600,000.** This gives no new credit. The 2027 exclusion is $480,000 higher, worth $192,000 of credit.\n\n**$608,000.** All gifts to date total $15,500,000 + $1,500,000 = $17,000,000. This takes 40% of the $1,520,000 above $15,480,000 and forgets the $200,000 already paid.",
+      "text": "The answer is $408,000. The gift tax is cumulative: each year's tax is the tentative tax on all gifts to date, less the tentative tax on earlier gifts, less the credit not already used. When the basic exclusion amount rises, even a donor who used all of her credit gets the increase.\n\n**$0.** This tests the $1,500,000 of 2027 gifts alone against the $15,480,000 exclusion. Earlier gifts count too: Morgan's 2026 gifts already used the whole credit available then, so only the increase is left.\n\n**$408,000.** This is the answer. The 2027 gifts add $600,000 of tentative tax, and the credit has grown from $5,945,800 to $6,137,800, giving Morgan $192,000 of new credit: $600,000 - $192,000 = $408,000.\n\n**$600,000.** This taxes all of the 2027 gifts at 40%, as if a donor who used up her credit could never get more. The 2027 credit is based on the higher $15,480,000 exclusion, so $480,000 more of her gifts is sheltered, worth 40% × $480,000 = $192,000.\n\n**$608,000.** This is 40% of the $1,520,000 by which cumulative gifts of $17,000,000 exceed $15,480,000. It leaves out the tax on the 2026 gifts, the $200,000 Morgan already paid, which the formula removes by subtracting the tentative tax on earlier gifts.\n\n| Step | Amount |\n|---|---:|\n| Tentative tax on $17,000,000 | $6,745,800 |\n| Less: tentative tax on prior $15,500,000 | (6,145,800) |\n| Tax on 2027 gifts before credit | $600,000 |\n| Less: credit remaining ($6,137,800 - $5,945,800) | (192,000) |\n| Gift tax due | $408,000 |",
       "followups": [
         "How would the answer change if the 2026 gifts were $14,000,000?",
         "Will the 2027 gifts count again at Morgan's death?",
         "How was Morgan's $200,000 of 2026 gift tax figured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00903.mcq-concept.v2",
+      "id": "MCQ-TCP-00903.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Gift tax looks at a donor's **lifetime** gifts. Each year's gifts stack on top of earlier ones, and the tax is the extra tax they cause:\n\n1. Tentative tax on all taxable gifts to date.\n2. Less tentative tax on earlier years' gifts.\n3. Less the unified credit not already used.\n\nThe credit equals the tax on the basic exclusion amount. When that amount is indexed up, the extra credit becomes available, even to a donor who used it all before.\n\nSee [Gift Tax Owed](/tcp/gift-taxation#gift-tax-owed).",
+      "text": "The question tests how gift tax is computed when a donor has made taxable gifts in earlier years, and what happens when the basic exclusion amount rises after the credit has been used.\n\nThe idea: the gift tax looks at a donor's lifetime of taxable gifts, not one year at a time. Each year's gifts are stacked on top of all earlier gifts, and the tax is the extra tax those new gifts cause. The unified credit works the same way: credit used in earlier years is gone, but when the basic exclusion amount is indexed upward, the extra credit becomes available.\n\nThe rule:\n\n1. Tentative tax on all taxable gifts, this year's and earlier years'.\n2. Less the tentative tax on earlier years' gifts.\n3. Less the unified credit not already used.\n\nApplied to Morgan: cumulative gifts are $15,500,000 + $1,500,000 = $17,000,000. The tentative tax on that is $6,745,800, and on the earlier $15,500,000 it is $6,145,800, so the 2027 gifts add $600,000. The 2027 credit is $6,137,800, the tax on $15,480,000, and Morgan used $5,945,800 in 2026, leaving $192,000. Her 2027 gift tax is $600,000 - $192,000 = $408,000. The shortcut gives the same answer: 40% of the $1,520,000 by which cumulative gifts exceed $15,480,000 is $608,000, less the $200,000 she paid for 2026.\n\nSee [Gift Tax Owed](/tcp/gift-taxation#gift-tax-owed).",
       "followups": [
         "Why does the top rate apply to every dollar here?",
         "Is Morgan's gift tax added back to her estate?",
         "What if Morgan's 2027 gifts were only $480,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00903.mcq-steps.v1",
+      "id": "MCQ-TCP-00903.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total cumulative gifts.** $15,500,000 + $1,500,000 = $17,000,000.\n2. **Tentative tax on all gifts.** $345,800 + 40% × ($17,000,000 - $1,000,000) = $345,800 + $6,400,000 = $6,745,800.\n3. **Tentative tax on earlier gifts.** $345,800 + 40% × ($15,500,000 - $1,000,000) = $345,800 + $5,800,000 = $6,145,800.\n4. **Tax on the 2027 gifts before credit.** $6,745,800 - $6,145,800 = $600,000.\n5. **Credit remaining.** The 2027 credit of $6,137,800 less the $5,945,800 used in 2026 = $192,000.\n6. **Gift tax due.** $600,000 - $192,000 = $408,000.\n\nMorgan owes $408,000. On the exam, check the answer with the shortcut: 40% × ($17,000,000 - $15,480,000) = $608,000, less the $200,000 already paid, is $408,000.",
+      "text": "1. **Method.** Gift tax is cumulative. Figure the tax on all lifetime gifts, subtract the tax on the earlier ones, then subtract the credit not yet used.\n2. **Tax on all gifts.** Gifts total $15,500,000 + $1,500,000 = $17,000,000. The tax is $345,800 on the first $1,000,000 plus 40% of the rest: $345,800 + $6,400,000 = $6,745,800.\n3. **Tax on the 2026 gifts.** $345,800 + $14,500,000 × 40% = $6,145,800.\n4. **Tax on the 2027 gifts.** $6,745,800 - $6,145,800 = $600,000.\n5. **Credit left.** Morgan used all $5,945,800 of the 2026 credit, but the larger 2027 exclusion raises the credit: $6,137,800 - $5,945,800 = $192,000.\n6. **Gift tax.** $600,000 - $192,000 = **$408,000**.\n\nThe most common slip is to forget that new credit, which gives $600,000. The shortcut also traps: 40% of the $1,520,000 above the 2027 exclusion is $608,000, but that includes the $200,000 Morgan paid for 2026. Testing the 2027 gifts alone gives $0.",
       "followups": [
-        "Why was the full $5,945,800 of credit used in 2026?",
+        "How much could Morgan have given in 2027 tax free?",
         "What if Morgan's 2026 gifts had been only $15,000,000?",
         "How does the estate tax credit Morgan's gift tax payments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00903.mcq-explain-choices": 2,
-    "MCQ-TCP-00903.mcq-concept": 2,
-    "MCQ-TCP-00903.mcq-steps": 1
+    "MCQ-TCP-00903.mcq-explain-choices": 3,
+    "MCQ-TCP-00903.mcq-concept": 3,
+    "MCQ-TCP-00903.mcq-steps": 2
   }
 }

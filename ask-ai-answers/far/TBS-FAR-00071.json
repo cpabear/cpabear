@@ -3,45 +3,45 @@
   "hash": "de046a16088b",
   "answers": [
     {
-      "id": "TBS-FAR-00071.tbs-concept.v1",
+      "id": "TBS-FAR-00071.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The direct method lists operating cash by who paid it or received it, so each line turns an accrual amount into the cash that moved.\n\n- **Receipts and payments.** Start with the revenue or expense, then adjust for the change in its balance sheet accounts. A rise in receivables is sales not yet collected. A rise in a payable is expense not yet paid.\n- **Noncash items.** An expense that used no cash stays out of every line.\n- **Other sections.** Cash to buy or sell long-term assets is investing. Cash raised from lenders and owners, and most cash returned to them, is financing.\n- **Reconciliation.** The company also presents a schedule that reconciles net income to net cash from operating activities.\n\nSorrelby's ledger notes show which changes in its balance sheets belong to operations and which do not. See [The Direct Method](/far/financial-statement-presentation/statement-of-cash-flows#the-direct-method).",
+      "text": "The direct method shows operating cash the way a checkbook would: who paid the company and whom it paid. The ledger does not keep those totals, so each line is worked out. Start from a revenue or an expense, and change it into cash with the balance sheet accounts that go with it.\n\n- **Cash from customers.** Start with sales. A rise in receivables is sales not collected. A rise in unearned revenue is cash collected before the sale. An account that is written off also leaves receivables, but it never brought in cash.\n- **Cash to suppliers.** This takes two steps. Cost of goods sold and the change in inventory give purchases. Purchases and the change in what suppliers are owed give the payment. Use only amounts owed for inventory.\n- **Cash for other expenses.** Take out any part that used no cash, such as credit losses, amortization, or deferred tax. Then adjust for prepaid and accrued balances. A prepaid that rises means extra cash went out, and an accrual that rises means some has not gone out yet.\n- **What the lines leave out.** An item that changed net income without moving cash has no line. A separate schedule reconciles net income to operating cash, and such items appear there.\n- **Other sections.** Dealings in long-term assets, and most dealings with lenders and owners, stay out of the operating section. A purchase that nobody has paid for yet is not a cash flow in any section.\n\nFor Sorrelby, match each line to its own accounts, then use the ledger notes to find what else sits inside those accounts. See [The Direct Method](/far/financial-statement-presentation/statement-of-cash-flows#the-direct-method).",
       "followups": [
-        "How does the indirect method reach the same total?",
-        "Where does interest paid belong, and why?",
-        "Which noncash transactions must be disclosed?"
+        "Which method do most companies use in practice?",
+        "How would prepaid income taxes affect taxes paid?",
+        "What disclosures does the indirect method require?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00071.tbs-steps.v1",
+      "id": "TBS-FAR-00071.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Customers (B2).** Gross receivables rose $35,000, which is sales not yet collected. The $15,000 written off also reduced receivables without bringing in cash. Unearned revenue rose $14,000, which is cash received early. $4,200,000 - $35,000 - $15,000 + $14,000 = $4,164,000.\n2. **Suppliers (B4).** Inventory rose $45,000, so purchases were $2,520,000 + $45,000 = $2,565,000. Without the $40,000 owed for the Ruddock machine, accounts payable rose from $288,000 to $309,000, so $21,000 is unpaid. $2,565,000 - $21,000 = $2,544,000.\n3. **Employees (B5).** Salaries payable fell $7,000, so Sorrelby paid that much more than the expense: $690,000 + $7,000 = $697,000.\n4. **Other operating expenses (B6).** The $21,000 of credit loss expense used no cash. Prepaid expenses fell $8,000, which was paid in Year 1. Accrued expenses rose $6,000, which is unpaid. $318,000 - $21,000 - $8,000 - $6,000 = $283,000.\n5. **Interest (B7).** Take out the $5,000 of discount amortization, which used no cash, and the $4,000 rise in interest payable: $57,000 - $5,000 - $4,000 = $48,000.\n6. **Income taxes (B8).** Current tax is $112,000. Taxes payable fell $13,000, so that was paid too: $112,000 + $13,000 = $125,000.\n7. **Net cash (B9).** Add the two receipts, from customers and from interest, and subtract the five payments: $4,164,000 + $6,000 - $2,544,000 - $697,000 - $283,000 - $48,000 - $125,000 = $473,000.\n8. **Depreciation and the gain (second table, B2, B4).** Both changed net income, but neither is a cash flow of its own. Select \"Only the reconciliation of net income to net cash from operating activities\" for each.\n9. **Other items (second table).** The $44,000 of proceeds is in the investing section (B3), and dividends paid are in the financing section (B7). Interest paid is a line of the operating section (B6). The machine was unpaid at year-end, so it goes in the disclosure of noncash investing and financing activities (B5).",
+      "text": "1. **Customers (first table, B2).** Gross receivables rose by $447,000 - $412,000 = $35,000, which is not collected. Note 2 says $15,000 was written off, which left receivables without any cash. Unearned revenue rose by $14,000, cash received early. $4,200,000 - $35,000 - $15,000 + $14,000 = **$4,164,000**.\n2. **Suppliers (B4).** Inventory rose by $45,000, so purchases were $2,520,000 + $45,000 = $2,565,000. Note 3 puts $40,000 of payables with the machine, so suppliers are owed $349,000 - $40,000 = $309,000, up $21,000 from $288,000. Cash paid is $2,565,000 - $21,000 = **$2,544,000**. Leaving the machine in would give $2,504,000.\n3. **Employees (B5).** Salaries payable fell by $7,000, so Sorrelby paid the year's expense and part of last year's: $690,000 + $7,000 = **$697,000**.\n4. **Other operating expenses (B6).** The $21,000 of credit loss expense used no cash. Prepaid expenses fell by $8,000, which was paid in Year 1. Accrued expenses rose by $6,000, which is not yet paid. $318,000 - $21,000 - $8,000 - $6,000 = **$283,000**.\n5. **Interest (B7).** Take out the $5,000 of discount amortization and the $4,000 rise in interest payable: $57,000 - $5,000 - $4,000 = **$48,000**.\n6. **Income taxes (B8).** Deferred tax of $11,500 used no cash. Taxes payable fell by $13,000, so that much more was paid: $123,500 - $11,500 + $13,000 = **$125,000**.\n7. **Net cash (B9).** Two receipts less five payments: $4,164,000 + $6,000 - $2,544,000 - $697,000 - $283,000 - $48,000 - $125,000 = **$473,000**. As a check, investing is $44,000 - $260,000 = -$216,000 dividends paid are $160,000 - $5,000 = $155,000, and financing is -$50,000 - $155,000 = -$205,000. $473,000 - $216,000 - $205,000 = $52,000, the rise in cash.\n8. **Depreciation and the gain (second table, B2 and B4).** Each changed net income, and neither is a receipt or a payment. Choose **Only the reconciliation of net income to net cash from operating activities**.\n9. **Sale proceeds (B3).** The $44,000 came from selling equipment: **The investing section**.\n10. **Packaging machine (B5).** It was delivered in December and paid for in January, so no cash moved in Year 2: **The disclosure of noncash investing and financing activities**.\n11. **Interest and dividends paid (B6 and B7).** U.S. GAAP treats them differently. Interest is **A line of the operating section**, and dividends go to owners, so they are in **The financing section**.",
       "followups": [
-        "Why do write-offs reduce the cash received from customers?",
-        "Why leave the machine out of the change in payables?",
-        "How would the indirect method treat the gain?"
+        "How would the indirect method reach $473,000?",
+        "What if prepaid expenses had risen by $8,000?",
+        "What if the bonds had been issued at a premium?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00071.tbs-exhibits.v1",
+      "id": "TBS-FAR-00071.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Income Statement.** Each expense line is the starting point for one payment row, and sales is the start of the row for customers. Look for amounts that affect net income without any cash of their own, because Part 2 asks about two of them. Interest income is already in the table.\n\n**Comparative Balance Sheets.** Pair each row with its own accounts: receivables and unearned revenue for customers, inventory and accounts payable for suppliers, and each other payable with its expense. For Part 1 you can skip equipment, common stock, and retained earnings.\n\n**Controller's Ledger Notes.** These say what the balances hide. Notes 1 and 2 are for the row for customers, and note 2 is also for other operating expenses. Note 3 tells you who is owed the accounts payable. Notes 6 and 7 break interest expense and income tax expense into parts to test for cash. Notes 3, 5, and 8 describe items in Part 2, where you decide the section for each. The new equipment for $260,000 and the bank note appear in no response.",
+      "text": "**Income Statement.** Each row of the first table starts from a line here.\n\n- **Sales and the expense lines.** Pair each with its row: sales with customers, cost of goods sold with suppliers, and so on. Do not use an expense as it stands until you have looked for noncash parts in the notes.\n- **Depreciation and the gain on sale.** The second table asks about both. Decide whether either is a receipt or a payment.\n- **Interest income.** Its row is already filled in, but remember it in the net total.\n\n**Comparative Balance Sheets.** This gives the changes that turn each expense into cash.\n\n- **Gross receivables, the allowance, and unearned revenue.** All three have to do with customers. The gross balance is easier to work from, with the write-offs in the notes.\n- **Inventory and accounts payable.** Work out purchases first, then what was paid. Read note 3 before you use the change in payables.\n- **Salaries, accrued expenses, prepaid expenses, interest, and taxes.** Match each to one expense, and note whether it rose or fell.\n- **Cash.** Its change is the check on the whole statement.\n- **Equipment, bonds, common stock, and retained earnings.** No row of the first table uses them.\n\n**Controller's Ledger Notes.** These say what the balances hide.\n\n- **Notes 1 and 2.** They explain the advances, the write-offs, and the expense for credit losses. That expense and the write-offs affect different rows.\n- **Notes 3 and 4.** They say who is owed the accounts payable and which expense goes with prepaid and accrued balances.\n- **Note 5.** Compare the cash received with the gain. New equipment for $260,000 appears in no response.\n- **Notes 6 and 7.** They split interest expense and income tax expense, so you can take out the parts that used no cash.\n- **Note 8.** Decide which section dividends belong in. The bank note is in no row.",
       "followups": [
-        "Which balance sheet accounts go with cost of goods sold?",
-        "How do I tell an investing item from an operating one?",
-        "What does deferred tax expense do to cash paid?"
+        "How are dividends received from investments classified?",
+        "How would a finance lease payment be classified?",
+        "What counts as a significant noncash activity?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00071.tbs-concept": 1,
-    "TBS-FAR-00071.tbs-steps": 1,
-    "TBS-FAR-00071.tbs-exhibits": 1
+    "TBS-FAR-00071.tbs-concept": 2,
+    "TBS-FAR-00071.tbs-steps": 2,
+    "TBS-FAR-00071.tbs-exhibits": 2
   }
 }

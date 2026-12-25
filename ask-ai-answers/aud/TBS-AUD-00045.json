@@ -3,45 +3,45 @@
   "hash": "555287fd226e",
   "answers": [
     {
-      "id": "TBS-AUD-00045.tbs-concept.v1",
+      "id": "TBS-AUD-00045.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Under the SSARSs, the service decides what the accountant must issue and whether independence matters.\n\n- **Preparation.** No report and no independence requirement. Each page states that no assurance is provided.\n- **Compilation.** A report with no assurance. A nonindependent accountant may compile but must say so.\n- **Review.** A report with limited assurance. Independence is required.\n\nDepartures, omitted disclosures, and projections have their own rules, and some consulting work falls outside the preparation standard. For each client, first name the service, then look for what limits it. See [Overview of Service Levels](/aud/attestation-and-review-engagements/accounting-and-review-services#overview-of-service-levels).",
+      "text": "Under the SSARSs, start with the service the client is asking for, because it decides what the accountant must do, what users must be told, and whether independence matters. Each step up, from preparation to compilation to review, asks more of the accountant and gives users more.\n\n- **Warning users.** People tend to assume that a CPA has checked anything a CPA has touched. When the service gives no assurance, somebody has to say so. If there is a report, the report says it. If there is none, the statements themselves must.\n- **Independence.** It is needed when the accountant gives assurance, because users rely on the accountant's judgment. When there is no assurance, the question becomes whether users must be told of a conflict, and that depends on whether a report goes out.\n- **Omitted disclosures.** Management may leave out substantially all disclosures from historical statements if the omission is made clear and is not meant to mislead.\n- **Departures from GAAP.** Ask management to correct them first. If it refuses, a compilation report describes the departure. If a description would not get the problem across to users, the accountant should not stay on the engagement. Qualified conclusions exist only where there is a conclusion, in a review.\n- **Prospective information.** A forecast or projection makes no sense without its assumptions, so they cannot be left out. A projection must also identify what is hypothetical and describe its limits.\n- **Consulting work.** The preparation standard does not cover statements that are only a by-product of a consulting engagement.\n\nFor each client, name the service first. Then look for a link to the firm, for something management refuses to fix or include, and for the purpose of the work. See [Overview of Service Levels](/aud/attestation-and-review-engagements/accounting-and-review-services#overview-of-service-levels).",
       "followups": [
-        "When must an accountant withdraw from a compilation?",
-        "What must a projection include?",
-        "When does SSARS 27 apply?"
+        "What does AR-C 60 require in every SSARS engagement?",
+        "Can an accountant compile a forecast?",
+        "What if the no-assurance statement cannot go on each page?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00045.tbs-steps.v1",
+      "id": "TBS-AUD-00045.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Ostler Bakery (B2).** This is a preparation engagement, so issue no report and state on each page that no assurance is provided. Independence is not required.\n2. **Halvorsen Marine (B3).** A nonindependent firm may still compile, but the compilation report must state that the firm is not independent.\n3. **Quill and Tamarack (B4, B5).** Issue compilation reports with an added paragraph. Quill's says management omitted substantially all disclosures, and Tamarack's discloses the land departure.\n4. **Breck Clinic (B6).** Disclosure would not adequately communicate these departures, so withdraw from the engagement.\n5. **Larch Hotels (B7).** Decline as requested, because a projection must include its significant assumptions.\n6. **Wexley Brewing (B8).** Preparing statements is secondary to the consulting work, so use the consulting standards, not the SSARSs.\n7. **Juno Fitness (B9).** The partner's 8% ownership impairs independence, so do not perform the review.\n8. **Report and engagement letter (second table, B2, B3).** A report belongs to compilation only. A signed engagement letter is required in both.\n9. **Independence and representation letter (second table, B4, B5).** Neither engagement requires either one. Those requirements belong to reviews.\n10. **No-assurance statement and independence disclosure (second table, B6, B7).** The page statement is for preparation only. Disclosing a lack of independence is for compilation only, because it goes in a report.\n11. **Omitted disclosures (second table, B8).** Both allow it, if the omission is clearly indicated and not misleading.",
+      "text": "1. **Ostler Bakery (B2).** The firm prepares statements from Ostler's records with no report, which is a preparation engagement. Choose **Issue no report; include a statement on each page that no assurance is provided**. The partner's 15% interest does not matter, because this service does not require independence and has no report to disclose it in.\n2. **Halvorsen Marine (B3).** The spouse's loan impairs independence, but a compilation gives no assurance, so the firm may still do it if users are told: **Issue a compilation report that states the firm is not independent**.\n3. **Quill Office Supply (B4).** Management may omit substantially all disclosures when it does not intend to mislead, and the notes say it does not: **Issue a compilation report with a paragraph stating that management elected to omit substantially all disclosures**.\n4. **Tamarack Farms (B5).** Land at appraised value departs from GAAP, and the firm believes a paragraph can explain it: **Issue a compilation report that discloses the departure in a separate paragraph**. A qualified conclusion is not available, because a compilation has no conclusion.\n5. **Breck Clinic (B6).** Here the firm concludes that describing the departures would not be enough for users: **Withdraw from the engagement**. A disclaimer of opinion belongs to an audit.\n6. **Larch Hotels (B7).** The firm may prepare a projection with no report, but not without its significant assumptions, the hypothetical one (the unapproved hotel) identified, and its limitations. The owner refuses all of it: **Decline to prepare the information as requested, because its assumptions must be included**.\n7. **Wexley Brewing (B8).** The model is the purpose and the statements only test it. SSARS 27 keeps them out of AR-C 70: **Perform the work under the consulting standards, not the SSARSs**.\n8. **Juno Fitness (B9).** The landlord wants a review, which requires independence, and a partner in the office doing the work owns 8%: **Do not perform the review, because the firm is not independent**. Disclosure would solve this only in a compilation.\n9. **Report and page statement (second table, B2 and B6).** A compilation ends in a report, so the report row is **Compilation only**. A preparation has none, so each page carries the warning instead: **Preparation only**.\n10. **Engagement letter (second table, B3).** Every SSARS engagement needs a signed written agreement: **Both**.\n11. **Independence (second table, B4 and B7).** Only a review requires it, so the answer is **Neither**. A lack of it is disclosed in the report, so that row is **Compilation only**.\n12. **Representation letter (second table, B5).** It confirms management's answers to a review's inquiries, and neither service requires inquiries: **Neither**.\n13. **Omitted disclosures (second table, B8).** **Both** allow it. A preparation shows the omission on the statements, and a compilation report adds a paragraph.",
       "followups": [
-        "Why can't a nonindependent firm perform a review?",
-        "How is a departure reported in a compilation?",
-        "Why does a preparation engagement need no report?"
+        "Must the firm explain why it is not independent?",
+        "What if Tamarack had asked for a review instead?",
+        "What if preparing statements were the main purpose at Wexley?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00045.tbs-exhibits.v1",
+      "id": "TBS-AUD-00045.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Engagement Intake Notes.** For each client, first identify the service requested or the standards it falls under. Then check independence at Ostler, Halvorsen, and Juno, and weigh what each interest means for that service. For Quill, Tamarack, and Breck, look at the disclosures or departures and whether the report can communicate them. For Larch, check what the owner wants left out. For Wexley, check the main purpose of the engagement. The total fees and the year-ends change nothing. The second table relies on the standards rather than these notes.",
+      "text": "**Engagement Intake Notes.** The eight notes decide the first table. In each one, find the service first, because the same fact can matter in one service and not in another.\n\n- **Ostler, Halvorsen, and Juno.** Each note describes a link between the firm and the client. Ask whether the service needs an independent accountant. If it does not, ask whether users must be told about the link, and where.\n- **Quill, Tamarack, and Breck.** All three are compilations with something left out or wrong. Separate missing disclosures from amounts that do not follow GAAP. Then read what the firm believes a report could and could not make clear to users. The $400,000 at Tamarack shows that the departure is real, but no computation is needed.\n- **Larch.** Notice that this is a projection, not a set of historical statements. Compare the list of what the owner wants left out with what an accountant must include. The fact that the board has not approved the hotel tells you what kind of assumption it is.\n- **Wexley.** Look for the standards the firm was engaged under and the reason it is preparing statements at all.\n- **The fees and the year-ends.** They change no answer.\n\nThe notes do not help with the second table, which rests on the standards alone. For each feature, ask what it depends on: having a report to put it in, giving assurance, or simply agreeing to do the work.",
       "followups": [
-        "Which SSARS engagements require independence?",
-        "What is the difference between preparation and compilation?",
-        "When can disclosures be omitted?"
+        "How does a forecast differ from a projection?",
+        "What work does a compilation require?",
+        "What if the accountant learns new facts after the report date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00045.tbs-concept": 1,
-    "TBS-AUD-00045.tbs-steps": 1,
-    "TBS-AUD-00045.tbs-exhibits": 1
+    "TBS-AUD-00045.tbs-concept": 2,
+    "TBS-AUD-00045.tbs-steps": 2,
+    "TBS-AUD-00045.tbs-exhibits": 2
   }
 }

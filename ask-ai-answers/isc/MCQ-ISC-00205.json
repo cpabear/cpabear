@@ -3,33 +3,33 @@
   "hash": "a8e6baaae9ac",
   "answers": [
     {
-      "id": "MCQ-ISC-00205.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00205.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the split is lossless. A split is lossless when joining the new tables on their keys rebuilds every original row exactly, which is what the analyst found.\n\n**It is denormalized, because the data is stored redundantly on purpose.** Denormalization repeats data on purpose, usually to make reading faster. These four tables store each fact once, the opposite.\n\n**It is lossless, because no information was lost in the split.** This is the answer. Each customer and product is now stored once, yet every original combination can still be produced by joining.\n\n**It is in first normal form only, not yet in third normal form.** The question states the tables are already in third normal form. Rebuilding the rows tests something else.\n\n**It has broken referential integrity among the four tables.** A broken link, such as a line with no invoice, would drop out of the join. Every row came back.",
+      "text": "The answer is that the split is lossless, because no information was lost. A split is lossless when joining the new tables on their keys rebuilds every row of the original table exactly, and that is what the analyst found.\n\n**It is denormalized, because the data is stored redundantly on purpose.** Denormalization stores some data redundantly, usually to make reading faster, as a data warehouse's star schema does. Grizzly's four 3NF tables store each fact once, the opposite of denormalized. Joining them when needed is how a normalized design produces the wide rows.\n\n**It is lossless, because no information was lost in the split.** This is the answer. The redundancy is gone, since each customer and each product is stored once, but every combination the original table held can still be produced by a query. That is the condition normalization must meet: remove repeated facts without losing any facts.\n\n**It is in first normal form only, not yet in third normal form.** Rebuilding the rows says nothing about the normal form. The stem says the four tables are already in third normal form, and losslessness is a separate test of the split.\n\n**It has broken referential integrity among the four tables.** The evidence points the other way. An orphan, such as an invoice line whose invoice is missing, would drop out of the inner joins and leave the rebuild short. Getting back every row is consistent with links that hold.",
       "followups": [
         "What would make a split lose information?",
         "Why must the foreign keys stay in place for the joins?",
         "How many tables did Bear Co.'s 3NF split produce?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00205.mcq-concept.v2",
+      "id": "MCQ-ISC-00205.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Normalization splits a wide table so each fact is stored once. The split must not throw any information away.\n\nA split is **lossless** when joining the new tables on their keys rebuilds every row of the original table, with the same values. That works because the tables keep the keys that link them. Invoices keeps CustomerID, and InvoiceLines keeps InvoiceID and ProductID.\n\nGrizzly's analyst got back every original row, so only the repetition was removed. This is separate from which normal form the tables are in. See [Third Normal Form](/isc/data-management/normalization-and-database-review#third-normal-form).",
+      "text": "This question tests what it means for normalization to be lossless.\n\nThe idea: normalization takes a wide table apart so that each fact is stored once. But taking it apart must not throw anything away. If the pieces can be joined back together to produce every original row, with the same values, then only repetition was removed, not information.\n\nThe rule: a split is lossless when joining the new tables on their keys rebuilds every row of the original table. That works because each new table keeps the key that links it to the others: Invoices keeps CustomerID as a foreign key to Customers, and InvoiceLines keeps InvoiceID and ProductID as foreign keys to Invoices and Products.\n\nThe chapter's Bear Co. example shows it. The 1NF table had eight rows, with Polar Inc.'s name and credit limit on four of them. The 3NF design has four tables: Customers (3 rows), Invoices (4), Products (3), and InvoiceLines (8). Polar's credit limit is stored once instead of four times, and joining the four tables on their keys still rebuilds all eight original rows.\n\nGrizzly's analyst ran the same test and got back every row with the same values, so the split is lossless: no information was lost. That is a separate question from the normal form, and the opposite of denormalization, which stores data twice on purpose. See [Third Normal Form](/isc/data-management/normalization-and-database-review#third-normal-form).",
       "followups": [
         "Does a lossless split guarantee the tables are in 3NF?",
         "What role do foreign keys play in rebuilding rows?",
         "Why would an orphan row make the rebuild come up short?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00205.mcq-explain-choices": 2,
-    "MCQ-ISC-00205.mcq-concept": 2,
+    "MCQ-ISC-00205.mcq-explain-choices": 3,
+    "MCQ-ISC-00205.mcq-concept": 3,
     "MCQ-ISC-00205.mcq-remember": 1
   }
 }

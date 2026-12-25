@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00970.mcq-concept.v2",
+      "id": "MCQ-BAR-00970.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The financial summary already shows how much net position changed. The detailed analyses must add why.\n\nGASB 103 requires the government-wide analysis to summarize significant changes in financial position and results, for governmental and business-type activities, and explain their causes. Restating amounts or percentages is not enough. Useful causes include:\n\n- Facts a reader may not know\n- Significant policy changes, such as new tax rates or a hiring freeze\n- Important economic factors, such as changes in the tax or employment base\n\nThe analysis must be objective and rest on currently known facts. New construction is a change in the tax base, so it explains the increase. See [Section 3: Detailed Analyses](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-3-detailed-analyses).",
+      "text": "This question tests what the detailed analyses section of MD&A must do: explain causes, not repeat numbers.\n\nThe idea: the financial summary already shows how much net position changed. A reader learns nothing new from a sentence that says it again. The analysis earns its place by telling the reader why, especially with facts the reader may not know, since not every reader lives in the area.\n\nThe rule: GASB 103 requires the government-wide analysis to summarize the significant changes in the financial position and results of governmental and business-type activities and explain their causes, not merely restate amounts or percentages. Useful causes include facts a reader may not know, significant policy changes such as new tax rates or a hiring freeze, and important economic factors such as changes in the tax or employment base. The analysis must stay objective and rest on currently known facts.\n\n| Sentence type | Example | Meets the standard? |\n|---|---|---|\n| Restates | \"Increased $1,000,000, or 1.8%\" | No: says how much, not why |\n| Promotes | \"Another outstanding year\" | No: not objective, no facts |\n| Forecasts | \"Should increase again next year\" | No: not a currently known fact |\n| Explains | \"Rose $1,000,000, mainly because new construction raised property tax revenue\" | Yes |\n\nOnly the last sentence gives a cause, a change in the tax base, so it is the answer. See [Section 3: Detailed Analyses](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-3-detailed-analyses).",
       "followups": [
         "What policy changes might the analysis need to explain?",
         "Must every major fund get its own analysis?",
         "Can the analysis include percentages at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00970.mcq-explain-choices": 1,
-    "MCQ-BAR-00970.mcq-concept": 2,
+    "MCQ-BAR-00970.mcq-concept": 3,
     "MCQ-BAR-00970.mcq-remember": 1
   }
 }

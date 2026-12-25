@@ -3,33 +3,33 @@
   "hash": "bcb93dc2a74e",
   "answers": [
     {
-      "id": "MCQ-ISC-00079.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00079.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is how the impact of a disruption grows over time. In a business impact analysis (BIA), this assessment comes next, and the recovery objectives are based on it.\n\n**How the impact of a disruption grows over time.** This is the answer. A function whose losses turn severe within hours needs a short recovery objective. One that can wait a week does not.\n\n**Which recovery site vendor will host its systems.** Choosing resources comes after the objectives, which say how fast recovery must be.\n\n**Which backup type each system will use.** The backup design must meet the recovery point objective, so it follows the objectives.\n\n**The availability percentage in its SLAs.** This measures a provider's performance against an agreement. It does not say how long a function can be down before damage is severe.",
+      "text": "The answer is how the impact of a disruption grows over time. In a business impact analysis (BIA), the impact assessment comes right after identifying the critical functions, and the recovery objectives are drawn from it.\n\n**How the impact of a disruption grows over time.** This is the answer. The second step of a BIA assesses the impact of a disruption on each function, financial, operational, legal, and reputational, and how that impact grows as hours and days pass. A function whose losses become severe within hours needs a short recovery time objective; one that can wait a week does not. Without that assessment, the objectives have nothing to rest on.\n\n**Which recovery site vendor will host its systems.** Identifying the resources needed to meet the objectives is a later step. A vendor cannot be chosen until the objectives say how fast recovery must be.\n\n**Which backup type each system will use.** The backup design must meet the recovery point objective, so it follows the objectives rather than shaping them.\n\n**The availability percentage in its SLAs.** Availability percentages measure how a provider performed against an agreement. They say nothing about how long a function can be down before the damage becomes severe.\n\nThe choices about the recovery site and the backup type reverse the order: they are means, chosen to meet the objectives, not inputs to them.",
       "followups": [
         "What comes after setting recovery objectives?",
         "Which three metrics come out of a BIA?",
         "How does a BIA decide which function recovers first?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00079.mcq-concept.v2",
+      "id": "MCQ-ISC-00079.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A business impact analysis (BIA) finds what a disruption would cost before deciding how to recover. Its steps are:\n\n1. Identify critical business functions and the systems they depend on.\n2. Assess the impact of disruption (financial, operational, legal, reputational) and how it grows over time.\n3. Set recovery time and recovery point objectives.\n4. Identify the technology, people, and facilities needed to meet them.\n5. Prioritize recovery.\n\nKodiak has done step 1. It cannot set objectives until it knows when the impact becomes intolerable. Vendors and backup types are resources chosen later.\n\nSee [Business Impact Analysis (BIA)](/isc/information-systems/availability#business-impact-analysis-bia).",
+      "text": "This question tests the order of a business impact analysis (BIA).\n\nThe idea: a BIA works out what a disruption would cost before deciding how fast recovery must be and how much to spend on it. It drives the rest of availability planning, and its steps run in order:\n\n1. **Identify critical business functions** and the systems they depend on.\n2. **Assess the impact of disruption** on each function: financial, operational, legal, and reputational, and how that impact grows over time.\n3. **Set recovery objectives** for each function: how long it can be down and how much data it can afford to lose.\n4. **Identify the resources** (technology, people, facilities) needed to recover within those objectives.\n5. **Prioritize recovery** so the most critical functions come back first.\n\nKodiak has finished step 1. Step 3, setting the recovery time and recovery point objectives, depends on step 2: an objective is set where the impact would become intolerable. A recovery site vendor and a backup type are resources chosen in step 4 to meet the objectives, and an SLA availability percentage measures a provider's performance, not a function's tolerance for downtime.\n\nSo before setting objectives, Kodiak should establish how the impact of a disruption grows over time. See [Business Impact Analysis (BIA)](/isc/information-systems/availability#business-impact-analysis-bia).",
       "followups": [
         "What is the maximum tolerable downtime?",
         "How do the objectives shape the backup design?",
         "Why is prioritizing recovery the last step?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00079.mcq-explain-choices": 2,
-    "MCQ-ISC-00079.mcq-concept": 2,
+    "MCQ-ISC-00079.mcq-explain-choices": 3,
+    "MCQ-ISC-00079.mcq-concept": 3,
     "MCQ-ISC-00079.mcq-remember": 1
   }
 }

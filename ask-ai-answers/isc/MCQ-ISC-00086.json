@@ -3,33 +3,33 @@
   "hash": "574b9cf6ca66",
   "answers": [
     {
-      "id": "MCQ-ISC-00086.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00086.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a version control system. It keeps every version of the source code, so changes can be compared and reversed.\n\n**A version control system.** This is the answer. Developers can compare the two releases line by line, find the faulty edit, and restore the earlier code.\n\n**A change tracking and ticketing system.** It records requests, approvals, and status. It does not hold the code, so it cannot show changed lines.\n\n**A test library.** It holds test cases, scripts, and results. It could help check a fix, but it keeps no code history.\n\n**A build automation tool.** It compiles, packages, and deploys whatever version it is given. Keeping and comparing versions is not its job.",
+      "text": "The answer is a version control system. Panda needs two things: to see exactly which lines of source code changed between two releases, and to restore the earlier version of that code. Keeping every version of the source code so changes can be compared and reversed is precisely what version control does.\n\n**A version control system.** This is the answer. Version control (Git is the common example) keeps every version of the source code, so developers can compare the last two releases line by line, find the edit that broke the discount calculation, and go back to the earlier code. The release's rollback procedure then sets out how the restored version goes back into production.\n\n**A change tracking and ticketing system.** A ticketing system records each change request, its approvals, and its status. It would show that the discount change was requested, approved, and deployed, but it does not hold the code, so it cannot show which lines changed or restore them.\n\n**A test library.** A test library stores test cases, scripts, and results for regression and acceptance testing. It would help confirm that the fixed discount calculation works and that nothing else broke, but it keeps no history of the code itself.\n\n**A build automation tool.** Build automation compiles, packages, and deploys code. It will deploy whichever version it is given, including the earlier one, but keeping versions and comparing them is the job of version control. The build tool takes the restored code from version control; it does not supply it.\n\nEach tool has its own job, and the question turns on matching the need (compare and restore source code) to the tool built for it.",
       "followups": [
         "How do rollback procedures fit with version control?",
         "Can version control history help an auditor find unticketed changes?",
         "What do monitoring and logging tools add after a release?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00086.mcq-concept.v2",
+      "id": "MCQ-ISC-00086.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each change management tool answers a different question.\n\n| Tool | Question it answers |\n|---|---|\n| Ticketing system | Who asked for a change, who approved it, and where is it? |\n| Version control system | What changed in the code, and can it be reversed? |\n| Test library | What tests should a change pass? |\n| Build automation tool | How is code compiled and deployed? |\n| Monitoring and logging | How is the system behaving? |\n\nPanda needs to see changed lines and restore old code, which is version control's job.\n\nSee [Tools and Documentation](/isc/information-systems/change-management#tools-and-documentation).",
+      "text": "This question tests what each change management tool is for. The tools work together, but each answers a different question, and the exam often describes a need and asks which tool meets it.\n\n| Tool | The question it answers |\n|---|---|\n| Change tracking and ticketing system | Who asked for this change, who approved it, and where does it stand? |\n| Version control system | What exactly changed in the code, and can it be reversed? |\n| Test library | What tests should this change pass, and what were the results? |\n| Build automation tool | How is the code compiled, packaged, and deployed? |\n| Monitoring and logging tools | How is the system behaving before and after the change? |\n\nThe rule from the chapter: version control systems keep every version of the source code so changes can be compared and reversed.\n\nApplied to Panda Industries, the new billing release broke the discount calculation. The developers need a line-by-line comparison of the source code in the last two releases, and they need the earlier version back. Only one tool keeps the code's history: version control. The ticketing system would show that a change was requested and approved, the test library would hold the tests that should have caught the error, and the build tool would deploy the restored code, but none of them stores the versions to compare or restore. That makes a version control system the tool that supports Panda's need most directly. See [Tools and Documentation](/isc/information-systems/change-management#tools-and-documentation).",
       "followups": [
         "Which test library tests would catch a broken discount?",
         "What documents does a sound change process keep?",
         "How does a baseline configuration differ from version control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00086.mcq-explain-choices": 2,
-    "MCQ-ISC-00086.mcq-concept": 2,
+    "MCQ-ISC-00086.mcq-explain-choices": 3,
+    "MCQ-ISC-00086.mcq-concept": 3,
     "MCQ-ISC-00086.mcq-remember": 1
   }
 }

@@ -3,45 +3,45 @@
   "hash": "61b60cd6f8c1",
   "answers": [
     {
-      "id": "MCQ-TCP-00829.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00829.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $115. Under the election, the first $1,350 of the dividends is tax free and the next layer bears a 10% tax. The child's own return would tax them at 0%.\n\n**$0.** This assumes the election matches the child's return. It may for interest, but qualified dividends lose the 0% rate.\n\n**$115.** This is the answer. Nothing exceeds $2,700, and 10% × ($2,500 - $1,350) = $115. The child's own tax would have been $0.\n\n**$250.** This taxes all $2,500 at 10%. The first $1,350 stays tax free.\n\n**$368.** This taxes the $1,150 above $1,350 at Ellis's 32% rate. Only income above $2,700 is taxed at Ellis's rates.",
+      "text": "The answer is $115. When a parent elects to report a child's dividends, the first $1,350 is tax free, the next $1,350 bears a separate 10% tax, and only income above $2,700 goes into the parent's income. That 10% tax applies even to qualified dividends that the child's own return would tax at 0%.\n\n**$0.** This assumes the election always produces the same tax as the child's return. That is usually true for interest, which the child's return taxes at the child's 10% rate in the middle layer anyway. Qualified dividends are different: on the child's return they would be taxed at 0%, so the child would owe nothing, while the election charges 10%.\n\n**$115.** This is the answer. The child's income is $2,500, so nothing exceeds $2,700 and nothing is added to Ellis's income. The separate tax is 10% × ($2,500 - $1,350) = $115, and the child, who no longer files, would have owed $0.\n\n**$250.** This applies the 10% tax to all $2,500. Under the election, the first $1,350 stays tax free, just as the standard deduction would shelter it on the child's return.\n\n**$368.** This taxes the $1,150 above $1,350 at Ellis's 32% rate. Under the election, only the child's income above $2,700 is taxed at Ellis's rates; the layer between $1,350 and $2,700 bears only the 10% tax.\n\nThe election saves the child from filing a return, but here it costs $115.",
       "followups": [
         "What if the child's $2,500 were all taxable interest?",
         "How does the election affect Ellis's AGI?",
         "Could Ellis make the election if the child had wages?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00829.mcq-concept.v2",
+      "id": "MCQ-TCP-00829.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The parent's election lets a parent report a child's interest and dividends, so the child need not file. The child must be under 19 (under 24 if a full-time student), with gross income above $1,350 and below $13,500 for 2026, no tax paid or withheld, and no joint return.\n\nThe parent adds the child's income above $2,700 to their own return and pays 10% on the layer from $1,350 to $2,700.\n\nThe hidden cost: qualified dividends the child could have had at 0% now bear 10%. Here that costs $115.\n\nSee [The Parent's Election](/tcp/individual-compliance-and-tax-planning#the-parents-election).",
+      "text": "The question tests the parent's election to report a child's investment income on the parent's return, and its hidden cost for qualified dividends.\n\nThe idea: a child with modest investment income may have to file a return just for that income. The election lets the parent report it instead, using the same layers the child's return would use. For interest the tax usually comes out the same, but the shortcut ignores the 0% rate a child could get on qualified dividends.\n\nThe rule: the election is available if the child is under 19 (under 24 if a full-time student), has only interest and dividends, has gross income above $1,350 and below $13,500 for 2026, had no estimated tax paid or tax withheld, and files no joint return. The parent adds the child's income above $2,700 to the parent's gross income and pays a separate tax of 10% of the income between $1,350 and $2,700. The first $1,350 is tax free.\n\nApplied to Ellis: the 10-year-old's $2,500 of dividends qualifies. Nothing is above $2,700, so Ellis's income does not change, but the separate tax is 10% × $1,150 = $115. On the child's own return, the $1,150 of taxable qualified dividends would be taxed at 0%. The election costs $115.\n\nSee [The Parent's Election](/tcp/individual-compliance-and-tax-planning#the-parents-election).",
       "followups": [
         "When does the election raise the parent's AGI?",
         "Why can a child with wages not use the election?",
         "What is the most the separate 10% tax can be?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00829.mcq-steps.v1",
+      "id": "MCQ-TCP-00829.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check eligibility.** Age 10, only dividends, $2,500 is between $1,350 and $13,500, and no withholding: the election is available.\n2. **Find the tax on the child's own return.** $2,500 - $1,350 standard deduction = $1,150, taxed at 0% = $0.\n3. **Find the amount added to Ellis's income.** $2,500 is below $2,700, so $0.\n4. **Compute the separate 10% tax.** 10% × ($2,500 - $1,350) = $115 (the most it can be is $135).\n5. **Compare.** $115 - $0 = $115 more under the election.\n\nThe answer is $115. On the exam, check what kind of income the child has before assuming the election costs nothing.",
+      "text": "1. **Is the election open?** Yes. The child is under 19, has only dividends, has income between $1,350 and $13,500, and had no tax withheld or paid.\n2. **Tax on the child's own return.** After the standard deduction, $2,500 - $1,350 = $1,150 is taxable. These are qualified dividends taxed at 0%, so the tax is $0.\n3. **Tax at Ellis's rates.** Only the child's income above $2,700 joins Ellis's income. There is none, so the 32% rate plays no part.\n4. **The separate 10% tax.** The election adds a flat 10% on the child's income between $1,350 and $2,700, whatever kind it is: ($2,500 - $1,350) × 10% = $115.\n5. **Increase.** $115 - $0 = **$115**. The election saves a return but gives up the 0% rate.\n\nThe most common slip is to assume that the election never changes the tax, which gives $0. That is usually true for interest, not for these dividends. Taxing all $2,500 at 10% gives $250.",
       "followups": [
         "What if the child's dividends were $9,000?",
-        "Would the answer change for interest instead of dividends?",
+        "What if the child also had $500 of wages?",
         "Could the election add to Ellis's net investment income tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00829.mcq-explain-choices": 2,
-    "MCQ-TCP-00829.mcq-concept": 2,
-    "MCQ-TCP-00829.mcq-steps": 1
+    "MCQ-TCP-00829.mcq-explain-choices": 3,
+    "MCQ-TCP-00829.mcq-concept": 3,
+    "MCQ-TCP-00829.mcq-steps": 2
   }
 }

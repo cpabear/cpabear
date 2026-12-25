@@ -3,45 +3,45 @@
   "hash": "551ea36a675d",
   "answers": [
     {
-      "id": "TBS-FAR-00039.tbs-concept.v1",
+      "id": "TBS-FAR-00039.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A debt covenant is tested with the agreement's own definitions, not the usual financial statement totals.\n\n- **Definitions.** Add or remove only the items each covenant names, such as officer loans, intangibles, or revolver repayments.\n- **Direction.** A minimum is met at or above the limit. A maximum is met at or below it.\n- **Test dates.** A covenant that starts later is not tested yet, even if the company would fail it today.\n\nFor Garland, compute each measure from the draft statements and the officer's details, then compare it with its limit. A breach can matter for how the debt is classified. See [Debt Covenants](/far/liabilities/long-term-liabilities-and-bonds#debt-covenants).",
+      "text": "A covenant is a promise in a loan agreement that lets the lender act before a payment is missed. Because it is part of a contract, it is tested with the contract's own definitions, even where they differ from GAAP or from the usual textbook ratio.\n\n- **Definitions come first.** A lender removes what it could not count on in a default, such as goodwill or a loan to an officer. It may also adjust earnings for noncash or one-time items. Start from the financial statements, then add or remove only what the agreement names.\n- **Minimums and maximums.** A ratio \"not less than\" a limit is a minimum. One \"not more than\" a limit is a maximum. The same change in a balance can help one covenant and hurt another.\n- **Timing.** A covenant is tested only on the dates the agreement sets. Until the first test date, falling short of the limit is a warning, not a violation.\n- **Limits on actions.** Some covenants restrict what the borrower does, such as paying dividends, rather than its ratios.\n\nMissing a covenant is a technical default, even when every payment was made on time. If it lets the lender demand repayment, the whole debt becomes a current liability, unless the lender waives its right for more than a year from the balance sheet date or a cure within a grace period is probable.\n\nFor Garland, the results turn on the officer loan, the intangible assets, the unusual items in income, and which loan payments count as debt service. See [Debt Covenants](/far/liabilities/long-term-liabilities-and-bonds#debt-covenants).",
       "followups": [
-        "Why can a covenant differ from GAAP measures?",
-        "What happens to debt after a covenant breach?",
-        "What does a debt service coverage ratio show?"
+        "How is times interest earned computed?",
+        "By when must a lender's waiver be obtained?",
+        "Why would a lender limit a borrower's dividends?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00039.tbs-steps.v1",
+      "id": "TBS-FAR-00039.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **EBITDA (B2 in the first table).** Start with the $600,000 net income in the Draft Financial Statements. Add $250,000 interest, $200,000 tax, $540,000 depreciation, $60,000 amortization, and the $150,000 noncash impairment. Subtract the $80,000 gain. These add-backs and the one subtraction follow Section 7.3 and give EBITDA of $1,720,000.\n2. **Current ratio (B2, C2 in the second table).** Remove the $160,000 due from officers: ($3,800,000 - $160,000) ÷ $2,400,000 = 1.52. The agreement excludes officer loans from current assets. The ratio is below 1.55, so Garland is not in compliance.\n3. **Leverage (B3, C3).** Tangible net worth is $3,500,000 - $650,000 - $350,000 - $160,000 = $2,340,000. Then $5,500,000 ÷ $2,340,000 = 2.35, within the 2.50 maximum, so in compliance.\n4. **Coverage (B4, C4).** Debt service is $250,000 interest plus $400,000 of scheduled principal, or $650,000, with revolver repayments left out. $1,720,000 ÷ $650,000 = 2.65, so in compliance.\n5. **Minimum net worth (B5, C5).** The measure is $2,340,000. It is first tested December 31, Year 3, so it is not tested now.\n6. **Distributions (B6, C6).** The limit is 50% × $600,000 = $300,000. Declared dividends were $320,000, so Garland is not in compliance.",
+      "text": "1. **EBITDA (first table, B2).** Follow Section 7.3. From the income statement, take net income of $600,000 and add back interest of $250,000 and tax of $200,000. The email gives depreciation of $540,000 and amortization of $60,000, both hidden inside selling, general and administrative expenses. The agreement also adds the $150,000 noncash impairment and removes the $80,000 gain: $600,000 + $250,000 + $200,000 + $540,000 + $60,000 + $150,000 - $80,000 = **$1,720,000**. Without the last two adjustments, you would get $1,650,000.\n2. **7.1 Current ratio (second table, B2 and C2).** Current Assets excludes amounts due from officers, so take out the $160,000. Current liabilities already include the revolving loan and the current portion of long-term debt: ($3,800,000 - $160,000) ÷ $2,400,000 = **1.52**. The minimum is 1.55, so Garland is **Not in compliance**. The balance sheet's own totals give 1.58, which would hide the violation.\n3. **7.2 Leverage (B3 and C3).** Tangible Net Worth starts with equity and takes out goodwill, other intangibles, and the officer loan: $3,500,000 - $650,000 - $350,000 - $160,000 = $2,340,000. Then $5,500,000 ÷ $2,340,000 = **2.35**. This limit is a maximum of 2.50, so Garland is **In compliance**.\n4. **7.3 Debt service coverage (B4 and C4).** Debt Service is interest plus scheduled principal on long-term debt. The email lists four payments of $100,000: $250,000 + $400,000 = $650,000. Then $1,720,000 ÷ $650,000 = **2.65**, above the 2.00 minimum, so **In compliance**. The $300,000 repaid on the revolving loan stays out, because the agreement excludes it. Counting it would give $1,720,000 ÷ $950,000 = 1.81 and a violation that did not happen.\n5. **7.4 Minimum tangible net worth (B5 and C5).** Use the amount from the leverage covenant: **$2,340,000**. It is below $3,000,000, but the agreement first tests this covenant as of December 31, Year 3. Choose **Not tested at December 31, Year 2**.\n6. **7.5 Distributions (B6 and C6).** The most Garland could declare is 50% × $600,000 = **$300,000**. The email shows $160,000 in June and $160,000 in December, or $320,000, which agrees with the statement of retained earnings. That is $20,000 too much, so Garland is **Not in compliance**. The test goes by the date dividends are declared, so it does not matter when they were paid.",
       "followups": [
-        "Why are revolver repayments left out of debt service?",
-        "Why is the officer loan removed?",
-        "Why subtract the gain from EBITDA?"
+        "Would these violations make the term loan current?",
+        "How could Garland cure the current ratio violation?",
+        "What would a bank waiver have to say?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00039.tbs-exhibits.v1",
+      "id": "TBS-FAR-00039.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Credit Agreement Excerpt.** Read each definition closely, since it sets what to add, remove, and compare. Note each limit, whether it is a minimum or maximum, and when testing begins.\n\n**Draft Financial Statements.** Use the balance sheet for the current ratio, leverage, and net worth. Use the income statement for EBITDA, interest, and net income. Note the dividends line in retained earnings.\n\n**Email from Chief Financial Officer.** It supplies depreciation, amortization, the nature of the impairment, the loan payments, the dividend dates, and the officer loan. Use it to decide which payments count in debt service. You can skip the sales growth and the prime rate, which change no response.",
+      "text": "**Credit Agreement Excerpt.** This is the rule book for every cell. For each section, mark three things: the items the definition adds or removes, whether the limit is a minimum or a maximum, and the date of the first test.\n\n- **7.1 and 7.2.** Both adjust balance sheet amounts. Tangible Net Worth is used again in 7.4, so compute it once with care.\n- **7.3.** It defines both parts of the ratio. EBITDA here has more adjustments than its name suggests, and Debt Service says which loan payments count.\n- **7.4.** Compute the measure whatever you decide about compliance, since the table asks for both.\n- **7.5.** The table wants the largest dividend allowed, not the dividend declared. Compare the two to judge compliance.\n\n**Draft Financial Statements.** This supplies the starting amounts.\n\n- **Balance sheet.** For 7.1, use the current totals and look among the current assets for anything the agreement excludes. For 7.2 and 7.4, use total liabilities, equity, and every item that Tangible Net Worth takes out.\n- **Income statement.** For EBITDA, begin with net income and look for interest, tax, and the two unusual items above operating income. Depreciation and amortization have no line here.\n- **Retained earnings.** The dividends line is the figure to set against 7.5.\n\n**Email from Chief Financial Officer.** This fills the gaps in the statements.\n\n- **Depreciation and amortization.** They complete EBITDA.\n- **Impairment loss.** The description tells you whether it fits the agreement's wording.\n- **Loan payments.** Three amounts are given. Match each with the definition of Debt Service before you use it.\n- **Dividends.** The section counts dividends declared, so check both dates against the fiscal year.\n- **Officer loan.** Decide whether its repayment date matters to a definition that excludes it by name.\n- **What to ignore.** The growth in sales and the prime rate change no answer. The auditors' acceptance only tells you that the draft amounts are final.",
       "followups": [
-        "How is EBITDA usually computed?",
-        "What is tangible net worth?",
-        "When is debt classified as current after a violation?"
+        "What does violating a covenant do to the debt's classification?",
+        "What is a grace period in a loan agreement?",
+        "What kinds of covenants do lenders use?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00039.tbs-concept": 1,
-    "TBS-FAR-00039.tbs-steps": 1,
-    "TBS-FAR-00039.tbs-exhibits": 1
+    "TBS-FAR-00039.tbs-concept": 2,
+    "TBS-FAR-00039.tbs-steps": 2,
+    "TBS-FAR-00039.tbs-exhibits": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "849947730289",
   "answers": [
     {
-      "id": "MCQ-BAR-00682.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00682.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the note payable due in pesos in Year 5. Only monetary items take the balance sheet date rate, and it is the only one.\n\n**Prepaid insurance covering Year 3.** It will be used up as coverage, not collected in pesos. It is nonmonetary and keeps its historical rate.\n\n**Inventory carried at cost.** Its cost is a historical price, and the goods will be sold. It keeps its historical rate.\n\n**Revenue collected in advance from customers.** It is a liability, but Panda settles it with goods or services, not pesos. It is nonmonetary.\n\n**A note payable due in pesos in Year 5.** This is the answer. Panda must pay a fixed number of pesos, so it is monetary. A distant due date does not change that.",
+      "text": "The answer is a note payable due in pesos in Year 5. Under the temporal method, only monetary items take the rate at the balance sheet date, and the note is the only monetary item of the four.\n\n**Prepaid insurance covering Year 3.** A prepaid expense will be used up as insurance coverage, not collected as a fixed number of pesos. It is nonmonetary, so it keeps the historical rate on the day Panda paid the premium, and the insurance expense it later becomes follows that same rate.\n\n**Inventory carried at cost.** Inventory at cost is nonmonetary: its peso amount is a historical price, and the goods will be sold, not collected. It keeps the rates from when it was bought.\n\n**Revenue collected in advance from customers.** Deferred revenue sits among the liabilities, so it looks like a payable that should move with the rate. But Panda will settle it by delivering goods or services, not by paying a fixed number of pesos. That makes it nonmonetary, and it keeps the historical rate on the day the cash came in.\n\n**A note payable due in pesos in Year 5.** This is the answer. Panda must pay a fixed number of pesos, so the dollar cost of settling the note changes whenever the peso moves. It is remeasured at the December 31, Year 2, rate. Its due date does not matter: long-term and short-term monetary items alike take the current rate, as the long-term debt does in the chapter's Panda example.",
       "followups": [
         "Are accounts receivable remeasured at the current rate too?",
         "Why do monetary items create the remeasurement gain or loss?",
         "What rate does insurance expense take when the prepaid expires?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00682.mcq-concept.v2",
+      "id": "MCQ-BAR-00682.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The temporal method splits the balance sheet in two:\n\n| Kind of item | Test | Rate | Examples |\n|---|---|---|---|\n| Monetary | Cash, or a fixed number of currency units to receive or pay | Current | Cash, receivables, payables, debt |\n| Nonmonetary | Anything else | Historical | Inventory at cost, prepaid expenses, fixed assets, intangibles, deferred revenue |\n\nOnly the note settles in a fixed number of pesos. Prepaid insurance, inventory, and advance collections do not.\n\nBecause only monetary items are carried at a moving rate, they create the remeasurement gain or loss, which goes to net income. See [Remeasurement: The Temporal Method](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#remeasurement-the-temporal-method).",
+      "text": "This question tests the line the temporal method draws between monetary and nonmonetary items.\n\nThe idea: remeasurement produces the dollar amounts Panda would have reported had it kept dollar books from the start. In dollar books, an asset bought for a price stays at that dollar price until it is used up. A claim to receive or pay a fixed number of pesos is different: its dollar value really does change each time the peso moves. So the temporal method splits the balance sheet in two.\n\n| Kind of item | Test | Rate | Examples |\n|---|---|---|---|\n| Monetary | Cash, or a fixed number of currency units to receive or pay | Current | Cash, receivables, payables, notes and other debt |\n| Nonmonetary | Anything else | Historical | Inventory at cost, prepaid expenses, fixed assets, intangibles, deferred revenue |\n\nApply the test to each item. Prepaid insurance will turn into coverage, inventory into goods sold, and revenue collected in advance into goods or services delivered. None of them settles in a fixed number of pesos, so all three keep historical rates. The note payable settles in a fixed number of pesos, so it alone takes the December 31 rate.\n\nBecause monetary items are the only ones carried at a moving rate, they are also the source of the remeasurement gain or loss, which goes to net income. See [Remeasurement: The Temporal Method](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#remeasurement-the-temporal-method).",
       "followups": [
         "How would translation treat these same four items?",
         "Where is the remeasurement gain or loss reported?",
         "Why isn't deferred revenue treated like a payable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00682.mcq-explain-choices": 2,
-    "MCQ-BAR-00682.mcq-concept": 2,
+    "MCQ-BAR-00682.mcq-explain-choices": 3,
+    "MCQ-BAR-00682.mcq-concept": 3,
     "MCQ-BAR-00682.mcq-remember": 1
   }
 }

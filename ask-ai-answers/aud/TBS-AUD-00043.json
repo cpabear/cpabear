@@ -3,45 +3,45 @@
   "hash": "e18a114879ab",
   "answers": [
     {
-      "id": "TBS-AUD-00043.tbs-concept.v1",
+      "id": "TBS-AUD-00043.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A material misstatement that management will not correct modifies the opinion. How far its effects spread decides which opinion.\n\n- **Qualified.** The misstatement is material but not pervasive. The opinion says \"except for the effects of\" the matter.\n- **Adverse.** The misstatement is material and pervasive.\n- **Basis section.** It describes the departure and quantifies its effects on specific amounts unless that is impracticable.\n\nThe accounting issue is that research and development costs, such as design and prototype testing, are expensed as incurred under U.S. GAAP. Thornbury capitalized them, so the effects run through the asset, taxes, income, and equity. See [When the Statements Are Misstated](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#when-the-statements-are-misstated).",
+      "text": "When management will not correct a material misstatement, the report has to tell readers two things: which kind of modified opinion applies, and what the error does to the numbers. The accounting comes first, because you cannot describe an error you have not measured.\n\n- **Research and development.** U.S. GAAP requires these costs to be expensed as incurred, because nobody can yet say whether the work will produce anything. Designing a new product and building and testing prototypes are part of it. Equipment with alternative future uses is different: it is recorded as an asset, and its depreciation becomes research and development expense.\n- **One error, several accounts.** An asset that should not be there also carries effects of its own. Amortization has already been charged, and deferred tax has been recorded on the balance. Correcting the error reverses those too. Balance sheet amounts show everything built up to date, and income statement amounts show only this year's part.\n- **Which opinion.** Material but not pervasive means a qualified opinion. Material and pervasive means an adverse opinion. A lack of evidence is a separate problem with its own wording, because then the effects are only possible.\n- **The basis section.** It explains the departure and gives its financial effects, unless working them out is impracticable. It also says that the evidence supports the opinion given, by name.\n- **Emphasis of matter.** This paragraph points to something that is already presented properly. It cannot take the place of a modification.\n\nFor Thornbury, sort the costs in the memo, follow the balance through amortization and tax, and use the partner's conclusion about how far the effects reach. See [When the Statements Are Misstated](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#when-the-statements-are-misstated).",
       "followups": [
-        "What makes a misstatement pervasive?",
-        "When is quantifying a misstatement impracticable?",
-        "How does a scope limitation change the wording?"
+        "What makes the effects of a misstatement pervasive?",
+        "Who should hear about the modified opinion before it is issued?",
+        "What does the basis section say about an omitted disclosure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00043.tbs-steps.v1",
+      "id": "TBS-AUD-00043.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Capitalized costs, net (B2).** These are research and development, so the whole balance in the Memo on Uncorrected Misstatement is overstated: $800,000 + $1,200,000 - $200,000 of amortization = $1,800,000.\n2. **Deferred tax liability (B3).** It exists only because of the asset, so take 25% of the net balance: $1,800,000 × 25% = $450,000.\n3. **Pretax income (B4).** Expensing adds the Year 2 costs to expense but removes the amortization already recorded: $1,200,000 - $200,000 = $1,000,000.\n4. **Tax expense and net income (B5, B6).** The deferred tax expense on that pretax amount is $1,000,000 × 25% = $250,000. Net income is overstated by the rest, $1,000,000 - $250,000 = $750,000.\n5. **Equity (B7).** Equity is overstated by the asset less the related liability: $1,800,000 - $450,000 = $1,350,000.\n6. **Opinion (draft heading \"Adverse Opinion\").** The partner found the effects material but not pervasive, so the heading is \"Qualified Opinion\".\n7. **\"except for the possible effects.\"** Say \"except for the effects of the matter\". \"Possible\" belongs to a scope limitation.\n8. **\"require that research and development.\"** Keep it, because it shows why capitalizing departs from GAAP.\n9. **\"Management has not determined.\"** Replace it with the sentence that quantifies the decreases, since the schedule shows the effects can be computed.\n10. **\"We believe.\"** End with \"a basis for our qualified audit opinion\", which names the modification.\n11. **\"Emphasis of Matter.\"** Delete it, because it cannot replace a modification for a departure already described.",
+      "text": "1. **Capitalized development costs, net (B2).** Design, prototypes, and testing are research and development, so none of the balance belongs on the balance sheet. From the memo's table: $800,000 + $1,200,000 - $200,000 = **$1,800,000**. The $300,000 of test equipment is properly recorded and stays out.\n2. **Deferred tax liability (B3).** It is 25% of the net balance and goes when the asset goes: $1,800,000 × 25% = **$450,000**.\n3. **Income before income taxes (B4).** Expensing adds the Year 2 costs to expense but takes away the amortization already charged: $1,200,000 - $200,000 = **$1,000,000**. Using $1,200,000 would forget the amortization.\n4. **Income tax expense (B5).** $1,000,000 × 25% = **$250,000** of deferred tax expense would not have been recorded.\n5. **Net income (B6).** $1,000,000 - $250,000 = **$750,000**.\n6. **Stockholders' equity (B7).** The asset less the related liability: $1,800,000 - $450,000 = **$1,350,000**. As a check, Year 1 costs less tax are $800,000 × 75% = $600,000, and $600,000 + $750,000 = $1,350,000.\n7. **\"Adverse Opinion.\"** The partner concluded that the effects are material but not pervasive, so the heading is **Qualified Opinion**. A disclaimer is for missing evidence.\n8. **\"except for the possible effects...\"** Choose **except for the effects of the matter described in the Basis for Qualified Opinion section of our report**. \"Possible\" is for a scope limitation, where nobody knows whether the amounts are wrong. Here you have just computed them.\n9. **\"Accounting principles... require that research and development costs be charged to expense when incurred.\"** Keep it: **[Original text]**. It tells readers which rule was broken. Management's belief that the analyzer is promising does not change the rule.\n10. **\"Management has not determined the effects...\"** Choose the version that begins **If these costs had been expensed as incurred** and lists the decreases. In its order, they are $1,800,000, $450,000, $250,000, $750,000, and $1,350,000. Quantifying them is practicable, so the report must do it, whoever did the arithmetic.\n11. **\"We believe that the audit evidence...\"** Choose the version that ends **a basis for our qualified audit opinion**. The evidence is sufficient, and it is the accounting that is wrong.\n12. **\"Emphasis of Matter...\"** Choose **[Delete Text]**. The paragraph says the opinion is not modified, which contradicts the report. Disclosing a policy that departs from GAAP does not make it acceptable.",
       "followups": [
-        "Why does amortization reduce the pretax overstatement?",
-        "When would this require an adverse opinion?",
-        "Why is the lab equipment treated differently?"
+        "What if the partner had judged the effects pervasive?",
+        "What if the auditor could not obtain the cost records?",
+        "What if management corrected the error before the report date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00043.tbs-exhibits.v1",
+      "id": "TBS-AUD-00043.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Memo on Uncorrected Misstatement.** Use the cost and amortization table and the 25% tax rate for the schedule. The description of the costs tells you how GAAP treats them. The test equipment has alternative future uses, so decide whether it belongs in the misstatement. Management's refusal and the partner's conclusion bear on the type of opinion and the report wording. The materiality, net income, and total assets figures help you judge significance, but they do not change any schedule amount.",
+      "text": "**Memo on Uncorrected Misstatement.** This one memo supports both parts of the task: the amounts in the schedule and the wording of the report.\n\n- **The description of the costs.** Read what the salaries, materials, and testing were for. That tells you how GAAP treats them, and so how much of the capitalized balance is in error.\n- **The table.** The two columns answer different needs. For the balance sheet items, work with everything recorded to date. For the income items, work with what Year 2 alone recorded, including the amortization. The sentence above the table explains why Year 1 has no amortization.\n- **The tax bullet.** It gives the 25% rate and what it applies to. Decide which schedule items it affects, and whether each one follows the balance at year-end or the change during the year.\n- **The test equipment.** Look for the words about other projects, and decide whether this $300,000 belongs in the schedule.\n- **Management's refusal.** It explains why the opinion will be modified at all. Ask whether the reason management gives has any bearing under GAAP.\n- **The partner's conclusion.** This is for the heading of the report and for the phrase inside the opinion. Match its words to the two questions that decide a modified opinion.\n- **Materiality, net income, and total assets.** They show that the misstatement is large, but the partner has already reached a conclusion, so they enter no computation.\n\nThe task adds one more fact: only Year 2 is presented. The effect of Year 1 on the statements is therefore already inside the opening equity.",
       "followups": [
-        "Which development costs are research and development?",
-        "When are equipment costs expensed as research and development?",
-        "How does deferred tax affect a misstatement's size?"
+        "What does an emphasis-of-matter paragraph do?",
+        "How does an adverse opinion differ from a qualified one?",
+        "Which sections follow the basis for opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00043.tbs-concept": 1,
-    "TBS-AUD-00043.tbs-steps": 1,
-    "TBS-AUD-00043.tbs-exhibits": 1
+    "TBS-AUD-00043.tbs-concept": 2,
+    "TBS-AUD-00043.tbs-steps": 2,
+    "TBS-AUD-00043.tbs-exhibits": 2
   }
 }

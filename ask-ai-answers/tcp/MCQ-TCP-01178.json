@@ -3,32 +3,32 @@
   "hash": "a2d9adb05dd3",
   "answers": [
     {
-      "id": "MCQ-TCP-01178.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01178.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the packaging line moved between two of Bear's plants. A disposition takes an asset out of the client's hands, even with no cash or a deferred gain.\n\n**Packaging line moved between plants.** This is the answer. Bear still owns and uses it, with the same basis and depreciation.\n\n**Forklift traded in.** Since 2018, an equipment trade-in is a sale of the old forklift for the allowance.\n\n**A warehouse exchanged for another building in a like-kind exchange.** The gain is deferred, but it is still a disposition, reported on Form 8824.\n\n**Delivery truck stolen.** A theft is a disposition. Insurance above basis is a gain unless Bear elects §1033 and reinvests.",
+      "text": "The answer is the packaging line moved between two of Bear's plants. A disposition is any event that takes an asset out of the client's hands, whether or not it is sold for cash and whether or not the gain is taxed now.\n\n**Packaging line moved between plants.** This is the one event that is not a disposition. Bear still owns the line and still uses it in the business. It stays on the tax depreciation schedule, with the same basis and depreciation, and needs no line on the disposition schedule.\n\n**Forklift traded in.** Since 2018, §1031 covers only real property, so a trade-in of equipment is a sale of the old forklift to the dealer for the trade-in allowance. The purchase invoice for the new forklift shows the allowance, which is the amount realized on the old one.\n\n**Warehouse exchanged under §1031.** A like-kind exchange defers the gain, but it is still a disposition. It needs a line on the schedule, and the exchange is reported on Form 8824. A Form 1099 with no matching line is a missing sale even when the gain turns out to be deferred.\n\n**Delivery truck stolen.** A casualty or theft is a disposition. Insurance proceeds above the truck's adjusted basis are a gain unless Bear elects §1033 deferral and reinvests in replacement property, and the insurance file is often the only record of it.\n\nThe common thread: a book disposal report catches only the assets someone retired in the system, so the reviewer tests completeness from the documents instead, and leaves an event off the schedule only when the client still owns the asset.",
       "followups": [
         "How should a reviewer test completeness from the depreciation schedule?",
         "Is scrapping equipment with no proceeds a disposition?",
         "Why do related-party sales often go missing from the schedule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01178.mcq-concept.v3",
+      "id": "MCQ-TCP-01178.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A disposition schedule built from the book disposal report lists only assets someone retired in that system. Assets also leave by trade-in, exchange, theft, destruction, condemnation, foreclosure, scrapping, or sale to an owner. Each is a disposition, even with no cash or a deferred gain.\n\nSo the reviewer tests completeness from the other side: start with every document that could show a disposition, and find each one on the schedule. Of Bear's four events, only the moved packaging line never left Bear's hands. See [Completeness: Find Every Disposition](/tcp/property-transactions/how-to-review-asset-disposition-schedules#completeness-find-every-disposition).",
+      "text": "The question tests completeness, the first pass of the review: finding every disposition before checking any amounts.\n\nIn plain English, a disposition schedule built from the book fixed-asset system's disposal report lists only the assets someone retired in that system. Assets leave a business in other ways: they are traded in, exchanged, stolen, destroyed, condemned, foreclosed on, scrapped, or sold to an owner. Each is a disposition, even when no cash changes hands or the gain is deferred.\n\nThe rule for the reviewer is to test completeness from the other side. Start from every document that could show a disposition (the disposals on the tax depreciation schedule, closing statements and Forms 1099-S, 1099-B, and 1099-DA, insurance settlements and condemnation awards, purchase invoices that show trade-in allowances, and minutes and agreements that show related-party transfers) and find each one on the schedule.\n\nApplied to Bear's four events:\n\n- The forklift trade-in is a sale, because §1031 now covers only real property.\n- The warehouse exchange is a disposition whose gain is deferred, reported on Form 8824.\n- The stolen truck is a disposition, with a gain unless Bear elects §1033 and reinvests.\n- The packaging line moved between plants never left Bear's hands, so there is nothing to report.\n\nThe chapter's section [Completeness: Find Every Disposition](/tcp/property-transactions/how-to-review-asset-disposition-schedules#completeness-find-every-disposition) lists the documents to check.",
       "followups": [
         "What does a reviewer do with a Form 1099-DA that shows no basis?",
         "Does a foreclosure count as a disposition too?",
         "How does a trade-in change the new asset's basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-01178.mcq-explain-choices": 3,
-    "MCQ-TCP-01178.mcq-concept": 3
+    "MCQ-TCP-01178.mcq-explain-choices": 4,
+    "MCQ-TCP-01178.mcq-concept": 4
   }
 }

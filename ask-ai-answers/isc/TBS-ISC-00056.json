@@ -3,45 +3,45 @@
   "hash": "2e5bca0b4fd2",
   "answers": [
     {
-      "id": "TBS-ISC-00056.tbs-concept.v2",
+      "id": "TBS-ISC-00056.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Segregation of duties keeps one person from both committing and hiding an error or fraud. A conflict exists when one user's roles, alone or together, hold both functions of a rule.\n\n- **Where it arises.** It can come from combining two roles, or from one role designed with both functions.\n- **Access rights.** Someone who maintains user access can grant themselves more, so pairing that with transactions is risky.\n- **Compensating control.** When a conflict must stay, the control needs to address the same risk, be performed by someone independent, and be precise and frequent enough.\n\nHere, list each user's functions first, then test each promised control against those three points. See [Least Privilege, Zero Trust, Allowlisting, and Need to Know](/isc/security/mitigation#least-privilege-zero-trust-allowlisting-and-need-to-know).",
+      "text": "Segregation of duties splits a transaction among people so that no one can both cause a loss and hide it. If one person sets up vendors, another enters invoices, and a third releases the money, a thief needs an accomplice.\n\nIn an ERP system, duties live in the roles. A conflict exists as soon as one user is able to perform both functions of a pair, whether or not the user has ever done so.\n\n- **Where a conflict comes from.** Two roles that are harmless apart can be given to one user. Or a single role can be built with both functions inside it. The repair differs: take a role away from the user, or redesign the role for everyone who holds it.\n- **User access.** This function is sensitive because whoever grants access can grant themselves more.\n\nSometimes a conflict has to stay for a while, because an office is small or someone is on leave. A **compensating control** can cover the gap, but only if it passes every one of these tests.\n\n- **Same risk.** It must catch the error or fraud that the conflict makes possible, not some other problem.\n- **Independent person.** Someone who does not hold the conflicting functions must perform it.\n- **Independent information.** A reviewer who starts from a list that the user prepared sees only what the user chose to include.\n- **Precise and frequent enough.** One bad transaction must stand out, and soon enough to matter.\n\nFor Brackenridge, turn each user's roles into functions and compare them with the rule set. Then put each of the controller's six controls through the four tests. See [Least Privilege, Zero Trust, Allowlisting, and Need to Know](/isc/security/mitigation#least-privilege-zero-trust-allowlisting-and-need-to-know).",
       "followups": [
-        "Which duties should always be kept separate?",
-        "Why start reviews from a system report?",
-        "How does role-based access control work?"
+        "How does role-based access control enforce segregation of duties?",
+        "Is a compensating review preventive or detective?",
+        "Why is administrator access granted only for a limited time?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00056.tbs-steps.v1",
+      "id": "TBS-ISC-00056.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **nkeane and opratt (first table, B2, B3).** nkeane's two roles maintain vendors and enter invoices: C1. The BUYER role alone orders and receives goods: C3.\n2. **lruiz (B4).** Releasing payments without entering invoices breaks no rule, and display access conflicts with nothing.\n3. **mbell and pnand (B5, B6).** mbell can post cash receipts and issue credit memos, which is C4. pnand can both post and approve journal entries, which is C5.\n4. **evoss (B7).** One role lets evoss maintain user access, and another lets evoss enter invoices. That is C6.\n5. **Single-role conflict (second table, B2).** Only opratt's conflict sits inside one role, BUYER, so the answer is C3.\n6. **Vendor review (third table, B2).** An independent person checks a system report weekly, so it compensates.\n7. **Budget comparison (B3).** A quarterly plant total with a 10% threshold is not precise or frequent enough to catch a false receipt.\n8. **Credit memo list (B4).** It does not compensate, because it relies on a list prepared by Marcus, who holds the conflict.\n9. **Self-review (B5).** It does not compensate, because the review is performed by Priya, the person who holds the conflict.\n10. **Password and MFA (B6).** These keep others out, but do not limit what the account's own user can do. They address a different risk.\n11. **Emergency ID review (B7).** The controller promptly matches every logged session to a ticket, so it compensates.",
+      "text": "1. **nkeane (first table, B2): C1: vendor master and AP invoices.** The role catalog shows that AP_CLERK enters invoices and VENDOR_ADMIN maintains vendors. One person could set up a false vendor and bill the company from it.\n2. **opratt (B3): C3: purchase orders and goods receipts.** This user has one role, but BUYER contains both functions.\n3. **lruiz (B4): No conflict.** TREASURY releases payments, and C2 also needs invoice entry, which this user lacks. DISPLAY_ALL is broad, but display functions conflict with nothing. TREASURY also prepares bank reconciliations, a pairing worth questioning in practice, but no rule in this set covers it.\n4. **mbell (B5): C4: cash receipts and credit memos.** AR_CLERK posts receipts and CREDIT_MGR issues credit memos. Covering for someone on leave explains the access but does not remove the risk.\n5. **pnand (B6): C5: posting and approving journal entries.** GL_ACCOUNTANT posts and GL_APPROVER approves.\n6. **evoss (B7): C6: user access and business functions.** SECURITY_ADMIN maintains access, and entering invoices is a business function. C1 and C2 would need vendor maintenance or payment release.\n7. **The single-role conflict (second table, B2): C3: purchase orders and goods receipts.** Every other conflict comes from holding two roles, so removing one role would cure it. Every buyer has this one until receiving is moved to another role. FIREFIGHTER also holds everything, but no user in Part 1 has it.\n8. **nkeane's control (third table, B2): Compensates for the conflict.** The assistant controller has no related roles, works weekly from an ERP report of every vendor added or changed, and calls numbers that were on file before the change.\n9. **opratt's control (B3): Does not compensate: not precise or frequent enough to catch the problem.** A false receipt disappears in a plant's quarterly total unless purchases run more than 10% off budget.\n10. **mbell's control (B4): Does not compensate: relies on a list prepared by the person who holds the conflict.** The controller is independent, but Marcus prints the list and could leave off the one credit memo that hides a theft.\n11. **pnand's control (B5): Does not compensate: performed by the person who holds the conflict.** Priya is checking her own entries.\n12. **evoss's control (B6): Does not compensate: addresses a different risk.** A long password and MFA keep strangers out. The risk here is what Elena's own access allows.\n13. **FF01's control (B7): Compensates for the conflict.** The controller cannot check out the ID, works from the vault and ERP logs, and matches every session to an approved ticket within two business days.",
       "followups": [
-        "How should the BUYER role be split?",
-        "Why is self-review not a control?",
-        "Why is maintaining user access so sensitive?"
+        "How could the controller fix the review of Marcus's credit memos?",
+        "Who at Plant 2 could review Priya's entries?",
+        "Which of evoss's roles should be removed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00056.tbs-exhibits.v2",
+      "id": "TBS-ISC-00056.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Segregation of Duties Rule Set.** Each rule pairs two functions, and the first two tables rest on these pairs. The risk column helps with the third table. Note that C6 covers many business functions, and that display access conflicts with nothing.\n\n**Role Catalog and User Assignments.** Translate each user's roles into functions before matching rules. Check whether one role alone holds both functions; that matters for the second table. The notes explain why roles were added, which does not change what access they give.\n\n**Email from Controller.** Use this for the third table. For each control, ask who performs it, where their information comes from, how often and how precisely it works, and which risk it addresses.",
+      "text": "**Segregation of Duties Rule Set.** This defines what counts as a conflict.\n\n- **Functions A and B.** A rule is broken only when one user has both, so look for the second function once you find the first.\n- **C6.** Its second function is a whole group, so it reaches further than the other rules.\n- **Risk.** Keep this column for the third table. It says what a compensating control must be able to catch.\n- **The two sentences under the table.** They cover roles taken together and alone, and they tell you how to treat display functions.\n\n**Role Catalog and User Assignments.** This is for the first two tables.\n\n- **Role catalog.** Replace each role name with its list of functions before you match anything. Check whether any one role holds both sides of a rule, because the second table asks about that.\n- **User assignments.** Add up the functions from all of a user's roles.\n- **Notes.** They explain why access was given. Decide whether a good reason changes what the user can do.\n- **FF01.** It is not a row in the first table, but it appears again in the third. Read how its password and checkouts are handled.\n\n**Email from Controller.** Each numbered item is a row of the third table. Ask the same four questions of each.\n\n- **Who performs it?** Compare that person with the one who holds the conflict.\n- **Where does the information come from?** Note whether it is a system report, a log, or something a person prepared.\n- **How often, and in how much detail?** Picture one false transaction and ask whether the reviewer would see it.\n- **Which risk does it address?** Compare it with the risk column of the rule that applies to that user.\n\nThe hiring date in October changes no answer.",
       "followups": [
-        "What is a segregation of duties conflict?",
-        "Why is an emergency ID risky?",
-        "Who should perform a compensating control?"
+        "Why keep an emergency ID in a password vault?",
+        "What is a privileged account?",
+        "How often should access be reviewed?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00056.tbs-concept": 2,
-    "TBS-ISC-00056.tbs-steps": 1,
-    "TBS-ISC-00056.tbs-exhibits": 2
+    "TBS-ISC-00056.tbs-concept": 3,
+    "TBS-ISC-00056.tbs-steps": 2,
+    "TBS-ISC-00056.tbs-exhibits": 3
   }
 }

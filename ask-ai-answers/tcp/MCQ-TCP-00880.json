@@ -3,28 +3,28 @@
   "hash": "c4561858b70b",
   "answers": [
     {
-      "id": "MCQ-TCP-00880.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00880.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $14,000. A passive loss offsets only passive income, and Emery's only passive income is the $14,000 of rent.\n\n**$0.** This treats the rent as nonpassive because Emery works 600 hours. A rental is passive whatever the hours, unless the owner is a real estate professional.\n\n**$14,000.** This is the answer. The other $16,000 of the Kodiak loss is suspended.\n\n**$19,000.** This adds the $5,000 of dividends. Portfolio income is never passive.\n\n**$30,000.** This lets the loss reach wages and dividends. Emery is a limited partner who does not materially participate, so the loss is passive.",
+      "text": "The answer is $14,000. A passive loss can offset only passive income, and a rental activity is passive regardless of how many hours the owner works, unless the owner is a real estate professional.\n\n**$0.** This treats the apartment building's income as nonpassive because Emery works 600 hours, which would meet the 500-hour test in a business. Rentals are different: a rental activity is passive by definition. Emery is a full-time engineer, not a real estate professional, so the $14,000 of rental income is passive and can absorb the Kodiak loss.\n\n**$14,000.** This is the answer. Emery's only passive income is the $14,000 from the apartment building, so $14,000 of the $30,000 Kodiak loss is deducted against it. The other $16,000 is suspended and carried forward with Kodiak.\n\n**$19,000.** This lets the loss offset the $5,000 of dividends too: $14,000 + $5,000. Dividends are portfolio income, and portfolio income is never passive, even though Emery does nothing to earn it.\n\n**$30,000.** This deducts the whole loss against wages and dividends. Emery is a limited partner who does not materially participate in Kodiak's business, so the loss is passive and offsets only passive income.\n\n| Item | Basket |\n|---|---|\n| Wages, $120,000 | Active |\n| Dividends, $5,000 | Portfolio |\n| Apartment rent, $14,000 | Passive |\n| Kodiak loss, $30,000 | Passive |",
       "followups": [
         "Would the rent be nonpassive for a real estate professional?",
         "What if the apartments were rented by the night instead?",
         "When can Emery use the suspended $16,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00880.mcq-concept.v2",
+      "id": "MCQ-TCP-00880.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The passive rules stop investors from using losses from businesses they do not run to shelter other income. Income falls into three groups:\n\n- **Active:** wages and businesses with material participation.\n- **Portfolio:** interest, dividends, annuities, royalties, and investment gains. It is never passive.\n- **Passive:** businesses without material participation, and rentals regardless of participation, unless a real estate professional materially participates.\n\nSo Emery's rent is passive despite 600 hours, and it absorbs that much of the Kodiak loss. See [Passive Activity Loss Rules (IRC §469)](/tcp/passive-activity-and-at-risk-loss-limitations#passive-activity-loss-rules-irc-469).",
+      "text": "The question tests the three income baskets and the rule that rentals are passive by definition.\n\nThe idea: the passive activity rules stop investors from using losses from activities they do not really run to shelter wages and investment income. So income is sorted into three baskets, and passive losses can offset only passive income.\n\nThe rule, §469: active income includes wages and income from a business in which the taxpayer materially participates. Portfolio income includes interest, dividends, annuities, royalties, and gains on investment property, and it is never passive. A passive activity is a trade or business in which the taxpayer does not materially participate, or a rental activity regardless of participation. The main exception is a real estate professional who materially participates in the rental.\n\nApplied to Emery: the 600 hours spent managing the apartment building do not matter, because a long-term rental is passive whatever the owner's hours, and Emery, a full-time engineer, is not a real estate professional. Its $14,000 of income is passive. The Kodiak loss is passive because Emery is a limited partner who does not materially participate. Netting them leaves a $16,000 net passive loss, which is suspended. Wages and dividends stay out of the netting.\n\nSee [Passive Activity Loss Rules (IRC §469)](/tcp/passive-activity-and-at-risk-loss-limitations#passive-activity-loss-rules-irc-469).",
       "followups": [
         "Are royalties ever passive income?",
         "What makes a rental not a rental activity?",
         "Could the $25,000 allowance apply to the Kodiak loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00880.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00880.mcq-explain-choices": 2,
-    "MCQ-TCP-00880.mcq-concept": 2,
+    "MCQ-TCP-00880.mcq-explain-choices": 3,
+    "MCQ-TCP-00880.mcq-concept": 3,
     "MCQ-TCP-00880.mcq-steps": 1
   }
 }

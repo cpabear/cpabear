@@ -3,33 +3,33 @@
   "hash": "62119101a543",
   "answers": [
     {
-      "id": "MCQ-ISC-00370.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00370.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is processor; service provider. Cub handles the Irish patients' data on Grizzly Health's behalf and processes card payments for that business.\n\n**Controller; merchant.** These are Grizzly Health's labels. Grizzly decides why and how the data is processed, and it sells the services the cards pay for.\n\n**Business associate; service provider.** The second half is right. But business associate is HIPAA's term; the GDPR's term for a vendor that processes data for a controller is processor.\n\n**Processor; service provider.** This is the answer. Cub handles the data only on Grizzly's instructions, which makes it a processor under the GDPR. Handling card data for another business makes it a service provider under PCI DSS.\n\n**Processor; merchant.** The first half is right. But a merchant accepts cards for its own goods or services, and Cub sells nothing to the patients.",
+      "text": "The answer is processor; service provider. Cub processes the Irish patients' personal data on Grizzly Health's behalf, which makes it a processor under the GDPR, and it processes card payments for another business, which makes it a service provider under PCI DSS.\n\n**Controller; merchant.** These are Grizzly Health's labels, not Cub's. Grizzly Health decides why and how the patients' data is processed, so it is the controller, and it sells the telehealth services the cards pay for, so it is the merchant. Cub works under contracts with Grizzly Health and only on its instructions.\n\n**Business associate; service provider.** The second half is right, but business associate is HIPAA's term for a vendor that handles PHI for a covered entity. Cub may well be one, but the question asks for its GDPR label, and the GDPR's term for a vendor that processes data on a controller's behalf is processor.\n\n**Processor; service provider.** This is the answer. Under the GDPR, Cub receives the patients' names, contact details, and visit information and handles them only on Grizzly Health's instructions: that is processing on a controller's behalf. Under PCI DSS, Cub processes card payments for Grizzly Health: a business that stores, processes, or transmits card data for another is a service provider.\n\n**Processor; merchant.** The first half is right, but a merchant is the business that accepts cards for its own goods or services. Cub sells nothing to the patients; it processes payments for Grizzly Health, so it is a service provider.\n\nBecause the question ends in \"respectively,\" each choice is a pair, and both halves must be right. Two of the wrong choices get one half right.",
       "followups": [
         "What would Cub be called under HIPAA?",
         "What agreement does each source require with Cub?",
         "Who notifies the Irish authority if Cub is breached?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00370.mcq-concept.v2",
+      "id": "MCQ-ISC-00370.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each source has its own names for the two sides of an outsourcing relationship, and each requires its own agreement.\n\n| | HIPAA | GDPR | PCI DSS |\n|---|---|---|---|\n| Owns the relationship | Covered entity | Controller: decides purposes and means | Merchant: accepts cards for its own goods or services |\n| Vendor | Business associate | Processor: processes on controller's behalf | Service provider: handles card data for another business |\n| Agreement | Business associate agreement | Article 28 contract | Requirement 12.8 written agreement |\n\nCub works only on Grizzly Health's instructions and handles its card payments, so it is a processor and a service provider. See [One Organization Under All Three](/isc/regulations-standards-and-frameworks/#one-organization-under-all-three).",
+      "text": "This question tests the vocabulary each source uses for the two sides of an outsourcing relationship. One vendor can carry a different label under each source, and each label comes with its own required agreement.\n\n| | HIPAA | GDPR | PCI DSS |\n|---|---|---|---|\n| The organization that owns the relationship | Covered entity | Controller: decides the purposes and means of processing | Merchant: accepts cards for its own goods or services |\n| The vendor working for it | Business associate | Processor: processes personal data on the controller's behalf | Service provider: stores, processes, or transmits card data for another business |\n| Required agreement | Business associate agreement | Contract under Article 28 | Written agreement under Requirement 12.8 |\n\nThe labels follow the roles, not the vendor's size or industry. In each pair, the question to ask is who decides and who acts on instructions, or who sells and who handles the payment for the seller.\n\nGrizzly Health decides why and how the Irish patients' data is processed and sells the telehealth consultations, so it is the controller and the merchant. Cub handles the patients' personal data and their card payments under Grizzly Health's contracts and only on its instructions. Under the GDPR, that makes Cub a processor; under PCI DSS, a service provider. Under HIPAA, the same vendor would be a business associate of the hospital.\n\nSo Cub is a processor and a service provider, respectively. See [One Organization Under All Three](/isc/regulations-standards-and-frameworks/#one-organization-under-all-three).",
       "followups": [
         "What would make Cub a controller instead of a processor?",
         "Must Grizzly Health monitor Cub's PCI DSS compliance each year?",
         "Who enforces each of the three sources?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00370.mcq-explain-choices": 2,
-    "MCQ-ISC-00370.mcq-concept": 2,
+    "MCQ-ISC-00370.mcq-explain-choices": 3,
+    "MCQ-ISC-00370.mcq-concept": 3,
     "MCQ-ISC-00370.mcq-remember": 1
   }
 }

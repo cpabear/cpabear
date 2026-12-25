@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00391.mcq-concept.v2",
+      "id": "MCQ-REG-00391.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A qualified employee discount (§132) is tax free only up to a limit, which differs for goods and services.\n\n| Discount on | Excluded up to | Rina's limit | Discount | Included |\n|---|---|---:|---:|---:|\n| Merchandise | Gross profit percentage × customer price | 35% × $1,000 = $350 | $500 | $150 |\n| Services | 20% × customer price | 20% × $2,000 = $400 | $600 | 200 |\n\nThe item must be offered to customers in a line of business where the employee works, and it cannot be real estate or investment property. A no-additional-cost service has no dollar limit, but a guided trip costs Kodiak a guide's time, so the 20% limit applies to it.\n\nSo Rina includes $150 + $200 = $350.\n\nSee [Qualified Employee Discounts](/reg/taxation-of-individuals/gross-income#qualified-employee-discounts).",
+      "text": "This question tests the limits on the exclusion for qualified employee discounts (§132).\n\nThe idea is that a discount is tax free only to the extent it reflects what the employer gives up in its own business. So the law caps the excluded discount differently for goods and for services:\n\n| Discount on | Excluded up to | Rina's limit | Discount | Included |\n|---|---|---:|---:|---:|\n| Merchandise | Gross profit percentage × customer price | 35% × $1,000 = $350 | $500 | $150 |\n| Services | 20% × customer price | 20% × $2,000 = $400 | $600 | 200 |\n\nFor merchandise, the gross profit limit means the employer can sell to employees at its cost, but not below it. Any discount beyond either limit is taxable wages.\n\nTwo conditions come first. The property or service must be one the employer offers to customers in the line of business in which the employee works, and Rina works in both of Kodiak's lines. And it cannot be real estate or investment property.\n\nA no-additional-cost service, such as a hotel room that would otherwise sit empty, is excluded with no dollar limit. A private guided trip costs Kodiak a guide's time, so the 20% limit applies. Rina includes $150 + $200 = $350. See [Qualified Employee Discounts](/reg/taxation-of-individuals/gross-income#qualified-employee-discounts).",
       "followups": [
         "Why can't a merchandise discount go below the employer's cost?",
         "Is a standby airline seat taxable to an airline employee?",
         "Is a discount on a house ever excluded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00391.mcq-steps.v1",
+      "id": "MCQ-REG-00391.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify each discount.** The tent is merchandise; the guided trip is a service. Rina works in both lines of business, so both can qualify.\n2. **Tent discount.** $1,000 - $500 = $500.\n3. **Tent limit.** 35% gross profit percentage × $1,000 = $350. Included: $500 - $350 = $150.\n4. **Trip discount.** $2,000 - $1,400 = $600.\n5. **Trip limit.** 20% × $2,000 = $400. Included: $600 - $400 = $200.\n6. **Add.** $150 + $200 = $350.\n\nOn the exam, compute each limit on the price charged to customers, not on the price the employee paid.",
+      "text": "1. **Which limits apply.** Rina works in both lines of business, so both discounts can qualify. Merchandise and services have different limits.\n2. **Tent limit.** An employer may sell to employees tax free down to its cost, but not below. So the limit is the gross profit percentage of the customer price: $1,000 × 35% = $350.\n3. **Tent income.** The discount is $1,000 - $500 = $500, and $500 - $350 = $150 is taxable.\n4. **Trip limit.** A discount on services is excluded up to a flat 20% of the customer price: $2,000 × 20% = $400.\n5. **Trip income.** The discount is $2,000 - $1,400 = $600, and $600 - $400 = $200 is taxable.\n6. **Total.** $150 + $200 = **$350**.\n\nThe most common slip is to use the 35% limit for the trip too, which excludes that whole discount and leaves $150. The trip is not a no-additional-cost service either, because Kodiak has to pay a guide.",
       "followups": [
         "What if Kodiak's gross profit percentage were 50%?",
         "What if Rina paid $1,700 for the trip?",
         "How is the taxable part of a discount reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00391.mcq-explain-choices": 1,
-    "MCQ-REG-00391.mcq-concept": 2,
-    "MCQ-REG-00391.mcq-steps": 1
+    "MCQ-REG-00391.mcq-concept": 3,
+    "MCQ-REG-00391.mcq-steps": 2
   }
 }

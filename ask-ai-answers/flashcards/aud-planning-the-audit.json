@@ -6,46 +6,47 @@
       "hash": "854b148a4950",
       "answers": [
         {
-          "id": "aud-planning-the-audit.preliminary-activities.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Before starting, the auditor asks three things. Should we take this client: is management trustworthy, and can we do the work? Are we allowed: is everyone independent? What exactly is the job: put the terms in an engagement letter.\n\nProblems are much cheaper to find before months of work.",
+          "id": "aud-planning-the-audit.preliminary-activities.card-detail.v1",
+          "preset": "card-detail",
+          "text": "These three activities come before detailed planning, because each one could stop the engagement. There is no sense in planning an audit that the firm should not or may not perform.\n\n1. **Acceptance or continuance: should we do it?** The firm looks at management's integrity, at whether it has the people and the time, and at whether anything has changed since last year. This applies to old clients as well as new ones.\n2. **Ethical requirements: are we allowed to do it?** The most important is independence. A team member who owns the client's shares, or a service the firm provides, may be a threat that has to be dealt with before work starts.\n3. **Terms of the engagement: what have we agreed to do?** The firm and the client settle the objective of the audit, the responsibilities of each side, and the form of the report. The engagement letter records it.\n\nThe order also makes sense in practice. The answers feed into the overall audit strategy, which considers the results of the preliminary activities.\n\nExam questions may mix in items that come later. Setting materiality, assessing risks, writing the audit plan, and testing controls are all planning or fieldwork, not preliminary activities. Another trap is to say that a continuing client needs only a new engagement letter. All three are performed at the **start of each engagement**.",
           "followups": [
-            "What could make the auditor refuse to proceed?",
-            "Are these steps repeated for a returning client?",
-            "What goes in the engagement letter?"
+            "What comes after the preliminary activities?",
+            "What kinds of problems would make the auditor refuse to proceed?",
+            "How do these results feed into the audit strategy?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.preliminary-activities.card-example.v1",
+          "id": "aud-planning-the-audit.preliminary-activities.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. has been a client for six years. Before planning the Year 7 audit, the firm still works through all three steps.\n\nOn continuance, it notes that Kodiak was honest and cooperative last year. On ethics, it learns that a senior on the team now holds 200 shares of Kodiak, so the firm deals with that threat to independence before the senior does any work. On terms, it updates the engagement letter, because Kodiak now also wants a separate report for its bank.\n\nTwo of the three steps turned up something new, even with a client the firm knew well.",
+          "text": "Kodiak Co. has been a client for six years. Before planning the Year 7 audit, Honeycomb & Hollow LLP still works through all three steps.\n\n1. **Continuance.** Management was honest and cooperative last year, and the firm has the staff for the job. No problem.\n2. **Ethics.** The firm asks each team member about ties to Kodiak and learns that a senior now holds 200 of its shares. It takes the senior off the engagement before any work is done.\n3. **Terms.** Kodiak's bank now wants a separate report on a loan covenant, so the firm agrees on the new terms and updates the engagement letter.\n\nTwo of the three steps turned up something new, even with a client that the firm knew well.\n\nNow change one fact: the firm learns in step 1 that Kodiak's president lied to a regulator during the year. That raises doubt about management's integrity. The firm may decide not to continue, and steps 2 and 3 would then not matter.",
           "followups": [
-            "What if the independence problem could not be fixed?",
-            "Who signs the engagement letter?",
-            "Does the strategy come after these steps?"
+            "What if the senior had already started work on the audit?",
+            "Why update the engagement letter for the bank's report?",
+            "When does the firm begin the overall audit strategy?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.preliminary-activities.card-matters.v1",
+          "id": "aud-planning-the-audit.preliminary-activities.card-matters.v2",
           "preset": "card-matters",
-          "text": "Some problems cannot be repaired with more audit work. If the firm finds out in March that a team member was not independent, a flawless file does not help: the opinion may be worthless, and the client's lender is left waiting for a new audit from another firm.\n\nThe same goes for a client whose managers lie, or one that thought it was buying a fraud investigation. Each of these is cheap to discover in the first week and very expensive at the end, when the auditor has spent the hours and the client has promised the bank a report.",
+          "text": "Some problems cannot be repaired with more audit work. The preliminary steps are placed at the start because that is when such problems are cheap to find.\n\nSuppose a firm skips the independence questions for Polar Inc., a client of ten years. The audit goes well, and the report is ready on March 10. Then the firm learns that the manager on the job has been lending money to Polar's owner. Independence was impaired from the first day. A complete file and correct numbers do not help. The opinion cannot be used, Polar's bank does not get its audited statements on time, and another firm has to start from the beginning. Polar pays twice, and may lose its loan.\n\nThe other two steps prevent similar waste. A firm that keeps a client whose managers lie may do months of work on evidence that it cannot trust. A client that thought it was buying an investigation of theft may refuse to pay for an ordinary audit.\n\nOne week of questions at the beginning takes care of all three. At the end, each would cost the whole engagement.",
           "followups": [
-            "What are the signs that management lacks integrity?",
-            "How does a prior auditor help with acceptance?",
-            "What threatens an auditor's independence?"
+            "What ethical requirements apply besides independence?",
+            "Does a long relationship with a client reduce these steps?",
+            "What does an engagement letter record?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-planning-the-audit.preliminary-activities.card-plain": 2,
-        "aud-planning-the-audit.preliminary-activities.card-example": 1,
-        "aud-planning-the-audit.preliminary-activities.card-matters": 1
+        "aud-planning-the-audit.preliminary-activities.card-example": 2,
+        "aud-planning-the-audit.preliminary-activities.card-matters": 2,
+        "aud-planning-the-audit.preliminary-activities.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "f967ad1c0ee1",
       "answers": [
         {
-          "id": "aud-planning-the-audit.strategy-vs-plan.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Say a family plans a trip. First come the big choices: Italy, two weeks in June, by train, with a guide in Rome. Only then does someone write the day-by-day list of tickets and hotels.\n\nThe strategy is the first conversation and the plan is the list. You cannot write a sensible list until the big choices are made, which is why the strategy comes first. And when a train line closes, both may change: a new route, then new tickets. An audit works the same way, since surprises in the fieldwork send the team back to rethink.",
+          "id": "aud-planning-the-audit.strategy-vs-plan.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The strategy decides what kind of audit this will be. The plan lists the work that carries it out. The strategy comes first, because no one can write a sensible list of procedures before the big choices are made.\n\n| | Strategy | Plan |\n|---|---|---|\n| **Answers** | What will be covered, when, by whom, with what emphasis? | Which procedures, on which assertions? |\n| **Typical content** | Scope, deadlines, materiality, risky areas, staffing | Nature, timing, and extent of each procedure |\n| **Example** | Include the foreign subsidiary | Confirm 40 of its customers' balances |\n\nThe two are separate documents or parts of one, but they are closely tied. A change in the strategy usually changes the plan. What the team learns while carrying out the plan may send it back to the strategy.\n\nThat is what it means to say that planning is **iterative**. If a test shows that a control does not work, or the client buys a business in November, the auditor revises both, and documents the changes with the reasons.\n\nThree wrong statements are common: that the plan is prepared first and summarized in the strategy, that planning is finished when fieldwork begins, and that only the plan has to be in writing.",
           "followups": [
-            "Which one lists tests of controls?",
-            "Who sets the overall audit strategy?",
-            "What would cause the plan to change?"
+            "What six things does the strategy consider?",
+            "What must the audit plan describe?",
+            "What events would lead the auditor to revise both?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.strategy-vs-plan.card-example.v1",
+          "id": "aud-planning-the-audit.strategy-vs-plan.card-example.v2",
           "preset": "card-example",
-          "text": "At Panda Industries, the partner decides that inventory at two warehouses is the riskiest area, that a valuation specialist is needed, and that counts will take place at year-end. Those are **strategy** decisions.\n\nThe team then writes the **plan**: on December 31, observe the count at each warehouse, recount 40 items, and trace them to the final inventory listing.\n\nIn November, Panda opens a third warehouse. The partner adds it to the strategy, and the team adds a third count to the plan. Both changes are documented, along with the reason.",
+          "text": "For the audit of Panda Industries, the partner makes these **strategy** decisions in September:\n\n- inventory at the two warehouses is the riskiest area;\n- a valuation specialist is needed;\n- the inventory counts will be observed at year-end, not at an interim date.\n\nThe team then writes the **plan** that follows from them:\n\n- on December 31, observe the count at each warehouse;\n- recount 40 items at each;\n- trace the 80 recounted items to the final inventory listing.\n\nIn November, Panda opens a third warehouse. The partner adds it to the scope (strategy), assigns one more person (strategy), and the team adds a third observation and 40 more recounts (plan). Both changes are documented with the reason.\n\nNow change one fact: the third warehouse holds only empty boxes. The strategy is still updated to show that it was considered and left out. The plan needs no new procedure, because there is no inventory there to misstate.",
           "followups": [
-            "Is hiring the specialist part of the plan?",
-            "Why document a change in strategy?",
-            "What if risk turned out lower than expected?"
+            "Is hiring the valuation specialist strategy or plan?",
+            "Why observe the counts at year-end in a risky area?",
+            "What if a recount shows many errors?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.strategy-vs-plan.card-matters.v1",
+          "id": "aud-planning-the-audit.strategy-vs-plan.card-matters.v2",
           "preset": "card-matters",
-          "text": "A team that starts with procedures tends to test what it tested last year, item by item, without asking whether those are the right places to look. It can finish 200 neat steps and never notice that the company moved half its sales to a new subsidiary.\n\nSetting direction first ties each procedure to a risk. Updating both keeps that tie alive. When neither is updated, the file shows careful work on a business that no longer exists in that form, and the misstatement in the new part reaches investors with a clean opinion on top.",
+          "text": "A team that begins with procedures tends to repeat what it did last year, step by step, without asking whether those are still the right places to look. The direction has to be chosen before the list is written.\n\nSuppose Grizzly Inc. moved half of its sales to a new online subsidiary in March. The audit team opens last year's plan, updates the dates, and finishes 200 steps on time. No one had set a new strategy, so no one asked what was in scope. The subsidiary's $40,000,000 of sales got no work at all. It had recorded $3,000,000 of orders that were later cancelled. Revenue and receivables are overstated, the opinion is clean, and investors buy shares on the growth that the subsidiary seemed to bring.\n\nThe file would look good to someone who only checked whether the planned steps were done. The gap shows only when the plan is compared with a strategy, and there was none to compare it with.\n\nUpdating matters for the same reason. A strategy written in September describes the company as it was in September.",
           "followups": [
-            "Why is planning described as iterative?",
-            "How do assertions fit into the plan?",
-            "Can last year's plan be reused?"
+            "What factors shape how much planning an audit needs?",
+            "Can last year's audit plan be used as a starting point?",
+            "Who is told about the planned scope and timing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-planning-the-audit.strategy-vs-plan.card-plain": 1,
-        "aud-planning-the-audit.strategy-vs-plan.card-example": 1,
-        "aud-planning-the-audit.strategy-vs-plan.card-matters": 1
+        "aud-planning-the-audit.strategy-vs-plan.card-example": 2,
+        "aud-planning-the-audit.strategy-vs-plan.card-matters": 2,
+        "aud-planning-the-audit.strategy-vs-plan.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "97045832b633",
       "answers": [
         {
-          "id": "aud-planning-the-audit.strategy-considerations.card-plain.v1",
-          "preset": "card-plain",
-          "text": "These six are the questions any manager asks before a big project. How much ground do we have to cover? When is it due, and who needs to hear from us along the way? Where is it most likely to go wrong? What do we already know? Who is going to do it, and with how much time? And can we lean on work that someone else has done?\n\nNone of them tells anyone which invoice to pull. They settle the size and shape of the job, so the detailed list written afterward fits it.",
+          "id": "aud-planning-the-audit.strategy-considerations.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each of the six answers a question about the size and shape of the audit. None of them names a test.\n\n1. **Scope: how much has to be covered?** The financial reporting framework, any special reporting rules of the industry, and the locations or components.\n2. **Reporting objectives: when, and to whom?** The report deadline, and the dates for communicating with management and those charged with governance.\n3. **Significant factors: where should the effort go?** Materiality, higher-risk areas, and major changes in the entity, its industry, or its reporting.\n4. **Preliminary activities and prior knowledge: what do we know already?** The results of client acceptance and independence checks, and what the firm has learned from other work for the entity.\n5. **Resources: who will do it?** Which people and specialists to assign, when, for how long, and how they will be directed, supervised, and reviewed.\n6. **Work of others: what can we use?** The internal audit function, an auditor's specialist, or other audit firms.\n\nThe last two are easy to blur. Deciding that a specialist is needed is a question of resources. Deciding how far to use what internal audit has already done is about the work of others.\n\nOn the exam, the wrong choice may be a specific procedure, such as sending confirmations or testing cutoff. If someone could carry it out this afternoon, it belongs to the plan.",
           "followups": [
-            "Which of the six covers materiality?",
-            "How does internal audit's work affect the budget?",
-            "What does the audit plan add to these?"
+            "How does using internal audit's work affect the budget?",
+            "What does the audit plan add to the strategy?",
+            "Which locations must be included in scope?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.strategy-considerations.card-example.v1",
+          "id": "aud-planning-the-audit.strategy-considerations.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly Inc. bought a trucking company in May, and its bank wants audited statements by March 1. The partner works through what that means for the strategy.\n\nThe new trucking business is now in **scope**. March 1 is a **reporting objective**, two weeks earlier than last year. The purchase itself is a **significant factor**, because putting values on the assets acquired is a higher-risk area. That calls for **resources**: a valuation specialist, booked now rather than in January.\n\nOne event touched four of the six considerations, and the team has not yet chosen a single test.",
+          "text": "Grizzly Inc. bought a trucking company in May, and its bank wants audited statements by March 1. The partner works through what this means for the strategy.\n\n1. **Scope.** The trucking business is now part of the audit.\n2. **Reporting objectives.** March 1 is two weeks earlier than last year's deadline, so more testing has to be done before year-end.\n3. **Significant factors.** Putting values on the trucks and customer contracts acquired in May is a higher-risk area.\n4. **Resources.** The team needs a valuation specialist, booked now and not in January, and someone who knows the trucking industry.\n\nTwo facts have touched four of the six considerations, and nobody has yet chosen a test.\n\nNow change one fact: another audit firm audits the trucking company and will continue to. That brings in a fifth consideration, the **work of others**. The partner has to plan how to work with that firm, and allow time for its results to arrive before March 1.",
           "followups": [
-            "Does the specialist also count as work of others?",
-            "What if the deadline cannot be met?",
-            "Which procedures might the plan then list?"
+            "Which procedures might the plan then list for the purchase?",
+            "What if the March 1 deadline cannot be met?",
+            "Which consideration do last year's findings belong to?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.strategy-considerations.card-matters.v1",
+          "id": "aud-planning-the-audit.strategy-considerations.card-matters.v2",
           "preset": "card-matters",
-          "text": "What gets left out here is hard to put back later. If nobody asks about locations until January, the December 31 count at the overseas plant has already happened without an auditor there. If nobody asks about specialists, the pension or the derivatives land on a second-year staff member the week before the deadline.\n\nEach missed question turns into a shortage: of time, of skill, or of evidence. Teams under that kind of pressure accept weak answers, and a lender ends up relying on numbers that no qualified person examined.",
+          "text": "Many of these decisions cannot be made late. A procedure can be added in January, but a year-end count that no auditor attended cannot be repeated.\n\nSuppose the partner on Koala Co.'s audit never asks about locations. In January, the team learns that Koala keeps $2,500,000 of inventory at a plant abroad. The count took place on December 31 without an auditor. The team has to work backward from later records, which are poor, and accepts a listing that the plant manager sends by email. The listing includes $600,000 of goods that were sold in the fall. Inventory and income are overstated, and a lender advances money against stock that is not there.\n\nThe other questions fail in the same way when they come too late. A derivative or a pension goes to a second-year staff member because no specialist is free in February. A communication to the board is missed because no one put the date on the calendar.\n\nEach forgotten question turns into a shortage of time, skill, or evidence. A team that is short of all three accepts weaker answers than it should, and nobody outside the firm can see it.",
           "followups": [
-            "Who decides which locations are covered?",
-            "How is each area's time estimated?",
-            "When must the auditor communicate the planned scope?"
+            "What factors decide how much time each area gets?",
+            "Who takes responsibility for the team having enough skill?",
+            "What does the auditor tell the board about planned scope?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-planning-the-audit.strategy-considerations.card-plain": 1,
-        "aud-planning-the-audit.strategy-considerations.card-example": 1,
-        "aud-planning-the-audit.strategy-considerations.card-matters": 1
+        "aud-planning-the-audit.strategy-considerations.card-example": 3,
+        "aud-planning-the-audit.strategy-considerations.card-matters": 2,
+        "aud-planning-the-audit.strategy-considerations.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "0b707c429c3b",
       "answers": [
         {
-          "id": "aud-planning-the-audit.audit-plan-contents.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The audit plan is a to-do list in three parts. The first part is finding out where things could go wrong: interviews, comparisons, walking around. The second is testing those places: do the controls work, and are the numbers right? The third catches whatever else the rules demand on every audit, whether or not a risk points to it.\n\nFor each item, the plan says what kind of work, when, and how much. \"Test receivables\" is only a wish. \"Confirm 50 customer balances as of December 31\" can be assigned, done, and checked.",
+          "id": "aud-planning-the-audit.audit-plan-contents.card-detail.v2",
+          "preset": "card-detail",
+          "text": "The plan follows the logic of the audit. First find where misstatements could be, then respond, then do whatever else the standards ask for.\n\n1. **Risk assessment procedures.** Inquiry, analytical procedures, observation, and inspection that help the auditor understand the entity and decide where the risks are.\n2. **Further audit procedures.** The response to those risks. They are of two kinds: **tests of controls** (does the control work?) and **substantive procedures** (is the amount or disclosure right?). They are planned at the **assertion level**, which means that each one is aimed at a particular question, such as whether recorded sales occurred.\n3. **Other required procedures.** Steps that the standards call for on every audit, whatever the risks, such as obtaining written representations.\n\nFor the first two, the plan states three things about each procedure:\n\n- **Nature:** what kind of work it is, such as confirming or inspecting.\n- **Timing:** when it is done, at an interim date or at year-end.\n- **Extent:** how much is done, such as the number of items.\n\n\"Test receivables\" is not a plan. \"Confirm 50 customer balances as of December 31\" can be assigned, performed, and checked.\n\nItems from the strategy are wrong answers to watch for: the deadline, the scope, or the assignment of a specialist. Another is a plan that describes substantive procedures only and leaves out risk assessment.",
           "followups": [
-            "What are nature, timing, and extent?",
-            "What does \"at the assertion level\" mean?",
-            "Which part comes first in practice?"
+            "What are the assertions that procedures are aimed at?",
+            "Can the plan be finished before the risks are assessed?",
+            "How does a higher risk change nature, timing, and extent?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.audit-plan-contents.card-example.v1",
+          "id": "aud-planning-the-audit.audit-plan-contents.card-example.v2",
           "preset": "card-example",
-          "text": "Part of the plan for Koala Co., a private furniture maker:\n\n1. **Risk assessment:** in September, interview the sales manager about new contracts, and compare monthly margins with last year's.\n2. **Further procedures:** in October, test 25 credit approvals, a test of controls. After year-end, examine shipping documents for 40 December sales, a substantive test of whether the sales occurred.\n3. **Other required procedures:** obtain a representation letter from management.\n\nIn September, the interviews show that Koala now ships goods on consignment. The team adds a test of consigned goods to part 2, so the plan grows as the auditor learns.",
+          "text": "Part of the plan for Koala Co., a private furniture maker, looks like this:\n\n| Part | Procedure | Timing and extent |\n|---|---|---|\n| Risk assessment | Interview the sales manager about new contracts | September |\n| Risk assessment | Compare monthly margins with last year's | 12 months |\n| Test of controls | Inspect evidence of credit approval | October, 25 sales |\n| Substantive | Examine shipping documents for recorded December sales | January, 40 sales |\n| Other required | Obtain a representation letter | Report date |\n\nThe substantive test starts from recorded sales, so it asks whether the sales occurred.\n\nNow change one fact: the September interviews show that Koala has begun to ship goods on consignment. Such goods still belong to Koala until the store sells them, so revenue could be recorded too soon. The team adds a further procedure to read the consignment agreements and compare the stores' sales reports with recorded revenue. The plan grows as the auditor learns.",
           "followups": [
-            "Can the plan be written before risks are assessed?",
-            "Where would assigning staff be recorded?",
-            "Which assertion does the sales test address?"
+            "Which assertion does a test of unrecorded sales address?",
+            "Would assigning staff to these tests be in the plan?",
+            "What if the credit approvals were missing for five sales?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.audit-plan-contents.card-matters.v1",
+          "id": "aud-planning-the-audit.audit-plan-contents.card-matters.v3",
           "preset": "card-matters",
-          "text": "Spelling out the kind, date, and amount of work is what lets a partner judge it before it is too late. A plan that says \"review inventory\" hides the problem that nobody will attend the count. A plan that says \"inspect 20 items on February 10\" shows it at once.\n\nWorking at the assertion level matters for the same reason. A team can pile up tests that receivables exist and do nothing about whether customers will pay. The balance looks heavily audited, yet a bank lending against it carries a risk of loss that no one examined.",
+          "text": "A written plan at this level of detail lets the partner judge the work before it is done, while there is time to change it.\n\nSuppose the plan for Bear Co.'s receivables says only \"audit accounts receivable.\" The team confirms 60 balances, and every customer agrees. The file is thick, and the account looks well covered. But that work mainly addressed one assertion, existence. Nobody planned a test of whether the customers could pay. One of them, owing $700,000, had stopped paying its other suppliers in the fall. The allowance is far too low, so net receivables and income are overstated, and a bank lends against debts that will not be collected.\n\nIf the plan had been written by assertion, the empty space beside \"accuracy, valuation, and allocation\" would have been visible in October.\n\nTiming and extent work the same way. A partner who reads \"review inventory\" sees nothing wrong. A partner who reads \"inspect 20 items on February 10\" sees at once that nobody will attend the count. The detail is what turns a hidden gap into one that someone can fix.",
           "followups": [
-            "Which procedures address collectibility?",
-            "Who approves changes to the plan?",
-            "Does every risk need its own procedure?"
+            "Which procedures address whether customers will pay?",
+            "What are the assertions for account balances?",
+            "How does the plan differ from the overall strategy?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-planning-the-audit.audit-plan-contents.card-plain": 1,
-        "aud-planning-the-audit.audit-plan-contents.card-example": 1,
-        "aud-planning-the-audit.audit-plan-contents.card-matters": 1
+        "aud-planning-the-audit.audit-plan-contents.card-example": 2,
+        "aud-planning-the-audit.audit-plan-contents.card-matters": 3,
+        "aud-planning-the-audit.audit-plan-contents.card-detail": 2
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "3487b2ab86ab",
       "answers": [
         {
-          "id": "aud-planning-the-audit.sort-strategy-and-plan.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Ask of each decision: is it about how the whole job is set up, or is it a task someone will carry out on a particular balance?\n\nBringing in a computer expert is about who is on the team. Including the plant abroad is about how far the audit reaches. Neither one collects any evidence by itself, so both are strategy. Writing to customers about what they owe, or checking that late-December sales landed in the right year, is work a person sits down and does. Those belong to the plan.",
+          "id": "aud-planning-the-audit.sort-strategy-and-plan.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Ask what each decision does. If it sets up the audit as a whole (who, where, when, with what emphasis), it is **strategy**. If it is a piece of work that produces evidence about an account, it is **plan**.\n\n- **Assigning the IT specialist: strategy.** It decides who is on the team. The specialist will later perform procedures, and those will be in the plan.\n- **Including the foreign plant: strategy.** It decides how far the audit reaches. No evidence has been gathered yet.\n- **Receivable confirmations: plan.** Someone will write to customers and get answers about what they owe.\n- **Cutoff test: plan.** Someone will compare shipping dates with recording dates around year-end.\n\nSome decisions seem to sit on the line. The date on which **year-end fieldwork begins** is strategy, because it is about the timing of the whole engagement. The date on which **a particular test** is done is plan. Setting **materiality** is part of the strategy. The **sample size** for one test, which partly depends on materiality, is in the plan.\n\nThe importance of a decision does not settle it. A confirmation of the largest receivable may be the most important step in the audit, and it is still a procedure.\n\nQuestions often use the word \"timing,\" since both the strategy and the plan have it. Check whether the timing belongs to the engagement or to one procedure.",
           "followups": [
-            "Is setting materiality strategy or plan?",
-            "Where do interim fieldwork dates belong?",
-            "Is using internal audit's work strategy or plan?"
+            "Is using the internal auditors' work strategy or plan?",
+            "What are the six considerations in the strategy?",
+            "Where are risk assessment procedures described?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.sort-strategy-and-plan.card-example.v1",
+          "id": "aud-planning-the-audit.sort-strategy-and-plan.card-example.v2",
           "preset": "card-example",
-          "text": "Four more decisions, for the audit of Cub Co., a private toy company:\n\n| Decision | Belongs to | Why |\n|---|---|---|\n| Finish fieldwork by February 20 | Strategy | A key date |\n| Rely partly on internal audit | Strategy | Work of others |\n| Recalculate depreciation on 15 machines | Plan | A specific procedure |\n| Inspect 30 supplier invoices paid in January | Plan | A specific procedure |\n\nThe last two could be handed to a staff member this afternoon. The first two shape what gets handed out, to whom, and when.",
+          "text": "Here are five more decisions, for the audit of Cub Co., a private toy company:\n\n| Decision | Belongs to | Why |\n|---|---|---|\n| Finish fieldwork by February 20 | Strategy | A key date for the engagement |\n| Use some of internal audit's work | Strategy | Work of others |\n| Put two staff with toy industry experience on the team | Strategy | Resources |\n| Recalculate depreciation on 15 machines | Plan | A specific procedure |\n| Inspect 30 supplier invoices paid in January | Plan | A specific procedure |\n\nThe last two could be handed to a staff member this afternoon. The first three shape what gets handed out, to whom, and by when.\n\nNow change one fact: internal audit has already recalculated the depreciation on all the machines. The decision to consider that work is strategy. Once it is made, the team might test internal audit's calculation for 5 machines and not recalculate all 15 itself. That new step is a procedure, so it goes in the plan.",
           "followups": [
-            "Would a surprise cash count be strategy or plan?",
-            "Which assertion do the January invoices test?",
-            "Does setting a time budget come before the plan?"
+            "Which assertion does the test of January invoices address?",
+            "Is a surprise cash count part of the strategy?",
+            "Would setting the time budget come before the plan?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.sort-strategy-and-plan.card-matters.v1",
+          "id": "aud-planning-the-audit.sort-strategy-and-plan.card-matters.v2",
           "preset": "card-matters",
-          "text": "A mistake in the strategy cannot be fixed by a good procedure. If the foreign plant was never put in scope, no one writes a test for it, and the file will look complete because every planned step was done. The gap is invisible from inside the plan.\n\nKnowing which kind of decision you are looking at tells you who should make it and when. Scope and staffing need the partner's judgment early on. If they are left to surface among the detailed steps, the IT specialist gets a call in January about a system that should have been examined in October.",
+          "text": "A gap in the strategy is hard to see from inside the plan. If something was never put in scope, no one writes a procedure for it, and the file shows every planned step as complete.\n\nSuppose Polar Inc. has a plant in another country with $5,000,000 of equipment. The audit senior writes the list of procedures and assumes that somebody else has decided about locations. The partner assumes that the senior would have raised it. The plant appears nowhere. All 150 steps are signed off, and the reviewer sees no blanks. Half of the equipment was sold in August and never removed from the books. Assets are overstated by $2,500,000, and lenders rely on it as security.\n\nRecognizing \"which locations?\" as a strategy question would have sent it to the partner in September.\n\nThe kind of decision also tells you when it has to be made. Staffing decisions need lead time. An IT specialist who is first called in January cannot examine controls that should have been watched during the year. A sample size can be changed the same morning. Treating both as items on one list hides that difference.",
           "followups": [
-            "What happens if scope changes midway?",
-            "Can a senior write the audit plan?",
-            "How do deadlines affect the strategy?"
+            "What happens to the plan if the scope changes midway?",
+            "Who is responsible for the strategy being right?",
+            "How does risk affect which locations are included?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-planning-the-audit.sort-strategy-and-plan.card-plain": 1,
-        "aud-planning-the-audit.sort-strategy-and-plan.card-example": 1,
-        "aud-planning-the-audit.sort-strategy-and-plan.card-matters": 1
+        "aud-planning-the-audit.sort-strategy-and-plan.card-example": 2,
+        "aud-planning-the-audit.sort-strategy-and-plan.card-matters": 2,
+        "aud-planning-the-audit.sort-strategy-and-plan.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "95f1614a0ec2",
       "answers": [
         {
-          "id": "aud-planning-the-audit.direction-supervision-review.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A head chef shows a new cook how the sauce is made and warns that it burns easily. During the evening, the chef walks past, tastes, and turns down the heat. Before the plate goes out, the chef looks it over.\n\nThose are direction, supervision, and review: **before, during, and after**. Each catches something the others cannot. Good instructions do not help if trouble comes up halfway, and a check at the end finds a burnt sauce but does not save the evening.",
+          "id": "aud-planning-the-audit.direction-supervision-review.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The three happen at different times: **before, during, and after** the work. Each catches a problem that the others would miss.\n\n- **Direction (before).** The team member learns what to do, why it matters, and which risks to watch for. Without it, someone can do every step and not recognize a warning sign.\n- **Supervision (during).** Someone more experienced follows the progress, answers questions, and deals with trouble as it comes up. Without it, a small misunderstanding on Monday can spoil a week of work.\n- **Review (after).** Someone checks that the work was done, that the evidence supports the conclusion, and that the documentation shows it. Without it, an unsupported conclusion goes into the file unnoticed.\n\nAU-C 300 requires the auditor to **plan** all three: their nature, timing, and extent. How much is needed depends mainly on the risk in the area, and on the entity, the area itself, and the skill of the people doing the work. So experienced staff may need less, but nobody works entirely without review.\n\nThe engagement partner is responsible for them, even though others, such as a manager or senior, carry out much of the work.\n\nExam questions describe an action and ask for the term. Look at the timing. A briefing before testing is direction. A weekly meeting while testing is under way is supervision. Reading a finished working paper is review.",
           "followups": [
-            "Who on the team performs the review?",
-            "Which auditing standard requires planning these?",
-            "Do experienced staff need all three?"
+            "What factors decide how much supervision is planned?",
+            "Can the partner delegate the review of working papers?",
+            "What must working papers show an experienced auditor?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.direction-supervision-review.card-example.v1",
+          "id": "aud-planning-the-audit.direction-supervision-review.card-example.v2",
           "preset": "card-example",
-          "text": "Dana, a first-year staff member, tests expenses at Polar Inc.\n\nOn Monday the senior explains that Polar has been recording repairs as equipment, and that Dana should read each invoice for signs of it. That is **direction**. On Wednesday Dana reports that six invoices are missing, and the senior calls the client's controller. That is **supervision**. On Friday the senior reads the finished workpaper, sees that it does not say what was done about one $9,000 invoice, and sends it back. That is **review**: the conclusion did not yet have support.",
+          "text": "Dana, a first-year staff member, tests expenses at Polar Inc.\n\n1. **Monday, direction.** The senior explains that Polar has been recording repairs as equipment in some years, and that Dana should read each invoice for signs of it.\n2. **Wednesday, supervision.** Dana reports that six invoices are missing. The senior calls Polar's controller, gets four of them the same day, and tells Dana how to look for other support for the last two.\n3. **Friday, review.** The senior reads the finished working paper. It does not say what was done about one $9,000 invoice, so the senior sends it back. The conclusion did not have support yet.\n\nNow change one fact: the tester is a senior with five years of experience in this kind of work. The Monday talk may be shorter, and the Wednesday contact may be one call. The review still takes place, because an experienced person can also draw a conclusion that the evidence does not support.",
           "followups": [
-            "Must the review itself be documented?",
-            "What if Dana disagrees with the senior?",
-            "Would an experienced staff member get less direction?"
+            "Would the review change if expenses were a high-risk area?",
+            "What if Dana disagreed with the senior's conclusion?",
+            "Who is finally responsible if the $9,000 item was missed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.direction-supervision-review.card-matters.v1",
+          "id": "aud-planning-the-audit.direction-supervision-review.card-matters.v2",
           "preset": "card-matters",
-          "text": "Much audit testing is done by the least experienced people on the team. A new staff member who was never told what to look for can tick 60 invoices and walk past the forged one, and the workpaper will look the same as a good one.\n\nA firm that relies on review alone finds out in late February, when there is no time to redo the work, and the temptation is to sign anyway. The partner then answers for a conclusion the evidence does not support, and the client's investors for a fraud that someone held in their hands.",
+          "text": "Much audit testing is done by the least experienced people on the team. Their work is only as good as the help they get at each stage.\n\nSuppose a new staff member at Honeycomb & Hollow LLP is asked to examine 60 invoices for Sloth Bear Co. and is told nothing else. One invoice, for $400,000 of \"consulting,\" comes from a company with the same address as Sloth Bear's president. The staff member checks that the amount agrees with the ledger and ticks it. No one asks about progress. In late February, the manager reviews the paper, sees 60 ticks and a clear conclusion, and signs. The ticks for a good invoice and a suspicious one look the same.\n\nExpenses are misstated, a payment to a related party is not disclosed, and the minority owners never learn that the president has been taking money out.\n\nDirection would have told the staff member what to look for. Supervision would have given a chance to mention the odd address. Review came last and could see only what had been written down. A firm that relies on review alone also finds its problems when there is no time to fix them.",
           "followups": [
-            "What does higher risk change about supervision?",
-            "Can the partner delegate the review?",
-            "What makes a workpaper ready for review?"
+            "What kinds of areas call for a more detailed review?",
+            "How does the partner take part in supervision?",
+            "What makes a conclusion supported by the evidence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-planning-the-audit.direction-supervision-review.card-plain": 1,
-        "aud-planning-the-audit.direction-supervision-review.card-example": 1,
-        "aud-planning-the-audit.direction-supervision-review.card-matters": 1
+        "aud-planning-the-audit.direction-supervision-review.card-example": 2,
+        "aud-planning-the-audit.direction-supervision-review.card-matters": 2,
+        "aud-planning-the-audit.direction-supervision-review.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "18b2b189a1c4",
       "answers": [
         {
-          "id": "aud-planning-the-audit.supervision-factors.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A driving instructor watches a first-time driver on an icy mountain road far more closely than a ten-year driver in an empty parking lot. How closely to watch depends on how hard the road is, how bad a mistake would be, and who is behind the wheel.\n\nAn audit sets supervision the same way. A big, complicated company, a tricky account, a high chance of error, or a junior person doing the work each calls for more attention, given sooner. Risk weighs the most, since that is where a slip would do the most harm.",
+          "id": "aud-planning-the-audit.supervision-factors.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The four factors all point to the same idea: attention should go where a mistake is most likely and would do the most harm.\n\n1. **The entity.** A large or complex company has more people, systems, and unusual transactions, so there is more that a team member can misunderstand.\n2. **The area.** Some accounts are mechanical, such as prepaid insurance. Others depend on estimates and judgment, such as a warranty liability.\n3. **The assessed risks.** This is the main driver. A higher risk ordinarily calls for **more extensive** direction and supervision, **timelier** contact, and a **more detailed** review. *Timelier* means that problems are discussed while the work is going on, not after it is done.\n4. **The people.** Someone new to a type of work needs more guidance than someone who has done it for years.\n\nThe factors combine, and a strong team member does not cancel a high risk. An experienced senior in a risky area still gets close attention, because the difficulty lies in the subject and not only in the person.\n\nThe same principle holds for issuers under the PCAOB's AS 1201.\n\nWrong choices include spreading supervision equally across areas, basing it on the size of the balance alone, or basing it on the fee. Another says that the amount of supervision is fixed when planning ends. It changes if the risk assessment changes.",
           "followups": [
-            "What is more timely supervision?",
-            "Do issuer audits use the same factors?",
-            "Should the partner review every workpaper personally?"
+            "What do direction, supervision, and review each involve?",
+            "Which areas would the partner review personally?",
+            "What happens if a low-risk area turns out to be risky?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.supervision-factors.card-example.v1",
+          "id": "aud-planning-the-audit.supervision-factors.card-example.v2",
           "preset": "card-example",
-          "text": "At Kodiak Co., two areas get two very different plans.\n\nPrepaid insurance is $40,000, the calculation is simple, and risk is low. A second-year staff member does it, and the senior reads it once at the end.\n\nThe warranty liability is $3 million, rests on management's estimate, and is assessed as high risk. An experienced senior does the work, yet the manager still briefs the senior beforehand, checks in twice a week, and reviews each assumption in detail. The stronger team member did not cancel out the higher risk.",
+          "text": "At Kodiak Co., the manager plans two areas very differently.\n\n**Prepaid insurance** is $40,000. The calculation is simple, and the risk is low. A second-year staff member does the work, and the senior reads it once at the end.\n\n**The warranty liability** is $3,000,000. It rests on management's estimate of future claims and is assessed as high risk. An experienced senior does the work. Even so, the manager briefs the senior before testing starts, checks in twice a week, and reviews each assumption in detail.\n\nThe better team member is in the area with **more** supervision, because risk outweighs experience here.\n\nNow change one fact: the staff member finds that Kodiak has been recording the premiums of a separate company that belongs to its owner. The small, simple account now raises a question about related parties and about management's honesty. The assessed risk goes up, so the manager steps in at once and takes over the review.",
           "followups": [
-            "What if a junior had to test the warranty?",
-            "Where is this planning documented?",
-            "What could change these plans midway?"
+            "What if only a junior were available for the warranty work?",
+            "Where does the auditor document this planning?",
+            "Does the same rule apply to audits of issuers?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.supervision-factors.card-matters.v1",
+          "id": "aud-planning-the-audit.supervision-factors.card-matters.v2",
           "preset": "card-matters",
-          "text": "Reviewers have limited hours, and spreading them evenly wastes them. If the manager gives the same 30 minutes to petty cash as to revenue, the petty cash is overchecked and the revenue contracts are barely read.\n\nMisstatements that make headlines usually sit in the difficult areas, where a junior is least able to tell a fair answer from a smooth one. Without early contact, a weak explanation from management gets accepted in week one, everything afterward is built on it, and a review at the end sees only a tidy conclusion.",
+          "text": "Reviewers have limited hours. If they are spread evenly, the simple areas are checked more than they need and the difficult ones less.\n\nSuppose the manager on Panda Industries' audit gives each area one 30-minute review at the end of fieldwork. Petty cash gets 30 minutes. So does revenue from long-term contracts, a significant risk, which was tested by a second-year staff member. In the first week, Panda's controller had explained that a contract was \"80% complete.\" The staff member wrote it down and used it in every later calculation. The engineers' report in the same file said 55%. On a $10,000,000 contract, revenue is overstated by 25% of that, or $2,500,000. Six weeks later, the manager sees a neat schedule in which all the numbers agree with one another, and signs.\n\nA bank relies on the revenue, and the loss appears when the job runs over its budget.\n\nAn early conversation would have exposed the weak answer while the evidence was fresh and the work was small. That is why higher risk calls for supervision that is timelier, and not only longer.",
           "followups": [
-            "How does skepticism fit into supervision?",
-            "Can risk be reassessed during the audit?",
-            "Who assigns people to the high-risk areas?"
+            "How do the assessed risks get revised during the audit?",
+            "What does the engagement partner have to review?",
+            "How does professional skepticism fit into supervision?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-planning-the-audit.supervision-factors.card-plain": 1,
-        "aud-planning-the-audit.supervision-factors.card-example": 1,
-        "aud-planning-the-audit.supervision-factors.card-matters": 1
+        "aud-planning-the-audit.supervision-factors.card-example": 2,
+        "aud-planning-the-audit.supervision-factors.card-matters": 2,
+        "aud-planning-the-audit.supervision-factors.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "ee803d83b18a",
       "answers": [
         {
-          "id": "aud-planning-the-audit.updating-prior-year-plan.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Last year's plan is like last year's packing list. It saves time, and most of it still applies. But if you are now going somewhere cold, following it to the letter leaves you without a coat.\n\nA company changes every year. It buys a business, swaps its software, loses its controller. The old plan was written for the company as it was, so the auditor starts from it and then asks what is different now. Last year's own findings count too: a spot where errors turned up once deserves another look.",
+          "id": "aud-planning-the-audit.updating-prior-year-plan.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Starting from last year's plan is normal and sensible. Most audits are repeat engagements, and much of the work stays the same. The mistake is to change the dates and use the rest as it is.\n\nThe auditor asks what is different now:\n\n- **New accounting standards.** Last year's steps cannot test a rule that did not exist then.\n- **New systems.** A change of software brings a risk that balances were converted wrongly, and controls may work differently.\n- **Acquisitions or disposals.** A new business adds accounts and locations. A sold one makes some steps pointless and adds a gain or loss to test.\n- **Changes in key personnel.** A new controller may be less familiar with the records, or may have different habits.\n- **Last year's misstatements and control deficiencies.** A place where errors were found once is more likely to have them again.\n\nA firm's standard template needs the same treatment. It was written for a typical company, not for this one.\n\nThe updates affect more than the procedures. The time budget, the staffing, and the list of documents requested from the client should follow.\n\nWrong answers sit at both ends. One says that the prior-year plan may not be used, because each audit has to start fresh. The other says that it may be reused without change if the prior opinion was unmodified. A clean opinion last year says nothing about what has changed since.",
           "followups": [
-            "How does the auditor find out what changed?",
-            "Can the firm's template replace last year's plan?",
-            "Do last year's risk assessments carry over?"
+            "How does the auditor learn what has changed?",
+            "How is the time budget updated for changes?",
+            "What if last year's audit was done by another firm?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.updating-prior-year-plan.card-example.v1",
+          "id": "aud-planning-the-audit.updating-prior-year-plan.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co.'s Year 1 plan has 80 steps. In Year 2, Koala sold its garden division, hired a new controller, and still has an open control deficiency over vendor setup that the auditor reported last year.\n\nThe auditor deletes the garden division's inventory steps and adds tests of the gain or loss on the sale. It spends more time on the year-end entries, since the new controller has not closed a year here before, and expands its testing of new vendors.\n\nMost of the 80 steps stay. The ones that changed are where Year 2's misstatements are most likely to be.",
+          "text": "Koala Co.'s Year 1 plan has 80 steps. The auditor compares it with what happened in Year 2:\n\n1. Koala **sold its garden division** in June. The 6 steps on that division's inventory are deleted. Two new steps test the gain or loss on the sale.\n2. It **hired a new controller** in October. The team spends more time on the year-end entries, since this person has not closed a year at Koala before.\n3. Last year's **control deficiency** over setting up new vendors is still open. The team doubles its test of new vendors.\n\nThe plan now has 80 - 6 + 2 = 76 steps, most of them unchanged. The ones that changed are where Year 2's misstatements are most likely to be.\n\nNow change one fact: Koala also replaced its accounting software in May. The auditor would add tests of the conversion, bring in IT audit help, and ask Koala for a reconciliation of the old balances to the new ones.",
           "followups": [
-            "Must the reasons for changes be documented?",
-            "How would the time budget change?",
-            "What if nothing changed during the year?"
+            "What if the auditor cannot tell whether anything changed?",
+            "Are the changes to the plan documented?",
+            "How would the software change affect the time budget?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.updating-prior-year-plan.card-matters.v1",
+          "id": "aud-planning-the-audit.updating-prior-year-plan.card-matters.v2",
           "preset": "card-matters",
-          "text": "Rolled-forward work points at yesterday's risks. The team finishes on time, every step is signed off, and no one has looked at the lease standard the company adopted or the warehouse it opened in June. New and unfamiliar things are where clients make mistakes, so the untouched part is the part most likely to be wrong.\n\nIt also makes the auditor predictable. A bookkeeper who has seen the same 25 items requested three years running knows which records nobody will ever ask about.",
+          "text": "A plan that is only rolled forward looks at last year's risks. The new parts of the business, where mistakes are most likely, get no attention at all.\n\nSuppose Bear Co. moved to a new accounting system in July. The team reuses last year's plan with new dates and finishes on time. In the conversion, $900,000 of customer credits were dropped, so receivables start the second half of the year too high. No step in the plan mentions a conversion. Every step that it does contain is signed off, and the file looks as good as last year's. Receivables and sales are overstated by $900,000, the bank renews its loan, and Bear discovers the problem a year later, when customers refuse to pay amounts that they never owed.\n\nRepeating the work also makes the auditor easy to predict. A bookkeeper who has seen the same 25 items requested three years in a row knows which records will never be looked at.\n\nThe update need not take long. A short list of what changed during the year, written before the plan is opened, would have put the conversion at the top.",
           "followups": [
-            "Which changes matter most to the plan?",
-            "How does a system conversion affect the audit?",
-            "Should the auditor vary its procedures each year?"
+            "Why do last year's misstatements matter for this year's plan?",
+            "What would the auditor request from Bear about the conversion?",
+            "How does the overall strategy deal with significant changes?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-planning-the-audit.updating-prior-year-plan.card-plain": 1,
-        "aud-planning-the-audit.updating-prior-year-plan.card-example": 1,
-        "aud-planning-the-audit.updating-prior-year-plan.card-matters": 1
+        "aud-planning-the-audit.updating-prior-year-plan.card-example": 2,
+        "aud-planning-the-audit.updating-prior-year-plan.card-matters": 2,
+        "aud-planning-the-audit.updating-prior-year-plan.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "96860ae91b58",
       "answers": [
         {
-          "id": "aud-planning-the-audit.client-request-list.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An accountant preparing your tax return asks you to bring your wage statements, your mortgage form, and your receipts, and to bring them by March 1. This is that list, for a whole company.\n\nThe auditor cannot make the client's bank reconciliation or its list of customers. The client has them or must prepare them. So the auditor writes down everything it will need, who at the client is responsible for each item, and by what day. With a name and a date beside every line, nothing depends on someone remembering.",
+          "id": "aud-planning-the-audit.client-request-list.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor cannot do its work without records that only the client has or can prepare. The list turns a general need for documents into specific promises.\n\nThree things make it work:\n\n- **The item**, described exactly. \"Aged list of receivables at December 31, by customer\" leaves less room for error than \"receivables information.\"\n- **The owner**, one named person at the client. When everyone is responsible, nobody is.\n- **The due date**, set so that the item arrives before the team needs it.\n\n\"Prepared by client\" describes who makes the document. It does **not** mean that the auditor accepts it. The auditor still tests whether a client's schedule is complete and accurate before relying on it, for example by adding it up and agreeing the total to the general ledger.\n\nThe list is updated each year along with the plan. A new system, for instance, calls for a reconciliation of the converted balances.\n\nDo not confuse it with other planning papers. The **engagement letter** sets out the terms of the audit, including management's duty to give access. The **time budget** covers the auditor's hours. The **representation letter** holds management's written confirmations at the end of the audit. The request list only says which documents are needed, from whom, and when. It is a working tool, and asking the client for documents does not make the client responsible for the audit evidence.",
           "followups": [
-            "Can the auditor rely on schedules the client prepares?",
-            "When is the list usually sent?",
-            "What if the client misses a due date?"
+            "How does the auditor test a schedule that the client prepared?",
+            "How does the list connect with the time budget?",
+            "Which file do the client's schedules go into?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.client-request-list.card-example.v1",
+          "id": "aud-planning-the-audit.client-request-list.card-example.v2",
           "preset": "card-example",
-          "text": "Three lines from the list for Bear Co.'s December 31 audit:\n\n| Item | Owner | Due |\n|---|---|---|\n| Aged list of receivables | Credit manager | January 8 |\n| December bank reconciliations | Staff accountant | January 10 |\n| Copies of new leases | Controller | November 15 |\n\nOn January 8, the aged list arrives. The auditor does not simply file it. It adds up the list, agrees the total to the general ledger, and checks the aging of a few invoices before using it to choose customers to confirm. The client prepared the list; testing it is still the auditor's job.",
+          "text": "Three lines from the list for Bear Co.'s December 31 audit:\n\n| Item | Owner | Due |\n|---|---|---|\n| Copies of new leases | Controller | November 15 |\n| Aged list of receivables | Credit manager | January 8 |\n| December bank reconciliations | Staff accountant | January 10 |\n\n1. The leases are due in November, because the team reads them during interim work.\n2. On January 8, the aged list arrives. The auditor adds it up, agrees the total of $1,640,000 to the general ledger, and checks the aging of a few invoices.\n3. Only then does it use the list to choose the customers to confirm.\n\nNow change one fact: the list adds up to $1,590,000, which is $50,000 less than the ledger. The credit manager sends a \"corrected\" list an hour later. The auditor does not just swap the pages. It asks what the $50,000 was, because the difference may be an error in the ledger and not in the list.",
           "followups": [
-            "Why is the lease request due earlier?",
-            "What new items would a system change add?",
-            "Does this list go in the current file?"
+            "What if the credit manager misses the January 8 date?",
+            "What new items would a change of system add?",
+            "What if management refuses to provide the leases?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.client-request-list.card-matters.v1",
+          "id": "aud-planning-the-audit.client-request-list.card-matters.v2",
           "preset": "card-matters",
-          "text": "Fieldwork stalls on missing paper. If three staff members arrive on January 12 and the inventory listing will not be ready until the 20th, the client pays for idle hours, and the hard testing gets squeezed into the last few days before the bank's deadline.\n\nA dated list also makes trouble visible. When one item has been \"almost ready\" for three weeks while the rest came on time, the auditor has a reason to ask what is wrong with that account. With only casual requests by email, nobody would notice the pattern.",
+          "text": "Audits often go wrong for an ordinary reason: the papers were not ready. The list exists so that this shows up early, with a name beside it.\n\nSuppose Honeycomb & Hollow LLP sends no list to Grizzly Inc. and simply arrives on January 12 with three staff members. The inventory listing will not be ready until January 24. The team waits, does small jobs, and loses more than a week of planned time. The report is due on February 10. Inventory, the riskiest account, is squeezed into the last few days. The team cuts its price tests from 60 items to 15 and misses a pricing error that overstates inventory by $800,000. The bank lends on the figure, and Grizzly pays for the idle hours as well.\n\nA dated list also makes a pattern visible. If 40 items arrive on time and one has been \"almost ready\" for three weeks, the auditor has a reason to ask what is wrong with that account. When requests are made in passing, by phone or email, nobody can say what is late, and a delay that means something looks like all the others.",
           "followups": [
-            "What if management refuses to provide something?",
-            "Who at the audit firm tracks the list?",
-            "How does the list connect to the time budget?"
+            "When should the list be sent to the client?",
+            "What can the auditor do about a scope limitation?",
+            "Who on the audit team should follow up on late items?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-planning-the-audit.client-request-list.card-plain": 1,
-        "aud-planning-the-audit.client-request-list.card-example": 1,
-        "aud-planning-the-audit.client-request-list.card-matters": 1
+        "aud-planning-the-audit.client-request-list.card-example": 2,
+        "aud-planning-the-audit.client-request-list.card-matters": 2,
+        "aud-planning-the-audit.client-request-list.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "e9b46ad8967b",
       "answers": [
         {
-          "id": "aud-planning-the-audit.time-budget.card-plain.v1",
-          "preset": "card-plain",
-          "text": "If painting your kitchen took 12 hours last year, that is a better guess for this year than the 8 hours you had hoped for. And if you have since added a pantry, you raise it to 14.\n\nAn audit budget starts the same way, from what the work really took, not from what someone planned. Then the auditor adjusts for what is new or gone. Splitting the hours by area and by level (staff, senior, manager, partner) shows who is needed where, and comparing as the work goes on shows early when something is off.",
+          "id": "aud-planning-the-audit.time-budget.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Last year's **actual** hours are the best evidence of what the work takes. Last year's **budget** was only a forecast, and it may have been wrong.\n\nThe budget is built in three steps:\n\n1. **Start** with the actual hours for each area.\n2. **Adjust for changes.** A new business, a new system, a new accounting standard, or a higher assessed risk adds hours. A sold division, or a one-time problem that has been solved, takes hours away.\n3. **Divide by staff level.** Staff, senior, manager, and partner hours are planned separately, so that the harder areas get experienced people.\n\nDuring the audit, actual hours are compared with the budget. The comparison is a management tool, but it is also a source of information. An area that takes much longer than planned may contain a problem: poor records, unexpected errors, or a client who is slow to answer.\n\nThe budget is not a limit on the audit. If the evidence is not sufficient when the hours run out, the auditor keeps working and revises the budget. Being over budget never justifies stopping early.\n\nWrong answers may base the hours on last year's budget, on the audit fee, or on an industry average. Another says that the budget is fixed once fieldwork starts. In a first-year audit there are no prior hours, so the firm has to rely on its experience with similar clients and allow for extra work.",
           "followups": [
-            "Why not start from last year's budget instead?",
-            "What changes would raise the hours?",
-            "How does a first-year audit set a budget?"
+            "What kinds of changes add hours to the budget?",
+            "What extra work does a first-year audit need?",
+            "How does risk affect which staff level is assigned?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.time-budget.card-example.v1",
+          "id": "aud-planning-the-audit.time-budget.card-example.v2",
           "preset": "card-example",
-          "text": "Last year, receivables at Panda Industries were budgeted at 40 hours and took 55. This year Panda also opened an online store, which the senior expects to add 10 hours.\n\nThe budget starts from the 55 actual hours, not the 40: 55 + 10 = **65 hours**.\n\nBy the end of the second week the team has used 50 hours and is half done. That gap is a signal. The senior looks into it and finds that the online store's records do not agree with the ledger, which is an audit problem and not just a scheduling one.",
+          "text": "Last year, receivables at Panda Industries were budgeted at 40 hours and took 55. This year Panda has opened an online store, and the senior expects it to add 10 hours.\n\n1. Start from the actual hours: 55, not 40.\n2. Adjust for the change: 55 + 10 = **65 hours**.\n3. Divide by level: 45 for staff, 14 for the senior, and 6 for the manager. That adds up to 65.\n\nBy the end of the second week, the team has used 50 hours and is half done. At that pace, the area will need 100 hours. The senior looks into it and finds that the online store's records do not agree with the general ledger. That is an audit problem, not only a scheduling one.\n\nNow change one fact: last year's 55 hours included 12 spent on a one-time computer failure. That will not happen again, so the starting point is 55 - 12 = 43, and the budget is 43 + 10 = 53 hours.",
           "followups": [
-            "What should the senior do about the overrun?",
-            "How are hours split among staff levels?",
-            "Is going over budget a reason to stop testing?"
+            "What should the senior do about the 35 extra hours?",
+            "May the team stop when it reaches 65 hours?",
+            "Where does the time budget fit into the audit strategy?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.time-budget.card-matters.v1",
+          "id": "aud-planning-the-audit.time-budget.card-matters.v2",
           "preset": "card-matters",
-          "text": "An unrealistic budget puts pressure on quality. Give a staff member 10 hours for work that takes 20, and some will quietly skip items or work unpaid without recording it. The first leaves holes in the evidence. The second hides the true cost, so next year's budget is just as wrong.\n\nHonest hours protect everyone: the partner prices the job properly, the hard areas get enough time, and an overrun prompts a question. When people fear reporting it, the misstatement behind the overrun can stay hidden until after the report is issued.",
+          "text": "A budget that is too low puts pressure on the people who gather the evidence, and the pressure shows up where no one is looking.\n\nSuppose a firm sets 10 hours for testing Kodiak Co.'s payables because that is what last year's budget said. The work really took 20. This year's staff member sees that they are running late and does one of two things. They may test 15 invoices where the plan says 30 and hope that no one counts. Among the 15 that they skip is an unrecorded bill for $250,000. Liabilities and expenses are understated, and Kodiak's lender sees more profit than there was. Or they may finish the work at home and report only 10 hours. The evidence is sound, but next year's budget will be just as wrong, and the next person may choose the first way out.\n\nA budget based on real hours avoids both. The partner can price the job properly and put enough time into the risky areas. When the team runs over, people ask why, and the reason is sometimes a misstatement. That question gets asked only if an overrun can be reported without fear.",
           "followups": [
-            "Can the budget change during the audit?",
-            "How does risk affect the hours budgeted?",
-            "Who compares actual hours with the budget?"
+            "Who compares the actual hours with the budget?",
+            "How does the partner make sure the team has enough time?",
+            "What else is updated from last year's audit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-planning-the-audit.time-budget.card-plain": 1,
-        "aud-planning-the-audit.time-budget.card-example": 1,
-        "aud-planning-the-audit.time-budget.card-matters": 1
+        "aud-planning-the-audit.time-budget.card-example": 2,
+        "aud-planning-the-audit.time-budget.card-matters": 2,
+        "aud-planning-the-audit.time-budget.card-detail": 2
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "3ba6c39fca0d",
       "answers": [
         {
-          "id": "aud-planning-the-audit.partner-responsibility.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A surgeon can let an assistant close the wound, but if it is done badly, the surgeon cannot tell the patient to take it up with the assistant.\n\nThe partner is in the same position. Most of the work is handed to others, and it has to be. What cannot be handed over is answering for whether it was good enough. So a sample that was too small is the partner's problem even though a senior picked it, because the partner's job includes seeing that the evidence is enough before the report goes out.",
+          "id": "aud-planning-the-audit.partner-responsibility.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The partner can hand out the work but not the responsibility for it. An audit of any size has to be shared among many people, so someone must answer for the whole. AU-C 220, as revised by SAS 146, puts that on the engagement partner, and PCAOB AS 1000 is similar for issuers.\n\nHere, the senior chose the sample. But whether the evidence is **sufficient and appropriate** is something the partner has to be satisfied about before the report is issued. A sample that was too small means that the evidence was not sufficient.\n\nThe responsibility has several parts:\n\n- making sure that the team has the competence, capabilities, and time;\n- directing, supervising, and reviewing the work, personally or through others;\n- making sure that the team consults on difficult matters;\n- being satisfied with the evidence and with the report.\n\nThe partner must also be sufficiently and appropriately **involved throughout** the audit. A partner who appears only to sign has not met the requirement.\n\nThis does not mean that the partner reads every page or that the senior did nothing wrong. The senior and the manager are accountable to the firm for their own work. The question asks who answers for the quality of the engagement.\n\nTempting wrong choices are the senior (who made the decision), the manager (who reviewed it), and the engagement quality reviewer (whose review does not take over the partner's responsibility).",
           "followups": [
-            "Is the senior free of any responsibility?",
-            "How involved must the partner be?",
-            "Which standard sets the partner's responsibilities?"
+            "What must be resolved before the partner dates the report?",
+            "When does the team have to consult others?",
+            "How does the partner plan the review of risky areas?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.partner-responsibility.card-example.v1",
+          "id": "aud-planning-the-audit.partner-responsibility.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. is private. During its audit, a manager accepts management's word that a $2 million receivable will be paid, and the workpaper says only \"per discussion with CFO.\"\n\nThe partner reviews the file, sees that nothing supports the conclusion, and sends the team to look at payments after year-end and at the customer's finances. The customer turns out to be insolvent.\n\nHad the partner signed without looking, \"the manager handled receivables\" would have been no answer. Delegating the task was fine. Being satisfied with the evidence was still the partner's to do.",
+          "text": "Polar Inc. is a private company. During its audit, a manager accepts management's word that a $2,000,000 receivable will be paid. The working paper says only, \"Per discussion with the CFO.\"\n\n1. The partner reviews the significant areas before the report is dated and reads this paper.\n2. One conversation with the CFO is not sufficient evidence for a balance of this size.\n3. The partner sends the team to look at payments after year-end and at the customer's finances.\n4. No payment has come in, and the customer turns out to be insolvent. Polar writes the balance down.\n\nDelegating the task was fine. Being satisfied with the evidence was still the partner's to do.\n\nNow change one fact: the partner is busy and signs without reading the paper. The receivable is overstated in the published statements. \"The manager handled receivables\" is no answer. The **partner** is responsible for the evidence and the opinion, whatever the firm later says to the manager.",
           "followups": [
-            "What if the partner and manager had disagreed?",
-            "When should the team consult others?",
-            "Must the partner review every workpaper?"
+            "What if the manager had disagreed with the partner?",
+            "Must the partner review every working paper?",
+            "What makes evidence sufficient for a receivable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.partner-responsibility.card-matters.v1",
+          "id": "aud-planning-the-audit.partner-responsibility.card-matters.v2",
           "preset": "card-matters",
-          "text": "When several people share a job, each can assume that somebody else is watching. Naming one person who answers for the whole audit closes that gap. It gives the partner a personal reason to put skilled people on hard areas, ask awkward questions, and hold the report back when the evidence is thin.\n\nTake it away, and a failed audit becomes a chain of excuses: the staff followed the senior, the senior followed the plan. Investors who lost money on the statements would find that nobody had ever been in charge of getting the opinion right.",
+          "text": "When several people share a job, each can assume that someone else is watching. Naming one person who answers for the whole closes that gap.\n\nSuppose the rule were different, and each member of the team answered only for their own piece. At Panda Industries, a staff member tests inventory prices for 10 items because the senior said so. The senior took the number from last year. The manager assumed that the senior had considered the higher risk this year. The partner saw a finished file. Inventory is overstated by $1,300,000, and investors buy shares at a price based on profits that do not exist. When they ask who decided that 10 items were enough, each person points to another. Nobody had judged the evidence as a whole, because it was nobody's job.\n\nWith one responsible person, someone has a personal reason to ask whether the sample fits the risk, to put skilled people on hard areas, and to hold the report back when the answers are weak.\n\nIt also gives staff someone to go to. A senior who doubts the sample knows whose decision it is in the end.",
           "followups": [
-            "How does the engagement quality reviewer differ?",
-            "Does the partner also direct and supervise?",
-            "What must happen before the report is dated?"
+            "How does the engagement quality review differ from this?",
+            "What must the partner do about differences of opinion?",
+            "Does the partner also have to evaluate the team's competence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-planning-the-audit.partner-responsibility.card-plain": 1,
-        "aud-planning-the-audit.partner-responsibility.card-example": 1,
-        "aud-planning-the-audit.partner-responsibility.card-matters": 1
+        "aud-planning-the-audit.partner-responsibility.card-example": 2,
+        "aud-planning-the-audit.partner-responsibility.card-matters": 2,
+        "aud-planning-the-audit.partner-responsibility.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "3af6c9202bda",
       "answers": [
         {
-          "id": "aud-planning-the-audit.first-year-audit.card-plain.v1",
-          "preset": "card-plain",
-          "text": "This year's income statement begins where last year's balance sheet ended. If the inventory you started with was wrong, the cost of what you sold is wrong too, even if you count perfectly on the last day.\n\nA returning auditor checked that starting point a year ago. A new one did not, so it has to get comfortable with those numbers now. It is also meeting the business for the first time: who runs it, how sales are recorded, where past mistakes turned up. All of that takes extra planning.",
+          "id": "aud-planning-the-audit.first-year-audit.card-detail.v2",
+          "preset": "card-detail",
+          "text": "This year's results depend on where the year started. If last year's ending balances were wrong, this year's income can be wrong too, even if the auditor tests everything that happened since.\n\nInventory shows it best. Beginning inventory is part of cost of goods sold. If it was overstated, this year's cost is too high, and income is too low. Receivables, accrued liabilities, and equipment carry their errors forward in similar ways.\n\nA continuing auditor tested those balances a year ago. A new one did not, so it needs evidence about them now. Common sources are the predecessor auditor's working papers and tests of this year's transactions that shed light on the opening amounts, such as collections of last year's receivables.\n\nThe second part of the card is about **knowledge**. In a first audit, the auditor has to learn how the business works, who runs it, how sales are recorded, and where errors tend to occur. A continuing auditor builds on what it already knows. So a first-year audit takes more planning, more hours, and often more experienced people.\n\nWatch for two wrong answers. One has the new auditor rely on the prior auditor's unmodified opinion and do nothing on the opening balances. The other has it audit the whole prior year again. The requirement lies between them: enough evidence that the opening balances do not contain misstatements that materially affect this year.",
           "followups": [
-            "Can the new auditor use the prior auditor's papers?",
-            "What if last year's statements were never audited?",
-            "How are the terms agreed with a new client?"
+            "What other factors make planning more extensive?",
+            "How does a first-year audit affect the time budget?",
+            "What preliminary steps apply to a new client?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.first-year-audit.card-example.v1",
+          "id": "aud-planning-the-audit.first-year-audit.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. hires a new auditor for Year 2. The opening inventory is $500,000, and the auditor finds that $60,000 of it was obsolete stock that should have been written down in Year 1.\n\nAs Cub sells or scraps that stock in Year 2, the $60,000 goes into Year 2's cost of goods sold, though the loss belongs to Year 1. Year 2 income would be understated by $60,000 before tax, even if the closing inventory is exactly right.\n\nA returning auditor would likely have caught this last year. The new one finds it only by testing the opening balance.",
+          "text": "Cub Co. hires a new auditor for Year 2. Opening inventory is $500,000. The auditor finds that $60,000 of it was obsolete stock that should have been written down in Year 1.\n\n1. In Year 2, Cub scraps that stock, so the $60,000 goes into Year 2's cost of goods sold.\n2. The loss belongs to Year 1. Year 2 cost of goods sold is $60,000 too high.\n3. Year 2 pretax income is therefore **understated by $60,000**, although the inventory at the end of Year 2 is exactly right.\n\nTesting only the closing balance would not have shown it. The auditor found it by asking how old the opening stock was and what happened to it later.\n\nNow change one fact: the opening inventory was understated by $60,000, because a storeroom was not counted. The effect turns around. Year 2 cost of goods sold is $60,000 too low, and pretax income is overstated by $60,000.",
           "followups": [
-            "How can opening inventory be tested after the fact?",
+            "How can the auditor test opening inventory after the fact?",
             "Which other opening balances affect this year's income?",
-            "What does this do to the time budget?"
+            "What if the prior year's statements were never audited?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.first-year-audit.card-matters.v1",
+          "id": "aud-planning-the-audit.first-year-audit.card-matters.v2",
           "preset": "card-matters",
-          "text": "A wrong starting number does not stay in the past. It moves into this year's profit, so a new owner or lender judging Year 2 is partly judging Year 1's mistakes without knowing it.\n\nFirst-year clients also tend to come with a reason for switching. A firm that prices and plans the job like a repeat engagement runs short of hours just when it knows the least, and leans on management to explain everything. If management caused the last auditor to leave, those explanations are the ones to be careful with.",
+          "text": "Readers use this year's profit to judge this year. If part of it belongs to last year, they are misled without any error in the current records.\n\nSuppose a buyer wants to purchase Koala Co. and looks at Year 2, the first year audited by a new firm. Pretax income is $1,000,000, up from $400,000. The new auditor tested Year 2 thoroughly but did nothing on the opening balances. Last year's accrued expenses had been overstated by $350,000. When the smaller bills came in, Year 2 expense was reduced by the difference. Real income for Year 2 was $650,000. Year 1, without the mistake, was $750,000. The buyer pays for a jump in profit, when income really fell.\n\nA first-year client is also the one that the auditor knows least. A firm that prices the job like a repeat engagement runs out of hours just when it has the most to learn. It then leans on management to explain everything. Companies sometimes change auditors because they disagreed with the last one, and in that case management's explanations are the ones that need the most checking.",
           "followups": [
-            "What should be asked of the predecessor auditor?",
-            "Do later audits of this client get easier?",
-            "What else makes planning more extensive?"
+            "What should the new auditor learn from the prior one?",
+            "Do later audits of the same client take less planning?",
+            "What affects how much supervision a new team needs?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-planning-the-audit.first-year-audit.card-plain": 1,
-        "aud-planning-the-audit.first-year-audit.card-example": 1,
-        "aud-planning-the-audit.first-year-audit.card-matters": 1
+        "aud-planning-the-audit.first-year-audit.card-example": 2,
+        "aud-planning-the-audit.first-year-audit.card-matters": 2,
+        "aud-planning-the-audit.first-year-audit.card-detail": 2
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "57638098ab6b",
       "answers": [
         {
-          "id": "aud-planning-the-audit.locations-in-issuer-audit.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A store with 50 branches does not send its security team to the biggest ones by habit. It sends them where things go missing.\n\nAn auditor of a public company spreads its effort the same way. The largest office may be run tightly on a central system and need little beyond what is tested at headquarters. A small one may be signing odd contracts far from anyone's sight. So the question at each place is how likely it is to make the company's statements materially wrong. Where the honest answer is \"no real chance, even all together,\" the auditor can leave those places out.",
+          "id": "aud-planning-the-audit.locations-in-issuer-audit.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A company's branches, plants, and units are not equally likely to cause a material misstatement, so the auditor does not treat them equally. PCAOB AS 2101 has the auditor **correlate** the attention that each location gets with the risk it carries.\n\nSize is part of that risk, but only a part. A large branch can be low in risk if a central system records its sales and headquarters watches it closely. A small one can be high in risk if it makes unusual deals, keeps its own books, or has a manager whom nobody checks.\n\nThe rule leads to three possible results:\n\n- **Procedures at the location,** where the risk calls for them.\n- **Limited or central work,** such as testing one billing system that all the branches share, or one unusual sale at a branch.\n- **No further consideration,** but only for locations that present no reasonable possibility of material misstatement **alone or combined with others**.\n\nTake the last condition seriously. Thirty tiny branches may each be immaterial. If all of them could make the same error, they may not be immaterial together.\n\nExam choices may give a mechanical rule: visit every location, visit those with more than 10% of revenue, or choose by rotation. Each ignores risk. A different trap says that an immaterial location may always be skipped, with no thought for the others or for an unusual transaction there.",
           "followups": [
-            "What makes one location riskier than another?",
-            "Can a small location need procedures?",
-            "Which standard sets this rule?"
+            "What five factors help the auditor judge a location?",
+            "Is choosing locations part of the strategy or the plan?",
+            "How do internal auditors' visits affect the decision?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.locations-in-issuer-audit.card-example.v1",
+          "id": "aud-planning-the-audit.locations-in-issuer-audit.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc., a public company, has 12 stores and a small trading office.\n\nThe stores bring in 99% of sales. They all use one register system, and headquarters reviews them weekly, so the auditor tests the central system and visits only two. The trading office earns the other 1% but buys currency contracts that could lose millions, and its manager both makes and records the trades.\n\nThe auditor sends experienced staff to the trading office. Judged by revenue it would have been skipped; judged by risk it comes first.",
+          "text": "Polar Inc., a public company, has 12 stores and a small trading office.\n\n1. **The stores** bring in 99% of sales. They all use one register system, and headquarters reviews their results every week. The auditor tests the central system and visits only two stores.\n2. **The trading office** earns the other 1%. It buys currency contracts that could lose millions, and its manager both makes the trades and records them.\n3. The auditor sends experienced staff to the trading office.\n\nJudged by revenue, the office would have been skipped. Judged by **risk**, it comes first.\n\nNow change one fact: headquarters approves every trade in advance, a separate team records it, and the bank confirms each contract to that team directly. The potential loss is still large, but errors and false entries are much less likely to go unnoticed. The auditor may now do most of the work at headquarters, though it would still test those controls before relying on them.",
           "followups": [
-            "Could the ten unvisited stores still be a risk?",
-            "What makes the trading manager's role a problem?",
-            "Which factors did the auditor weigh here?"
+            "Could the ten unvisited stores still pose a risk together?",
+            "What makes the trading manager's double role a problem?",
+            "What if one store recorded a very unusual sale?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.locations-in-issuer-audit.card-matters.v1",
+          "id": "aud-planning-the-audit.locations-in-issuer-audit.card-matters.v2",
           "preset": "card-matters",
-          "text": "Going by size gives a false sense of coverage. An auditor can report that it visited locations with 90% of assets and still miss the one that can sink the company, because people who want to hide something do not choose the most closely watched office.\n\nShareholders pay for that when a unit nobody had heard of produces a loss that wipes out the year. Size-based visits also cost the client money, since the team spends days confirming what the central system already showed at large, well-run sites.",
+          "text": "Choosing locations by size gives a comforting number and can still miss the place that matters. An auditor may report that it covered 90% of assets while the danger sits in the other 10%.\n\nSuppose Grizzly Industries' auditor visits its ten largest branches and skips a small leasing office with 2% of assets. The office has guaranteed $30,000,000 of customers' loans. It keeps its own files, and headquarters has not visited in three years. Several customers have stopped paying. No liability is recorded. Grizzly's liabilities and losses are understated, investors hold the shares at a price that ignores the guarantees, and they lose a large part of their money when the lenders call.\n\nPeople who want to hide something rarely choose the office that is watched most closely.\n\nSize-based visits also waste money. At the ten large branches, the team spent weeks confirming what the central system had already shown. The same hours, sent to the leasing office, would have found the guarantees.\n\nThe consolidated statements show one set of numbers, and readers cannot tell which office a bad one came from. They depend on the auditor to have looked where trouble was likely.",
           "followups": [
-            "What does \"no reasonable possibility\" require the auditor to consider?",
-            "Can internal audit's visits reduce the auditor's work?",
-            "Is this decided in the strategy or the plan?"
+            "What makes a transaction at a location unusual?",
+            "When may a location be left out entirely?",
+            "How does the control environment at a location matter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-planning-the-audit.locations-in-issuer-audit.card-plain": 1,
-        "aud-planning-the-audit.locations-in-issuer-audit.card-example": 1,
-        "aud-planning-the-audit.locations-in-issuer-audit.card-matters": 1
+        "aud-planning-the-audit.locations-in-issuer-audit.card-example": 2,
+        "aud-planning-the-audit.locations-in-issuer-audit.card-matters": 2,
+        "aud-planning-the-audit.locations-in-issuer-audit.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "b9ae48173e34",
       "answers": [
         {
-          "id": "aud-planning-the-audit.location-factors.card-plain.v1",
-          "preset": "card-plain",
-          "text": "All five come down to one question: how badly could this place hurt the company's numbers, and would anyone notice?\n\nThe first two ask what is there: how much money, and is anything strange going on? The third asks whether the same problem might be repeated elsewhere, since ten small copies of one error can add up to a large one. The last two ask who is watching. A branch whose records are kept at headquarters, with a good manager and regular checks, leaves less room for trouble than one that keeps its own books and never gets a visit.",
+          "id": "aud-planning-the-audit.location-factors.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The five factors ask two things about each location: how much could go wrong there, and would anyone notice?\n\n**How much could go wrong?**\n\n1. **What is there.** The nature and amount of the assets, liabilities, and transactions, with special attention to transactions that are unusual in timing, size, or nature. A huge sale on December 30 stands out, even at a tiny branch.\n2. **Materiality and specific risks.** How large the location is for the company as a whole, and what risks belong to its kind of business.\n3. **Shared risks.** Whether the same problem could exist at other locations, so that small errors add up to a large one.\n\n**Would anyone notice?**\n\n4. **Centralization.** If one system at headquarters processes every branch's records, the auditor can test that system once. If each branch keeps its own books, each may fail in its own way.\n5. **Control environment and monitoring.** A well-run location that the company checks often is less likely to hide a problem.\n\nNo single factor decides, and there is no score to add up. A strong factor on one side can outweigh the others: one unusual sale may bring the auditor to a branch that is otherwise small, central, and well controlled.\n\nWrong choices tend to be facts that have little to do with misstatement, such as the distance from the auditor's office or the year in which the branch opened.",
           "followups": [
-            "Does a location have to meet all five factors?",
-            "How do shared risks change the decision?",
-            "Why does centralized processing help the auditor?"
+            "When can a location be eliminated from consideration?",
+            "Why does centralized processing reduce the work at branches?",
+            "Which standard requires this for an issuer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.location-factors.card-example.v1",
+          "id": "aud-planning-the-audit.location-factors.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. is a public company with 20 small depots. Each holds about $300,000 of inventory, far below materiality of $4 million, so on amounts alone none stands out.\n\nThen the auditor weighs the **shared risk**. All 20 depots use the same counting sheet, which leaves out damaged goods. The same error at every depot could affect up to 20 × $300,000 = $6 million of inventory. Taken together, the depots cannot be ignored.\n\nThe auditor picks several depots and tests how damaged goods are counted there. No single depot was material. The error they have in common might be.",
+          "text": "Grizzly Inc. is a public company with 20 small depots. Each holds about $300,000 of inventory, and materiality is $4,000,000.\n\n1. **Amount and materiality.** No depot comes close to being material alone.\n2. **Shared risk.** All 20 use the same counting sheet, and it has no column for damaged goods. The same error could exist at each, and it could affect up to 20 × $300,000 = $6,000,000 of inventory.\n3. **Conclusion.** Together, the depots cannot be left out. The auditor visits several and tests how damaged goods are counted there.\n\nWhat brought the auditor to the depots was not any one of them. It was the weakness that they share.\n\nNow change one fact: the counts are entered in one central system, the sheet has a column for damaged goods, and internal auditors recount every depot twice a year with good results. The amounts are the same. The likelihood of a shared error is much lower, so the auditor may do most of its work centrally.",
           "followups": [
-            "What if each depot had a different system?",
-            "How would company monitoring change the picture?",
-            "Could the auditor skip the depots altogether?"
+            "What if each depot used a different counting method?",
+            "What would an unusual transaction at one depot change?",
+            "Can the auditor rely on the internal auditors' recounts?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.location-factors.card-matters.v1",
+          "id": "aud-planning-the-audit.location-factors.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each factor covers a blind spot. Look only at amounts, and you miss the tiny branch that booked one enormous sale on December 30. Look at branches one at a time, and you miss the flaw they all share. Look only at the records, and you miss that a branch manager bullies the bookkeeper and headquarters has not visited in three years.\n\nInvestors see a single set of consolidated numbers and cannot tell which office a bad figure came from. The auditor's choice of places is the only chance for someone independent to look.",
+          "text": "Each factor covers a blind spot that the others leave. An auditor who uses only one or two of them will look in the wrong places with confidence.\n\nSuppose Sloth Bear Co., an issuer, has 15 repair shops. Its auditor considers only amounts. No shop has more than 1% of revenue, so all of them are left out. It never asks how the shops keep their records. Each manager records jobs by hand and sends one total a month to headquarters, and no one from headquarters visits. Managers earn a bonus on sales, and nine of them have been recording jobs that have not started. The errors run to about $400,000 a shop: 9 × $400,000 = $3,600,000 of false revenue. Sloth Bear's income is overstated by a material amount, and shareholders pay for growth that is not there.\n\nThree of the factors would have pointed to the shops: records that are not centralized, weak monitoring, and a risk that they all share. The amount at any one shop was the only factor that did not.\n\nThe list also saves effort. Where records are central and controls are strong, it gives the auditor a reason to do less at each site.",
           "followups": [
-            "What counts as an unusual transaction?",
-            "How does the auditor judge a control environment?",
-            "Do nonissuer audits consider locations too?"
+            "How does the auditor judge a location's control environment?",
+            "What does it mean to correlate attention with risk?",
+            "Would the same thinking help in a nonissuer's audit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-planning-the-audit.location-factors.card-plain": 1,
-        "aud-planning-the-audit.location-factors.card-example": 1,
-        "aud-planning-the-audit.location-factors.card-matters": 1
+        "aud-planning-the-audit.location-factors.card-example": 2,
+        "aud-planning-the-audit.location-factors.card-matters": 2,
+        "aud-planning-the-audit.location-factors.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "c8edf8aa1db0",
       "answers": [
         {
-          "id": "aud-planning-the-audit.current-vs-permanent-file.card-plain.v1",
-          "preset": "card-plain",
-          "text": "At home you probably have a folder for this year's bills and a drawer for the deed to the house. You would not copy the deed into every year's folder.\n\nAuditors sort papers by the same test: will this still be useful next year? A bank's reply about the December 31 balance is about one date and one audit. The company's bylaws, or a loan that runs for ten years, will be needed again and again. So the first goes with this year's work, and the second goes where every year's team can find it.",
+          "id": "aud-planning-the-audit.current-vs-permanent-file.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The test is how long the information stays useful. If it is about **one year's audit**, it goes in the current file. If future audits will need it as well, it goes in the permanent file.\n\n| Current file | Permanent file |\n|---|---|\n| Trial balance and lead schedules | Articles of incorporation and bylaws |\n| Audit programs for the year | Organizational charts |\n| Confirmations | Long-term debt agreements and contracts |\n| Analytical procedures | Prior documentation of internal control |\n| Adjusting entries | |\n| Representation letter | |\n\nOne subject can appear in both. A ten-year loan **agreement** has terms that matter each year, so it is permanent. The bank's **confirmation** of the balance on December 31 proves one figure on one date, so it is current.\n\nThe representation letter is worth remembering. It looks like a formal document that one might want to keep for good, but management gives a new one for each audit, so it is current.\n\n\"Permanent\" does not mean unchanging. The auditor reviews the file each year, adds amendments, and marks what no longer applies. It is background, not evidence that something is still true.\n\nBoth files are audit documentation. Filing something as \"current\" does not mean that it can be thrown away after the year. The retention rules apply to both: at least 5 years from the report release date for nonissuers, and 7 years for issuers.",
           "followups": [
-            "Which file holds the engagement's audit program?",
-            "Where does an organizational chart belong?",
-            "How long must audit documentation be kept?"
+            "Which file holds the test of a debt covenant?",
+            "How long does the auditor have to assemble the final file?",
+            "What must the documentation show an experienced auditor?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.current-vs-permanent-file.card-example.v1",
+          "id": "aud-planning-the-audit.current-vs-permanent-file.card-example.v2",
           "preset": "card-example",
-          "text": "In Year 3, Bear Co. signs a 15-year mortgage. The auditor keeps the mortgage agreement in the **permanent file**, because its interest rate, covenants, and payment terms matter to every audit until it is repaid.\n\nThe bank's confirmation that $2.4 million is owed on December 31, Year 3, goes in the **current file**. So does the auditor's test of Year 3 interest.\n\nIn Year 4 the team reads the same agreement again but asks for a new confirmation. If the mortgage is changed in Year 5, the amendment joins the original in the permanent file.",
+          "text": "In Year 3, Bear Co. signs a 15-year mortgage of $2,500,000. The auditor receives several documents about it.\n\n1. **The mortgage agreement: permanent file.** Its interest rate, covenants, and payment terms matter to every audit until it is repaid.\n2. **The bank's confirmation that $2,400,000 is owed on December 31, Year 3: current file.** It supports one balance on one date.\n3. **The auditor's recalculation of Year 3 interest: current file.** It is a test of this year's expense.\n4. **The auditor's check that Bear met its covenants in Year 3: current file.** The covenants last, but the test is about Year 3.\n\nIn Year 4, the team opens the permanent file, reads the agreement again, and asks for a new confirmation.\n\nNow change one fact: in Year 5, the bank and Bear lower the interest rate. The signed amendment joins the original in the **permanent file**, because it governs every later year. The Year 5 interest test, which uses both rates, goes in the Year 5 current file.",
           "followups": [
-            "Which file holds the auditor's covenant testing?",
-            "What if the permanent file goes out of date?",
-            "Where do adjusting entries go?"
+            "Where would Bear's organizational chart go?",
+            "What if the permanent file still shows the old interest rate?",
+            "Who prepares the documents in each file?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.current-vs-permanent-file.card-matters.v1",
+          "id": "aud-planning-the-audit.current-vs-permanent-file.card-matters.v2",
           "preset": "card-matters",
-          "text": "When a lasting document is buried among one year's papers, the next team does not know it exists. A covenant agreed in Year 2 is then forgotten in Year 5, the company breaches it, and a loan the bank could call at once is still shown as long-term debt.\n\nThe opposite mistake is relying on the permanent file as if it were evidence for this year. An organizational chart from three years ago may show duties split among people who have left. The file saves the auditor from starting over; it does not say that nothing has changed.",
+          "text": "Each team depends on what the last one left behind. A lasting document that is filed among one year's papers is likely to be missed by everyone who comes after.\n\nSuppose Kodiak Co. signs a loan agreement in Year 2 that requires equity of at least $3,000,000. The Year 2 team files the agreement with that year's confirmations. By Year 5, the team has changed completely. No one knows about the covenant, and nothing in the permanent file mentions it. Kodiak's equity falls to $2,600,000. The bank has the right to demand its $6,000,000 at once, but the balance sheet still shows the loan as long-term, and the notes are silent. A supplier sees no pressure on cash and extends more credit. Then the bank calls the loan.\n\nThe opposite mistake is to trust the permanent file as if it described this year. An organizational chart from three years ago may show duties divided among people who have left. An auditor who relies on it believes that a control exists when one person now does everything.\n\nSorting the papers well saves the next team from starting over. Updating them keeps the file from misleading it.",
           "followups": [
-            "Who should update the permanent file each year?",
-            "Does either file belong to the client?",
-            "What must the working papers show an experienced auditor?"
+            "Who should update the permanent file, and how often?",
+            "What does the auditor do with last year's control documentation?",
+            "When may audit documentation be discarded?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-planning-the-audit.current-vs-permanent-file.card-plain": 1,
-        "aud-planning-the-audit.current-vs-permanent-file.card-example": 1,
-        "aud-planning-the-audit.current-vs-permanent-file.card-matters": 1
+        "aud-planning-the-audit.current-vs-permanent-file.card-example": 2,
+        "aud-planning-the-audit.current-vs-permanent-file.card-matters": 2,
+        "aud-planning-the-audit.current-vs-permanent-file.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "bb4f1fc6cf74",
       "answers": [
         {
-          "id": "aud-planning-the-audit.transactions-vs-balances-assertions.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A transaction is something that happened during the year, like a trip. A balance is something you have at the end, like the money in your wallet.\n\nAbout a trip you ask: did it take place, and was it in this year? About the wallet you ask: is the money there, and is it yours? You would not ask whether a trip \"exists\" today or in which month a wallet balance \"occurred\". That is why each pair fits only one side. Questions such as \"is anything missing?\" and \"is the amount right?\" make sense for both.",
+          "id": "aud-planning-the-audit.transactions-vs-balances-assertions.card-detail.v2",
+          "preset": "card-detail",
+          "text": "A **transaction** is something that happened during the year. A **balance** is something that is there on the last day. Some questions make sense only for one of them.\n\n**Transactions only**\n\n- **Occurrence:** did it happen, and does it pertain to the entity?\n- **Cutoff:** was it recorded in the right period? This needs an event with a date.\n\n**Balances only**\n\n- **Existence:** is the asset, liability, or equity interest there at the balance sheet date?\n- **Rights and obligations:** does the entity hold the rights to the asset, and is the debt its own? A sale is over once it has happened, but an asset has to belong to someone on December 31.\n\n**Both**\n\n- **Completeness, classification, and presentation** ask whether anything is missing, in the wrong account, or poorly described.\n- **Accuracy** asks whether the amount is right. For balances it is wider: **accuracy, valuation, and allocation**. A receivable may have been recorded at the right amount and still be worth less because the customer cannot pay.\n\nOne pair matches across the two lists. Occurrence and existence are the same idea, that something is real, applied to an event and to a thing.\n\nThe most tested trap is **cutoff**. It feels like a balance sheet matter because it concerns year-end, but it is an assertion about transactions. Another trap puts \"valuation\" with transactions.",
           "followups": [
-            "What does cutoff test?",
-            "Why does valuation apply to balances?",
-            "Do these assertions also cover the notes?"
+            "How does the PCAOB group the same assertions?",
+            "Which procedures test cutoff?",
+            "Do these assertions cover disclosures too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.transactions-vs-balances-assertions.card-example.v1",
+          "id": "aud-planning-the-audit.transactions-vs-balances-assertions.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co., a private company, reports sales of $6 million for the year and receivables of $700,000 at December 31.\n\n**About the sales**, the auditor asks whether each one took place (occurrence) and whether the ones shipped around December 31 are in the right year (cutoff).\n\n**About the receivables**, it asks whether customers really owe the $700,000 (existence) and whether Koala still owns those claims or has sold some to a finance company (rights and obligations).\n\nOne invoice can matter to both. An invented December sale fails occurrence as a sale and existence as a receivable.",
+          "text": "Koala Co., a private company, reports sales of $6,000,000 for the year and receivables of $700,000 at December 31.\n\n**About the sales,** the auditor asks:\n\n- Did each one take place? (**occurrence**)\n- Were the shipments around December 31 recorded in the right year? (**cutoff**)\n\n**About the receivables,** it asks:\n\n- Did customers owe the $700,000 on December 31? (**existence**)\n- Does Koala still own those claims, or did it sell some to a finance company? (**rights and obligations**)\n\nOne item can fail on both sides. An invented December sale of $40,000 fails occurrence as a sale and existence as a receivable.\n\nNow change one fact: the invented sale was recorded in May, and the receivable was quietly written off against the allowance in July. By December 31, nothing is left of it on the balance sheet. The receivables balance passes the existence test, and **sales** are still overstated by $40,000. Only a test aimed at occurrence can find it.",
           "followups": [
-            "Which procedures test rights to receivables?",
-            "What would completeness mean for these sales?",
-            "How does the PCAOB group these assertions?"
+            "Which procedure would test the occurrence of the May sale?",
+            "How would the auditor test Koala's rights to its receivables?",
+            "What would completeness mean for these sales?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.transactions-vs-balances-assertions.card-matters.v1",
+          "id": "aud-planning-the-audit.transactions-vs-balances-assertions.card-matters.v2",
           "preset": "card-matters",
-          "text": "Sorting them keeps the auditor from testing the wrong half. A team that confirms year-end receivables has learned that customers owe money on December 31. It has not learned whether sales made and collected in May ever took place, because a confirmation speaks to a balance and not to a year of activity.\n\nMix them up and the file has a hole nobody sees: revenue looks tested when only the balance left over at year-end was. Overstated sales are what makes a company look as if it is growing, and that growth is what a buyer of the business pays for.",
+          "text": "Procedures are aimed at assertions. If the auditor mixes up the two lists, it can test one side of an account thoroughly and believe that the other side is covered.\n\nSuppose Polar Inc.'s auditor confirms 90% of the year-end receivables, and every customer agrees. The senior marks both receivables and revenue as tested. A confirmation shows that a customer owed money on December 31. It says nothing about the $20,000,000 of sales that were recorded and collected earlier in the year. Among them are $1,500,000 of sales to a company owned by Polar's president, which sent the money in and received it back as \"consulting fees.\" Neither transaction was real business. Revenue is overstated, expenses are too, and a buyer who values Polar on its sales pays too much.\n\nA list of assertions for transactions would have shown that occurrence had no procedure beside it.\n\nThe reverse also happens. A team may test sales all year and forget to ask who owns the year-end receivables. If they were sold to a finance company, a bank may lend against assets that already belong to someone else.",
           "followups": [
-            "What tests the occurrence of sales?",
-            "Why is presentation on both lists?",
-            "Which assertion do unrecorded liabilities threaten?"
+            "What procedures test whether recorded sales occurred?",
+            "Why does valuation belong with balances?",
+            "Which assertion do unrecorded liabilities affect?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-planning-the-audit.transactions-vs-balances-assertions.card-plain": 1,
-        "aud-planning-the-audit.transactions-vs-balances-assertions.card-example": 1,
-        "aud-planning-the-audit.transactions-vs-balances-assertions.card-matters": 1
+        "aud-planning-the-audit.transactions-vs-balances-assertions.card-example": 2,
+        "aud-planning-the-audit.transactions-vs-balances-assertions.card-matters": 2,
+        "aud-planning-the-audit.transactions-vs-balances-assertions.card-detail": 2
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "55aab25c3084",
       "answers": [
         {
-          "id": "aud-planning-the-audit.occurrence-vs-existence.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Both ask \"is this real?\", one about an event and the other about a thing. Did you run the race? That is occurrence. Is the medal in your drawer? That is existence.\n\nBoth start from something that has been written down and ask whether it deserves to be there. That is why they catch numbers that are too high: a sale that never took place, a machine that was scrapped. They cannot catch what nobody wrote down. For that you need the opposite question, completeness, which starts from the world and looks for the gap in the books.",
+          "id": "aud-planning-the-audit.occurrence-vs-existence.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both assertions ask whether something in the records is real. The difference is what kind of thing it is.\n\n- **Occurrence** is about an **event** during the period: a sale, a purchase, a payment. It has two parts. The event happened, and it pertains to the entity. A real sale made by the owner's other company fails the second part.\n- **Existence** is about an **item** at a date: inventory, a receivable, a loan. It asks whether the item is there on the balance sheet date.\n\nBoth start with what is recorded and look for proof behind it. That is why they catch **overstatement**, meaning amounts in the books that should not be there. The usual direction is **vouching**: pick an entry, then look for the shipping document, the invoice, or the item itself.\n\nThey cannot catch what was never recorded. For that, the question is **completeness**, and the direction turns around. The auditor starts from a source document and **traces** it into the records.\n\nNeither one says that the amount is right. A machine can exist and still be worth far less than its carrying amount.\n\nOn the exam, first decide whether the item is a class of transactions or a balance. \"Sales\" goes with occurrence, and \"accounts receivable\" goes with existence. Then check the direction. A test that starts from shipping documents does not address either one, whatever account it involves.",
           "followups": [
-            "Does vouching or tracing test occurrence?",
-            "What does \"pertain to the entity\" add?",
-            "Which assertion do confirmations mainly test?"
+            "Which procedures test the existence of inventory?",
+            "Which procedures test completeness of payables?",
+            "Which PCAOB assertion covers both of these?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.occurrence-vs-existence.card-example.v1",
+          "id": "aud-planning-the-audit.occurrence-vs-existence.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. records a $90,000 sale to a customer on December 12 and still shows it as a receivable on December 31.\n\nTo test **occurrence**, the auditor starts from the entry in the sales journal and looks for the customer's order and the shipping document. To test **existence**, it writes to the customer and asks whether it owed $90,000 at year-end.\n\nThe customer replies that it paid on December 28. The sale occurred, but the receivable no longer exists. The two questions had different answers for the same invoice.",
+          "text": "Kodiak Co. records a $90,000 sale to a customer on December 12 and still shows it as a receivable on December 31.\n\n1. **Test occurrence.** Start from the entry in the sales journal. Find the customer's order and the shipping document. Both are there, and the goods left on December 12. The sale **occurred**.\n2. **Test existence.** Ask the customer whether it owed $90,000 on December 31. It replies that it paid on December 28. The auditor finds the payment in Kodiak's bank account, recorded in the wrong customer's account. The receivable **did not exist** at year-end.\n\nThe same invoice gives two answers, because one question is about an event and the other is about a date.\n\nNow change one fact: there is no shipping document, and the customer says that it never ordered anything. The sale did not occur, and the receivable does not exist. Both assertions fail, and revenue and receivables are each overstated by $90,000.",
           "followups": [
-            "What entry did Kodiak fail to record?",
-            "What if there were no shipping document?",
-            "How would the auditor test completeness here?"
+            "How would the auditor test completeness of these sales?",
+            "What if the goods had been shipped on January 2?",
+            "Does the customer's reply say anything about collectibility?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.occurrence-vs-existence.card-matters.v1",
+          "id": "aud-planning-the-audit.occurrence-vs-existence.card-matters.v2",
           "preset": "card-matters",
-          "text": "Most companies under pressure want to look bigger and richer, so false sales and phantom assets are a favorite way to deceive. These are the assertions aimed at them. If they go untested, a lender may advance money against stock that is not in the warehouse.\n\nThe direction of the test matters as much. An auditor who starts from shipping documents and checks that each was recorded is unlikely to meet a fake sale, because goods that never shipped normally leave no shipping document to start from. The work is done with care, and the fraud is still in revenue.",
+          "text": "Companies under pressure usually want to look bigger and richer than they are. Invented sales and assets that are not there are among the most common ways to do it, and these two assertions are aimed at them.\n\nWhat often goes wrong is the direction of the test. Suppose the auditor of Bear Co. wants to be sure about sales. A staff member picks 60 shipping documents and checks that each one was recorded. All 60 were. The paper concludes that sales are fairly stated. But Bear's manager has recorded $1,100,000 of sales to customers who do not exist. Nothing was shipped, so there were no shipping documents to pick. The test could not have found them. It asked whether anything was missing, and the problem was that something had been added.\n\nRevenue and receivables are overstated by $1,100,000, and the bank raises Bear's credit limit on the strength of its growth. When the receivables are never collected, the bank carries the loss.\n\nThe work was careful, and it answered the wrong question. Starting from the sales journal and asking for the shipping document would have failed on the first false entry.",
           "followups": [
-            "Which accounts carry more understatement risk?",
-            "How does observing inventory test existence?",
-            "Can one procedure test both assertions?"
+            "Which accounts carry more risk of understatement?",
+            "Can one procedure test both assertions at once?",
+            "How does a cutoff error differ from a fictitious sale?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-planning-the-audit.occurrence-vs-existence.card-plain": 1,
-        "aud-planning-the-audit.occurrence-vs-existence.card-example": 1,
-        "aud-planning-the-audit.occurrence-vs-existence.card-matters": 1
+        "aud-planning-the-audit.occurrence-vs-existence.card-example": 2,
+        "aud-planning-the-audit.occurrence-vs-existence.card-matters": 2,
+        "aud-planning-the-audit.occurrence-vs-existence.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "d9ff16454faf",
       "answers": [
         {
-          "id": "aud-planning-the-audit.pcaob-assertions.card-plain.v1",
-          "preset": "card-plain",
-          "text": "For audits of public companies, the same questions are sorted into five bundles. Is it real? Is anything missing? Is the amount right? Is it really the company's? And is it shown and explained properly?\n\nThe AICPA's list for private companies splits some of these further. It has separate names for an event that happened and a thing that exists, and it pulls out timing and classification as items of their own. The PCAOB folds those in. An auditor moving between the two checks the same things and labels them differently.",
+          "id": "aud-planning-the-audit.pcaob-assertions.card-detail.v2",
+          "preset": "card-detail",
+          "text": "The PCAOB sorts management's assertions into five groups. They cover the same ideas as the AICPA's list, with broader labels.\n\n1. **Existence or occurrence.** Assets and liabilities exist at the date, and recorded transactions occurred. One label serves balances and transactions.\n2. **Completeness.** Everything that should be in the statements is included.\n3. **Valuation or allocation.** Amounts are appropriate. *Allocation* covers spreading a cost over periods, as depreciation does.\n4. **Rights and obligations.** The company holds the rights to its assets, and its liabilities are its own.\n5. **Presentation and disclosure.** Items are properly classified, described, and disclosed.\n\nCompare that with AU-C 315, which nonissuers' auditors use. It separates transactions from balances and gives **cutoff**, **classification**, and **accuracy** names of their own. An issuer's auditor asks the same questions but files them under the five. Classification, for instance, falls under presentation and disclosure.\n\nThe standard is AS 1105, on audit evidence. An auditor may use categories other than these five, as long as they are enough to identify the kinds of misstatement that could occur.\n\nA trap to watch for is a choice that belongs to the other list, such as cutoff or classification offered as one of the PCAOB's five. Another is a word that sounds right but is not an assertion at all, such as reliability, relevance, or materiality.",
           "followups": [
-            "Where does cutoff fit in the PCAOB's five?",
-            "Which AICPA assertions are not named here?",
-            "Which PCAOB standard lists these assertions?"
+            "How does the AICPA's list differ for balances and transactions?",
+            "How do assertions lead to audit procedures?",
+            "Which assertion does confirming receivables mainly test?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.pcaob-assertions.card-example.v2",
+          "id": "aud-planning-the-audit.pcaob-assertions.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly Inc. reports $8 million of equipment. Do the machines exist? Was November's new press recorded (completeness)? Is depreciation adequate (valuation)? Does Grizzly own or just rent them (rights)? Are pledged machines disclosed (presentation)?\n\nA $400,000 machine scrapped in June but still on the books is an existence problem.",
+          "text": "Grizzly Inc., a public company, reports $8,000,000 of equipment. The auditor goes through the five:\n\n| Assertion | Question | Procedure |\n|---|---|---|\n| Existence | Are the machines there? | Inspect a selection from the ledger |\n| Completeness | Is the press bought in November recorded? | Trace delivery papers to the ledger |\n| Valuation or allocation | Is depreciation adequate? | Recalculate it and consider useful lives |\n| Rights | Does Grizzly own them, or only rent? | Read titles and lease contracts |\n| Presentation and disclosure | Are pledged machines disclosed? | Compare loan agreements with the notes |\n\nThe auditor finds a machine carried at $400,000 that was scrapped in June. It is on the books and not in the plant, so **existence** fails.\n\nNow change one fact: the machine is still there but has not run since June, and it could be sold for $50,000. Existence is satisfied. The question becomes whether $400,000 is still an appropriate amount, and that is **valuation**.",
           "followups": [
-            "Which procedure would find the missing press?",
+            "Which assertion fails if Grizzly only rents a machine?",
             "How would this list look for a nonissuer?",
-            "Do all five matter equally for equipment?"
+            "Which of these procedures starts outside the ledger?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.pcaob-assertions.card-matters.v1",
+          "id": "aud-planning-the-audit.pcaob-assertions.card-matters.v2",
           "preset": "card-matters",
-          "text": "The list works as a check on the auditor's own thoroughness. It is easy to do a great deal of work on one question, such as counting every item in the warehouse, and feel finished. The five headings show what is still open: the goods are there, but are they worth what the books say, and do they belong to the company or to a supplier who left them on consignment?\n\nA public company's shareholders depend on all five answers. An asset that exists but is overvalued hurts them as much as one that was invented.",
+          "text": "The list shows the auditor what is still open. It is easy to do a great deal of work on one question and feel finished with the account.\n\nSuppose Panda Industries, an issuer, reports $12,000,000 of inventory. The auditor attends every count, and all the goods are there. The team is confident, because it spent more hours on inventory than on anything else. No one worked through the other four assertions. About $3,000,000 of the goods belong to a supplier, who left them with Panda on consignment. Another $1,000,000 is last year's model and can be sold only at a loss. So rights and valuation both fail, while existence passes. Inventory is overstated by several million dollars, and shareholders and lenders rely on assets that Panda does not own or could not sell for the amount shown.\n\nAn asset that exists but is overvalued hurts investors as much as one that was invented.\n\nGoing through five short headings takes a minute. An empty space beside any of them raises a question, and the auditor can then plan a procedure or write down why none is needed.",
           "followups": [
-            "Can one procedure cover several assertions?",
-            "Which assertion covers the disclosure of a lawsuit?",
-            "How do assertions lead to audit procedures?"
+            "Can one procedure address several assertions?",
+            "Which procedures would test Panda's rights to the goods?",
+            "Where would the disclosure of a lawsuit fit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-planning-the-audit.pcaob-assertions.card-plain": 1,
-        "aud-planning-the-audit.pcaob-assertions.card-example": 2,
-        "aud-planning-the-audit.pcaob-assertions.card-matters": 1
+        "aud-planning-the-audit.pcaob-assertions.card-example": 3,
+        "aud-planning-the-audit.pcaob-assertions.card-matters": 2,
+        "aud-planning-the-audit.pcaob-assertions.card-detail": 2
       }
     },
     {
@@ -852,46 +870,47 @@
       "hash": "5de7066bd297",
       "answers": [
         {
-          "id": "aud-planning-the-audit.match-error-to-assertion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Ask what exactly is untrue about the number.\n\nThe sale in the wrong year is a real sale at the right amount; only its **date** is wrong. The sold receivables are real too, and customers still owe the money, but they owe it to **someone else** now. The fake customer is the worst of the three: the event **never happened**, so the sale is false, and the amount owed that came with it is false as well.\n\nReal but late, real but not ours, and not real at all are three different problems, so each has its own name.",
+          "id": "aud-planning-the-audit.match-error-to-assertion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "To name the assertion, ask what exactly is untrue about the recorded item. Is it the date, the owner, or the event itself?\n\n- **Wrong year: cutoff.** The sale is real, the customer is real, and the amount is right. Only the period is wrong. The total over two years is correct, but each year alone is not.\n- **Sold receivables: rights and obligations.** The receivables exist, and the customers will pay. They will pay someone else, because the entity no longer owns the claims.\n- **Fictitious sale: occurrence.** The event never happened. The false sale also creates a receivable that nobody owes, so **existence** fails for the balance.\n\nWhy does a sale recorded too early not fail occurrence? It did not happen in this year, so one could argue that it does. The list for nonissuers has a separate name for errors of timing, and the more exact name is the answer.\n\nThe names matter because each points to a different procedure:\n\n| Assertion | Procedure |\n|---|---|\n| Cutoff | Compare shipping dates with recording dates near year-end |\n| Rights | Read financing and sale agreements |\n| Occurrence | Vouch recorded sales to orders and shipping documents |\n\nThe trap is to answer \"existence\" for all three, because each overstates something. With sold receivables in particular, a confirmation comes back clean, so existence is not the problem.",
           "followups": [
-            "How would the auditor test for cutoff errors?",
-            "What would reveal that receivables were sold?",
-            "Is a wrong amount a valuation problem?"
+            "Which PCAOB assertions would cover these three errors?",
+            "What assertion fails if the sale is recorded at the wrong amount?",
+            "What does the \"pertains to the entity\" part of occurrence add?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.match-error-to-assertion.card-example.v1",
+          "id": "aud-planning-the-audit.match-error-to-assertion.card-example.v2",
           "preset": "card-example",
-          "text": "Three findings at Panda Industries, a private company:\n\n- A $20,000 shipment left the dock on January 3 but was recorded on December 30. The sale is real, only early: **cutoff**.\n- A delivery truck on the books was signed over to a lender in October to settle a debt. The truck exists, but it is not Panda's: **rights and obligations**.\n- A $15,000 repair was recorded for work that no contractor ever did. The expense never happened: **occurrence**.\n\nThe third shows that occurrence is not only about sales. Any recorded transaction can be invented, expenses included.",
+          "text": "The auditor of Panda Industries, a private company, has three findings.\n\n1. A $20,000 shipment left the dock on January 3 but was recorded on December 30. The sale is real, only early: **cutoff**. Year 1 sales are overstated by $20,000, and Year 2 sales are understated.\n2. A delivery truck on the books was signed over to a lender in October to settle a debt. The truck exists and still stands in the yard, but it is not Panda's: **rights and obligations**.\n3. A $15,000 repair was recorded, and no contractor ever did the work. The expense never happened: **occurrence**.\n\nThe third shows that occurrence is not only about sales. Someone may invent an expense to cover money that was taken.\n\nNow change one fact in the first: the goods were shipped on January 3, but the customer had never ordered them, and they came back a week later. The date is no longer the main problem. There was no real sale, so the assertion is **occurrence**.",
           "followups": [
-            "How do these fit the PCAOB's five?",
-            "Why might someone invent an expense?",
-            "Would confirmations have found any of these?"
+            "Would confirming balances have found any of these?",
+            "How would the auditor discover that the truck was signed over?",
+            "What assertion fails if the repair was recorded twice?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.match-error-to-assertion.card-matters.v1",
+          "id": "aud-planning-the-audit.match-error-to-assertion.card-matters.v2",
           "preset": "card-matters",
-          "text": "The name of the assertion decides which test the auditor runs, and the wrong name leads to a test that cannot find the error. Confirming balances with customers will not show that the receivables were sold to a finance company, because the customers do still owe the money. Reading the financing agreements would.\n\nIf the auditor stops at \"customers confirmed,\" the balance sheet lists assets that belong to someone else, and a bank may lend against them a second time. When the company fails, that bank finds that another creditor has the first claim.",
+          "text": "The assertion decides which procedure the auditor chooses. With the wrong name, a team can do good work that has no chance of finding the error.\n\nSuppose Koala Co. sold $800,000 of its receivables to a finance company in November and kept them on its books. The senior suspects that something is wrong with receivables and files the worry under \"existence.\" The team sends confirmations. Every customer agrees that it owes the money, because it does. The senior is satisfied. Assets are still overstated by $800,000, and the cash from the finance company has been recorded as sales. A bank lends against the same receivables. When Koala fails, the finance company has the first claim, and the bank collects nothing.\n\nIf the worry had been named \"rights,\" someone would have read the financing agreements and asked about unusual cash receipts in November.\n\nThe same slip happens with the other two. More vouching of sales to shipping documents does not help with timing, unless someone also compares the dates. And cutoff tests in the last week of December do not find a false customer from June.",
           "followups": [
             "Which documents show who owns the receivables?",
-            "What tests would catch a fictitious customer?",
+            "What procedures would catch a fictitious customer?",
             "Can one error break two assertions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-planning-the-audit.match-error-to-assertion.card-plain": 1,
-        "aud-planning-the-audit.match-error-to-assertion.card-example": 1,
-        "aud-planning-the-audit.match-error-to-assertion.card-matters": 1
+        "aud-planning-the-audit.match-error-to-assertion.card-example": 2,
+        "aud-planning-the-audit.match-error-to-assertion.card-matters": 2,
+        "aud-planning-the-audit.match-error-to-assertion.card-detail": 1
       }
     },
     {
@@ -899,46 +918,47 @@
       "hash": "4e8bb9557b2c",
       "answers": [
         {
-          "id": "aud-planning-the-audit.match-balance-errors.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Each of these is a different kind of mistake.\n\nAn allowance that is too low means the company is too hopeful about who will pay. The receivables are real, but the **amount** shown is more than the cash that will arrive. An invoice left in a drawer means something real is **missing** from the books. A repair recorded as equipment means the money was spent and the amount is right, but it was put in the **wrong place**, so a cost of this year looks like something the company still owns.",
+          "id": "aud-planning-the-audit.match-balance-errors.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Each error fails in its own way: the amount is wrong, something is absent, or something is in the wrong place.\n\n- **Low allowance: accuracy, valuation, and allocation.** The receivables exist and belong to the entity. But the balance sheet should show the amount expected to be collected, and the allowance is what brings it there. If it is too low, net receivables and income are overstated.\n- **Unrecorded invoice: completeness.** The entity owes the money, and the books do not say so. Liabilities are understated. An expense or an asset is missing as well, depending on what was bought.\n- **Repair recorded as equipment: classification.** The payment was made, the amount is right, and the date is right. It was recorded in the wrong account.\n\nClassification errors are not always harmless to income. A repair in the equipment account leaves this year's expense too low and income too high, and it spreads the cost over later years as depreciation. A misclassification between two expense accounts would leave income alone.\n\nThe direction of testing differs too. Valuation needs evidence about the future, such as later collections. Completeness needs a search **outside** the records, such as payments made after year-end. Classification comes from reading what the invoice was for.\n\nAn easy mistake is to answer \"existence\" for the repair, on the ground that no new equipment exists. The more exact description is that a real cost was put in the wrong account.",
           "followups": [
-            "What does the misclassified repair do to income?",
-            "How does the auditor find unrecorded invoices?",
-            "How is the allowance tested?"
+            "What procedures test whether the allowance is adequate?",
+            "How does the auditor find invoices that were never recorded?",
+            "Which PCAOB assertions would these three errors violate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.match-balance-errors.card-example.v1",
+          "id": "aud-planning-the-audit.match-balance-errors.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. is a private company. Its auditor finds three things:\n\n- Winter coats that cost $80 each can now be sold for only $50, and the books still show $80. The coats are there and are Cub's, but the amount is too high: **accuracy, valuation, and allocation**.\n- December's electric bill of $6,000 came on January 12 and was not recorded for December: **completeness**.\n- $25,000 of advertising was recorded in the cost of goods sold account. Total expenses are right, but gross profit is not: **classification**.\n\nIn each case the question is the same: what is wrong, the amount, the absence, or the place?",
+          "text": "Cub Co. is a private company. Its auditor finds three things:\n\n1. **Winter coats.** 1,000 coats cost $80 each and can now be sold for only $50. The books show $80,000. The coats are there and are Cub's, but the amount is too high by 1,000 × $30 = $30,000: **accuracy, valuation, and allocation**.\n2. **December's electric bill.** It was $6,000, arrived on January 12, and was not recorded for December: **completeness**. Expenses and liabilities are $6,000 too low.\n3. **Advertising of $25,000** was recorded in cost of goods sold. Total expenses are right, but gross profit is $25,000 too low: **classification**.\n\nThe first two overstate pretax income by $30,000 + $6,000 = $36,000. The third has no effect on it.\n\nNow change one fact: the electric bill was recorded in December, but at $600. Nothing is missing from the books, so completeness is not the problem. The amount is wrong by $5,400, which makes it a matter of **accuracy**.",
           "followups": [
-            "Which of these changes net income?",
             "What procedure would find the electric bill?",
-            "How would the auditor test the coats' value?"
+            "How would the auditor test what the coats are worth?",
+            "Is the $25,000 misclassification material by itself?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.match-balance-errors.card-matters.v1",
+          "id": "aud-planning-the-audit.match-balance-errors.card-matters.v2",
           "preset": "card-matters",
-          "text": "All three of these errors usually make a company look better than it is. A low allowance raises assets and income. An unrecorded invoice hides an expense and a debt. A repair called equipment moves a cost out of this year and spreads it over many.\n\nNone of them involves a fake document, so an auditor who only checks that recorded items are genuine finds nothing. A lender then sees healthy profit and little debt and extends more credit. A few months later the bad accounts, the unpaid suppliers, and the depreciation arrive together.",
+          "text": "All three errors tend to make a company look better than it is, and none of them needs a false document. An auditor who checks only that recorded items are genuine will find nothing wrong.\n\nSuppose the team at Polar Boats vouches 100 recorded transactions to invoices, and all of them are real. Meanwhile, the allowance is $200,000 too low, $150,000 of supplier invoices sit in a drawer, and $100,000 of repairs are in the equipment account. Pretax income is overstated by up to $450,000, before any depreciation on the repairs. Liabilities are $150,000 too low. A lender sees healthy profit and modest debt, and extends another loan. Within a few months, the customers fail to pay, the suppliers demand their money, and the lender finds that the business was never as strong as the statements said.\n\nEach error needed its own question. Will these customers pay? What do we owe that is not recorded? What was this money spent on? A test designed for one of them cannot answer the others.\n\nNaming the assertion first makes sure that each question is asked by someone, with a procedure that is able to answer it.",
           "followups": [
-            "What motive might management have for each?",
             "Why is searching for omissions harder than vouching?",
-            "Which of these relies most on judgment?"
+            "Which of these errors depends most on judgment?",
+            "How would an unrecorded invoice affect inventory?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-planning-the-audit.match-balance-errors.card-plain": 1,
-        "aud-planning-the-audit.match-balance-errors.card-example": 1,
-        "aud-planning-the-audit.match-balance-errors.card-matters": 1
+        "aud-planning-the-audit.match-balance-errors.card-example": 2,
+        "aud-planning-the-audit.match-balance-errors.card-matters": 2,
+        "aud-planning-the-audit.match-balance-errors.card-detail": 2
       }
     },
     {
@@ -946,46 +966,47 @@
       "hash": "cb2d0375bf3f",
       "answers": [
         {
-          "id": "aud-planning-the-audit.disclosure-assertions.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A note to the financial statements can let you down in three ways: it can say something wrong, it can leave something out, or it can say it so badly that you cannot follow.\n\nA recipe can fail the same way: the wrong amount of salt, a missing step, or instructions nobody can read. Whichever it is, dinner is spoiled. The labels simply name the three failures: accuracy for the wrong figure, completeness for the missing piece, and presentation for the muddle. A note that is true and complete can still fail on the third.",
+          "id": "aud-planning-the-audit.disclosure-assertions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A note can mislead a reader in different ways, and each has a name. The assertions are the same ones that apply to amounts, read with disclosures in mind.\n\n- **Accuracy:** the information is there but wrong. A maturity table shows $210,000 where the contracts say $240,000.\n- **Completeness:** something that the framework requires is **not there**. A purchase commitment was signed and never mentioned.\n- **Presentation:** the information is there and true, but a reader cannot use it. It is unclear, buried in detail, or combined with things that should be separate.\n\nA fourth belongs with them: **occurrence** (with rights and obligations). It asks whether the events disclosed actually happened and pertain to the entity. A note that describes a contract that was never signed fails it.\n\nTo tell them apart, ask in order: is it missing? If not, is it wrong? If not, can a reader understand it?\n\nA misstatement in a note is a misstatement of the financial statements. It can be material even if no amount on the balance sheet changes, and the auditor asks management to correct it like any other.\n\nThe third type is the one that candidates overlook. A true sentence can still fail. If a covenant note is so technical that no one can tell whether the company complies, the fault is not accuracy. Choices that say \"no assertion is violated, because the facts are correct\" depend on that oversight.",
           "followups": [
-            "What would occurrence mean for a disclosure?",
-            "How does the auditor test a note's accuracy?",
-            "Why is an unclear note a misstatement?"
+            "How does the auditor find a disclosure that is missing?",
+            "What makes a disclosure relevant and understandable?",
+            "How do the PCAOB's assertions treat disclosures?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.disclosure-assertions.card-example.v1",
+          "id": "aud-planning-the-audit.disclosure-assertions.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co.'s auditor reads the draft lease note.\n\nThe note says that $210,000 is due next year, but the lease contracts add up to $240,000: **accuracy**. A warehouse lease signed in October does not appear at all: **completeness**. And the paragraph on renewal options runs to a page of legal wording that never says how many years Koala is committed to: **presentation**.\n\nKoala corrects the figure, adds the warehouse, and rewrites the paragraph in three plain sentences. The balance sheet did not change, yet a reader of the note now knows much more.",
+          "text": "Koala Co.'s auditor reads the draft note on leases.\n\n1. The note says that $210,000 is due next year. The lease contracts add up to $240,000. The figure is wrong by $30,000: **accuracy**.\n2. A warehouse lease signed in October is not mentioned at all: **completeness**.\n3. The paragraph on renewal options runs to a page of legal wording and never says how many years Koala is committed to: **presentation**.\n\nKoala corrects the figure, adds the warehouse, and rewrites the paragraph in three plain sentences.\n\nNow change one fact: the October lease is in the note, but the lease was never signed. Koala was still negotiating at year-end. Nothing is missing now. The note describes an event that has not happened, so the problem is **occurrence**. The auditor finds it by asking for the signed contract, which means starting from the note and looking for support.",
           "followups": [
             "How might the auditor have found the October lease?",
-            "Are note errors compared with materiality?",
-            "Do PCAOB audits separate these three?"
+            "Does an error in a note affect the audit opinion?",
+            "Which of these errors would vouching find?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.disclosure-assertions.card-matters.v1",
+          "id": "aud-planning-the-audit.disclosure-assertions.card-matters.v3",
           "preset": "card-matters",
-          "text": "Some of the most important facts about a company never reach the balance sheet as a number: a pending lawsuit, a promise to buy steel for five years, a covenant it is about to breach. The notes are the only place a lender or investor can learn of them.\n\nIf the auditor treats the notes as an afterthought, the totals can all be right while the reader is misled. An unclear note is the easiest to let pass, because each sentence is true. Management may even prefer it that way when the news is bad.",
+          "text": "Some of the most important facts about a company never appear as a number on the balance sheet: a lawsuit, a guarantee, a covenant that is close to being broken. The notes are the only place where a lender can learn of them.\n\nSuppose Kodiak Co. has a loan of $4,000,000 with a covenant that it narrowly failed in December. The note reproduces two pages of the loan agreement word for word. Every sentence is true. The failed test and the bank's June deadline are in there too, buried in the same legal wording, where a reader would not find them. The auditor checks the wording against the agreement, finds no error, and moves on. A supplier reads the note, cannot make sense of it, and ships $300,000 of goods on credit. In June, the bank calls the loan.\n\nThe auditor tested accuracy and never asked about presentation. Management may even have preferred a note that no one could follow.\n\nAn unclear note is the easiest kind to let pass, because there is no wrong figure to point to. Having a separate name for the problem gives the auditor grounds to ask for plain sentences, and to treat a refusal as a misstatement.",
           "followups": [
-            "Which omitted disclosures are hardest to find?",
-            "What makes a disclosure relevant and understandable?",
-            "Must each required disclosure be checked individually?"
+            "Would Kodiak's loan still be classified as long-term?",
+            "What would occurrence mean for a disclosure?",
+            "Which facts are most often left out of notes?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-planning-the-audit.disclosure-assertions.card-plain": 1,
-        "aud-planning-the-audit.disclosure-assertions.card-example": 1,
-        "aud-planning-the-audit.disclosure-assertions.card-matters": 1
+        "aud-planning-the-audit.disclosure-assertions.card-example": 2,
+        "aud-planning-the-audit.disclosure-assertions.card-matters": 3,
+        "aud-planning-the-audit.disclosure-assertions.card-detail": 1
       }
     },
     {
@@ -993,46 +1014,47 @@
       "hash": "bc4bb89e66b6",
       "answers": [
         {
-          "id": "aud-planning-the-audit.omitted-disclosures.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You can check a guest list by asking whether each person on it was really invited. That will never tell you who was left off. To learn that, you have to look somewhere else, such as the hosts' letters.\n\nVouching starts from what the company wrote down and works back to the proof. If the company said nothing about a guarantee it gave, there is no line to start from. So the auditor goes where such things leave a trace: what the board agreed to, what the company signed, and what its lawyers are working on.",
+          "id": "aud-planning-the-audit.omitted-disclosures.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Vouching starts with something recorded and looks for support behind it. If a fact was left out of the notes, there is nothing to start with. The auditor can vouch every line on the page and never learn that a line is missing.\n\nSo the direction has to change. The auditor starts **outside** the notes, with places where important events leave a trace, and asks whether each one shows up in the statements.\n\n- **Minutes of board meetings.** Directors approve large purchases, borrowings, guarantees, and settlements. The minutes often come before any accounting entry.\n- **Significant contracts.** Their terms may include commitments, restrictions, or guarantees that have to be disclosed.\n- **Lawyers' responses.** They tell the auditor about claims that management may have played down or not mentioned.\n\nThe assertion at risk is **completeness**. It is harder to test than accuracy, because no list exists of what was left out.\n\nA checklist of the disclosures that the framework requires is a helpful companion. It tells the auditor what kinds of things to look for, while the documents show whether they happened.\n\nWrong answers may offer good procedures that point the wrong way, such as agreeing the amounts in the notes to the ledger, or recalculating a table. Both begin with what is already disclosed. Asking management is useful, but management's word alone is weak evidence about something it chose not to mention.",
           "followups": [
-            "Which assertion does an omitted disclosure violate?",
-            "Does tracing help find omissions?",
-            "What do lawyers' responses usually reveal?"
+            "What do the other disclosure assertions cover?",
+            "How does tracing differ from vouching?",
+            "What if the minutes of one meeting are missing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.omitted-disclosures.card-example.v1",
+          "id": "aud-planning-the-audit.omitted-disclosures.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co.'s draft notes have a full page on debt, and every figure agrees with the loan agreements. Vouching finds nothing wrong.\n\nThen the auditor reads the board minutes. On September 14, the directors approved a guarantee of a $5 million bank loan to a supplier. The notes do not mention it. No cash has moved and no entry was made, so nothing in the ledger would have pointed to it.\n\nThe auditor obtains the signed guarantee and asks management to disclose it. The evidence came from outside the accounting records.",
+          "text": "Bear Co.'s draft notes have a full page on debt. The auditor vouches each figure to the loan agreements, and all of them agree.\n\n1. The auditor then reads the board minutes. On September 14, the directors approved a **guarantee** of a supplier's $5,000,000 bank loan.\n2. It looks for the guarantee in the notes. There is nothing.\n3. It obtains the signed agreement, which confirms the amount and the date.\n4. It asks management to disclose the guarantee and to consider whether a liability has to be recorded.\n\nNo cash had moved and no entry had been made, so nothing in the ledger would have pointed to it.\n\nNow change one fact: the directors discussed the guarantee on September 14 and voted it down. The auditor confirms with the supplier's bank that none was given. There is no event to disclose, and the notes are complete on this point. The minutes gave the auditor a question, and the other evidence answered it.",
           "followups": [
             "What if management refuses to add the disclosure?",
-            "What if some minutes are missing?",
+            "What would a lawyer's response reveal that minutes might not?",
             "Which other contracts should the auditor read?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-planning-the-audit.omitted-disclosures.card-matters.v1",
+          "id": "aud-planning-the-audit.omitted-disclosures.card-matters.v2",
           "preset": "card-matters",
-          "text": "What a company leaves out is often what it least wants known. A guarantee, a lawsuit, or a deal with the owner's brother can change whether a bank would lend at all, and the reader has no way to notice a missing paragraph.\n\nAn auditor who tests only what is on the page can sign off on notes that are accurate from top to bottom and still misleading. If the guarantee is called six months later, the lender will ask why the auditor did not read minutes that were sitting in the company's own files.",
+          "text": "What a company leaves out of its notes is often what it least wants known. The reader has no way to notice, because a missing paragraph looks like nothing at all.\n\nSuppose Grizzly Inc. promised in August to buy $10,000,000 of steel over five years at a fixed price. The market price then fell by 30%. The notes do not mention the promise. The auditor agrees each amount in the notes to the ledger and finds no differences. It reads no minutes, because \"nothing seemed wrong.\" A lender studies the notes, sees no large commitments, and advances $4,000,000. Over the next years, Grizzly pays far more for steel than its competitors do, its margins disappear, and the lender is repaid late or not at all.\n\nThe minutes of the August meeting were in Grizzly's own files. Reading them would have taken an hour.\n\nThe omission does more harm than a wrong figure would. A lender who sees a wrong number might question it. A lender who sees nothing has no question to ask, and depends entirely on the auditor to have looked in the places where such things are written down.",
           "followups": [
-            "When during the audit are minutes read?",
-            "Can the representation letter cover omissions?",
-            "What else is tested for completeness?"
+            "When during the audit should the minutes be read?",
+            "Can a representation letter replace this work?",
+            "Which assertion does an omitted commitment violate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-planning-the-audit.omitted-disclosures.card-plain": 1,
-        "aud-planning-the-audit.omitted-disclosures.card-example": 1,
-        "aud-planning-the-audit.omitted-disclosures.card-matters": 1
+        "aud-planning-the-audit.omitted-disclosures.card-example": 2,
+        "aud-planning-the-audit.omitted-disclosures.card-matters": 2,
+        "aud-planning-the-audit.omitted-disclosures.card-detail": 2
       }
     }
   ]

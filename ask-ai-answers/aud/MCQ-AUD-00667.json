@@ -3,33 +3,33 @@
   "hash": "d492e6601ddd",
   "answers": [
     {
-      "id": "MCQ-AUD-00667.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00667.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that most late-December checks to vendors had not cleared by January 10. Checks mailed promptly usually clear within about a week.\n\n**Most late-December checks to vendors had not cleared by January 10.** This is the answer. It suggests they were not released when recorded. The auditor then finds when they cleared and may ask vendors when payments arrived.\n\n**Deposits in transit credited on January 2.** A deposit credited just after year-end is expected. The suspicion concerns held checks, not deposits.\n\n**December checks that cleared on January 4 and 5.** This is ordinary float. Checks mailed promptly in late December clear early in January.\n\n**Balance per bank agrees with the bank confirmation.** Holding checks changes the books, not the bank balance.",
+      "text": "The answer is that most late-December checks to vendors had not cleared by January 10. Checks mailed promptly usually clear within about a week. Checks recorded in late December that are still unpaid when the cutoff period ends suggest they were not released when Polar recorded them.\n\n**Most late-December checks to vendors had not cleared by January 10.** This is the answer. The cutoff statement, which comes directly from the bank, shows which checks were paid from January 1 through January 10. A large amount of late-December vendor checks missing from it is the warning sign. The auditor follows up by finding when those checks cleared on the January bank statement and, if the delay is unusual, asking the vendors when the payments arrived.\n\n**Deposits in transit credited on January 2.** Deposits credited within a day or two of year-end are what the auditor expects. The suspected scheme involves disbursements, not deposits.\n\n**December checks that cleared on January 4 and 5.** This is ordinary float. A check written in late December and mailed promptly clears early in January, which is why it was on the outstanding list at year-end in the first place.\n\n**Balance per bank agrees with the bank confirmation.** This supports the bank balance, but holding checks does not change the bank balance. The scheme changes the books, recording payments that have not happened, so agreement on the bank side says nothing about it.",
       "followups": [
         "What does the auditor do after finding uncleared checks?",
         "Why do held checks improve the current ratio?",
         "How long after year-end does a cutoff statement run?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00667.mcq-concept.v2",
+      "id": "MCQ-AUD-00667.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Recording vendor checks in December and mailing them in January is window dressing, not theft. It lowers cash and accounts payable, which raises a current ratio above 1 to 1.\n\nThe clue is timing. A promptly mailed check clears within about a week. A held one cannot clear until released. So the auditor reads the cutoff bank statement, sent directly by the bank, for late-December checks. If many are still unpaid, the auditor finds when they cleared and, if the delay is unusual, asks vendors when payments arrived.\n\nAt Polar, that means checks still not cleared by January 10. See [Holding Checks at Year-End](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#holding-checks-at-year-end).",
+      "text": "This question tests how the auditor spots checks that were recorded before year-end but held until after it. The scheme is window dressing, not theft: by recording vendor checks as paid in late December and mailing them in January, a company lowers both cash and accounts payable at year-end, which raises a current ratio that is above 1 to 1.\n\nThe evidence is in the timing of the clearings. A check mailed promptly reaches the vendor, is deposited, and clears the client's bank within about a week. A check sitting in a drawer cannot clear at all until it is released. So the auditor reads the cutoff bank statement, which the bank sends directly to the auditor, for the late-December checks:\n\n| What the cutoff statement shows | What it suggests |\n|---|---|\n| Most late-December checks cleared within about a week | Mailed promptly: ordinary outstanding checks |\n| A large amount still unpaid at the end of the cutoff period | Possibly held: follow up |\n\nThe follow-up is to find when those checks cleared on the January bank statement and, when the delay is unusual, to ask the vendors when the payments arrived.\n\nAt Polar, the cutoff period runs through January 10. If most late-December vendor checks still had not cleared by then, that supports the suspicion. Deposits clearing on January 2, checks clearing on January 4 and 5, and a bank balance that agrees with the confirmation are all what a clean year-end looks like. See [Holding Checks at Year-End](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#holding-checks-at-year-end).",
       "followups": [
         "What correction does the auditor propose for held checks?",
         "Why does a loan covenant create a motive here?",
         "How does the January bank statement help the follow-up?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00667.mcq-explain-choices": 2,
-    "MCQ-AUD-00667.mcq-concept": 2,
+    "MCQ-AUD-00667.mcq-explain-choices": 3,
+    "MCQ-AUD-00667.mcq-concept": 3,
     "MCQ-AUD-00667.mcq-remember": 1
   }
 }

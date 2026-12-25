@@ -3,45 +3,45 @@
   "hash": "3fe28a5c356f",
   "answers": [
     {
-      "id": "MCQ-BAR-00303.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00303.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $83,013. Only tax return deductions save tax. Each year saves 25% of that year's deduction: $40,000, $30,000, $20,000, and $10,000. Discounted one year at a time, those savings are worth $83,013.\n\n**$79,247.** This uses straight-line book depreciation, $400,000 ÷ 4 = $100,000 a year. It would save $25,000 a year, worth $25,000 × 3.169865 = $79,247. Book depreciation saves no tax.\n\n**$83,013.** This is the answer: the tax saved by each year's tax deduction, discounted to today.\n\n**$100,000.** This adds the four savings without discounting them. A saving received later is worth less today.\n\n**$332,054.** This is the present value of the deductions themselves. Sun Bear keeps only the tax they save, $332,054 × 25% = $83,013.",
+      "text": "The answer is $83,013. The tax shield comes from the deductions on the tax return. Each year's saving is 25% of that year's deduction, discounted for its year: $40,000 × 0.909091 + $30,000 × 0.826446 + $20,000 × 0.751315 + $10,000 × 0.683013 = $36,364 + $24,793 + $15,026 + $6,830 = $83,013.\n\n**$79,247.** This uses the straight-line depreciation in the financial statements, $400,000 ÷ 4 = $100,000 a year, which would save $25,000 a year: $25,000 × 3.169865 = $79,247. Book depreciation saves no tax. The deductions Sun Bear actually takes on its tax returns decide when the tax is saved.\n\n**$83,013.** This is the answer, discounting the tax saved by each year's tax deduction.\n\n**$100,000.** This adds the four savings without discounting them: $40,000 + $30,000 + $20,000 + $10,000. That total is the same under either depreciation schedule, because both deduct the full $400,000. What the accelerated schedule changes is timing, and only discounting shows its worth.\n\n**$332,054.** This is the present value of the deductions themselves: $160,000 × 0.909091 + $120,000 × 0.826446 + $80,000 × 0.751315 + $40,000 × 0.683013. Depreciation is not a cash flow. What Sun Bear keeps is the tax a deduction saves, 25% of it: $332,054 × 25% = $83,013.\n\nThe $130,000 of annual operating savings is there to distract. It belongs in the machine's cash flows, but not in the tax shield the question asks about.",
       "followups": [
         "How much is the accelerated schedule worth over straight-line?",
         "Why don't book and tax depreciation have to match?",
         "What is the after-tax value of the $130,000 savings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00303.mcq-concept.v2",
+      "id": "MCQ-BAR-00303.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Depreciation is not a cash outflow, but it is deductible, so it lowers taxes. That saving, deduction × tax rate, is the depreciation tax shield.\n\n- **It comes from tax depreciation.** The books may use straight-line while the tax return uses an accelerated method, such as MACRS. Only the tax return deductions save tax.\n- **Timing changes its value.** Every method here deducts the full cost over the asset's life. Accelerated depreciation puts more of the saving in early years, and money saved sooner is worth more.\n\nThat is why you discount each year's saving from the tax return schedule. See [Tax Depreciation and the Timing of Tax Savings](/bar/business-analysis-prospective/investment-alternatives#tax-depreciation-and-the-timing-of-tax-savings).",
+      "text": "This question tests where the depreciation tax shield comes from and why its timing matters.\n\nDepreciation is not a cash outflow, but it is deductible, so it lowers the tax a company pays. That saving, deduction × tax rate, is the tax shield. Two points follow:\n\n- **It comes from tax depreciation.** A company may use straight-line for its books and an accelerated method, such as MACRS, on its tax return. Only the tax return deductions save tax.\n- **Timing changes its value.** Over the asset's life, every method deducts the full cost, so the undiscounted savings are equal. Accelerated depreciation moves the savings into the early years, and money saved sooner is worth more.\n\n| Year | Tax deduction | Tax saved at 25% | Factor | Present value |\n|---|---:|---:|---:|---:|\n| 1 | $160,000 | $40,000 | 0.909091 | $36,364 |\n| 2 | 120,000 | 30,000 | 0.826446 | 24,793 |\n| 3 | 80,000 | 20,000 | 0.751315 | 15,026 |\n| 4 | 40,000 | 10,000 | 0.683013 | 6,830 |\n| Total | $400,000 | $100,000 | | $83,013 |\n\nStraight-line tax deductions would also save $100,000, but $25,000 × 3.169865 = $79,247 in present value. The accelerated schedule is worth $83,013 - $79,247 = $3,766 more, and the machine's NPV rises by the same amount with no change in its pretax cash flows. See [Tax Depreciation and the Timing of Tax Savings](/bar/business-analysis-prospective/investment-alternatives#tax-depreciation-and-the-timing-of-tax-savings).",
       "followups": [
         "Does accelerated depreciation change total taxes paid?",
         "How would a higher tax rate change the shield's value?",
         "Why does money saved sooner raise NPV?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00303.mcq-steps.v1",
+      "id": "MCQ-BAR-00303.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Use the tax return schedule.** The deductions are $160,000, $120,000, $80,000, and $40,000. The straight-line book depreciation is irrelevant to taxes.\n2. **Find each year's tax saving.** 25% of each deduction: $40,000, $30,000, $20,000, and $10,000.\n3. **Discount each saving.** Year 1: $40,000 × 0.909091 = $36,364. Year 2: $30,000 × 0.826446 = $24,793. Year 3: $20,000 × 0.751315 = $15,026. Year 4: $10,000 × 0.683013 = $6,830.\n4. **Add them.** $36,364 + $24,793 + $15,026 + $6,830 = $83,013.\n\nThe answer is $83,013.\n\nOn the exam, uneven deductions need the single-sum factors, one year at a time. The annuity factor works only for a level saving, such as straight-line.",
+      "text": "1. **Which depreciation.** Tax is computed on the tax return, so only the deductions there save tax. The straight-line amounts in the financial statements change no payment to the government.\n2. **Tax saved each year.** Depreciation is not cash. What Sun Bear keeps is 25% of each deduction: $40,000, $30,000, $20,000, and $10,000.\n3. **Present values.** The amounts differ, so each needs its own single-sum factor: $40,000 × 0.909091 = $36,364; $30,000 × 0.826446 = $24,793; $20,000 × 0.751315 = $15,026; and $10,000 × 0.683013 = $6,830.\n4. **Total.** $36,364 + $24,793 + $15,026 + $6,830 = **$83,013**.\n5. **What stays out.** The $130,000 of cost savings is a cash flow of the machine, but it is not a tax saving from depreciation.\n\nThe most common slip is to use the book depreciation: $25,000 a year × 3.169865 = $79,247. The total tax saved is the same $100,000 either way, but it comes later and is worth less. Discounting the deductions themselves gives $332,054.",
       "followups": [
-        "What is the straight-line shield's present value?",
+        "How much does faster depreciation add to the machine's NPV?",
         "What if Sun Bear's tax rate were 30%?",
         "How would the shield enter the machine's full NPV?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00303.mcq-explain-choices": 2,
-    "MCQ-BAR-00303.mcq-concept": 2,
-    "MCQ-BAR-00303.mcq-steps": 1
+    "MCQ-BAR-00303.mcq-explain-choices": 3,
+    "MCQ-BAR-00303.mcq-concept": 3,
+    "MCQ-BAR-00303.mcq-steps": 2
   }
 }

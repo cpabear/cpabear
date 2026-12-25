@@ -3,45 +3,45 @@
   "hash": "198a0bd4125f",
   "answers": [
     {
-      "id": "MCQ-BAR-01351.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01351.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 16,500 grills. A breakeven point depends on the mix. When the mix changes, find the new weighted-average contribution margin first.\n\n**16,500 grills.** This is the answer. The new mix is 40% at $30 and 60% at $80, an average of $60. Then $990,000 ÷ $60 = 16,500.\n\n**18,000 grills.** This uses a simple average of the margins, $55. That fits only if equal numbers of each grill are sold.\n\n**19,800 grills.** This puts the 60% on the Basic grill, giving an average of $50. After the shift, the 60% is Deluxe.\n\n**22,000 grills.** This uses the old 70/30 mix, with an average of $45. The shift toward the Deluxe lowers breakeven.",
+      "text": "The answer is 16,500 grills. A breakeven point holds only for the mix behind it, so when the mix changes, the weighted-average contribution margin and the breakeven point are recomputed.\n\n**16,500 grills.** This is the answer. At the new 40/60 mix, the weighted-average margin is 0.40 × $30 + 0.60 × $80 = $12 + $48 = $60, and $990,000 ÷ $60 = 16,500 grills.\n\n**18,000 grills.** This uses a simple average of the margins, ($30 + $80) ÷ 2 = $55. A simple average fits only a 50/50 mix. After the shift, Grizzly sells more Deluxe grills than Basic, so the average must lean toward the Deluxe's $80.\n\n**19,800 grills.** This applies the new percentages to the wrong grills: 0.60 × $30 + 0.40 × $80 = $50, and $990,000 ÷ $50 = 19,800. After the shift, the Deluxe is the 60% product.\n\n**22,000 grills.** This is breakeven at the budgeted 70/30 mix, where the weighted margin is 0.70 × $30 + 0.30 × $80 = $45. It ignores the shift entirely.\n\n| Mix (Basic/Deluxe) | Weighted CM | Breakeven grills |\n|---|---:|---:|\n| 70/30 (budget) | $45 | 22,000 |\n| 40/60 (new) | $60 | 16,500 |\n\nShifting toward the higher-margin grill lowers breakeven by 5,500 grills. A shift the other way would raise it, which is why the chapter says to look at the mix when units are on plan but profit is not.",
       "followups": [
         "How many of each grill are sold at the new breakeven?",
         "What would operating income be at 22,000 grills now?",
         "Which variance would show this mix shift after the fact?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01351.mcq-concept.v2",
+      "id": "MCQ-BAR-01351.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "With several products, the average contribution margin per unit depends on the mix.\n\nWeighted-average CM = the sum of each product's CM × its share of units\n\nBreakeven units = fixed costs ÷ weighted-average CM\n\nSo a new mix needs a new calculation. A shift toward the higher-margin product lowers breakeven, and a shift the other way raises it. Grizzly shifts toward the Deluxe, so its average rises from $45 to $60.\n\nSee [When the Mix Shifts](/bar/business-analysis-prospective/planning-techniques#when-the-mix-shifts).",
+      "text": "The question tests how a change in sales mix moves the breakeven point. The idea: in a multi-product company, the margin on an average unit sold depends on the mix, so when buyers shift toward one product, the average contribution margin per unit shifts with them.\n\nThe rule: weighted-average CM per unit = the sum of each product's CM times its share of units, and breakeven units = fixed costs ÷ weighted-average CM. A breakeven point is only as good as the mix behind it, so a new mix means a new calculation. A shift toward the higher-margin product raises the weighted average and lowers breakeven; a shift toward the lower-margin product does the reverse.\n\nApplied to Grizzly: at the budgeted 70/30 mix, the average margin is $45 and breakeven is 22,000 grills. Customer tastes move the mix to 40% Basic and 60% Deluxe, so the average margin becomes 0.40 × $30 + 0.60 × $80 = $60, and breakeven falls to $990,000 ÷ $60 = 16,500 grills (6,600 Basic and 9,900 Deluxe). Prices, variable costs, and fixed costs did not change; the mix alone cut breakeven by a quarter.\n\nSee [When the Mix Shifts](/bar/business-analysis-prospective/planning-techniques#when-the-mix-shifts), where Bear Co.'s mix moves the other way and breakeven rises.",
       "followups": [
         "Why did Bear Co.'s breakeven rise when its mix shifted?",
         "How does the sales mix variance measure this effect?",
         "What if the mix shifted to 80% Basic instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01351.mcq-steps.v1",
+      "id": "MCQ-BAR-01351.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Use the new mix.** After the shift, 40% of grills are Basic and 60% Deluxe.\n2. **Weight the margins.** 0.40 × $30 = $12 and 0.60 × $80 = $48, so the weighted-average CM is $60 a grill.\n3. **Divide fixed costs.** $990,000 ÷ $60 = 16,500 grills.\n4. **Split by the mix.** 16,500 × 40% = 6,600 Basic and 16,500 × 60% = 9,900 Deluxe.\n5. **Check.** 6,600 × $30 + 9,900 × $80 = $198,000 + $792,000 = $990,000.\n\nBreakeven is 16,500 grills. On the exam, recompute the weighted margin whenever the mix changes instead of reusing the old breakeven.",
+      "text": "1. **Which mix to use.** A breakeven point holds only for the mix behind it. The question asks about the new mix, 40% Basic and 60% Deluxe, so the 70/30 budget stays out.\n2. **Weighted-average contribution margin.** Weight each grill's margin by its share of the units sold: 0.40 × $30 + 0.60 × $80 = $12 + $48 = $60 a grill.\n3. **Breakeven.** The average grill now leaves $60 toward fixed costs: $990,000 ÷ $60 = **16,500 grills**.\n4. **Check.** Split the total by the mix: 6,600 Basic and 9,900 Deluxe. Their margins are 6,600 × $30 + 9,900 × $80 = $198,000 + $792,000 = $990,000, exactly the fixed costs.\n\nThe most common slip is to keep the budgeted mix. Its average margin is only $45, which gives 22,000 grills. The answer should be lower than that, because customers are moving to the grill that earns more. Reversing the new weights gives an average of $50 and 19,800 grills.",
       "followups": [
-        "What was breakeven at the budgeted mix?",
         "How many grills earn $120,000 at the new mix?",
-        "How would I use a composite unit here?"
+        "How would I use a composite unit here?",
+        "What if Grizzly sold only the Deluxe?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01351.mcq-explain-choices": 2,
-    "MCQ-BAR-01351.mcq-concept": 2,
-    "MCQ-BAR-01351.mcq-steps": 1
+    "MCQ-BAR-01351.mcq-explain-choices": 3,
+    "MCQ-BAR-01351.mcq-concept": 3,
+    "MCQ-BAR-01351.mcq-steps": 2
   }
 }

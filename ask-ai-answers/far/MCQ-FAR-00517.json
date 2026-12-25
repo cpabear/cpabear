@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00517.mcq-concept.v2",
+      "id": "MCQ-FAR-00517.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **discount** is the amount the standalone selling prices exceed the price. By default it is spread over **all** performance obligations by standalone price.\n\nThe exception: observable evidence shows it belongs entirely to one or some of them. Then only those get it.\n\nHere A sells alone at full price, and B and C together carry a discount equal to the contract's. So A gets $40,000, and B and C split the rest.\n\nSee [Allocating Discounts](/far/special-topics-and-transactions/revenue-recognition#allocating-discounts).",
+      "text": "A **discount** exists when the total of the standalone selling prices exceeds the transaction price. By default it is allocated to **all** performance obligations in proportion to their standalone selling prices, so each item bears its share. The exception: when observable evidence shows the discount relates entirely to one or more, but not all, of the obligations, it goes only to those.\n\nThe evidence usually comes from the entity's own pricing. Here:\n\n| Evidence | What it shows |\n|---|---|\n| A is regularly sold alone for $40,000 | A sells at its full standalone selling price |\n| B and C are regularly sold together for $80,000 | B and C carry a $100,000 - $80,000 = $20,000 discount |\n| The contract discount is $140,000 - $120,000 = $20,000 | It matches the B and C discount exactly |\n\nSo A is allocated its full $40,000, and B and C share the $80,000 left, in proportion to their standalone selling prices:\n\n- B: $80,000 × $55,000 ÷ $100,000 = $44,000\n- C: $80,000 × $45,000 ÷ $100,000 = $36,000\n\nTotal: $40,000 + $44,000 + $36,000 = $120,000. Without the evidence, B would have received $120,000 × $55,000 ÷ $140,000, about $47,143. See [Allocating Discounts](/far/special-topics-and-transactions/revenue-recognition#allocating-discounts).",
       "followups": [
         "When is variable consideration allocated to just one obligation?",
         "Is a discount ever allocated to a single product?",
         "How does the residual approach handle a discount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00517.mcq-steps.v2",
+      "id": "MCQ-FAR-00517.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the discount.** $40,000 + $55,000 + $45,000 - $120,000 = $20,000.\n2. **Match the evidence.** B and C total $55,000 + $45,000, or $100,000, and sell together for $80,000.\n3. **Give A full price.** $40,000, leaving $80,000.\n4. **Split by standalone price.** B: $80,000 × $55,000 ÷ $100,000 = **$44,000**.",
+      "text": "1. **Find the total discount.** $40,000 + $55,000 + $45,000 = $140,000 of standalone selling prices, less the $120,000 price: $20,000.\n2. **Look for evidence of where it belongs.** A sells alone at $40,000, its full price. B and C sell together for $80,000, a discount of $100,000 - $80,000 = $20,000. That matches the contract discount, so it belongs to B and C.\n3. **Allocate to A.** A gets its full $40,000.\n4. **Find what is left for B and C.** $120,000 - $40,000 = $80,000.\n5. **Split it by standalone selling price.** B: $80,000 × $55,000 ÷ $100,000 = $44,000. C: $80,000 × $45,000 ÷ $100,000 = $36,000.\n6. **Check.** $40,000 + $44,000 + $36,000 = $120,000.\n\nOn the exam, compare the contract discount with any bundle discount the question describes. If they match, allocate the discount only within that bundle.",
       "followups": [
         "What would C get if the discount were spread over all three?",
         "Why does A keep its full standalone selling price?",
         "When is revenue for each product recognized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00517.mcq-explain-choices": 1,
-    "MCQ-FAR-00517.mcq-concept": 2,
-    "MCQ-FAR-00517.mcq-steps": 2
+    "MCQ-FAR-00517.mcq-concept": 3,
+    "MCQ-FAR-00517.mcq-steps": 3
   }
 }

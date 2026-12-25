@@ -42,7 +42,7 @@ For each legal matter, the auditor needs evidence about the period in which the 
 
 ### Unasserted Claims and Assessments {/* #unasserted-claims-and-assessments */}
 
-Some exposures have not turned into claims yet. An **unasserted claim** is one that no one has made, such as a product defect the entity knows about but no customer has complained of, or a tax position the authorities have not yet challenged. When the potential claimant has shown no awareness of the claim, ASC 450 adds a first question: is it **probable that the claim will be asserted**?
+Some exposures have not turned into claims yet. An **unasserted claim** is one that no one has made, such as a product defect the entity knows about but no customer has complained of, or a sales tax the entity should have collected but the state has not yet asked about. When the potential claimant has shown no awareness of the claim, ASC 450 adds a first question: is it **probable that the claim will be asserted**?
 
 - If assertion is **not probable**, nothing is accrued or disclosed, however large the potential loss.
 - If assertion is probable, the matter is evaluated like any other loss contingency: accrued if a loss is probable and can be reasonably estimated, and disclosed if a loss is at least reasonably possible.

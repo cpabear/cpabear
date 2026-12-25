@@ -3,28 +3,28 @@
   "hash": "ef1d5ffc4029",
   "answers": [
     {
-      "id": "MCQ-TCP-00856.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00856.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $6,000; short-term. The repurchased shares are a new purchase, with a basis of the price paid and a holding period that starts then.\n\n**$6,000; short-term.** This is the answer. Gain is $30,000 - $24,000 = $6,000, and the shares were held under a year.\n\n**$6,000; long-term.** This adds the old nine years to the new shares. An ordinary cash purchase carries over no holding period.\n\n**$24,000; short-term.** This keeps the old $6,000 basis. The gift ended Marlowe's ownership of those shares.\n\n**$24,000; long-term.** This treats the new shares as wash sale replacements. That rule applies only to losses.",
+      "text": "The answer is $6,000; short-term. Repurchased shares are a new purchase: their basis is what was paid for them, and their holding period starts on the purchase date. The wash sale rule, which would carry over basis and holding period, applies only to losses.\n\n**$6,000; short-term.** This is the answer. Marlowe paid $24,000 for the new shares on December 5, 2026, and sold them for $30,000 on June 1, 2027, less than a year later. The gain is $30,000 - $24,000 = $6,000, and it is short-term.\n\n**$6,000; long-term.** This gets the basis right but tacks the nine-year holding period of the shares given away onto the new ones. Tacking happens with replacement shares after a wash sale or with property whose basis carries over, not with an ordinary purchase for cash.\n\n**$24,000; short-term.** This carries the old $6,000 basis over to the new shares, as if the gift and repurchase were one continuous holding. The gift ended Marlowe's ownership of the old shares, and the new ones have a $24,000 cost basis.\n\n**$24,000; long-term.** This treats the new shares as wash sale replacements, taking over both the old basis and the old holding period. The wash sale rule applies only to a loss on a sale, and a gift of appreciated stock is neither.\n\nThe strategy works because the gift avoids tax on the $18,000 of old appreciation, while the repurchase keeps the position at a fresh $24,000 basis. The cost is a new holding period.",
       "followups": [
         "What deduction does Marlowe get for the gift?",
         "Why not sell the shares and give the cash?",
         "What if the shares had dropped below their basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00856.mcq-concept.v2",
+      "id": "MCQ-TCP-00856.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Appreciated long-term stock is usually the best thing to give: it is deducted at value (up to 30% of AGI for public charities), and the gain is never taxed.\n\nA donor who wants the position back can buy shares with cash. That is an ordinary purchase: basis is the price paid, and the holding period starts that day. The wash sale rule applies only to losses, so it does not interfere.\n\nSee [Deductions: Itemize or Take the Standard Deduction](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deductions-itemize-or-take-the-standard-deduction).",
+      "text": "The question tests why appreciated long-term stock is usually the best property to give, and what happens when the donor buys the shares back.\n\nA gift of appreciated stock held more than a year is deductible at its fair market value (up to 30% of AGI for gifts to public charities), and the donor never pays tax on the appreciation. A donor who wants to keep the position can buy the shares back with the cash that would have been given. The new shares are an ordinary purchase: their basis is the price paid, and their holding period starts on the purchase date. The wash sale rule does not get in the way, because it applies only to losses.\n\nMarlowe's gift of Grizzly Inc. shares, worth $24,000 with a $6,000 basis, earns a $24,000 deduction, and the $18,000 of appreciation is never taxed. Two days later Marlowe buys 500 shares for $24,000, so the position is back, now at a $24,000 basis. When Marlowe sells those shares for $30,000 on June 1, 2027, the gain is only the $6,000 of growth since the repurchase. Because the new shares were held less than a year, that gain is short-term, taxed at ordinary rates.\n\nSee [Deductions: Itemize or Take the Standard Deduction](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deductions-itemize-or-take-the-standard-deduction).",
       "followups": [
         "Why should loss property be sold rather than given?",
         "How is stock held one year or less valued for a gift?",
         "Can the shares go to a donor-advised fund instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00856.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00856.mcq-explain-choices": 2,
-    "MCQ-TCP-00856.mcq-concept": 2,
+    "MCQ-TCP-00856.mcq-explain-choices": 3,
+    "MCQ-TCP-00856.mcq-concept": 3,
     "MCQ-TCP-00856.mcq-steps": 1
   }
 }

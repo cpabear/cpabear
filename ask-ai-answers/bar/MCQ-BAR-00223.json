@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00223.mcq-concept.v2",
+      "id": "MCQ-BAR-00223.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Fixed costs do not rise with sales, so operating income changes by a bigger percentage than sales. The degree of operating leverage (DOL) measures that.\n\nDOL = contribution margin ÷ operating income\n\n% change in operating income = DOL × % change in sales\n\nThis holds if prices, cost structure, and mix do not change. It works downward too: Grizzly's DOL of 4.0 turns a 10% shortfall into a 40% drop.\n\nSee [Margin of Safety and Operating Leverage](/bar/business-analysis-prospective/planning-techniques#margin-of-safety-and-operating-leverage).",
+      "text": "This question tests the degree of operating leverage, the chapter's multiplier for how sharply operating income responds to a change in sales.\n\nThe idea: when sales rise, contribution margin rises in proportion, but fixed costs stay put. So operating income, the amount left after fixed costs, rises by a bigger percentage than sales. The larger fixed costs are relative to contribution margin, the bigger that magnification.\n\nThe rule:\n\nDOL = Contribution margin ÷ Operating income = % change in operating income ÷ % change in sales\n\nSo the % change in operating income = DOL × % change in sales, as long as prices, cost structure, and mix stay the same, which the stem confirms.\n\n| Item | Budget | Sales up 10% |\n|---|---:|---:|\n| Sales | $2,400,000 | $2,640,000 |\n| Contribution margin (30%) | $720,000 | $792,000 |\n| Fixed costs | (540,000) | (540,000) |\n| Operating income | $180,000 | $252,000 |\n\nDOL at budget is $720,000 ÷ $180,000 = 4.0, so a 10% rise in sales lifts income 40%, from $180,000 to $252,000. The table confirms it: the extra $72,000 of contribution margin is 40% of $180,000. DOL works downward too: a 10% shortfall would cut income 40%, to $108,000. See [Margin of Safety and Operating Leverage](/bar/business-analysis-prospective/planning-techniques#margin-of-safety-and-operating-leverage).",
       "followups": [
         "How does a higher DOL change a company's risk?",
         "What would DOL be at the higher sales level?",
         "How does DOL connect to the margin of safety?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00223.mcq-steps.v1",
+      "id": "MCQ-BAR-00223.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find budgeted contribution margin.** 30% × $2,400,000 = $720,000.\n2. **Find budgeted operating income.** $720,000 - $540,000 = $180,000.\n3. **Compute DOL.** $720,000 ÷ $180,000 = 4.0.\n4. **Apply it.** 4.0 × 10% = a 40% increase in operating income.\n5. **Find the new income.** $180,000 × 1.40 = $252,000.\n6. **Check directly.** New sales are $2,400,000 × 1.10 = $2,640,000; contribution margin is 30% × $2,640,000 = $792,000; less $540,000 is $252,000.\n\nThe answer is $252,000.\n\nOn the exam, the direct check takes only a few seconds and catches an inverted or misdefined DOL.",
+      "text": "1. **Budgeted contribution margin.** 30% × $2,400,000 = $720,000.\n2. **Budgeted operating income.** Take off the fixed costs: $720,000 - $540,000 = $180,000.\n3. **Degree of operating leverage (DOL).** Fixed costs do not grow with sales, so income changes by a larger percentage than sales. DOL says how many times larger: $720,000 ÷ $180,000 = 4.0.\n4. **Rise in operating income.** 4.0 × 10% = 40%.\n5. **New operating income.** $180,000 × 1.40 = **$252,000**.\n6. **Direct check.** Sales become $2,400,000 × 1.10 = $2,640,000, and the ratio is unchanged, so contribution margin is 30% × $2,640,000 = $792,000. Then $792,000 - $540,000 = $252,000.\n\nThe most common slip is to raise income by the same 10% as sales, which gives $198,000. That would be right only if fixed costs also rose 10%. Turning the leverage ratio upside down (0.25) gives $184,500, and a multiplier below 1 is a sign of that mistake.",
       "followups": [
         "What if fixed costs were $600,000 instead?",
         "How would a 5% sales drop affect income?",
         "Does DOL change once sales rise?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00223.mcq-explain-choices": 1,
-    "MCQ-BAR-00223.mcq-concept": 2,
-    "MCQ-BAR-00223.mcq-steps": 1
+    "MCQ-BAR-00223.mcq-concept": 3,
+    "MCQ-BAR-00223.mcq-steps": 2
   }
 }

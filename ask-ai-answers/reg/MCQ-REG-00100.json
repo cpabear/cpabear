@@ -3,33 +3,33 @@
   "hash": "16860d5e242c",
   "answers": [
     {
-      "id": "MCQ-REG-00100.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00100.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Bear must pay $18,000, because it ratified the contract by using the forklift. Accepting the benefits with full knowledge of the terms ratifies the whole contract, as if the agent had been authorized from the start.\n\n**Bear must pay $18,000, because it ratified the contract by using the forklift.** This is the answer. The agent signed in Bear's name, the president learned all the terms, and Bear used the forklift for two months.\n\n**Bear must pay only $10,000, the amount the agent was authorized to spend.** This is partial ratification, which is not allowed. A principal ratifies the entire transaction or none of it.\n\n**Bear owes nothing, because a ratification must be express and cannot be inferred.** It may be implied from conduct, such as using the forklift.\n\n**Bear owes nothing, because the agent acted beyond the actual authority Bear gave him.** The deal did not bind Bear at signing, but ratification cures that lack.",
+      "text": "The answer is that Bear must pay $18,000, because it ratified the contract by using the forklift. With full knowledge of the terms, Bear accepted the benefits of the contract, and that conduct ratifies the whole contract as if the agent had been authorized from the start.\n\n**Bear must pay $18,000, because it ratified the contract by using the forklift.** This is the answer. The agent signed in Bear's name, so he purported to act for Bear. Bear's president learned all the terms, said nothing to Polar, and put the forklift to work for two months. Ratification may be implied from accepting the benefits of a contract, and it covers the entire transaction, so Bear is bound to the full $18,000.\n\n**Bear must pay only $10,000, the amount the agent was authorized to spend.** This is partial ratification, which the law does not allow. A principal must ratify the entire transaction or none of it. Having kept the benefits of an $18,000 contract, Bear cannot hold itself to only the part the agent was authorized to make.\n\n**Bear owes nothing, because a ratification must be express and cannot be inferred.** Ratification may be express or implied from conduct. Keeping and using the forklift for two months after learning the terms is a classic implied ratification. Bear did more than stay silent: it took the benefit of the deal.\n\n**Bear owes nothing, because the agent acted beyond the actual authority Bear gave him.** This was true when the contract was signed: the $18,000 deal exceeded the agent's $10,000 limit, so it did not bind Bear then. But that lack of authority is exactly what ratification cures. Once Bear ratified, it could no longer rely on the agent's limit.",
       "followups": [
         "What if Bear had returned the forklift right away?",
         "Could Polar have withdrawn before Bear used the forklift?",
         "Is the agent liable to Bear after the ratification?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00100.mcq-concept.v2",
+      "id": "MCQ-REG-00100.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Ratification** is a principal's adoption of an unauthorized deal. It binds the principal as if the agent had been authorized from the start. The principal cannot keep the benefits and refuse the burdens.\n\n| Requirement | Bear's facts |\n|---|---|\n| The agent purported to act for the principal | The agent signed in Bear's name |\n| The principal knew all the material facts | Bear's president learned all the terms |\n| The principal ratified the entire transaction | Bear kept and used the whole forklift |\n| The principal had capacity, at the time of the act and of ratification | Bear is a company with capacity throughout |\n\nRatification may be express or implied. Bear put the forklift to work for two months, and partial ratification is not allowed, so it owes the full $18,000.\n\nSee [Ratification](/reg/business-law/agency#ratification).",
+      "text": "This question tests ratification: how a principal can adopt a contract its agent had no authority to make.\n\nIn plain English, a principal who learns of an unauthorized deal can either reject it or adopt it, but it cannot keep the benefits and refuse the burdens. Ratification binds the principal as if the agent had been authorized from the start. It requires four things:\n\n| Requirement | Bear's facts |\n|---|---|\n| The agent purported to act for the principal | The agent signed in Bear's name |\n| The principal knew all the material facts | Bear's president learned all the terms |\n| The principal ratified the entire transaction | Bear kept and used the whole forklift |\n| The principal had capacity, at the time of the act and of ratification | Bear is a company with capacity throughout |\n\nRatification may be express, as in a letter, or implied from conduct, such as accepting the benefits of the contract. Bear never said \"we ratify,\" but it did something louder: it put the forklift to work in its warehouse for two months, knowing the price was $18,000. That conduct is an implied ratification. Because partial ratification is not allowed, Bear cannot ratify only up to the $10,000 limit. It is bound to pay the full $18,000. See [Ratification](/reg/business-law/agency#ratification).",
       "followups": [
         "Can a principal undo a ratification made without full facts?",
         "When is it too late for a principal to ratify?",
         "Does ratification bind Polar as well as Bear?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00100.mcq-explain-choices": 2,
-    "MCQ-REG-00100.mcq-concept": 2,
+    "MCQ-REG-00100.mcq-explain-choices": 3,
+    "MCQ-REG-00100.mcq-concept": 3,
     "MCQ-REG-00100.mcq-remember": 1
   }
 }

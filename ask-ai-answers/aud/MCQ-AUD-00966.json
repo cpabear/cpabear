@@ -3,33 +3,33 @@
   "hash": "b9a06c26375a",
   "answers": [
     {
-      "id": "MCQ-AUD-00966.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00966.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is management's assessment of the effectiveness of its internal control. In an integrated audit, AS 2201 adds representations about internal control to those for the statements.\n\n**That the auditor has tested every control relevant to the statements.** Management does not represent the auditor's work, and not every control is tested.\n\n**Management's assessment of the effectiveness of its internal control.** This is the answer. Management puts it in writing, based on the control criteria.\n\n**That no deficiencies in internal control exist at year-end.** Management represents only that it disclosed all deficiencies it identified.\n\n**That management relied on the auditor's procedures to assess its controls.** The actual representation is that it did **not** rely on them.",
+      "text": "The answer is management's assessment of the effectiveness of its internal control. In an integrated audit, AS 2201 adds representations about internal control over financial reporting to those AS 2805 requires for the financial statements, including management's assessment of its effectiveness.\n\n**That the auditor has tested every control relevant to the statements.** Wrong twice over. Management does not make representations about the auditor's work; the letter is about management's own responsibilities, beliefs, and disclosures. And an integrated audit does not test every control, so the statement would not even be true.\n\n**Management's assessment of the effectiveness of its internal control.** This is the answer. In an integrated audit, the auditor reports on internal control over financial reporting, and management has assessed it. AS 2201 has management put that assessment in writing, based on the control criteria. The added representations also include management's acknowledgment of its responsibility for effective internal control, a statement that it did not use the auditor's procedures as part of the basis for its assessment, and its disclosure of all deficiencies in design or operation identified as part of the assessment.\n\n**That no deficiencies in internal control exist at year-end.** Management does not represent that none exist. It represents that it has disclosed to the auditor all deficiencies in the design or operation of internal control identified as part of its assessment. A company with an effective system of internal control can still have deficiencies.\n\n**That management relied on the auditor's procedures to assess its controls.** This is the reverse of the actual representation. Management states that it did **not** use the auditor's procedures as part of the basis for its assessment. The assessment has to be management's own.",
       "followups": [
         "Who signs Grizzly's representation letter?",
         "What does AS 2805 require for the financial statements?",
         "How must Grizzly's auditor communicate significant deficiencies?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00966.mcq-concept.v2",
+      "id": "MCQ-AUD-00966.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An integrated audit gives opinions on the statements and on internal control. So the letter must cover management's own assessment of controls.\n\nAS 2805 requires the statement representations. AS 2201 adds:\n\n- management's responsibility for effective internal control,\n- its **assessment of effectiveness**,\n- that it **did not use the auditor's procedures** as a basis for it, and\n- its **disclosure of all deficiencies** identified.\n\nSo Grizzly's letter adds the assessment. See [Management Representation Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#management-representation-letter).",
+      "text": "This question tests what an integrated audit adds to the representation letter.\n\nIn an integrated audit, the auditor of an issuer gives two opinions: one on the financial statements and one on internal control over financial reporting. Management assesses those controls itself, so the representation letter has to cover that assessment too.\n\nThe rule: AS 2805 requires the representations for the financial statements, much like AU-C 580's for a nonissuer, with the letter dated as of the report date and signed by the CEO and CFO. In an integrated audit, AS 2201 adds representations about internal control over financial reporting, including:\n\n- management's acknowledgment of its responsibility for effective internal control over financial reporting;\n- management's **assessment of the effectiveness** of internal control over financial reporting, based on the control criteria;\n- a statement that management **did not use the auditor's procedures** as part of the basis for its assessment; and\n- management's **disclosure of all deficiencies** in the design or operation of internal control identified as part of its assessment.\n\nRead the choices against that list. Management's assessment of effectiveness is on it, so that is the representation Grizzly's letter adds. A statement about the auditor's testing is not management's to make. \"No deficiencies exist\" overstates the actual representation, which is that all identified deficiencies were disclosed. And reliance on the auditor's procedures is the opposite of what management represents. See [Management Representation Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#management-representation-letter).",
       "followups": [
         "Does a nonissuer letter ever include internal control representations?",
         "How is the representation letter dated in an issuer audit?",
         "What else does AS 2201 change in an integrated audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00966.mcq-explain-choices": 2,
-    "MCQ-AUD-00966.mcq-concept": 2,
+    "MCQ-AUD-00966.mcq-explain-choices": 3,
+    "MCQ-AUD-00966.mcq-concept": 3,
     "MCQ-AUD-00966.mcq-remember": 1
   }
 }

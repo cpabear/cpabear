@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00059.mcq-concept.v2",
+      "id": "MCQ-BAR-00059.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "\"Direct\" and \"indirect\" describe a cost's link to a **cost object**: the product, department, or activity being costed.\n\n- A **direct cost** can be traced to the cost object economically and conveniently.\n- An **indirect cost** cannot, so it is allocated.\n\nSo one cost can be direct to one object and indirect to another. A department manager's salary is direct to the department but indirect to each product it makes. That is the Mixing supervisor: there only because of Mixing, but serving every flavor.\n\nSee [Direct and Indirect Costs](/bar/business-analysis-historical/managerial-and-cost-accounting#direct-and-indirect-costs).",
+      "text": "This question tests the idea that \"direct\" and \"indirect\" are not properties of a cost on its own. They describe a cost's relationship to a **cost object**, the product, department, or activity being costed.\n\nA **direct cost** can be traced to the cost object economically and conveniently. An **indirect cost** cannot, so it has to be allocated. The chapter's example is a department manager's salary: direct to the department, indirect to each product the department makes. When a company costs more than one kind of object, as Polar costs both its departments and its flavors, each cost gets a separate classification for each object.\n\n| Cost | Mixing Department | Each flavor |\n|---|---|---|\n| Cream in each batch | Direct | Direct |\n| Shared factory rent | Indirect | Indirect |\n| Freezing equipment depreciation | Not a Mixing cost (direct to Freezing) | Indirect |\n| Mixing supervisor's salary | Direct | Indirect |\n\nOnly the supervisor's salary has the combination the question asks for. It exists entirely because of the Mixing Department, but every flavor passes through Mixing under the same supervisor, so the salary cannot be traced to any one flavor. See [Direct and Indirect Costs](/bar/business-analysis-historical/managerial-and-cost-accounting#direct-and-indirect-costs).",
       "followups": [
         "Why is cream direct to both cost objects?",
         "Is a direct cost always a variable cost?",
         "What is the cost object in a segment income statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00059.mcq-explain-choices": 1,
-    "MCQ-BAR-00059.mcq-concept": 2,
+    "MCQ-BAR-00059.mcq-concept": 3,
     "MCQ-BAR-00059.mcq-remember": 1
   }
 }

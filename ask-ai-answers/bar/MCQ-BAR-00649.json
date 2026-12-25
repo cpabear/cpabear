@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00649.mcq-concept.v2",
+      "id": "MCQ-BAR-00649.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The consolidated balance sheet shows Bear and Polar as one company. It includes all of Polar's assets, because Bear controls all of them.\n\nClaims between the two companies disappear:\n\n- The **investment** is eliminated against Polar's equity, since Polar's net assets are already shown line by line.\n- The **intercompany receivable** is eliminated against Polar's payable.\n\nThe 30% Bear does not own appears as a noncontrolling interest in equity, here 30% × $1,200,000 = $360,000. It does not reduce assets. See [The Voting Interest Model](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#the-voting-interest-model).",
+      "text": "This question tests the first two things consolidating means, combining and eliminating, on a balance sheet with a noncontrolling interest.\n\nThe idea: the consolidated balance sheet shows Bear and Polar as one company. That company reports all of Polar's assets, not 70% of them, because Bear controls them all. But two items on the separate balance sheets are claims of one company on the other, and they disappear when the two are viewed as one:\n\n- **The investment in Polar.** It stands for Polar's net assets, which are now shown line by line, so it is eliminated against Polar's equity.\n- **The intercompany receivable.** The group cannot owe money to itself, so it is eliminated against Polar's matching payable.\n\nThe rule: combine 100% of the subsidiary's assets and liabilities, eliminate 100% of intercompany balances, and present the NCI as a separate component of equity.\n\n| | Amount |\n|---|--:|\n| Bear's total assets | $5,000,000 |\n| Polar's total assets | 2,000,000 |\n| Less: investment in Polar | (840,000) |\n| Less: intercompany receivable | (100,000) |\n| Consolidated total assets | $6,060,000 |\n\nThe 30% that Bear does not own appears on the other side of the balance sheet, as an NCI of 30% × $1,200,000 = $360,000 in equity. With no goodwill or fair value adjustment, Bear's $840,000 investment equals exactly 70% of Polar's $1,200,000 of equity, so the elimination leaves nothing over. See [The Voting Interest Model](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#the-voting-interest-model).",
       "followups": [
         "Does consolidated equity include Polar's $1,200,000 of equity?",
         "Why isn't the NCI shown as a liability?",
         "Are intercompany sales eliminated the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00649.mcq-steps.v2",
+      "id": "MCQ-BAR-00649.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Add all of both companies' assets.** $5,000,000 + $2,000,000 = $7,000,000, using 100% of Polar.\n2. **Eliminate Bear's investment in Polar.** $7,000,000 - $840,000 = $6,160,000. It equals 70% × $1,200,000 of Polar's equity, so nothing is left over.\n3. **Eliminate the receivable from Polar.** $6,160,000 - $100,000 = **$6,060,000**.",
+      "text": "1. **Add 100% of both companies' assets.** $5,000,000 + $2,000,000 = $7,000,000. Use all of Polar's assets, not 70%.\n2. **Eliminate the investment.** Bear's $840,000 investment is eliminated against Polar's equity: $7,000,000 - $840,000 = $6,160,000. It equals 70% × $1,200,000 = $840,000, so with no goodwill or fair value adjustment, nothing is left over.\n3. **Eliminate the intercompany receivable.** Bear's $100,000 receivable from Polar comes out against Polar's matching payable: $6,160,000 - $100,000 = $6,060,000.\n4. **Put the NCI in equity.** 30% × $1,200,000 = $360,000 is presented as a separate component of equity. It does not reduce assets.\n\nThe answer is $6,060,000.\n\nOn a consolidated total assets question, look for two eliminations: the parent's investment account and any intercompany receivable. Each wrong choice here skips or shrinks one step.",
       "followups": [
         "How is Polar's equity eliminated in consolidation?",
         "What would change if Bear owned 100% of Polar?",
         "Would consolidated liabilities also drop by $100,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00649.mcq-explain-choices": 1,
-    "MCQ-BAR-00649.mcq-concept": 2,
-    "MCQ-BAR-00649.mcq-steps": 2
+    "MCQ-BAR-00649.mcq-concept": 3,
+    "MCQ-BAR-00649.mcq-steps": 3
   }
 }

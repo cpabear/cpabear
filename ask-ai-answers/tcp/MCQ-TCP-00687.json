@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00687.mcq-steps.v2",
+      "id": "MCQ-TCP-00687.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Classify the asset.** A customer list acquired with a business is an amortizable §197 intangible, which is §1245 property.\n2. **Compute the adjusted basis.** $150,000 - $50,000 = $100,000.\n3. **Compute the gain.** $170,000 - $100,000 = $70,000.\n4. **Apply §1245 recapture.** The lesser of the $70,000 gain or the $50,000 of amortization: $50,000 of ordinary income.\n5. **Find the §1231 gain.** $70,000 - $50,000 = $20,000. Check: $170,000 - $150,000 = $20,000 above cost.\n\nAnswer: $20,000.\n\nOn the exam, read \"amortization\" as \"depreciation\" for recapture purposes. The rule does not care whether the deduction came from a machine or a customer list.",
+      "text": "1. **Kind of asset.** A customer list bought with a business is a §197 intangible, and §197 intangibles that are amortized are §1245 property. So recapture applies, although nobody would call the list equipment.\n2. **Adjusted basis.** $150,000 - $50,000 = $100,000.\n3. **Gain.** $170,000 - $100,000 = $70,000.\n4. **Ordinary part.** The amortization reduced ordinary income, so §1245 takes the same amount back as ordinary income. It is the lesser of the $70,000 gain and the $50,000 of amortization: $50,000.\n5. **§1231 part.** The rest of the gain is $70,000 - $50,000 = **$20,000**.\n6. **Check.** That is how far the price rose above the original cost: $170,000 - $150,000 = $20,000.\n\nThe most common slip is to think that recapture reaches only depreciation on physical assets, which makes the whole $70,000 §1231 gain. Answering $50,000 gives the ordinary part instead. Answering $0 forgets that recapture stops at the amortization taken.",
       "followups": [
         "What if the list sold for only $120,000?",
         "What if Bear sold the list for an installment note?",
-        "How much ordinary income does Bear report in 2027?"
+        "What if Bear sold the list at a loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00687.mcq-explain-choices": 2,
     "MCQ-TCP-00687.mcq-concept": 2,
-    "MCQ-TCP-00687.mcq-steps": 2
+    "MCQ-TCP-00687.mcq-steps": 3
   }
 }

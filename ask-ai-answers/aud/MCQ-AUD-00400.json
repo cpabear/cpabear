@@ -3,33 +3,33 @@
   "hash": "ceabd4b58df3",
   "answers": [
     {
-      "id": "MCQ-AUD-00400.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00400.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to test the operating effectiveness of the controls over the processing of sales. It is required when substantive procedures alone cannot provide enough evidence.\n\n**Evaluate the design and implementation of the controls, with control risk at the maximum.** This is required in every audit, but it does not allow any reliance on the controls.\n\n**Increase the sample sizes for tests of details until the evidence is sufficient.** More items do not help. The records exist only in Cub's systems, so the evidence depends on how those systems processed them.\n\n**Modify the opinion, because the evidence cannot be obtained through substantive procedures.** Testing controls can still supply the evidence, so there is no scope limitation yet.\n\n**Test the operating effectiveness of the controls over the processing of sales.** This is the answer. The auditor tests them, including supporting general IT controls, across the period.",
+      "text": "The answer is to test the operating effectiveness of the controls over the processing of sales. When substantive procedures alone cannot provide sufficient appropriate evidence for an assertion, the auditor must test the relevant controls, whatever approach it would otherwise prefer.\n\n**Evaluate the design and implementation of the controls, with control risk at the maximum.** This is required in every audit, but it is not enough here. Design and implementation support the risk assessment, not reliance. When substantive procedures alone are not enough, the auditor needs evidence that the controls operated effectively.\n\n**Increase the sample sizes for tests of details until the evidence is sufficient.** The problem is not the size of the sample but the nature of the evidence. With no paper documents, the evidence of occurrence and completeness exists only in Cub's systems, so a larger sample of system records still depends on the system having processed them correctly.\n\n**Modify the opinion, because the evidence cannot be obtained through substantive procedures.** The auditor can still obtain sufficient appropriate evidence, by testing controls. A scope limitation arises only when no procedures can provide the evidence.\n\n**Test the operating effectiveness of the controls over the processing of sales.** This is the answer. Millions of low-value sales initiated, recorded, and processed entirely by IT systems are the usual example of this case. The auditor tests the controls over that processing, including the general IT controls behind them, throughout the period.",
       "followups": [
         "Which general IT controls matter most for automated sales?",
         "When else is testing operating effectiveness required?",
         "When would a scope limitation actually arise?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00400.mcq-concept.v2",
+      "id": "MCQ-AUD-00400.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Operating effectiveness must be tested when:\n\n1. the auditor plans to rely on controls\n2. substantive procedures alone cannot provide sufficient appropriate evidence\n3. the audit is an integrated audit of an issuer\n\nCub is the second case. Millions of sales are initiated, recorded, and processed only by IT, with no paper. Records in the system can prove a sale occurred and was recorded only if the system processes correctly. So the auditor needs evidence about its controls, including general IT controls.\n\nSee [Design and Implementation Versus Operating Effectiveness](/aud/internal-control/controls-in-business-processes#design-and-implementation-versus-operating-effectiveness).",
+      "text": "This question tests the cases in which the auditor must test operating effectiveness.\n\nIn every audit, the auditor evaluates the design and implementation of the controls it identifies. That supports the risk assessment, with control risk at the maximum. Testing whether controls operated effectively throughout the period is required in three cases:\n\n1. The auditor plans to rely on controls to reduce substantive work.\n2. Substantive procedures alone cannot provide sufficient appropriate evidence for an assertion.\n3. The audit is an integrated audit of an issuer.\n\nThis question sets up the second case, and its usual example is high-volume sales processed electronically with no paper trail. When millions of transactions are initiated, recorded, and processed by IT systems, the evidence that each sale occurred and that every sale was recorded exists only in those systems. Testing a sample of system records substantively still assumes the system processed them correctly. Only evidence about the system itself, the controls over processing and the general IT controls that keep them working, closes that gap.\n\nSo for Cub Entertainment's online ticket sales, the auditor tests the operating effectiveness of the controls over processing, throughout the period. Bigger samples do not change the nature of the evidence, and a modified opinion is premature because testing controls can provide the evidence. See [Design and Implementation Versus Operating Effectiveness](/aud/internal-control/controls-in-business-processes#design-and-implementation-versus-operating-effectiveness).",
       "followups": [
         "Why do automated controls depend on general IT controls?",
         "Can one test cover an automated control for the year?",
         "How does an integrated audit change what gets tested?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00400.mcq-explain-choices": 2,
-    "MCQ-AUD-00400.mcq-concept": 2,
+    "MCQ-AUD-00400.mcq-explain-choices": 3,
+    "MCQ-AUD-00400.mcq-concept": 3,
     "MCQ-AUD-00400.mcq-remember": 1
   }
 }

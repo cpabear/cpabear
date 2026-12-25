@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00991.mcq-concept.v2",
+      "id": "MCQ-TCP-00991.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In a liquidation, a corporation recognizes gain or loss as if it sold its property at FMV (§336). If the shareholder assumes a liability, or takes the property subject to one, the FMV is treated as at least the liability (§336(b)).\n\nFor an S corporation, the gain passes through and raises stock basis. The shareholder then measures gain on the stock (§331), where those liabilities reduce the amount realized.\n\nSam takes the building subject to a $120,000 nonrecourse mortgage, more than its $100,000 FMV, so it is treated as sold for $120,000. The cash is part of what Sam receives for his stock, not part of Grizzly's gain. See [Liabilities in a Liquidation](/tcp/entity-tax-compliance/s-corporations#liabilities-in-a-liquidation).",
+      "text": "The question tests how liabilities enter a liquidation at the corporate level. A corporation cannot recognize less gain on property than the debt the shareholder takes over with it: had Grizzly sold the building subject to the mortgage, it would have been relieved of the full $120,000.\n\nThe rule: in a liquidation, the corporation recognizes gain or loss as if it sold its property at FMV (§336), and if the shareholder assumes a liability or takes the property subject to it, the FMV is treated as no less than the liability (§336(b)). For an S corporation, the gain passes through and increases each shareholder's stock basis before the shareholder measures gain or loss on the stock under §331, where liabilities the shareholder assumes or takes property subject to reduce the amount realized.\n\nApplied to Grizzly: the building's FMV is $100,000, but Sam takes it subject to a $120,000 nonrecourse mortgage, so it is treated as sold for $120,000. Grizzly's gain is $120,000 - $70,000 = $50,000, and it passes through to Sam, raising his stock basis from $30,000 to $80,000. The $90,000 of cash is part of what Sam receives for his stock, not part of Grizzly's gain.\n\nSee [Liabilities in a Liquidation](/tcp/entity-tax-compliance/s-corporations#liabilities-in-a-liquidation).",
       "followups": [
         "How does the mortgage affect Sam's gain or loss on the stock?",
         "What if the mortgage were less than the building's FMV?",
         "Why is Sam's basis in the building its full FMV?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00991.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00991.mcq-explain-choices": 1,
-    "MCQ-TCP-00991.mcq-concept": 2,
+    "MCQ-TCP-00991.mcq-concept": 3,
     "MCQ-TCP-00991.mcq-steps": 1
   }
 }

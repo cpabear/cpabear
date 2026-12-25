@@ -15,20 +15,20 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00894.mcq-concept.v2",
+      "id": "MCQ-ISC-00894.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **composite key** identifies a record by two or more fields together. It should hold exactly the fields that identify one record under the business rule.\n\nToo few fields refuse rows the business needs. An extra field, especially a measurement such as hours, lets duplicates through. Kodiak's rule is one row per employee, project, and day, so those three form the key. Adding Hours would let an employee charge the same project twice in a day with different hours, so time could be billed twice. See [Composite Keys](/isc/data-management/relational-databases#composite-keys).",
+      "text": "The question tests composite keys: primary keys made of two or more fields that identify a record only together.\n\nSome tables have no single field that is unique. In Bear Co.'s InvoiceLines, an invoice has several lines and a product appears on several invoices, so neither InvoiceID nor ProductID identifies a line alone. The pair does, so (InvoiceID, ProductID) is the key. The key is also a business rule: it allows each product only once on each invoice.\n\nThe rule for choosing one: include exactly the fields that together identify one record under the business rule, and no others. With too few fields, the key refuses rows the business needs. With an extra field, especially a measurement such as an amount or hours, the key lets through duplicates the rule should stop.\n\nApplied to Kodiak's TimeCharges: the rule is one row per employee, per project, per day. Each pair falls short: (EmployeeID, WorkDate) blocks a second project on the same day, and (EmployeeID, ProjectID) blocks the same project on a later day. All three fields together match the rule. Adding Hours would let an employee charge the same project on the same day twice with different hours, so the time could be billed twice.\n\nSee [Composite Keys](/isc/data-management/relational-databases#composite-keys).",
       "followups": [
         "Why does InvoiceLines refuse a product twice on one invoice?",
         "Are the fields of TimeCharges' key also foreign keys?",
         "How would a line number change a composite key?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00894.mcq-explain-choices": 1,
-    "MCQ-ISC-00894.mcq-concept": 2
+    "MCQ-ISC-00894.mcq-concept": 3
   }
 }

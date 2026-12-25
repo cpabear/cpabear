@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00816.mcq-steps.v1",
+      "id": "MCQ-TCP-00816.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List each borrower's total loans from Bear.** Logan $8,000, Quinn $12,000, Jordan $9,000. None owes Bear anything else.\n2. **Apply the $10,000 limit to each.** Logan: $10,000 or less, exempt. Jordan: $10,000 or less, exempt, because the exception covers corporation-shareholder loans too. Quinn: over $10,000, recast.\n3. **Pick the rate.** Demand loans: short-term AFR, 4%.\n4. **Compute Quinn's forgone interest.** $12,000 × 4% = $480.\n5. **Total Bear's imputed interest income.** $0 + $480 + $0 = $480.\n\nAnswer: $480.\n\nNever add loans to different borrowers. The $10,000 test looks at the loans between the lender and one borrower at a time.",
+      "text": "1. **Test each borrower alone.** The $10,000 exception looks at the loans outstanding between the lender and one borrower. Do not add the three loans together.\n2. **Logan.** $8,000 is within the limit, and there is no tax avoidance purpose, so no interest is imputed.\n3. **Jordan.** The exception covers loans to shareholders as well as employees, so the $9,000 is exempt too. The 70% stake does not change that.\n4. **Quinn.** $12,000 is over the limit, so interest is imputed on the whole loan, not just the $2,000 above it.\n5. **Rate.** A demand loan can be called at any time, so it uses the short-term AFR, 4%.\n6. **Imputed interest income.** $12,000 × 4% = **$480**.\n\nThe most common slip is to think that the exception is only for employees and add Jordan's loan, which gives $840. Adding all three loans together gives $1,160. Using the mid-term rate gives $600.",
       "followups": [
         "What if Logan's loan had been $11,000?",
         "Would the answer change if Logan owned 5% of Bear?",
         "Which AFR would apply to 5-year term loans?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00816.mcq-explain-choices": 1,
     "MCQ-TCP-00816.mcq-concept": 1,
-    "MCQ-TCP-00816.mcq-steps": 1
+    "MCQ-TCP-00816.mcq-steps": 2
   }
 }

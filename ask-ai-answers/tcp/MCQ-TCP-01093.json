@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-01093.mcq-steps.v1",
+      "id": "MCQ-TCP-01093.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total gain.** $600,000 - $200,000 = $400,000.\n2. **Recapture.** §1245 recapture is the lesser of the gain ($400,000) and the depreciation taken ($300,000): $300,000, all taxed in 2026.\n3. **Installment gain.** $400,000 - $300,000 = $100,000.\n4. **Gross profit percentage.** With the recapture added to basis: $100,000 ÷ $600,000 = 16.67%.\n5. **2026 installment gain.** 16.67% × $120,000 = $20,000.\n6. **Total 2026 gain.** $300,000 + $20,000 = $320,000.\n\nThe answer is $320,000. On the exam, pull the recapture out first, then apply the gross profit percentage to the gain that is left.",
+      "text": "1. **Total gain.** $600,000 - $200,000 = $400,000.\n2. **Recapture.** Section 1245 takes the smaller of the gain and the depreciation deducted, here $300,000. Those deductions already reduced ordinary income, so the recapture is taxed in full in the year of sale, whatever has been collected.\n3. **Gain left for the installment method.** $400,000 - $300,000 = $100,000.\n4. **Gross profit percentage.** The recapture is added to basis, so that it is not taxed again as payments arrive: $100,000 ÷ $600,000 = 16.67%, or one-sixth.\n5. **Installment gain for 2026.** Only the closing payment has come in: $120,000 ÷ 6 = $20,000.\n6. **Gain recognized in 2026.** $300,000 + $20,000 = **$320,000**.\n\nThe most common slip is to spread the whole gain, which gives $400,000 ÷ $600,000 × $120,000 = $80,000. Another is to stop at the recapture, $300,000, and forget that the first payment also carries some of the remaining gain.",
       "followups": [
-        "How much gain does each later payment bring in?",
         "What if Kodiak had taken only $100,000 of depreciation?",
-        "Is the recapture taxed as ordinary income or capital gain?"
+        "What is the character of the gain above the recapture?",
+        "When would electing out of the installment method make sense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01093.mcq-explain-choices": 1,
     "MCQ-TCP-01093.mcq-concept": 1,
-    "MCQ-TCP-01093.mcq-steps": 1
+    "MCQ-TCP-01093.mcq-steps": 2
   }
 }

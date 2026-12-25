@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00164.mcq-concept.v2",
+      "id": "MCQ-BAR-00164.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The sales quantity variance says how many fewer units were sold, but not why. It splits into two causes: the whole market changed, or the company's share of it changed.\n\n- **Market size variance** = (actual market units - budgeted market units) × budgeted share × budgeted average CM\n- **Market share variance** = (actual share - budgeted share) × actual market units × budgeted average CM\n\nCub sold fewer beds only because the market shrank. It gained share, so the share variance is favorable.\n\nSee [Market Size and Market Share Variances](/bar/business-analysis-historical/mix-yield-and-sales-variances#market-size-and-market-share-variances).",
+      "text": "This question tests the split of the sales quantity variance into a market size variance and a market share variance.\n\nThe sales quantity variance says Cub sold 800 fewer beds than planned, but not why. Industry data lets management separate two causes: the whole market changed size, which is largely outside management's control, or the company won or lost customers to competitors, which shows how well it competed.\n\n- **Market size variance** = (Actual market units - Budgeted market units) × Budgeted share × Budgeted average CM per unit\n- **Market share variance** = (Actual share - Budgeted share) × Actual market units × Budgeted average CM per unit\n\nThe size variance holds share at budget, and the share variance uses the actual market, so the two add up to the quantity variance with no overlap.\n\n| Variance | Computation | Amount |\n|---|---|---:|\n| Market size | (70,000 - 80,000) × 15% × $150 | $225,000 U |\n| Market share | (16% - 15%) × 70,000 × $150 | $105,000 F |\n| Sales quantity | (11,200 - 12,000) × $150 | $120,000 U |\n\nThe split changes the story. Cub's shortfall came entirely from a smaller market; it took a larger share of what was left. The market share variance is $105,000 favorable. See [Market Size and Market Share Variances](/bar/business-analysis-historical/mix-yield-and-sales-variances#market-size-and-market-share-variances).",
       "followups": [
         "What would Cub have sold at its budgeted share?",
         "Which of these variances should the sales team answer for?",
         "What if the market had grown instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00164.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00164.mcq-explain-choices": 1,
-    "MCQ-BAR-00164.mcq-concept": 2,
+    "MCQ-BAR-00164.mcq-concept": 3,
     "MCQ-BAR-00164.mcq-steps": 1
   }
 }

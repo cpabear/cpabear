@@ -3,33 +3,33 @@
   "hash": "1ceca71d3c73",
   "answers": [
     {
-      "id": "MCQ-AUD-00962.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00962.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is March 27, Year 2; needed. Both letters follow the report date, so when it moves, both must catch up.\n\n**March 6, Year 2; not needed.** Representations must speak as of the new report date, and a February 20 reply is no longer close to it.\n\n**March 6, Year 2; needed.** Representations as of March 6 leave March 7 through March 27 uncovered.\n\n**March 27, Year 2; not needed.** February 20 was two weeks before the old date but is about five weeks before the new one.\n\n**March 27, Year 2; needed.** This is the answer. The letter is dated March 27, and the auditor obtains an updated lawyer response.",
+      "text": "The answer is March 27, Year 2; needed. Both letters follow the report date: the representations are made as of the date of the auditor's report, and the lawyer's response should be effective close to it. When the report date moves to March 27, both have to catch up.\n\n**March 6, Year 2; not needed.** This keeps both letters tied to the original plan. But the plan changed. The representations must be made as of the new report date, and a lawyer's response effective February 20 is no longer close to a March 27 report.\n\n**March 6, Year 2; needed.** The second half is right, but the first is not. Representations as of March 6 would leave March 7 through March 27 uncovered, while the auditor's responsibility for subsequent events now runs to March 27.\n\n**March 27, Year 2; not needed.** The first half is right, but the second is not. February 20 was about two weeks before the original March 6 date, which is what the letter requested. Measured against March 27, it is about five weeks before the report date, which leaves too long a gap. The auditor obtains an update.\n\n**March 27, Year 2; needed.** This is the answer. The representation letter is dated as of the report date, so it speaks as of March 27. And because the lawyer's response is now well before that date, the auditor obtains an updated response from Thicket & Den.\n\nBecause management has not signed yet, no earlier letter needs updating: the letter is simply dated as of March 27.",
       "followups": [
         "How recent should the lawyer's updated response be?",
         "What else extends to March 27 besides the two letters?",
         "What if management signed the letter on March 6 anyway?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00962.mcq-concept.v2",
+      "id": "MCQ-AUD-00962.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Both letters are tied to the report date, because the auditor's responsibility for subsequent events runs through it.\n\n| Letter | Date rule | If the report date moves |\n|---|---|---|\n| Representation | As of the report date | Use the new date |\n| Lawyer's response | Effective close to the report date | Obtain an update if now well before it |\n\nBear's February 20 response was about two weeks before March 6, but about five weeks before March 27. See [Comparing the Letters](/aud/completing-the-audit-and-reporting/sample-audit-letters#comparing-the-letters).",
+      "text": "This question tests how a delay in the report date affects the representation letter and the lawyer's response.\n\nThe idea is that both letters are tied to the report date, because the auditor's responsibility for subsequent events runs through that date, and the evidence it relies on should cover the same period.\n\nThe rules, as the chapter states them:\n\n| Letter | Date rule | If the report date moves later |\n|---|---|---|\n| Representation letter | As of the date of the auditor's report | The representations are made as of the new date |\n| Lawyer's response | Effective close to the report date; the sample letter asks for no earlier than about two weeks before | If the effective date is now well before the report date, the auditor obtains an update |\n\nApply them to Bear. The original plan was a March 6 report, with the lawyer's response effective February 20, about two weeks earlier, exactly as the letter requested. Delays push the report to March 27, Year 2.\n\n- **Representations:** management has not signed yet, and the letter must speak as of the report date, so it is dated March 27.\n- **Lawyer's response:** February 20 is now about five weeks before the report date. That leaves too long a stretch uncovered for litigation and claims, so the auditor obtains an updated response from Thicket & Den.\n\nSo the answer is March 27, Year 2, and an update is needed. See [Comparing the Letters](/aud/completing-the-audit-and-reporting/sample-audit-letters#comparing-the-letters).",
       "followups": [
         "What does the lawyer's response cover besides year-end?",
         "Can the report be dated before management signs?",
         "Does the internal control letter deadline move too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00962.mcq-explain-choices": 2,
-    "MCQ-AUD-00962.mcq-concept": 2,
+    "MCQ-AUD-00962.mcq-explain-choices": 3,
+    "MCQ-AUD-00962.mcq-concept": 3,
     "MCQ-AUD-00962.mcq-remember": 1
   }
 }

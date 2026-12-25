@@ -6,46 +6,47 @@
       "hash": "3ea7e7ddf53a",
       "answers": [
         {
-          "id": "aud-sample-audit-reports.who-signs-the-report.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An audit is the work of a whole firm: a partner, a manager, staff, and people who review what they did. So the firm puts its own name at the bottom, the way a hospital's name, not one doctor's, sits on a lab result. One partner led the job, but the firm stands behind the opinion.\n\nThe other two items tell a reader where and when. The city and state are where the auditor practices, not where the client is. The date marks the point up to which the auditor gathered evidence. A public company's report adds how long the firm has been its auditor.",
+          "id": "aud-sample-audit-reports.who-signs-the-report.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The signature names the party that takes responsibility, and that is the firm. An audit involves a partner, a manager, staff, and people who review the work. One partner leads it, but the opinion belongs to the organization that accepted the engagement.\n\nEach item near the signature answers a question for the reader.\n\n- **Firm name: who stands behind this?** The firm is there even after a partner retires.\n- **City and state: where does the auditor practice?** This is the auditor's location, not the client's head office.\n- **Report date: up to when did the auditor gather evidence?** It is the date by which the auditor had sufficient appropriate evidence. It is not the balance sheet date, and it is not the day the report is handed over.\n- **Tenure (issuers only): how long has this firm been the auditor?** It reads \"We have served as the Company's auditor since\", followed by the year.\n\n**Where a nonissuer's report differs.** It has the same first three items and no tenure statement.\n\nOn the exam, watch for small swaps: the engagement partner's own name in place of the firm's, the client's city, December 31 as the report date, or a tenure statement in a private company's report. Check each item against its question, and the error is usually easy to see. Do not confuse the signature with the **addressee**. The report is addressed to parties such as the board of directors and shareholders, and that line is at the top.",
           "followups": [
-            "What does the auditor tenure statement look like?",
-            "Which other elements appear only in an issuer's report?",
-            "Who is the report addressed to?"
+            "Which elements appear only in an issuer's report?",
+            "How is the report date decided?",
+            "Who is the auditor's report addressed to?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-audit-reports.who-signs-the-report.card-example.v1",
+          "id": "aud-sample-audit-reports.who-signs-the-report.card-example.v2",
           "preset": "card-example",
-          "text": "Dana Reyes is the partner on the audit of Polar Inc., a public company in Boston. Dana's firm, Hibernation & Co. LLP, practices in Hartford and finishes gathering evidence on February 27.\n\nThe report ends this way:\n\n- Signature: Hibernation & Co. LLP\n- \"We have served as the Company's auditor since\" the year the firm began\n- Hartford, Connecticut\n- February 27\n\nSigning it \"Dana Reyes, CPA\" would be wrong, and so would \"Boston, Massachusetts,\" which is the client's city. If Polar were private, the only line to drop would be the one about tenure.",
+          "text": "Polar Inc. is a public company with its head office in Boston. Its auditor is Honeycomb & Hollow LLP, which practices in Chicago. The partner in charge finishes gathering evidence with the team on February 27. The report is delivered on March 5.\n\nThe end of the report reads:\n\n1. **Honeycomb & Hollow LLP**, not the partner's own name\n2. \"We have served as the Company's auditor since\", with the year the firm began\n3. **Chicago, Illinois**, not Boston\n4. **February 27**, not December 31 and not March 5\n\n**Change one fact.** Polar is a private company. The firm name, the city and state, and the date all stay as they are. The tenure line comes out, because it belongs only in an issuer's report. The partner still does not sign in their own name. That rule has nothing to do with whether the client is public.",
           "followups": [
-            "Does tenure go above or below the signature?",
-            "Why is the report dated February 27, not December 31?",
-            "What else changes if Polar were private?"
+            "What if the report date were moved to March 5?",
+            "What other sections would a private Polar's report need?",
+            "Does tenure tell readers anything about independence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-audit-reports.who-signs-the-report.card-matters.v1",
+          "id": "aud-sample-audit-reports.who-signs-the-report.card-matters.v2",
           "preset": "card-matters",
-          "text": "A bank that lent on audited statements and lost money needs to know whom to hold to account. If only a partner's name appeared, that person might have retired or changed firms. The firm's name points to the organization that accepted the engagement, reviewed the work, and carries the liability.\n\nThe date protects both sides. A lender can see that a warehouse fire on March 20 came after a March 6 report, so the auditor was not vouching for anything that late. Put too late a date on the report, and the firm answers for days it never examined.",
+          "text": "When something goes wrong, readers need to know who made the promise and which days it covers. The last lines of the report settle both.\n\nSuppose a bank lends $3,000,000 to Bear Co. on audited statements, and they turn out to be wrong.\n\n- **If one partner had signed alone,** the bank might find that the partner has retired. Is the firm responsible, or was this one person's view? The bank could spend years on that question.\n- **With the firm's name,** there is nothing to argue about. The organization that took the fee, assigned the staff, and reviewed the work is the one that answers.\n\nThe date does similar work. Bear's report is dated March 6. On March 20, a fire destroys a warehouse with $800,000 of goods. A reader who sees March 6 knows that the auditor was not speaking about the fire. If the firm had carelessly dated the report March 25, it would appear to have covered those days and missed an event that filled the local news.\n\nSo a line that looks like a formality decides who is responsible, and for how long.",
           "followups": [
-            "How does the report date relate to subsequent events?",
-            "Why do investors want to know auditor tenure?",
-            "Can the report be dated before management's representations?"
+            "What does the auditor do about events before the report date?",
+            "Why do investors care about auditor tenure?",
+            "Can the report be dated before the representation letter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sample-audit-reports.who-signs-the-report.card-plain": 1,
-        "aud-sample-audit-reports.who-signs-the-report.card-example": 1,
-        "aud-sample-audit-reports.who-signs-the-report.card-matters": 1
+        "aud-sample-audit-reports.who-signs-the-report.card-example": 2,
+        "aud-sample-audit-reports.who-signs-the-report.card-matters": 2,
+        "aud-sample-audit-reports.who-signs-the-report.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "ed54bcff9a5f",
       "answers": [
         {
-          "id": "aud-sample-audit-reports.reason-placement.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Both kinds of report have to say what went wrong. They just keep it in different places.\n\nA private company's report gives the problem a labeled section of its own, so the heading itself warns you: Basis for Qualified Opinion. A public company's report keeps its usual headings. The explanation simply follows the opinion as the next paragraph, and the opinion points to it with words such as \"as discussed in the following paragraph.\"\n\nSo with an issuer you cannot spot a qualification from the headings. You have to read the opinion sentence and look for \"except for.\"",
+          "id": "aud-sample-audit-reports.reason-placement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both reports explain the problem fully. They differ in whether the **headings** change.\n\n| | Nonissuer (AU-C 705) | Issuer (AS 3105) |\n|---|---|---|\n| First heading | *Qualified Opinion* | *Opinion on the Financial Statements* (unchanged) |\n| The reason | Own section, *Basis for Qualified Opinion* | Paragraph right after the opinion paragraph, in the same section |\n| Opinion refers to it as | \"the matter described in the Basis for Qualified Opinion section\" | \"as discussed in the following paragraph\" |\n| Next heading | The usual GAAS paragraph follows in the same basis section | *Basis for Opinion* (unchanged) |\n\n**What the reason contains.** Either way, it describes the departure from GAAP, says what GAAP requires, and gives the dollar effects when they can be determined.\n\n**What stays the same.** The responsibility sections of a nonissuer's report do not change. An issuer's qualified report still has its *Critical Audit Matters* section, if one is required.\n\n**Adverse opinions follow the same pattern.** A nonissuer's report has a *Basis for Adverse Opinion* section. An issuer's report has the paragraph after the opinion.\n\nFor the exam, watch for two mistakes. One is a *Basis for Qualified Opinion* heading in a PCAOB report. The other is putting the issuer's explanation under *Basis for Opinion*, because the name sounds right. That section covers standards, independence, and the nature of the audit. The reason comes **before** it.",
           "followups": [
-            "What does the explanatory paragraph have to say?",
-            "Where does an adverse opinion's reason go?",
-            "Do the responsibility sections change in a qualified report?"
+            "How does the opinion sentence signal a qualification?",
+            "Where does a disclaimer's reason go?",
+            "What if the effects have not been determined?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-audit-reports.reason-placement.card-example.v1",
+          "id": "aud-sample-audit-reports.reason-placement.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. has left a $400,000 warranty liability off its balance sheet, and its auditor is qualifying the opinion.\n\nIf Koala is **private**, the first section is headed \"Qualified Opinion,\" and the next, \"Basis for Qualified Opinion,\" describes the missing liability and its effects.\n\nIf Koala is **public**, the first section is still \"Opinion on the Financial Statements.\" It holds the opinion paragraph with \"except for the effects of,\" and right under it, in the same section, a paragraph about the $400,000. The next heading, \"Basis for Opinion,\" reads as it would in a clean report.",
+          "text": "Koala Co. has left a $400,000 warranty liability off its balance sheet. At a 25% tax rate, net income is overstated by $300,000. The auditor is qualifying the opinion.\n\n1. **Koala is private.** The first heading is *Qualified Opinion*. The next, *Basis for Qualified Opinion*, says that GAAP requires the liability and that recording it would increase liabilities by $400,000 before the tax effect and lower net income by $300,000.\n2. **Koala is public.** The first heading is still *Opinion on the Financial Statements*. It holds the opinion paragraph with \"except for the effects of\", and right under it a paragraph with the same facts and figures. The next heading, *Basis for Opinion*, reads as it would in a clean report.\n\n**Change one fact.** Koala records the $400,000 before the report is issued. There is nothing left to explain. Both versions go back to the standard report, with no \"except for\", no extra paragraph, and, for the private company, plain *Opinion* and *Basis for Opinion* headings.",
           "followups": [
-            "What if Koala's problem were a scope limitation?",
-            "Would critical audit matters still appear?",
-            "What effects would the paragraph quantify?"
+            "How does $400,000 become $300,000 of net income?",
+            "Would the public report include critical audit matters?",
+            "What if the omission were pervasive?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-audit-reports.reason-placement.card-matters.v1",
+          "id": "aud-sample-audit-reports.reason-placement.card-matters.v2",
           "preset": "card-matters",
-          "text": "The reason is the most useful part of a qualified report. It tells a lender which number is off and by how much, so the lender can adjust it and decide whether the loan still makes sense.\n\nMix up the two formats and that message gets harder to find. An issuer's report with an invented \"Basis for Qualified Opinion\" section, or a nonissuer's that buries the reason under \"Basis for Opinion,\" does not follow the standards the firm says it followed. The firm may have to reissue it, and readers used to a set layout may miss the one paragraph that should change their minds.",
+          "text": "The reason is the most useful part of a qualified report. It tells the reader which number is off and by how much. Its place is fixed so that nobody has to hunt for it.\n\nSuppose Grizzly Inc. is public and overstates its inventory by $1,500,000. An analyst checks 60 reports a day by looking for \"except for\" in the first section and reading the next paragraph.\n\n- **Done right,** the analyst finds the paragraph at once and takes $1,500,000 off assets.\n- **Done wrong,** the auditor puts the explanation inside *Basis for Opinion*, after four sentences about PCAOB registration and independence. The analyst sees that the opinion is qualified, finds nothing under it, and assumes something small. The clients who follow the analyst buy at too high a price.\n\nThe auditor has a problem as well. Its report says that the audit followed PCAOB standards, but the report itself does not. It may have to be issued again, while investors ask what else was missed.\n\nThe same goes the other way. A private company's banker expects a section with \"Qualified\" in the heading, and its absence could make a serious report look like a clean one.",
           "followups": [
-            "How much detail must the reason give?",
-            "What if the effects cannot be determined?",
-            "Does the SEC accept qualified opinions?"
+            "What should the explanation say about dollar effects?",
+            "Why do issuer reports keep their standard headings?",
+            "Does the SEC accept a qualified opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sample-audit-reports.reason-placement.card-plain": 1,
-        "aud-sample-audit-reports.reason-placement.card-example": 1,
-        "aud-sample-audit-reports.reason-placement.card-matters": 1
+        "aud-sample-audit-reports.reason-placement.card-example": 2,
+        "aud-sample-audit-reports.reason-placement.card-matters": 2,
+        "aud-sample-audit-reports.reason-placement.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "874e094848eb",
       "answers": [
         {
-          "id": "aud-sample-audit-reports.missing-cash-flow-statement.card-plain.v2",
-          "preset": "card-plain",
-          "text": "GAAP requires a full set of statements, and one is missing. The statements shown may be fine, so the opinion is qualified: fair, except the presentation is incomplete.\n\nThe statements are management's. Preparing a whole cash flow statement would make the auditor the preparer of what it checks.",
+          "id": "aud-sample-audit-reports.missing-cash-flow-statement.card-detail.v2",
+          "preset": "card-detail",
+          "text": "A missing statement is a **departure from GAAP**, since GAAP requires a statement of cash flows. It is not a scope limitation. The auditor knows exactly what is wrong: something that should be there is not.\n\n**Why qualified and not adverse?** The balance sheet and the income statement may be perfectly right. The presentation as a set is incomplete. The auditor therefore normally qualifies the opinion, with its own wording: \"except that the omission of a statement of cash flows results in an **incomplete presentation**\".\n\n**What the explanatory paragraph says.** The company declined to present the statement, and GAAP requires it. For an issuer, this paragraph comes right after the opinion paragraph.\n\n**Why the auditor does not fill the gap.** For an ordinary omitted **disclosure**, the auditor provides the information in the report **if practicable**: it can reasonably be obtained from the company's records, and providing it does not turn the auditor into the preparer. A few lines about related party purchases can meet that test. A whole statement of cash flows does not. Preparing it is management's job.\n\n**The exam pair to keep apart:**\n\n- omitted note that is easy to obtain: qualify **and supply** the information\n- omitted statement of cash flows: qualify and **do not** prepare it\n\nWrong choices may offer a disclaimer, an unqualified opinion with an extra paragraph, or a duty to include the statement in the report.",
           "followups": [
-            "When must the auditor supply omitted information?",
-            "What does the explanatory paragraph say here?",
-            "When would an omission lead to an adverse opinion?"
+            "When is it practicable to supply an omitted disclosure?",
+            "Could any omission lead to an adverse opinion?",
+            "Where does an issuer's explanatory paragraph go?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-audit-reports.missing-cash-flow-statement.card-example.v1",
+          "id": "aud-sample-audit-reports.missing-cash-flow-statement.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. is a public company. It presents balance sheets, income statements, and statements of stockholders' equity, all properly stated. Management decides that a statement of cash flows \"adds nothing\" and leaves it out.\n\nThe auditor asks for it, and management declines. The auditor then:\n\n- qualifies the opinion, using \"except that the omission of a statement of cash flows results in an incomplete presentation\";\n- adds a paragraph after the opinion saying that Polar declined to present the statement and that GAAP requires it.\n\nThe auditor does not work out Polar's operating cash flow and print it in the report.",
+          "text": "Polar Inc. is a public company. It presents balance sheets, income statements, and statements of stockholders' equity, all properly stated. Management decides that a statement of cash flows \"adds nothing\" and leaves it out.\n\n1. **Ask.** The auditor asks management to include it. Management declines.\n2. **Opinion.** The auditor qualifies, \"except that the omission of a statement of cash flows results in an incomplete presentation\".\n3. **Explanation.** The paragraph after the opinion says that Polar declined to present the statement and that GAAP requires it.\n4. **What it leaves out.** The auditor does not work out Polar's operating cash flow and print it.\n\n**Change one fact.** Polar includes the statement but leaves out a note about $2,000,000 of purchases from a company owned by its chief executive. The amount is in Polar's purchasing records. The auditor still qualifies the opinion, but now it **describes the purchases in the report**, because supplying them is practicable and does not make it the preparer.",
           "followups": [
-            "What if Polar had omitted a related party note instead?",
-            "Would the opinion on the balance sheet change?",
-            "Does a missing statement count as a GAAP departure?"
+            "Would the opinion on the balance sheet also be qualified?",
+            "What if Polar had left out many disclosures?",
+            "Why does preparing the statement harm independence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-audit-reports.missing-cash-flow-statement.card-matters.v1",
+          "id": "aud-sample-audit-reports.missing-cash-flow-statement.card-matters.v2",
           "preset": "card-matters",
-          "text": "Cash flow is where a profitable company in trouble shows itself. Income can rise while customers stop paying and inventory piles up, and the statement of cash flows is where an investor would see it. A company that leaves it out may have a reason.\n\nIf the auditor stayed silent, a reader would take an unqualified report to mean that the set was complete. If the auditor wrote the missing statement, it would be auditing its own work and would lose the independence that gives the report its value. The qualification does neither: it warns the reader and leaves the job with management.",
+          "text": "The statement of cash flows is where a profitable company in trouble gives itself away. A company that leaves it out may have a reason.\n\nSuppose Panda Industries is public and reports net income of $1,200,000. During the year, customers paid slowly and unsold stock piled up, so operating activities **used** $900,000 of cash. Management omits the statement and says that investors can work it out for themselves.\n\n- **If the auditor said nothing,** readers would take the clean report to mean that the set was complete. They would see the $1,200,000 and never learn about the $900,000.\n- **If the auditor wrote the statement itself,** it would be auditing its own work, and readers would lose the independent check that they are paying for.\n- **With the qualified opinion,** readers learn that a required statement is missing because the company declined to present it. That alone makes a careful investor ask why.\n\nThe auditor's job here is to point at the hole and not to fill it. The question \"why won't they show it?\" may be worth more to an investor than the statement would have been.",
           "followups": [
-            "Why can't the auditor act as a preparer?",
-            "What makes supplying a disclosure \"practicable\"?",
-            "Would the SEC accept this qualified opinion?"
+            "What does \"incomplete presentation\" tell a reader?",
+            "Would the SEC accept Panda's filing?",
+            "How is a nonissuer's omitted disclosure handled?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sample-audit-reports.missing-cash-flow-statement.card-plain": 2,
-        "aud-sample-audit-reports.missing-cash-flow-statement.card-example": 1,
-        "aud-sample-audit-reports.missing-cash-flow-statement.card-matters": 1
+        "aud-sample-audit-reports.missing-cash-flow-statement.card-example": 2,
+        "aud-sample-audit-reports.missing-cash-flow-statement.card-matters": 2,
+        "aud-sample-audit-reports.missing-cash-flow-statement.card-detail": 2
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "f92cf25dae80",
       "answers": [
         {
-          "id": "aud-sample-audit-reports.one-year-misstated.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two years printed side by side are still two years, and each earns its own grade. A student with an A in one term and a C in the next does not get a C for both.\n\nThe auditor asks the same question of each period: are this year's statements materially misstated? For Year 1 the answer is no, so that opinion stays clean. For Year 2 it is yes, but the error is confined to certain amounts, so that opinion says \"except for.\" One report carries both, and the explanation covers only the year with the problem.",
+          "id": "aud-sample-audit-reports.one-year-misstated.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A report on comparative statements holds a separate opinion on each period. The auditor asks one question for each: **are this period's statements materially misstated?** The answers may differ, and so may the opinions.\n\n**Year 1:** no material misstatement, so the opinion is unmodified.\n\n**Year 2:** a material misstatement that is confined to certain amounts, so the opinion is qualified.\n\n**What the explanation covers.** Only Year 2. It names the departure and gives its effects on the Year 2 balance sheet and income statement. It should not mention effects on Year 1, because there are none.\n\n**How far this goes.** Any mix is possible: a qualified or adverse opinion, a disclaimer, or an added paragraph for one period, with a different opinion on the other. Both the AICPA and the PCAOB standards allow it.\n\n**A useful check on inventory and similar balances.** The end of Year 1 is the beginning of Year 2. If a write-down was needed at **both** year-ends, both years are affected. If it was needed only at the end of Year 2, Year 1 is clean, and the whole write-down falls in Year 2's cost of sales.\n\nOn the exam, wrong choices apply the worse opinion to both years \"for consistency\", or give one opinion on the statements \"as a whole\". Another trap is a problem that was found in Year 2 but started in Year 1. The question is which year's **numbers** are wrong, not when anybody noticed.",
           "followups": [
-            "What if the misstatement affected both year-ends?",
             "Can one year get a disclaimer and the other not?",
-            "What if the Year 2 misstatement were pervasive?"
+            "What if both year-ends needed a write-down?",
+            "What makes a misstatement pervasive?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-audit-reports.one-year-misstated.card-example.v1",
+          "id": "aud-sample-audit-reports.one-year-misstated.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. is private. Its largest customer goes bankrupt in November of Year 2, owing $700,000. Management will not raise the allowance for credit losses. At the end of Year 1 the customer was paying on time, and the allowance was adequate.\n\nThe auditor concludes that Year 2 receivables, credit loss expense, taxes, net income, and equity are misstated, materially but not pervasively. Year 1 is fine.\n\nOne report covers both years: an unmodified opinion on Year 1 and a qualified opinion on Year 2. The basis section describes the $700,000 receivable and quantifies the effects on Year 2 alone.",
+          "text": "Grizzly Inc. is private. Its largest customer goes bankrupt in November of Year 2, owing $700,000, and nothing will be recovered. Management will not raise the allowance for credit losses. At the end of Year 1, the customer was paying on time and the allowance was adequate. The tax rate is 25%.\n\n1. **Year 1.** The figures were right on what was known then: **unmodified**.\n2. **Year 2.** Net receivables are overstated by $700,000 and credit loss expense is understated by the same amount. Income taxes are overstated by 25% × $700,000 = $175,000. Net income and equity are overstated by $700,000 - $175,000 = $525,000. This is material but not pervasive: **qualified**.\n3. **One report** carries both opinions, and the basis section gives the effects for Year 2 alone.\n\n**Change one fact.** The customer went bankrupt in November of Year 1, and Grizzly has ignored it for two years. The receivable was already worthless at the end of Year 1. Both balance sheets are now misstated, and the auditor qualifies both years.",
           "followups": [
-            "How are the after-tax effects worked out?",
-            "Which section describes the misstatement in a nonissuer's report?",
-            "What if Year 1 had needed an allowance too?"
+            "Would Year 2's income still be misstated in that case?",
+            "How would the opinion paragraph name the two years?",
+            "What if the loss had wiped out all of Grizzly's equity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-audit-reports.one-year-misstated.card-matters.v1",
+          "id": "aud-sample-audit-reports.one-year-misstated.card-matters.v2",
           "preset": "card-matters",
-          "text": "Investors read two years together to see a trend. Suppose sales and margins fell in Year 2 and the auditor qualified both years. A reader would distrust the Year 1 figures as well, though nothing is wrong with them, and would lose the only solid base for comparison. Management would have a fair complaint.\n\nThe opposite slip costs more. If the clean Year 1 opinion were allowed to spill over, a lender could rely on Year 2 income that is overstated. Splitting the opinions tells readers exactly which column to adjust and which to trust.",
+          "text": "Readers put two years side by side to see where a company is heading. The opinions have to tell them which column they can trust.\n\nSuppose Kodiak Co. reports income of $900,000 in Year 1 and $1,000,000 in Year 2. Year 2 leaves out $400,000 of expenses, and Year 1 is right. A lender wants to know whether profits are growing.\n\n- **Separate opinions.** The lender takes Year 1 as it stands and corrects Year 2: $1,000,000 - $400,000 = $600,000. Income fell by $300,000. It asks why before lending.\n- **Both years qualified.** The lender doubts the $900,000 too and has no solid figure to compare with. Kodiak has a fair complaint about a year in which it did nothing wrong.\n- **Both years clean, because Year 1 was.** The lender sees growth of $100,000 and lends to a company whose profit has dropped by a third.\n\nThe last mistake costs the most money. The one in the middle is easier to make, because spreading the caution over everything feels safe. But a warning that points at the wrong place hides the right one.",
           "followups": [
-            "Do both AICPA and PCAOB standards allow this?",
-            "How does the opinion paragraph name the two years?",
-            "Could Year 2 be adverse while Year 1 is unmodified?"
+            "Could Year 2 get an adverse opinion instead?",
+            "How does the basis section describe a one-year problem?",
+            "Do PCAOB standards also allow different opinions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sample-audit-reports.one-year-misstated.card-plain": 1,
-        "aud-sample-audit-reports.one-year-misstated.card-example": 1,
-        "aud-sample-audit-reports.one-year-misstated.card-matters": 1
+        "aud-sample-audit-reports.one-year-misstated.card-example": 2,
+        "aud-sample-audit-reports.one-year-misstated.card-matters": 2,
+        "aud-sample-audit-reports.one-year-misstated.card-detail": 1
       }
     },
     {
@@ -194,37 +198,37 @@
       "hash": "cbc6a7714d84",
       "answers": [
         {
-          "id": "aud-sample-audit-reports.effects-vs-possible-effects.card-plain.v1",
-          "preset": "card-plain",
-          "text": "One word tells the reader what the auditor knows. \"The effects of\" means: we found an error, and here is what it does to the numbers. \"The possible effects of\" means: we could not look, so there may be an error or there may not.\n\nEither way, the \"except for\" has to point at the financial statements, because that is what the reader is using. Saying \"except for the limitation on our audit\" complains about the auditor's day and leaves the reader to guess which numbers are in doubt.",
+          "id": "aud-sample-audit-reports.effects-vs-possible-effects.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The word \"possible\" tells the reader how much the auditor knows.\n\n**\"Except for the effects of the matter ...\"** The auditor has the evidence, and the evidence shows an error. The basis section says what GAAP requires and gives the effects in dollars if they can be determined.\n\n**\"Except for the possible effects of the matter ...\"** The auditor could not get evidence about an amount. It may be right or wrong. The basis section says which amounts are in question and that the auditor was \"unable to determine whether any adjustments to these amounts were necessary\".\n\n**Why the exception must point at the statements.** Readers use the financial statements, so they need to know which **numbers** are in doubt. \"Except for the limitation on the scope of our audit\" talks about the auditor's work and leaves the reader to guess what it means for the figures.\n\n**Two details about the rest of the report.** A nonissuer's report still says, without exception, that the audit was conducted in accordance with GAAS. An issuer's report uses longer words for the same idea, \"except for the effects of the adjustments, **if any**, as might have been determined to be necessary\", and its scope paragraph begins \"**Except as discussed above**, we conducted our audits ...\".\n\nOn the exam, \"if any\" and \"possible\" are the signals of a scope limitation. If the facts say that the auditor **knows** the amount is wrong, reject every choice that contains them.",
           "followups": [
-            "How does an issuer's report word a scope limitation?",
-            "What does the basis section say for each one?",
-            "Does the nonissuer report still say GAAS was followed?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-sample-audit-reports.effects-vs-possible-effects.card-example.v1",
-          "preset": "card-example",
-          "text": "Kodiak Co. is private. Its auditor runs into one of two problems.\n\n**The auditor knows.** Kodiak left $350,000 of December repair invoices unrecorded and will not fix it. The opinion reads \"except for the **effects** of the matter described in the Basis for Qualified Opinion section.\"\n\n**The auditor cannot tell.** Kodiak holds a $350,000 stake in an overseas partnership that will not open its books, and no other procedure works. Now it reads \"except for the **possible effects** of the matter,\" and the basis section says the auditor was unable to determine whether any adjustments were necessary.",
-          "followups": [
-            "When would the overseas stake lead to a disclaimer?",
-            "What if Kodiak's own management blocked the records?",
-            "How would a PCAOB report word the second case?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-sample-audit-reports.effects-vs-possible-effects.card-matters.v2",
-          "preset": "card-matters",
-          "text": "A banker does different things with the two messages. Given known effects, the banker can correct the figures: take the error out of income and rerun the ratios. Given possible effects, there is nothing to subtract, only a balance to treat with caution or to ask management about.\n\nSwap the words and the banker is misled. \"Effects\" where nothing was examined accuses the client of an error no one found. \"Possible effects\" where the auditor holds the invoices in hand understates a known misstatement, and a lender who later learns of it will ask the auditor why the report was so gentle.",
-          "followups": [
+            "When does a scope limitation lead to a disclaimer instead?",
             "Must the auditor quantify known effects?",
-            "Why can't the opinion mention the limitation itself?",
-            "Which signal words identify each opinion type?"
+            "What if the client itself caused the limitation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-sample-audit-reports.effects-vs-possible-effects.card-example.v2",
+          "preset": "card-example",
+          "text": "Kodiak Co. is private. Its auditor runs into one of two problems, each worth $350,000.\n\n1. **The auditor knows.** Kodiak left $350,000 of December repair invoices unrecorded and will not fix it. The auditor has the invoices. The opinion says \"except for the **effects** of the matter\", and the basis section states that expenses and liabilities are understated by $350,000.\n2. **The auditor cannot tell.** Kodiak holds a $350,000 stake in an overseas partnership that will not open its books, and no other procedure works. The opinion says \"except for the **possible effects** of the matter\", and the basis section says that the auditor was unable to determine whether any adjustments were necessary.\n\n**Change one fact.** In the second case, the partnership sends its audited statements in time, and they show that the stake is worth only $200,000. Kodiak refuses to write it down. The auditor now knows, so \"possible\" comes out: the investment is overstated by $350,000 - $200,000 = $150,000, and the opinion speaks of the **effects**.",
+          "followups": [
+            "What if Kodiak agreed to write the stake down?",
+            "What makes the overseas stake not pervasive?",
+            "How would an issuer's report word the second case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-sample-audit-reports.effects-vs-possible-effects.card-matters.v3",
+          "preset": "card-matters",
+          "text": "A banker does different things with the two messages, so the wrong word leads to the wrong decision.\n\nSuppose Bear Co. reports pretax income of $1,000,000 and inventory of $2,500,000.\n\n- **\"Effects\": inventory is overstated by $600,000.** The banker corrects it. Inventory becomes $1,900,000 and pretax income falls to $400,000. The loan is cut or refused on solid numbers.\n- **\"Possible effects\": the auditor could not test $600,000 of inventory.** There is nothing to subtract. The banker may ask Bear for a count, or lend against the other $1,900,000 only.\n\nNow swap the words. If the auditor could not test the goods and writes \"effects\", it accuses Bear of an error that no one has found, and Bear may lose a loan that it deserved. If the auditor has proof of the overstatement and writes \"possible effects\", the banker thinks that the inventory might be fine and lends on it. When the banker later learns that the auditor had the proof all along, the gentle wording will be very hard to explain.\n\nOne word carries the whole difference between \"this is wrong\" and \"we could not look\".",
+          "followups": [
+            "Can one report contain both kinds of exception?",
+            "What procedures might replace a missing count?",
+            "Which signal words identify each type of opinion?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -232,8 +236,9 @@
       ],
       "versions": {
         "aud-sample-audit-reports.effects-vs-possible-effects.card-plain": 1,
-        "aud-sample-audit-reports.effects-vs-possible-effects.card-example": 1,
-        "aud-sample-audit-reports.effects-vs-possible-effects.card-matters": 2
+        "aud-sample-audit-reports.effects-vs-possible-effects.card-example": 2,
+        "aud-sample-audit-reports.effects-vs-possible-effects.card-matters": 3,
+        "aud-sample-audit-reports.effects-vs-possible-effects.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "66a39815a5e4",
       "answers": [
         {
-          "id": "aud-sample-audit-reports.adverse-opinion-wording.card-plain.v2",
-          "preset": "card-plain",
-          "text": "\"In all material respects\" means fair apart from small things. An adverse opinion says the statements are not fair, so that softener is dropped.\n\n\"And\" becomes \"or\" so none of the three, position, results, or cash flows, reads as fairly presented. \"Not X or Y\" rules out both.",
+          "id": "aud-sample-audit-reports.adverse-opinion-wording.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An adverse opinion turns the standard sentence around, and two smaller phrases have to change so that the new sentence means what it should.\n\n**1. \"In all material respects\" goes.** In a clean opinion, it softens the claim: fair, apart from things too small to matter. In a negative sentence it would do something odd. \"Do not present fairly, in all material respects\" could mean that *some* material respects are fair.\n\n**2. \"And\" becomes \"or\".** The clean opinion covers financial position **and** results **and** cash flows. \"Does not present A and B\" may be true if only one of the two fails. \"Does not present A **or** B\" says that both fail.\n\n**Other parts that change.** The sentence begins with the cause: \"because of the significance of the matter discussed in the Basis for Adverse Opinion section\" (nonissuer) or \"because of the effects of the matter discussed in the following paragraph\" (issuer).\n\n**What does not change.** The report still opens with \"We have audited\", and it still says that the evidence is sufficient and appropriate, or provides a reasonable basis. The auditor finished the work.\n\n**What drops out.** Key audit matters are not permitted in a nonissuer's adverse report, unless law or regulation requires them. The critical audit matter requirements do not apply to an issuer's.\n\nOn the exam, a choice may look right because it has \"do not present fairly\" and be wrong because it keeps \"in all material respects\" or starts with \"except for\".",
           "followups": [
-            "What stays the same in an adverse report?",
-            "Does an adverse report include critical audit matters?",
-            "What phrase introduces the reason in the opinion sentence?"
+            "When is a misstatement pervasive?",
+            "How is a disclaimer worded differently?",
+            "What if management has not determined the effects?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-audit-reports.adverse-opinion-wording.card-example.v1",
+          "id": "aud-sample-audit-reports.adverse-opinion-wording.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries, a private company, controls three subsidiaries but reports them as investments at cost. Consolidating them would change most lines of its statements, so the misstatement is pervasive.\n\nA clean opinion would have said the statements \"present fairly, in all material respects, the financial position ... and the results of its operations and its cash flows.\"\n\nPanda's says that, because of the significance of the matter in the basis section, the statements \"**do not present fairly** the financial position of Panda Industries ... **or** the results of its operations **or** its cash flows.\"\n\n\"In all material respects\" is gone, and each \"and\" is now an \"or.\"",
+          "text": "Panda Industries, a private company, controls three subsidiaries but carries them as investments at cost. Consolidating them would change most lines of its statements, so the misstatement is material and pervasive.\n\n1. **The clean sentence would have been:** the statements \"present fairly, in all material respects, the financial position ... **and** the results of its operations **and** its cash flows\".\n2. **Panda's sentence is:** \"because of the significance of the matter discussed in the Basis for Adverse Opinion section of our report, the accompanying financial statements **do not present fairly** the financial position of Panda Industries ... **or** the results of its operations **or** its cash flows\".\n\n\"In all material respects\" is gone, and each \"and\" is an \"or\".\n\n**Change one fact.** Panda consolidates all three subsidiaries and has only one departure, a $300,000 overstatement of a building, which is material but affects few lines. The opinion is **qualified**, not adverse. \"In all material respects\" and both \"ands\" come back, because the statements are fairly presented except for that one matter.",
           "followups": [
-            "What if management has not determined the effects?",
-            "Why is failing to consolidate pervasive?",
-            "What would the issuer version of this sentence say?"
+            "What would Panda's basis section say?",
+            "Why does failing to consolidate affect so many lines?",
+            "How would the issuer version of this sentence read?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-audit-reports.adverse-opinion-wording.card-matters.v1",
+          "id": "aud-sample-audit-reports.adverse-opinion-wording.card-matters.v2",
           "preset": "card-matters",
-          "text": "An adverse opinion is the auditor's strongest warning, and sloppy wording weakens it. \"Do not present fairly, in all material respects\" could be read as \"fair in some respects, just not all.\" Leave in the \"and,\" and management can argue that only the combination is unfair and that the cash flows, say, are fine.\n\nA bank may then go on relying on a cash flow figure the auditor never meant to support. If the loan goes bad, the dispute turns on one sentence, and the auditor has to explain what it was supposed to mean.",
+          "text": "An adverse opinion is the auditor's strongest warning. A leftover phrase from the standard report can give someone a way around it.\n\nSuppose Grizzly Inc. gets an adverse opinion, because it left out a finance company that it controls, with $8,000,000 of debt. The auditor edits last year's report in a hurry.\n\n- **\"Do not present fairly, in all material respects\"** stays in. Grizzly's owner tells a bank, \"They only say that it isn't right in *every* respect. The main figures are fine.\"\n- **\"Financial position and ... cash flows\"** stays in. The owner adds, \"And they never said that the cash flows were wrong.\"\n- The bank lends $2,000,000 on the cash flow figure. It leaves out the interest and repayments on the $8,000,000.\n\nWhen the loan fails, a court has to work out what one sentence meant, and the auditor has to explain that it meant more than it said.\n\nThe two changes remove both arguments. \"Do not present fairly the financial position ... **or** the results of its operations **or** its cash flows\" leaves nothing for the owner to hold on to. All three are out, and the bank knows not to rely on any of them.",
           "followups": [
-            "When is a misstatement pervasive rather than just material?",
-            "How does \"except for\" differ from \"do not present fairly\"?",
-            "Would the SEC accept an adverse opinion?"
+            "Would the SEC accept Grizzly's adverse report in a filing?",
+            "Which phrase introduces the reason for the opinion?",
+            "Can an adverse opinion cover only one of two years?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sample-audit-reports.adverse-opinion-wording.card-plain": 2,
-        "aud-sample-audit-reports.adverse-opinion-wording.card-example": 1,
-        "aud-sample-audit-reports.adverse-opinion-wording.card-matters": 1
+        "aud-sample-audit-reports.adverse-opinion-wording.card-example": 2,
+        "aud-sample-audit-reports.adverse-opinion-wording.card-matters": 2,
+        "aud-sample-audit-reports.adverse-opinion-wording.card-detail": 1
       }
     },
     {
@@ -288,37 +294,37 @@
       "hash": "b414c45be3b5",
       "answers": [
         {
-          "id": "aud-sample-audit-reports.disclaimer-opening-words.card-plain.v1",
-          "preset": "card-plain",
-          "text": "\"We have audited\" is a claim that the job was finished. In a disclaimer it was not: the auditor was hired, started, and could not get what it needed. So the report says only what is true, \"We were engaged to audit,\" which means we were asked to.\n\nThen, where the verdict would go, it says there isn't one. That is not a bad grade; it is no grade, like a test that was never scored. An adverse report is the opposite case. There the auditor finished the work, knows the answer, and the answer is bad, so \"We have audited\" still fits.",
-          "followups": [
-            "What else drops out of a disclaimer report?",
-            "What stays in the auditor's responsibilities section?",
-            "When does a scope limitation lead to a disclaimer?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-sample-audit-reports.disclaimer-opening-words.card-example.v1",
-          "preset": "card-example",
-          "text": "A burst pipe destroys most of Koala Co.'s sales and inventory records in January. Koala is private, has no backups, and its auditor cannot find other evidence for receivables, inventory, sales, or cost of sales. The possible effects are pervasive.\n\nThe report opens: \"We **were engaged to audit** the financial statements of Koala Co.\" Its next paragraph begins: \"We **do not express an opinion** on the accompanying financial statements.\"\n\n\"We have audited, but we do not express an opinion\" would contradict itself. Had the records survived and shown that most balances were wrong, the report would open with \"We have audited\" and give an adverse opinion.",
-          "followups": [
-            "What does the basis section for Koala describe?",
-            "What if only inventory records had been lost?",
-            "Would the report mention key audit matters?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-sample-audit-reports.disclaimer-opening-words.card-matters.v2",
-          "preset": "card-matters",
-          "text": "Many people read only the first line of an audit report. \"We have audited\" at the top of a disclaimer would let a borrower tell a bank, truthfully, that its statements \"come with an audit report,\" and a hurried loan officer might not read on.\n\nThe wording also protects the CPA. A firm that says it audited statements it could not examine has claimed to have done the work, and a lender who loses money can point to that claim. For the same reason, an issuer's disclaimer leaves out the description of audit procedures: listing work performed could overshadow the message that there is no opinion.",
+          "id": "aud-sample-audit-reports.disclaimer-opening-words.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Every other report opens with a claim that the job was completed. A disclaimer cannot, so its first words are limited to what is true.\n\n**\"We were engaged to audit.\"** The auditor was hired and began the work. It does not say that an audit was done.\n\n**\"We do not express an opinion.\"** This takes the place of the opinion, with the reason: the auditor has not been able to obtain sufficient appropriate evidence.\n\n**What else goes, so that nothing contradicts the message:**\n\n- the statement that the evidence is sufficient and appropriate\n- in a nonissuer's report, the description of reasonable assurance and the list of audit procedures. The auditor's responsibilities shrink to two short paragraphs, including the one on independence\n- in an issuer's report, the description of audit procedures\n- key audit matters, and the critical audit matter requirements\n\n**What stays.** Management's responsibility for the statements, and the auditor's requirement to be independent.\n\n**Compare the adverse report.** It says \"We **have** audited\". There the auditor finished, knows the answer, and the answer is bad. A disclaimer has no answer at all.\n\nAn exam question may give a report with one wrong line, such as \"We have audited\" above a disclaimer, or a list of procedures below it. Ask of each sentence, \"Does this suggest that an audit was completed?\" If so, it does not belong in a disclaimer.",
           "followups": [
             "When does a scope limitation call for a disclaimer?",
-            "Does a disclaimer still state the firm's independence?",
-            "Do critical audit matters apply to a disclaimer?"
+            "What does the basis section of a disclaimer explain?",
+            "Why is the list of procedures left out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-sample-audit-reports.disclaimer-opening-words.card-example.v2",
+          "preset": "card-example",
+          "text": "A burst pipe in January destroys most of Koala Co.'s sales and inventory records. Koala is private and has no backups. Its auditor cannot find other evidence for receivables, inventory, sales, or cost of sales. The possible effects are material and pervasive.\n\n1. **First sentence.** \"We **were engaged to audit** the financial statements of Koala Co. ...\"\n2. **In place of an opinion.** \"We **do not express an opinion** on the accompanying financial statements.\"\n3. **The reason.** The basis section describes the lost records and says that the auditor was unable to determine whether any adjustments might have been necessary.\n\n\"We have audited, but we do not express an opinion\" would contradict itself.\n\n**Change one fact.** The records are in a cloud backup. The auditor examines them and finds that most balances are badly misstated, and Koala refuses to correct them. The report now opens with \"We **have audited**\" and gives an **adverse opinion**. The auditor did complete the work, and it knows that the statements are wrong.",
+          "followups": [
+            "What if only the inventory records had been lost?",
+            "Would Koala's report still mention management's responsibilities?",
+            "Could the auditor wait for the records to be rebuilt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-sample-audit-reports.disclaimer-opening-words.card-matters.v3",
+          "preset": "card-matters",
+          "text": "Many people read only the first line of an audit report. That line has to be true standing alone.\n\nSuppose Cub Co. never counted its $4,000,000 of inventory and has no usable sales records. The auditor disclaims, but copies the opening of last year's report: \"We have audited the financial statements of Cub Co.\"\n\n- Cub's owner tells a supplier, \"Our statements come with an audit report\", and sends the first page.\n- The supplier's credit clerk reads one line and approves $500,000 of credit.\n- Cub's inventory was really about $1,500,000. It cannot pay, and the supplier loses most of the $500,000.\n\nThe next paragraph did say that no opinion was expressed. But the auditor had already claimed to have done an audit that never took place, and the supplier will quote that claim back to it.\n\n\"We were engaged to audit\" would have made even a hurried clerk stop, because it is an odd way to begin. It raises the question that the rest of the page answers. Leaving out the list of procedures serves the same end: nothing on the page should make the reader feel that the numbers were checked.",
+          "followups": [
+            "Could Cub's auditor have tested inventory some other way?",
+            "Do critical audit matters appear in a disclaimer?",
+            "What replaces the statement that evidence is sufficient?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -326,8 +332,9 @@
       ],
       "versions": {
         "aud-sample-audit-reports.disclaimer-opening-words.card-plain": 1,
-        "aud-sample-audit-reports.disclaimer-opening-words.card-example": 1,
-        "aud-sample-audit-reports.disclaimer-opening-words.card-matters": 2
+        "aud-sample-audit-reports.disclaimer-opening-words.card-example": 2,
+        "aud-sample-audit-reports.disclaimer-opening-words.card-matters": 3,
+        "aud-sample-audit-reports.disclaimer-opening-words.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "1a3566bd998d",
       "answers": [
         {
-          "id": "aud-sample-audit-reports.disclaimer-of-known-misstatement.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A disclaimer says \"I don't know.\" If the auditor does know, and what it knows is that the numbers are wrong, then \"I don't know\" is untrue.\n\nImagine a mechanic who finds cracked brakes and writes \"unable to assess the brakes\" to avoid an argument with the seller. The buyer drives off thinking that nothing was found.\n\nSo the first question is what kind of problem this is. Missing evidence leads toward a scope qualification or a disclaimer. A known misstatement leads to a qualified opinion, or to an adverse one if its effects are pervasive.",
+          "id": "aud-sample-audit-reports.disclaimer-of-known-misstatement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Start with what kind of problem the auditor has. The type of problem picks the row, and how far it reaches picks the column.\n\n| Problem | Material, not pervasive | Material and pervasive |\n|---|---|---|\n| **The auditor knows that the statements are misstated** | Qualified, \"effects of\" | **Adverse** |\n| **The auditor cannot get enough evidence** | Qualified, \"possible effects of\" | **Disclaimer** |\n\nA known misstatement is in the first row, and a disclaimer is not in that row at all.\n\n**Why the auditor cannot choose the softer report.** A disclaimer says that the auditor could not form an opinion. If it has formed one, the statement is false. It also hides from users the most important thing the auditor learned.\n\n**Why clients ask for it.** \"No opinion\" sounds like a problem with paperwork. \"Do not present fairly\" sounds like a verdict. The auditor may not trade one for the other.\n\n**If both problems exist.** A company may have a pervasive lack of evidence and a known error elsewhere. The auditor may disclaim because of the first, but it does not keep quiet about the second. The report should tell users about the misstatement that it knows of.\n\nOn the exam, look for verbs. \"Discovered\", \"determined\", \"management refuses to correct\" signal a known misstatement. \"Was unable to\", \"records were destroyed\", \"was denied access\" signal an evidence problem. The word **disclaimer** can be right only with the second group.",
           "followups": [
-            "How do I choose between qualified and adverse?",
-            "What if there is both a misstatement and missing evidence?",
+            "How does the auditor judge whether effects are pervasive?",
+            "What does a disclaimer report leave out?",
             "Is a scope limitation ever just a qualified opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-audit-reports.disclaimer-of-known-misstatement.card-example.v1",
+          "id": "aud-sample-audit-reports.disclaimer-of-known-misstatement.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. capitalized $900,000 of repairs as equipment. The auditor has the invoices, and they plainly show repairs. Cub will not correct the entry and suggests a compromise: \"Just say you can't give an opinion.\"\n\nThe auditor cannot agree. It has sufficient evidence, and the evidence shows a material misstatement. Equipment, repair expense, tax, and equity are affected, not the statements as a whole, so the opinion is **qualified**: \"except for the effects of.\" If the misstatement ran through most of the statements, it would be **adverse**.\n\nA disclaimer would fit only if the invoices were missing, no other evidence could be found, and the possible effects were pervasive.",
+          "text": "Cub Co. recorded $900,000 of repairs as equipment. The auditor has the invoices, and they plainly show repairs. Cub will not correct the entry and suggests a compromise: \"Just say you can't give an opinion.\"\n\n1. **What kind of problem?** The evidence is there, and it shows a misstatement. This is not an evidence problem, so a disclaimer is out.\n2. **How far does it reach?** Equipment, repair expense, income taxes, and equity are affected, not the statements as a whole.\n3. **Result.** The opinion is **qualified**, \"except for the effects of the matter\". The basis section says that equipment is overstated and expense understated by $900,000, before any depreciation.\n\n**Change one fact.** The invoices were destroyed, nobody can say what the $900,000 was for, and no other evidence can be found. Now it is an evidence problem. The possible effects are still limited to a few accounts, so the opinion is **qualified** again, but with \"possible effects\". A disclaimer would need possible effects that are pervasive.",
           "followups": [
-            "What would the basis section say about the $900,000?",
-            "What if the invoices had been destroyed?",
-            "How would an adverse opinion be worded here?"
+            "What would make Cub's misstatement pervasive?",
+            "Could the auditor withdraw instead of qualifying?",
+            "What other evidence could replace the invoices?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-audit-reports.disclaimer-of-known-misstatement.card-matters.v1",
+          "id": "aud-sample-audit-reports.disclaimer-of-known-misstatement.card-matters.v2",
           "preset": "card-matters",
-          "text": "Clients often prefer a disclaimer, because \"no opinion\" sounds like a paperwork problem while \"do not present fairly\" sounds like a verdict. The auditor still cannot offer it as a compromise.\n\nSuppose income is overstated by $2,000,000 and the auditor knows it. A disclaimer lets the owner tell a buyer that the records were incomplete. The buyer pays a price based on income that was never earned, while the one party who knew the truth said, in print, that it could not tell. When the audit documentation comes out, that sentence is hard to defend.",
+          "text": "A false \"we cannot tell\" hides the truth from the people who paid to have it found.\n\nSuppose Panda Industries overstates income by $2,000,000 across most of its accounts, and its auditor has the proof. The owner is about to sell the company and begs for a disclaimer. The auditor, tired of the argument, agrees.\n\n- The owner tells the buyer, \"The auditors ran out of time. Some records were in storage.\"\n- The buyer accepts that. Reported income is $3,000,000, and it pays four times that amount, or $12,000,000.\n- Real income was $3,000,000 - $2,000,000 = $1,000,000. At four times income, Panda was worth $4,000,000.\n\nThe buyer has paid $8,000,000 too much. An adverse opinion, \"do not present fairly\", would have ended the conversation or changed the price.\n\nThe auditor is in deep trouble too. Its working papers show that it knew, and its report says that it did not. That is not a mistake in judgment, which a court might forgive. It is a false statement in the one document that others were meant to rely on.",
           "followups": [
-            "Which signal words point to a disclaimer?",
-            "Can the auditor withdraw instead?",
-            "Why must the report describe a known misstatement?"
+            "What wording would the adverse opinion have used?",
+            "What should an auditor do under pressure from a client?",
+            "Why must the report describe the known misstatement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sample-audit-reports.disclaimer-of-known-misstatement.card-plain": 1,
-        "aud-sample-audit-reports.disclaimer-of-known-misstatement.card-example": 1,
-        "aud-sample-audit-reports.disclaimer-of-known-misstatement.card-matters": 1
+        "aud-sample-audit-reports.disclaimer-of-known-misstatement.card-example": 2,
+        "aud-sample-audit-reports.disclaimer-of-known-misstatement.card-matters": 2,
+        "aud-sample-audit-reports.disclaimer-of-known-misstatement.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "a7097b342869",
       "answers": [
         {
-          "id": "aud-sample-audit-reports.evidence-statement-by-opinion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Keep two questions apart: did the auditor get enough evidence to reach a conclusion, and was the conclusion good news?\n\nAn adverse opinion is bad news reached with plenty of evidence. You cannot announce that the statements are wrong without having done the work, so the report says the evidence is sufficient. Even a scope qualification says it, because the auditor had enough to support an opinion with one exception.\n\nOnly a disclaimer lacks the sentence. There the auditor never got enough to conclude anything, so claiming a sufficient basis would contradict the whole report.",
+          "id": "aud-sample-audit-reports.evidence-statement-by-opinion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The sentence answers one question: did the auditor get enough evidence to support **the opinion that it gave**? It says nothing about whether the opinion is good news.\n\n| Opinion | Is the sentence there? | How it ends (nonissuer) |\n|---|---|---|\n| Unmodified | Yes | \"... a basis for our audit opinion\" |\n| Qualified, misstatement | Yes | \"... our **qualified** audit opinion\" |\n| Qualified, scope limitation | Yes | \"... our **qualified** audit opinion\" |\n| Adverse | Yes | \"... our **adverse** audit opinion\" |\n| Disclaimer | **No** | It says that sufficient evidence could **not** be obtained |\n\n**The two surprises.** An *adverse* opinion has the sentence, because it takes strong evidence to say that statements are wrong. A *scope-limited qualified* opinion has it too. The auditor lacked evidence about one matter, and it had enough for everything else, with that matter carved out.\n\n**Issuer wording.** The PCAOB version says \"We believe that our audits provide a **reasonable basis** for our opinion\". The pattern is the same: it appears in every report except a disclaimer.\n\n**Link it with the opening words.** \"We have audited\" and the evidence statement go together. \"We were engaged to audit\" and no evidence statement go together. If a sample report on the exam mixes them, that is the error.\n\nDo not tie this to key audit matters, which follow a different line. They are barred from **both** adverse reports and disclaimers.",
           "followups": [
-            "How does the PCAOB word the evidence statement?",
-            "How is the sentence changed for a qualified opinion?",
-            "What replaces the usual GAAS paragraph in a disclaimer?"
+            "How does a disclaimer describe the lack of evidence?",
+            "What other wording is unique to a disclaimer?",
+            "Why are key audit matters barred from adverse reports?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-audit-reports.evidence-statement-by-opinion.card-example.v1",
+          "id": "aud-sample-audit-reports.evidence-statement-by-opinion.card-example.v2",
           "preset": "card-example",
-          "text": "Two private clients of one firm both get bad reports.\n\n**Panda Industries** reports its land and buildings, nearly all of its assets, at appraised values far above cost. The auditor tested everything and disagrees with the accounting. The adverse report says the evidence obtained is \"sufficient and appropriate to provide a basis for our **adverse** audit opinion.\"\n\n**Kodiak Co.** counted no inventory and has no reliable sales records. The auditor could not test enough to conclude. The disclaimer has no such sentence; it says instead that the auditor was not able to obtain sufficient appropriate evidence.",
+          "text": "Two private clients of Honeycomb & Hollow LLP both get bad reports.\n\n1. **Panda Industries** carries its land and buildings, nearly all of its assets, at appraised values far above cost. The auditor tested everything and disagrees with the accounting. The adverse report says that the evidence is \"sufficient and appropriate to provide a basis for our **adverse** audit opinion\".\n2. **Kodiak Co.** counted no inventory and has no reliable sales records. The auditor could not test enough to conclude anything. The disclaimer has no such sentence. It says that the auditor was **not able to obtain** sufficient appropriate evidence.\n\nBoth clients are unhappy. Only one audit was completed.\n\n**Change one fact.** Kodiak has good sales records and lacks a count for just one small warehouse, whose inventory is material but affects few accounts. The opinion becomes **qualified** for a scope limitation. The sentence now appears, ending with \"our **qualified** audit opinion\", because the auditor has enough evidence for everything except the one matter it names.",
           "followups": [
-            "What would the sentence say for a qualified opinion?",
-            "How would these two reports open?",
-            "What would change if both were issuers?"
+            "How would each of these reports open?",
+            "What would change if Panda were an issuer?",
+            "How would Kodiak's qualified opinion be worded?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-audit-reports.evidence-statement-by-opinion.card-matters.v1",
+          "id": "aud-sample-audit-reports.evidence-statement-by-opinion.card-matters.v2",
           "preset": "card-matters",
-          "text": "The sentence tells a reader how firm the ground is. A creditor who sees an adverse opinion resting on sufficient evidence can act on it: the statements are wrong, and the auditor checked.\n\nDrop it from an adverse report and management has an opening to say that the auditor never finished and might have come around. Leave it in a disclaimer and the damage is worse, since the firm has declared that it had enough evidence and also that it had none to rely on. A creditor's lawyer would ask which statement was true.",
+          "text": "The sentence tells readers how firm the ground is. \"The statements are wrong, and we checked\" is very different from \"we could not find out\".\n\nSuppose Polar Inc. gets an adverse opinion, because it left $6,000,000 of debt out of its statements. A supplier is deciding whether to ship $400,000 of goods on credit.\n\n- **With the sentence,** the supplier knows that the auditor finished and has proof. It asks to be paid in advance.\n- **Without it,** because the auditor left it out by mistake, Polar's owner says, \"They never finished. They would have come around.\" The supplier gives Polar the benefit of the doubt and ships. Polar fails, and the $400,000 is lost.\n\nThe opposite slip is worse. Suppose a disclaimer keeps the sentence from last year's file. The report now says that the evidence was sufficient and also that no opinion could be formed for lack of evidence. One of the two has to be false. A reader may pick the comforting one, and in a lawsuit, the other side will ask the firm which one it meant.\n\nA single sentence, kept or dropped correctly, makes the rest of the report believable.",
           "followups": [
-            "Does a scope-limited report say the evidence is sufficient?",
-            "What does the issuer version call this basis?",
-            "Which matters cannot appear in an adverse report?"
+            "What opening words go with an adverse opinion?",
+            "Does a qualified report always include this sentence?",
+            "What does \"reasonable basis\" mean in an issuer's report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-sample-audit-reports.evidence-statement-by-opinion.card-plain": 1,
-        "aud-sample-audit-reports.evidence-statement-by-opinion.card-example": 1,
-        "aud-sample-audit-reports.evidence-statement-by-opinion.card-matters": 1
+        "aud-sample-audit-reports.evidence-statement-by-opinion.card-example": 2,
+        "aud-sample-audit-reports.evidence-statement-by-opinion.card-matters": 2,
+        "aud-sample-audit-reports.evidence-statement-by-opinion.card-detail": 1
       }
     }
   ]

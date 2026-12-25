@@ -3,45 +3,45 @@
   "hash": "ac6a0b88afb4",
   "answers": [
     {
-      "id": "TBS-TCP-00074.tbs-concept.v1",
+      "id": "TBS-TCP-00074.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "When a corporation hands property or value to a shareholder, both sides may owe tax, even if no one calls it a dividend.\n\n- **The corporation.** It recognizes gain on appreciated property as if it had sold it for its value. It recognizes no loss, unless it is liquidating.\n- **The shareholder.** The distribution is the property's value less any debt taken over with it. It is a dividend to the extent of earnings and profits (E&P). Basis in the property is its full value.\n- **Constructive dividends.** A bargain sale, rent above the fair amount, or a personal bill paid by the company is a distribution of the excess value. It is never deductible.\n\nBramblecote's draft treats several of these as ordinary business items, so both its income and Isaura's need another look.\n\nSee [Nonliquidating Distributions](/tcp/entity-tax-compliance/c-corporations#nonliquidating-distributions).",
+      "text": "When a corporation hands property or value to a shareholder, it is a distribution, whatever the company calls it. In a company with one owner, no outsider checks what the owner is paid or charged, so the law compares each deal with fair value.\n\n- **The corporation on property.** It is taxed as if it had sold the property at fair market value, so it recognizes gain. A loss is not recognized, unless the corporation is liquidating. When debt on the property is more than its value, the debt counts as the value.\n- **The amount distributed.** The shareholder receives the property's value, less any debt taken over with it.\n- **The shareholder's basis.** It is the full fair market value, because the shareholder has been taxed on the value received and pays any debt later.\n- **Constructive dividends.** Selling property to a shareholder below its value, paying rent above the fair amount, and paying a personal bill all pass value to the shareholder. The extra value is a distribution, and the corporation may not deduct it.\n- **Earnings and profits (E&P).** A distribution is a dividend to the extent of E&P, current first and then accumulated. Any more reduces stock basis, and the rest is capital gain. Current E&P adjusts taxable income toward what the company could really pay out, so federal income tax comes off.\n- **What a distribution takes from E&P.** Cash reduces it by its amount. Property reduces it by its value, or by its adjusted basis if that is higher, less any debt the shareholder takes over.\n\nBramblecote's draft books several dealings with Isaura as ordinary business items. Compare each with fair value, and ask whether it served the business or Isaura. See [Constructive Dividends](/tcp/entity-tax-compliance/c-corporations#constructive-dividends).",
       "followups": [
-        "What if distributions are more than E&P?",
-        "Why does the debt not reduce the shareholder's basis?",
-        "What other payments does the IRS treat as dividends?"
+        "What if distributions had been more than E&P?",
+        "When is a shareholder's salary a constructive dividend?",
+        "Which other items adjust taxable income to current E&P?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00074.tbs-steps.v1",
+      "id": "TBS-TCP-00074.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Storage land (B2, C2, D2).** The gain is $240,000 - $90,000 = $150,000, as if the land had been sold. Isaura took over the mortgage, so the amount distributed is $240,000 - $100,000 = $140,000. Basis is the full $240,000 value.\n2. **Delivery vans (B3, C3, D3).** The vans are worth less than their basis, and no loss is allowed on a distribution, so the gain is 0. The amount distributed and Isaura's basis are both the $35,000 value.\n3. **Lake lot (B4, C4, D4).** Bramblecote recognizes the whole gain, $180,000 - $110,000 = $70,000. The bargain of $180,000 - $120,000 = $60,000 is the distribution. Isaura paid $120,000 and is taxed on $60,000, so basis is $180,000.\n4. **Taxable income (second table, B2).** Start with operating income of $535,000. Deduct only the fair rent of $4,000 × 12 = $48,000, and add both gains: $535,000 - $48,000 + $70,000 + $150,000 = $707,000. The kitchen and the van loss are not deductible.\n5. **Dividend income (B3).** Add the $28,000 kitchen and the $18,000 of excess rent to the three transfers: $140,000 + $35,000 + $60,000 + $28,000 + $18,000 = $281,000. E&P covers all of it.\n6. **Accumulated E&P (B4).** The tax is 21% × $707,000 = $148,470, so current E&P is $558,530. The distributions reduce E&P by $281,000 + $17,000 = $298,000, because the vans count at their $52,000 basis, not their $35,000 value. That leaves $60,000 + $558,530 - $298,000 = $320,530.\n7. **The vans (third table, B2).** Bramblecote should have sold the vans to an unrelated buyer and distributed the cash. That allows the loss.\n8. **A larger mortgage (B3).** Property counts as worth at least the debt on it, so the gain would be $260,000 - $90,000 = $170,000.",
+      "text": "1. **Storage land (first table, B2, C2, D2).** The Appraiser's Letter gives a value of $240,000 and a basis of $90,000. Bramblecote's gain is the difference, **$150,000**, though the draft reports nothing. Isaura took over the $100,000 mortgage, so the amount distributed is $240,000 - $100,000 = **$140,000**. Basis is the full **$240,000**, because Isaura will pay the mortgage.\n2. **Delivery vans (B3, C3, D3).** The vans are worth less than their basis, and a distribution allows no loss, so the gain is **0**. The amount distributed is their **$35,000** value, and so is Isaura's basis, **$35,000**. The $17,000 decline is lost to both.\n3. **Lake lot (B4, C4, D4).** The price was below value, so part of this sale is a distribution. Bramblecote is taxed on the whole gain, $180,000 - $110,000 = **$70,000**, not the $10,000 in the draft. The bargain is the distribution: $180,000 - $120,000 = **$60,000**. Isaura paid $120,000 and is taxed on $60,000, so basis is **$180,000**.\n4. **Corrected taxable income (second table, B2).** Start with operating income of $535,000. The fair rent is $4,000 × 12 = $48,000, so only that much is deductible. The kitchen served Isaura, not the business, and the van loss is not allowed. Add both gains: $535,000 - $48,000 + $70,000 + $150,000 = **$707,000**.\n5. **Dividend income (B3).** Add the excess rent, $66,000 - $48,000 = $18,000, and the $28,000 kitchen to the three transfers: $140,000 + $35,000 + $60,000 + $28,000 + $18,000 = **$281,000**. Current E&P, computed next, is more than that, so all of it is a dividend and none reduces stock basis.\n6. **Accumulated E&P (B4).** The tax is 21% × $707,000 = $148,470, so current E&P is $707,000 - $148,470 = $558,530. The vans reduce E&P by their $52,000 basis, which is higher than their value. The reductions are $140,000 + $52,000 + $60,000 + $28,000 + $18,000 = $298,000. The balance is $60,000 + $558,530 - $298,000 = **$320,530**. Subtracting the $281,000 dividend instead leaves it $17,000 too high.\n7. **A better plan for the vans (third table, B2).** Choose the sale to an unrelated buyer, followed by a distribution of the cash. An outside sale lets Bramblecote deduct the $17,000. A sale to Isaura for $35,000 would not, because a loss on a sale to a more-than-50% shareholder is disallowed.\n8. **A larger mortgage (B3).** A $260,000 debt is more than the land's $240,000 value, so the debt counts as the value: $260,000 - $90,000 = **$170,000**.",
       "followups": [
-        "How is current E&P different from taxable income?",
-        "Why do the vans reduce E&P by more than their value?",
+        "How does Isaura report the rent Bramblecote paid?",
+        "What if Bramblecote had been liquidating when it distributed the vans?",
         "Can a distribution create a deficit in E&P?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00074.tbs-exhibits.v1",
+      "id": "TBS-TCP-00074.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Transactions with the Shareholder.** For each item, ask what Isaura received and what Isaura gave for it. The mortgage and the cash price are for the first table. The kitchen and the storage yard are for the second table: decide how much of each payment served the business and how much served Isaura. Isaura's stock basis matters only if the distributions are more than earnings and profits (E&P).\n\n**Appraiser's Letter.** Use the fair market values and adjusted bases for each gain, each amount distributed, and Isaura's basis. Compare value with basis for the vans before you decide on a loss. The monthly rental value is the test for the rent that Bramblecote paid.\n\n**Draft Taxable Income.** Start from the operating income and rebuild each line below it, since the draft may treat an item the wrong way or leave one out. The opening E&P and the 21% rate are for the row on accumulated E&P. The bullet on current E&P says that, before distributions, the federal tax is the only adjustment to make.",
+      "text": "**Transactions with the Shareholder.** This lists what passed between Bramblecote and Isaura. For each item, set what Isaura received beside what Isaura gave for it.\n\n- **Items 1 and 2.** These are distributions of property. The mortgage on the land affects some of its three amounts and not others, so test each one. The vans came with no debt.\n- **Item 3.** It is called a sale, but compare the cash price with the appraised value before you accept that. The lack of an outside offer is a reason to check.\n- **Items 4 and 5.** Neither is in the first table. For each, ask how much of the payment the business received something for.\n- **The stock basis.** You need it only if the distributions turn out to be more than earnings and profits (E&P).\n\n**Appraiser's Letter.** This supplies every value and basis for the first table.\n\n- **Value and adjusted basis.** Compare them for each property. Note which way the difference runs, because a gain and a loss are not treated alike.\n- **The monthly rental value.** Turn it into a yearly amount and set it beside the rent paid.\n\n**Draft Taxable Income.** This is the starting point for the second table, not the answer.\n\n- **Operating income.** Begin here and decide each line below it again. An amount may be right in part, wrong altogether, or, as the first bullet warns, missing.\n- **Accumulated E&P at January 1.** Use it in the last row of the second table, and to see how much could be a dividend.\n- **The 21% rate and the note on current E&P.** Federal tax is the only adjustment before distributions. Compute it on your corrected income, not the draft's. Then decide how much each distribution takes out of E&P.",
       "followups": [
-        "When does a shareholder's debt reduce a distribution?",
-        "How do I test whether rent to an owner is fair?",
-        "In what order do distributions use up E&P?"
+        "How does the IRS judge whether rent is fair?",
+        "What is the difference between current and accumulated E&P?",
+        "When does an owner's use of company property count as a dividend?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00074.tbs-concept": 1,
-    "TBS-TCP-00074.tbs-steps": 1,
-    "TBS-TCP-00074.tbs-exhibits": 1
+    "TBS-TCP-00074.tbs-concept": 2,
+    "TBS-TCP-00074.tbs-steps": 2,
+    "TBS-TCP-00074.tbs-exhibits": 2
   }
 }

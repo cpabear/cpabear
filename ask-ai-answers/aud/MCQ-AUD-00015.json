@@ -3,33 +3,33 @@
   "hash": "4a85fea50f53",
   "answers": [
     {
-      "id": "MCQ-AUD-00015.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00015.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is August 19, Year 2. An unsolicited interest does not impair independence if disposed of as soon as practicable, and within 30 days after the member both knows of it and has the right to sell it. Both were first true on July 20.\n\n**July 10, Year 2.** This counts 30 days from the aunt's death. The partner did not yet know of the shares or have the right to sell them.\n\n**July 31, Year 2.** This counts from July 1, when the partner learned of the bequest. There was no right to sell until July 20.\n\n**August 19, Year 2.** This is the answer. July 21 to 31 gives 11 days, and 19 days in August make 30.\n\n**September 15, Year 2.** This is the report date. It matters for unpaid fees, not for unsolicited interests.",
+      "text": "The answer is August 19, Year 2. An unsolicited financial interest, such as an inheritance, does not impair independence if the covered member disposes of it as soon as practicable and no later than 30 days after he both knows of it and has the right to sell it. Both were first true on July 20, and 30 days after July 20 is August 19.\n\n**July 10, Year 2.** This counts 30 days from the aunt's death on June 10. On that date the partner neither knew of the shares nor could sell them, so the 30 days had not started.\n\n**July 31, Year 2.** This counts 30 days from July 1, when the partner learned of the bequest. Knowledge alone is not enough: he could not sell the shares until the estate transferred them on July 20.\n\n**August 19, Year 2.** This is the answer. The 30 days start on July 20, the first day both conditions were met. The rest of July adds 11 days (July 21 to 31), and 19 days in August make 30.\n\n**September 15, Year 2.** This is the expected report date, which is the deadline under a different rule: fees for services provided more than one year before the report date must be paid before it is issued. An unsolicited interest has its own 30-day deadline, and holding the shares until the report date would impair independence.\n\nThe 10 shares are a direct financial interest, so their small size is no help; without the inheritance exception, any amount would impair independence. The June 30 year-end is a distractor.",
       "followups": [
         "What if the partner had bought the shares himself?",
         "What if he inherited a mutual fund holding Grizzly?",
         "Must he sell sooner than 30 days if he can?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00015.mcq-concept.v2",
+      "id": "MCQ-AUD-00015.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A direct financial interest in an attest client normally impairs independence at any size. An **unsolicited** interest, such as an inheritance, gets a grace period. It does not impair independence if the covered member disposes of it as soon as practicable, and no later than 30 days after having both knowledge of it and the right to dispose of it.\n\nThe 30 days start only when both are true. The partner knew on July 1 but could not sell until July 20, so the clock starts on July 20. Holding the shares past the deadline impairs independence. See [Financial Interests](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#financial-interests).",
+      "text": "This question tests the exception for unsolicited financial interests. Normally a direct financial interest in an attest client, such as stock held by a covered member, impairs independence no matter how small. An inheritance, though, arrives unasked. So the Code gives a grace period: an unsolicited interest does not impair independence if the covered member disposes of it as soon as practicable, and no later than 30 days after he has knowledge of the interest and the right to dispose of it.\n\nBoth conditions must be met before the 30 days start. Laying out the dates:\n\n| Date | Event | Knows of the shares? | Can sell them? |\n|---|---|---|---|\n| June 10 | Aunt dies | No | No |\n| July 1 | Partner learns of the bequest | Yes | No |\n| July 20 | Estate transfers the shares | Yes | Yes |\n\nThe 30 days start on July 20, the first date with two yeses, and end on August 19, Year 2. The report date, September 15, belongs to a different rule (unpaid fees) and has nothing to do with this deadline.\n\nIf the partner still holds the shares after August 19, the exception no longer protects him, and the direct interest impairs the firm's independence, whatever its size. See [Financial Interests](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#financial-interests).",
       "followups": [
         "Why doesn't the 10-share size matter here?",
         "What if he sold the shares on August 25 instead?",
         "How is an indirect interest in Grizzly treated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00015.mcq-explain-choices": 2,
-    "MCQ-AUD-00015.mcq-concept": 2,
+    "MCQ-AUD-00015.mcq-explain-choices": 3,
+    "MCQ-AUD-00015.mcq-concept": 3,
     "MCQ-AUD-00015.mcq-remember": 1
   }
 }

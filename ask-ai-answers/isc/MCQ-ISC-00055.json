@@ -3,33 +3,33 @@
   "hash": "03de6d6f9435",
   "answers": [
     {
-      "id": "MCQ-ISC-00055.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00055.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an inefficient step. The ERP system already records each approval, so printing and filing it adds work but no control.\n\n**Out-of-date documentation.** The flowchart describes the approval control correctly. The fix is to stop printing, not to draw it.\n\n**An inefficient step.** This is the answer. The system already records the approver and time, and no one retrieves the printouts.\n\n**A control missing from the design.** Nothing is missing. The electronic approval is documented and performed.\n\n**A deviation from a documented control.** The approval was performed as the flowchart shows. The printout is an extra step, not a skipped one.",
+      "text": "The answer is an inefficient step. Printing and filing a record that the ERP system already keeps adds work without adding control, and no one ever uses the printouts.\n\n**Out-of-date documentation.** Documentation is out of date when the process has changed and the flowchart has not kept up. Here the flowchart describes the approval control correctly. Adding the printing step to the flowchart would only document waste; the fix is to drop the printing, not to draw it.\n\n**An inefficient step.** This is the answer. The ERP system already records each approval with the approver's user ID and the time. The printout copies that record onto paper, is filed in a cabinet, and is never retrieved. Work that adds nothing is an inefficient step, and removing it is the kind of improvement a walkthrough is meant to find.\n\n**A control missing from the design.** Nothing is missing. The electronic approval, with the approver's user ID and the time, is the control, and it is both documented and performed.\n\n**A deviation from a documented control.** A deviation is a documented control that was not performed. The approval was performed exactly as the flowchart shows. The printout is an extra step, not a skipped one.\n\nThe flowchart's silence about the printing is what makes out-of-date documentation tempting, since the observed process and the documentation really do differ. But the difference is not a change in how the control works; it is work with no purpose.",
       "followups": [
         "What would out-of-date documentation look like here?",
         "What other cheap improvements could Polar make?",
         "How does the ERP approval support the audit trail?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00055.mcq-concept.v2",
+      "id": "MCQ-ISC-00055.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A walkthrough sorts differences between the process and its documentation. A documented control not performed is a deviation. A risk with no control is a design gap. A changed process that still achieves the control means the documentation is out of date. A step that adds work but no control is **inefficient**.\n\nRemoving such a step is often the cheapest improvement. At Polar, the printing copies what the system already keeps, and nobody reads it, so it should stop. See [Reconciling Actual Processes to Documented Procedures](/isc/information-systems/enterprise-and-accounting-information-systems#reconciling-actual-processes-to-documented-procedures).",
+      "text": "This question tests the four ways an auditor can classify a difference found in a walkthrough, including the one that is about efficiency rather than control.\n\nA walkthrough traces a transaction through the process and compares each observed step with the documentation. Every difference is then sorted by asking a few questions:\n\n| Question | If yes |\n|---|---|\n| Is a documented control not being performed? | Deviation |\n| Is a risk addressed by no control, documented or not? | Control missing from the design |\n| Has the process changed but still achieves the control? | Out-of-date documentation |\n| Does a step add work without adding control? | Inefficient step |\n\nThe last one matters because the blueprint asks candidates not only to reconcile processes but to improve them, and the chapter notes that often the cheapest improvement is removing a step that adds nothing.\n\nAt Polar, the approval control matches the flowchart and is performed, with the ERP system recording the approver's user ID and the time. So there is no deviation and no design gap. The printing step is a difference from the flowchart, but it is not a new form of the approval control; it copies a record the system already keeps onto paper that nobody retrieves. It adds work and no control. That is why it is an inefficient step, and why the fix is to stop printing. See [Reconciling Actual Processes to Documented Procedures](/isc/information-systems/enterprise-and-accounting-information-systems#reconciling-actual-processes-to-documented-procedures).",
       "followups": [
         "Does a walkthrough show the approvals happened all year?",
-        "How would a skipped approval be classified?",
-        "What documentation does a walkthrough compare against?"
+        "What documentation does a walkthrough compare against?",
+        "How many transactions does an auditor trace in a walkthrough?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00055.mcq-explain-choices": 2,
-    "MCQ-ISC-00055.mcq-concept": 2,
+    "MCQ-ISC-00055.mcq-explain-choices": 3,
+    "MCQ-ISC-00055.mcq-concept": 4,
     "MCQ-ISC-00055.mcq-remember": 1
   }
 }

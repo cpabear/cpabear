@@ -3,33 +3,33 @@
   "hash": "f5f1997fed44",
   "answers": [
     {
-      "id": "MCQ-BAR-00769.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00769.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is financial liability; receivable from Polar. Polar can buy the warehouse back at a fixed price, so control never passed. The transfer is not a sale.\n\n**Financial liability; receivable from Polar.** This is the answer. An option blocks a sale unless its price is fair value at exercise and similar assets are readily available. The fixed price fails the first test.\n\n**Sale with a $300,000 gain; purchase of the warehouse.** This ignores the repurchase option, which by itself blocks the sale.\n\n**Financial liability; purchase of the warehouse.** Kodiak's side mirrors Polar's. With no sale, Kodiak records a receivable, even though it holds title.\n\n**Financial liability of $1,300,000; receivable from Polar.** Polar records the $1,200,000 it actually received, not the price it may pay later.",
+      "text": "The answer is financial liability; receivable from Polar. Polar's repurchase price is fixed at $1,300,000, not the warehouse's fair value at exercise, so control has not passed and the transfer is not a sale. Polar records the $1,200,000 it received as a financial liability, and Kodiak records the $1,200,000 it paid as a receivable.\n\n**Financial liability; receivable from Polar.** This is the answer. A repurchase option keeps a transfer from being a sale unless the exercise price is the asset's fair value at exercise **and** substantially similar assets are readily available. Similar warehouses are available, but the fixed price fails the first condition, so the transfer fails even though the leaseback would be an operating lease.\n\n**Sale with a $300,000 gain; purchase of the warehouse.** This ignores the repurchase option and looks only at the operating leaseback: $1,200,000 - $900,000 = $300,000. A fixed-price option is enough on its own to block a sale.\n\n**Financial liability; purchase of the warehouse.** Polar's side is right, but Kodiak's accounting mirrors Polar's. When the transfer is not a sale, the buyer-lessor does not recognize the warehouse, even though it holds title; it records the amount paid as a receivable.\n\n**Financial liability of $1,300,000; receivable from Polar.** This measures the liability at the repurchase price. Polar records the $1,200,000 it actually received, not the price it may pay later.",
       "followups": [
         "What if the option price were fair value at exercise?",
         "How does Polar account for its leaseback payments now?",
         "Does Polar keep depreciating the warehouse?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00769.mcq-concept.v2",
+      "id": "MCQ-BAR-00769.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A transfer is not a sale if the leaseback is a finance lease, or if the seller can repurchase the asset. An option is allowed only if its price is fair value at exercise **and** substantially similar assets are readily available.\n\nIn a failed sale, the two parties mirror each other:\n\n| | Polar (seller-lessee) | Kodiak (buyer-lessor) |\n|---|---|---|\n| Warehouse | Kept and depreciated | Not recognized, despite title |\n| $1,200,000 | Financial liability | Receivable from Polar |\n| Payments | Interest expense and repayment | Interest income and collection |\n\nPolar can buy the warehouse back at a price set today, so Kodiak has not obtained control.\n\nSee [Sale and Leaseback Transactions](/bar/technical-accounting-combinations-and-reporting/leases#sale-and-leaseback-transactions).",
+      "text": "This question tests how a repurchase option can block a sale and leaseback, and how both parties account for the failed sale.\n\nThe idea: if Polar can buy the warehouse back at a fixed price, Kodiak has not really obtained control of it. Polar can take it back at the end of the leaseback for a price set today. So nothing was sold; Kodiak lent Polar $1,200,000, with the warehouse as part of the arrangement.\n\nThe rule: the transfer is not a sale if the leaseback is a finance lease, or if the seller-lessee has an option to repurchase the asset, unless the exercise price is the asset's fair value at the time of exercise and substantially similar assets are readily available in the market. In a failed sale, neither party records a sale or purchase, and their entries mirror each other.\n\n| | Polar (seller-lessee) | Kodiak (buyer-lessor) |\n|---|---|---|\n| Warehouse | Kept and depreciated | Not recognized, despite title |\n| $1,200,000 | Financial liability | Receivable from Polar |\n| Payments | Interest expense and repayment | Interest income and collection |\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 1,200,000\nCr. Financial Liability[l] 1,200,000\n```\n\n```journal\nJan 1, Year 1\nDr. Receivable from Polar[a] 1,200,000\nCr. Cash[a] 1,200,000\n```\n\nThe first entry is Polar's, the second Kodiak's. See [Sale and Leaseback Transactions](/bar/technical-accounting-combinations-and-reporting/leases#sale-and-leaseback-transactions).",
       "followups": [
         "What if similar warehouses were hard to find?",
         "How would a finance leaseback compare with this?",
         "What does Kodiak earn on its receivable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00769.mcq-explain-choices": 2,
-    "MCQ-BAR-00769.mcq-concept": 2,
+    "MCQ-BAR-00769.mcq-explain-choices": 3,
+    "MCQ-BAR-00769.mcq-concept": 3,
     "MCQ-BAR-00769.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00816.mcq-concept.v2",
+      "id": "MCQ-BAR-00816.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Accumulated plan benefits are what the plan owes. Only items that change that amount belong in their statement:\n\n- **Increase:** benefits accumulated, interest (payments are a year closer), and plan amendments that raise benefits.\n- **Decrease:** benefits paid, and a higher discount rate (the same payments are worth less today).\n\nContributions and investment returns change net assets, not the obligation. Significant effects of amendments and assumption changes are shown.\n\nSee [Example: Statement of Changes in Accumulated Plan Benefits](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#example-statement-of-changes-in-accumulated-plan-benefits).",
+      "text": "This question tests what goes into the statement of changes in accumulated plan benefits, as opposed to the statement of changes in net assets.\n\nThe idea: a defined benefit plan tracks two balances. Net assets are what the plan has; accumulated plan benefits are what it owes. Each has its own reconciliation, and an item belongs in the one it actually changes.\n\n| Item | Accumulated plan benefits | Net assets |\n|---|---|---|\n| Benefits accumulated | Increase | No effect |\n| Interest due to the decrease in the discount period | Increase | No effect |\n| Plan amendment granting higher benefits | Increase | No effect |\n| Higher discount rate assumption | Decrease | No effect |\n| Benefits paid | Decrease | Decrease |\n| Employer contributions | No effect | Increase |\n| Net appreciation in fair value | No effect | Increase |\n\nTwo items take a moment's thought. Interest increases the obligation because each year brings the payments a year closer, so less discounting applies. A higher discount rate works the other way: discounting the same future payments at a higher rate gives a smaller present value. At a minimum, the effects of plan amendments, changes in the nature of the plan, and changes in actuarial assumptions are shown when significant.\n\nFor Grizzly: $40,000,000 + $2,400,000 + $2,800,000 + $600,000 - $1,200,000 - $3,200,000 = $41,400,000. See [Example: Statement of Changes in Accumulated Plan Benefits](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#example-statement-of-changes-in-accumulated-plan-benefits).",
       "followups": [
         "How do the two statements of changes give the funded status?",
         "Why do benefits paid appear on both statements?",
         "What counts as a change in the nature of the plan?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00816.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00816.mcq-explain-choices": 1,
-    "MCQ-BAR-00816.mcq-concept": 2,
+    "MCQ-BAR-00816.mcq-concept": 3,
     "MCQ-BAR-00816.mcq-steps": 1
   }
 }

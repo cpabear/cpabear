@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00928.mcq-concept.v2",
+      "id": "MCQ-FAR-00928.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A reconciliation compares two records. It finds errors that reach one but not the other, and misses errors that reach neither. Agreement is not proof.\n\nPolar's sale went FOB shipping point on December 31, so it belongs in Year 2. But neither the subledger nor ledger has it.\n\nSo pair the reconciliation with outside evidence, such as shipping records around year-end. Start from shipments and look for their invoices. Starting from invoices would only confirm recorded sales. Shipping terms or dates in a question point to cutoff.\n\nSee [Review Checklist](/far/accounting-basics/reconciliations-and-rollforwards#review-checklist).",
+      "text": "A reconciliation compares two records and explains every difference between them. It is powerful for errors that reach one record and not the other, and blind to errors that reach neither. The chapter's phrase for this is that agreement is not proof: if a transaction is missing from both records, or both put it in the wrong period, the two agree and both are wrong.\n\nPolar's December 31 shipment went FOB shipping point, so control passed to the customer that day, and the sale belongs in Year 2. But Polar recorded it in neither the subledger nor the ledger until January 5. Every procedure that works only with those two records will pass it by:\n\n- The subledger-to-ledger reconciliation finds no difference, because both lack the sale.\n- Footing the aging and tracing its total checks arithmetic and agreement, not completeness.\n- Recomputing the allowance works on the recorded balances.\n\nThat is why each reconciliation is paired with evidence from outside the books: the bank statement, the physical count, vendor statements, and shipping and receiving records around year-end. The review checklist puts it as one line: shipping records around year-end cover what both records may have missed. Comparing the shipping log's late-December entries with the sales invoices finds the shipment that has no December invoice.\n\nThe chapter's exam tip applies directly: a fact pattern that mentions shipping terms or shipping dates is pointing at cutoff. See [Review Checklist](/far/accounting-basics/reconciliations-and-rollforwards#review-checklist).",
       "followups": [
         "Why does FOB shipping point put the sale in Year 2?",
         "What does a search for unrecorded liabilities do for payables?",
         "How does this error affect Year 2 gross profit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00928.mcq-explain-choices": 1,
-    "MCQ-FAR-00928.mcq-concept": 2,
+    "MCQ-FAR-00928.mcq-concept": 3,
     "MCQ-FAR-00928.mcq-remember": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00563.mcq-concept.v2",
+      "id": "MCQ-FAR-00563.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The **maturity analysis** is a note that shows when lease payments come due:\n\n- **Undiscounted** payments for each of the next five years, plus one total for later years.\n- **Finance and operating leases separately**.\n- A **reconciliation** to the balance sheet liability, subtracting the interest in the payments (imputed interest).\n\nThe reconciliation is needed because the liability is a present value and the schedule is in cash. See [The Maturity Analysis](/far/special-topics-and-transactions/lease-accounting#the-maturity-analysis).",
+      "text": "This question tests the maturity analysis of lease liabilities, a required note disclosure. Its purpose is to show users when the lessee's lease payments come due, in the cash amounts that will actually be paid.\n\nThe rule:\n\n- List the **undiscounted** lease payments for each of the next five years and a total for the remaining years.\n- Show **finance leases and operating leases separately**.\n- **Reconcile** the undiscounted total to the lease liability on the balance sheet by subtracting the interest included in the remaining payments, often labeled imputed interest.\n\nThe chapter's Grizzly finance lease shows the format at the end of Year 1:\n\n| Finance lease payments due | Amount |\n|---|--:|\n| Year 2 | $22,000 |\n| Year 3 | 22,000 |\n| Year 4 | 22,000 |\n| Total undiscounted payments | 66,000 |\n| Less imputed interest | (6,088) |\n| Lease liability | $59,912 |\n\nThe reconciliation is needed because the balance sheet carries a present value while the payment schedule is in cash. The $6,088 is the interest the schedule will recognize in Years 2 through 4. That is why the maturity analysis shows undiscounted payments by year, reconciled to the liabilities recognized. See [The Maturity Analysis](/far/special-topics-and-transactions/lease-accounting#the-maturity-analysis).",
       "followups": [
         "How are payments after the fifth year shown?",
         "Does imputed interest equal the interest still to be expensed?",
         "Are ROU assets obtained for new liabilities disclosed too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00563.mcq-explain-choices": 1,
-    "MCQ-FAR-00563.mcq-concept": 2,
+    "MCQ-FAR-00563.mcq-concept": 3,
     "MCQ-FAR-00563.mcq-remember": 1
   }
 }

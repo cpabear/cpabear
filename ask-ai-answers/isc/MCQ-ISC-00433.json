@@ -3,33 +3,33 @@
   "hash": "78b88605ac75",
   "answers": [
     {
-      "id": "MCQ-ISC-00433.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00433.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is logic bomb; review and approval of each change by someone other than its author. The programmer hid code that waited for his termination and moved it into production himself.\n\n**Logic bomb; review and approval of each change by someone other than its author.** This is the answer. A logic bomb is code hidden in a legitimate program that waits for a condition. An independent reviewer would have seen it.\n\n**Logic bomb; signature-based antivirus scanning of the payroll server.** Antivirus matches signatures of known malware. This code was new, so there was no signature.\n\n**Trojan horse; review and approval of each change by someone other than its author.** The control is right, but a Trojan is disguised software that a user installs. No one installed anything here.\n\n**Worm; segmentation of the network that hosts the payroll server.** A worm spreads across a network. This code stayed inside one program.",
+      "text": "The answer is logic bomb; review and approval of each change by someone other than its author. The programmer hid code in a legitimate program that waited for a condition, his own termination, and he moved the change into production himself, so no one else ever saw it.\n\n**Logic bomb; review and approval of each change by someone other than its author.** This is the answer. A logic bomb is malicious code hidden in a legitimate program that does nothing until a condition is met, and insiders who can change production code are the ones who plant them. An independent reviewer reading the change would have seen code that erases the employee master file when one employee number is marked terminated.\n\n**Logic bomb; signature-based antivirus scanning of the payroll server.** The malware type is right, but the control is not. Antivirus software recognizes malware by signatures of code it has seen before. The programmer wrote this code himself, so no antivirus product had a signature for it, and the code sat unnoticed for eight months.\n\n**Trojan horse; review and approval of each change by someone other than its author.** The control is right, but the type is not. A Trojan horse is malware disguised as useful software that a user installs. Here no one installed anything; the code was hidden in Bear's own payroll program by its programmer and waited for a trigger.\n\n**Worm; segmentation of the network that hosts the payroll server.** A worm spreads itself across a network, and segmentation limits that spread. This code never spread anywhere; it waited inside one program.\n\nThe eight months the code sat unnoticed is the mark of a logic bomb: dormant until its condition comes true. The chapter's other controls for it are keeping developers from moving their own changes into production and removing access promptly when someone leaves.",
       "followups": [
         "What is a time bomb, and how does it differ?",
         "Why can't antivirus software find a logic bomb?",
         "Why shouldn't developers move their own changes to production?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00433.mcq-concept.v2",
+      "id": "MCQ-ISC-00433.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A logic bomb is a booby trap inside a program that otherwise works normally. It does nothing until a condition comes true, such as a date (a time bomb) or an event.\n\nInsiders who can change production code usually plant them, and antivirus has no signature for new code. So the controls are over program changes:\n\n- Every change to production code is reviewed and approved by someone other than its author.\n- Developers cannot move their own changes into production.\n- Access is removed promptly when someone leaves.\n\nAt Bear, only an independent review would have looked at the code before it reached production.\n\nSee [Logic Bombs and Fileless Malware](/isc/security/threats-and-attacks#logic-bombs-and-fileless-malware).",
+      "text": "This question tests what a logic bomb is and why the control against it is a change control rather than a security tool.\n\nIn plain English, a logic bomb is a booby trap left inside a program that otherwise works normally. It does nothing until a condition comes true. The condition can be a date (a variant called a time bomb) or an event, such as the programmer's own name disappearing from the payroll file. When it fires, it deletes files, corrupts data, or stops systems.\n\nTwo facts shape the controls. First, logic bombs are usually planted by insiders who can change production code, such as programmers and administrators. Second, the code is new, so antivirus software has no signature to match it against. The chapter's controls are therefore over program changes:\n\n- Every change to production code is reviewed and approved by someone other than its author.\n- Developers cannot move their own changes into production.\n- Access is removed promptly when someone leaves.\n\nAt Bear, the programmer added code that would erase the employee master file if his own employee number were ever marked terminated, then moved the program into production himself. It sat dormant for eight months and fired when Bear terminated him. A reviewer independent of the programmer is the one control that would have looked at the code before it reached production, so review and approval by someone other than the author is the control most likely to have prevented it. See [Logic Bombs and Fileless Malware](/isc/security/threats-and-attacks#logic-bombs-and-fileless-malware).",
       "followups": [
         "Would removing his access on termination have stopped it?",
         "How does a logic bomb differ from fileless malware?",
         "Who should approve changes to production code?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00433.mcq-explain-choices": 2,
-    "MCQ-ISC-00433.mcq-concept": 2,
+    "MCQ-ISC-00433.mcq-explain-choices": 3,
+    "MCQ-ISC-00433.mcq-concept": 3,
     "MCQ-ISC-00433.mcq-remember": 1
   }
 }

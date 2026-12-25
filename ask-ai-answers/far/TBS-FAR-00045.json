@@ -3,45 +3,45 @@
   "hash": "205827af18c6",
   "answers": [
     {
-      "id": "TBS-FAR-00045.tbs-concept.v2",
+      "id": "TBS-FAR-00045.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A lessee classifies each lease, then measures a liability and a right-of-use asset at commencement.\n\n- **Finance lease.** Any one criterion is enough: title transfers, a purchase option is reasonably certain to be exercised, the term covers a major part of the asset's remaining life, the present value of the payments is substantially all of the asset's fair value, or the asset is so specialized that the lessor could not use it otherwise. With none, it is an operating lease.\n- **Liability.** The present value of unpaid payments, at the implicit rate, or else the incremental borrowing rate.\n- **Asset.** The liability, plus payments at or before commencement and initial direct costs, less incentives.\n- **Cost.** Finance leases show interest plus amortization. Operating leases show one straight-line cost.\n\nOsprey's two leases must be tested separately. See [Classification: Finance vs. Operating Lease (OWNES)](/far/special-topics-and-transactions/lease-accounting#classification-finance-vs-operating-lease-ownes).",
+      "text": "A lease gives the lessee the right to use an asset and the duty to pay for it, so both go on the balance sheet: a right-of-use (ROU) asset and a lease liability. Classification decides how the cost appears afterward.\n\n- **Classification.** A lease is a finance lease if it meets any one of five tests, each a sign that the lessee has in effect bought the asset. Title transfers, or the lessee is reasonably certain to use a purchase option. The present value of the payments is substantially all of the asset's fair value (commonly 90%), or the term is a major part of its remaining economic life (commonly 75%). Or the asset is so specialized that it has no alternative use to the lessor. If none is met, it is an operating lease.\n- **Lease term.** A renewal period counts only if the lessee is reasonably certain to renew. A lease of 12 months or less may be kept off the balance sheet.\n- **Liability.** It is the present value of the payments not yet made. Use the rate implicit in the lease if it can be readily determined, and otherwise the lessee's incremental borrowing rate.\n- **ROU asset.** Start with the liability. Add payments made at or before commencement and initial direct costs, and subtract incentives received. Initial direct costs are only those that would not exist without the signed lease.\n- **Cost.** A finance lease reports interest and amortization separately, so its cost is highest at the start. An operating lease reports one cost, equal each year.\n\nFor Osprey, compare each term with the asset's life, and each present value with fair value. Then look at when the first payment is due, which costs depended on signing, and what the lessor paid. See [Measuring the Lease Liability and ROU Asset](/far/special-topics-and-transactions/lease-accounting#measuring-the-lease-liability-and-rou-asset).",
       "followups": [
-        "What counts as an initial direct cost?",
-        "Why does payment timing change the present value?",
-        "When is the short-term lease exception available?"
+        "How do guaranteed residual values affect the lease liability?",
+        "How is the liability split between current and noncurrent?",
+        "How do the two kinds of lease affect cash flows?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00045.tbs-steps.v2",
+      "id": "TBS-FAR-00045.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Classification (B2, C2).** The tractor term is 5 of 6 years, or 83%, above the 75% guideline, so it is a finance lease. The warehouse term is only 4 of 30 years, or 13%, and its payments are worth about 9% of its fair value. It meets no other criterion either, so it is an operating lease.\n2. **Liability (B3, C3).** Use the 6% borrowing rate, since the implicit rate is unknown. The first tractor payment is made at commencement, so each lease has four payments left, the first due a year later. That makes both an ordinary annuity of 4 periods. Tractors: $60,000 × 3.465106 = $207,906. Warehouse: $40,000 × 3.465106 = $138,604.\n3. **Tractor asset (B4).** Add the first payment and the broker commission: $207,906 + $60,000 + $4,000 = $271,906. Legal fees are expensed.\n4. **Warehouse asset (C4).** Start with the liability and subtract the lessor's incentive: $138,604 - $8,000 = $130,604.\n5. **Tractor cost (B5).** Interest is $207,906 × 6% = $12,474. Amortization over the 5-year term is $271,906 ÷ 5 = $54,381. The total is $66,855.\n6. **Warehouse cost (C5).** The total cost is all four payments less the incentive, spread evenly over the term: ($160,000 - $8,000) ÷ 4 = $38,000.\n7. **Tractor asset, year-end (B6).** Take the asset at commencement and subtract the Year 1 amortization: $271,906 - $54,381 = $217,525.\n8. **Warehouse asset, year-end (C6).** Interest is $138,604 × 6% = $8,316. Amortization is the rest of the straight-line cost, $38,000 - $8,316 = $29,684. The asset is $130,604 - $29,684 = $100,920.",
+      "text": "1. **Tractor classification (B2).** The abstract gives a 5-year term and a 6-year remaining life: 5 ÷ 6 = 83%, above the 75% guideline. One test is enough, so select **Finance lease**. The 90% test is met too: $60,000 × 4.465106 = $267,906, which is 92% of $290,000.\n2. **Warehouse classification (C2).** The renewal is not reasonably certain, so the term is 4 years, 13% of the 30-year life. The present value found in step 4 is about 9% of the $1,500,000 fair value. No title transfer, purchase option, or specialized use applies: **Operating lease**. It is longer than 12 months, so it cannot be a short-term lease.\n3. **Tractor liability (B3).** The implicit rate is unknown, so use Osprey's 6% borrowing rate, not the 5% in Summit's brochure. The first payment is made at commencement, which leaves four, the first a year away. That is an ordinary annuity of 4 periods: $60,000 × 3.465106 = **$207,906**.\n4. **Warehouse liability (C3).** Four payments fall at year-end, so the factor is the same: $40,000 × 3.465106 = **$138,604**.\n5. **Tractor asset (B4).** Add the payment at commencement and the commission, which was owed only because the lease was signed: $207,906 + $60,000 + $4,000 = **$271,906**. The $2,500 of legal fees was owed either way, so it is expensed.\n6. **Warehouse asset (C4).** Subtract the lessor's incentive: $138,604 - $8,000 = **$130,604**.\n7. **Tractor cost (B5).** Interest is $207,906 × 6% = $12,474. Amortization runs over the 5-year term, because Osprey returns the tractors: $271,906 ÷ 5 = $54,381. The total is **$66,855**. Using the 6-year life would spread the cost over a year when Osprey no longer has them.\n8. **Warehouse cost (C5).** Spread the net cost evenly: ($40,000 × 4 - $8,000) ÷ 4 = **$38,000**. The $40,000 paid is not the cost, because it leaves out the incentive.\n9. **Tractor asset, year-end (B6).** $271,906 - $54,381 = **$217,525**.\n10. **Warehouse asset, year-end (C6).** Interest on the liability is $138,604 × 6% = $8,316. Amortization is what remains of the level cost: $38,000 - $8,316 = $29,684. The asset is $130,604 - $29,684 = **$100,920**. As a check, the liability is $138,604 + $8,316 - $40,000 = $106,920, and the incentive not yet used up is $8,000 × 3 ÷ 4 = $6,000. The difference is $100,920.",
       "followups": [
-        "Why isn't the sales brochure's 5% rate used?",
-        "How is operating lease amortization worked out?",
-        "Why are the legal fees left out of the asset?"
+        "How much of the tractor liability is current at year-end?",
+        "What if Osprey were reasonably certain to renew the warehouse lease?",
+        "What if the tractors had a purchase option Osprey would use?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00045.tbs-exhibits.v1",
+      "id": "TBS-FAR-00045.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Lease Abstract: Tractors.** Use the term, economic life, fair value, and title terms to classify the lease. The payment amount and timing drive the liability. Decide which of the two costs belongs in the asset.\n\n**Lease Abstract: Warehouse.** Check the same classification facts, and whether the renewal counts toward the term. Note that payments fall at year-end, and that the lessor paid Osprey money at the start. That matters for the asset and the yearly cost.\n\n**Discount Rates and Factors.** First decide which rate applies. Then match the number of periods and the type of annuity to the payments still unpaid at commencement in each lease.",
+      "text": "**Lease Abstract: Tractors.** This is for column B.\n\n- **Term, remaining life, and fair value.** Use them for the two numerical tests. The fair value test also needs the present value of all the payments.\n- **Title, purchase option, and the note on specialized use.** Check them against the other three tests. The note is under the warehouse table and covers both leases.\n- **Payments.** Look at when the first one is due. Decide whether it is still owed once the lease begins, and where it goes if it is not.\n- **Costs of obtaining the lease.** There are two. For each, ask whether Osprey would have owed it without signing.\n- **What happens at the end.** This, with the term and the life, sets the amortization period.\n\n**Lease Abstract: Warehouse.** This is for column C.\n\n- **Term and renewal option.** Decide how many years count, using what the abstract says about the likelihood of renewal.\n- **Fair value and remaining life.** Put them through the same tests as the tractors.\n- **Payments.** Compare their timing with the tractors', because it affects the type of annuity.\n- **Lease incentive.** It affects both the asset and the yearly cost. Decide in which direction.\n- **The square footage.** It changes no answer.\n\n**Discount Rates and Factors.** This is for both present values.\n\n- **The rates.** There are two, one from Osprey's own borrowing and one from a lessor's brochure. Decide which the lease rules allow when the implicit rate is not known.\n- **The rows.** Count the payments still unpaid just after commencement, not the years in the lease.\n- **The ordinary annuity and annuity due columns.** Choose by when the first unpaid payment falls. The liability and the fair value test may need different factors.",
       "followups": [
-        "How is a lease's discount rate chosen?",
-        "What is the difference between the two annuity types?",
-        "Which criteria make a lease a finance lease?"
+        "What are the five OWNES criteria?",
+        "When may a lessee use a risk-free rate?",
+        "What costs count as initial direct costs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00045.tbs-concept": 2,
-    "TBS-FAR-00045.tbs-steps": 2,
-    "TBS-FAR-00045.tbs-exhibits": 1
+    "TBS-FAR-00045.tbs-concept": 3,
+    "TBS-FAR-00045.tbs-steps": 3,
+    "TBS-FAR-00045.tbs-exhibits": 2
   }
 }

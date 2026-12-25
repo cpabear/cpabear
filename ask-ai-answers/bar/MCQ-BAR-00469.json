@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00469.mcq-concept.v2",
+      "id": "MCQ-BAR-00469.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A bargain purchase means the acquirer pays less than the value of the net assets it controls. Use the goodwill formula: consideration, plus noncontrolling interest and any previously held interest, less identifiable net assets.\n\nA negative result means no goodwill. The acquirer first rechecks that it found and measured every asset and liability. Any excess left is a gain in earnings.\n\nHere that is $2,500,000 - $2,800,000, so Kodiak records a $300,000 gain. See [Example: Bear Co. Acquires Cub Entertainment](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#example-bear-co-acquires-cub-entertainment).",
+      "text": "This question tests a bargain purchase: a business combination in which the acquirer pays less than the fair value of the identifiable net assets it gains control of.\n\nThe goodwill formula covers it. Goodwill is the consideration transferred, plus the fair value of the noncontrolling interest and of any previously held interest, less the fair value of the identifiable net assets. When that result is negative, there is no goodwill. A bargain is unusual, often the result of a forced sale like this one, so the acquirer first rechecks that it identified and measured every asset and liability correctly. Any excess that remains is a bargain purchase gain in earnings, not negative goodwill.\n\n| | Amount |\n|---|---:|\n| Consideration transferred for 80% | $2,000,000 |\n| Fair value of the 20% noncontrolling interest | 500,000 |\n| Total for 100% of Cub Mining | $2,500,000 |\n| Fair value of identifiable net assets | 2,800,000 |\n| Bargain purchase gain | $300,000 |\n\n```journal\nApr 1, Year 2\nDr. Identifiable Net Assets of Cub Mining[a] 2,800,000\nCr. Cash[a] 2,000,000\nCr. Noncontrolling Interest[e] 500,000\nCr. Gain on Bargain Purchase[g] 300,000\n```\n\nKodiak confirmed the amounts, so it recognizes the $300,000 gain and no goodwill. See [Example: Bear Co. Acquires Cub Entertainment](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#example-bear-co-acquires-cub-entertainment), which ends with the bargain purchase rule.",
       "followups": [
         "What if the noncontrolling interest were worth $900,000?",
         "Where does the bargain purchase gain appear?",
         "How would a previously held interest change this computation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00469.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00469.mcq-explain-choices": 1,
-    "MCQ-BAR-00469.mcq-concept": 2,
+    "MCQ-BAR-00469.mcq-concept": 3,
     "MCQ-BAR-00469.mcq-steps": 1
   }
 }

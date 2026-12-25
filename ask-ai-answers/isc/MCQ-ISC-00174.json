@@ -3,33 +3,33 @@
   "hash": "d114a6ddb720",
   "answers": [
     {
-      "id": "MCQ-ISC-00174.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00174.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a foreign key to a ChartOfAccounts table. The database then refuses any code that is not a row in that table.\n\n**A `NOT NULL` constraint on AccountCode.** It requires a code but accepts any code, approved or not.\n\n**A `UNIQUE` constraint on AccountCode.** Each account is posted to many times, so this would allow only one line per account.\n\n**A `CHECK` listing every approved account code.** It would enforce the list, but Kodiak adds accounts often, and each addition would mean changing the table definition.\n\n**A foreign key to a ChartOfAccounts table.** This is the answer. The controller approves an account by adding a row, not changing the schema, and `RESTRICT` protects accounts in use.",
+      "text": "The answer is a foreign key to a ChartOfAccounts table. A lookup table holds one row per approved account, and the foreign key makes the database refuse any journal line whose code is not in it.\n\n**A `NOT NULL` constraint on AccountCode.** `NOT NULL` makes every line carry a code, but it accepts any code, approved or not. It says a value must be present, not that it must be valid.\n\n**A `UNIQUE` constraint on AccountCode.** This puts a uniqueness rule in the wrong table. Account codes are unique in the chart of accounts, but in the journal lines table each account is posted to again and again. `UNIQUE` there would let each account appear on only one line.\n\n**A `CHECK` listing every approved account code.** This would enforce the list, which makes it the closest wrong choice. But a `CHECK` suits a short list that rarely changes. Kodiak adds accounts several times a year, and each addition would need a database administrator to change the table definition, with the list sitting in the schema rather than with the controller who owns it.\n\n**A foreign key to a ChartOfAccounts table.** This is the answer. JournalLines.AccountCode refers to ChartOfAccounts.AccountCode, so no line can be posted to an account that is not there. The controller approves a new account by adding a row, a change to data, not to the schema. Each account's description and type are stored once, and the foreign key's `RESTRICT` rule keeps anyone from deleting an account that lines still use.\n\nAccountCode should also be `NOT NULL`, so every line has an account. The control then rests on who may add rows to ChartOfAccounts.",
       "followups": [
         "Who should be allowed to add rows to ChartOfAccounts?",
         "When would a CHECK list be the better design?",
         "What stops someone deleting an account with postings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00174.mcq-concept.v2",
+      "id": "MCQ-ISC-00174.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Both a `CHECK` list and a **lookup table** can limit a field to approved values. A `CHECK` writes the list into the table definition. A lookup table stores one row per value, and a foreign key points to it.\n\nA `CHECK` suits a short list that rarely changes. A lookup table suits a long or changing one, because the owner just adds a row, and it can hold descriptions. A chart of accounts that gains accounts several times a year belongs in a lookup table. See [Lookup Tables](/isc/data-management/relational-databases#lookup-tables).",
+      "text": "This question tests the two ways to apply domain integrity to a coded field: a `CHECK` that lists the allowed values, or a lookup table referred to by a foreign key.\n\nBoth tell the database \"accept only these values.\" They differ in where the list lives. A `CHECK` writes the list into the table definition. A lookup table (also called a reference or code table) stores the list as rows of data, one per allowed value, and the coded field is declared a foreign key to it.\n\nThe chapter's rule: a `CHECK` suits a short list that rarely changes, such as Bear Co.'s three invoice statuses. When the list is long or changes often, a lookup table applies domain integrity better:\n\n| | `CHECK` list | Lookup table |\n|---|---|---|\n| Adding a value | A schema change by a database administrator | A new row, added by the data's owner |\n| Descriptions and other attributes | Nowhere to keep them | Stored once per code |\n| Deleting a code still in use | Not applicable | Refused by the foreign key's `RESTRICT` rule |\n\nA chart of accounts is the classic case. Kodiak's is long, and the controller adds accounts several times a year. With JournalLines.AccountCode as a foreign key to ChartOfAccounts, the database refuses a line for any code not in the table, and a new account is just a new row. `NOT NULL` and `UNIQUE` do not test whether a code is approved at all.\n\nSo the best design is a foreign key to a ChartOfAccounts table. See [Lookup Tables](/isc/data-management/relational-databases#lookup-tables).",
       "followups": [
         "Why must additions to a lookup table be reviewed?",
         "Does the foreign key need NOT NULL as well?",
         "What other fields suit a lookup table?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00174.mcq-explain-choices": 2,
-    "MCQ-ISC-00174.mcq-concept": 2,
+    "MCQ-ISC-00174.mcq-explain-choices": 3,
+    "MCQ-ISC-00174.mcq-concept": 3,
     "MCQ-ISC-00174.mcq-remember": 1
   }
 }

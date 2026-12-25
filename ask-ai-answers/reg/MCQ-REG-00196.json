@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00196.mcq-concept.v2",
+      "id": "MCQ-REG-00196.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The employer mandate is enforced through the premium tax credit. On the individual side, the credit helps people with income of at least 100% of the poverty line buy exchange coverage. It is not available to someone offered affordable, minimum-value employer coverage, accepted or not.\n\nOn the employer side, either payment is triggered only when a full-time employee gets that credit. So an employer that offers all full-time employees qualifying coverage owes nothing when one turns it down.\n\nBen is that employee. See [The Premium Tax Credit](/reg/business-law/government-regulation-of-business#the-premium-tax-credit).",
+      "text": "This question ties the individual side of the Affordable Care Act to the employer side: the employer mandate is enforced through the premium tax credit.\n\nOn the individual side, the premium tax credit helps people with household income of at least 100% of the poverty line pay for exchange coverage. But a person offered employer coverage that is affordable and provides minimum value is not eligible, whether or not he accepts it. The credit is meant for people without a good option at work.\n\nOn the employer side, an applicable large employer's §4980H payment, in either version, is triggered only when at least one full-time employee buys exchange coverage and receives a premium tax credit.\n\nThe two connect like this:\n\n| Question | Rule | Ben and Bear |\n|---|---|---|\n| Is Ben eligible for the credit? | Not if offered affordable, minimum-value employer coverage | No, Bear made that offer |\n| Is the no-offer payment possible? | Only if coverage is offered to fewer than 95% of full-time employees | No, Bear offered it to everyone |\n| Is the unaffordable-coverage payment triggered? | Only for a full-time employee who receives a credit | No, Ben receives none |\n\nSo the answer is \"No; no.\" An employer that offers all of its full-time employees affordable, minimum-value coverage is protected even when an employee turns it down. See [The Premium Tax Credit](/reg/business-law/government-regulation-of-business#the-premium-tax-credit).",
       "followups": [
         "How do employees reconcile advance credits on their returns?",
         "What forms show the IRS Bear's offers of coverage?",
         "Is there a federal penalty on Ben for declining?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00196.mcq-explain-choices": 1,
-    "MCQ-REG-00196.mcq-concept": 2,
+    "MCQ-REG-00196.mcq-concept": 3,
     "MCQ-REG-00196.mcq-remember": 1
   }
 }

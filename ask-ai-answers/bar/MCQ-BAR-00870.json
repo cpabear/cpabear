@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00870.mcq-concept.v2",
+      "id": "MCQ-BAR-00870.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under GASB 87, a governmental fund treats a lease like buying an asset with borrowed money.\n\n- **At commencement:** a capital outlay expenditure and an other financing source, each equal to the initial lease liability (present value of expected payments). Neither the asset nor the liability goes on the fund balance sheet.\n- **Each payment:** a debt service expenditure when due, split between principal and interest.\n\nHere the liability is $100,000 × 3.465106 = $346,511. Fund balance falls only by the cash paid. See [Leases Paid from Governmental Funds](/bar/governmental-financial-statements/governmental-funds-financial-statements#leases-paid-from-governmental-funds).",
+      "text": "This question tests how a governmental fund reports a lease as lessee under GASB 87.\n\nThe idea: a lease gives the government the right to use an asset in exchange for a stream of payments, much like buying the asset with borrowed money. A governmental fund already has a pattern for that: buying a capital asset is a capital outlay expenditure, and long-term borrowing is an other financing source. So it reports a lease the same way.\n\nThe rule:\n\n- **At commencement**, the fund reports a capital outlay expenditure and an other financing source, each equal to the initial lease liability, the present value of the payments expected during the lease term. Neither the lease asset nor the lease liability goes on the fund balance sheet.\n- **Each payment** is a debt service expenditure, split between principal and interest, recognized when due.\n\n| Grizzly County, Year 2 | General fund | Government-wide |\n|---|---|---|\n| January 1 | Capital outlay $346,511; other financing source $346,511 | Lease asset and lease liability of $346,511 |\n| December 31 payment | Debt service: interest $20,791, principal $79,209 | Interest expense $20,791; liability reduced by $79,209 |\n| Amortization | None | $86,628 |\n| Total expenditures or expenses | $446,511 | $107,419 |\n\nThe initial liability is $100,000 × 3.465106 = $346,511, and interest is $346,511 × 6% = $20,791. The fund's expenditures are $346,511 + $100,000 = $446,511. See [Leases Paid from Governmental Funds](/bar/governmental-financial-statements/governmental-funds-financial-statements#leases-paid-from-governmental-funds).",
       "followups": [
         "Why does the fund report an other financing source for a lease?",
         "When is a lease short-term under GASB 87?",
         "What does the reconciliation do with the capital outlay?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00870.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00870.mcq-explain-choices": 1,
-    "MCQ-BAR-00870.mcq-concept": 2,
+    "MCQ-BAR-00870.mcq-concept": 3,
     "MCQ-BAR-00870.mcq-steps": 1
   }
 }

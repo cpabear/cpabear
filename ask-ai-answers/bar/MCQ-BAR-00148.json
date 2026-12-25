@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00148.mcq-concept.v2",
+      "id": "MCQ-BAR-00148.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Variances are the steps between standard cost and actual cost. When measured on pounds used, the price and quantity variances add exactly to that gap.\n\nUnder the **purchase method**, the price variance covers every pound bought, including pounds still in Raw Materials. So do not add the whole recorded amount. Divide it by pounds bought to get the price difference per pound, then apply the actual price to pounds used.\n\nSee [Reconciling the Month](/bar/business-analysis-historical/variance-analysis#reconciling-the-month).",
+      "text": "This question tests how the variances reconcile actual cost to standard cost, and the one wrinkle the purchase method adds.\n\nEvery variance is a step between actual cost and the standard cost allowed. For materials, two steps connect three amounts:\n\n| Actual cost of material used | Actual pounds used at standard price | Standard cost allowed |\n|---:|---:|---:|\n| 12,000 × $4.24 = $50,880 | 12,000 × $4.00 = $48,000 | 11,400 × $4.00 = $45,600 |\n\nThe first step is the price variance on the pounds used, $2,880 U, and the second is the quantity variance, $2,400 U. Measured at use, the variances add up exactly to the $5,280 gap between actual and standard cost.\n\nBear measured its price variance at purchase instead, on all 12,500 pounds: $3,000 U, or $0.24 a pound. The extra $120 (500 × $0.24) belongs to the 500 pounds still in Raw Materials, which the purchase method carries at the $4.00 standard. So the materials variances recorded for May total $5,400, $120 more than the gap for the material actually used.\n\nTo find the actual cost of material used, recover the actual price from the price variance and apply it to the pounds used: 12,000 × $4.24 = $50,880. See [Reconciling the Month](/bar/business-analysis-historical/variance-analysis#reconciling-the-month).",
       "followups": [
         "When do the purchase and use methods give the same total?",
         "What is the standard cost of the material left on hand?",
         "Where does Panda's $40 difference in March come from?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00148.mcq-steps.v2",
+      "id": "MCQ-BAR-00148.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the price difference per pound.** $3,000 ÷ 12,500 pounds bought = $0.24.\n2. **Find the actual price.** The variance is unfavorable, so $4.00 + $0.24 = $4.24.\n3. **Cost the pounds used.** 12,000 × $4.24 = **$50,880**.\n\nDivide by pounds bought, not pounds used, because Bear measured the variance at purchase.",
+      "text": "1. **Recover the actual price.** The price variance per pound is $3,000 ÷ 12,500 pounds bought = $0.24. It is unfavorable, so the actual price is above standard: $4.00 + $0.24 = $4.24.\n2. **Price the pounds used.** 12,000 × $4.24 = $50,880.\n3. **Reconcile to standard.** Standard cost allowed: 11,400 × $4.00 = $45,600. Quantity variance: (12,000 - 11,400) × $4.00 = $2,400 U. Price variance on the pounds used: 12,000 × $0.24 = $2,880 U. $45,600 + $2,400 + $2,880 = $50,880.\n4. **Account for the rest.** The other $3,000 - $2,880 = $120 of price variance belongs to the 500 pounds still on hand.\n\nThe answer is $50,880.\n\nOn the exam, divide a price variance recorded at purchase by the pounds bought, not the pounds used, to get the price difference per pound.",
       "followups": [
         "What is the actual cost of the 500 pounds on hand?",
         "What if the price variance had been $3,000 favorable?",
         "What would the quantity variance be at 11,000 pounds used?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00148.mcq-explain-choices": 1,
-    "MCQ-BAR-00148.mcq-concept": 2,
-    "MCQ-BAR-00148.mcq-steps": 2
+    "MCQ-BAR-00148.mcq-concept": 3,
+    "MCQ-BAR-00148.mcq-steps": 3
   }
 }

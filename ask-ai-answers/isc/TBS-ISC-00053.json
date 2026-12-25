@@ -3,45 +3,45 @@
   "hash": "c499abb2837b",
   "answers": [
     {
-      "id": "TBS-ISC-00053.tbs-concept.v2",
+      "id": "TBS-ISC-00053.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Availability is the share of agreed service time that a system is up, and the contract defines what counts as down.\n\n- **Availability.** (Agreed service time - downtime) ÷ agreed service time.\n- **Exclusions.** Maintenance is excluded only as far as it meets every condition in the agreement.\n- **MTBF and MTTR.** Mean time between failures measures how rarely things break. Mean time to repair measures how fast they are fixed.\n- **Single point of failure.** A component with no backup that can stop the whole system.\n\nHere, test each outage against the agreement yourself before accepting the provider's figures. See [Measures of System Availability](/isc/information-systems/availability#measures-of-system-availability).",
+      "text": "Availability sounds like a fact about a system, but under a contract it is a calculation, and the contract defines its parts. A provider's report uses the provider's own labels, so a customer has to test each outage against the agreement before it accepts the percentage or the credit.\n\n- **Availability.** (Agreed service time - downtime) ÷ agreed service time. When service runs around the clock, the base is every minute of the month.\n- **What may be left out.** Maintenance is excluded only as far as it meets every condition in the agreement, such as notice, day, and hours. Meeting one condition is not enough, and part of an outage can qualify while the rest does not. What the provider calls it does not matter.\n- **Credit bands.** Find the band only after you have measured availability yourself. A small change in downtime can move a month into a different band.\n- **MTTR.** Mean time to repair is the average length of a failure. Lower is better. It falls when repairs are quicker.\n- **MTBF.** Mean time between failures is running time divided by the number of failures. Higher is better. It rises when things break less often.\n- **Single point of failure.** A component with no second unit to take over, so its failure stops the whole system. Redundancy removes it.\n- **Data loss.** How much data a failure can destroy is a separate question from how long the system is down. An improvement may help with one and leave the other as it was.\n\nFor Calderwood, compare the notice, day, and hours of each maintenance outage with section 4.3, and separate faults from maintenance before you compute the averages. See [Measures of System Availability](/isc/information-systems/availability#measures-of-system-availability).",
       "followups": [
-        "How is availability computed from MTBF and MTTR?",
-        "What does a service level agreement usually promise?",
-        "How does recovery point differ from recovery time?"
+        "How do MTBF and MTTR combine into an availability percentage?",
+        "Which SOC 2 criteria cover availability?",
+        "What does automatic failover do to downtime?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00053.tbs-steps.v2",
+      "id": "TBS-ISC-00053.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Downtime allowed (first table, B2).** March has 31 × 24 × 60 = 44,640 minutes. A credit above 10% starts below 99.5%, so 44,640 × 0.5% = 223.20 minutes.\n2. **SLA downtime (B3).** The three failures total 105 minutes. Add all 100 minutes of emergency patching and the 80 minutes of the March 24 upgrade after 5:00 a.m. The total is 285.\n3. **Availability (B4).** Subtract the downtime from the month's minutes, then divide by those minutes: (44,640 - 285) ÷ 44,640 = 99.36%.\n4. **Service credit (B5).** That falls in the 99.0% to below 99.5% band, so the credit is $36,000 × 25% = $9,000.\n5. **MTTR (B6).** Average the length of the three failures only, leaving maintenance out: (45 + 36 + 24) ÷ 3 = 35 minutes.\n6. **MTBF (B7).** Running time leaves out every outage, maintenance included: 150 + 45 + 100 + 36 + 320 + 24 = 675 minutes, or 11.25 hours. March has 31 × 24 = 744 hours, so running time is 744 - 11.25 = 732.75 hours. Dividing by 3 failures gives 244.25.\n7. **March 3 upgrade (second table, B2).** It had 8 business days' notice and ran inside the Sunday window, so excluding it is consistent.\n8. **March 14 patch (B3).** It was emergency work, so none of it may be excluded.\n9. **March 24 upgrade (B4).** Notice was adequate, but only the part from 1:00 to 5:00 a.m. qualifies, so only part may be excluded.\n10. **Single point of failure (third table, B2).** Both outages arose in the one database server.\n11. **Proposals (B3, B4, B5).** A spare controller shortens repairs, so it lowers MTTR. Sturdier switches fail less often, so they raise MTBF. Hourly backups limit data loss, not downtime.",
+      "text": "1. **Most downtime at a 10% credit (first table, B2).** March has 31 × 24 × 60 = 44,640 minutes of agreed service time. The Service Level Agreement Excerpt raises the credit above 10% once availability is below 99.5%, so 44,640 × 0.5% = **223.20** minutes.\n2. **Downtime under the agreement (B3).** Test each outage in the Monthly Service Report against section 4.3. The three faults count: 45 + 36 + 24 = 105. Outage 3 counts in full, 100. Outage 5 counts from 5:00 to 6:20 a.m., 80. Outage 1 is excluded. The total is 105 + 100 + 80 = **285** minutes.\n3. **Availability (B4).** (44,640 - 285) ÷ 44,640 × 100 = **99.36**. Brightmoor's 99.76 counts only the 105 minutes of faults.\n4. **Credit owed (B5).** 99.36% is below 99.5% and at least 99.0%, so the credit is 25%: $36,000 × 25% = **$9,000**, not the $3,600 offered. Counting all of outage 5 would give 525 minutes and 98.82%, and a credit of 50%, which is too much.\n5. **MTTR (B6).** Average the three faults only: 105 ÷ 3 = **35** minutes. Maintenance is planned work, not a repair.\n6. **MTBF (B7).** The task defines running time as time not in any outage, so take out maintenance too: 150 + 45 + 100 + 36 + 320 + 24 = 675 minutes, or 11.25 hours. Then (744 - 11.25) ÷ 3 = 732.75 ÷ 3 = **244.25** hours.\n7. **Outage 1 (second table, B2).** It had 8 business days' notice and ran inside the Sunday window: **Consistent with the SLA**.\n8. **Outage 3 (B3).** The patch came out that day and went in with an hour's notice on a Thursday night. That is emergency maintenance, which 4.3 counts as downtime: **Not consistent: none of the outage may be excluded**.\n9. **Outage 5 (B4).** Six business days' notice is enough, but the window closes at 5:00 a.m. Of the 320 minutes, 240 are excluded and 80 are not: **Not consistent: only part of the outage may be excluded**.\n10. **Single point of failure (third table, B2).** Outages 2 and 6 were a failed controller and a crash inside the one machine with no partner: **The database server**.\n11. **Spare controller (B3).** It would fail as often but be replaced faster: **Lowers the MTTR**.\n12. **Better switches (B4).** They fail less often, and a failed one takes as long to replace: **Raises the MTBF**.\n13. **Hourly backups (B5).** They prevent no failure and speed no restore: **Neither: it limits data loss, not downtime**.",
       "followups": [
-        "Why does emergency maintenance count as downtime?",
-        "What would reduce the database server's single point of failure?",
-        "Why does MTTR leave out maintenance outages?"
+        "What would a second database server change?",
+        "What if outage 5 had been announced only four days ahead?",
+        "Would connecting the database server to both switches help?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00053.tbs-exhibits.v1",
+      "id": "TBS-ISC-00053.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Service Level Agreement Excerpt.** Use 4.1 for the service time, 4.2 for the formula, 4.3 for what may be excluded, and 4.4 for the credit bands and fee. You can skip the response time target in 4.5.\n\n**Monthly Service Report.** Use each outage's day, times, cause, and notice. Test them yourself against 4.3 instead of relying on Brightmoor's classification or summary figures. Separate faults from maintenance for MTTR and MTBF. You can skip the transaction response percentage.\n\n**Hosting Architecture and Proposals.** For the third table, find which component behind outages 2 and 6 has no partner. For each proposal, ask whether it changes how often things fail, how long repairs take, or neither.",
+      "text": "**Service Level Agreement Excerpt.** This is the rule for the first two tables.\n\n- **4.1 and 4.2.** They give the base and the formula. Work out the minutes in March first, because several amounts use them.\n- **4.3.** Break it into conditions: the notice, the day, the hours, and what it says about emergency work. Each maintenance outage has to be checked against all of them.\n- **4.4.** For the first amount, find where the credit goes above 10%. For the credit owed, use the availability you computed.\n- **4.5.** Response time changes no answer, because no credit applies to it.\n\n**Monthly Service Report.** This gives the facts of each outage, along with Brightmoor's conclusions. Use the facts.\n\n- **Date, start, end, and advance notice.** Compare these with 4.3. Check whether each maintenance outage stayed inside the window from start to finish.\n- **Cause.** Use it to separate faults from maintenance, for MTTR and MTBF. For the maintenance outages, ask when the need for the work arose.\n- **Classification, downtime, availability, and credit.** These are the claims you are testing, so do not start from them.\n- **Transactions within 2 seconds.** This changes no answer.\n\n**Hosting Architecture and Proposals.** This is for the third table.\n\n- **The architecture list.** For each component, ask what takes over if it fails. Then match the causes of outages 2 and 6 to the component they happened in.\n- **The three proposals.** Ask the same two questions of each one: would failures come less often, and would service come back sooner? If neither is true, ask what else the proposal protects.\n- **The restore time and the nightly backup.** Use them when you think about the third proposal.",
       "followups": [
-        "What is agreed service time?",
-        "How does MTTR differ from MTBF?",
-        "How does redundancy affect availability?"
+        "What is the difference between a UPS and a generator?",
+        "How does mirroring differ from a backup?",
+        "What does an SLA normally promise?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00053.tbs-concept": 2,
-    "TBS-ISC-00053.tbs-steps": 2,
-    "TBS-ISC-00053.tbs-exhibits": 1
+    "TBS-ISC-00053.tbs-concept": 3,
+    "TBS-ISC-00053.tbs-steps": 3,
+    "TBS-ISC-00053.tbs-exhibits": 2
   }
 }

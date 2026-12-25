@@ -3,16 +3,16 @@
   "hash": "bb2f73012939",
   "answers": [
     {
-      "id": "MCQ-BAR-01795.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01795.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $480,000; $22,000. The General Fund reports the purchase as an expenditure. Government-wide, the truck is depreciated.\n\n**$0; $22,000.** A governmental fund does not capitalize the truck. It reports a capital outlay expenditure.\n\n**$480,000; $22,000.** This is the answer. Depreciation is ($480,000 - $40,000) ÷ 10 = $44,000 a year, times 6/12 for July to December: $22,000.\n\n**$480,000; $24,000.** This ignores the $40,000 salvage value: $480,000 ÷ 10 × 6/12. Depreciate cost less salvage.\n\n**$480,000; $44,000.** This records a full year, but the truck served only six months.",
+      "text": "The answer is $480,000; $22,000. The same purchase is an expenditure in the General Fund and a depreciable capital asset in the government-wide statements.\n\n**$0; $22,000.** This capitalizes the truck in the General Fund. A governmental fund focuses on current financial resources, so cash spent on a capital asset is a capital outlay expenditure. The fund reports no capital assets and no depreciation.\n\n**$480,000; $22,000.** The General Fund reports the full $480,000 as an expenditure. Government-wide, the truck is depreciated straight-line: ($480,000 - $40,000) ÷ 10 = $44,000 a year. It was in service from July 1 to December 31, six months, so Year 2 depreciation is $44,000 × 6/12 = $22,000.\n\n**$480,000; $24,000.** This gets the General Fund right but ignores the $40,000 salvage value: $480,000 ÷ 10 × 6/12 = $24,000. Straight-line depreciation spreads cost less salvage value over the useful life.\n\n**$480,000; $44,000.** This also gets the General Fund right but records a full year of depreciation. Bear records depreciation for the months an asset is in service, and the truck served only half of Year 2.\n\n| | General Fund | Government-wide |\n|---|---|---|\n| Purchase | Expenditure, $480,000 | Machinery and equipment, $480,000 |\n| Year 2 depreciation | None | $22,000, public safety |\n\nThe capitalization threshold only confirms that the truck is capitalized government-wide. It has no effect on the General Fund, which reports every purchase as an expenditure.",
       "followups": [
         "Which function is charged with the truck's depreciation?",
         "How would Year 3 depreciation on the truck differ?",
         "What if an enterprise fund had bought the truck?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01795.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01795.mcq-steps.v1",
+      "id": "MCQ-BAR-01795.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **General Fund.** A governmental fund reports the purchase as a capital outlay expenditure: $480,000.\n2. **Depreciable base.** Cost less salvage value: $480,000 - $40,000 = $440,000.\n3. **Annual depreciation.** $440,000 ÷ 10 years = $44,000.\n4. **Months in service in Year 2.** July 1 to December 31 is 6 months.\n5. **Year 2 depreciation.** $44,000 × 6/12 = $22,000, reported government-wide in the public safety function.\n\nThe answer is $480,000; $22,000. On the exam, answer each part of a two-part question in its own set of statements before you look at the choices.",
+      "text": "1. **General Fund expenditure.** The fund measures current financial resources, and the truck used up $480,000 of them at once. The whole price is a capital outlay expenditure, with no asset and no depreciation in the fund.\n2. **Depreciable amount.** The government-wide statements measure economic resources. The truck will serve for years and is above the $5,000 threshold, so it is capitalized and its cost less salvage value is spread out: $480,000 - $40,000 = $440,000.\n3. **Annual depreciation.** $440,000 ÷ 10 = $44,000.\n4. **Year 2 depreciation.** Bear counts months in service, and July 1 to December 31 is six: $44,000 × 6/12 = $22,000.\n5. **Both amounts, in the order asked.** The fund's expenditure comes first, then the depreciation: **$480,000; $22,000**.\n\nThe most common slip is to record a full year of depreciation, $44,000. Ignoring the salvage value gives $24,000. Capitalizing the truck in the General Fund gives $0 for the first amount.",
       "followups": [
         "What would Year 3 depreciation be?",
         "What is the truck's carrying amount at year-end?",
         "How is a later change in the truck's life handled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01795.mcq-explain-choices": 2,
+    "MCQ-BAR-01795.mcq-explain-choices": 3,
     "MCQ-BAR-01795.mcq-concept": 1,
-    "MCQ-BAR-01795.mcq-steps": 1
+    "MCQ-BAR-01795.mcq-steps": 2
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00433.mcq-concept.v2",
+      "id": "MCQ-BAR-00433.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Exchange rates create three kinds of exposure:\n\n| Exposure | Comes from | Example |\n|---|---|---|\n| Transaction | Receivables and payables in a foreign currency | Grizzly invoices a customer in euros, and the euro weakens before collection |\n| Translation | Translating a foreign subsidiary's statements for consolidation | A yen balance sheet is worth fewer dollars after the yen falls |\n| Economic | Exchange rates changing competitive position and long-run cash flows | A strong dollar makes U.S. exports more expensive abroad |\n\nEconomic exposure needs no foreign currency at all. A rival whose costs are in another currency is enough. A weaker yen lowers the rival's costs in dollars, so it can undercut Sloth. See [Currency Exchange Risk](/bar/business-analysis-prospective/economic-and-market-influences#currency-exchange-risk).",
+      "text": "This question tests the three ways exchange rates affect a business, and especially the one that needs no foreign currency at all.\n\nThe idea: two of the exposures show up in the accounting records. A foreign currency receivable or payable changes in dollar value, or a foreign subsidiary's balance sheet is worth more or fewer dollars. The third is about competition. A company can be hurt by exchange rates simply because a rival's costs are in another currency.\n\nThe chapter's three types:\n\n| Exposure | Comes from | Example |\n|---|---|---|\n| Transaction | Receivables and payables in a foreign currency | Grizzly invoices a customer in euros, and the euro weakens before collection |\n| Translation | Translating a foreign subsidiary's statements for consolidation | A yen balance sheet is worth fewer dollars after the yen falls |\n| Economic | Exchange rates changing competitive position and long-run cash flows | A strong dollar makes U.S. exports more expensive abroad |\n\nSloth deals only in dollars, so it has no transaction exposure, and it has no foreign subsidiary, so it has no translation exposure. But its main competitor makes its systems in Japan and sells them in the United States. A weaker yen lowers the competitor's costs measured in dollars, so it can undercut Sloth's prices. Sloth's future sales and margins depend on the yen even though it never handles one, which is why the answer is economic exposure. See [Currency Exchange Risk](/bar/business-analysis-prospective/economic-and-market-influences#currency-exchange-risk).",
       "followups": [
         "How does a forward contract remove transaction exposure?",
         "Where is a translation adjustment reported?",
         "How is net transaction exposure measured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00433.mcq-explain-choices": 1,
-    "MCQ-BAR-00433.mcq-concept": 2,
+    "MCQ-BAR-00433.mcq-concept": 3,
     "MCQ-BAR-00433.mcq-remember": 1
   }
 }

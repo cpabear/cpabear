@@ -3,33 +3,33 @@
   "hash": "0192d2fe9592",
   "answers": [
     {
-      "id": "MCQ-ISC-00781.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00781.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a design deficiency for C1.2 and P4.3. The control never reaches backups, so it cannot meet the 60-day promise.\n\n**As neither, since every deletion script ran on time.** The script covers only production. Backups keep the data for 12 months.\n\n**As a design deficiency for C1.2 and P4.3.** This is the answer. Even if the script runs perfectly, the last backup before deletion keeps the data for 12 months.\n\n**As operating deviations for all 25 contracts sampled.** A deviation is a suitably designed control not operating as designed. The script did what it was designed to do.\n\n**As neither, since the backups are encrypted at rest.** Encryption helps only if a client's own key is destroyed (crypto-shredding). Bear holds one key for everyone.",
+      "text": "The answer is a design deficiency for C1.2 and P4.3. Bear promised erasure from all systems, backups included, within 60 days, and its control was never built to reach the backups.\n\n**As neither, since every deletion script ran on time.** The script operated as designed for all 25 contracts, but it deletes data only from the production databases. The commitment covers backups, and backups keep every client's data for 12 months. Clean operation of a control that cannot meet the commitment does not make the matter \"neither.\"\n\n**As a design deficiency for C1.2 and P4.3.** This is the answer. Ask whether the control, performed perfectly, would meet the commitment. It would not: the last backup taken before the production deletion still holds the client's data for 12 months, long past the 60-day deadline. A script that was never meant to reach the backups is a gap in design, under both criteria the commitment serves.\n\n**As operating deviations for all 25 contracts sampled.** A deviation is an instance in which a suitably designed control did not operate as designed. Here the script did exactly what it was designed to do for each contract. The shortfall is in what it was designed to do, so calling each contract a deviation misplaces the problem.\n\n**As neither, since the backups are encrypted at rest.** Encryption helps only if destroying a client's own key makes that client's copies unreadable, which is crypto-shredding. Bear's backups use a single key that Bear still holds, so each client's data in them can still be read.\n\nBear could fix the design by stating the commitment to match what it does, keeping backups short enough that they expire within the deadline, or encrypting each client's data with its own key and destroying that key at deletion.",
       "followups": [
         "How short would Bear's backup retention need to be?",
         "What should Bear's description say about backup copies?",
         "Would crypto-shredding meet the commitment as written?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00781.mcq-concept.v2",
+      "id": "MCQ-ISC-00781.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A promise to delete from \"all systems\" covers backups and replicas too. Backups are usually kept whole until they expire.\n\nIf nothing in the design reaches them, the control cannot meet the promise even when every script runs. That is a design deficiency for C1.2 and P4.3.\n\n| Design that works | How it meets the deadline |\n|---|---|\n| State the commitment to match practice | Promise deletion from production by the deadline and from backups when they expire |\n| Encrypt each customer's data with its own key | Destroy that key at deletion |\n| Keep backups briefly | The last backup expires in time |\n\nBear uses none. With deletion on day 30 and a 60-day deadline, backups could be kept at most 60 - 30 = 30 days.\n\nSee [Deletion and Backup Copies](/isc/soc-engagements/soc-2-control-cases#deletion-and-backup-copies).",
+      "text": "This question tests how a deletion commitment is tested against its own words, including the copies outside production.\n\nThe idea: deleting a customer's data from the production database is only part of the job if the promise says \"all systems.\" Backups, replicas, and exported files hold copies too. Backups are the hard part, because a backup is usually kept whole until it expires and cannot easily be edited to remove one customer.\n\nThe rule: if the commitment says every copy is deleted by the deadline and nothing in the design reaches the backups, the control cannot meet the commitment even if every deletion script runs perfectly. That is a design deficiency for C1.2 and P4.3. The chapter names three designs that work:\n\n| Design | How it meets the deadline |\n|---|---|\n| State the commitment to match practice | Promise deletion from production within the deadline and from backups when they expire, and describe it |\n| Encrypt each customer's data with its own key | Destroy that key at deletion, so backup copies become unreadable |\n| Keep backups only briefly | The last backup holding the data expires within the deadline |\n\nBear has none of these. Its script deletes production data on day 30, its backups keep every client's data for 12 months, and their single key stays in Bear's hands. Under the third design, with the script on day 30 and a 60-day deadline, backups could be kept no more than 60 - 30 = 30 days.\n\nSo the matter is a design deficiency, however reliably the script runs. A script that skipped one client would be a deviation; a script never meant to reach the backups is a gap in design. See [Deletion and Backup Copies](/isc/soc-engagements/soc-2-control-cases#deletion-and-backup-copies).",
       "followups": [
         "How does Panda's 35-day backup example work out?",
         "Does a design deficiency here affect the Type 2 operating opinion?",
         "Are replicas and exported files treated like backups?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00781.mcq-explain-choices": 2,
-    "MCQ-ISC-00781.mcq-concept": 2,
+    "MCQ-ISC-00781.mcq-explain-choices": 3,
+    "MCQ-ISC-00781.mcq-concept": 3,
     "MCQ-ISC-00781.mcq-remember": 1
   }
 }

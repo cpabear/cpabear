@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00368.mcq-steps.v1",
+      "id": "MCQ-REG-00368.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Separate domestic from foreign.** $500,000 of domestic research and $300,000 of foreign research.\n2. **Domestic costs.** Paid in 2026, with no election to amortize: deducted in full, $500,000.\n3. **Foreign costs, full year.** $300,000 ÷ 15 = $20,000.\n4. **Foreign costs, first year.** Amortization begins at the midpoint of the year paid: $20,000 × ½ = $10,000.\n5. **Add.** $500,000 + $10,000 = $510,000.\n\nThe answer is $510,000. On the exam, watch the year: the 5-year amortization of domestic research applied to costs paid in 2022 through 2024, not to costs paid in 2026.",
+      "text": "1. **Where the research was done.** Domestic and foreign research follow different rules, so keep the two costs apart.\n2. **Domestic research.** Costs paid in 2026 are deductible in full unless the taxpayer elects to amortize them. Panda makes no election, so it deducts all $500,000.\n3. **Foreign research, full year.** These costs can never be deducted at once. They are amortized over 15 years: $300,000 ÷ 15 = $20,000 a year.\n4. **Foreign research, first year.** Amortization begins at the midpoint of the year, whenever the costs were paid, so 2026 gets half: $20,000 × 1/2 = $10,000.\n5. **Total deduction.** $500,000 + $10,000 = **$510,000**.\n\nThe most common slip is to take a full first year on the foreign costs, which gives $520,000. Using the rule for 2022 through 2024, which spread domestic research over 5 years, gives $60,000. Deducting the foreign research in full gives $800,000.",
       "followups": [
         "Are research costs reported with depreciation on Form 4562?",
         "How long can elected domestic amortization run?",
         "What if Panda's foreign research were paid in 2025?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00368.mcq-explain-choices": 1,
     "MCQ-REG-00368.mcq-concept": 1,
-    "MCQ-REG-00368.mcq-steps": 1
+    "MCQ-REG-00368.mcq-steps": 2
   }
 }

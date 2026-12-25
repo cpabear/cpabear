@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00106.mcq-concept.v2",
+      "id": "MCQ-TCP-00106.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The required annual payment is the lesser of 90% of this year's tax or 100% of last year's tax. The second figure becomes 110% if last year's AGI exceeded $150,000.\n\nEach installment is a quarter of that amount, and the penalty is figured installment by installment. Paying extra on one installment carries the excess to the next.\n\nJesse's tax fell, so the 90% test sets the requirement at $27,000. The earlier overpayments leave only $3,000 due in January. The 90% test relies on a projection, which here proved accurate. See [The Fourth-Quarter Estimate](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-fourth-quarter-estimate).",
+      "text": "This question tests how a lower current-year tax changes the estimated tax requirement, and how overpaid installments carry forward.\n\nThe idea: the required annual payment is the lesser of 90% of this year's tax or 100% of last year's (110% if last year's AGI exceeded $150,000). When this year's tax drops well below last year's, the 90% figure becomes the requirement, and a client who kept paying at last year's pace may already have paid most of what is needed.\n\nThe rules:\n\n- Each installment is a quarter of the required annual payment, and the penalty is figured installment by installment.\n- A payment above an installment's required amount carries forward to the next installment.\n\n| Installment | Required | Paid | Excess carried forward |\n|---|---:|---:|---:|\n| April 15 | $6,750 | $8,000 | $1,250 |\n| June 15 | 6,750 | 8,000 | 2,500 |\n| September 15 | 6,750 | 8,000 | 3,750 |\n| January 15 | 6,750 | 3,000 | 0 |\n\nWith the $3,750 carried in, a $3,000 January payment completes the fourth installment, and total payments reach $27,000. The 90% figure rests on the projection, so it is safe only once the year's figures are firm; here the projection proved accurate. The Bruins' recommended plan works the same way: the excess from their first three installments counts toward the fourth. See [The Fourth-Quarter Estimate](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-fourth-quarter-estimate).",
       "followups": [
         "Why lean on the prior-year test when a projection is shaky?",
         "How much does Jesse owe with the return?",
         "What if Jesse's 2025 AGI had been $140,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00106.mcq-steps.v1",
+      "id": "MCQ-TCP-00106.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the current-year test.** 90% × $30,000 = $27,000.\n2. **Compute the prior-year test.** 2025 AGI of $231,000 exceeded $150,000, so 110% × $38,000 = $41,800.\n3. **Take the lesser.** $27,000, or $27,000 ÷ 4 = $6,750 per installment.\n4. **Find the excess paid.** Each $8,000 payment exceeds $6,750 by $1,250: 3 × $1,250 = $3,750, carried forward to January.\n5. **Size the January payment.** $6,750 - $3,750 = $3,000.\n6. **Check the total.** $8,000 × 3 + $3,000 = $27,000, the required annual payment.\n\nAnswer: $3,000.\n\nWhen the current-year tax falls, rerun the safe harbor before writing a fourth-quarter check, and count overpayments from earlier installments.",
+      "text": "1. **Test on this year's tax.** 90% × $30,000 = $27,000.\n2. **Test on last year's tax.** Jesse's 2025 AGI of $231,000 is above $150,000, so the rate is 110%: 110% × $38,000 = $41,800.\n3. **Required annual payment.** Meeting either test is enough, so take the lesser, $27,000. Each installment is $27,000 ÷ 4 = $6,750.\n4. **Earlier overpayments.** Jesse paid more than needed three times: $8,000 - $6,750 = $1,250 each, and 3 × $1,250 = $3,750. The excess carries forward to the next installment.\n5. **January payment.** $6,750 - $3,750 = **$3,000**.\n6. **Check.** 3 × $8,000 + $3,000 = $27,000, the full required amount.\n\nThe most common slip is to pay a normal fourth installment of $6,750 and forget the excess already paid. Staying with last year's tax, although this year's is much lower, gives $41,800 - $24,000 = $17,800.",
       "followups": [
         "What if Jesse's 2026 tax were $40,000?",
         "Could Jesse skip the January payment entirely?",
-        "Why does the 110% test apply to Jesse?"
+        "How much does Jesse still owe with the return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00106.mcq-explain-choices": 1,
-    "MCQ-TCP-00106.mcq-concept": 2,
-    "MCQ-TCP-00106.mcq-steps": 1
+    "MCQ-TCP-00106.mcq-concept": 3,
+    "MCQ-TCP-00106.mcq-steps": 2
   }
 }

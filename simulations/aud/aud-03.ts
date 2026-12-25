@@ -585,7 +585,7 @@ export const simulations: TbsQuestion[] = [
           cell("JE 2266: Dr Inventory; Cr Cost of goods sold, $46,815"),
           jeEvaluation(
             "Select for testing: posted by a user who does not normally post entries",
-            "The CFO has posting rights but has never used them, and his bonus depends on operating income, which this entry raises. Entries by people who do not normally make entries are selected.",
+            "The CFO has posting rights but has never used them, and the CFO's bonus depends on operating income, which this entry raises. Entries by people who do not normally make entries are selected.",
           ),
         ],
         [
@@ -1285,7 +1285,7 @@ export const simulations: TbsQuestion[] = [
               "The HR manager's approval for one hire could not be located; the HR manager told us the hire was approved, so it is not a deviation.",
             ],
             "The HR manager's approval for one hire could not be located; we counted it as a deviation, because nothing shows that the hire was approved.",
-            "A selected item whose documentation cannot be found is a deviation, because there is no evidence the control was performed. Replacing it is allowed only for items that were never subject to the control, such as a voided document. An oral assurance is not evidence, and an anomaly needs a high degree of certainty, from further procedures, that the item is not representative.",
+            "A selected item whose documentation cannot be found is a deviation, because there is no evidence the control was performed. Replacing it is allowed only for items that were never subject to the control, such as a voided document. An oral assurance is not evidence, and U.S. standards do not let the auditor set a deviation aside as an anomaly.",
           ),
           " ",
           segment(

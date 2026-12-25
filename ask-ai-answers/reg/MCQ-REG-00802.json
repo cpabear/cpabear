@@ -3,28 +3,28 @@
   "hash": "4c699a24c897",
   "answers": [
     {
-      "id": "MCQ-REG-00802.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00802.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $10,000; $15,000. The distribution comes out of AAA, then E&P, then Derek's remaining basis, and the excess is capital gain.\n\n**$10,000; $15,000.** This is the answer. AAA's $20,000 is tax free and cuts basis from $45,000 to $25,000. The $10,000 of E&P is a dividend. The next $25,000 recovers basis. The gain is $70,000 - $20,000 - $10,000 - $25,000 = $15,000.\n\n**$10,000; $25,000.** This also cuts basis by the dividend, leaving $15,000 of basis against the last $40,000. Dividends from E&P do not reduce basis.\n\n**$25,000; $0.** This calls the excess over basis, $70,000 - $45,000, a dividend. Dividends are limited to the $10,000 of E&P, and amounts beyond basis are capital gain.\n\n**$50,000; $0.** This calls everything beyond AAA a dividend. Only $10,000 of E&P exists.",
+      "text": "The answer is $10,000; $15,000. The $70,000 distribution runs through all four layers: $20,000 from AAA, $10,000 from E&P as a dividend, $25,000 as a return of the remaining basis, and $15,000 as capital gain.\n\n**$10,000; $15,000.** This is the answer. The first $20,000 comes from AAA, tax free, and reduces Derek's basis from $45,000 to $25,000. The next $10,000 comes from accumulated E&P and is a dividend that does not reduce basis. The next $25,000 recovers the rest of his basis tax free. The last $70,000 - $20,000 - $10,000 - $25,000 = $15,000 is capital gain.\n\n**$10,000; $25,000.** This reduces stock basis by the dividend as well: $25,000 - $10,000 = $15,000 of basis left against the remaining $40,000 of the distribution, so $40,000 - $15,000 = $25,000 of gain. A distribution out of accumulated E&P is taxed as a dividend and does not reduce basis, so $25,000 of basis remains for the return-of-capital layer.\n\n**$25,000; $0.** This treats the amount by which the distribution exceeds basis as a dividend: $70,000 - $45,000 = $25,000. The dividend layer is limited to accumulated E&P, $10,000, and an amount beyond basis is capital gain, not a dividend.\n\n**$50,000; $0.** This treats everything beyond AAA as a dividend: $70,000 - $20,000 = $50,000. Only $10,000 of accumulated E&P is available, so the dividend layer stops there, and the rest goes to basis and then capital gain.\n\nDerek's stock basis ends at zero.",
       "followups": [
         "What if Kodiak had no accumulated E&P?",
         "What if the distribution had been $50,000?",
         "Why does the dividend not reduce Derek's basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00802.mcq-concept.v2",
+      "id": "MCQ-REG-00802.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When an S corporation has E&P from C corporation years, a distribution comes out in this order, based on how the money was taxed before:\n\n| Order | Source | Treatment |\n|---|---|---|\n| 1st | AAA (S income already taxed) | Tax free to the extent of stock basis; reduces basis |\n| 2nd | Accumulated E&P (C income) | Dividend; does not reduce basis |\n| 3rd | Remaining stock basis | Tax free; reduces basis |\n| 4th | Excess | Capital gain |\n\nDerek's $70,000 passes through all four layers. The common slip is to reduce basis for the dividend, which would tax the same dollars twice. See [Distribution ordering when accumulated E&P exists](/reg/taxation-of-entities/s-corporation#distribution-ordering-when-accumulated-ep-exists).",
+      "text": "This question tests the full ordering of a distribution from an S corporation that still has accumulated E&P from its C corporation years. Each layer reflects how the money was taxed before:\n\n| Order | Source | Why | Treatment |\n|---|---|---|---|\n| 1st | AAA | S income already taxed to the shareholder | Tax free to the extent of stock basis; reduces basis |\n| 2nd | Accumulated E&P | C income never taxed to shareholders | Dividend; does not reduce basis |\n| 3rd | Remaining stock basis | Return of the shareholder's investment | Tax free; reduces basis |\n| 4th | Excess | More than the investment | Capital gain |\n\nApply the layers to Derek's $70,000:\n\n| Layer | Amount | Derek's basis after |\n|---|---:|---:|\n| AAA | $20,000 | $25,000 |\n| E&P (dividend) | 10,000 | 25,000 |\n| Return of basis | 25,000 | 0 |\n| Capital gain | 15,000 | 0 |\n| Total | $70,000 | |\n\nSo Derek has $10,000 of dividend income and $15,000 of capital gain.\n\nThe common slip is to let the dividend layer reduce basis. A dividend is taxed as income when received, so reducing basis for it too would tax the same dollars twice. Keep basis untouched through the E&P layer. See [Distribution ordering when accumulated E&P exists](/reg/taxation-of-entities/s-corporation#distribution-ordering-when-accumulated-ep-exists).",
       "followups": [
         "How is AAA increased before a year-end distribution?",
         "Does tax-exempt interest go into AAA?",
         "What would Derek's basis be after a $40,000 distribution?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00802.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00802.mcq-explain-choices": 2,
-    "MCQ-REG-00802.mcq-concept": 2,
+    "MCQ-REG-00802.mcq-explain-choices": 3,
+    "MCQ-REG-00802.mcq-concept": 3,
     "MCQ-REG-00802.mcq-steps": 1
   }
 }

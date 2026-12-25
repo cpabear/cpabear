@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01230.mcq-concept.v2",
+      "id": "MCQ-AUD-01230.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The single audit reporting package mixes two kinds of document. The auditee prepares its own records and responses. The auditor prepares its reports and the record of what the audit found.\n\n| Document | Prepared by |\n|---|---|\n| Financial statements and SEFA | Auditee |\n| Summary schedule of prior audit findings | Auditee |\n| Corrective action plan | Auditee |\n| Auditor's reports | Auditor |\n| Schedule of findings and questioned costs | Auditor |\n| Data collection form (Form SF-SAC) | Each completes and signs its own part |\n\nThe schedule of findings and questioned costs records what the audit found, so it is the auditor's. The other three choices are the county's. See [The Auditee's Documents](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#the-auditees-documents).",
+      "text": "This question tests who prepares each document in the single audit reporting package. The package mixes the auditee's documents with the auditor's. The auditee prepares its own records and its responses to the audit; the auditor prepares its reports and the record of what the audit found.\n\n| Document | Prepared by |\n|---|---|\n| Financial statements | Auditee |\n| Schedule of expenditures of federal awards (SEFA) | Auditee |\n| Summary schedule of prior audit findings | Auditee |\n| Corrective action plan for each current-year finding | Auditee |\n| Auditor's reports | Auditor |\n| Schedule of findings and questioned costs | Auditor |\n| Data collection form (Form SF-SAC) | Each completes and signs its own part |\n\nThe schedule of findings and questioned costs records what the audit found, in three parts: a summary of the auditor's results, the financial statement findings required under GAGAS, and the federal award findings and questioned costs. That makes it the auditor's work. The summary schedule of prior audit findings and the corrective action plan are the auditee's answers to the audit: where its earlier findings stand, and how it will fix the new ones.\n\nSo, of the four choices, only the schedule of findings and questioned costs is prepared by the auditor. The package is submitted electronically to the Federal Audit Clearinghouse. See [The Auditee's Documents](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#the-auditees-documents).",
       "followups": [
         "What does the data collection form summarize?",
         "How does the auditor check the prior findings schedule?",
         "What does each federal award finding present?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01230.mcq-explain-choices": 1,
-    "MCQ-AUD-01230.mcq-concept": 2,
+    "MCQ-AUD-01230.mcq-concept": 3,
     "MCQ-AUD-01230.mcq-remember": 1
   }
 }

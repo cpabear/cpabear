@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00591.mcq-concept.v2",
+      "id": "MCQ-FAR-00591.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A temporary difference reverses later. If it will **increase** future taxable income, it creates a deferred tax liability. If it will **decrease** it, it creates a deferred tax asset. A permanent difference never reverses and creates neither.\n\nHere, only the securities gain is in book income before it is on the tax return. Bear will pay that tax later, so it records the liability now. See [Temporary Differences](/far/special-topics-and-transactions/accounting-for-income-taxes#temporary-differences).",
+      "text": "This question tests how to tell a deferred tax liability from a deferred tax asset, with a permanent difference mixed in.\n\nA temporary difference reverses later, and what it does then decides its type. If it will **increase** future taxable income, a future taxable amount, it creates a deferred tax liability, because tax has been put off to later years. If it will **decrease** future taxable income, a future deductible amount, it creates a deferred tax asset. A permanent difference never reverses and creates neither.\n\n| Item | Books | Tax | Creates |\n|---|---|---|---|\n| Unrealized gain on equity securities | Income now | Taxed when sold | DTL |\n| Accrued lawsuit loss | Expense now | Deducted when paid | DTA |\n| Accrued vacation pay | Expense now | Deducted when paid | DTA |\n| Life insurance premiums, company as beneficiary | Expense now | Never deducted | Neither |\n\nThe equity securities gain is the only item where book income runs ahead of taxable income. When Bear sells the securities, the tax return will pick up income the books reported years earlier, so Bear will pay that tax later. That postponed tax is a deferred tax liability, recorded now. See [Temporary Differences](/far/special-topics-and-transactions/accounting-for-income-taxes#temporary-differences).",
       "followups": [
         "Is an installment sale a deferred tax liability too?",
         "What if the equity securities fell in value instead?",
         "How is unearned rent classified?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00591.mcq-explain-choices": 1,
-    "MCQ-FAR-00591.mcq-concept": 2,
+    "MCQ-FAR-00591.mcq-concept": 3,
     "MCQ-FAR-00591.mcq-remember": 1
   }
 }

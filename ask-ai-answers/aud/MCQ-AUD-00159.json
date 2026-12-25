@@ -3,33 +3,33 @@
   "hash": "50899b41110a",
   "answers": [
     {
-      "id": "MCQ-AUD-00159.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00159.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is release the report; permit its use. The two standards tie the review to different moments.\n\n**Date the report; date the report.** Neither standard makes the report date the deadline for the review.\n\n**Release the report; permit its use.** This is the answer. For Bear, the partner may not release the report until told the review is complete (SQMS 2 and AU-C 220). For Grizzly, the firm may not grant permission to use it until the reviewer gives concurring approval (AS 1220).\n\n**Date the report; permit its use.** The first part borrows the AU-C 220 rule for differences of opinion, which must be resolved before dating.\n\n**Release the report; date the report.** Right for Bear. Grizzly's review is tied to permission to use, not the report date.",
+      "text": "The answer is release the report; permit its use. Each standard ties the engagement quality review to a different moment: SQMS 2 and AU-C 220 to the release of the report for Bear, a nonissuer, and AS 1220 to the client's permission to use the report for Grizzly, an issuer.\n\n**Date the report; date the report.** Neither standard makes the report date the deadline for the review. The AICPA restricts releasing the report, and the PCAOB restricts the client's use of it.\n\n**Release the report; permit its use.** This is the answer. Under SQMS 2 and AU-C 220, which govern Bear's review, the engagement partner may not release the report until notified that the engagement quality review is complete. Under AS 1220, which governs Grizzly's, the firm may not grant Grizzly permission to use the report until the reviewer provides concurring approval of issuance.\n\n**Date the report; permit its use.** The second half is right, but the first borrows the rule for differences of opinion. Under AU-C 220, a difference of opinion, within the team or between the team and the reviewer or those it consulted, must be resolved before the report is dated. The engagement quality review itself must be complete before Bear's report is released.\n\n**Release the report; date the report.** This applies the AICPA rule correctly to Bear but ties Grizzly's review to the report date. AS 1220 bars granting the client permission to use the report until the reviewer provides concurring approval of issuance.",
       "followups": [
         "What is concurring approval of issuance, exactly?",
         "Why does a difference of opinion hold up the report date?",
         "What if the reviewer cannot complete the review?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00159.mcq-concept.v2",
+      "id": "MCQ-AUD-00159.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The reviewer does not sign the report. The review has force because the report cannot go out until it is done.\n\n| | Bear (nonissuer) | Grizzly (issuer) |\n|---|---|---|\n| Standard | SQMS 2 and AU-C 220 | AS 1220 |\n| Review must finish before | the report is released | the client gets permission to use the report |\n\nDo not confuse this with differences of opinion, which under AU-C 220 must be resolved before the report is **dated**. See [What the Reviewer Does](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#what-the-reviewer-does).",
+      "text": "This question tests the timing rules that give an engagement quality review its force.\n\nThe reviewer does not sign the report and cannot take over the team's work. What makes the review matter is timing: the report cannot go out until the review is done. The AICPA and the PCAOB pick slightly different moments:\n\n| | Bear Co. (nonissuer) | Grizzly Industries (issuer) |\n|---|---|---|\n| Standard | SQMS 2 and AU-C 220 | AS 1220 |\n| The review must be complete before | the engagement partner releases the report | the firm grants the client permission to use the report |\n| Signal | notice to the engagement partner that the review is complete | the reviewer's concurring approval of issuance |\n\nUnder AS 1220, the reviewer may give concurring approval only if, after performing the review with due professional care, the reviewer is not aware of a significant engagement deficiency.\n\nThe report date is a different matter. Under AU-C 220, it is differences of opinion, within the team or between the team and the reviewer or those consulted, that must be resolved before the report is dated. Mixing up the two rules is the usual mistake: an unresolved disagreement holds the date, and an incomplete review holds the release.\n\nSo the firm waits to release Bear's report and to permit Grizzly's use of its report. See [What the Reviewer Does](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#what-the-reviewer-does).",
       "followups": [
         "What counts as a significant engagement deficiency under AS 1220?",
         "Which engagements require a review under AS 1220?",
         "Does the reviewer sign the auditor's report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00159.mcq-explain-choices": 2,
-    "MCQ-AUD-00159.mcq-concept": 2,
+    "MCQ-AUD-00159.mcq-explain-choices": 3,
+    "MCQ-AUD-00159.mcq-concept": 3,
     "MCQ-AUD-00159.mcq-remember": 1
   }
 }

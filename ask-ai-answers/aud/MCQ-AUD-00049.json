@@ -3,33 +3,33 @@
   "hash": "bbd9ba8c9592",
   "answers": [
     {
-      "id": "MCQ-AUD-00049.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00049.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a lack of skepticism, so judgment goes to the wrong questions. The margin jump never became an issue, so the senior's good procedures were aimed elsewhere.\n\n**Too much skepticism, which slows the audit with needless questions.** The senior did not question the increase at all. That is too little skepticism.\n\n**A lack of judgment, since the senior cannot design good procedures.** The facts say the opposite. The senior is known for efficient, well-documented procedures.\n\n**No weakness, since the controller's explanation is plausible.** A plausible explanation still needs evidence. Margin rose from 30% to 38% while the industry was flat.\n\n**A lack of skepticism, so judgment goes to the wrong questions.** This is the answer. Without skepticism, an auditor can work efficiently on the wrong questions.",
+      "text": "The answer is a lack of skepticism, so judgment goes to the wrong questions. The senior's judgment is sound, but without skepticism an eight-point margin increase in a flat industry never became an issue, so the senior's well-designed procedures were aimed elsewhere.\n\n**Too much skepticism, which slows the audit with needless questions.** The senior asked no questions about the margin increase at all. The controller's explanation was accepted and the senior moved on. That is too little skepticism, not too much.\n\n**A lack of judgment, since the senior cannot design good procedures.** The facts say the opposite: the senior is known for efficient, well-documented procedures. Judgment, the decision-making, is the strength here, not the weakness. This fact is in the stem to rule this choice out.\n\n**No weakness, since the controller's explanation is plausible.** A plausible explanation still needs evidence. Gross margin rising from 30% to 38%, an increase of 8 percentage points, while the industry's margins are flat is exactly the kind of unusual result a skeptical auditor investigates, for example by testing purchase costs and revenue rather than taking \"better purchasing\" at face value.\n\n**A lack of skepticism, so judgment goes to the wrong questions.** This is the answer. The chapter's phrase is that an auditor with good judgment but no skepticism resolves the wrong questions efficiently. Skepticism should have flagged the margin as an issue, and then the senior's judgment could have designed the response.",
       "followups": [
         "What is the four-step cycle of skepticism and judgment?",
         "What does a skeptical auditor do with a plausible explanation?",
         "What happens when skepticism is present but judgment is poor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00049.mcq-concept.v2",
+      "id": "MCQ-AUD-00049.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Skepticism and judgment need each other:\n\n| Missing | What happens |\n|---|---|\n| Judgment | The auditor raises questions but cannot resolve them |\n| Skepticism | The auditor resolves the wrong questions efficiently |\n\nThey work in a cycle: skepticism spots the issue, judgment designs the response, skepticism evaluates the results, and judgment concludes. If the first step never happens, the rest never starts, however good the judgment.\n\nBear's senior accepted \"better purchasing\" for an 8-point margin jump without evidence. A skeptical auditor would test it, for example by checking that cost of sales is complete and revenue is in the right period. See [How Skepticism and Judgment Work Together](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#how-skepticism-and-judgment-work-together).",
+      "text": "This question tests why skepticism and judgment need each other.\n\nSkepticism is the mindset; judgment is the decision-making. The chapter's point is that one without the other fails, in two different ways:\n\n| Missing | What happens |\n|---|---|\n| Judgment | The auditor raises questions but cannot resolve them |\n| Skepticism | The auditor resolves the wrong questions efficiently |\n\nThe reason is the cycle the two follow on an engagement: skepticism identifies the issue, judgment designs the response, skepticism evaluates the results, and judgment forms the conclusion. If the first step never happens, the rest of the cycle never starts for that issue, no matter how good the auditor's judgment is.\n\nBear's senior is the second row. Gross margin rose from 30% to 38% while industry margins were flat, the kind of unusual result a questioning mind should catch. The senior instead accepted the controller's explanation of better purchasing and moved on to other accounts. A skeptical auditor would have probed the explanation and looked for evidence that contradicts it, such as whether cost of sales is complete and revenue is recorded in the right period.\n\nThe other choices do not fit the facts: the senior asked no questions at all, so there was not too much skepticism; the senior's procedures are known to be good, so judgment is not missing; and a plausible explanation without evidence is still a weakness. See [How Skepticism and Judgment Work Together](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#how-skepticism-and-judgment-work-together).",
       "followups": [
         "Could a bias explain why the senior accepted the explanation?",
         "What evidence would test the \"better purchasing\" explanation?",
         "Which step of the cycle did the senior skip?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00049.mcq-explain-choices": 2,
-    "MCQ-AUD-00049.mcq-concept": 2,
+    "MCQ-AUD-00049.mcq-explain-choices": 3,
+    "MCQ-AUD-00049.mcq-concept": 3,
     "MCQ-AUD-00049.mcq-remember": 1
   }
 }

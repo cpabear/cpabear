@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00432.mcq-concept.v2",
+      "id": "MCQ-BAR-00432.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Duration** is the weighted-average time to receive a bond's cash flows. The later the cash arrives, the more a rate change moves the price.\n\nDuration is longer with:\n\n- **longer maturity** (generally),\n- **a lower coupon**, since less cash arrives early,\n- **a lower yield**, since distant cash is discounted less.\n\nA **zero-coupon bond** pays only at maturity, so its duration equals its maturity. A coupon bond's is shorter. All four bonds yield 6%, so only maturity and coupon differ. See [What Makes Duration Longer](/bar/business-analysis-prospective/economic-and-market-influences#what-makes-duration-longer).",
+      "text": "This question tests what makes a bond's duration longer, and so its price more sensitive to interest rates.\n\nThe idea: duration is the weighted-average time to receive a bond's cash flows. The later the cash arrives, the more a change in the discount rate moves its present value. So anything that pushes a bond's cash flows later lengthens its duration and widens its price swings.\n\nThe rule, from the chapter's table:\n\n| Feature | Effect on duration | Why |\n|---|---|---|\n| Longer maturity | Generally longer | The principal arrives later |\n| Lower coupon rate | Longer | Less cash arrives early |\n| Lower yield | Longer | Distant cash flows are discounted less |\n\nA **zero-coupon bond** pays nothing until maturity, so its Macaulay duration equals its maturity. Any bond that pays coupons has a duration shorter than its maturity.\n\nAll four bonds yield 6%, so compare maturity and coupon. The 5-year zero's duration is 5 years. Among the 10-year bonds, the 8% coupon bond has the shortest duration, the 4% coupon bond a longer one but still under 10 years, and the zero the full 10 years. The 10-year zero has the longest duration of the four, which is why it is the answer. Its price would fall roughly 10 ÷ 1.06, about 9.4%, if rates rose 1 point. See [What Makes Duration Longer](/bar/business-analysis-prospective/economic-and-market-influences#what-makes-duration-longer).",
       "followups": [
         "How much would the 5-year zero's price fall?",
         "What is modified duration for a zero?",
         "Why do higher coupons make a bond less risky?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00432.mcq-explain-choices": 1,
-    "MCQ-BAR-00432.mcq-concept": 2,
+    "MCQ-BAR-00432.mcq-concept": 3,
     "MCQ-BAR-00432.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "a0ce03f034c6",
   "answers": [
     {
-      "id": "MCQ-TCP-00268.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00268.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is October 15, 2027; April 15, 2027. Bear Co.'s Form 7004 extends the group's return, but not Kodiak Realty's separate return.\n\n**April 15, 2027; April 15, 2027.** This ignores the group's extension. The parent is the agent, and its one Form 7004 with the list of members extends the group's return.\n\n**September 15, 2027; April 15, 2027.** September 15 is the extended date for partnerships and S corporations. A calendar-year C corporation gets to October 15.\n\n**October 15, 2027; April 15, 2027.** This is the answer. The group's return is extended 6 months. Kodiak Realty's September-December return was never extended, so it keeps April 15.\n\n**October 15, 2027; October 15, 2027.** A departed member needs its own Form 7004. It would share the later date only if the group filed by April 15, and it filed September 20.",
+      "text": "The answer is October 15, 2027; April 15, 2027. Bear Co.'s one Form 7004 extends the consolidated return, but it does not reach Kodiak Realty's separate return for the months after it left the group.\n\n**April 15, 2027; April 15, 2027.** This treats the consolidated return as unextended, as if each member had to file its own Form 7004. The common parent is the group's sole agent: one Form 7004, filed by the original due date with the list of members attached, extends the whole group's return. Bear Co. filed it on April 12, 2027, in time.\n\n**September 15, 2027; April 15, 2027.** The second date is right, but September 15 is the extended due date for a calendar-year partnership or S corporation. A calendar-year C corporation's return is due April 15, and its automatic 6-month extension runs to October 15.\n\n**October 15, 2027; April 15, 2027.** This is the answer. The extension carries the 2026 consolidated return, which includes Kodiak Realty's results through August 31, to October 15, 2027. Kodiak Realty's return for September 1 through December 31, 2026, is a separate short-period return outside the group. The parent's Form 7004 does not cover it, and Kodiak Realty filed none, so it is due on its original date, April 15, 2027.\n\n**October 15, 2027; October 15, 2027.** This lets the parent's extension cover the departed member. A member that must file its own return for a short period extends it only with its own Form 7004. The one exception, moving the member's due date to the consolidated return's, applies only if the group files its consolidated return by the member's due date. Bear Co. filed on September 20, 2027, well after April 15, so the exception does not apply.\n\nThe September 20 filing date does two jobs here: it is within the consolidated return's extension, and it is too late to help Kodiak Realty.",
       "followups": [
         "What if the group had filed by April 15, 2027?",
         "Does the Form 7004 extend the time to pay?",
         "Where do Kodiak Realty's January to August results go?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00268.mcq-concept.v3",
+      "id": "MCQ-TCP-00268.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "The common parent acts for the group, so one Form 7004 extends the one consolidated return. A corporation that left has its own return for the rest of the year, and the parent's request does not cover it.\n\nThe group's return gets an automatic 6 months, to October 15, 2027, if Form 7004 lists every member. A departed member needs its own Form 7004. Without one, its return keeps the April 15 date, unless the group files its consolidated return by the member's due date.\n\nKodiak Realty filed none, and the group filed September 20, so April 15 applies. See [Extensions and Estimated Tax](/tcp/entity-tax-compliance/consolidated-returns#extensions-and-estimated-tax).",
+      "text": "This question tests how extensions work in a consolidated group, and why a member that leaves during the year falls outside the parent's extension.\n\nIn plain English, the common parent acts for the group as one taxpayer, so one extension request covers the one consolidated return. A corporation that left the group, though, has a separate return of its own for the rest of its year, and the parent's request does not speak for that return.\n\nThe rules the chapter gives:\n\n| Return | How it is extended | Due date here |\n|---|---|---|\n| The group's consolidated return | The common parent files one Form 7004 by the original due date, with every member's name, address, and EIN attached. The extension is automatic and runs 6 months | October 15, 2027 |\n| A departed member's separate short-period return | Only by the member's own Form 7004. Exception: if the group files its consolidated return by the member's due date (including any extension the member obtained), the member's return is due with the consolidated return, including extensions | April 15, 2027 |\n\nKodiak Realty left at the end of the day on August 31, 2026, so its results through that day go on the group's 2026 return, and its results for September through December go on its own return, still on the calendar year. It filed no Form 7004, and the group's return, filed September 20, 2027, came after April 15, so the exception never applied.\n\nThe extension also extends only the time to file: tax not paid by April 15 still bears interest and penalties. See [Extensions and Estimated Tax](/tcp/entity-tax-compliance/consolidated-returns#extensions-and-estimated-tax).",
       "followups": [
         "Why is Bear Co. the only one to request extensions?",
         "What happens to deferred intercompany gains when Kodiak leaves?",
         "Can Kodiak Realty rejoin the group next year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00268.mcq-explain-choices": 3,
-    "MCQ-TCP-00268.mcq-concept": 3,
+    "MCQ-TCP-00268.mcq-explain-choices": 4,
+    "MCQ-TCP-00268.mcq-concept": 4,
     "MCQ-TCP-00268.mcq-remember": 2
   }
 }

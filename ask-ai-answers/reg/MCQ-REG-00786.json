@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00786.mcq-concept.v2",
+      "id": "MCQ-REG-00786.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A more-than-2% shareholder is treated like a partner, so health premiums the S corporation pays go into W-2 wages.\n\nA person counts if owning, or treated as owning, more than 2% on any day of the year. Family attribution treats a person as owning stock of a spouse, children, grandchildren, and parents, but not siblings or grandparents.\n\n| Employee | Owns | Treated as owning | More than 2%? | Premiums in wages |\n|---|---|---|---|---:|\n| Ana | 40% | 40% | Yes | $9,000 |\n| Ben, her son | None | 40% (his mother's) | Yes | 7,000 |\n| Nora, her sister | None | None (no sibling attribution) | No | 0 |\n| Lee, unrelated | 2% | 2% | No (not more than 2%) | 0 |\n\nSo only Ana and Ben count. See [Who is a more-than-2% shareholder](/reg/taxation-of-entities/s-corporation#who-is-a-more-than-2-shareholder).",
+      "text": "This question tests who counts as a more-than-2% shareholder for fringe benefits. A more-than-2% shareholder is treated like a partner, so health insurance the S corporation pays for that person is included in W-2 wages instead of being tax free. The 2% test looks through the family and across the whole year, so an owner cannot avoid it by putting relatives on the payroll.\n\nThe rule: a person is a more-than-2% shareholder if he or she owns, or is treated as owning under §318, more than 2% of the stock on any day of the year. Section 318 treats an individual as owning stock owned by a spouse, children, grandchildren, and parents, but not by siblings or grandparents.\n\n| Employee | Owns | Treated as owning | More than 2%? | Premiums in wages |\n|---|---|---|---|---:|\n| Ana | 40% | 40% | Yes | $9,000 |\n| Ben, her son | None | 40% (his mother's) | Yes | 7,000 |\n| Nora, her sister | None | None (no sibling attribution) | No | 0 |\n| Lee, unrelated | 2% | 2% | No (not more than 2%) | 0 |\n\nPolar includes $9,000 + $7,000 = $16,000 in W-2 wages. Nora's and Lee's premiums are excluded like any other employee's. See [Who is a more-than-2% shareholder](/reg/taxation-of-entities/s-corporation#who-is-a-more-than-2-shareholder).",
       "followups": [
         "What if Ana had sold down to 1% in June?",
         "Would Ana's spouse be treated the same as Ben?",
         "Do grandparents get attribution from a grandchild's stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00786.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00786.mcq-explain-choices": 1,
-    "MCQ-REG-00786.mcq-concept": 2,
+    "MCQ-REG-00786.mcq-concept": 3,
     "MCQ-REG-00786.mcq-steps": 1
   }
 }

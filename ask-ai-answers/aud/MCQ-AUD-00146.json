@@ -3,33 +3,33 @@
   "hash": "78cafc56f9c3",
   "answers": [
     {
-      "id": "MCQ-AUD-00146.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00146.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is May 12, Year 2. The written communication is due no later than 60 days after the report release date, which is March 13, Year 2, the day Polar got permission to use the report.\n\n**March 13, Year 2.** The release date is when the letter is best delivered, not the latest date. A nonissuer's auditor has up to 60 days more.\n\n**April 27, Year 2.** This counts only 45 days from March 13. AU-C 265 allows 60.\n\n**May 5, Year 2.** This counts 60 days from the report date, March 6. The clock starts at the release date.\n\n**May 12, Year 2.** This is the answer. From March 13: 18 days left in March, 30 in April, and 12 in May make 60.",
+      "text": "The answer is May 12, Year 2. Under AU-C 265, the written communication of significant deficiencies and material weaknesses is best made by the report release date and must be made no later than 60 days after it. Polar's report release date, the date the auditor grants permission to use the report, is March 13, Year 2.\n\n**March 13, Year 2.** This is the report release date itself, which is when the communication is best made, not the latest it may be made. An issuer's auditor must communicate before the report is issued, but Polar is a nonissuer, so the written communication may come up to 60 days later.\n\n**April 27, Year 2.** This counts 45 days from the release date: 18 days left in March after March 13, plus 27 in April. Forty-five days was the PCAOB's former documentation completion period for issuer audits, which AS 1000 shortened to 14 days. It has nothing to do with AU-C 265.\n\n**May 5, Year 2.** This counts 60 days from the report date, March 6. The window is right, but the starting point is wrong: the 60 days run from the report release date, March 13.\n\n**May 12, Year 2.** This is the answer. Counting 60 days from March 13: 18 days remain in March, then 30 days in April, which makes 48, and 12 more days in May, which makes 60.\n\nThe stem gives two dates a week apart, and the question turns on which one starts the clock. For a nonissuer, the deficiency letter and the documentation completion date both count 60 days from the report release date.",
       "followups": [
         "When must an issuer's auditor communicate significant deficiencies?",
         "Should a serious interim deficiency wait for the letter?",
         "What else is due 60 days after release?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00146.mcq-concept.v2",
+      "id": "MCQ-AUD-00146.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The auditor should ideally deliver the deficiency letter when it releases the report.\n\n- **AICPA (nonissuer):** best by the report release date, and no later than **60 days** after it.\n- **PCAOB (issuer):** before the report is issued.\n\nThe 60 days run from the **report release date** (when the entity may use the report), not the report date. They are a ceiling, so a serious problem found during interim work is communicated right away.\n\nFor Polar, 60 days after March 13, Year 2 is May 12, Year 2. See [Timing](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#timing).",
+      "text": "This question tests the deadline for communicating significant deficiencies and material weaknesses in writing. In plain English, the auditor should ideally deliver the letter when it releases the report, and for a nonissuer it has at most 60 days after that.\n\nThe timing rules from the chapter:\n\n| Matter | Timing |\n|---|---|\n| Significant deficiencies and material weaknesses (AICPA, AU-C 265) | Best made by the report release date, and no later than 60 days after it |\n| Significant deficiencies and material weaknesses (PCAOB, AS 1305) | In writing, before the auditor's report is issued |\n| Fraud or suspected fraud involving management | As soon as practicable, directly to those charged with governance |\n\nTwo points shape the AICPA rule. First, the clock runs from the **report release date**, the date the auditor grants the entity permission to use the report, not the report date. Second, the 60 days are a ceiling, not a target: a serious problem found during interim work, especially one that exposes the entity to loss, should be communicated right away.\n\nThe 60-day limit matches the 60-day documentation completion date for nonissuers, so the same count serves both.\n\nFor Polar, a nonissuer, the report is dated March 6, Year 2, and released March 13, Year 2. Sixty days after March 13 is May 12, Year 2 (18 days in March, 30 in April, 12 in May), so that is the latest date for the written communication. See [Timing](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#timing).",
       "followups": [
         "What if the significant deficiency was found in October?",
         "Does the letter also go to Polar's management?",
         "What timing applies to fraud involving management?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00146.mcq-explain-choices": 2,
-    "MCQ-AUD-00146.mcq-concept": 2,
+    "MCQ-AUD-00146.mcq-explain-choices": 3,
+    "MCQ-AUD-00146.mcq-concept": 3,
     "MCQ-AUD-00146.mcq-remember": 1
   }
 }

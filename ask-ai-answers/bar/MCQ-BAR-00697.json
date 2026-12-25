@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00697.mcq-steps.v1",
+      "id": "MCQ-BAR-00697.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the post-acquisition period.** Bear owns Kodiak Australia from October 1: October through December, 3 of 12 months.\n2. **Find the income earned in that period.** Income was earned evenly: A$400,000 × 3/12 = A$100,000.\n3. **Pick the rate.** Income takes the average rate for the period it was earned: $0.64 for October through December.\n4. **Translate.** A$100,000 × $0.64 = $64,000.\n\nThe answer is $64,000.\n\nOn the exam, match the average rate to the period being consolidated. A question about an acquisition during the year usually lists the full-year average too, as a trap.",
+      "text": "1. **Months owned.** Consolidated net income includes a subsidiary's income only from the acquisition date. Bear owns Kodiak Australia from October 1, which is 3 of the 12 months.\n2. **Income after the acquisition.** The income was earned evenly, so a time share is fair: A$400,000 × 3/12 = A$100,000. The other A$300,000 was earned before Bear bought the company, so it is part of the net assets acquired.\n3. **Rate.** Income takes the rates at which it was earned. For October through December, the average is $0.64.\n4. **Translated income.** A$100,000 × $0.64 = **$64,000**.\n5. **What stays out.** The October 1 rate of $0.65 is for the net assets acquired, and the December 31 rate of $0.62 is for the year-end balance sheet.\n\nThe most tempting slip is the full-year average of $0.66, which gives $66,000. It includes rates from months when the income was not Bear's. Using it on the whole year's income gives $264,000.",
       "followups": [
         "What rate does Kodiak Australia's equity take at acquisition?",
-        "Why isn't the October 1 rate used for income?",
-        "How would a dividend in November be translated?"
+        "How would a dividend in November be translated?",
+        "What if Bear had acquired only 80% of the shares?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00697.mcq-explain-choices": 1,
     "MCQ-BAR-00697.mcq-concept": 1,
-    "MCQ-BAR-00697.mcq-steps": 1
+    "MCQ-BAR-00697.mcq-steps": 2
   }
 }

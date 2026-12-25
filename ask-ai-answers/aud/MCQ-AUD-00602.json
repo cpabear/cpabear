@@ -3,33 +3,33 @@
   "hash": "de77ec088886",
   "answers": [
     {
-      "id": "MCQ-AUD-00602.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00602.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is testing 60 invoices chosen at random from 8,000. Audit sampling tests less than 100% of a population, picked to represent it, and projects the results to the whole.\n\n**Every journal entry posted on a weekend.** This is picking specific items. The results describe those entries only and are not projected to weekday entries.\n\n**60 invoices chosen at random from 8,000.** This is the answer. These stand for the rest, and the findings support a conclusion about all 8,000.\n\n**All 25 receivable balances over $100,000.** This is also picking specific items, by size. A misstatement found there says nothing about the smaller balances.\n\n**A query over all 40,000 journal entries.** This examines every item, so there is no sampling risk and nothing to project.",
+      "text": "The answer is testing 60 invoices chosen at random from 8,000. Audit sampling applies a procedure to less than 100% of a population, chosen so that the items are expected to be representative, and uses the results to reach a conclusion about the whole population. Both halves have to be there: fewer than all the items, and a conclusion projected to the rest.\n\n**Every journal entry posted on a weekend.** This is selecting specific items. The auditor picks every entry with a chosen characteristic, so the results describe those entries only. Nothing is projected to the weekday entries; if they could still hold a material misstatement, the auditor would need to sample them separately or apply other procedures.\n\n**60 invoices chosen at random from 8,000.** This is the answer. The procedure covers 60 of the 8,000 invoices, chosen so that they are expected to represent the rest, and the auditor uses what it finds to support a conclusion about all 8,000.\n\n**All 25 receivable balances over $100,000.** This is also selecting specific items, by a dollar threshold this time. A misstatement found in one of the 25 is an actual misstatement in that balance, not a basis for estimating misstatement in the smaller balances.\n\n**A query over all 40,000 journal entries.** An analytic run over the entire population examines 100% of the items. With no untested items, there is no sampling risk and nothing to project. If the query flags entries for follow-up, testing those entries is again a test of specific items, not sampling.",
       "followups": [
         "What should the auditor do about the smaller, untested balances?",
         "Can one test mix specific items and a sample?",
         "Does testing every item remove all audit risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00602.mcq-concept.v2",
+      "id": "MCQ-AUD-00602.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Audit sampling** means testing less than 100% of a population, with items expected to be representative, and using the results to conclude about the whole population.\n\n| Approach | Items tested | Results projected? | Audit sampling? |\n|---|---|---|---|\n| Sampling | Less than 100%, expected to be representative | Yes, to the whole population | Yes |\n| Selecting specific items | Every item over a threshold or with a chosen feature | No, they describe those items only | No |\n| Testing 100% | Every item, often with a data analytic | Nothing is left to project | No |\n\nOnly Bear's random 60 invoices meet both parts. See [What Counts as Audit Sampling](/aud/audit-sampling/audit-sampling-concepts#what-counts-as-audit-sampling).",
+      "text": "This question tests the line between audit sampling and the other ways an auditor chooses what to test. Sampling is a shortcut: the auditor looks at part of a population and speaks about the whole. That works only if the part was chosen to be representative and the results are actually projected to the items never examined.\n\nThe rule: **audit sampling** is applying an audit procedure to less than 100% of the items in a population so that the items selected are expected to be representative, and then using the results to reach a conclusion about the entire population.\n\n| Approach | Items tested | Results projected? | Audit sampling? |\n|---|---|---|---|\n| Sampling | Less than 100%, expected to be representative | Yes, to the whole population | Yes |\n| Selecting specific items | Every item over a threshold or with a chosen feature | No, they describe those items only | No |\n| Testing 100% | Every item, often with a data analytic | Nothing is left to project | No |\n\nApplied to Bear's four procedures: the weekend journal entries and the 25 balances over $100,000 are specific items, chosen for a feature, so their results are not projected. The query over all 40,000 journal entries covers the whole population, so there is no sampling risk at all. Only the 60 invoices drawn at random from 8,000 are chosen to stand in for the rest and used to conclude about all 8,000, so that procedure is audit sampling. See [What Counts as Audit Sampling](/aud/audit-sampling/audit-sampling-concepts#what-counts-as-audit-sampling).",
       "followups": [
         "Why does a data analytic have no sampling risk?",
         "When is sampling still useful now that analytics exist?",
         "What makes a sample representative?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00602.mcq-explain-choices": 2,
-    "MCQ-AUD-00602.mcq-concept": 2,
+    "MCQ-AUD-00602.mcq-explain-choices": 3,
+    "MCQ-AUD-00602.mcq-concept": 3,
     "MCQ-AUD-00602.mcq-remember": 1
   }
 }

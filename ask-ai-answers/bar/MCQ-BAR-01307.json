@@ -3,45 +3,45 @@
   "hash": "ebf01117769c",
   "answers": [
     {
-      "id": "MCQ-BAR-01307.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01307.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $30,000 F; $10,000 U. The static budget, for 6,000 tents, is $240,000. The flexible budget, for the 5,000 made, is $200,000. Actual cost was $210,000.\n\n**$10,000 U; $30,000 F.** This swaps the two comparisons. The question asks for the static budget first.\n\n**$30,000 F; $10,000 U.** This is the answer. Actual cost is $30,000 under the static budget but $10,000 over the flexible one.\n\n**$30,000 F; $40,000 F.** $40,000 is the gap between the two budgets, caused by lower volume. It does not use actual cost.\n\n**$40,000 F; $10,000 U.** Here $40,000 is again that gap, not actual cost against the static budget.",
+      "text": "The answer is $30,000 F; $10,000 U. Against the static budget, variable costs look favorable only because Black Bear made fewer tents. Against the flexible budget for the tents it actually made, they ran over.\n\n**$10,000 U; $30,000 F.** This swaps the two comparisons. The static budget is the plan for 6,000 tents, 6,000 × $40 = $240,000, and actual costs of $210,000 are below it. The flexible budget for 5,000 tents is $200,000, and actual costs are above it.\n\n**$30,000 F; $10,000 U.** This is the answer. $240,000 - $210,000 = $30,000 favorable against the static budget, and $210,000 - $200,000 = $10,000 unfavorable against the flexible budget.\n\n**$30,000 F; $40,000 F.** The first amount is right, but $40,000 is the difference between the two budgets ($240,000 - $200,000), the cost that making 1,000 fewer tents should have saved. That is a volume effect, not a comparison of actual costs with the flexible budget.\n\n**$40,000 F; $10,000 U.** The second amount is right, but $40,000 is again the gap between the budgets. The static budget variance compares actual costs with the static budget: $240,000 - $210,000 = $30,000.\n\n| Comparison | Budget | Actual | Variance |\n|---|---:|---:|---:|\n| Static budget (6,000 tents) | $240,000 | $210,000 | $30,000 F |\n| Flexible budget (5,000 tents) | $200,000 | $210,000 | $10,000 U |\n\nThe $30,000 F is the $40,000 favorable volume effect less the $10,000 overrun. Fixed costs equaled the budget, so they add nothing to either comparison.",
       "followups": [
         "Why do variable costs look favorable against the static budget?",
         "Which comparison should be used to judge the plant manager?",
         "What was the overrun per tent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01307.mcq-concept.v2",
+      "id": "MCQ-BAR-01307.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **static budget** is set for the planned volume. A **flexible budget** restates it for the actual volume at the budgeted cost per unit.\n\nWhen volume falls, variable costs fall too. So actual cost can be under the static budget even though each unit cost more than planned, as here. The static comparison mixes the volume effect with spending. Judge cost control on the flexible budget.\n\nSee [Worked Example: Polar Inc.](/bar/business-analysis-historical/variance-analysis#worked-example-polar-inc).",
+      "text": "The question tests why the flexible budget, not the static budget, is the benchmark for cost control. A static budget is set for the volume planned. When volume falls short, variable costs fall with it, so actual costs can come in under the static budget even when every unit cost more than planned. The flexible budget restates the budget for the volume actually achieved, using the budgeted cost per unit, so the comparison reflects spending rather than volume.\n\nThe rule: the static budget variance (actual - static budget) splits into a volume effect (flexible budget - static budget) and the flexible budget variance (actual - flexible budget). For a cost, a positive result is unfavorable.\n\nApplied to Black Bear: the static budget for 6,000 tents allows $240,000, and actual costs of $210,000 look $30,000 favorable. But Black Bear made only 5,000 tents, which at $40 each should cost $200,000. Actual costs exceeded that by $10,000, or $2 a tent ($42 against $40). The favorable static budget variance is the $40,000 of cost that the lower volume saved, less the $10,000 overrun.\n\nThe [Worked Example: Polar Inc.](/bar/business-analysis-historical/variance-analysis#worked-example-polar-inc) shows the same pattern: Polar's variable costs look $21,000 favorable against the static budget but ran $9,000 over the flexible budget.",
       "followups": [
         "How does the flexible budget treat fixed costs?",
         "What would the materials and labor variances show here?",
         "How is revenue compared against the flexible budget?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01307.mcq-steps.v1",
+      "id": "MCQ-BAR-01307.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Static budget for variable costs.** 6,000 tents × $40 = $240,000.\n2. **Compare actual with the static budget.** $210,000 - $240,000 = -$30,000, or $30,000 favorable.\n3. **Flexible budget for the 5,000 tents made.** 5,000 × $40 = $200,000.\n4. **Compare actual with the flexible budget.** $210,000 - $200,000 = $10,000 unfavorable.\n5. **Check.** The volume effect is $200,000 - $240,000 = -$40,000, or $40,000 favorable, and $40,000 F + $10,000 U = $30,000 F.\n\nThe answer is $30,000 F; $10,000 U. On the exam, flex the budget to the actual volume before judging any cost, and give a two-part answer in the order the question asks.",
+      "text": "1. **Static budget.** It is set for the planned 6,000 tents and never changes: 6,000 × $40 = $240,000.\n2. **Variance from the static budget.** $240,000 - $210,000 = $30,000. Actual is lower, so it is favorable.\n3. **Flexible budget.** Fewer tents should cost less, so restate the budget for the tents actually made: 5,000 × $40 = $200,000.\n4. **Variance from the flexible budget.** $210,000 - $200,000 = $10,000. Actual is higher, so it is unfavorable.\n5. **Answer in order.** Static first: **$30,000 F; $10,000 U**.\n6. **Why the two disagree.** Making 1,000 fewer tents should have saved $40,000. Black Bear saved only $30,000, so it overspent by $10,000 on the tents it made.\n\nThe most common slip is to swap the two comparisons, which gives $10,000 U; $30,000 F. Another is to use the $40,000 volume effect in place of one of the variances. That compares two budgets and leaves out actual cost.",
       "followups": [
         "What was the actual variable cost per tent?",
         "How would this look if Black Bear made 7,000 tents?",
         "Do fixed costs change the flexible budget variance here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01307.mcq-explain-choices": 2,
-    "MCQ-BAR-01307.mcq-concept": 2,
-    "MCQ-BAR-01307.mcq-steps": 1
+    "MCQ-BAR-01307.mcq-explain-choices": 3,
+    "MCQ-BAR-01307.mcq-concept": 3,
+    "MCQ-BAR-01307.mcq-steps": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "f69a3ea1daa8",
   "answers": [
     {
-      "id": "MCQ-ISC-00302.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00302.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the flow continues on another page. A pentagon shaped like home plate is an off-page connector, and the matching B shows where it picks up.\n\n**The flow continues on another page.** This is the answer. The sales order flow moves to the billing flowchart at B.\n\n**The flow continues elsewhere on this page.** A same-page connector is a small circle, not a home plate.\n\n**The process ends at this point.** An ending is a terminal, a box with rounded ends.\n\n**A document is sent to the billing department.** A document has a wavy bottom. A connector only carries the flow onward.",
+      "text": "The answer is that the flow continues on another page. A pentagon shaped like home plate is an off-page connector, and the matching letter B on the billing flowchart shows where the sales order flow picks up.\n\n**The flow continues on another page.** This is the answer. Connectors keep a flowchart readable without long lines across it. The sales order flowchart ends at the bottom of its page with connector B, and the billing flowchart, filed behind it, begins with connector B, so the flow passes from one to the other.\n\n**The flow continues elsewhere on this page.** A flow that continues on the same page uses an on-page connector, a small circle with a letter. The home plate shape is for a jump to another page, which is what happens here: the matching B is on the billing flowchart.\n\n**The process ends at this point.** The start or end of a process is a terminal symbol, a box with rounded ends. A connector means the flow goes on, and the matching symbol on the billing flowchart shows where.\n\n**A document is sent to the billing department.** A document is drawn with a wavy bottom. A connector carries the flow itself onward, whatever moves along it, so it does not show a document being sent.\n\nOne note on the chapter's own flowchart: Mermaid has no off-page symbol, so the chapter draws connector A, which continues on the cash disbursements flowchart, as a circle. On a standard flowchart it would be the home plate shape.",
       "followups": [
         "What does the terminal symbol look like?",
         "Where does the chapter's connector A lead?",
         "Why use connectors instead of long lines?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00302.mcq-concept.v2",
+      "id": "MCQ-ISC-00302.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Connectors keep a large flowchart readable by breaking long lines and picking them up elsewhere, with the same letter at both ends.\n\n| Connector | Shape | Joins |\n|---|---|---|\n| On-page connector | A small circle with a letter | Two points on the same page |\n| Off-page connector | A pentagon shaped like home plate | A point on one page and a point on another |\n\nSo Bear's sales order flow hands off to billing at connector B. Nothing ends there, and no document is implied. The chapter's own flowchart draws off-page connector A as a circle only because Mermaid lacks the home plate shape. See [Flowcharts](/isc/data-management/business-process-models#flowcharts).",
+      "text": "This question tests flowchart connectors, the symbols that keep a large flowchart readable.\n\nThe idea: a real process rarely fits on one page, and long lines snaking across a page make a flowchart hard to follow. Connectors break the line and pick it up somewhere else, marked with the same letter at both ends.\n\n| Connector | Shape | Joins |\n|---|---|---|\n| On-page connector | A small circle with a letter | Two points on the same page |\n| Off-page connector | A pentagon shaped like home plate | A point on one page and a point on another |\n\nTwo other symbols are easy to mix up with them. A terminal, a box with rounded ends, marks the start or end of the process, and a document has a wavy bottom.\n\nApplied to Bear Co., the sales order flowchart ends at the bottom of its page with a home plate marked B, and the billing flowchart filed behind it begins with the same symbol and letter. So the flow continues on another page: sales order processing hands off to billing at connector B. Nothing ends there, and no document is implied.\n\nThe chapter's own flowchart shows its off-page connector, A, as a circle, continuing on the cash disbursements flowchart, only because Mermaid lacks the home plate shape. See [Flowcharts](/isc/data-management/business-process-models#flowcharts).",
       "followups": [
         "What symbol marks where a process starts?",
         "How would a decision appear on the sales order flowchart?",
         "Which flowchart symbol shows a paper file?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00302.mcq-explain-choices": 2,
-    "MCQ-ISC-00302.mcq-concept": 2,
+    "MCQ-ISC-00302.mcq-explain-choices": 3,
+    "MCQ-ISC-00302.mcq-concept": 3,
     "MCQ-ISC-00302.mcq-remember": 1
   }
 }

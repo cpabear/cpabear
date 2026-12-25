@@ -3,28 +3,28 @@
   "hash": "9552f1de1371",
   "answers": [
     {
-      "id": "MCQ-TCP-00235.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00235.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $150,000; $300,000. The mortgage Sam assumes reduces what Sam receives for the stock, but the land's basis is its full fair market value.\n\n**$150,000; $180,000.** This subtracts the mortgage from the land's basis. Under §334(a), basis is the full $300,000.\n\n**$150,000; $300,000.** This is the answer: $60,000 + $300,000 - $120,000 = $240,000 received, less $90,000 basis.\n\n**$270,000; $300,000.** This ignores the mortgage: $60,000 + $300,000 - $90,000. An assumed debt lowers the amount realized.\n\n**$390,000; $300,000.** This adds the mortgage, as if Sam were relieved of a debt. Sam takes one on.",
+      "text": "The answer is $150,000; $300,000. The mortgage Sam assumes reduces what he receives for his stock, but his basis in the land is still its full FMV.\n\n**$150,000; $180,000.** This gets the gain right but nets the mortgage against the land's basis: $300,000 - $120,000 = $180,000. The mortgage reduces Sam's amount realized, not his basis in the property. Under §334(a), his basis in property received in the liquidation is its full $300,000 FMV.\n\n**$150,000; $300,000.** This is the answer. Sam's amount realized is $60,000 of cash + $300,000 for the land - $120,000 of mortgage assumed = $240,000. His gain is $240,000 - $90,000 = $150,000, a long-term capital gain because he has held the stock 8 years. His basis in the land is its $300,000 FMV.\n\n**$270,000; $300,000.** This ignores the mortgage: $60,000 + $300,000 - $90,000 = $270,000. A liability the shareholder assumes in a liquidation is part of the price of what he receives, so it reduces the amount realized.\n\n**$390,000; $300,000.** This adds the mortgage to the amount realized, as if Sam were relieved of a debt: $60,000 + $300,000 + $120,000 - $90,000 = $390,000. Sam takes on Grizzly's debt rather than shedding his own, so it reduces what he receives.\n\nOn Grizzly's side, the gain on the land is $300,000 - $100,000 = $200,000. The mortgage is less than the land's FMV, so §336(b) does not change that amount, and Grizzly's $100,000 basis plays no part in Sam's computation.",
       "followups": [
         "What if Grizzly had distributed only the land?",
         "What if Sam's stock basis were $300,000?",
         "Does Grizzly's gain depend on who assumes the mortgage?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00235.mcq-concept.v2",
+      "id": "MCQ-TCP-00235.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When Sam takes the land and its mortgage, what Sam really receives is value minus debt. Sam still owns the whole property, so Sam's basis in it is full value.\n\n| Side | Rule | Sam and Grizzly |\n|---|---|---|\n| Shareholder's amount realized (§331) | Cash + FMV of property - liabilities assumed | $60,000 + $300,000 - $120,000 = $240,000 |\n| Shareholder's gain | Amount realized - stock basis | $240,000 - $90,000 = $150,000 |\n| Shareholder's basis in property (§334(a)) | Full FMV | $300,000 |\n| Corporation's gain (§336, with §336(b)) | FMV, but not less than the liability, minus basis | $300,000 - $100,000 = $200,000 |\n\nThe liability would also set a floor under Grizzly's deemed sale price if it exceeded the land's value. It does not here. The gain is long-term because Sam held the stock 8 years. See [Liabilities in a Liquidation](/tcp/entity-tax-compliance/c-corporations#liabilities-in-a-liquidation).",
+      "text": "This question tests how a liability counts in a complete liquidation, above all for the shareholder.\n\nIn plain English, when Sam takes the land and agrees to pay its mortgage, what he really gets is the land's value minus the debt he takes on. That net amount is what he received for his stock. But he owns the whole land, debt and all, so his basis in it is its full value.\n\n| Side | Rule | Sam and Grizzly |\n|---|---|---|\n| Shareholder's amount realized (§331) | Cash + FMV of property - liabilities assumed | $60,000 + $300,000 - $120,000 = $240,000 |\n| Shareholder's gain | Amount realized - stock basis | $240,000 - $90,000 = $150,000 |\n| Shareholder's basis in property (§334(a)) | Full FMV | $300,000 |\n| Corporation's gain (§336, with §336(b)) | FMV, but not less than the liability, minus basis | $300,000 - $100,000 = $200,000 |\n\nThe liability counts on both sides. It reduces Sam's amount realized, and for Grizzly it would set a floor under the deemed sale price if it exceeded the land's value. Here the $120,000 mortgage is well below the $300,000 FMV, so the floor does not matter. Sam's gain is $150,000, long-term because he held the stock 8 years, and his basis in the land is $300,000. See [Liabilities in a Liquidation](/tcp/entity-tax-compliance/c-corporations#liabilities-in-a-liquidation).",
       "followups": [
         "When does §336(b) change the corporation's gain?",
         "How does this compare with liabilities in a §351 transfer?",
         "What if Sam had held the stock only 6 months?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00235.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00235.mcq-explain-choices": 2,
-    "MCQ-TCP-00235.mcq-concept": 2,
+    "MCQ-TCP-00235.mcq-explain-choices": 3,
+    "MCQ-TCP-00235.mcq-concept": 3,
     "MCQ-TCP-00235.mcq-steps": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00950.mcq-concept.v2",
+      "id": "MCQ-BAR-00950.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A government that borrows in the fall and repays in spring shows nothing on either year-end balance sheet. The note makes that borrowing visible.\n\nGASB 38 requires a **schedule of short-term debt activity** for the year, with the purpose, **even if none is outstanding at year-end**. Short-term debt, such as tax anticipation notes, never goes in the long-term rollforward.\n\nBear City shows:\n\n| Short-term debt activity, year ended June 30, Year 2 | Amount |\n|---|--:|\n| Beginning balance | $0 |\n| Increases: tax anticipation notes issued in September, Year 1 | 4,000,000 |\n| Decreases: notes repaid in March, Year 2 | (4,000,000) |\n| Ending balance | $0 |\n\nIt also explains that the notes paid operating costs until taxes came in.\n\nSee [Variable-Rate and Short-Term Debt](/bar/governmental-financial-statements/notes-to-financial-statements#variable-rate-and-short-term-debt).",
+      "text": "This question tests the GASB 38 disclosure of **short-term debt activity**.\n\nThe idea: a government that borrows in the fall and repays in the spring has no short-term debt on either year-end balance sheet. A reader looking only at balances would never know it relied on borrowing to get through the year. The note makes that borrowing visible.\n\nThe rule: short-term debt, such as tax anticipation notes, bond anticipation notes that do not qualify as long-term, and draws on lines of credit, never appears in the long-term liability rollforward. GASB 38 requires a separate schedule of short-term debt activity for the year and the purpose for which the debt was issued, **even if no short-term debt is outstanding at year-end**.\n\n| Short-term debt activity, year ended June 30, Year 2 | Amount |\n|---|--:|\n| Beginning balance | $0 |\n| Increases: tax anticipation notes issued in September, Year 1 | 4,000,000 |\n| Decreases: notes repaid in March, Year 2 | (4,000,000) |\n| Ending balance | $0 |\n\nApplied here: Bear City's notes include this schedule and explain that the notes paid general fund operating costs until property taxes were collected, even though the notes were issued and repaid within the year. The section's Bear City example does the same with $5,000,000 of tax anticipation notes issued in October and repaid in April. See [Variable-Rate and Short-Term Debt](/bar/governmental-financial-statements/notes-to-financial-statements#variable-rate-and-short-term-debt).",
       "followups": [
         "Why isn't short-term debt in the long-term rollforward?",
         "What disclosures does variable-rate debt need?",
         "Are unused lines of credit disclosed too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00950.mcq-explain-choices": 1,
-    "MCQ-BAR-00950.mcq-concept": 2,
+    "MCQ-BAR-00950.mcq-concept": 3,
     "MCQ-BAR-00950.mcq-remember": 1
   }
 }

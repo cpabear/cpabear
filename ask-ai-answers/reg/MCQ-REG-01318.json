@@ -3,16 +3,16 @@
   "hash": "c0d1c845696d",
   "answers": [
     {
-      "id": "MCQ-REG-01318.mcq-explain-choices.v3",
+      "id": "MCQ-REG-01318.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $178,500. The §4960 tax is 21% of each covered employee's pay above $1,000,000. Pay to a licensed medical professional for medical services does not count.\n\n**$0.** This excludes all hospital pay. The exclusion covers only medical or veterinary services by licensed professionals. The chief executive officer and general counsel provide none.\n\n**$178,500.** This is the answer. The excesses are $1,600,000 - $1,000,000 = $600,000 and $1,250,000 - $1,000,000 = $250,000, a total of $850,000. The tax is 21% × $850,000 = $178,500.\n\n**$388,500.** This adds the cardiologist's $1,000,000 excess, for a total of $1,850,000, and 21% × $1,850,000 = $388,500. All of her pay is for medical services.\n\n**$598,500.** This taxes all the pay of the two officers: 21% × ($1,600,000 + $1,250,000). Only the excess is taxed.",
+      "text": "The answer is $178,500. The §4960 tax is 21% of each covered employee's pay above $1,000,000, every employee is covered starting in 2026, and pay to a licensed medical professional for medical services does not count.\n\n**$0.** This treats all pay at a hospital as outside the tax. The exclusion is narrower: it covers only pay to a licensed medical professional, such as a doctor, nurse, or veterinarian, for medical or veterinary services. The chief executive officer and the general counsel provide no medical services, so their pay counts.\n\n**$178,500.** This is the answer. The chief executive officer's excess is $1,600,000 - $1,000,000 = $600,000 and the general counsel's is $1,250,000 - $1,000,000 = $250,000. The tax is 21% × $850,000 = $178,500.\n\n**$388,500.** This adds the cardiologist's $1,000,000 of pay above the threshold: 21% × $1,850,000. All of her pay is for medical services she provides as a licensed physician, so none of it counts.\n\n**$598,500.** This applies the 21% tax to all of the pay of the two employees over the threshold: 21% × ($1,600,000 + $1,250,000). The tax reaches only the part of each employee's pay above $1,000,000.\n\n| Employee | Pay counted | Excess over $1,000,000 |\n|---|---:|---:|\n| Chief of cardiology | $0 | $0 |\n| Chief executive officer | $1,600,000 | $600,000 |\n| General counsel | $1,250,000 | $250,000 |\n| Chief operating officer | $950,000 | $0 |\n| Total | | $850,000 |",
       "followups": [
         "What if the cardiologist also had administrative duties?",
         "Who counted as a covered employee before 2026?",
         "Does a former employee's pay count toward the tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01318.mcq-concept.v2",
@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-01318.mcq-steps.v2",
+      "id": "MCQ-REG-01318.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Drop pay that does not count.** The cardiologist is a licensed physician paid for medical services, so her $2,000,000 is excluded.\n2. **Find each remaining employee's excess over $1,000,000.** Chief executive officer: $1,600,000 - $1,000,000 = $600,000. General counsel: $1,250,000 - $1,000,000 = $250,000. Chief operating officer: $950,000, so no excess.\n3. **Add the excess amounts.** $600,000 + $250,000 = $850,000.\n4. **Apply the 21% rate.** 21% × $850,000 = $178,500.\n\nGrizzly's tax is $178,500. On the exam, remove pay for medical services first, then apply the $1,000,000 threshold employee by employee.",
+      "text": "1. **Covered employees.** Starting in 2026, every employee of an exempt organization is covered, so look at all four.\n2. **Chief of cardiology.** Pay to a licensed medical professional for medical services does not count. All $2,000,000 comes out, although it is the largest amount.\n3. **Chief executive officer.** The tax reaches only pay above $1,000,000: $1,600,000 - $1,000,000 = $600,000.\n4. **General counsel.** $1,250,000 - $1,000,000 = $250,000.\n5. **Chief operating officer.** $950,000 is under the threshold, so there is no excess. The unused $50,000 does not offset anyone else's.\n6. **Tax.** 21% × ($600,000 + $250,000) = 21% × $850,000 = **$178,500**. Grizzly owes it, not the employees.\n\nThe most common slip is to include the cardiologist's excess of $1,000,000, which gives $388,500. Taxing all the pay of the two executives, not only the part above the threshold, gives $598,500.",
       "followups": [
-        "What if the general counsel earned exactly $1,000,000?",
+        "What if the cardiologist were also paid to manage the hospital?",
         "Would the pre-2026 rules change Grizzly's tax?",
         "Does a veterinarian's pay get the same exclusion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-01318.mcq-explain-choices": 3,
+    "MCQ-REG-01318.mcq-explain-choices": 4,
     "MCQ-REG-01318.mcq-concept": 2,
-    "MCQ-REG-01318.mcq-steps": 2
+    "MCQ-REG-01318.mcq-steps": 3
   }
 }

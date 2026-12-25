@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00976.mcq-concept.v2",
+      "id": "MCQ-BAR-00976.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "One cause often moves both government-wide and major fund numbers. Here, new labor contracts raised public safety costs and also drained the general fund.\n\nThe detailed analyses include a government-wide analysis and an analysis of each major fund. When an explanation given at the government-wide level also applies to a fund, the major fund analysis may refer to it instead of repeating it. Unnecessary duplication is not appropriate in MD&A.\n\nReferring back explains the general fund's decrease and avoids repeating it. See [Limits on MD&A Content](/bar/governmental-financial-statements/managements-discussion-and-analysis#limits-on-mda-content).",
+      "text": "This question tests how MD&A's two levels of analysis, government-wide and major fund, fit together without repeating each other.\n\nThe idea: the same cause often moves both the government-wide numbers and a major fund's numbers. New labor contracts that raise public safety costs, for example, raise government-wide expenses and also drain the general fund, which pays the salaries. MD&A should tell the reader about the cause once, clearly, and then connect it to every place it matters.\n\nThe rule: the detailed analyses include a government-wide analysis and an analysis of each major fund. Where an explanation already given at the government-wide level applies to a fund, the major fund analysis may refer to it instead of repeating it. Unnecessary duplication of the same explanation is not appropriate in MD&A.\n\n| Option | Result |\n|---|---|\n| Refer back | General fund change explained, no duplication |\n| Repeat word for word | Explained, but duplicated |\n| Leave out | General fund, always major, goes unexplained |\n| Move to the transmittal letter | The explanation leaves MD&A, where it belongs |\n\nOnly referring back both explains the general fund's decrease and avoids duplication. That is why it is the answer. See [Limits on MD&A Content](/bar/governmental-financial-statements/managements-discussion-and-analysis#limits-on-mda-content).",
       "followups": [
         "What does the government-wide analysis need to include?",
         "Must every major fund analysis cover commitments and assignments?",
         "Is boilerplate repeated from last year acceptable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00976.mcq-explain-choices": 1,
-    "MCQ-BAR-00976.mcq-concept": 2,
+    "MCQ-BAR-00976.mcq-concept": 3,
     "MCQ-BAR-00976.mcq-remember": 1
   }
 }

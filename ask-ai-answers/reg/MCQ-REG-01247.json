@@ -3,16 +3,16 @@
   "hash": "6b135d1c201d",
   "answers": [
     {
-      "id": "MCQ-REG-01247.mcq-explain-choices.v3",
+      "id": "MCQ-REG-01247.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $22,000. Basis rises with income and falls with actual and deemed distributions, all deductions including separately stated ones, and nondeductible expenses.\n\n**$22,000.** This is the answer. The liability share fell by $4,000: $30,000 + $20,000 - $15,000 - $4,000 - $6,000 - $2,000 - $1,000.\n\n**$23,000.** This omits the $1,000 of nondeductible expenses, which still reduce basis.\n\n**$26,000.** This ignores the liability share falling from $10,000 to $6,000, a deemed distribution.\n\n**$30,000.** This omits the $6,000 of §179 expense and $2,000 of charitable contributions. Separately stated deductions reduce basis too.",
+      "text": "The answer is $22,000. Under BASE, basis rises with income items and increases in the partner's share of liabilities, and falls with distributions (actual and deemed), every loss and deduction, separately stated ones included, and nondeductible expenses.\n\n**$22,000.** This is the answer: $30,000 + $20,000 - $15,000 distribution - $4,000 decrease in liabilities - $6,000 §179 expense - $2,000 charitable contributions - $1,000 nondeductible expenses = $22,000.\n\n**$23,000.** This leaves out the $1,000 of nondeductible expenses. No one can deduct them, but they spent partnership money just as deductible expenses do, so they reduce basis. They are part of the S in BASE.\n\n**$26,000.** This ignores the change in liabilities. Sarah's share fell from $10,000 to $6,000, and a $4,000 decrease in a partner's share of liabilities is treated as a cash distribution, which reduces basis just as the $15,000 of cash does.\n\n**$30,000.** This leaves out the §179 expense ($6,000) and the charitable contributions ($2,000). Because they are separately stated rather than netted into ordinary business income, they are easy to miss, but separately stated deductions reduce basis just as an ordinary loss does.\n\n| BASE | Item | Amount |\n|---|---|---:|\n| B | Beginning basis | $30,000 |\n| A | Ordinary business income | 20,000 |\n| S | Cash distribution | (15,000) |\n| S | Decrease in liability share | (4,000) |\n| S | §179 expense | (6,000) |\n| S | Charitable contributions | (2,000) |\n| S | Nondeductible expenses | (1,000) |\n| E | Ending basis | $22,000 |",
       "followups": [
         "Would the distribution be taxable if her basis were lower?",
         "What if her share of liabilities had increased instead?",
         "Why does tax-exempt income increase basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01247.mcq-concept.v2",
@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-01247.mcq-steps.v2",
+      "id": "MCQ-REG-01247.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Beginning basis.** $30,000, which already includes her $10,000 liability share.\n2. **Add income items.** $30,000 + $20,000 = $50,000.\n3. **Find the change in liabilities.** $6,000 - $10,000 = a $4,000 decrease, a deemed cash distribution.\n4. **Subtract distributions.** $50,000 - $15,000 - $4,000 = $31,000. Basis stays positive, so no gain.\n5. **Subtract deductions and nondeductible expenses.** $31,000 - $6,000 §179 expense - $2,000 charitable contributions - $1,000 nondeductible expenses = $22,000.\n\nAnswer: $22,000. Exam habit: when beginning basis already includes liabilities, use only the change in the share, never the year-end balance.",
+      "text": "1. **Income first.** BASE sets the order: beginning basis, add, subtract, ending basis. Adding income first gives Sarah the most basis to cover distributions: $30,000 + $20,000 = $50,000. The $30,000 already includes her $10,000 liability share, so do not add it again.\n2. **Change in liabilities.** Her share fell by $10,000 - $6,000 = $4,000. Being relieved of debt is treated like receiving cash.\n3. **Distributions.** $50,000 - $15,000 - $4,000 = $31,000. Basis stays above zero, so there is no gain.\n4. **Deductions and expenses.** Each one uses up part of her investment, including the expense no one can deduct: $31,000 - $6,000 - $2,000 - $1,000 = **$22,000**.\n\nThe most common slip is to miss the $4,000 drop in liabilities, which gives $26,000. Leaving out the nondeductible expenses gives $23,000. Leaving out the §179 expense and the contributions, because they are stated separately, gives $30,000.",
       "followups": [
         "What if the cash distribution had been $50,000?",
         "How would $3,000 of tax-exempt interest change the answer?",
         "What if her liability share rose to $12,000 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-01247.mcq-explain-choices": 3,
+    "MCQ-REG-01247.mcq-explain-choices": 4,
     "MCQ-REG-01247.mcq-concept": 2,
-    "MCQ-REG-01247.mcq-steps": 2
+    "MCQ-REG-01247.mcq-steps": 3
   }
 }

@@ -3,33 +3,33 @@
   "hash": "810daa5ca8ac",
   "answers": [
     {
-      "id": "MCQ-ISC-00818.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00818.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the service auditor must be independent and meet ethical duties. That statement is in the service auditor's responsibilities section.\n\n**That the service auditor tested the CUECs at a sample of user entities.** This is false: CUECs operate at user entities and are not evaluated, so no section says it.\n\n**That the service auditor is responsible for designing the controls.** Designing controls is the service organization's responsibility, in its own section.\n\n**That the opinion covers the other information in Section V.** It does not. The report says no opinion is expressed on it.\n\n**That the service auditor must be independent and meet ethical duties.** This is the answer. The section also says the examination followed AICPA attestation standards to obtain reasonable assurance.",
+      "text": "The answer is that the service auditor must be independent and meet ethical duties. The service auditor's responsibilities section states that the examination was conducted under AICPA attestation standards to obtain reasonable assurance, and that the service auditor is required to be independent of the service organization and to meet its other ethical responsibilities.\n\n**That the service auditor tested the CUECs at a sample of user entities.** This is not true, so it belongs nowhere in the report. CUECs operate at user entities and are not evaluated. The scope section of the report explains that the description includes CUECs, that the service auditor did not evaluate them, and that the criteria can be met only if user entities perform them.\n\n**That the service auditor is responsible for designing the controls.** Designing and implementing controls is the service organization's responsibility. It is set out in the report's separate section on the service organization's responsibilities, along with the description, the assertion, and the commitments. A service auditor that designed the controls it then examined would be examining its own work.\n\n**That the opinion covers the other information in Section V.** It does not. The service auditor reads the other information for material inconsistencies, but the report states that it expresses no opinion on that information.\n\n**That the service auditor must be independent and meet ethical duties.** This is the answer. Along with the statement that the examination followed AICPA attestation standards to obtain reasonable assurance, the requirement to be independent and to meet other ethical responsibilities is part of what the service auditor's responsibilities section says.",
       "followups": [
         "What does the service organization's responsibilities section include?",
         "What does the scope section say about subservice organizations?",
         "Which elements must every SOC 2® auditor's report contain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00818.mcq-concept.v2",
+      "id": "MCQ-ISC-00818.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The report divides responsibility clearly. A SOC 2® Type 2 service auditor's report typically has:\n\n1. A title with the word \"independent.\"\n2. An addressee.\n3. A scope section, covering CUECs, subservice organizations, and other information.\n4. The service organization's responsibilities: description, assertion, controls, and commitments.\n5. The service auditor's responsibilities: AICPA attestation standards, reasonable assurance, independence, and ethics.\n6. Inherent limitations.\n7. A reference to the tests and results.\n8. The opinion.\n9. A restricted use paragraph.\n10. The firm's signature, city, state, and date.\n\nSee [The Service Auditor's Report](/isc/soc-engagements/reporting-on-soc-engagements#the-service-auditors-report).",
+      "text": "This review question tests the elements of a SOC 2® service auditor's report and which section says what.\n\nThe idea: the report divides responsibility clearly, so users know who stands behind each part. Management builds the system, describes it, asserts about it, and makes commitments to customers. The service auditor examines all of that independently and gives an opinion. The report gives each side its own section.\n\nA SOC 2® Type 2 service auditor's report typically contains:\n\n1. A title that includes the word \"independent.\"\n2. An addressee.\n3. A scope section, including how CUECs, subservice organizations, and other information are treated.\n4. The service organization's responsibilities for the description, the assertion, the controls, and the commitments.\n5. The service auditor's responsibilities: the examination was conducted under AICPA attestation standards to obtain reasonable assurance, and the service auditor is required to be independent and to meet its other ethical responsibilities.\n6. The inherent limitations of controls.\n7. A reference to the description of tests of controls and their results.\n8. The opinion.\n9. A restricted use paragraph.\n10. The firm's signature, city and state, and the report date.\n\nSorting the choices: testing CUECs is not done at all, and the scope section explains why; designing controls is the service organization's responsibility, in its own section; and the report states that the service auditor expresses no opinion on other information. Only the statement about independence and ethical responsibilities belongs in the section describing the service auditor's responsibilities. See [The Service Auditor's Report](/isc/soc-engagements/reporting-on-soc-engagements#the-service-auditors-report).",
       "followups": [
         "What appears at the end of the service auditor's report?",
         "What does the inherent limitations section warn about?",
         "How does a SOC 3® report differ from this list?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00818.mcq-explain-choices": 2,
-    "MCQ-ISC-00818.mcq-concept": 2,
+    "MCQ-ISC-00818.mcq-explain-choices": 3,
+    "MCQ-ISC-00818.mcq-concept": 3,
     "MCQ-ISC-00818.mcq-remember": 1
   }
 }

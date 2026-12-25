@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00104.mcq-concept.v2",
+      "id": "MCQ-BAR-00104.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Weighted average treats beginning work in process as part of the current month. Its cost and work are pooled with April's, so every completed unit leaves at the same cost:\n\n(Beginning cost + April cost) ÷ (units completed + equivalent units in ending work in process)\n\nDo this separately for materials and conversion. Do not add beginning cost again. Keeping it separate is a FIFO step.\n\nSee [Weighted Average](/bar/business-analysis-historical/costing-methods#weighted-average).",
+      "text": "This question tests the full weighted average production cost report, ending with the cost transferred out.\n\nWeighted average treats beginning work in process as if it belonged to the current month. Its costs join April's costs in one pool, and its earlier work joins April's work in one count. Every unit completed then leaves at the same blended cost per equivalent unit.\n\n| Step | Materials | Conversion |\n|---|---:|---:|\n| Units completed: 2,000 + 20,000 - 4,000 | 18,000 | 18,000 |\n| Ending work in process: 4,000 × 100%; 4,000 × 25% | 4,000 | 1,000 |\n| **Equivalent units** | **22,000** | **19,000** |\n| Costs: beginning + April | $110,000 | $171,000 |\n| **Cost per equivalent unit** | **$5.00** | **$9.00** |\n\nThen the assignment:\n\n- Transferred out: 18,000 × ($5.00 + $9.00) = $252,000.\n- Ending work in process: (4,000 × $5.00) + (1,000 × $9.00) = $29,000.\n- Total: $252,000 + $29,000 = $281,000, all the costs to account for.\n\nBecause the $13,200 of beginning cost is already in the pool, it is never added again to the units transferred out. That separate step belongs to FIFO, which keeps beginning inventory's costs apart. See [Weighted Average](/bar/business-analysis-historical/costing-methods#weighted-average).",
       "followups": [
         "How does FIFO handle the $13,200 of beginning cost?",
         "Why does ending work in process count fully for materials?",
         "What if conversion were 50% complete at April 30?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00104.mcq-steps.v2",
+      "id": "MCQ-BAR-00104.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Count completed units.** 2,000 + 20,000 - 4,000 = 18,000.\n2. **Find equivalent units.** Materials: 18,000 + 4,000 = 22,000. Conversion: 18,000 + (4,000 × 25%) = 19,000.\n3. **Find unit costs.** Materials: ($8,800 + $101,200) ÷ 22,000 = $5.00. Conversion: ($4,400 + $166,600) ÷ 19,000 = $9.00.\n4. **Cost the transfer.** 18,000 × $14.00 = **$252,000**.",
+      "text": "1. **Count units completed.** 2,000 + 20,000 - 4,000 = 18,000.\n2. **Compute equivalent units.** Materials, added at the start: 18,000 + 4,000 = 22,000. Conversion: 18,000 + (4,000 × 25%) = 19,000.\n3. **Total the costs to account for.** Materials: $8,800 + $101,200 = $110,000. Conversion: $4,400 + $166,600 = $171,000.\n4. **Compute costs per equivalent unit.** Materials: $110,000 ÷ 22,000 = $5.00. Conversion: $171,000 ÷ 19,000 = $9.00. Total: $14.00.\n5. **Cost the units transferred out.** 18,000 × $14.00 = $252,000.\n6. **Check.** Ending work in process: (4,000 × $5.00) + (1,000 × $9.00) = $29,000, and $252,000 + $29,000 = $281,000, the total of all four cost figures.\n\nThe answer is $252,000.\n\nOn the exam, step 6 is worth the 20 seconds: if the two assignments do not add up to the costs to account for, an equivalent unit count is off.",
       "followups": [
         "How does the five-step report apply here?",
         "Which costs would FIFO keep separate here?",
         "What if materials were added at the end instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00104.mcq-explain-choices": 1,
-    "MCQ-BAR-00104.mcq-concept": 2,
-    "MCQ-BAR-00104.mcq-steps": 2
+    "MCQ-BAR-00104.mcq-concept": 3,
+    "MCQ-BAR-00104.mcq-steps": 3
   }
 }

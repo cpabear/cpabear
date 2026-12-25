@@ -3,32 +3,32 @@
   "hash": "c0618bc2d953",
   "answers": [
     {
-      "id": "MCQ-AUD-01263.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-01263.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"The wife of a Denver partner who is not on the audit is Bear's controller.\" Every partner in the lead partner's office is a covered member, and a covered member's immediate family in a key position impairs independence.\n\n**The father of a Denver partner who is not on the audit owns 1% of Bear.** For a partner covered only because of the office, a close relative's interest must be material to the relative **and** give significant influence. 1% gives none.\n\n**The engagement senior's sister supervises Bear's warehouse.** A warehouse supervisor's job is not a key position.\n\n**The engagement partner's dependent son works part time as a sales clerk at Bear.** He is immediate family, but may hold a job that is not a key position.\n\n**The wife of a Denver partner who is not on the audit is Bear's controller.** This is the answer. A controller holds a key position, and the partner is covered despite doing no audit work.",
+      "text": "The answer is \"The wife of a Denver partner who is not on the audit is Bear's controller.\" A covered member's immediate family member in a key position at an attest client impairs independence, and every partner in the lead engagement partner's office is a covered member.\n\n**The father of a Denver partner who is not on the audit owns 1% of Bear.** A father is a close relative, not immediate family. For a partner who is covered only because of the office, a close relative's stock impairs independence only when the partner knows or has reason to believe it is material to the relative and it gives the relative significant influence over the client. A 1% stake gives no such influence, so it does not matter whether the holding is material to the father.\n\n**The engagement senior's sister supervises Bear's warehouse.** The senior is on the team and the sister is a close relative, so the key-position rule could apply. But a warehouse supervisor has no primary responsibility for significant accounting functions or the financial statements, so the job is not a key position.\n\n**The engagement partner's dependent son works part time as a sales clerk at Bear.** A dependent son is immediate family, the strictest category. Even so, immediate family members may work for an attest client in a position other than a key position, and a part-time sales clerk's job is not one.\n\n**The wife of a Denver partner who is not on the audit is Bear's controller.** This is the answer. The partner practices in the lead engagement partner's office, which makes him a covered member even though he does no work on the audit. His wife is immediate family, and a controller holds a key position, so independence is impaired.\n\nFor each choice, ask three things: is the firm member covered, is the relative immediate family or a close relative, and is the tie a key position or a financial interest?",
       "followups": [
         "What makes a position a key position?",
         "What if the Denver partner's father were Bear's CFO?",
         "When does a close relative's stock impair independence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01263.mcq-concept.v3",
+      "id": "MCQ-AUD-01263.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Ask who the relative is and how strong the tie is. A **key position** has primary responsibility for significant accounting functions or the financial statements, or can influence them.\n\n- **Immediate family** (spouse, spousal equivalent, dependents) of any covered member: a key position impairs independence.\n- **Close relatives** (parents, siblings, nondependent children): a key position impairs it for the engagement team, anyone who can influence the engagement, and partners in the lead partner's office. For a financial interest, the tests are whether the covered member knows it is material to the relative, and whether it gives the relative significant influence. For the engagement team, either one impairs; for the other two groups, it takes both.\n\nSo the Denver partner's wife, a controller, impairs independence. See [Employment and Family Relationships](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#employment-and-family-relationships).",
+      "text": "The question tests the rules on family members with ties to an attest client.\n\nThe idea: a relative in charge of a client's accounting can influence the numbers the firm audits, and the firm member may be reluctant to challenge them. A relative who owns part of the client has a stake in the result. The closer the relative, and the stronger the tie, the stricter the rule.\n\nThe rules:\n\n- **Immediate family** (spouse, spousal equivalent, and dependents) of any covered member: independence is impaired if the family member holds a key position at the client. A key position is one with primary responsibility for significant accounting functions or the preparation of the financial statements, or the ability to influence their contents, such as CEO, CFO, controller, or chief accounting officer.\n- **Close relatives** (parents, siblings, and nondependent children): a key position impairs independence for an individual on the engagement team, someone who can influence the engagement, or a partner in the lead partner's office. A financial interest is judged by two tests: whether the covered member knows it is material to the relative, and whether it gives the relative significant influence over the client. For the engagement team, meeting either one impairs independence. For the other two groups, it takes both.\n\nApplied to Bear: the Denver partner is a covered member because he practices in the lead partner's office, so his wife's job as controller impairs independence. The other partner's father owns only 1%, which gives him no significant influence. The senior's sister and the engagement partner's dependent son hold jobs that are not key positions.\n\nThe rules, including those for former employees who join a client, are in [Employment and Family Relationships](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#employment-and-family-relationships).",
       "followups": [
         "How do the rules treat a former partner joining Bear?",
         "What if the son became Bear's assistant controller?",
         "How are cousins and in-laws handled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01263.mcq-explain-choices": 3,
-    "MCQ-AUD-01263.mcq-concept": 3
+    "MCQ-AUD-01263.mcq-explain-choices": 4,
+    "MCQ-AUD-01263.mcq-concept": 4
   }
 }

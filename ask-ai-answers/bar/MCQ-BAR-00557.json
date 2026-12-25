@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00557.mcq-concept.v2",
+      "id": "MCQ-BAR-00557.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An option holder gains if the share price rises but can simply let the option lapse if it falls. So a wider range of possible prices adds value. A lower expected share price, or a higher price to pay, takes it away.\n\n| Increase in this input | Option value |\n|---|---|\n| Current share price | Increases |\n| Exercise price | Decreases |\n| Expected term | Increases |\n| Risk-free interest rate | Increases |\n| Expected volatility | Increases |\n| Expected dividends | Decreases |\n\nBear shortened the term and raised the dividend yield, so both changes lower value. See [Valuation Inputs](/bar/technical-accounting-assets-and-revenue/stock-compensation#valuation-inputs).",
+      "text": "This question tests how the inputs to an option pricing model move the fair value of an option.\n\nThe idea: an option holder gets the upside of a share without its downside. If the share price ends above the exercise price, the holder gains; if it ends below, the holder simply lets the option lapse. So anything that widens the range of possible share prices adds value, because the extra upside counts and the extra downside does not. Anything that lowers the expected share price, or makes the holder pay more, takes value away.\n\nThe Black-Scholes-Merton model has six inputs:\n\n| Input | Effect of an increase on option value |\n|---|---|\n| Current share price | Increases |\n| Exercise price | Decreases |\n| Expected term | Increases |\n| Risk-free interest rate | Increases |\n| Expected volatility | Increases |\n| Expected dividends | Decreases |\n\nBear changed two of them. Shortening the expected term from 6 years to 5 gives the share price less time to rise, so the value decreases. Raising the expected dividend yield from 1% to 2% means more of the company's value goes out to shareholders, lowering the share price, and option holders receive none of it, so the value decreases too. That is why the answer is decrease; decrease. See [Valuation Inputs](/bar/technical-accounting-assets-and-revenue/stock-compensation#valuation-inputs).",
       "followups": [
         "Why does higher volatility make an option more valuable?",
         "What practical expedient helps a nonpublic entity estimate the term?",
         "Do these input changes affect options already granted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00557.mcq-explain-choices": 1,
-    "MCQ-BAR-00557.mcq-concept": 2,
+    "MCQ-BAR-00557.mcq-concept": 3,
     "MCQ-BAR-00557.mcq-remember": 1
   }
 }

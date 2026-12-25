@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00072.mcq-steps.v1",
+      "id": "MCQ-BAR-00072.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Contribution margin per paddle.** $30 - $18 = $12.\n2. **Pick the fixed costs to cover.** Segment margin deducts only traceable fixed costs: $96,000. Leave out the $40,000 of allocated common costs.\n3. **Divide.** $96,000 ÷ $12 = 8,000 paddles.\n4. **Check.** 8,000 × $12 = $96,000 of contribution margin, and $96,000 - $96,000 = $0 of segment margin.\n\nThe answer is 8,000 paddles.\n\nOn the exam, read the target carefully. A segment margin of zero covers only the traceable fixed costs, while zero income after allocations would also cover the common costs, giving ($96,000 + $40,000) ÷ $12 ≈ 11,333 paddles.",
+      "text": "1. **Contribution margin.** Each paddle adds what is left after its own variable cost: $30 - $18 = $12.\n2. **Which fixed costs count.** Segment margin shows what the line itself contributes, so it deducts only the costs the line causes: the $96,000 of traceable fixed costs.\n3. **Common costs.** The $40,000 stays out. Kodiak would still pay it if the paddle line were dropped, so it says nothing about the line's own results.\n4. **Paddles needed.** Segment margin is zero when contribution margin equals the traceable costs: $96,000 ÷ $12 = **8,000**.\n5. **Check.** 8,000 × $12 = $96,000, and $96,000 - $96,000 = $0.\n\nThe most common slip is to cover the allocated costs too: ($96,000 + $40,000) ÷ $12 gives 11,333 paddles. Another is to divide by the $30 price instead of the contribution margin, which gives 3,200.",
       "followups": [
         "What segment margin would 9,000 paddles produce?",
-        "How many paddles give a $24,000 segment margin?",
-        "What is the paddle line's CM ratio?"
+        "Should Kodiak drop the line at 7,000 paddles?",
+        "How many paddles give a $24,000 segment margin?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00072.mcq-explain-choices": 1,
     "MCQ-BAR-00072.mcq-concept": 1,
-    "MCQ-BAR-00072.mcq-steps": 1
+    "MCQ-BAR-00072.mcq-steps": 2
   }
 }

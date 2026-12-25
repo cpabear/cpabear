@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00132.mcq-concept.v2",
+      "id": "MCQ-FAR-00132.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Outstanding shares are issued shares less treasury shares.\n\n| Event | Shares issued | Shares outstanding |\n|---|---|---|\n| New issuance | Increase | Increase |\n| Stock dividend | Increase | Increase |\n| Treasury stock bought | No change | Decrease |\n| Treasury stock reissued | No change | Increase |\n| Stock split | Changes in proportion | Changes in proportion |\n\nTreasury shares receive no dividends, so a stock dividend is based on shares outstanding on its date.\n\nSee [Reconciling Shares Outstanding](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#reconciling-shares-outstanding).",
+      "text": "This question tests the share columns of the statement of changes in stockholders' equity. GAAP requires disclosure of the changes in the number of shares outstanding, and the share columns follow their own rules, separate from the dollars:\n\n| Event | Shares issued | Shares outstanding |\n|---|---|---|\n| New issuance | Increase | Increase |\n| Stock dividend | Increase | Increase |\n| Treasury stock bought | No change | Decrease |\n| Treasury stock reissued | No change | Increase |\n| Stock split | Changes in proportion | Changes in proportion |\n\nTwo points decide this question. Shares outstanding are shares issued less shares held in treasury. And treasury shares receive no dividends, so a stock dividend is computed on the shares outstanding at the time, not on all shares issued.\n\n| Common shares | Issued | In treasury | Outstanding |\n|---|---:|---:|---:|\n| January 1, Year 2 | 80,000 | 5,000 | 75,000 |\n| Issued for cash | 15,000 | | 15,000 |\n| 10% stock dividend (10% × 90,000) | 9,000 | | 9,000 |\n| Bought for treasury | | 3,000 | (3,000) |\n| Reissued from treasury | | (2,000) | 2,000 |\n| December 31, Year 2 | 104,000 | 6,000 | 98,000 |\n\nThat is why Kodiak reports 98,000 shares outstanding. See [Reconciling Shares Outstanding](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#reconciling-shares-outstanding).",
       "followups": [
         "What would retiring treasury shares do to shares issued?",
         "How was the stock dividend recorded in dollars?",
         "Can the share and dollar columns move separately?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00132.mcq-steps.v1",
+      "id": "MCQ-FAR-00132.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with shares outstanding.** 80,000 issued - 5,000 in treasury = 75,000.\n2. **March 1 issuance.** 75,000 + 15,000 = 90,000 outstanding.\n3. **June 30 stock dividend.** 10% of the shares outstanding: 10% × 90,000 = 9,000 new shares. 90,000 + 9,000 = 99,000.\n4. **September 1 treasury purchase.** 99,000 - 3,000 = 96,000.\n5. **November 1 reissuance.** 96,000 + 2,000 = 98,000.\n6. **Cross-check with issued less treasury.** Issued: 80,000 + 15,000 + 9,000 = 104,000. In treasury: 5,000 + 3,000 - 2,000 = 6,000. 104,000 - 6,000 = 98,000.\n\nKodiak reports 98,000 shares outstanding.\n\nOn the exam, work the transactions in date order, because a stock dividend is based on the shares outstanding on its date.",
+      "text": "1. **Opening shares.** Outstanding shares are those held by investors, so leave out the ones in treasury: 80,000 - 5,000 = 75,000.\n2. **March 1 issue.** 75,000 + 15,000 = 90,000.\n3. **June 30 stock dividend.** Work in date order, because the dividend goes to the shares outstanding that day. Treasury shares receive none: 10% × 90,000 = 9,000 new shares, for 99,000.\n4. **September 1 purchase.** Shares bought back are no longer outstanding: 99,000 - 3,000 = 96,000.\n5. **November 1 reissue.** These shares return to investors: 96,000 + 2,000 = **98,000 shares**.\n6. **Check.** Shares issued are 80,000 + 15,000 + 9,000 = 104,000, and 6,000 are in treasury. 104,000 - 6,000 = 98,000.\n7. **Prices.** The $12, $15, $14, and $16 stay out, because they affect dollars, not the number of shares.\n\nThe most common slip is to give the stock dividend to all 95,000 issued shares, which gives 98,500. Another is to leave the stock dividend out because it does not change total equity, which gives 89,000.",
       "followups": [
         "What if the stock dividend came before the March issuance?",
         "How would a two-for-one split in December change the count?",
         "What if Kodiak had retired the 3,000 shares instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00132.mcq-explain-choices": 1,
-    "MCQ-FAR-00132.mcq-concept": 2,
-    "MCQ-FAR-00132.mcq-steps": 1
+    "MCQ-FAR-00132.mcq-concept": 3,
+    "MCQ-FAR-00132.mcq-steps": 2
   }
 }

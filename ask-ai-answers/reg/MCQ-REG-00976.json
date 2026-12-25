@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00976.mcq-concept.v2",
+      "id": "MCQ-REG-00976.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An involuntary petition forces a debtor into bankruptcy. So only claims with real, present, unprotected money behind them count toward the minimum. A claim counts only if it is:\n\n- **Unsecured**, so a secured claim counts only above the collateral's value\n- **Not contingent**, meaning it does not depend on a future event\n- **Not subject to a genuine dispute**\n\nThe claims that count must total at least $21,050. With fewer than 12 creditors, one petitioner is enough, and 3 are needed otherwise. Bear has 9. See [Starting a Case](/reg/business-law/debtor-creditor-relationships#starting-a-case).",
+      "text": "The question tests what creditors need to file an involuntary bankruptcy petition.\n\nThe idea: an involuntary petition forces a debtor into bankruptcy, so the Bankruptcy Code makes sure the creditors pushing for it have real, present, unprotected money at stake. A claim that is covered by collateral, depends on something that may never happen, or is genuinely disputed does not count.\n\nThe rule: an involuntary petition is available only under Chapters 7 and 11, against a debtor that is generally failing to pay its debts as they come due. If the debtor has 12 or more creditors, at least 3 must join; with fewer than 12, 1 or more may file. Either way, the petitioners' claims must total at least the minimum, $21,050 for cases filed on or after April 1, 2025. The claims that count must be unsecured (only the part above the collateral's value), not contingent, and not subject to a genuine dispute.\n\nApplied here: Polar Bank's claim counts for the $15,000 above its $35,000 of collateral, and Grizzly's $8,000 counts in full. Kodiak's disputed claim and Panda's contingent claim do not count. The total, $23,000, clears the minimum, and with only 9 creditors, a single qualifying creditor would have been enough.\n\nSee [Starting a Case](/reg/business-law/debtor-creditor-relationships#starting-a-case).",
       "followups": [
         "Can an involuntary petition be filed against a farmer?",
         "Does a voluntary petition require the debtor to be insolvent?",
         "What happens to creditor lawsuits once the petition is filed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00976.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00976.mcq-explain-choices": 1,
-    "MCQ-REG-00976.mcq-concept": 2,
+    "MCQ-REG-00976.mcq-concept": 3,
     "MCQ-REG-00976.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "f88e3032e174",
   "answers": [
     {
-      "id": "MCQ-REG-00127.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00127.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Cub may avoid the contract, because Bear should have known of the error. A one-sided mistake normally binds, unless the other party knew or should have known of it.\n\n**Cub is bound, because a mistake by only one party never excuses it.** \"Never\" is wrong. A party cannot snap up a mistake it should have spotted.\n\n**Cub is bound, but the price is raised to the lowest of the other bids.** Courts do not rewrite a bid to a price Cub never offered.\n\n**Cub may avoid it, because both parties were mistaken about the price.** Bear knew exactly what Cub bid. Only Cub erred, about its own costs.\n\n**Cub may avoid it, because Bear should have known of the error.** This is the answer. A $141,000 bid against three between $410,000 and $440,000 is obviously wrong, and Bear accepted at once.",
+      "text": "The answer is that Cub may avoid the contract, because Bear should have known of the error. A unilateral mistake generally binds the mistaken party, but not when the other party knew or should have known of the mistake.\n\n**Cub is bound, because a mistake by only one party never excuses it.** The general rule is right, but \"never\" is wrong. A party that knows or should know of the other side's mistake cannot hold it to the mistaken terms, and that exception decides this question.\n\n**Cub is bound, but the price is raised to the lowest of the other bids.** Courts do not rewrite a mistaken bid to match a competitor's price. The only question is whether Cub may avoid the contract. There is no middle remedy that binds Cub at $410,000, a price it never offered.\n\n**Cub may avoid it, because both parties were mistaken about the price.** This calls it a mutual mistake. Bear was not mistaken about anything: it knew exactly what Cub had bid. Only Cub was wrong, about its own costs, so the mistake is unilateral.\n\n**Cub may avoid it, because Bear should have known of the error.** This is the answer. The other three bids ran from $410,000 to $440,000, and Cub's $141,000 was about a third of them. A gap that wide signals an obvious error, and Bear's immediate acceptance tried to take advantage of it. Because Bear should have known, Cub may avoid the contract.",
       "followups": [
         "How would a mutual mistake change the outcome?",
         "What if all four bids had been close together?",
         "Which defenses make a contract void instead of voidable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00127.mcq-concept.v2",
+      "id": "MCQ-REG-00127.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A contract needs genuine agreement, which a mistake can undercut. It matters who was wrong:\n\n| Mistake | Who is wrong | Effect |\n|---|---|---|\n| Mutual | Both parties, about a basic fact of the deal | Voidable by the adversely affected party |\n| Unilateral | Only one party | Generally binding, unless the other party knew or should have known of the mistake |\n\nA party normally bears its own errors. But the other side, if it knows or should know the offer is a mistake, is not relying on it, only grabbing an error.\n\nHere only Cub erred, but the huge gap between its bid and the others should have warned Bear. So Cub may avoid the contract.\n\nSee [Defenses Based on Defective Assent](/reg/business-law/contracts#defenses-based-on-defective-assent).",
+      "text": "This question tests mistake as a defense. A contract rests on genuine agreement, and a mistake can undercut it. How much depends on who was mistaken:\n\n| Mistake | Who is wrong | Effect |\n|---|---|---|\n| Mutual | Both parties, about a basic fact of the deal | Voidable by the adversely affected party |\n| Unilateral | Only one party | Generally binding, unless the other party knew or should have known of the mistake |\n\nThe general rule for a unilateral mistake puts the risk of an error on the party that made it, and lets the other side rely on the deal it was offered. That reasoning falls away when the other party knows, or should know, that the offer is a mistake. It is no longer relying on the deal; it is trying to snap up an error, and the law does not let it.\n\nHere only Cub was mistaken, since Bear knew exactly what Cub had bid. So the mistake is unilateral, and Cub is bound unless the exception applies. It does. Three bids between $410,000 and $440,000 and one at $141,000 is a gap no reasonable buyer would overlook, and Bear accepted immediately. Bear should have known of the error, so Cub may avoid the contract. See [Defenses Based on Defective Assent](/reg/business-law/contracts#defenses-based-on-defective-assent).",
       "followups": [
         "Does it matter whether Bear actually noticed the gap?",
         "How is innocent misrepresentation different from a mistake?",
         "How does duress make a contract voidable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00127.mcq-explain-choices": 2,
-    "MCQ-REG-00127.mcq-concept": 2,
+    "MCQ-REG-00127.mcq-explain-choices": 3,
+    "MCQ-REG-00127.mcq-concept": 3,
     "MCQ-REG-00127.mcq-remember": 1
   }
 }

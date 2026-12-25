@@ -3,33 +3,33 @@
   "hash": "0c5fde7605e3",
   "answers": [
     {
-      "id": "MCQ-AUD-00760.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00760.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is developing an auditor's point estimate to evaluate management's. The specialist used her own 14% rate to compute a separate value, which the auditor compares with management's.\n\n**Obtaining evidence from events occurring up to the date of the auditor's report.** This uses actual later events, such as a sale. The specialist used none.\n\n**Testing how management made the accounting estimate.** That evaluates management's own method, assumptions, and data. Here she substitutes an assumption and produces a new amount.\n\n**Developing an auditor's point estimate to evaluate management's.** This is the answer. The auditor can use management's model with independently developed assumptions or data.\n\n**Performing a retrospective review of the prior year's estimate.** This compares last year's estimate with its outcome to look for bias. It is a risk assessment procedure that gives no current amount.\n\nThe auditor stays responsible even when a specialist is used.",
+      "text": "The answer is developing an auditor's point estimate to evaluate management's. The specialist replaced management's 12% discount rate with a 14% rate she developed independently and computed her own value, which the auditor then compares with management's amount.\n\n**Obtaining evidence from events occurring up to the date of the auditor's report.** This approach uses actual events after year-end, such as a sale of the investment, as evidence about the year-end amount. The specialist's work uses no later events; it is a recomputation as of the measurement date.\n\n**Testing how management made the accounting estimate.** Testing management's process evaluates management's own method, assumptions, and data: is the method appropriate, are the assumptions reasonable, are the data accurate? Here the specialist does not just evaluate the 12% rate; she substitutes her own assumption and produces a separate amount to compare.\n\n**Developing an auditor's point estimate to evaluate management's.** This is the answer. The auditor does not have to build a new model. It can use management's model with assumptions or data it develops independently, such as a discount rate drawn from market data on comparable companies. The result is the auditor's own amount, compared with management's.\n\n**Performing a retrospective review of the prior year's estimate.** A retrospective review compares last year's estimate with how it turned out, to assess management's process and look for bias. It is a risk assessment procedure, and it does not produce a current-year amount.\n\nUsing a specialist does not change the approach or the responsibility: the auditor remains responsible for the conclusion.",
       "followups": [
         "How would the auditor handle a gap between the two values?",
         "Could the auditor develop a range instead of a point?",
         "When would the auditor combine more than one approach?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00760.mcq-concept.v2",
+      "id": "MCQ-AUD-00760.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "AU-C 540 allows three approaches, alone or together:\n\n| Approach | What the auditor does |\n|---|---|\n| Events up to the report date | Uses what actually happened after year-end |\n| Testing management's process | Evaluates method, assumptions, and data |\n| Point estimate or range | Builds an independent amount to compare |\n\nPCAOB AS 2501 lists the same three for issuers. The last two can blur when the auditor starts with management's model. Judging whether the 12% rate is reasonable tests the process. Replacing it with an independent 14% rate and computing a new value is a point estimate. See [Three Ways to Respond](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#three-ways-to-respond).",
+      "text": "This question tests the three ways an auditor responds to the risks in an accounting estimate, and how to tell them apart.\n\nUnder AU-C 540, as revised by SAS 143, the auditor's further procedures for an estimate use one or more of three approaches:\n\n| Approach | What the auditor does | The result |\n|---|---|---|\n| Events up to the report date | Looks at what actually happened after year-end, such as a sale or settlement | Direct evidence of the year-end amount |\n| Testing how management made the estimate | Evaluates management's method, significant assumptions, and data | A conclusion about management's process |\n| Developing a point estimate or range | Builds an independent estimate | The auditor's own amount, compared with management's |\n\nPCAOB AS 2501 lists the same three for issuers in its own words, including \"developing an independent expectation.\"\n\nThe line between the second and third approaches can blur when the auditor starts from management's model. The test is what the auditor does with it. Evaluating whether management's 12% discount rate is reasonable would be testing management's process. Replacing it with a rate the auditor develops independently and computing a separate value is developing a point estimate, even though the model and the cash flow projections are management's.\n\nGrizzly's specialist did the second of these: she built a 14% rate from market data on comparable companies, ran the model with it, and produced her own value. That is an auditor's point estimate. See [Three Ways to Respond](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#three-ways-to-respond).",
       "followups": [
         "What makes an auditor's range useful as evidence?",
         "What does testing management's assumptions involve in practice?",
         "What does the PCAOB call these three approaches?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00760.mcq-explain-choices": 2,
-    "MCQ-AUD-00760.mcq-concept": 2,
+    "MCQ-AUD-00760.mcq-explain-choices": 3,
+    "MCQ-AUD-00760.mcq-concept": 3,
     "MCQ-AUD-00760.mcq-remember": 1
   }
 }

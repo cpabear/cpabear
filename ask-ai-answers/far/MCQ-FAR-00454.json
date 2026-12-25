@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00454.mcq-concept.v2",
+      "id": "MCQ-FAR-00454.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Shares are **authorized** (the charter's ceiling), **issued** (sold or distributed, until retired), and **outstanding** (issued less treasury shares).\n\n| Transaction | Shares issued | Shares outstanding |\n|---|---|---|\n| New issuance | Increase | Increase |\n| Treasury stock purchase | No change | Decrease |\n| Treasury stock reissuance | No change | Increase |\n| Stock dividend | Increase | Increase |\n| Stock split | Multiply | Multiply |\n| Retirement of treasury shares | Decrease | No change |\n\nPolar ends with 230,000 issued and 8,000 in treasury. The split doubles both, leaving 444,000 outstanding. See [Authorized, Issued, and Outstanding Shares](/far/equity/stockholders-equity#authorized-issued-and-outstanding-shares).",
+      "text": "This question tests the three share counts every corporation reports and how each transaction moves them.\n\n- **Authorized:** the most shares the charter lets the corporation issue. It is a ceiling, not a balance.\n- **Issued:** shares the corporation has sold or otherwise distributed. They stay issued until they are retired.\n- **Outstanding:** issued shares held by stockholders. Shares outstanding = shares issued - treasury shares.\n\nEach kind of transaction moves the counts differently:\n\n| Transaction | Shares issued | Shares outstanding |\n|---|---|---|\n| New issuance | Increase | Increase |\n| Treasury stock purchase | No change | Decrease |\n| Treasury stock reissuance | No change | Increase |\n| Stock dividend | Increase | Increase |\n| Stock split | Multiply | Multiply |\n| Retirement of treasury shares | Decrease | No change |\n\nPolar's year runs through four of these. The February issuance raises both counts to 230,000. The May buyback and August reissuance leave issued at 230,000 and a net 8,000 in treasury, so 222,000 are outstanding. The 2-for-1 split then doubles everything, the treasury shares included, giving 460,000 issued, 16,000 in treasury, and 444,000 outstanding.\n\nOutstanding shares matter because dividends, voting rights, and book value per share all use them. See [Authorized, Issued, and Outstanding Shares](/far/equity/stockholders-equity#authorized-issued-and-outstanding-shares).",
       "followups": [
         "Why does retiring treasury shares leave outstanding unchanged?",
         "Which count does the Common Stock account use?",
         "Do treasury shares receive dividends or vote?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00454.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00454.mcq-explain-choices": 1,
-    "MCQ-FAR-00454.mcq-concept": 2,
+    "MCQ-FAR-00454.mcq-concept": 3,
     "MCQ-FAR-00454.mcq-steps": 1
   }
 }

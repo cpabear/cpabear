@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00690.mcq-concept.v2",
+      "id": "MCQ-FAR-00690.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Fair value is the price that would be received to sell an asset, or paid to transfer a liability, in an orderly transaction between market participants at the measurement date.\n\nThat definition rules out three of Panda's prices:\n\n| Feature | What it rules out | Panda's price it rules out |\n|---|---|---|\n| Exit price | What the entity would pay to buy the asset | $62 purchase price |\n| Orderly transaction | Forced sales and liquidations | $45 liquidation price |\n| Market-based | The entity's own use or plans | $66 value in Panda's products |\n\nSo only the $58 orderly sale price works. See [What Fair Value Means](/far/special-topics-and-transactions/fair-value-measurement#what-fair-value-means).",
+      "text": "This question tests the definition of fair value in ASC 820: the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date.\n\nThree features of that definition do most of the work:\n\n| Feature | What it rules out | Panda's price it rules out |\n|---|---|---|\n| Exit price | What the entity would pay to buy the asset | $62 purchase price |\n| Orderly transaction | Forced sales and liquidations | $45 liquidation price |\n| Market-based | The entity's own use or plans | $66 value in Panda's products |\n\nThe idea behind all three is that fair value should not depend on who holds the asset. A buying price, a fire-sale price, or Panda's private value in its own production would each tie the number to Panda's circumstances. Instead, fair value uses the assumptions of market participants: buyers and sellers in the principal market who are independent of the entity, knowledgeable, and able and willing to transact.\n\nThe one price that passes all three tests is $58, what Panda would receive in an orderly sale in its principal market. So fair value is 500 × $58 = $29,000. See [What Fair Value Means](/far/special-topics-and-transactions/fair-value-measurement#what-fair-value-means).",
       "followups": [
         "When does the price paid equal fair value?",
         "Does Panda's intent to use the units ever matter?",
         "How is a liability's fair value measured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00690.mcq-steps.v2",
+      "id": "MCQ-FAR-00690.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Rule out $62.** It is an entry price.\n2. **Rule out $45.** It is a forced sale.\n3. **Rule out $66.** It is Panda's own value in use.\n4. **Price the units.** 500 × $58 = **$29,000**.",
+      "text": "1. **Start from the definition.** Fair value is the price received to sell the asset, in an orderly transaction between market participants, at the measurement date.\n2. **Rule out the entry price.** $62 is what Panda would pay to buy the units. Fair value is an exit price, so $62 is out.\n3. **Rule out the forced sale.** $45 is a liquidation price. Fair value assumes an orderly transaction, so $45 is out.\n4. **Rule out the entity-specific value.** $66 is what the units are worth to Panda in its own products. Fair value uses market participants' assumptions, so $66 is out.\n5. **Price the units.** The orderly sale price in the principal market remains: 500 × $58 = $29,000.\n\nThe answer is $29,000.\n\nOn the exam, when a question lists several prices, test each against the three features (exit, orderly, market-based) and expect only one to survive.",
       "followups": [
         "Would the answer change if Panda planned to sell the units?",
         "How would transaction costs affect this measurement?",
         "What makes a transaction orderly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00690.mcq-explain-choices": 1,
-    "MCQ-FAR-00690.mcq-concept": 2,
-    "MCQ-FAR-00690.mcq-steps": 2
+    "MCQ-FAR-00690.mcq-concept": 3,
+    "MCQ-FAR-00690.mcq-steps": 3
   }
 }

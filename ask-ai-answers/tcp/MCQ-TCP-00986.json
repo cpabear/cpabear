@@ -3,28 +3,28 @@
   "hash": "56249264dea8",
   "answers": [
     {
-      "id": "MCQ-TCP-00986.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00986.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $12,000. The year's income restores Kim's debt basis before the repayment, and part of each dollar repaid on a reduced-basis loan is gain.\n\n**$4,000.** This subtracts all $16,000 of debt basis from the $20,000. A partial repayment does not recover basis first; each dollar carries the loan's overall fraction of basis.\n\n**$12,000.** This is the answer. Debt basis is $10,000 + $6,000 = $16,000, which is 40% of the $40,000 note. So 60% of the $20,000 repaid is gain, $12,000, capital because there is a note.\n\n**$15,000.** This uses the $10,000 basis from the end of 2025, only 25% of the note. The year's income restores basis first.\n\n**$20,000.** This treats the whole repayment as gain. Kim still has basis, and part of it returns with each dollar.",
+      "text": "The answer is $12,000. The year's income restores Kim's debt basis before the repayment, and a partial repayment of a loan with reduced basis is gain in proportion to the reduction.\n\n**$4,000.** This restores debt basis to $16,000 but then subtracts all of it from the $20,000 repaid. A partial repayment does not recover all the basis first. Each dollar repaid carries the same fraction of basis as the loan as a whole: $16,000 / $40,000 = 40%.\n\n**$12,000.** This is the answer. Debt basis is $10,000 + $6,000 = $16,000 immediately before the repayment, 40% of the $40,000 note, so 60% of each dollar repaid is gain: $20,000 × 60% = $12,000. The gain is capital because the loan is evidenced by a note.\n\n**$15,000.** This prorates correctly but uses the $10,000 of debt basis left at the end of 2025: 25% basis, so 75% of $20,000 = $15,000. In a year the loan is repaid, the year's net income restores debt basis first, effective immediately before the repayment.\n\n**$20,000.** This treats the whole repayment as income, as if Kim had no basis in the note. She still has debt basis, and part of it comes back tax-free with every dollar repaid.\n\n| | Debt basis | Share of the note | Gain on $20,000 |\n|---|---:|---:|---:|\n| Before 2026 income | $10,000 | 25% | $15,000 |\n| After 2026 income | $16,000 | 40% | $12,000 |",
       "followups": [
         "What is Kim's debt basis in the remaining $20,000 balance?",
         "Would the gain be ordinary without a written note?",
         "What if Cub had distributed cash during 2026 too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00986.mcq-concept.v2",
+      "id": "MCQ-TCP-00986.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Kim's loan basis dropped because she deducted losses against it. If the corporation repays more than the reduced basis, that deduction is coming back, so it is taxed.\n\n- Later net income restores debt basis first, up to the original amount. In a repayment year, it does so just before the repayment.\n- A full repayment is gain equal to the repayment less the reduced basis.\n- A partial repayment is gain in proportion: each dollar carries the loan's overall fraction of gain.\n- The gain is capital if there is a note, and ordinary for an open account advance.\n\nKim's 2026 income raises her basis just before November, and only the unrestored fraction is taxed. See [Restoring Debt Basis and Repayments](/tcp/entity-tax-compliance/s-corporations#restoring-debt-basis-and-repayments).",
+      "text": "The question tests what happens when an S corporation repays a shareholder loan whose basis earlier losses reduced. The loan's basis went down because Kim deducted losses against it. If the corporation repays more than the reduced basis, the difference is the deduction coming back, so it is taxed.\n\nThe rules: in a later year, net income restores debt basis first, up to its original amount, before increasing stock basis. If the loan is repaid during a year, that year's net income restores debt basis effective immediately before the repayment. A full repayment is gain equal to the repayment minus the reduced debt basis. A partial repayment is gain in proportion: each dollar repaid carries the same fraction of gain as the loan as a whole. The gain is capital if the loan is evidenced by a note, and ordinary if it is an open account advance.\n\nApplied to Kim: Cub's $6,000 of 2026 income restores her debt basis from $10,000 to $16,000 just before the November repayment. Her basis is 40% of the $40,000 note, so 40% of the $20,000 repaid ($8,000) is a tax-free return of basis and 60% ($12,000) is capital gain. She keeps $8,000 of basis in the $20,000 still owed.\n\nSee [Restoring Debt Basis and Repayments](/tcp/entity-tax-compliance/s-corporations#restoring-debt-basis-and-repayments).",
       "followups": [
         "What if Cub repaid the whole $40,000 note?",
         "How does an open account advance differ from a note?",
         "Can restored debt basis ever exceed the loan's face?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00986.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00986.mcq-explain-choices": 2,
-    "MCQ-TCP-00986.mcq-concept": 2,
+    "MCQ-TCP-00986.mcq-explain-choices": 3,
+    "MCQ-TCP-00986.mcq-concept": 3,
     "MCQ-TCP-00986.mcq-steps": 1
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01325.mcq-steps.v1",
+      "id": "MCQ-FAR-01325.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List the dividends payable.** Bear owes $100,000 to its own stockholders. Polar owes $50,000 to its stockholders.\n2. **Split Polar's dividend by owner.** Bear's share: 80% × $50,000 = $40,000. The noncontrolling shareholders' share: 20% × $50,000 = $10,000.\n3. **Eliminate the intercompany part in full.**\n\n```journal\nDr. Dividends payable (Polar)[l] 40,000\n    Cr. Dividends receivable (Bear)[a] 40,000\n```\n\n4. **Keep what is owed outside the group.** $100,000 + $10,000 = $110,000.\n5. **Ignore the extra fact.** Polar's $180,000 of net income does not affect the payable.\n\nConsolidated dividends payable are $110,000. On the exam, ask of each balance: is it owed to someone inside the group or outside it?",
+      "text": "1. **Bear's dividend.** Bear declared $100,000 in December and has not paid it. It is owed to Bear's own stockholders, who are outside the group, so all of it stays.\n2. **Polar's dividend, split by owner.** Who is owed the money decides the treatment. Bear's share is 80% × $50,000 = $40,000, and the noncontrolling shareholders' share is 20% × $50,000 = $10,000.\n3. **Intercompany part.** Polar's $40,000 payable to Bear matches Bear's $40,000 receivable. A group cannot owe money to itself, so the worksheet eliminates both in full:\n\n```journal\nDr. Dividends payable (Polar)[l] 40,000\n    Cr. Dividends receivable (Bear)[a] 40,000\n```\n\n4. **Consolidated dividends payable.** The $10,000 is owed to people outside the group, so it stays: $100,000 + $10,000 = **$110,000**.\n5. **Net income.** Polar's $180,000 stays out, because the declaration creates the liability, not the income.\n\nThe most common slip is to eliminate all of Polar's dividend because Polar is a subsidiary, which gives $100,000. Adding the two dividends without any elimination gives $150,000.",
       "followups": [
-        "Would dividends receivable appear in the consolidated balance sheet?",
+        "What entry eliminates the intercompany dividend balances?",
         "How would the noncontrolling interest balance change?",
         "What if Polar had paid the dividend before year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01325.mcq-explain-choices": 1,
     "MCQ-FAR-01325.mcq-concept": 1,
-    "MCQ-FAR-01325.mcq-steps": 1
+    "MCQ-FAR-01325.mcq-steps": 2
   }
 }

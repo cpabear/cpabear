@@ -3,33 +3,33 @@
   "hash": "c91ef7282724",
   "answers": [
     {
-      "id": "MCQ-REG-00010.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00010.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Ava may be disciplined if her inaction was willful, reckless, or grossly incompetent. A person in charge of a firm's tax practice who knows of a pattern of noncompliance must act promptly to correct it.\n\n**Cannot be disciplined, because the firm has written procedures.** Procedures are only part of the duty. Ava must also correct violations she knows about.\n\n**May be disciplined if her inaction was willful, reckless, or grossly incompetent.** This is the answer. A percentage of the refund on an original return is a prohibited contingent fee, and two seasons of it is a pattern. Ava knew and did nothing for months.\n\n**Cannot be disciplined, because she did not personally charge the fees.** This is a duty to supervise, so it covers what others in the firm do.\n\n**Has failed only a best practice.** Best practices are aspirations under §10.33. The duty to oversee compliance is a separate rule, §10.36, enforced by discipline.",
+      "text": "The answer is that Ava may be disciplined if her inaction was willful, reckless, or grossly incompetent. Under §10.36, a person with principal authority for a firm's tax practice who knows or should know of a pattern or practice of noncompliance, and through willfulness, recklessness, or gross incompetence fails to take prompt action to correct it, is subject to discipline.\n\n**Cannot be disciplined, because the firm has written procedures.** Having procedures satisfies only part of the duty. Section 10.36 has a second trigger: a manager who knows of a pattern of noncompliance must take prompt action to correct it. Ava knew and waited months.\n\n**May be disciplined if her inaction was willful, reckless, or grossly incompetent.** This is the answer. A fee of 20% of the refund shown on an original return is a contingent fee Circular 230 prohibits, and charging it to each client for two filing seasons is a pattern or practice of noncompliance. Ava has principal authority, knows of it, and chose to put it off. If that failure was willful, reckless, or grossly incompetent, OPR may discipline her.\n\n**Cannot be disciplined, because she did not personally charge the fees.** Section 10.36 is a supervision duty. It makes the manager answerable for violations by others that she fails to prevent or correct, so not committing them herself is no defense.\n\n**Has failed only a best practice.** This confuses §10.36 with §10.33. The best practices in §10.33 are aspirations, and failing them does not by itself lead to discipline. Section 10.36 is a separate requirement that OPR enforces through discipline.",
       "followups": [
         "What if the firm had no procedures at all?",
         "Could the preparer charging the fees be disciplined too?",
         "Who is responsible if the firm names no one?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00010.mcq-concept.v2",
+      "id": "MCQ-REG-00010.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The person in charge of a firm's tax practice must make sure the firm follows Circular 230. Under §10.36, that person can be disciplined for either of two failures, if it comes from willfulness, recklessness, or gross incompetence:\n\n- **Weak procedures.** The person fails to take reasonable steps to put adequate procedures in place and see them followed, and people in the firm engage in a pattern or practice of noncompliance.\n- **No correction.** The person knows or should know of a pattern or practice of noncompliance and does not act promptly to correct it.\n\nGrizzly has procedures, so the second failure is the issue: Ava knew about the contingent fees and waited months. See [Procedures to Ensure Compliance](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#procedures-to-ensure-compliance).",
+      "text": "This question tests §10.36, the duty of those who oversee a firm's tax practice. In plain English, the person in charge must make sure the firm has a working system for following Circular 230, and must step in when people in the firm keep breaking the rules.\n\nThe duty falls on anyone who has, or shares, principal authority and responsibility for overseeing a firm's tax practice. That person must take reasonable steps to make sure the firm has adequate compliance procedures and that they are followed. Discipline can follow in either of two situations:\n\n| Trigger | What the manager did wrong |\n|---|---|\n| Failing to set up or enforce procedures | Through willfulness, recklessness, or gross incompetence, failed to take reasonable steps to put adequate procedures in place or see that they are followed, and people in the firm engaged in a pattern or practice of noncompliance |\n| Failing to correct | Knew or should have known of a pattern or practice of noncompliance and, through willfulness, recklessness, or gross incompetence, failed to take prompt action to correct it |\n\nUnlike the §10.33 best practices, which are aspirations, §10.36 is enforced by discipline.\n\nGrizzly has written procedures, so the first trigger is not the issue. The second fits: a preparer charged a prohibited contingent fee, 20% of the refund on original returns, to each client for two seasons, and Ava knew and deferred action for months. She may be disciplined if her inaction was willful, reckless, or grossly incompetent. See [Procedures to Ensure Compliance](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#procedures-to-ensure-compliance).",
       "followups": [
         "Can a manager be disciplined without knowing of the violations?",
         "What sanctions could OPR impose on Ava?",
         "What are the best practices in §10.33?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00010.mcq-explain-choices": 2,
-    "MCQ-REG-00010.mcq-concept": 2,
+    "MCQ-REG-00010.mcq-explain-choices": 3,
+    "MCQ-REG-00010.mcq-concept": 3,
     "MCQ-REG-00010.mcq-remember": 1
   }
 }

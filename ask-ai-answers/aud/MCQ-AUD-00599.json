@@ -3,33 +3,33 @@
   "hash": "3e895028ca19",
   "answers": [
     {
-      "id": "MCQ-AUD-00599.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00599.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is Sloth's internal auditors who perform procedures under direct assistance. Internal auditors providing direct assistance work under the external auditor's direction, supervision, and review, like any member of the team.\n\n**Sloth's internal audit function, for its own tests of the billing process.** This is work the function did for its own purposes. Honeycomb did not direct it; it evaluates the work, and reperforms some of it, before using it.\n\n**Sloth's internal auditors under direct assistance.** This is the answer. Here the internal auditors perform procedures for Honeycomb, and Honeycomb directs, supervises, and reviews their work as it would its own staff's.\n\n**An actuary Sloth engaged to measure its pension obligation.** The actuary is a management's specialist. Honeycomb evaluates the actuary's competence, capabilities, and objectivity and the work, but the actuary works for Sloth.\n\n**A firm whose audit of a subsidiary Honeycomb refers to.** A referred-to auditor is not on the engagement team. Honeycomb evaluates its competence and independence but relies on its report instead of directing its work.\n\nThe same people can fall on both sides of the line. Sloth's internal auditors are directed only when they work for Honeycomb, not when the function works on its own program.",
       "followups": [
-        "What written agreements are needed before direct assistance?",
+        "What must the client put in writing before direct assistance?",
         "Which other parties does Honeycomb direct like its own staff?",
         "How does Honeycomb test internal audit's own work before using it?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00599.mcq-concept.v2",
+      "id": "MCQ-AUD-00599.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "How an auditor treats others' work turns on who directed it:\n\n| Treatment | Whose work | Examples |\n|---|---|---|\n| Directed, supervised, and reviewed like staff | People working under the auditor's direction | Internal auditors providing direct assistance, the firm's IT auditors, component auditors |\n| Evaluated before it is used | Work others did for their own purposes | The internal audit function's own tests, a management's specialist's valuation |\n| Relied on through its report | A referred-to auditor whose audit the auditor refers to | A firm that audited a subsidiary's statements |\n\nThe auditor can direct and review only work it assigns. Work done for another purpose can only be evaluated, and for internal audit, partly reperformed. A referred-to auditor's work is relied on through its report.\n\nSo only Sloth's direct assistance staff are supervised like Honeycomb's own. See [Direct Assistance](/aud/audit-evidence-and-procedures/using-the-work-of-others#direct-assistance).",
+      "text": "This question tests the three ways an auditor treats work done by others, which turn on who directed the work.\n\n| Treatment | Whose work | Examples |\n|---|---|---|\n| Directed, supervised, and reviewed like staff | People working under the auditor's direction | Internal auditors providing direct assistance, the firm's IT auditors, component auditors |\n| Evaluated before it is used | Work others did for their own purposes | The internal audit function's own tests, a management's specialist's valuation |\n| Relied on through its report | A referred-to auditor whose audit the auditor refers to | A firm that audited a subsidiary's statements |\n\nThe difference is who controlled the work. When the auditor assigns the work, it can direct and review it like its own team's. When someone else did the work for another purpose, the auditor can only evaluate it, and for the internal audit function, reperform some of it. When another auditor audited a component and the group auditor makes reference, the group auditor relies on that auditor's report, and making reference divides responsibility.\n\nApplied to Sloth: the internal audit function's own billing tests and the actuary's pension measurement were done for Sloth's purposes, so Honeycomb evaluates them. The referred-to auditor's work is relied on through its report. Only the internal auditors performing procedures under direct assistance work under Honeycomb's direction, so only their work is directed, supervised, and reviewed like Honeycomb's own staff's. See [Direct Assistance](/aud/audit-evidence-and-procedures/using-the-work-of-others#direct-assistance).",
       "followups": [
         "What may internal auditors on direct assistance not do?",
         "Why does making reference divide responsibility?",
         "How does Honeycomb evaluate a management's specialist?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00599.mcq-explain-choices": 1,
-    "MCQ-AUD-00599.mcq-concept": 2,
+    "MCQ-AUD-00599.mcq-explain-choices": 2,
+    "MCQ-AUD-00599.mcq-concept": 4,
     "MCQ-AUD-00599.mcq-remember": 1
   }
 }

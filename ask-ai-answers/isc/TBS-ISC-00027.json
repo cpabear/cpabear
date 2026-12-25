@@ -3,45 +3,45 @@
   "hash": "e15b73ee82bb",
   "answers": [
     {
-      "id": "TBS-ISC-00027.tbs-concept.v1",
+      "id": "TBS-ISC-00027.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A user access review checks each active ID against the policy and against independent records of who should have access.\n\n- **Ownership.** Each ID should belong to one person, so actions can be traced.\n- **Authorization.** An employee or approved contractor should stand behind each ID.\n- **Roles.** Users hold only their current job's roles, with no conflicting duties.\n- **Timing.** Access ends on time after termination, transfer, contract expiry, or long disuse.\n\nLindqvist's policy states the exact limits, including its one allowed generic ID. Each user ID shows at most one exception, so test each against the HR roster, contractor list, and policy. See [Unique User IDs and Accountability](/isc/security/mitigation#unique-user-ids-and-accountability).",
+      "text": "A user access review asks whether every active ID still belongs to someone who should have it, with only the access that person's job requires. Access is usually right on the day it is granted. It goes wrong later, when people leave, change jobs, or finish a contract and no one tells the system. The review compares the system's own list with records that other departments keep, because the system cannot know that someone has resigned.\n\n- **One person for each ID.** Every action in the log must be traceable to the person who took it. A shared ID breaks that link. The usual exception is a built-in administrator ID that is kept in a vault and checked out by name.\n- **A real owner.** Each ID needs a current employee or an approved contractor behind it. If there is none, find out who created it and what it has done.\n- **Roles that fit the job.** Users hold only the roles of their current job, and never two roles that would let them complete a transaction alone.\n- **Timely removal.** Access ends when employment ends, when a contract's approved period ends, or when the ID goes unused too long. Roles from an old job come off after a transfer, within the time the policy allows.\n\nOne ID can look wrong in more than one way, so name the rule that was actually broken. Two roles held together, for example, may be a prohibited pair, a leftover from a transfer, or both.\n\nFor Lindqvist, take each ID to the HR roster or the contractor list, then to the policy's roles and time limits. See [Unique User IDs and Accountability](/isc/security/mitigation#unique-user-ids-and-accountability).",
       "followups": [
-        "Why are shared user IDs a problem?",
-        "What is a dormant account?",
-        "Why compare user listings with HR records?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-ISC-00027.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **No exception (B2, B3, B10).** ADMIN is allowed by policy 5.1 because checkouts are logged. Ana Kowal (akowal) and Henry Novak (hnovak) are active, hold their job's role, and signed in recently.\n2. **apclerk2 (B4).** Two clerks share it, so the log cannot show which of them entered an invoice, and policy 5.1 bars shared IDs. Choose Shared or generic user ID.\n3. **bharlan (B5).** Ben has both AP Entry and AP Approve, so he could approve invoices he entered himself. Policy 5.3 bars that pair, so choose Conflicting roles held by one user.\n4. **cmendes (B6).** Carla left August 29 but the ID is still active: Terminated employee's ID still active.\n5. **dpark (B7).** David moved on July 1 but kept AR Entry, past the five business days allowed: Role from a previous job not removed.\n6. **fortega (B8).** The last sign-in was April 2, more than 90 days ago: Dormant ID not disabled.\n7. **gwhitt (B9).** Grace's approved access ended August 31: Contractor access past its end date.\n8. **ilarsen (B11).** Ivy is on neither the HR roster nor the contractor list: No matching employee or approved contractor.",
-      "followups": [
-        "Why does Carla's September 4 sign-in need investigating?",
-        "Why is dpark not a conflicting-roles exception?",
-        "What follow-up does the Ivy Larsen ID need?"
+        "How does accountability differ from authentication?",
+        "What does it mean to provision access?",
+        "What extra controls do privileged accounts need?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00027.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Access Policy.** Every row is tested against it. Note the rules on shared IDs, conflicts, terminations, transfers, unused IDs, and contractors, with their time limits. The job-to-roles table shows which roles each person should hold.\n\n**ERP User Listing.** These are the IDs in the response table. Compare each one's name, roles, and last sign-in, and read IT's note on apclerk2. The review date is September 30.\n\n**HR Roster and Contractor List.** Use it to find each name, job, status, last day, transfer date, or contract end date. Note HR's statement that it checked every listed name against its full employee file. Check whether each name in the user listing appears on either list.",
+      "id": "TBS-ISC-00027.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **ADMIN (B2): No exception.** It is a generic ID, but policy 5.1 allows the built-in one, because its password is in the vault and each person checks it out under his or her own ID. Every use can still be traced to one person.\n2. **akowal (B3): No exception.** The HR roster shows Ana Kowal as an active accounts payable clerk. AP Entry is that job's only role, and she signed in on September 30.\n3. **apclerk2 (B4): Shared or generic user ID.** IT's note says that two seasonal clerks have the password. Both are on the roster, so someone real stands behind the ID. The problem is that the log cannot show which of them entered an invoice.\n4. **bharlan (B5): Conflicting roles held by one user.** Policy 5.3 bars AP Entry with AP Approve, because he could approve an invoice he entered. HR notes that he has been supervisor since he was hired, so AP Entry is not left over from an earlier job.\n5. **cmendes (B6): Terminated employee's ID still active.** Carla Mendes last worked on August 29, and policy 5.4 allows one business day. The ID was active on September 30 and was used on September 4, after she left, so that session needs investigating.\n6. **dpark (B7): Role from a previous job not removed.** David Park moved to general ledger on July 1, and policy 5.5 allows five business days to remove the old role. He still has AR Entry. Conflicting roles is the tempting choice, but policy 5.3 does not list AR Entry with GL Journal Entry.\n7. **fortega (B8): Dormant ID not disabled.** Felix Ortega's two roles match the controller's job. His last sign-in was April 2. To September 30 is 28 + 31 + 30 + 31 + 31 + 30 = 181 days, about twice the 90 that policy 5.6 allows.\n8. **gwhitt (B9): Contractor access past its end date.** Procurement's list ends Grace Whitt's access on August 31, yet the ID was used on September 12. She was never an employee, so policy 5.7 applies rather than 5.4.\n9. **hnovak (B10): No exception.** Henry Novak is an active vendor master coordinator with that job's one role, and he signed in on September 28.\n10. **ilarsen (B11): No matching employee or approved contractor.** Ivy Larsen is on neither list, and HR checked every name against its full employee file. Someone created this ID on July 18 without an approved request, and it can enter invoices.",
       "followups": [
-        "How soon must a terminated user's ID be disabled?",
-        "Which role combinations does this policy prohibit?",
-        "Who approves contractor access here?"
+        "How should IT give the seasonal clerks access?",
+        "What should happen to the ADMIN password after each use?",
+        "Would MFA have prevented any of these exceptions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-ISC-00027.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Access Policy.** Every row is judged against this, so note the exact wording and the time limits.\n\n- **5.1.** Read the exception as well as the rule, and check whether each of its conditions is met.\n- **5.2 and the table of jobs.** They tell you the only roles each person should hold.\n- **5.3.** List the prohibited pairs exactly as written, and test each person's roles against that list and nothing else.\n- **5.4 to 5.7.** These set time limits for four different situations: leaving, transferring, not signing in, and reaching the end of a contract. Decide which situation a person is in before you count days.\n\n**ERP User Listing.** These are the IDs you are testing, as of September 30, Year 2.\n\n- **Name on account.** Take each name to the third exhibit first.\n- **Roles.** Compare them with the job's row in the policy.\n- **Last sign-in.** Compare it with the review date, and with the date the person left or the contract ended, if there is one.\n- **Created.** For most rows this changes no answer. Dates without a year are in Year 2.\n- **IT's note on apclerk2.** It says who uses the ID and how they got the password.\n\n**HR Roster and Contractor List.** This is the independent evidence of who should have access.\n\n- **Job, status, and notes.** Look for the last day worked, the date of any transfer, and how long someone has held the present job. That last fact helps you tell a leftover role from a prohibited pair.\n- **HR's statement about its full employee file.** It settles whether a name that is missing from the roster could simply work outside finance.\n- **Contractor list.** Compare each end date with September 30. Tom Reyes has no ID in the listing, so his row changes no answer.",
+      "followups": [
+        "Why does a shared password make departures harder to handle?",
+        "Who should confirm that access is still needed?",
+        "How does least privilege differ from need to know?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00027.tbs-concept": 1,
-    "TBS-ISC-00027.tbs-steps": 2,
-    "TBS-ISC-00027.tbs-exhibits": 1
+    "TBS-ISC-00027.tbs-concept": 2,
+    "TBS-ISC-00027.tbs-steps": 3,
+    "TBS-ISC-00027.tbs-exhibits": 2
   }
 }

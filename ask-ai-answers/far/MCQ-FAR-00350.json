@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00350.mcq-concept.v2",
+      "id": "MCQ-FAR-00350.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A liability needs a past event.\n\n**Compensated absences** are accrued when the employee has already done the work, the rights vest or accumulate, payment is probable, and the amount is reasonably estimable. Sick pay that accumulates but does not vest need not be accrued. Vested sick pay must be.\n\n**Self-insurance** creates no liability before a loss happens. After it, claims are accrued when probable and reasonably estimable, including claims incurred but not reported.\n\nHere only the expected Year 2 claims have no past event. See [Self-Insurance](/far/liabilities/current-liabilities-and-contingencies#self-insurance).",
+      "text": "This review question combines two accruals that both turn on one idea: a liability needs a past event.\n\n**Compensated absences.** Accrue when the obligation relates to services already rendered, the rights vest or accumulate, payment is probable, and the amount is reasonably estimable. Sick pay that accumulates but does not vest need not be accrued. Sick pay that vests, such as days paid in cash when an employee leaves, must be.\n\n**Self-insurance.** Choosing to bear a risk is not an obligation. Before a loss event, there is nothing to accrue. After it, claims are accrued when probable and reasonably estimable, including claims incurred but not reported.\n\n| Item | Past event? | Accrue |\n|---|---|---:|\n| Vested vacation earned | Yes, work already done | $24,000 |\n| Sick days paid in cash on leaving (vested) | Yes, work already done | 8,000 |\n| Medical claims submitted | Yes, care received | 15,000 |\n| Claims for Year 1 care not yet submitted | Yes, care received | 10,000 |\n| Expected claims for Year 2 care | No | 0 |\n| Total | | $57,000 |\n\nThe stem says every item is probable and estimable, so the deciding test is the past event, and only the Year 2 claims fail it. Grizzly reports $57,000 of liabilities for these items. See [Self-Insurance](/far/liabilities/current-liabilities-and-contingencies#self-insurance).",
       "followups": [
         "How are IBNR claims usually estimated?",
         "What if the vacation days lapsed at year-end?",
         "What if a storm damaged a self-insured warehouse?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00350.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00350.mcq-explain-choices": 1,
-    "MCQ-FAR-00350.mcq-concept": 2,
+    "MCQ-FAR-00350.mcq-concept": 3,
     "MCQ-FAR-00350.mcq-steps": 1
   }
 }

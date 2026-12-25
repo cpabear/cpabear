@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00978.mcq-concept.v2",
+      "id": "MCQ-BAR-00978.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Required supplementary information (RSI) is information GASB requires alongside the basic financial statements without making it part of them. MD&A and the budgetary comparison schedule are both RSI, so the auditor applies limited procedures and expresses no opinion.\n\nThey differ in placement and content. MD&A is the only RSI presented before the basic financial statements. Other RSI, including budgetary comparisons, follows the notes. Significant budget variances are explained in the notes to RSI, not in MD&A. See [Purpose and Nature of MD&A](/bar/governmental-financial-statements/managements-discussion-and-analysis#purpose-and-nature-of-mda).",
+      "text": "This question tests what MD&A and the budgetary comparison schedule share, and how they differ, under GASB 103.\n\nThe idea: both are pieces of information GASB requires alongside the basic financial statements without making them part of those statements. That shared status, required supplementary information, decides how the auditor treats them. But they sit in different places in the report and carry different content.\n\nThe rule: RSI is required by GASB but is not part of the basic financial statements. The auditor applies limited procedures to it and expresses no opinion. MD&A is the only RSI presented before the basic financial statements; the other RSI, including budgetary comparisons, follows the notes. GASB 103 moved budget variance explanations to the notes to RSI.\n\n| Feature | MD&A | Budgetary comparison schedule |\n|---|---|---|\n| Classification | RSI | RSI |\n| Auditor's work | Limited procedures, no opinion | Limited procedures, no opinion |\n| Placement | Before the basic financial statements | After the notes |\n| Budget variance explanations | None | Explained in the notes to RSI |\n\nOnly the first two rows are the same for both, and the second row is the answer. See [Purpose and Nature of MD&A](/bar/governmental-financial-statements/managements-discussion-and-analysis#purpose-and-nature-of-mda).",
       "followups": [
         "Why is MD&A placed before the statements?",
         "What topics moved out of MD&A under GASB 103?",
         "What does \"limited procedures\" involve?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00978.mcq-explain-choices": 1,
-    "MCQ-BAR-00978.mcq-concept": 2,
+    "MCQ-BAR-00978.mcq-concept": 3,
     "MCQ-BAR-00978.mcq-remember": 1
   }
 }

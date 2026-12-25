@@ -3,16 +3,16 @@
   "hash": "01928577a917",
   "answers": [
     {
-      "id": "MCQ-AUD-00997.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00997.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it describes the doubts, and the opinion is not affected. Under AS 2705, an issuer's report refers to RSI only when there is an exception, and unresolved doubts are one.\n\n**It need not mention the information, because Grizzly is an issuer.** An issuer's report stays silent only when there is no exception, and unresolved doubts are one.\n\n**It describes the doubts, and the opinion is not affected.** This is the answer. RSI is not part of the statements, so their opinion stands.\n\n**It qualifies the opinion on the financial statements for the doubts.** Doubts about RSI are never a reason to qualify. The statements are fairly presented.\n\n**It disclaims an opinion on the supplementary information alone.** No opinion is ever given on RSI, so there is nothing to disclaim.",
+      "text": "The answer is that it describes the doubts, and the opinion is not affected. Under AS 2705, an issuer's report refers to RSI only when there is an exception, and unresolved doubts about whether the information follows the guidelines are one of them.\n\n**It need not mention the information, because Grizzly is an issuer.** Being an issuer means the report leaves RSI out only when there is no exception. Grizzly has one, so the report must describe it.\n\n**It describes the doubts, and the opinion is not affected.** This is the answer. The report refers to the RSI and describes the auditor's unresolved doubts about whether it follows the FASB's guidelines. RSI is not part of the financial statements, so the opinion on Grizzly's statements stands.\n\n**It qualifies the opinion on the financial statements for the doubts.** RSI is not part of the financial statements, so doubts about it are never a reason to qualify the opinion on them. The auditor has sufficient appropriate evidence that the statements are fairly presented.\n\n**It disclaims an opinion on the supplementary information alone.** The auditor never expresses an opinion on RSI in the first place, so there is nothing to disclaim. The report describes the doubts instead.\n\nThe exceptions that bring RSI into an issuer's report are the same four that expand a nonissuer's RSI paragraph: the information is omitted, departs materially from the guidelines, could not be subjected to the limited procedures, or leaves the auditor with unresolved doubts.",
       "followups": [
         "What would a nonissuer's report say about the same doubts?",
         "What limited procedures would have raised these doubts?",
         "What if Grizzly omitted the information entirely?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-00997.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00997.mcq-explain-choices": 2,
+    "MCQ-AUD-00997.mcq-explain-choices": 3,
     "MCQ-AUD-00997.mcq-concept": 1,
     "MCQ-AUD-00997.mcq-remember": 1
   }

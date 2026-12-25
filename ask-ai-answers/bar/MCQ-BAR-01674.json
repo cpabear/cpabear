@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01674.mcq-concept.v2",
+      "id": "MCQ-BAR-01674.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Fund balance is split by how tightly its use is limited, and the pieces add up to the total.\n\n- **Nonspendable:** not in spendable form, such as inventories and prepaid items, or required to stay intact.\n- **Restricted, committed, assigned:** limited by outside parties, formal action of the highest decision-making authority, or intent.\n- **Unassigned:** what is left. Outside the general fund, it is used only for a negative balance. Any positive leftover that is not restricted or committed is assigned.\n\nSo the road fund shows $80,000 nonspendable and the rest of the deficit as negative unassigned. See [Fund Balance Classifications](/bar/governmental-financial-statements/governmental-funds-financial-statements#fund-balance-classifications).",
+      "text": "The question tests how GASB 54 classifies fund balance, and what happens in a fund other than the general fund when it runs a deficit.\n\nThe idea: fund balance is split by how tightly its use is constrained, and the pieces always add up to the total. When a fund has more claims than resources, the residual piece goes negative.\n\nThe rule:\n\n- **Nonspendable:** not in spendable form, such as inventories and prepaid items, or required to stay intact.\n- **Restricted, committed, assigned:** constrained by outside parties, by formal action of the highest decision-making authority, or by intent.\n- **Unassigned:** the residual. Only the general fund reports a positive unassigned balance. Another governmental fund reports negative unassigned fund balance if it has a deficit, and any positive balance left in such a fund that is not restricted or committed is assigned.\n\nApplied to the road fund: total fund balance is a deficit of $120,000. The $80,000 of road salt and supplies inventories is nonspendable regardless of the deficit. Nothing is restricted, committed, or assigned. Unassigned is the residual: ($120,000) - $80,000 = ($200,000). So the fund reports nonspendable $80,000 and unassigned ($200,000), which add up to the ($120,000) total.\n\nSee the classification table in [Fund Balance Classifications](/bar/governmental-financial-statements/governmental-funds-financial-statements#fund-balance-classifications).",
       "followups": [
         "Who can assign fund balance in the general fund?",
         "How are unspent bond proceeds in a capital projects fund classified?",
         "Is permanent fund principal nonspendable or restricted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01674.mcq-steps.v1",
+      "id": "MCQ-BAR-01674.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with total fund balance.** A deficit of $120,000, or ($120,000).\n2. **Classify what is not in spendable form.** Inventories of $80,000 are nonspendable, even though the fund has a deficit.\n3. **Check for restricted, committed, and assigned amounts.** The question says there are none, so everything else is unassigned.\n4. **Compute the residual.** Unassigned = ($120,000) - $80,000 = ($200,000).\n5. **Check the total.** $80,000 + ($200,000) = ($120,000).\n\nUnassigned fund balance is ($200,000). On the exam, always check that the classifications add back to total fund balance.",
+      "text": "1. **Total to explain.** The classifications must add up to total fund balance, and here that is a deficit: ($120,000).\n2. **Nonspendable.** Road salt and supplies are not in spendable form. That is a fact about the assets, so $80,000 is nonspendable whether the fund has a surplus or a deficit.\n3. **Other classifications.** The question says nothing is restricted, committed, or assigned, so everything else falls to unassigned.\n4. **Unassigned.** Take the nonspendable part out of the total: ($120,000) - $80,000 = **($200,000)**. Taking a positive amount out of a deficit makes the rest more negative.\n5. **Check.** $80,000 + ($200,000) = ($120,000).\n\nThe most common slip is to add the inventories, on the idea that they make up part of the shortfall, which gives ($40,000). Another is to remember that only the general fund reports unassigned and answer $0. That limit applies to a positive balance. A deficit in any other governmental fund still goes there.",
       "followups": [
         "What would unassigned be with no inventories?",
-        "Why is a positive leftover balance in a special revenue fund assigned?",
-        "Does a deficit change how inventories are classified?"
+        "Why is a special revenue fund's positive leftover balance assigned?",
+        "What if the road fund had a positive total of $120,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01674.mcq-explain-choices": 1,
-    "MCQ-BAR-01674.mcq-concept": 2,
-    "MCQ-BAR-01674.mcq-steps": 1
+    "MCQ-BAR-01674.mcq-concept": 3,
+    "MCQ-BAR-01674.mcq-steps": 2
   }
 }

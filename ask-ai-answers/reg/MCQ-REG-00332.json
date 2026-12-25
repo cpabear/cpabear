@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00332.mcq-concept.v2",
+      "id": "MCQ-REG-00332.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "How research costs are recovered depends on where the research is done. For tax years beginning after 2024:\n\n| Tax years beginning after 2024 | Domestic research | Foreign research |\n|---|---|---|\n| Rule | Deduct currently under §174A | Amortize over 15 years |\n| Choice | May elect to amortize over at least 60 months | None |\n\nForeign amortization starts at the midpoint of the year the costs are paid or incurred, so the first year gets only half a year.\n\nBear did not elect to capitalize, so its $600,000 of U.S. wages is deducted in full. The $300,000 for German research gives $300,000 ÷ 15 × 1/2 = $10,000 in 2026, for $610,000 in all.\n\nSee [Research and Experimental Expenditures](/reg/property-transactions/cost-recovery-depreciation-and-amortization#research-and-experimental-expenditures).",
+      "text": "This question tests how research and experimental expenditures are recovered, which now depends on where the research is done.\n\nIn plain English, research done in the United States can be written off right away again, while research done abroad must be spread over many years.\n\n| Tax years beginning after 2024 | Domestic research | Foreign research |\n|---|---|---|\n| Rule | Deduct currently under §174A | Amortize over 15 years |\n| Choice | May elect to amortize over at least 60 months | None |\n\nForeign amortization starts at the midpoint of the tax year in which the costs are paid or incurred, so the first year gets half a year of amortization, much like the half-year convention for equipment.\n\nFor Bear in 2026:\n\n- Domestic: the $600,000 of wages for research in its U.S. laboratory is deducted in full, because Bear did not elect to capitalize.\n- Foreign: the $300,000 paid for research in Germany is amortized at $300,000 ÷ 15 = $20,000 a year, and half of that, $10,000, in 2026.\n\nThe 2026 deduction is $600,000 + $10,000 = $610,000. The rules for 2022 through 2024 were different: domestic costs then had to be amortized over 5 years from the midpoint of the year. See [Research and Experimental Expenditures](/reg/property-transactions/cost-recovery-depreciation-and-amortization#research-and-experimental-expenditures).",
       "followups": [
         "What if the German research had been done in Ohio?",
         "What if Bear had paid the German contractor in 2025?",
         "How much of the foreign cost remains after 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00332.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00332.mcq-explain-choices": 1,
-    "MCQ-REG-00332.mcq-concept": 2,
+    "MCQ-REG-00332.mcq-concept": 3,
     "MCQ-REG-00332.mcq-steps": 1
   }
 }

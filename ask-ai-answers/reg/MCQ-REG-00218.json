@@ -3,33 +3,33 @@
   "hash": "c3a576b2e335",
   "answers": [
     {
-      "id": "MCQ-REG-00218.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00218.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that they are partners, and each may be personally liable for the unpaid debt. Their conduct formed a general partnership, and general partners have unlimited, joint and several liability.\n\n**They are not partners, because they never signed a partnership agreement.** No agreement or filing is needed. Co-owners carrying on a business for profit are partners.\n\n**They are partners, but each is liable only up to her $10,000 contribution.** Limited liability requires a state filing, such as for an LLC or LLP. They filed nothing.\n\n**They are partners, but each is liable for only $9,000, half of the debt.** Equal sharing applies between the partners. To the supplier, each can owe the whole unpaid amount.\n\n**They are partners, and each may be personally liable for the unpaid debt.** This is the answer. The supplier generally takes the $4,000 of assets first, then may collect the other $18,000 - $4,000 = $14,000 from either.",
+      "text": "The answer is that they are partners, and each may be personally liable for the unpaid debt. Ann and Bea formed a general partnership by their conduct, and general partners are jointly and severally liable for partnership obligations, with unlimited personal liability.\n\n**They are not partners, because they never signed a partnership agreement.** A general partnership needs no written agreement and no filing. Two or more persons carrying on a business as co-owners for profit form one, and it can be formed simply by conduct, such as sharing the profits of a business.\n\n**They are partners, but each is liable only up to her $10,000 contribution.** Owners get limited liability only by forming an entity through a state filing, such as an LLC or an LLP. Ann and Bea filed nothing, so as general partners they have unlimited personal liability.\n\n**They are partners, but each is liable for only $9,000, half of the debt.** Equal sharing governs how the partners divide losses between themselves. To the supplier, each is jointly and severally liable for the whole unpaid debt.\n\n**They are partners, and each may be personally liable for the unpaid debt.** This is the answer. Ann and Bea co-own the food truck, make decisions together, and split the profits, so they are general partners. The supplier must generally look first to the partnership's $4,000 of assets, and it may then collect the remaining $18,000 - $4,000 = $14,000 from either partner. How they share that loss between themselves is a separate matter.",
       "followups": [
         "What if they had registered as an LLP first?",
         "Can the supplier collect all $14,000 from Bea?",
         "Does sharing profits always make people partners?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00218.mcq-concept.v2",
+      "id": "MCQ-REG-00218.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A general partnership is two or more people carrying on a business as co-owners for profit. It needs no filing or written agreement, and conduct such as sharing profits can create it, even if nobody says \"partner\".\n\nGeneral partners are jointly and severally liable for partnership debts, with no limit. Under the Revised Uniform Partnership Act, a creditor generally must pursue partnership assets first. It may then collect the whole shortfall from any one partner.\n\nAnn and Bea contributed, decide together, and split profits, so both rules apply to them. Their equal split governs losses between themselves, not what the supplier may collect. See [Formation and Operation](/reg/business-law/business-structures#formation-and-operation).",
+      "text": "This question combines two rules about general partnerships: how one is formed, and what its partners owe its creditors.\n\n**Formation.** A general partnership is an association of two or more persons carrying on a business as co-owners for profit. Nothing needs to be filed, and no written agreement is required. It can be formed by an oral agreement or simply by conduct, such as sharing the profits of a business, so people can be partners without ever using the word.\n\n**Liability.** All partners are jointly and severally liable for partnership obligations, with unlimited personal liability. Under RUPA, a creditor generally must first pursue the partnership's assets before going after a partner's personal assets. Once those assets are used up, the creditor may collect the whole shortfall from any one partner.\n\n| Question | Rule | Ann and Bea |\n|---|---|---|\n| Are they partners? | Co-owners carrying on a business for profit | Yes: they contributed, decide together, and split the profits |\n| How much can the supplier collect from one of them? | The whole unpaid debt, after the partnership's assets | $18,000 - $4,000 = $14,000 from either |\n\nThe equal profit split helps show that they are partners, but it governs only how they divide losses between themselves, not what the supplier can collect. Limited liability comes from filing for an entity such as an LLC or an LLP, which they never did. See [Formation and Operation](/reg/business-law/business-structures#formation-and-operation).",
       "followups": [
         "Is a partnership formed by conduct governed by RUPA?",
         "Can Ann recover from Bea if she pays everything?",
         "How would an LLC have changed their liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00218.mcq-explain-choices": 2,
-    "MCQ-REG-00218.mcq-concept": 2,
+    "MCQ-REG-00218.mcq-explain-choices": 3,
+    "MCQ-REG-00218.mcq-concept": 3,
     "MCQ-REG-00218.mcq-remember": 1
   }
 }

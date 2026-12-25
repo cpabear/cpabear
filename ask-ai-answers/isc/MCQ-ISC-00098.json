@@ -3,33 +3,33 @@
   "hash": "5c3bacaa99fe",
   "answers": [
     {
-      "id": "MCQ-ISC-00098.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00098.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to use a temporary, logged emergency account for production access. Permanent developer access lets any developer change production at any time.\n\n**Require written approval from two managers before any emergency fix.** An emergency cannot wait for written sign-offs, and developers would still have standing access.\n\n**Require approval after the fact on the same day, not the next.** A faster deadline does not stop unrecorded changes made with standing access.\n\n**Use a temporary, logged emergency account for production access.** This is the answer. Access exists only during an emergency, and each use is recorded.\n\n**Review a sample of the year's emergency changes at year-end.** This tests operation, not design, and misses changes never recorded as emergencies.",
+      "text": "The answer is to use a temporary, logged emergency account for production access. Grizzly's policy has every element of a sound emergency policy but one: it gives every developer permanent update access to production instead of granting access only when an emergency calls for it.\n\n**Require written approval from two managers before any emergency fix.** An emergency cannot wait for written sign-offs, which is why approval by phone, formalized by the next business day, is acceptable. Adding signatures slows real emergencies and still leaves every developer able to change production whenever they like.\n\n**Require approval after the fact on the same day, not the next.** A shorter deadline tightens the follow-up on emergency changes that are recorded as such. It does nothing about the larger gap: with standing access, a developer can change production at any time, emergency or not, and never record it as an emergency at all.\n\n**Use a temporary, logged emergency account for production access.** This is the answer. A sound policy grants the access an emergency fix needs through a temporary, logged account (a firefighter or break-glass account) rather than standing developer access. The access then exists only during an emergency, and every use is recorded, so the auditor and management can compare the account's activity with the emergency tickets. Replacing permanent access with such an account closes the back door.\n\n**Review a sample of the year's emergency changes at year-end.** Reviewing a sample tests whether the policy was followed; it is a test of operation, not a fix to the design. It also starts from changes recorded as emergencies, so it would miss production changes developers made with their standing access and never recorded.\n\nPermanent developer access to production is a segregation of duties weakness, and only one choice removes it.",
       "followups": [
         "Who should hold the emergency account between emergencies?",
         "How does an auditor use the emergency account's log?",
         "What else must a sound emergency policy define?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00098.mcq-concept.v2",
+      "id": "MCQ-ISC-00098.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A sound emergency change policy:\n\n1. Defines what counts as an emergency.\n2. Says who may authorize one, often by phone.\n3. Grants access through a **temporary, logged emergency account** (also called firefighter or break-glass), not standing developer access.\n4. Requires documentation, testing, and approval after the fact within a set period, with a review of whether it was a real emergency.\n\nGrizzly has the others but not the third. Standing access lets \"emergency\" become a way around all controls.\n\nSee [Emergency Changes](/isc/information-systems/change-management#emergency-changes).",
+      "text": "This question tests the design of an emergency change policy, and in particular how it grants access to production.\n\nThe idea in plain English: some fixes cannot wait for the normal change cycle, such as a failure during month-end close or a flaw attackers are exploiting. A sound policy allows for them without letting \"emergency\" become a back door around the controls. The biggest door is access: if developers can reach production all the time \"in case of emergency,\" they can reach it when there is no emergency, too.\n\nThe rule: a sound emergency policy has four elements.\n\n1. It defines what qualifies as an emergency.\n2. It says who may authorize one, often a designated manager who can approve by phone.\n3. It grants any access needed through a **temporary, logged emergency account** (a firefighter or break-glass account), not standing developer access.\n4. It requires every emergency change to be documented, tested, and formally approved after the fact within a set period, with a review of whether it was a genuine emergency.\n\nApplied to Grizzly, the policy defines emergencies (element 1), names managers who may approve by phone (element 2), and requires next-day documentation, testing, and approval (element 4). Element 3 is missing: every developer keeps permanent update access to production, which is a segregation of duties weakness that lets any developer change production with no emergency at all. The design fix is the one that supplies the missing element: a temporary, logged emergency account. See [Emergency Changes](/isc/information-systems/change-management#emergency-changes).",
       "followups": [
         "Why is approval by phone acceptable in an emergency?",
         "How would the auditor test this policy's operation?",
         "What makes an emergency change rate a warning sign?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00098.mcq-explain-choices": 2,
-    "MCQ-ISC-00098.mcq-concept": 2,
+    "MCQ-ISC-00098.mcq-explain-choices": 3,
+    "MCQ-ISC-00098.mcq-concept": 3,
     "MCQ-ISC-00098.mcq-remember": 1
   }
 }

@@ -3,45 +3,45 @@
   "hash": "949e9c0a43fe",
   "answers": [
     {
-      "id": "TBS-REG-00071.tbs-concept.v1",
+      "id": "TBS-REG-00071.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A paid preparer must meet four due diligence requirements on any return that claims a covered item, and pays a penalty for each item on which one is not met. The covered items are the earned income credit, the child tax credit (counted together with the credit for other dependents), the American Opportunity credit, and head of household status.\n\n- **Form 8867.** Complete it and submit it with the return.\n- **Computation.** Keep the worksheet for each credit, or another record of how it was figured.\n- **Knowledge.** Question information that looks incorrect, inconsistent, or incomplete, and write down the questions and answers at the time.\n- **Records.** Keep them for three years.\n\nTorin's five files differ in which step was missed and in how many covered items it touches. See [Compliance Failures: §6695](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#compliance-failures-6695).",
+      "text": "Some tax benefits are claimed wrongly so often that the law makes the paid preparer a first line of defense. For head of household status, the earned income credit, the child tax credit, and the American Opportunity credit, the preparer must follow four steps and be able to prove it. The penalty is for skipping a step, so it applies even if the tax turns out to be right.\n\n- **Form 8867.** Complete the checklist and submit it with the return.\n- **Computation.** Complete the worksheet for each credit, or keep another record of how it was figured.\n- **Knowledge.** Do not use information the preparer has reason to know is wrong. When something looks incorrect, inconsistent, or incomplete, make reasonable inquiries, and write down the questions and the answers at the time. The standard is a sensible question, not an audit of the client.\n- **Records.** Keep the form, the computations, and the notes for three years, counted from the latest of the dates in the regulation.\n\nThe penalty is counted by item, not by return. Each covered credit, and head of household status, is one item, and the child tax credit and the credit for other dependents count together as one. Credits outside the list, such as the one for child and dependent care, carry no penalty here.\n\nFor each of Torin's files, ask two questions in order: which step, if any, was missed, and which covered items on that return did the missed step affect? See [Compliance Failures: §6695](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#compliance-failures-6695).",
       "followups": [
-        "Which other preparer failures carry a penalty under §6695?",
-        "Who counts as the signing preparer?",
-        "How long must a preparer keep copies of returns?"
+        "Which other §6695 failures have a yearly cap?",
+        "Is an unpaid preparer subject to these rules?",
+        "When does §6694 penalize a preparer instead?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00071.tbs-steps.v1",
+      "id": "TBS-REG-00071.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Wyndham (first table, B2, C2).** Araminta spoke of $4,000 paid from savings, but Form 1098-T shows scholarships equal to the $9,200 of tuition. Torin made no inquiry, so the knowledge requirement failed. The American Opportunity credit is the only covered item: 1 × $665 = $665.\n2. **Blandford (B3, C3).** Form 8867 was never completed. That fails the requirement for head of household status, the child tax credit, and the American Opportunity credit: 3 × $665 = $1,995. The child and dependent care credit is not covered.\n3. **Amaral (B4, C4).** Every requirement was met. Torin asked reasonable questions about the niece and recorded the answers. The rules do not call for school or medical records, so the penalty is $0.\n4. **Quennell (B5, C5).** The file has no worksheet and no other computation record. Head of household status has nothing to compute. The child tax credit and the credit for other dependents are one item, and the earned income credit is another: 2 × $665 = $1,330.\n5. **Brockhurst (B6, C6).** Torin asked about the son's address but wrote it up months later, after the IRS letter. The inquiry was not documented when it was made. Both head of household status and the earned income credit rest on that answer: 2 × $665 = $1,330.\n6. **Wyndham's records (second table, B2).** The three years run from the latest listed date. The April 15, 2027, due date is later than the February filing, so keep them through April 15, 2030.\n7. **Quennell's records (B3).** The due date ignores the extension, so the September 14, 2027, filing date is the latest. Keep them through September 14, 2030.",
+      "text": "1. **Wyndham (first table, B2 and C2).** Araminta said that $4,000 of tuition came from savings, but the Form 1098-T shows $9,200 of scholarships against $9,200 of tuition. The two do not fit, and Torin asked nothing: **Knowledge: no inquiry into inconsistent information**. The American Opportunity credit is the only covered item: 1 × $665 = **$665**.\n2. **Blandford (B3 and C3).** Worksheets and interview notes are in the file, but the form was never completed: **Form 8867: not completed and submitted**. The form is required for every covered item, and there are three: head of household status, the child tax credit, and the American Opportunity credit. 3 × $665 = **$1,995**. Counting the child and dependent care credit would give $2,660, but it is not covered.\n3. **Amaral (B4 and C4).** Claiming a niece raises a question. Torin asked it and wrote down the answer at the interview. The note about school and medical records looks like a gap, but the rules call for reasonable inquiries, not particular documents: **None: every requirement was met**, and the penalty is **$0**.\n4. **Quennell (B5 and C5).** The form and the notes are fine, but nothing shows how any credit was figured: **Computation: no worksheet or other record**. Head of household status involves no computation. The child tax credit and the credit for other dependents are one item, and the earned income credit is another: 2 × $665 = **$1,330**.\n5. **Brockhurst (B6 and C6).** Torin asked about the address in April but wrote it up on November 8, after the IRS letter of November 3: **Knowledge: inquiry not documented when it was made**. The son's home decides both head of household status and the earned income credit: 2 × $665 = **$1,330**.\n6. **Wyndham's records (second table, B2).** The three years run from the later of the due date, April 15, 2027, and the electronic filing on February 22, 2027. The due date is later: **April 15, 2030**.\n7. **Quennell's records (B3).** The regulation ignores the extension, so the due date is still April 15, 2027. The filing on September 14, 2027, is later: **September 14, 2030**.\n\nAll five returns were filed in 2027, so the $690 amount for 2028 applies to none of them.",
       "followups": [
-        "Would one Form 8867 failure count once or several times?",
-        "What notes would have satisfied the rule for Hedda's son?",
-        "Why is the dependent care credit left out?"
+        "What should Torin have asked Araminta?",
+        "What if Osric's return had been filed in 2028?",
+        "What if Rowena had claimed only head of household status?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00071.tbs-exhibits.v1",
+      "id": "TBS-REG-00071.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Email from Tax Partner.** This sets the ground rules: the files hold everything there is, and no exception applies. The $380 fee and the fact that the IRS accepts the tax on each return change no answer.\n\n**Due Diligence Files.** Read each row twice for the first table. The middle column shows which credits and filing statuses are claimed, and you must decide which of them the rules cover. The last column is checked against the four requirements: the form, the computation, the questions asked and noted, and the records kept. Compare what each client said with the documents in the same file, and look at when notes were written.\n\n**Excerpt: Due Diligence Regulations.** The computation paragraph says which items need a worksheet. The retention paragraph gives the dates to compare for the second table, so take each return's filing date from the files exhibit. The penalty depends on the year in which a return was filed, so only one of the two amounts applies.",
+      "text": "**Email from Tax Partner.** This sets the ground rules for the review.\n\n- **What the files prove.** Whatever is not described in the files does not exist, so do not assume that a missing item was done.\n- **No exception or relief.** Every failure you find carries its penalty.\n- **The IRS letter of November 3.** Keep this date in mind when you look at when notes were written.\n- **The $380 fee and the unquestioned tax.** Ask whether this penalty depends on either one.\n\n**Due Diligence Files.** This decides the first table. Read each row in two passes.\n\n- **The return column.** List the filing status and every credit, then mark the ones that the due diligence rules cover. Treat the child tax credit and the credit for other dependents with care.\n- **The file column.** Check the form, the computation, the questions, and the notes one at a time. Compare what the client said with the documents beside it. Where Torin asked something, look at when the answer was written down. Where a note mentions something that was not obtained, ask whether the rules require it.\n- **Linking the two.** Once you have found a failure, decide which of the marked items it touches.\n- **The filing dates.** You need two of them for the second table.\n\n**Excerpt: Due Diligence Regulations.** This gives the rules that need exact wording or amounts.\n\n- **Paragraph (b)(2).** It says what the computation rule applies to. Compare that with each kind of covered item.\n- **Paragraph (b)(4).** It lists the dates to compare. Notice how it treats an extension.\n- **The penalty table.** Choose the amount by the year in which a return was filed, not the tax year.",
       "followups": [
-        "What counts as a reasonable inquiry?",
-        "Which credits does Form 8867 cover?",
-        "Does a preparer have to audit the client's answers?"
+        "What information counts as inconsistent?",
+        "What makes an inquiry reasonable?",
+        "Who is the signing preparer when several people work?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00071.tbs-concept": 1,
-    "TBS-REG-00071.tbs-steps": 1,
-    "TBS-REG-00071.tbs-exhibits": 1
+    "TBS-REG-00071.tbs-concept": 2,
+    "TBS-REG-00071.tbs-steps": 2,
+    "TBS-REG-00071.tbs-exhibits": 2
   }
 }

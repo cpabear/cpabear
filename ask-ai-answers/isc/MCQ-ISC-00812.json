@@ -3,33 +3,33 @@
   "hash": "a040009ba087",
   "answers": [
     {
-      "id": "MCQ-ISC-00812.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00812.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a disclaimer of opinion, since the possible effects are pervasive. The failed migration is a scope limitation judged material and pervasive.\n\n**An unmodified opinion, with the lost records described in the results.** There is no basis to say the controls operated. A note cannot replace evidence.\n\n**A qualified opinion, for the possible effects of the lost records.** A scope limitation can qualify, but only if confined. These effects reach nearly all manual controls for nine months.\n\n**An adverse opinion, since the controls cannot be shown to have operated.** Unable to show is not shown to have failed. Adverse needs evidence of failure.\n\n**A disclaimer of opinion, since the possible effects are pervasive.** This is the answer. The service auditor cannot form an opinion. The report omits the procedures performed but still identifies deficiencies found.",
+      "text": "The answer is a disclaimer of opinion, since the possible effects are pervasive. The failed migration is a scope limitation: the service auditor cannot obtain evidence for nearly all of Bear Co.'s manual controls for nine months, and it judged the possible effects material and pervasive.\n\n**An unmodified opinion, with the lost records described in the results.** An unmodified opinion says the controls operated effectively throughout the period. Without evidence for most controls over most of the year, the service auditor has no basis for saying that. A note in the results cannot replace the missing evidence.\n\n**A qualified opinion, for the possible effects of the lost records.** The cause is right: a scope limitation can lead to a qualified opinion. But a qualified opinion fits only when the possible effects are material and confined, such as to one criterion. These reach nearly all manual controls for nine of twelve months, and the service auditor concluded they are pervasive.\n\n**An adverse opinion, since the controls cannot be shown to have operated.** \"Cannot be shown to have operated\" is not \"shown to have failed.\" An adverse opinion rests on evidence that controls failed to meet the criteria, with pervasive effects. Here the service auditor cannot tell whether the controls operated at all, which is a scope limitation, not a finding of failure.\n\n**A disclaimer of opinion, since the possible effects are pervasive.** This is the answer. When a scope limitation's possible effects are both material and pervasive, the service auditor cannot form an opinion and disclaims. The disclaimer does not describe the procedures performed, because that might overshadow the disclaimer, but it still identifies any deficiencies the service auditor found.",
       "followups": [
         "What if only one criterion's records had been lost?",
         "Why doesn't a disclaimer describe the procedures performed?",
         "What would the paragraph before the disclaimer explain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00812.mcq-concept.v2",
+      "id": "MCQ-ISC-00812.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Two questions pick the opinion: what is the cause, and how far does it reach?\n\n| | Confined | Pervasive |\n|---|---|---|\n| Evidence shows a problem | Qualified | Adverse |\n| Evidence cannot be obtained (scope limitation) | Qualified | Disclaimer |\n\nAdverse means the evidence shows failure. A disclaimer means there was not enough evidence to judge.\n\nBear Co.'s lost records leave the service auditor not knowing whether the manual controls operated. The possible effects are pervasive, so it disclaims.\n\nSee [Types of Opinions and Report Modifications](/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications).",
+      "text": "This review question tests how the service auditor chooses among the four opinions, using two questions: what is the cause, and how far does it reach?\n\n**The cause.** Either the evidence shows a problem (a misstated description, poorly designed controls, or deviations showing controls did not operate), or the service auditor could not get enough evidence at all (a scope limitation).\n\n**The reach.** Either the effects are material but confined to a specific part, such as one criterion, or they are material and pervasive.\n\nPut the two together:\n\n| | Confined | Pervasive |\n|---|---|---|\n| Evidence shows a problem | Qualified | Adverse |\n| Evidence cannot be obtained | Qualified | Disclaimer |\n\nAdverse and disclaimer are both pervasive, so the cause separates them. An adverse opinion means the service auditor obtained the evidence and it shows failure; a disclaimer means it could not obtain enough evidence to form an opinion.\n\nBear Co.'s failed migration destroyed the evidence of performance for nearly all of its manual controls for the first nine months of Year 2, and no other evidence exists. The service auditor does not know whether those controls operated, so the cause is a scope limitation. It judged the possible effects on the criteria in scope material and pervasive, which puts the case in the bottom right cell: a disclaimer of opinion on operating effectiveness. See [Types of Opinions and Report Modifications](/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications).",
       "followups": [
         "What does a disclaimer report still have to include?",
         "Can deviations ever lead to a disclaimer?",
         "How is a confined scope limitation worded in the opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00812.mcq-explain-choices": 2,
-    "MCQ-ISC-00812.mcq-concept": 2,
+    "MCQ-ISC-00812.mcq-explain-choices": 3,
+    "MCQ-ISC-00812.mcq-concept": 3,
     "MCQ-ISC-00812.mcq-remember": 1
   }
 }

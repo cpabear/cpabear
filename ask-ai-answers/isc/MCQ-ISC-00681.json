@@ -3,33 +3,33 @@
   "hash": "bbd302e89c00",
   "answers": [
     {
-      "id": "MCQ-ISC-00681.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00681.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the criteria Kingfisher's controls are meant to meet and the CSOCs assumed. Under carve-out, DC7 asks for these, with the nature of Kingfisher's services, but not its detailed controls.\n\n**Nothing about Kingfisher, since its controls are excluded from the examination.** Carve-out excludes its controls from testing, not from the description. Users need to know about Kingfisher and what is assumed of it.\n\n**Kingfisher's relevant controls and the portions of the system it operates.** That is required only under the inclusive method, not under carve-out.\n\n**The criteria Kingfisher's controls are meant to meet and the CSOCs assumed.** This is the answer. CSOCs are complementary subservice organization controls, such as restricting physical access.\n\n**Kingfisher management's written assertion about the design of its controls.** An assertion is given only under the inclusive method, and is not part of the description.",
+      "text": "The answer is the criteria Kingfisher's controls are meant to meet and the CSOCs assumed. Under the carve-out method, DC7 asks for the nature of Kingfisher's services, each applicable criterion intended to be met by its controls, and the types of controls Bear Co. assumes Kingfisher performs, but not Kingfisher's detailed processing or controls.\n\n**Nothing about Kingfisher, since its controls are excluded from the examination.** Carving out a subservice organization excludes its controls from testing, not from the description. Kingfisher's physical access controls are necessary to meet Bear Co.'s security commitments, so users need to know Kingfisher exists, what it does, and what Bear Co. assumes it does.\n\n**Kingfisher's relevant controls and the portions of the system it operates.** This is what DC7 asks for under the inclusive method, when Kingfisher's controls are part of the examination. Under the carve-out method, the description gives the types of controls assumed instead of Kingfisher's actual controls.\n\n**The criteria Kingfisher's controls are meant to meet and the CSOCs assumed.** This is the answer. The description identifies Kingfisher, gives the nature of its hosting services, names each applicable criterion intended to be met by Kingfisher's controls (such as those on restricting physical access), and lists the complementary subservice organization controls (CSOCs) that Bear Co. assumed, in designing its system, Kingfisher would implement.\n\n**Kingfisher management's written assertion about the design of its controls.** Subservice organization management provides an assertion only under the inclusive method, and an assertion is not part of the description under either method.\n\nUnder either method, the description also covers Bear Co.'s own monitoring of Kingfisher, such as its annual review of Kingfisher's SOC 2® report.",
       "followups": [
         "What does the description add under the inclusive method?",
         "Why does monitoring matter more under the carve-out method?",
         "Is a carved-out criterion still relevant under DC8?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00681.mcq-concept.v2",
+      "id": "MCQ-ISC-00681.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "If a vendor's controls are necessary to meet commitments, users must know about the vendor even if it is not tested.\n\nDC7 applies when a subservice organization's controls are necessary, with the service organization's, to meet commitments and requirements. What it asks depends on the method:\n\n| | Inclusive | Carve-out |\n|---|---|---|\n| Nature of the subservice organization's services | Yes | Yes |\n| Its controls and portions of the system | Yes | No |\n| Criteria its controls are meant to meet, and CSOCs | No | Yes |\n| Service organization's monitoring of it | Yes | Yes |\n\nSo Bear Co. identifies Kingfisher and its hosting services, names the criteria and CSOCs, and describes its monitoring.\n\nSee [DC7: Subservice Organizations](/isc/soc-engagements/the-system-description#dc7-subservice-organizations).",
+      "text": "This question tests what a description must say about a subservice organization presented by the carve-out method.\n\nThe idea: when a vendor's controls are necessary to meet the service organization's commitments, users need to know about the vendor even if the service auditor does not test it. Otherwise a reader would assume Bear Co. itself performs everything the system depends on. The carve-out method keeps the vendor's controls out of the examination, so the description tells users what is assumed at the vendor and leaves them to look to the vendor for assurance.\n\nThe rule: DC7 applies when a subservice organization's controls are necessary, with the service organization's, to meet the commitments and requirements. What the description gives depends on the method:\n\n| | Inclusive method | Carve-out method |\n|---|---|---|\n| Nature of the subservice organization's services | Yes | Yes |\n| Its relevant controls and components, and the portions of the system attributable to it, separately identified | Yes | No |\n| Each applicable criterion intended to be met by its controls, and the types of controls assumed there (CSOCs) | No: its actual controls are described instead | Yes |\n| The service organization's own monitoring of it | Yes | Yes |\n\nBear Co. carves out Kingfisher, so its description identifies Kingfisher and its hosting services, names the criteria Kingfisher's controls are meant to meet, such as restricting physical access, and lists the CSOCs Bear Co. assumes. It also describes how Bear Co. monitors Kingfisher. See [DC7: Subservice Organizations](/isc/soc-engagements/the-system-description#dc7-subservice-organizations).",
       "followups": [
         "When is a vendor a subservice organization at all?",
         "How should Bear Co. describe its review of Kingfisher's report?",
         "Who provides an assertion under the inclusive method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00681.mcq-explain-choices": 2,
-    "MCQ-ISC-00681.mcq-concept": 2,
+    "MCQ-ISC-00681.mcq-explain-choices": 3,
+    "MCQ-ISC-00681.mcq-concept": 3,
     "MCQ-ISC-00681.mcq-remember": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00057.mcq-concept.v2",
+      "id": "MCQ-FAR-00057.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Captions such as cost of sales do not show how much is pay, depreciation, or inventory. ASU 2024-03 shows this in the notes, without changing the face of the income statement.\n\nA public business entity must:\n\n- Disclose in a table these five categories in each **relevant expense caption** (a caption on the income statement, within continuing operations, that contains any of them): purchases of inventory, employee compensation, depreciation, intangible asset amortization, and depletion (including oil and gas DD&A).\n- Include in the table certain amounts GAAP already requires, and describe what is left in each caption.\n- Disclose **total selling expenses** and, in annual periods, how it defines them.\n\nSee [Expense Disaggregation Disclosures (ASU 2024-03)](/far/financial-statement-presentation/income-statement#expense-disaggregation-disclosures-asu-2024-03).",
+      "text": "This question tests the expense disaggregation disclosures of ASU 2024-03.\n\nMost companies present expenses by function, in captions such as cost of sales and selling, general, and administrative expenses. Investors cannot tell what is inside those captions: how much is pay, how much is depreciation, how much is inventory. ASU 2024-03 answers that question in the notes, without changing the face of the statement.\n\nThe rule, for a public business entity:\n\n- In a tabular note, disclose the amounts of five categories included in each **relevant expense caption** (any expense caption on the face of the income statement, within continuing operations, that contains one of them): purchases of inventory, employee compensation, depreciation, intangible asset amortization, and depletion.\n- In the same table, include certain expense amounts GAAP already requires elsewhere, and describe qualitatively what is left in each caption.\n- Disclose **total selling expenses** and, in annual periods, how the entity defines selling expenses.\n\nFor Grizzly, the note would show, for both cost of sales and SG&A, the employee compensation each caption contains, along with the other categories. If cost of sales were $600,000, the note might show $380,000 of inventory purchases, $150,000 of employee compensation, and $40,000 of depreciation, with the remaining $30,000 described as freight and other costs. See [Expense Disaggregation Disclosures (ASU 2024-03)](/far/financial-statement-presentation/income-statement#expense-disaggregation-disclosures-asu-2024-03).",
       "followups": [
         "Does a private company have to give these disclosures?",
         "What counts as a selling expense?",
         "Do the disclosures cover discontinued operations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00057.mcq-explain-choices": 1,
-    "MCQ-FAR-00057.mcq-concept": 2,
+    "MCQ-FAR-00057.mcq-concept": 3,
     "MCQ-FAR-00057.mcq-remember": 1
   }
 }

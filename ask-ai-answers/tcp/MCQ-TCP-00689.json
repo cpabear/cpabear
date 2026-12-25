@@ -3,28 +3,28 @@
   "hash": "ec1b34f3b090",
   "answers": [
     {
-      "id": "MCQ-TCP-00689.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00689.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $6,000. A gift does not trigger recapture, but it does not erase it either. Drew's recapture covers Pat's depreciation and Drew's own.\n\n**$6,000.** This is the answer. Drew takes Pat's $50,000 - $30,000 = $20,000 basis, then depreciates it to $15,000. The gain is $56,000 - $15,000 = $41,000. Recapture covers $30,000 + $5,000 = $35,000, leaving $6,000 of §1231 gain.\n\n**$11,000.** This recaptures only Pat's $30,000. Drew's own $5,000 is recaptured too.\n\n**$36,000.** This recaptures only Drew's $5,000, as if the gift cleared Pat's depreciation. That happens with inheritance, not gifts.\n\n**$41,000.** This treats the whole gain as §1231 gain. Gain on this machine is ordinary up to the depreciation.",
+      "text": "The answer is $6,000. A gift does not trigger recapture, but it does not erase it either: Drew's recapture covers Pat's depreciation and his own.\n\n**$6,000.** This is the answer. Drew takes Pat's basis, $50,000 - $30,000 = $20,000, and his own $5,000 of depreciation brings it to $15,000. His gain is $56,000 - $15,000 = $41,000. Total depreciation is $30,000 + $5,000 = $35,000, so $35,000 is §1245 ordinary income and $41,000 - $35,000 = $6,000 is §1231 gain, the amount by which the price exceeds Pat's $50,000 cost.\n\n**$11,000.** This recaptures only Pat's $30,000 of depreciation: $41,000 - $30,000 = $11,000. Drew's own $5,000 of depreciation is recaptured too.\n\n**$36,000.** This recaptures only Drew's $5,000, as if the gift had cleared Pat's depreciation: $41,000 - $5,000 = $36,000. That is the rule for inherited property. A donee takes over the donor's basis and the depreciation that comes with it.\n\n**$41,000.** This treats the whole gain as §1231 gain. Gain on §1245 property is ordinary income to the extent of the depreciation taken.\n\nThe machine's $35,000 value at the gift is there to distract. Because it was more than Pat's $20,000 basis, Drew simply takes Pat's basis, and the value plays no part in the computation. Drew's holding period includes Pat's, so the machine is §1231 property in his hands.",
       "followups": [
         "What if Drew had inherited the machine instead?",
         "What if Drew sold the machine for $30,000?",
         "Does Pat recognize anything when she makes the gift?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00689.mcq-concept.v3",
+      "id": "MCQ-TCP-00689.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A gift moves the property and its tax history together. The donor's depreciation is a potential for ordinary income that passes to the donee.\n\n- The gift does not trigger recapture for the donor.\n- The donee takes the donor's basis, and the donor's depreciation carries over.\n- On the donee's sale, gain is ordinary up to all the depreciation, the donor's and the donee's.\n- A transfer at death is different: the heir's basis is fair market value, and the decedent's depreciation is never recaptured.\n\nSo Drew must count Pat's $30,000 as well as Drew's own $5,000. See [Gifts, Inheritances, and Recapture](/tcp/property-transactions/gains-and-losses-on-asset-disposition#gifts-inheritances-and-recapture).",
+      "text": "This question tests what happens to depreciation recapture when property is given away.\n\nIn plain English, a gift moves the property, and its tax history moves with it. The donor's depreciation built up a potential for ordinary income, and the gift passes that potential to the donee rather than triggering it or wiping it out.\n\nThe rules:\n\n1. A **gift** does not trigger recapture for the donor.\n2. The donee takes the **donor's basis**, and the donor's depreciation carries over with it.\n3. When the donee sells, the gain is ordinary income up to **all** the depreciation, the donor's and the donee's together.\n4. A **transfer at death** is the opposite: the heir's basis becomes fair market value, and the decedent's depreciation is never recaptured.\n\n| | Gift (Drew's case) | Inheritance |\n|---|---|---|\n| Starting basis | Pat's $20,000 | Value at death |\n| Depreciation recaptured | Pat's $30,000 + Drew's $5,000 | Heir's own only |\n\nFor Drew: adjusted basis $20,000 - $5,000 = $15,000, gain $56,000 - $15,000 = $41,000, recapture the lesser of $41,000 or $35,000, so $35,000 ordinary income. The rest, $6,000, is §1231 gain. That is why the answer is $6,000. See [Gifts, Inheritances, and Recapture](/tcp/property-transactions/gains-and-losses-on-asset-disposition#gifts-inheritances-and-recapture).",
       "followups": [
         "Does Drew's holding period include Pat's?",
         "Do the gift rules apply to buildings too?",
         "Why does a transfer at death erase recapture?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00689.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00689.mcq-explain-choices": 3,
-    "MCQ-TCP-00689.mcq-concept": 3,
+    "MCQ-TCP-00689.mcq-explain-choices": 4,
+    "MCQ-TCP-00689.mcq-concept": 4,
     "MCQ-TCP-00689.mcq-steps": 2
   }
 }

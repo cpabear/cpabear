@@ -3,45 +3,45 @@
   "hash": "df11a0a01057",
   "answers": [
     {
-      "id": "TBS-FAR-00010.tbs-concept.v1",
+      "id": "TBS-FAR-00010.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Basic EPS divides income available to common shareholders by the weighted average shares. Diluted EPS also assumes that dilutive securities became common stock.\n\n- **Stock dividends.** Restate earlier shares as if the dividend happened at the start of the year.\n- **Cumulative preferred.** Subtract the year's dividend even if none was declared.\n- **Options and warrants.** Use the treasury stock method. They dilute only if the exercise price is below the average market price.\n- **Convertibles.** Add back after-tax interest, or the preferred dividend, and add the shares.\n- **Antidilution.** Test each security, most dilutive first, and leave out any that raises EPS.\n\nSee [Diluted EPS](/far/specialized-reporting/public-company-reporting#diluted-eps).",
+      "text": "Basic EPS shows what each common share earned in the year. Diluted EPS shows how low that figure would go if every security that could reduce it had become common stock. The first uses what happened. The second is a \"what if\", so it needs rules about which securities to include and what each would change.\n\n- **Numerator.** Start with net income and subtract the preferred dividend. If the preferred stock is cumulative, subtract the year's dividend whether or not it was declared, because it must be paid before common shareholders get anything.\n- **Weighted average shares.** Count shares for the part of the year they were outstanding. A stock dividend is different. It brings in no resources, so it is treated as if it had happened at the start of the year, and earlier share counts are restated.\n- **Options and warrants.** The treasury stock method assumes that they are exercised and that the cash buys back shares at the average market price. Only the extra shares are added. If the exercise price is above the average price, they are left out.\n- **Convertible securities.** The if-converted method assumes conversion at the start of the year. For bonds, add back interest expense after tax. For preferred stock, add back the dividend with no tax effect, because dividends are not deductible.\n- **Antidilution.** Work out what each security adds to income for each share it adds. Bring in the lowest first, and leave out any that would raise EPS.\n\nFor Larchmont, look at when each share change fell relative to the stock dividend, what the preferred stock's terms say, how the bonds were issued, and which market price covers the whole year. See [Antidilution](/far/specialized-reporting/public-company-reporting#antidilution).",
       "followups": [
-        "What makes a security antidilutive?",
-        "How are shares issued midyear weighted?",
-        "Why is interest expense added back after tax?"
+        "How does a net loss change the antidilution test?",
+        "What if the bonds had been converted partway through the year?",
+        "Which EPS figures must appear on the income statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00010.tbs-steps.v2",
+      "id": "TBS-FAR-00010.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Weighted shares (B2).** The Capital Structure Summary shows a July 1 stock dividend. Restate the earlier shares by 1.10 and weight each change for its months outstanding: (1,200,000 × 1.10) + (100,000 × 1.10 × 9/12) - (40,000 × 3/12) = 1,392,500.\n2. **Basic EPS (B3).** The preferred is cumulative, so subtract its dividend for the year, 20,000 × $100 × 8% = $160,000, even though none was declared. That leaves $2,945,000 - $160,000 = $2,785,000 for common shareholders, and $2,785,000 ÷ 1,392,500 = 2.00.\n3. **Options (second table, B2, C2).** The $24 exercise price is below the $40 average price, so they are Included in diluted EPS. The exercise proceeds are 120,000 × $24 = $2,880,000, which would buy back $2,880,000 ÷ $40 = 72,000 shares. The options therefore add 120,000 - 72,000 = 48,000.\n4. **Bonds (second table, B3, C3).** Converting saves after-tax interest of $252,000 × (1 - 25%) = $189,000. It adds 25 shares for each $1,000 bond: $4,000,000 ÷ $1,000 × 25 = 100,000 shares. That is $1.89 each, below EPS with the options, $2,785,000 ÷ (1,392,500 + 48,000) = $1.93. So the bonds are Included in diluted EPS, adding 100,000.\n5. **Preferred (second table, B4, C4).** Converting saves the $160,000 dividend and adds 20,000 × 2 = 40,000 shares, which is $4.00 each. That exceeds $1.93 and would raise EPS, so it is Excluded: antidilutive, adding 0.\n6. **Warrants (second table, B5, C5).** Their $45 exercise price is above the $40 average price, so exercise would not dilute. Choose Excluded: antidilutive, adding 0.\n7. **Diluted EPS (third table, B2).** Divide the income, with bond interest added back, by all the included shares: ($2,785,000 + $189,000) ÷ (1,392,500 + 48,000 + 100,000) = 1.93.",
+      "text": "1. **Weighted average shares (first table, B2).** The Capital Structure Summary shows a 10% stock dividend on July 1, so every share issued before it is multiplied by 1.10, as if the dividend came on January 1. The opening shares are 1,200,000 × 1.10 = 1,320,000. The April issue counts for nine months: 100,000 × 1.10 × 9/12 = 82,500. The October purchase came after the dividend, so it is not restated: 40,000 × 3/12 = 10,000. The total is 1,320,000 + 82,500 - 10,000 = **1,392,500**. Do not weight the 130,000 dividend shares from July 1.\n2. **Basic EPS (first table, B3).** The preferred stock is cumulative, so subtract the year's dividend although none was declared: 20,000 × $100 × 8% = $160,000. Income for common shareholders is $2,945,000 - $160,000 = $2,785,000, and $2,785,000 ÷ 1,392,500 = **2.00**.\n3. **Options (second table, B2 and C2).** The $24 exercise price is below the $40 average price, so choose **Included in diluted EPS**. Exercise would bring in 120,000 × $24 = $2,880,000, which buys back $2,880,000 ÷ $40 = 72,000 shares. The options add 120,000 - 72,000 = **48,000**. Income does not change, so EPS falls to $2,785,000 ÷ 1,440,500 = $1.93.\n4. **Bonds (second table, B3 and C3).** Conversion would save the full interest expense after tax, amortization included: $252,000 × (1 - 25%) = $189,000. It would add $4,000,000 ÷ $1,000 × 25 = **100,000** shares. That is $1.89 a share, below $1.93, so choose **Included in diluted EPS**. The $240,000 coupon alone would understate the add-back.\n5. **Preferred stock (second table, B4 and C4).** Conversion would save the $160,000 dividend and add 20,000 × 2 = 40,000 shares, or $4.00 a share. That is above $1.93, and including it would raise EPS to $1.98. Choose **Excluded: antidilutive** and enter **0**. The missing declaration is not the reason: the dividend was subtracted in basic EPS anyway.\n6. **Warrants (second table, B5 and C5).** Their $45 exercise price is above the $40 average, so the cash would buy back more shares than were issued. Choose **Excluded: antidilutive** and enter **0**. The $48 year-end price is a trap, because the method uses the average for the period.\n7. **Diluted EPS (third table, B2).** Combine basic EPS with the two securities that passed: ($2,785,000 + $189,000) ÷ (1,392,500 + 48,000 + 100,000) = $2,974,000 ÷ 1,540,500 = **1.93**.",
       "followups": [
-        "What would diluted EPS be with the preferred included?",
-        "Why use the average price rather than the year-end price?",
-        "How would noncumulative preferred stock change basic EPS?"
+        "How would noncumulative preferred stock change basic EPS?",
+        "What if the bonds had been issued at a premium?",
+        "What if the stock dividend had come after year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00010.tbs-exhibits.v2",
+      "id": "TBS-FAR-00010.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Capital Structure Summary.** Use the dated share changes for the weighted average, noting the stock dividend. Then check each other security's terms. The notes on preferred dividends and bond interest matter for the numerators. The last sentence says the conversion rates are already adjusted.\n\n**Financial and Market Data.** Net income is the starting point for both EPS figures. The tax rate is for the bond interest when you test the bonds for diluted EPS. Decide which market price applies to the options and warrants. You can skip the common stock cash dividends.",
+      "text": "**Capital Structure Summary.** This feeds the denominator of both EPS figures and tells you what each security would change.\n\n- **The common stock table.** Note the date of each event and whether it fell before or after July 1. The stock dividend is not weighted like an issue for cash, so decide which rows it restates. The December 31 balance is a count on one day, not the average you need.\n- **Preferred stock.** One word in its description decides whether the undeclared dividend affects basic EPS. The rate, par value, and number of shares give the dividend. The conversion rate gives the shares for the diluted test.\n- **Convertible bonds.** The exhibit gives both the coupon and the interest expense. Decide which one conversion would save. The face amount and the conversion rate give the shares.\n- **Options and warrants.** For each, compare the exercise price with the right market price before you compute any shares.\n- **The last sentence.** Conversion rates, options, and warrants already reflect the stock dividend, so do not adjust them again.\n\n**Financial and Market Data.** This supplies the numerator, the tax rate, and the market prices.\n\n- **Net income.** It is the starting point for both figures. There are no discontinued operations, so it is also income from continuing operations, the amount the antidilution test uses.\n- **Tax rate.** Use it for the bonds only. Ask why the preferred dividend needs no tax adjustment.\n- **The two market prices.** One covers the year and the other a single day. Choose the one that fits a computation for the whole year, and use it for the options and the warrants alike.\n- **Cash dividends on common stock.** These are paid to the shareholders whose earnings you are measuring, so they change no answer.\n\nWhen you have a figure for each security, put them in order from the lowest earnings per added share to the highest, and test them one at a time.",
       "followups": [
-        "How does a stock dividend affect weighted average shares?",
-        "How does the if-converted method work?",
-        "How does the treasury stock method work?"
+        "How are contingently issuable shares treated in diluted EPS?",
+        "How are dividends in arrears from earlier years treated?",
+        "What must be disclosed about antidilutive securities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00010.tbs-concept": 1,
-    "TBS-FAR-00010.tbs-steps": 2,
-    "TBS-FAR-00010.tbs-exhibits": 2
+    "TBS-FAR-00010.tbs-concept": 2,
+    "TBS-FAR-00010.tbs-steps": 3,
+    "TBS-FAR-00010.tbs-exhibits": 3
   }
 }

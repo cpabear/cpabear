@@ -3,33 +3,33 @@
   "hash": "e23708218ec4",
   "answers": [
     {
-      "id": "MCQ-AUD-01100.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01100.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to modify the report and except the omitted disclosure. A reasonably possible material loss must be disclosed. Omitting it is a departure from the framework that management will not correct.\n\n**Issue no review report, because the review is incomplete.** This review is complete. Withholding the report is for reviews that cannot be finished.\n\n**Issue an unmodified report with an emphasis-of-matter paragraph.** That paragraph points to a matter adequately disclosed. This one is not disclosed.\n\n**Modify the report and except the omitted disclosure.** This is the answer. A separate paragraph describes the omission, and the conclusion says \"with the exception of the matter described\" there.\n\n**Express a qualified opinion on the interim financial information.** A review report states a conclusion, not an opinion, so it never contains a qualified opinion. The change appears as an exception in the conclusion.",
+      "text": "The answer is to modify the report and except the omitted disclosure. A reasonably possible loss that is material must be disclosed, so leaving out the lawsuit is inadequate disclosure, a departure from the applicable framework. When management will not correct a material departure, the auditor modifies the review report.\n\n**Issue no review report, because the review is incomplete.** Withholding the report is the response to a review that cannot be completed, for example because management will not answer key inquiries or provide written representations. This review is complete; the problem is a departure from the framework.\n\n**Issue an unmodified report with an emphasis-of-matter paragraph.** An emphasis-of-matter paragraph points to a matter that is adequately disclosed. Here the lawsuit is not disclosed at all, so there is nothing to emphasize and the conclusion cannot be unmodified.\n\n**Modify the report and except the omitted disclosure.** This is the answer. The report describes the omitted information in a separate paragraph, and the conclusion begins \"Based on our review, with the exception of the matter described in the following paragraph, we are not aware of any material modifications...\"\n\n**Express a qualified opinion on the interim financial information.** A review expresses a conclusion, not an opinion, so a review report never contains a qualified opinion. The modification takes the form of an exception in the conclusion.",
       "followups": [
         "What if management agreed to disclose the lawsuit?",
         "When would the auditor withdraw instead of modifying the report?",
         "Does the separate paragraph show the effects of the departure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01100.mcq-concept.v2",
+      "id": "MCQ-AUD-01100.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This mirrors an audit, in the review's own words: instead of a qualified opinion, the conclusion carries an exception.\n\nIf a departure from the framework, including inadequate disclosure, materially affects the interim information and management will not correct it, the auditor modifies the report. A separate paragraph describes the departure and, if practicable, its effects. The conclusion reads \"with the exception of the matter described in the following paragraph, we are not aware of any material modifications...\" If a modified report is not enough, the auditor considers withdrawing.\n\nPanda's undisclosed lawsuit is such a departure. See [Departures From the Framework](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#departures-from-the-framework).",
+      "text": "This question tests how a review report changes when the interim information departs from the framework. The idea mirrors an audit, but in the review's own vocabulary: where an audit opinion would be qualified, a review conclusion carries an exception.\n\nThe rule: if the interim information is materially affected by a departure from the applicable framework, including inadequate disclosure, and management will not correct it, the auditor modifies the report. A separate paragraph describes the departure and its effects, if practicable, and the conclusion begins \"Based on our review, with the exception of the matter described in the following paragraph, we are not aware of any material modifications...\" If the problems are so significant that a modified report would not be enough, the auditor considers withdrawing from the review.\n\nPanda was sued in February. Its lawyers judge an unfavorable outcome reasonably possible, with a possible loss material to the quarter, so the framework calls for disclosure. Management refuses to disclose it, which is a departure through inadequate disclosure. The review is otherwise complete, so this is not a case for withholding the report, and the matter is not disclosed, so an emphasis-of-matter paragraph has nothing to point to. The auditor modifies the report, describes the omitted disclosure in a separate paragraph, and excepts it in the conclusion. See [Departures From the Framework](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#departures-from-the-framework).",
       "followups": [
         "Is an unrecorded write-down handled the same way?",
         "What makes a departure too significant for a modified report?",
         "Can small misstatements together require a modification?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01100.mcq-explain-choices": 2,
-    "MCQ-AUD-01100.mcq-concept": 2,
+    "MCQ-AUD-01100.mcq-explain-choices": 3,
+    "MCQ-AUD-01100.mcq-concept": 3,
     "MCQ-AUD-01100.mcq-remember": 1
   }
 }

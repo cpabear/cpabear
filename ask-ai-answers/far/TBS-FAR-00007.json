@@ -3,45 +3,45 @@
   "hash": "4977037b46cc",
   "answers": [
     {
-      "id": "TBS-FAR-00007.tbs-concept.v1",
+      "id": "TBS-FAR-00007.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Consolidated statements add all of the parent's and subsidiary's amounts, then remove transactions between them and give the noncontrolling interest (NCI) its share.\n\n- **Eliminations.** Remove intercompany sales, balances, and dividends in full, whatever the ownership percentage.\n- **Unrealized profit.** Defer profit in ending inventory, and recognize last year's deferred profit once those goods are sold.\n- **Fair value adjustments.** Depreciate the extra amount over the asset's remaining life.\n- **NCI share.** Profit on upstream sales (subsidiary to parent) is shared with the NCI. Downstream profit falls on the parent alone.\n\nDelmar sells to Corvane, and Corvane also sells to Delmar, so check each sale's direction. See [Noncontrolling Interest in Net Income](/far/special-topics-and-transactions/consolidated-financial-statements#noncontrolling-interest-in-net-income).",
+      "text": "Consolidated statements report a parent and its subsidiary as one company, even when outsiders own part of the subsidiary. The parent controls all of the subsidiary's assets and operations, so all of them go in, not only the parent's percentage. The outsiders' part then appears as a separate claim, the noncontrolling interest (NCI).\n\n- **Dealings within the group.** Sales, receivables, payables, and dividends between the two companies are removed in full, whatever the ownership percentage. One company cannot sell to itself or owe itself money.\n- **Profit on goods still on hand.** The group earns a profit only when goods reach an outside customer. Profit in ending inventory is taken out of inventory and added to cost of goods sold. When those goods are sold the next year, the group has earned that profit, so the next worksheet reduces cost of goods sold by it.\n- **Fair value adjustments.** The group's cost of an asset is its fair value at the acquisition date. Any excess over the subsidiary's carrying amount is depreciated over the remaining life, in every later year.\n- **The NCI's share of income.** Outsiders share in what the subsidiary really earned for the group. Start from its net income, subtract the extra depreciation, and adjust for unrealized profit on goods the subsidiary sold to the parent (**upstream** sales). On goods the parent sold (**downstream** sales), the profit was the parent's, so the NCI is not touched.\n- **The NCI balance.** It grows by the NCI's share of income and shrinks by the dividends paid to the outside owners.\n\nIn Corvane's year, goods moved in both directions, and some were on hand at the start of the year as well as at the end. Settle who sold each batch before you decide who bears its profit. See [Noncontrolling Interest in Net Income](/far/special-topics-and-transactions/consolidated-financial-statements#noncontrolling-interest-in-net-income).",
       "followups": [
-        "Why is upstream profit shared with the NCI?",
-        "Why are intercompany sales eliminated in full?",
-        "How is goodwill shared with the noncontrolling interest?"
+        "What if the subsidiary reports a net loss?",
+        "How are intercompany sales of equipment eliminated?",
+        "How does the equity method change the parent's own income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00007.tbs-steps.v2",
+      "id": "TBS-FAR-00007.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Sales (B2).** Add both companies' sales, then remove both intercompany sales shown in Intercompany Transactions: $3,400,000 + $1,500,000 - $200,000 - $120,000 = 4,580,000.\n2. **Cost of goods sold (B3).** Profit still in Corvane's ending inventory is $80,000 × 25% = $20,000. Corvane's profit rate on the resin is ($120,000 - $90,000) ÷ $120,000 = 25%, so the resin Delmar still holds carries $30,000 × 25% = $7,500. Adding these two profits to cost defers them. Last year's profit of $48,000 × 25% = $12,000 is now realized, so subtract it. Add both companies' costs, remove the intercompany purchases, then adjust for these profits: $2,040,000 + $900,000 - $320,000 + $20,000 + $7,500 - $12,000 = 2,635,500.\n3. **Operating expenses (B4).** The building's extra fair value adds depreciation of $150,000 ÷ 10 = $15,000 a year. So the total is $760,000 + $300,000 + $15,000 = 1,075,000.\n4. **Net income (B5).** Subtract consolidated cost of goods sold and operating expenses from consolidated sales: $4,580,000 - $2,635,500 - $1,075,000 = 869,500.\n5. **NCI share (B6).** Adjust Delmar's income for the depreciation and for profit on its own sales to Corvane: $300,000 - $15,000 - $20,000 + $12,000 = $277,000. The outside owners get 20% × $277,000 = 55,400.\n6. **Corvane's share (B7).** Corvane gets the consolidated income that remains after the NCI's share: $869,500 - $55,400 = 814,100.\n7. **Receivables (second table, B2).** Add both receivable balances and remove the amounts the two companies owe each other: $410,000 + $260,000 - $35,000 - $50,000 = 585,000.\n8. **Inventory (second table, B3).** Add both inventory balances and remove the profit not yet earned from outsiders: $520,000 + $310,000 - $20,000 - $7,500 = 802,500.\n9. **NCI balance (second table, B4).** Start with the December 31, Year 1 balance in the Consolidation Memo. Add the NCI's income and subtract its 20% of the $100,000 dividends: $418,600 + $55,400 - $20,000 = 454,000.",
+      "text": "1. **Sales (B2).** Add both companies' sales and remove both intercompany amounts: $3,400,000 + $1,500,000 - $200,000 - $120,000 = **$4,580,000**. Remove all of Delmar's $200,000, not 80% of it. No part of it was sold to an outsider.\n2. **Cost of goods sold (B3).** Three profits matter, and each is 25% of a selling price. For the resin, ($120,000 - $90,000) ÷ $120,000 = 25%.\n   - Corvane's ending inventory of Delmar's goods: $80,000 × 25% = $20,000, added.\n   - Delmar's ending inventory of resin: $30,000 × 25% = $7,500, added.\n   - Corvane's beginning inventory: $48,000 × 25% = $12,000, subtracted, because outside customers bought those goods in Year 2.\n\n   $2,040,000 + $900,000 - $320,000 + $20,000 + $7,500 - $12,000 = **$2,635,500**.\n3. **Operating expenses (B4).** The memo says the building was worth $150,000 more than its carrying amount, with 10 years left: $150,000 ÷ 10 = $15,000. $760,000 + $300,000 + $15,000 = **$1,075,000**. This is the second year of that depreciation, not a one-time cost.\n4. **Consolidated net income (B5).** $4,580,000 - $2,635,500 - $1,075,000 = **$869,500**. Leave out the $80,000 of dividend income. It is Corvane's share of a dividend paid inside the group.\n5. **NCI's share (B6).** Delmar's income, as the group sees it, is $300,000 - $15,000 - $20,000 + $12,000 = $277,000. The outside owners get $277,000 × 20% = **$55,400**. The $7,500 stays out of this step, because Corvane sold the resin. Taking 20% of the reported $300,000 would give $60,000.\n6. **Corvane's share (B7).** $869,500 - $55,400 = **$814,100**.\n7. **Accounts receivable (second table, B2).** Each company's receivables include what the other owes: $410,000 + $260,000 - $50,000 - $35,000 = **$585,000**. Do not net the two debts to $15,000 first. Both are in the $670,000 total.\n8. **Inventory (second table, B3).** Take out the profit that no outsider has paid for: $520,000 + $310,000 - $20,000 - $7,500 = **$802,500**. The $12,000 has no place here, because those goods are gone.\n9. **NCI balance (second table, B4).** Start from the memo's balance at December 31, Year 1. The outsiders received $100,000 × 20% = $20,000 of the dividends: $418,600 + $55,400 - $20,000 = **$454,000**.",
       "followups": [
-        "What happens to Corvane's $80,000 of dividend income?",
-        "Why does the beginning inventory profit reduce cost of goods sold?",
-        "How would a downstream sale affect the NCI share?"
+        "What happens to the $7,500 of resin profit in Year 3?",
+        "Where do dividends to outside owners appear in cash flows?",
+        "What if Delmar's profit had been 25% of cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00007.tbs-exhibits.v1",
+      "id": "TBS-FAR-00007.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Consolidation Memo.** Use the ownership split, the building adjustment and its life, and the noncontrolling interest balance at December 31, Year 1. The cost method tells you how Delmar's dividends reached Corvane's income. You can skip the price paid and Delmar's book value.\n\n**Separate Financial Statements.** These are the starting amounts for every row, before any intercompany items are removed. Use the dividends Delmar paid for the noncontrolling interest rollforward.\n\n**Intercompany Transactions.** Note who sold to whom, the margin on each kind of sale, what was still on hand at each year end, and the balances owed. The direction of each sale matters for the noncontrolling interest.",
+      "text": "**Consolidation Memo.** This gives the facts from the acquisition date that still matter in Year 2.\n\n- **Ownership.** The split decides how Delmar's adjusted income and its dividends are shared.\n- **The building.** Turn the difference and the remaining life into a yearly amount. The memo says which expense line it belongs in. Use it twice: once in the income statement, and once in the outside owners' share.\n- **The cost method.** It tells you what Corvane's dividend income is, and so what to do with it.\n- **The NCI at December 31, Year 1.** This is where the last row of the second table starts.\n- **The price, the fair value of the NCI, the book value, and goodwill.** They explain the acquisition and change no answer.\n\n**Separate Financial Statements.** These are the amounts to add together before any adjustment. Take each line for both companies, then ask what in it came from the other company. The balances of receivables and inventory work the same way. The sentence on dividends is for the NCI balance, so decide how much of that payment left the group.\n\n**Intercompany Transactions.** Every elimination comes from here. Mark each item as upstream or downstream before you compute anything.\n\n- **Delmar's sales.** The profit rate is given, and it is a percentage of the selling price. Two inventory amounts carry it, one for each year-end. Think about which way each affects cost of goods sold.\n- **Corvane's resin sales.** Work out the profit rate from the price and the cost, and apply it to what Delmar still holds. Then decide whose income that profit belongs to.\n- **The amounts owed.** The last sentence says where they are included.",
       "followups": [
-        "What is the difference between upstream and downstream sales?",
-        "How is the noncontrolling interest balance rolled forward?",
-        "How does a fair value adjustment affect consolidated expenses?"
+        "What makes a sale upstream or downstream?",
+        "Where is the noncontrolling interest reported in the balance sheet?",
+        "How does a markup on cost change the profit computation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00007.tbs-concept": 1,
-    "TBS-FAR-00007.tbs-steps": 2,
-    "TBS-FAR-00007.tbs-exhibits": 1
+    "TBS-FAR-00007.tbs-concept": 2,
+    "TBS-FAR-00007.tbs-steps": 3,
+    "TBS-FAR-00007.tbs-exhibits": 2
   }
 }

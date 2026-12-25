@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01129.mcq-concept.v2",
+      "id": "MCQ-FAR-01129.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Interest is capitalized only during the capitalization period: expenditures have been made, work to ready the asset is in progress, and interest is being incurred. It ends when the asset is substantially complete and ready for use.\n\nIf the company **deliberately suspends substantially all work**, capitalization stops until work resumes. It does **not** stop for brief interruptions, interruptions imposed by outsiders, or delays built into construction.\n\nSo only Bear's four-month wait for lower steel prices stops it. See [When Capitalization Begins and Ends](/far/assets/property-plant-and-equipment#when-capitalization-begins-and-ends).",
+      "text": "The question tests when the capitalization period pauses. Interest is capitalized because the money spent on an asset under construction is tied up while the asset is being made ready. If the company itself stops that work, the asset is just sitting there, and the interest is no longer a cost of getting it ready.\n\nThe rule: interest is capitalized only during the capitalization period, which begins when expenditures have been made, activities to get the asset ready are in progress, and interest cost is being incurred. It ends when the asset is substantially complete and ready for its intended use. If the company **deliberately suspends substantially all work**, capitalization stops until work resumes. Three kinds of pauses do **not** stop it: brief interruptions, interruptions imposed by outside parties, and delays that are part of the construction process.\n\nApplied to Bear's warehouse: the inspector's three-week halt is imposed by an outside party, the concrete curing is part of the construction process, and the holiday week is brief, so interest keeps being capitalized through all three. Bear's own four-month halt to wait for lower steel prices is a deliberate suspension, so interest for those four months is expensed.\n\nSee [When Capitalization Begins and Ends](/far/assets/property-plant-and-equipment#when-capitalization-begins-and-ends).",
       "followups": [
         "Does capitalization continue once the warehouse is ready but unused?",
         "What if a supplier's strike halted the work?",
         "Is interest earned on idle loan proceeds subtracted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01129.mcq-explain-choices": 1,
-    "MCQ-FAR-01129.mcq-concept": 2,
+    "MCQ-FAR-01129.mcq-concept": 3,
     "MCQ-FAR-01129.mcq-remember": 1
   }
 }

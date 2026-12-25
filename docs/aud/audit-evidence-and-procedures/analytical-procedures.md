@@ -87,7 +87,7 @@ Inventory turnover is cost of goods sold divided by average inventory. With sale
 
 :::danger[Common Exam Trap]
 
-Analytical procedures are **required** in risk assessment and in the overall review near the end of the audit. They are **optional** as substantive procedures. Questions often test whether you know which use is optional.
+Analytical procedures are **required** in risk assessment and in the overall review near the end of the audit. They are **optional** as substantive procedures. Watch for a question that asks which use is optional.
 
 :::
 

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00842.mcq-concept.v2",
+      "id": "MCQ-BAR-00842.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The statement must show at least the expenses clearly identifiable with each function. Depreciation of an asset used by one function is that function's direct expense. A shared asset's depreciation is divided ratably among its users. An asset serving all functions, such as city hall, goes in general government or on a separate line.\n\nInterest on general debt is usually indirect and stands apart, unless borrowing is essential to the program and leaving it out would mislead.\n\nSo public safety takes only its 70% share of the shared building. See [Direct and Indirect Expenses](/bar/governmental-financial-statements/government-wide-financial-statements#direct-and-indirect-expenses).",
+      "text": "This question tests what goes in a function's direct expenses in the statement of activities.\n\nThe idea: the statement must show, at a minimum, the expenses clearly identifiable with each function. Operating costs are easy. Depreciation takes judgment, because it depends on who uses the asset. Interest on general debt is a cost of financing the government as a whole, so it usually stands apart.\n\n| Item | Treatment | Public safety's direct expenses |\n|---|---|---:|\n| Police and fire salaries, supplies, and contracted services | Direct expense of public safety | $8,000,000 |\n| Fire stations and fire trucks (one function) | Direct expense of that function | 600,000 |\n| Shared building, police 70% and parks 30% | Divided ratably among the users | 140,000 |\n| Interest on general obligation bonds | Indirect, on its own line | 0 |\n| City hall (serves all functions) | General government or a separate line | 0 |\n| Total | | $8,740,000 |\n\nThe shared building's share is 70% × $200,000 = $140,000. A government that also allocates indirect expenses, such as central administration, shows them in a separate column, so each function's direct expenses stay visible. See [Direct and Indirect Expenses](/bar/governmental-financial-statements/government-wide-financial-statements#direct-and-indirect-expenses).",
       "followups": [
         "How is general infrastructure depreciation reported?",
         "What does a separate indirect expense column show?",
         "When is interest a direct expense of a function?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00842.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00842.mcq-explain-choices": 1,
-    "MCQ-BAR-00842.mcq-concept": 2,
+    "MCQ-BAR-00842.mcq-concept": 3,
     "MCQ-BAR-00842.mcq-steps": 1
   }
 }

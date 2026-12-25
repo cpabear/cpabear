@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00722.mcq-concept.v2",
+      "id": "MCQ-AUD-00722.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When evidence shows a useful life or salvage value no longer fits, management revises it. This is a change in accounting estimate, applied prospectively under ASC 250:\n\n**New annual depreciation = (carrying amount at the date of the change - new salvage value) ÷ remaining life**\n\nPrior years are not restated. The auditor checks that the revision starts from the carrying amount at the change date, uses the remaining life, and deducts the new salvage value.\n\nKodiak's truck had a $30,000 carrying amount after two years, giving $4,500 a year from Year 3. A new truck's price is irrelevant. See [What Disposal Gains Say About Useful Lives](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#what-disposal-gains-say-about-useful-lives).",
+      "text": "This question tests how a change in a depreciation estimate is applied. Useful lives and salvage values are estimates, and when the evidence shows they no longer fit how the assets are used, as with trucks that last longer and sell for more than the books assume, management revises them.\n\nA change in useful life or salvage value is a **change in accounting estimate**, applied **prospectively** under ASC 250:\n\n**New annual depreciation = (carrying amount at the date of the change - new salvage value) ÷ remaining life**\n\nPrior years are not restated. The depreciation already recorded stands, and the new estimates shape only the years ahead.\n\nFor Kodiak's truck:\n\n- Old depreciation: $60,000 ÷ 4 = $15,000 a year, for Years 1 and 2\n- Carrying amount at January 1, Year 3: $60,000 - $30,000 = $30,000\n- Remaining life: 6 - 2 = 4 years\n- New depreciation: ($30,000 - $12,000) ÷ 4 = $4,500 a year, for Years 3 through 6\n\nThe auditor checks that the revision starts from the carrying amount at the date of the change, uses the remaining life rather than the new total life, deducts the new salvage value, and leaves prior years alone. The price of a new truck plays no part. See [What Disposal Gains Say About Useful Lives](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#what-disposal-gains-say-about-useful-lives).",
       "followups": [
         "What will the truck's carrying amount be after Year 6?",
         "Should gains on Kodiak's truck sales continue after this?",
         "What signals that a useful life needs revising?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00722.mcq-steps.v2",
+      "id": "MCQ-AUD-00722.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find old depreciation:** $60,000 ÷ 4 = $15,000 a year.\n2. **Find the carrying amount after two years:** $60,000 - (2 × $15,000) = $30,000.\n3. **Find the remaining life:** 6 - 2 = 4 years.\n4. **Subtract the new salvage value:** $30,000 - $12,000 = $18,000.\n5. **Divide:** $18,000 ÷ 4 = **$4,500** for Year 3.",
+      "text": "1. **Find the original annual depreciation.** $60,000 ÷ 4 = $15,000 a year.\n2. **Find the carrying amount at the date of the change.** Two years have passed: $15,000 × 2 = $30,000 of accumulated depreciation, so $60,000 - $30,000 = $30,000.\n3. **Find the remaining life.** New total life of 6 years - 2 years used = 4 years.\n4. **Subtract the new salvage value.** $30,000 - $12,000 = $18,000 left to depreciate.\n5. **Spread it over the remaining life.** $18,000 ÷ 4 = $4,500 for Year 3.\n\nThe auditor should expect Year 3 depreciation of $4,500. The $66,000 price of a new truck does not enter.\n\nOn the exam, a revised estimate always starts from the carrying amount at the date of the change and uses the remaining life, not the new total life.",
       "followups": [
         "What if the change took effect January 1, Year 2?",
         "Why is the new truck's price ignored?",
         "Does the revision need a journal entry for past years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00722.mcq-explain-choices": 1,
-    "MCQ-AUD-00722.mcq-concept": 2,
-    "MCQ-AUD-00722.mcq-steps": 2
+    "MCQ-AUD-00722.mcq-concept": 3,
+    "MCQ-AUD-00722.mcq-steps": 3
   }
 }

@@ -3,45 +3,45 @@
   "hash": "ffe423f47408",
   "answers": [
     {
-      "id": "TBS-ISC-00036.tbs-concept.v1",
+      "id": "TBS-ISC-00036.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "In a SOC 2 examination, each matter is tied to the criterion it affects and then judged as a design problem, an operating problem, or neither.\n\n- **Confidentiality.** C1 covers confidential information, including its disposal (C1.2).\n- **Privacy.** P1 to P8 cover personal information, such as notice, access, and handling complaints.\n- **Design deficiency.** The control would miss the criterion even if performed as described, or no control exists.\n- **Operating deviation.** A suitably designed control was not performed.\n- **Not an exception.** The control worked as designed, including any exception it allows for.\n\nFor each matter, ask whose information is involved and what the control's own wording requires. See [SOC 2® Confidentiality and Privacy Criteria](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#soc-2-confidentiality-and-privacy-criteria).",
+      "text": "Each matter found in SOC 2 testing raises two separate questions: which criterion does it affect, and what, if anything, went wrong with the control? Answer them one at a time, because the subject of a matter says nothing about its classification.\n\n**Which criterion.** Ask first whose information it is.\n\n- **Confidentiality (C1).** This covers information the entity has promised to protect, such as a client's business data. C1.1 is about identifying and keeping it safely, and C1.2 is about disposing of it when the retention period ends.\n- **Privacy (P1 to P8).** This covers personal information about individuals. Each group is one duty toward them: telling them about practices, offering choices, limiting collection and use, giving access, controlling disclosure, keeping data accurate, and handling complaints.\n\n**What went wrong.** Imagine the control performed perfectly, exactly as written.\n\n- **Design deficiency.** The criterion would still not be met. The control is missing, or its wording leaves out something the criterion needs.\n- **Operating deviation.** The criterion would be met, but the control was not performed as written. The reason for the lapse does not change this.\n- **Not an exception.** The control did what it says, including any exception it allows. A legal hold is the usual one: records that may matter in a lawsuit must be kept even when a schedule says to delete them, and counsel issues the hold.\n\nThe difference matters because the repair differs. A poor design must be rewritten, while a deviation calls for performing the control that already exists.\n\nFor Meridale, look at whether the information belongs to retail clients or to shoppers, and at each control's exact wording: its time limit, its exception, and the requests it reaches. See [SOC 2® Confidentiality and Privacy Criteria](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#soc-2-confidentiality-and-privacy-criteria).",
       "followups": [
-        "How do confidentiality and privacy differ?",
-        "What does each privacy criteria group cover?",
-        "What makes a missing control a design deficiency?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-ISC-00036.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Harlan files (B2, C2).** These are client sales files due for disposal, so choose C1.2 Disposing of confidential information. It is not an exception, because CF-2 allows legal holds. Deletion was due April 30, which is 60 days after the contract ended on March 1. The April 10 hold came before that date and is recorded in the register.\n2. **Four clients' files (B3, C3).** Choose C1.2 Disposing of confidential information again, since this is client information. It is an operating deviation, because the suitably designed deletion was skipped for four months.\n3. **Missing notice link (B4, C4).** Choose P1 Notice, since 2,400 shoppers were not shown the notice. It is an operating deviation, because a suitable control stopped working after a mistaken release.\n4. **Request My Data (B5, C5).** Choose P5 Access, because shoppers asked for copies of their information. It is a design deficiency, since PR-3 covers only the privacy mailbox and misses app requests.\n5. **Complaints (B6, C6).** Choose P8 Monitoring and enforcement, which covers resolving privacy complaints. It is a design deficiency, because no control addresses them at all.",
-      "followups": [
-        "What if the legal hold had been placed after April 30?",
-        "Would staff shortages ever excuse an operating deviation?",
-        "When would late deletion fall under P4 instead?"
+        "What does privacy cover that confidentiality does not?",
+        "What is the difference between P2 and P3?",
+        "What is spoliation of evidence?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00036.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Commitments and Controls (Excerpt).** The first paragraph tells you whose information counts as confidential and whose as personal, which guides each criterion. Then compare each matter with its control's exact wording, including any exception, time limit and channel it names. For the complaints matter, check whether any listed control applies.\n\n**Privacy Notice (Excerpt).** Use this for the privacy matters. Note what it tells shoppers about ways to get their data and where to take complaints, and compare that with the controls.\n\n**Results of Tests.** Each row gives the facts for one line of the response table. Check the dates against the control's time limit, any legal hold and when it was recorded, what changed and when, and where requests and complaints went.",
+      "id": "TBS-ISC-00036.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Harlan's files, criterion (B2): C1.2 Disposing of confidential information.** The files are a retail client's sales data. The commitments exhibit puts client business information under confidentiality, and CF-2 is the control that deletes it.\n2. **Harlan's files, classification (C2): not an exception.** The contract ended on March 1, so deletion was due 60 days later, on April 30. General counsel's hold is dated April 10, before that date, and it is in the legal hold register. CF-2 itself says that files on legal hold are not deleted. Finding them on August 20 shows the control working, and deleting them could have destroyed evidence.\n3. **Four clients' files (B3, C3): C1.2 again, operating deviation.** This is the same kind of information and the same control. None of the files was on hold, and they were still there 95 to 150 days after the contracts ended, against a limit of 60. CF-2 would have met the commitment if the team had performed it, but it ran no deletions from May through August. Being short two engineers explains the lapse and does not excuse it. P4 is tempting because it also covers disposal, but it applies to shoppers' personal information.\n4. **Missing notice link (B4, C4): P1 Notice, operating deviation.** The 2,400 shoppers were not told about privacy practices when they enrolled, which is the subject of P1. PR-1 puts the link on the enrollment screen, a suitable design that worked before March 3 and after March 31. A mistaken release stopped it in between.\n5. **Request My Data (B5, C5): P5 Access, design deficiency.** Shoppers asked for copies of their own information. The privacy notice offers two routes, the app button and the mailbox, but PR-3 covers only the mailbox. All 25 sampled mailbox requests were answered on time, so PR-3 was performed as written. The 12 app requests failed because no control reaches them.\n6. **Privacy complaints (B6, C6): P8 Monitoring and enforcement, design deficiency.** P8 calls for handling privacy complaints. The 46 messages were about how information was used, which suggests P4, but the matter is that no one reviews or resolves them. The description lists no control for complaints, and a control that does not exist cannot have deviated.",
       "followups": [
-        "What do the confidentiality criteria require?",
-        "What does the access criterion cover?",
-        "How is a deviation different from a design gap?"
+        "What if the legal hold had been placed after April 30?",
+        "What happens to Harlan's files once the lawsuit ends?",
+        "How would Meridale walk through an access request?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-ISC-00036.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Commitments and Controls (Excerpt).** This is what each matter is measured against.\n\n- **The opening paragraph.** It says whose information falls under the confidentiality commitments and whose falls under privacy. Use it to narrow the list of criteria before you read the matters.\n- **CF-2.** Note the number of days, the exception, and the two things that must be true for the exception to apply.\n- **PR-1 and PR-3.** Note exactly where PR-1 puts the link, and through which channel PR-3 receives requests.\n- **CF-1, PR-2, and PR-4.** No matter tests these, so they change no answer.\n- **The last sentence.** The list is complete. If you cannot find a control for a matter, that is a fact to use.\n\n**Privacy Notice (Excerpt).** This is what Meridale tells shoppers. Compare its promises with the controls, line by line.\n\n- **Your data.** Count the ways it gives a shopper to ask for a copy, and compare them with the ways PR-3 covers.\n- **Questions and complaints.** Note where it sends people, then look for a control that picks up from there.\n- **Your choices.** No matter concerns opting out of marketing.\n\n**Results of Tests.** Each row is one line of the response table.\n\n- **Matters 1 and 2.** Work out the deletion date from the end of the contract, then compare it with the date of any hold and the date of the inspection. Ask whether the control's own wording allows the files to be there.\n- **Matter 3.** Compare what the control requires with what the app did before, during, and after the gap.\n- **Matter 4.** Treat the two groups of requests separately, and ask which of them the control was written to reach.\n- **Matter 5.** Decide what the matter is about: what the shoppers complained of, or what Meridale did with the complaints. The number of messages changes no answer.",
+      "followups": [
+        "What does C1.1 require during the retention period?",
+        "What does the quality criterion, P7, cover?",
+        "How long does the GDPR allow for an access request?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00036.tbs-concept": 1,
-    "TBS-ISC-00036.tbs-steps": 2,
-    "TBS-ISC-00036.tbs-exhibits": 1
+    "TBS-ISC-00036.tbs-concept": 2,
+    "TBS-ISC-00036.tbs-steps": 3,
+    "TBS-ISC-00036.tbs-exhibits": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "01e35953c92b",
   "answers": [
     {
-      "id": "MCQ-ISC-00377.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00377.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that consent must be as easy to withdraw as to give. A visitor consents with one tick but can withdraw only by mailing a signed letter.\n\n**It must be freely given, without a penalty for refusing.** Sun Bear meets this. Nothing penalizes a visitor who leaves the box empty.\n\n**It must be specific and informed about its purpose.** A short, clear description sits beside the box, so visitors know what they agree to.\n\n**It must be an unambiguous indication of agreement.** Ticking an empty box is a clear, affirmative act. A pre-ticked box would not be.\n\n**It must be as easy to withdraw as to give.** This is the answer. Getting out takes far more effort than getting in. An unsubscribe link in each email would fix it.",
+      "text": "The answer is that consent must be as easy to withdraw as to give. A visitor gives consent with one click but can withdraw it only by mailing a signed letter to Sun Bear's head office, so withdrawal is far harder than giving.\n\n**It must be freely given, without a penalty for refusing.** Sun Bear meets this condition. Nothing in the stem penalizes a visitor who leaves the box empty. Giving consent is free; withdrawing it is the problem.\n\n**It must be specific and informed about its purpose.** The box sits beside a short, clear description of the marketing emails, so visitors know exactly what they are agreeing to. This condition is met too.\n\n**It must be an unambiguous indication of agreement.** Ticking an empty box is a clear, affirmative act of agreement. A box that was ticked in advance would not be, but Sun Bear's starts empty.\n\n**It must be as easy to withdraw as to give.** This is the answer. Consent under the GDPR must be as easy to withdraw as to give. One click in, a signed letter by mail to get out, is a mismatch the condition does not allow. Sun Bear should offer an equally easy way out, such as an unsubscribe link in each email.\n\nEach wrong choice states a real condition for valid consent, which is what makes them tempting. The question asks which one the practice fails, so check each condition against the facts.",
       "followups": [
         "Would a pre-ticked box be valid consent?",
         "Does HIPAA use the word consent the same way?",
         "Is employee consent ever freely given?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00377.mcq-concept.v2",
+      "id": "MCQ-ISC-00377.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Consent is meaningful only if it is a real choice. Under the GDPR it must be freely given, specific, informed, and unambiguous, and as easy to withdraw as to give. Consent that misses any of these is not valid.\n\nSun Bear gets the sign-up right: no penalty, a clear description, and an empty box. It fails on the way out, because a mailed, signed letter is far harder than a tick. See [Key Concepts](/isc/regulations-standards-and-frameworks/#key-concepts).",
+      "text": "This question tests the conditions for valid consent under the GDPR.\n\nThe idea: consent is only meaningful if it is a real choice. A person must understand what they are agreeing to, agree clearly, face no pressure, and be able to change their mind as easily as they made it up. Consent that misses any of these is not valid, and processing that relies on it has no lawful basis.\n\nConsent must be freely given, specific, informed, and unambiguous, and it must be as easy to withdraw as to give. Checking Sun Bear's sign-up against each:\n\n| Condition | Sun Bear's practice | Met? |\n|---|---|---|\n| Freely given | No penalty for leaving the box empty | Yes |\n| Specific and informed | A short, clear description of the emails beside the box | Yes |\n| Unambiguous | Visitors tick an empty box themselves | Yes |\n| As easy to withdraw as to give | One click to give; a signed letter by mail to withdraw | No |\n\nSun Bear gets the hard parts right: no pre-ticked box, no hidden terms, no pressure. It fails on the way out. A mailed, signed letter is far harder than a tick, so the consent does not meet the withdrawal condition. An unsubscribe link in each email would fix it.\n\nSo the condition the practice fails is that consent must be as easy to withdraw as to give. See [Key Concepts](/isc/regulations-standards-and-frameworks/#key-concepts).",
       "followups": [
         "Must Sun Bear be able to show that visitors consented?",
         "Does withdrawing consent let a customer demand erasure?",
         "What makes consent specific and informed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00377.mcq-explain-choices": 2,
-    "MCQ-ISC-00377.mcq-concept": 2,
+    "MCQ-ISC-00377.mcq-explain-choices": 3,
+    "MCQ-ISC-00377.mcq-concept": 3,
     "MCQ-ISC-00377.mcq-remember": 1
   }
 }

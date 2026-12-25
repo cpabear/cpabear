@@ -177,7 +177,12 @@ A sole proprietor's schedule often includes property the owner used personally b
 
 A **home office** adds a classification trap. The business part of a home is nonresidential real property, depreciated straight-line over 39 years under the mid-month convention, even though the home itself is residential; the 27.5-year period is for buildings rented out as dwellings. Only the building is depreciated, so the land is split out of both the adjusted basis and the fair market value before the lesser one is chosen.
 
-> **Example:** Morgan bought a home for \$330,000, of which \$50,000 was for the land. In March 2026 she began using a converted bedroom, 10% of the home, regularly and exclusively as her office. The home was then worth \$300,000, including land worth \$60,000. The building's adjusted basis is \$280,000 and its value is \$240,000, so the office's depreciable basis is 10% × \$240,000 = \$24,000. Morgan depreciates it over 39 years from the middle of March: \$24,000 ÷ 39 × 9.5/12 = \$487 for 2026.
+> **Example:** Morgan bought a home for \$330,000, of which \$50,000 was for the land. In March 2026 she began using a converted bedroom, 10% of the home, regularly and exclusively as her office. The home was then worth \$300,000, including land worth \$60,000.
+>
+> 1. **Building's adjusted basis:** \$330,000 - \$50,000 = \$280,000
+> 2. **Building's value:** \$300,000 - \$60,000 = \$240,000, which is lower, so depreciation starts from it
+> 3. **Office's depreciable basis:** 10% × \$240,000 = \$24,000
+> 4. **Depreciation for 2026,** over 39 years from the middle of March: \$24,000 ÷ 39 × 9.5/12 = **\$487**
 
 <MultipleChoice id="MCQ-REG-00347">
 
@@ -202,7 +207,11 @@ The more-than-50% test for listed property is not passed once and forgotten. It 
 
 When business use of listed property falls to 50% or less after the first year, two things happen. First, the taxpayer **recaptures** the excess depreciation: the depreciation claimed in earlier years, including bonus depreciation and any Section 179 deduction, minus the depreciation ADS straight-line would have allowed for those years at their actual business use. The excess is ordinary income in the year business use drops, figured on Form 4797, Part IV, and it is added to the property's basis. Second, from that year on, the property is depreciated under ADS straight-line, as if ADS had applied from the start, on each year's business-use percentage.
 
-> **Example:** In 2025 Rowan, a self-employed electrician, bought a new pickup truck with a gross vehicle weight rating of 7,500 pounds for \$40,000. It is listed property but not a passenger automobile, so no dollar cap applies. Business use was 90%, and Rowan claimed 100% bonus depreciation on the business portion, \$36,000. In 2026 business use falls to 40%. ADS for 2025 would have been \$36,000 × 10% = \$3,600, so Rowan includes \$36,000 - \$3,600 = \$32,400 in 2026 income. Her 2026 depreciation is the second-year ADS rate on the 2026 business-use basis: \$40,000 × 40% × 20% = \$3,200.
+> **Example:** In 2025 Rowan, a self-employed electrician, bought a new pickup truck with a gross vehicle weight rating of 7,500 pounds for \$40,000. It is listed property but not a passenger automobile, so no dollar cap applies. Business use was 90%, and Rowan claimed 100% bonus depreciation on the business portion, \$36,000. In 2026 business use falls to 40%.
+>
+> 1. **What ADS would have allowed for 2025:** \$36,000 × 10% = \$3,600
+> 2. **Recapture in 2026 income:** \$36,000 - \$3,600 = **\$32,400**
+> 3. **Depreciation for 2026,** at the second-year ADS rate on the 2026 business portion: \$40,000 × 40% × 20% = **\$3,200**
 
 <MultipleChoice id="MCQ-REG-00348">
 

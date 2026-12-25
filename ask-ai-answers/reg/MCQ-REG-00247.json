@@ -3,33 +3,33 @@
   "hash": "35170c5d6ffb",
   "answers": [
     {
-      "id": "MCQ-REG-00247.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00247.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Grizzly gave Panda a false written statement of solvency on May 1. Panda's demand came past the 10-day limit, which is lifted only for a written misrepresentation of solvency to the seller, within 3 months before delivery.\n\n**Grizzly's CFO told Panda by phone on May 15 that Grizzly was solvent.** It was timely but oral. Only a written one counts.\n\n**Grizzly gave its bank a false written statement of solvency on May 1.** It went to the bank, but the false statement must be made to the seller.\n\n**Grizzly gave Panda a false written statement of solvency on May 1.** This is the answer. It was written, made to Panda, and in time, so Panda may reclaim the lamps.\n\n**Grizzly gave Panda a false written statement of solvency on January 15.** Too early: 3 months before June 1 reaches back only to March 1.",
+      "text": "The answer is that Grizzly gave Panda a false written statement of solvency on May 1. Panda's July 10 demand came 39 days after Grizzly received the lamps on June 1, well past the usual 10-day limit, so Panda needs the exception: a misrepresentation of solvency, in writing, made to the seller, within 3 months before delivery.\n\n**Grizzly's CFO told Panda by phone on May 15 that Grizzly was solvent.** This statement was made to Panda and within 3 months, but it was oral. An oral assurance, however recent, does not lift the 10-day limit.\n\n**Grizzly gave its bank a false written statement of solvency on May 1.** This one is in writing and timely, but it was made to Grizzly's bank, not to Panda. A false statement to someone else does not extend the seller's time to reclaim.\n\n**Grizzly gave Panda a false written statement of solvency on May 1.** This is the answer. It was in writing, it was made to Panda, and it came within the 3 months before the June 1 delivery, which reach back to March 1. With the 10-day limit lifted, and Grizzly still holding all 400 lamps, Panda may reclaim them.\n\n**Grizzly gave Panda a false written statement of solvency on January 15.** This one is in writing and made to Panda, but it is too early. The 3 months before June 1 reach back only to March 1.",
       "followups": [
         "What if the written statement had been dated March 5?",
         "Could Panda reclaim lamps Grizzly already sold to customers?",
         "Would the 30-day credit term change the deadline?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00247.mcq-concept.v2",
+      "id": "MCQ-REG-00247.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A seller may reclaim goods from a buyer that received them on credit while insolvent. It must demand them back within 10 days after the buyer received them.\n\nThat 10-day limit is lifted only if the buyer misrepresented its solvency:\n\n1. **In writing,**\n2. **To this seller,**\n3. **Within 3 months before delivery.**\n\nPanda's demand came 39 days after delivery, so it needs this exception. Only the May 1 written statement to Panda meets all three tests. See [Reclaiming Goods from an Insolvent Buyer](/reg/business-law/sales-article-of-the-ucc#reclaiming-goods-from-an-insolvent-buyer).",
+      "text": "This question tests the one exception to the 10-day limit on reclaiming goods from an insolvent buyer.\n\nA seller that discovers the buyer received goods on credit while insolvent may reclaim them by demanding their return within 10 days after the buyer received them. The UCC lifts that limit when the buyer misled this seller in a way the law takes seriously. The misrepresentation of solvency must be:\n\n1. **In writing,**\n2. **Made to the seller,**\n3. **Within 3 months before delivery.**\n\nPanda's demand on July 10 came 39 days after the June 1 delivery, so it is too late unless one of the statements meets all three tests. The 3 months before June 1 run back to March 1.\n\n| Statement | In writing? | To Panda? | Within 3 months before June 1? |\n|---|---|---|---|\n| CFO's phone call to Panda, May 15 | No | Yes | Yes |\n| Written statement to Grizzly's bank, May 1 | Yes | No | Yes |\n| Written statement to Panda, May 1 | Yes | Yes | Yes |\n| Written statement to Panda, January 15 | Yes | Yes | No |\n\nOnly the written statement to Panda on May 1 passes every test, so only it lets Panda reclaim the lamps. Grizzly still holds all of them, so no buyer in the ordinary course stands in the way. See [Reclaiming Goods from an Insolvent Buyer](/reg/business-law/sales-article-of-the-ucc#reclaiming-goods-from-an-insolvent-buyer).",
       "followups": [
         "What other remedies does Panda give up by reclaiming?",
         "When does Panda's 10-day window normally close here?",
         "Why must the false statement be made to the seller?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00247.mcq-explain-choices": 2,
-    "MCQ-REG-00247.mcq-concept": 2,
+    "MCQ-REG-00247.mcq-explain-choices": 3,
+    "MCQ-REG-00247.mcq-concept": 3,
     "MCQ-REG-00247.mcq-remember": 1
   }
 }

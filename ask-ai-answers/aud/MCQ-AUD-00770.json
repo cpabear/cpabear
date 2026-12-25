@@ -3,33 +3,33 @@
   "hash": "9b3bb9538bcf",
   "answers": [
     {
-      "id": "MCQ-AUD-00770.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00770.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to evaluate Bear's estimation process and look for signs of bias. Comparing a prior estimate with its outcome is a retrospective review, a risk assessment procedure.\n\n**To evaluate Bear's estimation process and look for signs of bias.** This is the answer. The $460,000 - $400,000 = $60,000 shortfall is weighed with other years and estimates. A pattern of low reserves could show bias toward higher income.\n\n**To restate Bear's Year 1 statements for the $60,000 the reserve fell short.** A difference is not an error if the estimate was reasonable on the information then available.\n\n**To set Bear's Year 2 reserve by adding the $60,000 shortfall to it.** Management sets the reserve, based on claims expected on products still under warranty.\n\n**To decide whether last year's opinion on Bear should be withdrawn.** The review serves the current audit, and information that was not available then does not undo the opinion.",
+      "text": "The answer is to evaluate Bear's estimation process and look for signs of bias. Comparing a prior-year estimate with how it turned out is a retrospective review, a risk assessment procedure for the current audit.\n\n**To evaluate Bear's estimation process and look for signs of bias.** This is the answer. The comparison shows how reliable management's process has been and whether its estimates lean in one direction. The shortfall here is $460,000 - $400,000 = $60,000. The auditor weighs it, together with the results for other years and other estimates, in assessing the risk in Bear's current warranty reserve. A pattern of reserves that come up short would be an indicator of possible bias toward higher income.\n\n**To restate Bear's Year 1 statements for the $60,000 the reserve fell short.** A difference between an estimate and its outcome is not an error when the estimate was reasonable with the information available at the time. Estimates rarely match outcomes exactly, and the review does not second-guess those judgments.\n\n**To set Bear's Year 2 reserve by adding the $60,000 shortfall to it.** Management makes Bear's estimates, not the auditor. And the Year 2 reserve depends on the claims expected on all products still under warranty at December 31, Year 2, not on last year's shortfall.\n\n**To decide whether last year's opinion on Bear should be withdrawn.** The review serves the current audit's risk assessment. A difference that arose from information that was not available at the time does not call the prior opinion into question.\n\nThe unmodified opinion on Bear's Year 1 statements is in the stem to make withdrawal sound like a live issue. It does not change the purpose of the comparison.",
       "followups": [
         "What other indicators of management bias should the auditor watch for?",
         "Does a pattern of bias mean the estimate is misstated?",
         "How does the retrospective review affect the Year 2 procedures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00770.mcq-concept.v3",
+      "id": "MCQ-AUD-00770.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Estimates rarely match outcomes, and a miss is not an error in itself. But a track record shows how reliable management's process is and whether misses lean one way.\n\nSo, under AU-C 540, the auditor performs a retrospective review as part of risk assessment, comparing last year's estimates with actual results. It is not second-guessing judgments made with the information then available. Bear's reserve fell $60,000 short, $460,000 against $400,000. If reserves come up short year after year, the auditor assesses higher risk for Year 2 and plans accordingly. See [Why Estimates Carry Risk](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#why-estimates-carry-risk).",
+      "text": "This question tests the purpose of a retrospective review. Estimates are judgments about the future, so they rarely match the outcome exactly. A miss is not an error in itself. But management's past estimates are a track record, and the auditor can learn two things from it: how good management's process is at predicting outcomes, and whether its misses keep leaning the same way.\n\nAU-C 540 has the auditor learn, before responding to the risks in estimates, how management makes each one: the method, the significant assumptions, the data, any specialists used, and the controls over the process. As part of that risk assessment, the auditor performs a **retrospective review**, comparing last year's estimates with how they actually turned out. The point is not to second-guess judgments made with the information available at the time. It is to learn how reliable management's process is and to spot a pattern of bias.\n\nBias is a lack of neutrality, and it can hide in estimates that each look reasonable. That is why the auditor looks across estimates and across years rather than at one number. Indicators of possible bias do not by themselves make an estimate misstated, but they raise the assessed risk and affect the auditor's evaluation of the statements as a whole.\n\nFor Bear, the December 31, Year 1, warranty reserve of $400,000 compares with $460,000 of claims later paid, a $60,000 shortfall. If Bear's reserves have come up short year after year, or its other estimates lean the same way, the auditor assesses a higher risk for the Year 2 reserve and plans its work accordingly. A shortfall that arose from information not available at the time does not restate Year 1 or reopen the prior opinion. The main purpose is to evaluate Bear's estimation process and look for signs of bias. See [Why Estimates Carry Risk](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#why-estimates-carry-risk).",
       "followups": [
         "What are the three inherent risk factors for estimates?",
         "When might bias in estimates amount to fraud?",
         "What if the shortfall came from an unforeseeable flood?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00770.mcq-explain-choices": 3,
-    "MCQ-AUD-00770.mcq-concept": 3,
+    "MCQ-AUD-00770.mcq-explain-choices": 4,
+    "MCQ-AUD-00770.mcq-concept": 4,
     "MCQ-AUD-00770.mcq-remember": 2
   }
 }

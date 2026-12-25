@@ -3,28 +3,28 @@
   "hash": "a83a1cb2239f",
   "answers": [
     {
-      "id": "MCQ-BAR-00552.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00552.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $7,500; income tax expense. The cost recognized is 3,000 × $40 = $120,000, so the deferred tax asset is $120,000 × 25% = $30,000. The deduction is 3,000 × $50 = $150,000, saving $150,000 × 25% = $37,500. The $7,500 excess reduces income tax expense.\n\n**$7,500; additional paid-in capital.** The amount is right, but this is the old rule. Excess tax benefits and deficiencies now go to income tax expense.\n\n**$7,500; income tax expense.** This is the answer: the tax on the $30,000 of extra deduction.\n\n**$30,000; income tax expense.** This is the pretax difference between the $150,000 deduction and the $120,000 cost. Apply the 25% rate to it.\n\n**$37,500; income tax expense.** This is the whole tax saving. $30,000 of it was already recorded as the deferred tax asset.",
+      "text": "The answer is $7,500; income tax expense. Grizzly's deduction at vesting is 3,000 × $50 = $150,000, a tax benefit of $150,000 × 25% = $37,500. The deferred tax asset it built up as it recognized cost is $120,000 × 25% = $30,000. The $7,500 difference is an excess tax benefit, and it reduces income tax expense.\n\n**$7,500; additional paid-in capital.** The amount is right, but the location follows the rule the FASB replaced when it simplified the accounting for share-based payments. Excess tax benefits and tax deficiencies now go to income tax expense, never to APIC.\n\n**$7,500; income tax expense.** This is the answer. The excess tax benefit is the tax effect of the deduction above the cost recognized: ($150,000 - $120,000) × 25% = $7,500, and it reduces income tax expense in Year 3.\n\n**$30,000; income tax expense.** This is the amount by which the deduction exceeds the cost recognized, $150,000 - $120,000 = $30,000, before applying the tax rate. The excess tax benefit is the tax effect of that difference, $30,000 × 25% = $7,500. (By coincidence, $30,000 is also the deferred tax asset.)\n\n**$37,500; income tax expense.** This treats the whole tax benefit of the deduction as excess. $30,000 of it was already recognized as the deferred tax asset over Years 1 to 3, so only the $7,500 above that is new.",
       "followups": [
         "What if the share price at vesting had been $30?",
         "When does a nonqualified option produce its deduction?",
         "Would incentive stock options give the same result?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00552.mcq-concept.v2",
+      "id": "MCQ-BAR-00552.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "During vesting, Grizzly books a deferred tax asset based on compensation cost. The real deduction is fixed at settlement; for an RSU, it is the value of the shares delivered.\n\nIf the deduction is bigger than the cost, the extra tax saving is an **excess tax benefit**. If it is smaller, or an option expires unexercised, there is a **tax deficiency**. Both go to income tax expense in the settlement period, never to additional paid-in capital.\n\nHere the deduction of $150,000 exceeds the $120,000 cost, so the tax on the $30,000 difference reduces Year 3 tax expense. See [Income Tax Effects](/bar/technical-accounting-assets-and-revenue/stock-compensation#income-tax-effects).",
+      "text": "This question tests how the tax effects of an award are settled when the actual deduction differs from the cost recognized.\n\nThe idea: during vesting, Grizzly books a deferred tax asset based on the compensation cost, because that is the deduction it expects. The real deduction is fixed only at settlement, for an RSU by the value of the shares delivered. If the shares have risen in value, the deduction is bigger than the cost, and the extra tax saving is an **excess tax benefit**. If they have fallen, or an option expires unexercised, the shortfall is a **tax deficiency**.\n\nThe rule: both go to income tax expense in the period of settlement. Neither goes to additional paid-in capital.\n\n| Item | Amount |\n|---|--:|\n| Deduction at vesting (3,000 × $50) | $150,000 |\n| Less: cost recognized (3,000 × $40) | 120,000 |\n| Excess deduction | $30,000 |\n| × tax rate | 25% |\n| Excess tax benefit | $7,500 |\n\nAnother way to see it: the deduction saves $150,000 × 25% = $37,500 of tax, and $30,000 of that saving was already recognized as the deferred tax asset during vesting. The remaining $7,500 reduces Grizzly's income tax expense in Year 3. See [Income Tax Effects](/bar/technical-accounting-assets-and-revenue/stock-compensation#income-tax-effects).",
       "followups": [
         "When is an RSU's tax deduction measured?",
         "Is the deferred tax asset adjusted as the share price rises?",
         "How would expired options affect income tax expense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00552.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00552.mcq-explain-choices": 2,
-    "MCQ-BAR-00552.mcq-concept": 2,
+    "MCQ-BAR-00552.mcq-explain-choices": 3,
+    "MCQ-BAR-00552.mcq-concept": 3,
     "MCQ-BAR-00552.mcq-steps": 1
   }
 }

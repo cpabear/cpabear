@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00617.mcq-concept.v2",
+      "id": "MCQ-FAR-00617.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A change in estimate responds to new information. It applies to current and future periods, with no restatement and no cumulative adjustment.\n\nIf it affects several future periods, such as new useful lives, disclose its effect on the current period's income from continuing operations, net income, and per-share amounts. Routine estimates, such as credit loss allowances, need no disclosure unless material.\n\nSo Grizzly discloses the Year 2 effect. See [Disclosures](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#disclosures).",
+      "text": "This question tests what a change in estimate requires in the notes, and why that list is shorter than the lists for other accounting changes.\n\nA change in estimate responds to new information. The old estimate was reasonable when made, so the change is applied prospectively, in the current and future periods, with no restatement and no cumulative-effect adjustment. That leaves one thing for a reader to learn: how much the change moved this year's results. So when a change affects several future periods, such as a change in useful lives, the entity discloses its effect on income from continuing operations, net income, and per-share amounts for the current period. Routine estimates made every period, such as credit loss allowances, need no disclosure unless the effect is material.\n\n| Type | Preferability? | Prior periods restated? | Cumulative effect on retained earnings? |\n|---|---|---|---|\n| Change in estimate | No | No | No |\n| Change in estimate effected by a change in principle | Yes | No | No |\n| Change in principle | Yes | Yes | Yes |\n| Error correction | No | Yes | Yes |\n\nGrizzly revised useful lives, a pure change in estimate that affects several years, so it discloses the effect on Year 2 income from continuing operations, net income, and EPS. See [Disclosures](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#disclosures).",
       "followups": [
         "What does an error correction disclose that this doesn't?",
         "Is a change in salvage value treated the same way?",
         "What does a change in reporting entity disclose?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00617.mcq-explain-choices": 1,
-    "MCQ-FAR-00617.mcq-concept": 2,
+    "MCQ-FAR-00617.mcq-concept": 3,
     "MCQ-FAR-00617.mcq-remember": 1
   }
 }

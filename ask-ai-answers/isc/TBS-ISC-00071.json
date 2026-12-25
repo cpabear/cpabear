@@ -3,45 +3,45 @@
   "hash": "cc9a3e499ec7",
   "answers": [
     {
-      "id": "TBS-ISC-00071.tbs-concept.v1",
+      "id": "TBS-ISC-00071.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A walkthrough compares what people do with what the documentation says, and the kind of difference decides what to fix.\n\n- **Documentation update.** The practice is sound and approved, but the narrative is out of date.\n- **Deviation.** A well-designed control exists, and someone did not perform it.\n- **Control gap.** No control covers the risk, even when everyone follows the narrative.\n- **Inefficiency.** A step takes time but prevents, detects, or informs nothing.\n\nTotals carried from one run to the next show whether data was lost, repeated, or changed. The totals of two runs can also hide errors that offset each other, so read the messages behind them. In this payroll, each note gives you the practice to compare, and the control report gives you the totals. See [Reconciling Actual Processes to Documented Procedures](/isc/information-systems/enterprise-and-accounting-information-systems#reconciling-actual-processes-to-documented-procedures).",
+      "text": "A walkthrough compares what people do with what the documentation says they do. A difference is only the starting point: its cause decides what has to be fixed, so each one is sorted before anyone recommends anything.\n\n- **Documentation update.** The practice changed for a good reason, was approved, and still covers the risk. Fix the document.\n- **Deviation.** The documented control would work, but someone did not perform it. Fix the performance.\n- **Control gap.** No control covers the risk, or the control would fail even if everyone followed it. Fix the design. Because the test is the design, a process can match its narrative exactly and still have a gap.\n- **Inefficiency.** The step takes time but prevents, detects, and informs nothing. Remove it.\n\nNext, name the risk precisely. Ask what the missing or skipped step would have caught, and what later checks could still catch. A review that starts from a report cannot see what never reached the report.\n\nThe second idea is the **run-to-run total**. One run closes with a count and a total, and the next should open with the same figures. If they differ, records were lost, repeated, or changed in between. The difference is a net figure, though. A record loaded twice can hide part of one that was lost, so the individual messages have to be read before anything is corrected.\n\nFor Dunmarrow, set each walkthrough note beside the numbered step of the narrative that covers it, if there is one. Then use the control report to work out what the import did to pay. See [Reconciling Actual Processes to Documented Procedures](/isc/information-systems/enterprise-and-accounting-information-systems#reconciling-actual-processes-to-documented-procedures).",
       "followups": [
-        "How does a deviation differ from a control gap?",
-        "What are run-to-run totals?",
-        "Who should approve a change to process documentation?"
+        "What does a walkthrough not show about a control?",
+        "How does a sequence check differ from a run-to-run total?",
+        "What is a compensating control?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00071.tbs-steps.v1",
+      "id": "TBS-ISC-00071.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Time (B2, C2).** The app was tested and approved, and it still requires the client's signature and a supervisor's approval for every visit. The control is as strong as before, so only the narrative needs to change. Choose Documentation update and None: no control is missing or weaker.\n2. **Time import (B3, C3).** The Payroll Narrative requires a comparison before pay is calculated, and the specialist stopped doing it in August. That is a deviation. Time records could be lost, duplicated, or altered between the two systems, and no one would notice.\n3. **Pay rates (B4, C4).** Payroll staff can type over a rate that HR approved, and nothing reports it. No control was ever designed for this, so it is a control gap. Employees could be paid at rates that HR did not approve.\n4. **Bank accounts (B5, C5).** The specialist followed the narrative exactly, but no one confirms that the employee sent the request. A design that fails even when followed is a control gap. An employee's pay could go to someone else's bank account.\n5. **Department summary (B6, C6).** The spreadsheet repeats the dashboard, and no one checks payroll with it. It is an inefficiency, and no control is missing or weaker.\n6. **Hours left out (second table, B2).** Add the hours of the four rejected records in the control report: 71.25 + 64.50 + 78.00 + 56.75 = 270.50.\n7. **Pay still owed (second table, B3).** Price each record at that employee's own rate: $1,368.00 + $1,161.00 + $1,677.00 + $1,135.00 = $5,341.00.\n8. **Pay calculated twice (second table, B4).** Employee 3316's record loaded twice, so one extra payment is in the register: 54.25 × $18.40 = $998.20.\n9. **Correct gross pay (second table, B5).** Start with the register, add the pay left out, and take out the pay counted twice: $853,142.75 + $5,341.00 - $998.20 = $857,485.55.",
+      "text": "1. **W-1, time (first table, B2 and C2): Documentation update, and no control is missing or weaker.** The controller approved the phone app after testing. The app still requires the client's signature and the supervisor's approval, and the time system enforces both. Only the narrative, which describes paper timesheets, is out of date.\n2. **W-2, time import (B3 and C3): Deviation, and time records are lost, duplicated, or altered between the two systems.** Step 3 of the narrative requires comparing records and hours before pay is calculated. That would work, but the specialist stopped doing it in August. The later reviews start from the register, so they cannot see a record that never got there.\n3. **W-3, pay rates (B4 and C4): Control gap, and employees are paid at rates that HR did not approve.** Payroll staff can type over an approved rate, and no approval or report covers that. No one skipped a control, because none was designed for the screen.\n4. **W-4, bank accounts (B5 and C5): Control gap, and an employee's pay is sent to someone else's bank account.** The specialist did just what step 4 says, so this is not a deviation. The design never confirms that the email came from the employee.\n5. **W-5, department summary (B6 and C6): Inefficiency, and no control is missing or weaker.** The spreadsheet repeats the dashboard, and no one checks payroll with it. It costs about three hours each pay period.\n6. **Hours left out (second table, B2).** Add the four rejected records in the control report: 71.25 + 64.50 + 78.00 + 56.75 = **270.50**. The two runs differ by only 45,118.50 - 44,902.25 = 216.25, because the 54.25 hours loaded twice hide part of the loss.\n7. **Pay still owed (B3).** Use each employee's own rate:\n   - 4471: 71.25 × $19.20 = $1,368.00\n   - 4475: 64.50 × $18.00 = $1,161.00\n   - 4480: 78.00 × $21.50 = $1,677.00\n   - 4502: 56.75 × $20.00 = $1,135.00\n\n   The total is **$5,341.00**.\n8. **Pay calculated twice (B4).** Employee 3316's record loaded twice, so one extra payment is in the register: 54.25 × $18.40 = **$998.20**.\n9. **Correct gross pay (B5).** Start with the register, add what was left out, and take out the extra payment: $853,142.75 + $5,341.00 - $998.20 = **$857,485.55**. Correcting only the rejections would leave employee 3316 overpaid.",
       "followups": [
-        "Why don't the two runs' totals show all the missing hours?",
-        "What control would stop a fake bank account request?",
-        "Why is the manager's register review not enough here?"
+        "What controls should cover changes to employee master data?",
+        "Would a hash total of employee numbers have shown the problem?",
+        "How should Dunmarrow control who receives the payroll register?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00071.tbs-exhibits.v1",
+      "id": "TBS-ISC-00071.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Payroll Narrative.** This is the standard for the first table. For each note, find the numbered step that covers it, and see what control the step names, who performs it, and when. Also look for what the narrative does not mention at all.\n\n**Walkthrough Notes.** Each note from W-1 to W-5 is a row of the first table. Decide whether people followed the narrative, whether a change was approved, and whether any control still covers the risk. Then ask what could go wrong with the hours, the rate, or the bank account. No row asks about W-6, but it shows which later checks were done.\n\n**Pay Period 21 Control Report.** This is for the second table. Use the messages to see which records did not load and which loaded more than once. The notes above the messages say what happens to a rejected record and that no overtime is involved. Use each employee's own hours and rate, and start the last amount from the register's gross pay.",
+      "text": "**Payroll Narrative.** This is the documented process, and so the standard for the first table.\n\n- For each walkthrough note, find the numbered step on the same subject. Note what the step requires, who does it, and when.\n- Then ask whether the step would control the risk if it were done perfectly, or only describes how the work moves along.\n- Look also for what the narrative leaves out.\n- Steps 5 and 6 describe the reviews that come late in the process. Use them to judge what could still be caught, and what could not.\n\n**Walkthrough Notes.** This is what actually happens. Notes W-1 to W-5 are the rows of the first table.\n\n- For each, ask in order: did people follow the narrative, was any change approved, and is the risk still covered?\n- For the risk column, name what could go wrong with the hours, the rate, or the bank account. One choice is that nothing is weaker, so do not assume that every note leaves a risk.\n- W-6 has no row of its own. It tells you that the later reviews were done.\n\n**Pay Period 21 Control Report.** This is for the second table.\n\n- **The runs.** Compare the records and hours of the time system with those of the import. The difference tells you that something went wrong, but not how much of each thing.\n- **The messages.** Sort them into two groups by what happened to the record. Each group feeds a different amount.\n- **The sentences above the messages.** They say what happens to a rejected record and rule out overtime, so an hourly rate is all you need.\n- **Gross pay.** The figure for the register is where the last amount starts. Decide which corrections add to it and which take away.",
       "followups": [
-        "What should a payroll narrative contain?",
-        "What does a control report compare?",
-        "How do auditors trace a transaction in a walkthrough?"
+        "Which kinds of diagram document a business process?",
+        "What makes a task a good fit for RPA?",
+        "Why should someone scan a register that matches its totals?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00071.tbs-concept": 1,
-    "TBS-ISC-00071.tbs-steps": 1,
-    "TBS-ISC-00071.tbs-exhibits": 1
+    "TBS-ISC-00071.tbs-concept": 2,
+    "TBS-ISC-00071.tbs-steps": 2,
+    "TBS-ISC-00071.tbs-exhibits": 2
   }
 }

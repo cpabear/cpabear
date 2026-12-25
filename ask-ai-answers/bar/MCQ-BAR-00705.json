@@ -3,33 +3,33 @@
   "hash": "a2c5939db4b2",
   "answers": [
     {
-      "id": "MCQ-BAR-00705.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00705.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A purchased put option on corn at a set strike price.\" Panda will sell corn, and a put protects against a fall while keeping the gain from a rise.\n\n**A forward contract to sell corn at a fixed price.** It locks the price both ways, so Panda loses the upside.\n\n**A purchased put option on corn at a set strike price.** This is the answer. Panda may sell at the strike, or let the option lapse and sell higher.\n\n**A purchased call option on corn at a set strike price.** A call is a right to buy. It protects a buyer from rising prices.\n\n**A futures contract to buy corn at a fixed price.** It loses when prices fall, adding to Panda's risk.",
+      "text": "The answer is \"A purchased put option on corn at a set strike price.\" Panda will sell corn, so falling prices hurt it, and only a put protects against that fall while keeping the gain from a rise.\n\n**A forward contract to sell corn at a fixed price.** This protects against falling prices, but it locks in the price in both directions. A forward is an obligation: if corn rises, Panda must still sell at the fixed price and gives up the gain. That misses half of Panda's goal.\n\n**A purchased put option on corn at a set strike price.** This is the answer. A put is the right, but not the obligation, to sell at the strike price. If corn falls below the strike, Panda exercises it and sells at the strike price; if corn rises, Panda lets it lapse and sells at the higher market price. The premium Panda pays up front is the cost of keeping that upside, which Panda said it is willing to pay.\n\n**A purchased call option on corn at a set strike price.** A call is the right to buy. It protects a buyer against rising prices, the opposite of Panda's exposure.\n\n**A futures contract to buy corn at a fixed price.** A contract to buy gains when prices rise and loses when they fall. Panda's harvest also loses value when prices fall, so this adds to Panda's exposure instead of offsetting it. And as an obligation, even a futures contract to sell would give up the upside.",
       "followups": [
         "How is a purchased put reported if not designated as a hedge?",
         "What is the difference between a forward and a futures contract?",
         "What makes up an option's premium?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00705.mcq-concept.v2",
+      "id": "MCQ-BAR-00705.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **forward** or **futures contract** is an obligation to trade at a set price. It removes risk both ways. An **option** is a right, not an obligation, to buy (**call**) or sell (**put**) at a strike price, for a premium paid up front.\n\n| For a corn seller | If corn falls | If corn rises | Up-front cost |\n|---|---|---|---|\n| Forward or futures to sell | Protected | Gain given up | None |\n| Purchased put | Protected | Gain kept | Premium |\n\nPanda wants protection and upside, and will pay for it, so it needs a put. See [Common Derivatives](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#common-derivatives).",
+      "text": "This question tests the difference between an obligation and a right, the line between forwards and futures on one side and options on the other.\n\nA **forward** or **futures contract** commits both parties to trade at a set price. It removes risk in both directions: a seller is protected if prices fall but gives up any gain if prices rise. An **option** gives the holder the right, but not the obligation, to buy (a **call**) or sell (a **put**) at a strike price, in exchange for a premium paid up front. The holder uses the option when the price moves against it and lets it lapse when the price moves in its favor.\n\nFor a seller of corn, the two tools compare like this:\n\n| Instrument | If corn falls | If corn rises | Up-front cost |\n|---|---|---|---|\n| Forward or futures to sell | Protected at the fixed price | Gain given up | None |\n| Purchased put | Protected at the strike price | Gain kept; the put lapses | Premium |\n\nPanda is a future seller, hurt by falling prices. It wants the downside protection of a hedge with the upside of an unhedged position, and it will pay for that. A one-way right to sell, bought for a premium, is exactly what a put is, so the purchased put meets Panda's goal. A call would suit the other side of the trade: a buyer of corn worried about rising prices. See [Common Derivatives](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#common-derivatives).",
       "followups": [
         "What would a corn buyer use to protect against rising prices?",
         "Is a purchased option a derivative under the three-part test?",
         "How does a futures contract settle daily through margin?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00705.mcq-explain-choices": 2,
-    "MCQ-BAR-00705.mcq-concept": 2,
+    "MCQ-BAR-00705.mcq-explain-choices": 3,
+    "MCQ-BAR-00705.mcq-concept": 3,
     "MCQ-BAR-00705.mcq-remember": 1
   }
 }

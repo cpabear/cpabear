@@ -3,45 +3,45 @@
   "hash": "11230e274fb7",
   "answers": [
     {
-      "id": "TBS-FAR-00027.tbs-concept.v2",
+      "id": "TBS-FAR-00027.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "The cost of an asset includes what is needed to acquire it and get it ready for use. Other spending is expensed or recorded as a different asset.\n\n- **Land and improvements.** Land includes the seller's obligations that the buyer assumes. Items that wear out, such as paving, are depreciable land improvements.\n- **Equipment.** Take the price after cash discounts, then add freight and installation. Leave out damage, training, and later service.\n- **Self-built assets.** Capitalize avoidable interest on weighted-average expenditures, limited to interest actually incurred. Income on unspent funds does not reduce it.\n\nHere, ask whether each cost was needed to make the asset ready. See [Constructed Assets and Capitalized Interest](/far/assets/property-plant-and-equipment#constructed-assets-and-capitalized-interest).",
+      "text": "An asset's cost is what the company had to spend to get it and make it ready for use. One question therefore settles most of these costs: was it necessary to reach that point?\n\n- **Land.** Its cost takes in the price, the closing costs, and any obligations of the seller that the buyer agrees to pay. Land is never depreciated.\n- **Things added to land.** Additions that wear out are kept in an account of their own, so that they can be depreciated.\n- **Equipment.** Start with the price after any cash discount, then add freight and installation. A cost that could have been avoided, or that prepares people rather than the machine, is not part of it. Paying ahead for later service buys a separate benefit.\n- **Self-built assets.** Count the costs directly tied to the project, and the interest that the company could have avoided by not building.\n- **Avoidable interest.** Weight each payment by the part of the period it was outstanding. Apply the construction loan's rate first, up to the amount of that loan. Apply the average rate on the other debt to any excess.\n- **Limits.** Interest capitalized can never be more than the interest incurred. What a company earns on unspent loan money is generally investment income and is kept separate. Capitalization ends when the asset is ready for use, even if use starts later.\n\nFor Quarry Ridge's purchases, ask what each cost paid for. For the bottling line, ask when each payment was made and which debt it drew on. See [Constructed Assets and Capitalized Interest](/far/assets/property-plant-and-equipment#constructed-assets-and-capitalized-interest).",
       "followups": [
-        "What is avoidable interest?",
-        "Why is land not depreciated?",
-        "Why are training costs expensed?"
+        "When does interest capitalization begin?",
+        "How is one price split among several assets?",
+        "Where does the cost of demolishing an old building go?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00027.tbs-steps.v2",
+      "id": "TBS-FAR-00027.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Back taxes (first table, B2).** They are the seller's obligation that Quarry Ridge assumed, so they are part of Land.\n2. **Paving, fencing, lighting (first table, B3).** Paving, fences, and lights wear out and are depreciated, so record them as Land improvements.\n3. **Forklift damage (first table, B4).** It was not needed to prepare the machine, so Expense as incurred.\n4. **Service contract (first table, B5).** It pays for two years of future service, so record Prepaid expenses.\n5. **Training (first table, B6).** Staff skills are not an asset the company controls, so Expense as incurred.\n6. **Canning machine (first table, B7).** Take the 2% discount off the invoice, $240,000 × 98% = $235,200. Then add freight and installation: $235,200 + $5,600 + $12,000 = $252,800.\n7. **Weighted expenditures (second table, B2).** Weight each payment by the months it was outstanding before December 31: $600,000 × 12/12 + $900,000 × 7/12 + $450,000 × 4/12 + $300,000 × 2/12 = $1,325,000.\n8. **Capitalized interest (B3).** The first $1,000,000 takes the 8% construction loan rate, $80,000. The other $325,000 takes the average rate on the other debt, ($120,000 + $45,000) ÷ $2,500,000 = 6.6%, which gives $325,000 × 6.6% = $21,450. The total of $101,450 is below actual interest, so capitalize all of it.\n9. **Interest expense (B4).** Total interest incurred is $80,000 + $120,000 + $45,000 = $245,000. Subtract the capitalized $101,450 to get $143,550.\n10. **Line cost (B5).** Add interest to the payments: $2,250,000 + $101,450 = $2,351,450. The CFO's salary is left out because it would be paid anyway.",
+      "text": "1. **Back taxes (first table, B2).** The seller owed them, but Quarry Ridge had to pay them to get the parcel. Choose **Land**.\n2. **Paving, fencing, and lighting (B3).** These wear out, and land is not depreciated, so they need their own account. Choose **Land improvements**.\n3. **Forklift damage (B4).** The repair was not needed to get the machine ready. It fixed Quarry Ridge's own accident, so choose **Expense as incurred**.\n4. **Service contract (B5).** It covers two years of service after the machine is in use. Choose **Prepaid expenses**, to be expensed over the contract.\n5. **Training (B6).** It improves the staff's skills, which the company does not control, and does nothing to the machine. Choose **Expense as incurred**.\n6. **Canning machine (B7).** The Property Additions exhibit says that the invoice was paid within the discount period: $240,000 × 98% = $235,200. Add freight and installation: $235,200 + $5,600 + $12,000 = **$252,800**.\n7. **Weighted-average expenditures (second table, B2).** Weight each payment in the Bottling Line Project Report by the months from payment to December 31.\n   - January 1: $600,000 × 12/12 = $600,000.\n   - June 1: $900,000 × 7/12 = $525,000.\n   - September 1: $450,000 × 4/12 = $150,000.\n   - November 1: $300,000 × 2/12 = $50,000.\n   - Total: $600,000 + $525,000 + $150,000 + $50,000 = **$1,325,000**.\n8. **Interest capitalized (B3).** The construction loan covers the first $1,000,000: $1,000,000 × 8% = $80,000. The excess is $1,325,000 - $1,000,000 = $325,000. The other debt costs $2,000,000 × 6% = $120,000 and $500,000 × 9% = $45,000, an average of $165,000 ÷ $2,500,000 = 6.6%. So the excess adds $325,000 × 6.6% = $21,450. The total is $80,000 + $21,450 = **$101,450**. The $14,000 earned in the money market fund does not reduce it.\n9. **Interest expense (B4).** Interest incurred is $80,000 + $120,000 + $45,000 = $245,000. That is more than the avoidable interest, so the limit does not apply. The rest is expense: $245,000 - $101,450 = **$143,550**.\n10. **Cost of the line (B5).** Add the interest to the payments: $2,250,000 + $101,450 = **$2,351,450**. Leave out the $40,000 of the chief financial officer's salary. It would have been paid without the project, so it is an expense.",
       "followups": [
-        "Why doesn't investment income reduce capitalized interest?",
-        "What if avoidable interest exceeded actual interest?",
-        "When does interest capitalization begin?"
+        "What entry records the year's interest?",
+        "What if Quarry Ridge had stopped work for two months?",
+        "What if a noninterest-bearing note had paid for the machine?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00027.tbs-exhibits.v1",
+      "id": "TBS-FAR-00027.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Property Additions, Year 2.** The parcel's items are for the back taxes and paving rows. For the canning machine, decide for each cost whether it was needed to get the machine ready. Note the discount terms and that payment was made in time.\n\n**Bottling Line Project Report.** Use each payment's date and amount and the December 31 completion for the weighted expenditures and line cost. Decide whether the CFO's salary charge belongs in the project.\n\n**Debt Outstanding, Year 2.** Use the principal and rate of each debt, and which loan financed the line, for both interest rows. Decide what the money market earnings have to do with them.",
+      "text": "**Property Additions, Year 2.** This is for the whole first table. Read what each cost paid for, not only its name.\n\n- **Trailer yard parcel.** Separate the costs of getting the land from the costs of things built on it. Ask which of them will wear out.\n- **Canning machine, terms and dates.** Look at the discount terms and at when the invoice was paid. The dates of delivery and first use show which costs came before the machine was ready.\n- **Canning machine, other costs.** For each, ask whether the machine could have been made ready without it, and whether it brings a benefit in later periods.\n- **Purchase price, title insurance, and recording fees.** No row asks for them, so they change no answer.\n\n**Bottling Line Project Report.** This is for the amounts in the second table.\n\n- **Dates and amounts.** Count the months from each payment to the day the line was ready. Use the date paid, not the date the work was done.\n- **When capitalization ends.** Two dates are given, one for readiness and one for the start of production. Decide which one matters.\n- **The salary charge.** Test it against the rule that a project's costs must be directly tied to it. The last sentence of the exhibit is the fact to weigh.\n\n**Debt Outstanding, Year 2.** This gives the rates and the limit.\n\n- **Construction loan.** It was borrowed for this project, so its rate is used first. Compare its principal with the weighted expenditures.\n- **Bonds and note.** Combine them into one rate, weighted by principal, rather than taking a simple average of the two.\n- **All three debts.** Together they give the interest incurred, which you need for the limit and for interest expense.\n- **Money market earnings.** Decide whether they belong in the calculation or are reported as income by themselves.",
       "followups": [
-        "What costs make up equipment's cost?",
-        "How are weighted-average accumulated expenditures computed?",
-        "When does interest capitalization stop?"
+        "Which assets qualify for interest capitalization?",
+        "How is a later overhaul of the machine recorded?",
+        "When does a retirement obligation add to an asset's cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00027.tbs-concept": 2,
-    "TBS-FAR-00027.tbs-steps": 2,
-    "TBS-FAR-00027.tbs-exhibits": 1
+    "TBS-FAR-00027.tbs-concept": 3,
+    "TBS-FAR-00027.tbs-steps": 3,
+    "TBS-FAR-00027.tbs-exhibits": 2
   }
 }

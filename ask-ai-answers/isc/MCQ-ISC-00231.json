@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00231.mcq-concept.v2",
+      "id": "MCQ-ISC-00231.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**NULL** means unknown. Comparing it to anything, such as an unknown limit to $40,000, gives **unknown**, neither true nor false.\n\n`WHERE` keeps only true rows. `NOT` swaps true and false, but unknown stays unknown, so that row is dropped either way.\n\nHere that means a customer with no limit on file silently disappears. Add `OR CreditLimit IS NULL` to include it. See [Missing Values: NULL](/isc/data-management/sql-queries#missing-values-null).",
+      "text": "This question tests how SQL handles NULL in a condition, and in particular what `NOT` does to it.\n\nNULL means missing or unknown. It is not zero and not blank, and SQL does not guess at it. A comparison with NULL, such as \"is an unknown limit greater than $40,000?\", has no answer, so its result is neither true nor false but **unknown**. `WHERE` keeps only rows whose condition is true; false and unknown rows are both dropped.\n\n`NOT` reverses true and false, but it cannot reverse unknown. Not unknown is still unknown:\n\n| Inner condition | After `NOT` | Kept by `WHERE`? |\n|---|---|---|\n| True | False | No |\n| False | True | Yes |\n| Unknown | Unknown | No |\n\nFor Bear Co.'s customers, `CreditLimit > 40000` is true for Polar Inc. and Grizzly Inc., false for Panda Industries and Kodiak Partners, and unknown for Sun Bear Sporting. After `NOT`, only Panda and Kodiak are true, which is why they are the answer.\n\nThe query's author probably expected \"not more than $40,000\" to catch everyone the first test rejected. It does not: Sun Bear Sporting, with no limit at all, falls out of both the query and its opposite. The fix is to test for the empty case by name, `OR CreditLimit IS NULL`, whenever a filtered field can be empty. See [Missing Values: NULL](/isc/data-management/sql-queries#missing-values-null).",
       "followups": [
         "What does WHERE CreditLimit = NULL return?",
         "How does NULL affect a <> test on Status?",
         "What would IS NOT NULL return from Customers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00231.mcq-explain-choices": 1,
-    "MCQ-ISC-00231.mcq-concept": 2,
+    "MCQ-ISC-00231.mcq-concept": 3,
     "MCQ-ISC-00231.mcq-remember": 1
   }
 }

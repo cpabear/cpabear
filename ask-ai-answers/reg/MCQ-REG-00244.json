@@ -3,33 +3,33 @@
   "hash": "ac348b9149c4",
   "answers": [
     {
-      "id": "MCQ-REG-00244.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00244.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Kodiak is bound, because Polar retracted before Kodiak acted on the repudiation. A repudiation may be taken back until performance is due, unless the other side has canceled, materially changed position, or called it final.\n\n**Kodiak may cancel, because Polar's repudiation was a breach of the contract.** Kodiak could have treated it as a breach, but did nothing before the retraction.\n\n**Kodiak may cancel, because a repudiation cannot be retracted without its consent.** Polar could retract on its own before June 1, unless Kodiak had already acted on the repudiation.\n\n**Kodiak may cancel only after demanding adequate assurance and waiting 30 days.** That rule covers insecurity about performance. It does not let Kodiak cancel a reinstated contract.\n\n**Kodiak is bound, because Polar retracted before Kodiak acted on the repudiation.** This is the answer. Polar retracted on April 10, well before June 1, so Kodiak must buy at $30.",
+      "text": "The answer is that Kodiak is bound, because Polar retracted before Kodiak acted on the repudiation. A party that repudiates may retract the repudiation until its performance is due, unless the other party has canceled, materially changed its position, or said it considers the repudiation final.\n\n**Kodiak may cancel, because Polar's repudiation was a breach of the contract.** A repudiation does let the other party treat the contract as breached, but Kodiak never did. It did not reply, make other arrangements, or cancel. Until the other party acts on a repudiation, the repudiating party may retract it.\n\n**Kodiak may cancel, because a repudiation cannot be retracted without its consent.** Retraction needs no consent. Polar could retract on its own at any time before June 1, when its performance was due, as long as Kodiak had not canceled, materially changed its position, or said it considered the repudiation final.\n\n**Kodiak may cancel only after demanding adequate assurance and waiting 30 days.** This borrows the rule for reasonable grounds for insecurity, under which a failure to give adequate assurance within a reasonable time, not more than 30 days, is a repudiation. Nothing in that rule lets Kodiak cancel a contract that Polar has effectively reinstated.\n\n**Kodiak is bound, because Polar retracted before Kodiak acted on the repudiation.** This is the answer. Between April 1 and April 10, Kodiak did none of the three things that would have locked in the repudiation. Polar's April 10 retraction came well before the June 1 delivery date, so it restored the contract. Kodiak must buy the 800 cases at $30 a case on June 1.\n\nThe fall in the market price to $25 explains why Kodiak wants out, but it has no bearing on whether the retraction worked.",
       "followups": [
         "What if Kodiak had bought paper elsewhere on April 5?",
         "How long may Kodiak wait after a repudiation?",
         "Could Kodiak suspend its own performance after April 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00244.mcq-concept.v2",
+      "id": "MCQ-REG-00244.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A repudiation is a clear statement, before performance is due, that a party will not perform. The other side may wait a commercially reasonable time, or treat it as a breach, and may suspend its own performance.\n\nIt is not final right away. The repudiating party may retract until performance is due, unless the other side has:\n\n- **Canceled** the contract,\n- **Materially changed its position**, such as by buying elsewhere, or\n- **Said it considers the repudiation final**.\n\nKodiak did none of these, so Polar's retraction works even though the price fell. See [Anticipatory Repudiation and Adequate Assurance](/reg/business-law/sales-article-of-the-ucc#anticipatory-repudiation-and-adequate-assurance).",
+      "text": "This question tests anticipatory repudiation and the repudiating party's power to take it back.\n\nA repudiation is a clear statement, before performance is due, that a party will not perform. The other party does not have to wait for the due date to arrive. It may wait a commercially reasonable time for performance, or treat the contract as breached and pursue any remedy, and either way it may suspend its own performance.\n\nThe repudiation is not final the moment it is made, though. The repudiating party may retract it until its performance is due, unless the other party has acted on it in one of three ways:\n\n- It has **canceled** the contract.\n- It has **materially changed its position**, such as by buying elsewhere.\n- It has **said it considers the repudiation final**.\n\nLay out Polar and Kodiak's dates:\n\n| Date | Event | Effect |\n|---|---|---|\n| April 1 | Polar repudiates | Kodiak may treat the contract as breached, but does nothing |\n| April 10 | Polar retracts | Kodiak has not canceled, changed position, or called it final, so the retraction works |\n| June 1 | Performance due | Kodiak must buy at $30 a case |\n\nThe $25 market price makes the contract a bad deal for Kodiak, but a bad deal is still a contract. See [Anticipatory Repudiation and Adequate Assurance](/reg/business-law/sales-article-of-the-ucc#anticipatory-repudiation-and-adequate-assurance).",
       "followups": [
         "What counts as materially changing position?",
         "When may a party demand adequate assurance?",
         "What remedies could Kodiak have pursued on April 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00244.mcq-explain-choices": 2,
-    "MCQ-REG-00244.mcq-concept": 2,
+    "MCQ-REG-00244.mcq-explain-choices": 3,
+    "MCQ-REG-00244.mcq-concept": 3,
     "MCQ-REG-00244.mcq-remember": 1
   }
 }

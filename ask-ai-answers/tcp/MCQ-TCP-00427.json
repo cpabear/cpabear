@@ -3,45 +3,45 @@
   "hash": "85e3716ed9a9",
   "answers": [
     {
-      "id": "MCQ-TCP-00427.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00427.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $12,000. Basis of $12,000 stock plus $8,000 debt covers $20,000 of $40,000 in losses and deductions, so half of each item is allowed.\n\n**$7,200.** This uses stock basis only. Debt basis also absorbs losses once stock basis is gone.\n\n**$12,000.** This is the answer. The items total $24,000 + $6,000 + $10,000 = $40,000. Half of the $24,000 ordinary loss is $12,000.\n\n**$16,000.** This leaves charitable contributions out of the pro rata share. They share the limit.\n\n**$20,000.** This gives all the basis to the ordinary loss. No item goes first.",
+      "text": "The answer is $12,000. Jordan's stock and debt basis together, $12,000 + $8,000 = $20,000, must cover $40,000 of losses and deductions, so half of each item is allowed.\n\n**$7,200.** This uses stock basis alone: $12,000 / $40,000 = 30%, and 30% × $24,000 = $7,200. Once stock basis reaches zero, the remaining losses and deductions reduce debt basis, so Jordan has $20,000 of basis to absorb them, not $12,000.\n\n**$12,000.** This is the answer. The loss and deduction items total $24,000 + $6,000 + $10,000 = $40,000. Basis of $20,000 covers $20,000 / $40,000 = 50% of each item, so 50% × $24,000 = $12,000 of the ordinary loss is allowed. The §1231 loss gets $3,000 and the charitable contributions $5,000.\n\n**$16,000.** This leaves the charitable contributions out of the allocation: $20,000 / $30,000 × $24,000 = $16,000. Charitable contributions are separately stated deductions, and they share the basis limit pro rata with the losses.\n\n**$20,000.** This applies all $20,000 of basis to the ordinary loss first. When basis falls short, it is spread pro rata over every loss and deduction item; no item gets to go first.\n\nThe other $20,000 ($12,000 of ordinary loss, $3,000 of §1231 loss, and $5,000 of contributions) carries forward item by item, keeping its character, and both stock basis and debt basis end at zero. The note's $20,000 face is there to distract: debt basis is the $8,000 reduced basis, not the face.",
       "followups": [
         "How does Form 7203, Part III show the carryforward?",
         "What restores Jordan's debt basis in a later year?",
         "What if Bear Co. repaid the note next year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00427.mcq-concept.v3",
+      "id": "MCQ-TCP-00427.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "An S corporation shareholder deducts losses only up to stock basis plus the basis of loans made directly to the corporation.\n\nStock basis is adjusted for increases, distributions, and nondeductible expenses first. Losses and deductions then use stock basis, then debt basis. If they exceed both, the allowed amount is spread pro rata over every item, including charitable contributions, and the rest carries forward with its character.\n\nSo Jordan's note counts at its $8,000 reduced basis, not its face, and each item gets the same fraction. See the [Exercise 1 solution](/tcp/entity-tax-compliance/reviewing-basis-schedules#solution).",
+      "text": "This question tests the basis limitation on an S corporation shareholder's losses and deductions, and how a shortfall is shared among the items.\n\nIn plain English, a shareholder can deduct pass-through losses only up to his investment in the corporation, measured as his stock basis plus his basis in loans he made directly to it. When the year's losses and deductions are bigger than that, the deductible part is not taken from one item first. Each item gets the same share.\n\nThe rules:\n\n1. Stock basis is adjusted in order: increases, distributions, nondeductible expenses, then losses and deductions. Jordan's $12,000 is already after the first three steps.\n2. Losses and deductions reduce stock basis to zero, then debt basis to zero.\n3. If they exceed both, the allowed amount is spread pro rata over every loss and deduction item, including separately stated deductions such as charitable contributions.\n4. The disallowed part carries forward item by item, with its character, until basis returns.\n\n| Item | K-1 | Allowed (50%) | Carried forward |\n|---|---:|---:|---:|\n| Ordinary business loss | $24,000 | $12,000 | $12,000 |\n| Net §1231 loss | 6,000 | 3,000 | 3,000 |\n| Charitable contributions | 10,000 | 5,000 | 5,000 |\n| Total | $40,000 | $20,000 | $20,000 |\n\nJordan's $20,000 of basis covers half of the $40,000, so $12,000 of the ordinary loss is allowed. The chapter's [Exercise 1 solution](/tcp/entity-tax-compliance/reviewing-basis-schedules#solution) runs the same allocation for Dana, who gets 43.75% of each item.",
       "followups": [
         "Do the allowed losses still face the at-risk limit?",
         "Why do nondeductible expenses come before losses?",
         "Would a guarantee of a bank loan add basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00427.mcq-steps.v3",
+      "id": "MCQ-TCP-00427.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Total the basis.** $12,000 stock + $8,000 debt = $20,000.\n2. **Total the items.** $24,000 + $6,000 + $10,000 = $40,000.\n3. **Find the fraction.** $20,000 / $40,000 = 50%.\n4. **Apply it.** 50% × $24,000 = $12,000 of ordinary loss. The rest of each item carries forward.\n\nAnswer: $12,000.",
+      "text": "1. **Find the basis available for losses.** Stock basis $12,000 (already after income, distributions, and nondeductible expenses) + debt basis $8,000 = $20,000.\n2. **Total the loss and deduction items.** $24,000 + $6,000 + $10,000 = $40,000.\n3. **Compare.** $20,000 of basis is less than $40,000 of items, so the limit applies.\n4. **Compute the allowed fraction.** $20,000 / $40,000 = 50%.\n5. **Apply it to every item.** Ordinary loss: 50% × $24,000 = $12,000. §1231 loss: 50% × $6,000 = $3,000. Charitable contributions: 50% × $10,000 = $5,000.\n6. **Carry the rest forward by item.** $12,000 + $3,000 + $5,000 = $20,000, each keeping its character. Stock and debt basis both end at zero.\n\nAnswer: $12,000.\n\nWhen losses exceed basis, find the fraction first and apply it to every item on the K-1 list, charitable contributions included.",
       "followups": [
         "Which is reduced first, stock basis or debt basis?",
         "What if Jordan's debt basis were the full $20,000?",
         "How are the carried-forward items used next year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00427.mcq-explain-choices": 3,
-    "MCQ-TCP-00427.mcq-concept": 3,
-    "MCQ-TCP-00427.mcq-steps": 3
+    "MCQ-TCP-00427.mcq-explain-choices": 4,
+    "MCQ-TCP-00427.mcq-concept": 4,
+    "MCQ-TCP-00427.mcq-steps": 4
   }
 }

@@ -3,33 +3,33 @@
   "hash": "226a18a9c6c0",
   "answers": [
     {
-      "id": "MCQ-ISC-00196.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00196.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a line on invoice 5006 for 5 tents at $380 each, below list. It breaks no constraint; each other row breaks one.\n\n**A second product named Sleeping Bag, at a list price of $120.** ProductName is `UNIQUE`, so a second Sleeping Bag is refused.\n\n**A line on invoice 5002 for 0 camp stoves at $80 each.** The invoice and product exist, but `CHECK (Quantity > 0)` refuses a quantity of zero.\n\n**A new invoice for Grizzly Inc. with a status of Void.** The status `CHECK` allows only Open, Paid, and Disputed.\n\n**A line on invoice 5006 for 5 tents at $380 each, below list.** This is the answer. Invoice and product exist, the pair (5006, 201) is new, and quantity and price are positive. No rule ties UnitPrice to ListPrice.",
+      "text": "The answer is a line on invoice 5006 for 5 tents at $380 each, below list. It passes every constraint in the schema; each of the other three rows breaks one.\n\n**A second product named Sleeping Bag, at a list price of $120.** Products declares `ProductName VARCHAR(40) NOT NULL UNIQUE`, so a second Sleeping Bag is refused. The $120 price would pass `CHECK (ListPrice > 0)`; the name is the problem.\n\n**A line on invoice 5002 for 0 camp stoves at $80 each.** Invoice 5002 and product 203 both exist, and the pair (5002, 203) is new, but `CHECK (Quantity > 0)` refuses a quantity of zero.\n\n**A new invoice for Grizzly Inc. with a status of Void.** Grizzly Inc. is customer 102, so the foreign key is satisfied, but `CHECK (Status IN ('Open', 'Paid', 'Disputed'))` refuses Void.\n\n**A line on invoice 5006 for 5 tents at $380 each, below list.** This is the answer. Invoice 5006 exists and product 201, the Trail Tent, exists, so both foreign keys pass. Invoice 5006's existing lines are for products 202 and 203, so the pair (5006, 201) is new and the composite key passes. The quantity of 5 and the price of $380 are both positive. No constraint ties UnitPrice to ListPrice, and none should: the price charged is a fact about the line, separate from the price on the list.\n\nThe below-list price is the detail meant to make the row look wrong. Whether the discount was approved is a business rule outside the schema, tested with a query that compares UnitPrice with ListPrice.",
       "followups": [
         "How would a query flag lines priced below list?",
         "Why shouldn't UnitPrice be tied to ListPrice?",
         "Could invoice 5006 later get a second tent line?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00196.mcq-concept.v2",
+      "id": "MCQ-ISC-00196.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A database refuses a row only when it breaks a declared constraint. Anything the schema does not forbid, it accepts, even if it looks odd.\n\nSo check each proposed row against every constraint: `UNIQUE`, `CHECK`, foreign keys, and keys. The tent line looks odd because $380 is below the $400 list price, but no constraint compares UnitPrice with ListPrice. The price charged is a fact about that sale, and a query can review discounts. Judge each row by the constraints, not by whether it looks unusual to a person. See [Constraints in the Schema](/isc/data-management/relational-databases#constraints-in-the-schema).",
+      "text": "This question tests how to read a schema against proposed rows: for each row, find every constraint that touches it and ask whether any condition is false.\n\nA database refuses a row only when it breaks a declared constraint. Anything the schema does not forbid, it allows, however odd the row looks to a person. So the work goes constraint by constraint, not by instinct:\n\n| Proposed row | Constraint that decides | Result |\n|---|---|---|\n| Second Sleeping Bag at $120 | ProductName `UNIQUE` | Refused |\n| Invoice 5002, 0 stoves at $80 | `CHECK (Quantity > 0)` | Refused |\n| Grizzly invoice with status Void | `CHECK (Status IN (...))` | Refused |\n| Invoice 5006, 5 tents at $380 | Both foreign keys, the key (5006, 201), and both `CHECK`s pass | Accepted |\n\nThe tent line is the one a person might flag, because $380 is below the $400 list price. But no constraint compares UnitPrice with ListPrice, and none should: InvoiceLines holds the price charged on each line as a fact about that sale, separate from the price on the list. A discount may be fine or may need approval; that is a business rule outside the schema, tested with a query that compares the two prices.\n\nSo the database accepts the tent line. See [Constraints in the Schema](/isc/data-management/relational-databases#constraints-in-the-schema).",
       "followups": [
         "Which constraint refuses invoice 5007 in this schema?",
         "Does the schema accept Sun Bear Sporting's NULL credit limit?",
         "What makes the pair (5006, 201) new?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00196.mcq-explain-choices": 2,
-    "MCQ-ISC-00196.mcq-concept": 2,
+    "MCQ-ISC-00196.mcq-explain-choices": 3,
+    "MCQ-ISC-00196.mcq-concept": 3,
     "MCQ-ISC-00196.mcq-remember": 1
   }
 }

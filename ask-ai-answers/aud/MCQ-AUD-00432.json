@@ -3,33 +3,33 @@
   "hash": "da808b6a6583",
   "answers": [
     {
-      "id": "MCQ-AUD-00432.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00432.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it is management's representation, not examined by any CPA. The processor's management writes the bridge letter to say whether controls changed significantly after the report period and whether it knows of any deficiencies.\n\n**It extends the service auditor's opinion through December 31.** The opinion covers only the period the service auditor tested, January 1 through September 30. A letter from management cannot stretch it.\n\n**It must be signed by the service auditor before it can be used.** Management issues bridge letters. The user auditor can use one as inquiry evidence without a CPA's signature.\n\n**It replaces the need for evidence at Bear about those months.** A representation does not replace evidence. Depending on the gap, risks, and planned reliance, Bear's auditor may also need procedures at Bear.\n\n**It is management's representation, not examined by any CPA.** This is the answer. The auditor treats it as inquiry evidence, weighed with other evidence about October through December.",
+      "text": "The answer is that it is management's representation, not examined by any CPA. A bridge letter comes from the payroll processor's management and states whether the system or its controls changed significantly after the report period, and whether management knows of any deficiencies. No service auditor has examined it, and it carries no opinion.\n\n**It extends the service auditor's opinion through December 31.** The service auditor's opinion covers only January 1 through September 30, the period it tested. The bridge letter is a separate document from the processor's management, so it cannot stretch an opinion it is not part of.\n\n**It must be signed by the service auditor before it can be used.** Bridge letters are issued by service organization management. The user auditor can use one as inquiry evidence without any CPA's signature.\n\n**It replaces the need for evidence at Bear about those months.** A representation is not a substitute for evidence. Depending on the length of the gap, the risks, and the reliance planned, Bear's auditor may also need procedures at Bear, such as tests of Bear's own controls over the processor's output for October through December.\n\n**It is management's representation, not examined by any CPA.** This is the answer. Because it is a representation, the user auditor treats it as inquiry evidence: useful, but weighed with other evidence about the gap.\n\nThe three wrong choices each give the letter more weight than it has: an opinion, an auditor's signature, or the standing of complete evidence.",
       "followups": [
         "What should Bear's auditor do beyond reading the bridge letter?",
         "Is a bridge letter the same as a gap letter?",
         "How short a gap can a bridge letter cover alone?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00432.mcq-concept.v2",
+      "id": "MCQ-AUD-00432.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A Type 2 report often ends months before year-end. A bridge letter (or gap letter) is a common starting point for the rest. In it, service organization management says whether controls changed significantly and whether it knows of deficiencies.\n\n| | SOC 1 Type 2 report | Bridge letter |\n|---|---|---|\n| Comes from | The service auditor, with management's description and assertion | Service organization management |\n| Examined by a CPA? | Yes | No |\n| Carries an opinion? | Yes | No |\n| Kind of evidence | Tests of operating effectiveness for the report period | Inquiry evidence about the gap |\n\nSo a bridge letter is only inquiry evidence. What else is needed depends on the gap's length, the risks, the planned reliance, and the user entity's own controls. See [Gap Periods and Bridge Letters](/aud/internal-control/soc-reports#gap-periods-and-bridge-letters).",
+      "text": "This question tests what a bridge letter is and how much weight it carries.\n\nThe idea: service organizations rarely time their SOC reports to each customer's year-end, so a Type 2 report often stops months before the user entity's year ends. The user auditor still needs evidence about the remaining months, and a bridge letter (also called a gap letter) is a common starting point.\n\nThe rule: a bridge letter is a letter from service organization management stating whether there have been significant changes in the system or its controls since the report period ended, and whether management is aware of any deficiencies. It is a representation, not a report by the service auditor. No one has examined it, and it carries no opinion.\n\n| | SOC 1 Type 2 report | Bridge letter |\n|---|---|---|\n| Comes from | The service auditor, with management's description and assertion | Service organization management |\n| Examined by a CPA? | Yes | No |\n| Carries an opinion? | Yes | No |\n| Kind of evidence | Tests of operating effectiveness for the report period | Inquiry evidence about the gap |\n\nSo the user auditor treats a bridge letter as inquiry evidence and decides what else it needs, considering how long the gap is, how significant the risks are, how much it plans to rely on the controls, and what controls the user entity has over the processing.\n\nBear's bridge letter, signed by the processor's management, covers October 1 through December 31. It is management's representation, not examined by any CPA. See [Gap Periods and Bridge Letters](/aud/internal-control/soc-reports#gap-periods-and-bridge-letters).",
       "followups": [
         "What makes a gap long enough to need more procedures?",
         "Can Bear's own controls help cover the gap months?",
         "What does a bridge letter say about known deficiencies?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00432.mcq-explain-choices": 2,
-    "MCQ-AUD-00432.mcq-concept": 2,
+    "MCQ-AUD-00432.mcq-explain-choices": 3,
+    "MCQ-AUD-00432.mcq-concept": 3,
     "MCQ-AUD-00432.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "91d7abad4ae4",
   "answers": [
     {
-      "id": "MCQ-ISC-00309.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00309.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is one invoice from each of the three paths, traced to payment. A walkthrough picks a real transaction for each significant variation of a process.\n\n**The single largest invoice paid during the year.** It follows only one path, the match plus the AP manager's approval. It shows nothing about small or service invoices.\n\n**One invoice from each of the three paths, traced to payment.** This is the answer. Each path's controls are seen at least once. The service path deserves care, since its email approval leaves nothing in the ERP.\n\n**A random sample of 25 invoices from the year, tested for approval.** That tests operating effectiveness, which follows the walkthrough. It could also miss service invoices entirely.\n\n**Every invoice of $10,000 or more paid during the last month.** This looks at many items of one path and none of the other two.",
+      "text": "The answer is one invoice from each of the three paths, traced to payment. A walkthrough selects a real transaction for each significant variation of the process, and Polar's invoices take three paths with different controls.\n\n**The single largest invoice paid during the year.** One invoice follows one path. The largest invoice is $10,000 or more, so it shows the automatic match plus the AP manager's approval in the ERP. It shows nothing about invoices under $10,000, which rely on the match alone, or about service invoices, which have no purchase order and are approved by email.\n\n**One invoice from each of the three paths, traced to payment.** This is the answer. Tracing one invoice under $10,000, one of $10,000 or more, and one service invoice from initiation to payment lets the auditors see each path, and each path's controls, at least once. The service invoice deserves the most attention: its approval is an email, so nothing in the ERP records it.\n\n**A random sample of 25 invoices from the year, tested for approval.** Testing a sample across the period is a test of operating effectiveness, the work that comes after a walkthrough. A random 25 may also include no service invoices at all, so the email path could go unseen.\n\n**Every invoice of $10,000 or more paid during the last month.** This covers only the large-invoice path, and it examines many items of that one path instead of showing how each path works. The small invoices and the service invoices are left out.",
       "followups": [
         "Why does the email approval path need extra attention?",
         "What test follows the walkthrough for the large invoices?",
         "Would process mining see the service invoice approvals?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00309.mcq-concept.v2",
+      "id": "MCQ-ISC-00309.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A walkthrough shows how a process works and whether its controls are in place, not how often they work. So it needs few transactions, but the right ones: one for each significant variation, traced from start through reporting.\n\nPolar has three variations:\n\n| Path | Controls |\n|---|---|\n| Invoices under $10,000 | The ERP's automatic match |\n| Invoices of $10,000 or more | The match plus the AP manager's approval in the ERP |\n| Service invoices, no purchase order | The department head's approval by email; no match |\n\nOne invoice from each path covers every control. The service path matters most, since its only control leaves no record in the system.\n\nSee [The Walkthrough](/isc/data-management/reconciling-and-improving-processes#the-walkthrough).",
+      "text": "This question tests how a walkthrough selects its transactions.\n\nThe idea: a walkthrough is meant to show how a process works and whether its controls are in place, not to measure how often they work. So it does not need many transactions. It needs the right ones: a real transaction for each significant variation of the process, because each variation may have its own steps and controls. The chapter's example of variations is a small and a large invoice.\n\nThe rule, from the chapter's walkthrough steps: select a real transaction, or one for each significant variation, and trace it from initiation through processing, recording, and reporting, inspecting the evidence at each step.\n\nPolar's accounts payable has three variations:\n\n| Path | Controls |\n|---|---|\n| Invoices under $10,000 | The ERP's automatic match |\n| Invoices of $10,000 or more | The match plus the AP manager's approval in the ERP |\n| Service invoices, no purchase order | The department head's approval by email; no match |\n\nOne invoice from each path, traced to payment, shows every set of controls at least once. The largest invoice, or a month of large invoices, sees only one path. A random sample of 25 belongs to the later test of operating effectiveness and could miss the service invoices entirely. The service path matters most, because its only control leaves no record in the system. See [The Walkthrough](/isc/data-management/reconciling-and-improving-processes#the-walkthrough).",
       "followups": [
         "What gets recorded when a path differs from the documentation?",
         "What does a walkthrough show about the year as a whole?",
         "Should the service invoices get a match of some kind?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00309.mcq-explain-choices": 2,
-    "MCQ-ISC-00309.mcq-concept": 2,
+    "MCQ-ISC-00309.mcq-explain-choices": 3,
+    "MCQ-ISC-00309.mcq-concept": 3,
     "MCQ-ISC-00309.mcq-remember": 1
   }
 }

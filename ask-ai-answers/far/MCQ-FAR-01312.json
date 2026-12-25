@@ -3,16 +3,16 @@
   "hash": "a24c0a4031a8",
   "answers": [
     {
-      "id": "MCQ-FAR-01312.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01312.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $342,600. The books are still open, so the correction goes through Year 2 income.\n\n**$342,000.** This expenses the repair but keeps the depreciation recorded on it, which must be reversed too.\n\n**$342,600.** This is the answer. The depreciation on the repair is $8,000 ÷ 10 × 9/12 = $600. So $350,000 - $8,000 + $600 = $342,600.\n\n**$342,800.** This reverses a full year, $800. Only April through December was recorded.\n\n**$350,000.** This treats the error as a prior period adjustment. The Year 2 books are not closed yet.",
+      "text": "The answer is $342,600. A mistake found in the same period, before the books are closed, is fixed with a correcting entry that moves the amounts to the right accounts, so the correction runs through Year 2's own income.\n\n**$342,000.** This moves the $8,000 repair to expense but leaves the $600 of depreciation recorded on it. That depreciation was charged on an amount that never belonged in Equipment, so it must be reversed too: $350,000 - $8,000 = $342,000 is $600 too low.\n\n**$342,600.** Expensing the repair lowers pretax income by $8,000. Reversing the depreciation recorded on it, $8,000 ÷ 10 × 9/12 = $600, raises it by $600. Pretax income is $350,000 - $8,000 + $600 = $342,600.\n\n**$342,800.** This reverses a full year of depreciation on the $8,000, or $800. Grizzly depreciates from the month an amount is added, and the repair sat in Equipment from April through December, 9 months, so only $600 was recorded.\n\n**$350,000.** This leaves Year 2 income alone, as if the correction went through retained earnings. That treatment is for errors in periods whose books are already closed. Grizzly's mistake is in Year 2 and the Year 2 books are still open, so the correcting entry goes through Year 2's accounts.\n\nThe correcting entry:\n\n```journal\nDr. Repairs expense[x] 8,000\nDr. Accumulated depreciation[ca] 600\n    Cr. Equipment[a] 8,000\n    Cr. Depreciation expense[x] 600\n```\n\nThe 25% tax rate does not matter, since the question asks for pretax income.",
       "followups": [
         "What if Grizzly found the error after closing Year 2?",
         "How do correcting entries differ from adjusting entries?",
         "What would Year 2 net income be after tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01312.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01312.mcq-explain-choices": 2,
+    "MCQ-FAR-01312.mcq-explain-choices": 3,
     "MCQ-FAR-01312.mcq-concept": 1,
     "MCQ-FAR-01312.mcq-steps": 1
   }

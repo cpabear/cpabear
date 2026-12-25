@@ -3,16 +3,16 @@
   "hash": "f49b036c077b",
   "answers": [
     {
-      "id": "MCQ-AUD-01141.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01141.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"The forecasted results may not be achieved.\" A compilation of prospective information under AR-C 80 adds this and a statement that the accountant assumes no responsibility to update the report.\n\n**The forecasted results may not be achieved.** This is the answer. It is one of the two required additions.\n\n**We will update this report if conditions change.** This reverses the rule. The accountant takes no responsibility to update.\n\n**The assumptions provide a reasonable basis for the forecast.** That belongs to an examination opinion under AT-C 305. A compilation gives no assurance.\n\n**We are not aware of any material modifications to the forecast.** That is a review conclusion, and prospective information cannot be reviewed.",
+      "text": "The answer is \"The forecasted results may not be achieved.\" Since SSARS 23, a compilation of prospective financial information is an SSARS engagement under AR-C 80. Its report adds two statements to the usual compilation report elements: the forecasted or projected results may not be achieved, and the accountant assumes no responsibility to update the report for events and circumstances occurring after its date.\n\n**The forecasted results may not be achieved.** This is the answer. It is one of the two statements every compilation report on prospective information adds.\n\n**We will update this report if conditions change.** This reverses the rule. The report states that the accountant assumes no responsibility to update it for events and circumstances occurring after its date.\n\n**The assumptions provide a reasonable basis for the forecast.** That is part of the opinion in an examination of prospective information under AT-C 305. A compilation gives no assurance, on the assumptions or on anything else, and its report says the accountant expresses no opinion, conclusion, or assurance.\n\n**We are not aware of any material modifications to the forecast.** This is the negative-form conclusion of a review, and prospective financial information cannot be reviewed.\n\nThe other facts set the stage without changing the report's required statements. The forecast includes its summary of significant assumptions, so a report may be issued; a forecast may go to suppliers because it is for general use; and the CPA's independence only means there is no lack of independence to disclose.",
       "followups": [
         "What if the forecast left out its significant assumptions?",
         "How would an examination report on this forecast differ?",
         "Why did forecast compilations move to the SSARSs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-01141.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01141.mcq-explain-choices": 2,
+    "MCQ-AUD-01141.mcq-explain-choices": 3,
     "MCQ-AUD-01141.mcq-concept": 1,
     "MCQ-AUD-01141.mcq-remember": 1
   }

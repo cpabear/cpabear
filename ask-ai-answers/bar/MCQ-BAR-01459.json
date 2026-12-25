@@ -3,45 +3,45 @@
   "hash": "4e4ff1b557a2",
   "answers": [
     {
-      "id": "MCQ-BAR-01459.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01459.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is ($21,000). With the forward, Panda sells £300,000 at $1.26 and receives $378,000. Without it, Panda would sell at the $1.33 spot rate on the collection date and receive $399,000.\n\n**($21,000).** This is the answer. The hedge leaves Panda $21,000 short of what it could have had.\n\n**($6,000).** This applies the $0.02 gap between $1.26 and the $1.28 spot rate on the hedge date to £300,000. The right comparison is the rate on the collection date.\n\n**$15,000.** This is the pound's $0.05 rise, from $1.28 to $1.33, on £300,000. A forward to sell gives up that gain.\n\n**$21,000.** The amount is right, but the direction is wrong. The pound strengthened, so locking in a lower rate hurt Panda.",
+      "text": "The answer is ($21,000). A forward contract fixes the exchange rate in advance, so it removes the risk of a loss but also gives up any gain if the currency moves in the company's favor.\n\n**($21,000).** This is the answer. With the forward, Panda sells its £300,000 at $1.26 for $378,000. Without it, Panda would have sold at the $1.33 spot rate on the collection date for $399,000. The hedge cost Panda $399,000 - $378,000 = $21,000 in this outcome.\n\n**($6,000).** This compares the forward rate with the spot rate on the day Panda hedged: 300,000 × ($1.26 - $1.28). That gap is what Panda accepted when it locked in the rate, but the comparison with not hedging depends on the spot rate when the cash comes in.\n\n**$15,000.** This is the rise in the pound from $1.28 to $1.33 on 300,000 pounds. An unhedged receivable would have gained that much over the 90 days, but the forward gives up such gains; it does not add them.\n\n**$21,000.** The amount is right, but the sign is reversed. A hedge helps only when the currency moves against the company. Panda feared a weaker pound, but the pound strengthened, so the hedge worked against it.\n\n| | Rate | Dollars received |\n|---|---|---|\n| Hedged | $1.26 | $378,000 |\n| Unhedged | $1.33 | $399,000 |\n| Difference | | ($21,000) |\n\nThe hedge was still a sound decision when Panda made it: it bought certainty, not profit.",
       "followups": [
         "What if the pound had fallen to $1.20?",
         "How would Panda hedge a pound payable instead?",
         "Should Panda hedge its net exposure in pounds instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01459.mcq-concept.v2",
+      "id": "MCQ-BAR-01459.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **forward contract** fixes today the rate for a future exchange. Panda will receive 300,000 pounds, so it sells them forward and knows its dollar amount in advance.\n\nThis cuts both ways. It protects against a weaker pound but gives up any gain from a stronger one. To measure the hedge's effect, compare the forward rate with the spot rate **on the settlement date**. A hedge buys certainty, not profit. See [Hedging with Forward Contracts](/bar/business-analysis-prospective/economic-and-market-influences#hedging-with-forward-contracts).",
+      "text": "The question tests what a forward contract does to a foreign currency receivable.\n\nIn plain English, a forward contract fixes today the exchange rate for an exchange on a future date. A company that expects to receive foreign currency can agree now to sell it at a set rate, so it knows exactly how many dollars it will get. That removes transaction exposure, but it cuts both ways: if the currency falls, the hedge protects the company; if the currency rises, the company gives up the gain it would have had.\n\nThe rule: with a forward, the dollars received = the foreign currency amount × the forward rate, however the spot rate moves. To measure the effect of the hedge, compare that with what the company would have received at the spot rate on the settlement date.\n\nApplied to Panda: it agreed to sell £300,000 at $1.26, so it receives 300,000 × $1.26 = $378,000. Panda feared a weaker pound, but the pound rose to $1.33, so unhedged it would have received 300,000 × $1.33 = $399,000. The hedge therefore decreased its dollars by $21,000. Had the pound fallen to, say, $1.20, the hedge would have added 300,000 × $0.06 = $18,000. Either way, Panda knew its cash in advance. As the chapter puts it, a hedge buys certainty, not profit.\n\nSee [Hedging with Forward Contracts](/bar/business-analysis-prospective/economic-and-market-influences#hedging-with-forward-contracts).",
       "followups": [
         "How do I hedge when I owe foreign currency?",
         "How does transaction exposure differ from economic exposure?",
         "How much should Panda hedge if it also owed pounds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01459.mcq-steps.v1",
+      "id": "MCQ-BAR-01459.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the hedged amount.** 300,000 × $1.26 = $378,000.\n2. **Compute the unhedged amount at settlement.** 300,000 × $1.33 = $399,000.\n3. **Compare.** $378,000 - $399,000 = -$21,000.\n4. **Check the logic.** The pound strengthened, so locking in a lower rate cost Panda money. The $1.28 spot rate on the day it hedged does not enter the comparison.\n\nThe forward decreased Panda's dollars by $21,000. On the exam, compare the hedged amount with the spot rate on the settlement date, never the spot rate on the day the hedge was made.",
+      "text": "1. **Dollars with the forward.** The contract fixes the rate at which Panda sells its pounds, so later moves do not matter: 300,000 × $1.26 = $378,000.\n2. **Dollars without the forward.** Panda would have collected the pounds and sold them that day, at the spot rate then: 300,000 × $1.33 = $399,000.\n3. **Difference.** The hedge brought in less: $399,000 - $378,000 = $21,000, a decrease of **($21,000)**.\n4. **Direction.** Panda was worried about a weaker pound, and the pound became stronger. The forward would have protected Panda below $1.26, and in exchange it gave up any gain above $1.26.\n5. **Spot rate on the day of the hedge.** The $1.28 stays out, because Panda could not have collected at that rate either way.\n\nThe most common slip is to get the size right and call it an increase, which gives $21,000. Comparing the forward with the $1.28 rate gives ($6,000). Measuring the pound's rise from $1.28 to $1.33 gives $15,000.",
       "followups": [
         "What if the spot rate at collection were $1.22?",
         "How would the answer change for a £300,000 payable?",
         "Why hedge at all if the hedge can lose money?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01459.mcq-explain-choices": 2,
-    "MCQ-BAR-01459.mcq-concept": 2,
-    "MCQ-BAR-01459.mcq-steps": 1
+    "MCQ-BAR-01459.mcq-explain-choices": 3,
+    "MCQ-BAR-01459.mcq-concept": 3,
+    "MCQ-BAR-01459.mcq-steps": 2
   }
 }

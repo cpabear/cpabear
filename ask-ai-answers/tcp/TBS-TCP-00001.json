@@ -3,45 +3,45 @@
   "hash": "5da657b69444",
   "answers": [
     {
-      "id": "TBS-TCP-00001.tbs-concept.v1",
+      "id": "TBS-TCP-00001.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Year-end timing works by putting income in the year with the lower marginal rate and deductions in the year where they actually save tax.\n\n- **Income.** A cash-method taxpayer reports it when received or realized. A Roth conversion is income in the year made. Unreported EE bond interest is income when the bonds are redeemed.\n- **Net investment income tax.** An extra 3.8% can apply to interest, but not to IRA income.\n- **Deductions.** An itemized deduction saves tax only in a year the taxpayer itemizes. Prepaid interest is deductible only in the period it covers, while state estimated tax is generally deductible when paid.\n\nThe Hallorans itemize in 2026 with a high rate and take the standard deduction in 2027 with a low one. See [Timing Income and Deductions](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#timing-income-and-deductions).",
+      "text": "Moving an item between December and January is worth only the difference between what it does to tax in one year and what it does in the other. So price each item twice, once in each year, and compare.\n\n- **Marginal rate.** Use the rate on the next dollar in each year, and check that the whole item stays inside the bracket.\n- **Extra taxes.** The net investment income tax adds 3.8% of the lesser of net investment income or modified AGI over $250,000 on a joint return. Income from an IRA is not investment income, but it does raise modified AGI.\n- **When income counts.** A cash-method taxpayer reports income in the year of receipt. A Roth conversion is income in the year it is made. Savings bond interest that was never reported is income in the year the bonds are redeemed.\n- **When a deduction counts.** Most are deducted when paid. Interest paid in advance is different: it is deducted over the period it covers, whatever the payment date.\n- **Whether a deduction does anything.** An itemized deduction lowers tax only in a year when the taxpayer itemizes. State and local taxes must also fit under their cap.\n\nFor the Hallorans, settle three facts about each year first: the bracket, the distance of modified AGI from $250,000, and the kind of deduction they claim. All five items use the same facts. Then take the items one at a time, and price each one alone. See [Timing Income and Deductions](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#timing-income-and-deductions).",
       "followups": [
-        "When is prepaid mortgage interest deductible?",
-        "Does a Roth conversion increase net investment income tax?",
-        "What limits the state and local tax deduction?"
+        "When is it better to pull income into this year?",
+        "How does the alternative minimum tax change this planning?",
+        "When are points on a home loan deductible at once?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00001.tbs-steps.v1",
+      "id": "TBS-TCP-00001.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Roth conversion (B2, C2).** Choose January 2027. The Tax Projection Summary shows a 24% bracket in 2026 and 12% in 2027. The $30,000 costs $30,000 × 24% = $7,200 now or $30,000 × 12% = $3,600 later, so waiting saves $3,600. IRA income adds no net investment income tax.\n2. **EE bonds (B3, C3).** Choose January 2027. In 2026 the $10,000 of interest bears 24% income tax plus 3.8% investment income tax: $2,400 + $380 = $2,780. In 2027 it bears only 12% income tax, $1,200, and no investment income tax, because income stays far below $250,000. Waiting saves $1,580.\n3. **January installment (B4, C4).** Choose December 2026. The Mortgage Payment Schedule shows $950 of interest for December, deductible when paid. It saves $950 × 24% = $228 in 2026 and nothing in 2027 under the standard deduction. Principal is never deductible.\n4. **February installment (B5, C5).** Either month gives the same tax, so enter 0. The interest is for January 2027, so it is a 2027 deduction whenever paid. The Hallorans take the standard deduction that year.\n5. **State estimate (B6, C6).** Choose December 2026. State tax paid then is deductible in 2026, and the total stays under the $40,400 cap. It saves $5,000 × 24% = $1,200. Paid in January, it would be wasted against the 2027 standard deduction.",
+      "text": "1. **Roth conversion (B2, C2).** Choose **January 2027**. The projection shows a 24% rate in 2026 and 12% in 2027.\n   - 2026: $246,900 + $30,000 = $276,900 stays in the 24% bracket, so the tax is $30,000 × 24% = $7,200.\n   - 2027: $50,000 + $30,000 = $80,000 stays under $104,050, so the tax is $30,000 × 12% = $3,600.\n   - Waiting saves $7,200 - $3,600 = **$3,600**. The conversion raises 2026 modified AGI, but the investment income tax is already limited to the $3,000 of bank interest, so it adds nothing there.\n2. **Savings bonds (B3, C3).** Choose **January 2027**. All $10,000 of interest is income when the bonds are redeemed, and it is investment income.\n   - 2026: $10,000 × 24% = $2,400. Modified AGI is far over $250,000, so add $10,000 × 3.8% = $380. The total is $2,400 + $380 = $2,780.\n   - 2027: $10,000 × 12% = $1,200, with no 3.8% tax, because modified AGI is only $93,200.\n   - Waiting saves $2,780 - $1,200 = **$1,580**. Leaving out the 3.8% tax gives $1,200.\n3. **January 1 installment (B4, C4).** Choose **December 2026**. The mortgage schedule says that its $950 of interest is for December 2026, so it is deductible in 2026 if paid by December 31. The Hallorans itemize that year: $950 × 24% = **$228**. Paid in January, it saves nothing, because they take the standard deduction for 2027. Do not use the $1,820 payment, since principal is not deductible.\n4. **February 1 installment (B5, C5).** Choose **Either month; the total tax is the same**, and enter **0**. This interest is for January 2027. Prepaid interest is deducted in the period it covers, so early payment leaves the $945 in 2027, where the standard deduction makes it worthless.\n5. **State estimate (B6, C6).** Choose **December 2026**. State tax is deducted in the year paid, and the email says they will owe at least this much for 2026. The cap has room: $17,400 + $8,600 + $5,000 = $31,000, under $40,400. The saving is $5,000 × 24% = **$1,200**. In January, the payment would save nothing.",
       "followups": [
-        "Why can't the February interest be deducted in 2026?",
-        "Why does the bond interest bear an extra 3.8%?",
-        "What if the state estimate pushed taxes over the cap?"
+        "What if the Hallorans also itemized in 2027?",
+        "What if the January conversion were $60,000?",
+        "What if Dario kept working through 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00001.tbs-exhibits.v1",
+      "id": "TBS-TCP-00001.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Email from Client.** Each numbered item is one row of the table. Note that the IRA has no basis, the bond interest was never reported and is not for education, and the state estimate is tax they will owe.\n\n**Tax Projection Summary.** Compare the two years' marginal rates and which deduction each year claims. The notes give the bracket limits, the state and local tax cap, and the investment income tax test, which you need for the conversion and the bonds. You can skip the 2025 total tax and Social Security details.\n\n**Mortgage Payment Schedule.** This is for the two installment rows. Use the interest column, not the total payment, and check which month each installment's interest is for.",
+      "text": "**Email from Client.** Each numbered item is one row of the table.\n\n- **Item 1.** Having no basis tells you how much of the conversion is income.\n- **Item 2.** Check whether any of the interest was reported before and what the money is for, since one use of these bonds has its own exclusion.\n- **Items 3 and 4.** Get the amounts from the mortgage schedule. Treat the two installments separately.\n- **Item 5.** Check that the tax will really be owed, because an estimate has to be reasonable to be deductible.\n\n**Tax Projection Summary.** This has the facts for both years.\n\n- **Marginal rate and taxable income.** Add each income item to taxable income and compare the result with the bracket limits in the notes.\n- **Adjusted gross income.** Compare it with the threshold for the investment income tax in each year, with and without the item.\n- **Deduction claimed.** Compare the two years before you give any deduction a value.\n- **State and local taxes.** Add the 2026 amounts, then see whether another payment fits under the cap.\n- **What you can leave aside.** The 2025 tax and the withholding are about penalties. The notes on the alternative minimum tax, age 65, and Social Security rule out complications.\n\n**Mortgage Payment Schedule.** This is for items 3 and 4.\n\n- **Interest and principal.** Split each payment, and use only the part that can be deducted.\n- **Interest is for.** Compare this month with the month of payment, for each installment.\n- **The note below the table.** It confirms that the interest qualifies and that an early payment is credited when received.",
       "followups": [
-        "How do I find the marginal rate for added income?",
-        "When does the net investment income tax apply?",
-        "How are prepayments of interest treated?"
+        "What is an effective marginal rate?",
+        "Is a check mailed on December 31 paid that year?",
+        "Why can delaying income help even at equal rates?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00001.tbs-concept": 1,
-    "TBS-TCP-00001.tbs-steps": 1,
-    "TBS-TCP-00001.tbs-exhibits": 1
+    "TBS-TCP-00001.tbs-concept": 2,
+    "TBS-TCP-00001.tbs-steps": 2,
+    "TBS-TCP-00001.tbs-exhibits": 2
   }
 }

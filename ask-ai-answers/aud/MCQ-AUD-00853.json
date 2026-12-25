@@ -3,33 +3,33 @@
   "hash": "c6c9af4ffa1d",
   "answers": [
     {
-      "id": "MCQ-AUD-00853.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00853.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that management did not base its assessment on the auditor's procedures. AS 2201 requires this representation only because internal control is being audited too.\n\n**All transactions have been recorded.** This is one of the representations about management's responsibilities, required in every financial statement audit.\n\n**Uncorrected misstatements are immaterial.** Every financial statement audit requires this one, with a summary of the misstatements attached.\n\n**Management did not base its assessment on the auditor's procedures.** This is the answer. In an integrated audit, management makes its own assessment of internal control. It must reach that conclusion itself, not lean on the auditor's work. A financial statement audit alone has no such assessment behind an opinion on internal control.\n\n**All related party relationships and transactions disclosed.** This is one of the specific matters requested on every audit.",
+      "text": "The answer is that management did not base its assessment on the auditor's procedures. It is in the letter only because there is an audit of internal control: in an integrated audit, AS 2201 adds representations about internal control over financial reporting to those required for the financial statements.\n\n**All transactions have been recorded.** This is one of the representations about management's responsibilities, required in every audit of financial statements, integrated or not.\n\n**Uncorrected misstatements are immaterial.** Every audit of financial statements requires this representation, with a summary of the misstatements attached.\n\n**Management did not base its assessment on the auditor's procedures.** This is the answer. Management must reach its own conclusion about internal control, so it represents that it did not use the auditor's procedures as part of the basis for its assessment. An audit of the financial statements alone involves no assessment of internal control by management for the auditor to report on, so the representation has no counterpart there.\n\n**All related party relationships and transactions disclosed.** The related party representation is one of the specific matters the auditor requests on every audit.\n\nThe other representations AS 2201 adds are management's responsibility for establishing and maintaining effective internal control; its evaluation against stated criteria, such as COSO, and its conclusion; disclosure of all deficiencies it identified, separately identifying significant deficiencies and material weaknesses; any fraud resulting in a material misstatement and any other fraud involving senior management or employees with significant roles in internal control; whether earlier deficiencies were resolved; and significant changes in internal control after year-end.",
       "followups": [
         "Why can't management rely on the auditor's tests?",
         "What if Polar's management refused the added representations?",
         "Must management name the framework it used?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00853.mcq-concept.v2",
+      "id": "MCQ-AUD-00853.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An integrated audit gives opinions on both the statements and internal control. So AS 2201 adds representations to the usual ones. Management states that:\n\n- it is responsible for effective internal control;\n- it evaluated control against criteria such as COSO, and reached a conclusion;\n- it did not rely on the auditor's procedures;\n- it disclosed all deficiencies, identifying significant ones and material weaknesses, and certain fraud.\n\nIt also reports on earlier deficiencies and changes after year-end. Would a choice be in the letter without an internal control audit? The other three would. See [Representations in an Integrated Audit](/aud/completing-the-audit-and-reporting/written-representations#representations-in-an-integrated-audit).",
+      "text": "This question tests how an integrated audit adds to the representation letter.\n\nIn an integrated audit, the auditor of an issuer gives two opinions: one on the financial statements and one on internal control over financial reporting. Management, for its part, makes its own assessment of internal control. So the letter carries everything required for the financial statements, plus representations about internal control that AS 2201 adds. Management represents that:\n\n- it is responsible for establishing and maintaining effective internal control over financial reporting;\n- it evaluated internal control against stated criteria, such as the COSO framework, and reached a stated conclusion about its effectiveness as of year-end;\n- it did not use the auditor's procedures as part of the basis for its own assessment;\n- it disclosed all deficiencies it identified, separately identifying significant deficiencies and material weaknesses; and\n- it described any fraud resulting in a material misstatement and any other fraud involving senior management or employees with significant roles in internal control.\n\nManagement also states whether deficiencies communicated in earlier years were resolved and whether internal control changed significantly after year-end.\n\nOne test sorts the choices: would the representation be in the letter if there were no audit of internal control? Recorded transactions, uncorrected misstatements, and related parties would all be there anyway. A statement that management did not lean on the auditor's work for its assessment only makes sense when management has an assessment of internal control behind an opinion. That is why it is the representation the audit of internal control adds. See [Representations in an Integrated Audit](/aud/completing-the-audit-and-reporting/written-representations#representations-in-an-integrated-audit).",
       "followups": [
         "What does management disclose about significant deficiencies?",
         "How does the auditor use management's list of deficiencies?",
         "Which standard sets the representations for issuer audits?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00853.mcq-explain-choices": 2,
-    "MCQ-AUD-00853.mcq-concept": 2,
+    "MCQ-AUD-00853.mcq-explain-choices": 3,
+    "MCQ-AUD-00853.mcq-concept": 3,
     "MCQ-AUD-00853.mcq-remember": 1
   }
 }

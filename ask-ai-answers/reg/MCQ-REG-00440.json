@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00440.mcq-steps.v2",
+      "id": "MCQ-REG-00440.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the threshold.** Head of household uses $200,000, the same as single.\n2. **Test whether the tax applies.** MAGI of $260,000 is over $200,000.\n3. **Find the excess:** $260,000 - $200,000 = $60,000.\n4. **Take the lesser** of the $60,000 excess and $25,000 of net investment income: $25,000.\n5. **Apply the rate:** 3.8% × $25,000 = **$950**.",
+      "text": "1. **Find the threshold for Dana's status.** Head of household uses $200,000, the same as single. Only joint filers and qualifying surviving spouses use $250,000, and married filing separately uses $125,000.\n2. **Test whether the tax applies.** Compare MAGI, not net investment income, with the threshold: $260,000 is more than $200,000, so it applies.\n3. **Compute MAGI over the threshold.** $260,000 - $200,000 = $60,000.\n4. **Identify net investment income.** $25,000, which is already part of the $260,000 of MAGI.\n5. **Take the lesser.** The lesser of $60,000 and $25,000 is $25,000.\n6. **Apply the rate.** 3.8% × $25,000 = $950.\n\nThe answer is $950.\n\nOn the exam, write down both amounts before taking the lesser. The wrong choices here come from using the joint threshold and from applying 3.8% to the whole $60,000 excess.",
       "followups": [
         "What if Dana's MAGI were $190,000?",
         "What if her net investment income were $80,000?",
         "Would the tax change if Dana filed as single?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00440.mcq-explain-choices": 1,
     "MCQ-REG-00440.mcq-concept": 1,
-    "MCQ-REG-00440.mcq-steps": 2
+    "MCQ-REG-00440.mcq-steps": 3
   }
 }

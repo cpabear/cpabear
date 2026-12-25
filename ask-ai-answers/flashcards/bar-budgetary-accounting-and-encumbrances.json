@@ -6,46 +6,47 @@
       "hash": "100e83afa4fb",
       "answers": [
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.budgets-by-organization-of-spending.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Each budget asks a different question. **Line-item:** what are you buying, such as salaries or supplies? It is easy to police. **Program:** what goal is the money for, such as faster ambulances? **Zero-based:** why fund this at all? Last year's amount does not justify this year's.",
+          "id": "bar-budgetary-accounting-and-encumbrances.budgets-by-organization-of-spending.card-detail.v1",
+          "preset": "card-detail",
+          "text": "All three could authorize the same total. They differ in what the council sees and approves, and so in what it can control.\n\n- **Line-item.** The council approves amounts for each object of expenditure: salaries, supplies, travel. This makes spending easy to police, because every invoice belongs to a type. It says nothing about what the spending achieves.\n- **Program.** The council approves amounts for purposes, such as children's reading or street safety, each with a goal. A salary may be split over several programs. The council can compare cost with results, but only if the goals can be measured. A **performance** budget is close to it and ties spending to outputs, such as the number of streets repaired.\n- **Zero-based.** This describes how the amounts are justified. In most budgets, last year's figure is the starting point, and only the change is debated. Here every program starts at zero and must make its whole case each cycle.\n\nThe formats can be combined. A city might justify programs from zero and then appropriate the result by line item.\n\nAn exam question may mix these types with other ways of describing a budget. **Operating or capital** is about what the budget covers. **Annual, biennial, or project-length** is about the period. **Fixed or flexible** is about whether the amounts move with activity. If the question describes salaries and supplies, the answer is line-item, whatever period it covers. If it says that last year's funding counts for nothing, the answer is zero-based.",
           "followups": [
-            "What is a performance budget?",
-            "Which of these controls spending most tightly?",
-            "How does an operating budget differ from a capital budget?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-budgetary-accounting-and-encumbrances.budgets-by-organization-of-spending.card-example.v1",
-          "preset": "card-example",
-          "text": "Cub City wants to fund its library for $500,000.\n\n- **Line-item:** salaries $350,000, books $90,000, utilities $60,000. The council can see what is bought, but not what it accomplishes.\n- **Program:** children's reading $200,000, adult learning $180,000, public access $120,000, each with a goal, such as signing up 1,000 children for summer reading.\n- **Zero-based:** the library starts at $0 and must make its case for every program. Last year's $500,000 counts for nothing, and a little-used evening class may not survive.\n\nEach version adds up to at most $500,000. If the city wants to know whether the reading program is worth its cost, only the last two help.",
-          "followups": [
-            "Could a city combine two of these approaches?",
-            "How often does a zero-based review happen?",
-            "Does the type of budget change the ledger entry?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-budgetary-accounting-and-encumbrances.budgets-by-organization-of-spending.card-matters.v1",
-          "preset": "card-matters",
-          "text": "A council that sees only line items tends to cut them evenly: 5% off supplies, 5% off travel. It may never learn that one program serves thousands and another serves a handful, because nothing on the page says so. Residents then lose a little of everything, including what they value most.\n\nEach cure has a price. Program budgets need goals that can be measured, and vague ones let weak programs hide. Zero-based budgets take enormous staff time, since even the fire department has to argue for its existence each cycle. A city should pick the format that answers the question it really has.",
-          "followups": [
-            "Why do governments treat the budget as law?",
+            "What does a capital budget authorize?",
             "Which budget is recorded in the ledger?",
-            "What does object of expenditure mean?"
+            "Do governmental funds use fixed or flexible budgets?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-budgetary-accounting-and-encumbrances.budgets-by-organization-of-spending.card-example.v2",
+          "preset": "card-example",
+          "text": "Cub City plans to spend $500,000 on its library. The same amount can be presented three ways.\n\n- **Line-item:** salaries $350,000, books $90,000, utilities $60,000. The council sees what is bought.\n- **Program:** children's reading $200,000, adult learning $180,000, public access $120,000, each with a goal, such as signing up 1,000 children for summer reading. The council sees what the money is for.\n- **Zero-based:** the library starts at $0 and defends each program in full. A little-used evening class may not survive, even though it was funded last year.\n\n**Change one fact.** The council has to cut $50,000.\n\n- With only the line items, the easy answer is 10% off each: $35,000 + $9,000 + $6,000 = $50,000. Every service gets a little worse.\n- With programs, the council can compare results. Suppose adult learning reaches few people. It can take the $50,000 from there, leaving $130,000, and protect children's reading.\n\nThe total cut is the same. The format decided what the council was able to choose between.",
+          "followups": [
+            "What would a performance budget show for the library?",
+            "Does the budget format change the ledger entry?",
+            "Is this library budget an operating or a capital budget?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-budgetary-accounting-and-encumbrances.budgets-by-organization-of-spending.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A council can control only what the budget shows it. The wrong format leaves it voting on the wrong question.\n\nSuppose Koala City must save $300,000. Its budget lists types of spending only, so the council cuts travel, supplies, and overtime by the same percentage everywhere. Two facts never come up:\n\n- A job training program costs $300,000 and places 12 people a year.\n- The ambulance service, which answers 9,000 calls, relies on overtime to cover its night shifts.\n\nThe training program goes on with a little less paper. Ambulances arrive later at night. Residents lose the service they value most, and nobody on the council voted for that. The budget balances, so the financial statements show nothing wrong.\n\nEach cure has a cost of its own. Program budgets need goals that can be measured, and vague ones let weak programs hide. Zero-based budgets take a great deal of staff time, since even the fire department must argue for its existence each cycle.\n\nSo a government should choose the format that answers its real question: what are we buying, what are we getting, or should we do this at all?",
+          "followups": [
+            "What are the main dimensions for describing a budget?",
+            "Why is a government's budget treated as law?",
+            "What is object of expenditure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-budgetary-accounting-and-encumbrances.budgets-by-organization-of-spending.card-plain": 2,
-        "bar-budgetary-accounting-and-encumbrances.budgets-by-organization-of-spending.card-example": 1,
-        "bar-budgetary-accounting-and-encumbrances.budgets-by-organization-of-spending.card-matters": 1
+        "bar-budgetary-accounting-and-encumbrances.budgets-by-organization-of-spending.card-example": 2,
+        "bar-budgetary-accounting-and-encumbrances.budgets-by-organization-of-spending.card-matters": 2,
+        "bar-budgetary-accounting-and-encumbrances.budgets-by-organization-of-spending.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "54030a38158c",
       "answers": [
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.fixed-vs-flexible-budget.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A police department has a spending ceiling. To spend more, it must ask the council: a fixed budget.\n\nA water utility's costs rise when customers use more water, and they pay for it. So its budget flexes with volume, such as an allowed cost per gallon.",
+          "id": "bar-budgetary-accounting-and-encumbrances.fixed-vs-flexible-budget.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The choice follows from what controls the fund's spending.\n\n**Governmental funds.** The General Fund lives mostly on taxes. A busier year for the police does not bring in more taxes, so more activity is no reason to spend more. The council sets a dollar ceiling, the appropriation, and it stays put whatever happens to the workload. To go higher, the department needs an amendment. \"Fixed\" does not mean that the budget can never change. It means that it does not change by itself.\n\n**Proprietary funds.** A water utility or bus system charges its customers. When they use more, costs rise, and so does revenue. A dollar ceiling would tell the utility to stop pumping in a dry summer. A flexible budget sets an allowed cost for each unit of activity, plus the fixed costs, and works out the total for the activity that took place. Managers can then be judged on whether the cost was reasonable for that volume.\n\nThis difference has a consequence in the ledger. A fixed appropriation is a legal limit worth recording, so governmental funds enter their adopted annual budgets in the accounts. Proprietary funds generally do not.\n\nOn the exam, connect three ideas: governmental fund, appropriation, fixed budget. The matching set is proprietary fund, demand for services, flexible budget. A common wrong choice says that governmental funds need flexible budgets because their needs are hard to predict. Uncertainty is handled by amending the budget.",
           "followups": [
-            "Can a fixed budget be changed during the year?",
-            "Do proprietary funds record their budgets?",
-            "What happens if a department spends past its appropriation?"
+            "How is a budget amendment recorded?",
+            "What happens if a department spends over its appropriation?",
+            "What other types of budgets do governments use?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.fixed-vs-flexible-budget.card-example.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.fixed-vs-flexible-budget.card-example.v2",
           "preset": "card-example",
-          "text": "Bear City's Water Fund budgets variable costs of $2 per thousand gallons and expects to deliver 500,000 thousand gallons: $1,000,000. A dry year pushes deliveries to 600,000 thousand gallons, and variable costs come to $1,180,000.\n\nAgainst the original plan, the fund seems $180,000 over. The flexible budget adjusts first: 600,000 × $2 = $1,200,000. The utility actually spent **$20,000 less** than that volume should cost.\n\nThe city's parks department also had a dry year and spent $30,000 more on watering than its appropriation. Its budget is fixed, so without an amendment that $30,000 is an overexpenditure, however good the reason.",
+          "text": "Bear City's Water Fund allows variable costs of $2 for each thousand gallons and expects to deliver 500,000 thousand gallons. Planned cost is 500,000 × $2 = $1,000,000. In a dry year it delivers 600,000 thousand gallons and spends $1,180,000.\n\n1. **Against the original plan:** $1,180,000 - $1,000,000 = $180,000 over. This compares the cost of one volume with the budget for another.\n2. **Against a flexible budget:** the allowed cost for the actual volume is 600,000 × $2 = $1,200,000.\n3. **Result:** $1,200,000 - $1,180,000 = **$20,000 under**. The utility controlled its costs well, and customers paid for the extra water.\n\n**Change one fact.** The spending happens in the Parks Department, which is in the General Fund. The dry year makes it spend $30,000 more on watering than its appropriation. No customer pays more because the grass was dry, and the appropriation does not adjust. Unless the council amends the budget, the $30,000 is an **overexpenditure**, however good the reason.",
           "followups": [
-            "Which budget covers long-term projects?",
-            "How would the parks department get an amendment?",
-            "Which funds usually have legally adopted budgets?"
+            "What entry would raise the Parks appropriation?",
+            "Would Bear City record the Water Fund's budget?",
+            "What if water deliveries had been lower than planned?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.fixed-vs-flexible-budget.card-matters.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.fixed-vs-flexible-budget.card-matters.v2",
           "preset": "card-matters",
-          "text": "Judge a utility by a fixed budget, and managers are blamed for success. A bus system that carries more riders burns more fuel, looks \"over budget\", and may be told to cut routes just when people want them.\n\nGive the General Fund a flexible budget, and the harm is worse. Its costs are not matched by customers paying more, so a department that could spend more whenever it was busier would be spending taxes that nobody approved. The fixed ceiling is how voters, through their council, keep control over how much is taken from them.",
+          "text": "Using the wrong kind of budget either blames managers for serving people or lets them spend what no one approved.\n\n**A fixed budget for a business-type activity.** Kodiak City's bus fund plans 1,000,000 rides at an allowed cost of $0.50 each, or $500,000. It carries 1,200,000 riders and spends $590,000. Held to the fixed plan, it is $90,000 over, and the council tells it to cut routes. For 1,200,000 rides, though, the allowed cost is $600,000, so the fund was $10,000 under. The cut turns away paying riders, fares fall, and a fund that was doing well starts to lose money.\n\n**A flexible budget for a tax-supported service.** Suppose the city lets its code enforcement office spend more whenever it has more cases. No fee comes with a case. The extra money comes from General Fund savings that residents never agreed to use. By year-end, fund balance is lower, and no vote was ever taken.\n\nThe fixed ceiling keeps a decision about taxes in the hands of elected officials. The flexible one keeps a service that pays its own way from being punished for demand.",
           "followups": [
-            "What is the difference between a budget and an appropriation?",
-            "Do internal service funds use flexible budgets?",
-            "How long can a budget period be?"
+            "What is an appropriation?",
+            "Why do proprietary funds not record their budgets?",
+            "Which funds usually have a legally adopted annual budget?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-budgetary-accounting-and-encumbrances.fixed-vs-flexible-budget.card-plain": 2,
-        "bar-budgetary-accounting-and-encumbrances.fixed-vs-flexible-budget.card-example": 1,
-        "bar-budgetary-accounting-and-encumbrances.fixed-vs-flexible-budget.card-matters": 1
+        "bar-budgetary-accounting-and-encumbrances.fixed-vs-flexible-budget.card-example": 2,
+        "bar-budgetary-accounting-and-encumbrances.fixed-vs-flexible-budget.card-matters": 2,
+        "bar-budgetary-accounting-and-encumbrances.fixed-vs-flexible-budget.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "6c9b3f2f0f45",
       "answers": [
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.budget-recorded-in-ledger.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A government's General Fund budget is law: it caps what departments may spend. Recording it in the books shows how much spending authority is left.\n\nA water utility is different. Its revenues control spending, so its budget is just a management plan and usually stays out of the ledger.",
+          "id": "bar-budgetary-accounting-and-encumbrances.budget-recorded-in-ledger.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Recording a budget in the ledger is called **budgetary integration**. It lets the accounting system compare spending with authority every day, and not only when reports are prepared. That is worth doing where the budget is a legal limit.\n\nEach word on the card adds a condition:\n\n- **Legally adopted.** The council has enacted it, so the appropriations are law. A manager's internal plan is not.\n- **Annual.** It covers the fiscal year, matching the accounts it sits beside, and it is closed at year-end.\n- **Operating.** It authorizes the year's services. A capital budget authorizes long-term projects, and a capital projects fund is often controlled by a budget for the life of the project instead.\n\nThese budgets are usually found in the General Fund and special revenue funds. Proprietary funds, such as a water or electric utility, are different. What they earn from customers sets how much they can spend, so there is no appropriation to track.\n\nThe budget goes into its own accounts, such as Estimated Revenues and Appropriations, never into the actual Revenues and Expenditures. The entry records permission and expectation. No cash moves, and no fund balance is earned.\n\nTwo exam traps follow. One is a choice that records an enterprise fund's budget because the council approved it. The other says that budgetary accounts are reported in the GAAP balance sheet. They are not. The comparison of budget with actual appears in a separate schedule.",
           "followups": [
-            "Which accounts hold the budget?",
-            "Are budget amounts reported in the financial statements?",
-            "Are capital projects budgets recorded too?"
+            "How are estimated revenues and appropriations recorded?",
+            "What happens to the budgetary accounts at year-end?",
+            "Why are flexible budgets used in proprietary funds?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.budget-recorded-in-ledger.card-example.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.budget-recorded-in-ledger.card-example.v2",
           "preset": "card-example",
-          "text": "Panda City's council adopts a General Fund budget: estimated revenues of $6,000,000 and appropriations of $5,900,000. Because it is the legally adopted annual operating budget, it goes into the General Fund's ledger:\n\n```journal\nDr. Estimated Revenues[bud] 6,000,000\nCr. Appropriations[bud] 5,900,000\nCr. Budgetary Fund Balance[bud] 100,000\n```\n\nThe same night, the council reviews the Electric Fund's plan to sell $9,000,000 of power at a cost of $8,600,000. No entry is made in the Electric Fund. If demand is higher than planned, the fund will spend more and earn more, and no appropriation has been broken.",
+          "text": "Panda City's council adopts a General Fund budget with estimated revenues of $6,000,000 and appropriations of $5,900,000. It is the legally adopted annual operating budget, so it goes into the ledger:\n\n```journal\nDr. Estimated Revenues[bud] 6,000,000\nCr. Appropriations[bud] 5,900,000\nCr. Budgetary Fund Balance[bud] 100,000\n```\n\nThe planned surplus of $100,000 is the balancing credit. No revenue has been earned, and nothing has been spent.\n\nThe same night, the council reviews the Electric Fund's plan to sell $9,000,000 of power at a cost of $8,600,000. **No entry is made** in the Electric Fund. If demand is higher, the fund will spend more and earn more, and no legal ceiling has been passed.\n\n**Change one fact.** The council also adopts an annual budget for a street tax fund, a special revenue fund, with estimated revenues and appropriations of $800,000 each. That budget is recorded in the street tax fund's own ledger, debiting Estimated Revenues and crediting Appropriations for $800,000. The planned result is zero, so Budgetary Fund Balance does not appear.",
           "followups": [
-            "What happens to these accounts at year-end?",
             "What if the council amends the budget in March?",
-            "Where is the budget compared with actual results?"
+            "How would a planned deficit change the first entry?",
+            "When are these accounts closed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.budget-recorded-in-ledger.card-matters.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.budget-recorded-in-ledger.card-matters.v2",
           "preset": "card-matters",
-          "text": "A department head about to sign a contract needs to know whether money is left, today, not when a report comes out in three months. With the budget in the ledger, the system can answer right away, and can stop an order that would break the limit.\n\nWithout that check, overspending comes to light after the fact. The bills must still be paid, so another service is cut or savings are drained, and the officials involved may have broken the law. For a utility the same machinery would only get in the way, holding up supplies that its customers have already paid for.",
+          "text": "A department head who is about to sign a contract needs to know today how much authority is left. A report that comes out three months later cannot help.\n\nSuppose Grizzly County keeps its adopted budget in a printed book instead of the ledger. The Roads Department has an appropriation of $2,000,000. By October, invoices and signed orders add up to $1,900,000, but they are spread over several offices, and nobody has added them. The director signs a paving contract for $250,000.\n\n- The department's spending will reach $1,900,000 + $250,000 = $2,150,000.\n- That is $150,000 over its legal limit, an overexpenditure.\n- The paving company has done nothing wrong and has to be paid.\n\nThe county now takes $150,000 from another service or from savings, and the overspending has to be disclosed. The officials involved may have broken the law. With the budget in the ledger, the system could have stopped the order while it was still a request.\n\nFor a utility, the same machinery would only get in the way. A ceiling in the books could hold up the purchase of power that customers are waiting to buy.",
           "followups": [
             "What is the legal level of budgetary control?",
-            "How do encumbrances help with this control?",
-            "What is a budgetary comparison schedule?"
+            "How do encumbrances add to this control?",
+            "What is an overexpenditure?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-budgetary-accounting-and-encumbrances.budget-recorded-in-ledger.card-plain": 2,
-        "bar-budgetary-accounting-and-encumbrances.budget-recorded-in-ledger.card-example": 1,
-        "bar-budgetary-accounting-and-encumbrances.budget-recorded-in-ledger.card-matters": 1
+        "bar-budgetary-accounting-and-encumbrances.budget-recorded-in-ledger.card-example": 2,
+        "bar-budgetary-accounting-and-encumbrances.budget-recorded-in-ledger.card-matters": 2,
+        "bar-budgetary-accounting-and-encumbrances.budget-recorded-in-ledger.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "e97b20ba2fac",
       "answers": [
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.legal-level-of-control.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When your parents gave you money, was it \"$50, spend it as you like\", or \"$30 for books and $20 for lunch\"? The second is a tighter leash: moving money from books to lunch needs a phone call.\n\nCouncils choose a leash too. If control is set at the department, the police chief can shift money from fuel to overtime without asking. If it is set at each type of spending, even that move needs a vote.\n\nThe legal level is the point at which managers run out of freedom and have to go back to the people who passed the budget.",
+          "id": "bar-budgetary-accounting-and-encumbrances.legal-level-of-control.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A budget document has many lines, but not all of them bind. The legal level marks which totals the council controls and which details it leaves to managers.\n\n- **Fund level.** Only the fund's total appropriation is binding. Managers may move money between departments as long as the fund stays within its total.\n- **Department level.** Each department has its own ceiling. A chief may shift money from fuel to overtime, but not from police to parks.\n- **Object level within a department.** Salaries and supplies each have their own ceiling. Even a move between them needs a vote.\n\nThe lower the level, the tighter the control and the more often managers must ask.\n\nThe level answers two questions:\n\n1. **Was there a violation?** Compare spending with the appropriation at that level. Spending more than a line below it is not an overexpenditure if the total at the legal level is within its limit.\n2. **Who can move the money?** A move that stays inside one legal-level total is a management decision. One that crosses from one total to another needs legislative approval, as any amendment does.\n\nA transfer between appropriations does not change total appropriations or the planned surplus or deficit. It still needs approval if it crosses the legal level, because the law set each amount separately.\n\nOn the exam, find the legal level first and then compare. The trap is a department with one line over budget and a total under budget. Whether that is a violation depends entirely on the level.",
           "followups": [
-            "Who sets the legal level of control?",
             "What entry moves an appropriation between departments?",
-            "Does moving money between departments change total appropriations?"
+            "Do open purchase orders use up an appropriation?",
+            "Where is an overexpenditure reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.legal-level-of-control.card-example.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.legal-level-of-control.card-example.v2",
           "preset": "card-example",
-          "text": "Koala City's Parks Department has $400,000 for salaries and $100,000 for supplies. By year-end it has spent $385,000 on salaries and $112,000 on supplies, a total of $497,000.\n\n- **Control at the department level:** total spending of $497,000 is within the $500,000. There is no violation, and the manager could shift the money alone.\n- **Control at the object level:** supplies are $12,000 over their own $100,000. That is an **overexpenditure**, even though the department as a whole has $3,000 left. The manager should have asked the council to move $12,000 from salaries first.\n\nThe spending is the same in both cases. Only the line that the council drew is different.",
+          "text": "Koala City's Parks Department has $400,000 for salaries and $100,000 for supplies. By year-end it has spent $385,000 on salaries and $112,000 on supplies, or $497,000 in all.\n\n- **Control at the department level.** The limit is $400,000 + $100,000 = $500,000. Spending of $497,000 is within it, so there is **no violation**. The parks manager could shift money from salaries to supplies alone.\n- **Control at the object level.** Supplies has its own limit of $100,000. Spending of $112,000 is **$12,000 over**, an overexpenditure, even though the department as a whole has $3,000 left.\n\nThe spending is the same in both cases. Only the line that the council drew is different.\n\n**Change one fact.** Control is at the object level, and in November the council moves $12,000 from salaries to supplies. Supplies now has $112,000 and salaries has $388,000. Neither is exceeded, so there is no violation. Total appropriations are still $500,000. The timing matters, because the approval came before the spending went over the limit.",
           "followups": [
             "What if control were at the fund level?",
-            "How would the council approve the move?",
-            "Do outstanding purchase orders count against the limit?"
+            "What journal entry records the $12,000 move?",
+            "Does the move change Budgetary Fund Balance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.legal-level-of-control.card-matters.v2",
+          "id": "bar-budgetary-accounting-and-encumbrances.legal-level-of-control.card-matters.v3",
           "preset": "card-matters",
-          "text": "The level decides how freely officials can move money. A whole-fund level could let parks money become administration money unnoticed. A very detailed level makes managers wait for the council over small items. Staff who get it wrong may spend illegally or hold up allowed purchases.",
+          "text": "The legal level decides how much of the budget voters, through their council, control and how much officials may rearrange on their own.\n\nSet it too high, and a promise can disappear without a vote. Suppose Bear City controls its General Fund only in total. The council approved $600,000 for parks and told residents so. During the year, managers move $150,000 of it to administration. The fund total is unchanged, no limit has been broken, and nothing has to come back to the council. Residents find the playground still closed in the fall and learn that the money went to office renovations.\n\nSet it too low, and ordinary work slows down. If every type of spending in every department is a separate limit, a fire station that needs $2,000 more for hoses and has $2,000 left in training must wait for a council meeting.\n\nStaff who do not know the level make errors both ways. Some hold up purchases that they were free to make. Others spend past a limit, and the city must disclose an excess of expenditures over appropriations and explain it.",
           "followups": [
-            "Which budget comparison shows spending against the limit?",
             "When is a budget amendment required?",
-            "Can a city set different levels for different funds?"
+            "Does a transfer between departments change total appropriations?",
+            "What controls spending before an invoice arrives?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-budgetary-accounting-and-encumbrances.legal-level-of-control.card-plain": 1,
-        "bar-budgetary-accounting-and-encumbrances.legal-level-of-control.card-example": 1,
-        "bar-budgetary-accounting-and-encumbrances.legal-level-of-control.card-matters": 2
+        "bar-budgetary-accounting-and-encumbrances.legal-level-of-control.card-example": 2,
+        "bar-budgetary-accounting-and-encumbrances.legal-level-of-control.card-matters": 3,
+        "bar-budgetary-accounting-and-encumbrances.legal-level-of-control.card-detail": 1
       }
     },
     {
@@ -194,37 +198,37 @@
       "hash": "2862c3abf49a",
       "answers": [
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Budget accounts mirror actual ones. Real revenues are credits, so estimated revenues are debits. Real expenditures are debits, so appropriations are credits.\n\nThat way, actual activity offsets the plan and shows what is left. Budgetary Fund Balance balances the entry: a credit for a planned surplus, a debit for a deficit.",
+          "id": "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each budgetary account has the opposite balance from the actual account it is compared with. Actual revenues are credits, so Estimated Revenues is a debit. Actual expenditures are debits, so Appropriations is a credit.\n\nThis has a use. Put the plan and the results together, and they offset. A debit of $900,000 in Estimated Revenues less a credit of $700,000 in Revenues leaves $200,000 still expected. A credit in Appropriations less the debits for spending leaves the authority still unused.\n\n| Account | Planned item | Balance |\n|---|---|---|\n| Estimated Revenues | Taxes, fees, grants | Debit |\n| Estimated Other Financing Sources | Transfers in, bond proceeds | Debit |\n| Appropriations | Authorized spending | Credit |\n| Estimated Other Financing Uses | Authorized transfers out | Credit |\n\n**Budgetary Fund Balance** takes whatever balances the entry. If planned inflows exceed authorized outflows, the plan is a surplus and the account is credited. If outflows exceed inflows, the plan is a deficit and it is debited. It is not the fund's real fund balance.\n\nA debit does not make Estimated Revenues an asset, and a credit does not make Appropriations a liability. Neither account records a transaction. One is an expectation, and the other is permission.\n\nAn exam question may use the familiar names as bait. A choice that credits Estimated Revenues \"because revenues are credits\" has the direction backward. Another puts a transfer in with Estimated Revenues. Transfers and bond proceeds have their own accounts, because they are not revenue.",
           "followups": [
-            "How do bond proceeds appear in the budget entry?",
-            "Is Estimated Revenues an asset?",
-            "Does Budgetary Fund Balance affect actual fund balance?"
+            "How are these accounts closed at year-end?",
+            "What does an amendment do to these balances?",
+            "What is the normal balance of Encumbrances?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-example.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak City's General Fund budget expects $3,000,000 of revenue, authorizes $2,850,000 of spending, and authorizes a $100,000 transfer to the debt service fund.\n\n- The expected inflow is a debit: Estimated Revenues, $3,000,000.\n- The authorized outflows are credits: $2,850,000 + $100,000 = $2,950,000.\n- The planned surplus of $50,000 is what it takes to balance, a credit.\n\n```journal\nDr. Estimated Revenues[bud] 3,000,000\nCr. Appropriations[bud] 2,850,000\nCr. Estimated Other Financing Uses[bud] 100,000\nCr. Budgetary Fund Balance[bud] 50,000\n```\n\nNot a dollar has been collected or spent yet. The entry records a plan.",
+          "text": "Kodiak City's General Fund expects $3,000,000 of revenue. It authorizes $2,850,000 of spending and a $100,000 transfer to the debt service fund.\n\n1. **Expected inflow, a debit:** Estimated Revenues, $3,000,000.\n2. **Authorized outflows, credits:** $2,850,000 + $100,000 = $2,950,000. The transfer goes in its own account.\n3. **Balancing figure:** $3,000,000 - $2,950,000 = $50,000, a planned surplus, so a credit.\n\n```journal\nDr. Estimated Revenues[bud] 3,000,000\nCr. Appropriations[bud] 2,850,000\nCr. Estimated Other Financing Uses[bud] 100,000\nCr. Budgetary Fund Balance[bud] 50,000\n```\n\n**Change one fact.** The council authorizes $2,950,000 of spending instead. Outflows are now $3,050,000, which is $50,000 more than the expected inflow. The first two kinds of accounts keep their sides, and only the balancing figure switches: Budgetary Fund Balance is **debited** for $50,000. A planned deficit does not turn Estimated Revenues into a credit or Appropriations into a debit.",
           "followups": [
-            "What if the city planned a deficit instead?",
+            "How would expected bond proceeds be added?",
             "How is the first actual tax collection recorded?",
-            "What closes these accounts at year-end?"
+            "What entry closes this budget at year-end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-matters.v2",
+          "id": "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-matters.v3",
           "preset": "card-matters",
-          "text": "Reverse the entry, and the comparison that the budget exists for falls apart. Suppose someone credits Estimated Revenues for $900,000 and actual revenues of $700,000 are credits too. The report could show $1,600,000 where it should show $200,000 still to collect. The council could no longer tell how much money was still to come in.\n\nSeparate names matter as much as opposite signs. A plan to collect taxes is not money, and permission to spend is not a bill. Keeping the two sets of accounts apart means that nobody can mistake a hopeful budget for cash in the bank when it is time to meet the payroll.",
+          "text": "The opposite signs let the ledger answer two questions at any time: how much is still to come in, and how much may still be spent. Get a sign wrong, and both answers are lost.\n\nSuppose Polar Township expects $900,000 of taxes and someone credits Estimated Revenues. By September, actual revenues of $700,000 are credits too. The system adds them and shows $1,600,000, where it should show $900,000 - $700,000 = $200,000 still to collect. The treasurer cannot see that collections are behind, so the township does not slow its spending. By December it is short of cash for the last payroll, and it has to draw on savings the council meant for something else.\n\nSeparate names matter as much as signs. A plan to collect taxes is not money, and permission to spend is not a bill. If estimated amounts were posted to the actual accounts, the financial statements would report revenue that no one has paid and spending that has not happened. Lenders would read a hopeful budget as a result.\n\nKeeping the plan in its own accounts, on opposite sides, prevents both problems.",
           "followups": [
             "What is budgetary integration?",
-            "Where do budgetary accounts appear in the statements?",
-            "What is the normal balance of Encumbrances?"
+            "Does Budgetary Fund Balance affect actual fund balance?",
+            "What formula gives the planned surplus or deficit?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -232,8 +236,9 @@
       ],
       "versions": {
         "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-plain": 2,
-        "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-example": 1,
-        "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-matters": 2
+        "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-example": 2,
+        "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-matters": 3,
+        "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "929ca6e29117",
       "answers": [
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.budget-entry-with-transfers.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Add up everything the General Fund expects to come in, from any source, and everything it is allowed to send out, for any reason. In: $960,000. Out: $990,000. The council has knowingly planned to spend $30,000 more than comes in, and to cover it with savings.\n\nThe transfers count because they move real money in and out of the fund. They get their own accounts because money from another fund is not revenue, and money sent to one is not spending on services.\n\nThe last $30,000 is simply what makes the two sides match.",
+          "id": "bar-budgetary-accounting-and-encumbrances.budget-entry-with-transfers.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The entry lists everything the General Fund expects to come in, from any source, and everything it is allowed to send out, for any reason. The balancing figure shows what the plan does to the fund.\n\n**Why transfers get their own accounts.** The $60,000 comes from another fund of the same government. It adds to this fund's resources, but it is not earned from taxpayers or customers, so it is not revenue. It goes in Estimated Other Financing Sources, beside items such as expected bond proceeds. The $40,000 going out is not spending on services, so it goes in Estimated Other Financing Uses, and Appropriations keeps the $950,000 of spending.\n\n**What the $30,000 means.** The council has knowingly planned to use $30,000 more than comes in and to cover it with fund balance from earlier years. A planned deficit is a decision. It is not an error or a violation, provided that the government is allowed to budget that way.\n\n**What it does not mean.** Actual fund balance has not fallen by $30,000. If more taxes arrive or less is spent, the year may end with no deficit at all. The debit is in Budgetary Fund Balance, a budgetary account that is closed at year-end.\n\nOn the exam, look for a transfer that has been folded into Estimated Revenues or Appropriations. The balancing amount would still be $30,000, so checking the deficit alone will not reveal the mistake. Check the account names too.",
           "followups": [
-            "What does the planned deficit do to fund balance?",
-            "What if there were no transfers?",
-            "Where will actual transfers be recorded?"
+            "How would this entry be closed at year-end?",
+            "What would the entry be with no transfer out?",
+            "Where are the actual transfers recorded?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.budget-entry-with-transfers.card-steps.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.budget-entry-with-transfers.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Total the inflows, which are debits:** $900,000 + $60,000 = $960,000. The transfer in goes to Estimated Other Financing Sources, not to Estimated Revenues.\n2. **Total the outflows, which are credits:** $950,000 + $40,000 = $990,000. The transfer out goes to Estimated Other Financing Uses, not to Appropriations.\n3. **Find the difference:** $960,000 - $990,000 = -$30,000, a planned deficit.\n4. **Balance the entry.** The debits are $30,000 short, so debit Budgetary Fund Balance for **$30,000**. Both sides are then $990,000.\n\nThe usual slip is to leave the transfers out. That gives a deficit of $950,000 - $900,000 = $50,000, which overstates how much of its savings the fund plans to use.",
+          "text": "1. **Total the expected inflows, which are debits.** $900,000 + $60,000 = $960,000. The transfer in is debited to Estimated Other Financing Sources, apart from Estimated Revenues.\n2. **Total the authorized outflows, which are credits.** $950,000 + $40,000 = $990,000. The transfer out is credited to Estimated Other Financing Uses, apart from Appropriations.\n3. **Compare the two.** $960,000 - $990,000 = -$30,000. Outflows are larger, so the plan is a deficit.\n4. **Balance the entry.** The debits are $30,000 short of the credits, so debit Budgetary Fund Balance for **$30,000**. Both sides are then $990,000.\n\nAn easy mistake is to leave the transfers out, because they feel like something other than the budget. That gives $950,000 - $900,000 = $50,000, a deficit that is $20,000 too large. The $20,000 is the net transfer in, $60,000 - $40,000. Another slip is to credit the $30,000. A planned deficit is always a debit here.",
           "followups": [
-            "What is the entry if the budget is later amended?",
-            "How is this entry closed at year-end?",
-            "What if bond proceeds were expected too?"
+            "What if $80,000 of bond proceeds were also expected?",
+            "What if appropriations were raised by $25,000 midyear?",
+            "How large an inflow would make this a balanced budget?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.budget-entry-with-transfers.card-matters.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.budget-entry-with-transfers.card-matters.v2",
           "preset": "card-matters",
-          "text": "A planned deficit is a decision to use up savings, and the council should see its true size before it votes. Leave out the transfers here, and it looks like $50,000, not $30,000. The council might raise a tax to close a gap that is partly covered already.\n\nFolding the transfer into estimated revenues is a quieter error. The fund would seem to be expecting $960,000 from taxpayers and fees. When only $900,000 of real revenue arrives, it will look as if collections fell short, and someone will go looking for a problem that was only a label.",
+          "text": "The size of a planned deficit tells the council how much of its savings it is about to use, so it has to be right before the vote.\n\nSuppose the finance office leaves the transfers out and reports a deficit of $50,000. The council wants to use no more than $30,000 of savings, so it raises a fee by $20,000. The gap it closed was already covered by the net transfer in. Residents pay $20,000 for an omission in the budget entry.\n\nThe other error is quieter. Folding the $60,000 transfer into estimated revenues gives $960,000, and the deficit still comes out right. But during the year, actual revenues are compared with that figure. If the fund collects exactly the $900,000 it should, the report shows revenue $60,000 short. The council hears that taxes are coming in below plan, and it may freeze hiring or raise rates. Meanwhile, the transfer shows up as a source that no one had budgeted.\n\nNeither mistake takes any money. Each makes the plan say something untrue, and the people who set tax rates act on the plan.",
           "followups": [
-            "What would a planned surplus look like here?",
-            "How does next year's planned deficit affect assigned fund balance?",
-            "Which accounts track the actual results?"
+            "Why is a transfer in not revenue?",
+            "Does a planned deficit reduce actual fund balance?",
+            "Which budget types use these budgetary accounts?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-budgetary-accounting-and-encumbrances.budget-entry-with-transfers.card-plain": 1,
-        "bar-budgetary-accounting-and-encumbrances.budget-entry-with-transfers.card-steps": 1,
-        "bar-budgetary-accounting-and-encumbrances.budget-entry-with-transfers.card-matters": 1
+        "bar-budgetary-accounting-and-encumbrances.budget-entry-with-transfers.card-steps": 3,
+        "bar-budgetary-accounting-and-encumbrances.budget-entry-with-transfers.card-matters": 2,
+        "bar-budgetary-accounting-and-encumbrances.budget-entry-with-transfers.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "ee83290981ce",
       "answers": [
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.budget-amendment-entry.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The original budget is already in the books, so there is no need to write it again. You record only what the council changed that night.\n\nIt now expects $40,000 more to come in, and it has allowed $70,000 more to go out. The new permission is bigger than the new money by $30,000, so the plan ends up $30,000 worse than before. Budgetary Fund Balance takes that $30,000.\n\nAdd this entry to the first one and you have the final budget. Both versions stay visible, so anyone can see what the council thought at the start and what it changed.",
+          "id": "bar-budgetary-accounting-and-encumbrances.budget-amendment-entry.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The original budget is already in the accounts. An amendment changes only some of it, so the entry records the change and nothing else. Added to the original entry, it produces the **final budget**.\n\nEach account moves on its own normal side:\n\n- **Estimated Revenues** has a debit balance, so an increase is a debit and a cut would be a credit.\n- **Appropriations** has a credit balance, so an increase is a credit and a cut would be a debit.\n- **Budgetary Fund Balance** takes the net effect. New permission of $70,000 is $30,000 more than the new money of $40,000, so the plan is $30,000 worse. That is a debit, whether it shrinks a surplus or deepens a deficit.\n\nYou do not need to know the original budget to write this entry. You do need it to say what the final plan is.\n\nKeeping the amendment as a separate entry also preserves the original amounts. The budgetary comparison schedule reports the original budget, the final budget, and the variance between them, so both have to be recoverable.\n\nNot every change looks like this. Moving authority from one department to another debits one appropriation and credits another. Total appropriations stay the same, and Budgetary Fund Balance is not involved.\n\nOn the exam, read the request closely. \"Record the amendment\" means the change alone. \"Record the final budget\" may mean one combined entry with the full final amounts. A choice that records the full amounts for an amendment counts the original budget twice.",
           "followups": [
             "What if appropriations had been cut instead?",
-            "Where are the original and final budgets reported?",
-            "Who has to approve an amendment?"
+            "What entry moves an appropriation from parks to police?",
+            "Who has to approve a budget amendment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.budget-amendment-entry.card-steps.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.budget-amendment-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Raise the expected inflows.** Estimated Revenues has a debit balance, so an increase is a debit: $40,000.\n2. **Raise the spending authority.** Appropriations has a credit balance, so an increase is a credit: $70,000.\n3. **Balance the change:** $40,000 - $70,000 = -$30,000. The plan is $30,000 worse, so debit Budgetary Fund Balance for **$30,000**.\n\nIf the original budget planned a $100,000 surplus, the final budget plans $100,000 - $30,000 = $70,000. If it planned a $20,000 deficit, the final deficit is $20,000 + $30,000 = $50,000.\n\nThe usual slip is to enter the new totals in place of the changes, which counts the original budget twice.",
+          "text": "1. **Record the added inflows.** Estimated Revenues has a debit balance, so the increase is a debit of $40,000.\n2. **Record the added authority.** Appropriations has a credit balance, so the increase is a credit of $70,000.\n3. **Find the net effect on the plan.** $40,000 - $70,000 = -$30,000. More was authorized than is expected to come in, so the plan is worse.\n4. **Balance the entry.** Debit Budgetary Fund Balance for **$30,000**. Debits of $40,000 + $30,000 equal the credit of $70,000.\n\nTo find the final plan, add this to the original. A planned surplus of $100,000 becomes $100,000 - $30,000 = $70,000. A planned deficit of $20,000 becomes $20,000 + $30,000 = $50,000.\n\nAn easy mistake is to enter the new totals. Suppose the original budget had estimated revenues of $1,000,000, now $1,040,000. Debiting the whole $1,040,000 on top of the first entry leaves $2,040,000 in the account, which counts the original budget twice.",
           "followups": [
-            "What is the closing entry after an amendment?",
-            "What if only appropriations had risen?",
-            "How would a combined final budget entry look?"
+            "What if only appropriations had risen by $70,000?",
+            "What would the year-end closing entry include?",
+            "How would one combined final budget entry look?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.budget-amendment-entry.card-matters.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.budget-amendment-entry.card-matters.v2",
           "preset": "card-matters",
-          "text": "Departments are held to the final budget, so an amendment that never reaches the ledger leaves them working from an old limit. The fire chief may turn down overtime that the council approved, or the system may flag legal spending as a violation.\n\nRecording the change separately also keeps the council's own record honest. If the original numbers were simply overwritten, a budget that was badly out of line in January would look perfect in December. Showing original and final amounts side by side lets residents ask why the plan had to change by $70,000, and whether next year's estimate deserves their trust.",
+          "text": "Departments are held to the final budget, so an amendment that never reaches the ledger leaves people working to an old limit.\n\nSuppose Grizzly County raises the fire department's appropriation from $900,000 to $970,000 in June, and nobody makes the entry. In November the system blocks a $50,000 overtime request, because it still sees the old limit. The chief closes a station for two weeks to stay within a ceiling that no longer exists. If the chief goes ahead anyway, the reports flag legal spending as a violation, and the county spends time explaining something that did not happen.\n\nThe record of the change matters to outsiders too. Suppose the county had overwritten the original numbers instead of adding an entry. The year would end with a budget of $970,000, spending of $965,000, and a department that looks well planned. Nobody would see that the first plan was $70,000 too low, or ask whether next year's estimate is too low as well.\n\nWith both amounts on record, the comparison schedule shows the change, and residents can judge the planning as well as the spending.",
           "followups": [
-            "Which variances appear in the comparison schedule?",
-            "Does a transfer between departments need this entry?",
+            "Which variances does the comparison schedule show?",
+            "Is a transfer within one department an amendment?",
             "What is the final budget made up of?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-budgetary-accounting-and-encumbrances.budget-amendment-entry.card-plain": 1,
-        "bar-budgetary-accounting-and-encumbrances.budget-amendment-entry.card-steps": 1,
-        "bar-budgetary-accounting-and-encumbrances.budget-amendment-entry.card-matters": 1
+        "bar-budgetary-accounting-and-encumbrances.budget-amendment-entry.card-steps": 3,
+        "bar-budgetary-accounting-and-encumbrances.budget-amendment-entry.card-matters": 2,
+        "bar-budgetary-accounting-and-encumbrances.budget-amendment-entry.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "3969236f1e32",
       "answers": [
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.encumbrance-definition.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You order a sofa for $900, to be delivered in six weeks. You have not paid, and you do not owe anything until it arrives. Still, you would be foolish to spend that $900 on something else.\n\nAn encumbrance is the note you put on your bank balance: \"$900 spoken for\". A city makes one each time it sends out a purchase order.\n\nIt does not mean that money was spent, and it does not mean that money is owed. It just stops the same dollars from being promised twice. When the goods come, the note is torn up, and the real cost is recorded.",
+          "id": "bar-budgetary-accounting-and-encumbrances.encumbrance-definition.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An encumbrance records a promise. The government has sent an order or signed a contract, and the bill will come later. Until then, the money is spoken for but not owed.\n\n**Why it is not a liability.** The government owes when it receives goods or services. An unfilled order creates no debt, because the seller has not yet done its part.\n\n**Why it is not an expenditure.** An expenditure records resources used for something received. Nothing has been received.\n\n**Why it is recorded at all.** An appropriation is a legal limit, and an order will use part of it. Setting that part aside at once keeps two people from committing the same dollars. The remaining authority is appropriations less expenditures less outstanding encumbrances.\n\nThe amount is an **estimate**, because the invoice has not come. When the goods arrive, the encumbrance is reversed at that estimate, and the expenditure is recorded at the actual cost. If the order is canceled, the encumbrance is reversed, and nothing takes its place.\n\nAn encumbrance is recorded when the commitment is made, not when a purchase is merely planned or requested. For a construction contract, that means the full contract price at signing.\n\nOn the exam, watch for the word \"liability\" in a choice about open purchase orders at year-end. Under GAAP, an open encumbrance is neither a liability nor an expenditure, even if the government fully intends to honor it. It does show up in how fund balance is classified.",
           "followups": [
-            "When does the commitment become a liability?",
-            "What entry removes the encumbrance?",
-            "What happens to it if the order is canceled?"
+            "What entry records an encumbrance?",
+            "What happens to an open encumbrance at year-end?",
+            "How are partial deliveries handled?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.encumbrance-definition.card-example.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.encumbrance-definition.card-example.v2",
           "preset": "card-example",
-          "text": "Polar City's Police Department has $100,000 for equipment. On October 1 it orders radios for $70,000, due in December. The city records an encumbrance of $70,000. Expenditures and liabilities are still zero.\n\nIn November the department asks to buy $40,000 of body cameras. The bank balance looks fine, and nothing has been spent, but only $100,000 - $70,000 = $30,000 of authority is left. The order is refused or scaled back.\n\nWhen the radios arrive, the encumbrance is reversed, and the city records an expenditure and a payable. That is the moment when it owes money.",
+          "text": "Polar City's Police Department has $100,000 for equipment. On October 1 it orders radios estimated at $70,000, due in December.\n\n1. **October 1.** The city records an encumbrance of $70,000. Expenditures are $0, and liabilities are $0.\n2. **November.** The department asks to buy body cameras for $40,000. Nothing has been spent yet, so the money may seem to be there. But the authority left is $100,000 - $70,000 = $30,000, and the request is $10,000 too large. It is refused or scaled back.\n3. **December.** The radios arrive with an invoice for $70,000. The city reverses the encumbrance and records an expenditure and a payable of $70,000. This is the moment when it owes money.\n\n**Change one fact.** In November the supplier goes out of business, and the city cancels the order. The $70,000 encumbrance is reversed, and the full $100,000 is available again. The cameras can be bought. No expenditure is ever recorded for the radios, because none arrived.",
           "followups": [
-            "What if the radios cost more than $70,000?",
-            "What if they have not arrived by year-end?",
-            "Are construction contracts encumbered as well?"
+            "What if the radios had cost $72,000?",
+            "What if the radios had not arrived by year-end?",
+            "What if only half of the radios arrived?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.encumbrance-definition.card-matters.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.encumbrance-definition.card-matters.v2",
           "preset": "card-matters",
-          "text": "Spending limits in a government are law, and the danger is not usually a dishonest official. It is two honest ones who each see $100,000 left and each place an order. Without encumbrances, the overspending is discovered when both invoices arrive, and by then the city has to pay.\n\nTreating the order as already owed would cause a different problem. The financial statements would show bills for goods still in someone else's warehouse, and fund balance would look too low. Residents could be told that there is less money than there is. Keeping the encumbrance as a control, outside the actual accounts, avoids both.",
+          "text": "Overspending in a government is often not dishonest. Two people each look at the same balance, and each places an order.\n\nSuppose Cub City's Public Works Department has $100,000 left. On Monday, one manager orders a $60,000 truck. On Wednesday another checks the balance. No invoice has come, so it still shows $100,000, and that manager signs a $65,000 paving contract. Both deliveries arrive in May, and the bills total $125,000. The department is $25,000 over its legal limit, and the city must pay both vendors. The money comes out of another service, or out of savings.\n\nAn encumbrance on Monday would have shown $100,000 - $60,000 = $40,000 on Wednesday, and the second order would have waited.\n\nThe opposite mistake misleads outsiders. If the city recorded the truck as an expenditure and a liability on the day it was ordered, year-end statements would show a debt for a truck still at the factory. Fund balance would be $60,000 too low, and a lender or resident would think that the city had fewer resources than it did.",
           "followups": [
-            "What happens when the invoice differs from the estimate?",
-            "How do encumbrances appear in fund balance?",
-            "Do they ever appear in the budgetary comparison schedule?"
+            "What is the formula for available appropriation?",
+            "Where do open encumbrances appear in fund balance?",
+            "Can encumbrances count as spending on the budgetary basis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-budgetary-accounting-and-encumbrances.encumbrance-definition.card-plain": 1,
-        "bar-budgetary-accounting-and-encumbrances.encumbrance-definition.card-example": 1,
-        "bar-budgetary-accounting-and-encumbrances.encumbrance-definition.card-matters": 1
+        "bar-budgetary-accounting-and-encumbrances.encumbrance-definition.card-example": 2,
+        "bar-budgetary-accounting-and-encumbrances.encumbrance-definition.card-matters": 2,
+        "bar-budgetary-accounting-and-encumbrances.encumbrance-definition.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "0d09f522dfc1",
       "answers": [
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.available-appropriation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Start with what the council allowed: $500,000. Some is gone, because $310,000 of goods and services has already been received. Some is promised, because $45,000 of orders are on the way. Neither part can be used again.\n\nThat leaves $145,000 of permission. The bank account may well show more, because the orders have not been paid for, but the bank account is not what limits a department. The council's vote is.",
+          "id": "bar-budgetary-accounting-and-encumbrances.available-appropriation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The formula follows an appropriation through three stages. Part of it has been used, part has been promised, and the rest is free.\n\n- **Expenditures, $310,000.** Goods and services already received use up authority, whether or not the bills have been paid.\n- **Outstanding encumbrances, $45,000.** Orders still open have claimed their part. They are not debts yet, but they will become expenditures when the goods arrive.\n- **Available, $145,000.** This is the most the department can still commit without going over its limit.\n\nDifferent events move the figure in different ways:\n\n- Placing an order lowers it by the **estimate**.\n- Receiving the goods moves the amount from encumbrances to expenditures. If the invoice equals the estimate, the available amount does not change. If the invoice is higher or lower, it changes only by the difference.\n- Canceling an order raises it by the amount that was encumbered.\n- An amendment changes it by the change in appropriations. The limit is always the final budget, as amended so far.\n\nThe figure is not cash. The fund may hold more or less money than this. The council's vote is what limits the department.\n\nOn the exam, some questions give you encumbrances **issued** during the year instead of those outstanding. Orders already filled are in expenditures, so subtract only the ones still open. Subtracting both the filled orders and the expenditures they became counts them twice.",
           "followups": [
-            "What happens to this figure when an order arrives?",
-            "What if an order is canceled?",
-            "Does a budget amendment change it?"
+            "What if an order encumbered at $45,000 arrives costing $47,000?",
+            "Does paying a vendor change the available amount?",
+            "What happens to unused appropriations at year-end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.available-appropriation.card-steps.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.available-appropriation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the authority granted:** $500,000 of appropriations.\n2. **Take off what has been spent.** Expenditures count when goods or services are received, paid for or not: $500,000 - $310,000 = $190,000.\n3. **Take off what has been promised.** Orders still open have claimed part of what is left: $190,000 - $45,000 = **$145,000**.\n\nStopping at $190,000 is the common mistake. The $45,000 is not owed yet, but it will be when the goods arrive. An order that has arrived leaves encumbrances and enters expenditures, so be careful not to subtract it in both places.",
+          "text": "1. **Start with the authority granted.** $500,000 of appropriations, including any amendments so far.\n2. **Subtract what has been used.** Expenditures are recorded when goods or services are received: $500,000 - $310,000 = $190,000.\n3. **Subtract what has been promised.** Open orders have a claim on what is left: $190,000 - $45,000 = **$145,000**.\n\nYou can check the answer by adding the three parts back: $310,000 + $45,000 + $145,000 = $500,000. Every dollar of the appropriation is either spent, promised, or free.\n\nAn easy mistake is to stop at $190,000, because the $45,000 is not owed yet. A department that commits the full $190,000 would end with $310,000 + $45,000 + $190,000 = $545,000 of spending against a limit of $500,000. A second mistake is to add the encumbrances back, as if they were unspent money. That gives $235,000, which counts the orders in the wrong direction.",
           "followups": [
-            "What if a $45,000 order arrives costing $47,000?",
-            "What happens to the $145,000 at year-end?",
-            "Is the original or the final budget used here?"
+            "What if the council raises appropriations by $30,000?",
+            "What if a $20,000 open order is canceled?",
+            "How does this figure relate to the fund's cash?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.available-appropriation.card-matters.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.available-appropriation.card-matters.v2",
           "preset": "card-matters",
-          "text": "This is the number a purchasing clerk checks before saying yes. If it reads $190,000 when the truth is $145,000, the clerk can approve a $160,000 contract, and the department will have broken its legal limit by $15,000 as soon as everything is delivered.\n\nVendors are not turned away at that point. The bill gets paid by taking money from another service or by asking the council for more after the fact. An amount that is too low hurts as well: a department that thinks it is out of authority may leave potholes unfilled in November with money it was allowed to use.",
+          "text": "A purchasing clerk looks at this number before saying yes. If it is wrong, the department can break the law without anyone meaning to.\n\nSuppose the report leaves out open orders and shows $190,000 available. The clerk approves a $160,000 contract. The true figure was $145,000, so once everything is delivered, the department is $160,000 - $145,000 = $15,000 over its limit. The vendors have delivered and must be paid. The city has to ask the council for approval after the fact or take the money from another service. The excess is disclosed, and the officials have to explain it.\n\nA figure that is too low does harm as well, only more quietly. Suppose a canceled $45,000 order is never removed. The department sees $100,000 available when it has $145,000. In November it stops filling potholes to stay within its limit. Residents drive on bad roads, and at year-end the authority expires unused.\n\nSo the open orders have to be entered when placed and removed when filled or canceled. The formula is only as good as those records.",
           "followups": [
-            "When does an order stop being an encumbrance?",
             "What is an overexpenditure?",
-            "Does this apply to an enterprise fund?"
+            "What entry removes a canceled order?",
+            "Do proprietary funds need this calculation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-budgetary-accounting-and-encumbrances.available-appropriation.card-plain": 1,
-        "bar-budgetary-accounting-and-encumbrances.available-appropriation.card-steps": 1,
-        "bar-budgetary-accounting-and-encumbrances.available-appropriation.card-matters": 1
+        "bar-budgetary-accounting-and-encumbrances.available-appropriation.card-steps": 3,
+        "bar-budgetary-accounting-and-encumbrances.available-appropriation.card-matters": 2,
+        "bar-budgetary-accounting-and-encumbrances.available-appropriation.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "3b290861278b",
       "answers": [
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.purchase-order-entry.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The city has sent an order, and nothing has come back yet. This entry only puts a \"reserved\" sign on $18,000 of the department's spending authority.\n\nBoth accounts belong to the budget side of the books. The debit says \"we have $18,000 on order\", and the credit exists to balance it. No cash moved, no bill came in, and the city's actual fund balance is what it was that morning.\n\nThe amount is an estimate, because the invoice has not arrived. The real price is dealt with when it does.",
+          "id": "bar-budgetary-accounting-and-encumbrances.purchase-order-entry.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both sides of this entry are budgetary accounts. The debit says that $18,000 is on order. The credit exists to balance it. No cash has moved, no bill has come in, and the fund's actual fund balance is unchanged.\n\n**The amount** is the estimated cost at the time of the order, since there is no invoice. It stays at that estimate until the goods arrive or the order is canceled.\n\n**The effect** is on spending authority. Available appropriation falls by $18,000 as soon as the order is recorded.\n\n**The name of the credit** causes most of the trouble. Textbooks and exam questions use several: Budgetary Fund Balance Reserved for Encumbrances, Reserve for Encumbrances, and Encumbrances Outstanding. They all mean the same account. The words \"reserve\" and \"fund balance\" make it sound like savings, or like restricted or assigned fund balance. It is neither. GAAP has five fund balance classifications (nonspendable, restricted, committed, assigned, and unassigned), and this account is not among them.\n\nWhen the goods arrive, this entry is reversed for the same $18,000, and a separate entry records the expenditure at actual cost.\n\nCompare the wrong choices an exam question may offer. Debiting Expenditures is wrong because nothing has been received. Crediting Vouchers Payable is wrong because nothing is owed. Debiting Appropriations is wrong because the council has not changed the limit. The order uses part of the limit and leaves the limit itself alone.",
           "followups": [
-            "What if the invoice turns out to be higher?",
-            "What does the credit account's name mean?",
-            "Is this entry reported in the balance sheet?"
+            "What are the entries when the goods arrive?",
+            "When is a construction contract encumbered?",
+            "How are open orders reported in fund balance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.purchase-order-entry.card-example.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.purchase-order-entry.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly County's General Fund orders a used snowplow, expected to cost $52,000.\n\n```journal\nDr. Encumbrances[bud] 52,000\nCr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 52,000\n```\n\nThe road department had $200,000 of unused appropriation. After the order, it can commit only $200,000 - $52,000 = $148,000 more. Its expenditures are unchanged, and the county owes the seller nothing yet.\n\nA week later the seller cancels the sale. The county reverses the entry for $52,000, and the full $200,000 is available again. No expenditure was ever recorded, because no plow ever arrived.",
+          "text": "Grizzly County's road department has $200,000 of unused appropriation in the General Fund. In September it orders a used snowplow, expected to cost $52,000 and due before the first snow. The county records the commitment on the day of the order:\n\n```journal\nDr. Encumbrances[bud] 52,000\nCr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 52,000\n```\n\n- **Authority left:** $200,000 - $52,000 = **$148,000**.\n- **Expenditures:** no change.\n- **Liabilities:** no change. The county owes the seller nothing until the plow is delivered.\n\n**Change one fact.** A week later, the seller cancels the sale. The county reverses the entry at the amount it recorded:\n\n```journal\nDr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 52,000\nCr. Encumbrances[bud] 52,000\n```\n\nThe full $200,000 is available again. The county records no expenditure and no gain, because it never received a plow and never gave up any money. The two entries cancel each other completely, which is what you would expect when a promise is made and then withdrawn.",
           "followups": [
-            "What entries follow if the plow arrives?",
+            "What if the plow arrives and costs $53,000?",
             "What if the order is still open at year-end?",
-            "What if only part of an order arrives?"
+            "What if the county had only $50,000 of authority left?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.purchase-order-entry.card-matters.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.purchase-order-entry.card-matters.v2",
           "preset": "card-matters",
-          "text": "The account name causes real confusion. \"Reserve\" and \"fund balance\" sound like money set aside in the bank, and a reader could take the $18,000 for savings, or list it beside restricted and assigned amounts. It is neither. It is half of a reminder.\n\nSkip the entry, and the reminder is gone. The next person to check the budget sees $18,000 that seems free, spends it, and the department is over its limit when the first order arrives. Record an expenditure instead, and the department seems to have used something that it is still waiting for.",
+          "text": "The entry protects a legal limit, and it works only if it is made at the right time and read correctly.\n\n**Skipping it.** Panda City's library orders $18,000 of shelving in March, and no one records the order. In April the branch manager sees $20,000 of authority left and spends $15,000 on computers. When the shelving arrives, the library has used $33,000 against $20,000. It is $13,000 over, and the supplier must still be paid. Some other library service gives up that money.\n\n**Recording an expenditure instead.** If the March entry were an expenditure and a payable, the library would report a debt for shelves it does not have. At a March 31 year-end, expenditures and liabilities would each be overstated by $18,000, and fund balance would be understated by the same amount.\n\n**Misreading the credit.** A board member sees \"Budgetary Fund Balance, Reserve for Encumbrances, $18,000\" and thinks that the library has $18,000 of savings to spend. It does not. The amount is authority that is already promised, which is close to the opposite.",
           "followups": [
-            "Which are the five fund balance classifications?",
-            "How are open orders shown in fund balance?",
-            "When is a construction contract encumbered?"
+            "How is available appropriation computed?",
+            "Is this account closed at year-end?",
+            "Which classification usually holds ordinary open orders?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-budgetary-accounting-and-encumbrances.purchase-order-entry.card-plain": 1,
-        "bar-budgetary-accounting-and-encumbrances.purchase-order-entry.card-example": 1,
-        "bar-budgetary-accounting-and-encumbrances.purchase-order-entry.card-matters": 1
+        "bar-budgetary-accounting-and-encumbrances.purchase-order-entry.card-example": 2,
+        "bar-budgetary-accounting-and-encumbrances.purchase-order-entry.card-matters": 2,
+        "bar-budgetary-accounting-and-encumbrances.purchase-order-entry.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "7544e871edb8",
       "answers": [
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.goods-received-entries.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When the order arrives, the \"reserved\" sign has done its job. Take it down exactly as you put it up, at $60,000. If you took it down at $61,500, you would be removing more than you had set aside.\n\nThen record what really happened. The city has the goods and owes $61,500, because that is what the invoice says.\n\nWhat about the extra $1,500? It needs no entry of its own. The city reserved $60,000 and used $61,500, so the department simply has $1,500 less to spend on other things.",
+          "id": "bar-budgetary-accounting-and-encumbrances.goods-received-entries.card-detail.v2",
+          "preset": "card-detail",
+          "text": "The two entries do different jobs, so they use different amounts.\n\n**The first removes a promise.** The order was recorded at $60,000, an estimate, and it is no longer outstanding. Reversing the same $60,000 brings both budgetary accounts back to zero for this order. The invoice price has no place here, because it was never in these accounts.\n\n**The second records what happened.** The city received goods and owes $61,500. That is the actual cost, so it is the expenditure and the payable.\n\n**The $1,500 difference needs no entry of its own.** It is not a loss, and it does not call for a budget amendment. It shows up in available appropriation. The order had set aside $60,000 and used $61,500, so the department has $1,500 less for other things. If the invoice had been lower than the estimate, the difference would have been freed.\n\nOne limit applies. If the department had less than $1,500 of authority left, the higher price would push it over its appropriation, and that would be an overexpenditure.\n\nThe same method covers a partial delivery. Reverse the **estimated** cost of the part received, record the **actual** invoice, and leave the rest of the order open.\n\nA simple way to keep them straight on the exam: encumbrances always go out at the amount they went in, and expenditures are always what the vendor billed. A wrong choice to watch for uses $61,500 in both entries, or $60,000 in both.",
           "followups": [
-            "What if the invoice had been lower than the estimate?",
-            "What if only half of the order arrived?",
-            "Which amount appears in the financial statements?"
+            "What if the invoice had been $58,000?",
+            "What happens if the order is canceled instead?",
+            "Are the entries the same for construction billings?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.goods-received-entries.card-example.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.goods-received-entries.card-example.v2",
           "preset": "card-example",
-          "text": "Panda City ordered playground equipment and encumbered $25,000. It arrives with an invoice for $23,800, less than expected.\n\n```journal\nDr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 25,000\nCr. Encumbrances[bud] 25,000\n```\n\n```journal\nDr. Expenditures[xp] 23,800\nCr. Vouchers Payable[l] 23,800\n```\n\nIf the department had $40,000 of available appropriation while the order was open, it now has $40,000 + $25,000 - $23,800 = $41,200. The $1,200 it did not need goes back to being free to spend. The method is the same as when the price comes in high: the estimate goes out, and the actual cost comes in.",
+          "text": "Panda City ordered playground equipment and encumbered $25,000. It arrives with an invoice for $23,800, less than the estimate.\n\n```journal\nDr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 25,000\nCr. Encumbrances[bud] 25,000\n```\n\n```journal\nDr. Expenditures[xp] 23,800\nCr. Vouchers Payable[l] 23,800\n```\n\nWhile the order was open, the department had $40,000 of available appropriation. Now it has $40,000 + $25,000 - $23,800 = **$41,200**. The $1,200 that was set aside and not needed is free again.\n\n**Change one fact.** Only the swings arrive. Their share of the estimate was $10,000, and their invoice is $10,400. The city reverses $10,000 of the encumbrance and records an expenditure and a payable of $10,400. The other $15,000 stays encumbered for the equipment still to come. Reversing the full $25,000 now would make the department look as if it had $15,000 more authority than it does.",
           "followups": [
-            "What if the extra cost exceeded the appropriation?",
-            "When are the vouchers paid?",
-            "What does the government-wide statement show for this?"
+            "What if the rest of the order is canceled?",
+            "What if the rest is still open at year-end?",
+            "Which amount appears in the operating statement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.goods-received-entries.card-matters.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.goods-received-entries.card-matters.v2",
           "preset": "card-matters",
-          "text": "Reverse the encumbrance at the invoice price, and it is left with a stray credit balance of $1,500. A small error like that, repeated over hundreds of orders, leaves the records of open commitments useless. Nobody can tell what is really on order.\n\nRecord the expenditure at the estimate instead, and the city understates what it owes a vendor by $1,500. The vendor will notice, even if the city does not. Using each amount in its proper place keeps both answers right: how much authority is left, and how much money is owed.",
+          "text": "Using one amount for both entries looks tidy and spoils one set of records or the other.\n\n**Invoice price in the encumbrance reversal.** The order went in at $60,000 and comes out at $61,500. Encumbrances is left with a credit balance of $1,500 for an order that no longer exists. Now suppose the city fills 400 orders a year this way, some above the estimate and some below. By December the account shows open commitments that match no list of orders. A clerk who relies on it may approve a purchase the department has no authority for, or refuse one that it can afford.\n\n**Estimate in the expenditure.** The city records $60,000 owed when the invoice says $61,500. Expenditures and liabilities are both understated by $1,500, and fund balance is overstated by the same amount. The vendor is paid short and complains, or the payment clerk finds a mismatch and holds the invoice.\n\nKeeping the amounts apart answers two separate questions correctly: how much authority the department has left, and how much the city owes. The council depends on the first, and vendors and readers of the statements depend on the second.",
           "followups": [
-            "How are partial deliveries handled?",
-            "What if the invoice equals the estimate?",
-            "Does the entry change if appropriations lapse?"
+            "Why is the encumbrance recorded at an estimate?",
+            "What does the 10% retainage do on construction billings?",
+            "How does a higher invoice affect available appropriation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-budgetary-accounting-and-encumbrances.goods-received-entries.card-plain": 1,
-        "bar-budgetary-accounting-and-encumbrances.goods-received-entries.card-example": 1,
-        "bar-budgetary-accounting-and-encumbrances.goods-received-entries.card-matters": 1
+        "bar-budgetary-accounting-and-encumbrances.goods-received-entries.card-example": 2,
+        "bar-budgetary-accounting-and-encumbrances.goods-received-entries.card-matters": 2,
+        "bar-budgetary-accounting-and-encumbrances.goods-received-entries.card-detail": 2
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "4dbd941f5b42",
       "answers": [
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.closing-budgetary-accounts.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The budget was a plan for one year, and the year is over. To clear the page for the next plan, you reverse the budget: whatever was debited is credited, and whatever was credited is debited.\n\nIt does not matter how the year turned out. If the city collected less or spent less than planned, that shows up in the actual accounts, which are closed on their own. The budget accounts come out exactly as they went in, amendments included.\n\nSo the closing entry never creates a gain or a loss. It only erases a plan.",
+          "id": "bar-budgetary-accounting-and-encumbrances.closing-budgetary-accounts.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Budgetary accounts hold a plan for one year. When the year ends, the plan has done its work and has to be cleared before the next one is recorded. The closing entry is the budget entry turned around.\n\n- **Appropriations** had a credit balance, so it is debited.\n- **Estimated Revenues** had a debit balance, so it is credited.\n- **Budgetary Fund Balance** had a debit balance of $80,000 for the planned deficit, so it is credited. If the plan had been a surplus, it would be debited.\n\nThe amounts are those of the **final** budget, because amendments were added to the same accounts during the year. Any estimated transfers or bond proceeds are reversed too.\n\n**Actual results play no part.** The city may have collected $1,900,000 or $2,100,000. That is in Revenues, which is closed separately, along with expenditures and actual transfers, to the fund's real fund balance. Mixing the two entries is the main trap here. If a choice has both Appropriations and Expenditures in it, or closes the budget to unassigned fund balance, it is wrong.\n\nIt follows that the closing entry creates no gain, no loss, and no change in what the city owns or owes. It takes away a plan.\n\nOpen purchase orders need a separate step. If appropriations lapse, the encumbrances are closed as well, and they are set up again next year if the city still intends to honor the orders.",
           "followups": [
-            "How are the actual accounts closed?",
-            "What happens to open encumbrances?",
-            "Does this entry change unassigned fund balance?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-budgetary-accounting-and-encumbrances.closing-budgetary-accounts.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Find the planned result in the final budget:** $2,000,000 - $2,080,000 = -$80,000, a deficit. When the budget was recorded, it was a debit to Budgetary Fund Balance.\n2. **Reverse Appropriations.** It had a credit balance, so debit $2,080,000.\n3. **Reverse Estimated Revenues.** It had a debit balance, so credit $2,000,000.\n4. **Reverse the deficit:** credit Budgetary Fund Balance for **$80,000**. Both sides equal $2,080,000.\n\nThere are two usual slips. One is closing the original budget and forgetting the amendments, which leaves balances behind. The other is using actual revenues and expenditures in this entry.",
-          "followups": [
-            "What would the entry be with a planned surplus?",
-            "How would estimated transfers be closed?",
-            "Does the city's actual result appear anywhere here?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-budgetary-accounting-and-encumbrances.closing-budgetary-accounts.card-matters.v1",
-          "preset": "card-matters",
-          "text": "A plan left open runs into the next one. If last year's $2,080,000 of appropriations stayed on the books, the new year's system would show departments with two years of spending authority. Someone could order against permission that expired in December.\n\nMixing the closing entries does harm too. Put actual results into the budget entry, and a planned deficit could end up reducing the city's real fund balance by $80,000, even in a year when it finished ahead. The council would then see less money than the city has, and might cut services or raise taxes to replace savings that were never spent.",
-          "followups": [
+            "How are actual revenues and expenditures closed?",
             "What does it mean for appropriations to lapse?",
-            "Where is the final budget compared with actual results?",
-            "When are open encumbrances re-established?"
+            "What entry shows open orders in assigned fund balance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-budgetary-accounting-and-encumbrances.closing-budgetary-accounts.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Find the planned result in the final budget.** $2,000,000 - $2,080,000 = -$80,000, a deficit. It is sitting in Budgetary Fund Balance as a debit.\n2. **Clear Appropriations.** Its balance is a credit of $2,080,000, so debit it for the full amount.\n3. **Clear Estimated Revenues.** Its balance is a debit of $2,000,000, so credit it for the full amount.\n4. **Clear the planned deficit.** Credit Budgetary Fund Balance for **$80,000**. Credits of $2,000,000 + $80,000 equal the debit of $2,080,000.\n\nAfter the entry, all three accounts are at zero, which is the test of whether it is right.\n\nAn easy mistake is to reverse the original budget and forget the amendments. Suppose the last $80,000 of appropriations was added in midyear and the original budget was balanced at $2,000,000. Reversing only the original leaves $80,000 of authority in Appropriations and an $80,000 debit in Budgetary Fund Balance, both carried into a year they do not belong to.",
+          "followups": [
+            "What would the entry be with a $50,000 planned surplus?",
+            "How would an estimated transfer in be closed?",
+            "What if actual revenues were $2,100,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-budgetary-accounting-and-encumbrances.closing-budgetary-accounts.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A plan left open runs into the next one. Suppose Bear City forgets this entry, and last year's $2,080,000 of appropriations is still in the ledger when the new budget of $2,100,000 is recorded. The system now shows $4,180,000 of authority. A department that has used up this year's amount still sees money available and places orders. Those orders rest on authority that expired in December, and the overspending is found when the bills arrive.\n\nMixing the budget with actual results does a different kind of damage. Suppose a clerk closes the $80,000 planned deficit to the city's real fund balance. The city actually finished the year $25,000 ahead. The statements would now show fund balance $80,000 lower than it is.\n\nThe council sees a fund that seems to have lost $55,000. It may raise taxes or cut a service to rebuild savings that were never spent, and a lender may ask for a higher interest rate.\n\nClosing the plan with its own amounts, and the results with theirs, keeps each year's authority separate and leaves fund balance to record only what happened.",
+          "followups": [
+            "When are open encumbrances re-established?",
+            "Which accounts are closed to actual fund balance?",
+            "Where is the final budget compared with actual results?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-budgetary-accounting-and-encumbrances.closing-budgetary-accounts.card-plain": 1,
-        "bar-budgetary-accounting-and-encumbrances.closing-budgetary-accounts.card-steps": 1,
-        "bar-budgetary-accounting-and-encumbrances.closing-budgetary-accounts.card-matters": 1
+        "bar-budgetary-accounting-and-encumbrances.closing-budgetary-accounts.card-steps": 3,
+        "bar-budgetary-accounting-and-encumbrances.closing-budgetary-accounts.card-matters": 2,
+        "bar-budgetary-accounting-and-encumbrances.closing-budgetary-accounts.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "eb0784909da3",
       "answers": [
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.encumbrances-in-fund-balance.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Money for unfilled orders is not spent, so it stays in fund balance, under whichever category fits its source.\n\nGrant money is restricted. Money set aside by the council is committed. Ordinary money becomes assigned, because placing the order shows intent. There is no separate encumbrance category.",
+          "id": "bar-budgetary-accounting-and-encumbrances.encumbrances-in-fund-balance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An open order at year-end is not an expenditure or a liability, so the money for it is still in fund balance. The question is which classification it belongs in. GASB 54 classifies fund balance by how tightly the resources are limited, and an order does not loosen or tighten a limit that is already there.\n\n- **Restricted resources,** such as a state grant for roads, stay restricted. An outside party set that limit.\n- **Committed resources,** set aside by formal action of the governing body, stay committed.\n- **Ordinary General Fund resources** have no limit yet. Placing the order shows an intended use, approved by management, so the amount is reported as **assigned**. It is no longer unassigned.\n\nMoving an amount from unassigned to assigned does not change total fund balance. It changes only what readers are told about it.\n\nThere is no line for encumbrances, because the word describes a stage in purchasing and not a limit on resources. Significant encumbrances are disclosed in the notes instead.\n\nTwo mix-ups are common. The first is **Reserve for Encumbrances**, a budgetary account that offsets Encumbrances in the ledger. It never appears in the GAAP balance sheet. The second is the **budgetary basis**. A government's budget may count open orders as spending, so they can appear in the actual column of the budgetary comparison schedule. In the GAAP operating statement they do not.",
           "followups": [
             "What entry moves the amount to assigned?",
-            "Is the order also disclosed in the notes?",
-            "What happens to it next year?"
+            "What happens to these orders next year?",
+            "Why must the comparison schedule be reconciled to GAAP?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.encumbrances-in-fund-balance.card-example.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.encumbrances-in-fund-balance.card-example.v2",
           "preset": "card-example",
-          "text": "Bear City has three orders open at December 31:\n\n- $40,000 of road signs, to be paid from a state road grant: stays in **restricted**.\n- $75,000 of pool equipment, to be paid from money that the council set aside by ordinance: stays in **committed**.\n- $30,000 of office computers, to be paid from ordinary General Fund money: **assigned**.\n\nOnly the last needs an entry, since that money was sitting in unassigned:\n\n```journal\nDr. Fund Balance (Unassigned)[e] 30,000\nCr. Fund Balance (Assigned)[e] 30,000\n```\n\nNone of the three is an expenditure or a liability this year, and no line reads \"encumbrances\", though significant ones are described in the notes.",
+          "text": "Bear City has three orders open at December 31:\n\n- **Road signs, $40,000,** to be paid from a state road grant. The money was restricted before the order and stays **restricted**.\n- **Pool equipment, $75,000,** to be paid from money the council set aside by ordinance. It stays **committed**.\n- **Office computers, $30,000,** to be paid from ordinary General Fund money. This becomes **assigned**.\n\nOnly the last needs an entry, since that money was in unassigned:\n\n```journal\nDr. Fund Balance (Unassigned)[e] 30,000\nCr. Fund Balance (Assigned)[e] 30,000\n```\n\nTotal fund balance is the same before and after. None of the $145,000 of orders is an expenditure or a liability this year, though significant ones are described in the notes.\n\n**Change one fact.** The city decides not to honor the computer order and cancels it before year-end. There is no longer an intended use, so the $30,000 stays in **unassigned** and no entry is needed in fund balance. The encumbrance itself is reversed in the budgetary accounts.",
           "followups": [
-            "What if the city decides not to honor the orders?",
-            "Why is the reserve for encumbrances not reported here?",
-            "What if appropriations do not lapse?"
+            "What if the computers had arrived on December 30?",
+            "What is reversed next year when the order is re-established?",
+            "What if the city's appropriations do not lapse?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.encumbrances-in-fund-balance.card-matters.v2",
+          "id": "bar-budgetary-accounting-and-encumbrances.encumbrances-in-fund-balance.card-matters.v3",
           "preset": "card-matters",
-          "text": "Leaving $30,000 of open orders in unassigned makes it look free. The council might spend it elsewhere and then have nothing to pay when the goods arrive. Showing it in the category of the money that pays for it also tells readers how tightly it is tied up.",
+          "text": "Unassigned fund balance is the figure people look at to see what a government has left to use. If money already promised to vendors is sitting in it, they will plan to spend it again.\n\nSuppose Koala City reports $500,000 of unassigned fund balance, and $200,000 of that will pay for equipment on order. The council reads $500,000 as free and votes to use $450,000 for a tax rebate. In February the equipment arrives. Only $50,000 is left for $200,000 of bills, so the city is $150,000 short. It must cut a service or borrow. Had $200,000 been shown as assigned, the council would have seen $300,000 and voted a smaller rebate.\n\nThe opposite error hurts as well. If open orders were reported as expenditures, the year would show $200,000 of spending on goods that had not arrived. Fund balance would look too low, and a lender might conclude that the city was running down its savings.\n\nUsing the existing classifications tells readers one more thing that a separate \"encumbrances\" line would hide: whether the city could still change its mind. A grant's limit is set by others. An assignment is the city's own plan.",
           "followups": [
-            "Which fund balance classification needs a council vote?",
-            "Can encumbrances make unassigned fund balance negative?",
-            "How does the budgetary basis treat open orders?"
+            "What are the five fund balance classifications?",
+            "When does an open order become an expenditure?",
+            "What happens to encumbrances if appropriations lapse?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-budgetary-accounting-and-encumbrances.encumbrances-in-fund-balance.card-plain": 2,
-        "bar-budgetary-accounting-and-encumbrances.encumbrances-in-fund-balance.card-example": 1,
-        "bar-budgetary-accounting-and-encumbrances.encumbrances-in-fund-balance.card-matters": 2
+        "bar-budgetary-accounting-and-encumbrances.encumbrances-in-fund-balance.card-example": 2,
+        "bar-budgetary-accounting-and-encumbrances.encumbrances-in-fund-balance.card-matters": 3,
+        "bar-budgetary-accounting-and-encumbrances.encumbrances-in-fund-balance.card-detail": 1
       }
     }
   ]

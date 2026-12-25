@@ -3,45 +3,45 @@
   "hash": "2ba9f1f0cf48",
   "answers": [
     {
-      "id": "TBS-ISC-00040.tbs-concept.v2",
+      "id": "TBS-ISC-00040.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A cyber policy splits costs into the insured's own losses and claims by others, then limits what the insurer pays.\n\n- **First-party.** The insured's own costs, such as investigation, ransom and lost income.\n- **Third-party.** Claims brought by others, including defense and settlements.\n- **Retention.** The part of a loss the insured absorbs before the insurer pays. The policy says which costs it applies to and how often.\n- **Sub-limit.** A cap on one coverage, inside the aggregate limit.\n- **Waiting period.** Early outage hours whose lost income is not covered.\n- **Exclusions and conditions.** Betterment, the cost of making systems better than they were before the incident, is typically excluded. Required controls and notice must be met.\n\nSort each cost first, then apply these limits. See [Retentions, Sub-limits, and Waiting Periods](/isc/confidentiality-privacy-and-incident-response/incident-response#retentions-sub-limits-and-waiting-periods).",
+      "text": "Cyber insurance moves part of the cost of an incident to the insurer, and the policy's terms decide how large that part is. The limit on the front page is only a ceiling. So take each cost through three questions, in this order.\n\n**1. Whose loss is it?**\n\n- **First-party coverage** pays the insured's own losses, such as the cost of restoring its data or the income it loses while it cannot operate.\n- **Third-party coverage** pays for claims that others bring, including the cost of defending them.\n\n**2. Is it covered at all?** Policies exclude some costs. One is betterment, which means leaving the insured with something better than it had before the incident. Insurance restores and does not improve. Coverage can also depend on conditions, such as keeping certain controls in place, giving notice in time, and using approved firms.\n\n**3. How much of it is paid?** Each term limits the payment in its own way:\n\n- **Retention.** The first dollars of a loss, which the insured pays. It works like a deductible, so check which costs it applies to and how often.\n- **Sub-limit.** A cap on one kind of loss. It sits inside the overall limit and does not add to it.\n- **Waiting period.** A number of hours at the start of an outage. Income lost in those hours is not covered.\n- **Aggregate limit.** The most the insurer pays for everything together.\n\nWhatever the insurer does not pay, the insured bears. That gives a useful check: the total cost less the insurer's payment should equal the sum of the pieces that the policy left out.\n\nFor Penhallow, read what each cost was for, then find the coverage it belongs to and that coverage's own terms. See [Retentions, Sub-limits, and Waiting Periods](/isc/confidentiality-privacy-and-incident-response/incident-response#retentions-sub-limits-and-waiting-periods).",
       "followups": [
-        "How do first-party and third-party coverage differ?",
         "Which other losses do cyber policies often exclude?",
-        "Why do insurers require offline backups?"
+        "Does cyber insurance make an attack less likely?",
+        "What costs can third-party coverage include besides settlements?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00040.tbs-steps.v1",
+      "id": "TBS-ISC-00040.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Forensics and ransom (first table, B2, B3).** Both are Penhallow's own losses, so choose First-party coverage.\n2. **Claim settlement (B4).** Customers brought the claim, so choose Third-party coverage.\n3. **Firewall upgrade (B5).** Choose Not covered: excluded by the policy, because a firewall Penhallow never had is betterment.\n4. **Incident response costs (second table, B2).** Forensics, counsel, notification and restoration total $210,000 + $65,000 + $48,000 + $92,000 = $415,000. Taking off the one $75,000 retention leaves $340,000.\n5. **Ransom (B3).** The $320,000 payment is capped by the sub-limit, so the insurer pays $250,000.\n6. **Business interruption (B4).** Skip the first 12 of the 54 hours: 42 × $5,500 = $231,000, within the $500,000 sub-limit.\n7. **Total insurer payment (B5).** Add third-party costs of $140,000 + $35,000 = $175,000. The total is $340,000 + $250,000 + $231,000 + $175,000 = $996,000, within the $1,500,000 aggregate.\n8. **Penhallow's share (B6).** Lost income is 54 × $5,500 = $297,000, and adding $995,000 of costs paid gives $1,292,000. Less $996,000 of insurance, Penhallow bears $296,000.",
+      "text": "1. **Forensic investigation (first table, B2): First-party coverage.** It is Penhallow's own cost, and the policy lists it under incident response costs. The retention lowers the payment for that group of costs but does not take this one out of coverage.\n2. **Ransom payment (B3): First-party coverage.** Penhallow paid it with the insurer's consent, so the cyber extortion coverage applies.\n3. **Settlement (B4): Third-party coverage.** Customers brought the claim, so this is a loss to others that Penhallow has to make good. The cost of defending the claim belongs to the same coverage, although none of it goes to the customers.\n4. **Firewall upgrade (B5): Not covered, excluded by the policy.** The cost summary says that Penhallow had no such firewall before. The upgrade improves the system beyond its earlier condition, which is betterment.\n5. **Incident response costs (second table, B2).** Add the four that the policy names: $210,000 + $65,000 + $48,000 + $92,000 = $415,000. The $75,000 retention applies once to the total: $415,000 - $75,000 = **$340,000**. Taking it from each cost separately would wrongly wipe out the $65,000 and the $48,000.\n6. **Ransom (B3).** The payment was $320,000, but the sub-limit is **$250,000**. There is no retention on this coverage. Penhallow bears the other $70,000.\n7. **Business interruption (B4).** The store was down for 54 hours, and the first 12 are not covered: 54 - 12 = 42 hours, and 42 × $5,500 = **$231,000**. That is under the $500,000 sub-limit.\n8. **Total insurer payment (B5).** Third-party costs are $140,000 + $35,000 = $175,000, with no retention. The total is $340,000 + $250,000 + $231,000 + $175,000 = **$996,000**. It is under the $1,500,000 aggregate limit, and no other claims were made in Year 2.\n9. **Cost Penhallow bears (B6).** The $995,000 in the summary covers only the costs paid, so add the lost income: 54 × $5,500 = $297,000. The full cost is $995,000 + $297,000 = $1,292,000, and $1,292,000 - $996,000 = **$296,000**.\n\n   Check it from the pieces: the retention of $75,000, the ransom above the sub-limit of $70,000, the firewall of $85,000, and the first 12 hours of income, 12 × $5,500 = $66,000. They add up to $296,000.",
       "followups": [
-        "Why is the retention applied only once?",
-        "What makes up the amount Penhallow bears?",
-        "What if the backups had not been offline?"
+        "What if Penhallow had not kept offline backups?",
+        "What if Penhallow had told the insurer late?",
+        "What would Penhallow bear with a 24-hour waiting period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00040.tbs-exhibits.v1",
+      "id": "TBS-ISC-00040.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Cyber Insurance Policy.** This sets the treatment and limits. For each cost, find its coverage, any sub-limit, retention or waiting period, and check the exclusions and conditions.\n\n**Incident Cost Summary.** Use the cost table for both parts. The paragraph above it gives the dates, notice, controls, insurer consent and panel firms to check against the policy's conditions and exclusions. Below the table, use the outage hours and hourly lost income for business interruption and Penhallow's share. The note on other claims matters for the aggregate limit.",
+      "text": "**Cyber Insurance Policy.** This holds the rules for both tables.\n\n- **The coverage table.** For each coverage, note three things: what it pays for, its limit, and its retention or waiting period. Not every coverage has each of them. The words in parentheses tell you which costs belong together.\n- **Sub-limits.** The first point under the table says how they relate to the aggregate limit, which you need for the total.\n- **Exclusions.** Hold each one beside the description of the costs. For the exclusion with a date, compare the date on which the attacker first got in.\n- **Conditions.** Check the notice and the choice of firms before you count anything as covered.\n- The annual premium changes no answer.\n\n**Incident Cost Summary.** This gives the facts and the amounts.\n\n- **The paragraph above the table.** Use it to test the conditions and exclusions one by one: the dates, the notice, the required controls, the insurer's consent, and the panel firms.\n- **The cost table.** Read each description, not only the amount. Decide whose loss it is and which coverage names it. Then group the costs that share one retention before you do any subtraction.\n- **The total.** It adds up only the costs that were paid. Compare it with what the last row of the second table asks for.\n- **The lines below the table.** The length of the outage and the hourly figure are for lost income. You will need the hours twice, once for the insurer's share and once for the whole cost, so decide which hours belong in each. The sentence on other claims tells you how much of the aggregate limit is still available.",
       "followups": [
-        "What conditions can a cyber policy impose?",
-        "How does a waiting period work?",
-        "How do sub-limits relate to the aggregate limit?"
+        "How should a company choose its waiting period?",
+        "Why do insurers ask about controls at every renewal?",
+        "Where does notice to the insurer belong in a response plan?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00040.tbs-concept": 2,
-    "TBS-ISC-00040.tbs-steps": 1,
-    "TBS-ISC-00040.tbs-exhibits": 1
+    "TBS-ISC-00040.tbs-concept": 3,
+    "TBS-ISC-00040.tbs-steps": 2,
+    "TBS-ISC-00040.tbs-exhibits": 2
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00437.mcq-concept.v2",
+      "id": "MCQ-BAR-00437.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The lowest price for a special order is:\n\nIncremental cost per unit + contribution margin lost per unit\n\nWith **idle capacity**, no regular sales are displaced, so the lost margin is zero. The $80 regular price does not matter.\n\nIncremental costs are those the order adds, such as variable costs and a setup. Fixed overhead incurred anyway, and costs the order avoids, are irrelevant. See [Special Orders and Capacity](/bar/business-analysis-prospective/economic-and-market-influences#special-orders-and-capacity).",
+      "text": "This question tests special order pricing when the company has idle capacity.\n\nThe idea: a special order is worth taking if it brings in more than it adds to costs. Whether it has a hidden cost depends on capacity. With idle capacity, the order uses resources that would otherwise sit unused, so it displaces nothing and has no opportunity cost.\n\nThe rule: minimum price per unit = incremental cost per unit + contribution margin lost per unit. With idle capacity, the second term is zero. Relevant costs are the variable costs the order adds and any costs specific to it, such as special packaging or a setup. Fixed overhead incurred anyway is irrelevant, and so is any cost the order avoids.\n\n| Cost per jacket | Amount | Relevant? |\n|---|---:|---|\n| Variable manufacturing cost | $34 | Yes: the order adds it |\n| Logo setup ($10,000 ÷ 5,000) | $2 | Yes: specific to the order |\n| Sales commission | $6 | No: not paid on this order |\n| Fixed manufacturing overhead | $15 | No: incurred either way |\n| Contribution margin lost | $0 | Idle capacity |\n| Minimum price | $36 | |\n\nAt $36 the order adds exactly as much revenue as cost, which is why $36 is the answer. The chapter's Bear Co. notebook example makes the same point: with idle capacity, the $2 of fixed overhead per notebook is irrelevant, and any price above the incremental cost adds to income. See [Special Orders and Capacity](/bar/business-analysis-prospective/economic-and-market-influences#special-orders-and-capacity).",
       "followups": [
         "Why is the setup cost relevant but the overhead not?",
         "What would the minimum be at full capacity?",
         "Why isn't the $80 regular price relevant here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00437.mcq-steps.v2",
+      "id": "MCQ-BAR-00437.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Capacity:** idle, so no margin is lost.\n2. **Variable manufacturing cost:** $34.\n3. **Setup:** $10,000 ÷ 5,000 = $2.\n4. **Minimum price:** $34 + $2 = **$36**.\n\nLeave out the $6 commission and the $15 of fixed overhead.",
+      "text": "1. **Check capacity.** Polar has idle capacity, so the order displaces no regular sales and no contribution margin is lost.\n2. **Start with the variable manufacturing cost.** $34 a jacket.\n3. **Add the order's own setup.** $10,000 ÷ 5,000 = $2 a jacket.\n4. **Leave out what the order does not add.** The $6 commission is not paid on this order, and the $15 of fixed overhead does not change.\n5. **Add up the minimum.** $34 + $2 = $36.\n6. **Check the total.** At $36, revenue is 5,000 × $36 = $180,000, and added costs are 5,000 × $34 + $10,000 = $180,000, so operating income does not change.\n\nThe answer is $36.\n\nOn the exam, read the capacity sentence first. It decides whether lost contribution margin belongs in the minimum price.",
       "followups": [
         "What if the setup cost were $25,000?",
         "What if the ski club wanted 10,000 jackets?",
         "What if the club also wanted $3 of special packaging?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00437.mcq-explain-choices": 1,
-    "MCQ-BAR-00437.mcq-concept": 2,
-    "MCQ-BAR-00437.mcq-steps": 2
+    "MCQ-BAR-00437.mcq-concept": 3,
+    "MCQ-BAR-00437.mcq-steps": 3
   }
 }

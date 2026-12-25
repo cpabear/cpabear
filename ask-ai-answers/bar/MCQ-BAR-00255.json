@@ -3,33 +3,33 @@
   "hash": "bff967bcef2d",
   "answers": [
     {
-      "id": "MCQ-BAR-00255.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00255.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the coefficient may overstate the effect, because budgets follow past sales. Kodiak gives more advertising to territories that already sell more.\n\n**The coefficient may overstate the effect, because budgets follow past sales.** This is the answer. Some of the link runs from sales to advertising. A controlled test would show what advertising really adds.\n\n**The forecast is reliable, because the coefficient is significant.** A low p-value shows that the two move together. It does not show that advertising causes sales.\n\n**The model should add drivers until R Square is as high as possible.** R Square always rises with more drivers. That invites overfitting and proves no cause.\n\n**The forecast cannot be used, because it is an extrapolation.** Every budget stays within $20,000 to $90,000, so it is not.",
+      "text": "The answer is that the coefficient may overstate the effect, because budgets follow past sales. Kodiak sets each territory's budget at 3% of its prior-year sales, so strong territories get bigger budgets because they are strong.\n\n**The coefficient may overstate the effect, because budgets follow past sales.** This is the answer. Part of the link between advertising and sales runs from sales to advertising, and the regression picks up that link along with any real effect of advertising. So the manager's forecast, 6.0 units per $1,000 × $50,000 of added spending ($5,000 × 10 territories) = 300 units, probably overstates what the extra $50,000 will buy. A controlled test, raising advertising in some comparable territories and not in others, would measure the true effect.\n\n**The forecast is reliable, because the coefficient is significant.** A p-value of 0.001 shows that advertising and sales move together in the data, not that advertising causes the sales. Significance cannot tell which way the cause runs when budgets are set from past sales.\n\n**The model should add drivers until R Square is as high as possible.** R Square rises with every added variable, even pure noise, so chasing it leads to overfitting. More drivers would not show whether advertising causes sales.\n\n**The forecast cannot be used, because it is an extrapolation.** Every territory stays within the $20,000 to $90,000 range of the data, so this is not an extrapolation. The problem is cause and effect, not range.",
       "followups": [
         "How would a controlled test be set up here?",
         "Would the coefficient mislead if budgets were set at random?",
         "What would make this forecast an extrapolation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00255.mcq-concept.v2",
+      "id": "MCQ-BAR-00255.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A coefficient shows association, not cause. Kodiak sets budgets at 3% of prior-year sales, so sales and budgets would move together even if advertising did little.\n\nTo learn what a change would do, run a controlled test: raise advertising in some comparable territories and not others.\n\nThe coefficient is significant and the plan stays within the data, but causation is the weak point.\n\nSee [Limits: Extrapolation, Causation, and Overfitting](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#limits-extrapolation-causation-and-overfitting).",
+      "text": "This question tests the rule that correlation is not causation, applied to a regression coefficient.\n\nThe idea: a coefficient describes how the result moved with a driver in the data. It does not say the driver caused the movement. Kodiak's budgets are set at 3% of each territory's prior-year sales, so territories that sell a lot get big budgets and keep selling a lot. The regression would find a strong link between advertising and sales even if advertising added little, because the link runs partly from sales to advertising.\n\nThe rule from the chapter: read a coefficient as association, not cause and effect. To learn what a change in a driver would do, run a controlled test, raising advertising in some comparable territories and not in others.\n\n| Check | Kodiak's facts | Result |\n|---|---|---|\n| Significance | p = 0.001 | Advertising and sales move together |\n| Range of the data | Every territory stays within $20,000 to $90,000 | Not an extrapolation |\n| Causation | Budgets set at 3% of prior-year sales | Coefficient likely overstates the effect |\n\nThe manager's forecast of 6.0 × 50 = 300 units for $50,000 of added advertising passes the first two checks and fails the third. That is why the answer is that the coefficient may overstate the effect, because budgets follow past sales. The chapter raises the same warning about Bear Co.'s advertising coefficient. See [Limits: Extrapolation, Causation, and Overfitting](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#limits-extrapolation-causation-and-overfitting).",
       "followups": [
         "Does statistical significance ever prove causation?",
         "How does a controlled test separate cause from effect?",
         "What other limits does a regression forecast have?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00255.mcq-explain-choices": 2,
-    "MCQ-BAR-00255.mcq-concept": 2,
+    "MCQ-BAR-00255.mcq-explain-choices": 3,
+    "MCQ-BAR-00255.mcq-concept": 3,
     "MCQ-BAR-00255.mcq-remember": 1
   }
 }

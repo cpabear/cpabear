@@ -3,33 +3,33 @@
   "hash": "51ecb9861442",
   "answers": [
     {
-      "id": "MCQ-ISC-00287.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00287.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that a process that records the invoice is missing. In a DFD, every data flow starts or ends at a process, so data cannot go straight from a vendor into a data store.\n\n**The diagram is correct, because a vendor may send data to a data store.** Something must receive the invoice and write it to the store, and that is a process.\n\n**The level 0 diagram no longer balances with its context diagram.** The invoice still comes in from the vendor, so the boundary flow can match. The error is inside.\n\n**A process that records the invoice is missing between the two.** This is the answer. A process such as \"1 Record invoice\" belongs there, along with its input controls.\n\n**D2 is a black hole, because data flows in but none flows out.** A black hole is a process with no output. A store is meant to hold data.",
+      "text": "The answer is that a process that records the invoice is missing between the two. In a DFD, every data flow starts or ends at a process, so an invoice cannot travel from the vendor straight into a data store.\n\n**The diagram is correct, because a vendor may send data to a data store.** Data never moves directly between an external entity and a data store. Something has to receive the invoice, check it, and write it to the store, and in a DFD that something is a process.\n\n**The level 0 diagram no longer balances with its context diagram.** Balancing compares the flows that cross the boundary at each level. The invoice still comes in from the vendor, so the boundary flow can still match the context diagram. The error is inside the boundary, in what the invoice connects to.\n\n**A process that records the invoice is missing between the two.** This is the answer. The diagram needs a process, such as \"1 Record invoice,\" that receives the invoice from the vendor and writes it to D2 Open payables. The arrow as drawn skips the work that turns an invoice into payables data, such as checking the vendor and keying or capturing the invoice. That missing process is also where the input controls over invoices belong.\n\n**D2 is a black hole, because data flows in but none flows out.** A black hole is a process with inputs and no output, not a data store. Holding data at rest is what a store is for. The problem is the missing process in front of it.",
       "followups": [
         "Can data flow directly between two data stores?",
         "What would a physical DFD call the recording process?",
         "What is a miracle in a data flow diagram?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00287.mcq-concept.v2",
+      "id": "MCQ-ISC-00287.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Data does not move by itself. Only a **process** does work on it, so every data flow in a DFD starts or ends at a process. External entities sit outside, and data stores just hold data.\n\nSo flows between an entity and a store, two stores, or two entities are not allowed. Polar's arrow from Vendor straight to D2 breaks this. Add a process such as \"1 Record invoice\" between them, which is also where input controls over invoices belong. See [Data Flow Diagrams](/isc/data-management/business-process-models#data-flow-diagrams).",
+      "text": "This question tests the connection rule of data flow diagrams.\n\nThe idea: a DFD shows data moving through a process, and data does not move by itself. Something has to do the work of receiving it, transforming it, and putting it somewhere. In a DFD, only a process does work. External entities are outside the process, and data stores just hold data at rest.\n\nThe rule: every data flow starts or ends at a process. So these are the only connections a DFD allows:\n\n| Flow | Allowed? |\n|---|---|\n| Entity to process, or process to entity | Yes |\n| Process to data store, or data store to process | Yes |\n| Process to process | Yes |\n| Entity to data store, or data store to entity | No |\n| Data store to data store | No |\n| Entity to entity | No |\n\nApplied to Polar, the arrow labeled \"Invoice\" runs from Vendor straight into D2 Open payables, a connection the rule forbids. The fix is to put a process between them, such as \"1 Record invoice,\" which receives the invoice and passes invoice data on. In the chapter's own level 0 diagram, the recording process feeds \"2 Match invoice,\" which writes approved invoices to D2.\n\nThis is not a balancing problem, since the invoice still enters from the vendor, and a data store cannot be a black hole, which is always a process. The missing process matters to a reviewer because it is where the input controls over invoices belong. See [Data Flow Diagrams](/isc/data-management/business-process-models#data-flow-diagrams).",
       "followups": [
         "Why can't a DFD show whether invoices are approved?",
         "How do Gane and Sarson draw a process?",
         "What does the vendor master feed in the level 0 diagram?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00287.mcq-explain-choices": 2,
-    "MCQ-ISC-00287.mcq-concept": 2,
+    "MCQ-ISC-00287.mcq-explain-choices": 3,
+    "MCQ-ISC-00287.mcq-concept": 3,
     "MCQ-ISC-00287.mcq-remember": 1
   }
 }

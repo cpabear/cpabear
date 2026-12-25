@@ -3,33 +3,33 @@
   "hash": "f055167bc978",
   "answers": [
     {
-      "id": "MCQ-AUD-00933.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00933.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is in a paragraph after the disclaimer, in the first section. The reasons must be in the auditor's report, and an issuer report puts them right after the disclaimer.\n\n**In a note to the financial statements, as management asks.** AS 3105 says explaining the audit's scope in a note is not appropriate. Describing it is the auditor's job, whatever management asks.\n\n**In a paragraph after the disclaimer, in the first section.** This is the answer. The first section says the firm was engaged to audit and gives no opinion. The next paragraph gives all the substantive reasons.\n\n**In the Basis for Disclaimer section, with the procedures performed.** That section covers only management's responsibility and the firm's PCAOB registration and independence. Procedures are left out.\n\n**In the Critical Audit Matters section, as each matter's description.** Critical audit matter requirements do not apply to a disclaimer.",
+      "text": "The answer is in a paragraph after the disclaimer, in the first section. The reasons for a disclaimer must be in the auditor's report, and the issuer report puts all the substantive reasons in a separate paragraph right after the disclaimer.\n\n**In a note to the financial statements, as management asks.** Describing the scope of the audit is the auditor's responsibility, not the client's, so AS 3105 says it is not appropriate to explain it in a note. A note is management's writing; the limitation on the audit is the auditor's to describe. That management requested it makes no difference.\n\n**In a paragraph after the disclaimer, in the first section.** This is the answer. The first section, renamed Disclaimer of Opinion on the Financial Statements, states that the firm was engaged to audit the statements and does not express an opinion. A separate paragraph follows immediately, giving all the substantive reasons: here, that Polar would not let the firm observe its inventory counts or confirm its receivables.\n\n**In the Basis for Disclaimer section, with the procedures performed.** The issuer report's Basis for Disclaimer of Opinion section keeps only two things: management's responsibility for the statements and the firm's PCAOB registration and independence. It leaves out the procedures performed, because describing them could overshadow the disclaimer.\n\n**In the Critical Audit Matters section, as each matter's description.** The critical audit matter requirements do not apply to a disclaimer of opinion. And describing a matter as a critical audit matter is never a substitute for explaining a modification.",
       "followups": [
         "Why is the scope of the audit the auditor's to describe?",
         "Where would a nonissuer disclaimer put the reasons?",
         "What does the issuer disclaimer's Basis section keep?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00933.mcq-concept.v2",
+      "id": "MCQ-AUD-00933.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A limit on the audit is the auditor's to describe, in its report. It does not go in the notes, which are management's and are part of what the auditor reports on.\n\nAn issuer disclaimer has three parts:\n\n| Part | Content |\n|---|---|\n| Disclaimer of Opinion on the Financial Statements | \"We were engaged to audit\" and no opinion |\n| Paragraph right after it | All substantive reasons |\n| Basis for Disclaimer of Opinion | Management's responsibility; PCAOB registration and independence |\n\nSo Polar's restrictions on inventory and receivables are explained after the disclaimer, not in a note. See [Restrictions Imposed by the Client](/aud/completing-the-audit-and-reporting/sample-audit-reports#restrictions-imposed-by-the-client).",
+      "text": "This question combines two rules from the chapter: who describes a scope limitation, and where an issuer disclaimer puts its reasons.\n\n**Who describes it.** A limitation on the audit, whatever its cause, is described in the auditor's report. AS 3105 adds that it is not appropriate to explain the scope of the audit in a note to the financial statements, because describing the scope of the audit is the auditor's responsibility. The notes belong to management; they are part of what the auditor is reporting on.\n\n**Where the reasons go in an issuer disclaimer.** The issuer report rearranges itself around the disclaimer:\n\n| Part | Content |\n|---|---|\n| Disclaimer of Opinion on the Financial Statements | \"We were engaged to audit,\" and a statement that the firm does not express an opinion |\n| Paragraph right after it | All the substantive reasons for the disclaimer |\n| Basis for Disclaimer of Opinion | Management's responsibility; the firm's PCAOB registration and independence |\n\nNo description of the procedures, and no critical audit matters.\n\nApplied to Polar: its restrictions on observing inventory and confirming receivables significantly limit the scope, so the firm generally disclaims, as AS 3105 says for client-imposed restrictions. Management's request for a note is declined, and the reasons go in the paragraph right after the disclaimer. See [Restrictions Imposed by the Client](/aud/completing-the-audit-and-reporting/sample-audit-reports#restrictions-imposed-by-the-client).",
       "followups": [
         "Why does the issuer disclaimer omit the procedures performed?",
         "How would a nonissuer handle Polar's restrictions?",
         "What if circumstances, not Polar, had limited the scope?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00933.mcq-explain-choices": 2,
-    "MCQ-AUD-00933.mcq-concept": 2,
+    "MCQ-AUD-00933.mcq-explain-choices": 3,
+    "MCQ-AUD-00933.mcq-concept": 3,
     "MCQ-AUD-00933.mcq-remember": 1
   }
 }

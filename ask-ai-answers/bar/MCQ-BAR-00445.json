@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00445.mcq-concept.v2",
+      "id": "MCQ-BAR-00445.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Two rules combine here.\n\n**Fisher:** nominal rate ≈ real rate + expected inflation. If the real rate holds and expected inflation rises 1 point, the nominal rate rises about 1 point.\n\n**Duration:** price change ≈ -modified duration × change in rate × value.\n\nA bond's payments are fixed in dollars, so its price must fall to offer the higher yield. Longer duration means a bigger loss. See [Interest Rate Risk](/bar/business-analysis-prospective/economic-and-market-influences#interest-rate-risk).",
+      "text": "This question joins two rules from the chapter: the Fisher relationship and duration.\n\nThe idea: a bond's payments are fixed in nominal dollars. If investors come to expect more inflation, those fixed dollars will buy less, so investors want a higher nominal yield to earn the same real return. The only way an existing bond can offer a higher yield is for its price to fall.\n\n**Rule 1, the Fisher relationship.** Real rate ≈ nominal rate - inflation rate, so nominal rate ≈ real rate + inflation rate. If the required real rate stays the same and expected inflation rises 1 point, the nominal rate rises about 1 point.\n\n**Rule 2, duration.** Approximate price change = -duration × change in interest rate × bond price, using modified duration.\n\n| Step | Computation | Result |\n|---|---|---:|\n| Change in nominal rate | Real rate unchanged + 1 point of inflation | +0.01 |\n| Change in value | -4.0 × 0.01 × $5,000,000 | -$200,000 |\n\nThat is why the answer is a $200,000 decrease. It shows how inflation erodes the value of fixed-income investments, as the chapter's table of inflation effects says: it erodes the real return of bondholders. Longer-duration portfolios would lose more for the same rise in expected inflation. See [Interest Rate Risk](/bar/business-analysis-prospective/economic-and-market-influences#interest-rate-risk).",
       "followups": [
         "Why does fixed-rate debt benefit borrowers during inflation?",
         "How would shorter-maturity bonds change the loss?",
         "What is the exact Fisher relationship?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00445.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00445.mcq-explain-choices": 1,
-    "MCQ-BAR-00445.mcq-concept": 2,
+    "MCQ-BAR-00445.mcq-concept": 3,
     "MCQ-BAR-00445.mcq-steps": 1
   }
 }

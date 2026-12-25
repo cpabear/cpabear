@@ -3,33 +3,33 @@
   "hash": "af34207e5a20",
   "answers": [
     {
-      "id": "MCQ-ISC-00677.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00677.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the 14-hour outage after an untested configuration change. A control failed, and the outage caused a significant failure to meet the availability commitment.\n\n**A phishing email that the mail filter quarantined before delivery.** The filter worked as designed and nothing was compromised, so there is no incident to disclose.\n\n**A port scan of the payroll servers that the firewall blocked.** This routine event involved no control failure or missed commitment.\n\n**A 6-hour maintenance window announced to clients five days ahead.** The commitment excludes maintenance announced 48 hours ahead, so no commitment was missed.\n\n**A 14-hour outage after an untested configuration change.** This is the answer. The 99.9% commitment allows 0.1% downtime. In a 31-day month, that is 31 × 24 × 60 = 44,640 minutes, times 0.1% ≈ 45 minutes. The outage was 840 minutes.",
+      "text": "The answer is the 14-hour outage after an untested configuration change. It resulted from a control that did not operate, and it caused a significant failure to meet Bear Co.'s availability commitment, so it meets both DC4 conditions.\n\n**A phishing email that the mail filter quarantined before delivery.** The mail filter worked as designed and nothing was compromised. This is a system event the controls handled, not a system incident that DC4 requires the description to disclose.\n\n**A port scan of the payroll servers that the firewall blocked.** A blocked scan is a routine security event. No control failed and no commitment was missed, so there is nothing to disclose.\n\n**A 6-hour maintenance window announced to clients five days ahead.** The commitment excludes maintenance announced 48 hours in advance, and five days is well over 48 hours. The downtime falls outside the 99.9% commitment, so it caused no failure to meet it.\n\n**A 14-hour outage after an untested configuration change.** This is the answer. A commitment of 99.9% availability allows 0.1% downtime: in a 31-day month, 31 × 24 × 60 = 44,640 minutes, and 44,640 × 0.1% ≈ 45 minutes. Fourteen hours is 840 minutes, far beyond that, so the outage caused a significant failure of the commitment. It also resulted from a control that did not operate effectively, since the change was not tested before it went in.\n\nDC4 is not limited to security breaches. The outage involves no attacker at all, yet it is the only item here that the description must disclose.",
       "followups": [
         "What must the description say about the outage?",
         "Does disclosing the outage avoid a modified opinion?",
         "Would a 30-minute unannounced outage be an incident?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00677.mcq-concept.v2",
+      "id": "MCQ-ISC-00677.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Users need to hear about events that got past the controls or broke a promise.\n\nA **system event** is an occurrence that could disrupt operations and lead to a failure to achieve commitments or requirements. A **system incident** is an event that requires management action to prevent or reduce that impact.\n\nDC4 requires disclosing incidents that resulted from controls not suitably designed or operating effectively, or that otherwise caused a significant failure to meet a commitment or requirement. They are not limited to breaches.\n\nThe blocked and excluded events meet neither test. The outage meets both.\n\nSee [DC4: System Incidents](/isc/soc-engagements/the-system-description#dc4-system-incidents).",
+      "text": "This question tests what DC4 means by a system incident that the description must disclose.\n\nThe idea: things go wrong at every service organization. Attackers probe, emails carry malware, hardware fails. Most of these are handled by the controls and never touch the service. Users need to hear about the ones that got through: where a control failed, or where the service organization did not deliver what it promised.\n\nThe rule: DC section 200 defines a **system event** as an occurrence that could disrupt operations and lead to a failure to achieve the commitments or requirements, and a **system incident** as an event that requires action by management to prevent or reduce that impact. DC4 requires disclosure of incidents that (a) resulted from controls that were not suitably designed or operating effectively, or (b) otherwise caused a significant failure to achieve a commitment or requirement. Incidents are not limited to breaches.\n\n| Occurrence | Control failed? | Commitment missed? | Disclose under DC4? |\n|---|---|---|---|\n| Phishing email quarantined | No | No | No |\n| Port scan blocked | No | No | No |\n| Announced 6-hour maintenance | No | No, excluded from the commitment | No |\n| 14-hour outage after an untested change | Yes | Yes, against about 45 minutes allowed | Yes |\n\nFor the outage, the description gives its nature, its timing, and its extent (or effect) and disposition, without detail that would help an attacker. See [DC4: System Incidents](/isc/soc-engagements/the-system-description#dc4-system-incidents).",
       "followups": [
         "What makes an event require action by management?",
         "Which signs point toward disclosing an incident?",
         "How might the service auditor learn of an unlogged outage?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00677.mcq-explain-choices": 2,
-    "MCQ-ISC-00677.mcq-concept": 2,
+    "MCQ-ISC-00677.mcq-explain-choices": 3,
+    "MCQ-ISC-00677.mcq-concept": 3,
     "MCQ-ISC-00677.mcq-remember": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "55dce75e6337",
   "answers": [
     {
-      "id": "MCQ-BAR-00346.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00346.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 14.25%. The buyback cuts equity to $4,000,000. It also gives up interest on the cash, $40,000 before tax and $30,000 after tax, so net income is $570,000.\n\n**11.40%.** This lowers net income to $570,000 but divides by the old $5,000,000 of equity. Equity falls too.\n\n**14.00%.** This deducts the $40,000 of lost interest before tax. Losing that income also saves tax, so net income falls by only $30,000.\n\n**14.25%.** This is the answer: $570,000 ÷ $4,000,000.\n\n**15.00%.** This divides the original $600,000 by the new equity. The cash spent was earning interest, so net income falls.",
+      "text": "The answer is 14.25%. The repurchase lowers both parts of the ratio: equity falls by the $1,000,000 paid out, and net income falls by the after-tax interest the cash was earning.\n\n**11.40%.** This lowers net income for the lost interest, to $570,000, but divides by the original equity: $570,000 ÷ $5,000,000 = 11.40%. The repurchase also reduces equity by $1,000,000.\n\n**14.00%.** This subtracts the $40,000 of lost interest before tax: ($600,000 - $40,000) ÷ $4,000,000 = 14.00%. Giving up taxable interest also lowers income tax by $40,000 × 25% = $10,000, so net income falls by only $30,000.\n\n**14.25%.** This is the answer. Lost interest after tax: $1,000,000 × 4% × (1 - 25%) = $30,000, so net income becomes $600,000 - $30,000 = $570,000. Equity becomes $5,000,000 - $1,000,000 = $4,000,000. ROE: $570,000 ÷ $4,000,000 = 14.25%.\n\n**15.00%.** This divides the original net income by the smaller equity: $600,000 ÷ $4,000,000 = 15.00%. The cash used was earning interest, so net income falls too.\n\nThe total assets, total liabilities, and 2.5 current ratio are there to distract; this ROE needs only net income and equity. ROE rises from 12.00% to 14.25% because the cash earned only 3% after tax, well below the 12% return on equity. The price is liquidity: Polar's current ratio falls, and it has less cash to absorb a bad quarter.",
       "followups": [
         "What would ROA be after the repurchase?",
         "Why does the current ratio fall after the repurchase?",
         "What if the cash had earned 20% after tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00346.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00346.mcq-explain-choices": 2,
+    "MCQ-BAR-00346.mcq-explain-choices": 3,
     "MCQ-BAR-00346.mcq-concept": 1,
     "MCQ-BAR-00346.mcq-steps": 1
   }

@@ -3,45 +3,45 @@
   "hash": "aa29a634e170",
   "answers": [
     {
-      "id": "TBS-FAR-00016.tbs-concept.v1",
+      "id": "TBS-FAR-00016.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The right fund depends on where the money comes from, what limits its use, and who benefits.\n\n- **Governmental funds.** Special revenue funds hold revenues restricted to purposes other than debt or capital projects. Capital projects funds build general facilities, debt service funds pay debt, and permanent funds keep principal and spend earnings on government programs.\n- **Proprietary funds.** Enterprise funds charge the public, and are required when fees must recover capital costs. Internal service funds serve mainly the government's own departments.\n- **Fiduciary funds.** Investment trust funds hold outside governments' pool shares in a qualifying trust. Custodial funds hold other money for others.\n\nHere, each ordinance, will, or agreement supplies the deciding limit. See [Choosing the Right Fund](/far/specialized-reporting/governmental-accounting#choosing-the-right-fund).",
+      "text": "A government receives much of its money with strings attached. It keeps separate funds to show that each pool was spent as the law, the contract, or the donor required. The right fund depends on whose money it is, where it comes from, and what limits its use. The general fund is the default, so a separate fund needs a reason.\n\n- **Governmental funds.** These hold the government's own money for general activities. A special revenue fund is for specific revenue restricted or committed to a purpose other than debt service or capital projects. A capital projects fund pays for general facilities. A debt service fund holds what is set aside to repay general debt. A permanent fund keeps the principal and spends only the earnings on the government's own programs.\n- **Proprietary funds.** These charge users. An internal service fund serves other departments at cost, and may serve outside governments while its own government is the predominant participant. An enterprise fund serves the public. It is required when law or pricing policy sets fees to recover costs, including capital costs, or when debt is backed solely by net fee revenue.\n- **Fiduciary funds.** These hold money for others. Outside governments' shares of an investment pool, held in a qualifying trust, go in an investment trust fund. Amounts that are not in a qualifying trust go in a custodial fund.\n- **Special assessment debt.** The fund depends on whether the government is obligated in some manner, which covers almost any promise to step in if the property owners fall short.\n\nFor Larkhaven, look in each act, ordinance, will, or agreement for who may benefit, what may never be spent, how prices are set, and what the city has promised. See [Choosing the Right Fund](/far/specialized-reporting/governmental-accounting#choosing-the-right-fund).",
       "followups": [
-        "When must an activity use an enterprise fund?",
-        "How does a permanent fund differ from a trust fund?",
-        "What makes a fund fiduciary?"
+        "How many general funds can a government have?",
+        "Which of these funds use the modified accrual basis?",
+        "What does a private-purpose trust fund hold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00016.tbs-steps.v1",
+      "id": "TBS-FAR-00016.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Motor fuel tax (B2).** Excerpt 1 restricts it to street work, and it is most of that program's money: Special revenue fund.\n2. **Library construction (B3).** Bonds and a grant for a general building go to the Capital projects fund.\n3. **Golf course (B4).** Ordinance 22-41 sets fees to recover costs, depreciation, and debt service: Enterprise fund.\n4. **Garage (B5).** It bills city departments at cost, and the city stays the main customer at about 75%: Internal service fund.\n5. **Marsh bequest (B6).** The will keeps the principal and spends income on the city's own garden: Permanent fund.\n6. **Bond tax (B7).** Ordinance 22-37 reserves it for paying the library bonds: Debt service fund.\n7. **Linden assessments (B8).** The city owes nothing on this debt and only passes money along: Custodial fund.\n8. **Investment pool (B9).** The districts' shares are other governments' money in a qualifying trust: Investment trust fund.",
+      "text": "1. **Motor fuel tax (B2).** The memo says the tax will supply nearly all of the money for street maintenance, and excerpt 1 shows that state law limits it to streets. A specific revenue source restricted to such a purpose goes in a **Special revenue fund**. The act also allows construction, but the row is about street maintenance.\n2. **Westside library (B3).** Bonds of $6,000,000 and a $1,000,000 grant pay to build a general facility, so construction goes in a **Capital projects fund**. The fund reports the cost as expenditures. The building itself appears only in the government-wide statements.\n3. **Golf course (B4).** The course charges the public, and excerpt 2 sets fees to recover operating costs, depreciation, and debt service. A pricing policy that recovers capital costs requires an **Enterprise fund**.\n4. **Fleet garage (B5).** The garage repairs city departments' vehicles at cost. The two towns are expected to bring about 25% of the work, which leaves the city with about 75%, so the city is still the predominant participant. Use an **Internal service fund**. An enterprise fund would be needed only if outside customers predominated.\n5. **Marsh bequest (B6).** Excerpt 3 says the principal is never spent and the income maintains the city's own garden. That is a **Permanent fund**. A private-purpose trust fund is tempting because the money came through a will, but that fund holds resources for others, and a gift to the city is the city's own.\n6. **Property tax for the bonds (B7).** Excerpt 4 keeps the tax in a separate fund to pay principal and interest, so it goes in a **Debt service fund**. It is restricted revenue, but a special revenue fund does not cover debt service. Building the library and repaying its bonds belong in different funds.\n7. **Linden Avenue (B8).** Excerpt 5 says the owners' assessments are the only source of repayment, and the city is not obligated in any manner. The city collects the money and passes it on, so it uses a **Custodial fund**.\n8. **Investment pool (B9).** The districts are separate governments, and the memo says their shares are held in a trust for them alone, beyond the reach of the city's creditors. Those shares go in an **Investment trust fund**. The city's own share stays in its own funds.",
       "followups": [
-        "What if the city were obligated on the Linden bonds?",
-        "What if the pool had no trust agreement?",
-        "Where will the finished library be reported?"
+        "How does the capital projects fund record the bond proceeds?",
+        "Which of these funds appear in the government-wide statements?",
+        "How would the golf course account for depreciation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00016.tbs-exhibits.v1",
+      "id": "TBS-FAR-00016.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Memo from Finance Director.** Each bullet names an activity to place. Note who pays, who uses the service, and how the money arrives. For the garage, weigh the outside towns' share of the work. For the investment pool, read the trust terms closely. You can skip the $48,000,000 operating budget, since it is not one of the activities to place.\n\n**Document Excerpts.** Each item gives the legal limit for one activity. Excerpt 1 is for the motor fuel tax, 2 for the golf course, 3 for the Marsh bequest, 4 for the bond tax, and 5 for Linden Avenue. Ask what each money may be used for, and whether the city is obligated for any debt.",
+      "text": "**Memo from Finance Director.** This describes what each activity is. For some rows it is enough, and for others you need the documents as well.\n\n- **Motor fuel tax.** Note how much of the street maintenance money it supplies, then read excerpt 1.\n- **Westside branch library.** This project leads to two rows, one for building the library and one for repaying the bonds. Its sources of money are here, and the terms of repayment are in excerpt 4.\n- **Golf course.** Note who will use it, then read excerpt 2 to see how its fees are set.\n- **Fleet garage.** Look at who the customers are, how the price is set, and how much of the work comes from outside. Decide whether the outside share is large enough to matter.\n- **Investment pool.** Read each term of the trust: who benefits, what the shares may be used for, and whose creditors are kept out. The row asks only about the districts' shares.\n- **Operating budget.** The $48,000,000 changes no answer.\n\n**Document Excerpts.** Each excerpt gives the legal limit that decides one row.\n\n- **Excerpt 1.** Find the purpose allowed, and note that a state law sets it, not a choice by the city.\n- **Excerpt 2.** List the costs the fees must recover, and check whether capital costs are among them.\n- **Excerpt 3.** Separate what may be spent from what may not. Then note who owns the garden.\n- **Excerpt 4.** Find the only use allowed for the tax, and compare it with the purposes each governmental fund covers.\n- **Excerpt 5.** Find who repays the bondholders and what, if anything, the city has promised. The choice of fund depends on that promise.",
       "followups": [
-        "What limits can restrict a government's revenue?",
-        "Which funds are governmental funds?",
-        "What is a custodial fund used for?"
+        "When does a government need a separate fund?",
+        "What does it mean to be the predominant participant?",
+        "When is a government obligated in some manner for debt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00016.tbs-concept": 1,
-    "TBS-FAR-00016.tbs-steps": 1,
-    "TBS-FAR-00016.tbs-exhibits": 1
+    "TBS-FAR-00016.tbs-concept": 2,
+    "TBS-FAR-00016.tbs-steps": 2,
+    "TBS-FAR-00016.tbs-exhibits": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "140971c0033c",
   "answers": [
     {
-      "id": "MCQ-FAR-00923.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00923.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Understated; overstated.\" Control passed on December 31, so the sale belongs in Year 2. Leaving it out understates gross profit and leaves sold goods in inventory.\n\n**No effect; overstated.** This misses the sale. Gross profit is understated by $4,000.\n\n**Overstated; understated.** This is backwards. A December sale was left out, not a January sale pulled in.\n\n**Understated; no effect.** Polar relieves inventory only at invoicing, so the $6,000 is still in inventory.\n\n**Understated; overstated.** This is the answer. Gross profit is understated by $10,000 - $6,000 = $4,000, and inventory is overstated by $6,000.",
+      "text": "The answer is \"Understated; overstated.\" Under FOB shipping point terms, control passed to the customer when the goods shipped on December 31, so the sale belongs in Year 2. Leaving it out understates gross profit, and because Polar relieves inventory only when it records the invoice, it also leaves goods Polar no longer owns in its inventory.\n\n**No effect; overstated.** This sees that the goods are still in the inventory records but misses the sale. Control passed at shipment, so Year 2 is missing $10,000 of revenue and $6,000 of cost of goods sold, which understates gross profit by $4,000.\n\n**Overstated; understated.** This runs in the opposite direction, as if Polar had recorded a January sale in December. Here a December sale was left out.\n\n**Understated; no effect.** This misses that Polar relieves inventory only when it records the invoice. Until then, the $6,000 of goods it no longer owns stays in its inventory records.\n\n**Understated; overstated.** This is the answer. Gross profit is understated by $10,000 - $6,000 = $4,000, and December 31 inventory is overstated by the $6,000 of goods that belonged to the customer at year-end.\n\nReceivables are understated by $10,000 too. The correcting entry puts the sale in Year 2:\n\n```journal\nDec 31, Year 2\nDr. Accounts receivable[a] 10,000\nDr. Cost of goods sold[x] 6,000\nCr. Sales revenue[r] 10,000\nCr. Inventory[a] 6,000\n```",
       "followups": [
         "How would the error affect Year 3 gross profit?",
         "What if the goods had shipped FOB destination?",
         "Would the receivables reconciliation catch this error?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00923.mcq-concept.v2",
+      "id": "MCQ-FAR-00923.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Cutoff means recording a transaction in the right period. Under FOB shipping point, control passes at shipment, so a December 31 shipment is a Year 2 sale even if invoiced in January.\n\nPolar relieves inventory only when it invoices, so the missed invoice has these effects:\n\n| Account | Effect at December 31, Year 2 |\n|---|---|\n| Sales revenue | Understated $10,000 |\n| Cost of goods sold | Understated $6,000 |\n| Gross profit | Understated $4,000 |\n| Accounts receivable | Understated $10,000 |\n| Inventory | Overstated $6,000 |\n\nA reconciliation cannot find this, because the subledger and ledger both lack the sale. Comparing the shipping log with invoices around year-end does.\n\nSee [Review Findings](/far/accounting-basics/reconciliations-and-rollforwards#review-findings-1).",
+      "text": "This question tests cutoff: recording a transaction in the period it belongs to. Under FOB shipping point terms, control of the goods passes to the customer when they ship, so the sale, the receivable, and the cost of goods sold all belong in the period of shipment. A December 31 shipment is a Year 2 sale, even if it is invoiced on January 4.\n\nThe effect of missing it depends on how Polar's records work. Polar uses a perpetual system but relieves inventory only when it records an invoice. So a shipment that has not been invoiced leaves two things undone:\n\n| Account | Effect at December 31, Year 2 |\n|---|---|\n| Sales revenue | Understated $10,000 |\n| Cost of goods sold | Understated $6,000 |\n| Gross profit | Understated $4,000 |\n| Accounts receivable | Understated $10,000 |\n| Inventory | Overstated $6,000 |\n\nGross profit is understated and inventory overstated, which is the answer.\n\nThe chapter draws a second lesson from this kind of error: no reconciliation can find it. The sale is missing from both the subledger and the ledger, so they agree, and both are wrong. Only evidence from outside the books, here the shipping log compared with invoices around year-end, turns it up. Because the ledger has the sale in the wrong period, it is a timing difference with the cutoff wrong, and it needs an entry in Year 2. See [Review Findings](/far/accounting-basics/reconciliations-and-rollforwards#review-findings-1).",
       "followups": [
         "Which procedure would most likely find this error?",
         "How does the missing sale affect the allowance?",
         "What if Polar relieved inventory at shipment instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00923.mcq-explain-choices": 2,
-    "MCQ-FAR-00923.mcq-concept": 2,
+    "MCQ-FAR-00923.mcq-explain-choices": 3,
+    "MCQ-FAR-00923.mcq-concept": 3,
     "MCQ-FAR-00923.mcq-remember": 1
   }
 }

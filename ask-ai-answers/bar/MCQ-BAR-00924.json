@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00924.mcq-concept.v2",
+      "id": "MCQ-BAR-00924.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A plan has two kinds of costs, reported in different places.\n\n| Cost | Examples | Where reported |\n|---|---|---|\n| Investment expense | Investment manager and custodial fees | Within additions, shown separately as a reduction of investment income |\n| Administrative expense | Staff salaries, actuarial and audit fees | Deductions, with benefits and refunds |\n\nSo fees for earning investment income reduce total additions. Costs of running the plan do not.\n\nHere, only the $350,000 comes out of additions. The $400,000 is a deduction.\n\nSee [Investment Expense and Administrative Expense](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#investment-expense-and-administrative-expense).",
+      "text": "This question tests where a pension plan reports its two kinds of costs.\n\nThe idea: some costs are the price of earning investment income, and some are the price of running the plan. GASB treats them differently. Investment returns are reported net of what it cost to earn them, while the cost of administering the plan is an outflow like benefits.\n\n| Cost | Examples | Where reported |\n|---|---|---|\n| Investment expense | Investment manager and custodial fees, other separable investment costs | Within additions, as a separately displayed reduction of investment income |\n| Administrative expense | Staff salaries, actuarial and audit fees, office costs | Among deductions, with benefit payments and refunds |\n\nSo net investment income = change in fair value + interest, dividends, and other investment income - investment expense.\n\nFor Bear City's police and fire pension trust fund:\n\n| Additions | Amount |\n|---|--:|\n| Employer contributions | $4,000,000 |\n| Member contributions | 1,500,000 |\n| Net increase in fair value of investments | 2,600,000 |\n| Interest and dividends | 1,200,000 |\n| Less: investment expense | (350,000) |\n| Total additions | $8,950,000 |\n\nThe $400,000 of actuarial, audit, and staff costs goes with the $3,800,000 of benefit payments among deductions. Classifying either cost the wrong way would not change the net increase, but it would misstate both total additions and total deductions. See [Investment Expense and Administrative Expense](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#investment-expense-and-administrative-expense).",
       "followups": [
         "What is the net increase in fiduciary net position here?",
         "What else counts as investment expense?",
         "What items make up the plan's deductions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00924.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00924.mcq-explain-choices": 1,
-    "MCQ-BAR-00924.mcq-concept": 2,
+    "MCQ-BAR-00924.mcq-concept": 3,
     "MCQ-BAR-00924.mcq-steps": 1
   }
 }

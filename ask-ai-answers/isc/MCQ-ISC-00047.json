@@ -3,33 +3,33 @@
   "hash": "fc347976fbc8",
   "answers": [
     {
-      "id": "MCQ-ISC-00047.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00047.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a control missing from the design. The process matches the flowchart, but neither checks a new customer's credit before shipping.\n\n**Out-of-date documentation.** This means the process changed and the flowchart did not. Here they match exactly.\n\n**An inefficient step.** This is work that adds no control. The problem is a step that does not exist.\n\n**A deviation from a documented control.** A deviation is a documented control not performed. No credit check is documented.\n\n**A control missing from the design.** This is the answer. Nothing addresses the risk that a new customer cannot pay. Following every step perfectly would still ship the goods. Kodiak should add a credit check.",
+      "text": "The answer is a control missing from the design. The flowchart and the process agree step for step, but neither includes a credit check before goods ship to a new customer, so the design itself lacks a control the risks call for.\n\n**Out-of-date documentation.** Documentation is out of date when the process has changed and the flowchart has not. Here every step, document, and person matches the flowchart, so the documentation describes the process accurately. It just describes a process with a hole in it.\n\n**An inefficient step.** An inefficient step is work that adds no control. The finding is not an extra step but a step that does not exist.\n\n**A deviation from a documented control.** A deviation is a documented control that was not performed. No credit check is documented, so there is none to skip. The shipment to a customer with no credit history did not depart from Kodiak's procedures; it followed them.\n\n**A control missing from the design.** This is the answer. Shipping on open account to a new customer creates the risk that the customer cannot pay, and nothing in the documented or actual process addresses it. Performing every documented step perfectly would still let goods ship to customers who cannot pay. Kodiak should add a credit check for new customers before shipment.\n\nThe traced order to a customer with no credit history illustrates the risk, but the gap would be there even if that customer paid on time: it is the missing control, not a bad outcome, that makes the finding.",
       "followups": [
         "Where in the sales process should the credit check go?",
         "Would the finding change if the customer had paid?",
         "Does a walkthrough show that controls operated all year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00047.mcq-concept.v2",
+      "id": "MCQ-ISC-00047.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A walkthrough compares each step with the documentation. Out-of-date documentation, deviations, and inefficient steps show up as differences between the two, or as work that adds no control.\n\nA **design gap** can hide inside a perfect match, so the auditor also asks what the risks call for. Shipping on open account extends credit. A customer who cannot pay leaves a receivable that will not be collected. Kodiak has no credit check, so the fix is to add one, not to update the flowchart. See [Reconciling Actual Processes to Documented Procedures](/isc/information-systems/enterprise-and-accounting-information-systems#reconciling-actual-processes-to-documented-procedures).",
+      "text": "This question tests the design gap, the one walkthrough finding that comes from comparing the process with its risks rather than with its documentation.\n\nA walkthrough traces a transaction from start to finish and compares each step with the flowchart, narrative, or diagram. Each difference is sorted into one of four classes:\n\n| Finding | Key sign |\n|---|---|\n| Out-of-date documentation | The process changed and still achieves the control; the flowchart did not change |\n| Deviation | A documented control was not performed |\n| Inefficient step | A step adds work but no control |\n| Control missing from the design | The process and documentation may agree, but neither addresses a risk |\n\nThe first three show up as mismatches between what is done and what is written. A design gap can hide inside a perfect match, so the auditor also has to ask what the risks call for.\n\nThe chapter lists credit approval as one of the sales process's key activities for a reason: shipping on open account means extending credit, and a customer who cannot pay leaves a receivable that will not be collected. At Kodiak, every step, document, and person matched the flowchart, so there is no deviation and no stale documentation. The gap is that neither the flowchart nor the process includes any credit check before goods ship to a new customer.\n\nThat is why the finding is a control missing from the design, and why the fix is to add a credit check, not to update the flowchart or retrain staff. See [Reconciling Actual Processes to Documented Procedures](/isc/information-systems/enterprise-and-accounting-information-systems#reconciling-actual-processes-to-documented-procedures).",
       "followups": [
         "Is this like a design deficiency in a SOC 2® engagement?",
         "What would stale documentation look like in this process?",
         "What documents does Kodiak's sales process produce?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00047.mcq-explain-choices": 2,
-    "MCQ-ISC-00047.mcq-concept": 2,
+    "MCQ-ISC-00047.mcq-explain-choices": 3,
+    "MCQ-ISC-00047.mcq-concept": 3,
     "MCQ-ISC-00047.mcq-remember": 1
   }
 }

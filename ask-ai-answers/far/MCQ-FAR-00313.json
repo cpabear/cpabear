@@ -3,33 +3,33 @@
   "hash": "ebac633327af",
   "answers": [
     {
-      "id": "MCQ-FAR-00313.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00313.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is cash received in December for scooters to be delivered in January. Only here has a past event already obligated Polar.\n\n**A plan, approved by the board in December, to close a plant in Year 2.** A plan is an intention. Board approval creates no obligation to anyone.\n\n**Overhaul costs Polar expects to incur on its delivery trucks in Year 2.** Expecting a cost is not owing it. Polar could sell or idle the trucks.\n\n**A manager's Year 2 salary under a two-year employment contract signed in Year 1.** Salary is owed as the manager works. No Year 2 services have been received.\n\n**Cash received in December for scooters to be delivered in January.** This is the answer. Polar must deliver or refund, so it reports unearned revenue.",
+      "text": "The answer is cash received in December for scooters to be delivered in January. It is the only item where a past event has already obligated Polar to transfer an economic benefit.\n\n**A plan, approved by the board in December, to close a plant in Year 2.** A plan is an intention, and board approval does not make it an obligation. Polar owes no one anything until it incurs the costs, for example by communicating termination benefits to employees or terminating contracts.\n\n**Overhaul costs Polar expects to incur on its delivery trucks in Year 2.** Expecting a cost is not owing it. Polar could sell or idle the trucks and avoid the overhauls, so nothing obligates it at year-end. The costs are recognized when the work is done.\n\n**A manager's Year 2 salary under a two-year employment contract signed in Year 1.** Signing the contract does not create a liability for future pay. The salary is owed as the manager works, and at December 31, Year 1, Polar has received no Year 2 services. Neither side has performed for Year 2 yet.\n\n**Cash received in December for scooters to be delivered in January.** This is the answer. The customer's payment is the past event, and it leaves Polar obligated to deliver the scooters or give the money back. Polar has little or no discretion to avoid that, so it reports the cash as unearned revenue, a liability, until it delivers in January.",
       "followups": [
         "When does a plant closing plan create a liability?",
         "Why is the scooter cash not revenue in December?",
         "Would a signed purchase order be a liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00313.mcq-concept.v2",
+      "id": "MCQ-FAR-00313.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A liability is something the company already owes because of something that has happened.\n\nFASB Concepts Statement No. 8 defines it as a present obligation to transfer an economic benefit:\n\n1. The obligation exists at the balance sheet date, from a past transaction or event, with little or no discretion to avoid it.\n2. Settling it requires transferring cash, goods, or services to others.\n\nWith no past obligating event, there is no liability, however likely the outflow. Only the scooter payment has happened.\n\nSee [Liabilities Defined](/far/liabilities/current-liabilities-and-contingencies#liabilities-defined).",
+      "text": "This question tests the definition of a liability. In plain terms, a liability is something the company already owes because of something that has already happened.\n\nFASB Concepts Statement No. 8 defines a liability as a present obligation of an entity to transfer an economic benefit. It has two parts:\n\n1. A present obligation exists at the balance sheet date. It was created by a past transaction or event, and the entity has little or no discretion to avoid it.\n2. Settling it requires transferring an economic benefit to others, such as cash, goods, or services.\n\nThe working test is short: if no past event has created an obligation, there is no liability, however likely the future outflow.\n\n| Item | Past event that obligates Polar? | Liability? |\n|---|---|---|\n| Board-approved plan to close a plant | No, a plan is only an intention | No |\n| Expected truck overhauls | No, Polar could sell or idle the trucks | No |\n| Manager's Year 2 salary | No, the Year 2 services have not been received | No |\n| Cash received for scooters | Yes, the customer has paid | Yes |\n\nOnly the customer's payment has already happened. Polar now owes scooters or a refund, so it reports unearned revenue at December 31, Year 1. The same idea explains later rules in the chapter, such as why an approved exit plan and self-insurance create no liability by themselves. See [Liabilities Defined](/far/liabilities/current-liabilities-and-contingencies#liabilities-defined).",
       "followups": [
         "How does the old Concepts Statement No. 6 definition differ?",
         "Why does self-insurance create no liability before a loss?",
         "Is a refundable deposit a liability too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00313.mcq-explain-choices": 2,
-    "MCQ-FAR-00313.mcq-concept": 2,
+    "MCQ-FAR-00313.mcq-explain-choices": 3,
+    "MCQ-FAR-00313.mcq-concept": 3,
     "MCQ-FAR-00313.mcq-remember": 1
   }
 }

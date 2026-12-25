@@ -3,28 +3,28 @@
   "hash": "079e5500fc0c",
   "answers": [
     {
-      "id": "MCQ-BAR-00196.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00196.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $14,400. Under the cumulative average-time model, the average hours per batch fall to 80% each time total output doubles: 500 for 1 batch, 400 for 2, and 320 for 4. The new work is the total hours for 4 batches less the total for 2.\n\n**$14,400.** This is the answer. Four batches take 1,280 hours and two take 800, so the new ones take 480 hours at $30.\n\n**$19,200.** This gives the 2 new batches the 320-hour average. That average includes the slower first 2 batches, so it is too high for the new ones.\n\n**$30,000.** This assumes each new batch takes 500 hours, as the first one did. It ignores learning completely.\n\n**$38,400.** This pays for all 4 batches, 1,280 hours. The first 2 are already made, so only the added hours are budgeted.",
+      "text": "The answer is $14,400. The 2 new batches take 480 hours, the increase in cumulative hours from 2 batches to 4, at $30 an hour.\n\n**$14,400.** This is the answer. Under the cumulative average-time model, the average time per batch falls to 80% of the previous average each time cumulative output doubles: 500 hours for 1 batch, 400 for 2 (800 in total), and 320 for 4 (1,280 in total). The new batches take 1,280 - 800 = 480 hours, and 480 × $30 = $14,400.\n\n**$19,200.** This applies the 4-batch average of 320 hours to the 2 new batches only: 2 × 320 × $30. That average includes the slower first 2 batches, so the new batches take less than 320 hours each. Their hours are the increase in the cumulative total.\n\n**$30,000.** This budgets each new batch at the 500 hours the first batch took: 2 × 500 × $30. It ignores the learning effect and overstates cost.\n\n**$38,400.** This is the labor for all 4 batches, 1,280 hours × $30. The first 2 batches are already made, so only the added 480 hours are budgeted.\n\nThe $6,000 of materials a batch is there to distract. Learning cuts labor time, not the material each batch uses, so materials belong in the materials budget and are not affected by the curve.",
       "followups": [
         "What if the learning curve were 90% instead?",
         "How many hours would 8 batches take in total?",
         "Does learning affect overhead applied on labor hours?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00196.mcq-concept.v2",
+      "id": "MCQ-BAR-00196.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Workers get faster as they learn a new product. In the cumulative average-time model, each time cumulative output doubles, the average time per unit drops to a set percentage of the previous average, here 80%.\n\nThe figures are cumulative averages. To find the time for added batches, turn averages into totals and subtract.\n\nLearning cuts labor time, and overhead tied to it, but not materials per batch.\n\nSee [Learning Curves](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#learning-curves).",
+      "text": "This question tests learning curves in a labor budget. When workers start a new product, each batch goes faster than the one before, as they learn the work. Budgeting labor at the first batch's time would overstate cost.\n\nUnder the cumulative average-time model, each time cumulative output doubles, the average time per unit for all units made so far falls to a fixed percentage of the previous average. On an 80% curve, the average falls by 20% with each doubling:\n\n| Cumulative batches | Average hours per batch | Total hours |\n|--:|--:|--:|\n| 1 | 500 | 500 |\n| 2 | 400 | 800 |\n| 4 | 320 | 1,280 |\n\nThe key point is that the table gives cumulative averages and totals. The hours for added batches are a difference in totals: 1,280 - 800 = 480 hours for batches 3 and 4, or 240 each, well below the 4-batch average of 320.\n\nThe learning effect applies to costs driven by labor time, such as direct labor and overhead applied on labor hours. It does not apply to direct materials, which each batch uses in the same quantity however skilled the workers become. So the labor budget for the 2 new batches is 480 × $30 = $14,400. See [Learning Curves](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#learning-curves).",
       "followups": [
         "Why doesn't learning reduce materials cost?",
         "What does an 80% curve mean in plain words?",
         "How would I budget 4 more batches after these?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00196.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00196.mcq-explain-choices": 2,
-    "MCQ-BAR-00196.mcq-concept": 2,
+    "MCQ-BAR-00196.mcq-explain-choices": 3,
+    "MCQ-BAR-00196.mcq-concept": 3,
     "MCQ-BAR-00196.mcq-steps": 1
   }
 }

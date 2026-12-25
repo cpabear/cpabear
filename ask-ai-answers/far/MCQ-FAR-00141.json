@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00141.mcq-steps.v1",
+      "id": "MCQ-FAR-00141.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the NCI percentage.** Polar owns 80%, so the NCI owns 100% - 80% = 20%.\n2. **Share of net income.** 20% × $100,000 = $20,000.\n3. **Share of OCI.** 20% × $10,000 = $2,000.\n4. **Dividends to the noncontrolling shareholders.** 20% × $30,000 = $6,000. The other $24,000 goes to Polar and is eliminated.\n5. **Roll the column forward.** $60,000 + $20,000 + $2,000 - $6,000 = $76,000.\n6. **Ignore Polar's own income.** The $400,000 belongs to the parent.\n\nNCI at December 31, Year 2, is $76,000.\n\nOn the exam, apply the NCI percentage to every subsidiary amount, dividends included, and to nothing from the parent.",
+      "text": "1. **Outside owners' share.** Polar owns 80% of Cub, so the noncontrolling interest (NCI) is the other 20%. It takes that share of everything that changes Cub's equity.\n2. **Cub's net income.** 20% × $100,000 = $20,000, which adds to NCI.\n3. **Cub's OCI.** It belongs to all of Cub's owners, just as net income does: 20% × $10,000 = $2,000.\n4. **Cub's dividends.** Cash paid to the outside owners gives back part of their interest: 20% × $30,000 = $6,000. The $24,000 paid to Polar stays inside the group and is eliminated.\n5. **Ending NCI.** $60,000 + $20,000 + $2,000 - $6,000 = **$76,000**.\n6. **Polar's own income.** The $400,000 stays out, because Cub's outside owners have no claim on it.\n\nThe most common slip is to subtract all $30,000 of Cub's dividends, which gives $52,000. Leaving out OCI gives $74,000, and leaving out the dividends gives $82,000.",
       "followups": [
         "What if Polar owned 90% of Cub?",
         "What if Cub had an other comprehensive loss?",
         "How much consolidated net income is attributable to Polar?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00141.mcq-explain-choices": 1,
     "MCQ-FAR-00141.mcq-concept": 1,
-    "MCQ-FAR-00141.mcq-steps": 1
+    "MCQ-FAR-00141.mcq-steps": 2
   }
 }
