@@ -182,7 +182,7 @@ const linesIn = (text, width) => text.split(/ ;; | \/\/ /).reduce((lines, part) 
 }, 0);
 const money = (n, sign) => `${n < 0 ? "-" : ""}${sign ?? ""}${Math.abs(n).toLocaleString("en-US")}`;
 const HUES = { green: "#00ab4f", gray: "#a7adb5", dark: "#1c1e21" }; // lines and dots
-const FILLS = { green: "#b4efbf", gray: "#e4e7eb", dark: "#c3c8ce" }; // bars and areas
+const FILLS = { green: "#caffd2", gray: "#e4e7eb", dark: "#c3c8ce" }; // bars and areas
 
 const BLOCKS = {
   big: (args, items, t) => `<div class="big"${fx(t)}>${pair(args, { bold: false, time: t })}</div>`,
