@@ -888,7 +888,9 @@ for (const own of scenes) {
     boards.push([lines, from, titled ?? c.end]);
     html = boards.filter(([l]) => l.some((x) => x.trim())).map(([l, a, b], i, all) => board(l, a, b, i === all.length - 1)).join("\n");
     if (titled) {
-      html += `<div class="title" data-t="${titled.toFixed(3)}" data-fx="fade" data-d="0.3" data-out="${(c.end - 0.28).toFixed(3)}"><img src="${bear(meta.bear ?? "far")}" alt=""${fx(titled + 0.15, "pop")} /><h1${fx(titled + 0.3)}>${inline(meta.title)}</h1>${meta.subtitle ? `<p${fx(titled + 0.5)}>${inline(meta.subtitle)}</p>` : ""}</div>`;
+      // A line of the title never ends inside a word such as self-insurance.
+      const whole = (t) => t.replace(/(?<![\w<"=-])\w+(?:-\w+)+(?![^<]*>)/g, `<span style="white-space:nowrap">$&</span>`);
+      html += `<div class="title" data-t="${titled.toFixed(3)}" data-fx="fade" data-d="0.3" data-out="${(c.end - 0.28).toFixed(3)}"><img src="${bear(meta.bear ?? "far")}" alt=""${fx(titled + 0.15, "pop")} /><h1${fx(titled + 0.3)}>${whole(inline(meta.title))}</h1>${meta.subtitle ? `<p${fx(titled + 0.5)}>${inline(meta.subtitle)}</p>` : ""}</div>`;
     }
     if (scene.id === "outro") {
       copyFileSync(join(HERE, "kit/bears-building.webp"), join(out, "kit/bears-building.webp"));
