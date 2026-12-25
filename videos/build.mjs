@@ -865,9 +865,10 @@ const board = (lines, start, end, last) => {
     } else if (b.area === "full" || !b.area) { flush(); parts.push([b.kind, drawn([b], 1680)]); } else row[b.area].list.push(b);
   }
   flush();
-  // The website's short wave before the last part, for a board that turns out to have the room (see ROOMY). None after words that lead into a figure, or before its caption.
+  // The website's short wave before the last part, for a board that turns out to have the room (see ROOMY). None after words that lead into a figure, or before its caption. It comes with that part when the part is hidden until its cue.
   const leads = ["big", "text", "note", "list", "eq", "cap", "small"], [before, final] = parts.slice(-2).map(([kind]) => kind);
-  if (final && !leads.includes(before) && !["cap", "small"].includes(final)) parts.splice(-1, 0, ["wave", `<svg class="wave" viewBox="0 0 78.67 8"${fx(begin, "fade")}><path aria-hidden="true" d="M1 4q3.83-6.5 7.667 0${"t7.667 0".repeat(9)}" /></svg>`]);
+  const awaited = final && /^(?:<div class="rows[^>]*>)?<div[^>]*? data-t="([\d.]+)"[^>]*? data-hide/.exec(parts.at(-1)[1])?.[1];
+  if (final && !leads.includes(before) && !["cap", "small"].includes(final)) parts.splice(-1, 0, ["wave", `<svg class="wave" viewBox="0 0 78.67 8"${fx(awaited ? Number(awaited) : begin, "fade")}><path aria-hidden="true" d="M1 4q3.83-6.5 7.667 0${"t7.667 0".repeat(9)}" /></svg>`]);
   const html = parts.map(([, part]) => part).join("");
   const [ht, title] = head ? takeCue(head.args) : [null, ""];
   const asks = scenes.findIndex((s) => isQuestion(s.id));
