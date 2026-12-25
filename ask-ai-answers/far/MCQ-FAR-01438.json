@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01438.mcq-steps.v1",
+      "id": "MCQ-FAR-01438.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with beginning equity.** $800,000 at January 1.\n2. **Roll it forward.** Add net income, subtract dividends, and add the stock issued: $800,000 + $180,000 - $60,000 + $80,000 = $1,000,000 at December 31.\n3. **Average equity.** ($800,000 + $1,000,000) ÷ 2 = $900,000.\n4. **Divide net income by average equity.** $180,000 ÷ $900,000 = 20.0%. Dividends are not an expense, so the numerator stays at $180,000.\n\nROE is 20.0%. On the exam, when a question gives only beginning equity, build the ending balance from income, dividends, and stock transactions before averaging.",
+      "text": "1. **Ending equity.** The question gives only the January 1 balance, so roll it forward. Net income and new stock add to equity, and dividends reduce it: $800,000 + $180,000 - $60,000 + $80,000 = $1,000,000.\n2. **Average equity.** Income is earned over the whole year, so compare it with the average amount the owners had invested: ($800,000 + $1,000,000) ÷ 2 = $900,000.\n3. **Numerator.** Use the full $180,000 of net income. Dividends are a payment to owners, not an expense, and with no preferred stock, all of the income belongs to the common stockholders.\n4. **Return on equity.** $180,000 ÷ $900,000 = **20.0%**.\n\nThe most common slip is to use one balance instead of the average. Beginning equity gives 22.5%, and ending equity gives 18.0%. Dividing by the $1,500,000 of average total assets gives 12.0%, which is return on assets.",
       "followups": [
-        "What is Polar's return on assets?",
+        "What is Polar's equity multiplier for Year 2?",
         "What if Polar had paid no dividends?",
         "How would preferred stock change the calculation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01438.mcq-explain-choices": 1,
     "MCQ-FAR-01438.mcq-concept": 1,
-    "MCQ-FAR-01438.mcq-steps": 1
+    "MCQ-FAR-01438.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01385.mcq-steps.v1",
+      "id": "MCQ-FAR-01385.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Measure each parcel at fair value.** The farmer's parcel is $120,000 and the trust's is $200,000. Ignore the donors' costs of $30,000 and $80,000.\n2. **Check the farmer's terms.** There are none, and the board's plan is internal, so the parcel is without donor restrictions: $0 restricted.\n3. **Check the trust's terms.** It requires a preserve in perpetuity, a donor restriction: $200,000 restricted.\n4. **Add the restricted amounts.** $0 + $200,000 = $200,000.\n\nThe answer is $200,000. On the exam, read each gift for a donor stipulation, and treat any board plan as irrelevant to the class.",
+      "text": "1. **Measurement.** A gift of land is recorded at its fair value on the date of the gift, because that is what Bruin received. The donors' costs of $30,000 and $80,000 stay out.\n2. **Who can restrict a gift.** Only the donor, or the law, can. A board can change its mind, so its plans are never a restriction.\n3. **The farmer's parcel.** The farmer set no terms, and land given without terms is without donor restrictions. The board's vote does not change that: $0 restricted.\n4. **The trust's parcel.** The trust requires Bruin to keep it as a preserve in perpetuity, so its full fair value is restricted: $200,000.\n5. **Total.** $0 + $200,000 = **$200,000**.\n\nThe most common slip is to treat the board's plan as a restriction and miss the trust's terms, which gives $120,000. Using the trust's cost gives $80,000. Calling every gift of land unrestricted gives $0.",
       "followups": [
         "What is total contribution revenue from both parcels?",
         "How would the parcels appear on the statement of activities?",
         "Would the preserve ever be released from restriction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01385.mcq-explain-choices": 3,
     "MCQ-FAR-01385.mcq-concept": 3,
-    "MCQ-FAR-01385.mcq-steps": 1
+    "MCQ-FAR-01385.mcq-steps": 2
   }
 }

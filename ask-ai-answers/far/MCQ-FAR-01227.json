@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01227.mcq-steps.v1",
+      "id": "MCQ-FAR-01227.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Carrying amount of the debt.** $1,000,000 principal + $80,000 accrued interest = $1,080,000.\n2. **Future interest.** $950,000 × 5% = $47,500 a year, and $47,500 × 3 = $142,500.\n3. **Total future payments.** $950,000 + $142,500 = $1,092,500.\n4. **Compare.** $1,092,500 is more than $1,080,000, so there is no gain.\n5. **Going forward.** Bear keeps the debt at $1,080,000 and uses a new effective rate, so the $12,500 difference becomes interest expense over three years.\n\nThe gain is $0. On the exam, never discount the new payments in this test.",
+      "text": "1. **Carrying amount of the debt.** Accrued interest is part of what Bear owes: $1,000,000 + $80,000 = $1,080,000.\n2. **Future interest.** Use the new terms: $950,000 × 5% = $47,500 a year, and $47,500 × 3 = $142,500.\n3. **Total future payments.** $950,000 + $142,500 = $1,092,500.\n4. **The test.** When a troubled debt's terms are modified, the debtor has a gain only if everything it will still pay is less than what it owes now. $1,092,500 is more than $1,080,000, so the gain is **$0**.\n5. **What happens next.** Bear keeps the debt at $1,080,000. The extra $12,500 becomes interest expense over three years at a new effective rate.\n6. **Market rate and factors.** They stay out, because this test does not discount the payments.\n\nThe most tempting slip is to discount the new payments at 10%, which gives $248,125. Comparing the debt with the new principal alone gives $130,000, and treating the forgiven interest as a gain by itself gives $80,000.",
       "followups": [
         "What if the new rate were 3% instead?",
         "How is the new effective rate found?",
         "Does Bear record any entry on the restructuring date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01227.mcq-explain-choices": 3,
     "MCQ-FAR-01227.mcq-concept": 3,
-    "MCQ-FAR-01227.mcq-steps": 1
+    "MCQ-FAR-01227.mcq-steps": 2
   }
 }

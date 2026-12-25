@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01218.mcq-steps.v1",
+      "id": "MCQ-FAR-01218.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Coupon.** $600,000 × 6% = $36,000 a year.\n2. **Rate and periods.** Annual payments for 10 years at the 8% market rate: 8%, 10 periods.\n3. **Present value of face.** $600,000 × 0.463193 = $277,916.\n4. **Present value of coupons.** Payments come at year-end, so use the ordinary annuity factor: $36,000 × 6.710081 = $241,563.\n5. **Price.** $277,916 + $241,563 = $519,479.\n6. **Discount.** $600,000 - $519,479 = $80,521.\n\nThe discount is $80,521. On the exam, always discount at the market rate and use the stated rate only for the cash coupon.",
+      "text": "1. **Yearly coupon.** The stated rate sets only the cash paid: $600,000 × 6% = $36,000.\n2. **Rate for present value.** Investors can earn 8% elsewhere, so they price every payment at 8%, for 10 yearly periods.\n3. **Present value of the face amount.** It is one payment at the end of Year 10: $600,000 × 0.463193 = $277,916.\n4. **Present value of the coupons.** They come at the end of each year, so use the ordinary annuity factor: $36,000 × 6.710081 = $241,563.\n5. **Price.** $277,916 + $241,563 = $519,479.\n6. **Discount.** The low coupon makes the bonds worth less than face: $600,000 - $519,479 = **$80,521**.\n7. **Call price.** The 104 stays out. It matters only if Panda calls the bonds.\n\nThe most common slip is to use the annuity due factor, as if the first coupon were paid on the issue date, which gives $61,196. Leaving the coupons out of the price gives $322,084.",
       "followups": [
         "What is Panda's Year 1 interest expense under effective interest?",
         "What if the market rate had been 5%?",
-        "When would Panda use the annuity due factor?"
+        "What is the carrying amount after Year 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01218.mcq-explain-choices": 3,
     "MCQ-FAR-01218.mcq-concept": 3,
-    "MCQ-FAR-01218.mcq-steps": 1
+    "MCQ-FAR-01218.mcq-steps": 2
   }
 }

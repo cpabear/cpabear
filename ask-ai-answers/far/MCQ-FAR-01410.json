@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01410.mcq-steps.v1",
+      "id": "MCQ-FAR-01410.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find purchases.** Cash paid $450,000 + ending payables $52,000 - beginning payables $40,000 = $462,000.\n2. **Set up cost of goods sold.** Beginning inventory + purchases - ending inventory.\n3. **Plug in.** $85,000 + $462,000 = $547,000 of goods available for sale; $547,000 - $103,000 = $444,000.\n4. **Leave out operating costs.** The $120,000 for salaries and rent is not part of cost of goods sold.\n\nThe answer is $444,000. On the exam, always do purchases first, then inventory, and check that each change moves the answer the way the story says: unpaid purchases raise cost, unsold goods lower it.",
+      "text": "1. **Two gaps to close.** Cash paid differs from goods bought, and goods bought differ from goods sold. Payables explain the first gap, and inventory explains the second.\n2. **Purchases.** Add what Panda still owed at year-end and take out what it paid for goods bought last year: $450,000 + $52,000 - $40,000 = $462,000.\n3. **Goods available for sale.** Add what was on hand at the start: $85,000 + $462,000 = $547,000.\n4. **Cost of goods sold.** Goods still on hand were not sold: $547,000 - $103,000 = **$444,000**.\n5. **Salaries and rent.** The $120,000 stays out. They are operating expenses, not the cost of merchandise.\n\nThe most common slip is to stop at purchases, which gives $462,000 and ignores the $18,000 rise in inventory. Using the cash paid as if it were purchases gives $432,000. Subtracting the rise in payables instead of adding it gives $420,000.",
       "followups": [
         "What if inventory had fallen by $18,000 instead?",
         "How would purchases change if payables had fallen?",
-        "What would cost of goods sold be on the cash basis?"
+        "What does the cash basis report for these payments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01410.mcq-explain-choices": 1,
     "MCQ-FAR-01410.mcq-concept": 1,
-    "MCQ-FAR-01410.mcq-steps": 1
+    "MCQ-FAR-01410.mcq-steps": 2
   }
 }

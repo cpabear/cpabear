@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01391.mcq-steps.v1",
+      "id": "MCQ-FAR-01391.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Reverse the bookkeeper's entry.** $1,250,000 + $100,000 = $1,350,000 without donor restrictions.\n2. **List the board designations.** The repair reserve of $100,000 and the quasi-endowment of $60,000, $160,000 in all.\n3. **Subtract the designations.** $1,350,000 - $160,000 = $1,190,000 undesignated.\n4. **Check the other class.** $400,000 - $100,000 = $300,000 with donor restrictions, and total net assets stay at $1,250,000 + $400,000 = $1,650,000.\n\nUndesignated net assets without donor restrictions are $1,190,000. On the exam, correct the classes first, then split the corrected total into its designated and undesignated amounts.",
+      "text": "1. **Error in the records.** Only a donor, or a law, can restrict net assets. The board set the $100,000 aside itself and can undo it, so moving it to net assets with donor restrictions was wrong. Move it back: $1,250,000 + $100,000 = $1,350,000 without donor restrictions.\n2. **Board designations.** Both are the board's own choices within that class: $100,000 + $60,000 = $160,000.\n3. **Undesignated amount.** Bruin shows designations on the face, so take them out of the corrected total: $1,350,000 - $160,000 = **$1,190,000**.\n4. **Check.** Net assets with donor restrictions fall to $400,000 - $100,000 = $300,000. Total net assets are $1,350,000 + $300,000 = $1,650,000, the same as before the correction.\n\nThe most common slip is to subtract both designations without first putting the reserve back, which takes it out twice and gives $1,090,000. Stopping at the corrected total gives $1,350,000, and subtracting only the quasi-endowment gives $1,290,000.",
       "followups": [
         "What if the board later releases the repair reserve?",
         "Where would the $1,350,000 appear on the statement?",
         "Can a designation be shown only in the notes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01391.mcq-explain-choices": 3,
     "MCQ-FAR-01391.mcq-concept": 1,
-    "MCQ-FAR-01391.mcq-steps": 1
+    "MCQ-FAR-01391.mcq-steps": 2
   }
 }

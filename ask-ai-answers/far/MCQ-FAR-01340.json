@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01340.mcq-steps.v1",
+      "id": "MCQ-FAR-01340.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Record the sale.** £250,000 × $1.32 = $330,000 of revenue and receivable.\n2. **Remeasure at December 31, Year 1.** £250,000 × $1.36 = $340,000, a $10,000 gain in Year 1. The receivable is now carried at $340,000.\n3. **Value the cash on March 15, Year 2.** £250,000 × $1.30 = $325,000.\n4. **Compute the settlement loss.** $340,000 - $325,000 = $15,000.\n\n```journal\nMar 15, Year 2\nDr. Cash[a] 325,000\nDr. Foreign currency loss[lo] 15,000\n    Cr. Accounts receivable[a] 340,000\n```\n\nPanda records $325,000 of cash and a $15,000 loss. On the exam, bring the carrying amount up to the last balance sheet date before you compute the settlement gain or loss.",
+      "text": "1. **Receivable at the sale.** £250,000 × $1.32 = $330,000.\n2. **Receivable at December 31, Year 1.** It is a claim to pounds, so Panda restates it at the year-end rate: £250,000 × $1.36 = $340,000. The $10,000 gain went into Year 1 income, and $340,000 is now the carrying amount.\n3. **Cash collected.** Panda receives pounds and measures them at that day's spot rate: £250,000 × $1.30 = $325,000.\n4. **Loss at collection.** Compare the cash with the carrying amount, because the earlier change is already in Year 1: $340,000 - $325,000 = $15,000. The amounts are **$325,000; $15,000**.\n5. **Cost of the goods.** The $210,000 stays out. It set cost of goods sold at the sale and has nothing to do with the rate.\n\n```journal\nMar 15, Year 2\nDr. Cash[a] 325,000\nDr. Foreign currency loss[lo] 15,000\n    Cr. Accounts receivable[a] 340,000\n```\n\nThe most common slip is to measure the loss from the $330,000 recorded at the sale, which gives $5,000. That is the net effect of both years, not the Year 2 loss.",
       "followups": [
-        "What is the total effect on net income over both years?",
+        "What gross profit does Panda report on the sale?",
         "What if the pound had risen to $1.40 by March 15?",
-        "Does the goods' cost matter anywhere in this transaction?"
+        "Where does the transaction loss appear in the income statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01340.mcq-explain-choices": 3,
     "MCQ-FAR-01340.mcq-concept": 3,
-    "MCQ-FAR-01340.mcq-steps": 1
+    "MCQ-FAR-01340.mcq-steps": 2
   }
 }

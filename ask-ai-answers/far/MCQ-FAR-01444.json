@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01444.mcq-steps.v1",
+      "id": "MCQ-FAR-01444.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Budgeted operating income.** $600,000 - $360,000 - $90,000 - $70,000 = $80,000.\n2. **Actual operating income.** $570,000 - $350,000 - $95,000 - $62,000 = $63,000.\n3. **Operating income variance.** $63,000 is $17,000 below $80,000, so income fell short of plan: $17,000 unfavorable.\n4. **Total operating expenses.** Budget: $90,000 + $70,000 = $160,000. Actual: $95,000 + $62,000 = $157,000.\n5. **Operating expense variance.** $160,000 - $157,000 = $3,000 less spent than planned, which raises income: $3,000 favorable.\n\nThe answer is $3,000 favorable; $17,000 unfavorable. On the exam, label each variance by asking one question: did it make income higher or lower than the budget?",
+      "text": "1. **Operating expenses.** These are the selling and administrative expenses. Cost of goods sold is a separate line above them. Budget: $90,000 + $70,000 = $160,000. Actual: $95,000 + $62,000 = $157,000.\n2. **Operating expense variance.** $160,000 - $157,000 = $3,000. Grizzly spent less than planned, which raises income, so the variance is favorable. The $5,000 overrun in selling is more than covered by the $8,000 saved in administration.\n3. **Budgeted operating income.** $600,000 - $360,000 - $160,000 = $80,000.\n4. **Actual operating income.** $570,000 - $350,000 - $157,000 = $63,000.\n5. **Operating income variance.** $80,000 - $63,000 = $17,000. Income came in below plan, so it is unfavorable: **$3,000 favorable; $17,000 unfavorable**.\n6. **Check.** The $30,000 sales shortfall, less $10,000 saved on cost of goods sold and $3,000 on operating expenses, is $17,000.\n\nThe most common slip is to label every amount below budget unfavorable. Applied to all the costs, it turns the income variance into $43,000 unfavorable.",
       "followups": [
         "What if sales had matched the budget?",
         "What if administrative expenses had been $70,000?",
-        "Why label variances by their effect on income?"
+        "What is Grizzly's gross profit variance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01444.mcq-explain-choices": 3,
     "MCQ-FAR-01444.mcq-concept": 1,
-    "MCQ-FAR-01444.mcq-steps": 1
+    "MCQ-FAR-01444.mcq-steps": 2
   }
 }

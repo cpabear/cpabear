@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01226.mcq-steps.v1",
+      "id": "MCQ-FAR-01226.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Carrying amount of the equipment.** $600,000 - $200,000 = $400,000.\n2. **Loss on disposal.** $400,000 - $320,000 fair value = $80,000.\n3. **Carrying amount of the debt.** $500,000 + $25,000 accrued interest = $525,000.\n4. **Gain on restructuring.** $525,000 - $320,000 fair value = $205,000.\n5. **Check.** Net effect: $205,000 - $80,000 = $125,000, the same as $525,000 - $400,000.\n\nGrizzly reports an $80,000 loss and a $205,000 gain. On the exam, measure both pieces against fair value, and include accrued interest in the debt.",
+      "text": "1. **Two events in one.** Grizzly gives up equipment, and the lender forgives part of a debt. Each gets its own gain or loss, and the equipment's fair value is the dividing line.\n2. **Carrying amount of the equipment.** $600,000 - $200,000 = $400,000.\n3. **Loss on disposal.** The equipment is worth less than its carrying amount, just as if Grizzly had sold it for cash: $400,000 - $320,000 = $80,000.\n4. **Carrying amount of the debt.** The unpaid interest is also owed and also settled: $500,000 + $25,000 = $525,000.\n5. **Gain on restructuring.** The lender accepted $320,000 of value for all of it: $525,000 - $320,000 = $205,000. The answer is **$80,000; $205,000**.\n6. **Check.** The net gain is $205,000 - $80,000 = $125,000, the same as $525,000 - $400,000.\n\nThe most common slip is to report only that net amount, $0; $125,000, which hides the loss on the equipment. Leaving out the accrued interest gives a gain of $180,000.",
       "followups": [
         "What journal entry records the settlement?",
         "What if the equipment's fair value were $450,000?",
         "Would the lender use the same accounting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01226.mcq-explain-choices": 3,
     "MCQ-FAR-01226.mcq-concept": 3,
-    "MCQ-FAR-01226.mcq-steps": 1
+    "MCQ-FAR-01226.mcq-steps": 2
   }
 }

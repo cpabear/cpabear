@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00311.mcq-steps.v1",
+      "id": "MCQ-FAR-00311.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Amortize the initial fee.** The $40,000 franchise is a finite-lived intangible with a 10-year term: $40,000 ÷ 10 = $4,000 for Year 1.\n2. **Expense the training.** The $12,000 spent before the February 1 opening is a start-up cost, expensed as incurred.\n3. **Compute the continuing fee.** 4% × $500,000 = $20,000, expensed as the sales occur.\n4. **Add them up.** $4,000 + $12,000 + $20,000 = $36,000.\n\nOn the exam, sort franchise costs into three bins before computing anything: the initial fee (capitalize and amortize), start-up costs (expense), and continuing fees (expense as sales occur).",
+      "text": "1. **Initial fee.** The $40,000 buys the right to use the brand for 10 years, so it is an intangible asset with a finite life. Spread it over the term: $40,000 ÷ 10 = $4,000 for Year 1. The restaurant opened in February, but amortization started on January 1, so take the full year.\n2. **Training.** The $12,000 was spent to get the business going. It is a start-up cost, expensed as incurred, even if Kodiak expects it to help for years.\n3. **Continuing fee.** It pays for the use of the brand this year only, so it is an expense as the sales occur: $500,000 × 4% = $20,000.\n4. **Total expense.** $4,000 + $12,000 + $20,000 = **$36,000**.\n\nThe most common slip is to add costs to the franchise that do not belong there. Capitalizing the training gives $25,200, and capitalizing the continuing fee gives $18,000. Forgetting the amortization gives $32,000.",
       "followups": [
         "How would Kodiak record the continuing fee?",
         "What if Year 1 sales were $800,000?",
         "What if Kodiak also paid rent before the opening?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00311.mcq-explain-choices": 1,
     "MCQ-FAR-00311.mcq-concept": 1,
-    "MCQ-FAR-00311.mcq-steps": 1
+    "MCQ-FAR-00311.mcq-steps": 2
   }
 }

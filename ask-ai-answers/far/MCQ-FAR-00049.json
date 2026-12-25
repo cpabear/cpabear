@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00049.mcq-steps.v1",
+      "id": "MCQ-FAR-00049.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute net purchases.** Purchases + freight-in - purchase returns and allowances - purchase discounts: $700,000 + $30,000 - $18,000 - $12,000 = $700,000.\n2. **Add beginning inventory.** $120,000 + $700,000 = $820,000 of goods available for sale.\n3. **Subtract ending inventory.** $820,000 - $140,000 = $680,000.\n4. **Set aside the rest.** Freight-out of $25,000 is a selling expense, and sales discounts of $9,000 reduce net sales. Neither is part of cost of goods sold.\n\nCost of goods sold: $680,000.\n\nOn the exam, freight-in follows the goods into inventory, while freight-out follows them out to the customer as a selling expense.",
+      "text": "1. **Net purchases.** The cost of goods bought is what Kodiak finally paid to get them into the store. Freight-in adds to it, and returns and discounts taken reduce it: $700,000 + $30,000 - $18,000 - $12,000 = $700,000.\n2. **Goods available for sale.** Add what was already on the shelves: $120,000 + $700,000 = $820,000.\n3. **Cost of goods sold.** Under a periodic system, whatever is not counted at year-end is treated as sold, so subtract ending inventory: $820,000 - $140,000 = **$680,000**.\n4. **Freight-out.** The $25,000 stays out. It is the cost of delivering goods to customers, a selling expense.\n5. **Sales discounts.** The $9,000 stays out too. It reduces net sales, not the cost of the goods.\n\nThe most common slip is to treat freight-out like freight-in, which gives $705,000. Leaving the purchase discounts in purchases gives $692,000, and switching the two inventories gives $720,000.",
       "followups": [
         "What if ending inventory were $160,000 instead?",
-        "Why is ending inventory subtracted rather than added?",
-        "Is freight-out ever part of cost of goods sold?"
+        "How would a perpetual system record these purchases?",
+        "What is gross profit if net sales are $1,000,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00049.mcq-explain-choices": 1,
     "MCQ-FAR-00049.mcq-concept": 3,
-    "MCQ-FAR-00049.mcq-steps": 1
+    "MCQ-FAR-00049.mcq-steps": 2
   }
 }

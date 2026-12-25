@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01382.mcq-steps.v1",
+      "id": "MCQ-FAR-01382.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the expected cash per installment.** $50,000 × 90% = $45,000.\n2. **Pick the factor.** Payments start a year after the promise, so use the ordinary annuity factor, 3.465106.\n3. **Compute the present value.** $45,000 × 3.465106 = $155,930.\n4. **Compute the allowance.** $200,000 × 10% = $20,000, leaving $180,000 of expected collections.\n5. **Compute the discount.** $180,000 - $155,930 = $24,070.\n6. **Total the adjustment.** $20,000 + $24,070 = $44,070, which equals $200,000 - $155,930.\n\nThe debit to contributions with donor restrictions is $44,070. On the exam, check your total by subtracting the present value from the amount recorded: the two routes must agree.",
+      "text": "1. **What the revenue should be.** A pledge paid over several years is measured at the present value of the cash Grizzly expects to collect. The bookkeeper recorded the full $200,000, so find the right amount and remove the rest.\n2. **Expected cash each year.** Take out the uncollectible part before discounting: $50,000 × 90% = $45,000.\n3. **Present value.** The first payment comes a year after the promise, so use the ordinary annuity factor: $45,000 × 3.465106 = $155,930.\n4. **Debit to contributions.** $200,000 - $155,930 = **$44,070**.\n5. **Its two parts.** The allowance is $200,000 × 10% = $20,000. The discount is $180,000 - $155,930 = $24,070. Together they are $44,070.\n6. **Cost of the clinic.** The $650,000 stays out, because it does not measure the gift.\n\nThe most common slip is to record the discount and forget the allowance, which gives $24,070. Discounting the full $50,000 and then subtracting the allowance gives $46,745, and using the annuity due factor gives $34,714.",
       "followups": [
         "When would the annuity due factor be the right one?",
         "How would the entry change if Grizzly expected full collection?",
         "What is the discount accretion for Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01382.mcq-explain-choices": 3,
     "MCQ-FAR-01382.mcq-concept": 3,
-    "MCQ-FAR-01382.mcq-steps": 1
+    "MCQ-FAR-01382.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01383.mcq-steps.v1",
+      "id": "MCQ-FAR-01383.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check the timing.** The pledge is due June 30, Year 2, within one year, so Bruin uses net realizable value and skips the discount factor.\n2. **Apply the collection rate.** $40,000 × 95% = $38,000.\n3. **Record the allowance.** $40,000 - $38,000 = $2,000.\n4. **Decide the class.** Kodiak named no purpose, but the cash arrives in Year 2, so the pledge carries an implied time restriction: with donor restrictions.\n\nThe answer is $38,000, with donor restrictions. On the exam, settle the amount and the class as two separate questions: the right amount with the wrong class is still a wrong answer.",
+      "text": "1. **How to measure it.** Kodiak will pay within eight months. Over so short a time, discounting changes little, so Bruin measures the pledge at net realizable value, the cash it expects to collect.\n2. **Amount.** $40,000 × 95% = $38,000. The other $2,000 goes into an allowance.\n3. **When it is revenue.** The promise is unconditional, so the revenue belongs to Year 1, when it was made.\n4. **Class of net assets.** Kodiak set no limit on use, but Bruin cannot spend in Year 1 money that comes in Year 2. That is an implied time restriction, so the answer is **$38,000; with donor restrictions**.\n5. **Present value factor.** The 0.943396 stays out, because Bruin discounts only multi-year pledges.\n\nThe most common slip is to get the amount right and call it without donor restrictions, because Kodiak named no purpose. Using the factor anyway gives $35,849, and recording the face amount gives $40,000.",
       "followups": [
-        "When would Bruin need the 0.943396 factor?",
+        "What entry records the pledge in Year 1?",
         "What if the pledge were due in Year 3?",
         "What entry releases the restriction in Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01383.mcq-explain-choices": 3,
     "MCQ-FAR-01383.mcq-concept": 3,
-    "MCQ-FAR-01383.mcq-steps": 1
+    "MCQ-FAR-01383.mcq-steps": 2
   }
 }

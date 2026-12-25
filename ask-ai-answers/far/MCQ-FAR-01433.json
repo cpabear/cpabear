@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01433.mcq-steps.v1",
+      "id": "MCQ-FAR-01433.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Days in inventory.** 365 ÷ 5.0 = 73.0 days.\n2. **Days sales outstanding.** 365 ÷ 10.0 = 36.5 days.\n3. **Cost of goods sold per day.** $1,095,000 ÷ 365 = $3,000.\n4. **Days payables outstanding.** $120,000 ÷ $3,000 = 40.0 days.\n5. **Combine.** 73.0 + 36.5 - 40.0 = 69.5 days.\n\nThe cash conversion cycle is 69.5 days. On the exam, compute each of the three pieces on its own line, then add the first two and subtract DPO.",
+      "text": "1. **Days in inventory.** This is how long goods wait to be sold. Turn the turnover into days: 365 ÷ 5.0 = 73.0 days.\n2. **Days sales outstanding.** This is how long customers take to pay: 365 ÷ 10.0 = 36.5 days.\n3. **Cost of goods sold per day.** Panda owes its suppliers for goods bought at cost, so measure payables against cost: $1,095,000 ÷ 365 = $3,000.\n4. **Days payables outstanding.** This is how long Panda waits to pay: $120,000 ÷ $3,000 = 40.0 days.\n5. **Cash conversion cycle.** Cash is tied up while goods sit and customers owe, but the suppliers finance the first 40 days, so subtract them: 73.0 + 36.5 - 40.0 = **69.5 days**.\n\nThe most common slip is to measure payables against net sales of $5,000 a day, which gives 24.0 days of payables and a cycle of 85.5 days. Adding the payables days instead of subtracting them gives 149.5 days.",
       "followups": [
         "What if Panda's A/R turnover rose to 12.0?",
         "How would paying suppliers in 30 days change the cycle?",
-        "What is Panda's operating cycle?"
+        "Can a cash conversion cycle be negative?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01433.mcq-explain-choices": 3,
     "MCQ-FAR-01433.mcq-concept": 3,
-    "MCQ-FAR-01433.mcq-steps": 1
+    "MCQ-FAR-01433.mcq-steps": 2
   }
 }

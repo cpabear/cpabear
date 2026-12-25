@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01439.mcq-steps.v1",
+      "id": "MCQ-FAR-01439.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Convert debt-to-equity to the equity multiplier.** 1 + 0.5 = 1.5.\n2. **Set up DuPont.** 24% = 8% × turnover × 1.5.\n3. **Combine the known levers.** 8% × 1.5 = 12%.\n4. **Solve for turnover.** 24% ÷ 12% = 2.0 times.\n5. **Check.** 8% × 2.0 × 1.5 = 24%, which matches the ROE given.\n\nTotal asset turnover is 2.0 times. On the exam, when leverage is given as debt-to-equity, add 1 to get the equity multiplier before plugging it into DuPont.",
+      "text": "1. **DuPont equation.** Return on equity is net profit margin × total asset turnover × equity multiplier. The question gives the return and the margin, so only leverage stands between you and the turnover.\n2. **Equity multiplier.** Assets equal liabilities plus equity, so assets divided by equity is 1 plus the debt-to-equity ratio: 1 + 0.5 = 1.5.\n3. **Known parts.** Multiply the margin by the multiplier: 8% × 1.5 = 12%. This is what the return would be if the assets turned over once.\n4. **Total asset turnover.** 24% ÷ 12% = **2.0 times**.\n5. **Check.** 8% × 2.0 × 1.5 = 24%, the return given.\n\nThe most tempting slip is to read 0.5 as debt-to-assets, which makes the multiplier 2.0 and the turnover 1.5 times. Leaving leverage out gives 24% ÷ 8% = 3.0 times, and using 0.5 itself as the multiplier gives 6.0 times.",
       "followups": [
-        "What if the ratio given were debt-to-assets of 0.5?",
+        "What if Bear's debt-to-equity ratio rose to 1.0?",
         "What is Bear's return on assets?",
         "What if Bear's turnover fell to 1.5?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01439.mcq-explain-choices": 3,
     "MCQ-FAR-01439.mcq-concept": 3,
-    "MCQ-FAR-01439.mcq-steps": 1
+    "MCQ-FAR-01439.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00878.mcq-steps.v1",
+      "id": "MCQ-FAR-00878.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Weight the shares.** 180,000 shares were outstanding all year, and 40,000 issued July 1 were outstanding 6 of 12 months: 180,000 + 40,000 × 6/12 = 200,000.\n2. **Find earnings available to common.** $860,000 - $60,000 of preferred dividends = $800,000. The common dividends are not subtracted.\n3. **Compute basic EPS.** $800,000 ÷ 200,000 = $4.00.\n4. **Divide the price by EPS.** $52 ÷ $4.00 = 13.0.\n\nOn the exam, build EPS before you touch the price. Check the stem for preferred dividends and for shares issued during the year; the wrong choices here come from skipping one of those adjustments or from subtracting the common dividends.",
+      "text": "1. **Weighted average shares.** Earnings build up over the whole year, so new shares count only for the months they were outstanding. The 40,000 issued on July 1 count for half the year: 180,000 + 40,000 × 6/12 = 200,000.\n2. **Earnings available to common stockholders.** The price is for one common share, so take out the part of income that belongs to the preferred stockholders: $860,000 - $60,000 = $800,000.\n3. **Common dividends.** The $0.80 a share stays out. It hands earnings to the common stockholders, but those earnings were already theirs.\n4. **Basic EPS.** $800,000 ÷ 200,000 = $4.00.\n5. **Price-to-earnings ratio.** This is what investors pay for each dollar of earnings per share: $52 ÷ $4.00 = **13.0**.\n\nThe most common slip is to divide by the 220,000 shares outstanding at year-end. That makes EPS too low and gives 14.3. Another is to forget the preferred dividends, which makes EPS too high and gives 12.1.",
       "followups": [
         "What if the new shares were issued October 1?",
         "What would basic EPS be with no preferred stock?",
         "What stock price would give a P/E of 15.0?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00878.mcq-explain-choices": 1,
     "MCQ-FAR-00878.mcq-concept": 3,
-    "MCQ-FAR-00878.mcq-steps": 1
+    "MCQ-FAR-00878.mcq-steps": 2
   }
 }

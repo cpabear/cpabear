@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01003.mcq-steps.v1",
+      "id": "MCQ-FAR-01003.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort each item to its account.** Net income and dividends go to retained earnings, the unrealized loss goes to AOCI, and the stock issuance goes to contributed capital.\n2. **Roll forward retained earnings.** $400,000 + $160,000 - $50,000 = $510,000. Use the dividends declared, not the dividends paid.\n3. **Roll forward AOCI.** $25,000 - $10,000 = $15,000.\n4. **Set aside the rest.** The $80,000 of stock proceeds is contributed capital, and the $35,000 paid affects cash, not retained earnings.\n\nThe answer is $510,000; $15,000. Exam habit: before computing any equity balance, label each item as net income, OCI, or a transaction with owners.",
+      "text": "1. **Where each item goes.** Net income and dividends change retained earnings. The unrealized loss on AFS debt securities is other comprehensive income, so it changes AOCI. Issuing stock changes contributed capital.\n2. **Retained earnings.** Dividends reduce them on the day they are declared, because Panda owes the money from then on: $400,000 + $160,000 - $50,000 = $510,000.\n3. **AOCI.** The loss uses up part of the net gains already there: $25,000 - $10,000 = $15,000. The answer is **$510,000; $15,000**.\n4. **Dividends paid.** The $35,000 stays out. Paying settles the liability and lowers cash, with no further effect on equity.\n5. **Stock issued.** The $80,000 stays out too, because it came from the owners, not from earnings.\n\nThe most common slip is to subtract only the dividends paid, which gives retained earnings of $525,000. Sending the unrealized loss to retained earnings gives $500,000, and adding the stock issuance gives $590,000.",
       "followups": [
         "What is Panda's total comprehensive income for Year 2?",
         "How much should Panda report as dividends payable?",
         "Which statement reconciles each equity account?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01003.mcq-explain-choices": 3,
     "MCQ-FAR-01003.mcq-concept": 3,
-    "MCQ-FAR-01003.mcq-steps": 1
+    "MCQ-FAR-01003.mcq-steps": 2
   }
 }

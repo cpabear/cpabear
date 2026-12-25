@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01284.mcq-steps.v1",
+      "id": "MCQ-FAR-01284.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start the asset.** $106,379 liability + $4,000 commission = $110,379.\n2. **Find the straight-line lease cost.** Total cost is 4 × $30,000 + $4,000 = $124,000, and $124,000 ÷ 4 = $31,000 a year.\n3. **Compute interest on the liability.** $106,379 × 5% = $5,318.95, or $5,319.\n4. **Amortize the asset by the plug.** $31,000 - $5,319 = $25,681.\n5. **Carry the asset forward.** $110,379 - $25,681 = $84,698.\n6. **Check.** The liability is $106,379 + $5,319 - $30,000 = $81,698. Adding the $3,000 of unamortized commission gives $84,698.\n\nThe right-of-use asset is $84,698. On the exam, amortize an operating lease asset by lease cost less interest, not straight-line, unless it has been impaired.",
+      "text": "1. **Right-of-use asset at the start.** It begins at the lease liability plus the commission, an initial direct cost of getting the lease: $106,379 + $4,000 = $110,379.\n2. **Yearly lease cost.** An operating lease charges the same total cost each year: (4 × $30,000 + $4,000) ÷ 4 = $31,000.\n3. **Interest on the liability.** $106,379 × 5% = $5,319.\n4. **Amortization of the asset.** Interest is part of the level $31,000, so amortization is whatever is left: $31,000 - $5,319 = $25,681.\n5. **Asset at year-end.** $110,379 - $25,681 = **$84,698**.\n6. **Check.** The liability is $106,379 + $5,319 - $30,000 = $81,698. Add the $3,000 of commission not yet charged to cost: $81,698 + $3,000 = $84,698.\n\nThe equipment's 10-year life plays no part. The most common slip is to amortize the asset straight-line, as in a finance lease, which gives $82,784. Reporting the liability's balance and forgetting the commission gives $81,698.",
       "followups": [
         "What is the asset at the end of Year 2?",
         "How much of the commission is in each year's cost?",
-        "What would change if this were a finance lease?"
+        "What if the broker's commission had been $8,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01284.mcq-explain-choices": 3,
     "MCQ-FAR-01284.mcq-concept": 1,
-    "MCQ-FAR-01284.mcq-steps": 1
+    "MCQ-FAR-01284.mcq-steps": 2
   }
 }

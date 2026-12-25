@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01434.mcq-steps.v1",
+      "id": "MCQ-FAR-01434.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the change in the reserve.** $120,000 - $80,000 = $40,000 increase.\n2. **Restate cost of goods sold to FIFO.** $1,300,000 - $40,000 = $1,260,000.\n3. **Compute FIFO gross profit.** $2,000,000 - $1,260,000 = $740,000.\n4. **Divide by net sales.** $740,000 ÷ $2,000,000 = 37.0%.\n5. **Compare with LIFO.** The reported margin is ($2,000,000 - $1,300,000) ÷ $2,000,000 = 35.0%, so the restatement adds 2.0 points.\n\nThe FIFO gross profit margin is 37.0%. On the exam, remember that the reserve's change adjusts cost of goods sold, while the reserve's balance adjusts inventory.",
+      "text": "1. **Change in the LIFO reserve.** The reserve is the total difference between FIFO and LIFO inventory built up over all years. Only this year's change passed through this year's cost of goods sold: $120,000 - $80,000 = $40,000.\n2. **FIFO cost of goods sold.** The reserve grew, so FIFO would have kept $40,000 more cost in inventory and charged that much less to expense: $1,300,000 - $40,000 = $1,260,000.\n3. **FIFO gross profit.** Net sales do not depend on the inventory method: $2,000,000 - $1,260,000 = $740,000.\n4. **FIFO gross profit margin.** $740,000 ÷ $2,000,000 = **37.0%**.\n5. **Ending inventory.** The $400,000 stays out. It would matter for a ratio that uses the inventory balance, not for the margin.\n\nThe most common slip is to subtract the whole ending reserve, $120,000, which gives 41.0%. Adding the $40,000 instead of subtracting it gives 33.0%, below the 35.0% that Bear reported at LIFO.",
       "followups": [
         "Would FIFO raise Bear's net income too?",
         "How would the reserve change if prices fell?",
-        "Why does a growing reserve lower FIFO cost of goods sold?"
+        "What is Bear's ending inventory on a FIFO basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01434.mcq-explain-choices": 3,
     "MCQ-FAR-01434.mcq-concept": 3,
-    "MCQ-FAR-01434.mcq-steps": 1
+    "MCQ-FAR-01434.mcq-steps": 2
   }
 }

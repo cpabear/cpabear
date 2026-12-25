@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01224.mcq-steps.v1",
+      "id": "MCQ-FAR-01224.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the last payment date.** September 1, Year 2.\n2. **Count the months to year-end.** September through December: 4 months.\n3. **Compute the coupon owed.** $900,000 × 6% × 4/12 = $18,000.\n4. **Set aside the carrying amount and yield.** They give interest expense ($940,000 × 5% × 4/12 = $15,667) and the $2,333 of premium amortized, not the payable.\n\nInterest payable is $18,000. On the exam, the payable always uses face and the coupon rate; expense uses the carrying amount and the yield.",
+      "text": "1. **What the payable measures.** Interest payable is the cash Panda owes bondholders at year-end. The bond contract sets it: the coupon rate times the face amount.\n2. **Months owed.** The last payment, on September 1, settled everything up to that date. September through December is four months.\n3. **Interest payable.** $900,000 × 6% × 4/12 = **$18,000**.\n4. **Carrying amount and yield.** They stay out of the payable. They measure interest expense: $940,000 × 5% × 4/12 = $15,667.\n5. **The difference.** $18,000 - $15,667 = $2,333 is premium amortized. Panda pays more in cash than the debt really costs, because the bondholders paid extra at the start.\n\nThe most common slip is to report the expense, $15,667, as the payable. Mixing the two sets of figures, the coupon rate with the carrying amount, gives $18,800. Accruing the whole March payment gives $27,000, although two of its six months are still to come.",
       "followups": [
-        "What is Panda's interest expense for the four months?",
+        "What if Panda's fiscal year ended October 31?",
         "What journal entry records the accrual?",
         "How would a discount change the expense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01224.mcq-explain-choices": 1,
     "MCQ-FAR-01224.mcq-concept": 1,
-    "MCQ-FAR-01224.mcq-steps": 1
+    "MCQ-FAR-01224.mcq-steps": 2
   }
 }

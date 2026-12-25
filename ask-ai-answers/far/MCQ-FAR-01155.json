@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01155.mcq-steps.v1",
+      "id": "MCQ-FAR-01155.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Pick the amortization period.** Shorter of the 15-year term and the 8-year useful life: 8 years.\n2. **Test for a residual value.** A third party has signed a binding agreement to buy the license, so a residual value is allowed.\n3. **Measure the residual value.** $100,000 sale price - $4,000 disposal costs = $96,000.\n4. **Find the amortizable amount.** $420,000 - $96,000 = $324,000.\n5. **Compute annual amortization.** $324,000 ÷ 8 = $40,500.\n\nYear 1 amortization is $40,500. On the exam, start residual value at zero; only a committed buyer or an existing market lets you change that, and disposal costs always come off.",
+      "text": "1. **Amortization period.** Kodiak gets a benefit only while it uses the license, so take the shorter of the 15-year term and the 8 years of expected use: 8 years.\n2. **Is a residual value allowed?** It is assumed to be zero unless a third party has committed to buy the asset or an existing market gives its value. There is no market here, but the binding agreement is enough on its own.\n3. **Residual value.** Count what Kodiak will keep after the cost of the transfer: $100,000 - $4,000 = $96,000.\n4. **Amount to amortize.** Kodiak will get the $96,000 back, so only the rest is used up: $420,000 - $96,000 = $324,000.\n5. **Yearly amortization.** $324,000 ÷ 8 = **$40,500**.\n\nThe most common slip is to forget the $4,000 of transfer costs, which gives $40,000. Assuming a residual value of zero out of habit gives $52,500, and using the 15-year term gives $21,600.",
       "followups": [
         "What is the carrying amount after Year 8?",
         "What if the agreement were canceled in Year 3?",
         "What if Kodiak planned to use the license for 15 years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01155.mcq-explain-choices": 3,
     "MCQ-FAR-01155.mcq-concept": 3,
-    "MCQ-FAR-01155.mcq-steps": 1
+    "MCQ-FAR-01155.mcq-steps": 2
   }
 }

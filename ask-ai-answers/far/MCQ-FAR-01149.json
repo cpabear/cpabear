@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01149.mcq-steps.v1",
+      "id": "MCQ-FAR-01149.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Share of book value.** 30% × $3,000,000 = $900,000.\n2. **Total excess.** $1,200,000 - $900,000 = $300,000.\n3. **Allocate it.** Patent: 30% × $400,000 = $120,000. Goodwill: $300,000 - $120,000 = $180,000.\n4. **Annual amortization.** $120,000 ÷ 8 = $15,000; goodwill is not amortized.\n5. **Annual change.** $150,000 share of income - $15,000 - $60,000 share of dividends = $75,000.\n6. **Year-end balance.** $1,200,000 + ($75,000 × 2) = $1,350,000.\n\nThe answer is $1,350,000. On the exam, always take the investor's percentage of a fair value excess before amortizing it.",
+      "text": "1. **Excess of cost.** Compare what Polar paid with its share of Kodiak's book value: $3,000,000 × 30% = $900,000, and $1,200,000 - $900,000 = $300,000.\n2. **What the excess paid for.** Polar bought 30% of the patent's extra value: $400,000 × 30% = $120,000. The other $180,000 is goodwill, which is not amortized.\n3. **Patent amortization.** Kodiak's own income does not include this extra cost, so Polar records it: $120,000 ÷ 8 = $15,000 a year.\n4. **Share of net income.** It raises the investment: $500,000 × 30% = $150,000 a year.\n5. **Share of dividends.** Dividends hand back part of the investment: $200,000 × 30% = $60,000 a year.\n6. **Change each year.** $150,000 - $15,000 - $60,000 = $75,000.\n7. **Balance after two years.** $1,200,000 + 2 × $75,000 = **$1,350,000**.\n\nThe most common slip is to amortize the whole $400,000 instead of Polar's 30%, which gives $1,280,000. Skipping the amortization gives $1,380,000, and forgetting the dividends gives $1,470,000.",
       "followups": [
         "What would Year 1 equity in earnings be?",
         "What if the patent had a five-year remaining life?",
         "How would land in the excess change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01149.mcq-explain-choices": 3,
     "MCQ-FAR-01149.mcq-concept": 3,
-    "MCQ-FAR-01149.mcq-steps": 1
+    "MCQ-FAR-01149.mcq-steps": 2
   }
 }

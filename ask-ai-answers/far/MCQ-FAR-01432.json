@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01432.mcq-steps.v1",
+      "id": "MCQ-FAR-01432.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Build cost of goods sold.** $200,000 + $1,420,000 - $160,000 = $1,460,000.\n2. **Find cost of goods sold per day.** $1,460,000 ÷ 365 = $4,000.\n3. **Average the inventory.** ($200,000 + $160,000) ÷ 2 = $180,000.\n4. **Divide.** $180,000 ÷ $4,000 = 45.0 days.\n5. **Check through the turnover.** $1,460,000 ÷ $180,000 = 8.11 times, and 365 ÷ 8.11 = 45.0 days.\n\nDays in inventory are 45.0. On the exam, when a question gives purchases instead of cost of goods sold, run the inventory equation first.",
+      "text": "1. **Cost of goods sold.** The table gives purchases, not the cost of what was sold. Add beginning inventory and subtract what was still on hand: $200,000 + $1,420,000 - $160,000 = $1,460,000.\n2. **Cost of goods sold per day.** This is the rate at which inventory leaves: $1,460,000 ÷ 365 = $4,000.\n3. **Average inventory.** The balance changed during the year, so use the average of the two dates: ($200,000 + $160,000) ÷ 2 = $180,000.\n4. **Days in inventory.** $180,000 ÷ $4,000 = **45.0 days**. The average item waits about 45 days before it is sold.\n5. **Net sales.** The $2,190,000 stays out. Sales include a markup, while inventory is carried at cost, so the two do not match.\n\nDividing by net sales per day gives 30.0 days. The other common slip is to use the purchases as they stand, which gives 46.3 days, because inventory fell by $40,000 during the year.",
       "followups": [
         "What if ending inventory had been $220,000?",
-        "Why are net sales not used in this ratio?",
+        "What is Kodiak's inventory turnover?",
         "What if Kodiak bought $1,500,000 of goods instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01432.mcq-explain-choices": 1,
     "MCQ-FAR-01432.mcq-concept": 1,
-    "MCQ-FAR-01432.mcq-steps": 1
+    "MCQ-FAR-01432.mcq-steps": 2
   }
 }

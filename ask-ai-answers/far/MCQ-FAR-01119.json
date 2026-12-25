@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01119.mcq-steps.v1",
+      "id": "MCQ-FAR-01119.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Pick the rule.** Kodiak uses LIFO, so it applies lower of cost or market.\n2. **Compute the ceiling.** NRV = $30 - $4 = $26.\n3. **Compute the floor.** $26 - $6 = $20.\n4. **Find market.** Replacement cost of $21 is between $20 and $26, so market is $21.\n5. **Compare with cost.** $21 is below the $28 cost, so use $21.\n6. **Multiply by the units.** 2,000 × $21 = $42,000.\n\nThe heaters are reported at $42,000. On the exam, line up the ceiling, replacement cost, and floor, and take the middle value before comparing with cost.",
+      "text": "1. **The test to use.** Kodiak uses LIFO, so it applies lower of cost or market. Market starts as replacement cost, but it must stay between a ceiling and a floor.\n2. **Ceiling.** Market cannot be more than Kodiak can realize from a sale, so the ceiling is net realizable value: $30 - $4 = $26.\n3. **Floor.** Market cannot be so low that a later sale would show more than a normal profit: $26 - $6 = $20.\n4. **Market.** Replacement cost of $21 lies between $20 and $26, so it is market as it stands.\n5. **Lower of the two.** Market of $21 is below the $28 cost, so write the heaters down: 2,000 × $21 = **$42,000**.\n\nThe most common slip is to use net realizable value itself, $26, as the lower of cost and NRV test would, which gives $52,000. Using the $30 selling price as the ceiling pushes the floor up to $24 and gives $48,000.",
       "followups": [
         "What write-down does Kodiak record for the heaters?",
-        "What if the normal profit margin were $8?",
+        "What if the normal profit margin were $4?",
         "What if the selling price dropped to $25?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01119.mcq-explain-choices": 3,
     "MCQ-FAR-01119.mcq-concept": 3,
-    "MCQ-FAR-01119.mcq-steps": 1
+    "MCQ-FAR-01119.mcq-steps": 2
   }
 }

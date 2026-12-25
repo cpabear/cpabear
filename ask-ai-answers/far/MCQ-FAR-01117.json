@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01117.mcq-steps.v1",
+      "id": "MCQ-FAR-01117.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Restate Year 1 to base-year prices.** $176,000 ÷ 1.10 = $160,000.\n2. **Find the Year 1 layer.** $160,000 - $150,000 = $10,000 at base-year prices.\n3. **Restate Year 2 to base-year prices.** $216,000 ÷ 1.20 = $180,000.\n4. **Find the Year 2 layer.** $180,000 - $160,000 = $20,000 at base-year prices.\n5. **Price each layer at its own year's index.** Base: $150,000 × 1.00 = $150,000. Year 1: $10,000 × 1.10 = $11,000. Year 2: $20,000 × 1.20 = $24,000.\n6. **Add the layers.** $150,000 + $11,000 + $24,000 = $185,000.\n\nInventory is $185,000. On the exam, build a small table of layers in base-year dollars before applying any index.",
+      "text": "1. **Year 1 at base-year prices.** Part of the growth in inventory is only higher prices. Dividing by the index removes it and leaves the real change in quantity: $176,000 ÷ 1.10 = $160,000.\n2. **Year 1 layer.** $160,000 - $150,000 = $10,000.\n3. **Year 2 at base-year prices.** $216,000 ÷ 1.20 = $180,000.\n4. **Year 2 layer.** $180,000 - $160,000 = $20,000.\n5. **Price each layer.** LIFO keeps each layer at the prices of the year it was added, so multiply by that year's index. Base: $150,000 × 1.00 = $150,000. Year 1: $10,000 × 1.10 = $11,000. Year 2: $20,000 × 1.20 = $24,000.\n6. **Ending inventory.** $150,000 + $11,000 + $24,000 = **$185,000**.\n\nThe most common slip is to price both new layers at the latest index, which gives $186,000. Another is to add the whole $40,000 rise at year-end prices as if it were all new goods, which gives $201,000.",
       "followups": [
         "How would a decrease in Year 3 be priced?",
         "What if the Year 2 index had been 1.08?",
-        "Why isn't the Year 1 layer repriced each year?"
+        "How would inventory compare under FIFO?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01117.mcq-explain-choices": 3,
     "MCQ-FAR-01117.mcq-concept": 1,
-    "MCQ-FAR-01117.mcq-steps": 1
+    "MCQ-FAR-01117.mcq-steps": 2
   }
 }

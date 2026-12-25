@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01435.mcq-steps.v1",
+      "id": "MCQ-FAR-01435.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Record the repayment.** Cash falls $200,000, notes payable fall $200,000, and equity is unchanged.\n2. **New total liabilities.** $800,000 - $200,000 = $600,000.\n3. **New total assets.** $2,000,000 - $200,000 = $1,800,000.\n4. **Divide.** $600,000 ÷ $1,800,000 = 0.33.\n5. **Compare.** Before the repayment the ratio was $800,000 ÷ $2,000,000 = 0.40. It fell because $200,000 is a larger share of liabilities than of assets.\n\nThe debt-to-assets ratio is 0.33, down from 0.40. On the exam, write the two sides of the entry before touching the ratio, so you never change only one part of it.",
+      "text": "1. **Effect of the repayment.** Think of the entry first. Paying a note takes $200,000 out of cash and $200,000 out of notes payable, so both parts of the ratio change. Equity does not.\n2. **Total liabilities.** $800,000 - $200,000 = $600,000.\n3. **Total assets.** $2,000,000 - $200,000 = $1,800,000.\n4. **Debt-to-assets ratio.** $600,000 ÷ $1,800,000 = **0.33**. Creditors now finance a third of the assets.\n5. **Check the direction.** Before the repayment, the ratio was $800,000 ÷ $2,000,000 = 0.40. The same $200,000 is a larger share of liabilities than of assets, so the ratio should fall.\n6. **Current liabilities.** The $300,000 stays out. This ratio uses all liabilities, whenever they are due.\n\nThe most common slip is to lower the liabilities but leave total assets at $2,000,000, which gives 0.30. Dividing by equity of $1,200,000 gives 0.50, which is the debt-to-equity ratio.",
       "followups": [
         "What would the ratio be after borrowing $200,000 instead?",
         "What is Grizzly's equity multiplier after the repayment?",
-        "Would repaying a current note change the answer?"
+        "What if Grizzly had paid $200,000 of dividends instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01435.mcq-explain-choices": 1,
     "MCQ-FAR-01435.mcq-concept": 1,
-    "MCQ-FAR-01435.mcq-steps": 1
+    "MCQ-FAR-01435.mcq-steps": 2
   }
 }

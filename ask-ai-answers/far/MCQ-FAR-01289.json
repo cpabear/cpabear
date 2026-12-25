@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01289.mcq-steps.v1",
+      "id": "MCQ-FAR-01289.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify the allowance.** Kodiak owns the improvements, so the allowance is a lease incentive, not a reduction of their cost.\n2. **Find the lease cost.** Total cost of the lease: 5 × $60,000 - $20,000 = $280,000. Spread evenly: $280,000 ÷ 5 = $56,000.\n3. **Pick the amortization period.** The shorter of the nine-year useful life and the five-year lease term: five years.\n4. **Compute the amortization.** $90,000 ÷ 5 = $18,000.\n\nThe answer is $56,000; $18,000. On the exam, ask first who owns the improvements; that decides where the allowance goes.",
+      "text": "1. **What the allowance is.** Kodiak owns the improvements, so the landlord's $20,000 did not pay for the landlord's property. It is a lease incentive: in effect, a discount on the rent.\n2. **Total cost of the lease.** Subtract the incentive from the payments: 5 × $60,000 - $20,000 = $280,000.\n3. **Lease cost.** An operating lease spreads that total evenly: $280,000 ÷ 5 = $56,000.\n4. **Amortization period.** The landlord is unrelated, so Kodiak loses the use of the improvements when the lease ends. Use the shorter of the nine-year life and the five-year term.\n5. **Amortization.** The improvements are recorded at what they cost, $90,000 ÷ 5 = $18,000. The answer is **$56,000; $18,000**.\n\nThe $252,742 liability is not needed for either amount. The most common slip is to subtract the allowance from the improvements instead of the rent, which gives $60,000; $14,000. Adding the allowance to the lease cost gives $64,000.",
       "followups": [
         "What is Kodiak's right-of-use asset at commencement?",
         "What if the improvements had a four-year life?",
         "How is an allowance paid after commencement measured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01289.mcq-explain-choices": 3,
     "MCQ-FAR-01289.mcq-concept": 1,
-    "MCQ-FAR-01289.mcq-steps": 1
+    "MCQ-FAR-01289.mcq-steps": 2
   }
 }

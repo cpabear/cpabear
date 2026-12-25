@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01399.mcq-steps.v1",
+      "id": "MCQ-FAR-01399.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the basis.** An enterprise fund uses the economic resources focus and the accrual basis.\n2. **List the liabilities.** Accounts payable, $140,000, and revenue bonds, $3,000,000.\n3. **Accrue the interest.** October 1 to December 31 is three months: $3,000,000 × 4% × 3/12 = $30,000.\n4. **Screen out the asset.** The $260,000 of December water billed in January is a receivable and revenue, not a liability.\n5. **Add.** $140,000 + $3,000,000 + $30,000 = $3,170,000.\n\nTotal liabilities are $3,170,000. Exam habit: in a proprietary fund, count interest from the last payment date to year-end, whatever the next payment date is.",
+      "text": "1. **Basis of accounting.** An enterprise fund charges for its services like a business, so it uses the economic resources focus and the accrual basis. It reports all of its liabilities, long-term ones included.\n2. **Amounts owed.** Accounts payable are $140,000, and the bonds are $3,000,000. The bonds count even though they are not due for years.\n3. **Accrued interest.** Interest builds up with time, whether or not a payment is due. Three months had passed since October 1: $3,000,000 × 4% × 3/12 = $30,000.\n4. **December water.** The $260,000 stays out. The utility delivered the water in Year 1, so it is a receivable and revenue, not a debt.\n5. **Total liabilities.** $140,000 + $3,000,000 + $30,000 = **$3,170,000**.\n\nThe most common slip is to use the governmental fund rule that interest is recognized only when due, which leaves $3,140,000. Accruing the whole April payment of $60,000 gives $3,230,000, although half of it is for January through March.",
       "followups": [
         "What journal entry records the accrued interest?",
-        "How much interest is paid on April 1, Year 2?",
+        "What entry records the April 1, Year 2, interest payment?",
         "What would the General Fund report for similar bonds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01399.mcq-explain-choices": 3,
     "MCQ-FAR-01399.mcq-concept": 1,
-    "MCQ-FAR-01399.mcq-steps": 1
+    "MCQ-FAR-01399.mcq-steps": 2
   }
 }

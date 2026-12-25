@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01143.mcq-steps.v1",
+      "id": "MCQ-FAR-01143.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Year 1 amortization.** Interest income: $417,807 × 4% = $16,712. Cash: $400,000 × 5% = $20,000. Premium amortized: $20,000 - $16,712 = $3,288. Amortized cost: $417,807 - $3,288 = $414,519.\n2. **Year 1 gap.** $420,000 - $414,519 = $5,481 gain in AOCI.\n3. **Year 2 amortization.** Interest income: $414,519 × 4% = $16,581. Premium amortized: $20,000 - $16,581 = $3,419. Amortized cost: $414,519 - $3,419 = $411,100.\n4. **Year 2 gap.** $418,000 - $411,100 = $6,900.\n5. **Year 2 OCI.** $6,900 - $5,481 = $1,419 gain.\n\nThe answer is a $1,419 gain. On the exam, build the amortization schedule first, then compare fair value with amortized cost at each date and take the change.",
+      "text": "1. **Amortized cost, end of Year 1.** Interest income is the yield times amortized cost: $417,807 × 4% = $16,712. Bear received $400,000 × 5% = $20,000. The extra cash returns part of the premium: $20,000 - $16,712 = $3,288, and $417,807 - $3,288 = $414,519.\n2. **Unrealized gain, end of Year 1.** This is fair value less amortized cost: $420,000 - $414,519 = $5,481.\n3. **Amortized cost, end of Year 2.** Income is $414,519 × 4% = $16,581, so $20,000 - $16,581 = $3,419 of premium goes, and $414,519 - $3,419 = $411,100.\n4. **Unrealized gain, end of Year 2.** $418,000 - $411,100 = $6,900.\n5. **Year 2 OCI.** AOCI already holds the Year 1 gain, so record only the change: $6,900 - $5,481 = $1,419, a **$1,419 gain**.\n\nThe most tempting slip is to look at fair value alone, which fell and seems to give a $2,000 loss. Amortized cost fell by more, so the gap grew. Reporting the whole gap gives a $6,900 gain.",
       "followups": [
         "What would Year 2 OCI be at a $410,000 fair value?",
         "How does the premium affect Year 2 interest income?",
         "At what amount are the bonds reported at year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01143.mcq-explain-choices": 3,
     "MCQ-FAR-01143.mcq-concept": 3,
-    "MCQ-FAR-01143.mcq-steps": 1
+    "MCQ-FAR-01143.mcq-steps": 2
   }
 }

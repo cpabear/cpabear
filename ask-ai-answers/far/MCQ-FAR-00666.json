@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00666.mcq-steps.v1",
+      "id": "MCQ-FAR-00666.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Remeasure the principal.** Recorded at 2,000,000 × $1.10 = $2,200,000; at year-end, 2,000,000 × $1.14 = $2,280,000. Loss: $80,000.\n2. **Compute the accrued interest in francs.** 2,000,000 × 4% × 3/12 = 20,000 francs, for October through December.\n3. **Record interest expense at the average rate.** 20,000 × $1.12 = $22,400.\n4. **Remeasure the interest payable.** 20,000 × $1.14 = $22,800. Loss: $22,800 - $22,400 = $400.\n5. **Total the losses.** $80,000 + $400 = $80,400.\n\nIgnore the 6% dollar borrowing rate; the loan's own 4% rate sets the interest.\n\nOn the exam, keep the two rates apart: the average rate for the expense, the year-end spot rate for every balance owed.",
+      "text": "1. **Loss on the principal.** Grizzly must repay francs, so it restates the loan at the year-end spot rate. The franc rose, so the debt costs more dollars: 2,000,000 × ($1.14 - $1.10) = $80,000.\n2. **Accrued interest in francs.** Three months had passed by December 31: 2,000,000 × 4% × 3/12 = 20,000 francs.\n3. **Interest expense.** It builds up day by day, so it is measured at the average rate, and the payable starts at the same amount: 20,000 × $1.12 = $22,400.\n4. **Loss on the interest payable.** It is also owed in francs, so restate it too: 20,000 × $1.14 = $22,800, and $22,800 - $22,400 = $400.\n5. **Total loss.** $80,000 + $400 = **$80,400**.\n6. **Dollar borrowing rate.** The 6% stays out, because the franc loan carries its own rate.\n\nThe most common slip is to restate the principal and forget the interest payable, which gives $80,000. Measuring the interest from the October 1 rate gives $80,800.",
       "followups": [
         "What if the franc loan carried 5% interest instead?",
         "What if the year-end rate were $1.08?",
         "How is interest expense for Year 2 measured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00666.mcq-explain-choices": 3,
     "MCQ-FAR-00666.mcq-concept": 1,
-    "MCQ-FAR-00666.mcq-steps": 1
+    "MCQ-FAR-00666.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01222.mcq-steps.v1",
+      "id": "MCQ-FAR-01222.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Fair value of the bonds alone.** 2,000 × $1,000 × 95% = $1,900,000.\n2. **Fair value of the warrants.** 2,000 × 4 = 8,000 warrants, and 8,000 × $25 = $200,000.\n3. **Total fair value.** $1,900,000 + $200,000 = $2,100,000.\n4. **Warrants' share of the proceeds.** $2,000,000 × ($200,000 ÷ $2,100,000) = $190,476.\n5. **Bonds' share.** $2,000,000 - $190,476 = $1,809,524, so the bonds carry a $190,476 discount.\n\nGrizzly credits $190,476 to additional paid-in capital. On the exam, allocate the proceeds received, not the fair values, and check that the two shares add back to the proceeds.",
+      "text": "1. **Why split the proceeds.** Holders can sell detachable warrants apart from the bonds, so Grizzly sold two securities for one price. Each gets a share based on its fair value.\n2. **Fair value of the bonds alone.** 2,000 × $1,000 × 95% = $1,900,000.\n3. **Fair value of the warrants.** Each bond carried four: 2,000 × 4 = 8,000 warrants, and 8,000 × $25 = $200,000.\n4. **Total fair value.** $1,900,000 + $200,000 = $2,100,000. Grizzly received only $2,000,000, so neither security can be recorded at its full fair value.\n5. **Share for the warrants.** $2,000,000 × $200,000 ÷ $2,100,000 = **$190,476**.\n6. **Exercise price.** The $40 stays out. It matters only when a holder uses a warrant to buy a share.\n\nThe most common slip is to credit the warrants with their full fair value, $200,000. Giving the bonds their full value and the warrants the rest gives $100,000, which is not the method when both values are known.",
       "followups": [
         "What journal entry records this bond issue?",
         "What if the bonds had sold at 103 instead?",
         "How is the bonds' discount amortized over the 10 years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01222.mcq-explain-choices": 3,
     "MCQ-FAR-01222.mcq-concept": 3,
-    "MCQ-FAR-01222.mcq-steps": 1
+    "MCQ-FAR-01222.mcq-steps": 2
   }
 }

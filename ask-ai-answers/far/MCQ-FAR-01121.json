@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01121.mcq-steps.v1",
+      "id": "MCQ-FAR-01121.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute goods available for sale.** $120,000 + $390,000 + $12,000 = $522,000.\n2. **Compute net sales.** $560,000 - $20,000 = $540,000.\n3. **Find the cost ratio.** Gross profit is 30% of sales, so cost is 100% - 30% = 70% of sales.\n4. **Estimate cost of goods sold.** $540,000 × 70% = $378,000.\n5. **Estimate ending inventory.** $522,000 - $378,000 = $144,000.\n6. **Ignore the selling expenses.** They are not part of cost of goods sold.\n\nEstimated inventory is $144,000. On the exam, check whether the rate is stated on sales or on cost before you multiply.",
+      "text": "1. **Goods available for sale.** Freight-in is part of the cost of getting the goods: $120,000 + $390,000 + $12,000 = $522,000.\n2. **Net sales.** Returned goods are back in stock, so they were not really sold: $560,000 - $20,000 = $540,000.\n3. **Cost ratio.** Gross profit is 30% of net sales, so cost is the other 70%.\n4. **Estimated cost of goods sold.** $540,000 × 70% = $378,000.\n5. **Estimated inventory.** Whatever was available and not sold should still be there: $522,000 - $378,000 = **$144,000**.\n6. **Selling expenses.** The $45,000 stays out. It comes below gross profit and has no part in the cost of the goods.\n\nThe most common slip is to read the 30% as a markup on cost and divide net sales by 1.30, which gives $106,615. Applying the 70% to gross sales gives $130,000, and leaving out the freight-in gives $132,000.",
       "followups": [
         "What would a 25% markup on cost give?",
         "Where do purchase returns go in goods available?",
         "What if some goods were in transit at quarter-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01121.mcq-explain-choices": 3,
     "MCQ-FAR-01121.mcq-concept": 1,
-    "MCQ-FAR-01121.mcq-steps": 1
+    "MCQ-FAR-01121.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01388.mcq-steps.v1",
+      "id": "MCQ-FAR-01388.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the total received.** 300 × $250 = $75,000.\n2. **Split off the exchange part.** 300 × $60 = $18,000.\n3. **Compute the contribution part.** $75,000 - $18,000 = $57,000, recognized on April 1.\n4. **Count the months passed.** April through December is 9 of 12 months.\n5. **Earn the exchange part.** $18,000 × 9/12 = $13,500 earned.\n6. **Find the liability.** $18,000 - $13,500 = $4,500 of dues received in advance.\n\nThe answer is $57,000; $4,500. On the exam, split the payment first, then prorate only the exchange part.",
+      "text": "1. **Why split the payment.** Members paid $250 for benefits worth $60. The $60 is a purchase, and the rest is a gift, so each part follows its own rule.\n2. **Contribution part.** 300 × ($250 - $60) = $57,000. Members get nothing in return for it and set no limits on it, so all of it is revenue when received, on April 1.\n3. **Exchange part.** 300 × $60 = $18,000. Grizzly earns it by providing the benefits, evenly over 12 months.\n4. **Earned by December 31.** April through December is nine months: $18,000 × 9/12 = $13,500.\n5. **Dues received in advance.** Grizzly still owes three months of benefits: $18,000 - $13,500 = $4,500. The answer is **$57,000; $4,500**.\n\nThe most common slip is to spread the gift over the year along with the benefits, which gives $42,750. Treating the whole payment as dues gives $0; $18,750. Reporting the nine months earned instead of the three still owed gives a liability of $13,500.",
       "followups": [
-        "What is Grizzly's total membership revenue for Year 1?",
-        "When is the $4,500 earned?",
+        "What entry records the dues received on April 1?",
+        "What if members' benefits were worth the full $250?",
         "What if memberships began on October 1 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01388.mcq-explain-choices": 3,
     "MCQ-FAR-01388.mcq-concept": 3,
-    "MCQ-FAR-01388.mcq-steps": 1
+    "MCQ-FAR-01388.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01023.mcq-steps.v1",
+      "id": "MCQ-FAR-01023.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Net sales.** Deduct returns and discounts from gross sales: $1,000,000 - $30,000 - $10,000 = $960,000.\n2. **Net purchases.** Add freight-in, subtract purchase returns and discounts: $600,000 + $25,000 - $15,000 - $5,000 = $605,000.\n3. **Goods available for sale.** Beginning inventory plus net purchases: $90,000 + $605,000 = $695,000.\n4. **Cost of goods sold.** Subtract ending inventory: $695,000 - $110,000 = $585,000.\n5. **Set aside the rest.** Freight-out ($12,000) and advertising ($40,000) are selling expenses, below gross profit.\n\nThe answer is $960,000; $585,000. On the exam, sort each item first, as a revenue reduction, an inventory cost, or an operating expense, and only then compute.",
+      "text": "1. **Net sales.** Returns, allowances, and discounts reduce what Grizzly keeps from customers, so they come off sales: $1,000,000 - $30,000 - $10,000 = $960,000.\n2. **Net purchases.** This is the final cost of getting the goods into the store, so freight-in goes in, and returns and discounts come out: $600,000 + $25,000 - $15,000 - $5,000 = $605,000.\n3. **Goods available for sale.** Add what was on hand at the start: $90,000 + $605,000 = $695,000.\n4. **Cost of goods sold.** Goods still on hand were not sold: $695,000 - $110,000 = $585,000. The answer is **$960,000; $585,000**.\n5. **Selling expenses.** Freight-out of $12,000 and advertising of $40,000 stay out of both amounts, because they are costs of selling goods, not of buying them.\n\nThe most common slip is to add freight-out to the cost of goods sold, which gives $597,000. Stopping at net purchases gives $605,000. Leaving the sales discounts out of net sales gives $970,000.",
       "followups": [
         "What gross profit does Grizzly report?",
-        "Where does the $12,000 of freight-out appear?",
-        "Are sales returns an expense or a revenue reduction?"
+        "What if ending inventory had been $90,000?",
+        "What operating income do these items give?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01023.mcq-explain-choices": 3,
     "MCQ-FAR-01023.mcq-concept": 1,
-    "MCQ-FAR-01023.mcq-steps": 1
+    "MCQ-FAR-01023.mcq-steps": 2
   }
 }

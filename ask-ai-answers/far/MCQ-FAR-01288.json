@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01288.mcq-steps.v1",
+      "id": "MCQ-FAR-01288.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check for common control.** Panda and Polar are owned by the same parent, so the common control exception applies.\n2. **Pick the period.** Use the improvements' useful life to the common control group, 20 years. Set aside the five-year lease term, the renewal option, and the building's 25-year life.\n3. **Compute.** $300,000 ÷ 20 = $15,000.\n\nYear 1 amortization is $15,000. For contrast, with an unrelated landlord the period would be the shorter of 20 years and the five-year lease term, giving $300,000 ÷ 5 = $60,000. On the exam, check who the landlord is before choosing the period.",
+      "text": "1. **Who the landlord is.** Panda and Polar have the same parent, so this is a lease between entities under common control.\n2. **Usual rule.** With an unrelated landlord, the tenant loses the improvements when the lease ends, so it uses the shorter of the useful life and the lease term.\n3. **Common control rule.** Here the improvements stay in the same family of companies after the lease ends. The lessee uses their useful life to the common control group, 20 years, whatever the lease term.\n4. **Amortization.** With no residual value: $300,000 ÷ 20 = **$15,000**.\n5. **Facts not used.** The renewal option changes only the lease term, and the 25 years are the building's life, not the improvements'.\n\nThe most common slip is to apply the usual rule and spread the cost over the five-year term, which gives $60,000. Adding the renewal period gives $30,000, and using the building's life gives $12,000.",
       "followups": [
-        "What if the renewal were reasonably certain?",
+        "What if Polar were an unrelated landlord with a 25-year lease?",
         "What is the improvements' carrying amount at the end of Year 5?",
         "What if Panda stopped controlling the building in Year 6?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01288.mcq-explain-choices": 2,
     "MCQ-FAR-01288.mcq-concept": 3,
-    "MCQ-FAR-01288.mcq-steps": 1
+    "MCQ-FAR-01288.mcq-steps": 2
   }
 }

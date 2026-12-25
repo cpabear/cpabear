@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01338.mcq-steps.v1",
+      "id": "MCQ-FAR-01338.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the transaction date.** FOB destination means title passes on arrival: December 1. The order and the shipment are not recorded.\n2. **Record the payable.** €500,000 × $1.07 = $535,000.\n3. **Remeasure at year-end.** €500,000 × $1.11 = $555,000.\n4. **Compute the change.** $555,000 - $535,000 = $20,000.\n5. **Sign it.** The payable rose because the euro strengthened, so Grizzly needs more dollars to pay: a loss.\n\nGrizzly reports a $20,000 transaction loss in Year 1. On the exam, settle the transaction date from the shipping terms before you touch the rate table, since the table lists rates for dates that do not matter.",
+      "text": "1. **Transaction date.** Exposure to the euro starts when the purchase is recorded. Under FOB destination, control passes when the machine arrives, December 1. The October order is only a commitment, and in November the goods in transit still belonged to the seller.\n2. **Payable at December 1.** €500,000 × $1.07 = $535,000.\n3. **Payable at December 31.** It is owed in euros, so restate it at the year-end spot rate: €500,000 × $1.11 = $555,000.\n4. **Gain or loss.** $555,000 - $535,000 = $20,000. Grizzly needs more dollars to pay the same debt, so this is a **$20,000 loss**.\n5. **Machine.** It is nonmonetary, so it stays at $535,000, and its depreciation does not enter the transaction loss.\n\nThe most common slip is to pick the wrong date. Starting from the shipment date gives a $5,000 loss, and starting from the order date gives a $5,000 gain. Reading a larger payable as good news gives a $20,000 gain.",
       "followups": [
-        "At what amount should Grizzly record the machine?",
-        "How would FOB shipping point change the loss?",
+        "How much depreciation does Grizzly record for Year 1?",
+        "What if the euro is worth $1.15 on February 1?",
         "What if the euro had weakened after December 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01338.mcq-explain-choices": 3,
     "MCQ-FAR-01338.mcq-concept": 3,
-    "MCQ-FAR-01338.mcq-steps": 1
+    "MCQ-FAR-01338.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01220.mcq-steps.v1",
+      "id": "MCQ-FAR-01220.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Cash interest.** $500,000 × 10% = $50,000 a year.\n2. **Year 1 expense.** $539,927 × 8% = $43,194.\n3. **Year 1 amortization.** $50,000 - $43,194 = $6,806. Carrying amount: $539,927 - $6,806 = $533,121.\n4. **Year 2 expense.** $533,121 × 8% = $42,650.\n5. **Year 2 amortization.** $50,000 - $42,650 = $7,350. Carrying amount: $533,121 - $7,350 = $525,771.\n\nThe carrying amount at December 31, Year 2, is $525,771. On the exam, build the schedule one row at a time, and ignore market rates after issuance.",
+      "text": "1. **Cash interest.** The stated rate applies to the face amount: $500,000 × 10% = $50,000 a year.\n2. **Year 1 expense.** The true cost of the debt is the 8% yield on what Kodiak owes: $539,927 × 8% = $43,194.\n3. **Year 1 amortization.** The cash paid above that cost returns part of the premium: $50,000 - $43,194 = $6,806. The bonds fall to $539,927 - $6,806 = $533,121.\n4. **Year 2 expense.** Kodiak owes less now, so the expense is lower: $533,121 × 8% = $42,650.\n5. **Year 2 amortization.** $50,000 - $42,650 = $7,350, and $533,121 - $7,350 = **$525,771**.\n6. **New market rate.** The 9% stays out. Bonds are carried at amortized cost, using the rate on the issue date.\n\nThe most common slip is to amortize the premium evenly, which gives $523,956. Applying 8% to the face amount removes $10,000 a year and gives $519,927. Stopping after one year gives $533,121.",
       "followups": [
         "What is the Year 2 journal entry for the interest payment?",
         "How much premium remains after Year 2?",
         "What if Kodiak paid interest semiannually instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01220.mcq-explain-choices": 3,
     "MCQ-FAR-01220.mcq-concept": 3,
-    "MCQ-FAR-01220.mcq-steps": 1
+    "MCQ-FAR-01220.mcq-steps": 2
   }
 }

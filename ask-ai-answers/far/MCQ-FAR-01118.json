@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01118.mcq-steps.v1",
+      "id": "MCQ-FAR-01118.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the rule.** Grizzly uses average cost, so the test is lower of cost and NRV.\n2. **Compute the commissions.** $90,000 × 4% = $3,600.\n3. **Compute NRV.** $90,000 - $15,000 - $2,000 - $3,600 = $69,400.\n4. **Compare with cost.** The $72,000 cost exceeds the $69,400 NRV.\n5. **Compute the loss.** $72,000 - $69,400 = $2,600.\n6. **Ignore the normal profit margin.** It belongs to the floor under lower of cost or market, not to this test.\n\nThe loss is $2,600. On the exam, list every cost still to be spent on the goods, completion and selling alike, before comparing NRV with cost.",
+      "text": "1. **The test to use.** Grizzly uses average cost, so inventory is carried at the lower of cost and net realizable value (NRV).\n2. **Commissions.** $90,000 × 4% = $3,600.\n3. **NRV.** This is the cash Grizzly expects to keep from the furniture, so subtract everything it still has to spend to finish, sell, and deliver it: $90,000 - $15,000 - $3,600 - $2,000 = $69,400.\n4. **Loss.** The $72,000 already spent is more than Grizzly can get back, so it recognizes the shortfall now rather than when the furniture is sold: $72,000 - $69,400 = **$2,600**.\n5. **Normal profit margin.** The $6,000 stays out. It sets the floor under lower of cost or market, a test for LIFO and the retail method.\n\nThe most common slip is to forget a cost still to come. Leaving out the freight to buyers gives $600, and leaving out the $15,000 to finish the furniture gives no loss at all. Subtracting the profit margin gives $8,600.",
       "followups": [
         "What journal entry records the write-down?",
         "What if the commission were a flat $5,000?",
         "Does the new cost basis carry into Year 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01118.mcq-explain-choices": 3,
     "MCQ-FAR-01118.mcq-concept": 3,
-    "MCQ-FAR-01118.mcq-steps": 1
+    "MCQ-FAR-01118.mcq-steps": 2
   }
 }

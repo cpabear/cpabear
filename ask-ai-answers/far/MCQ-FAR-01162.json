@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01162.mcq-steps.v1",
+      "id": "MCQ-FAR-01162.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Apply the production policy.** Bear expenses production as incurred: $50,000 in Year 1.\n2. **Find the airtime used in Year 1.** Only December's airtime ran: $24,000.\n3. **Defer unused airtime.** The $48,000 for February and March is prepaid advertising.\n4. **Include communication costs that ran.** The December magazine advertisement ran in Year 1: $9,000, though paid in January.\n5. **Add.** $50,000 + $24,000 + $9,000 = $83,000.\n\nAdvertising expense is $83,000. On the exam, sort each cost into production or communication first, then ask when the policy or the run date puts it in expense.",
+      "text": "1. **Production costs.** A company may expense these as incurred or when the advertising first runs. Bear's policy is as incurred, so the $50,000 is a Year 1 expense although the commercials air in Year 2.\n2. **Airtime used.** The cost of airtime and magazine space is expensed when the advertising runs. Only $24,000 ran in December.\n3. **Airtime not yet used.** The other $72,000 - $24,000 = $48,000 is prepaid advertising, an asset at year-end.\n4. **Magazine advertisement.** It ran in the December issue, so the $9,000 is a Year 1 expense even though Bear paid in January.\n5. **Advertising expense.** $50,000 + $24,000 + $9,000 = **$83,000**. The two years of higher sales that Bear expects change nothing, because advertising does not create an intangible asset.\n\nThe most common slip is to follow the cash. Expensing all of the airtime paid for gives $131,000, and leaving out the unpaid magazine bill gives $74,000. Deferring the production costs gives $33,000.",
       "followups": [
         "What entry records the November airtime payment?",
         "What if the new commercials had first aired in December?",
         "Is the unpaid magazine bill a liability at year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01162.mcq-explain-choices": 3,
     "MCQ-FAR-01162.mcq-concept": 3,
-    "MCQ-FAR-01162.mcq-steps": 1
+    "MCQ-FAR-01162.mcq-steps": 2
   }
 }

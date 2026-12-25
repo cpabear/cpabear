@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01122.mcq-steps.v1",
+      "id": "MCQ-FAR-01122.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Add up goods available at cost.** $45,000 + $189,000 = $234,000.\n2. **Add up goods available at retail, with markups and markdowns.** $75,000 + $290,000 + $15,000 - $20,000 = $360,000.\n3. **Compute the average cost ratio.** $234,000 ÷ $360,000 = 65%.\n4. **Find ending inventory at retail.** $360,000 - $280,000 = $80,000.\n5. **Convert to cost.** $80,000 × 65% = $52,000.\n\nInventory at cost is $52,000. On the exam, read whether the method approximates average cost or lower of cost or market before deciding where the markdowns go.",
+      "text": "1. **Goods available at cost.** $45,000 + $189,000 = $234,000.\n2. **Goods available at retail.** Polar approximates average cost, so the ratio should reflect the prices the goods really carried. Both markups and markdowns go in: $75,000 + $290,000 + $15,000 - $20,000 = $360,000.\n3. **Cost-to-retail ratio.** $234,000 ÷ $360,000 = 65%.\n4. **Ending inventory at retail.** The markdowns are already in the $360,000, so only the sales come off: $360,000 - $280,000 = $80,000.\n5. **Ending inventory at cost.** The $80,000 is in selling prices, so bring it back to cost: $80,000 × 65% = **$52,000**.\n\nThe most common slip is to use the conventional method out of habit. It leaves markdowns out of the ratio to approximate lower of cost or market, and gives $49,263. Forgetting the markdowns when finding ending inventory at retail gives $65,000, and leaving out the markups altogether gives $44,087.",
       "followups": [
         "What would the conventional ratio be here?",
         "How would $5,000 of normal shrinkage change the answer?",
         "Do sales discounts reduce ending inventory at retail?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01122.mcq-explain-choices": 3,
     "MCQ-FAR-01122.mcq-concept": 1,
-    "MCQ-FAR-01122.mcq-steps": 1
+    "MCQ-FAR-01122.mcq-steps": 2
   }
 }

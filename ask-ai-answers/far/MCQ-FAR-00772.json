@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00772.mcq-steps.v1",
+      "id": "MCQ-FAR-00772.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Measure the pledge when made.** $100,000 × (0.952381 + 0.907029 + 0.863838) = $100,000 × 2.723248 = $272,325.\n2. **Accrete the discount for Year 2.** $272,325 × 5% = $13,616.\n3. **Subtract the installment collected.** Kodiak paid $100,000 on December 31, Year 2.\n4. **Find the carrying amount.** $272,325 + $13,616 - $100,000 = $185,941.\n5. **Check it.** Two installments remain, due in one and two years: $100,000 × (0.952381 + 0.907029) = $185,941.\n\nPledges receivable, net, is $185,941.\n\nOn the exam, when a question gives several factors, the check in step 5 is quick and catches both a missing accretion and a factor for the wrong number of periods.",
+      "text": "1. **Pledge when made.** Money due in later years is worth less today, so Bruin recorded the three installments at present value: $100,000 × (0.952381 + 0.907029 + 0.863838) = $272,325.\n2. **Accretion for Year 2.** A year has passed, so the payments are one year closer and worth more. The pledge grows at the discount rate: $272,325 × 5% = $13,616.\n3. **Cash collected.** The Year 2 installment reduces the receivable by $100,000.\n4. **Pledges receivable, net.** $272,325 + $13,616 - $100,000 = **$185,941**.\n5. **Check.** Two installments remain, due in one and two years: $100,000 × (0.952381 + 0.907029) = $185,941.\n\nThe most common slip is to subtract the cash and forget the accretion, which gives $172,325. Another is to keep discounting the last two installments for two and three years, as on the day of the promise, which gives $177,087. Using their face amount gives $200,000.",
       "followups": [
         "What entry records the Year 2 accretion?",
         "What would the carrying amount be at December 31, Year 3?",
         "Where is the discount shown on the statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00772.mcq-explain-choices": 1,
     "MCQ-FAR-00772.mcq-concept": 3,
-    "MCQ-FAR-00772.mcq-steps": 1
+    "MCQ-FAR-00772.mcq-steps": 2
   }
 }

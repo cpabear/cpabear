@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01430.mcq-steps.v1",
+      "id": "MCQ-FAR-01430.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find quick assets before the purchase.** $90,000 + $60,000 + $150,000 = $300,000. Inventory and prepaids are excluded.\n2. **Record the purchase.** Inventory rises $40,000, which is not a quick asset; accounts payable rises $40,000.\n3. **Update each part.** Quick assets stay at $300,000. Current liabilities become $250,000 + $40,000 = $290,000.\n4. **Divide.** $300,000 ÷ $290,000 = 1.03.\n\nThe quick ratio is 1.03. On the exam, trace both sides of the entry: ask whether each side touches a quick asset, another current asset, or a current liability.",
+      "text": "1. **Quick assets before the purchase.** Count only what is cash or can become cash quickly: cash, marketable securities, and net receivables. $90,000 + $60,000 + $150,000 = $300,000.\n2. **Inventory and prepaid expenses.** Both stay out. Inventory must first be sold and then collected, and prepaid expenses will never turn into cash.\n3. **Effect of the purchase on quick assets.** The purchase adds $40,000 to inventory, which is not a quick asset, and uses no cash. Quick assets stay at $300,000.\n4. **Effect on current liabilities.** Polar bought on account, so accounts payable rises: $250,000 + $40,000 = $290,000.\n5. **Quick ratio.** $300,000 ÷ $290,000 = **1.03**.\n\nThe most common slip is to see that inventory is not a quick asset and conclude that nothing changes, which leaves the ratio at 1.20. The payable still counts, so the ratio falls. Adding the new inventory to quick assets gives 1.17.",
       "followups": [
         "What if Polar bought $100,000 of inventory on account?",
         "How would collecting $50,000 of receivables affect it?",
-        "What was Polar's current ratio before the purchase?"
+        "What if Polar had paid cash for the inventory?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01430.mcq-explain-choices": 3,
     "MCQ-FAR-01430.mcq-concept": 1,
-    "MCQ-FAR-01430.mcq-steps": 1
+    "MCQ-FAR-01430.mcq-steps": 2
   }
 }

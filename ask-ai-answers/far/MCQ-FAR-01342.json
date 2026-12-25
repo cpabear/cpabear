@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01342.mcq-steps.v1",
+      "id": "MCQ-FAR-01342.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the interest in euros.** €800,000 × 6% × 4/12 = €16,000.\n2. **Record interest income at the average rate.** €16,000 × $1.08 = $17,280.\n3. **Remeasure the interest receivable.** €16,000 × $1.05 = $16,800. Loss: $17,280 - $16,800 = $480.\n4. **Remeasure the principal.** €800,000 × $1.10 = $880,000 falls to €800,000 × $1.05 = $840,000. Loss: $40,000.\n5. **Add the losses.** $40,000 + $480 = $40,480.\n\n```journal\nDec 31, Year 1\nDr. Interest receivable[a] 16,800\nDr. Foreign currency loss[lo] 480\n    Cr. Interest income[r] 17,280\n```\n\nInterest income is $17,280 and the transaction loss is $40,480. On the exam, use the average rate for anything earned over the period and the spot rate for anything still held at year-end.",
+      "text": "1. **Interest in euros.** Four months had passed by December 31: €800,000 × 6% × 4/12 = €16,000.\n2. **Interest income.** It is earned day by day, so it is measured at the average rate: €16,000 × $1.08 = $17,280.\n3. **Loss on the interest receivable.** Polar is still owed those euros at year-end, so restate them at the spot rate: €16,000 × $1.05 = $16,800, and $17,280 - $16,800 = $480.\n4. **Loss on the principal.** It has been outstanding since September 1, so measure the full change in the spot rate: €800,000 × ($1.10 - $1.05) = $40,000. The euro weakened, so a claim to euros lost value.\n5. **Total.** $40,000 + $480 = $40,480. The amounts are **$17,280; $40,480**.\n\n```journal\nDec 31, Year 1\nDr. Interest receivable[a] 16,800\nDr. Foreign currency loss[lo] 480\n    Cr. Interest income[r] 17,280\n```\n\nThe most common slip is to forget that the interest receivable is also in euros, which leaves the loss at $40,000. Measuring interest income at the year-end rate gives $16,800.",
       "followups": [
         "What entry remeasures the loan principal?",
         "What if the euro had strengthened to $1.15?",
         "How many months of interest belong to Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01342.mcq-explain-choices": 3,
     "MCQ-FAR-01342.mcq-concept": 3,
-    "MCQ-FAR-01342.mcq-steps": 1
+    "MCQ-FAR-01342.mcq-steps": 2
   }
 }

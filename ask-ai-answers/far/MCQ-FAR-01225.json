@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01225.mcq-steps.v1",
+      "id": "MCQ-FAR-01225.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Read the agreement's definitions.** Current liabilities exclude the current portion of long-term debt; current assets are as usual.\n2. **Current assets.** $150,000 + $250,000 + $340,000 + $40,000 = $780,000.\n3. **Current liabilities as defined.** $600,000 - $200,000 = $400,000.\n4. **Ratio.** $780,000 ÷ $400,000 = 1.95.\n5. **Compare.** 1.95 is at least 1.5, so Polar meets the covenant.\n\nThe current ratio under the agreement is 1.95. On the exam, read the agreement's definitions before you compute anything, since they can differ from the textbook ratio.",
+      "text": "1. **Definitions to use.** A covenant is part of a contract, so the contract's own definitions decide, even where they differ from the usual ratio. This one changes only current liabilities.\n2. **Current assets.** The usual definition applies, so include everything that is cash or will become cash or be used up within a year: $150,000 + $250,000 + $340,000 + $40,000 = $780,000.\n3. **Current liabilities.** The agreement excludes the current portion of long-term debt: $600,000 - $200,000 = $400,000.\n4. **Current ratio.** $780,000 ÷ $400,000 = **1.95**. That is above the required 1.5, so Polar meets the covenant.\n5. **Equity.** The $1,400,000 stays out, because the current ratio does not use it.\n\nThe most common slip is to use the usual definition, $780,000 ÷ $600,000, which gives 1.30 and makes Polar seem to be in default. Leaving out the prepaid expenses gives 1.85. Leaving out the inventory as well gives 1.00, the quick ratio.",
       "followups": [
         "What if the current portion were $300,000?",
-        "Would Polar meet the covenant under the usual definition?",
+        "What happens when a borrower violates a covenant?",
         "Which exceptions keep callable debt noncurrent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01225.mcq-explain-choices": 1,
     "MCQ-FAR-01225.mcq-concept": 1,
-    "MCQ-FAR-01225.mcq-steps": 1
+    "MCQ-FAR-01225.mcq-steps": 2
   }
 }

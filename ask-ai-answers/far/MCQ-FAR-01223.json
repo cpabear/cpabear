@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01223.mcq-steps.v1",
+      "id": "MCQ-FAR-01223.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Months outstanding in Year 1.** May 1 to December 31 is eight months.\n2. **Interest expense.** $600,000 × 8% × 8/12 = $32,000.\n3. **Check with the cash.** Bear received $600,000 × 8% × 4/12 = $16,000 of accrued interest on May 1 and paid $24,000 on June 30 and again on December 31: $48,000 - $16,000 = $32,000.\n\nInterest expense for Year 1 is $32,000. On the exam, count months from the issue date, not the bonds' date, and treat accrued interest received as a payable.",
+      "text": "1. **Months outstanding.** Interest is the cost of using borrowed money, and Bear had the money only from May 1. May through December is eight months.\n2. **Interest expense.** The bonds sold at par, so there is no discount or premium to amortize, and the 8% coupon is the whole cost: $600,000 × 8% × 8/12 = **$32,000**.\n3. **Cash paid.** Each coupon covers a full six months: $600,000 × 8% × 6/12 = $24,000, or $48,000 for the two paid in Year 1.\n4. **Cash received.** On May 1, the buyers paid Bear for January through April, months they would be paid for but had not earned: $600,000 × 8% × 4/12 = $16,000.\n5. **Check.** $48,000 - $16,000 = $32,000.\n\nThe most common slip is to report the cash paid, $48,000, as the expense. Part of it only gives back what the buyers paid in. Counting only the December coupon gives $24,000 and misses May and June.",
       "followups": [
         "What journal entry does Bear make on June 30?",
         "How much cash did Bear receive on May 1?",
         "What if the bonds were issued on March 1 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01223.mcq-explain-choices": 3,
     "MCQ-FAR-01223.mcq-concept": 1,
-    "MCQ-FAR-01223.mcq-steps": 1
+    "MCQ-FAR-01223.mcq-steps": 2
   }
 }

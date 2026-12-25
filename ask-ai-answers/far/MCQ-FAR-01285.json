@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01285.mcq-steps.v1",
+      "id": "MCQ-FAR-01285.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Test recoverability.** Compare the undiscounted cash flows with the carrying amount: $60,000 is less than $96,000, so the asset is not recoverable.\n2. **Measure the loss.** Write the asset down to fair value: $96,000 - $30,000 = $66,000.\n3. **Record it against the asset only.**\n\n   ```journal\n   Dec 31\n   Dr. Impairment loss[lo] 66,000\n   Cr. Right-of-use asset[a] 66,000\n   ```\n\n4. **Leave the liability alone.** It is still the present value of the remaining payments: $90,000.\n\nThe answer is $66,000; $90,000. On the exam, use undiscounted cash flows only to decide whether there is a loss, and fair value to measure it.",
+      "text": "1. **Recoverability test.** A right-of-use asset is tested like property and equipment. First ask whether its use will bring back the carrying amount. The undiscounted cash flows of $60,000 are less than $96,000, so the asset is impaired.\n2. **Impairment loss.** An impaired asset is written down to fair value, what it is worth today: $96,000 - $30,000 = $66,000.\n3. **Lease liability.** Closing the store does not release Polar from the lease. The remaining payments are still owed, so the liability stays at $90,000.\n4. **Answer.** The amounts are **$66,000; $90,000**.\n\n```journal\nDec 31, Year 3\nDr. Impairment loss[lo] 66,000\n    Cr. Right-of-use asset[a] 66,000\n```\n\nThe most common slip is to write the asset down to the $60,000 of undiscounted cash flows, which gives a loss of $36,000. Those cash flows only decide whether there is a loss. Taking the loss off the liability as well leaves $24,000, as if part of the debt had gone away.",
       "followups": [
-        "What if fair value were above the carrying amount?",
+        "What if the undiscounted cash flows were $100,000?",
         "Does the 6% rate matter after the impairment?",
         "How is lease cost split after the write-down?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01285.mcq-explain-choices": 3,
     "MCQ-FAR-01285.mcq-concept": 3,
-    "MCQ-FAR-01285.mcq-steps": 1
+    "MCQ-FAR-01285.mcq-steps": 2
   }
 }

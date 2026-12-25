@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01158.mcq-steps.v1",
+      "id": "MCQ-FAR-01158.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the fair values.** $108,000 + $24,000 + $12,000 = $144,000.\n2. **Find the allocation ratio.** $120,000 ÷ $144,000 = 5/6.\n3. **Allocate the price.** License $108,000 × 5/6 = $90,000; maintenance $24,000 × 5/6 = $20,000; training $12,000 × 5/6 = $10,000.\n4. **Amortize the license.** $90,000 ÷ 5 × 6/12 = $9,000 from July 1.\n5. **Expense maintenance for the months covered.** $20,000 × 6/12 = $10,000.\n6. **Expense training when given.** $10,000 in August.\n7. **Add.** $9,000 + $10,000 + $10,000 = $29,000.\n\nYear 1 expense is $29,000. On the exam, allocate the bundle before you capitalize anything, then give each element its own timing.",
+      "text": "1. **Total of the separate prices.** Polar paid one price for three things, so split it by what each is worth alone: $108,000 + $24,000 + $12,000 = $144,000.\n2. **Share of each dollar.** $120,000 ÷ $144,000 = 5/6, so every element is recorded at five-sixths of its separate price.\n3. **Allocation.** License: $108,000 × 5/6 = $90,000. Maintenance: $24,000 × 5/6 = $20,000. Training: $12,000 × 5/6 = $10,000.\n4. **License.** It is an asset, amortized from July 1, when it was ready for use: $90,000 ÷ 5 × 6/12 = $9,000.\n5. **Maintenance.** It is a service used up over twelve months, and six had passed: $20,000 × 6/12 = $10,000. The rest is prepaid.\n6. **Training.** It is expensed when it takes place, in August: $10,000.\n7. **Total expense.** $9,000 + $10,000 + $10,000 = **$29,000**.\n\nThe most common slip is to skip the split and capitalize the whole price, which gives $12,000. Expensing all of the maintenance at once gives $39,000, and a full year of amortization gives $38,000.",
       "followups": [
-        "How much maintenance is prepaid at December 31, Year 1?",
+        "How would Polar record the July 1 payment?",
         "What if the software were ready on October 1?",
         "What would Year 2 expense be for the bundle?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01158.mcq-explain-choices": 3,
     "MCQ-FAR-01158.mcq-concept": 3,
-    "MCQ-FAR-01158.mcq-steps": 1
+    "MCQ-FAR-01158.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01217.mcq-steps.v1",
+      "id": "MCQ-FAR-01217.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Record the note at present value.** $200,000 × 0.793832 = $158,766. The $41,234 difference is a discount.\n2. **Year 1 interest.** $158,766 × 8% = $12,701. No cash is paid, so all of it amortizes the discount.\n3. **Carrying amount at the start of Year 2.** $158,766 + $12,701 = $171,467. (Check: $200,000 × 0.857339 = $171,467.)\n4. **Year 2 interest.** $171,467 × 8% = $13,717.\n\nYear 2 interest expense is $13,717. On the exam, always apply the rate to the carrying amount at the start of the period, never to face.",
+      "text": "1. **Cash borrowed.** No lender waits three years for nothing. The interest is built into the $200,000, so what Polar really borrowed is the present value of that payment, due in three periods: $200,000 × 0.793832 = $158,766.\n2. **Year 1 interest.** Interest is the market rate on the amount owed: $158,766 × 8% = $12,701.\n3. **Carrying amount at the start of Year 2.** Polar pays no interest in cash, so the whole amount is added to the debt: $158,766 + $12,701 = $171,467.\n4. **Check.** With two years left, the present value is $200,000 × 0.857339 = $171,468, the same apart from rounding.\n5. **Year 2 interest.** $171,467 × 8% = **$13,717**. It is more than in Year 1, because Polar now owes interest on interest.\n\nThe most common slip is to apply 8% to the $200,000 face amount, which gives $16,000. Spreading the discount evenly over three years is the straight-line method and gives $13,745. Using the balance at the end of Year 2 gives $14,815.",
       "followups": [
         "What is the carrying amount at December 31, Year 2?",
         "Would straight-line amortization ever be allowed here?",
         "How would a 10% market rate change the discount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01217.mcq-explain-choices": 3,
     "MCQ-FAR-01217.mcq-concept": 3,
-    "MCQ-FAR-01217.mcq-steps": 1
+    "MCQ-FAR-01217.mcq-steps": 2
   }
 }

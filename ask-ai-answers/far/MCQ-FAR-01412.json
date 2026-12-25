@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01412.mcq-steps.v1",
+      "id": "MCQ-FAR-01412.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with cash-basis net income.** $120,000.\n2. **Receivables rose $9,000.** Add: $120,000 + $9,000 = $129,000.\n3. **Inventory fell $6,000.** Subtract: $129,000 - $6,000 = $123,000.\n4. **Payables to suppliers rose $4,000.** Subtract: $123,000 - $4,000 = $119,000.\n5. **Add back the equipment purchase.** $119,000 + $40,000 = $159,000.\n6. **Subtract depreciation.** $40,000 ÷ 8 = $5,000; $159,000 - $5,000 = $154,000.\n7. **Leave out dividends.** They are not an expense.\n\nThe answer is $154,000. On the exam, label each balance \"asset up, add; liability up, subtract\" before touching the numbers.",
+      "text": "1. **Receivables.** They rose by $39,000 - $30,000 = $9,000, revenue that was earned but not yet collected. Add it.\n2. **Inventory.** It fell by $52,000 - $46,000 = $6,000. Polar sold goods it had paid for earlier, so more cost belongs in Year 2. Subtract it.\n3. **Payables.** They rose by $25,000 - $21,000 = $4,000, goods bought but not yet paid for. Subtract it.\n4. **Equipment.** The cash basis deducted all $40,000 at once, but the equipment will serve eight years. Add it back.\n5. **Depreciation.** Charge Year 2 with its share: $40,000 ÷ 8 = $5,000. Subtract it.\n6. **Accrual net income.** $120,000 + $9,000 - $6,000 - $4,000 + $40,000 - $5,000 = **$154,000**.\n7. **Dividends.** The $15,000 stays out, because dividends are paid to owners and are not an expense.\n\nThe most common slip is to subtract depreciation without adding back the purchase, which charges the equipment twice and gives $114,000. Adding it back but forgetting the depreciation gives $159,000, and subtracting the dividends gives $139,000.",
       "followups": [
         "What if inventory had risen by $6,000?",
         "How would a change in prepaid insurance enter the computation?",
         "What if the equipment were bought on July 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01412.mcq-explain-choices": 3,
     "MCQ-FAR-01412.mcq-concept": 1,
-    "MCQ-FAR-01412.mcq-steps": 1
+    "MCQ-FAR-01412.mcq-steps": 2
   }
 }
