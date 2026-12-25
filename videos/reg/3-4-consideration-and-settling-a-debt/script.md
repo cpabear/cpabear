@@ -161,7 +161,7 @@ Now one from the book. Bear owes Polar $12,000, and you get four different ways 
 [left 40]
 table What Bear gives up
 - @t1 A fight over the work
-- @t2 A month of waiting
+- @t2 Money, a month early
 - @t3 A truck
 - (hl@ok) @t4 Nothing
 [right]
@@ -172,7 +172,7 @@ answers
 - @ok Bear, which agrees it owes $12,000...
 ```
 
-Look for what Bear gives up in each one. [t1] In the first, Bear honestly thinks that the repairs were bad, and it gives up that fight. [x1] So they've settled it. [t2] In the second, Bear pays a month early. [x2] It didn't have to, so that's new, even though it's only $1,000 short. [t3] In the third, it hands over a truck. [x3] It owed cash, so a truck is something different, and it doesn't matter that the truck is worth less. [t4] And in the last one, Bear agrees that it owes the $12,000, and it pays $9,000, in cash, on the day that it's due. It gives up nothing. [ok] So Polar can still collect the other $3,000.
+Look for what Bear gives up in each one. [t1] In the first, Bear honestly thinks that the repairs were bad, and it gives up that fight. [x1] So they've settled it. [t2] In the second, Bear pays a month early. [x2] It didn't have to, so that's new, and the last $1,000 is gone. [t3] In the third, it hands over a truck. [x3] It owed cash, so a truck is something different, and it doesn't matter that the truck is worth less. [t4] And in the last one, Bear agrees that it owes the $12,000, and it pays $9,000, in cash, on the day that it's due. It gives up nothing. [ok] So Polar can still collect the other $3,000.
 
 ## Where to go next (outro)
 

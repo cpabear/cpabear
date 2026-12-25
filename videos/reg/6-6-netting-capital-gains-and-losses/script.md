@@ -34,7 +34,7 @@ table If it ends in a gain | Taxed at
 - @l Long-term | @l1 0%, 15%, or 20%, for most things
 ```
 
-Two groups, then. They're short-term and long-term, and it's about how long you had it. [buy] Say that Finn buys a stock on March 10, 2025. You start counting the next day. [one] So if he sells on March 10, 2026, he's had it for exactly one year. [st] And that's still short-term. [lt] It has to be more than a year, so one more day would do it. Why does anybody care? Because of the rate. [s] A short-term gain [s1] is taxed like his wages. [l] A long-term gain [l1] gets lower rates, 0%, 15%, or 20% for most things. So the law keeps the two groups apart as long as it can.
+Stock is a capital asset, and so is nearly anything you own for yourself, or as an investment. What a store sells isn't, and neither is its equipment. So Finn's gains and losses are all capital, and they go into two groups, short-term and long-term. It's about how long you had it. [buy] Say that Finn buys a stock on March 10, 2025. You start counting the next day. [one] So if he sells on March 10, 2026, he's had it for exactly one year. [st] And that's still short-term. [lt] It has to be more than a year, so one more day would do it. Why does anybody care? Because of the rate. [s] A short-term gain [s1] is taxed like his wages. [l] A long-term gain [l1] gets lower rates, 0%, 15%, or 20% for most things. So the law keeps the two groups apart as long as it can.
 
 ## First, inside each group (inside)
 

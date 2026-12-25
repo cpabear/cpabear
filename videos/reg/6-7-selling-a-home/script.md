@@ -36,7 +36,7 @@ table A single person can exclude $250,000 | How long?
 - @e She last excluded a gain | Over 2 years ago
 ```
 
-When you sell your main home, you can exclude up to $250,000 of the gain. Excluded means that it's not taxed now, and it's not taxed later. You don't have to buy another house, either. But there are tests. [o] You have to own the home for at least 2 of the 5 years before the sale. [u] And you have to use it as your main home for 2 of those 5 years. It doesn't have to be 2 years in a row. [l1] Say that somebody lives in a house for a year, moves away for two, [l2] and comes back for another year. That's 24 months, and it's enough. [e] And you can only do this once every 2 years. Ivy lived in her house the whole time, so she passes all three.
+When you sell your main home, you can exclude up to $250,000 of the gain. Excluded means that it's not taxed now, and it's not taxed later. You don't have to buy another house, either. But there are tests. [o] You have to own the home for at least 2 of the 5 years before the sale. [u] And you have to use it as your main home for 2 of those 5 years. It doesn't have to be 2 years in a row. [l1] Say that somebody lives in a house for a year, moves away for two, [l2] and comes back for another year. That's 24 months, and it's enough. [e] And you can only do this once every 2 years. Ivy owned her house, and lived in it, for years, and she's never done this before. So she passes all three.
 
 ## Cut the gain into parts (parts)
 
@@ -80,7 +80,7 @@ columns h=400 $
 - @m12 gray 12 months | 125000
 - @m24 green 24 months | 250000
 list plain
-- @why Only for ==a job, health, or something unforeseen==
+- @why Only for **a job, health, or something unforeseen**
 ```
 
 What if you have to sell before the 2 years are up? Usually, that means that you exclude nothing. [why] But if you're leaving because your job moved, or because of your health, or because of something that nobody could've foreseen, you get part of it. [m24] The full limit is for 24 months. [m12] So if you were there for 12 months, you get half of it. [m6] For 6 months, you get a quarter. Watch what's being cut down here. It's the limit, and not the gain. Just wanting a bigger house doesn't count.
@@ -104,7 +104,7 @@ table Cal's house | Amount
 - (total) @t Taxed | $12,500
 ```
 
-Try one. Ivy's brother, Cal, is single. [a] He owned his house, and lived in it, for only 18 months. [b] Then his job moved him across the country. [c] He sold it, and his gain is $200,000. How much of that is taxed? [stop] Stop the video here, and work it out. [pause 8] [done] [g] His gain is $200,000. [l] 18 months is three quarters of 24, so his limit is three quarters of $250,000. That's $187,500. [t] So $12,500 is taxed. If you got $50,000, you took three quarters of the gain. It's a very common mistake, and it's always one of the choices.
+Try one. Ivy's brother, Cal, is single. [a] He owned his house, and lived in it, for only 18 months. [b] Then his job moved him across the country. [c] He sold it, and his gain is $200,000. How much of that is taxed? [stop] Stop the video here, and work it out. [pause 8] [done] [g] His gain is $200,000. [l] 18 months is three quarters of 24, so his limit is three quarters of $250,000. That's $187,500. [t] So $12,500 is taxed. If you got $50,000, you took three quarters of the gain. It's a very common mistake, so expect to see it among the choices.
 
 ## Before it was a home (before)
 
@@ -122,7 +122,7 @@ eq @c $200,000 gain × 2 ÷ 10 years | @c2 **= $40,000 taxed**
 text @after The year after she moved out does not count against her
 ```
 
-There's one more part that can be taxed. Suppose that Ivy's friend bought a cabin, [v] and for 2 years, it was only for vacations. [m] Then she moved in, [h] and it was her main home for 7 years. [o] She moved out, [e] and it was empty for a year before it sold. She owned it for 10 years in all, and her gain is $200,000. She passes the 2-year tests. But for those first 2 years, it wasn't her home, so that share of the gain can't be excluded. [c] It's 2 years out of 10, [c2] or $40,000. [after] And that last year is fine. Time after you move out doesn't count against you, as long as it's within the 5 years before the sale. So the order matters. Years before it was home are taxed, and years after usually aren't.
+There's one more part that can be taxed. Suppose that Ivy's friend bought a cabin, [v] and for 2 years, it was only for vacations. [m] Then she moved in, [h] and it was her main home for 7 years. [o] She moved out, [e] and it was empty for a year before it sold. She owned it for 10 years in all, and her gain is $200,000. She passes the 2-year tests. But for those first 2 years, it wasn't her home, so that share of the gain can't be excluded. That's for years after 2008, and these are. [c] It's 2 years out of 10, [c2] or $40,000. [after] And that last year is fine. Time after you move out doesn't count against you, as long as it's within the 5 years before the sale. So the order matters. Years before it was home are taxed, and years after usually aren't.
 
 ## All of it on one screen (recap)
 

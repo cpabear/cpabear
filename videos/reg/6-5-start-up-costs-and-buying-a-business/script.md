@@ -47,7 +47,7 @@ stack @all max=216000 What Hugo cannot touch: $216,000
 - @b gray 36000 $36,000 ;; Covenant
 - @g green 120000 $120,000 ;; Goodwill
 eq @m $216,000 ÷ 180 months | @m2 **= $1,200 a month**
-note @cov The covenant lasts 3 years ;; @cov2 It still takes 15, like the rest
+note @cov The covenant lasts 3 years ;; @cov2! It still takes 15, like the rest
 ```
 
 And there's his $216,000. [all] It's everything that he can't touch. [a] A list, [b] a promise, [g] and goodwill. They're called Section 197 intangibles, and they all get the same treatment. [m] You amortize them, straight-line, over 15 years. That's 180 months, [m2] so it's $1,200 a month, starting with the month that he buys the store. If he buys it in July, he deducts 6 months this year, and that's $7,200. Here's where people slip. [cov] The seller's promise is only good for 3 years. So does Hugo write it off over 3? [pause 1] [cov2] No. It came with the business, so it takes 15 years, too. And notice that goodwill is in there. In FAR, a public company never amortizes goodwill. On a tax return, you do.
@@ -71,7 +71,7 @@ buckets
   - @s2 Training, and ads for the opening
 ```
 
-Now his sister, Wren. She doesn't buy a store. She starts one. [jan] She spends the winter getting ready, [op] and on April 1, she opens the doors. [post] After that, wages and ads are ordinary expenses. [pre] But before that, there's no business yet, so she can't just deduct them. They fall into two kinds. [org] Organizational costs create the company itself. [o1] That's the lawyer who writes the agreement for her LLC, [o2] and the fee that she pays to the state. [st] Start-up costs get the store ready. [s1] She pays for market research. [s2] She trains the people who'll work there, and she runs some ads for the opening. Don't add the two together. Each kind goes through the same rule on its own.
+Now his sister, Wren. She doesn't buy a store. She and a friend start one. [jan] She spends the winter getting ready, [op] and on April 1, she opens the doors. [post] After that, wages and ads are ordinary expenses. [pre] But before that, there's no business yet, so she can't just deduct them. They fall into two kinds. [org] Organizational costs create the company itself. [o1] That's the lawyer who writes the agreement for their LLC, [o2] and the fee that she pays to the state. [st] Start-up costs get the store ready. [s1] She pays for market research. [s2] She trains the people who'll work there, and she runs some ads for the opening. Don't add the two together. Each kind goes through the same rule on its own.
 
 ## Five thousand dollars, or less (rule)
 
@@ -79,13 +79,14 @@ Now his sister, Wren. She doesn't buy a store. She starts one. [jan] She spends 
 # Over $50,000, the $5,000 shrinks
 svg h=420
 <path class="gr" d="M200 330H1640" />
-<path data-at="flat" data-fx="draw" d="M200 90H920" fill="none" stroke="var(--text)" stroke-width="7" pathLength="1000" style="stroke-dasharray:1000 1000" />
-<path data-at="slope" data-fx="draw" d="M920 90L1520 330" fill="none" stroke="var(--green)" stroke-width="7" pathLength="1000" style="stroke-dasharray:1000 1000" />
+<path data-at="flat" data-fx="draw" d="M200 90H750" fill="none" stroke="var(--text)" stroke-width="7" pathLength="1000" style="stroke-dasharray:1000 1000" />
+<path data-at="slope" data-fx="draw" d="M750 90L1300 330" fill="none" stroke="var(--green)" stroke-width="7" pathLength="1000" style="stroke-dasharray:1000 1000" />
 <g data-at="flat" data-fx="fade"><text x="180" y="103" text-anchor="end">$5,000</text><text x="200" y="48" class="ax">What you can deduct in the first year</text></g>
 <text x="180" y="343" text-anchor="end">$0</text>
-<text data-at="slope" data-fx="fade" x="920" y="386" text-anchor="middle">$50,000</text>
-<text data-at="gone" data-fx="fade" x="1520" y="386" text-anchor="middle">$55,000</text>
-<text x="200" y="386" class="ax">Total cost</text>
+<text x="200" y="386">$45,000</text>
+<text data-at="slope" data-fx="fade" x="750" y="386" text-anchor="middle">$50,000</text>
+<text data-at="gone" data-fx="fade" x="1300" y="386" text-anchor="middle">$55,000</text>
+<text x="1640" y="386" text-anchor="end" class="ax">Total cost</text>
 text @rest The rest is spread over **180 months**, from the month she opens
 ```
 

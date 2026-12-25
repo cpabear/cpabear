@@ -91,7 +91,7 @@ So Tess owns it, and over the next six years, she keeps spending money on it. [w
 text @lim The limit is ==@lim2 $2,500 an item==, or $5,000 with audited statements
 table Tess buys | Price | Deduct now | Capitalize
 - @a A tool cabinet | $2,400 | @a2 $2,400 | @a2 $0
-- @b A bike lift | 3,200 | @b2 0 | @b2 3,200
+- @b A bike lift | 3,200 | @b2! 0 | @b2! 3,200
 ```
 
 There's a shortcut for small things, and it's called the de minimis safe harbor. If Tess elects it for the year, and she expenses these items on her own books, too, [lim] she can deduct anything that costs up to a certain limit. A business with audited financial statements gets $5,000 an item. [lim2] Tess doesn't have those, so she gets $2,500. [a] She buys a tool cabinet for $2,400. [a2] She deducts it all. [b] Then she buys a bike lift for $3,200. How much of that can she deduct? [pause 1.2] [b2] Nothing. You can't take the first $2,500, and capitalize the rest. If an item is over the limit, all of it gets capitalized.
@@ -114,7 +114,7 @@ stack @sale+0.3 max=300000 Sold for $300,000
 text @one The $80,000 mortgage was **part of her cost** all along
 ```
 
-Now let's bring it all together. [s] The building started at $156,000. [i] The improvements took it up by $24,000. [d] And over the six years, Tess claimed $30,000 of depreciation, so that takes it down. Why down? Because she's already deducted that part of the cost. She can't use it again when she sells. Section 179 works the same way. [t] What's left is $150,000, and it's called the adjusted basis. It's the part of her cost that she hasn't deducted yet. [sale] So now she sells, for $300,000. [l] The land comes off first. Nobody depreciates land, so it's still $104,000. [b] The building is at $150,000. [g] And what's left is her gain, $46,000. [one] If you only looked at the cash, you'd have missed the mortgage, the fees, the new roof, and all of that depreciation.
+Now let's bring it all together. [s] The building started at $156,000. [i] The improvements took it up by $24,000. [d] And over the six years, Tess claimed $30,000 of depreciation, so that takes it down. Why down? Because she's already deducted that part of the cost. She can't use it again when she sells. A Section 179 deduction takes basis down the same way, and we'll get to that one in the next unit. [t] What's left is $150,000, and it's called the adjusted basis. It's the part of her cost that she hasn't deducted yet. [sale] So now she sells, for $300,000. [l] The land comes off first. Nobody depreciates land, so it's still $104,000. [b] The building is at $150,000. [g] And what's left is her gain, $46,000. [one] If you only looked at the cash, you'd have missed the mortgage, the fees, the new roof, and all of that depreciation.
 
 ## Free shares that are not free (stock)
 
@@ -128,7 +128,7 @@ stack @new max=4500 150 shares: $30 each
 text @pref If the new shares are **preferred**, split it by fair market value
 ```
 
-There's one more way that the exam tests this, and it's with stock. [old] Tess paid $4,500 for 100 shares of Koala Inc. That's $45 a share. Then Koala gives her one new share for every two that she has, [new] so she gets 50 more. It isn't income, and she didn't pay for them, so there's no new basis. The same $4,500 just gets spread over 150 shares. That's $30 a share. [o] The old shares keep $3,000 of it, [n] and the new ones take $1,500. If she sells the new ones next week for $2,000, her gain is $500. And it's long-term if she's had the old shares for more than a year, because the new ones get the same holding period. [pref] What if Koala gave her preferred stock instead? Then you split the $4,500 by what each kind is worth, the way that we split the land and the building.
+There's one more way that the exam tests this, and it's with stock. [old] Tess paid $4,500 for 100 shares of Koala Inc. That's $45 a share. Then Koala gives her one new share for every two that she has, [new] so she gets 50 more. You may see it called a stock split, or a stock dividend. As long as she couldn't choose cash instead, it isn't income. She didn't pay anything, either, so there's no new basis. The same $4,500 just gets spread over 150 shares. That's $30 a share. [o] The old shares keep $3,000 of it, [n] and the new ones take $1,500. If she sells the new ones next week for $2,000, her gain is $500. And it's long-term if she's had the old shares for more than a year, because the new ones get the same holding period. [pref] What if Koala gave her preferred stock instead? Then you split the $4,500 by what each kind is worth, the way that we split the land and the building.
 
 ## All of it on one screen (recap)
 

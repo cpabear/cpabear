@@ -40,7 +40,7 @@ table  | Wash sale?
 - @btc Bitcoin, sold at a loss | @btc No
 ```
 
-Think about what really changed. [s] Nell sold on December 15, [b] and by January 5, she was right back where she started. She never really let go of Koala. So the law calls it a wash sale, and it doesn't allow the loss. [from] The test is a window. It goes back 30 days before the sale, [to] and 30 days after it. If she buys the same stock anywhere in there, it's a wash sale. So buying first doesn't help her. [year] And it doesn't care about the end of the year, either. [scope] So what does it cover? [same] Stocks, bonds, and other securities. [opt] An option to buy the same stock counts, too, just like the stock. [gain] But it's only for losses. If she'd sold at a gain, she'd owe the tax, no matter what she bought. [btc] And under the law today, it doesn't reach Bitcoin, because that isn't a security.
+Think about what really changed. [s] Nell sold on December 15, [b] and by January 5, she was right back where she started. She never really let go of Koala. So the law calls it a wash sale, and it doesn't allow the loss. [from] The test is a window. It goes back 30 days before the sale, [to] and 30 days after it. If she buys the same stock anywhere in there, or anything that's substantially identical, it's a wash sale. So buying first doesn't help her. [year] And it doesn't care about the end of the year, either. [scope] So what does it cover? [same] Stocks, bonds, and other securities. [opt] An option to buy the same stock counts, too, just like the stock. But another company's stock usually doesn't. [gain] But it's only for losses. If she'd sold at a gain, she'd owe the tax, no matter what she bought. [btc] And under the law today, it doesn't reach Bitcoin, because that isn't a security.
 
 ## Where the loss goes (carry)
 
@@ -178,13 +178,13 @@ table tight The 60 new shares | Basis
 - (total) @e Basis | $4,500
 [right]
 answers
-- @x1 $0; $5,700 ;; Loses all of the loss
+- @x1 $0; $5,700 ;; Throws out the whole loss
 - @ok $1,200; $4,500
 - @x2 $1,800; $3,900 ;; Mixes up the two parts
 - @x3 $3,000; $2,700 ;; Stops at year-end
 ```
 
-January 8 is only 19 days after the sale, so it's inside the window, even though it's a new year. Sarah lost $3,000 on 100 shares, so that's $30 a share. [a] It's $1,800 on the 60 shares that she bought back, [b] and $1,200 on the other 40, so that's what she deducts. [c] The new shares cost her $2,700. [d] Add the $1,800 that she couldn't take, [e] and her basis [ok] is $4,500. [x1] The first answer throws out the whole loss, as if she'd bought back all 100. [x2] The third one has the two parts backward. [x3] And the last one thinks that the new year saves her. It doesn't.
+January 8 is only 19 days after the sale, so it's inside the window, even though it's a new year. Sarah lost $3,000 on 100 shares, so that's $30 a share. [a] It's $1,800 on the 60 shares that she bought back, [b] and $1,200 on the other 40, so that's what she deducts. [c] The new shares cost her $2,700. [d] Add the $1,800 that she couldn't take, [e] and her basis [ok] is $4,500. [x1] A loss of $0 would be right if she'd bought back all 100. [x2] $1,800 has the two parts backward. [x3] And $3,000 only works if the new year saves her. It doesn't.
 
 ## Where to go next (outro)
 

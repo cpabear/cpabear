@@ -132,7 +132,7 @@ stack @cp max=400000 Community property: her basis is $400,000
 - @cp1 green 400000 $400,000 ;; All of the value
 ```
 
-One more. Otis and his wife, Pearl, own a cabin together. It cost $160,000, and it's worth $400,000 when he dies. What's Pearl's basis now? It depends on how they owned it. [j] Most couples are joint tenants, with a right of survivorship. Then half of the cabin is in his estate, no matter who paid for it, and only that half gets a new basis. [j1] Her own half stays at half of the cost, $80,000. [j2] His half goes to half of the value, $200,000. So she's at $280,000. [cp] But in some states, such as California and Texas, a couple's property can be community property. As long as at least half of it is in his estate, [cp1] both halves get a new basis, even the half that was already hers. So she starts at $400,000.
+One more. Otis and his wife, Pearl, own a cabin together. It cost $160,000, and it's worth $400,000 when he dies. What's Pearl's basis now? It depends on how they owned it. [j] Say that they're joint tenants, with a right of survivorship. Then half of the cabin is in his estate, no matter who paid for it, and only that half gets a new basis. [j1] Her own half stays at half of the cost, $80,000. [j2] His half goes to half of the value, $200,000. So she's at $280,000. [cp] But in some states, such as California and Texas, a couple's property can be community property. As long as at least half of it is in his estate, [cp1] both halves get a new basis, even the half that was already hers. So she starts at $400,000.
 
 ## All of it on one screen (recap)
 
@@ -149,18 +149,18 @@ The exam likes to put these two side by side, so here they are. [r1] What's the 
 
 ## Your turn (question)
 
-Now you try one from the book. Dana inherits four things from her father, and only one of them gets a new basis. For each one, ask if it's something that he owned, or income that he never paid tax on. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Dana inherits four things from her father, and only one of them gets a new basis. For each one, ask if it's just something that he owned, or if it's income that he never reported. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
 # Three of the four are income he never reported
 [left 44]
-table Her father had | Taxed yet?
-- @a The shares | Yes
-- @b The 401(k) | No
-- @c The bonus | No
-- @d The note | Only in part
+table Her father had | Unreported income?
+- @a The shares | No
+- @b The 401(k) | Yes
+- @c The bonus | Yes
+- @d The note | Part of it
 [right]
 answers
 - @ok Shares of stock he held in a... ;; Steps up or down to the value
@@ -169,8 +169,8 @@ answers
 - @x3 The unpaid balance of a note... ;; The rest of his gain
 ```
 
-[a] Start with the shares. They're in a regular brokerage account, and he bought them with money that he'd already paid tax on. That's just property. [ok] So Dana's basis is what they were worth when he died. [b] The 401(k) is pay that he put away before tax. [x1] Dana takes his basis, and she reports the income as she takes the money out. [c] He'd earned the bonus, and he just hadn't been paid. [x2] It would've been income to him, so now it's income to her. [d] And the note is from land that he sold on an installment plan. He'd reported some of the gain, but not all of it. [x3] The rest is still waiting, so there's no new basis there, either.
+[a] Start with the shares. They're in a regular brokerage account, so they're just something that he owned. Even if they've gone up, that isn't income until somebody sells. [ok] So Dana's basis is what they were worth when he died. [b] The 401(k) is pay that he put away before tax. [x1] Dana takes his basis, and she reports the income as she takes the money out. [c] He'd earned the bonus, and he just hadn't been paid. [x2] It would've been income to him, so now it's income to her. [d] And the note is from land that he sold on an installment plan. He'd reported some of the gain, but not all of it. [x3] The rest is still waiting, so there's no new basis there, either.
 
 ## Where to go next (outro)
 
-So ask when it changed hands, and then ask if there's income in there that nobody ever paid tax on. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with property that was bought, given, and inherited. [next] In the next video, somebody sells a stock at a loss, buys it right back, and finds that the loss has moved. [date] See you there.
+So ask when it changed hands, and then ask if there's income in there that nobody ever reported. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with property that was bought, given, and inherited. [next] In the next video, somebody sells a stock at a loss, buys it right back, and finds that the loss has moved. [date] See you there.

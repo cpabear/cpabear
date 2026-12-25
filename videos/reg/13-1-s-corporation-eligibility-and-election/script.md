@@ -3,6 +3,7 @@ number: 13.1
 title: Who can be an S corporation, // and how to elect
 subtitle: Check every name on the list, and then the calendar
 bear: checklist
+links: S Corporation: the chapter, its practice questions, and a simulation
 ---
 
 ## One percent (hook)

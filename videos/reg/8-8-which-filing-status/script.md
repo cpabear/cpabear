@@ -2,7 +2,7 @@
 number: 8.8
 title: Which filing status
 subtitle: A few questions, and four families
-bear: questions
+bear: idea
 ---
 
 ## One day in December (hook)
@@ -11,14 +11,14 @@ bear: questions
 [left 44]
 image bakery 4:3 ;; A bear in a baker's apron and a cub with a school bag, sharing a bun outside a small bakery on a winter morning
 [right]
-# What is Farah's filing status?
+# What is Dina's filing status?
 table
-- @a Divorced on | December 30, 2026
+- @a Divorced on | December 18, 2026
 - @b Married for | Most of the year
 - @c Her son, Sami | 9, and lives with her
 ```
 
-Farah has a bakery, and a son named Sami, who's 9. [a] On December 30, 2026, her divorce became final. [b] So she was married for almost the whole year. [c] Sami lives with her. Now it's time to do her taxes, and the first thing on the return is a box to check. Is she married? Is she single? Or is it something else? [title] It matters more than you'd think. In this video, we'll go through the questions in the right order, for Farah and for three other families.
+Dina has a bakery, and a son named Sami, who's 9. [a] On December 18, 2026, her divorce became final. [b] So she was married for almost the whole year. [c] Sami lives with her. Now it's time to do her taxes, and the first thing on the return is a box to check. Is she married? Is she single? Or is it something else? [title] It matters more than you'd think. In this video, we'll go through the questions in the right order, for Dina and for three other families.
 
 ## What it is worth (worth)
 
@@ -53,17 +53,17 @@ flow
 
 So here are the questions. Start with December 31. Only that one day counts, and whatever's true then is true for the whole year. If they were married, [a3] are they filing together? [a4] Then that's the answer. [a5] If they aren't, was the other one out of the house for the last six months? [a6] If not, it's married, filing separately. [a7] If so, it might be head of household. We'll come to that. [b] Now say that they weren't married. [b1] Did a husband or wife die in the last two years, with a child still at home? [b2] That's a surviving spouse. [b3] If not, does she keep up a home for a relative? [b4] Then it's head of household. [b5] And if it's none of those, she's single.
 
-## Farah and Sami (farah)
+## Dina and Sami (dina)
 
 ```screen
-# Farah pays more than half, so she is head of household
+# Dina pays more than half, so she is head of household
 text @f On December 31, she was ==@f+0.5 not married==
 [left 58]
 table Their home in 2026 | Cost
 - @a Rent and utilities | $17,400
 - @b Food they eat at home | 6,600
 - (total) @c To keep up the home | $24,000
-- @d Farah pays | $14,000
+- @d Dina pays | $14,000
 [right]
 note @e Leave these out
 list plain
@@ -73,14 +73,16 @@ list plain
 - @e4 Vacations
 ```
 
-Let's take Farah. Her divorce was final on December 30, so on December 31, [f] she wasn't married. It doesn't matter that she was for most of the year. Nobody died, so go on to the last question. Does she keep up a home for a relative? Sami lived with her all year, and it only takes more than half. But she also has to pay more than half of what the home costs. [a] Their rent and utilities came to $17,400. [b] The food that they ate at home was $6,600. [c] That's $24,000. [d] Farah paid $14,000 of it, and Sami's father paid the rest. Half would be $12,000, so she's over. She's head of household. [e] Be careful with the list. A question will throw in other things that she pays for, like [e1] clothes, [e2] school, [e3] doctors, [e4] and vacations. Those aren't part of the home.
+Let's take Dina. Her divorce was final on December 18, so on December 31, [f] she wasn't married. It doesn't matter that she was for most of the year. Nobody died, so go on to the last question. Does she keep up a home for a relative? Sami lived with her all year, and it only takes more than half. But she also has to pay more than half of what the home costs. [a] Their rent and utilities came to $17,400. [b] The food that they ate at home was $6,600. [c] That's $24,000. [d] Dina paid $14,000 of it, and Sami's father paid the rest. Half would be $12,000, so she's over. She's head of household. [e] Be careful with the list. A question will throw in other things that she pays for, like [e1] clothes, [e2] school, [e3] doctors, [e4] and vacations. Those aren't part of the home.
 
-## Leo and his daughter (leo)
+## Arlo and his daughter (arlo)
 
 ```screen
-# Leo keeps the joint rates for two more years
+# Arlo keeps the joint rates for two more years
 timeline 2025..2029 pad=20
 - @t0 2025.4 May 2025 ;; His wife dies
+- @y2 2026 2026
+- @y3 2028 2028
 - @y1 span gray 2025..2026 Joint return
 - @y2 span green 2026..2028 Surviving spouse
 - @y3 span gray 2028..2029 Head of household
@@ -90,7 +92,7 @@ list tight
 - @c3 He pays more than half the cost of the home
 ```
 
-Next is Leo. [t0] His wife died in May of 2025, and he has a daughter, who's 6. For 2025, he was still treated as married, [y1] so he filed one last joint return. In 2026, he isn't married. [y2] But for two more years, he can file as a qualifying surviving spouse, and use the same brackets and the same standard deduction as a couple. [c1] It stops if he gets married again. [c2] And his daughter has to live with him all year, not just half of it. She has to be his child, or a stepchild. If it were his mother at home, he wouldn't get this one. [c3] And he has to pay more than half of what the home costs. [y3] In 2028, the two years are over. If she's still at home then, he's head of household.
+Next is Arlo. [t0] His wife died in May of 2025, and he has a daughter, who's 6. For 2025, he was still treated as married, [y1] so he filed one last joint return. In 2026, he isn't married. [y2] But for two more years, he can file as a qualifying surviving spouse, and use the same brackets and the same standard deduction as a couple. [c1] It stops if he gets married again. [c2] And his daughter has to live with him all year, not just half of it. She has to be his child, or a stepchild. If it were his mother at home, he wouldn't get this one. [c3] And he has to pay more than half of what the home costs. [y3] In 2028, the two years are over. If she's still at home then, he's head of household.
 
 ## Gwen, who's still married (gwen)
 
@@ -117,7 +119,7 @@ table Whose home does Toby keep up? | Does it count?
 - (hl@a1) @a His father's apartment, across town | @a1 Yes
 - @b A friend who lives with him, and has no income | @b1 No
 - @c His uncle, 60, who earns $45,000 and lives with him | @c1 No
-text @d It has to be a relative, and ==@d+2 a dependent==
+text @d It takes ==@d+0.4 both==: a relative, and a dependent
 ```
 
 The last one is Toby. He's never been married, and he lives alone. So he's single, right? [a] Well, his father has an apartment across town. He's 80, he's Toby's dependent, and Toby pays more than half of what that home costs. [a1] That's enough. A parent is the one person who doesn't have to live with you. So Toby is head of household. For anybody else, it's harder. [b] Say a friend lives with Toby all year, and Toby supports him. The friend could even be his dependent. [b1] But he isn't a relative, so it doesn't count. [c] And say his uncle lives with him, and earns $45,000. An uncle's a relative. [c1] But that's too much for him to be Toby's dependent, so that doesn't count, either. [d] It takes both.

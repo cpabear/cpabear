@@ -15,11 +15,11 @@ image empty-street 4:3 ;; A bear in a top hat at an upstairs window hung with fl
 # Does he owe the rest?
 table
 - @f He rented | Rooms for 2 days
-- @p The price | £75
-- @k The parade | Called off
+- @p The price | £75, with £25 paid
+- @k The parade | Put off
 ```
 
-In June of 1902, London was getting ready to crown a new king. [f] A man named Henry rented some rooms on the parade route, for just two days, so that he could watch from the window. [p] The price was 75 pounds. [k] Then the king got sick, and there was no parade. The rooms were still there. He could've sat by the window for two days, and looked at an empty street. So did he have to pay the rest of the rent? The court said no. [title] In this video, you'll learn five ways that a contract can end, and which excuses don't work.
+In June of 1902, London was getting ready to crown a new king. [f] A man named Henry rented some rooms on the parade route, for just two days, so that he could watch from the window. [p] The price was 75 pounds, and he paid 25 of it up front. [k] Then the king got sick, and the parade was put off. The rooms were still there. He could've sat by the window for two days, and looked at an empty street. So did he have to pay the rest of the rent? The court said no. [title] In this video, you'll learn five ways that a contract can end, and which excuses don't work.
 
 ## Cara and the theater (mural)
 
@@ -90,7 +90,7 @@ table What happens? | What's it called?
 note @law The law can end it, too ;; @law2 Too late to sue, bankruptcy, or somebody changed the paper
 ```
 
-The fourth way is close to that one. [p1] It's still possible, but it's become unreasonably hard. Say that a flood takes out the only road to the theater, and now Cara would have to fly everything in by helicopter, for five times the price. [p1a] That's commercial impracticability. The cost has to be extreme, and it has to come from something that nobody saw coming. If prices only go up a little, that's just business. [g1] The fifth way is the one with the parade. Henry could still use those rooms. But there was only one reason to rent them, and it was gone. [g1a] That's frustration of purpose. [law] And sometimes the law just ends it. [law2] The time to sue runs out, or a bankruptcy wipes out the debt, or one side makes a big change to the signed paper, and doesn't ask.
+The fourth way is close to that one. [p1] It's still possible, but it's become unreasonably hard. Say that a flood takes out the only road to the theater, and now Cara would have to fly everything in by helicopter, for five times the price. [p1a] That's commercial impracticability. The cost has to be extreme, and it has to come from something that nobody saw coming. If prices only go up a little, that's just business. [g1] The fifth way is the one with the parade. Henry could still use those rooms. But there was only one reason to rent them, and it was gone. [g1a] That's frustration of purpose. [law] Besides those five, sometimes the law just ends it. [law2] The time to sue runs out, or a bankruptcy wipes out the debt, or one side makes a big change to the signed paper, and doesn't ask.
 
 ## In order (recap)
 
@@ -103,7 +103,7 @@ flow
 - @f5 (end) No, so they still owe it
 ```
 
-So go through it in order. [f1] Did they do what they promised, or almost all of it? [f1b] Then it's finished, less whatever it costs to fix. [f2] Did both sides agree to end it? [f2b] That works, too. [f3] And did something that nobody saw coming make it impossible, or wildly expensive, or pointless? [f3b] Then it may be over, too. But a small surprise, or a bad bid, doesn't count. [f5] If it's no all the way down, they still owe it.
+So go through it in order. [f1] Did they do what they promised, or almost all of it? [f1b] Then it's finished, less whatever it costs to fix. [f2] Did both sides agree to end it? [f2b] That works, too. [f3] And did something that nobody saw coming make it impossible, or wildly expensive, or pointless? [f3b] Then it may be over, too. But a small surprise doesn't count. [f5] If it's no all the way down, they still owe it.
 
 ## Your turn (question)
 

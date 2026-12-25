@@ -10,7 +10,7 @@ bear: globe
 ```screen
 # Siemens, December 2008
 note @f1 A criminal fine of $448.5 million ;; @f2 And $350 million in profits, given up to settle with the SEC
-table The parent company pleaded guilty about |
+table The parent company's guilty plea covered |
 - @q1 Paying officials | @q2! No
 - @q3 Its books and records | @q4! Yes
 - @q3 Its internal controls | @q5! Yes

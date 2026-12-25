@@ -85,7 +85,7 @@ stack @f max=100 Bear's fence, on Wednesday
 text @t Once he starts, Ben gets ==@t2 a reasonable time to finish==
 ```
 
-Most offers want a promise back. [bi] Ava promises pictures, and Bear promises money. That's a bilateral contract. [un] But some offers want you to do something. [ben] Bear tells Ben, "Paint this fence by Friday, and I'll pay you $300." [ben2] Ben doesn't have to promise anything. He accepts by painting the fence, and that's a unilateral contract. [f] So on Wednesday, [done] half of the fence is done, [left] and Bear comes out and says, "Never mind." Can it do that? Ben hasn't finished, so he hasn't accepted yet. That wouldn't be fair, and the law agrees. [t] Once he starts, Bear has to give him [t2] a reasonable time to finish.
+Most offers want a promise back. [bi] Ava promises pictures, and Bear promises money. That's a bilateral contract. [un] But some offers want you to do something. [ben] Bear tells Ben, "Paint this fence by Friday, and I'll pay you $300." [ben2] Ben doesn't have to promise anything. He accepts by painting the fence, and that's a unilateral contract. [f] So on Wednesday, [done] half of the fence is done, [left] and Bear comes out and says, "Never mind." Can it do that? Ben hasn't finished, so he hasn't accepted yet. But it wouldn't be fair to stop him now, and the law agrees. [t] Once he starts, Bear has to give him [t2] a reasonable time to finish.
 
 ## Two dates on every letter (dates)
 

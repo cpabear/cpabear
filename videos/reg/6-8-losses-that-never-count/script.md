@@ -3,6 +3,7 @@ number: 6.8
 title: Losses that never count: // relatives, personal property, and hobbies
 subtitle: Real money lost, and nothing to deduct
 bear: fishing
+links: Gains and Losses, and Loss Limitations: the chapters and practice questions
 ---
 
 ## A fair price, and no loss (hook)
@@ -162,4 +163,4 @@ answers
 
 ## Where to go next (outro)
 
-So when you see a loss, don't start with the amount. Start with who bought it, and what it was for. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you check a memo about a hobby. [next] That's the end of this unit. In the next video, we'll buy property for a business, and find out how fast you can write it off. [date] See you there.
+So when you see a loss, don't start with the amount. Start with who bought it, and what it was for. [links] There are two chapters behind this one, on gains and losses, and on loss limitations. They're free on cpabear.com, along with practice questions, and a simulation where you check a memo about a hobby. [next] That's the end of this unit. In the next video, we'll buy property for a business, and find out how fast you can write it off. [date] See you there.

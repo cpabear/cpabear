@@ -3,6 +3,7 @@ number: 12.1
 title: Putting property // into a partnership
 subtitle: Two numbers for basis, and neither one is the value
 bear: watering-can
+links: General Partnership: the chapter, its practice questions, and a simulation
 ---
 
 ## A deed for half of a business (hook)
@@ -13,9 +14,9 @@ image field-deed 4:3 ;; Two bears shaking hands beside an empty field with a woo
 [right]
 # Does Hazel owe tax on $70,000?
 table
-- @a Hazel paid for the land | $50,000
-- @b It is worth | $120,000
-- @c She trades it for | Half of Cub Partners
+- @a Hazel paid | $50,000
+- @b The land is worth | $120,000
+- @c She gets | Half of Cub
 ```
 
 Hazel and Felix are opening a garden center together, and they call it Cub Partners. Felix puts in cash. Hazel puts in a piece of land. [a] She paid $50,000 for it, [b] and now it's worth $120,000. [c] She signs the deed over to the partnership, and she gets half of the business. So she just traded something that cost her $50,000 for something worth $120,000. Does she owe tax on the difference? [title] Not today. But that $70,000 doesn't go away. In this video, you'll see where it waits, and what happens when the land comes with a mortgage.
@@ -30,22 +31,23 @@ stack max=120000 Hazel's land, worth $120,000
 buckets
 - @h Hazel ;; No gain or loss
 - @c Cub Partners ;; No gain or loss
+text @off The tax is ==put off==, not forgiven
 ```
 
-Look at what's inside that land. [p] $50,000 of it is what Hazel paid. [g] The other $70,000 is gain, and she's never paid tax on it. If she sold the land, she'd pay now. But she hasn't sold it. She moved it out of her own name, and into a business that she owns half of. So when you put cash or property into a partnership, in exchange for an interest in it, [h] you generally don't have a gain or a loss. [c] And neither does the partnership. The tax is put off, though. It isn't forgiven. So the tax law needs a way to remember that $70,000, and the way it remembers is basis.
+Look at what's inside that land. [p] $50,000 of it is what Hazel paid. [g] The other $70,000 is gain, and she's never paid tax on it. If she sold the land, she'd pay now. But she hasn't sold it. She moved it out of her own name, and into a business that she owns half of. So when you put cash or property into a partnership, in exchange for an interest in it, [h] you generally don't have a gain or a loss. [c] And neither does the partnership. [off] The tax is put off, though. It isn't forgiven. So the tax law needs a way to remember that $70,000, and the way it remembers is basis.
 
 ## One deed, two numbers (bases)
 
 ```screen
 # One deed sets two numbers
 svg h=430
-<g data-at="deed" data-fx="fade"><rect x="610" y="10" width="460" height="320" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /><g style="font-family:'Source Serif 4',serif"><text x="650" y="80" font-weight="500">Deed</text><path class="gr" d="M650 112H1030" /><text x="650" y="176">From</text><text x="1030" y="176" text-anchor="end">Hazel</text><text x="650" y="234">To</text><text x="1030" y="234" text-anchor="end">Cub Partners</text><text x="650" y="292">Her basis</text><text x="1030" y="292" text-anchor="end">$50,000</text></g></g>
-<road y="170" from="570" to="470" data-at="out" />
-<road y="170" from="1110" to="1210" data-at="in" />
-<g data-at="out"><text x="210" y="50" text-anchor="middle" font-weight="500">Hazel's interest</text><path d="M0 80H420M210 80V250" fill="none" stroke="currentColor" stroke-width="3" /><text x="0" y="140">Land</text><text x="186" y="140" text-anchor="end">50,000</text></g>
-<g data-at="in"><text x="1470" y="50" text-anchor="middle" font-weight="500">Cub's land</text><path d="M1260 80H1680M1470 80V250" fill="none" stroke="currentColor" stroke-width="3" /><text x="1260" y="140">Hazel's</text><text x="1446" y="140" text-anchor="end">50,000</text></g>
-<g data-at="outn"><text x="210" y="334" text-anchor="middle" class="green">Outside basis</text></g>
-<g data-at="inn"><text x="1470" y="334" text-anchor="middle" class="green">Inside basis</text></g>
+<g data-at="deed" data-fx="fade"><rect x="650" y="10" width="380" height="320" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /><g style="font-family:'Source Serif 4',serif"><text x="686" y="80" font-weight="500">Deed</text><path class="gr" d="M686 112H994" /><text x="686" y="176">From</text><text x="994" y="176" text-anchor="end">Hazel</text><text x="686" y="234">To</text><text x="994" y="234" text-anchor="end">Cub</text><text x="686" y="292">Her basis</text><text x="994" y="292" text-anchor="end">$50,000</text></g></g>
+<road y="222" from="630" to="530" data-at="out" />
+<road y="222" from="1050" to="1150" data-at="in" />
+<g data-at="out"><text x="260" y="50" text-anchor="middle" font-weight="500">Hazel's interest</text><path d="M0 80H520M260 80V270" fill="none" stroke="currentColor" stroke-width="3" /><text x="0" y="142">Land</text><text x="234" y="142" text-anchor="end">50,000</text></g>
+<g data-at="in"><text x="1420" y="50" text-anchor="middle" font-weight="500">Cub's land</text><path d="M1160 80H1680M1420 80V270" fill="none" stroke="currentColor" stroke-width="3" /><text x="1160" y="142">Land</text><text x="1394" y="142" text-anchor="end">50,000</text></g>
+<g data-at="outn"><rect x="124" y="312" width="272" height="60" style="fill:var(--tint)" /><text x="260" y="354" text-anchor="middle">Outside basis</text></g>
+<g data-at="inn"><rect x="1296" y="312" width="248" height="60" style="fill:var(--tint)" /><text x="1420" y="354" text-anchor="middle">Inside basis</text></g>
 --- @why
 # Both of them keep the gain for later
 table If it sells for $120,000 | Basis | Gain
@@ -66,46 +68,43 @@ timeline 2019..2028 pad=100
 stack max=40000 The mortgage on Hazel's land: $40,000
 - @h gray 20000 $20,000 ;; Still Hazel's share
 - @f green 20000 $20,000 ;; Now Felix's share
-table If your debt | It's as if | Outside basis
-- @up Goes up | You put in cash | Goes up
-- @down Goes down | You took out cash | Goes down
+buckets
+- @up Your debt goes up ;; Like cash that you put in
+- @down Your debt goes down ;; Like cash that you took out
+text @two Subtract the **whole mortgage**, then add back **her share**
 ```
 
-Now change one fact. The land comes with a $40,000 mortgage, and Cub takes it over. Felix puts in $80,000 of cash, so the two of them are still even. Who owes the $40,000 now? Cub does. [h] But Hazel owns half of Cub, so half of the debt is still hers. [f] The other half just moved to Felix. And in a partnership, the tax law treats debt like cash. [up] If your debt goes up, it's as if you put in cash, so your basis goes up. [down] If your debt goes down, it's as if the partnership handed you cash, and your basis goes down. So with a mortgage, there are two steps. Hazel gets rid of all $40,000, and then she takes back her share.
+Now change one fact. The land comes with a $40,000 mortgage, and Cub takes it over. Felix puts in $80,000 of cash, so the two of them are still even. Who owes the $40,000 now? Cub does. [h] But Hazel owns half of Cub, so half of the debt is still hers. [f] The other half just moved to Felix. And in a partnership, the tax law treats debt like cash. [up] If your debt goes up, it's as if you put in cash, so your basis goes up. [down] If your debt goes down, it's as if the partnership handed you cash, and your basis goes down. So with a mortgage, there are two steps. [two] Hazel gets rid of all $40,000, and then she takes back her share.
 
 ## Find three numbers (try)
 
 ```screen
-# What are the three numbers?
-[left 60]
+# Find each partner's basis, and the land's
+[left 62]
 table
 - @a Hazel's basis in the land | $50,000
 - @b Mortgage that Cub takes over | $40,000
 - @c Felix's cash | $80,000
 - @d Each partner's share of Cub's debt | Half
-list numbers tight
-- @q1 Hazel's outside basis
-- @q2 Felix's outside basis
-- @q3 Cub's basis in the land
 [right]
 countdown Find all three
 ```
 
-So let's see if you can do it. [a] Hazel's basis in the land is $50,000, [b] and Cub takes over a $40,000 mortgage. [c] Felix puts in $80,000 of cash. [d] They share Cub's debt evenly, and Cub doesn't owe anything else. [q1] What's Hazel's outside basis? [q2] What's Felix's? [q3] And what's Cub's basis in the land? [stop] Stop the video here, and work it out. [pause 8]
+So let's see if you can do it. [a] Hazel's basis in the land is $50,000, [b] and Cub takes over a $40,000 mortgage. [c] Felix puts in $80,000 of cash. [d] They share Cub's debt evenly, and Cub doesn't owe anything else. What's Hazel's outside basis? What's Felix's? And what's Cub's basis in the land? [stop] Stop the video here, and work it out. [pause 8]
 
 ## The three numbers (worked)
 
 ```screen
 # The mortgage changes her basis, and not the land's
-[left 48]
+[left 60]
 tacct Hazel's outside basis
 - @l left Land | 50,000
 - @m right Mortgage | 40,000
 - @s left Her share | 20,000
 - @t left (total) Balance | 30,000
 [right]
-tacct Cub's basis in the land
-- @i left Hazel's basis | 50,000
+tacct Cub's land
+- @i left Land | 50,000
 [full]
 text @fx Felix: $80,000 + $20,000 = $100,000
 --- @wrong
@@ -122,7 +121,7 @@ Start with Hazel. [l] Her land goes in at her basis, $50,000. [m] She gets rid o
 
 ```screen
 # Basis stops at zero, and the rest is gain
-stack max=55000 With a $110,000 mortgage, $55,000 moves to Felix
+stack @big max=55000 With a $110,000 mortgage, $55,000 moves to Felix
 - @u gray 50000 $50,000 ;; Uses up all of Hazel's basis
 - @g green 5000 $5,000 ;; Gain
 table | After the contribution
@@ -131,7 +130,7 @@ table | After the contribution
 - @ld Cub's basis in the land | $50,000
 ```
 
-So is a contribution ever taxed? It can be. Say that Hazel had borrowed $110,000 against that land. Half of it stays hers, and the other half, $55,000, moves to Felix. That's $55,000 of cash, as far as the tax law is concerned. [u] The first $50,000 of it uses up her basis. And basis can't go below zero. [g] So the last $5,000 is a gain, and she pays tax on it now. [z] Her outside basis is zero, [gn] with a gain of $5,000. [ld] Cub still takes the land at $50,000. So don't compare the whole mortgage with her basis. Compare only the part that she really got rid of.
+So is a contribution ever taxed? It can be. Say that Hazel had borrowed [big] $110,000 against that land. Half of it stays hers, and the other half, $55,000, moves to Felix. That's $55,000 of cash, as far as the tax law is concerned. [u] The first $50,000 of it uses up her basis. And basis can't go below zero. [g] So the last $5,000 is a gain, and she pays tax on it now. [z] Her outside basis is zero, [gn] with a gain of $5,000. [ld] Cub still takes the land at $50,000. So don't compare the whole mortgage with her basis. Compare only the part that she really got rid of.
 
 ## Work is not property (services)
 
@@ -140,11 +139,11 @@ So is a contribution ever taxed? It can be. Say that Hazel had borrowed $110,000
 table | Puts in | Gets | Income today
 - @ha Hazel | Land | 45% | None
 - @fe Felix | Cash | 45% | None
-- @mi Milo | His work | 10%, worth $16,000 | ==@tax $16,000==
+- @mi Milo | His work | @mg 10%, worth $16,000 | ==@tax $16,000==
 note @pr If he gets only a share of future profits ;; It generally isn't taxed when he gets it
 ```
 
-And there's one partner who pays tax on the first day. Go back to the smaller mortgage. [ha] Hazel puts in land, [fe] and Felix puts in cash. [mi] Now they bring in Milo to run the place. He doesn't have land or cash. He's putting in his work, and for that, he gets 10% of everything in Cub, worth $16,000, and it's fully vested. The rule we've been using is for property, and work isn't property. He's being paid. [tax] So he has $16,000 of ordinary income, just as if Cub had written him a check. [pr] Read the facts, though. If all he gets is a share of future profits, it generally isn't taxed when he gets it.
+And there's one partner who pays tax on the first day. Go back to the smaller mortgage. [ha] Hazel puts in land, [fe] and Felix puts in cash. [mi] Now they bring in Milo to run the place. He doesn't have land or cash. He's putting in his work, and for that, [mg] he gets 10% of everything in Cub, worth $16,000, and it's fully vested. The rule we've been using is for property, and work isn't property. He's being paid. [tax] So he has $16,000 of ordinary income, just as if Cub had written him a check. [pr] Read the facts, though. If all he gets is a share of future profits, it generally isn't taxed when he gets it.
 
 ## The whole thing on one screen (recap)
 

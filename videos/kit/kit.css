@@ -17,7 +17,7 @@
 
 :root {
   --text: #1c1e21; --quiet: #606770; --line: #dadde1; --ahead: #cdd2d7; --road: #aeb5bd; --track: #ebedf0; --building: #e6e9ec;
---green: #00ab4f; --green-text: #007f38; --tint: #d3ffd9; --marker: #b4f7c1;
+--green: #00ab4f; --green-text: #007f38; --on-tint: #066334; --tint: #d3ffd9; --marker: #b4f7c1;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { background: #ffffff; }

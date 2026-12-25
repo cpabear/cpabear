@@ -129,7 +129,7 @@ table First-year depreciation | Half-year | Mid-quarter
 - (total) @tot Total for 2026 | $32,000 | @mq3 $26,000
 ```
 
-What you get in its place is the mid-quarter convention. Now each asset starts in the middle of the quarter that you bought it in. [q1] March is in the first quarter, so the first copier starts in the middle of February. That's 10.5 months. [q4] November is in the last quarter, so the second one starts in the middle of November. It gets only a month and a half. [math] And that's how the March copier changed. [mar] $60,000, times 40%, times 10.5 out of 12, [mq1] is $21,000. [nov] But look at the other one. With half a year, it would have been $20,000. [mq2] Now it's $5,000. [tot] Put them together, and Koala deducts $26,000. [mq3] That's $6,000 less than half a year would have given it. So the first copier got a better deal, but the company didn't.
+What you get in its place is the mid-quarter convention. Now each asset starts in the middle of the quarter that you bought it in. [q1] March is in the first quarter, so the first copier starts in the middle of February. That's 10.5 months. [q4] November is in the last quarter, so the second one starts in the middle of November. It gets only a month and a half. [math] And that's how the March copier changed. [mar] $60,000, times 40%, times 10.5 out of 12, [mq1] is $21,000. [nov] But look at the other one. With half a year, it would have been $20,000. [mq2] Now it's $5,000. [tot] Put them together, and Koala deducts $26,000. [mq3] That's $6,000 less than the half-year convention would have given it. So the first copier got a better deal, but the company didn't.
 
 ## The mid-month convention (month)
 

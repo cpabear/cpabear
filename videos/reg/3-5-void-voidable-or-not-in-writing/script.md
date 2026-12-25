@@ -5,11 +5,11 @@ subtitle: One contract, and what happens when you change a fact
 bear: aud
 ---
 
-## A farm on a receipt (hook)
+## A farm on a restaurant check (hook)
 
 ```screen
 [left 46]
-image farm-receipt 4:3 ;; Two bears at a restaurant table at night, one of them writing on the back of a receipt, and a farm out of the window
+image farm-receipt 4:3 ;; Two bears at a restaurant table at night, one of them writing on the back of a restaurant check, and a farm out of the window
 [right]
 # Did he sell his farm?
 table
@@ -18,7 +18,7 @@ table
 - @j Later | "I was joking"
 ```
 
-In 1952, two men sat in a restaurant in Virginia, and they'd both been drinking. One of them, a man named Zehmer, owned a farm, and the other one wanted it. [w] So Zehmer took a receipt, turned it over, and wrote that he'd sell the farm for $50,000. [s] He signed it, and his wife signed it. Then the buyer wanted his farm. [j] And Zehmer said that he'd been joking, and that he was drunk. Two years later, a court made him sell. Why couldn't he get out of it? [title] In this video, you'll take one contract, change one fact at a time, and see what each fact does to it.
+In 1952, two men sat in a restaurant in Virginia, and they'd both been drinking. One of them, a man named Zehmer, owned a farm, and the other one wanted it. [w] So Zehmer took a restaurant check, turned it over, and wrote that he'd sell the farm for $50,000. [s] He signed it, and his wife signed it. Then the buyer wanted his farm. [j] And Zehmer said that he'd been joking, and that he was drunk. Two years later, Virginia's highest court made him sell. Why couldn't he get out of it? [title] In this video, you'll take one contract, change one fact at a time, and see what each fact does to it.
 
 ## Three words (words)
 
@@ -47,11 +47,11 @@ table
 - @n Nora | Has to sell
 - @l Leo | Can cancel
 - @t How long? | Until just after he's an adult
-- @f Food he ate | He owes what it's worth
+- @f Food | He owes what it's worth
 note @dr Too drunk to understand? ;; Then he may be able to cancel, too
 ```
 
-Now change one fact. Leo is 16. He signs, he pays, and a week later, he wants his money back. Can he do that? [v] He can. The contract is voidable. [n] But look at who gets the choice. If Leo wants the cabin, Nora has to sell it to him. [l] Only Leo can cancel. The rule is there to protect him, so he's the one who gets to use it. [t] And he has until shortly after he becomes an adult. [f] There's one catch. If he's been living on food and shelter that somebody sold him, he has to pay what those are really worth, even if he cancels. A person who's mentally incompetent may be able to cancel, too, [dr] and so may somebody who's too drunk to understand. Zehmer tried that one. The court said that he knew what he was signing.
+Now change one fact. Leo is 16. He signs, he pays, and a week later, he wants his money back. Can he do that? [v] He can. The contract is voidable. [n] But look at who gets the choice. If Leo wants the cabin, Nora has to sell it to him. [l] Only Leo can cancel. The rule is there to protect him, so he's the one who gets to use it. [t] And he has until shortly after he becomes an adult. [f] There's one catch. If he's been living on food and shelter that somebody sold him, he has to pay what those are really worth, even if he cancels. A person who's mentally incompetent may be able to cancel, too, [dr] and so may somebody who's too drunk to understand. Zehmer tried that one. The court said that he wasn't that drunk. And the joke? It went by what he said and did, not by what he was secretly thinking.
 
 ## Nora lies (lie)
 
@@ -73,7 +73,7 @@ svg h=520 w=740
 table
 - @p She told him | "Sign to save the lake"
 - @q He signed | A sale for $120,000
-note @r A lie about the deal is ==voidable== ;; @r2 A lie about the paper is void
+note @r A lie about the deal is voidable ;; @r2 A lie about the paper is void
 ```
 
 Let's put Leo's age back to 30. This time, he asks about the roof, and Nora says, "It's never leaked." It leaks every spring, and she knows it. Leo believes her, and he signs. [v] That's voidable, too. It's called fraud in the inducement, because the lie is what induced him, or got him to sign. [a] Leo can cancel, and because Nora did it on purpose, he can go after her for damages. [b] What if Nora really thought that the roof was fine? It's still wrong, and it still matters, so Leo can still cancel. But he can't collect damages, because she wasn't trying to cheat him. [trick] Now try a different kind of lie. [p] Nora holds out a paper, and says, "It's a petition to save the lake. Sign here." [q] Leo signs, and it's a contract to buy the cabin. He never agreed to buy anything. [v2] So this one is void. [r] If the lie is about the deal, it's voidable. [r2] If it's about what the paper even is, it's void.
@@ -120,10 +120,10 @@ table Only Nora signs | Can a court enforce it?
 table Koala hires Ben | Needs a writing?
 - @y1 For 2 years | @y1a! Yes
 - @y2 For the rest of his life | @y2a! No
-text @y3 If it ==could end within a year==, it can be oral
+text @y3 If it ==could be done within a year==, it can be oral
 ```
 
-The writing doesn't have to be fancy. Remember, that farm was sold on the back of a receipt. But somebody has to sign it, and the question is who. Say that only Nora signs. [s1] If Leo sues her, does he have what he needs? [pause 1] [s1a] Yes, because her name's on it. [s2] What if she sues him? [s2a] No. He never signed anything. You need the signature of the person that you want to hold to it. [year] And watch the one about a year. [y1] If Koala hires Ben for 2 years, [y1a] that can't be finished within a year, so it has to be in writing. [y2] What if it hires him for the rest of his life? That sounds longer. [pause 1] [y2a] But it doesn't need a writing. Ben could die next month, and then the contract would be done. [y3] So ask if it's possible, and not if it's likely.
+The writing doesn't have to be fancy. Remember, that farm was sold on the back of a restaurant check. But somebody has to sign it, and the question is who. Say that only Nora signs. [s1] If Leo sues her, does he have what he needs? [pause 1] [s1a] Yes, because her name's on it. [s2] What if she sues him? [s2a] No. He never signed anything. You need the signature of the person that you want to hold to it. [year] And watch the one about a year. [y1] If Koala hires Ben for 2 years, [y1a] that can't be finished within a year, so it has to be in writing. [y2] What if it hires him for the rest of his life? That sounds longer. [pause 1] [y2a] But it doesn't need a writing. Ben could die next month, and then the contract would be done. [y3] So ask if it's possible, and not if it's likely.
 
 ## When a handshake is enough (exceptions)
 
@@ -138,7 +138,7 @@ buckets
   - @z3 Mostly to help yourself
 ```
 
-There are two exceptions to know. [x1] The first one is for land. Say that Leo and Nora only shook hands, [x2] but she let him move in, [x3] and he paid part of the price, or built a dock. Nobody does that unless they're buying the place, so a court can enforce the deal. Paying some of the price usually isn't enough by itself, because she can just give it back. [z1] The second is for paying somebody else's debt. [z2] Say that you promise to pay it, [z3] and you're mostly doing that to help yourself, and not them. Then your promise counts, even if you only said it. A builder might promise to pay off its supplier's bill, just to keep the steel coming.
+There are two exceptions to know. [x1] The first one is for land. Say that Leo and Nora only shook hands, [x2] but she let him move in, [x3] and he paid part of the price, or built a dock. Nobody does that unless they're buying the place, so a court can enforce the deal. Paying some of the price usually isn't enough by itself, because she can just give it back. [z1] The second is for paying somebody else's debt. [z2] Say that you promise to pay it, [z3] and you're mostly doing that to help yourself, and not them. Then your promise counts, even if you only said it. Say that a builder's steel supplier is behind on its own bills. The builder might promise to pay them, just to keep the steel coming.
 
 ## Three questions (recap)
 
@@ -168,7 +168,7 @@ answers
 - @x3 A written agreement for services... ;; Executed: it is finished
 ```
 
-Take them one at a time. [x1] The land is a good deal, but it's oral, so it's unenforceable. That's not the same as voidable, because nobody gets a choice here. A court just won't help. [x2] Fixing prices with a competitor is illegal, so that's void. [x3] The services are done, and paid for, and that's called an executed contract. There's nothing left to cancel. [ok] That leaves the van. The buyer is 17, so the buyer can cancel. Grizzly can't. Remember, voidable means that somebody has a choice.
+Take them one at a time. [x1] There's nothing wrong with the land deal, but it's oral, so it's unenforceable. That's not the same as voidable, because nobody gets a choice here. A court just won't help. [x2] Fixing prices with a competitor is illegal, so that's void. [x3] The services are done, and paid for, and that's called an executed contract. There's nothing left to cancel. [ok] That leaves the van. The buyer is 17, so the buyer can cancel. Grizzly can't. Remember, voidable means that somebody has a choice.
 
 ## Where to go next (outro)
 
