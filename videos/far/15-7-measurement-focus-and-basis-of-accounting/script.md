@@ -64,14 +64,16 @@ So who uses which? [g] The governmental funds, like the General Fund, or a fund 
 ```screen
 # The same truck, recorded twice
 [left 48]
-journal General Fund
+text @j1 **General Fund**
+journal The entry
 - @j1 Dr Expenditures | 200,000
 - @j2 Cr Cash | 200,000
 list
 - @j3 No asset
 - @j4 No depreciation
 [right]
-journal Government-wide
+text @k1 **Government-wide**
+journal The entry
 - @k1 Dr Fire truck | 200,000
 - @k2 Cr Cash | 200,000
 list
@@ -110,7 +112,7 @@ timeline 0..18 pad=0
 - @c1 span green 0..12 Collected in Year 1: $900,000
 - @c2 span green 12..14 $60,000
 - @c3 span gray 14..18 Later: $30,000
-- @c1 12 December // 31
+- @c1 12 Dec 31
 - @c2 14 60 days // later
 text @bad The other $10,000 will never be collected
 text @av **Available** for property taxes: within 60 days after year-end
