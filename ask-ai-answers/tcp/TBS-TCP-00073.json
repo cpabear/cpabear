@@ -3,45 +3,45 @@
   "hash": "de126a35dff8",
   "answers": [
     {
-      "id": "TBS-TCP-00073.tbs-concept.v1",
+      "id": "TBS-TCP-00073.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Gift tax is figured on a lifetime running total, after each year's exclusions and deductions.\n\n- **Gifts.** A sale for less than value is a gift of the difference. Tuition and medical care are not gifts when paid straight to the school or provider.\n- **Annual exclusion.** It applies once a year for each donee, and only to gifts the donee can use now.\n- **Deductions.** Outright gifts to a citizen spouse and gifts to charity are deductible without a dollar limit.\n- **The tax.** Figure the tax on all taxable gifts to date, then subtract the tax on the earlier ones. The unified credit covers the result until it runs out.\n\nLorcan's earlier gifts have used most of the credit, so each correction to the draft can change the tax due.\n\nSee [Gift Tax Owed](/tcp/gift-taxation/#gift-tax-owed).",
+      "text": "The gift tax keeps a lifetime tab. Each year's return first works out the taxable gifts for that year, and then taxes them on top of everything the donor gave before. A mistake with one donee therefore carries through to the tax, so settle the donees first.\n\n- **What counts as a gift.** A transfer for less than full value is a gift of the difference, whatever the parties call it. Tuition and medical care are not gifts if the donor pays the school or the provider directly.\n- **What the gift is worth.** Use the fair market value of the very thing that the donee received, on the date of the gift. The donor's cost does not matter.\n- **The annual exclusion.** Each donee gets one a year, however many gifts there are. It covers only a present interest, which the donee can use or enjoy now.\n- **Deductions.** An outright gift to a spouse who is a U.S. citizen and a gift to a qualified charity are deductible, with no dollar or percentage limit.\n- **The tax.** Figure the tax on all taxable gifts to date, and subtract the tax on the earlier ones. Then subtract the unified credit that is left. Credit that sheltered earlier gifts is gone.\n- **Splitting.** If both spouses consent, each is treated as giving half of every gift to a third party, with exclusions of their own.\n\nLorcan has already used most of the credit, so the size of this year's gifts decides whether any is left over. Treat the preparer's reasons as claims to test. See [Gift Tax Owed](/tcp/gift-taxation/#gift-tax-owed).",
       "followups": [
-        "What makes a gift in trust a present interest?",
-        "Who files Form 709, and when is it due?",
-        "How does portability add to the credit?"
+        "What turns a gift in trust into a present interest?",
+        "How does portability add to a surviving spouse's exclusion?",
+        "When is a disclaimer not treated as a gift?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00073.tbs-steps.v1",
+      "id": "TBS-TCP-00073.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Rowena (C2).** Rowena is a citizen, so the marital deduction covers everything above the exclusion. The taxable gift is 0.\n2. **Eskil (C3).** The lot was worth $620,000 and sold for $250,000, so the gift is $370,000. Less the $19,000 exclusion, $351,000 is taxable.\n3. **Solveig (C4).** Use the appraised value after discounts, add the check, and take one exclusion: $700,000 + $15,000 - $19,000 = $696,000.\n4. **Trust for Ignatius (C5).** Ignatius can use nothing until age 35, so this is a future interest with no exclusion. All $400,000 is taxable.\n5. **Dashiell (C6).** The tuition money went to Dashiell, not the university, so it is an ordinary gift: $64,000 - $19,000 = $45,000.\n6. **Museum and Ondine (C7, C8).** The museum gift is fully deductible, and the hospital was paid directly. Both are 0.\n7. **Tax before the credit (second table, B2).** The 2026 gifts total $1,492,000. Tax on all gifts of $15,092,000 is $5,982,600. Tax on the earlier $13,600,000 is $5,385,800. The difference is $596,800.\n8. **Credit left (B3).** The earlier tax was covered by the credit, so $5,945,800 - $5,385,800 = $560,000 remains.\n9. **Tax due (B4).** The credit left does not cover the whole tax, so Lorcan owes the shortfall: $596,800 - $560,000 = $36,800.\n10. **Splitting (third table, B2).** Halve each gift to a third party, then take Lorcan's own exclusions. Eskil's is $185,000 - $19,000 = $166,000, and Solveig's is $357,500 - $19,000 = $338,500. The trust's is $200,000, and Dashiell's is $32,000 - $19,000 = $13,000. The total is $717,500.\n11. **Death in 2028 (B3).** The tax is added to the gross estate, because the gifts were made within three years of death.",
+      "text": "1. **Rowena (first table, C2).** The client file says that both spouses are U.S. citizens. The marital deduction covers the $281,000 left after the exclusion, so enter **0**. The draft left that deduction out.\n2. **Eskil (C3).** A sale below value is partly a gift: $620,000 - $250,000 = $370,000. Then $370,000 - $19,000 = **$351,000**. The $240,000 that Lorcan paid for the lot does not matter here.\n3. **Solveig (C4).** The appraisal puts the interest at $700,000 after discounts. Add the December check, and take one exclusion for the year: $700,000 + $15,000 - $19,000 = **$696,000**.\n4. **Trust for Ignatius (C5).** Ignatius can use nothing until age 35, so this is a future interest with no exclusion. All **$400,000** is taxable.\n5. **Dashiell (C6).** The check went to Dashiell, not to the university, so it is an ordinary gift: $64,000 - $19,000 = **$45,000**.\n6. **Museum and Ondine (C7 and C8).** A gift to a public charity is fully deductible, and limits based on income apply only to income tax. The draft's **0** is right. The hospital was paid directly, so Ondine's surgery is not a gift, relative or not: **0**.\n7. **Tax before the credit (second table, B2).** This year's gifts are $351,000 + $696,000 + $400,000 + $45,000 = $1,492,000. With the earlier $13,600,000, the total is $15,092,000.\n   - Tax on all gifts: $345,800 + 40% × $14,092,000 = $5,982,600.\n   - Tax on earlier gifts: $345,800 + 40% × $12,600,000 = $5,385,800.\n   - Difference: $5,982,600 - $5,385,800 = **$596,800**.\n8. **Credit left (B3).** No tax was paid before, so the credit covered all of the earlier tax: $5,945,800 - $5,385,800 = **$560,000**.\n9. **Tax due (B4).** $596,800 - $560,000 = **$36,800**. To check, gifts are $92,000 over the $15,000,000 exclusion, and 40% × $92,000 = $36,800.\n10. **Splitting (third table, B2).** Halve each gift to a third party, then take Lorcan's own exclusions.\n    - Eskil: $185,000 - $19,000 = $166,000.\n    - Solveig: $357,500 - $19,000 = $338,500.\n    - Trust: $200,000, still with no exclusion.\n    - Dashiell: $32,000 - $19,000 = $13,000.\n    - Total: $166,000 + $338,500 + $200,000 + $13,000 = **$717,500**.\n11. **Death in 2028 (B3).** Choose **It is added to the gross estate, because the gifts were made within three years of death**. Only the tax paid comes back in, not the gifts themselves, and a rise in their value is no condition.",
       "followups": [
-        "What would Rowena have to do to split gifts?",
-        "When can a trust gift for a minor use the exclusion?",
+        "What if Rowena were not a U.S. citizen?",
+        "What if Ignatius could withdraw each contribution to the trust?",
         "What basis does Solveig take in the LLC interest?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00073.tbs-exhibits.v1",
+      "id": "TBS-TCP-00073.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Draft Schedule A.** This is what you are checking. Compare each donee's gift, exclusion, and deduction with the client's file. The preparer's notes give the reasons behind three rows, so test each reason against the rules.\n\n**Client Gift File.** For each item, ask three things: what was given up for less than full value, who received the payment, and when the donee can use it. Citizenship matters for Rowena. The note on splitting is for the last table. Lorcan's cost of the lot and adjusted gross income do not affect gift tax.\n\n**Appraisal Summary.** Decide which figure is the value of what Solveig received. You can skip Lorcan's basis and the other 90% of the company.\n\n**Prior Returns and 2026 Amounts.** Use the total of the earlier taxable gifts for the running total and for the credit already used. The rate formula works for every total over $1,000,000. No tax was paid before, which tells you what covered it.",
+      "text": "**Draft Schedule A.** This is the work you are checking, so do not take any line as given.\n\n- **The three amount columns.** For each donee, ask whether the gift is the right size, whether an exclusion is allowed, and whether a deduction is missing. Some lines are right.\n- **The preparer's notes.** They explain three rows. Test each reason against the rule it claims to follow.\n\n**Client Gift File.** This has the facts for every row of the first table.\n\n- **Who was paid.** Items 5 and 7 both concern someone else's bill. Compare who received the money.\n- **What came back.** Item 2 is a sale. Compare the price with the lot's value, not with its cost.\n- **When the donee can use it.** Item 4 describes what Ignatius may do before age 35.\n- **Two items for one person.** Items 3 and 8 belong together.\n- **Citizenship, and the note on splitting.** Use the first for item 1. The second tells you that splitting is only a question for the last table.\n- **Adjusted gross income.** Decide which tax the percentage limits belong to.\n\n**Appraisal Summary.** You need only one figure from it.\n\n- **The steps.** Pick the figure that says what a buyer would pay for the interest that Solveig received.\n- **Lorcan's basis and the other 90%.** Neither changes the value of the gift.\n\n**Prior Returns and 2026 Amounts.** This is for the second table.\n\n- **Total of earlier gifts.** Use it twice: in the running total, and to find how much credit is already used.\n- **Gift tax paid.** The column of zeros tells you what covered the earlier tax.\n- **The rate formula.** Apply it to each cumulative total, not to this year's gifts alone.\n- **The exclusion and the credit.** One is an amount of gifts, and the other is an amount of tax. Do not mix them.",
       "followups": [
-        "Which payments for someone else are not gifts at all?",
-        "Why does the computation start with earlier years' gifts?",
-        "How are minority interests in a business valued?"
+        "How are gifts of publicly traded stock valued?",
+        "Which property should a donor give to shrink an estate?",
+        "When is Form 709 due?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00073.tbs-concept": 1,
-    "TBS-TCP-00073.tbs-steps": 1,
-    "TBS-TCP-00073.tbs-exhibits": 1
+    "TBS-TCP-00073.tbs-concept": 2,
+    "TBS-TCP-00073.tbs-steps": 2,
+    "TBS-TCP-00073.tbs-exhibits": 2
   }
 }

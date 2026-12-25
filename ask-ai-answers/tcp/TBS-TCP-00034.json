@@ -3,45 +3,45 @@
   "hash": "9b70cd9b77bd",
   "answers": [
     {
-      "id": "TBS-TCP-00034.tbs-concept.v1",
+      "id": "TBS-TCP-00034.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Education benefits are tested student by student, and only expenses not already covered by tax-free help count.\n\n- **American opportunity tax credit.** For a student at least half-time in the first four years of college, for at most four tax years. Up to $2,500, 40% refundable.\n- **Lifetime learning credit.** 20% of up to $10,000 of expenses per return, with no limit on years.\n- **Student loan interest.** Up to $2,500, including interest on a parent's loan for a dependent.\n- **Phase-outs.** Each benefit shrinks as modified AGI rises through its range.\n\nFor the Okafors, each family member needs a separate test. See [Coordinating 529 Plans with Education Credits](/tcp/personal-financial-planning/#coordinating-529-plans-with-education-credits).",
+      "text": "Congress offers several tax benefits for the cost of college, and each has its own tests. The same dollar of tuition can support only one credit, and a cost that someone else paid with tax-free money supports none.\n\n- **American opportunity tax credit (AOTC).** This is figured for each student. The student must be in the first four years of college and enrolled at least half-time, and the credit can be claimed for no more than four tax years. It is 100% of the first $2,000 of expenses and 25% of the next $2,000, and 40% of the credit allowed is refundable.\n- **Lifetime learning credit.** This is figured once for the whole return: 20% of up to $10,000 of expenses. It has no limit on years, and a single course to improve job skills can qualify.\n- **Which costs count.** Tuition and required fees count for both credits. Required course materials count for the AOTC wherever they are bought. Subtract tax-free scholarships and tax-free help from an employer.\n- **When a cost counts.** It counts in the year it is paid, including payment for a term that starts in the first three months of the next year.\n- **Student loan interest.** This is a deduction with a yearly maximum. It can cover interest on a loan that a parent took out for a dependent's education.\n- **Phase-outs.** Each benefit shrinks as modified AGI moves through its range. The interest deduction lowers modified AGI for the credits, so figure it first.\n\nFor the Okafors, ask who is studying, in which year of college, what has been claimed before, and who really paid. Only then compute anything. See [Coordinating 529 Plans with Education Credits](/tcp/personal-financial-planning/#coordinating-529-plans-with-education-credits).",
       "followups": [
-        "Can one student's expenses support both credits?",
-        "Which expenses count only for the American opportunity credit?",
-        "Can prepaying next term's tuition raise this year's credit?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-TCP-00034.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Ada (B2).** The Client Information Sheet shows a full-time sophomore with one earlier claim, so take the American opportunity credit.\n2. **Kwame (B3).** The credit was claimed for 2022 through 2025, which uses all four years. That leaves the lifetime learning credit.\n3. **Ngozi (B4).** Education Costs for 2026 shows Ridgeline paid all $2,400 tax-free, so neither credit applies.\n4. **Loan interest (second table, B2).** Modified AGI before this deduction is the two wages, $96,000 + $74,500 = $170,500. That is below $175,000, so deduct the $2,500 maximum.\n5. **Ada's expenses (B3).** Add $9,400 tuition and $800 books, then subtract the $3,000 scholarship: $7,200. Room and board never counts.\n6. **Ada's credit (B4).** The full credit is 100% of the first $2,000 of expenses plus 25% of the next $2,000, or $2,500. Modified AGI is now $170,500 - $2,500 = $168,000. That is $8,000 into the $20,000 range in Amounts for 2026, so 40% of the credit is lost: $2,500 × 60% = $1,500.\n7. **Refundable part (B5).** The refundable share is 40% of the credit allowed after the phase-out: 40% × $1,500 = $600.\n8. **Lifetime learning credit (B6).** Only Kwame's $7,500 of expenses counts. Take 20%, then keep the 60% left after the phase-out: 20% × $7,500 × 60% = $900.\n9. **Prepayment (B7).** Tuition paid in 2026 counts for 2026 if the term begins in the first three months of 2027. The Loan Statement and Tuition Bill shows a January start, so paying the bill raises expenses to $7,500 + $3,800 = $11,300, capped at $10,000. The credit becomes 20% × $10,000 × 60% = $1,200, an increase of $300.",
-      "followups": [
-        "Why is modified AGI lower for the credits than for interest?",
-        "Why does the cap limit the benefit of prepaying?",
-        "Is the lifetime learning credit limited per student or per return?"
+        "Can a 529 distribution and a credit cover the same student?",
+        "Which parts of a scholarship are taxable?",
+        "Can savings bond interest used for college be tax-free?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00034.tbs-exhibits.v2",
-      "preset": "tbs-exhibits",
-      "text": "**Client Information Sheet.** Use each person's year in school, enrollment, and earlier claims to pick a credit. The two wages are the starting point for modified AGI, and the line below them names what else can change it.\n\n**Education Costs for 2026.** It gives each student's expenses. Decide which items count, and weigh who paid and any tax-free help, which matters for Ada and Ngozi.\n\n**Loan Statement and Tuition Bill.** Check who borrowed and for whom, and the interest received. The spring 2027 bill's dates and amount are for the last row of the second table.\n\n**Amounts for 2026.** Take the interest limit and both phase-out ranges from here. Each benefit has its own range, so match the range to the benefit you are figuring.",
+      "id": "TBS-TCP-00034.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Ada (first table, B2).** The information sheet shows a full-time sophomore with one earlier claim, so she meets every test. Choose **American opportunity tax credit**. It is worth more than the other credit, and part of it is refundable.\n2. **Kwame (B3).** The AOTC was claimed for him for 2022 through 2025, which uses all four years, and he is now in his fifth year of college. Choose **Lifetime learning credit**, which has no limit on years.\n3. **Ngozi (B4).** Her course could have qualified for the lifetime learning credit, but her employer paid the whole $2,400 tax-free. The family has no expense left to claim. Choose **Neither credit**.\n4. **Student loan interest (second table, B2).** Emeka's PLUS loan paid for a dependent's education, so its interest qualifies. Modified AGI here is the two wages: $96,000 + $74,500 = $170,500. That is below $175,000, so there is no phase-out. He paid $2,800, but the maximum is **$2,500**.\n5. **Ada's expenses (B3).** Add tuition and required books, and subtract the scholarship: $9,400 + $800 - $3,000 = **$7,200**. Room and board never counts for the credit.\n6. **Ada's credit (B4).** Before the phase-out it is $2,000 + 25% × $2,000 = $2,500. Modified AGI is now $170,500 - $2,500 = $168,000, which is $8,000 into the $20,000 range. So 40% is lost and 60% is kept: $2,500 × 60% = **$1,500**. Leaving out the interest deduction would use $170,500 and give too small a credit.\n7. **Refundable part (B5).** Take 40% of the credit that is allowed, not of the $2,500 maximum: 40% × $1,500 = **$600**.\n8. **Lifetime learning credit (B6).** Only Kwame's tuition counts, because Ada's costs support the AOTC. 20% × $7,500 = $1,500, and the same phase-out leaves $1,500 × 60% = **$900**.\n9. **Paying the spring bill early (B7).** The term starts on January 11, 2027, within the first three months, so a December payment counts for 2026. Expenses would be $7,500 + $3,800 = $11,300, but the limit is $10,000. The credit would be 20% × $10,000 × 60% = $1,200, an increase of $1,200 - $900 = **$300**. Because of the cap, only $2,500 of the $3,800 helps.",
       "followups": [
-        "Which education expenses qualify for each credit?",
-        "How does a phase-out reduce a credit?",
-        "Can parents deduct interest on a loan for a child?"
+        "What if the family's modified AGI were $185,000?",
+        "What if Kwame's term began in April 2027?",
+        "What if a 529 plan had paid Ada's tuition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00034.tbs-exhibits.v3",
+      "preset": "tbs-exhibits",
+      "text": "**Client Information Sheet.** This settles which credit each person can support.\n\n- **Wages.** The two amounts start every modified AGI figure. The line below them says that there is only one adjustment to consider.\n- **Year of college and enrollment.** Compare each student with the limits on the American opportunity credit.\n- **Earlier claims.** Count the years for each child separately.\n- **The paragraph below the table.** The Social Security numbers, the clean records, and the eligible schools mean that no one fails on those grounds.\n\n**Education Costs for 2026.** This gives the expenses, but not every row counts.\n\n- **Item.** For each row, ask whether that kind of cost supports a credit, and which one. Compare tuition, textbooks, and room and board.\n- **Scholarship.** Read what it must be used for, and whether it is taxable, before you decide what to do with it.\n- **Paid by.** One row was paid by someone outside the family. The paragraph below the table says how that payment was treated for tax.\n\n**Loan Statement and Tuition Bill.** These are two separate documents for two different rows.\n\n- **Form 1098-E.** Check who borrowed, and for whom. Then compare the interest received with the maximum in the next exhibit.\n- **The spring 2027 statement.** The date that classes begin decides whether an early payment counts for 2026. Add the bill to what Kwame has already used, and compare the total with the limit on expenses.\n\n**Amounts for 2026.** This gives the maximum and the two phase-out ranges.\n\n- **Student loan interest.** Compare its range with modified AGI before the deduction.\n- **The two credits.** They share one range, so one percentage serves both. Decide whether modified AGI for the credits is the same figure that you used for the interest.",
+      "followups": [
+        "Can someone claimed as a dependent deduct student loan interest?",
+        "How much student loan debt can an employer pay tax-free?",
+        "Which identification numbers do the education credits require?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00034.tbs-concept": 1,
-    "TBS-TCP-00034.tbs-steps": 2,
-    "TBS-TCP-00034.tbs-exhibits": 2
+    "TBS-TCP-00034.tbs-concept": 2,
+    "TBS-TCP-00034.tbs-steps": 3,
+    "TBS-TCP-00034.tbs-exhibits": 3
   }
 }

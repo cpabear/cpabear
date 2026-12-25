@@ -3,45 +3,45 @@
   "hash": "073e147e16f9",
   "answers": [
     {
-      "id": "TBS-TCP-00012.tbs-concept.v1",
+      "id": "TBS-TCP-00012.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A lifetime gift removes the property's later growth from the estate, but the donee takes over the donor's basis. Property kept until death gets a basis equal to its value.\n\n- **Value.** A gift counts at its value when made, so assets of equal value use the same exclusion.\n- **Gift basis.** The donee takes the donor's basis, plus the gift tax attributable to the appreciation.\n- **Loss property.** If value is below basis at the gift, the donee uses that lower value to figure a loss.\n- **Between the two.** A sale price between the two bases produces no gain or loss.\n\nHere, weigh each asset's expected growth and its built-in gain or loss. See [Gift Planning](/tcp/gift-taxation/#gift-planning).",
+      "text": "Giving property away and leaving it at death are taxed in different ways, and good planning weighs two taxes against each other. A gift can save estate tax on future growth. Its cost is that the donor's basis goes with the property, so the built-in gain is still there for the donee to pay income tax on.\n\n- **What a gift removes from the estate.** The gift is measured at its value on the date it is made. Growth after that date belongs to the donee and escapes the donor's estate tax. This helps only a donor whose estate will be above the basic exclusion amount.\n- **Basis of appreciated property.** The donee takes the donor's basis. If the donor paid gift tax, the donee adds the part that relates to the appreciation, not the whole tax. The fraction is the net appreciation over the amount of the gift after the annual exclusion.\n- **Basis of loss property.** When the value at the gift is below the donor's basis, the donee has two bases: the donor's basis for figuring a gain, and the lower value for figuring a loss. If the sale price is between them, test each basis in turn.\n- **Property kept until death.** The heir's basis becomes the value at death. That wipes out a built-in gain, and it wipes out a built-in loss too.\n\nFor Walter, first find how much each asset is expected to grow after the gift. Then look at whether it carries a built-in gain or a built-in loss, and ask who could use that loss. For any gift on which he paid gift tax, ask how much of the tax adds to basis. See [Gift Planning](/tcp/gift-taxation/#gift-planning).",
       "followups": [
-        "Why do heirs get a new basis at death?",
-        "When does paying gift tax increase the donee's basis?",
-        "Which assets are better to keep until death?"
+        "How does portability work for a surviving spouse?",
+        "Why is the gift tax called tax-exclusive?",
+        "How are minority interests in a family business valued?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00012.tbs-steps.v1",
+      "id": "TBS-TCP-00012.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Farmland basis (Table 1, B2).** The Summary of 2025 Gift Tax Return shows $84,000 of gift tax. Only the share for appreciation adds to basis: $84,000 × ($1,019,000 - $319,000) ÷ $1,000,000 = $58,800. Dexter's basis is $319,000 + $58,800 = $377,800.\n2. **Farmland gain (B3).** Subtract Dexter's basis from the expected sale price to get the gain: $1,100,000 - $377,800 = $722,200.\n3. **Corvane bases (second table, B2, B3).** For gain, Renata takes Walter's $900,000 basis. For loss, she uses the lower $600,000 value.\n4. **Corvane sale (B4).** The $700,000 price falls between those bases, so there is no gain and no loss. Enter 0.\n5. **Asset to give (third table, B2).** Choose the commercial lot. It is expected to double, adding $600,000 of growth, more than any other asset.\n6. **Corvane advice (B3).** Sell them, recognize the $300,000 capital loss, and give Renata the cash. A gift of the shares would waste the loss.\n7. **Estate tax saved (fourth table, B2).** The lot's $600,000 of growth after the gift escapes estate tax, so the saving is 40% × $600,000 = $240,000.\n8. **Renata's gain (B3).** No gift tax is paid, so Renata keeps Walter's $450,000 basis: $1,200,000 - $450,000 = $750,000.",
+      "text": "1. **Dexter's basis (first table, B2).** The 2025 return shows that Walter paid $84,000 of gift tax. Only the part that relates to the appreciation adds to basis: $84,000 × ($1,019,000 - $319,000) ÷ $1,000,000 = $58,800. The $1,000,000 is the gift after the annual exclusion. Dexter's basis is $319,000 + $58,800 = **$377,800**. Adding the whole $84,000 would overstate it.\n2. **Dexter's gain (B3).** $1,100,000 - $377,800 = **$722,200**. The land's $1,019,000 value at the gift is not his basis. That treatment is for inherited property.\n3. **Renata's basis for a gain (second table, B2).** The schedule shows that the Corvane shares cost Walter $900,000 and are worth $600,000. For a gain she takes his basis, **$900,000**. No gift tax is paid, so nothing is added.\n4. **Renata's basis for a loss (B3).** For a loss she uses the lower value at the gift, **$600,000**. This rule keeps Walter from handing his $300,000 decline to someone else.\n5. **Sale for $700,000 (B4).** Test both. Against $900,000 there is no gain, and against $600,000 there is no loss. She recognizes **0**.\n6. **Which asset to give (third table, B2).** Each gift uses the same $581,000 of exclusion, so compare the growth that leaves the estate. The lot doubles and adds $600,000. The Larkfield shares add 80% × $600,000 = $480,000, the Corvane shares add 5% × $600,000 = $30,000, and the bonds add nothing. Choose **The commercial lot**.\n7. **The Corvane shares (B3).** Choose **Sell them, recognize the $300,000 capital loss himself, and give Renata the cash**. A gift wastes the loss. At his death her basis would be the value then, not $900,000. A charity gift of loss shares is deductible only at their value.\n8. **Estate tax saved (fourth table, B2).** Kept, the lot would be in Walter's estate at $1,200,000. Given now, it counts at its value today, so $600,000 of growth escapes: 40% × $600,000 = **$240,000**.\n9. **Renata's gain on the lot (B3).** She takes Walter's basis, with no gift tax to add: $1,200,000 - $450,000 = **$750,000**. That income is the price of the estate tax saving.",
       "followups": [
-        "What if Renata inherited the lot instead?",
-        "How can Walter use a capital loss?",
-        "Why not add all the gift tax to basis?"
+        "What if Renata inherited the lot at his death?",
+        "What if Renata sold the Corvane shares for $500,000?",
+        "What if Walter had paid gift tax within three years of death?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00012.tbs-exhibits.v1",
+      "id": "TBS-TCP-00012.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Memo from Engagement Manager.** It sets the goal, the largest estate tax cut, and the 40% rate. It also says no gift tax is due on a 2026 gift, which matters for Renata's basis. You can skip Walter's income tax bracket for the calculations.\n\n**Schedule of Assets Under Consideration.** Use the outlook column to compare which asset's growth would leave the estate. Use the Corvane row's value and basis for Renata's bases and for the advice on those shares. Use the lot row for both Part 4 amounts.\n\n**Summary of 2025 Gift Tax Return.** This is only for Dexter's basis and gain. Use the value, Walter's basis, the taxable gift, and the gift tax paid. The earlier years' taxable gifts are not needed.",
+      "text": "**Memo from Engagement Manager.** This gives Walter's goal and the assumptions behind it.\n\n- **The goal.** He wants the gift that cuts estate tax the most. Read each asset with that in mind for the first question in the third table.\n- **The estate's size and the 40% rate.** The first tells you that his estate will owe tax, so removing growth helps. The second turns an amount of growth into an amount of tax.\n- **The $581,000 taxable gift.** It is the same for every asset, so ask what does differ between them.\n- **No gift tax due in 2026.** Remember this when you figure Renata's basis in anything she is given.\n- **Walter's 37% bracket.** It enters none of the computations.\n\n**Schedule of Assets Under Consideration.** This is for everything about Renata. Compare the columns in pairs.\n\n- **Value and outlook.** Turn each outlook into dollars of growth after the gift. The four current values are the same, which makes them easy to compare.\n- **Value and basis.** See whether each asset has a built-in gain or a built-in loss. For the Corvane shares, that decides which basis rules apply and who could use the loss. For the lot, you need the basis for the last amount.\n- **The note on values.** It confirms that the values can be relied on, so there is nothing to recompute.\n\n**Summary of 2025 Gift Tax Return.** This is only for Dexter's farmland.\n\n- **Value and Walter's basis.** The difference between them is the net appreciation.\n- **Annual exclusion and taxable gift.** Decide which figure is the bottom of the fraction for the gift tax adjustment.\n- **Gift tax paid.** Work out what share of it belongs in basis.\n- **Taxable gifts of earlier years.** They explain why tax was due, but they are not needed here.\n- **The note below the table.** With no improvements and no depreciation, nothing else changes Dexter's basis.",
       "followups": [
-        "How does a donee figure basis in gifted property?",
-        "Why does expected appreciation matter in choosing gifts?",
-        "What happens to basis when property is inherited?"
+        "How does the estate tax count lifetime taxable gifts?",
+        "Why is income-producing property sometimes given to children?",
+        "What happens to a donee's basis if no gift tax is paid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00012.tbs-concept": 1,
-    "TBS-TCP-00012.tbs-steps": 1,
-    "TBS-TCP-00012.tbs-exhibits": 1
+    "TBS-TCP-00012.tbs-concept": 2,
+    "TBS-TCP-00012.tbs-steps": 2,
+    "TBS-TCP-00012.tbs-exhibits": 2
   }
 }

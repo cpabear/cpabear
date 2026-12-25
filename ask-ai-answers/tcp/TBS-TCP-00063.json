@@ -3,45 +3,45 @@
   "hash": "3ce8d787e381",
   "answers": [
     {
-      "id": "TBS-TCP-00063.tbs-concept.v1",
+      "id": "TBS-TCP-00063.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Taxable gifts are the completed gifts left after exclusions and deductions, figured donee by donee for each donor.\n\n- **Annual exclusion.** Each donor gets $19,000 per donee for present interests.\n- **Noncitizen spouse.** There is no marital deduction, only a larger exclusion of $194,000.\n- **Direct payments.** Tuition paid to a school and medical bills paid to a provider are excluded without limit.\n- **Gift splitting.** Consenting spouses treat gifts to third parties as made half by each. Neither may be a nonresident noncitizen.\n- **529 election.** A contribution may be spread over five years.\n\nHere, sort each transfer first, then split, then apply the exclusion. See [Taxable Gifts](/tcp/gift-taxation/#taxable-gifts).",
+      "text": "The gift tax looks at one donor and one donee at a time. So the real work is sorting: which transfers are gifts, who the donor is treated as being, and which exclusion applies to each donee. The arithmetic comes last.\n\n- **Is it a completed gift?** A gift is complete when the donor gives up control. A donor who can still take the property back has not made one yet.\n- **Is it left out altogether?** Payments made straight to a school for tuition, or to a provider for medical care, are not gifts in any amount. Other costs of a student's life do not qualify, even when the school is paid.\n- **Gift splitting.** Spouses who both consent treat each gift to a third party as made half by each. It never reaches a gift from one spouse to the other. It also has conditions about the marriage, and about the citizenship or residence of both spouses.\n- **A spouse who is not a citizen.** The unlimited marital deduction is only for a spouse who is a U.S. citizen. For any other spouse, a larger annual exclusion takes its place.\n- **The 529 election.** A donor may treat a contribution, up to five times the annual exclusion, as made evenly over five years. The election therefore uses exclusion in the later years as well.\n- **Tax and returns.** Earlier taxable gifts have used part of the basic exclusion amount. Whether each spouse must file is a separate question from whether any tax is due.\n\nFor Stellan, go through the log row by row and mark each transfer as not a gift, a gift that is split, or a gift that is his alone. See [Taxable Gifts](/tcp/gift-taxation/#taxable-gifts).",
       "followups": [
-        "When is a transfer to a trust a completed gift?",
-        "What does the five-year 529 election do?",
-        "How does the unified credit offset gift tax?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-TCP-00063.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Gift to Annelie (B2).** She is not a U.S. citizen, so use her $194,000 exclusion: $230,000 - $194,000 = $36,000. A gift to a spouse cannot be split.\n2. **Niamh (B3).** Each spouse's half of the 529 gift is $75,000, or $15,000 a year over five years. Add half the birthday check, $5,000. Then $20,000 - $19,000 = $1,000.\n3. **Emrys (B4).** Tuition paid to the college is excluded. Room, board, and the check are gifts of $42,000, or $21,000 each. Subtract $19,000 to get $2,000.\n4. **Totals (B5, B6).** Split, Caspian's gift is $32,000 from each spouse, leaving $13,000 after the exclusion. The surgery bill was paid directly to the hospital, so it is excluded. Stellan can revoke the living trust, so the transfer to it is not a completed gift. Stellan has $36,000 + $1,000 + $2,000 + $13,000 = $52,000. Annelie has the last three, or $16,000.\n5. **Exclusion left and tax (B7, B8).** From the Engagement Notes, subtract earlier gifts too: $15,000,000 - $3,200,000 - $52,000 = $11,748,000. The credit covers the tax, so B8 is 0.\n6. **Annelie's return (second table, B2).** Yes, she must file: her split gifts to these donees exceed the exclusion, and she makes her own 529 election.\n7. **Nonresident noncitizen (B3).** Gifts cannot be split if either spouse is a nonresident who is not a citizen. Choose the option in which Stellan reports all third-party gifts himself.\n8. **Tuition reporting (B4).** Tuition paid directly to the college is excluded without limit, and it is not reported on Form 709.\n9. **2027 room (B5).** Each spouse already has $15,000 treated as given to Niamh, so each has $4,000 left.",
-      "followups": [
-        "Why is room and board a taxable gift?",
-        "When may a consenting spouse skip filing Form 709?",
-        "Why is there no marital deduction for Annelie?"
+        "How does a withdrawal right change a gift in trust?",
+        "What happens if gifts exceed the basic exclusion amount?",
+        "What basis does a donee take in gifted property?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00063.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**2026 Transfer Log.** Every row needs a decision: who received it, what it paid for, and whether it went straight to a school or provider. Check whether Stellan kept any power to take a transfer back. These drive the donee rows and the totals.\n\n**Engagement Notes.** Use Annelie's citizenship for the gift to her and the nonresident question. Use the splitting consent and the 529 election for Niamh and the third-party gifts. The earlier gifts matter for the exclusion still available and the tax.\n\n**2026 Amounts.** Match each exclusion to its donee. The basic exclusion amount is for the last two rows of the first table.",
+      "id": "TBS-TCP-00063.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Gift to Annelie (first table, B2).** The notes say that she is a citizen of Austria, so there is no marital deduction. The exclusion for her is $194,000: $230,000 - $194,000 = **$36,000**. A gift to a spouse cannot be split.\n2. **Niamh (B3).** Half of the 529 contribution is $150,000 ÷ 2 = $75,000 for each spouse. The election spreads it: $75,000 ÷ 5 = $15,000 for 2026. Half of the birthday check adds $5,000. So $15,000 + $5,000 - $19,000 = **$1,000**.\n3. **Emrys (B4).** The $48,000 of tuition went to the college, so it is not a gift. Room and board do not qualify, even when paid to the college. Add them to his check: $25,000 + $17,000 = $42,000, or $21,000 from each spouse. $21,000 - $19,000 = **$2,000**.\n4. **Stellan's total (B5).** Caspian's $64,000 gives $32,000 each, and $32,000 - $19,000 = $13,000. The surgery bill was paid to the hospital, so it is not a gift. The trust can be revoked, so that transfer is not complete. $36,000 + $1,000 + $2,000 + $13,000 = **$52,000**.\n5. **Annelie's total (B6).** She reports the other half of each split gift: $1,000 + $2,000 + $13,000 = **$16,000**.\n6. **Exclusion left (B7).** Take off the earlier gifts and this year's: $15,000,000 - $3,200,000 - $52,000 = **$11,748,000**.\n7. **Gift tax (B8).** His total of $3,252,000 is far below $15,000,000, so the credit covers all of the tax. Enter **0**.\n8. **Must Annelie file? (second table, B2)** Her half of the gifts to Niamh, Emrys, and Caspian is more than $19,000 each, and she makes her own 529 election. Choose the **Yes** that gives those reasons. The $230,000 she received is no reason, because donees do not file.\n9. **If she were a nonresident (B3).** Splitting requires both spouses to be citizens or residents. Choose **Gift splitting would not be available**.\n10. **Reporting the tuition (B4).** It is not a gift, so choose **It is excluded and is not reported on Form 709 at all**.\n11. **Room for Niamh in 2027 (B5).** The election already assigns $15,000 from each spouse to 2027: $19,000 - $15,000 = $4,000. Choose **$4,000 for each spouse**.",
       "followups": [
-        "What makes a gift a present interest?",
-        "Which payments are excluded without any limit?",
-        "How does gift splitting work?"
+        "What if Annelie were a U.S. citizen?",
+        "What if Stellan gave up the power to revoke the trust?",
+        "What if the 529 contribution had been $200,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00063.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**2026 Transfer Log.** Every row needs a decision, so ask the same questions of each one.\n\n- **Who received it?** Separate the row for Stellan's wife from the rows for third parties. Then group the rows for the same person, because the annual exclusion is for each donee.\n- **Who was actually paid?** Some payments went to a college or a hospital, and others to a person.\n- **What did the money pay for?** Compare the three rows for Emrys. They cover different kinds of cost, and two of them went to the college.\n- **Can Stellan take it back?** One description answers this directly.\n\n**Engagement Notes.** These facts change how the rows are treated.\n\n- **Annelie's citizenship and domicile.** These are two separate facts. Use one for the gift to her, and the other for whether the couple can split gifts. The question about a nonresident spouse changes one of them.\n- **The consent to split.** It covers third-party gifts by either spouse. Annelie made none of her own, so ask what she is treated as giving.\n- **The 529 election.** Both spouses make it, so split the contribution before you spread it. The 2027 question depends on the years after 2026.\n- **Earlier taxable gifts.** Use them for the exclusion still available, and for the tax.\n- **The last two notes.** They rule out the generation-skipping tax, and tell you which transfers are present interests.\n\n**2026 Amounts.** This gives three figures, each for a different job.\n\n- **$19,000.** Apply it once for each donor and donee, after splitting.\n- **$194,000.** Decide which one row this is for.\n- **$15,000,000.** This is the starting point for the last two rows of the first table. It is a lifetime amount, not a yearly one.",
+      "followups": [
+        "Can a donor give to charity without using the exclusion?",
+        "What is qualified terminable interest property?",
+        "How does the gift tax affect the estate tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00063.tbs-concept": 1,
-    "TBS-TCP-00063.tbs-steps": 2,
-    "TBS-TCP-00063.tbs-exhibits": 1
+    "TBS-TCP-00063.tbs-concept": 2,
+    "TBS-TCP-00063.tbs-steps": 3,
+    "TBS-TCP-00063.tbs-exhibits": 2
   }
 }

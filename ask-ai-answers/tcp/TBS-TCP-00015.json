@@ -3,45 +3,45 @@
   "hash": "98920787f3da",
   "answers": [
     {
-      "id": "TBS-TCP-00015.tbs-concept.v1",
+      "id": "TBS-TCP-00015.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A corporation's losses carry over under different rules for capital losses and net operating losses, so compute them in order.\n\n- **Capital losses.** They offset only capital gains. They carry back 3 years and forward 5, oldest used first, and then expire.\n- **Character.** A carried-over corporate capital loss is always short-term.\n- **Dividends-received deduction.** The percentage depends on ownership: 65% from 20% up to less than 80%, subject to a taxable income limit.\n- **NOLs.** Losses arising after 2017 offset at most 80% of taxable income before the NOL deduction. They carry forward indefinitely.\n\nHere, net the capital items first, then find the dividend deduction, then apply the NOL. See [Capital Losses](/tcp/entity-tax-compliance/c-corporations#capital-losses).",
+      "text": "A corporation that loses money in one year can use the loss in another, but the law keeps two kinds of loss apart. A capital loss and a net operating loss (NOL) have different targets, different lifetimes, and different limits, so the order of the computation matters.\n\n- **Capital losses.** They offset only capital gains, never operating income or dividends. A net capital loss goes back 3 years and then forward 5, to the earliest year first, and whatever is still unused after that is lost. With more than one carryover, use the oldest first.\n- **Character.** When a corporation's capital loss moves to another year, a fixed rule decides its character, and that rule is not the one for individuals.\n- **Dividends-received deduction.** A corporation deducts part of the dividends it receives from another domestic corporation, so that the same earnings are not fully taxed at every level. The rate is 50% for ownership under 20%, and 65% from 20% up to less than 80%. A limit based on taxable income can reduce it.\n- **NOLs.** A loss from a tax year beginning after 2017 generally cannot go back, but it goes forward with no time limit. The deduction cannot be more than 80% of taxable income before the NOL deduction, so a profitable year always leaves some income to tax.\n\nFor Fennimore, finish the capital items, then the dividend deduction, then the NOL, because each one feeds the next. An early mistake in the draft therefore changes every line below it. Keep a separate running balance for each loss year. See [Capital Losses](/tcp/entity-tax-compliance/c-corporations#capital-losses).",
       "followups": [
-        "How do corporate and individual capital losses differ?",
-        "What is the taxable income limit on the dividends-received deduction?",
-        "Why do post-2017 NOLs have an 80% limit?"
+        "How does an ownership change limit NOLs?",
+        "What rules apply to NOLs from before 2018?",
+        "Can the dividends-received deduction create an NOL?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00015.tbs-steps.v1",
+      "id": "TBS-TCP-00015.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Capital gain (B2).** The Supporting Details for 2026 net to $50,000 - $8,000 = $42,000. The 2021 loss absorbs all of it, so enter 0.\n2. **Dividend deduction (B3).** Fennimore owns 25% of Calder, so the rate is 65%: 65% × $40,000 = $26,000. The income limit does not reduce it.\n3. **Income before the NOL (B4).** Add operating income and dividends, subtract the deduction, and include no capital gain: $606,000 + $40,000 - $26,000 = $620,000.\n4. **NOL deduction (B5).** Post-2017 losses can offset only 80% of income: 80% × $620,000 = $496,000. That is less than the $600,000 of NOLs available.\n5. **Tax (B6).** Subtract the NOL deduction to get taxable income: $620,000 - $496,000 = $124,000. The tax at the corporate rate is 21% × $124,000 = $26,040.\n6. **NOL carryforward (B7).** Both NOLs total $600,000, and $496,000 is used, so $300,000 + $300,000 - $496,000 = $104,000 remains, all from 2024.\n7. **Capital loss carryforward (B8).** The 2024 loss of $30,000 is untouched, because the older loss used the whole gain.\n8. **Expired loss (B9).** The 2021 loss can last be used in 2026, so $45,000 - $42,000 = $3,000 expires.\n9. **Character (second table, B2).** It is a short-term capital loss, whatever its original character.\n10. **Last year (B3).** A corporate capital loss carries forward five years, so the 2024 loss can last be used in 2029.",
+      "text": "1. **Net capital gain (first table, B2).** The supporting details show a gain of $50,000 and a loss of $8,000: $50,000 - $8,000 = $42,000. The 2021 carryover of $45,000 goes first and absorbs all of it, so enter **0**. The draft's $(33,000) deducts a net capital loss from ordinary income, which a corporation cannot do.\n2. **Dividends-received deduction (B3).** Fennimore owns 25% of Calder, so the rate is 65%, not 50%: 65% × $40,000 = **$26,000**. The income limit is 65% × $646,000 = $419,900, so it does not matter here.\n3. **Taxable income before the NOL (B4).** Take operating income from the draft, and add the dividends: $606,000 + $40,000 - $26,000 = **$620,000**. No capital gain or loss belongs in this figure, because the carryover brought the net gain to zero.\n4. **NOL deduction (B5).** The carryover schedule shows $300,000 + $300,000 = $600,000 available, all from after 2017. The limit is 80% × $620,000 = **$496,000**. It uses all of the 2023 loss and $196,000 of the 2024 loss. The draft's method was right, but it started from the wrong income.\n5. **Tax (B6).** Taxable income is $620,000 - $496,000 = $124,000, and 21% × $124,000 = **$26,040**. The $30,000 of estimated tax is a payment. It does not change the tax.\n6. **NOL carryforward (B7).** $600,000 - $496,000 = **$104,000**, all from 2024, because the older loss is used first.\n7. **Capital loss carryforward (B8).** The 2021 loss used up the whole gain, so the 2024 loss of **$30,000** is untouched. The draft's note that every carryover was used is wrong.\n8. **Expired loss (B9).** Five years forward from 2021 is 2026, so this was the last chance to use that loss: $45,000 - $42,000 = **$3,000** expires.\n9. **Treatment in 2027 (second table, B2).** Choose **As a short-term capital loss**. Its character in 2024 does not matter, and the $3,000 deduction against ordinary income is only for individuals.\n10. **Last year of use (B3).** Five years forward from 2024 is **2029**. Only the NOL has no expiration date.",
       "followups": [
-        "Why can't capital losses offset operating income?",
-        "Which NOL is used first here?",
-        "How would a larger 2026 capital gain help?"
+        "What if the 2026 net capital gain had been $60,000?",
+        "What if one of the NOLs had come from 2017?",
+        "What if Fennimore had an operating loss in 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00015.tbs-exhibits.v1",
+      "id": "TBS-TCP-00015.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Draft Taxable Income Computation.** Treat each line as a claim to test. Check the capital line and its note against the carryover schedule. Check the dividend line against Fennimore's ownership of Calder, and recompute the NOL, tax, and carryforward in order. Operating income is the starting figure.\n\n**Loss Carryover Schedule.** Use each loss's year and type to set the order of use and any expiration. The unused column gives what is available. No capital gains in 2018 through 2025 matters for the carryback.\n\n**Supporting Details for 2026.** Use the Calder ownership for the deduction rate and both stock sales for the net capital gain. Estimated tax and book income do not change any amount asked.",
+      "text": "**Draft Taxable Income Computation.** This is the draft under review. Work down it in order, because each line depends on the ones above.\n\n- **Income from operations.** Nothing in the other exhibits changes it, so use it as your starting point.\n- **Dividends-received deduction.** Compare the 50% rate with what the supporting details say about ownership.\n- **Net capital gain (loss).** Ask whether a corporation can have a negative amount on this line. Then test the staff note against the carryover schedule.\n- **NOL deduction, tax, and carryforward.** The method may be sound even where the figures are not. Rework each one from your corrected income.\n\n**Loss Carryover Schedule.** This tells you what is available, and from which year.\n\n- **Item and year.** Separate the capital losses from the operating losses first, and then put each pair in order of age.\n- **Unused at January 1, 2026.** Use this column, not the original amounts.\n- **The note below the table.** With no capital gains from 2018 through 2025, no capital loss was used in a carryback. With no ownership change, no special yearly cap applies to the NOLs.\n\n**Supporting Details for 2026.** Each row either supports a line of the draft or is there to distract you.\n\n- **Calder Steel Corp.** The ownership percentage, and the fact that it is a domestic corporation, decide the deduction rate.\n- **The two sales.** Net the gain and the loss of the year before you bring in any carryover.\n- **Estimated tax.** Decide whether it changes the tax or only the balance due.\n- **Income per the audited statements.** You are computing taxable income from tax figures, so it changes no answer.",
       "followups": [
-        "What order do carryovers get used in?",
-        "How does ownership set the dividends-received deduction rate?",
-        "How long do corporate capital losses carry over?"
+        "What happens to charitable contributions in a loss year?",
+        "How does a capital loss carryback produce a refund?",
+        "How do capital loss rules differ for individuals?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00015.tbs-concept": 1,
-    "TBS-TCP-00015.tbs-steps": 1,
-    "TBS-TCP-00015.tbs-exhibits": 1
+    "TBS-TCP-00015.tbs-concept": 2,
+    "TBS-TCP-00015.tbs-steps": 2,
+    "TBS-TCP-00015.tbs-exhibits": 2
   }
 }

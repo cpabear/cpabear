@@ -3,45 +3,45 @@
   "hash": "9f3b2bdf7d04",
   "answers": [
     {
-      "id": "TBS-TCP-00006.tbs-concept.v2",
+      "id": "TBS-TCP-00006.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Passive losses can offset only passive income, except for a limited allowance for rental real estate with active participation.\n\n- **Passive income.** A limited partner with no material participation has passive income or loss, which nets first against rental losses.\n- **Active participation.** Making real management decisions qualifies, with at least a 10% interest.\n- **Allowance.** Up to $25,000, reduced by half of modified AGI above $100,000. Modified AGI ignores passive losses beyond passive income.\n- **Suspended loss.** The excess carries forward and is released on a fully taxable sale to an unrelated buyer.\n\nCorinne has two rentals and a partnership interest, so classify each one before you net anything. See [Rental Real Estate: Two Exceptions](/tcp/passive-activity-and-at-risk-loss-limitations/#rental-real-estate-two-exceptions).",
+      "text": "The passive activity rules stop investors from using losses of businesses they do not run to shelter wages and investment income. Passive losses offset passive income. What is left over waits, with one limited exception for rental real estate.\n\n- **What is passive.** A business is passive to an owner who does not materially participate in it. A rental is generally passive however much the owner does. Interest and dividends are portfolio income, never passive.\n- **Net first.** Passive income and losses from all activities are netted before anything else. A rental loss can absorb passive income from an unrelated business.\n- **The rental allowance.** An owner who actively participates may deduct up to $25,000 of the remaining rental loss against other income. Active participation is an easy standard: real management decisions, such as approving tenants and rents, and at least a 10% interest. A property manager can handle the daily work.\n- **The phase-out.** The allowance falls by 50% of modified AGI above $100,000. Modified AGI is figured before the passive activity loss, so passive losses count in it only up to passive income.\n- **Suspended losses.** Whatever is not allowed carries forward. It is divided among the activities that had losses, in proportion to those losses, so that each share can be followed to the property it came from.\n- **Leaving an activity.** What happens to its suspended losses depends on how the owner parts with it. A fully taxable sale, a sale to a relative, and a gift each have their own rule.\n\nFor Corinne, classify all three investments before you net anything. The way Granite Fork is classified affects several lines of the worksheet, so settle it first. See [Rental Real Estate: Two Exceptions](/tcp/passive-activity-and-at-risk-loss-limitations/#rental-real-estate-two-exceptions).",
       "followups": [
-        "What counts as active participation?",
-        "How is modified AGI figured for the allowance?",
-        "What releases a suspended passive loss?"
+        "Who qualifies as a real estate professional?",
+        "What are the tests for material participation?",
+        "What happens when a passive activity becomes nonpassive?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00006.tbs-steps.v2",
+      "id": "TBS-TCP-00006.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Modified AGI (C2).** Passive losses count only up to the $5,000 of Granite Fork income, so $109,000 + $2,400 + $3,600 + $5,000 - $5,000 = $115,000.\n2. **Rental loss and other passive income (C3, C4).** Corinne approves tenants, rent, and repairs for both rentals and owns at least 10% of each. That is active participation, so the rental loss is $24,000 + $8,000 = $32,000. Granite Fork's $5,000 is passive because she is a limited partner who spent no time.\n3. **Allowance (C5).** The $25,000 allowance shrinks by half of the modified AGI above $100,000, so it is $25,000 - 50% × ($115,000 - $100,000) = $17,500.\n4. **Deducted and suspended (C6, C7).** Passive income absorbs $5,000 and the allowance absorbs $17,500, so $22,500 is deducted and $9,500 carries over.\n5. **Larch Street share (C8).** The suspended loss is split in proportion to each rental's loss, so Larch Street gets $9,500 × $24,000 ÷ $32,000 = $7,125.\n6. **AGI (C9).** Add the income items and subtract the deducted loss: $109,000 + $2,400 + $3,600 + $5,000 - $22,500 = $97,500.\n7. **Sale of Larch Street (second table, B2).** A fully taxable sale to an unrelated buyer frees the suspended loss, deductible against any income.",
+      "text": "1. **Income from other passive activities (C4).** Start here, because line 1 depends on it. The Rental Records say that Corinne is a limited partner who spent no time in Granite Fork, so she does not materially participate. Its income of **$5,000** is passive. The draft treated it as nonpassive. The $3,000 distribution is not income from the activity and changes nothing.\n2. **Modified AGI (C2).** The firm guidance leaves out the passive activity loss but counts passive losses up to passive income. So $5,000 of rental loss offsets the Granite Fork income: $109,000 + $2,400 + $3,600 + $5,000 - $5,000 = **$115,000**. The draft counted the $5,000 of income and left out the loss that it absorbs.\n3. **Rental loss with active participation (C3).** Corinne sets the rent and approves repairs at Larch Street. At Birchwood Court she owns 40%, more than the 10% needed, and approves tenants, rent, and repairs with her brother. The management company does not change that. Both losses count: $24,000 + $8,000 = **$32,000**, so the draft is right.\n4. **Special allowance (C5).** The allowance falls by half of modified AGI above $100,000: $25,000 - 50% × ($115,000 - $100,000) = **$17,500**. It applies to the loss left after netting, $32,000 - $5,000 = $27,000. That is more than $17,500, so she can use the whole allowance.\n5. **Losses deducted (C6).** Two amounts get through. Passive income absorbs $5,000, and the allowance covers $17,500: $5,000 + $17,500 = **$22,500**. Entering only the allowance would forget the part used against Granite Fork.\n6. **Suspended loss (C7).** $32,000 - $22,500 = **$9,500** carries to 2027.\n7. **Larch Street's share (C8).** Divide the suspended loss by each rental's share of the losses: $9,500 × $24,000 ÷ $32,000 = **$7,125**. The other $2,375 stays with Birchwood Court.\n8. **Adjusted gross income (C9).** Now all the income counts, less the rental losses deducted: $109,000 + $2,400 + $3,600 + $5,000 - $22,500 = **$97,500**. It is lower than modified AGI because modified AGI ignores the $17,500 allowed against other income.\n9. **Sale of Larch Street (second table, B2).** Choose **Deductible in full in 2027 against any kind of income**. A fully taxable sale of the whole interest to an unrelated buyer releases the suspended loss. It offsets any gain on the sale and other passive income first, and the rest is nonpassive. Adding the loss to basis is the rule for a gift.",
       "followups": [
-        "How could a limited partner materially participate?",
-        "How would a gift of the house treat the loss?",
-        "Why does the distribution not matter?"
+        "What if she sold Larch Street to her brother instead?",
+        "What if her modified AGI were above $150,000?",
+        "What if she owned only 8% of Birchwood Court?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00006.tbs-exhibits.v1",
+      "id": "TBS-TCP-00006.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Client Organizer Summary.** Take the wage, interest, dividend, rental, and partnership figures for modified AGI and AGI. The last paragraph shows whether any other modified AGI adjustments apply.\n\n**Rental Records.** Check Corinne's ownership share and role in each property for active participation, and use the losses for her share. The Granite Fork notes show her role and the K-1 income for deciding whether it is passive. Decide what the distribution affects.\n\n**Draft Passive Loss Worksheet.** These are the lines to re-check, not figures to rely on. Use the firm guidance under the table for the modified AGI definition, and check each draft line against the other two exhibits.",
+      "text": "**Client Organizer Summary.** This is the list of Corinne's income for 2026, used for the first and last lines of the worksheet.\n\n- **Wages, interest, and dividends.** They go into both modified AGI and AGI. Decide whether any of them is passive.\n- **The two rental losses.** Decide how much of them belongs in modified AGI, and then how much in AGI. Treat these as two questions.\n- **Granite Fork income.** Its character is not settled here. Look at Corinne's role in the next exhibit.\n- **The paragraph below the table.** It rules out the other modified AGI adjustments, and any loss carried in from 2025.\n\n**Rental Records.** This decides what is passive and which losses can use the special allowance.\n\n- **Ownership and role.** For each property, compare Corinne's share with the 10% minimum, and ask whether she makes real management decisions. Consider what the management company does and does not decide.\n- **Net loss.** The amounts are already Corinne's share, so do not multiply them by 40%. The rents, expenses, and personal use lines change no answer.\n- **Granite Fork Brewing LP.** Her role and her hours decide whether its income is passive. For the distribution, ask whether cash paid out is income from the activity.\n\n**Draft Passive Loss Worksheet.** These are the lines to check, not figures to rely on.\n\n- **Line 3.** Read the note in parentheses. It is the assumption behind this line, so test it against the Rental Records.\n- **Lines 1 and 4.** Rework modified AGI from the firm guidance below the table, then run it through the allowance formula. Check how far a passive loss counts.\n- **Lines 5 and 6.** Ask whether the allowance is the only way that a rental loss can be deducted.\n- **Line 7.** Check both the 24/32 split and the amount that it is applied to.\n- **Line 8.** Recompute it last, since it uses line 5.",
       "followups": [
-        "What ownership share is needed for active participation?",
-        "How does a limited partner's role affect passive status?",
-        "What goes into modified AGI here?"
+        "How does the allowance work for married people filing separately?",
+        "Can two rentals be grouped as one activity?",
+        "Which rentals are not treated as rental activities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00006.tbs-concept": 2,
-    "TBS-TCP-00006.tbs-steps": 2,
-    "TBS-TCP-00006.tbs-exhibits": 1
+    "TBS-TCP-00006.tbs-concept": 3,
+    "TBS-TCP-00006.tbs-steps": 3,
+    "TBS-TCP-00006.tbs-exhibits": 2
   }
 }

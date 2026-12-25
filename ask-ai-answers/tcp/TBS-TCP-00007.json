@@ -3,45 +3,45 @@
   "hash": "5e3d05a49cd7",
   "answers": [
     {
-      "id": "TBS-TCP-00007.tbs-concept.v1",
+      "id": "TBS-TCP-00007.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A partnership loss must clear three limits in order: basis, then at-risk, then passive activity.\n\n- **Basis.** It includes contributed cash and property at adjusted basis, plus the partner's share of all partnership debt.\n- **At-risk.** It excludes nonrecourse debt the partner is not liable for, apart from certain real estate financing.\n- **Passive.** A limited partner who does not work in the business can use the loss only against passive income.\n- **Carryovers.** Each limit holds its own suspended loss for later years.\n\nFor Annika, run 2025 and 2026 in order, since each year's figures start from the last. See [The Order of the Limits](/tcp/passive-activity-and-at-risk-loss-limitations/#the-order-of-the-limits).",
+      "text": "A partner's loss has to pass several tests before it can be deducted, and each asks a different question. Has the partner invested enough? Could the partner really lose that much? Does the partner work in the business? Only the part that passes one test moves on to the next, and each test keeps its own carryforward.\n\n- **Basis.** This counts cash contributed, the adjusted basis of property contributed, and the partner's share of partnership liabilities. A smaller share of those liabilities is treated as a cash distribution, which lowers basis.\n- **At-risk.** This is narrower. It counts the money and the basis of property put in, plus debt the partner would have to repay personally. Nonrecourse debt is left out, because the lender can look only to the collateral. The main exception is certain commercial loans secured by real property.\n- **Who shares a debt.** A recourse debt belongs to the partners who would bear the loss. A nonrecourse debt is shared among the partners because no one is personally liable.\n- **Passive activity.** Loss from a business in which the partner does not materially participate offsets only passive income. A limited partner can meet just three of the seven participation tests, and all three depend on having worked in the business.\n- **What each loss reduces.** Basis falls by the loss that passed the basis test, even if a later test suspends it. The amount at risk falls by the loss that passed the at-risk test.\n\nFor Annika, work through 2025 completely before you start 2026, because every opening figure in 2026 is a closing figure from 2025. Keep three running balances: basis, amount at risk, and passive losses. See [The Order of the Limits](/tcp/passive-activity-and-at-risk-loss-limitations/#the-order-of-the-limits).",
       "followups": [
-        "How does debt affect basis and at-risk amounts differently?",
-        "Does a basis reduction happen for an at-risk suspended loss?",
-        "What is qualified nonrecourse financing?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-TCP-00007.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Tractor (first table, B2).** Contributed property adds its $12,000 basis to both basis and the amount at risk.\n2. **Equipment note (B3).** Her share of any partnership debt adds to basis. It does not add to the amount at risk, because no partner is personally liable on the note. The exception for qualified nonrecourse financing covers only real property.\n3. **Bank line (B4).** Only the general partner is liable, so her share is zero for both.\n4. **2025 allowed and suspended (second table, B2, B3).** At-risk is $30,000 + $12,000 = $42,000. That much of the $50,000 loss is allowed, and $8,000 is suspended.\n5. **2026 allowed and suspended (C2, C3).** The 2025 loss used up her amount at risk, so only the $10,000 contribution is at risk now. The $18,000 loss plus $8,000 is $26,000, so $10,000 is allowed and $16,000 is suspended.\n6. **Passive carryovers (B4, C4).** The losses are passive because she is a limited partner who does not work in the business. The $42,000 from 2025 is suspended with no passive income. In 2026, add $10,000 for $52,000, less Kestrel Point's $7,000, leaving $45,000.\n7. **Basis (third table, B2).** For 2025, contributions plus her debt share give $42,000 + $80,000 = $122,000. The whole $50,000 loss reduces that to $72,000. For 2026, add the contribution and subtract the note decrease and the loss: $72,000 + $10,000 - $4,000 - $18,000 = $60,000.",
-      "followups": [
-        "Why did basis fall by the suspended loss too?",
-        "What happens to the $16,000 later?",
-        "Why is the note's decrease treated as a distribution?"
+        "What is qualified nonrecourse financing?",
+        "What happens if the amount at risk falls below zero?",
+        "Where does the excess business loss limit fit?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00007.tbs-exhibits.v2",
-      "preset": "tbs-exhibits",
-      "text": "**Partnership Summary.** Decide what each contribution does to each limit, and whether the tractor counts at its basis or its value. For each debt, check who is liable, what secures it, and who lent the money, to decide how it affects each limit. Note her limited partner role for the passive rules.\n\n**Schedules K-1 Summary.** Use the losses, contributions, and debt shares for each year, and Kestrel Point's 2026 income as a possible passive offset. The distribution lines show nothing was paid out, so they change no figure.\n\n**Email from Senior.** It says the 2025 return must be amended and gives the opening basis and at-risk amounts, where your figures start. Do not rely on the other firm's deduction.",
+      "id": "TBS-TCP-00007.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **The tractor (first table, B2).** Contributed property counts for both limits, at its $12,000 adjusted basis, not its $20,000 value. Choose **Increases both basis and the amount at risk**.\n2. **The equipment note (B3).** The Partnership Summary says that no partner is personally liable. Annika's 20% share still adds to her basis, but nonrecourse debt is not at risk. The exception for qualified nonrecourse financing covers only real property, and never a loan from the seller. Choose **Increases basis but not the amount at risk**.\n3. **The line of credit (B4).** Only the general partner is personally liable, so he alone shares this recourse debt. Annika's Schedule K-1 shows zero. Choose **Increases neither basis nor the amount at risk**.\n4. **2025 at-risk limit (second table, B2 and B3).** Basis is $30,000 + $12,000 + $80,000 = $122,000, so the whole $50,000 loss passes the first test. The amount at risk is $30,000 + $12,000 = $42,000. So **$42,000** is allowed, and $50,000 - $42,000 = **$8,000** is suspended.\n5. **2026 at-risk limit (C2 and C3).** The 2025 loss used up her amount at risk: $42,000 - $42,000 = $0. The $10,000 she contributed in March brings it to $10,000. The losses to test are $18,000 + $8,000 = $26,000. So **$10,000** is allowed, and $26,000 - $10,000 = **$16,000** carries to 2027. The drop in the note does not matter here, because the note was never at risk.\n6. **2025 passive carryforward (B4).** Annika is a limited partner who has never worked in the business, so the $42,000 that passed the at-risk test is a passive loss. She had no passive income in 2025, so all **$42,000** is suspended. The other firm was wrong to deduct it against her salary.\n7. **2026 passive carryforward (C4).** Add the loss that passed this year: $42,000 + $10,000 = $52,000. Kestrel Point's $7,000 is passive income, because she does not participate there either. It absorbs $7,000, which leaves **$45,000**.\n8. **Outside basis at the end of 2026 (third table, B2).** Basis falls by the whole 2025 loss, even the part that the later tests suspended: $122,000 - $50,000 = $72,000. In 2026, add the cash, and subtract the $4,000 drop in her share of the note ($80,000 - $76,000) and the loss: $72,000 + $10,000 - $4,000 - $18,000 = **$60,000**. Subtracting only the losses that she could deduct would overstate it.",
       "followups": [
-        "What makes a partnership liability nonrecourse?",
-        "How do contributions affect the amount at risk?",
-        "Which limit is applied first?"
+        "What if the equipment note were a bank mortgage on land?",
+        "What would let Annika use the $16,000 later?",
+        "What happens to these losses if she sells her interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00007.tbs-exhibits.v3",
+      "preset": "tbs-exhibits",
+      "text": "**Partnership Summary.** This decides the first table, and it supplies the contributions for both years.\n\n- **Annika's role.** She is a limited partner with a 20% interest. Keep that in mind for the passive rules, and for who has to pay the partnership's debts.\n- **What she contributed.** Note the cash and the date of each contribution, since they belong to different years. The tractor has an adjusted basis and a fair market value, so decide which one the limits use.\n- **Equipment note.** Ask three things: who is personally liable, what secures it, and who lent the money. The last two tell you whether the exception to the at-risk rule can apply.\n- **Bank line of credit.** Find out who would have to pay if the partnership could not. The statement that limited partners need not contribute more, and that Annika has guaranteed nothing, matters here.\n\n**Schedules K-1 Summary.** This gives the amounts to run through the limits, one year at a time.\n\n- **Ordinary business income or loss.** Take 2025 first. For Kestrel Point, use the note below the table to decide what kind of income it is, and which carryforward it can reduce.\n- **Capital contributed.** Compare these with the Partnership Summary. The 2025 figure is made up of two items.\n- **Share of nonrecourse liabilities.** Compare the two year-end amounts. Then decide which of the running balances a change in this share affects.\n- **Share of recourse liabilities and distributions.** The zeros confirm facts from the first exhibit, and that no cash was paid out.\n\n**Email from Senior.** This sets the starting point. Basis and amount at risk were both zero before Annika was admitted, so nothing has to be brought in from earlier years. The other firm's deduction of the whole $50,000 is what you are checking, so do not carry any of its figures forward.",
+      "followups": [
+        "What counts as material participation for a limited partner?",
+        "Does recourse debt add to the amount at risk?",
+        "Which of the limits is applied last?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00007.tbs-concept": 1,
-    "TBS-TCP-00007.tbs-steps": 2,
-    "TBS-TCP-00007.tbs-exhibits": 2
+    "TBS-TCP-00007.tbs-concept": 2,
+    "TBS-TCP-00007.tbs-steps": 3,
+    "TBS-TCP-00007.tbs-exhibits": 3
   }
 }
