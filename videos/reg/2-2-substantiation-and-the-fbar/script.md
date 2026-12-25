@@ -69,13 +69,13 @@ There's one twist, and it only matters in court. On a question of fact, the burd
 
 ```screen
 # The test looks at the total, not at each account
-chart h=600 x=0..12 y=0..15000:5000 $ xt="0 January, 9 September, 12 December"
+chart h=680 x=0..12 y=0..12500:5000 $ xt="0 January, 9 September, 12 December"
 - @lim hline dark 10000
-- @a line gray 0,2500 9,6000 12,3000 at=6.2,6350 ;; Savings
-- @b line gray 0,1200 9,3500 12,1500 at=6.2,3850 ;; Checking
-- @c line gray 0,800 9,2000 12,500 at=6.2,650 ;; Joint
+- @a line gray 0,2500 9,6000 12,3000 at=6.2,6300 ;; Savings
+- @b line gray 0,1200 9,3500 12,1500 at=6.2,3950 ;; Checking
+- @c line gray 0,800 9,2000 12,500 at=6.2,800 ;; Joint
 - @sum line green 0,4500 9,11500 12,5000 at=1,8800 ;; All three together
-- @pk dot green 9,11500 at=9.3,12300 ;; $11,500
+- @pk dot green 9,11500 at=9.4,11800 ;; $11,500
 ```
 
 Now, back to Portugal. Here's her year. [a] The savings account goes up to $6,000. [b] The checking account gets to $3,500, [c] and the joint one gets to $2,000. No single account is anywhere near [lim] $10,000. But that's not what the rule asks. [sum] It asks about all of them together. You take the highest balance of each account, and you add them up. $6,000, plus $3,500, plus $2,000. [pk] That's $11,500. And it only has to go over $10,000 at some time in the year. By December, she's down to $5,000, and it doesn't matter. She has to file.
@@ -133,7 +133,7 @@ table Her FBAR is missing | The most it can cost
 text @crim Hiding an account can also be a crime
 ```
 
-Let's put the three cases side by side. [a] If she had a good reason, and the balance was properly reported, there's nothing to pay. [b] If she just didn't know, it's up to $10,000 for that year's report. [c] And if she did it on purpose, it's $100,000, [c2] or half of the balance in the account, whichever is more. So for Maya, the penalty could be much bigger than the money. [crim] And hiding an account can also be a crime, with fines and prison. The dollar amounts go up with inflation, so the exam uses these round ones.
+Let's put the three cases side by side. [a] If she had a good reason, and the balance was properly reported, there's nothing to pay. [b] If she just didn't know, it's up to $10,000 for that year's report. [c] And if she did it on purpose, it's $100,000, [c2] or half of the balance in the account, whichever is more. So for Maya, the penalty could be much bigger than the money. [crim] And hiding an account can also be a crime, with fines and prison. The dollar amounts go up with inflation every year, so learn these round ones.
 
 ## All of it on one screen (recap)
 

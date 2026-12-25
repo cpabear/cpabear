@@ -222,4 +222,4 @@ answers
 
 ## Where to go next (outro)
 
-So the next time a deduction looks wrong, check what else the company bought that year. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where a company buys one building and sells another. [next] In the next video, a business deducts a whole machine in its first year, and you'll see when it can't. [date] See you there.
+So the next time a deduction looks wrong, check what else the company bought that year. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where a company buys two buildings and sells one. [next] In the next video, a business deducts a whole machine in its first year, and you'll see when it can't. [date] See you there.

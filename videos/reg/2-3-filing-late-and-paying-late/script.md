@@ -73,9 +73,9 @@ Paying late is the slow one. It's half of one percent a month. So for Nora, that
 
 ```screen
 # Filing late costs 5% a month, and it covers both
-columns h=430 $ stacked
-- (legend) green Filing late
-- (legend) gray Paying late
+columns h=430 $ stacked bare
+- (legend) green Filing late, $450 a month
+- (legend) gray Paying late, $50 a month
 - @c1 Month 1 | 450 | 50
 - @c2 Month 2 | 450 | 50
 - @c3 Month 3 | 450 | 50
@@ -188,7 +188,7 @@ answers
 - @x3 $1,200 ;; 5% is for filing late
 ```
 
-[w] By April 15, Morgan had paid $42,000 of $50,000. That's 84%, so the 90% rule doesn't help. [u] The unpaid part is $8,000. [m] From April 15 to July 10, that's three months. [p] Half a percent, times three, times $8,000, is [ok] $120. Now the others. [x1] Zero would be right with 90% paid. [x2] $750 uses the whole $50,000. [x3] And $1,200 uses 5%, which is the rate for filing late. Morgan filed in July, but with an extension, July isn't late.
+[w] By April 15, Morgan had paid $42,000 of $50,000. That's 84%, so the 90% rule doesn't help. [u] The unpaid part is $8,000. [m] From April 15 to July 10 counts as three months. [p] Half a percent, times three, times $8,000, is [ok] $120. Now the others. [x1] Zero would be right with 90% paid. [x2] $750 uses the whole $50,000. [x3] And $1,200 uses 5%, which is the rate for filing late. Morgan filed in July, but with an extension, July isn't late.
 
 ## Where to go next (outro)
 

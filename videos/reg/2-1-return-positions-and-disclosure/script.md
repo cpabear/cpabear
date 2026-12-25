@@ -34,7 +34,7 @@ svg h=690
 <g data-at="sa"><path d="M400 220H620" stroke="var(--text)" stroke-width="8" /><text x="350" y="233" text-anchor="end">About 40%</text><text x="680" y="233" font-weight="500">Substantial authority</text></g>
 <g data-at="ml"><path d="M400 70H620" stroke="var(--text)" stroke-width="8" /><text x="350" y="83" text-anchor="end">Over 50%</text><text x="680" y="83" font-weight="500">More likely than not</text></g>
 <g data-at="thumb" data-fx="fade"><text x="1680" y="313" text-anchor="end" class="ax">Rules of thumb,</text><text x="1680" y="361" text-anchor="end" class="ax">not in the regulations</text></g>
-<g data-at="ava" data-fx="fade" data-hide="1"><path d="M400 356H620" stroke="var(--green)" stroke-width="8" stroke-dasharray="18 12" /><text x="680" y="369" style="fill:var(--green-text)" font-weight="500">Ava, at about 25%</text></g>
+<g data-at="ava" data-fx="fade" data-hide="1"><path d="M400 396H620" stroke="var(--green)" stroke-width="8" stroke-dasharray="18 12" /><text x="680" y="409" style="fill:var(--green-text)" font-weight="500">Ava, at about 25%</text></g>
 ```
 
 Think of it as a ladder. The higher you stand, the better your chance of winning, and the safer you are from a penalty. [nf] At the bottom is a position that's not frivolous. It has somewhere above a 5 or 10% chance. That's the floor. [rb] The next rung is a reasonable basis, at about 20%. [sa] Then comes substantial authority, at about 40%. [ml] And at the top is more likely than not, which means more than 50%. [thumb] Those percentages are only rules of thumb. You won't find them in the regulations, but they help you to keep the rungs in order. [ava] So where's Ava? At one in four, she's above a reasonable basis, but she's well short of substantial authority. That's an awkward place to stand, and it's the one the exam likes most.
@@ -58,7 +58,7 @@ What is Ava afraid of? If the IRS disallows the deduction, she'll owe the tax ei
 ## How you tell them (form)
 
 ```screen
-# Telling the IRS is one page with the return
+# Telling the IRS takes one form with the return
 [left 48]
 doc Disclosure Statement ;; Form 8275
 - @who Ava's Bakery | This year

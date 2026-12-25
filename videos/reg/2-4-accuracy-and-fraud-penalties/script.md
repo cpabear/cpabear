@@ -101,12 +101,12 @@ A third way is to put the wrong value on something. Say Rita also gives an old p
 # The bigger the penalty, the better the proof
 svg h=560
 <path class="gr" d="M0 540H1680" />
-<g data-at="p1"><column x="0" y="400" width="300" height="140" class="gray" /><text x="0" y="292" font-weight="500">More likely than not</text><text x="0" y="344" class="ax">Rita, to clear a part of it</text></g>
+<g data-at="p1"><column x="0" y="400" width="300" height="140" class="gray" /><text x="0" y="292" font-weight="500">Preponderance of evidence</text><text x="0" y="344" class="ax">Rita, to clear a part of it</text></g>
 <g data-at="p2"><column x="600" y="270" width="300" height="270" class="green" /><text x="600" y="162" font-weight="500">Clear and convincing</text><text x="600" y="214" class="ax">The IRS, for the 75%</text></g>
 <g data-at="p3"><column x="1180" y="130" width="300" height="410" class="gray" /><text x="1180" y="42" font-weight="500">Beyond a reasonable doubt</text><text x="1180" y="94" class="ax">The government, for a crime</text></g>
 ```
 
-75% is a lot, so the IRS has to earn it. For most questions in tax, it's the taxpayer who has to prove things. Fraud is different. [p2] The IRS has to prove it, with clear and convincing evidence. A bad mistake isn't enough. It has to show that Rita meant to do it. [p3] And if the government wants to send her to prison, the bar goes up again. Tax evasion is a crime, with up to five years, and it has to be proved beyond a reasonable doubt. So she could lose the case about the 75% and still win the criminal one. [p1] The lowest bar here is just more likely than not. And that one is for Rita, as you're about to see.
+75% is a lot, so the IRS has to earn it. For most questions in tax, it's the taxpayer who has to prove things. Fraud is different. [p2] The IRS has to prove it, with clear and convincing evidence. A bad mistake isn't enough. It has to show that Rita meant to do it. [p3] And if the government wants to send her to prison, the bar goes up again. Tax evasion is a crime, with up to five years, and it has to be proved beyond a reasonable doubt. So she could lose the case about the 75% and still win the criminal one. [p1] The lowest bar here is just more likely than not, and the law calls it a preponderance of the evidence. That one is for Rita, as you're about to see.
 
 ## Part fraud, part mistake (mixed)
 

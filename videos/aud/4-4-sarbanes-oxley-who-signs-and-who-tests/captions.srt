@@ -1,0 +1,638 @@
+1
+00:00:00,600 --> 00:00:03,795
+Say that a public company's
+report was wrong.
+
+2
+00:00:03,795 --> 00:00:09,635
+Revenue was too high, two years in a
+row, and now everybody has an excuse.
+
+3
+00:00:09,635 --> 00:00:13,915
+The CEO signed the report, and
+says, I'm not an accountant.
+
+4
+00:00:13,915 --> 00:00:18,595
+The directors were supposed to
+watch, and they say, nobody told us.
+
+5
+00:00:18,595 --> 00:00:22,675
+And the auditor says, nobody
+asked us to test the controls.
+
+6
+00:00:22,835 --> 00:00:27,315
+In 2002, Congress passed a
+law about excuses like those.
+
+7
+00:00:27,315 --> 00:00:30,195
+It's called the Sarbanes-Oxley Act.
+
+8
+00:00:30,195 --> 00:00:33,766
+In this video, we'll take the
+six sections that you need,
+
+9
+00:00:33,766 --> 00:00:37,122
+and pin each one to the
+person who has to do it.
+
+10
+00:00:37,822 --> 00:00:42,137
+Here's Polar Inc. Its stock
+is registered with the SEC,
+
+11
+00:00:42,137 --> 00:00:46,039
+so it's an issuer, and
+this law is for issuers.
+
+12
+00:00:46,039 --> 00:00:48,919
+At the top, there's the
+board of directors.
+
+13
+00:00:48,919 --> 00:00:52,186
+A few of those directors
+make up the audit committee,
+
+14
+00:00:52,186 --> 00:00:54,039
+and their job is to watch.
+
+15
+00:00:54,039 --> 00:00:56,439
+On the other side is management.
+
+16
+00:00:56,439 --> 00:01:01,079
+The CEO runs the company, and the
+CFO is in charge of the numbers.
+
+17
+00:01:01,079 --> 00:01:02,359
+They sign.
+
+18
+00:01:02,359 --> 00:01:05,719
+And then there's us, the outside auditor.
+
+19
+00:01:05,719 --> 00:01:06,919
+We test.
+
+20
+00:01:07,079 --> 00:01:09,079
+Look at where we are on this chart.
+
+21
+00:01:09,079 --> 00:01:11,239
+We aren't under the CFO.
+
+22
+00:01:11,239 --> 00:01:13,479
+We're under the people who watch.
+
+23
+00:01:13,479 --> 00:01:16,364
+That's the first thing
+that this law cares about.
+
+24
+00:01:17,064 --> 00:01:17,801
+Think about it.
+
+25
+00:01:17,801 --> 00:01:21,641
+The CFO prepares the
+numbers, and we check them.
+
+26
+00:01:21,801 --> 00:01:27,161
+If the CFO could hire us and set our
+fee, how hard would we push back?
+
+27
+00:01:27,401 --> 00:01:31,641
+So under Section 301, that
+isn't the CFO's call.
+
+28
+00:01:31,641 --> 00:01:33,481
+It's the audit committee's.
+
+29
+00:01:33,481 --> 00:01:37,721
+It appoints the auditor, sets
+the pay, and oversees the work.
+
+30
+00:01:37,721 --> 00:01:41,321
+And everybody on that committee
+has to be independent.
+
+31
+00:01:41,321 --> 00:01:44,841
+A director who also runs a
+division can't be on it.
+
+32
+00:01:45,161 --> 00:01:47,241
+Then there's one more job.
+
+33
+00:01:47,241 --> 00:01:50,186
+The committee has to have
+a way to hear complaints,
+
+34
+00:01:50,186 --> 00:01:52,681
+including secret ones from employees.
+
+35
+00:01:52,841 --> 00:01:55,588
+So if a clerk at Polar sees fake invoices,
+
+36
+00:01:55,588 --> 00:01:59,309
+there's somewhere to go that
+isn't the clerk's boss.
+
+37
+00:02:00,009 --> 00:02:01,207
+Now management.
+
+38
+00:02:01,207 --> 00:02:06,533
+Under Section 302, the CEO and the
+CFO each sign a certification,
+
+39
+00:02:06,533 --> 00:02:11,047
+and it goes with every
+annual and quarterly report.
+
+40
+00:02:11,207 --> 00:02:13,767
+In plain words, it says this.
+
+41
+00:02:13,767 --> 00:02:17,687
+As far as I know, there's no
+material misstatement in here.
+
+42
+00:02:17,687 --> 00:02:20,487
+The statements present the company fairly.
+
+43
+00:02:20,487 --> 00:02:22,566
+I'm responsible for the controls,
+
+44
+00:02:22,566 --> 00:02:26,407
+over what we disclose and
+over our financial reporting.
+
+45
+00:02:26,407 --> 00:02:31,427
+And if I found significant deficiencies
+in those controls, or any fraud,
+
+46
+00:02:31,427 --> 00:02:32,967
+I told somebody.
+
+47
+00:02:32,967 --> 00:02:35,207
+The auditor and the audit committee.
+
+48
+00:02:35,207 --> 00:02:36,647
+Both of them sign it.
+
+49
+00:02:36,807 --> 00:02:40,887
+So "I'm not an accountant"
+isn't an answer anymore.
+
+50
+00:02:40,887 --> 00:02:44,247
+But notice that it says
+"based on my knowledge."
+
+51
+00:02:44,247 --> 00:02:47,306
+It isn't a promise that
+every number is right.
+
+52
+00:02:48,006 --> 00:02:49,677
+Signing is one thing.
+
+53
+00:02:49,677 --> 00:02:51,437
+Has anybody looked?
+
+54
+00:02:51,437 --> 00:02:55,197
+That's Section 404, and it has two halves.
+
+55
+00:02:55,197 --> 00:02:59,501
+In the first one, management has to
+report on its own internal control
+
+56
+00:02:59,501 --> 00:03:03,437
+over financial reporting, and
+say whether it's effective.
+
+57
+00:03:03,437 --> 00:03:07,037
+In the second, the auditor
+gives an opinion on it, too.
+
+58
+00:03:07,037 --> 00:03:10,397
+But that half is only for
+larger public companies.
+
+59
+00:03:10,397 --> 00:03:13,547
+So at a small one,
+management still reports,
+
+60
+00:03:13,547 --> 00:03:16,717
+and the auditor doesn't have to attest.
+
+61
+00:03:16,717 --> 00:03:20,157
+The exam also likes to
+mix up the calendar.
+
+62
+00:03:20,157 --> 00:03:23,357
+Section 302 comes with every report.
+
+63
+00:03:23,357 --> 00:03:27,677
+The first quarter, the second,
+the third, and the year.
+
+64
+00:03:27,677 --> 00:03:31,837
+Section 404 comes once,
+with the annual report.
+
+65
+00:03:31,837 --> 00:03:35,826
+So if a question says "quarterly,"
+think of the signatures.
+
+66
+00:03:36,526 --> 00:03:41,486
+Two sections work in another way, and
+this is where people lose a point.
+
+67
+00:03:41,726 --> 00:03:46,446
+Section 407 is about a financial
+expert on the audit committee.
+
+68
+00:03:46,606 --> 00:03:48,838
+Does Polar have to have one?
+
+69
+00:03:49,938 --> 00:03:51,921
+Not under this section.
+
+70
+00:03:51,921 --> 00:03:54,401
+What it has to do is tell you.
+
+71
+00:03:54,401 --> 00:03:57,681
+Is there at least one financial
+expert on the committee?
+
+72
+00:03:57,681 --> 00:03:59,681
+If there is, say so.
+
+73
+00:03:59,681 --> 00:04:02,001
+If there isn't, say why not.
+
+74
+00:04:02,241 --> 00:04:06,081
+Section 406 does the same
+thing for a code of ethics.
+
+75
+00:04:06,241 --> 00:04:11,121
+Is there one for the senior financial
+officers, and if not, why not?
+
+76
+00:04:11,281 --> 00:04:14,644
+So if an answer choice
+says that Section 407
+
+77
+00:04:14,644 --> 00:04:17,281
+requires an expert, be careful.
+
+78
+00:04:17,281 --> 00:04:19,434
+It requires an answer.
+
+79
+00:04:20,134 --> 00:04:22,614
+So let's put the numbers on the chart.
+
+80
+00:04:22,614 --> 00:04:29,254
+The audit committee gets 301, for
+its job, and 407, for its expert.
+
+81
+00:04:29,254 --> 00:04:36,614
+The CEO gets 302, to sign, and
+404(a), to report on the controls.
+
+82
+00:04:36,614 --> 00:04:40,694
+There's one more up here,
+402, and it's short.
+
+83
+00:04:40,694 --> 00:04:44,956
+A public company generally can't make
+personal loans to its executives,
+
+84
+00:04:44,956 --> 00:04:47,094
+or to its directors, either.
+
+85
+00:04:47,094 --> 00:04:52,694
+The CFO gets all of that, and
+406, too, for the code of ethics.
+
+86
+00:04:52,694 --> 00:04:55,974
+And the auditor gets 404(b).
+
+87
+00:04:55,974 --> 00:05:00,214
+When you audit a company like this one,
+that's part of getting to know it.
+
+88
+00:05:00,214 --> 00:05:03,695
+You find out whether these
+people are doing their jobs,
+
+89
+00:05:03,695 --> 00:05:07,763
+because if nobody is watching,
+the risk goes up everywhere.
+
+90
+00:05:08,463 --> 00:05:09,183
+You try it.
+
+91
+00:05:09,183 --> 00:05:12,383
+Four things happened at Polar this year.
+
+92
+00:05:12,383 --> 00:05:15,583
+The CFO wants to choose
+next year's auditor.
+
+93
+00:05:15,583 --> 00:05:18,943
+The report for the second
+quarter is ready to file.
+
+94
+00:05:18,943 --> 00:05:22,463
+Nobody on the audit committee
+is a financial expert.
+
+95
+00:05:22,463 --> 00:05:26,543
+And a clerk writes to the
+audit committee in secret.
+
+96
+00:05:26,703 --> 00:05:29,103
+Which section is each one about?
+
+97
+00:05:29,103 --> 00:05:31,527
+Stop the video here, and work it out.
+
+98
+00:05:39,127 --> 00:05:42,229
+Choosing the auditor is 301.
+
+99
+00:05:42,229 --> 00:05:45,749
+It's up to the audit
+committee, and not the CFO.
+
+100
+00:05:45,749 --> 00:05:52,389
+A quarterly report means 302, so
+the CEO and the CFO both sign.
+
+101
+00:05:52,389 --> 00:05:56,309
+And 404 doesn't come up
+until the end of the year.
+
+102
+00:05:56,309 --> 00:05:59,589
+No expert on the committee is 407.
+
+103
+00:05:59,589 --> 00:06:03,669
+Polar hasn't broken this
+section, as long as it says why.
+
+104
+00:06:03,669 --> 00:06:06,549
+And the clerk's letter is 301 again.
+
+105
+00:06:06,549 --> 00:06:09,127
+The committee has to
+have a way to hear it.
+
+106
+00:06:09,827 --> 00:06:14,696
+So 301 is the audit committee,
+and it picks the auditor.
+
+107
+00:06:14,696 --> 00:06:19,096
+302 is the two signatures,
+on every report.
+
+108
+00:06:19,096 --> 00:06:22,376
+402 is no personal loans.
+
+109
+00:06:22,376 --> 00:06:26,296
+404 is once a year, on internal control.
+
+110
+00:06:26,296 --> 00:06:30,936
+Management reports, and at larger
+companies, the auditor attests.
+
+111
+00:06:30,936 --> 00:06:36,854
+And 406 and 407 want an answer: a
+code of ethics, a financial expert,
+
+112
+00:06:36,854 --> 00:06:39,959
+or a reason why there isn't one.
+
+113
+00:06:40,659 --> 00:06:41,859
+Here's one from the book.
+
+114
+00:06:41,859 --> 00:06:45,904
+The board of a public company
+did a favor for its CFO,
+
+115
+00:06:45,904 --> 00:06:49,539
+and you have to say
+which section it breaks.
+
+116
+00:06:49,699 --> 00:06:52,499
+There's a fact in there
+about the interest rate.
+
+117
+00:06:52,499 --> 00:06:54,579
+Ask yourself if it matters.
+
+118
+00:06:54,739 --> 00:06:57,120
+Stop the video here, and work it out.
+
+119
+00:07:05,820 --> 00:07:09,580
+Kodiak is an issuer, so this law applies.
+
+120
+00:07:09,580 --> 00:07:13,420
+It isn't a lender, so the
+few exceptions don't help.
+
+121
+00:07:13,420 --> 00:07:16,620
+And it made a personal loan to its CFO.
+
+122
+00:07:16,620 --> 00:07:20,860
+That's exactly what Section
+402 generally prohibits.
+
+123
+00:07:20,860 --> 00:07:23,020
+So what about the interest?
+
+124
+00:07:23,020 --> 00:07:26,140
+The rate is fair, and it doesn't help.
+
+125
+00:07:26,140 --> 00:07:28,540
+The section isn't about a cheap loan.
+
+126
+00:07:28,540 --> 00:07:30,860
+It's about any personal loan.
+
+127
+00:07:30,860 --> 00:07:33,980
+And the board can't
+approve its way around it.
+
+128
+00:07:33,980 --> 00:07:35,260
+Now the others.
+
+129
+00:07:35,260 --> 00:07:41,260
+302 is what the officers sign, 404
+is the report on internal control,
+
+130
+00:07:41,260 --> 00:07:45,020
+and 406 asks whether
+there's a code of ethics.
+
+131
+00:07:45,020 --> 00:07:49,020
+You could say that this loan
+looks bad under any code.
+
+132
+00:07:49,020 --> 00:07:52,419
+But 406 only asks if there is one.
+
+133
+00:07:53,119 --> 00:07:57,737
+So the next time somebody at a public
+company says "that wasn't my job,"
+
+134
+00:07:57,737 --> 00:07:59,599
+you'll know whose it was.
+
+135
+00:07:59,599 --> 00:08:02,435
+The full chapter is free on cpabear.com,
+
+136
+00:08:02,435 --> 00:08:06,930
+along with practice questions and
+a simulation about a company's
+
+137
+00:08:06,930 --> 00:08:09,839
+directors, its bonuses, and its risks.
+
+138
+00:08:09,839 --> 00:08:14,039
+In the next video, we'll answer
+the question behind every audit:
+
+139
+00:08:14,039 --> 00:08:17,679
+how big does a mistake have
+to be before it matters?
+
+140
+00:08:17,679 --> 00:08:18,718
+See you there.

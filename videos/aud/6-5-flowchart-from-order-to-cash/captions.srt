@@ -1,0 +1,662 @@
+1
+00:00:00,600 --> 00:00:05,552
+You ask a client how it sells a
+bike, and you get back six pages.
+
+2
+00:00:05,552 --> 00:00:07,272
+A shop sends an order.
+
+3
+00:00:07,272 --> 00:00:08,632
+Somebody types it in.
+
+4
+00:00:08,632 --> 00:00:12,432
+The bikes ship, the shop gets a
+bill, and the money comes in.
+
+5
+00:00:12,432 --> 00:00:16,752
+It's clear, it's friendly,
+and everything in it is true.
+
+6
+00:00:16,752 --> 00:00:19,392
+But there are three holes in this process.
+
+7
+00:00:19,392 --> 00:00:22,992
+You could read these pages
+twice, and never see one.
+
+8
+00:00:22,992 --> 00:00:27,269
+In this video, we'll take the
+same six pages, and draw them,
+
+9
+00:00:27,269 --> 00:00:28,712
+one shape at a time.
+
+10
+00:00:28,712 --> 00:00:32,175
+By the time we're done, the
+holes will be hard to miss.
+
+11
+00:00:32,875 --> 00:00:35,191
+You only need five shapes.
+
+12
+00:00:35,191 --> 00:00:39,831
+A rounded box is where the
+process starts, or where it ends.
+
+13
+00:00:39,831 --> 00:00:45,191
+A plain rectangle is a step, something
+that a person or a system does.
+
+14
+00:00:45,191 --> 00:00:46,837
+A diamond is a decision,
+
+15
+00:00:46,837 --> 00:00:50,871
+so there should always be at
+least two ways out of it.
+
+16
+00:00:50,871 --> 00:00:56,391
+A slanted box is a document, or anything
+else that goes in or comes out.
+
+17
+00:00:56,391 --> 00:01:00,511
+And a cylinder is a file, a
+place where data is kept.
+
+18
+00:01:00,511 --> 00:01:04,631
+In older audit files, you'll see
+a document with a wavy bottom.
+
+19
+00:01:04,631 --> 00:01:06,170
+It means the same thing.
+
+20
+00:01:06,870 --> 00:01:11,383
+Our client is Black Bear Bikes,
+and it sells to bike shops.
+
+21
+00:01:11,383 --> 00:01:14,343
+Let's go down its first
+two pages, and draw.
+
+22
+00:01:14,503 --> 00:01:17,303
+It starts when a shop wants some bikes.
+
+23
+00:01:17,303 --> 00:01:19,303
+The shop sends an order.
+
+24
+00:01:19,303 --> 00:01:20,743
+What shape is that?
+
+25
+00:01:20,743 --> 00:01:23,623
+It's a document, so it's slanted.
+
+26
+00:01:23,623 --> 00:01:26,183
+Ana, in sales, types it in.
+
+27
+00:01:26,183 --> 00:01:27,463
+That's a step.
+
+28
+00:01:27,463 --> 00:01:32,903
+Now the order is in the system, and
+that's a file, so it's a cylinder.
+
+29
+00:01:32,903 --> 00:01:36,903
+Next, the system asks if the
+shop is within its credit limit.
+
+30
+00:01:36,903 --> 00:01:39,783
+That's a question, so it's a diamond.
+
+31
+00:01:39,783 --> 00:01:43,091
+And if it is, the
+warehouse ships the bikes.
+
+32
+00:01:43,791 --> 00:01:45,711
+Now the next three pages.
+
+33
+00:01:45,711 --> 00:01:50,271
+The warehouse prints a shipping
+document, and that goes with the truck.
+
+34
+00:01:50,271 --> 00:01:55,551
+Meanwhile, Rosa, in billing, opens
+the order file, and bills the shop.
+
+35
+00:01:55,551 --> 00:01:57,551
+So out comes an invoice.
+
+36
+00:01:57,551 --> 00:01:59,031
+The shop pays it.
+
+37
+00:01:59,031 --> 00:02:01,951
+And all of that gets posted to the ledger.
+
+38
+00:02:01,951 --> 00:02:05,471
+That's where we can stop, because
+that's what we're auditing.
+
+39
+00:02:05,471 --> 00:02:10,511
+The auditor started from a number,
+sales, and asked how it got there.
+
+40
+00:02:10,511 --> 00:02:14,191
+Now here's the whole sale on one screen.
+
+41
+00:02:14,191 --> 00:02:17,591
+Before I go on, look at
+it for a few seconds.
+
+42
+00:02:17,591 --> 00:02:19,275
+Does anything bother you?
+
+43
+00:02:22,975 --> 00:02:25,516
+Hole number one is the diamond.
+
+44
+00:02:25,516 --> 00:02:26,976
+The client's pages say,
+
+45
+00:02:26,976 --> 00:02:31,836
+"The system checks that the shop is
+within its limit, and then we ship."
+
+46
+00:02:31,836 --> 00:02:33,996
+That sounds complete, doesn't it?
+
+47
+00:02:33,996 --> 00:02:38,636
+But a diamond needs two ways
+out, and we've only drawn one.
+
+48
+00:02:38,876 --> 00:02:41,036
+What happens when the answer is no?
+
+49
+00:02:41,036 --> 00:02:42,716
+The pages don't say.
+
+50
+00:02:42,876 --> 00:02:44,556
+So you ask Ana.
+
+51
+00:02:44,556 --> 00:02:49,436
+And Ana says, "Oh, then I let it
+through, and tell the owner later."
+
+52
+00:02:49,996 --> 00:02:53,356
+Now you know something that
+isn't in the six pages.
+
+53
+00:02:53,356 --> 00:02:56,527
+Black Bear can sell to a shop
+that's never going to pay,
+
+54
+00:02:56,527 --> 00:02:59,765
+and that receivable isn't
+worth what the books say.
+
+55
+00:03:00,465 --> 00:03:03,103
+Hole number two is over on the right.
+
+56
+00:03:03,103 --> 00:03:04,863
+Look at the shipping document.
+
+57
+00:03:04,863 --> 00:03:08,503
+An arrow goes in, and nothing comes out.
+
+58
+00:03:08,503 --> 00:03:10,143
+So where does it go?
+
+59
+00:03:10,143 --> 00:03:15,343
+You ask, and it turns out that it goes
+into a box by the warehouse door.
+
+60
+00:03:15,343 --> 00:03:16,783
+Does that matter?
+
+61
+00:03:16,783 --> 00:03:18,463
+Let's try one order.
+
+62
+00:03:18,463 --> 00:03:22,503
+A shop orders 12 bikes, at $900 each.
+
+63
+00:03:22,503 --> 00:03:25,717
+There are only 10 in the
+warehouse, so 10 go out,
+
+64
+00:03:25,717 --> 00:03:28,023
+and the shipping document says so.
+
+65
+00:03:28,023 --> 00:03:30,063
+But Rosa never sees it.
+
+66
+00:03:30,063 --> 00:03:33,903
+Rosa bills from the order,
+and the order says 12.
+
+67
+00:03:33,903 --> 00:03:39,429
+So Black Bear just recorded $1,800 of
+sales for two bikes that are still
+
+68
+00:03:39,429 --> 00:03:41,063
+waiting to be built.
+
+69
+00:03:41,063 --> 00:03:44,871
+The one piece of paper that
+knew better was in the box.
+
+70
+00:03:45,571 --> 00:03:47,731
+You can't see the third
+hole in the shapes.
+
+71
+00:03:47,731 --> 00:03:50,051
+You have to write a name next to each one.
+
+72
+00:03:50,051 --> 00:03:52,131
+Ana types in the orders.
+
+73
+00:03:52,131 --> 00:03:53,951
+Rosa sends the bills.
+
+74
+00:03:53,951 --> 00:03:56,831
+Gus runs the warehouse,
+and ships the bikes.
+
+75
+00:03:56,831 --> 00:03:59,645
+And one file isn't on our chart yet,
+
+76
+00:03:59,645 --> 00:04:02,851
+because the pages only mention it once.
+
+77
+00:04:02,851 --> 00:04:05,411
+Who keeps the count of
+what's in the warehouse?
+
+78
+00:04:05,411 --> 00:04:06,611
+Gus does.
+
+79
+00:04:06,611 --> 00:04:10,291
+So Gus has the bikes, and
+the records of the bikes.
+
+80
+00:04:10,291 --> 00:04:13,570
+If one goes missing, Gus
+can lower the count by one,
+
+81
+00:04:13,570 --> 00:04:15,411
+and everything agrees.
+
+82
+00:04:15,411 --> 00:04:19,011
+We talked about this in the
+video on segregation of duties.
+
+83
+00:04:19,011 --> 00:04:22,400
+On a flowchart, you find
+it by reading the names.
+
+84
+00:04:23,100 --> 00:04:24,700
+What would fix them?
+
+85
+00:04:24,860 --> 00:04:27,639
+When the answer is no, the order stops,
+
+86
+00:04:27,639 --> 00:04:30,380
+and somebody other than Ana decides.
+
+87
+00:04:30,380 --> 00:04:32,655
+The shipping document goes to Rosa,
+
+88
+00:04:32,655 --> 00:04:35,580
+and Rosa bills what
+really left the building.
+
+89
+00:04:35,580 --> 00:04:36,978
+And for the third one,
+
+90
+00:04:36,978 --> 00:04:40,300
+somebody who isn't in the
+warehouse keeps the count.
+
+91
+00:04:40,300 --> 00:04:44,300
+Now, fixing it is the
+client's job, not ours.
+
+92
+00:04:44,300 --> 00:04:47,940
+What the chart gives us is a
+list of questions to go and ask.
+
+93
+00:04:47,940 --> 00:04:51,420
+And when we do, we don't just
+take people's word for it.
+
+94
+00:04:51,420 --> 00:04:52,905
+That's the next video.
+
+95
+00:04:53,605 --> 00:04:54,872
+One more way to draw it.
+
+96
+00:04:54,872 --> 00:04:58,559
+If a process goes through
+a lot of departments,
+
+97
+00:04:58,559 --> 00:05:00,872
+give each one its own lane.
+
+98
+00:05:00,872 --> 00:05:03,432
+That's called a process diagram.
+
+99
+00:05:03,432 --> 00:05:05,912
+And it's good at showing you something.
+
+100
+00:05:05,912 --> 00:05:10,703
+A number can only go wrong when
+somebody creates it, changes it,
+
+101
+00:05:10,703 --> 00:05:12,872
+moves it, or adds it up.
+
+102
+00:05:13,032 --> 00:05:17,352
+The moves are the easy ones to
+miss, and here you can see them.
+
+103
+00:05:17,512 --> 00:05:19,592
+Sales hands it to the warehouse.
+
+104
+00:05:19,592 --> 00:05:21,752
+The warehouse hands it to billing.
+
+105
+00:05:21,752 --> 00:05:26,812
+Every time the line drops into another
+lane, something could get lost,
+
+106
+00:05:26,812 --> 00:05:29,672
+or copied twice, or changed on the way.
+
+107
+00:05:29,672 --> 00:05:33,439
+So those are the places where
+you ask, what could go wrong?
+
+108
+00:05:34,139 --> 00:05:35,899
+Now you draw one.
+
+109
+00:05:35,899 --> 00:05:40,459
+This is page 6, about what
+happens when a bike comes back.
+
+110
+00:05:40,459 --> 00:05:42,539
+The warehouse fills out a slip.
+
+111
+00:05:42,539 --> 00:05:44,379
+The manager approves it.
+
+112
+00:05:44,379 --> 00:05:48,219
+Rosa credits the shop, and that
+goes in the shop's record.
+
+113
+00:05:48,379 --> 00:05:50,379
+Which four shapes do you need?
+
+114
+00:05:50,379 --> 00:05:52,219
+And what would you ask?
+
+115
+00:05:52,219 --> 00:05:54,831
+Stop the video here, and work it out.
+
+116
+00:06:02,431 --> 00:06:06,191
+The slip is a document, so it's slanted.
+
+117
+00:06:06,191 --> 00:06:10,031
+The approval is a decision,
+so it's a diamond.
+
+118
+00:06:10,031 --> 00:06:13,711
+The credit is a step, so it's a rectangle.
+
+119
+00:06:13,711 --> 00:06:17,871
+And the shop's record is a
+file, so it's a cylinder.
+
+120
+00:06:17,871 --> 00:06:19,151
+And the question?
+
+121
+00:06:19,151 --> 00:06:21,836
+What happens if the manager says no?
+
+122
+00:06:22,536 --> 00:06:26,203
+So on any flowchart,
+look for three things.
+
+123
+00:06:26,203 --> 00:06:29,003
+A decision with only one way out.
+
+124
+00:06:29,003 --> 00:06:31,723
+A document that nobody uses.
+
+125
+00:06:31,723 --> 00:06:35,932
+And one person who has both
+the goods and the records.
+
+126
+00:06:36,632 --> 00:06:40,119
+And here's one from the book,
+about Grizzly's payroll.
+
+127
+00:06:40,119 --> 00:06:42,934
+It walks you through the
+process in a sentence,
+
+128
+00:06:42,934 --> 00:06:45,559
+and asks you for just one of the shapes.
+
+129
+00:06:45,559 --> 00:06:48,167
+Stop the video here, and work it out.
+
+130
+00:06:56,867 --> 00:06:58,600
+Let's draw all of it.
+
+131
+00:06:58,600 --> 00:07:02,120
+The time sheets go in, so
+they're a parallelogram.
+
+132
+00:07:02,120 --> 00:07:04,680
+That's the book's name
+for the slanted box.
+
+133
+00:07:04,680 --> 00:07:06,760
+The clerk enters the hours.
+
+134
+00:07:06,760 --> 00:07:09,480
+That's a step, and it's a rectangle.
+
+135
+00:07:09,640 --> 00:07:12,040
+Then the system looks up a pay rate.
+
+136
+00:07:12,040 --> 00:07:12,840
+Where?
+
+137
+00:07:12,840 --> 00:07:14,920
+In the employee master file.
+
+138
+00:07:14,920 --> 00:07:18,040
+It was there yesterday, and
+it'll be there tomorrow.
+
+139
+00:07:18,040 --> 00:07:21,720
+It's a place where data is
+kept, so it's a cylinder.
+
+140
+00:07:21,720 --> 00:07:24,760
+And the manager decides
+whether to release the pay.
+
+141
+00:07:24,760 --> 00:07:26,280
+That's your diamond.
+
+142
+00:07:26,280 --> 00:07:28,360
+All four shapes are in the question.
+
+143
+00:07:28,360 --> 00:07:30,861
+You just had to know
+which one they asked for.
+
+144
+00:07:31,561 --> 00:07:36,761
+So the six pages were all true, and
+the holes were in what they left out.
+
+145
+00:07:36,761 --> 00:07:39,354
+The full chapter is free on cpabear.com,
+
+146
+00:07:39,354 --> 00:07:42,681
+along with practice
+questions on all of this.
+
+147
+00:07:42,681 --> 00:07:46,269
+In the next video, we'll go and
+see a company, pick one sale,
+
+148
+00:07:46,269 --> 00:07:48,521
+and walk it all the way through.
+
+149
+00:07:48,521 --> 00:07:49,605
+See you there.
