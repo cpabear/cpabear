@@ -2,7 +2,7 @@
 number: 5.4
 title: Net present value: // only the cash that changes
 subtitle: What would be different if we said yes?
-bear: piggy
+bear: watering-can
 question: MCQ-BAR-00313
 ---
 

@@ -22,7 +22,7 @@ table tight Juno's checks | Each
 - @c6 A campaign for mayor | $1,000
 ```
 
-Juno owns a bakery, and she's generous. This year, she wrote six checks, for $1,000 each. [c1] One went to an animal shelter, [c2] one to a family's foundation that helps schools, [c3] and one to a civic league. [c4] She joined the chamber of commerce, [c5] and a golf club. [c6] And she gave to a friend who's running for mayor. All six of these are exempt from income tax. So can she deduct all six? [title] Not even close. In this video, you'll learn how to tell them apart, and which ones the giver can deduct.
+Juno owns a bakery, and she's generous. This year, she wrote six checks, for $1,000 each. [c1] One went to an animal shelter, [c2] one to a family's foundation that helps schools, [c3] and one to a civic league. [c4] She joined the chamber of commerce, [c5] and a golf club. [c6] And she gave to the campaign of a friend who's running for mayor. All six of these are exempt from income tax. So can she deduct all six? [title] Not even close. In this video, you'll learn how to tell them apart, and which ones the giver can deduct.
 
 ## Two different questions (two)
 
@@ -37,7 +37,7 @@ svg h=440
 text @ub Exempt groups can still owe tax on ==@ub+1.4 an unrelated business==
 ```
 
-There are two people in this story, so there are two questions. [g1] Juno gives the money, [g2] and the group gets it. [e1] Exempt is about the group. It means that the money it gets for its purpose usually isn't taxed. [d1] Deductible is about Juno. It's whether she gets to take the gift off her own income. A group can be exempt, and give her nothing. [ub] And even exempt has a limit. If the animal shelter opened a pizza place, just to make money, it'd pay tax on the profit from the pizza.
+There are two sides to a gift, so there are two questions. [g1] Juno gives the money, [g2] and the group gets it. [e1] Exempt is about the group. It means that the money it gets for its purpose usually isn't taxed. [d1] Deductible is about Juno. It's whether she gets to take the gift off her own income. A group can be exempt, and give her nothing. [ub] And even exempt has a limit. If the animal shelter opened a pizza place, just to make money, it'd pay tax on the profit from the pizza.
 
 ## The one that everybody knows (three)
 
@@ -51,10 +51,10 @@ list plain
 - @l4 Protecting children or animals
 - @l5 Testing for public safety
 [right]
-table What it can do | Limit
-- @r1 Back a candidate | None
+table Can it do this? | Answer
+- @r1 Back a candidate | Never
 - @r2 Lobby for a law | A little
-- @r3 Pay out earnings | None
+- @r3 Pay out its earnings | Never
 ```
 
 Start with the famous one, Section {501(c)(3)|five oh one, c, three}. To be one of these, a group has to exist for something on a list. [l1] You'd guess most of them, like religion, charity, and education. [l2] Science and literature. [l3] Amateur sports, [l4] and protecting children or animals. So that's the shelter. [l5] The one that people forget is testing products for public safety. In return, it has rules to follow. [r1] It can't support a candidate. Not a little, and not once. [r2] It can lobby for a law, as long as that's not a big part of what it does. [r3] And its earnings can't go to the people who run it. They can have a fair salary, but that's all.
@@ -130,7 +130,7 @@ svg h=410
 <text class="ax" data-at="also" x="0" y="372">Also deductible: gifts to a city for a public purpose, or to a veterans' post</text>
 ```
 
-[a1] The shelter is a 501(c)(3), [a1b] so that's a gift. [a2] The foundation is, too. [a2b] That makes $2,000 of gifts. [a3] The civic league does good work, but it's a c, four, [a3b] so there's nothing for her. [a4] The chamber is the tricky one. It's not a charity, so it's never a gift. But the dues are a normal cost of running a bakery, so they're a business expense, [a4b] except for the 10% that pays for lobbying. That's $900. [a5] The golf club is for fun. [a5b] Zero. [a6] And money for a campaign [a6b] is never deductible, not as a gift, and not as an expense. [also] There are a few others that work like a charity. If she gave to her city, to build a playground, or to a veterans' post, she could deduct it.
+[a1] The shelter is a 501(c)(3), [a1b] so that's a gift. [a2] The foundation is, too. [a2b] That makes $2,000 of gifts. [a3] The civic league does good work, but it's a {(c)(4)|c, four}, [a3b] so there's nothing for her. [a4] The chamber is the tricky one. It's not a charity, so it's never a gift. But the dues are a normal cost of running a bakery, so they're a business expense, [a4b] except for the 10% that pays for lobbying. That's $900. [a5] The golf club is for fun. [a5b] Zero. [a6] And money for a campaign [a6b] is never deductible, not as a gift, and not as an expense. [also] There are a few others that work like a charity. If she gave to her city, to build a playground, or to a veterans' post, she could deduct it.
 
 ## All of it on one screen (recap)
 
@@ -160,7 +160,7 @@ answers
 - @x3 A country club that provides golf and dining to its members ;; Serves its own members: 501(c)(7)
 ```
 
-It's the group that tests products for public safety. [ok] That one doesn't sound like a charity, but it's on the list, right next to science and education. [x1] The trade association promotes one industry, so it's a business league, like the chamber. [x2] The civic group sounds good, and a charity is allowed to lobby. But here it's the main activity, and that's too much. It's a c, four. [x3] And the country club is for its own members, so it's a social club.
+It's the group that tests products for public safety. [ok] That one doesn't sound like a charity, but it's on the list, right next to science and education. [x1] The trade association promotes one industry, so it's a business league, like the chamber. [x2] The civic group sounds good, and a charity is allowed to lobby. But here it's the main activity, and that's too much. It's a {(c)(4)|c, four}. [x3] And the country club is for its own members, so it's a social club.
 
 ## Where to go next (outro)
 

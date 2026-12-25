@@ -165,4 +165,4 @@ answers
 
 ## Where to go next (outro)
 
-So income first, then cash, then fines, then losses. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] Ruby still has a loss that she can't use. In the next video, she lends Koala some money of her own, and that gives her a second kind of basis. [date] See you there.
+So income first, then cash, then fines, then losses. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] Ruby couldn't use all of her loss, because her stock basis ran out. In the next video, she lends Koala some money, and that gives her a second kind of basis. [date] See you there.

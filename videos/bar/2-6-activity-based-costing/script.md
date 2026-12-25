@@ -1,6 +1,6 @@
 ---
 number: 2.6
-title: Activity-based costing: // the product that was losing money
+title: Activity-based costing: // the product that was // losing money
 subtitle: One rate for everything can hide a loss
 bear: bicycle
 question: MCQ-BAR-00107
@@ -11,7 +11,7 @@ question: MCQ-BAR-00107
 ```screen
 # Which bike should Panda push?
 [left 42]
-image bikes 4:3 ;; A bicycle factory with a long line of plain city bikes on one side, and a mechanic resetting a machine for a single racing bike on the other
+image bikes 4:3 ;; In a bicycle factory, a mechanic resets a machine for one racing bike, beside a long line of finished city bikes
 [right]
 table For one bike | City | Racing
 - @p Price | $200 | $400
@@ -132,7 +132,7 @@ The exam likes to ask what kind of cost something is, so here's a way to sort th
 # A loss on paper is a question, not an order
 [left 50]
 note @c1 Raise the price ;; Or charge for each setup
-note @c2 Run bigger batches ;; Half the setups, half the cost to explain
+note @c2 Run bigger batches ;; Fewer setups for the same bikes
 [right]
 note @c3 Drop it only if the cost goes too ;; A setup crew on salary still gets paid
 note @c4 ABC has a cost of its own ;; Worth it when products differ and overhead is large

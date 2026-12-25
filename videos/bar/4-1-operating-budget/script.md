@@ -155,4 +155,4 @@ answers
 
 ## Where to go next (outro)
 
-So for any budget like this, draw the two bars. What do you need, and where does it come from? [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll turn these plans into cash, month by month. We'll look at a company with its best sales month ever, and it needs a loan to get through it. [date] See you there.
+So for any budget like this, draw the two bars. What do you need, and where does it come from? [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll turn these plans into cash, month by month. We'll look at a company whose sales are growing fast, and it needs a loan because of it. [date] See you there.
