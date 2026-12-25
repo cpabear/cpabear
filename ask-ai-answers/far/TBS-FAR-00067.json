@@ -3,45 +3,45 @@
   "hash": "2a8d89e32270",
   "answers": [
     {
-      "id": "TBS-FAR-00067.tbs-concept.v2",
+      "id": "TBS-FAR-00067.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A loss contingency is accrued only when a loss is probable and can be reasonably estimated. Gains wait until they are realized.\n\n- **Range.** When no amount in a range is better, accrue the minimum and disclose the possible excess.\n- **Lower likelihood.** A reasonably possible loss is disclosed, not accrued.\n- **No estimate.** A probable loss that cannot be estimated is disclosed, with a statement that no estimate can be made.\n- **Unasserted claims.** If assertion is not probable, nothing is recorded or disclosed.\n- **Guarantees.** A liability is normally recorded at inception, but not for a guarantee between entities under common control. Disclosure still applies.\n\nLoxley's draft note tests each of these rules. See [Loss Contingencies](/far/liabilities/contingencies-and-commitments#loss-contingencies).",
+      "text": "A year-end lawsuit or fine is recorded when the evidence supports it, not when management wants to be careful. The rules guard against two mistakes: hiding a loss that is likely, and recording a number that nobody can support.\n\n- **Two conditions for a loss.** It is accrued only if it is probable **and** can be reasonably estimated. If either is missing, the matter goes in the note instead. The note gives an estimate of the possible loss or states that none can be made.\n- **A range.** Accrue the best estimate. If no amount is better than any other, accrue the minimum, and disclose how much higher the loss could reasonably go.\n- **When the event happened.** What counts is whether the event behind the claim occurred by the balance sheet date. The date of the lawsuit does not matter.\n- **Unasserted claims.** If it is not probable that anyone will make the claim, nothing is recorded or disclosed. A note could invite the claim.\n- **Gains.** A gain waits until it is realized, typically when a judgment is final or a settlement is reached.\n- **Guarantees.** A guarantor normally recognizes the fair value of its duty to stand ready, even with no fee. The exception is a guarantee between a parent and its subsidiary, or between companies under common control. The exception covers recognition only. Every guarantee of another's debt is still disclosed, at the most that could be paid.\n\nFor Loxley, treat each matter as two tasks. First decide what the note should say. Then compare that with what was recorded at year-end, since the books are still open and any difference has to be corrected. Counsel's wording on likelihood, the basis of each estimate, and the ownership of Marrow Lane decide most of it. See [Loss Contingencies](/far/liabilities/contingencies-and-commitments#loss-contingencies).",
       "followups": [
-        "What do probable and reasonably possible mean?",
-        "Can a probable gain be disclosed?",
-        "What must a guarantor disclose?"
+        "When is a cleanup loss presumed to be probable?",
+        "What if a claim settles after the statements are issued?",
+        "Can a probable gain be described in the notes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00067.tbs-steps.v1",
+      "id": "TBS-FAR-00067.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Kessock accrual (passage beginning \"The Company has accrued $650,000\").** No amount in the range is better, so choose \"has accrued $400,000, the minimum amount in that range.\"\n2. **Kessock excess (\"It is reasonably possible\").** The possible extra is $900,000 - $400,000 = $500,000, so Keep the original text.\n3. **Environmental fines (\"The Company has accrued $250,000\").** Another company's fine is no estimate. Choose \"No amount has been accrued because the fines cannot be reasonably estimated until the Department completes its review.\"\n4. **Employment claim (\"The Company has accrued $100,000\").** The dismissal was in Year 2, and loss is only reasonably possible. Choose the sentence giving counsel's range with nothing accrued.\n5. **Patent award (\"The Company recorded a receivable\").** The appeal is pending, so choose \"Torrance has appealed, and the Company will recognize the award only when it is realized.\"\n6. **Primer batch.** A claim is not probable, so choose Delete the text.\n7. **Guarantee liability (\"The Company recognized\").** The companies are under common control, so choose \"no liability has been recognized for it.\"\n8. **Maximum payments (\"The maximum potential amount\").** Collateral is not deducted, so Keep the original text.\n9. **Accrual (entry 1).** Only Kessock's $400,000 belongs, so reverse $600,000 of the $1,000,000 recorded.\n\n```journal\nDr. Estimated litigation and claims liability[l] 600,000\nCr. Litigation and claims expense[x] 600,000\n```\n\n10. **Award (entry 2).** The unrealized gain must come off, so reverse the recorded receivable.\n\n```journal\nDr. Gain on litigation[g] 600,000\nCr. Litigation receivable[a] 600,000\n```",
+      "text": "1. **\"The Company has accrued $650,000\".** Counsel calls the Kessock loss probable and says no amount in the range is better than another. Choose the version that accrues **$400,000, the minimum**. The midpoint has no standing, and accruing $900,000 to be conservative overstates the loss.\n2. **\"It is reasonably possible\".** **Keep the original text.** Above the correct accrual, the loss could run $900,000 - $400,000 = $500,000 higher. The $250,000 choice starts from the wrong accrual, and the $2,100,000 choice starts from Kessock's demand.\n3. **\"The Company has accrued $250,000\".** The fines are probable, but counsel cannot estimate them until the Department finishes. The $250,000 is another manufacturer's fine, which says nothing about Loxley's. Choose **no amount accrued because the fines cannot be reasonably estimated**. The matter still has to be disclosed.\n4. **\"The Company has accrued $100,000\".** Ollinger was dismissed in October, Year 2, so the matter belongs to Year 2 although the suit came in January. The loss is only reasonably possible. Choose the version with counsel's range and **no amount accrued**.\n5. **\"The Company recorded a receivable\".** Torrance has appealed and will pay nothing while the appeal is pending. Choose the version that recognizes the award **only when it is realized**.\n6. **\"Primer batch.\"** The controller's memo and counsel's letter agree that a claim is not probable. **Delete the text.** It needs neither an accrual nor a disclosure.\n7. **\"The Company recognized a guarantee liability\".** The same shareholder controls Loxley and Marrow Lane. Choose **no liability, because the entities are under common control**. The $40,000 a bank would charge would matter only for an unrelated borrower, so the liability and expense recorded for it come off as well, although the task asks for no entry. The choice that drops all disclosure goes too far.\n8. **\"The maximum potential amount\".** **Keep the original text.** The maximum is the whole $2,000,000. The $600,000 of equipment is described separately, not deducted.\n9. **Accrual (entry 1).** The entries recorded $1,000,000, and only Kessock's $400,000 is supported. Reverse $1,000,000 - $400,000 = $600,000: $250,000 for Kessock, $250,000 for the fines, and $100,000 for Ollinger. The books are open, so correct the expense, not retained earnings.\n\n```journal\nDec 31, Year 2\nDr. Estimated litigation and claims liability[l] 600,000\nCr. Litigation and claims expense[x] 600,000\n```\n\n10. **Jury award (entry 2).** Reverse the whole entry. Crediting a deferred gain would leave a receivable that Loxley cannot yet collect.\n\n```journal\nDec 31, Year 2\nDr. Gain on litigation[g] 600,000\nCr. Litigation receivable[a] 600,000\n```",
       "followups": [
-        "Why is the midpoint of a range not used?",
-        "Why does a later lawsuit still count for Year 2?",
-        "What changes if the appeal ends before issuance?"
+        "What if the Department sets the fine before March 13?",
+        "What if Marrow Lane were an unrelated company?",
+        "What if a claim over the primer became probable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00067.tbs-exhibits.v1",
+      "id": "TBS-FAR-00067.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Letter from Counsel.** Check the Kessock, environmental, employment and patent passages against its likelihood ratings and estimates. Note whether each underlying event happened by year-end. The unasserted claim paragraph bears on the primer passage.\n\n**Management Memo and Guarantee.** The primer facts decide whether that paragraph belongs in the note. For the guarantee passages, note who controls Marrow Lane, the loan amount, and the collateral. The fee a bank would charge is for the passage about a guarantee liability.\n\n**Year-End Entries Recorded.** These are what entries 1 and 2 correct. Compare each amount recorded with what counsel's letter supports. The footnote says where the environmental figure came from.",
+      "text": "**Letter from Counsel.** This supports most of the note and both journal entries. For each matter, take down three things: when the event happened, what word counsel uses for the likelihood, and what counsel says about the amount.\n\n- **Kessock.** Read the last part of the sentence about the range. It decides which amount to accrue, and that in turn decides the possible excess.\n- **The Department.** The likelihood and the estimate are two separate conditions. Test both.\n- **Ollinger.** There are two dates here. Decide which one tells you whether the matter belongs to Year 2.\n- **Torrance.** Loxley is the plaintiff. Look at what has happened since the verdict.\n- **The last paragraph.** It goes with the primer passage.\n\n**Management Memo and Guarantee.** This is for the primer passage and the two guarantee passages.\n\n- **Primer batch.** Find what management and counsel say about whether a claim will be made, before you think about what it would cost.\n- **Marrow Lane guarantee.** Start with who controls each company, because it bears on whether a liability is recognized. The loan amount and the collateral are for the passage on the maximum payment, so decide whether one reduces the other. The fee a bank would have charged is the source of the draft's $40,000.\n\n**Year-End Entries Recorded.** This is what your two entries correct.\n\n- **The breakdown of the $1,000,000.** Set each of its three parts beside the amount your revised note supports. The difference is the correction.\n- **The jury award.** Compare what was recorded with your choice for the patent passage.\n- **The guarantee.** Compare it with your choice for the guarantee passage. The task asks for no entry here.\n- **The footnote.** It tells you where the environmental figure came from, so ask whether that is evidence about Loxley.",
       "followups": [
-        "When is an unasserted claim disclosed?",
-        "How are losses with a range measured?",
-        "Which guarantees are exempt from liability recognition?"
+        "What do the three likelihood levels mean?",
+        "Is an accrued litigation loss ever discounted?",
+        "Which news after year-end changes the amounts recorded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00067.tbs-concept": 2,
-    "TBS-FAR-00067.tbs-steps": 1,
-    "TBS-FAR-00067.tbs-exhibits": 1
+    "TBS-FAR-00067.tbs-concept": 3,
+    "TBS-FAR-00067.tbs-steps": 2,
+    "TBS-FAR-00067.tbs-exhibits": 2
   }
 }

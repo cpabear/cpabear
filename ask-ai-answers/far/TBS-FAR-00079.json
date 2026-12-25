@@ -3,45 +3,45 @@
   "hash": "9d3ef2627409",
   "answers": [
     {
-      "id": "TBS-FAR-00079.tbs-concept.v1",
+      "id": "TBS-FAR-00079.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Income tax expense has two parts: the tax owed on this year's return, and the change in deferred taxes.\n\n- **Permanent differences.** They count for the books or for tax, but never for both, so they create no deferred tax.\n- **Temporary differences.** They reverse later. One that will raise future taxable income creates a deferred tax liability. One that will lower it creates a deferred tax asset.\n- **Loss carryforward.** It will reduce future taxable income, so it is a deferred tax asset. Each year's deduction is limited to 80% of taxable income before the deduction.\n- **Year-end balances.** Multiply what will still reverse by the enacted rate, then compare with the opening balances.\n\nYarrowby begins Year 4 with a loss carryforward and adds new differences of its own. See [Net Operating Losses](/far/special-topics-and-transactions/accounting-for-income-taxes#net-operating-losses).",
+      "text": "Income tax expense is meant to match the income in the books, while the tax return follows the law. The entry for the year bridges the two: it records what is owed on the return, and it adjusts deferred taxes for what the return has moved to other years.\n\n- **Permanent differences.** An item that counts for the books but never on the return, or the other way around, will not reverse. It changes taxable income and the effective rate and creates no deferred tax.\n- **Temporary differences.** An item that counts in both, but in different years, will reverse. Ask what the reversal does. If later years will have more taxable income than book income because of it, there is a deferred tax liability. If they will have less, there is a deferred tax asset.\n- **Net operating loss carryforward.** An unused tax loss is a future deduction, so it is carried as a deferred tax asset from the year of the loss. It is used in later profitable years, but the deduction in any year is limited to 80% of that year's taxable income before the deduction. What is not used carries on.\n- **Year-end balances.** Work out how much of each difference and carryforward is still to come, and multiply by the enacted rate. Then compare with the opening balances. The entry records the movement and not the balance.\n- **Realization.** An asset needs no allowance as long as enough future income is more likely than not.\n\nFor Yarrowby, the direction of each adjustment depends on which side recognized the item first, the books or the return. The loss carried in from Year 3 can be deducted only after every other adjustment has been made, because the limit is based on that subtotal. See [Net Operating Losses](/far/special-topics-and-transactions/accounting-for-income-taxes#net-operating-losses).",
       "followups": [
-        "Can a net operating loss be carried back?",
-        "When does a loss carryforward need a valuation allowance?",
-        "How do permanent differences change the effective tax rate?"
+        "How is a tax credit carryforward measured?",
+        "What evidence could require an allowance against a loss carryforward?",
+        "Where do deferred taxes appear on the balance sheet?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00079.tbs-steps.v1",
+      "id": "TBS-FAR-00079.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Life insurance proceeds (B3, C3).** They are in book income but are never taxed. Subtract $24,000, and choose Permanent difference.\n2. **Sale of land (B4, C4).** The books took the whole gain, $360,000 - $210,000 = $150,000. The return taxes the 40% collected, $150,000 × 40% = $60,000, so subtract the other $90,000. It will be taxed in Years 5 and 6, which is a temporary difference that creates a deferred tax liability.\n3. **Customer accounts (B5, C5).** The return deducts only the write-offs, so add back $34,000 - $20,000 = $14,000. The deduction comes later, which is a temporary difference that creates a deferred tax asset.\n4. **Sublease (B6, C6).** All $60,000 is taxable when received, but the books earned only two months, or $10,000. Add the other $50,000. It will not be taxed again when it is earned in Year 5, so this is another temporary difference that creates a deferred tax asset.\n5. **Loss deduction (second table, B2).** Taxable income before the deduction is $780,000 + $10,000 - $24,000 - $90,000 + $14,000 + $50,000 = $740,000. The limit is $740,000 × 80% = $592,000, which is less than the $700,000 available.\n6. **Deferred tax assets (second table, B3).** Still to be deducted are $700,000 - $592,000 = $108,000 of losses and an allowance of $46,000 + $14,000 = $60,000. Add the $50,000 of rent: ($108,000 + $60,000 + $50,000) × 21% = $45,780.\n7. **Deferred tax liabilities (second table, B4).** The equipment difference did not change, because depreciation was the same for both. Add the land gain: ($320,000 + $90,000) × 21% = $86,100.\n8. **The entry.** Taxable income is $740,000 - $592,000 = $148,000, so credit Income taxes payable for $148,000 × 21% = $31,080. Credit Deferred tax asset for its fall, $156,660 - $45,780 = $110,880. Credit Deferred tax liability for its rise, $86,100 - $67,200 = $18,900. Debit Income tax expense for the total, $160,860.",
+      "text": "1. **Life insurance proceeds (B3, C3).** They are in book income and will never be taxed, so subtract them: **-24,000**, a **permanent difference**.\n2. **Sale of land (B4, C4).** The books took the whole gain, $360,000 - $210,000 = $150,000. The tax law summary taxes it as the price is collected, 40% in Year 4: $150,000 × 40% = $60,000. Subtract the rest, $150,000 - $60,000 = $90,000: **-90,000**. It will be taxed in Years 5 and 6, so it **creates a deferred tax liability**.\n3. **Customer accounts (B5, C5).** The books expensed $34,000, but only the $20,000 written off is deductible. Add back $34,000 - $20,000 = **$14,000**. The deduction comes later, so it **creates a deferred tax asset**.\n4. **Sublease (B6, C6).** All $60,000 is taxable when received. The books earned November and December: $60,000 × 2/12 = $10,000. Add $60,000 - $10,000 = **$50,000**. Year 5 will show that rent as revenue without taxing it again, so it **creates a deferred tax asset**.\n5. **Net operating loss deduction (second table, B2).** Taxable income before the deduction is $780,000 + $10,000 - $24,000 - $90,000 + $14,000 + $50,000 = $740,000. The limit is $740,000 × 80% = **$592,000**. Using the full $700,000 ignores the limit.\n6. **Deferred tax assets (second table, B3).** Take what is still deductible after Year 4. Losses: $700,000 - $592,000 = $108,000. Allowance: $46,000 + $14,000 = $60,000. Rent: $50,000. ($108,000 + $60,000 + $50,000) × 21% = **$45,780**.\n7. **Deferred tax liabilities (second table, B4).** Depreciation was $185,000 in both places, so the equipment difference stays at $320,000. Add the untaxed land gain: ($320,000 + $90,000) × 21% = **$86,100**.\n8. **Journal entry (entry 1).** Tax on the return is ($740,000 - $592,000) × 21% = $31,080. The deferred tax asset falls by $156,660 - $45,780 = $110,880, mostly because the loss was used. The deferred tax liability rises by $86,100 - $67,200 = $18,900. The expense is the total of the three: $31,080 + $110,880 + $18,900 = $160,860.\n\n```journal\nDr. Income tax expense[x] 160,860\nCr. Deferred tax asset[a] 110,880\nCr. Deferred tax liability[l] 18,900\nCr. Income taxes payable[l] 31,080\n```\n\nAs a check, only the permanent items change total expense: ($780,000 + $10,000 - $24,000) × 21% = $160,860.",
       "followups": [
-        "What happens to the $108,000 of losses left over?",
-        "How can I check total income tax expense?",
-        "What happens to the land difference in Year 5?"
+        "What if the tax rate for Year 5 changed before year-end?",
+        "What if management doubted future taxable income?",
+        "What was the entry for the Year 3 loss?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00079.tbs-exhibits.v1",
+      "id": "TBS-FAR-00079.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Year 4 Items for the Tax Return.** Start from the $780,000 of pretax income. For each row of the first table, compare what the books recorded with what the return will show, and enter the difference. For the land, you need its cost, its price, and the share collected in Year 4. For the sublease, count the months from November 1 to December 31. The premiums row is filled in, but its amount still matters when you add up taxable income. Depreciation matters only for the equipment difference.\n\n**Deferred Tax Schedule, Start of the Year.** The first amount column is what each source had left to deduct or to be taxed. Update each for Year 4 to reach the balances in the second table. The totals are the opening balances for the entry.\n\n**Summary of Enacted Tax Law.** The rules for each item tell you whether a difference will ever reverse, and in which direction (column C). The limit on the loss deduction is for the second table. One rate applies to every year.",
+      "text": "**Year 4 Items for the Tax Return.** This is the source for the first table and the start of taxable income.\n\n- **Pretax income.** Every adjustment starts from this figure, and each item is already in it as GAAP requires.\n- **Items 1 and 2.** Look for what the tax law summary says about each, and ask whether any later year will treat them differently. The premiums row is already filled in, but its amount still belongs in your total.\n- **Item 3.** Work out the whole gain from the price and the cost, then use the share of the price collected in Year 4. The interest is a separate matter and changes no answer.\n- **Item 4.** Compare the expense with the write-offs. One is an estimate and the other an event.\n- **Item 5.** Count the months from November 1 to December 31, and compare the rent earned with the rent received.\n- **Item 6.** Compare the two amounts. The result matters for the equipment line of the opening schedule.\n\n**Deferred Tax Schedule, Start of the Year.** This gives what each source had left to deduct or to be taxed at the end of Year 3.\n\n- **The first amount column.** Bring each line forward by the Year 4 movement from the first table, or by the loss used, before you apply a rate. Then add any source that is new in Year 4.\n- **The totals.** Set your year-end totals beside these. The entry records the changes.\n- **The note.** It tells you whether an allowance is needed.\n\n**Summary of Enacted Tax Law.** Use this to decide the amounts and directions.\n\n- **The rate.** One rate covers every year, so current and deferred amounts use the same one.\n- **The loss rules.** Apply the percentage limit to the right base, and compare the result with the losses available.\n- **The other rules.** Each covers one item in the memo and says when, if ever, the return counts it.",
       "followups": [
-        "How do I tell a permanent difference from a temporary one?",
-        "Which rate applies to a deferred tax balance?",
-        "Why is rent received in advance a book-tax difference?"
+        "What makes a book-tax difference temporary?",
+        "How does an unused tax loss help later years?",
+        "Why must deferred taxes use enacted rates?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00079.tbs-concept": 1,
-    "TBS-FAR-00079.tbs-steps": 1,
-    "TBS-FAR-00079.tbs-exhibits": 1
+    "TBS-FAR-00079.tbs-concept": 2,
+    "TBS-FAR-00079.tbs-steps": 2,
+    "TBS-FAR-00079.tbs-exhibits": 2
   }
 }

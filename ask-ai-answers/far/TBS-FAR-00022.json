@@ -3,45 +3,45 @@
   "hash": "3c5c1ab339a5",
   "answers": [
     {
-      "id": "TBS-FAR-00022.tbs-concept.v2",
+      "id": "TBS-FAR-00022.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Under CECL, the allowance for credit losses is set to the amount the company now expects not to collect. Expense is whatever brings the allowance to that amount.\n\n- **Pools.** Receivables with similar risk are pooled, for example by age. Historical loss rates are adjusted for current conditions and reasonable, supportable forecasts.\n- **Individual accounts.** A receivable that no longer shares the pool's risk is evaluated on its own.\n- **Write-offs.** A write-off reduces both receivables and the allowance, so it is not an expense.\n- **Recoveries.** A recovery goes back to the allowance, not to income.\n\nHere, record the two missed items first, because they change the allowance balance before the year-end adjustment. See [Estimating the Allowance](/far/assets/cash-and-receivables#estimating-the-allowance).",
+      "text": "Some customers will not pay, and the seller knows this at the time of the sale even though it cannot say which ones. The current expected credit loss (CECL) model therefore records an allowance for losses expected over the receivables' whole life, before any account goes bad. The work is to set the allowance to the right ending balance. Expense is the amount that gets it there.\n\n- **Pools.** Receivables that share risk characteristics, such as age, are measured together. Start from past loss rates, then adjust them for current conditions and for reasonable and supportable forecasts.\n- **Accounts evaluated alone.** A customer whose risk is no longer like that of the others comes out of the pool. Its allowance is the part of the balance that the company does not expect to collect. Leaving it in the pool as well would count its loss twice.\n- **Write-offs.** The expense was recognized when the allowance was set up. A write-off only uses the allowance, so it lowers gross receivables and the allowance together. It leaves net receivables and income alone.\n- **Recoveries.** Cash collected on an account already written off restores the allowance that the write-off used. It is not new income.\n- **Order.** Record write-offs and recoveries first. They change the allowance's balance, and that balance is the starting point for the year-end adjustment.\n\nThis is a balance sheet approach. Older methods that took a percentage of sales aimed at the expense and let the allowance fall where it might.\n\nFor Kettleby, decide which balances still belong in the aging pool, which rates apply to it, and what the ledger should have shown before the adjustment. Watch whether that starting balance is a debit or a credit. See [Estimating the Allowance](/far/assets/cash-and-receivables#estimating-the-allowance).",
       "followups": [
-        "Why adjust historical loss rates for forecasts?",
-        "What is the practical expedient for current receivables?",
-        "How does a write-off affect net receivables?"
+        "Why is the direct write-off method not acceptable?",
+        "What does the practical expedient for current receivables allow?",
+        "How does an allowance rollforward find a missing amount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00022.tbs-steps.v1",
+      "id": "TBS-FAR-00022.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Saltgrass recovery (entry 1).** A recovery belongs in the allowance, and cash was already debited. So move the credit: debit Miscellaneous income and credit Allowance for credit losses for $3,500.\n2. **Marlowe write-off (entry 2).** It was approved in Year 2, so record it in Year 2. Debit Allowance for credit losses and credit Accounts receivable for $12,000.\n3. **Pool allowance (B2).** Remove Bellwether and Marlowe from the over-90-day group: $86,000 - $34,000 - $12,000 = $40,000. Add 0.2 points to each historical rate, giving $1,240,000 × 0.5%, $310,000 × 2%, $128,000 × 6%, $56,000 × 15%, and $40,000 × 40%. The results are $6,200 + $6,200 + $7,680 + $8,400 + $16,000 = $44,480.\n4. **Bellwether (B3).** The company expects to collect 25%, so it expects to lose the other 75%: $34,000 × 75% = $25,500.\n5. **Allowance before adjustment (B4).** The ledger shows a $7,000 credit. Add the recovery and subtract the write-off: $7,000 + $3,500 - $12,000 leaves a $1,500 debit. Enter -1,500.\n6. **Credit loss expense (B5).** The required allowance is $44,480 + $25,500 = $69,980. Moving a $1,500 debit to that credit takes $69,980 + $1,500 = $71,480.\n7. **Gross receivables (B6).** Only the Marlowe write-off changes the total of receivables: $1,820,000 - $12,000 = $1,808,000.\n8. **Net receivables (B7).** Subtract the required allowance from gross receivables to get the net amount: $1,808,000 - $69,980 = $1,738,020.",
+      "text": "1. **Saltgrass recovery (entry 1).** A recovery normally takes two entries: reinstate the receivable against the allowance, then record the cash. The two receivable amounts cancel, and the cashier already debited cash. All that is wrong is the credit, so move it.\n\n```journal\nDr. Miscellaneous income[r] 3,500\nCr. Allowance for credit losses[ca] 3,500\n```\n\n2. **Marlowe write-off (entry 2).** The credit manager approved it on December 28, Year 2, so it belongs in Year 2. Debiting Credit loss expense would charge the loss twice.\n\n```journal\nDr. Allowance for credit losses[ca] 12,000\nCr. Accounts receivable[a] 12,000\n```\n\n3. **Pool allowance (B2).** Take Bellwether (evaluated on its own) and Marlowe (written off) out of the oldest group: $86,000 - $34,000 - $12,000 = $40,000. Then add the approved 0.2 percentage points to each historical rate. CECL requires this kind of adjustment for current conditions and forecasts, so the historical rates alone would be too low:\n\n   - Current: $1,240,000 × 0.5% = $6,200\n   - 1-30 days: $310,000 × 2% = $6,200\n   - 31-60 days: $128,000 × 6% = $7,680\n   - 61-90 days: $56,000 × 15% = $8,400\n   - Over 90 days: $40,000 × 40% = $16,000\n\n   The total is **$44,480**.\n4. **Bellwether (B3).** Its bankruptcy sets it apart from the other customers, so it gets its own estimate. The memo expects to collect 25% of the balance, so 75% is the expected loss: $34,000 × 75% = **$25,500**. Using 25% as the loss rate would turn the estimate around, and leaving the balance in the oldest group at 40% would allow only $13,600.\n5. **Allowance before the adjustment (B4).** Start with the ledger's $7,000 credit, add the recovery, and subtract the write-off: $7,000 + $3,500 - $12,000 = -$1,500. That is a debit balance, so enter **-1,500**.\n6. **Credit loss expense (B5).** The required allowance is $44,480 + $25,500 = $69,980. The adjustment must first clear the debit balance and then build the credit: $69,980 + $1,500 = **$71,480**. Subtracting the $1,500 is the common slip. The old rate of 0.5% of sales plays no part.\n7. **Gross receivables (B6).** Only the write-off changes the control account: $1,820,000 - $12,000 = **$1,808,000**. The recovery was reinstated and collected, so it nets to nothing. Bellwether still owes its balance, so it stays in.\n8. **Net receivables (B7).** $1,808,000 - $69,980 = **$1,738,020**.",
       "followups": [
-        "Why is a recovery not income?",
-        "What if the allowance had a credit balance?",
-        "Why is credit sales percentage not used here?"
+        "What if Kettleby collects more from Bellwether than it expects?",
+        "What if Kettleby had elected the practical expedient?",
+        "How would the allowance rollforward for Year 2 look?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00022.tbs-exhibits.v1",
+      "id": "TBS-FAR-00022.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Aged Trial Balance.** These are the balances you apply loss rates to. The over-90-day group holds two named accounts, so decide how each should be treated before using that row. The total feeds gross receivables.\n\n**Allowance Account Detail.** Only the balance before the year-end adjustment matters, along with whether it is a debit or a credit. You can skip the individual write-offs, which are already posted.\n\n**Memo from Credit Manager.** Use the historical rates and the approved addition for the pooled allowance. The Bellwether and Marlowe paragraphs decide how those balances are handled, and the Saltgrass paragraph is for entry 1. You can skip the credit sales, the old percentage, and the bank's borrowing base.",
+      "text": "**Aged Trial Balance.** This gives the balances to which the loss rates apply.\n\n- **The five groups.** Each goes with a rate in the credit manager's memo.\n- **The oldest group.** The note under the table names two customers in it. Read the memo on each before you use this balance, and decide whether each still belongs in the pool.\n- **The total.** It agrees with the ledger, so it is the starting point for gross receivables. Then ask which of your entries changes it.\n- **The customer terms.** They change no answer.\n\n**Allowance Account Detail.** This is for the row on the balance before the year-end adjustment. Take the last balance in the ledger and note which side it is on. Then ask what the ledger is still missing. The five write-offs listed are already posted, so do not count them again.\n\n**Memo from Credit Manager.** This has the rates and the facts for both entries.\n\n- **Loss rates.** Use the table together with the committee's approved addition, and note that the addition is in percentage points. Ask whether past rates alone would meet the CECL standard.\n- **Bellwether Bistro Group.** Find why it is treated differently, and read the percentage carefully: is it what the company expects to collect or to lose?\n- **Marlowe Cafe.** Compare the date of approval with the year-end, and compare what the ledger shows with what it should show.\n- **Saltgrass Diner.** Compare the entry the cashier made with the policy in the last sentence. Work out which part of the entry is already right.\n- **Other.** Credit sales, the old percentage, and the bank's borrowing base change no answer.",
       "followups": [
-        "How does an aging schedule work?",
-        "How is a recovery normally recorded?",
-        "What does a debit balance in the allowance mean?"
+        "What does lifetime expected credit loss mean?",
+        "When does a receivable leave its pool?",
+        "What is the difference between gross and net receivables?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00022.tbs-concept": 2,
-    "TBS-FAR-00022.tbs-steps": 1,
-    "TBS-FAR-00022.tbs-exhibits": 1
+    "TBS-FAR-00022.tbs-concept": 3,
+    "TBS-FAR-00022.tbs-steps": 2,
+    "TBS-FAR-00022.tbs-exhibits": 2
   }
 }

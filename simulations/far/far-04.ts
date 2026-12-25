@@ -868,7 +868,7 @@ const accruedLiabilities: TbsQuestion = {
       table(
         ["Account", "Draft balance ($)", "Basis"],
         [
-          ["Accrued wages", "180,000", "Payroll for the 10 working days ending January 8, Year 3, paid that day"],
+          ["Accrued wages", "180,000", "Payroll for the 10 working days ending January 4, Year 3, paid that day"],
           ["Vacation pay", "504,000", "2,400 vested, unused vacation days × average daily pay of $210"],
           ["Sick pay", "96,600", "460 accumulated, unused sick days × $210"],
           ["Management bonus", "242,000", "10% of income before the bonus and income taxes, $2,420,000"],
@@ -886,7 +886,7 @@ const accruedLiabilities: TbsQuestion = {
       "Payroll and Benefits Summary",
       p("**Hollins Creek Textile Mills Inc.**\n**Payroll and benefits summary for the year-end close**"),
       ul(
-        "**Payroll.** Employees are paid every other Friday for the 10 working days ending that day. The payroll paid on Friday, January 8, Year 3, was $180,000; 6 of its 10 working days fell in Year 2.",
+        "**Payroll.** Employees are paid every other Friday for the 10 working days ending that day. The payroll paid on Friday, January 4, Year 3, was $180,000; 6 of its 10 working days fell in Year 2.",
         "**Vacation.** Unused vacation days vest: they are paid in cash when an employee leaves.",
         "**Sick days.** Unused sick days accumulate, up to 30 days, but are not paid when an employee leaves. Hollins Creek's policy is not to accrue sick pay that does not vest.",
         "**Management bonus.** The bonus is 10% of income after deducting the bonus but before deducting income taxes. Income before the bonus and income taxes for Year 2 is $2,420,000. The bonus is paid in February, Year 3.",

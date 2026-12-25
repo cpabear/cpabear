@@ -3,45 +3,45 @@
   "hash": "8a6b070bbef6",
   "answers": [
     {
-      "id": "TBS-FAR-00042.tbs-concept.v1",
+      "id": "TBS-FAR-00042.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An error is corrected by restating prior periods and adjusting opening retained earnings for what the closed years got wrong.\n\n- **Closed years.** Their income now sits in retained earnings, so correct that account, not an old revenue or expense.\n- **Current year.** It is still open, so fix or record its expense directly.\n- **Counterbalancing errors.** Some, such as inventory miscounts, reverse over two years. Once both years close, no entry is needed, but comparative statements are still restated.\n- **Not an error.** A good-faith estimate that later proves off is a change in estimate, recorded when the new information arrives.\n\nFor each finding, ask which years are wrong and which balances are still wrong now. See [Error Corrections](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#error-corrections).",
+      "text": "Correcting an old error means asking which balances are still wrong today, because time repairs some errors and not others. Income statement accounts are closed each year, and their effect moves into retained earnings. So the part of an error that belongs to a closed year is corrected through retained earnings, as a prior period adjustment, and never through this year's income. The part that belongs to the open year is corrected in this year's own accounts.\n\n- **Counterbalancing errors.** Mistakes in inventory counts and in accruals shift income from one year to the next. After both years close, retained earnings is right again and no entry is needed. If the second year is still open, an entry is needed.\n- **Errors that do not counterbalance in two years.** A long-lived asset charged to expense stays missing from the books until its life ends. A cost that covers several years behaves in a similar way until the coverage runs out.\n- **Errors and estimates.** An error misuses facts that existed when the statements were prepared. A good-faith estimate that turns out differently is a change in estimate, and the difference belongs to the year in which the new information arrives.\n- **Comparative statements.** Each year presented is restated to what it should have been, even when no entry is needed today. Errors from years before the earliest one presented go into its opening retained earnings.\n\nFor each Larchmont finding, note the year it began, the year or years whose income it touches, and whether it has run its course by the end of Year 2. Then check whether Year 3 is missing an expense or carrying one that is not its own. See [Counterbalancing Errors](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#counterbalancing-errors).",
       "followups": [
-        "What is a counterbalancing error?",
-        "How is a prior period adjustment reported?",
-        "When does a revised estimate become an error?"
+        "How would income taxes change a prior period adjustment?",
+        "What must be disclosed when statements are restated for an error?",
+        "How does a correcting entry differ from an adjusting entry?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00042.tbs-steps.v1",
+      "id": "TBS-FAR-00042.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Panel saw (entry 1).** Straight-line depreciation is $90,000 ÷ 6 = $15,000 a year. Restore the cost and record three years of depreciation, including Year 3. Retained earnings is understated by the $90,000 expensed less two years of depreciation, or $60,000.\n\n```journal\nDr. Equipment[a] 90,000\nDr. Depreciation expense[x] 15,000\nCr. Accumulated depreciation[ca] 45,000\nCr. Retained earnings[e] 60,000\n```\n\n2. **Double count (entry 2).** The $24,000 overstated Year 1 income and reversed in Year 2. Both years are closed: No Entry Required.\n3. **Goods in transit (entry 3).** Title passed at shipment, so the missed goods understated Year 2 income. Debit Inventory and credit Retained earnings for $18,000.\n4. **Wages (entry 4).** The Year 2 expense was charged to Year 3. Debit Retained earnings and credit Wages expense for $12,000.\n5. **Insurance (entry 5).** The $36,000 covers 36 months, so $1,000 a month. Year 2 should bear $6,000, not $36,000. Year 3 bears $12,000, and $18,000 stays prepaid.\n\n```journal\nDr. Prepaid insurance[a] 18,000\nDr. Insurance expense[x] 12,000\nCr. Retained earnings[e] 30,000\n```\n\n6. **Lawsuit (entry 6).** The accrual was a best estimate, so the extra $15,000 is a Year 3 change in estimate: No Entry Required.\n7. **Year 2 net income (B2).** Start at $380,000 reported. Take out saw depreciation and wages, and add back the count reversal, transit goods, and excess premium: $380,000 - $15,000 + $24,000 + $18,000 - $12,000 + $30,000 = $425,000.\n8. **January 1, Year 2 (B3).** Only Year 1 errors count. The saw adds $90,000 - $15,000 = $75,000, and the double count removes $24,000: $1,150,000 + $75,000 - $24,000 = $1,201,000.\n9. **December 31, Year 2 (B4).** Start from the restated opening balance, add the restated income, and subtract the dividends: $1,201,000 + $425,000 - $100,000 = $1,526,000.",
+      "text": "1. **Panel saw (entry 1).** Depreciation should be $90,000 ÷ 6 = $15,000 a year. Three years, including Year 3, makes $45,000 of accumulated depreciation. The two closed years were charged $90,000 instead of $30,000, so retained earnings is $60,000 too low.\n\n```journal\nDr. Equipment[a] 90,000\nDr. Depreciation expense[x] 15,000\nCr. Accumulated depreciation[ca] 45,000\nCr. Retained earnings[e] 60,000\n```\n\n2. **Double count (entry 2).** Check **No Entry Required**. Extra ending inventory raised Year 1 income by $24,000. As beginning inventory, it lowered Year 2 income by the same amount. Both years are closed, so retained earnings is already right.\n3. **Goods in transit (entry 3).** Title passed at shipment, so the goods were Larchmont's. The purchase was recorded but the goods were not counted, which overstated Year 2 cost of goods sold. Year 3 is open, so its beginning inventory still needs correcting.\n\n```journal\nDr. Inventory[a] 18,000\nCr. Retained earnings[e] 18,000\n```\n\n4. **Wages (entry 4).** The cost belongs to Year 2 but was charged to Year 3. The wages were paid in January, so crediting Wages payable would record a debt that no longer exists.\n\n```journal\nDr. Retained earnings[e] 12,000\nCr. Wages expense[x] 12,000\n```\n\n5. **Insurance (entry 5).** The policy costs $36,000 ÷ 36 = $1,000 a month. Year 2 should bear 6 months, $6,000, but bore $36,000, so retained earnings is $30,000 too low. Year 3 bears 12 months, and 18 months remain prepaid.\n\n```journal\nDr. Prepaid insurance[a] 18,000\nDr. Insurance expense[x] 12,000\nCr. Retained earnings[e] 30,000\n```\n\n6. **Lawsuit (entry 6).** Check **No Entry Required**. The $50,000 was the attorneys' best estimate at the time. The extra $15,000 is a change in estimate, already recorded as a Year 3 loss.\n7. **Year 2 net income (B2).** Start from the reported $380,000. Charge the saw's depreciation (-$15,000) and the wages (-$12,000). Add back the double count's reversal (+$24,000), the goods in transit (+$18,000), and the excess premium (+$30,000): $380,000 - $15,000 - $12,000 + $24,000 + $18,000 + $30,000 = **$425,000**. The double count matters here although it needed no entry.\n8. **Retained earnings, January 1, Year 2 (B3).** Only Year 1 errors count. The saw was charged $90,000 instead of $15,000, so add $75,000. The double count inflated Year 1, so subtract $24,000: $1,150,000 + $75,000 - $24,000 = **$1,201,000**.\n9. **Retained earnings, December 31, Year 2 (B4).** $1,201,000 + $425,000 - $100,000 of dividends = **$1,526,000**. The entries confirm it: $60,000 + $18,000 - $12,000 + $30,000 = $96,000, and $1,430,000 + $96,000 = $1,526,000.",
       "followups": [
-        "Why does the double count still affect restated Year 2?",
-        "Why credit retained earnings instead of an expense?",
-        "Why isn't the settlement's extra loss restated?"
+        "What if the goods in transit were found after Year 3 closed?",
+        "What would the saw entry be if found in Year 2?",
+        "What would make the lawsuit accrual an error?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00042.tbs-exhibits.v1",
+      "id": "TBS-FAR-00042.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Internal Audit Findings.** Each finding matches one journal entry. For each, note the dates, the amount, and how it was recorded. Decide which years are wrong, whether any balance is still wrong, and whether it was an error at all. These also drive the restated Year 2 column. The findings are not yet corrected.\n\n**Insurance Policy Declarations.** This is for entry 5. Use the policy period and the premium to spread the cost by month. The liability limit and deductible change nothing.\n\n**Statement of Retained Earnings.** This is for the restated column. Start from its opening retained earnings, net income, and dividends, then adjust for the findings that touch each one.",
+      "text": "**Internal Audit Findings.** This is the main exhibit. Each finding is one entry, and you also have to decide which findings change the restated Year 2 column. Read each for its date, how it was recorded, and what has or has not been done since.\n\n- **Finding 1.** Use the cost, the life, and the purchase date. Count the years of depreciation that are missing, and separate the closed years from Year 3.\n- **Findings 2 and 3.** Both concern a year-end count, but not the same year-end. For each, work out which two years' income it touches and whether both are closed.\n- **Finding 3 also** gives the shipping terms, which tell you who owned the goods, and says that the purchase itself was recorded.\n- **Finding 4.** Compare the year the wages were earned with the year they were charged. The payment date tells you whether anything is still owed.\n- **Finding 5.** It says how the premium was recorded and that nothing has been booked for Year 3. The amounts are in the policy.\n- **Finding 6.** Ask what the $50,000 was based on when it was accrued, then check how the settlement was recorded.\n\n**Insurance Policy Declarations.** This is for the fifth entry and the insurance part of the Year 2 amounts. Use the policy period and the premium to find a monthly cost. Then count the months that fall in Year 2, the months in Year 3, and those still to come. The named insured, the liability limit, and the deductible change no answer.\n\n**Statement of Retained Earnings.** This gives the starting figures for the restated column.\n\n- **Opening balance.** Adjust it only for errors that began before Year 2.\n- **Net income.** Adjust it for every finding that touched Year 2 income, whether or not it still needs an entry.\n- **Dividends.** No finding concerns them, so they carry over as reported.\n- **Closing balance.** Use it to check your work: the reported closing balance plus the net prior period adjustments in your entries should equal your restated one.",
       "followups": [
-        "How do I know whether an error has reversed itself?",
-        "How is a prepaid premium allocated over time?",
-        "What does restating comparative statements involve?"
+        "How do shipping terms decide who owns goods in transit?",
+        "What makes an inventory error reverse itself?",
+        "When does a revised estimate count as an error?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00042.tbs-concept": 1,
-    "TBS-FAR-00042.tbs-steps": 1,
-    "TBS-FAR-00042.tbs-exhibits": 1
+    "TBS-FAR-00042.tbs-concept": 2,
+    "TBS-FAR-00042.tbs-steps": 2,
+    "TBS-FAR-00042.tbs-exhibits": 2
   }
 }
