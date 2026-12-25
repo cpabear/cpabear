@@ -23,15 +23,15 @@ What is written, checked by somebody other than its writer, and looked at on its
 
 | No. | Video | Written | Checked | Sheets |
 |---|---|---|---|---|
-| 2.1 | Tips, overtime, seniors, and car loans: the 2025-2028 deductions |  |  |  |
-| 2.2 | What the next dollar really costs |  |  |  |
-| 2.3 | This year or next: timing, and a change in the law |  |  |  |
-| 2.4 | Bunching: two years of deductions in one |  |  |  |
-| 2.5 | Which asset to give to charity |  |  |  |
-| 2.6 | Simulation: which losing positions to sell |  |  |  |
-| 2.7 | IRA money in December: required withdrawals, gifts, and conversions |  |  |  |
-| 2.8 | Short on estimated tax in December |  |  |  |
-| 2.9 | A year-end plan for one couple: three options compared |  |  |  |
+| 2.1 | Tips, overtime, seniors, and car loans: the 2025-2028 deductions | Yes | Yes | Yes |
+| 2.2 | What the next dollar really costs | Yes | Yes | Yes |
+| 2.3 | This year or next: timing, and a change in the law | Yes | Yes | Yes |
+| 2.4 | Bunching: two years of deductions in one | Yes | Yes | Yes |
+| 2.5 | Which asset to give to charity | Yes | Yes | Yes |
+| 2.6 | Simulation: which losing positions to sell | Yes | Yes | Yes |
+| 2.7 | IRA money in December: required withdrawals, gifts, and conversions | Yes | Yes | Yes |
+| 2.8 | Short on estimated tax in December | Yes | Yes | Yes |
+| 2.9 | A year-end plan for one couple: three options compared | Yes | Yes | Yes |
 
 ## 3. Loss limits
 
@@ -173,3 +173,9 @@ Points in the chapters that look wrong, shorter questions that test the same poi
 - **7.6** opens with *Tufts* (1983). The gain of $395,760 is the Court's own figure, in its footnote 2.
 - **7.8** runs 9.0 minutes, and `list.json` planned 11. Its gift to charity is in box 13 of the K-1, from the IRS instructions, since the chapters do not say where it goes.
 - **Kit:** `data-at` cannot take an offset and `!` together, so `m1+0.8!` is a FIX.
+- **2.9** runs 10.5 minutes, the longest of the unit. It has a couple of its own, Cora and Ned, because the plan needs two incomes and a bracket that drops. Its $25,600 bracket for 2027 is in Rev. Proc. 2026-35.
+- **2.4** keeps the standard deduction at $16,100 for 2027, to make the comparison easy to follow, and says so. The real 2027 amount is $16,600.
+- **2.8** rests on tax withheld from an IRA counting as paid evenly through the year. The Form 2210 instructions and Publication 505 say so.
+- **2.3 and 2.5** say "say he's in the 24% bracket" about Miles, whose income in 2.1 would put him in the 22% bracket. In the same way, Walt itemizes in 2.4, and "this time" does not in 2.7.
+- **2.2 and 2.6** have no picture to make.
+- **2.3:** the answer board has small text (36px), because the four choices are long.
