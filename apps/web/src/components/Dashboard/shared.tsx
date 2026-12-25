@@ -3,7 +3,7 @@ import clsx from "clsx";
 import { Dialog } from "@base-ui/react/dialog";
 import { CircleAlert, CircleCheck, Info, KeyRound, LoaderCircle } from "lucide-react";
 import { ProviderLogo, PROVIDER_NAMES } from "@site/src/components/Auth/ProviderLogo";
-import type { SignInMethod } from "./protocol";
+import type { SignInMethod } from "@cpabear/core/account/protocol";
 import styles from "./styles.module.css";
 
 export { styles };

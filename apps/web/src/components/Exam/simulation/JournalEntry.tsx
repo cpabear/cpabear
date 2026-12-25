@@ -3,8 +3,8 @@ import { useId, useState } from "react";
 import { Modal } from "../components/Modal";
 import { NumberCell, OptionCell } from "./ResponseCells";
 import { useSimulation } from "./context";
-import { journalLineIds, journalNoneId, journalTableIds } from "./responses";
-import type { JournalBlock, NumberFormat } from "./types";
+import { journalLineIds, journalNoneId, journalTableIds } from "@cpabear/core/simulation/responses";
+import type { JournalBlock, NumberFormat } from "@cpabear/core/simulation/types";
 
 const AMOUNT: NumberFormat = { style: "number" };
 

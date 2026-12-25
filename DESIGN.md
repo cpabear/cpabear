@@ -2,7 +2,7 @@
 
 This file records the book's visual identity: the Glacier color palette, the logo and wordmark, and the typefaces. Use it for the website and for anything else that carries the CPA Bear name, such as videos, slides, and print.
 
-The website's design rules (how chapters, the sidebar, admonitions, and other components use these colors and fonts) are in the Design Rules section of [AGENTS.md](AGENTS.md). The color values themselves are defined once, as variables at the top of `src/css/custom.css`. When a color changes, change it in `custom.css`, in the other places listed under [Where the colors live](#where-the-colors-live), and in this file, in the same pull request.
+The website's design rules (how chapters, the sidebar, admonitions, and other components use these colors and fonts) are in the Design Rules section of [AGENTS.md](AGENTS.md). Paths in this file start from the site's folder, `apps/web`. The color values themselves are defined once, as variables at the top of `src/css/custom.css`. When a color changes, change it in `custom.css`, in the other places listed under [Where the colors live](#where-the-colors-live), and in this file, in the same pull request.
 
 ## Color palette: Glacier
 

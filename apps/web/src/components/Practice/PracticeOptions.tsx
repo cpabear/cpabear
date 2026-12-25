@@ -11,12 +11,12 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import clsx from "clsx";
-import { number } from "@site/src/components/ChapterPicker/picks";
+import { number } from "@cpabear/core/picks";
 import InfoTip from "@site/src/components/InfoTip";
 import Switch from "@site/src/components/Switch";
 import PictureChoice, { type Picture } from "./PictureChoice";
 import { BookThumbnail, ExamThumbnail, TestThumbnail } from "./thumbnails";
-import { checkCount, LENGTHS, type PracticeKind, type PracticeLength } from "./session";
+import { checkCount, LENGTHS, type PracticeKind, type PracticeLength } from "@cpabear/core/practice/session";
 import {
   setPracticeKind,
   setPracticeLength,

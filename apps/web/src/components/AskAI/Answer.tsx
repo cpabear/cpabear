@@ -14,7 +14,7 @@ import { Check, X } from "lucide-react";
 import JournalEntry from "@site/src/components/JournalEntry";
 import FinancialStatement from "@site/src/components/FinancialStatement";
 import rehypeSectionCodes from "@site/plugins/rehype-section-codes";
-import type { ChoiceMarks } from "./saved";
+import type { ChoiceMarks } from "@cpabear/core/ask-ai/saved";
 import styles from "./panel.module.css";
 
 // An answer from Ask AI, in Markdown, set like the book: tables, math

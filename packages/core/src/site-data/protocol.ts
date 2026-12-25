@@ -1,8 +1,8 @@
 // What the site collects about how people use it, with or without an account,
 // as a pilot: the pages they study and for how long, their first answer to
 // each multiple-choice question, and a few settings. The privacy policy
-// (src/pages/privacy.md) lists it, so change the two together. The browser
-// (collect.ts, consent.ts) and the Worker (worker/siteData.ts) share this
+// (apps/web/src/pages/privacy.md) lists it, so change the two together. The browser
+// (apps/web/src/components/SiteData) and the Worker (apps/web/worker/siteData.ts) share this
 // file, and so can the apps: keep it free of browser and Worker APIs. See
 // "Site data" in AGENTS.md.
 

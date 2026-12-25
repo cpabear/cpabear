@@ -7,7 +7,7 @@ import { Ripple } from "@site/src/components/magicui/ripple";
 import { BorderBeam } from "@site/src/components/magicui/border-beam";
 import MultipleChoice from "@site/src/components/MultipleChoice";
 import PracticeQuestion from "@site/src/components/PracticeQuestion";
-import { examSection } from "@site/src/components/sections";
+import { examSection } from "@cpabear/core/sections";
 import { BookMarkdown, SECTIONS, sectionById, useHomeContent, usePalette, type SectionId } from "./shared";
 import styles from "./styles.module.css";
 

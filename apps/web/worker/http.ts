@@ -1,4 +1,4 @@
-import type { ApiError } from "../src/components/AskAI/protocol";
+import type { ApiError } from "@cpabear/core/ask-ai/protocol";
 import type { Env } from "./env";
 
 const NO_STORE = { "cache-control": "no-store" };

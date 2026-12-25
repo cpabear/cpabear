@@ -1,5 +1,5 @@
 import React from "react";
-import type { Provider } from "@site/src/components/AskAI/protocol";
+import type { Provider } from "@cpabear/core/ask-ai/protocol";
 
 // The Google and GitHub marks for the sign-in buttons. Google's keeps its
 // colors, as Google's branding asks; GitHub's takes the text color.

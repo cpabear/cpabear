@@ -4,7 +4,7 @@ import {
   writePicks,
   type Catalog,
   type Pick,
-} from "../ChapterPicker/picks";
+} from "../picks";
 import { readSeed, shuffled } from "../shuffle";
 
 // A practice session: questions drawn from any chapters of the book, as its
@@ -13,14 +13,14 @@ import { readSeed, shuffled } from "../shuffle";
 //   /practice/session?from=far-inventory,far-investments&count=25&order=random
 //     &seed=1234&v=far1493.70#MCQ-FAR-01113
 //
-// `from` is a list of chapters (src/components/ChapterPicker/picks.ts), and
+// `from` is a list of chapters (picks.ts), and
 // the rest is left out when it does not count: `type` is mcq or tbs, for one
 // kind of question; `textbook=off` leaves out the textbook's own questions;
 // `count` draws that many at random; and `order=random` shuffles them. `seed`
 // decides the draw and the order. `v` says which questions there were when the
 // session was made: the number of the newest multiple-choice question and the
 // newest simulation of each exam section. A question's number is never used
-// again and a new one takes the next (plugins/question-ids.ts), so leaving out
+// again and a new one takes the next (apps/web/plugins/question-ids.ts), so leaving out
 // the higher numbers gives the questions of that day. So the same address
 // opens the same questions in the same order, even after the book gains some.
 // (One that goes away is gone from the session too, and the others keep their
@@ -28,7 +28,7 @@ import { readSeed, shuffled } from "../shuffle";
 // question the reader is on, which SessionPage.tsx keeps up to date.
 //
 // The build writes the questions' IDs and first words, and the catalog of
-// chapters (plugins/practice-pages.ts). The Worker reads addresses with this
+// chapters (apps/web/plugins/practice-pages.ts). The Worker reads addresses with this
 // file too, for the reader's history, so keep it free of React and browser
 // APIs.
 

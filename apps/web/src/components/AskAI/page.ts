@@ -5,8 +5,8 @@ import {
   type ViewPart,
   type ViewQuestion,
   type ViewSection,
-} from "./protocol";
-import { isCalculationChoices } from "./presets";
+} from "@cpabear/core/ask-ai/protocol";
+import { isCalculationChoices } from "@cpabear/core/ask-ai/presets";
 import { getAskScreen } from "./screen";
 import { pageBottom } from "./sheet";
 import type { QuestionAttachment } from "./store";

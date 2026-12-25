@@ -10,7 +10,7 @@ import {
   type AdminFilter,
   type AdminUser,
   type AdminUserList,
-} from "./protocol";
+} from "@cpabear/core/account/protocol";
 import { formatDate, Message, Pager, plural, styles, Tabs, timeAgo } from "./shared";
 import { Bone, ReaderBones, SearchBones, Skeleton, TabBones, vary } from "./Skeletons";
 

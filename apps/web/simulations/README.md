@@ -6,7 +6,7 @@ The first 70 of each section came from the test bank (github.com/cpabear/testban
 
 ## Files
 
-Each file in `simulations/<section>/` exports `simulations`, an array of `TbsQuestion` (`src/components/Exam/simulation/types.ts`), built with the shorthands in `build.ts`. The build and the tests find every file, so a new one needs no change anywhere else.
+Each file in `simulations/<section>/` exports `simulations`, an array of `TbsQuestion` (`packages/core/src/simulation/types.ts`), built with the shorthands in `build.ts`. The build and the tests find every file, so a new one needs no change anywhere else.
 
 ```ts
 import type { TbsQuestion } from "../../src/components/Exam/simulation/types";

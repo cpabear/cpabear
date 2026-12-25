@@ -1,4 +1,4 @@
-import type { AccountInfo, SignInMethod } from "../src/components/Dashboard/protocol";
+import type { AccountInfo, SignInMethod } from "@cpabear/core/account/protocol";
 import { configuredProviders, currentUser, FRESH_AGE, signInReady } from "./auth";
 import { emailConfigured } from "./email";
 import type { Env } from "./env";

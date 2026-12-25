@@ -10,14 +10,14 @@ import {
   type Usage,
   type ViewPart,
   type ViewQuestion,
-} from "../src/components/AskAI/protocol";
-import { presetById } from "../src/components/AskAI/presets";
+} from "@cpabear/core/ask-ai/protocol";
+import { presetById } from "@cpabear/core/ask-ai/presets";
 import {
   parseSavedId,
   type SavedAnswer,
   type SavedTurn,
-} from "../src/components/AskAI/saved";
-import { cardChapter } from "../src/components/Flashcards/address";
+} from "@cpabear/core/ask-ai/saved";
+import { cardChapter } from "@cpabear/core/flashcards/address";
 import { configuredProviders, currentUser } from "./auth";
 import { bookVersion, loadPage, loadQuestion, loadSavedAnswer } from "./context";
 import type { Env } from "./env";
@@ -37,7 +37,7 @@ import {
 import { refundQuestion, takeQuestion } from "./usage";
 
 // POST /api/ask-ai/chat: one question from a signed-in reader, answered by
-// Claude as a stream of server-sent events (see StreamEvent in protocol.ts).
+// Claude as a stream of server-sent events (see StreamEvent in packages/core/src/ask-ai/protocol.ts).
 //
 // The browser sends where the reader is (the page, the heading, the question
 // they opened Ask AI from, any highlighted text, and what is on their screen:
@@ -50,7 +50,7 @@ import { refundQuestion, takeQuestion } from "./usage";
 // The chat's history lives in D1, not in the browser: each question replays
 // the earlier messages exactly as they were sent and returned, which the
 // prompt cache and the model's thinking both rely on. The history is only
-// ever added to. Saved answers the panel played (saved.ts) are not in it
+// ever added to. Saved answers the panel played (packages/core/src/ask-ai/saved.ts) are not in it
 // until the reader asks something after them: that question names them, and
 // this handler records each, with the preset it answered, before the new
 // question.
@@ -96,7 +96,7 @@ function validPick(value: unknown): number | null {
 
 /** The reader's responses to a simulation. The model is told only of those
  *  the simulation asks for, in the simulation's own words (responsesText in
- *  src/components/Exam/simulation/text.ts). */
+ *  packages/core/src/simulation/text.ts). */
 function validWork(value: unknown): SimulationWork | null {
   if (!value || typeof value !== "object") return null;
   const { responses, checked } = value as Partial<SimulationWork>;

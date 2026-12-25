@@ -11,8 +11,8 @@ import {
   type Status,
   type StreamEvent,
   type Usage,
-} from "./protocol";
-import { presetById, type Preset } from "./presets";
+} from "@cpabear/core/ask-ai/protocol";
+import { presetById, type Preset } from "@cpabear/core/ask-ai/presets";
 import {
   savedAnswersFile,
   savedAnswersIn,
@@ -21,7 +21,7 @@ import {
   type SavedAnswers,
   type SavedCardAnswers,
   type SavedTurn,
-} from "./saved";
+} from "@cpabear/core/ask-ai/saved";
 import {
   currentSection,
   isCalculation,
@@ -43,7 +43,7 @@ import { getAskScreen, onAskScreen } from "./screen";
 // question at a time, and there each question has a chat of its own, which
 // lasts until the page is reloaded or closed: the panel shows the chat of the
 // question on screen (showChat). A suggested question with a saved answer
-// (saved.ts) is answered here, from a file the build serves, without the
+// (packages/core/src/ask-ai/saved.ts) is answered here, from a file the build serves, without the
 // API, so a reader who is not signed in can read it too, up to a soft daily
 // limit (LIMITS.guestAnswers).
 

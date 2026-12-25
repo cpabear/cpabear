@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import type { ApiError, Status, StreamEvent } from "./protocol";
+import type { ApiError, Status, StreamEvent } from "@cpabear/core/ask-ai/protocol";
 import type { AssistantMessage, QuestionAttachment } from "./store";
 
 // It scrolls the page, with Docusaurus's code, which runs only in a build.

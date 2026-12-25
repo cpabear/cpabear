@@ -12,7 +12,7 @@ create table "site_event" (
   -- The reader's account, if they were signed in. Deleting it deletes these.
   "user_id" text references "user" ("id") on delete cascade,
   -- page, answer, or settings (SiteEvent in
-  -- src/components/SiteData/protocol.ts), what it is about (a page's path or a
+  -- packages/core/src/site-data/protocol.ts), what it is about (a page's path or a
   -- question's ID; settings have none), and the rest as JSON.
   "kind" text not null,
   "subject" text,

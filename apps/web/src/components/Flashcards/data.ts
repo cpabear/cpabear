@@ -1,4 +1,4 @@
-import type { ChapterCards, SectionOutline } from "@site/plugins/flashcards";
+import type { ChapterCards, SectionOutline } from "@cpabear/core/flashcards/types";
 import { loader } from "@site/src/components/loader";
 
 // The cards, read as they are needed from the data plugins/flashcards.ts

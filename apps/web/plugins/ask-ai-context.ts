@@ -6,10 +6,10 @@ import type {
   AskAiPage,
   AskAiQuestion,
   AskAiMeta,
-} from "../src/components/AskAI/protocol";
-import { questionShard } from "../src/components/AskAI/protocol";
-import { FLASHCARD_PRESETS, PRESETS, SIMULATION_PRESETS } from "../src/components/AskAI/presets";
-import { cardChapter } from "../src/components/Flashcards/address";
+} from "@cpabear/core/ask-ai/protocol";
+import { questionShard } from "@cpabear/core/ask-ai/protocol";
+import { FLASHCARD_PRESETS, PRESETS, SIMULATION_PRESETS } from "@cpabear/core/ask-ai/presets";
+import { cardChapter } from "@cpabear/core/flashcards/address";
 import {
   parseSavedId,
   SAVED_CARDS_DIR,
@@ -24,7 +24,7 @@ import {
   type SavedCardAnswersSource,
   choiceMarks,
   EXPLAIN_CHOICES_PRESET,
-} from "../src/components/AskAI/saved";
+} from "@cpabear/core/ask-ai/saved";
 
 // The book's text for Ask AI. The chat API (worker/) never trusts page text
 // from the browser: the browser names the page, section, and question the
@@ -44,7 +44,7 @@ import {
 //   overall explanation. A practice problem comes with its answer.
 // - ask-ai-context/answers/<question-id>.json: a question's saved answers, or
 //   a simulation's (practice-pages.ts writes those), to
-//   the suggested questions (src/components/AskAI/saved.ts), from
+//   the suggested questions (packages/core/src/ask-ai/saved.ts), from
 //   ask-ai-answers/ in the repository, if they were written for the
 //   question as it is now (writeSavedAnswers). The panel fetches them.
 // - ask-ai-context/cards/<uid>.json and card-answers/<uid>.json: a chapter's
@@ -408,7 +408,7 @@ const SIMULATION_ID = "TBS-";
 
 /**
  * Serves the saved answers in the repository's ask-ai-answers/ folder
- * (src/components/AskAI/saved.ts) that were written for their question as
+ * (packages/core/src/ask-ai/saved.ts) that were written for their question as
  * it is now: one file a question, under ask-ai-context/answers/. A question
  * edited since its answers were written gets none until
  * `npm run write-ask-ai-answers` writes them again; until then the panel

@@ -4,7 +4,7 @@ import {
   DASHBOARD_API,
   type HistoryRecordRequest,
   type PracticeResults,
-} from "@site/src/components/Dashboard/protocol";
+} from "@cpabear/core/account/protocol";
 import type { QuestionResult } from "@site/src/components/Exam/ExamShell";
 
 // A signed-in reader's practice goes into their history (/account/history):

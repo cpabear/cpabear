@@ -12,9 +12,9 @@ import {
   type SettingsEvent,
   type SiteDataRequest,
   type SiteEvent,
-} from "./protocol";
+} from "@cpabear/core/site-data/protocol";
 
-// Collects data about how people use the site (protocol.ts lists it), once
+// Collects data about how people use the site (packages/core/src/site-data/protocol.ts lists it), once
 // consent.ts says it may. Until then it collects nothing: time on a page
 // before that is not counted, and neither are answers. Everything waits in
 // memory and goes to the Worker (worker/siteData.ts) in batches, the last one

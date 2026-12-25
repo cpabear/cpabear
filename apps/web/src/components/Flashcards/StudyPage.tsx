@@ -4,15 +4,15 @@ import Head from "@docusaurus/Head";
 import Link from "@docusaurus/Link";
 import useIsBrowser from "@docusaurus/useIsBrowser";
 import { useLocation } from "@docusaurus/router";
-import type { FlashcardCatalog, SectionOutline } from "@site/plugins/flashcards";
+import type { FlashcardCatalog, SectionOutline } from "@cpabear/core/flashcards/types";
 import { outlines } from "./data";
 import {
   cardsOf,
   pickerUrl,
   studyUrl,
-} from "./session";
-import { picksName, readPicks, writePicks } from "@site/src/components/ChapterPicker/picks";
-import { newSeed, readSeed, shuffled } from "@site/src/components/shuffle";
+} from "@cpabear/core/flashcards/session";
+import { picksName, readPicks, writePicks } from "@cpabear/core/picks";
+import { newSeed, readSeed, shuffled } from "@cpabear/core/shuffle";
 import Study from "./Study";
 import styles from "./study.module.css";
 
@@ -20,7 +20,7 @@ import styles from "./study.module.css";
  * /flashcards/study (a prototype): the cards of the chapters in `deck`, one
  * at a time (Study.tsx).
  *
- * The page's address holds the deck, its order, and the card (session.ts), so
+ * The page's address holds the deck, its order, and the card (packages/core/src/flashcards/session.ts), so
  * a reload, a shared link, and Back and Forward all open the card they left.
  * Moving to a card replaces the address, so Back leaves the session.
  */

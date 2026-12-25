@@ -1,7 +1,7 @@
 import { CheckIcon, CrossIcon } from "../icons";
 import { Rich } from "./RichText";
-import { answerKey, markResponses } from "./responses";
-import type { Responses, TbsQuestion } from "./types";
+import { answerKey, markResponses } from "@cpabear/core/simulation/responses";
+import type { Responses, TbsQuestion } from "@cpabear/core/simulation/types";
 
 /** A check or a cross beside an answer the reader has responded to. */
 function Mark({ right }: { right: boolean | undefined }) {

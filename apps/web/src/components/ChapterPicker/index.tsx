@@ -5,8 +5,8 @@ import useBaseUrl from "@docusaurus/useBaseUrl";
 import { ArrowRight, Check, Minus, X, type LucideIcon } from "lucide-react";
 import { BorderBeam } from "@site/src/components/magicui/border-beam";
 import SectionCode, { withCodes } from "@site/src/components/SectionCode";
-import { EXAM_SECTIONS, examSection } from "@site/src/components/sections";
-import { chaptersOf, number, type Chapter, type Pick, type Section } from "./picks";
+import { EXAM_SECTIONS, examSection } from "@cpabear/core/sections";
+import { chaptersOf, number, type Chapter, type Pick, type Section } from "@cpabear/core/picks";
 import styles from "./styles.module.css";
 
 // An index of the book to pick chapters from, shared by the flashcards page

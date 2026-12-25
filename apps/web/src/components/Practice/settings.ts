@@ -5,7 +5,7 @@ import {
   readCount,
   type PracticeKind,
   type PracticeLength,
-} from "./session";
+} from "@cpabear/core/practice/session";
 
 // How the reader likes to practice, chosen on the practice pages
 // (PracticeOptions.tsx) and kept in localStorage:
@@ -26,7 +26,7 @@ import {
 // - how many to draw: all, a few round numbers, or a number the reader types.
 //
 // The view and the textbook's questions apply to each chapter's practice set
-// too. A session's address holds the other choices (session.ts), so changing
+// too. A session's address holds the other choices (packages/core/src/practice/session.ts), so changing
 // them here does not change a session under way.
 //
 // While the exam view is on, <html> carries data-practice-view="exam", and

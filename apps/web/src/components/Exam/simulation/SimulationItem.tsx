@@ -29,7 +29,7 @@ import {
   cascadeRect,
   tileRects,
 } from "./layout";
-import type { DocBlock, ResponseChanges, Responses, TbsBlock, TbsQuestion } from "./types";
+import type { DocBlock, ResponseChanges, Responses, TbsBlock, TbsQuestion } from "@cpabear/core/simulation/types";
 
 import "./simulation.css";
 

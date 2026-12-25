@@ -1,4 +1,4 @@
-import { API, type Status } from "@site/src/components/AskAI/protocol";
+import { API, type Status } from "@cpabear/core/ask-ai/protocol";
 
 // Calls to better-auth's routes under /api/auth/ for the sign-in pages, with
 // plain fetch: the pages need only a handful of them.

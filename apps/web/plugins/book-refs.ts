@@ -26,8 +26,8 @@ import {
 import type {
   AskAiQuestion,
   AskAiSection,
-} from "../src/components/AskAI/protocol";
-import { isQuestionSetTitle } from "../src/components/AskAI/reading";
+} from "@cpabear/core/ask-ai/protocol";
+import { isQuestionSetTitle } from "@cpabear/core/ask-ai/reading";
 
 // Stable references for the test bank.
 //
@@ -78,7 +78,7 @@ import { isQuestionSetTitle } from "../src/components/AskAI/reading";
 // as on the chapter's.
 //
 // Retired IDs (a page or section that was removed, merged, or split) map to
-// their replacement in `retired-refs.json` at the repository root.
+// their replacement in `retired-refs.json` in the site's folder, apps/web.
 
 const RETIRED_FILE = "retired-refs.json";
 const UID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;

@@ -2,7 +2,7 @@ import * as CookieConsent from "vanilla-cookieconsent";
 import "vanilla-cookieconsent/dist/cookieconsent.css";
 import "./banner.css";
 import { CHOICE_KEY, onChoice, type SavedChoice } from "./consent";
-import { CHOICE_DAYS, CHOICE_REVISION } from "./protocol";
+import { CHOICE_DAYS, CHOICE_REVISION } from "@cpabear/core/site-data/protocol";
 
 // The banner that asks readers whether the site may collect data about how
 // they use it, and the dialog with their choices, from vanilla-cookieconsent

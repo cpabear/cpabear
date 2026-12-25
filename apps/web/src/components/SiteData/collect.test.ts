@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import type { ChoiceRequest, SiteDataRequest } from "./protocol";
+import type { ChoiceRequest, SiteDataRequest } from "@cpabear/core/site-data/protocol";
 
 // What the privacy policy promises about collecting: nothing before the
 // reader may be collected from, and nothing after they decline.

@@ -4,7 +4,7 @@ import {
   SITE_DATA_API,
   type Purposes,
   type SiteDataStatus,
-} from "./protocol";
+} from "@cpabear/core/site-data/protocol";
 
 // Whether the site may collect data about how people use it (collect.ts).
 //

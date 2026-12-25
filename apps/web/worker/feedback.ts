@@ -3,7 +3,7 @@ import {
   LIMITS,
   type FeedbackRating,
   type FeedbackRequest,
-} from "../src/components/AskAI/protocol";
+} from "@cpabear/core/ask-ai/protocol";
 import { currentUser } from "./auth";
 import { loadSavedAnswer } from "./context";
 import type { Env } from "./env";
@@ -13,7 +13,7 @@ import { apiError, fromOwnSite, json, readJson } from "./http";
 // answers, with an optional reason and comment for a thumbs down. A reader
 // can change a rating, or take it back with a rating of 0. An answer from
 // the API is rated by its message ID; a saved answer
-// (src/components/AskAI/saved.ts), which every reader who asks gets, by its
+// (packages/core/src/ask-ai/saved.ts), which every reader who asks gets, by its
 // own ID, once per reader.
 
 export async function handleFeedback(

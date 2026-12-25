@@ -1,4 +1,4 @@
-import type { TbsQuestion } from "../../src/components/Exam/simulation/types";
+import type { TbsQuestion } from "@cpabear/core/simulation/types";
 import {
   SCROLL,
   cell,

@@ -1,9 +1,9 @@
-// What the Ask AI panel (src/components/AskAI) and the chat API (worker/)
+// What the Ask AI panel (apps/web/src/components/AskAI) and the chat API (apps/web/worker/)
 // send each other, and the shape of the book text the build writes for the
-// API (plugins/ask-ai-context.ts). Both sides import this file, so keep it
+// API (apps/web/plugins/ask-ai-context.ts). Both sides import this file, so keep it
 // free of browser and Worker APIs.
 
-import type { TbsQuestion } from "../Exam/simulation/types";
+import type { TbsQuestion } from "../simulation/types";
 import type { SavedTurn } from "./saved";
 
 export const API = {
@@ -40,7 +40,7 @@ export const LIMITS = {
 
 /** What the reader has entered in a task-based simulation. */
 export type SimulationWork = {
-  /** Each response by its ID (src/components/Exam/simulation/responses.ts):
+  /** Each response by its ID (simulation/responses.ts):
    *  what was typed, or the index of the option chosen. */
   responses: Record<string, string>;
   /** Whether the simulation shows the reader its answers. */
@@ -95,7 +95,7 @@ export type ViewQuestion = ReaderWork & {
 };
 
 /**
- * What is on the reader's screen when they ask (page.ts), top to bottom,
+ * What is on the reader's screen when they ask (apps/web/src/components/AskAI/page.ts), top to bottom,
  * and what they are most likely looking at. The API reads the book's text
  * for these from the build, so the browser sends only IDs and positions.
  */
@@ -105,7 +105,7 @@ export type ReaderView = {
   /** A question ID or a heading ID; a section with a null ID is the
    *  chapter's opening. */
   focus: { kind: "question" | "section"; id: string | null } | null;
-  /** Whether the reader is in the exam view (src/components/Exam), which
+  /** Whether the reader is in the exam view (apps/web/src/components/Exam), which
    *  shows one question at a time and none of the chapter. */
   exam?: boolean;
 };
@@ -181,7 +181,7 @@ export type Status = {
     name: string;
     email: string;
     image: string | null;
-    /** The membership plan, such as "free" (worker/plans.ts). */
+    /** The membership plan, such as "free" (apps/web/worker/plans.ts). */
     plan: string;
     /** Admins have no daily limit. */
     admin: boolean;
@@ -224,7 +224,7 @@ export type StreamEvent =
     }
   | { type: "error"; message: string; usage: Usage };
 
-/* The book's text, as written by plugins/ask-ai-context.ts */
+/* The book's text, as written by apps/web/plugins/ask-ai-context.ts */
 
 export type AskAiSection = {
   id: string;
@@ -263,9 +263,9 @@ export type AskAiQuestion = {
   | { kind: "problem"; text: string; answer: string | null }
   | { kind: "exercise"; text: string }
   /** A task-based simulation, whole: the API writes it out for the model
-   *  (src/components/Exam/simulation/text.ts). */
+   *  (simulation/text.ts). */
   | { kind: "simulation"; task: TbsQuestion }
-  /** A flashcard (plugins/flashcards.ts), in the book's Markdown. */
+  /** A flashcard (apps/web/plugins/flashcards.ts), in the book's Markdown. */
   | {
       kind: "flashcard";
       title: string;

@@ -9,7 +9,7 @@ import {
   TEST_EMAIL_DOMAIN,
   type AdminUser,
   type AdminUserList,
-} from "./protocol";
+} from "@cpabear/core/account/protocol";
 import {
   ConfirmDialog,
   formatDate,

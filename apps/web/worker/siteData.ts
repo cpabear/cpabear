@@ -12,7 +12,7 @@ import {
   type SettingsEvent,
   type SiteDataRequest,
   type SiteDataStatus,
-} from "../src/components/SiteData/protocol";
+} from "@cpabear/core/site-data/protocol";
 import { currentUser, signInReady, type SessionUser } from "./auth";
 import { loadQuestion, pageAtPath } from "./context";
 import type { Env } from "./env";

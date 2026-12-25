@@ -3,7 +3,7 @@ import Layout from "@theme/Layout";
 import useIsBrowser from "@docusaurus/useIsBrowser";
 import { useHistory, useLocation } from "@docusaurus/router";
 import { Layers, Shuffle } from "lucide-react";
-import type { FlashcardCatalog } from "@site/plugins/flashcards";
+import type { FlashcardCatalog } from "@cpabear/core/flashcards/types";
 import ChapterPicker, {
   Dock,
   PageHead,
@@ -17,12 +17,12 @@ import {
   readPicks,
   togglePicks,
   writePicks,
-} from "@site/src/components/ChapterPicker/picks";
-import { examSection } from "@site/src/components/sections";
+} from "@cpabear/core/picks";
+import { examSection } from "@cpabear/core/sections";
 import Switch from "@site/src/components/Switch";
-import { newSeed } from "@site/src/components/shuffle";
+import { newSeed } from "@cpabear/core/shuffle";
 import { Hand } from "./SectionCard";
-import { countCards, pickerUrl, studyUrl } from "./session";
+import { countCards, pickerUrl, studyUrl } from "@cpabear/core/flashcards/session";
 import { setShuffle, useShuffle } from "./settings";
 
 /**

@@ -1,12 +1,12 @@
 import React, { cloneElement, useEffect, useRef, useState } from "react";
 import Link from "@docusaurus/Link";
 import { layoutTables } from "@site/src/clientModules/tableLayout";
-import { plural } from "@site/src/components/ChapterPicker/picks";
+import { plural } from "@cpabear/core/picks";
 import type { QuestionResult } from "@site/src/components/Exam/ExamShell";
 import { withCodes } from "@site/src/components/SectionCode";
-import { examSection } from "@site/src/components/sections";
+import { examSection } from "@cpabear/core/sections";
 import type { SessionQuestion } from "./questionStore";
-import { sessionExam, type PracticeChapter, type Session, type SessionItem } from "./session";
+import { sessionExam, type PracticeChapter, type Session, type SessionItem } from "@cpabear/core/practice/session";
 import Simulation from "./Simulation";
 import { StudyViewSwitch } from "./ViewSwitch";
 import styles from "./pages.module.css";

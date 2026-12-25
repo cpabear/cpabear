@@ -13,7 +13,7 @@ import useIsBrowser from "@docusaurus/useIsBrowser";
 import { useHistory, useLocation } from "@docusaurus/router";
 import { useDoc } from "@docusaurus/plugin-content-docs/client";
 import type { TOCItem } from "@docusaurus/mdx-loader";
-import { examSection } from "@site/src/components/sections";
+import { examSection } from "@cpabear/core/sections";
 import { layoutTables } from "@site/src/clientModules/tableLayout";
 import { useExamScreen, useSwitchView } from "./examScreen";
 import { questionAt, readExam } from "./questions";

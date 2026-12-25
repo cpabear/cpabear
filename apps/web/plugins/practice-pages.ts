@@ -2,15 +2,15 @@ import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import type { LoadContext, Plugin } from "@docusaurus/types";
 import { loadFreshModule } from "@docusaurus/utils";
-import { questionShard, type AskAiQuestion } from "../src/components/AskAI/protocol";
-import type { TbsQuestion } from "../src/components/Exam/simulation/types";
-import type { Catalog } from "../src/components/ChapterPicker/picks";
+import { questionShard, type AskAiQuestion } from "@cpabear/core/ask-ai/protocol";
+import type { TbsQuestion } from "@cpabear/core/simulation/types";
+import type { Catalog } from "@cpabear/core/picks";
 import type {
   ChapterIndex,
   PracticeCatalog,
   PracticeChapter,
   SectionIndex,
-} from "../src/components/Practice/session";
+} from "@cpabear/core/practice/session";
 import { ASK_AI_DIR, logSavedAnswers, writeSavedAnswers } from "./ask-ai-context";
 import { hash, plainText } from "./book-refs";
 import { findQuestions } from "./question-ids";

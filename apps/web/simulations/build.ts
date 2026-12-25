@@ -12,7 +12,7 @@ import type {
   ReviewInline,
   ReviewSegment,
   RichText,
-} from "../src/components/Exam/simulation/types";
+} from "@cpabear/core/simulation/types";
 
 /**
  * Shorthands for writing task-based simulations compactly. Every simulation

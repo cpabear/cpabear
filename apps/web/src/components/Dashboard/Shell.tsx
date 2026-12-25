@@ -13,7 +13,7 @@ import Link from "@docusaurus/Link";
 import Layout from "@theme/Layout";
 import { ChartColumn, FlaskConical, History, LogIn, UserRound, Users, VenetianMask } from "lucide-react";
 import { request, stopImpersonating } from "./api";
-import { DASHBOARD_API, type AccountInfo } from "./protocol";
+import { DASHBOARD_API, type AccountInfo } from "@cpabear/core/account/protocol";
 import { Message, Spinner, styles } from "./shared";
 
 // The frame around the account and admin pages, after Dataslope's dashboard

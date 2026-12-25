@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 
-import { isCalculationChoices } from "@site/src/components/AskAI/presets";
-import type { ReaderWork } from "@site/src/components/AskAI/protocol";
+import { isCalculationChoices } from "@cpabear/core/ask-ai/presets";
+import type { ReaderWork } from "@cpabear/core/ask-ai/protocol";
 import { setAskScreen } from "@site/src/components/AskAI/screen";
 import { type QuestionAttachment, onLeaveToSignIn } from "@site/src/components/AskAI/store";
 import { keepWork, useKeptWork } from "@site/src/components/Practice/keptWork";

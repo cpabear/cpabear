@@ -4,7 +4,7 @@ import { HistoryLink, Reader } from "./adminActions";
 import { request } from "./api";
 import DailyChart, { ChartBones, formatDay } from "./DailyChart";
 import Shell from "./Shell";
-import { DASHBOARD_API, USAGE_DAYS, type AdminUsage, type UsageDays } from "./protocol";
+import { DASHBOARD_API, USAGE_DAYS, type AdminUsage, type UsageDays } from "@cpabear/core/account/protocol";
 import { Message, Pager, plural, styles, Tabs } from "./shared";
 import { Bone, ReaderBones, Skeleton, TabBones, vary } from "./Skeletons";
 

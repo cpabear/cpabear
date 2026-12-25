@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { ArrowRight } from "lucide-react";
 import useBaseUrl from "@docusaurus/useBaseUrl";
 import { isCalculation } from "@site/src/components/AskAI/page";
-import { presetsFor, FIRST_PRESETS } from "@site/src/components/AskAI/presets";
+import { presetsFor, FIRST_PRESETS } from "@cpabear/core/ask-ai/presets";
 import {
   ASK_AI_NAME,
   askAboutQuestion,

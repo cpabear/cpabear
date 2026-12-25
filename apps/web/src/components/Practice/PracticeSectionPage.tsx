@@ -17,9 +17,9 @@ import {
   readPicks,
   togglePicks,
   writePicks,
-} from "@site/src/components/ChapterPicker/picks";
-import { examSection } from "@site/src/components/sections";
-import { newSeed } from "@site/src/components/shuffle";
+} from "@cpabear/core/picks";
+import { examSection } from "@cpabear/core/sections";
+import { newSeed } from "@cpabear/core/shuffle";
 import PracticeOptions from "./PracticeOptions";
 import {
   checkCount,
@@ -29,7 +29,7 @@ import {
   versionOf,
   type PracticeCatalog,
   type PracticeChapter,
-} from "./session";
+} from "@cpabear/core/practice/session";
 import {
   usePracticeKind,
   usePracticeLength,

@@ -1,4 +1,4 @@
-import { EXAM_SECTIONS, examSection, type ExamSection } from "@site/src/components/sections";
+import { EXAM_SECTIONS, examSection, type ExamSection } from "@cpabear/core/sections";
 
 /** Where a page of the book is, from its address: its exam section, and
  *  whether it is a practice set (/practice/far/assets/inventory) or a chapter

@@ -1,9 +1,17 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import type { LoadContext, Plugin } from "@docusaurus/types";
-import { isCalculationCard } from "../src/components/AskAI/presets";
-import type { AskAiQuestion } from "../src/components/AskAI/protocol";
-import { cardKey, STUDY_PATH } from "../src/components/Flashcards/address";
+import { isCalculationCard } from "@cpabear/core/ask-ai/presets";
+import type { AskAiQuestion } from "@cpabear/core/ask-ai/protocol";
+import { cardKey, STUDY_PATH } from "@cpabear/core/flashcards/address";
+import type {
+  ChapterCards,
+  ChapterOutline,
+  FlashcardCatalog,
+  FlashcardChapter,
+  FlashcardPart,
+  SectionOutline,
+} from "@cpabear/core/flashcards/types";
 import { ASK_AI_DIR, logSavedAnswers, writeCardAnswers } from "./ask-ai-context";
 import { hash, plainText } from "./book-refs";
 import { sectionOf } from "./question-ids";
@@ -53,39 +61,9 @@ type DeckCard = {
   /** The heading ID of the part of the chapter it tests. */
   section: string;
   /** Whether it is worked with numbers, which decides Ask AI's suggested
-   *  questions for it (src/components/AskAI/presets.ts). */
+   *  questions for it (packages/core/src/ask-ai/presets.ts). */
   calculation: boolean;
 };
-
-export type FlashcardChapter = {
-  uid: string;
-  title: string;
-  /** The chapter's page in the book. */
-  url: string;
-  /** How many cards it has. */
-  cards: number;
-};
-export type FlashcardPart = { label: string; chapters: FlashcardChapter[] };
-export type FlashcardSection = { id: string; parts: FlashcardPart[] };
-/** Every chapter with cards, by exam section and part, in the book's order. */
-export type FlashcardCatalog = FlashcardSection[];
-
-/** A card in an outline: its ID, its title, and which of its chapter's
- *  headings (by position in `groups`) it is listed under. */
-export type OutlineCard = [id: string, title: string, group: number, calculation: 0 | 1];
-export type ChapterOutline = { groups: string[]; cards: OutlineCard[] };
-/** An exam section's outline: each chapter's, by uid. */
-export type SectionOutline = Record<string, ChapterOutline>;
-
-export type CardText = {
-  front: string;
-  back: string;
-  /** The heading of the chapter it tests, by ID and text, for the link to
-   *  the book. */
-  section: [id: string, text: string];
-};
-/** A chapter's cards' text, by card ID. */
-export type ChapterCards = Record<string, CardText>;
 
 type SectionHeading = {
   /** Its text, for the card's link to the book. */
@@ -300,7 +278,7 @@ const DATA = `@generated/${PLUGIN}/default`;
 
 export default function flashcards(context: LoadContext): Plugin {
   /** Each chapter's cards as Ask AI reads them, by the chapter's uid and then
-   *  the card's key (src/components/Flashcards/address.ts). */
+   *  the card's key (packages/core/src/flashcards/address.ts). */
   const forAskAi = new Map<string, Record<string, AskAiQuestion>>();
 
   return {

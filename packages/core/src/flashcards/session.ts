@@ -1,5 +1,5 @@
-import type { FlashcardChapter, SectionOutline } from "@site/plugins/flashcards";
-import type { Pick } from "@site/src/components/ChapterPicker/picks";
+import type { FlashcardChapter, SectionOutline } from "./types";
+import type { Pick } from "../picks";
 import { cardKey, STUDY_PATH } from "./address";
 
 // What the reader studies, as the pages' addresses hold it:
@@ -7,7 +7,7 @@ import { cardKey, STUDY_PATH } from "./address";
 //   /flashcards/far?deck=far-inventory,far-cash-and-receivables
 //   /flashcards/study?deck=far-inventory,far-cash-and-receivables&shuffle=1234&card=far-cash-and-receivables.kiting
 //
-// `deck` is a list of chapters (src/components/ChapterPicker/picks.ts).
+// `deck` is a list of chapters (picks.ts).
 // `shuffle` is a seed that decides the order of the cards, and `card` is the
 // one on screen.
 

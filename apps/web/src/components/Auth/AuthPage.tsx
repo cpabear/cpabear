@@ -7,7 +7,7 @@ import LayoutProvider from "@theme/Layout/Provider";
 import ThemedImage from "@theme/ThemedImage";
 import { ArrowLeft, Eye, EyeOff, KeyRound, LogIn, Mail, UserPlus } from "lucide-react";
 import { ASK_AI_NAME } from "@site/src/components/AskAI/store";
-import type { Provider, Status } from "@site/src/components/AskAI/protocol";
+import type { Provider, Status } from "@cpabear/core/ask-ai/protocol";
 import ThemePill from "@site/src/components/SiteNav/ThemePill";
 import Wordmark from "@site/src/components/Wordmark";
 import { authPost, fetchStatus, nextPath, withNext } from "./api";

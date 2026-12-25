@@ -16,7 +16,7 @@ import { useHistory, useLocation } from "@docusaurus/router";
 import { HtmlClassNameProvider } from "@docusaurus/theme-common";
 import { getAskState, onLeaveToSignIn } from "@site/src/components/AskAI/store";
 import { durationOf } from "@site/src/components/Exam/types";
-import { examSection } from "@site/src/components/sections";
+import { examSection } from "@cpabear/core/sections";
 import { indexes } from "./data";
 import { useExamScreen, useSwitchView } from "./examScreen";
 import { keepWork, useKeptWork } from "./keptWork";
@@ -30,7 +30,7 @@ import {
   type PracticeCatalog,
   type Session,
   type SessionItem,
-} from "./session";
+} from "@cpabear/core/practice/session";
 import SessionBook from "./SessionBook";
 import { showExam, usePracticeView } from "./settings";
 import styles from "./pages.module.css";
@@ -43,7 +43,7 @@ const AHEAD = 4;
 
 /**
  * /practice/session: questions drawn from the chapters its address names
- * (session.ts), in the exam view or the study view, as a chapter's practice set
+ * (packages/core/src/practice/session.ts), in the exam view or the study view, as a chapter's practice set
  * is (PracticeSet.tsx). A session can hold a whole exam section, so its
  * questions load chapter by chapter as the reader nears them. The question the
  * reader is on goes after the # of the address, so a reload, a bookmark, and

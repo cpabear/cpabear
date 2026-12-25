@@ -2,7 +2,7 @@
 // question, a task-based simulation, or a flashcard. Other chats (an open-ended
 // question, or the section the reader is on) start from the message box alone.
 // The panel shows a preset's label and sends only its ID; the chat API
-// (worker/chat.ts) sends the model the prompt kept here. A stable ID per
+// (apps/web/worker/chat.ts) sends the model the prompt kept here. A stable ID per
 // preset lets the API record which preset each message used, and names the
 // answers written ahead of time for it (saved.ts). Change a prompt's wording
 // freely, but give it a new ID if it starts asking for something else.
@@ -144,7 +144,7 @@ const ARITHMETIC = /\d[)%]* [-+×÷=] \(*(?:\\?\$)?\d|\\(?:frac|times|div)\b.*\d
 /** Whether a flashcard is worked with numbers: its front gives figures to work
  *  with, and its back shows the arithmetic or has a figure of its own. Both
  *  sides are the book's Markdown. A card it gets wrong says so itself, with a
- *  "calculation:" line in its deck (plugins/flashcards.ts). */
+ *  "calculation:" line in its deck (apps/web/plugins/flashcards.ts). */
 export function isCalculationCard(front: string, back: string): boolean {
   const figures = (text: string): string[] =>
     text.replace(NOT_FIGURES, " ").match(FIGURE) ?? [];

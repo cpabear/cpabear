@@ -2,9 +2,9 @@ import React, { useEffect, useId, useMemo, useState, type ReactNode } from "reac
 import clsx from "clsx";
 import { Check, ChevronRight, ClipboardList, RotateCcw, X } from "lucide-react";
 import AskAIButton from "@site/src/components/AskAI/AskAIButton";
-import type { SimulationWork } from "@site/src/components/AskAI/protocol";
+import type { SimulationWork } from "@cpabear/core/ask-ai/protocol";
 import { onLeaveToSignIn, reportWork } from "@site/src/components/AskAI/store";
-import { formatNumber, parseEntry, storeNumber } from "@site/src/components/Exam/simulation/format";
+import { formatNumber, parseEntry, storeNumber } from "@cpabear/core/simulation/format";
 import { Rich } from "@site/src/components/Exam/simulation/RichText";
 import {
   answerKey,
@@ -18,7 +18,7 @@ import {
   reviewResponseId,
   reviewText,
   type AnswerSection,
-} from "@site/src/components/Exam/simulation/responses";
+} from "@cpabear/core/simulation/responses";
 import type {
   Align,
   DocBlock,
@@ -32,7 +32,7 @@ import type {
   ReviewSegment,
   RichText,
   TbsQuestion,
-} from "@site/src/components/Exam/simulation/types";
+} from "@cpabear/core/simulation/types";
 import { keepWork, useKeptWork } from "./keptWork";
 import styles from "./simulation.module.css";
 

@@ -51,9 +51,9 @@ import {
   presetsFor,
   SIMULATION_PRESETS,
   type AnyPreset,
-} from "./presets";
-import { cardChapter } from "@site/src/components/Flashcards/address";
-import { FEEDBACK_REASONS, LIMITS } from "./protocol";
+} from "@cpabear/core/ask-ai/presets";
+import { cardChapter } from "@cpabear/core/flashcards/address";
+import { FEEDBACK_REASONS, LIMITS } from "@cpabear/core/ask-ai/protocol";
 import {
   ASK_AI_NAME,
   ask,

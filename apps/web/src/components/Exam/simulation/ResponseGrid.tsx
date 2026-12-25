@@ -1,8 +1,8 @@
 import { useNarrowTask } from "../screen";
 import { Rich } from "./RichText";
 import { NumberCell, OptionCell } from "./ResponseCells";
-import { cellAddress, columnLetter, gridResponseId } from "./responses";
-import type { GridBlock } from "./types";
+import { cellAddress, columnLetter, gridResponseId } from "@cpabear/core/simulation/responses";
+import type { GridBlock } from "@cpabear/core/simulation/types";
 
 /**
  * A response table, lettered across and numbered down like a spreadsheet so

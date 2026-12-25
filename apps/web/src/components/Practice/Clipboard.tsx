@@ -1,7 +1,7 @@
 import React from "react";
 import clsx from "clsx";
 import useBaseUrl from "@docusaurus/useBaseUrl";
-import type { ExamSection, ExamSectionId } from "@site/src/components/sections";
+import type { ExamSection, ExamSectionId } from "@cpabear/core/sections";
 import styles from "./clipboard.module.css";
 
 // An exam section on /practice: an answer sheet on a clipboard, with the

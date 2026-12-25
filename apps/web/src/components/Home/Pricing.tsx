@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 import clsx from "clsx";
 import PatternBand from "@site/src/components/PatternBand";
-import { LIMITS } from "@site/src/components/AskAI/protocol";
+import { LIMITS } from "@cpabear/core/ask-ai/protocol";
 import { Highlighter } from "@site/src/components/magicui/highlighter";
 import { SectionHeading, floorTo, useHomeContent, usePalette } from "./shared";
 import styles from "./styles.module.css";

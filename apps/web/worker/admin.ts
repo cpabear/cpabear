@@ -12,7 +12,7 @@ import {
   type AdminUserList,
   type SignInMethod,
   type UsageCounts,
-} from "../src/components/Dashboard/protocol";
+} from "@cpabear/core/account/protocol";
 import { currentUser, signInReady } from "./auth";
 import type { Env } from "./env";
 import { ENTRY_COLUMNS, historyEntry, kindParam, retentionCutoff, type EntryRow } from "./history";

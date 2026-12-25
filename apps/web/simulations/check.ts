@@ -1,12 +1,12 @@
-import { storeNumber } from "../src/components/Exam/simulation/format";
+import { storeNumber } from "@cpabear/core/simulation/format";
 import {
   gridResponseId,
   journalLineIds,
   journalNoneId,
   reviewResponseId,
   reviewSegments,
-} from "../src/components/Exam/simulation/responses";
-import type { Responses, TbsQuestion } from "../src/components/Exam/simulation/types";
+} from "@cpabear/core/simulation/responses";
+import type { Responses, TbsQuestion } from "@cpabear/core/simulation/types";
 
 /** Helpers for the checks of simulations. */
 

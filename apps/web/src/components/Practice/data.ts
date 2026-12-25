@@ -1,7 +1,7 @@
 import loaders from "@generated/practice-pages/default/loaders.js";
-import type { TbsQuestion } from "@site/src/components/Exam/simulation/types";
+import type { TbsQuestion } from "@cpabear/core/simulation/types";
 import { loader } from "@site/src/components/loader";
-import type { SectionIndex } from "./session";
+import type { SectionIndex } from "@cpabear/core/practice/session";
 import type { PageContent } from "./textbook";
 
 // A session's questions, read as they are needed from the data

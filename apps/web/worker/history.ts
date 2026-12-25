@@ -6,8 +6,8 @@ import {
   type HistoryRecordRequest,
   type HistorySettingsRequest,
   type PracticeResults,
-} from "../src/components/Dashboard/protocol";
-import { readPlace, readSession, SESSION_PATH } from "../src/components/Practice/session";
+} from "@cpabear/core/account/protocol";
+import { readPlace, readSession, SESSION_PATH } from "@cpabear/core/practice/session";
 import { currentUser } from "./auth";
 import { loadPage, loadPracticeCatalog, pageAtPath } from "./context";
 import type { Env } from "./env";
@@ -34,7 +34,7 @@ import { apiError, fromOwnSite, json, readJson } from "./http";
 // Practice comes with an ID for its run and the results so far. Each request
 // for a run updates its one entry, so an entry's time is when the reader last
 // answered, or left a session. A session's address holds the seed of its order
-// and which questions it was drawn from (session.ts), and its results the
+// and which questions it was drawn from (packages/core/src/practice/session.ts), and its results the
 // question the reader was on, so an entry opens the same questions, there.
 //
 // The table keeps HISTORY.retentionDays of history and a reader's newest

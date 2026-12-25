@@ -1,7 +1,7 @@
 import { Fragment, type ReactNode } from "react";
 
-import { parseRichText } from "./markup";
-import type { RichText } from "./types";
+import { parseRichText } from "@cpabear/core/simulation/markup";
+import type { RichText } from "@cpabear/core/simulation/types";
 
 /** Marked-up text as elements. */
 export function Rich({ text }: { text: RichText }) {

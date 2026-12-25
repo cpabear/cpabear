@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-import type { TbsQuestion } from "./simulation/types";
+import type { TbsQuestion } from "@cpabear/core/simulation/types";
 
 /** One answer choice of a question. */
 export interface Choice {

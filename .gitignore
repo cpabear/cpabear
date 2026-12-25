@@ -1,23 +1,24 @@
 # Dependencies
-/node_modules
+node_modules
 
 # Production
-/build
+/apps/web/build
 
 # Generated files
 .docusaurus
 .cache-loader
 .wrangler
-# Message Batches waiting for scripts/write-ask-ai-answers.ts --collect
+# Message Batches waiting for apps/web/scripts/write-ask-ai-answers.ts --collect
 .ask-ai-batches
-content/illustration-styles/.batch.json
-content/illustration-styles/requests.jsonl
+/apps/web/content/illustration-styles/.batch.json
+/apps/web/content/illustration-styles/requests.jsonl
 
 # Compiled JavaScript copies of the TypeScript sources. Webpack resolves .js
 # before .tsx, so a stray copy silently overrides the real component.
-/src/**/*.js
-/docusaurus.config.js
-/sidebars.js
+/apps/web/src/**/*.js
+/apps/web/docusaurus.config.js
+/apps/web/sidebars.js
+/packages/*/src/**/*.js
 
 # Misc
 .DS_Store

@@ -1,7 +1,7 @@
 import React, { Suspense, lazy, useEffect, useRef, useState } from "react";
 import { useLocation } from "@docusaurus/router";
 import { isAt, useIsBookPage } from "@site/src/components/activeDoc";
-import { STUDY_PATH } from "@site/src/components/Flashcards/address";
+import { STUDY_PATH } from "@cpabear/core/flashcards/address";
 import { ASK_AI_FLAG, isFlagOn } from "@site/src/components/ReaderSettings";
 import { noteAskOpened } from "@site/src/components/SiteData/collect";
 import Launcher from "./Launcher";

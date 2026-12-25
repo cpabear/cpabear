@@ -3,7 +3,7 @@ import MDXContent from "@theme/MDXContent";
 import type { McqQuestion, Question as ExamQuestion } from "@site/src/components/Exam/types";
 import { loadChapter, type ChapterSource } from "./data";
 import { readQuestion } from "./questions";
-import type { PracticeChapter, SessionOptions } from "./session";
+import type { PracticeChapter, SessionOptions } from "@cpabear/core/practice/session";
 import { PageReader, sectionQuestions, type Question } from "./textbook";
 
 /** A question of a session once its chapter has loaded: for the exam view, and

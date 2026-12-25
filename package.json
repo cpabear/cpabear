@@ -1,0 +1,33 @@
+{
+  "name": "cpabear",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "start": "npm run start -w @cpabear/web --",
+    "build": "npm run build -w @cpabear/web --",
+    "serve": "npm run serve -w @cpabear/web --",
+    "clear": "npm run clear -w @cpabear/web --",
+    "deploy": "npm run build && wrangler deploy",
+    "deploy:preview": "npm run build && wrangler preview",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm test --workspaces --if-present --",
+    "write-heading-ids": "npm run write-heading-ids -w @cpabear/web --",
+    "check-questions": "npm run check-questions -w @cpabear/web --",
+    "write-question-ids": "npm run write-question-ids -w @cpabear/web --",
+    "write-ask-ai-answers": "npm run write-ask-ai-answers -w @cpabear/web --"
+  },
+  "devDependencies": {
+    "wrangler": "^4.169.1"
+  },
+  "overrides": {
+    "mermaid": "^11.17.2"
+  },
+  "engines": {
+    "node": ">=22.0"
+  }
+}

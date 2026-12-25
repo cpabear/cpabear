@@ -1,8 +1,8 @@
 import { NumericPopover } from "./NumericPopover";
 import { useSimulation } from "./context";
-import { formatNumber } from "./format";
+import { formatNumber } from "@cpabear/core/simulation/format";
 import { NumericIcon, OptionListIcon } from "./icons";
-import type { NumberFormat } from "./types";
+import type { NumberFormat } from "@cpabear/core/simulation/types";
 
 interface CellProps {
   /** The id the response is stored under. */

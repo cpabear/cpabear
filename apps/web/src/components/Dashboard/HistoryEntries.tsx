@@ -1,8 +1,8 @@
 import React, { useMemo, type ReactNode } from "react";
 import clsx from "clsx";
 import Link from "@docusaurus/Link";
-import { SESSION_PATH } from "@site/src/components/Practice/session";
-import type { HistoryEntry, HistoryKind, PracticeResults } from "./protocol";
+import { SESSION_PATH } from "@cpabear/core/practice/session";
+import type { HistoryEntry, HistoryKind, PracticeResults } from "@cpabear/core/account/protocol";
 import { dayLabel, formatTime, plural, styles, Tabs } from "./shared";
 
 // What the reader's history page and the admins' share: the filter, and the

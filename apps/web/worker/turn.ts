@@ -7,15 +7,15 @@ import type {
   ReaderWork,
   ViewPart,
   ViewQuestion,
-} from "../src/components/AskAI/protocol";
-import type { AnyPreset } from "../src/components/AskAI/presets";
+} from "@cpabear/core/ask-ai/protocol";
+import type { AnyPreset } from "@cpabear/core/ask-ai/presets";
 import {
   ancestry,
   SCREEN_QUESTIONS,
   screenSections,
-} from "../src/components/AskAI/reading";
-import { STUDY_PATH } from "../src/components/Flashcards/address";
-import { SESSION_PATH } from "../src/components/Practice/session";
+} from "@cpabear/core/ask-ai/reading";
+import { STUDY_PATH } from "@cpabear/core/flashcards/address";
+import { SESSION_PATH } from "@cpabear/core/practice/session";
 import {
   chapterBlock,
   highlightBlock,
@@ -37,7 +37,7 @@ import type { Env } from "./env";
 // preset's prompt (buildTurn), and the follow-up questions the model writes
 // after its answer (FollowupSplitter). The chat API (chat.ts) uses both, and
 // so does scripts/write-ask-ai-answers.ts, which writes the saved answers
-// (src/components/AskAI/saved.ts) from the same text a reader's question
+// (packages/core/src/ask-ai/saved.ts) from the same text a reader's question
 // would send. Keep this file free of the Worker's own modules (sign-in,
 // email), so the script can run it in Node.
 
@@ -419,7 +419,7 @@ export async function buildTurn(
       add(`intro:${page.uid}`, page.hash, introBlock(page));
     }
     // Other sections that fill much of the screen, within a budget
-    // (screenSections in src/components/AskAI/reading.ts).
+    // (screenSections in packages/core/src/ask-ai/reading.ts).
     const others = screenSections(
       pageOutline(page),
       view?.sections ?? [],

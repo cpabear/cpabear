@@ -10,7 +10,7 @@ import {
   type HistoryEntry,
   type HistoryKind,
   type HistoryList,
-} from "./protocol";
+} from "@cpabear/core/account/protocol";
 import {
   ConfirmDialog,
   Message,

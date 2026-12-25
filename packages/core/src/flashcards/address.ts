@@ -1,5 +1,5 @@
 // How the study view's address names it and a card. The site, the build
-// (plugins/flashcards.ts), and the Worker, which reads the card a question to
+// (apps/web/plugins/flashcards.ts), and the Worker, which reads the card a question to
 // Ask AI is about, all import this file, so keep it free of other imports and
 // of browser APIs.
 

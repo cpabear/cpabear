@@ -1,9 +1,9 @@
 import { useLayoutEffect, useRef, useState } from "react";
 
 import { ControlActions } from "./ControlActions";
-import { formatNumber, parseEntry, storeNumber } from "./format";
+import { formatNumber, parseEntry, storeNumber } from "@cpabear/core/simulation/format";
 import { type PopoverSide, type Room, popoverSide } from "./layout";
-import type { NumberFormat } from "./types";
+import type { NumberFormat } from "@cpabear/core/simulation/types";
 
 interface NumericPopoverProps {
   format: NumberFormat;

@@ -1,6 +1,6 @@
 /**
  * A simulation written out as text, and a reader's work on it, for Ask AI
- * (worker/turn.ts). The model reads the exhibits, the task with its cells named
+ * (apps/web/worker/turn.ts). The model reads the exhibits, the task with its cells named
  * as the screen names them, and the answers with their reasons. Free of React
  * and browser APIs, since the Worker runs it.
  */

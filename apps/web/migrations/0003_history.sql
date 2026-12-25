@@ -3,7 +3,7 @@
 -- they paused it. Each row's title, exam section, and part come from
 -- the build when the page is recorded, so the list reads the same after a
 -- chapter moves. The Worker keeps 60 days and a reader's newest 1,000
--- entries (HISTORY in src/components/Dashboard/protocol.ts). Times are
+-- entries (HISTORY in packages/core/src/account/protocol.ts). Times are
 -- milliseconds since the Unix epoch.
 
 create table "reading_history" (

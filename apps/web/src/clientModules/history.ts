@@ -1,6 +1,6 @@
 import type { ClientModule } from "@docusaurus/types";
 import { currentStatus } from "@site/src/components/AskAI/store";
-import { DASHBOARD_API, type HistoryRecordRequest } from "@site/src/components/Dashboard/protocol";
+import { DASHBOARD_API, type HistoryRecordRequest } from "@cpabear/core/account/protocol";
 
 // Reading history: for a signed-in reader, each chapter they stay on for a few
 // seconds goes into their history (/account/history). Practice goes there too,
@@ -8,7 +8,7 @@ import { DASHBOARD_API, type HistoryRecordRequest } from "@site/src/components/D
 // (worker/history.ts) checks the path against the build's list of pages, so
 // only real chapters are kept, merges a page opened again soon after, and
 // keeps the newest entries within its limits (HISTORY in
-// src/components/Dashboard/protocol.ts). Nothing is sent for a
+// packages/core/src/account/protocol.ts). Nothing is sent for a
 // reader who is not signed in, who has paused their history (the Worker
 // skips it), or while an admin browses as a reader.
 

@@ -4,7 +4,7 @@ import { ArrowRight, Check, ClipboardList, FileText, RotateCcw, X } from "lucide
 import { ShimmerBorder } from "@site/src/components/magicui/shimmer-border";
 import { SectionPicker } from "./HeroInteractive";
 import SectionCode from "@site/src/components/SectionCode";
-import { SESSION_PATH } from "@site/src/components/Practice/session";
+import { SESSION_PATH } from "@cpabear/core/practice/session";
 import { SectionHeading, sectionById, useHomeContent, type SectionId } from "./shared";
 import { SIMULATIONS, type Simulation } from "./simulations";
 import styles from "./styles.module.css";

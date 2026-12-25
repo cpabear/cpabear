@@ -3,10 +3,10 @@ import clsx from "clsx";
 import Link from "@docusaurus/Link";
 import { ArrowRight, LogOut, Mail, Trash2 } from "lucide-react";
 import { forgetChats, signOut } from "@site/src/components/AskAI/store";
-import type { Provider } from "@site/src/components/AskAI/protocol";
+import type { Provider } from "@cpabear/core/ask-ai/protocol";
 import { auth } from "./api";
 import Shell, { useDashboard } from "./Shell";
-import { HISTORY, type AccountInfo, type SignInMethod } from "./protocol";
+import { HISTORY, type AccountInfo, type SignInMethod } from "@cpabear/core/account/protocol";
 import {
   Avatar,
   formatDate,

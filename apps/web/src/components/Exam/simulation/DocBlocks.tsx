@@ -1,5 +1,5 @@
 import { Rich } from "./RichText";
-import type { DocBlock, RichText } from "./types";
+import type { DocBlock, RichText } from "@cpabear/core/simulation/types";
 
 /** The head of an email or a memo: a column of labels and what they say. */
 export function Fields({ rows }: { rows: [label: string, value: RichText][] }) {

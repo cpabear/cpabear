@@ -22,7 +22,7 @@ create table "ai_message" (
   -- Order within the chat: 0, 1, 2, ...
   "seq" integer not null,
   "role" text not null check ("role" in ('user', 'assistant')),
-  -- The preset the reader clicked (src/components/AskAI/presets.ts), if any.
+  -- The preset the reader clicked (packages/core/src/ask-ai/presets.ts), if any.
   "prompt_id" text,
   -- What the reader typed or clicked, or the answer's text.
   "text" text not null,
@@ -40,7 +40,7 @@ create table "ai_message" (
   "cache_write_tokens" integer,
   "latency_ms" integer,
   -- For an answer the panel played from the saved answers
-  -- (src/components/AskAI/saved.ts), recorded when the reader asked
+  -- (packages/core/src/ask-ai/saved.ts), recorded when the reader asked
   -- something after it: the saved answer's ID.
   "saved_id" text,
   "created_at" integer not null,

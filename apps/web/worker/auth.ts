@@ -2,7 +2,7 @@ import { betterAuth, type BetterAuthOptions } from "better-auth";
 import { APIError, createAuthMiddleware, getSessionFromCtx } from "better-auth/api";
 import { admin, oAuthProxy } from "better-auth/plugins";
 import { waitUntil } from "cloudflare:workers";
-import type { Provider } from "../src/components/AskAI/protocol";
+import type { Provider } from "@cpabear/core/ask-ai/protocol";
 import {
   emailConfigured,
   resetPasswordMessage,

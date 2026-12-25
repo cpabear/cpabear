@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from "react";
-import type { ReaderWork } from "./protocol";
+import type { ReaderWork } from "@cpabear/core/ask-ai/protocol";
 import type { QuestionAttachment } from "./store";
 
 // A screen that shows one question at a time in place of a page of the book:

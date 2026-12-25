@@ -1,5 +1,5 @@
 import React, { useState, type KeyboardEvent, type PointerEvent } from "react";
-import { type AdminUsage } from "./protocol";
+import { type AdminUsage } from "@cpabear/core/account/protocol";
 import { plural, styles } from "./shared";
 import { Bone, rowsOf } from "./Skeletons";
 

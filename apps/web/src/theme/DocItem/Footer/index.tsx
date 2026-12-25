@@ -3,7 +3,7 @@ import Footer from "@theme-original/DocItem/Footer";
 import Link from "@docusaurus/Link";
 import { useDoc } from "@docusaurus/plugin-content-docs/client";
 import { Layers, PencilLine } from "lucide-react";
-import { STUDY_PATH } from "@site/src/components/Flashcards/address";
+import { STUDY_PATH } from "@cpabear/core/flashcards/address";
 import SectionCode from "@site/src/components/SectionCode";
 import { placeOf } from "@site/src/components/seo";
 import styles from "./styles.module.css";

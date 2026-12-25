@@ -4,8 +4,8 @@ import {
   useActivePlugin,
 } from "@docusaurus/plugin-content-docs/client";
 
-import { STUDY_PATH } from "./Flashcards/address";
-import { SESSION_PATH } from "./Practice/session";
+import { STUDY_PATH } from "@cpabear/core/flashcards/address";
+import { SESSION_PATH } from "@cpabear/core/practice/session";
 
 /**
  * The doc on screen, a chapter or a practice set (practice/), or undefined

@@ -2,8 +2,8 @@ import React from "react";
 import Link from "@docusaurus/Link";
 import { Accordion } from "@base-ui/react/accordion";
 import { ChevronDown } from "lucide-react";
-import { LIMITS } from "@site/src/components/AskAI/protocol";
-import { HISTORY } from "@site/src/components/Dashboard/protocol";
+import { LIMITS } from "@cpabear/core/ask-ai/protocol";
+import { HISTORY } from "@cpabear/core/account/protocol";
 import { floorTo, useHomeContent } from "./shared";
 import styles from "./styles.module.css";
 

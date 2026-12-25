@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { setAskScreen } from "@site/src/components/AskAI/screen";
 import { onLeaveToSignIn } from "@site/src/components/AskAI/store";
 import { keepWork, useKeptWork } from "@site/src/components/Practice/keptWork";
-import type { StudyCard } from "./session";
+import type { StudyCard } from "@cpabear/core/flashcards/session";
 
 const PIECE = "flashcard";
 

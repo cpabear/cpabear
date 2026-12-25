@@ -5,7 +5,7 @@ import {
   type AskAiQuestion,
   type AskAiSection,
   type ReaderWork,
-} from "../src/components/AskAI/protocol";
+} from "@cpabear/core/ask-ai/protocol";
 import {
   outlineOf,
   sectionSpan,
@@ -13,7 +13,7 @@ import {
   SECTION_CHARS,
   SECTION_CUT,
   type Outline,
-} from "../src/components/AskAI/reading";
+} from "@cpabear/core/ask-ai/reading";
 import {
   parseSavedId,
   type SavedAnswer,
@@ -21,10 +21,10 @@ import {
   savedAnswersIn,
   type SavedAnswers,
   type SavedCardAnswers,
-} from "../src/components/AskAI/saved";
-import { responsesText, simulationText } from "../src/components/Exam/simulation/text";
-import { cardChapter } from "../src/components/Flashcards/address";
-import type { PracticeCatalog } from "../src/components/Practice/session";
+} from "@cpabear/core/ask-ai/saved";
+import { responsesText, simulationText } from "@cpabear/core/simulation/text";
+import { cardChapter } from "@cpabear/core/flashcards/address";
+import type { PracticeCatalog } from "@cpabear/core/practice/session";
 import type { Env } from "./env";
 
 // The book's text for a question, read from the files the build writes under
@@ -112,7 +112,7 @@ export async function loadQuestion(
   return shard?.[id] ?? null;
 }
 
-/** A saved answer by its ID (src/components/AskAI/saved.ts), if this build
+/** A saved answer by its ID (packages/core/src/ask-ai/saved.ts), if this build
  *  serves it. */
 export async function loadSavedAnswer(
   env: Env,
@@ -154,7 +154,7 @@ export type SectionText = {
  * The text to send for a reader reading under heading `id`: its whole `##`
  * section when that is not too long, otherwise the reader's own subsection,
  * cut short if even that is too long (sectionSpan in
- * src/components/AskAI/reading.ts).
+ * packages/core/src/ask-ai/reading.ts).
  */
 export function sectionText(page: AskAiPage, id: string): SectionText | null {
   const span = sectionSpan(pageOutline(page).sections, id);

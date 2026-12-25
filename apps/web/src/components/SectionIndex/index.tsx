@@ -1,7 +1,7 @@
 import React, { type ReactNode } from "react";
 import Layout from "@theme/Layout";
 import Link from "@docusaurus/Link";
-import { EXAM_SECTIONS, type ExamSection } from "@site/src/components/sections";
+import { EXAM_SECTIONS, type ExamSection } from "@cpabear/core/sections";
 import styles from "./styles.module.css";
 
 // The layout /textbook and /practice share: the six exam sections on two

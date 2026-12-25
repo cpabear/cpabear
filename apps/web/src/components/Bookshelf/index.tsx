@@ -1,7 +1,7 @@
 import React from "react";
 import clsx from "clsx";
 import { useBaseUrlUtils } from "@docusaurus/useBaseUrl";
-import { plural } from "@site/src/components/ChapterPicker/picks";
+import { plural } from "@cpabear/core/picks";
 import { useHomeContent } from "@site/src/components/Home/shared";
 import SectionIndex from "@site/src/components/SectionIndex";
 import CoverPattern from "./CoverPattern";

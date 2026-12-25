@@ -1,8 +1,8 @@
 import React from "react";
-import { chaptersOf, plural } from "@site/src/components/ChapterPicker/picks";
+import { chaptersOf, plural } from "@cpabear/core/picks";
 import SectionIndex from "@site/src/components/SectionIndex";
 import Clipboard from "./Clipboard";
-import { countQuestions, type PracticeCatalog, type PracticeChapter } from "./session";
+import { countQuestions, type PracticeCatalog, type PracticeChapter } from "@cpabear/core/practice/session";
 
 const count = (chapters: PracticeChapter[]) =>
   countQuestions(chapters, { kind: "both", textbook: true });

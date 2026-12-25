@@ -1,14 +1,16 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  // The static Docusaurus build, served by Cloudflare Workers, plus a small
-  // API for Ask AI (worker/index.ts): sign-in, chat, and feedback.
+  // The static Docusaurus build of the site (apps/web), served by Cloudflare
+  // Workers, plus a small API for Ask AI (apps/web/worker/index.ts): sign-in,
+  // chat, and feedback. This file is at the root of the monorepo because
+  // Workers Builds runs its commands there.
   // Workers Builds runs `npm run build`, then `npx wrangler deploy` for pushes
   // to main (production) and `npx wrangler preview` for every other branch.
   "name": "cpabear",
   "compatibility_date": "2026-10-19",
-  "main": "./worker/index.ts",
+  "main": "./apps/web/worker/index.ts",
   "assets": {
-    "directory": "./build",
+    "directory": "./apps/web/build",
     "binding": "ASSETS",
     // Unknown URLs get Docusaurus's 404.html with a 404 status.
     "not_found_handling": "404-page",
@@ -28,13 +30,13 @@
   "workers_dev": false,
   // Sign-in accounts, chat messages, ratings, daily question counts, history,
   // and data about how people use the site.
-  // The schema is the SQL in migrations/ (see "Ask AI" in AGENTS.md).
+  // The schema is the SQL in apps/web/migrations/ (see "Ask AI" in AGENTS.md).
   "d1_databases": [
     {
       "binding": "DB",
       "database_name": "cpabear-db",
       "database_id": "8e83ec02-b46b-4e8a-b2de-883bc542a18c",
-      "migrations_dir": "migrations"
+      "migrations_dir": "apps/web/migrations"
     }
   ],
   "vars": {
@@ -45,12 +47,12 @@
     // Hosts that sign-in accepts as the site's own address.
     "AUTH_HOSTS": "cpabear.com",
     // The production site, which finishes Google and GitHub sign-ins
-    // started on previews, once OAUTH_PROXY_SECRET is set (worker/auth.ts).
+    // started on previews, once OAUTH_PROXY_SECRET is set (apps/web/worker/auth.ts).
     "OAUTH_PROXY_URL": "https://cpabear.com",
     // The sender of verification and password reset emails, on the domain
     // onboarded to Cloudflare Email Service.
     "EMAIL_FROM": "CPA Bear Book <no-reply@cpabear.com>",
-    // Keeps data about how people use the site (worker/siteData.ts). Previews
+    // Keeps data about how people use the site (apps/web/worker/siteData.ts). Previews
     // leave it out, so that they add nothing to the shared database.
     "SITE_DATA": "on"
   },
@@ -60,7 +62,7 @@
     { "name": "SITE_DATA_LIMIT", "namespace_id": "261224", "simple": { "limit": 60, "period": 60 } }
   ],
   // Verification and password reset emails, through Cloudflare Email
-  // Service (worker/email.ts). The domain is onboarded in the dashboard:
+  // Service (apps/web/worker/email.ts). The domain is onboarded in the dashboard:
   // Compute, Email Service, Email Sending.
   "send_email": [{ "name": "EMAIL" }],
   // Secrets are set with `npx wrangler secret put <NAME>`, and for local
@@ -84,7 +86,7 @@
         "binding": "DB",
         "database_name": "cpabear-db",
         "database_id": "8e83ec02-b46b-4e8a-b2de-883bc542a18c",
-        "migrations_dir": "migrations"
+        "migrations_dir": "apps/web/migrations"
       }
     ],
     "send_email": [{ "name": "EMAIL" }],

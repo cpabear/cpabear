@@ -1,6 +1,6 @@
 import { createContext, useContext } from "react";
 
-import type { NumberFormat, ResponseChanges, Responses } from "./types";
+import type { NumberFormat, ResponseChanges, Responses } from "@cpabear/core/simulation/types";
 
 /** The one cell input that is open in a simulation, if any. A document to review keeps its own. */
 export type Control =

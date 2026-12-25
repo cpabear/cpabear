@@ -13,15 +13,15 @@ import {
   Sparkles,
   X,
 } from "lucide-react";
-import type { CardText as Sides } from "@site/plugins/flashcards";
+import type { CardText as Sides } from "@cpabear/core/flashcards/types";
 import CardText, { settingOf } from "./CardText";
 import { chapters } from "./data";
 import Outline from "./Outline";
 import Scrubber from "./Scrubber";
 import { pageBottom } from "@site/src/components/AskAI/sheet";
 import { ASK_AI_NAME, toggleAskAI, useAskAI } from "@site/src/components/AskAI/store";
-import { number } from "@site/src/components/ChapterPicker/picks";
-import type { StudyCard } from "./session";
+import { number } from "@cpabear/core/picks";
+import type { StudyCard } from "@cpabear/core/flashcards/session";
 import { useAskAi, useKeptTurned } from "./useAskAi";
 import styles from "./study.module.css";
 
@@ -37,7 +37,7 @@ import styles from "./study.module.css";
  * a bottom sheet. Ask AI opens from the right end of the dock, on that side of
  * the window, and reads the card on screen (useAskAi.ts).
  *
- * Every card has its own address (session.ts), but a session is one step in
+ * Every card has its own address (packages/core/src/flashcards/session.ts), but a session is one step in
  * the browser's history: moving to a card replaces the address. So Back
  * leaves the session, and Forward returns to the card the reader left, with
  * the same side up (useTurned).

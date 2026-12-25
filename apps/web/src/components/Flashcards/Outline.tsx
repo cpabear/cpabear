@@ -2,8 +2,8 @@ import React, { memo, useEffect, useMemo, useRef, useState } from "react";
 import clsx from "clsx";
 import { useHistory } from "@docusaurus/router";
 import { ChevronDown } from "lucide-react";
-import { number } from "@site/src/components/ChapterPicker/picks";
-import type { StudyCard } from "./session";
+import { number } from "@cpabear/core/picks";
+import type { StudyCard } from "@cpabear/core/flashcards/session";
 import styles from "./study.module.css";
 
 // Every card of the session by name, each a link to it. One chapter's cards

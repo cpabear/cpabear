@@ -1,22 +1,22 @@
-import { cardChapter } from "../Flashcards/address";
+import { cardChapter } from "../flashcards/address";
 
 // Saved answers: answers to the suggested questions (presets.ts), written
-// ahead of time by scripts/write-ask-ai-answers.ts and kept in the
-// repository under ask-ai-answers/, one file per practice question or
+// ahead of time by apps/web/scripts/write-ask-ai-answers.ts and kept in the
+// repository under apps/web/ask-ai-answers/, one file per practice question or
 // task-based simulation, and one per chapter for its flashcards. The build serves the ones that still match
 // their question; the panel plays a saved answer back as if it were
 // streaming, with no call to the API, and the API adds it to the chat only
 // when the reader asks something after it.
-// The panel (store.ts), the chat API (worker/), the build
-// (plugins/ask-ai-context.ts), and the script all import this file, so keep
+// The panel (apps/web/src/components/AskAI/store.ts), the chat API (apps/web/worker/), the build
+// (apps/web/plugins/ask-ai-context.ts), and the script all import this file, so keep
 // it free of browser and Worker APIs.
 
 /** The repository folder, with a folder per exam section:
- *  ask-ai-answers/far/MCQ-FAR-00012.json. */
+ *  apps/web/ask-ai-answers/far/MCQ-FAR-00012.json. */
 export const SAVED_SOURCE_DIR = "ask-ai-answers";
 
 /** The folder in it for the flashcards' answers, with a file per chapter:
- *  ask-ai-answers/flashcards/far-inventory.json. */
+ *  apps/web/ask-ai-answers/flashcards/far-inventory.json. */
 export const SAVED_CARDS_DIR = "flashcards";
 
 export type SavedAnswer = {
@@ -41,7 +41,7 @@ export type SavedAnswer = {
  *  chapter's file. */
 export type SavedAnswersSource = {
   /** The question's ID, or the flashcard's key
-   *  (src/components/Flashcards/address.ts). */
+   *  (flashcards/address.ts). */
   question: string;
   /** The question's hash in refs.json when its answers were written. Once
    *  the question changes, the build stops serving them until they are

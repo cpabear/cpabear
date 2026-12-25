@@ -5,8 +5,8 @@ import { Fields } from "./DocBlocks";
 import { Rich } from "./RichText";
 import { useSimulation } from "./context";
 import { ReviewTagIcon } from "./icons";
-import { reviewResponseId, reviewText } from "./responses";
-import type { ReviewDocument, ReviewInline, ReviewSegment } from "./types";
+import { reviewResponseId, reviewText } from "@cpabear/core/simulation/responses";
+import type { ReviewDocument, ReviewInline, ReviewSegment } from "@cpabear/core/simulation/types";
 
 interface PanelProps {
   segment: ReviewSegment;

@@ -1,6 +1,6 @@
-import { API, type Status } from "../src/components/AskAI/protocol";
-import { DASHBOARD_API } from "../src/components/Dashboard/protocol";
-import { SITE_DATA_API } from "../src/components/SiteData/protocol";
+import { API, type Status } from "@cpabear/core/ask-ai/protocol";
+import { DASHBOARD_API } from "@cpabear/core/account/protocol";
+import { SITE_DATA_API } from "@cpabear/core/site-data/protocol";
 import { handleAccount } from "./account";
 import { handleAdminHistory, handleAdminUsage, handleAdminUsers } from "./admin";
 import { configuredProviders, currentUser, getAuth, signInReady } from "./auth";

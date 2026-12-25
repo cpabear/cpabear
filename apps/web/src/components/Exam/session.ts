@@ -1,4 +1,4 @@
-import type { ResponseChanges, Responses } from "./simulation/types";
+import type { ResponseChanges, Responses } from "@cpabear/core/simulation/types";
 import type { Exam } from "./types";
 
 export interface SessionState {

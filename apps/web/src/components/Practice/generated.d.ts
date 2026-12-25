@@ -2,7 +2,7 @@
 // that load its practice set's page, its own page, and its simulations.
 declare module "@generated/practice-pages/default/loaders.js" {
   import type { ReactNode } from "react";
-  import type { TbsQuestion } from "@site/src/components/Exam/simulation/types";
+  import type { TbsQuestion } from "@cpabear/core/simulation/types";
 
   type Page = { default: (props: Record<string, never>) => ReactNode };
   const loaders: Record<

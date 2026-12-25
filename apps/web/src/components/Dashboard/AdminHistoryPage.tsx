@@ -11,7 +11,7 @@ import {
   HISTORY,
   type AdminHistoryList,
   type HistoryKind,
-} from "./protocol";
+} from "@cpabear/core/account/protocol";
 import { Message, styles } from "./shared";
 import { EntryBones, SearchBones, Skeleton, TabBones } from "./Skeletons";
 

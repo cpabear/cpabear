@@ -1,9 +1,9 @@
-// What the account and admin pages (src/components/Dashboard) and the
-// Worker (worker/account.ts, worker/history.ts, worker/admin.ts) send each
+// What the account and admin pages (apps/web/src/components/Dashboard) and the
+// Worker (apps/web/worker/account.ts, apps/web/worker/history.ts, apps/web/worker/admin.ts) send each
 // other. Both sides import this file, so keep it free of browser and Worker
 // APIs.
 
-import type { Provider } from "../AskAI/protocol";
+import type { Provider } from "../ask-ai/protocol";
 
 export const DASHBOARD_API = {
   account: "/api/account",

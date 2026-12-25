@@ -10,9 +10,9 @@ export interface ExamSection {
   name: string;
   /** The section's first page in the book. */
   textbook: string;
-  /** The section's practice page (plugins/practice-pages.ts). */
+  /** The section's practice page (apps/web/plugins/practice-pages.ts). */
   practice: string;
-  /** The section's flashcards page (plugins/flashcards.ts). */
+  /** The section's flashcards page (apps/web/plugins/flashcards.ts). */
   flashcards: string;
 }
 

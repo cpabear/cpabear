@@ -1,10 +1,10 @@
 import React from "react";
 import Layout from "@theme/Layout";
-import type { FlashcardCatalog } from "@site/plugins/flashcards";
-import { chaptersOf, plural } from "@site/src/components/ChapterPicker/picks";
-import { examSection } from "@site/src/components/sections";
+import type { FlashcardCatalog } from "@cpabear/core/flashcards/types";
+import { chaptersOf, plural } from "@cpabear/core/picks";
+import { examSection } from "@cpabear/core/sections";
 import { SectionCard } from "./SectionCard";
-import { countCards } from "./session";
+import { countCards } from "@cpabear/core/flashcards/session";
 import styles from "./index.module.css";
 
 /** /flashcards: the six exam sections, each a small stack of cards that leads

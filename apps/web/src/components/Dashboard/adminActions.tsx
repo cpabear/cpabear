@@ -3,7 +3,7 @@ import clsx from "clsx";
 import Link from "@docusaurus/Link";
 import { Ban, ShieldCheck, Trash2, VenetianMask } from "lucide-react";
 import { auth, impersonate } from "./api";
-import { isTestEmail, type AdminReader, type AdminUser } from "./protocol";
+import { isTestEmail, type AdminReader, type AdminUser } from "@cpabear/core/account/protocol";
 import {
   Avatar,
   ConfirmDialog,

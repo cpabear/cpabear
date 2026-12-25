@@ -1,8 +1,8 @@
 // Writes Ask AI's saved answers: an answer to each suggested question
-// (src/components/AskAI/presets.ts) about each multiple-choice question and
+// (packages/core/src/ask-ai/presets.ts) about each multiple-choice question and
 // each task-based simulation, kept in ask-ai-answers/<section>/<question
 // ID>.json, and about each flashcard, kept in
-// ask-ai-answers/flashcards/<chapter uid>.json (src/components/AskAI/saved.ts).
+// ask-ai-answers/flashcards/<chapter uid>.json (packages/core/src/ask-ai/saved.ts).
 // Below, "question" means any of them.
 // The panel plays a saved answer back like a live one, with no call to the
 // API. Each answer is written from the same book text a reader's question
@@ -65,7 +65,7 @@ import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import Anthropic from "@anthropic-ai/sdk";
-import type { AskAiPage, AskAiQuestion } from "../src/components/AskAI/protocol";
+import type { AskAiPage, AskAiQuestion } from "@cpabear/core/ask-ai/protocol";
 import {
   FLASHCARD_PRESETS,
   flashcardPresets,
@@ -73,7 +73,7 @@ import {
   PRESETS,
   presetsFor as offeredPresets,
   SIMULATION_PRESETS,
-} from "../src/components/AskAI/presets";
+} from "@cpabear/core/ask-ai/presets";
 import {
   SAVED_CARDS_DIR,
   SAVED_SOURCE_DIR,
@@ -81,15 +81,16 @@ import {
   savedKey,
   type SavedAnswersSource,
   type SavedCardAnswersSource,
-} from "../src/components/AskAI/saved";
-import { cardChapter } from "../src/components/Flashcards/address";
+} from "@cpabear/core/ask-ai/saved";
+import { cardChapter } from "@cpabear/core/flashcards/address";
 import { loadPage } from "../worker/context";
 import type { Env } from "../worker/env";
 import { SYSTEM_PROMPT } from "../worker/prompts";
 import { buildTurn, FollowupSplitter, turnedCard } from "../worker/turn";
 
-// npm runs scripts from the repository's root.
+// npm runs this from the site's folder, apps/web.
 const ROOT = process.cwd();
+const REPOSITORY = path.join(ROOT, "../..");
 const BUILD = path.join(ROOT, "build");
 const SOURCE = path.join(ROOT, SAVED_SOURCE_DIR);
 const BATCHES = path.join(ROOT, ".ask-ai-batches");
@@ -149,7 +150,7 @@ type Options = {
 };
 
 function liveModel(): string {
-  const config = readFileSync(path.join(ROOT, "wrangler.jsonc"), "utf8");
+  const config = readFileSync(path.join(REPOSITORY, "wrangler.jsonc"), "utf8");
   const model = /"AI_MODEL"\s*:\s*"([^"]+)"/.exec(config)?.[1];
   if (!model) throw new Error("No AI_MODEL in wrangler.jsonc: pass --model.");
   return model;

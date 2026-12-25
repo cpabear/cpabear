@@ -1,4 +1,4 @@
-import type { Usage } from "../src/components/AskAI/protocol";
+import type { Usage } from "@cpabear/core/ask-ai/protocol";
 import type { Env } from "./env";
 
 // Each signed-in reader may ask a number of questions per UTC day, set by

@@ -1,7 +1,7 @@
 import type { AskAiPage } from "./protocol";
 
 // Which of a chapter's sections Ask AI reads with a message (buildTurn in
-// worker/turn.ts). It works from a chapter's outline: each section's level,
+// apps/web/worker/turn.ts). It works from a chapter's outline: each section's level,
 // parent, and the length of its own text.
 
 /** About 10,000 tokens: a long section is sent from the reader's own

@@ -2,7 +2,7 @@ import React from "react";
 import Link from "@docusaurus/Link";
 import useBaseUrl from "@docusaurus/useBaseUrl";
 import SectionCode from "@site/src/components/SectionCode";
-import type { ExamSection } from "@site/src/components/sections";
+import type { ExamSection } from "@cpabear/core/sections";
 import styles from "./cards.module.css";
 
 /** An exam section as a small stack of its flashcards, with the section's bear
