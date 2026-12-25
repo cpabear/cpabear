@@ -687,6 +687,7 @@
     "type": "lesson",
     "minutes": 8,
     "visual": "Cash flow timeline folding back to today",
+    "question": "MCQ-FAR-00192",
     "chapter": "Long-Term Liabilities and Bonds Payable",
     "sources": [
       "/far/liabilities/long-term-liabilities-and-bonds#time-value-of-money-review"

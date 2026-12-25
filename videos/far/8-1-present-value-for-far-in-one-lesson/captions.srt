@@ -1,0 +1,548 @@
+1
+00:00:00,600 --> 00:00:03,486
+Kodiak is selling some land,
+and it has two offers.
+
+2
+00:00:03,486 --> 00:00:07,204
+The first buyer will pay $250,000 today.
+
+3
+00:00:07,204 --> 00:00:12,967
+The second will pay $100,000 at the
+end of each year for three years,
+
+4
+00:00:12,967 --> 00:00:14,530
+or $300,000 in all.
+
+5
+00:00:14,530 --> 00:00:16,029
+Which offer is worth more?
+
+6
+00:00:16,029 --> 00:00:19,970
+You can't tell by looking, because
+the money comes at different times.
+
+7
+00:00:19,970 --> 00:00:23,562
+In this video, you'll learn to
+bring any payment back to today,
+
+8
+00:00:23,562 --> 00:00:24,909
+so you can compare them.
+
+9
+00:00:24,909 --> 00:00:28,694
+That one skill is behind every
+note, bond, and lease in FAR.
+
+10
+00:00:29,395 --> 00:00:30,727
+Start with one payment.
+
+11
+00:00:30,727 --> 00:00:33,280
+Money that you have today
+can earn something.
+
+12
+00:00:33,280 --> 00:00:35,389
+Say that it earns 10% a year.
+
+13
+00:00:35,389 --> 00:00:41,660
+Then a year from now, $90,909
+will have grown to $100,000.
+
+14
+00:00:41,660 --> 00:00:42,826
+Now run it backward.
+
+15
+00:00:42,826 --> 00:00:48,098
+If someone promises you $100,000
+a year from now, divide by 1.10.
+
+16
+00:00:48,098 --> 00:00:51,428
+It's worth $90,909 today.
+
+17
+00:00:51,428 --> 00:00:52,871
+That's its present value.
+
+18
+00:00:52,871 --> 00:00:57,644
+The other $9,091 is interest,
+and nobody has earned it yet.
+
+19
+00:00:57,644 --> 00:01:01,640
+Going backward like this is called
+discounting, and that's all it does.
+
+20
+00:01:01,640 --> 00:01:03,539
+It takes the interest out.
+
+21
+00:01:04,238 --> 00:01:07,791
+Now take the second offer, and
+fold each payment back to today.
+
+22
+00:01:07,791 --> 00:01:09,456
+The first one is a year away.
+
+23
+00:01:09,456 --> 00:01:14,340
+Divide by 1.10 once,
+and it's worth $90,909.
+
+24
+00:01:14,340 --> 00:01:16,948
+The second is two years
+away, so divide twice.
+
+25
+00:01:16,948 --> 00:01:19,834
+$82,645.
+
+26
+00:01:19,834 --> 00:01:21,388
+And the third, three times.
+
+27
+00:01:21,388 --> 00:01:24,385
+$75,131.
+
+28
+00:01:24,385 --> 00:01:27,160
+The longer the wait, the
+less a payment is worth.
+
+29
+00:01:27,160 --> 00:01:33,210
+Add them up, and the second
+offer is worth $248,685.
+
+30
+00:01:33,210 --> 00:01:36,318
+The first offer was $250,000.
+
+31
+00:01:36,318 --> 00:01:38,426
+So the first one wins, but only just.
+
+32
+00:01:38,426 --> 00:01:40,954
+On the exam, you won't
+do all that dividing,
+
+33
+00:01:40,954 --> 00:01:43,144
+because the question gives you factors.
+
+34
+00:01:43,144 --> 00:01:46,086
+Each of these is the value
+today of a single dollar.
+
+35
+00:01:46,086 --> 00:01:48,583
+Multiply it by the
+payment, and you're done.
+
+36
+00:01:48,583 --> 00:01:52,280
+When every payment is the same,
+and they come at equal intervals,
+
+37
+00:01:52,280 --> 00:01:54,632
+that's an annuity, and there's a shortcut.
+
+38
+00:01:54,632 --> 00:01:56,076
+Add up the three factors.
+
+39
+00:01:56,076 --> 00:01:59,406
+The total is the annuity
+factor, about 2.49.
+
+40
+00:01:59,406 --> 00:02:03,710
+Multiply it by one payment of $100,000,
+
+41
+00:02:03,710 --> 00:02:08,630
+and you get the same $248,685 in one step.
+
+42
+00:02:09,330 --> 00:02:11,272
+What does that number really mean?
+
+43
+00:02:11,272 --> 00:02:17,600
+Put $248,685 in an account
+that earns 10% a year.
+
+44
+00:02:17,600 --> 00:02:20,708
+In a year, it earns about $25,000.
+
+45
+00:02:20,708 --> 00:02:27,867
+Take out the first $100,000,
+and $173,554 is left.
+
+46
+00:02:27,867 --> 00:02:30,920
+That earns interest, too,
+and you take out the second.
+
+47
+00:02:30,920 --> 00:02:35,859
+By the end of year three, the account
+has grown to exactly $100,000.
+
+48
+00:02:35,859 --> 00:02:37,580
+Take that out, and it's empty.
+
+49
+00:02:37,580 --> 00:02:43,506
+So $248,685 today and those three
+payments are the same deal,
+
+50
+00:02:43,506 --> 00:02:46,182
+for anyone who can earn 10%.
+
+51
+00:02:46,182 --> 00:02:48,414
+That's what present value means.
+
+52
+00:02:49,114 --> 00:02:52,055
+Now the second buyer calls
+back with a small change.
+
+53
+00:02:52,055 --> 00:02:55,774
+They'll make the first payment
+today, and the others a year apart.
+
+54
+00:02:55,774 --> 00:02:56,772
+Does that matter?
+
+55
+00:02:56,772 --> 00:02:59,492
+The original offer paid
+at the end of each year.
+
+56
+00:02:59,492 --> 00:03:01,434
+That's called an ordinary annuity.
+
+57
+00:03:01,434 --> 00:03:03,877
+The new one pays at the
+start of each year.
+
+58
+00:03:03,877 --> 00:03:05,153
+That's an annuity due.
+
+59
+00:03:05,153 --> 00:03:10,064
+It's still three payments of $100,000,
+but each one comes a year sooner,
+
+60
+00:03:10,064 --> 00:03:11,813
+so each one is worth more.
+
+61
+00:03:11,813 --> 00:03:14,144
+The factor was about 2.49.
+
+62
+00:03:14,144 --> 00:03:22,136
+For an annuity due, it's about 2.74,
+and the offer is worth $273,554.
+
+63
+00:03:22,136 --> 00:03:23,634
+Now the second buyer wins.
+
+64
+00:03:23,634 --> 00:03:27,242
+So before you pick a factor, find
+the date of the first payment.
+
+65
+00:03:27,242 --> 00:03:29,018
+Rent is often due at the start.
+
+66
+00:03:29,018 --> 00:03:31,305
+Bond interest is paid at the end.
+
+67
+00:03:32,005 --> 00:03:35,002
+There's one more choice to
+make, and that's the rate.
+
+68
+00:03:35,002 --> 00:03:37,722
+A note or a bond often
+has a rate written on it.
+
+69
+00:03:37,722 --> 00:03:39,054
+That's the stated rate,
+
+70
+00:03:39,054 --> 00:03:42,273
+and its only job is to tell
+you how big the payments are.
+
+71
+00:03:42,273 --> 00:03:45,603
+The rate that brings them back
+to today is the market rate.
+
+72
+00:03:45,603 --> 00:03:49,765
+That's what lenders want for the same
+risk, on the day the debt is issued.
+
+73
+00:03:49,765 --> 00:03:53,633
+In FAR, long-term debt goes on the
+books at the present value of its
+
+74
+00:03:53,633 --> 00:03:55,315
+payments, at that market rate.
+
+75
+00:03:55,315 --> 00:03:58,423
+The higher the rate, the less
+those payments are worth.
+
+76
+00:03:58,423 --> 00:04:00,477
+Just match the rate to the payments.
+
+77
+00:04:00,477 --> 00:04:05,297
+If interest is paid twice a year,
+then 8% for five years becomes 4%,
+
+78
+00:04:05,297 --> 00:04:06,415
+for ten periods.
+
+79
+00:04:06,415 --> 00:04:09,757
+A question will often give
+you the factors for both.
+
+80
+00:04:10,457 --> 00:04:12,918
+You'll use this for the
+rest of the course,
+
+81
+00:04:12,918 --> 00:04:15,882
+and it comes down to the
+same two tools: one amount,
+
+82
+00:04:15,882 --> 00:04:17,561
+or a string of equal payments.
+
+83
+00:04:17,561 --> 00:04:21,112
+A noninterest-bearing note is one
+amount: the face, at the end.
+
+84
+00:04:21,112 --> 00:04:24,443
+An installment note is all equal
+payments, like a car loan.
+
+85
+00:04:24,443 --> 00:04:25,941
+So is the rent on a lease.
+
+86
+00:04:25,941 --> 00:04:28,272
+Just check whether it's due at the start.
+
+87
+00:04:28,272 --> 00:04:29,382
+And a bond is both.
+
+88
+00:04:29,382 --> 00:04:33,434
+The face value is one amount at the
+end, and the interest is an annuity.
+
+89
+00:04:33,434 --> 00:04:36,054
+Value each part, and add them together.
+
+90
+00:04:36,754 --> 00:04:38,196
+Here it is on one screen.
+
+91
+00:04:38,196 --> 00:04:41,138
+For one amount, use the
+present value of $1.
+
+92
+00:04:41,138 --> 00:04:43,724
+For equal payments at
+the end of each period,
+
+93
+00:04:43,724 --> 00:04:45,523
+use the ordinary annuity factor.
+
+94
+00:04:45,523 --> 00:04:48,575
+If they come at the start,
+use the annuity due factor.
+
+95
+00:04:48,575 --> 00:04:51,073
+The rate is the market
+rate, for one period.
+
+96
+00:04:51,073 --> 00:04:53,792
+And the longer the wait,
+or the higher the rate,
+
+97
+00:04:53,792 --> 00:04:55,912
+the smaller the present value.
+
+98
+00:04:56,613 --> 00:04:58,333
+Now you try one from the book.
+
+99
+00:04:58,333 --> 00:05:01,006
+Panda Industries sells some merchandise,
+
+100
+00:05:01,006 --> 00:05:05,049
+and takes a note that pays only
+2%, when the market wants 10%.
+
+101
+00:05:05,049 --> 00:05:07,102
+How much revenue is that sale worth?
+
+102
+00:05:07,102 --> 00:05:09,611
+Stop the video here, and work it out.
+
+103
+00:05:18,311 --> 00:05:20,275
+The merchandise has no cash price,
+
+104
+00:05:20,275 --> 00:05:23,306
+so the sale is worth whatever
+the note is worth today.
+
+105
+00:05:23,306 --> 00:05:24,694
+Ask what Panda will get.
+
+106
+00:05:24,694 --> 00:05:27,857
+First, $100,000, once, in two years.
+
+107
+00:05:27,857 --> 00:05:34,018
+That takes the present value
+of $1, and it's worth $82,645.
+
+108
+00:05:34,018 --> 00:05:38,957
+Second, 2% interest, which
+is $2,000 every December 31.
+
+109
+00:05:38,957 --> 00:05:42,898
+Those are at the end of each year,
+so use the ordinary annuity factor.
+
+110
+00:05:42,898 --> 00:05:46,394
+They're worth $3,471.
+
+111
+00:05:46,394 --> 00:05:50,057
+Together, that's $86,116.
+
+112
+00:05:50,057 --> 00:05:51,334
+Now the wrong answers.
+
+113
+00:05:51,334 --> 00:05:55,385
+$82,645 forgets the interest.
+
+114
+00:05:55,385 --> 00:05:58,524
+$86,463 uses the annuity due factor,
+
+115
+00:05:58,524 --> 00:06:02,767
+as if the interest came at
+the start of each year.
+
+116
+00:06:02,767 --> 00:06:05,708
+And $100,000 is the face amount.
+
+117
+00:06:05,708 --> 00:06:10,659
+Panda won't see that for two years,
+and 2% doesn't make up for the wait.
+
+118
+00:06:11,359 --> 00:06:12,580
+That's present value.
+
+119
+00:06:12,580 --> 00:06:16,854
+The full chapter is free on cpabear.com,
+along with practice questions.
+
+120
+00:06:16,854 --> 00:06:20,397
+In the next video, we'll put
+it to work on notes payable,
+
+121
+00:06:20,397 --> 00:06:23,514
+starting with a truck that
+comes with 0% financing.
+
+122
+00:06:23,514 --> 00:06:24,746
+See you there.
