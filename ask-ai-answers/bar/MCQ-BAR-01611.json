@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01611.mcq-steps.v1",
+      "id": "MCQ-BAR-01611.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Confirm the classification.** The term equals the economic life: sales-type.\n2. **Selling profit at commencement.** Revenue $101,616 - cost of goods sold $85,000 = $16,616.\n3. **Total cash collected.** 4 × $30,000 = $120,000.\n4. **Total interest.** $120,000 - $101,616 net investment = $18,384.\n5. **Add them.** $16,616 + $18,384 = $35,000.\n6. **Check.** $120,000 collected - $85,000 cost = $35,000.\n\nTotal income is $35,000. On the exam, when a question asks for income over the whole lease, skip the amortization table: total interest is cash collected less the initial net investment.",
+      "text": "1. **Classification.** The lease lasts for the machine's entire economic life, so Polar has in effect bought it. The lease is sales-type, and Panda earns income in two ways: a profit on the sale and interest for financing it.\n2. **Selling profit.** Recognized at commencement: $101,616 - $85,000 = $16,616.\n3. **Cash collected.** 4 × $30,000 = $120,000.\n4. **Interest.** Whatever Panda collects beyond its net investment is interest: $120,000 - $101,616 = $18,384. No amortization table is needed for a total.\n5. **Total income.** $16,616 + $18,384 = **$35,000**.\n6. **Check.** Panda gives up a machine that cost $85,000 and collects $120,000: $120,000 - $85,000 = $35,000.\n\nThe most common slip is to stop at one of the two parts, $16,616 or $18,384. Another is to charge 7% on the original $101,616 every year, which gives $45,068. The balance falls with each payment, so the interest does too.",
       "followups": [
         "How much of the interest is earned in Year 2?",
         "What if Polar paid at the start of each year?",
-        "What is the net investment at the end of Year 1?"
+        "How would an operating lease spread Panda's income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01611.mcq-explain-choices": 1,
     "MCQ-BAR-01611.mcq-concept": 3,
-    "MCQ-BAR-01611.mcq-steps": 1
+    "MCQ-BAR-01611.mcq-steps": 2
   }
 }

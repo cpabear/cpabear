@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00178.mcq-steps.v1",
+      "id": "MCQ-BAR-00178.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find granola's price difference.** $5.70 - $6.00 = -$0.30 a pound.\n2. **Apply it to the actual granola pounds.** 100,000 × -$0.30 = -$30,000, unfavorable.\n3. **Find trail mix's price difference.** $9.40 - $9.00 = $0.40 a pound.\n4. **Apply it to the actual trail mix pounds.** 96,000 × $0.40 = $38,400, favorable.\n5. **Add.** $38,400 - $30,000 = $8,400 favorable.\n\nThe answer is $8,400 favorable.\n\nOn the exam, check against total revenue: actual $1,472,400 less budgeted $1,440,000 is $32,400 F. The price variance should be only part of it, with the volume variance at budgeted prices making up the other $24,000.",
+      "text": "1. **What to measure.** The price variance shows the effect of charging a different price, so apply each price change to the pounds actually sold.\n2. **Granola.** The price was $6.00 - $5.70 = $0.30 below budget: 100,000 × $0.30 = $30,000 unfavorable.\n3. **Trail mix.** The price was $9.40 - $9.00 = $0.40 above budget: 96,000 × $0.40 = $38,400 favorable.\n4. **Total.** $38,400 - $30,000 = **$8,400 favorable**.\n5. **Check.** Revenue was $1,472,400 against a budget of $1,440,000, or $32,400 higher. The other $24,000 comes from the change in pounds sold, at budgeted prices: 10,000 × $6.00 - 4,000 × $9.00 = $24,000.\n\nThe most common slip is to use the budgeted pounds, which gives $13,000. Nobody paid a new price on pounds that were not sold. Another is to report the whole $32,400 change in revenue, which mixes price with volume.",
       "followups": [
-        "How is the $24,000 revenue volume variance computed?",
-        "Why don't the budgeted pounds enter the price variance?",
-        "What was trail mix's actual revenue?"
+        "Which manager should explain the price variance?",
+        "Why might the higher trail mix price have lowered its volume?",
+        "How would I split the volume effect into mix and quantity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00178.mcq-explain-choices": 1,
     "MCQ-BAR-00178.mcq-concept": 1,
-    "MCQ-BAR-00178.mcq-steps": 1
+    "MCQ-BAR-00178.mcq-steps": 2
   }
 }

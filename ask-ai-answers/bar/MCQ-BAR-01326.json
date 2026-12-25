@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01326.mcq-steps.v1",
+      "id": "MCQ-BAR-01326.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the budgeted CM per stove.** $60 - $36 = $24.\n2. **Compute the sales price variance.** ($56 - $60) × 12,500 = $50,000 U.\n3. **Compute the sales volume variance.** (12,500 - 10,000) × $24 = $60,000 F.\n4. **Net them.** $60,000 F - $50,000 U = $10,000 F on contribution margin.\n5. **Subtract new fixed costs.** $10,000 F - $4,000 warehouse rent = $6,000 F.\n6. **Check.** Budgeted CM 10,000 × $24 = $240,000; actual CM 12,500 × ($56 - $36) = $250,000; $250,000 - $240,000 - $4,000 = $6,000.\n\nThe answer is $6,000 favorable. On the exam, look for fixed costs the decision added before you stop at contribution margin.",
+      "text": "1. **What the cut cost.** All 12,500 stoves sold for $4 less than budgeted: 12,500 × $4 = $50,000 unfavorable.\n2. **Budgeted contribution margin.** $60 - $36 = $24 a stove.\n3. **What the cut won.** The 2,500 extra stoves, at the budgeted margin: 2,500 × $24 = $60,000 favorable.\n4. **Effect on contribution margin.** $60,000 - $50,000 = $10,000 favorable.\n5. **New fixed cost.** The warehouse was rented only to serve the new chain, so it belongs to the decision. The question asks about operating income, so subtract it: $10,000 - $4,000 = **$6,000 favorable**.\n6. **Check.** Contribution margin went from 10,000 × $24 = $240,000 to 12,500 × $20 = $250,000, less $4,000.\n\nThe most common slip is to stop at the $10,000 rise in contribution margin. Another is to value the extra stoves at the new $20 margin, which charges them for the price cut twice and gives $4,000 unfavorable.",
       "followups": [
         "How many stoves would leave operating income unchanged?",
         "What if variable cost had risen to $38?",
-        "Why not measure volume at the new $20 margin?"
+        "Why is the $100,000 rise in revenue misleading?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01326.mcq-explain-choices": 3,
     "MCQ-BAR-01326.mcq-concept": 3,
-    "MCQ-BAR-01326.mcq-steps": 1
+    "MCQ-BAR-01326.mcq-steps": 2
   }
 }

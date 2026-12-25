@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01432.mcq-steps.v1",
+      "id": "MCQ-BAR-01432.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Daily sales from the new customers.** $1,825,000 ÷ 365 = $5,000.\n2. **Their receivables.** They pay in 60 days: 60 × $5,000 = $300,000.\n3. **The investment.** At the 75% variable cost ratio: $300,000 × 75% = $225,000.\n4. **Carrying cost.** $225,000 × 12% = $27,000.\n5. **Contribution margin.** $1,825,000 × (1 - 0.75) = $456,250.\n6. **Bad debts.** $1,825,000 × 5% = $91,250.\n7. **Net it out.** $456,250 - $91,250 - $27,000 - $25,000 = $313,000.\n\nThe answer is $313,000. On the exam, write the five lines of the credit policy analysis and fill in only what changes; fixed costs and unaffected customers stay out.",
+      "text": "1. **What changes.** Existing customers keep the same terms and habits, so only the new customers' figures count. The $3,000,000 of fixed costs stays out for the same reason.\n2. **Contribution margin gained.** Each new sale brings its own variable costs: $1,825,000 × 25% = $456,250.\n3. **Bad debts.** $1,825,000 × 5% = $91,250.\n4. **New receivables.** The customers owe 60 days of purchases at any time: $1,825,000 ÷ 365 = $5,000 a day, and 60 × $5,000 = $300,000.\n5. **Carrying cost.** Grizzly has tied up only what the goods cost it, so take 75% of the balance: $300,000 × 75% = $225,000, and $225,000 × 12% = $27,000 a year.\n6. **Net increase.** Collection costs are $25,000: $456,250 - $91,250 - $27,000 - $25,000 = **$313,000**.\n\nThe most common slip is to charge 12% on the full $300,000, which gives $304,000. Another is to subtract the $225,000 investment itself, which gives $115,000. The money comes back, so only its yearly cost counts.",
       "followups": [
-        "What if the question applied 12% to the full balance?",
         "What bad debt rate would make the change break even?",
-        "How would a 360-day year change the receivables?"
+        "What if the new customers paid in 90 days?",
+        "What if existing customers also started paying later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01432.mcq-explain-choices": 3,
     "MCQ-BAR-01432.mcq-concept": 3,
-    "MCQ-BAR-01432.mcq-steps": 1
+    "MCQ-BAR-01432.mcq-steps": 2
   }
 }

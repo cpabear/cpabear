@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00739.mcq-steps.v1",
+      "id": "MCQ-BAR-00739.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start from the net investment.** $200,000 at January 1, Year 1. With no expected residual, it is all lease receivable.\n2. **Compute Year 1 interest.** $200,000 × 6% = $12,000.\n3. **Find the Year 1 reduction.** $47,479 - $12,000 = $35,479.\n4. **Find the balance at the start of Year 2.** $200,000 - $35,479 = $164,521.\n5. **Compute Year 2 interest.** $164,521 × 6% = $9,871.\n\nThe answer is $9,871.\n\nOn the exam, a \"Year 2\" interest question almost always needs one row of the amortization table first. Write out Year 1's row, then take the rate times the opening balance for Year 2.",
+      "text": "1. **Starting balance.** The lessor earns interest on what it has invested in the lease, and that is the $200,000 net investment at January 1, Year 1.\n2. **Year 1 interest.** Sloth pays at year-end, so the full balance earns interest all year: $200,000 × 6% = $12,000.\n3. **Year 1 reduction.** Each payment covers the interest first, and only the rest reduces the balance: $47,479 - $12,000 = $35,479.\n4. **Balance at January 1, Year 2.** $200,000 - $35,479 = $164,521.\n5. **Year 2 interest.** Apply the rate to the opening balance, before the Year 2 payment: $164,521 × 6% = **$9,871**.\n6. **Equipment cost.** The $160,000 stays out. It affected only the selling profit recognized at commencement.\n\nThe most common slip is to use the original $200,000 again, which gives $12,000, the Year 1 amount. Another is to use the balance after the Year 2 payment, $126,913, which gives $7,615.",
       "followups": [
         "What would Year 3 interest be?",
         "How would payments at the start of each year change this?",
-        "What did the $160,000 cost affect at commencement?"
+        "What selling profit did Grizzly recognize at commencement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00739.mcq-explain-choices": 1,
     "MCQ-BAR-00739.mcq-concept": 1,
-    "MCQ-BAR-00739.mcq-steps": 1
+    "MCQ-BAR-00739.mcq-steps": 2
   }
 }

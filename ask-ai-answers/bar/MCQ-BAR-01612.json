@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01612.mcq-steps.v1",
+      "id": "MCQ-BAR-01612.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Lease receivable.** $20,000 × 3.545951 = $70,919.\n2. **Unguaranteed residual asset.** $12,000 × 0.822702 = $9,872.\n3. **Net investment.** $70,919 + $9,872 = $80,791.\n4. **Roll it forward.** Each year, add 5% interest and subtract the $20,000 payment:\n   - Year 1: $80,791 + $4,040 - $20,000 = $64,831\n   - Year 2: $64,831 + $3,242 - $20,000 = $48,073\n   - Year 3: $48,073 + $2,404 - $20,000 = $30,477\n   - Year 4: $30,477 + $1,524 - $20,000 = $12,001\n5. **Reclassify.** About $12,000 (the $1 is rounding) moves from the net investment to the machine.\n\nThe answer is $12,000. On the exam, skip the table: when the estimate has not changed, the net investment ends at the undiscounted expected residual.",
+      "text": "1. **Net investment at commencement.** Grizzly holds two things: the payments, $20,000 × 3.545951 = $70,919, and the unguaranteed residual, $12,000 × 0.822702 = $9,872. Together, $70,919 + $9,872 = $80,791.\n2. **Roll it forward.** Each year the whole balance earns 5%, and the payment reduces it:\n   - Year 1: $80,791 + $4,040 - $20,000 = $64,831\n   - Year 2: $64,831 + $3,242 - $20,000 = $48,073\n   - Year 3: $48,073 + $2,404 - $20,000 = $30,477\n   - Year 4: $30,477 + $1,524 - $20,000 = $12,001\n3. **What is left.** Ignoring $1 of rounding, **$12,000** moves to the machine. The payments have paid off the receivable, and four years of interest have built the $9,872 up to the full expected value.\n4. **Machine cost.** The $64,000 stays out. Grizzly removed it from its books at commencement.\n\nThe most common slip is to leave the residual at $9,872, its value on the first day. Another is to depreciate the old cost for four of five years, which gives $12,800.",
       "followups": [
-        "What is Grizzly's interest income for Year 2?",
+        "What entry records the machine's return?",
         "What if Sloth had guaranteed the $12,000 residual?",
         "Would the answer change in a direct financing lease?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01612.mcq-explain-choices": 3,
     "MCQ-BAR-01612.mcq-concept": 3,
-    "MCQ-BAR-01612.mcq-steps": 1
+    "MCQ-BAR-01612.mcq-steps": 2
   }
 }

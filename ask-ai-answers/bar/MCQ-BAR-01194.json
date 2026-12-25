@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01194.mcq-steps.v1",
+      "id": "MCQ-BAR-01194.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Permanent endowment.** Held permanently: revenue when received, $2,000,000.\n2. **Term endowment.** Held for 10 years: revenue when received, $500,000.\n3. **Youth sports gift.** May be spent only in fiscal Year 3, a time requirement: a deferred inflow of $300,000.\n4. **Playground gift.** Spendable at any time, with only a purpose: revenue, $150,000.\n5. **Total.** $2,000,000 + $500,000 + $150,000 = $2,650,000.\n\nThe answer is $2,650,000.\n\nOn the exam, ask whether the donor wants the gift kept or spent later. Kept, permanently or for years, is revenue now; spent in a named future year is a deferred inflow until that year.",
+      "text": "1. **Playground gift.** The city may spend it at any time, so all requirements are met: revenue of $150,000. A limit on purpose does not delay revenue.\n2. **Permanent endowment.** The donor wants the money kept, not spent later. The city meets that requirement from the day it starts holding the gift: revenue of $2,000,000.\n3. **Term endowment.** The same exception covers money that must be held for a number of years: revenue of $500,000.\n4. **Youth sports gift.** This one may be used only in fiscal Year 3. That is a time requirement not yet met, so the $300,000 is a deferred inflow of resources.\n5. **Revenue.** $2,000,000 + $500,000 + $150,000 = **$2,650,000**.\n\nThe most common slip is to defer the term endowment until its 10 years have passed, which gives $2,150,000. Deferring both endowments gives $150,000. Another is to count the youth sports gift now, which gives $2,950,000.",
       "followups": [
-        "What would deferred inflows total at year-end?",
         "How much net position is restricted from these gifts?",
+        "When does the youth sports gift become revenue?",
         "What if the term endowment lasted only two years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01194.mcq-explain-choices": 1,
     "MCQ-BAR-01194.mcq-concept": 3,
-    "MCQ-BAR-01194.mcq-steps": 1
+    "MCQ-BAR-01194.mcq-steps": 2
   }
 }

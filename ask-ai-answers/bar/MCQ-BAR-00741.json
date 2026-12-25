@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00741.mcq-steps.v1",
+      "id": "MCQ-BAR-00741.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the carrying amount.** The machine cost Kodiak $80,000.\n2. **Identify the unguaranteed residual.** Kodiak expects the machine back worth $14,000, and no one guarantees it.\n3. **Discount it.** $14,000 × 0.680583 = $9,528, the unguaranteed residual asset.\n4. **Compute cost of goods sold.** $80,000 - $9,528 = $70,472.\n5. **Check with the profit.** Revenue is $25,000 × 3.992710 = $99,818, and $99,818 - $70,472 = $29,346, which equals fair value less carrying amount, $109,346 - $80,000.\n\nThe answer is $70,472.\n\nOn the exam, whatever comes out of revenue for the unguaranteed residual comes out of cost of goods sold too. Use the profit check to confirm.",
+      "text": "1. **Carrying amount.** Cost of goods sold starts from what the machine cost Kodiak, $80,000, not from its fair value.\n2. **What was not sold.** Kodiak expects the machine back worth $14,000, and no one guarantees that amount. In effect, Kodiak kept that part of the machine, so its cost cannot be charged to the sale.\n3. **Unguaranteed residual asset.** The $14,000 is five years away, so measure it at present value: $14,000 × 0.680583 = $9,528.\n4. **Cost of goods sold.** $80,000 - $9,528 = **$70,472**.\n5. **Check.** Revenue leaves out the residual too: $25,000 × 3.992710 = $99,818. The profit is $99,818 - $70,472 = $29,346, the same as fair value less cost, $109,346 - $80,000.\n\nThe most common slip is to subtract the undiscounted $14,000, which gives $66,000. Another is to charge the full $80,000, as if Kodiak had sold the whole machine.",
       "followups": [
-        "What is Kodiak's revenue from the lease?",
-        "What would cost of goods sold be with no residual?",
+        "What journal entry records the lease at commencement?",
+        "What if Panda guaranteed the $14,000 residual?",
         "How much interest does Kodiak earn in Year 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00741.mcq-explain-choices": 1,
     "MCQ-BAR-00741.mcq-concept": 3,
-    "MCQ-BAR-00741.mcq-steps": 1
+    "MCQ-BAR-00741.mcq-steps": 2
   }
 }

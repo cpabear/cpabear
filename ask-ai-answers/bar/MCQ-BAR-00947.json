@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00947.mcq-steps.v1",
+      "id": "MCQ-BAR-00947.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Use the ending balances.** $44,000,000 + $3,400,000 + $2,800,000 + $16,000,000 = $66,200,000.\n2. **Total the amounts due within one year.** $4,200,000 + $700,000 + $900,000 + $0 = $5,800,000.\n3. **Subtract.** $66,200,000 - $5,800,000 = $60,400,000 due in more than one year.\n4. **Check the pension row.** The net pension liability is a long-term liability with nothing due within one year, so all $16,000,000 stays in the amount due in more than one year.\n\nThe answer is $60,400,000.\n\nOn the exam, read across the rollforward to its last two columns. The beginning balances, increases, and decreases are there to explain the change, not to build the split.",
+      "text": "1. **Which columns.** The statement of net position shows what is owed at year-end, so use the ending balances. The beginning balances, increases, and decreases only explain how the county got there.\n2. **Ending balances.** $44,000,000 + $3,400,000 + $2,800,000 + $16,000,000 = $66,200,000.\n3. **Due within one year.** These amounts go on their own line: $4,200,000 + $700,000 + $900,000 = $5,800,000.\n4. **Net pension liability.** None of it is due within a year, so nothing is subtracted, but all $16,000,000 stays in the total.\n5. **Due in more than one year.** $66,200,000 - $5,800,000 = **$60,400,000**.\n\nThe most common slip is to report the full $66,200,000 and forget that the statement splits it into two lines. Another is to leave out the pension liability because it is not debt, which gives $44,400,000. Starting from the beginning balances gives $54,700,000.",
       "followups": [
-        "What would the due-within-one-year line show?",
         "Could the county show compensated absences gross instead?",
-        "Does a net OPEB liability work the same way?"
+        "Does a net OPEB liability work the same way?",
+        "What else must the long-term liability note disclose?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00947.mcq-explain-choices": 1,
     "MCQ-BAR-00947.mcq-concept": 3,
-    "MCQ-BAR-00947.mcq-steps": 1
+    "MCQ-BAR-00947.mcq-steps": 2
   }
 }

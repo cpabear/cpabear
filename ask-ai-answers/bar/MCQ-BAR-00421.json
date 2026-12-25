@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00421.mcq-steps.v1",
+      "id": "MCQ-BAR-00421.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Higher prices.** 0.3% × $20,000,000 = $60,000.\n2. **Add the other costs.** $60,000 + $25,000 + $30,000 = $115,000.\n3. **Subtract the storage savings.** 5% × $1,250,000 = $62,500, and $115,000 - $62,500 = $52,500.\n4. **Leave out the cost of money.** The 9% cost of capital on the $1,250,000 is what the comparison measures, so it is not subtracted.\n5. **Divide by cash provided.** $52,500 ÷ $1,250,000 = 4.20%.\n6. **Compare.** 4.20% is below the 8% term loan.\n\nThe answer is 4.20%.\n\nOn the exam, divide by the cash the source provides, not the amount the company needs; the two often differ on purpose.",
+      "text": "1. **Higher prices.** They apply to everything Kodiak buys: 0.3% × $20,000,000 = $60,000.\n2. **Total added costs.** Add the deliveries and the stockouts: $60,000 + $25,000 + $30,000 = $115,000.\n3. **Storage saved.** Less inventory costs less to store and insure: 5% × $1,250,000 = $62,500.\n4. **Net annual cost.** $115,000 - $62,500 = $52,500.\n5. **Cost of capital.** The 9% stays out. The result will be compared with the rate on other sources, so counting the cost of money here would count it twice.\n6. **Cost per dollar.** Divide by the cash the change provides: $52,500 ÷ $1,250,000 = **4.20%**, well below the 8% term loan.\n\nThe most common slip is to subtract the $112,500 cost of money (9% × $1,250,000) as another saving, which gives (4.80%). Another is to divide by the $1,200,000 Kodiak needs instead of the cash the source provides, which gives 4.38%.",
       "followups": [
         "What if storage costs were 8% of inventory?",
-        "How would a bank line compare with these sources?",
+        "What is the net annual benefit of just-in-time here?",
         "What risks could make just-in-time costlier than estimated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00421.mcq-explain-choices": 1,
     "MCQ-BAR-00421.mcq-concept": 3,
-    "MCQ-BAR-00421.mcq-steps": 1
+    "MCQ-BAR-00421.mcq-steps": 2
   }
 }

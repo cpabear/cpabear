@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00163.mcq-steps.v1",
+      "id": "MCQ-BAR-00163.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the units.** Budget 9,000 + 3,000 = 12,000; actual 9,800 + 4,200 = 14,000. The change is 2,000 units.\n2. **Find the budgeted mix.** Standard 9,000 ÷ 12,000 = 75%; Heavy-duty 3,000 ÷ 12,000 = 25%.\n3. **Compute the budgeted average CM.** 75% × $10 + 25% × $30 = $7.50 + $7.50 = $15.\n4. **Multiply.** 2,000 × $15 = $30,000. More units than budget, so favorable.\n\nThe answer is $30,000 favorable.\n\nOn the exam, check it: the volume variance is $8,000 + $36,000 = $44,000 F, and less the mix variance of $14,000 F, it leaves $30,000 F for quantity. The trap is a simple average of $20, which gives $40,000.",
+      "text": "1. **What to measure.** The quantity variance isolates one thing, selling more units in total, so it keeps the budgeted mix and the budgeted contribution margins.\n2. **Change in total units.** Actual is 9,800 + 4,200 = 14,000 and budget is 9,000 + 3,000 = 12,000, so 2,000 more.\n3. **Budgeted mix.** Standard is 9,000 ÷ 12,000 = 75%, and Heavy-duty is 25%.\n4. **Average contribution margin.** At that mix, the average unit earns 75% × $10 + 25% × $30 = $15.\n5. **Quantity variance.** 2,000 × $15 = **$30,000 favorable**.\n6. **Check.** The whole volume variance is 800 × $10 + 1,200 × $30 = $44,000. The other $14,000 is the mix variance, from the shift toward Heavy-duty.\n\nThe most common slip is to use a simple average of $20, as if the lines sold equally, which gives $40,000. Another is to report the whole $44,000.",
       "followups": [
-        "What is Grizzly's sales mix variance?",
-        "Why use the budgeted mix rather than the actual mix?",
-        "What if Grizzly had sold exactly 12,000 units?"
+        "How is the $14,000 mix variance computed?",
+        "What if Grizzly had sold exactly 12,000 units?",
+        "When can the quantity variance be split further?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00163.mcq-explain-choices": 3,
     "MCQ-BAR-00163.mcq-concept": 3,
-    "MCQ-BAR-00163.mcq-steps": 1
+    "MCQ-BAR-00163.mcq-steps": 2
   }
 }

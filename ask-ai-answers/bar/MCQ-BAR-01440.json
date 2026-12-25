@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01440.mcq-steps.v1",
+      "id": "MCQ-BAR-01440.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Expected shortage per order.** No safety stock: 0.2 × 50 + 0.1 × 100 = 20. 50 bicycles: 0.1 × 50 = 5. 100 bicycles: 0.\n2. **Annual shortage.** × 15 orders: 300, 75, and 0.\n3. **Stockout cost.** × $30: $9,000, $2,250, and $0.\n4. **Holding cost.** × $20: $0, $1,000, and $2,000.\n5. **Totals.** $9,000, $3,250, and $2,000.\n6. **Pick the lowest.** 100 bicycles, at $2,000.\n\nThe answer is 100 bicycles. On the exam, multiply the shortage per order by the orders a year before comparing it with the annual holding cost.",
+      "text": "1. **The trade-off.** Each bicycle of safety stock costs $20 a year to hold, and each one Sun Bear runs short costs a $30 margin. Find the level with the lowest total.\n2. **Expected shortage per order.** Weight each shortage by its probability.\n   - None: 0.2 × 50 + 0.1 × 100 = 20.\n   - 50 bicycles: 0.1 × 50 = 5.\n   - 100 bicycles: 0, because the reorder point of 500 covers the highest demand.\n3. **Annual stockout cost.** Sun Bear faces this risk on all 15 orders.\n   - None: 20 × 15 × $30 = $9,000.\n   - 50 bicycles: 5 × 15 × $30 = $2,250.\n4. **Annual total.** Add the holding cost.\n   - None: $9,000.\n   - 50 bicycles: $2,250 + $1,000 = $3,250.\n   - 100 bicycles: $0 + $2,000 = $2,000, the lowest.\n5. **Choice.** **100 bicycles**.\n\nThe most common slip is to forget the 15 orders. One order's $600 stockout cost then looks smaller than a year's holding cost, which leads to 0 bicycles. Another is to report the reorder point, 500.",
       "followups": [
         "What would the best level be at a $5 stockout cost?",
         "What if Sun Bear placed only 5 orders a year?",
-        "What is the reorder point with 50 bicycles?"
+        "Why does a lost sale call for more safety stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01440.mcq-explain-choices": 3,
     "MCQ-BAR-01440.mcq-concept": 3,
-    "MCQ-BAR-01440.mcq-steps": 1
+    "MCQ-BAR-01440.mcq-steps": 2
   }
 }

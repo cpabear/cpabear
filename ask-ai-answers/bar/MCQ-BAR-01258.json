@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01258.mcq-steps.v1",
+      "id": "MCQ-BAR-01258.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute EBITDA.** $320,000 + $60,000 + $110,000 + $150,000 = $640,000.\n2. **List the items the definition excludes.** Restructuring charges of $50,000, stock-based compensation of $35,000, and acquisition costs of $25,000, a total of $110,000.\n3. **Add them back.** Each was an expense, so excluding it raises the measure: $640,000 + $110,000 = $750,000.\n4. **Drop what does not belong.** Capital expenditures of $200,000 are not an expense and enter neither EBITDA nor adjusted EBITDA.\n\nAdjusted EBITDA is $750,000. On the exam, compute plain EBITDA first, then apply only the adjustments the stated definition names.",
+      "text": "1. **EBITDA first.** Adjusted EBITDA is built on it. Add interest, taxes, and depreciation and amortization back to net income: $320,000 + $60,000 + $110,000 + $150,000 = $640,000.\n2. **Items the definition excludes.** Companies write their own definitions, so use only what Grizzly names: $50,000 + $35,000 + $25,000 = $110,000.\n3. **Direction.** All three were expenses that lowered net income. Excluding them means putting them back, so add.\n4. **Adjusted EBITDA.** $640,000 + $110,000 = **$750,000**.\n5. **Capital expenditures.** The $200,000 stays out. It is cash spent on assets, not an expense in net income, so there is nothing to add back.\n\nThe most common slip is to subtract the three items because they are excluded, which gives $530,000. Another is to start from EBIT and forget the $150,000 of depreciation and amortization, which gives $600,000. Stopping before the adjustments gives $640,000.",
       "followups": [
-        "How would debt-to-EBITDA differ on each measure?",
+        "What if Grizzly also had a $40,000 gain to exclude?",
         "Should stock-based compensation be added back at all?",
-        "What if Grizzly's definition also excluded a recurring cost?"
+        "What must Grizzly present with this measure in SEC filings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01258.mcq-explain-choices": 1,
     "MCQ-BAR-01258.mcq-concept": 1,
-    "MCQ-BAR-01258.mcq-steps": 1
+    "MCQ-BAR-01258.mcq-steps": 2
   }
 }

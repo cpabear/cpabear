@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00954.mcq-steps.v1",
+      "id": "MCQ-BAR-00954.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the tax the city would have collected.** Polar's Year 2 property taxes without the abatement: $1,000,000.\n2. **Compute the gross reduction.** $1,000,000 × 40% = $400,000.\n3. **Do not net the state reimbursement.** The state repays $400,000 × 25% = $100,000, which is disclosed separately, as an amount received or receivable from another government.\n4. **Leave out the road.** The $1,500,000 access road is another commitment under the agreement, described separately, not a reduction in tax revenues.\n\nThe answer is $400,000.\n\nOn the exam, \"gross\" in a tax abatement question means before reimbursements and without other commitments: just the taxes forgone.",
+      "text": "1. **Purpose.** Forgone taxes never appear in the statements, so the note tells readers how much revenue the city gave up. That is the amount to find.\n2. **Tax without the agreement.** Polar would have owed $1,000,000 for Year 2.\n3. **Gross reduction.** The city forgoes 40% of it: $1,000,000 × 40% = **$400,000**.\n4. **State reimbursement.** The state pays back $400,000 × 25% = $100,000. It is disclosed separately, because \"gross\" means before any repayment.\n5. **Access road.** The $1,500,000 stays out. Building a road is another commitment under the agreement, which the note describes separately. It does not reduce tax revenue.\n\nThe most common slip is to subtract the reimbursement, which gives $300,000 and hides part of what the city gave up. Another is to add the road, which gives $1,900,000. Reporting Polar's full $1,000,000 ignores the 60% that the city still collects.",
       "followups": [
-        "What if the abatement were 50% for Year 2?",
-        "How much tax does the city actually collect from Polar?",
-        "Is Polar's job promise needed for an abatement?"
+        "What if Polar fails to create the 400 jobs?",
+        "Does a tax cut for every business count as an abatement?",
+        "What if the county, not the city, had made the agreement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00954.mcq-explain-choices": 1,
     "MCQ-BAR-00954.mcq-concept": 3,
-    "MCQ-BAR-00954.mcq-steps": 1
+    "MCQ-BAR-00954.mcq-steps": 2
   }
 }

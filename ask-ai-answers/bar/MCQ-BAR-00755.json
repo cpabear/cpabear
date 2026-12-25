@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00755.mcq-steps.v1",
+      "id": "MCQ-BAR-00755.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Decide whether it is a sale.** Bear obtains title, Polar has no repurchase option, and the leaseback is operating: a sale. Bear records a purchase.\n2. **Compare the price with fair value.** $950,000 - $850,000 = $100,000 above fair value.\n3. **Record the building at fair value.** $850,000.\n4. **Record the excess as financing.** The $100,000 is a loan receivable from Polar.\n5. **Check the total.** $850,000 + $100,000 = $950,000, the cash Bear paid.\n\nThe answer is $850,000; $100,000.\n\nOn the exam, the buyer-lessor's off-market adjustment mirrors the seller-lessee's: Bear's loan receivable is Polar's financial liability.",
+      "text": "1. **Is it a sale?** Bear records the building only if it obtained control. It has title, Polar has no repurchase option, and the leaseback is an operating lease, so the transfer is a sale.\n2. **Building.** The price is above market, so it does not measure the building alone. Record the building at its fair value, $850,000.\n3. **Excess paid.** $950,000 - $850,000 = $100,000. No buyer pays extra for nothing: Bear has lent Polar this amount and will get it back through the lease payments.\n4. **Loan receivable.** Record the $100,000 as financing provided to Polar. The answer is **$850,000; $100,000**.\n5. **Check.** $850,000 + $100,000 = $950,000, the cash Bear paid.\n6. **Polar's carrying amount.** The $600,000 stays out. It affects only Polar's gain.\n\nThe most common slip is to record the building at the $950,000 paid. Another is to treat the $100,000 as a loss, which leaves no loan receivable.",
       "followups": [
         "What gain does Polar recognize on the sale?",
         "What if the leaseback were for 28 of the 30 years?",
-        "What if Bear paid exactly $850,000?"
+        "What if Bear had paid less than fair value?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00755.mcq-explain-choices": 1,
     "MCQ-BAR-00755.mcq-concept": 3,
-    "MCQ-BAR-00755.mcq-steps": 1
+    "MCQ-BAR-00755.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01609.mcq-steps.v1",
+      "id": "MCQ-BAR-01609.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify the sublease against the warehouse.** Three years of a 35-year remaining economic life, with payments far below fair value: operating.\n2. **Keep the head lease.** Polar has not released Bear, so Bear keeps its lessee accounting: lease cost of $60,000 a year.\n3. **Compute sublease income straight-line.** $60,000 + $66,000 + $72,000 = $198,000, and $198,000 ÷ 3 = $66,000 a year.\n4. **Spread the commission.** $3,000 ÷ 3 = $1,000 a year.\n5. **Net it.** $66,000 - $60,000 - $1,000 = $5,000.\n\nBear reports $5,000. On the exam, set up the head lease and the sublease as two separate contracts before you net anything.",
+      "text": "1. **Head lease.** Polar has not released Bear, so Bear still owes the rent and keeps its lessee accounting: $60,000 of lease cost a year.\n2. **Classify the sublease.** Compare it with the warehouse, not with Bear's right-of-use asset. Three years is a small part of a 35-year life, and the payments are far below fair value, so it is an operating lease.\n3. **Sublease income.** Income is straight-line although the payments rise: ($60,000 + $66,000 + $72,000) ÷ 3 = $66,000 a year.\n4. **Commission.** It was paid to get the whole sublease, so spread it over the term: $3,000 ÷ 3 = $1,000 a year.\n5. **Net amount.** $66,000 - $60,000 - $1,000 = **$5,000**.\n\nThe most common slip is to use the $60,000 Sloth pays in Year 3 as income, which turns the profit into a $1,000 loss. Leaving out the commission gives $6,000.",
       "followups": [
         "What is Bear's net amount for Year 4?",
-        "Does Bear still report its lease liability after subleasing?",
+        "What if the sublease were classified as sales-type?",
         "What if Polar released Bear from the head lease?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01609.mcq-explain-choices": 3,
     "MCQ-BAR-01609.mcq-concept": 3,
-    "MCQ-BAR-01609.mcq-steps": 1
+    "MCQ-BAR-01609.mcq-steps": 2
   }
 }

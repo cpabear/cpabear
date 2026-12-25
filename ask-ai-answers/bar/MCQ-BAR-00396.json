@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00396.mcq-steps.v1",
+      "id": "MCQ-BAR-00396.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Daily usage.** The part is used evenly over 250 working days: 15,000 ÷ 250 = 60 units a day.\n2. **Lead-time usage.** The lead time is 8 working days: 60 × 8 = 480 units.\n3. **Add safety stock.** 480 + 100 = 580 units.\n4. **Set aside the EOQ.** The 1,500-unit order size decides how much to order, not when.\n\nThe answer is 580 units.\n\nOn the exam, match the days used for daily usage to the days used for the lead time: working days with working days, calendar days with calendar days.",
+      "text": "1. **Purpose.** The reorder point is the stock that must be on hand when an order goes out, so that Polar does not run out before the delivery arrives.\n2. **Daily usage.** Polar uses the part only on working days, and the lead time is in working days too, so divide by 250: 15,000 ÷ 250 = 60 units.\n3. **Usage during the lead time.** 60 × 8 = 480 units will be used while Polar waits.\n4. **Safety stock.** Demand may run higher than normal, so Polar keeps 100 more units as a cushion: 480 + 100 = **580 units**.\n5. **Order size.** The 1,500 units stay out. The economic order quantity says how much to order, not when.\n\nThe most common slip is to leave out the safety stock, which gives 480 units and no protection if usage picks up. Another is to divide by 365 days, which understates daily usage and gives 429 units.",
       "followups": [
         "What if daily usage rose to 75 units?",
-        "Where does safety stock show up in holding cost?",
-        "Why doesn't the order size affect the reorder point?"
+        "How much inventory does Polar hold on average?",
+        "How does a company choose its safety stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00396.mcq-explain-choices": 1,
     "MCQ-BAR-00396.mcq-concept": 3,
-    "MCQ-BAR-00396.mcq-steps": 1
+    "MCQ-BAR-00396.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01401.mcq-steps.v1",
+      "id": "MCQ-BAR-01401.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **After-tax cost of debt.** 10% × (1 - 20%) = 8%. Use the 8% column.\n2. **Depreciation.** $150,000 ÷ 3 = $50,000 a year.\n3. **Tax shield.** $50,000 × 20% = $10,000 a year, worth $10,000 × 2.577097 = $25,771.\n4. **After-tax salvage.** Fully depreciated, so all taxable: $25,000 × 80% = $20,000, worth $20,000 × 0.793832 = $15,877.\n5. **Cost of buying.** $150,000 - $25,771 - $15,877 = $108,352.\n6. **Compare (optional).** Leasing: $58,000 × 80% × 2.577097 = $119,577, so buying costs less.\n\nThe answer is $108,352. On the exam, convert the loan rate to after tax first, then use only that rate's factors.",
+      "text": "1. **Discount rate.** Leasing takes the place of borrowing, and interest is deductible, so use the after-tax cost of debt: 10% × (1 - 20%) = 8%.\n2. **Purchase price.** Polar borrows all of it. At the after-tax borrowing rate, the after-tax loan payments are worth exactly the $150,000 borrowed.\n3. **Depreciation tax savings.** Depreciation is $150,000 ÷ 3 = $50,000 a year, which saves $50,000 × 20% = $10,000 of tax. Present value: $10,000 × 2.577097 = $25,771.\n4. **Salvage value.** The equipment is fully depreciated, so the whole price is taxed: $25,000 × 80% = $20,000. Present value: $20,000 × 0.793832 = $15,877.\n5. **Cost of buying.** Both amounts reduce it: $150,000 - $25,771 - $15,877 = **$108,352**.\n6. **Lease payment.** The $58,000 stays out, because the question asks only about buying.\n\nThe most common slip is to discount at the 10% pretax rate, which gives $110,105. Forgetting the salvage value gives $124,229.",
       "followups": [
-        "What if the equipment had no salvage value?",
-        "How would a 25% tax rate change the cost?",
-        "Does the 10% loan's interest change the cost of buying?"
+        "Should Polar lease or buy the equipment?",
+        "What annual lease payment would make the two costs equal?",
+        "What if the equipment's tax basis were $5,000 when sold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01401.mcq-explain-choices": 3,
     "MCQ-BAR-01401.mcq-concept": 3,
-    "MCQ-BAR-01401.mcq-steps": 1
+    "MCQ-BAR-01401.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01437.mcq-steps.v1",
+      "id": "MCQ-BAR-01437.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Holding cost per unit.** 25% × $40 = $10.\n2. **EOQ.** 2 × 18,000 × $100 = 3,600,000; divided by $10 = 360,000; square root = 600 units.\n3. **Cost at 1,800 units.** Orders: 18,000 ÷ 1,800 = 10, × $100 = $1,000. Holding: 1,800 ÷ 2 = 900, × $10 = $9,000. Total $10,000.\n4. **Cost at 600 units.** Orders: 18,000 ÷ 600 = 30, × $100 = $3,000. Holding: 600 ÷ 2 = 300, × $10 = $3,000. Total $6,000.\n5. **Saving.** $10,000 - $6,000 = $4,000.\n\nThe answer is $4,000. On the exam, check that ordering and holding costs come out equal at the EOQ; if they do not, recheck the arithmetic.",
+      "text": "1. **Holding cost.** It is a percentage of what the part costs: 25% × $40 = $10 a unit a year.\n2. **EOQ.** This is the order size with the lowest total cost: 2 × 18,000 × $100 ÷ $10 = 360,000, and its square root is 600 units.\n3. **Cost at 1,800 units.** Large orders are few but leave a lot in stock. Ordering costs 10 × $100 = $1,000, and holding an average of 900 units costs 900 × $10 = $9,000, a total of $10,000.\n4. **Cost at 600 units.** Ordering costs 30 × $100 = $3,000, and holding 300 units costs 300 × $10 = $3,000, a total of $6,000. The two are equal, as always at the EOQ.\n5. **Reduction.** $10,000 - $6,000 = **$4,000**.\n\nThe most common slip is to count only the drop in holding cost, $6,000, and overlook the $2,000 more spent on ordering. Another is to charge holding cost on the full order instead of half of it, which gives $10,000.",
       "followups": [
         "What if holding cost were 20% of the part's cost?",
-        "How many orders a year would Polar place at the EOQ?",
-        "Why is average inventory half the order size?"
+        "How much would ordering 1,200 units at a time cost?",
+        "What if the supplier offered a discount on 1,800-unit orders?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01437.mcq-explain-choices": 3,
     "MCQ-BAR-01437.mcq-concept": 3,
-    "MCQ-BAR-01437.mcq-steps": 1
+    "MCQ-BAR-01437.mcq-steps": 2
   }
 }

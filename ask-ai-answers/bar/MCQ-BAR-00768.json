@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00768.mcq-steps.v1",
+      "id": "MCQ-BAR-00768.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the payments.** $100,000 + $110,000 + $120,000 + $130,000 = $460,000.\n2. **Compute straight-line income.** $460,000 ÷ 4 = $115,000 a year.\n3. **Income through Year 2.** 2 × $115,000 = $230,000.\n4. **Cash through Year 2.** $100,000 + $110,000 = $210,000.\n5. **Compute the receivable.** $230,000 - $210,000 = $20,000.\n\nThe answer is $20,000.\n\nOn the exam, a deferred rent balance is always cumulative: income recognized to date less cash received to date, not one year's difference.",
+      "text": "1. **Total payments.** $100,000 + $110,000 + $120,000 + $130,000 = $460,000.\n2. **Income a year.** Panda gets the same use of the warehouse every year, so Kodiak recognizes the rent evenly although the payments rise: $460,000 ÷ 4 = $115,000.\n3. **Income through Year 2.** A balance sheet amount builds up over time, so count both years: 2 × $115,000 = $230,000.\n4. **Cash through Year 2.** $100,000 + $110,000 = $210,000.\n5. **Receivable.** Kodiak has earned more than it has been paid: $230,000 - $210,000 = **$20,000**.\n6. **Commission and depreciation.** The $8,000 and the $50,000 a year stay out. They are expenses of the lease and do not change what Panda owes.\n\nThe most common slip is to report one year's difference, $5,000 for Year 2 or $15,000 for Year 1. The receivable is the sum of the two. It falls back to zero as the larger payments of Years 3 and 4 arrive.",
       "followups": [
-        "What lease income does Kodiak report in Year 3?",
-        "What would the balance be after Year 4?",
-        "What if Panda paid $115,000 every year?"
+        "What is the receivable at the end of Year 3?",
+        "What net amount does Kodiak report in Year 2 income?",
+        "What if the payments fell each year instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00768.mcq-explain-choices": 1,
     "MCQ-BAR-00768.mcq-concept": 3,
-    "MCQ-BAR-00768.mcq-steps": 1
+    "MCQ-BAR-00768.mcq-steps": 2
   }
 }

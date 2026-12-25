@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00414.mcq-steps.v1",
+      "id": "MCQ-BAR-00414.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Lost sales.** 8% × $9,125,000 = $730,000, leaving sales of $8,395,000.\n2. **Contribution margin lost.** $730,000 × 25% = $182,500.\n3. **Bad debts.** Now: 3% × $9,125,000 = $273,750. After: 1% × $8,395,000 = $83,950. Saved: $189,800.\n4. **Receivables.** Daily sales are $25,000 now and $23,000 after. Balances: 50 × $25,000 = $1,250,000 and 40 × $23,000 = $920,000. Drop: $330,000.\n5. **Carrying cost saved.** $330,000 × 75% = $247,500, and $247,500 × 10% = $24,750.\n6. **Net.** -$182,500 + $189,800 + $24,750 = $32,050.\n\nThe answer is $32,050.\n\nOn the exam, a fall in sales costs only its contribution margin; never subtract the lost sales themselves.",
+      "text": "1. **Lost sales.** 8% × $9,125,000 = $730,000, which leaves sales of $8,395,000.\n2. **Contribution margin lost.** Variable costs go away with the sales, so only the margin is lost: $730,000 × 25% = $182,500.\n3. **Bad debts saved.** The lower rate applies to all remaining sales: 3% × $9,125,000 = $273,750 now and 1% × $8,395,000 = $83,950 after, a saving of $189,800.\n4. **Drop in receivables.** Daily sales are $25,000 now and $23,000 after: 50 × $25,000 - 40 × $23,000 = $330,000.\n5. **Carrying cost saved.** Sun Bear has tied up only the variable cost of those goods: $330,000 × 75% × 10% = $24,750.\n6. **Net change.** $189,800 + $24,750 - $182,500 = **$32,050**.\n7. **Fixed costs.** The $1,200,000 stays out, because it does not change.\n\nThe most common slip is to subtract the full $730,000 of sales, which gives a decrease of $515,450. Another is to save bad debts only on the lost sales, which gives a decrease of $135,850.",
       "followups": [
         "What if the 10% were charged on the full balance?",
-        "How do I turn DSO into a receivables balance?",
-        "What sales drop would make tightening break even?"
+        "What sales drop would make tightening break even?",
+        "What if bad debts fell only to 2% of sales?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00414.mcq-explain-choices": 1,
     "MCQ-BAR-00414.mcq-concept": 3,
-    "MCQ-BAR-00414.mcq-steps": 1
+    "MCQ-BAR-00414.mcq-steps": 2
   }
 }

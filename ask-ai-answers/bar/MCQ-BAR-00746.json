@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00746.mcq-steps.v1",
+      "id": "MCQ-BAR-00746.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the fixed payments.** Sloth pays $50,000 for each of Years 2 through 5: 4 × $50,000 = $200,000.\n2. **Spread them over the lease term.** $200,000 ÷ 5 years = $40,000 of lease income in Year 1.\n3. **Compute depreciation.** $480,000 ÷ 30 = $16,000.\n4. **Amortize the commission.** $5,000 ÷ 5 = $1,000.\n5. **Net them.** $40,000 - $16,000 - $1,000 = $23,000.\n\nThe answer is $23,000.\n\nOn the exam, divide total rent by the number of years in the lease term, not the number of years with payments. Free months and rising rents both get flattened.",
+      "text": "1. **Total payments.** Sloth pays in Years 2 through 5 only: 4 × $50,000 = $200,000.\n2. **Lease income.** Sloth has the use of the building in all five years, so the rent is earned evenly over the whole term, even in the year without a payment: $200,000 ÷ 5 = $40,000.\n3. **Depreciation.** In an operating lease, Polar still owns and reports the building, so it keeps depreciating it over its own useful life: $480,000 ÷ 30 = $16,000.\n4. **Commission.** The $5,000 was paid to get the whole lease, so it is deferred and expensed over the term: $5,000 ÷ 5 = $1,000.\n5. **Net amount.** $40,000 - $16,000 - $1,000 = **$23,000**.\n\nThe most common slip is to spread the rent over the four years with payments, $50,000 a year, which gives $33,000. Another is to expense the whole commission in Year 1, which gives $19,000.",
       "followups": [
         "What would Year 2's net amount be?",
-        "What if the building had a salvage value?",
+        "How does Polar report the rent it has earned but not received?",
         "What if Sloth paid $40,000 every year instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00746.mcq-explain-choices": 1,
     "MCQ-BAR-00746.mcq-concept": 3,
-    "MCQ-BAR-00746.mcq-steps": 1
+    "MCQ-BAR-00746.mcq-steps": 2
   }
 }

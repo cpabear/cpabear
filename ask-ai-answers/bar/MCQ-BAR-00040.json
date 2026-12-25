@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00040.mcq-steps.v1",
+      "id": "MCQ-BAR-00040.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort the respondents.** Promoters (9 or 10): 360. Passives (7 or 8): 240. Detractors (0 to 6): 200. Check: 360 + 240 + 200 = 800.\n2. **Compute the promoter percentage.** 360 ÷ 800 = 45%.\n3. **Compute the detractor percentage.** 200 ÷ 800 = 25%.\n4. **Subtract.** 45 - 25 = 20.\n\nThe answer is 20.\n\nOn the exam, divide by all respondents, passives included, and drop the percent sign at the end: NPS is a score, not a percentage. If a choice equals the promoter share alone, it has skipped the subtraction.",
+      "text": "1. **What the score compares.** It sets the customers who would speak well of Cub against those who would not, both as shares of everyone who answered.\n2. **Promoters.** Scores of 9 or 10: 360 ÷ 800 = 45%.\n3. **Detractors.** Scores of 0 to 6: 200 ÷ 800 = 25%.\n4. **Passives.** The 240 customers who gave 7 or 8 are satisfied but not enthusiastic. They stay in the 800 respondents and count on neither side.\n5. **Net promoter score.** 45 - 25 = **20**. It is reported as a number from -100 to 100, not as a percentage.\n6. **Retention rate.** The 90% stays out. It measures who stayed, not who would recommend.\n\nThe most common slip is to count the passives with the promoters, which gives 75 - 25 = 50. Counting them as detractors gives 45 - 55 = -10. Another is to stop at the share of promoters, 45.",
       "followups": [
         "What would the score be if 100 passives became promoters?",
-        "How does Cub's 20 compare with the scale's range?",
-        "What does a score above zero tell Cub?"
+        "What does a negative score tell a company?",
+        "Is net promoter score a leading or lagging indicator?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00040.mcq-explain-choices": 1,
     "MCQ-BAR-00040.mcq-concept": 3,
-    "MCQ-BAR-00040.mcq-steps": 1
+    "MCQ-BAR-00040.mcq-steps": 2
   }
 }

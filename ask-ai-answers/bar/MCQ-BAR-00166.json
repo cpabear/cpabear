@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00166.mcq-steps.v1",
+      "id": "MCQ-BAR-00166.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the budgeted contribution margin.** $40 - $25 = $15 a cabinet.\n2. **Compute the sales price variance.** ($37 - $40) × 24,000 = -$72,000, unfavorable.\n3. **Compute the sales volume variance.** (24,000 - 20,000) × $15 = $60,000, favorable.\n4. **Net them.** $60,000 F - $72,000 U = $12,000 unfavorable.\n5. **Check with total contribution margin.** Budget: 20,000 × $15 = $300,000. Actual: 24,000 × ($37 - $25) = 24,000 × $12 = $288,000. The drop is $12,000.\n\nThe answer is $12,000 unfavorable.\n\nOn the exam, set aside the change in revenue ($888,000 against $800,000) when the question is about profit: it leaves out the $25 variable cost on each extra cabinet.",
+      "text": "1. **What the cut cost.** Every cabinet sold now brings in less, including those Grizzly would have sold anyway: $40 - $37 = $3, and 24,000 × $3 = $72,000 unfavorable. This is the sales price variance.\n2. **Budgeted contribution margin.** $40 - $25 = $15 a cabinet.\n3. **What the cut won.** The 4,000 extra cabinets, at the budgeted margin: 4,000 × $15 = $60,000 favorable. This is the sales volume variance.\n4. **Net effect.** $72,000 - $60,000 = **$12,000 unfavorable**.\n5. **Check.** The budget was 20,000 × $15 = $300,000. Actual was 24,000 × $12 = $288,000, which is $12,000 less.\n\nThe most common slip is to value the extra cabinets at the new $12 margin, which gives $24,000 unfavorable. Step 1 already charges them the $3 cut, so that counts it twice. Another is to look at revenue, which rose by $88,000 but ignores the $25 cost of each extra cabinet.",
       "followups": [
         "What if Grizzly had sold 26,000 cabinets?",
-        "What is the static budget variance in revenue?",
-        "Does the unchanged fixed cost matter here?"
+        "How many cabinets would make the cut break even?",
+        "Who is usually responsible for the sales price variance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00166.mcq-explain-choices": 3,
     "MCQ-BAR-00166.mcq-concept": 3,
-    "MCQ-BAR-00166.mcq-steps": 1
+    "MCQ-BAR-00166.mcq-steps": 2
   }
 }

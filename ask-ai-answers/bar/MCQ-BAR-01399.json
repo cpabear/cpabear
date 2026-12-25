@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01399.mcq-steps.v1",
+      "id": "MCQ-BAR-01399.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Division ROI now.** $480,000 ÷ $3,000,000 = 16%.\n2. **Combine NOPAT.** $480,000 + $60,000 = $540,000.\n3. **Combine capital.** $3,000,000 + $500,000 = $3,500,000.\n4. **New ROI.** $540,000 ÷ $3,500,000 = 15.43%.\n5. **Project's capital charge.** 10% × $500,000 = $50,000.\n6. **Change in EVA.** $60,000 - $50,000 = a $10,000 increase.\n7. **Skip the tax rate.** NOPAT is already after tax.\n\nThe answer is 15.43%; $10,000. On the exam, add both the NOPAT and the capital before recomputing ROI, and charge every dollar of new capital at the WACC when computing EVA.",
+      "text": "1. **NOPAT with the project.** ROI covers the whole division, so add the project's profit to what the division already earns: $480,000 + $60,000 = $540,000.\n2. **Invested capital with the project.** The new money joins the base that the profit is measured against: $3,000,000 + $500,000 = $3,500,000.\n3. **New ROI.** $540,000 ÷ $3,500,000 = 15.43%. This is below today's 16%, because the project earns only $60,000 ÷ $500,000 = 12%.\n4. **Capital charge on the project.** EVA counts a profit only after paying for the capital behind it: 10% × $500,000 = $50,000 a year.\n5. **Change in EVA.** $60,000 - $50,000 = $10,000. The answer is **15.43%; $10,000**.\n6. **Tax rate.** The 25% stays out, because NOPAT is already after tax.\n\nThe most common slip is to skip the capital charge, which makes the EVA increase $60,000. Another is to leave the $500,000 out of invested capital, which gives an ROI of 18.00%.",
       "followups": [
         "What is the division's total EVA with the project?",
         "What if the project earned only $45,000 of NOPAT?",
-        "At what NOPAT would the project leave EVA unchanged?"
+        "Would a manager judged on ROI accept this project?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01399.mcq-explain-choices": 3,
     "MCQ-BAR-01399.mcq-concept": 3,
-    "MCQ-BAR-01399.mcq-steps": 1
+    "MCQ-BAR-01399.mcq-steps": 2
   }
 }

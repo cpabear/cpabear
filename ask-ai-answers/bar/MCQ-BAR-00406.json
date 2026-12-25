@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00406.mcq-steps.v1",
+      "id": "MCQ-BAR-00406.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Purchases a day.** $10,950,000 ÷ 365 = $30,000.\n2. **Net payment a day.** $30,000 × 98% = $29,400, since Kodiak takes the discount either way.\n3. **Days of delay.** From day 2 to day 10: 8 days.\n4. **Reduction in borrowing.** 8 × $29,400 = $235,200.\n5. **Interest saved.** $235,200 × 9% = $21,168.\n6. **Ignore the tax rate.** The question asks for pretax income.\n\nThe answer is $21,168.\n\nOn the exam, count only the added days of delay, from the current payment day to the new one, not from the invoice date.",
+      "text": "1. **Purchases a day.** $10,950,000 ÷ 365 = $30,000.\n2. **Cash paid a day.** Kodiak takes the 2% discount on either day, so what leaves its account is the net amount: $30,000 × 98% = $29,400.\n3. **Days gained.** Kodiak already waits until day 2, so paying on day 10 adds 10 - 2 = 8 days.\n4. **Borrowing avoided.** On any date, 8 more days of payments have not yet gone out: 8 × $29,400 = $235,200 less drawn on the line.\n5. **Interest saved.** $235,200 × 9% = **$21,168** a year.\n6. **Tax rate.** The 25% stays out, because the question asks for pretax income.\n\nThe most common slip is to count all 10 days, which gives $26,460. Another is to use the gross $30,000 a day, which gives $21,600. Answering $0 because the discount does not change overlooks that cash has a cost for every day it is gone.",
       "followups": [
         "What if Kodiak paid on day 5 instead?",
-        "Why use the net payment instead of the invoice amount?",
+        "What if Kodiak skipped the discount and paid on day 30?",
         "What would paying on day 1 cost Kodiak?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00406.mcq-explain-choices": 1,
     "MCQ-BAR-00406.mcq-concept": 3,
-    "MCQ-BAR-00406.mcq-steps": 1
+    "MCQ-BAR-00406.mcq-steps": 2
   }
 }

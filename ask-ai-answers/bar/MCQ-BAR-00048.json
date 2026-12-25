@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00048.mcq-steps.v1",
+      "id": "MCQ-BAR-00048.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute EBITDA.** Net income plus interest, taxes, and depreciation and amortization: $200,000 + $60,000 + $80,000 + $160,000 = $500,000.\n2. **Check the finance lease amounts.** The $20,000 of interest and $40,000 of amortization are inside the $60,000 and $160,000 already added back. Do not add them again.\n3. **Add back operating lease cost.** $500,000 + $300,000 = $800,000 of EBITDAR.\n4. **Compute the margin.** $800,000 ÷ $4,000,000 = 20.0%.\n\nThe answer is 20.0%.\n\nOn the exam, when a table says \"including\" a sub-amount, treat the sub-amount as already counted in the line. The word is a signal against adding it twice.",
+      "text": "1. **Purpose.** EBITDAR removes the cost of paying for locations, so that a restaurant company that rents can be compared with one that owns.\n2. **EBITDA.** Add interest, taxes, and depreciation and amortization to net income: $200,000 + $60,000 + $80,000 + $160,000 = $500,000.\n3. **Finance leases.** The $20,000 of interest and $40,000 of amortization are already inside the $60,000 and $160,000 just added back, so add nothing more.\n4. **Operating leases.** Their cost is a single operating expense that EBITDA still includes, so add it back: $500,000 + $300,000 = $800,000.\n5. **Margin.** Divide by revenue: $800,000 ÷ $4,000,000 = **20.0%**.\n\nThe most common slip is to add the finance lease amounts a second time, which gives 21.5%. The word \"including\" in the table means that they are part of the line. Another is to stop at EBITDA, which gives 12.5%. Leaving out depreciation and amortization gives 16.0%.",
       "followups": [
         "What if all of Sun Bear's leases were finance leases?",
-        "How do finance leases affect EBIT?",
-        "Why add back rent but not other operating costs?"
+        "How does EBITDAR change for a company that owns its restaurants?",
+        "Which industries use EBITDAR most?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00048.mcq-explain-choices": 1,
     "MCQ-BAR-00048.mcq-concept": 3,
-    "MCQ-BAR-00048.mcq-steps": 1
+    "MCQ-BAR-00048.mcq-steps": 2
   }
 }

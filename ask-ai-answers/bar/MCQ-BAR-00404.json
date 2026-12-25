@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00404.mcq-steps.v1",
+      "id": "MCQ-BAR-00404.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Cost per period.** 0.03 ÷ (1 - 0.03) = 0.03 ÷ 0.97 = 3.093%.\n2. **Extra days of credit.** 60 - 10 = 50 days.\n3. **Periods a year.** 365 ÷ 50 = 7.3.\n4. **Simple annual cost.** 3.093% × 7.3 = 22.58%.\n5. **Compare.** 22.58% is far above the bank line's 6.67%, so Panda should borrow to pay on day 10.\n\nThe answer is 22.58%.\n\nOn the exam, read whether the question asks for the simple or the compounded rate; both usually appear among the choices.",
+      "text": "1. **Cost per period.** By not paying on day 10, Panda gives up $3 to keep $97 longer. The cost is measured on the money it keeps: 0.03 ÷ 0.97 = 3.093%.\n2. **Extra days of credit.** The first 10 days are free either way, so skipping the discount buys 60 - 10 = 50 days.\n3. **Periods in a year.** 365 ÷ 50 = 7.3.\n4. **Simple annual cost.** The question asks for the simple rate, so multiply without compounding: 3.093% × 7.3 = **22.58%**.\n5. **Bank line.** The 6.67% does not enter the formula. It is what you compare the answer with: Panda can borrow for far less, so it should pay on day 10.\n\nThe most common slip is to count all 60 days, which gives 18.81%. Another is to use 3% as the cost per period, which gives 21.90%. Compounding the periods gives 24.90%, a correct rate but not the one asked for.",
       "followups": [
         "How do I compute the compounded rate on a calculator?",
         "What if the terms were 2/10, net 60?",
-        "How much interest would borrowing to pay early cost?"
+        "How much would Panda save by taking the discount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00404.mcq-explain-choices": 1,
     "MCQ-BAR-00404.mcq-concept": 3,
-    "MCQ-BAR-00404.mcq-steps": 1
+    "MCQ-BAR-00404.mcq-steps": 2
   }
 }

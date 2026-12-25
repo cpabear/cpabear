@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00420.mcq-steps.v1",
+      "id": "MCQ-BAR-00420.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Discount per issue.** $5,000,000 - $4,940,000 = $60,000.\n2. **Discounts a year.** 4 × $60,000 = $240,000.\n3. **Add the backup line fee.** $240,000 + $15,000 = $255,000.\n4. **Usable money.** $4,940,000, what each issue raises.\n5. **Rate.** $255,000 ÷ $4,940,000 = 5.16%.\n6. **Compare.** 5.16% is below the 6.5% a draw on the line would cost.\n\nThe answer is 5.16%.\n\nOn the exam, treat commercial paper like a discounted loan: divide by the proceeds, not the face amount, and add any fee the borrowing causes.",
+      "text": "1. **Discount on each issue.** Commercial paper pays no stated interest. The cost is the gap between what Polar repays and what it receives: $5,000,000 - $4,940,000 = $60,000.\n2. **Discounts a year.** Polar issues new paper every 90 days: 4 × $60,000 = $240,000.\n3. **Backup line fee.** Polar pays the $15,000 only because it issues paper, so it is part of the cost: $240,000 + $15,000 = $255,000.\n4. **Usable money.** Each issue brings in $4,940,000, not the face amount.\n5. **Effective rate.** $255,000 ÷ $4,940,000 = **5.16%**.\n6. **Rate on the line.** The 6.5% stays out, because Polar does not draw on the line. It shows that paper is the cheaper source.\n\nThe most common slip is to divide by the $5,000,000 face amount, which gives 5.10%. Another is to leave out the line fee, which gives 4.86%. Making both mistakes gives 4.80%.",
       "followups": [
         "What if each issue sold for $4,950,000?",
-        "How does this compare with a compensating balance loan?",
-        "Should Polar ever draw on the backup line?"
+        "Why does commercial paper need a backup line?",
+        "Which companies can issue commercial paper?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00420.mcq-explain-choices": 1,
     "MCQ-BAR-00420.mcq-concept": 3,
-    "MCQ-BAR-00420.mcq-steps": 1
+    "MCQ-BAR-00420.mcq-steps": 2
   }
 }

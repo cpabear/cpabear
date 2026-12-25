@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01835.mcq-steps.v1",
+      "id": "MCQ-BAR-01835.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Keep only tax on Year 2 income.** Withheld in Year 2: $5,500,000. December withholding: $450,000. April balances: $600,000. Drop the $200,000 of estimated payments for Year 3, a liability.\n2. **Subtract expected refunds.** $5,500,000 + $450,000 + $600,000 - $300,000 = $6,250,000, the accrual-basis amount.\n3. **Apply the 60-day test.** The January remittance is available; the April payments are not.\n4. **Remove what is unavailable.** $6,250,000 - $600,000 = $5,650,000.\n\nGeneral fund income tax revenue is $5,650,000. On the exam, find the accrual-basis amount first, then strip out anything collected after the availability period.",
+      "text": "1. **Which income.** An income tax is earned when taxpayers earn the income, so keep only tax on Year 2 income: $5,500,000, $450,000, and $600,000.\n2. **Payments for Year 3.** The $200,000 stays out. That income has not been earned, so the city reports a liability.\n3. **What is available.** In the general fund, the cash must also arrive within 60 days after year-end. The January remittance does: $5,500,000 + $450,000 = $5,950,000. The $600,000 paid in April does not, so it is a deferred inflow of resources.\n4. **Refunds.** Employers withheld $300,000 more than taxpayers owe. The city must give it back, so it was never revenue: $5,950,000 - $300,000 = **$5,650,000**.\n\nThe most common slip is to forget the refunds, which gives $5,950,000. Another is to include the April payments, which gives $6,250,000. That is the right amount for the government-wide statements, where availability does not matter.",
       "followups": [
-        "What is the deferred inflow at year-end?",
         "What entry records the estimated payments in December?",
-        "How would a 120-day availability period change the answer?"
+        "How would a 120-day availability period change the answer?",
+        "When does the fund recognize the April payments as revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01835.mcq-explain-choices": 3,
     "MCQ-BAR-01835.mcq-concept": 1,
-    "MCQ-BAR-01835.mcq-steps": 1
+    "MCQ-BAR-01835.mcq-steps": 2
   }
 }

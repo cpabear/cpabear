@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01183.mcq-steps.v1",
+      "id": "MCQ-BAR-01183.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the class.** Sales tax is a derived tax revenue: revenue when the sale occurs.\n2. **Choose the basis.** The government-wide statements use the accrual basis, so no availability test applies.\n3. **Add the tax on Year 2 sales.** $2,400,000 + $250,000 + $80,000 = $2,730,000.\n4. **Exclude the tax on Year 3 sales.** The $30,000 for January sales is a liability at year-end.\n\nThe answer is $2,730,000.\n\nOn the exam, read which statement is asked for before you use the availability period. It changes the general fund's answer ($2,650,000 here), not the government-wide one.",
+      "text": "1. **Kind of revenue.** Sales tax is a derived tax revenue. It comes from the sales themselves, so the city earns it when customers buy, not when retailers send in the money.\n2. **Basis.** The government-wide statements use the accrual basis, so the 60-day availability period plays no part.\n3. **Tax on Year 2 sales.** Add all three remittances, whenever they arrive: $2,400,000 + $250,000 + $80,000 = **$2,730,000**.\n4. **Early payment.** The $30,000 stays out. The January sales had not happened by year-end, so the city reports a liability.\n\nThe most common slip is to drop the $80,000 because it arrives in April, more than 60 days after year-end. That gives $2,650,000, which is right for the general fund but not for these statements. Another is to add the $30,000 because the cash is in hand, which gives $2,760,000. Counting only cash collected on Year 2 sales during the year gives $2,400,000.",
       "followups": [
-        "What would the general fund report as sales tax revenue?",
+        "How does the general fund report the $80,000?",
         "When does the $30,000 become revenue?",
-        "What if the quarterly filers remitted in February instead?"
+        "What if the city expected to refund some of the tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01183.mcq-explain-choices": 1,
     "MCQ-BAR-01183.mcq-concept": 3,
-    "MCQ-BAR-01183.mcq-steps": 1
+    "MCQ-BAR-01183.mcq-steps": 2
   }
 }

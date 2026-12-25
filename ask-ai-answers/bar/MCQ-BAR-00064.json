@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00064.mcq-steps.v1",
+      "id": "MCQ-BAR-00064.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Convert the averages to totals.** 2,000 × $9.00 = $18,000; 3,200 × $7.50 = $24,000.\n2. **Find the variable rate.** ($24,000 - $18,000) ÷ (3,200 - 2,000) = $6,000 ÷ 1,200 = $5.00 an order.\n3. **Find the fixed cost.** $18,000 - ($5.00 × 2,000) = $18,000 - $10,000 = $8,000. Check with the high month: $24,000 - ($5.00 × 3,200) = $24,000 - $16,000 = $8,000.\n4. **Budget 2,800 orders.** $8,000 + ($5.00 × 2,800) = $8,000 + $14,000 = $22,000.\n\nThe answer is $22,000.\n\nSkip the $120 average sale; nothing in the cost formula uses it. On the exam, when cost data are given \"per unit,\" \"per order,\" or as an average, your first move is to multiply back to totals.",
+      "text": "1. **Totals.** An average per order mixes fixed and variable cost, so turn each one back into a total: 2,000 × $9.00 = $18,000 and 3,200 × $7.50 = $24,000.\n2. **Variable rate.** Fixed cost is the same in both months, so the whole difference comes from the extra orders: ($24,000 - $18,000) ÷ (3,200 - 2,000) = $5.00 an order.\n3. **Fixed cost.** Take the variable part out of either month: $18,000 - 2,000 × $5.00 = $8,000. The high month agrees: $24,000 - 3,200 × $5.00 = $8,000.\n4. **Budget.** $8,000 + 2,800 × $5.00 = **$22,000**.\n5. **Average sale.** The $120 stays out. It measures revenue, not shipping cost.\n\nThe most common slip is to budget from an average. Averaging $9.00 and $7.50 and multiplying by 2,800 gives $23,100, and using $9.00 alone gives $25,200. Both charge fixed cost again for every added order.",
       "followups": [
-        "What is Sun Bear's cost formula for shipping?",
-        "Why doesn't the $120 average sale matter here?",
-        "What would 3,200 orders cost under the formula?"
+        "What would the cost per order be at 2,800 orders?",
+        "Would this formula hold for 5,000 orders?",
+        "How does regression improve on the high-low method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00064.mcq-explain-choices": 3,
     "MCQ-BAR-00064.mcq-concept": 3,
-    "MCQ-BAR-00064.mcq-steps": 1
+    "MCQ-BAR-00064.mcq-steps": 2
   }
 }

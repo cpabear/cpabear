@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00388.mcq-steps.v1",
+      "id": "MCQ-BAR-00388.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Interest.** 8% × $3,000,000 = $240,000.\n2. **Commitment fee.** Unused line: $5,000,000 - $3,000,000 = $2,000,000, and 0.5% × $2,000,000 = $10,000.\n3. **Total annual cost.** $240,000 + $10,000 = $250,000.\n4. **Compensating balance.** Required: 10% × $3,000,000 = $300,000. Kodiak already keeps $400,000 at the bank, which counts, so no part of the loan is tied up.\n5. **Usable funds.** The full $3,000,000.\n6. **Rate.** $250,000 ÷ $3,000,000 = 8.33%.\n\nThe answer is 8.33%.\n\nOn the exam, compare the required balance with what the company already keeps at the bank before you shrink the usable funds; only the shortfall reduces them.",
+      "text": "1. **Interest.** Kodiak pays it only on what it borrows: 8% × $3,000,000 = $240,000.\n2. **Commitment fee.** The bank charges this for holding the rest of the line ready, so it applies to the unused part: $5,000,000 - $3,000,000 = $2,000,000, and 0.5% × $2,000,000 = $10,000.\n3. **Annual cost.** $240,000 + $10,000 = $250,000.\n4. **Compensating balance.** The bank requires 10% × $3,000,000 = $300,000. Kodiak already keeps $400,000 there to pay its bills, so none of the loan is tied up.\n5. **Effective rate.** Kodiak can use the full loan: $250,000 ÷ $3,000,000 = **8.33%**.\n\nThe most common slip is to take the $300,000 out of the usable funds anyway, which gives 9.26%. That would be right only if Kodiak kept no other money at this bank. Another is to charge the fee on the whole $5,000,000 line, which gives 8.83%.",
       "followups": [
         "What if interest were deducted up front instead?",
         "What if only $150,000 of the balance counted?",
-        "What formula applies when no balance is already held?"
+        "How would borrowing the full line change the rate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00388.mcq-explain-choices": 1,
     "MCQ-BAR-00388.mcq-concept": 3,
-    "MCQ-BAR-00388.mcq-steps": 1
+    "MCQ-BAR-00388.mcq-steps": 2
   }
 }

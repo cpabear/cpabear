@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00387.mcq-steps.v1",
+      "id": "MCQ-BAR-00387.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Fee.** 2% × $12,000,000 = $240,000.\n2. **Advance.** $1,500,000 × (1 - 10%) = $1,350,000.\n3. **Interest.** 9% × $1,350,000 = $121,500.\n4. **Savings.** Without recourse, Polar saves $90,000 + $120,000 = $210,000.\n5. **Net cost.** $240,000 + $121,500 - $210,000 = $151,500.\n6. **Rate.** $151,500 ÷ $1,350,000 = 11.22%.\n\nThe answer is 11.22%.\n\nOn the exam, check the recourse term before you subtract bad debts: without recourse they are a saving, and with recourse they stay with the seller.",
+      "text": "1. **Fee.** The factor charges it on every receivable it buys in the year: 2% × $12,000,000 = $240,000.\n2. **Cash advanced.** Polar gets the average balance less the 10% reserve: $1,500,000 × 90% = $1,350,000. The reserve is not a cost, because Polar receives it as customers pay.\n3. **Interest.** Charged only on the cash advanced: 9% × $1,350,000 = $121,500.\n4. **Savings.** Without recourse, the factor checks credit and bears the losses, so Polar avoids both costs: $90,000 + $120,000 = $210,000.\n5. **Net annual cost.** $240,000 + $121,500 - $210,000 = $151,500.\n6. **Effective rate.** Divide by the money Polar can use: $151,500 ÷ $1,350,000 = **11.22%**.\n\nThe most common slip is to leave out the bad debts, which gives 20.11%. Polar would bear them only if the sale were with recourse. Another is to charge interest on the full $1,500,000, which gives 12.22%.",
       "followups": [
         "What fee would bring the cost down to 9%?",
         "Would a larger reserve raise the effective rate?",
-        "How do I handle a compensating balance on a line?"
+        "How would selling with recourse change the cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00387.mcq-explain-choices": 1,
     "MCQ-BAR-00387.mcq-concept": 3,
-    "MCQ-BAR-00387.mcq-steps": 1
+    "MCQ-BAR-00387.mcq-steps": 2
   }
 }

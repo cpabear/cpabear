@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01279.mcq-steps.v1",
+      "id": "MCQ-BAR-01279.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Write the cost formula.** $4,000 fixed plus $1.50 per machine hour.\n2. **Use actual activity, not planned.** Panda used 6,000 hours; the 5,000 planned hours belong to the static budget.\n3. **Compute the variable part.** $1.50 × 6,000 = $9,000.\n4. **Add the fixed part.** $4,000 + $9,000 = $13,000.\n5. **Compare, if asked.** Actual $12,600 - flexible $13,000 = $400 under, favorable. The static budget would be $4,000 + $7,500 = $11,500.\n\nThe flexible budget is $13,000. On the exam, the flexible budget always uses actual activity with budgeted rates; actual cost never goes into it.",
+      "text": "1. **Purpose.** A flexible budget shows what cost should have been at the activity that took place, so that actual cost has a fair benchmark.\n2. **Activity.** Use the 6,000 hours Panda worked in March. The 5,000 planned hours belong to the static budget.\n3. **Variable part.** More hours call for more maintenance: 6,000 × $1.50 = $9,000.\n4. **Fixed part.** The $4,000 does not change with hours, so add it once.\n5. **Flexible budget.** $4,000 + $9,000 = **$13,000**.\n6. **Actual cost.** The $12,600 stays out of the budget. It is what you compare with the budget afterward: Panda spent $13,000 - $12,600 = $400 less than it should have.\n\nThe most common slip is to use the planned hours, which gives the static budget of $11,500 and makes Panda look $1,100 over budget. Another is to leave out the fixed part, which gives $9,000.",
       "followups": [
-        "How would the answer change at 5,500 hours?",
+        "What would the budget be at 5,500 hours?",
         "What if actual cost had been $13,500?",
-        "How do I compute the flexible budget variance?"
+        "Which variance comes from working 1,000 extra hours?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01279.mcq-explain-choices": 3,
     "MCQ-BAR-01279.mcq-concept": 3,
-    "MCQ-BAR-01279.mcq-steps": 1
+    "MCQ-BAR-01279.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00397.mcq-steps.v1",
+      "id": "MCQ-BAR-00397.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Cost of money saved.** 8% × $1,500,000 = $120,000.\n2. **Storage, insurance, and shrinkage saved.** 6% × $1,500,000 = $90,000.\n3. **Total savings.** $120,000 + $90,000 = $210,000.\n4. **Higher prices.** 0.4% × $20,000,000 = $80,000.\n5. **Total added costs.** $80,000 + $40,000 + $50,000 = $170,000.\n6. **Net.** $210,000 - $170,000 = $40,000 benefit.\n\nThe answer is $40,000.\n\nOn the exam, list every line before netting. A question like this has two savings and three costs, and each wrong choice drops one of them.",
+      "text": "1. **Cost of money saved.** Less inventory ties up less capital: 8% × $1,500,000 = $120,000.\n2. **Storage, insurance, and shrinkage saved.** These also fall with the inventory held: 6% × $1,500,000 = $90,000.\n3. **Total savings.** $120,000 + $90,000 = $210,000.\n4. **Higher prices.** Suppliers raise the price of everything Polar buys, so use all purchases and not the inventory removed: 0.4% × $20,000,000 = $80,000.\n5. **Total added costs.** Polar also pays for more frequent deliveries and expects to run out more often: $80,000 + $40,000 + $50,000 = $170,000.\n6. **Net benefit.** $210,000 - $170,000 = **$40,000** a year.\n\nThe most common slip is to leave out the $50,000 of stockout costs, which gives $90,000. No supplier bills Polar for them, so they are easy to miss. Another is to count only the 8% cost of money as a saving, which turns the benefit into a $50,000 cost.",
       "followups": [
         "What stockout cost would make the change break even?",
         "What if Polar's cost of capital were 10%?",
         "How is just-in-time's cost per dollar of cash measured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00397.mcq-explain-choices": 1,
     "MCQ-BAR-00397.mcq-concept": 3,
-    "MCQ-BAR-00397.mcq-steps": 1
+    "MCQ-BAR-00397.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01069.mcq-steps.v1",
+      "id": "MCQ-BAR-01069.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Confirm the starting total.** Every source is restricted net position, with no related liabilities: $800,000 + $500,000 + $300,000 + $200,000 + $400,000 = $2,200,000.\n2. **Ask who imposed each restriction.** Grantor: an external party. State law: another government. Hotel tax ordinance: the city. 911 fee ordinance: the city. Bond covenant: creditors.\n3. **Keep only the city's own legislation.** The hotel tax and the 911 fee.\n4. **Add them.** $300,000 + $200,000 = $500,000.\n\nThe answer is $500,000.\n\nOn the exam, watch whose law it is. \"State law requires the city\" is another government's restriction, while \"the city ordinance levying it\" is enabling legislation.",
+      "text": "1. **The test.** Enabling legislation is the government's own law that raises a revenue and legally limits its use. For each source, ask who imposed the restriction.\n2. **Hotel tax.** The city's ordinance levies the tax and requires that it be spent on tourism, so it counts: $300,000.\n3. **911 fee.** The city's ordinance does the same for emergency communications: $200,000.\n4. **Other sources.** These are restricted net position too, but outsiders imposed the limits: the grantor on the highway grant, the state on the motor fuel tax, and creditors on the debt service reserve.\n5. **Amount disclosed.** $300,000 + $200,000 = **$500,000**.\n\nThe most common slip is to add the motor fuel tax because a law restricts it, which gives $1,000,000. It is the state's law, not the city's. Another is to add the bond covenant's reserve, which gives $900,000. All five sources, $2,200,000, make up total restricted net position.",
       "followups": [
         "What if the 911 fee restriction were found unenforceable?",
         "How would a related liability change these amounts?",
-        "Is a grantor's restriction ever part of this disclosure?"
+        "Would a council resolution to save for parks qualify?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01069.mcq-explain-choices": 1,
     "MCQ-BAR-01069.mcq-concept": 3,
-    "MCQ-BAR-01069.mcq-steps": 1
+    "MCQ-BAR-01069.mcq-steps": 2
   }
 }

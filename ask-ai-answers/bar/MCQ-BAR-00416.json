@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00416.mcq-steps.v1",
+      "id": "MCQ-BAR-00416.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Fee.** 1% × $14,600,000 = $146,000.\n2. **Advance.** 90% × $1,800,000 = $1,620,000.\n3. **Interest.** 10% × $1,620,000 = $162,000.\n4. **Savings.** Credit department costs, $40,000. Bad debts are not a saving, because the factoring is with recourse.\n5. **Net cost.** $146,000 + $162,000 - $40,000 = $268,000.\n6. **Rate.** $268,000 ÷ $1,620,000 = 16.54%.\n\nThe answer is 16.54%.\n\nOn the exam, put each figure on its own base: the fee on the receivables sold in a year, and the interest and the denominator on the cash advanced.",
+      "text": "1. **Fee.** The factor charges it on everything it buys during the year: 1% × $14,600,000 = $146,000.\n2. **Cash advanced.** Kodiak receives the average balance less the 10% reserve: $1,800,000 × 90% = $1,620,000.\n3. **Interest.** Charged on the cash advanced: 10% × $1,620,000 = $162,000.\n4. **Savings.** The factor handles collections, so Kodiak saves $40,000 of credit department costs. With recourse, the factor can return unpaid receivables, so the $100,000 of bad debts still falls on Kodiak and is not a saving.\n5. **Net annual cost.** $146,000 + $162,000 - $40,000 = $268,000.\n6. **Effective rate.** Divide by the money Kodiak can use: $268,000 ÷ $1,620,000 = **16.54%**.\n\nThe most common slip is to subtract the bad debts, which gives 10.37%, the cost of these terms without recourse. Another is to charge the fee on the average balance instead of a year of receivables, which gives 8.64%.",
       "followups": [
         "What if the reserve were 20% instead?",
         "What if credit department savings were $100,000?",
         "How would a bank line at 10% compare?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00416.mcq-explain-choices": 1,
     "MCQ-BAR-00416.mcq-concept": 1,
-    "MCQ-BAR-00416.mcq-steps": 1
+    "MCQ-BAR-00416.mcq-steps": 2
   }
 }

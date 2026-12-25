@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01772.mcq-steps.v1",
+      "id": "MCQ-BAR-01772.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Net the capital assets.** Cost less accumulated depreciation and amortization: $48,000,000 - $15,000,000 = $33,000,000.\n2. **Find the bonds' carrying amount.** Face less the unamortized discount: $21,000,000 - $600,000 = $20,400,000.\n3. **Add other capital-related debt.** The lease liabilities finance right-to-use assets included in capital assets: $20,400,000 + $1,400,000 = $21,800,000.\n4. **Drop debt that financed no capital asset.** The $900,000 compensated absences liability is not capital-related.\n5. **Subtract.** $33,000,000 - $21,800,000 = $11,200,000.\n\nNet investment in capital assets is $11,200,000. On the exam, mark each liability capital-related or not before adding anything, and remember that a discount lowers the debt while a premium raises it.",
+      "text": "1. **What to measure.** This component shows how much of its capital assets the county owns free of debt: net capital assets less the debt that paid for them.\n2. **Net capital assets.** $48,000,000 - $15,000,000 = $33,000,000.\n3. **Library bonds.** All the proceeds were spent on the library, so the whole debt counts, at its carrying amount. A discount means that the county received less than face, which lowers that amount: $21,000,000 - $600,000 = $20,400,000.\n4. **Lease liabilities.** The leased vehicles are in capital assets, so the $1,400,000 owed on them is capital-related debt too.\n5. **Net investment.** $33,000,000 - $20,400,000 - $1,400,000 = **$11,200,000**.\n6. **Compensated absences.** The $900,000 stays out. It is owed to employees and financed no capital asset.\n\nThe most common slip is to subtract the bonds at face, which gives $10,600,000. Adding the discount as if it were a premium gives $10,000,000. Leaving out the leases gives $12,600,000.",
       "followups": [
-        "What if the bonds had a $600,000 premium instead?",
-        "Does amortization of lease assets reduce capital assets?",
-        "How would unspent bond proceeds change step 3?"
+        "How would unspent bond proceeds change the computation?",
+        "Where does the compensated absences liability show up in net position?",
+        "How does paying down the bonds affect this component?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01772.mcq-explain-choices": 1,
     "MCQ-BAR-01772.mcq-concept": 3,
-    "MCQ-BAR-01772.mcq-steps": 1
+    "MCQ-BAR-01772.mcq-steps": 2
   }
 }

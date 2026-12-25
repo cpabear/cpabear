@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01328.mcq-steps.v1",
+      "id": "MCQ-BAR-01328.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the materials price variance.** 20,000 yards × ($4.60 - $5.00) = $8,000 F.\n2. **Compute the materials quantity variance.** (20,000 - 18,800) × $5.00 = 1,200 yards × $5.00 = $6,000 U.\n3. **Compute the labor efficiency variance.** 150 extra hours × $24 = $3,600 U.\n4. **Compute the variable overhead efficiency variance.** Overhead is applied on labor hours, so 150 extra hours × $8 = $1,200 U.\n5. **Net them.** $6,000 + $3,600 + $1,200 = $10,800 U, less the $8,000 F price variance = $2,800 U.\n\nThe answer is $2,800 unfavorable. On the exam, when overhead is applied on labor hours, remember that every extra labor hour carries overhead too.",
+      "text": "1. **Why four variances.** One decision caused all of them, so judge the switch by their total.\n2. **Materials price.** The canvas cost $5.00 - $4.60 = $0.40 less a yard: 20,000 × $0.40 = $8,000 favorable.\n3. **Materials quantity.** The thinner canvas wasted more: (20,000 - 18,800) × $5.00 = $6,000 unfavorable. The standard price keeps the price effect out.\n4. **Labor efficiency.** The crews needed 150 more hours: 150 × $24 = $3,600 unfavorable.\n5. **Variable overhead efficiency.** Overhead is applied on labor hours, so those hours carry overhead too: 150 × $8 = $1,200 unfavorable.\n6. **Net effect.** $6,000 + $3,600 + $1,200 = $10,800 unfavorable, and $10,800 - $8,000 = **$2,800 unfavorable**.\n\nThe most common slip is to forget the overhead on the extra hours, which gives $1,600 unfavorable. Another is to stop at the two materials variances, which gives $2,000 favorable and makes the switch look like a success.",
       "followups": [
-        "What was Bear's total materials variance for May?",
         "Would fixed overhead change with the extra hours?",
-        "What if the crews had been paid $26 an hour?"
+        "What if the crews had been paid $26 an hour?",
+        "Who should answer for the labor efficiency variance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01328.mcq-explain-choices": 3,
     "MCQ-BAR-01328.mcq-concept": 3,
-    "MCQ-BAR-01328.mcq-steps": 1
+    "MCQ-BAR-01328.mcq-steps": 2
   }
 }

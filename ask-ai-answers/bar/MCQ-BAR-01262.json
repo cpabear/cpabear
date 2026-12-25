@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01262.mcq-steps.v1",
+      "id": "MCQ-BAR-01262.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Take the closed theaters out of Year 1.** $52.0 million - $2.0 million = $50.0 million.\n2. **Take the new theaters out of Year 2.** $57.5 million - $4.0 million = $53.5 million.\n3. **Find the change.** $53.5 million - $50.0 million = $3.5 million.\n4. **Divide by the prior year.** $3.5 million ÷ $50.0 million = 7.0%.\n\nSame-store sales grew 7.0%. On the exam, make sure both years contain the same locations before you divide, and always divide by the earlier year.",
+      "text": "1. **What to compare.** Same-store sales show whether existing theaters are doing better, so both years must hold the same theaters.\n2. **Year 1.** Two theaters closed on its last day and earned nothing in Year 2, so take them out: $52.0 million - $2.0 million = $50.0 million.\n3. **Year 2.** The new theaters were not there in Year 1: $57.5 million - $4.0 million = $53.5 million.\n4. **Increase.** $53.5 million - $50.0 million = $3.5 million.\n5. **Growth.** Measure it against the earlier year: $3.5 million ÷ $50.0 million = **7.0%**.\n6. **Number of theaters.** The 46 stay out. The measure uses revenue, not a count.\n\nThe most common slip is to clean up only Year 2 and leave the closed theaters in Year 1, which gives 2.9%. Another is to divide by Year 2 revenue, which gives 6.5%. Using total revenue gives 10.6%, which credits old theaters with growth from new ones.",
       "followups": [
-        "What was Cub's total revenue growth?",
         "What if the closed theaters had closed midway through Year 2?",
-        "Would higher ticket prices count in same-store growth?"
+        "Would higher ticket prices count in same-store growth?",
+        "When will the new theaters enter same-store sales?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01262.mcq-explain-choices": 3,
     "MCQ-BAR-01262.mcq-concept": 3,
-    "MCQ-BAR-01262.mcq-steps": 1
+    "MCQ-BAR-01262.mcq-steps": 2
   }
 }

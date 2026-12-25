@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01323.mcq-steps.v1",
+      "id": "MCQ-BAR-01323.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Read the requirement.** It asks for the volume variance in revenue, so use the budgeted price, not contribution margin.\n2. **Find the change in units.** 16,200 - 15,000 = 1,200 more backpacks.\n3. **Multiply by the budgeted price.** 1,200 × $70 = $84,000.\n4. **Label it.** More units than budgeted, so it is favorable.\n5. **Check against revenue.** Price variance: ($68 - $70) × 16,200 = $32,400 U. Revenue change: $1,101,600 - $1,050,000 = $51,600 F, which equals $84,000 F - $32,400 U.\n\nThe answer is $84,000 favorable. On the exam, underline whether the question says revenue or contribution margin before you compute.",
+      "text": "1. **Which version.** The volume variance is usually measured in contribution margin, but this question asks for revenue. Use the price, and leave the $42 variable cost out.\n2. **Change in units.** 16,200 - 15,000 = 1,200 more backpacks than budgeted.\n3. **Which price.** Use the budgeted $70. The $2 price cut has its own variance, so using it here would mix the two effects.\n4. **Volume variance.** 1,200 × $70 = **$84,000 favorable**, because Black Bear sold more than planned.\n5. **Check.** The price variance is 16,200 × $2 = $32,400 unfavorable, and $84,000 - $32,400 = $51,600. That matches the change in revenue, $1,101,600 - $1,050,000.\n\nThe most common slip is to answer in contribution margin, 1,200 × $28 = $33,600. Another is to price the extra backpacks at the actual $68, which gives $81,600. The whole change in revenue, $51,600, includes the price cut.",
       "followups": [
-        "What is the volume variance in contribution margin?",
         "What if Black Bear had sold 14,000 backpacks instead?",
-        "What was the net effect on contribution margin?"
+        "What was the net effect on contribution margin?",
+        "How would market size and share explain the extra units?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01323.mcq-explain-choices": 1,
     "MCQ-BAR-01323.mcq-concept": 1,
-    "MCQ-BAR-01323.mcq-steps": 1
+    "MCQ-BAR-01323.mcq-steps": 2
   }
 }

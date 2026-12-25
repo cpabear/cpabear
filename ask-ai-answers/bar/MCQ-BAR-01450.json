@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01450.mcq-steps.v1",
+      "id": "MCQ-BAR-01450.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Starting ratio.** $4,000,000 ÷ $2,000,000 = 2.00.\n2. **Amount to borrow.** Grizzly keeps no other money at the bank, so it needs $1,800,000 ÷ (1 - 0.10) = $2,000,000.\n3. **Compensating balance.** $2,000,000 × 10% = $200,000, which stays in current assets as cash.\n4. **New current assets.** $4,000,000 + $1,800,000 + $200,000 = $6,000,000.\n5. **New current liabilities.** The draw is a current liability: $2,000,000 + $2,000,000 = $4,000,000.\n6. **Current ratio.** $6,000,000 ÷ $4,000,000 = 1.50.\n\nThe answer is 1.50. On the exam, update the numerator and the denominator separately, and remember that a compensating balance is cash that stays in current assets.",
+      "text": "1. **Amount to borrow.** Grizzly can use only 90% of what it draws, so divide the need by 90%: $1,800,000 ÷ 0.90 = $2,000,000.\n2. **Compensating balance.** 10% × $2,000,000 = $200,000. Grizzly cannot spend it, but it is still Grizzly's cash and a current asset.\n3. **Current assets.** Add the receivables and inventory and that balance: $4,000,000 + $1,800,000 + $200,000 = $6,000,000.\n4. **Current liabilities.** The bank line is short-term debt: $2,000,000 + $2,000,000 = $4,000,000.\n5. **Current ratio.** $6,000,000 ÷ $4,000,000 = **1.50**, down from 2.00. Adding equal amounts to both parts lowers a ratio that starts above 1.0.\n6. **Interest rate.** The 6% stays out, because the question asks for the ratio right after the borrowing.\n\nThe most common slip is to borrow only $1,800,000, which gives 1.53 and leaves too little to use. Another is to leave the $200,000 out of current assets, which gives 1.45.",
       "followups": [
-        "What would the ratio be with a term loan?",
+        "What would the ratio be with a five-year term loan?",
         "What happens to working capital under each choice?",
-        "How much interest would the line cost a year?"
+        "What is the effective annual rate on this line?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01450.mcq-explain-choices": 1,
     "MCQ-BAR-01450.mcq-concept": 3,
-    "MCQ-BAR-01450.mcq-steps": 1
+    "MCQ-BAR-01450.mcq-steps": 2
   }
 }

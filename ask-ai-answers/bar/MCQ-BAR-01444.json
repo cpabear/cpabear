@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01444.mcq-steps.v1",
+      "id": "MCQ-BAR-01444.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Cost per period.** 0.01 ÷ (1 - 0.01) = 0.010101.\n2. **Days of extra credit.** 30 - 10 = 20 days.\n3. **Periods a year.** 365 ÷ 20 = 18.25.\n4. **Compound.** 1.010101 raised to the 18.25 power = 1.2013.\n5. **Subtract 1.** 1.2013 - 1 = 20.13%.\n6. **Compare.** 20.13% is above the 8% line, so borrow and take the discount.\n\nThe answer is 20.13%. On the exam, check whether the question wants the simple or the compounded cost, then use N - D for the period and d ÷ (1 - d) for the cost.",
+      "text": "1. **Cost per period.** By not paying on day 10, Kodiak gives up $1 to keep $99 longer: 0.01 ÷ 0.99 = 1.0101%.\n2. **Extra days of credit.** Kodiak could pay on day 10 at no cost, so skipping the discount buys only 30 - 10 = 20 days.\n3. **Periods in a year.** 365 ÷ 20 = 18.25.\n4. **Compound.** The effective rate lets each period's cost build on the last, so raise instead of multiplying: 1.010101 to the 18.25 power is 1.2013.\n5. **Annual cost.** Subtract the 1 that stands for the original amount: 1.2013 - 1 = **20.13%**.\n6. **Facts not used.** The $5,000,000 and the 8% stay out of the formula. The 8% is the comparison: borrowing is far cheaper, so Kodiak should take the discount.\n\nThe most common slip is to multiply, 1.0101% × 18.25, which gives the simple cost of 18.43%. Another is to compound over the full 30 days, which gives 13.01%.",
       "followups": [
-        "What is the simple cost for the same terms?",
         "How would a 360-day year change the result?",
-        "What borrowing rate would make skipping worthwhile?"
+        "How much would Kodiak save by taking the discount?",
+        "What if Kodiak skipped the discount and paid on day 50?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01444.mcq-explain-choices": 3,
     "MCQ-BAR-01444.mcq-concept": 3,
-    "MCQ-BAR-01444.mcq-steps": 1
+    "MCQ-BAR-01444.mcq-steps": 2
   }
 }

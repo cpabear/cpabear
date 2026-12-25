@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01614.mcq-steps.v1",
+      "id": "MCQ-BAR-01614.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Lease receivable.** Given: $105,103 at the 5% implicit rate.\n2. **Deferred profit.** $105,103 - $96,000 carrying amount = $9,103, not recognized at commencement.\n3. **Net investment.** $105,103 - $9,103 = $96,000.\n4. **Total recovered.** Payments of 4 × $25,000 = $100,000, plus the $20,000 guaranteed residual = $120,000.\n5. **Total interest.** $120,000 - $96,000 = $24,000.\n\nThe answer is $24,000. On the exam, when fair value exceeds the carrying amount in a direct financing lease with no initial direct costs, the net investment starts at the carrying amount.",
+      "text": "1. **Selling profit.** Fair value is above the carrying amount: $105,103 - $96,000 = $9,103. In a direct financing lease, Kodiak may not recognize this profit at commencement.\n2. **Net investment.** The deferred profit is subtracted from the lease receivable, so the investment starts at the carrying amount: $105,103 - $9,103 = $96,000.\n3. **What Kodiak recovers.** Four payments, 4 × $25,000 = $100,000, plus the $20,000 guaranteed residual still in the net investment when the equipment comes back: $120,000.\n4. **Total interest.** Everything recovered beyond the investment is interest: $120,000 - $96,000 = **$24,000**.\n5. **Check.** Interest on $105,103 would have been $14,897. Adding the deferred profit, $14,897 + $9,103 = $24,000.\n\nThe most common slip is to recognize the $9,103 at once, as in a sales-type lease, which leaves $14,897 of interest. Another is to forget the residual, which gives $4,000.",
       "followups": [
-        "What is Kodiak's net investment at the end of Year 4?",
+        "Why is this lease direct financing and not sales-type?",
         "How would a selling loss be handled here?",
-        "What if Grizzly paid at the start of each year?"
+        "How would initial direct costs change the interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01614.mcq-explain-choices": 3,
     "MCQ-BAR-01614.mcq-concept": 3,
-    "MCQ-BAR-01614.mcq-steps": 1
+    "MCQ-BAR-01614.mcq-steps": 2
   }
 }

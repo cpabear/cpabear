@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01274.mcq-steps.v1",
+      "id": "MCQ-BAR-01274.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Pick the high and low points by activity.** Most hours: October, 8,000 hours, $52,000. Fewest: September, 4,000 hours, $32,000.\n2. **Compute the variable rate.** ($52,000 - $32,000) ÷ (8,000 - 4,000) = $20,000 ÷ 4,000 = $5.00 an hour.\n3. **Compute monthly fixed cost.** $52,000 - ($5.00 × 8,000) = $12,000. Check with September: $32,000 - $20,000 = $12,000.\n4. **Annualize the fixed cost.** 12 × $12,000 = $144,000.\n5. **Compute variable cost for the year.** 70,000 × $5.00 = $350,000.\n6. **Add.** $144,000 + $350,000 = $494,000.\n\nThe budget is $494,000. On the exam, note the period each observation covers: if the data are monthly, the fixed cost is monthly too.",
+      "text": "1. **High and low points.** Activity drives the cost, so choose by machine hours: October with 8,000 hours and $52,000, and September with 4,000 hours and $32,000. November has the highest cost but not the most hours, so it stays out.\n2. **Variable rate.** Fixed cost is the same in both months, so the added hours explain the whole difference: $20,000 ÷ 4,000 = $5.00 an hour.\n3. **Monthly fixed cost.** Take the variable part out of October: $52,000 - 8,000 × $5.00 = $12,000.\n4. **Fixed cost for the year.** The data are monthly, so this amount comes twelve times: 12 × $12,000 = $144,000.\n5. **Variable cost for the year.** 70,000 × $5.00 = $350,000.\n6. **Budget.** $144,000 + $350,000 = **$494,000**.\n\nThe most common slip is to add only one month of fixed cost, which gives $362,000. Another is to use November as the high point, which gives a rate of $7.00 and a budget of $538,000.",
       "followups": [
         "What would Polar budget for a 7,500-hour month?",
         "What if the data were quarterly instead of monthly?",
         "How would one unusual month distort the estimate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01274.mcq-explain-choices": 3,
     "MCQ-BAR-01274.mcq-concept": 3,
-    "MCQ-BAR-01274.mcq-steps": 1
+    "MCQ-BAR-01274.mcq-steps": 2
   }
 }

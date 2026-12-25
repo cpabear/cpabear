@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01775.mcq-steps.v1",
+      "id": "MCQ-BAR-01775.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List each restricted asset and who restricts it.** Debt service reserve, bond covenant (creditors): $1,200,000. Renewal and replacement, bond covenant: $800,000. Customer deposits, state regulations: $500,000.\n2. **Set aside self-imposed constraints.** The board's $600,000 rate stabilization designation is unrestricted.\n3. **Subtract related liabilities.** The customer deposits payable will be paid from the deposit cash: $500,000 - $500,000 = $0. Nothing is payable from the covenant accounts.\n4. **Add up.** $1,200,000 + $800,000 + $0 = $2,000,000.\n\nRestricted net position is $2,000,000. On the exam, pair every restricted asset with any liability it will pay before you total anything.",
+      "text": "1. **What counts as restricted.** The limit must come from outside, such as creditors or another government's rules. Restricted net position is those assets less any liability they will pay.\n2. **Bond covenant accounts.** Creditors require both, and no liability is payable from either: $1,200,000 + $800,000 = $2,000,000.\n3. **Customer deposits.** State regulations restrict the cash, but the utility owes all of it back to customers: $500,000 - $500,000 = $0.\n4. **Rate stabilization.** The $600,000 stays out. The utility's own board set it aside and can change its mind, so it is unrestricted.\n5. **Restricted net position.** $2,000,000 + $0 = **$2,000,000**.\n\nThe most common slip is to count the deposit cash without the matching payable, which gives $2,500,000. That cash is restricted, but it is not the utility's to keep. Another is to add the board's designation, which gives $2,600,000. Counting only the debt service reserve gives $1,200,000.",
       "followups": [
         "What if $100,000 of interest were payable from the reserve?",
-        "Where does the rate stabilization cash appear in net position?",
-        "Would a grant usable only next year change this?"
+        "Would a grant usable only next year change this?",
+        "What if an ordinance legally dedicated the rate stabilization money?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01775.mcq-explain-choices": 3,
     "MCQ-BAR-01775.mcq-concept": 3,
-    "MCQ-BAR-01775.mcq-steps": 1
+    "MCQ-BAR-01775.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01270.mcq-steps.v1",
+      "id": "MCQ-BAR-01270.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Choose the common basis.** Stock-based compensation is treated as an operating expense.\n2. **Restate Bear.** Bear's definition excluded $0.6 million, so deduct it: $5.0 million - $0.6 million = $4.4 million.\n3. **Restate Polar.** Polar's definition already deducts its $0.3 million, so it stays at $4.8 million.\n4. **Compare.** Polar's $4.8 million exceeds Bear's $4.4 million by $0.4 million, the reverse of Bear's reported $0.2 million lead.\n\nBear's adjusted EBITDA is $4.4 million and Polar's is $4.8 million. On the exam, read each company's definition before comparing measures that share a name.",
+      "text": "1. **Why adjust.** Adjusted EBITDA has no standard definition, so the two reported figures measure different things. The analyst first puts both on one basis: stock-based compensation is an operating expense.\n2. **Bear.** Its figure leaves the expense out, so deduct it: $5.0 million - $0.6 million = $4.4 million.\n3. **Polar.** Its figure is already after its $0.3 million, so nothing changes: $4.8 million.\n4. **Answer.** **$4.4 million; $4.8 million**. Bear reported $0.2 million more than Polar, but on a common basis Polar is $0.4 million ahead.\n5. **Revenue.** The $40 million stays out, because the question asks for amounts and not margins.\n\nThe most common slip is to deduct the expense from both, which takes it out of Polar's figure twice and gives $4.5 million. Another is to add Polar's $0.3 million back, which gives $5.0 million and $5.1 million. That is a common basis too, but Bear's, not the analyst's.",
       "followups": [
-        "What would the comparison show on Bear's basis instead?",
         "What is each company's margin on the common basis?",
-        "Should restructuring charges be treated the same way?"
+        "Should restructuring charges be treated the same way?",
+        "Why do analysts object to excluding stock-based compensation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01270.mcq-explain-choices": 3,
     "MCQ-BAR-01270.mcq-concept": 1,
-    "MCQ-BAR-01270.mcq-steps": 1
+    "MCQ-BAR-01270.mcq-steps": 2
   }
 }

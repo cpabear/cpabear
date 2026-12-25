@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00031.mcq-steps.v1",
+      "id": "MCQ-BAR-00031.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute EBITDA.** $420,000 + $90,000 + $140,000 + $250,000 = $900,000.\n2. **Add up all borrowings.** The agreement counts current and noncurrent debt: $300,000 + $2,400,000 = $2,700,000.\n3. **Subtract unrestricted cash only.** $2,700,000 - $450,000 = $2,250,000. The $90,000 restricted for equipment purchases is not subtracted.\n4. **Divide.** $2,250,000 ÷ $900,000 = 2.50x.\n5. **Compare with the limit.** 2.50x is below 3.0, so Polar meets the covenant.\n\nThe answer is 2.50x.\n\nOn the exam, check each piece of the definition against the facts given: which debt is in, and which cash comes out. The wrong choices here each break one piece of Polar's definition.",
+      "text": "1. **Start with the definitions.** Net debt and EBITDA are not GAAP terms, so the credit agreement decides what goes into each.\n2. **EBITDA.** Add back to net income the four items that were deducted: $420,000 + $90,000 + $140,000 + $250,000 = $900,000.\n3. **Borrowings.** The agreement counts current and noncurrent debt: $300,000 + $2,400,000 = $2,700,000.\n4. **Net debt.** Subtract the cash that Polar could use to repay it: $2,700,000 - $450,000 = $2,250,000.\n5. **Restricted cash.** The $90,000 stays out. It is set aside for equipment, and the agreement subtracts only unrestricted cash.\n6. **Ratio.** $2,250,000 ÷ $900,000 = **2.50x**, within the limit of 3.0.\n\nThe most common slip is to subtract the restricted cash too, which gives 2.40x. Another is to leave out the current portion of the debt, which gives 2.17x. Skipping the cash altogether gives 3.00x, which is gross leverage.",
       "followups": [
-        "What would the ratio be if restricted cash were subtracted?",
         "How would a $200,000 dividend change net leverage?",
-        "Is the current portion of debt ever left out of net debt?"
+        "How much more could Polar borrow within the limit?",
+        "Must a company define non-GAAP measures when it reports them?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00031.mcq-explain-choices": 1,
     "MCQ-BAR-00031.mcq-concept": 3,
-    "MCQ-BAR-00031.mcq-steps": 1
+    "MCQ-BAR-00031.mcq-steps": 2
   }
 }

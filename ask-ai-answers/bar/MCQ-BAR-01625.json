@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01625.mcq-steps.v1",
+      "id": "MCQ-BAR-01625.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Discount the payments.** $45,000 × 4.100197 = $184,509.\n2. **Test classification with the full guarantee.** $80,000 × 0.712986 = $57,039. Total: $184,509 + $57,039 = $241,548, and $241,548 ÷ $250,000 = 97% of fair value, which is substantially all, so the lease is a finance lease.\n3. **Find the amount probable of being owed.** $80,000 guaranteed - $65,000 expected = $15,000.\n4. **Discount it.** $15,000 × 0.712986 = $10,695.\n5. **Measure the liability.** $184,509 + $10,695 = $195,204.\n\nThe answer is $195,204; finance lease. On the exam, use the full guarantee to classify and the expected shortfall to measure.",
+      "text": "1. **Payments.** Both parts of the answer need their present value: $45,000 × 4.100197 = $184,509.\n2. **Classification.** The present value test counts all of the residual the lessee guarantees, because it asks how much of the equipment's value Polar has promised to cover. Add $80,000 × 0.712986 = $57,039: $184,509 + $57,039 = $241,548.\n3. **Result of the test.** $241,548 ÷ $250,000 = 97%, above Polar's 90%, so the lease is a finance lease. One criterion is enough, though the term is only 56% of the economic life.\n4. **Measurement.** The liability counts only what Polar will probably owe: $80,000 - $65,000 = $15,000. Its present value is $15,000 × 0.712986 = $10,695.\n5. **Lease liability.** $184,509 + $10,695 = $195,204. The answer is **$195,204; finance lease**.\n\nThe most common slip is to put the full guarantee in the liability, which gives $241,548. Another is to use only the $15,000 in the test, which gives 78% and an operating lease.",
       "followups": [
         "What is Polar's interest expense for Year 1?",
         "Over what period is the right-of-use asset amortized?",
         "What if both expected the equipment to be worth $80,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01625.mcq-explain-choices": 3,
     "MCQ-BAR-01625.mcq-concept": 3,
-    "MCQ-BAR-01625.mcq-steps": 1
+    "MCQ-BAR-01625.mcq-steps": 2
   }
 }
