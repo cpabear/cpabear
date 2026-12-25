@@ -465,6 +465,7 @@ const BLOCKS = {
     for (let v = Y.low; v <= Y.high + 1e-6; v += Y.by) html += `<path class="gr" d="M${x(X.low)} ${y(v)}H${x(X.high)}" /><text class="ax" x="${leftPad - 18}" y="${y(v) + 15}" text-anchor="end">${money(Math.round(v * 100) / 100, sign)}${words.includes("%") ? "%" : ""}</text>`;
     ticks.forEach(([v, label], n) => (html += `<text class="ax" x="${x(v)}" y="${H - 18}" text-anchor="${n === 0 ? "start" : n === ticks.length - 1 && right < 60 ? "end" : "middle"}">${escape(label)}</text>`));
     html = `<g${fx(t, "fade")}>${html}</g>`;
+    const painted = items.some((i) => /^area\b/.test(i.rest)); // where a label may sit on a color
     const times = step(items, t + 0.4, 0.5);
     items.forEach((item, n) => {
       const [spec, text] = item.rest.split(/\s*;;\s*/);
@@ -487,7 +488,8 @@ const BLOCKS = {
         later = Math.max(duration - 0.4, 0.3);
       } else if (kind[1] === "area") {
         html = `<path d="${path}Z" fill="${FILLS[hue]}"${fx(time, "fade", 0.7)} />${html}`;
-        at ??= [points.reduce((s, p) => s + p[0], 0) / points.length, points.reduce((s, p) => s + p[1], 0) / points.length]; anchor = oo.at ? "start" : "middle";
+        at ??= [points.reduce((s, p) => s + p[0], 0) / points.length, (Math.floor((points.reduce((s, p) => s + p[1], 0) / points.length - Y.low) / Y.by) + 0.5) * Y.by + Y.low]; dy = 13; // between two gridlines
+        anchor = oo.at ? "start" : "middle";
       } else if (kind[1] === "dot") {
         html += `<circle cx="${x(points[0][0])}" cy="${y(points[0][1])}" r="13" fill="${HUES[hue]}" stroke="#ffffff" stroke-width="4"${fx(time, "fade")} />`;
         at ??= points[0]; if (!oo.at) { dx = 24; dy = -20; }
@@ -498,7 +500,7 @@ const BLOCKS = {
         html += `<path d="M${x(points[0][0])} ${y(Y.high)}V${y(Y.low)}" stroke="${HUES[hue]}" stroke-width="5" stroke-dasharray="16 12"${fx(time, "fade")} />`;
         at ??= [points[0][0], Y.high]; if (!oo.at) { dx = 16; dy = 30; }
       }
-      if (text) html += `<g${fx(time + later, "fade")}>${kind[1] === "line" && oo.at ? `<rect x="${x(at[0]) - 40}" y="${y(at[1]) - 5}" width="30" height="8" rx="4" fill="${HUES[hue]}" />` : ""}${text.split(" // ").map((line, i) => `<text x="${x(at[0]) + dx}" y="${y(at[1]) + dy + i * LINE}" text-anchor="${anchor}" font-weight="600">${escape(line)}</text>`).join("")}</g>`;
+      if (text) html += `<g${fx(time + later, "fade")}>${kind[1] === "line" && oo.at ? `<rect x="${x(at[0]) - 40}" y="${y(at[1]) - 5}" width="30" height="8" rx="4" fill="${HUES[hue]}" />` : ""}${text.split(" // ").map((line, i) => `<text x="${x(at[0]) + dx}" y="${y(at[1]) + dy + i * LINE}" text-anchor="${anchor}" font-weight="600"${kind[1] === "area" || painted ? "" : ' class="clear"'}>${escape(line)}</text>`).join("")}</g>`;
     });
     return `<svg class="line" viewBox="0 0 ${width} ${H}" width="${width}" height="${H}">${html}</svg>`;
   },

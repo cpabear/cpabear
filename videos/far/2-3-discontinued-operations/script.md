@@ -151,7 +151,7 @@ So here's the bottom of the statement. [s1] The tea earned $400,000 before tax, 
 ```screen
 # A recovery can only undo the loss
 chart h=520 x=0..10 y=560000..760000:40000 $ xt="1 December 31, 8 March 31"
-- @back hline dark 700000 at=0.3,716000 ;; Carrying amount before the write-down
+- @back hline dark 700000 at=0.3,722000 ;; Carrying amount before the write-down
 - @low line dark 1,620000 8,730000 at=5.2,656000 ;; Fair value less costs to sell
 - @low dot dark 1,620000
 - @high dot dark 8,730000

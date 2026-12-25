@@ -81,7 +81,7 @@ chart h=600 x=0..6 y=0..120000:40000 $ xt="0 Signed, 1 Year 1, 2 Year 2, 3 Year 
 - @e2 area gray 0,0 0,96000 6,0
 - @e0 line dark 0,96000 6,0 dur=2.4 at=0.12,104000 ;; $96,000
 - @e1 dot green 1,80000 at=1.12,88000 ;; $80,000 left after Year 1
-- @e2 dot dark 6,0 at=4.6,40000 ;; $16,000 less each year
+- @e2 dot dark 6,0 at=4.35,50000 ;; $16,000 less each year
 ```
 
 So Bear has two assets, $96,000 in all. Now they have to turn into expense, in step with the service. The question is, over how long? [y0] The contract runs [y3] for three years. But Bear expects the customer to renew [y6] for three more, [ren] and it doesn't pay a commission on renewals. So that one commission is really buying six years of business. That's how long the asset lasts. Stopping at three years is the mistake that the exam wants you to make. [m1] $36,000 over six years is $6,000 a year. [m2] The records will still be there after the renewal, too, so the setup is $10,000 a year. [m3] Together, that's $16,000. [book] Here's what it looks like for the commission. [j1] On day one, debit contract acquisition costs, [j2] and credit cash. [j3] Then every year, debit commission expense, [j4] and credit the asset. [e0] Between them, the two assets start at $96,000. [e1] After one year, they're down to $80,000, which is the number from the beginning. [e2] Then it's $16,000 less each year, until there's nothing left.

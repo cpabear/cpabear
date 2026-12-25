@@ -70,10 +70,10 @@ cards
 --- @chart
 # The allowance fades from $100,000 to $150,000
 chart h=560 x=80..170 y=0..30000:5000 $ xt="80 $80, 100 $100, 130 $130, 150 $150, 170 $170"
-- @flat line green 80,25000 100,25000 at=81,26700 ;; The whole allowance
+- @flat line green 80,25000 100,25000 at=83.5,27700 ;; The whole allowance
 - @fall line green 100,25000 150,0 dur=2
 - @zero line green 150,0 170,0
-- @june dot dark 130,10000 at=131.5,11200 ;; June: $10,000
+- @june dot dark 130,10000 at=131.5,11900 ;; June: $10,000
 small Across: modified AGI, in thousands. Up: the most rental loss that can come off other income.
 ```
 
