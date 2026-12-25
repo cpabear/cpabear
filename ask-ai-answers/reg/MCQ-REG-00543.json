@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00543.mcq-concept.v1",
+      "id": "MCQ-REG-00543.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests how an individual computes an NOL, and why it differs from negative taxable income.\n\nThe idea is that only real business losses should carry to other years. Personal deductions such as the standard deduction are not business losses, so they may offset nonbusiness income but cannot help create an NOL.\n\nThe rule the exam tests most: nonbusiness deductions, including the standard deduction, are allowed only up to nonbusiness income, such as interest, dividends, and annuities. Any excess is added back. Wages count as business income here, because working as an employee is a trade or business, the opposite of the excess business loss rule, where wages do not count. The computation also allows no deduction for a net capital loss, an NOL from another year, or the QBI deduction.\n\n| | Business | Nonbusiness |\n|---|---:|---:|\n| Income | $25,000 | $6,000 |\n| Deductions | (90,000) | (6,000) allowed of $16,100 |\n| Net | ($65,000) | $0 |\n\nThe nonbusiness side nets to zero, and the business side leaves a $65,000 loss. That is Tai's NOL: the $75,100 of negative taxable income reduced by the $10,100 add-back. See [Computing an Individual's NOL](/reg/taxation-of-individuals/loss-limitations#computing-an-individuals-nol).",
       "followups": [
-        "Why do wages count as business income for an NOL?",
+        "How much of next year's income can the NOL offset?",
         "What if Tai's interest income exceeded his standard deduction?",
         "Can an NOL be carried back to an earlier year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00543.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00543.mcq-explain-choices": 2,
-    "MCQ-REG-00543.mcq-concept": 1,
+    "MCQ-REG-00543.mcq-concept": 2,
     "MCQ-REG-00543.mcq-steps": 2
   }
 }

@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-managerial-and-cost-accounting.high-low-computation.card-matters.v1",
+          "id": "bar-managerial-and-cost-accounting.high-low-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "A department is given $18,750 for a 6,000-hour month because someone multiplied by an average rate. It spends $21,000, exactly what the work should cost, and its manager is asked to explain a $2,250 overrun. Next month they cut corners on maintenance to avoid the conversation.\n\nA budget is only fair if it knows which costs can move. Splitting the bill into $9,000 that is always there and $2 that comes with each hour gives a target that people can really be held to, in a slow month and a busy one alike.",
+          "text": "A department is given $18,750 for a 6,000-hour month because someone used the high month's average, $25,000 ÷ 8,000 = $3.125 an hour. It spends $21,000, exactly what the work should cost, and its manager is asked to explain a $2,250 overrun. Next month they cut corners on maintenance to avoid the conversation.\n\nA budget is only fair if it knows which costs can move. Splitting the bill into $9,000 that is always there and $2 that comes with each hour gives a target that people can really be held to.",
           "followups": [
             "How does this formula feed a flexible budget?",
             "How accurate is an estimate from two points?",
             "How do I use the variable rate in breakeven analysis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-managerial-and-cost-accounting.high-low-computation.card-plain": 1,
         "bar-managerial-and-cost-accounting.high-low-computation.card-steps": 1,
-        "bar-managerial-and-cost-accounting.high-low-computation.card-matters": 1
+        "bar-managerial-and-cost-accounting.high-low-computation.card-matters": 2
       }
     },
     {

@@ -1299,22 +1299,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-contracts.rights-not-assignable.card-matters.v1",
+          "id": "reg-contracts.rights-not-assignable.card-matters.v2",
           "preset": "card-matters",
-          "text": "Businesses sell their receivables to raise cash, and banks lend against them. That works only because most payment rights can be transferred. A lender that skips reading the underlying contracts may find a clause that forbids assignment, or a customer with a valid complaint, and collect less than it paid for.\n\nFor the party that owes performance, the exceptions are a shield. An insurer or a personal trainer should not wake up bound to a riskier or entirely different person because the original customer sold the contract.",
+          "text": "Businesses sell their receivables to raise cash, and banks lend against them. That works only because most payment rights can be transferred. A lender that skips reading the underlying contracts may find a customer with a valid complaint, and collect less than it paid for.\n\nFor the party that owes performance, the exceptions are a shield. An insurer or a personal trainer should not wake up bound to a riskier or entirely different person because the original customer sold the contract.",
           "followups": [
             "Which rights are too personal to assign?",
             "What defenses can be raised against the assignee?",
             "What is the difference between assignment and delegation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-contracts.rights-not-assignable.card-plain": 1,
         "reg-contracts.rights-not-assignable.card-example": 1,
-        "reg-contracts.rights-not-assignable.card-matters": 1
+        "reg-contracts.rights-not-assignable.card-matters": 2
       }
     },
     {

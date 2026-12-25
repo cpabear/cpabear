@@ -1017,22 +1017,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-investment-alternatives.economic-value-added-computation.card-matters.v1",
+          "id": "bar-investment-alternatives.economic-value-added-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "An income statement never sends the shareholders a bill, so a division can report $600,000 of after-tax profit and look like a success no matter how much money it used to earn it. This measure presents the bill. The same $600,000 made with $7,000,000 of capital would be a loss of value: the charge would be $700,000.\n\nIt changes what managers do. Once extra inventory or an idle building costs them 10% a year on their own scorecard, they have a reason to run leaner. Leave the charge out, and capital seems free, so they ask for more of it than the business can repay.",
+          "text": "An income statement never bills a division for the shareholders' money, so the division can report $600,000 of after-tax profit and look like a success no matter how much capital it used. This measure presents the bill. The same $600,000 made with $7,000,000 of capital would be a loss of value: the charge would be $700,000.\n\nIt changes what managers do. Once extra inventory or an idle building costs them 10% a year on their own scorecard, they have a reason to run leaner. Leave the charge out, and capital seems free, so they ask for more of it than the business can repay.",
           "followups": [
             "How does EVA compare with return on investment?",
             "How can a manager raise EVA?",
             "When should NPV be used instead of EVA?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-investment-alternatives.economic-value-added-computation.card-plain": 1,
         "bar-investment-alternatives.economic-value-added-computation.card-steps": 1,
-        "bar-investment-alternatives.economic-value-added-computation.card-matters": 1
+        "bar-investment-alternatives.economic-value-added-computation.card-matters": 2
       }
     },
     {

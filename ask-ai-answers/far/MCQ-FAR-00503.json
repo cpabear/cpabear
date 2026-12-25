@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00503.mcq-concept.v1",
+      "id": "MCQ-FAR-00503.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This review question links admission and withdrawal: what happens when an interest changes hands between partners, rather than between a partner and the partnership.\n\nThe deciding fact is who pays. The chapter draws the line for a new partner buying in, and the same line applies to a partner leaving:\n\n| | Paid by another partner, personally | Paid by the partnership |\n|---|---|---|\n| Partnership assets | No change | Decrease by the payment |\n| Total capital | No change | Decreases |\n| Entry | Transfer of the seller's capital at book value | Bonus or goodwill method when the payment differs from capital |\n\nWhen Bear pays Grizzly from personal funds, the deal is between two individuals. Kodiak's books only need to show that Bear now owns what Grizzly owned, so Grizzly's whole $70,000 balance moves to Bear, whatever price Bear paid:\n\n```journal\nDr. Grizzly, Capital[e] 70,000\nCr. Bear, Capital[e] 70,000\n```\n\nBear's capital becomes $170,000, Polar's stays $80,000, and total capital stays $250,000. No bonus or goodwill arises, because nothing left the partnership. Grizzly's $15,000 gain is personal. See [Admitting a New Partner](/far/equity/partnerships#admitting-a-new-partner).",
       "followups": [
         "How would a bonus method withdrawal change Bear's capital?",
         "What if Bear paid only $60,000 for the interest?",
-        "Does Grizzly's sale create goodwill on Kodiak's books?"
+        "What if Grizzly sold its interest to an outsider instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00503.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00503.mcq-explain-choices": 1,
-    "MCQ-FAR-00503.mcq-concept": 1,
+    "MCQ-FAR-00503.mcq-concept": 2,
     "MCQ-FAR-00503.mcq-steps": 1
   }
 }

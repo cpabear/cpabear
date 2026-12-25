@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00349.mcq-concept.v1",
+      "id": "MCQ-BAR-00349.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the difference between inherent and residual risk, and how both relate to the limits an entity sets.\n\nThe idea: every risk has a \"before\" and an \"after.\" **Inherent risk** is the risk before management takes any action to change its likelihood or impact. **Residual risk** is the risk that remains after management's response. The response is what moves a risk from one to the other.\n\n| Stage | Polar's supply risk |\n|---|---|\n| Inherent risk | 10% chance a year of a disruption that halts production |\n| Response | Qualify a second supplier (reduce: lowers the likelihood) |\n| Residual risk | 3% chance a year |\n| Tolerance to compare against | No disruption may halt production for more than five days |\n\nTolerance and risk appetite are a different kind of term. They are limits the entity chooses: the board's broad appetite and management's specific tolerances. Inherent and residual risk measure exposure. ERM compares the exposure with the limits; if the residual risk still falls outside tolerance, management needs a further response.\n\nSo the 3% chance that remains after the second supplier is residual risk. See [Basic Risk Concepts](/bar/business-analysis-prospective/risk-management#basic-risk-concepts).",
       "followups": [
-        "Who sets tolerances, and who sets the risk appetite?",
+        "How would management assess the severity of this supply risk?",
         "What responses could lower the residual risk further?",
         "How does risk capacity relate to these terms?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00349.mcq-explain-choices": 1,
-    "MCQ-BAR-00349.mcq-concept": 1,
+    "MCQ-BAR-00349.mcq-concept": 2,
     "MCQ-BAR-00349.mcq-remember": 1
   }
 }

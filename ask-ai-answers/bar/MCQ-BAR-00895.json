@@ -3,16 +3,16 @@
   "hash": "21713bc7e933",
   "answers": [
     {
-      "id": "MCQ-BAR-00895.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00895.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $2,800,000. Unrestricted net position is the residual after net investment in capital assets and restricted net position: $20,000,000 - $16,000,000 - $1,200,000 = $2,800,000.\n\n**$1,800,000.** This subtracts only the $13,000,000 of noncurrent revenue bonds in computing net investment in capital assets: $30,000,000 - $13,000,000 = $17,000,000, leaving $20,000,000 - $17,000,000 - $1,200,000 = $1,800,000. The $1,000,000 due within one year financed the terminal too, so all $14,000,000 of the bonds is subtracted, whatever its classification on the statement.\n\n**$2,000,000.** This treats the board's $800,000 designation for a terminal expansion as restricted: $2,800,000 - $800,000 = $2,000,000. A designation by the governing board is not a restriction. The board can undo it, so the cash stays in unrestricted net position.\n\n**$2,800,000.** This is the answer. Net investment in capital assets is $30,000,000 - $14,000,000 = $16,000,000. The debt service reserve required by the bond indenture is restricted, $1,200,000, and no liabilities are payable from it. The residual is $20,000,000 - $16,000,000 - $1,200,000 = $2,800,000.\n\n**$4,000,000.** This leaves the debt service reserve in unrestricted: $2,800,000 + $1,200,000 = $4,000,000. A reserve the bond indenture requires is a constraint imposed by creditors, an external party, so it is restricted net position.",
       "followups": [
         "What if some bond proceeds were still unspent at year-end?",
-        "Why don't board designations count as restrictions?",
+        "What else besides a bond indenture can restrict net position?",
         "How would liabilities payable from the reserve change restricted net position?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00895.mcq-concept.v2",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00895.mcq-explain-choices": 1,
+    "MCQ-BAR-00895.mcq-explain-choices": 2,
     "MCQ-BAR-00895.mcq-concept": 2,
     "MCQ-BAR-00895.mcq-steps": 1
   }

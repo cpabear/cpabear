@@ -15,21 +15,21 @@
       "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00030.mcq-concept.v1",
+      "id": "MCQ-ISC-00030.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests how the chapter divides the purchase-to-pay cycle between two AIS business processes.\n\nAn AIS supports a set of business processes, each with its own activities and documents. Buying and paying for goods spans two of them:\n\n| Process | Key activities | Key documents |\n|---|---|---|\n| Purchasing | Requisitioning, selecting vendors, issuing purchase orders, receiving | Requisitions, purchase orders, receiving reports |\n| Disbursements | Matching invoices, authorizing and making payments | Vendor invoices, payment vouchers, checks and electronic payments |\n\nThe dividing line is the arrival of the goods. Purchasing ends with the receiving report. Disbursements begins when the vendor's invoice comes in: the invoice is matched with the purchase order and the receiving report (the three-way match), and only then is payment authorized and made.\n\nAt Kodiak, the buyer's purchase order and the dock's receiving report are purchasing. The accounts payable clerk's comparison uses those two documents, but it is triggered by the vendor's invoice and decides whether Kodiak pays: the system schedules payment only for invoices that agree. That makes it the first control in disbursements, which is why disbursements is the answer. See [Accounting Information Systems (AIS)](/isc/information-systems/enterprise-and-accounting-information-systems#accounting-information-systems-ais).",
       "followups": [
-        "Is the receiving report part of purchasing or disbursements?",
+        "Could the system do the three-way match automatically?",
         "Which documents belong to the sales process?",
         "What does the treasury process cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00030.mcq-explain-choices": 2,
-    "MCQ-ISC-00030.mcq-concept": 1,
+    "MCQ-ISC-00030.mcq-concept": 2,
     "MCQ-ISC-00030.mcq-remember": 1
   }
 }

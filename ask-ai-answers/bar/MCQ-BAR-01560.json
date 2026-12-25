@@ -27,21 +27,21 @@
       "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01560.mcq-steps.v1",
+      "id": "MCQ-BAR-01560.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Classify the VIE.** Cub is a business, so Grizzly applies the acquisition method, and any excess is goodwill.\n2. **Measure identifiable net assets at fair value.** $5,000,000 - $3,900,000 = $1,100,000. Ignore the $4,850,000 carrying amount.\n3. **Measure the noncontrolling interest at fair value.** Use $870,000, not 75% × $1,100,000 = $825,000.\n4. **Add the consideration.** $300,000 + $870,000 = $1,170,000.\n5. **Compute goodwill.** $1,170,000 - $1,100,000 = $70,000.\n\nGoodwill is $70,000. On the exam, first ask whether the VIE is a business: the same excess is goodwill for a business and a loss for a VIE that is not one.",
       "followups": [
         "What would Grizzly record if the excess were negative?",
-        "How would the answer change if Cub were not a business?",
+        "What makes Grizzly the primary beneficiary with only 25%?",
         "Why is the noncontrolling interest measured at fair value?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01560.mcq-explain-choices": 1,
     "MCQ-BAR-01560.mcq-concept": 2,
-    "MCQ-BAR-01560.mcq-steps": 1
+    "MCQ-BAR-01560.mcq-steps": 2
   }
 }

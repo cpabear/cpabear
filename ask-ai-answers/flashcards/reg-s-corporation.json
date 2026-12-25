@@ -65,16 +65,16 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-s-corporation.eligible-shareholders.card-example.v1",
+          "id": "reg-s-corporation.eligible-shareholders.card-example.v2",
           "preset": "card-example",
           "text": "Mira wants to sell her 10% of Kodiak Co., an S corporation. Three buyers are interested:\n\n- **Kai**, a Canadian citizen who lives in the U.S. as a permanent resident. Eligible, because a resident alien may own the stock.\n- **A partnership of two U.S. citizens.** Not eligible, even though each partner could buy shares in their own name.\n- **Panda Industries**, a C corporation. Not eligible.\n\nIf Mira sells to the partnership or to Panda, Kodiak's S election ends on the day of the sale, for every shareholder and not only for the buyer.",
           "followups": [
             "What if Kai later moves back to Canada?",
-            "Could the two partners buy the shares individually?",
+            "Which trusts may own S corporation stock?",
             "How is Kodiak's income split that year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
           "id": "reg-s-corporation.eligible-shareholders.card-matters.v1",
@@ -91,7 +91,7 @@
       ],
       "versions": {
         "reg-s-corporation.eligible-shareholders.card-plain": 1,
-        "reg-s-corporation.eligible-shareholders.card-example": 1,
+        "reg-s-corporation.eligible-shareholders.card-example": 2,
         "reg-s-corporation.eligible-shareholders.card-matters": 1
       }
     },

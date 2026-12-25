@@ -664,16 +664,16 @@
       "hash": "e338b842824e",
       "answers": [
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.section-1245-property.card-plain.v1",
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1245-property.card-plain.v2",
           "preset": "card-plain",
-          "text": "Section 1245 is the strict rule: every dollar of depreciation is taken back when the asset sells at a gain. It covers the things a business uses that are not ordinary buildings.\n\nTwo members surprise people. A customer list cannot be touched, but its cost was written off over the years, so it belongs. And a henhouse or a greenhouse looks like a building, but it works more like a piece of equipment, built for one job. A plain warehouse gets the gentler building rule, Section 1250. Land never wears out, so it has no depreciation to take back.",
+          "text": "Section 1245 is the strict rule: a sale takes back all the depreciation, up to the amount of the gain. It covers the things a business uses that are not ordinary buildings.\n\nTwo members surprise people. A customer list cannot be touched, but its cost was written off over the years, so it belongs. And a henhouse or a greenhouse looks like a building, but it works more like a piece of equipment, built for one job. A plain warehouse gets the gentler building rule, Section 1250. Land never wears out, so it has no depreciation to take back.",
           "followups": [
             "How does Section 1250 treat the warehouse?",
             "What is qualified production property?",
             "Are patents Section 1245 property?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
           "id": "tcp-gains-and-losses-on-asset-disposition.section-1245-property.card-example.v1",
@@ -701,7 +701,7 @@
         }
       ],
       "versions": {
-        "tcp-gains-and-losses-on-asset-disposition.section-1245-property.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1245-property.card-plain": 2,
         "tcp-gains-and-losses-on-asset-disposition.section-1245-property.card-example": 1,
         "tcp-gains-and-losses-on-asset-disposition.section-1245-property.card-matters": 1
       }

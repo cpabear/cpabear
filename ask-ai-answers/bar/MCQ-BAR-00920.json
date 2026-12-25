@@ -3,16 +3,16 @@
   "hash": "d77c28c1249f",
   "answers": [
     {
-      "id": "MCQ-BAR-00920.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00920.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is \"Accrual; excluded.\" All fiduciary funds use the economic resources measurement focus and the accrual basis, and because their resources belong to others, they are left out of the government-wide statements.\n\n**Accrual; excluded.** This is the answer. The pension trust fund and the custodial fund both recognize additions when earned and deductions when incurred, and generally report investments at fair value. Their balances appear only in the statement of fiduciary net position and the statement of changes in fiduciary net position.\n\n**Accrual; shown in a separate fiduciary column.** The basis is right, but fiduciary balances never appear in the government-wide statements, not even in a column of their own. They are reported only in the fiduciary fund statements.\n\n**Accrual; reported with business-type activities.** Fiduciary funds share the accrual basis with proprietary funds, but they are not business-type activities. Their resources cannot be used for the county's own programs.\n\n**Modified accrual; excluded.** The government-wide treatment is right, but modified accrual is the basis of governmental funds. Fiduciary funds use the accrual basis.",
       "followups": [
-        "Why are fiduciary funds left out of government-wide statements?",
-        "Which two statements do fiduciary funds present?",
-        "Are fiduciary investments reported at fair value?"
+        "What are the four types of fiduciary funds?",
+        "When is a retirement plan's money not a fiduciary activity?",
+        "How does a custodial fund report taxes owed to school districts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00920.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00920.mcq-explain-choices": 1,
+    "MCQ-BAR-00920.mcq-explain-choices": 2,
     "MCQ-BAR-00920.mcq-concept": 1,
     "MCQ-BAR-00920.mcq-remember": 1
   }

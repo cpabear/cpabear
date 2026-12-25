@@ -1087,16 +1087,16 @@
       "hash": "808a656262cb",
       "answers": [
         {
-          "id": "isc-planning-and-performing-soc-engagements.independence-from-whom.card-plain.v1",
+          "id": "isc-planning-and-performing-soc-engagements.independence-from-whom.card-plain.v2",
           "preset": "card-plain",
           "text": "Independence is owed toward whoever is being examined. The service auditor judges the service organization, so it must be free of compromising ties there. It does not judge the customers who read the report. A large processor may have thousands, and nobody expects the firm to check its ties to each one.\n\nA subservice organization falls on one side or the other. If its controls are part of what the auditor reports on, it is being examined too. If they are carved out, it is not.",
           "followups": [
             "What threatens independence in a SOC engagement?",
             "Can the firm audit one of the user entities?",
-            "Why does the inclusive method change the answer?"
+            "When does a vendor count as a subservice organization?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
           "id": "isc-planning-and-performing-soc-engagements.independence-from-whom.card-example.v1",
@@ -1124,7 +1124,7 @@
         }
       ],
       "versions": {
-        "isc-planning-and-performing-soc-engagements.independence-from-whom.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.independence-from-whom.card-plain": 2,
         "isc-planning-and-performing-soc-engagements.independence-from-whom.card-example": 1,
         "isc-planning-and-performing-soc-engagements.independence-from-whom.card-matters": 1
       }

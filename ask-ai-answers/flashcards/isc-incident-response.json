@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-incident-response.retention-sub-limit-waiting-period.card-matters.v1",
+          "id": "isc-incident-response.retention-sub-limit-waiting-period.card-matters.v2",
           "preset": "card-matters",
-          "text": "Owners remember the big number and plan around it. After an attack, the check is a fraction of what they expected, and the gap has to come out of cash on the day they have the least of it.\n\nThe terms also fit some businesses badly. A store that sells only online can lose its best night of the year inside a 12-hour waiting period, while an office that can work on paper for a day barely notices one. The time to compare the terms with the company's own likely losses is before it signs.",
+          "text": "Owners remember the policy's overall limit and plan around it. After an attack, these three terms can cut the check to a fraction of that, and the gap comes out of cash when they have the least of it.\n\nThe terms also fit some businesses badly. A store that sells only online can lose its best night of the year inside a 12-hour waiting period, while an office that can work on paper for a day barely notices one. The time to compare the terms with the company's own likely losses is before it signs.",
           "followups": [
             "How does a business impact analysis help here?",
             "How is a payment worked out step by step?",
             "Which losses do policies exclude entirely?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-incident-response.retention-sub-limit-waiting-period.card-plain": 1,
         "isc-incident-response.retention-sub-limit-waiting-period.card-example": 1,
-        "isc-incident-response.retention-sub-limit-waiting-period.card-matters": 1
+        "isc-incident-response.retention-sub-limit-waiting-period.card-matters": 2
       }
     },
     {

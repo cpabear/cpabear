@@ -27,21 +27,21 @@
       "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-01111.mcq-remember.v1",
+      "id": "MCQ-REG-01111.mcq-remember.v2",
       "preset": "mcq-remember",
       "text": "Use the chapter's acronym, CARES, for the qualifying child tests:\n\n- **C**lose relative: child, stepchild, eligible foster child, sibling, step-sibling, half-sibling, or a descendant of any of them.\n- **A**ge: under 19, under 24 and a full-time student, or permanently and totally disabled at any age, and younger than the taxpayer unless disabled.\n- **R**esidency: same main home for more than half the year.\n- **E**xempt from the gross income test.\n- **S**upport: the child does not provide more than half of his or her own support.\n\nRun each relative through the letters. The brother passes all five because disability satisfies A. The cousin fails C, the son fails A, and the niece fails S.",
       "followups": [
         "What are the tests for a qualifying relative?",
-        "Does a disabled child have to be younger than the taxpayer?",
-        "Can a qualifying child have more than $5,300 of income?"
+        "Could the cousin be Lori's qualifying relative instead?",
+        "How does the residency test treat a child born during the year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01111.mcq-explain-choices": 2,
     "MCQ-REG-01111.mcq-concept": 2,
-    "MCQ-REG-01111.mcq-remember": 1
+    "MCQ-REG-01111.mcq-remember": 2
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-01148.mcq-concept.v1",
+      "id": "MCQ-REG-01148.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests self-employment income by type of owner. Self-employment tax reaches the earnings of people who work in their own businesses, so the rules sort owners by how they relate to the business, not by what the K-1 calls the income.\n\nThe rule:\n\n- **Sole proprietor or owner of a disregarded entity:** all net profit on Schedule C.\n- **General partner:** distributive share of ordinary business income plus guaranteed payments.\n- **Limited partner:** only guaranteed payments for services, unless the partner plays a significant role in running the business.\n- **S corporation shareholder:** none. A shareholder who works for the corporation must receive reasonable compensation as W-2 wages, which are subject to payroll taxes.\n\nApplied to Hugo: his sole proprietorship adds $45,000. As a general partner in Grizzly, he adds his $30,000 share and his $12,000 of guaranteed payments. As a limited partner in Kodiak who takes no part in the business, he adds nothing, since Kodiak paid him no guaranteed payments. From Bear Inc., neither his $60,000 salary nor his $25,000 share of income is self-employment income. The total is $87,000, which Schedule SE then multiplies by 92.35%.\n\nSee [Self-Employment Tax by Entity](/reg/taxation-of-individuals/pass-through-entity-reporting#self-employment-tax-by-entity).",
       "followups": [
         "What happens if Bear Inc. pays Hugo too little salary?",
-        "Is a limited partner's guaranteed payment self-employment income?",
+        "How do spouses who own a business together report it?",
         "Does a general partner's K-1 interest income count?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01148.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-01148.mcq-explain-choices": 2,
-    "MCQ-REG-01148.mcq-concept": 1,
+    "MCQ-REG-01148.mcq-concept": 2,
     "MCQ-REG-01148.mcq-steps": 1
   }
 }

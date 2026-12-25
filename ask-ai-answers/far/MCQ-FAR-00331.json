@@ -3,16 +3,16 @@
   "hash": "369526bd7c2b",
   "answers": [
     {
-      "id": "MCQ-FAR-00331.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00331.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $58,600: federal income tax withheld of $28,000, employee FICA withheld of $200,000 × 7.65% = $15,300, and Kodiak's matching employer FICA of $15,300.\n\n**$30,600.** This counts only the employee and employer FICA, $15,300 + $15,300. The $28,000 of income tax withheld is also owed to the government until Kodiak remits it. Kodiak collected it from employees' pay and holds it as an agent.\n\n**$43,300.** This leaves out the employee FICA withheld: $28,000 + $15,300. Kodiak collected $15,300 of FICA from employees and owes it to the government along with its own matching $15,300.\n\n**$58,600.** This is the answer: $28,000 + $15,300 + $15,300. The net wages were paid on December 31, so no wages payable remain, but every tax and withholding is still owed.\n\n**$63,800.** This adds FUTA and SUTA at 2.6% of the payroll: $200,000 × (0.6% + 2.0%) = $5,200. Every employee had already earned more than the FUTA and SUTA wage bases for Year 1, so no unemployment tax is owed on December wages.\n\nOf the $58,600, only the employer's $15,300 of FICA is payroll tax expense. The withholdings are part of the $200,000 of wages already expensed.",
       "followups": [
-        "What is Kodiak's payroll tax expense for December?",
+        "What if no employee had reached the FUTA wage base?",
         "What entries record this payroll?",
         "How much net pay did employees receive?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00331.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00331.mcq-explain-choices": 1,
+    "MCQ-FAR-00331.mcq-explain-choices": 2,
     "MCQ-FAR-00331.mcq-concept": 1,
     "MCQ-FAR-00331.mcq-steps": 1
   }

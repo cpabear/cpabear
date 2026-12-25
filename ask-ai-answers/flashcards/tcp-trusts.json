@@ -993,16 +993,16 @@
       "hash": "83766718c7ba",
       "answers": [
         {
-          "id": "tcp-trusts.simple-trust-taxable-income.card-plain.v1",
+          "id": "tcp-trusts.simple-trust-taxable-income.card-plain.v2",
           "preset": "card-plain",
           "text": "The interest came in and went straight out to the beneficiary, so it is the beneficiary's to report. The gain stayed behind, so it is the trust's. The trust also gets a $300 allowance, and that leaves $4,700.\n\nPeople expect a simple trust to owe nothing, since it pays out all of its income. But \"income\" in that sentence means the interest, not the gain. A gain kept with the principal is taxed to the trust in the year of the sale, even though nobody received any cash from it.",
           "followups": [
-            "What does the beneficiary report?",
+            "What is the exemption for a complex trust?",
             "What if the gain were allocated to income?",
             "Could the trust pay out the gain instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
           "id": "tcp-trusts.simple-trust-taxable-income.card-steps.v1",
@@ -1030,7 +1030,7 @@
         }
       ],
       "versions": {
-        "tcp-trusts.simple-trust-taxable-income.card-plain": 1,
+        "tcp-trusts.simple-trust-taxable-income.card-plain": 2,
         "tcp-trusts.simple-trust-taxable-income.card-steps": 1,
         "tcp-trusts.simple-trust-taxable-income.card-matters": 1
       }

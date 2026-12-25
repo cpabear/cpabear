@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01157.mcq-steps.v2",
+      "id": "MCQ-TCP-01157.mcq-steps.v3",
       "preset": "mcq-steps",
       "text": "1. **List each animal's purpose and holding period.** All four groups are held for breeding, dairy, or egg production in Kai's business.\n2. **Match each to its test.** Cattle and horses need 24 months; other livestock needs 12 months; poultry never qualifies.\n3. **Dairy cattle:** 30 months, at least 24, so §1231: $12,000.\n4. **Breeding horses:** 20 months, less than 24, so not §1231. The $8,000 is ordinary income.\n5. **Breeding hogs:** 14 months, at least 12, so §1231: $3,000.\n6. **Chickens:** poultry, never §1231. The $1,000 is ordinary income.\n7. **Net the §1231 items:** $12,000 + $3,000 = $15,000.\n\nThe answer is $15,000. On the exam, sort livestock by kind first: cattle and horses (24 months), other livestock (12 months), and poultry (never).",
       "followups": [
-        "How long would the horses need to be held?",
-        "How is the horses' $8,000 gain taxed?",
+        "What other business property does not qualify under Section 1231?",
+        "What if Kai had depreciated the dairy cattle?",
         "Would a loss on the dairy cattle be ordinary?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01157.mcq-explain-choices": 3,
     "MCQ-TCP-01157.mcq-concept": 2,
-    "MCQ-TCP-01157.mcq-steps": 2
+    "MCQ-TCP-01157.mcq-steps": 3
   }
 }

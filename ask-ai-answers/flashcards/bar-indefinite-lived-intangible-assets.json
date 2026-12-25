@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-matters.v1",
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-matters.v2",
           "preset": "card-matters",
           "text": "Leave goodwill out of the comparison and this unit appears healthy, with fair value above its net assets. The $150,000 loss goes unreported, and the balance sheet keeps claiming value that a buyer would not pay for.\n\nFor shareholders, the loss is the first official word that an acquisition is not earning what was paid for it. It uses no cash, but it tells them something about the price management agreed to. A company that misses it, or finds a way not to look, takes away their chance to question the next deal before the money is spent.",
           "followups": [
-            "Does a goodwill impairment use any cash?",
+            "What if fair value were $2,500,000 instead?",
             "How might it affect a loan covenant?",
             "Which valuation approaches are used for fair value?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-plain": 1,
         "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-steps": 1,
-        "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-matters": 1
+        "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-matters": 2
       }
     },
     {

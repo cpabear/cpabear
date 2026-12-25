@@ -958,16 +958,16 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-partnerships.organization-cost-computation.card-steps.v1",
+          "id": "tcp-partnerships.organization-cost-computation.card-steps.v2",
           "preset": "card-steps",
           "text": "1. **Find the reduction.** $53,600 - $50,000 = $3,600.\n2. **Find the immediate deduction.** $5,000 - $3,600 = $1,400.\n3. **Find what is left to amortize.** $53,600 - $1,400 = $52,200.\n4. **Find the monthly amount.** $52,200 ÷ 180 = $290.\n5. **Count the months.** October, November, December: 3 × $290 = $870.\n6. **Add.** $1,400 + $870 = **$2,270**.\n\nWatch two things. The month business begins counts in full. And the base for amortization is the cost less the $1,400 actually deducted, not less the full $5,000.",
           "followups": [
-            "What if business began on October 20?",
+            "What if the costs had been $56,000?",
             "When does the amortization end?",
             "What happens to unamortized costs if it winds up?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
           "id": "tcp-partnerships.organization-cost-computation.card-matters.v1",
@@ -984,7 +984,7 @@
       ],
       "versions": {
         "tcp-partnerships.organization-cost-computation.card-plain": 1,
-        "tcp-partnerships.organization-cost-computation.card-steps": 1,
+        "tcp-partnerships.organization-cost-computation.card-steps": 2,
         "tcp-partnerships.organization-cost-computation.card-matters": 1
       }
     },
@@ -1393,22 +1393,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-partnerships.order-of-basis-to-property.card-matters.v1",
+          "id": "tcp-partnerships.order-of-basis-to-property.card-matters.v2",
           "preset": "card-matters",
-          "text": "The order decides what kind of income the partner has later. Suppose $30,000 of basis is left for inventory the partnership carried at $18,000 and land it carried at $25,000. Filling the land first would leave the inventory $13,000 short, and selling the inventory would add $13,000 of ordinary income: at 32%, say, $4,160, against $1,950 at a 15% capital gain rate.\n\nSpreading the basis evenly over everything is the natural guess, and it is wrong. The partnership's list of what it distributed may show only its own bases, so the partner needs the split worked out before selling the first item.",
+          "text": "The order decides what kind of income the partner has later. Suppose $30,000 of basis is left for inventory the partnership carried at $18,000 and land it carried at $25,000. The inventory takes its full $18,000, so the land gets $12,000 and is $13,000 short. That $13,000 is later capital gain, $1,950 of tax at 15%. Filling the land first would make it ordinary income from the inventory: $4,160 at 32%.\n\nSpreading the basis evenly over everything is the natural guess, and it is wrong. The partnership's list may show only its own bases, so work out the split before selling anything.",
           "followups": [
             "What character does later-sold inventory have?",
             "How does the order work in a liquidation?",
             "Does the partnership report this split to the partner?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-partnerships.order-of-basis-to-property.card-plain": 1,
         "tcp-partnerships.order-of-basis-to-property.card-example": 1,
-        "tcp-partnerships.order-of-basis-to-property.card-matters": 1
+        "tcp-partnerships.order-of-basis-to-property.card-matters": 2
       }
     },
     {

@@ -1111,22 +1111,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-internally-developed-software.second-year-software-amortization.card-matters.v1",
+          "id": "bar-internally-developed-software.second-year-software-amortization.card-matters.v2",
           "preset": "card-matters",
-          "text": "Working from what is left guarantees that the yearly charges add up to the cost, no more and no less. Mix in Year 1's revenue and the ratio comes out too small, so amortization falls short in every later year, and the product reaches the end of its life with cost still on the books.\n\nThat leftover becomes a loss in the last year, when sales are at their weakest. Shareholders see a sudden problem in a product that in fact sold just as expected. The mistake was made years earlier, in a denominator nobody checked.",
+          "text": "Working from what is left guarantees that the yearly charges add up to the cost, no more and no less. Mix in Year 1's revenue and the ratio comes out too small. If that revenue was $400,000, the ratio gives only about $43,000, and Year 2 is charged the $50,000 straight-line amount instead of $60,000.\n\nThe missing $10,000 is pushed into later years. Shareholders see better profit now and worse profit later, from a product that in fact sold just as expected. The mistake is in a denominator nobody checked.",
           "followups": [
             "How would I check the amounts across all years?",
             "What if both methods give the same amount?",
             "Is the balance also tested for impairment each year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-internally-developed-software.second-year-software-amortization.card-plain": 1,
         "bar-internally-developed-software.second-year-software-amortization.card-steps": 1,
-        "bar-internally-developed-software.second-year-software-amortization.card-matters": 1
+        "bar-internally-developed-software.second-year-software-amortization.card-matters": 2
       }
     },
     {

@@ -27,21 +27,21 @@
       "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-01197.mcq-steps.v1",
+      "id": "MCQ-REG-01197.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Reconcile the deposits to box 3.** $19,800 deposited + $2,400 Medicare premiums + $1,800 tax withheld = $24,000 of benefits paid.\n2. **Subtract repayments.** Box 4 shows $1,000 repaid: $24,000 - $1,000 = $23,000, the net benefits in box 5.\n3. **Collect the withholding.** Pension Form 1099-R: $2,500. Form SSA-1099, box 6: $1,800. Total: $2,500 + $1,800 = $4,300.\n4. **Note the premiums.** The $2,400 is a medical expense if Abe itemizes.\n\nThe answer is $23,000; $4,300. On the exam, never take benefits from a bank statement: start from box 3 and work down to box 5.",
       "followups": [
         "How does tax-exempt interest affect taxable benefits?",
         "What if the repayment had been withheld from benefits?",
-        "Where do the Medicare premiums go if Abe itemizes?"
+        "How would using the $19,800 affect his taxable benefits?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01197.mcq-explain-choices": 2,
     "MCQ-REG-01197.mcq-concept": 2,
-    "MCQ-REG-01197.mcq-steps": 1
+    "MCQ-REG-01197.mcq-steps": 2
   }
 }

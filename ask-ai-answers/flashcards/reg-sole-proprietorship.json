@@ -65,16 +65,16 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-sole-proprietorship.barter-without-a-form.card-example.v1",
+          "id": "reg-sole-proprietorship.barter-without-a-form.card-example.v2",
           "preset": "card-example",
           "text": "Kai, a sole proprietor who does landscaping, had these receipts in 2026: $1,500 from one client, who sent no form because the amount is under $2,000; $5,000 from another, who sent a Form 1099-NEC; and a laptop worth $1,100 from a client in exchange for a garden design.\n\nKai's gross receipts are $1,500 + $5,000 + $1,100 = **$7,600**.\n\nReporting only the $5,000 that shows on a form would leave out $2,600. The laptop counts at its fair market value, whatever Kai would normally have charged for the design.",
           "followups": [
             "Can Kai depreciate the laptop if it is used for work?",
-            "What is the filing threshold for Form 1099-NEC?",
+            "Does Kai owe self-employment tax on the laptop's value?",
             "What records should Kai keep of the trade?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
           "id": "reg-sole-proprietorship.barter-without-a-form.card-matters.v1",
@@ -91,7 +91,7 @@
       ],
       "versions": {
         "reg-sole-proprietorship.barter-without-a-form.card-plain": 1,
-        "reg-sole-proprietorship.barter-without-a-form.card-example": 1,
+        "reg-sole-proprietorship.barter-without-a-form.card-example": 2,
         "reg-sole-proprietorship.barter-without-a-form.card-matters": 1
       }
     },

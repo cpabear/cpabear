@@ -1181,16 +1181,16 @@
       "hash": "eaaaa644d38e",
       "answers": [
         {
-          "id": "far-inventory.lcm-market-is-middle.card-plain.v1",
+          "id": "far-inventory.lcm-market-is-middle.card-plain.v2",
           "preset": "card-plain",
           "text": "The company would clear $47 by selling the item. Allowing for its usual $8 profit gives $39. Buying the item again would cost $44, which sits between those two, so nothing stops the company from using it: $44 is market.\n\nThe item cost $50, more than $44, so it comes down to $44. A FIFO company with the same item would stop at $47, because its test asks only what the sale will bring in and ignores replacement cost.",
           "followups": [
             "What if replacement cost were $48?",
-            "Why do the two methods give different answers?",
+            "What if net realizable value were only $40?",
             "What is the write-down under each method?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
           "id": "far-inventory.lcm-market-is-middle.card-steps.v1",
@@ -1218,7 +1218,7 @@
         }
       ],
       "versions": {
-        "far-inventory.lcm-market-is-middle.card-plain": 1,
+        "far-inventory.lcm-market-is-middle.card-plain": 2,
         "far-inventory.lcm-market-is-middle.card-steps": 1,
         "far-inventory.lcm-market-is-middle.card-matters": 1
       }

@@ -1816,22 +1816,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-code-of-professional-conduct.bookkeeper-approving-transactions.card-matters.v1",
+          "id": "aud-code-of-professional-conduct.bookkeeper-approving-transactions.card-matters.v2",
           "preset": "card-matters",
-          "text": "Say a dishonest vendor sends a fake invoice and the auditor's own bookkeeper approves it. At year-end, the firm that let it through is the one supposed to catch it. Admitting the mistake would mean admitting its own fault.\n\nThese violations usually begin as kindness. The controller is away, the bill is due, and saying yes is easier than waiting. But the owner loses the independent check they were paying for, the bank relies on an opinion the firm was not entitled to give, and the business may need a new audit over one payment.",
+          "text": "Say an audit firm also keeps a client's books, and the firm's bookkeeper approves a fake invoice. At year-end, the firm that let it through is the one supposed to catch it. Doing so means admitting its own mistake.\n\nThese violations usually begin as kindness. The controller is away, the bill is due, and saying yes is easier than waiting. But the owner loses the independent check they were paying for, the bank relies on an opinion the firm was not entitled to give, and the business may need a new audit over one payment.",
           "followups": [
             "What are the three requirements for nonattest services?",
             "Is choosing accounting policies a management responsibility?",
             "What other tasks give the firm custody of assets?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-code-of-professional-conduct.bookkeeper-approving-transactions.card-plain": 1,
         "aud-code-of-professional-conduct.bookkeeper-approving-transactions.card-example": 1,
-        "aud-code-of-professional-conduct.bookkeeper-approving-transactions.card-matters": 1
+        "aud-code-of-professional-conduct.bookkeeper-approving-transactions.card-matters": 2
       }
     },
     {

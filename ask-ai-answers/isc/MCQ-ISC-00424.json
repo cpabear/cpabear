@@ -3,16 +3,16 @@
   "hash": "2d3d69e3e3e2",
   "answers": [
     {
-      "id": "MCQ-ISC-00424.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00424.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is people, skills, and competencies. Grizzly has the policy, the committee, and a process that gathers vendors' security reports, but the analysts who review the reports have never been trained to read them. This component covers the human capabilities needed to make good decisions and carry them out, and it is the one missing.\n\n**Culture, ethics, and behavior.** Nothing suggests that the analysts are unwilling to apply the policy or that the culture discourages them. They approve vendors with serious control failures because they cannot recognize the failures, not because they choose to ignore them.\n\n**Organizational structures.** The vendor risk committee is the decision-making body, and it exists and meets monthly. The structure is in place.\n\n**Principles, policies, and procedures.** Grizzly's policy for evaluating technology vendors is approved and in place. The rule exists; the people applying it cannot apply it well.\n\n**People, skills, and competencies.** This is the answer. Analysts who cannot read independent security reports lack the skills their role requires, so serious control failures slip through. The fix is training, or hiring for the needed competencies, rather than another policy or committee.\n\nGrizzly's process for collecting reports before a contract is signed is there to show that the information reaches the analysts. The breakdown happens after that, when people without the right skills read it.",
+      "text": "The answer is people, skills, and competencies. Grizzly has the policy, the committee, and a process that gathers vendors' security reports, but the analysts who review the reports have never been trained to read them. This component covers the human capabilities needed to make good decisions and carry them out, and it is the one missing.\n\n**Culture, ethics, and behavior.** Nothing suggests that the analysts are unwilling to apply the policy or that the culture discourages them. They approve vendors with serious control failures because they cannot recognize the failures, not because they choose to ignore them.\n\n**Organizational structures.** The vendor risk committee is the decision-making body, and it exists and meets monthly. The structure is in place.\n\n**Principles, policies, and procedures.** Grizzly's policy for evaluating technology vendors is approved and in place. The rule exists; the people applying it cannot apply it well.\n\n**People, skills, and competencies.** This is the answer. Analysts who cannot read independent security reports lack the skills their role requires, so serious control failures slip through. The fix is training, or hiring for the needed competencies, rather than another policy or committee.",
       "followups": [
-        "How should Grizzly fix this weakness?",
+        "What are COBIT's seven components of a governance system?",
         "What would a culture problem look like here?",
         "Which CIS Control covers evaluating service providers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-ISC-00424.mcq-concept.v2",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00424.mcq-explain-choices": 1,
+    "MCQ-ISC-00424.mcq-explain-choices": 2,
     "MCQ-ISC-00424.mcq-concept": 2,
     "MCQ-ISC-00424.mcq-remember": 1
   }

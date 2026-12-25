@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00105.mcq-concept.v1",
+      "id": "MCQ-FAR-00105.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests when a dividend becomes a liability, and what that does to working capital.\n\nThe key is what the dividend will be settled with. A liability is a present obligation to transfer an economic benefit, such as cash. Declaring a cash dividend creates exactly that, so dividends payable become a current liability on the declaration date, not the payment date:\n\n```journal\nDec 20, Year 2\nDr. Retained earnings[e] 50,000\nCr. Dividends payable[l] 50,000\n```\n\nA stock dividend will be settled by issuing Grizzly's own shares, which transfers no assets. Declaring it moves an amount from retained earnings to common stock dividend distributable, and both accounts are in equity.\n\n| Declaration | Creates | Effect on working capital |\n|---|---|---|\n| Cash dividend, $50,000 | Dividends payable, a current liability | Decreases by $50,000 |\n| 5% stock dividend | Common stock dividend distributable, equity | None |\n\nWorking capital is current assets minus current liabilities. The cash dividend raises current liabilities with no change in current assets, so working capital falls. The stock dividend touches neither. The answer is \"Decrease; no effect.\" See [Current Liabilities](/far/financial-statement-presentation/balance-sheet#current-liabilities).",
       "followups": [
         "Does declaring the cash dividend change total equity?",
         "What if the board had declared the dividend in January?",
-        "Why is the stock dividend distributable not a liability?"
+        "How does paying the cash dividend in January affect working capital?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00105.mcq-explain-choices": 1,
-    "MCQ-FAR-00105.mcq-concept": 1,
+    "MCQ-FAR-00105.mcq-concept": 2,
     "MCQ-FAR-00105.mcq-remember": 1
   }
 }

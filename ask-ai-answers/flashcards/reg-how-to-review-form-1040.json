@@ -629,16 +629,16 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-how-to-review-form-1040.reinvested-dividends-basis.card-steps.v1",
+          "id": "reg-how-to-review-form-1040.reinvested-dividends-basis.card-steps.v2",
           "preset": "card-steps",
           "text": "1. **Start with the original purchase.** $10,000.\n2. **Add every reinvested dividend.** $10,000 + $4,000 = $14,000 of basis.\n3. **Leave out the cash dividends.** The $1,000 bought no shares.\n4. **Compute the gain.** $19,000 - $14,000 = **$5,000**.\n\nUsing only the first check gives $19,000 - $10,000 = $9,000, which taxes the $4,000 a second time. Adding the cash dividends too gives a $15,000 basis and a $4,000 gain, which is $1,000 too little.\n\nThe test for each dollar is simple: did it buy shares? Being taxed on a dividend doesn't add to basis by itself.",
           "followups": [
             "Is any part of the gain short-term?",
             "What if only half the shares were sold?",
-            "Do cash dividends ever add to basis?"
+            "Why might Form 1099-B show no basis for the shares?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
           "id": "reg-how-to-review-form-1040.reinvested-dividends-basis.card-matters.v1",
@@ -655,7 +655,7 @@
       ],
       "versions": {
         "reg-how-to-review-form-1040.reinvested-dividends-basis.card-plain": 1,
-        "reg-how-to-review-form-1040.reinvested-dividends-basis.card-steps": 1,
+        "reg-how-to-review-form-1040.reinvested-dividends-basis.card-steps": 2,
         "reg-how-to-review-form-1040.reinvested-dividends-basis.card-matters": 1
       }
     },

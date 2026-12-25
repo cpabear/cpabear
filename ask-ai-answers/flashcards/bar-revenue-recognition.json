@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-revenue-recognition.uninstalled-materials-computation.card-matters.v1",
+          "id": "bar-revenue-recognition.uninstalled-materials-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Ordering expensive equipment early is easy, and under plain cost-to-cost it would raise profit at once. A contractor short of its target could have the elevators delivered in December and, on this job, report $112,500 more revenue than the work supports.\n\nWhoever relies on percentage of completion gets hurt: a lender releasing construction loans, or an investor who sees a nearly finished project where there is only a crate. Allowing revenue at cost, with no margin, admits that the customer now controls the item but saves the profit for the building work.",
+          "text": "Ordering expensive equipment early is easy, and under plain cost-to-cost it would raise profit at once. A contractor short of its target could have the elevators delivered in December. That gives $1,062,500 of revenue ($850,000 ÷ $1,600,000 × $2,000,000), $112,500 more than the work supports.\n\nWhoever relies on percentage of completion gets hurt: a lender releasing construction loans, or an investor who sees progress where there is only a crate. Allowing revenue at cost, with no margin, admits that the customer now controls the item but saves the profit for the building work.",
           "followups": [
             "Which four conditions must the materials meet?",
             "How does this differ from wasted costs?",
             "Would an output method give the same answer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-revenue-recognition.uninstalled-materials-computation.card-plain": 1,
         "bar-revenue-recognition.uninstalled-materials-computation.card-steps": 1,
-        "bar-revenue-recognition.uninstalled-materials-computation.card-matters": 1
+        "bar-revenue-recognition.uninstalled-materials-computation.card-matters": 2
       }
     },
     {

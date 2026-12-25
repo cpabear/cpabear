@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01654.mcq-steps.v1",
+      "id": "MCQ-BAR-01654.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Sort each fund into a column.** The general, special revenue, and permanent funds are governmental funds. The fleet fund is an internal service fund that mainly serves governmental departments. The water utility is an enterprise fund, and the custodial fund is fiduciary.\n2. **Add the governmental funds.** $2,000,000 + $500,000 + $300,000 = $2,800,000.\n3. **Add the internal service fund.** It goes with the activities it mainly serves: $2,800,000 + $400,000 = $3,200,000.\n4. **Leave out the rest.** The water utility's $900,000 goes to business-type activities, and the custodial fund's $250,000 is left out of the government-wide statements entirely.\n\nCash of governmental activities is $3,200,000. On the exam, label every fund as governmental, proprietary, or fiduciary before adding anything, and check whom each internal service fund mainly serves.",
       "followups": [
-        "What would business-type activities report as cash?",
+        "How are amounts the utility owes the general fund reported?",
         "Would the answer change if the fleet fund served mostly enterprise funds?",
         "How would a private-purpose trust fund's cash be reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01654.mcq-explain-choices": 2,
     "MCQ-BAR-01654.mcq-concept": 1,
-    "MCQ-BAR-01654.mcq-steps": 1
+    "MCQ-BAR-01654.mcq-steps": 2
   }
 }
