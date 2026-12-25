@@ -24,7 +24,7 @@ Dana's a CPA. [c] A client gave her $12,000 to send to the IRS for his taxes, an
 ```screen
 # Only one of them gave her the license
 buckets
-- (hl@only) @b :landmark: State board ;; A state agency
+- @b :landmark: ==@only State board== ;; A state agency
   - @b1 The license
   - @b2 A firm's permit
 - @a :users: AICPA ;; A group you join
@@ -63,7 +63,7 @@ svg h=250
 list plain
 - @p1 A reprimand, a fine, or probation
 - @p2 The license suspended for a while
-- (hl@p4) @p3 The license revoked
+- @p3 ==@p4 The license revoked==
 note @ct She can ask a court to review it
 ```
 
@@ -115,13 +115,13 @@ And the permit isn't forever. If a firm does audits, or reviews, or compilations
 # Who gave it is who can take it
 recap
 - @r1 The state board | @r1b Gives the license, and takes it
-- @r2 The AICPA | @r2b Can only expel a member
+- @r2 The AICPA | @r2b At most, expels a member
 - @r3 The IRS and the SEC | @r3b Can bar her from practice there
 - @r4 Work in another state | @r4b Two boards can discipline her
 - @r5 A firm's permit | @r5b CPAs own most, the rest work there
 ```
 
-Here it is on one screen. [r1] The state board gives a license, [r1b] so it's the only one that can take it. [r2] The AICPA [r2b] can throw out a member. [r3] The IRS and the SEC [r3b] can keep her from practicing before them. [r4] If she works in another state, [r4b] she answers to two boards. [r5] And for a firm's permit, [r5b] CPAs own more than half, and the other owners have to work there.
+Here it is on one screen. [r1] The state board gives a license, [r1b] so it's the only one that can take it. [r2] The AICPA [r2b] can throw out a member, at most. [r3] The IRS and the SEC [r3b] can keep her from practicing before them. [r4] If she works in another state, [r4b] she answers to two boards. [r5] And for a firm's permit, [r5b] CPAs own more than half, and the other owners have to work there.
 
 ## One from the book (question)
 

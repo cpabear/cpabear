@@ -1,0 +1,686 @@
+1
+00:00:00,600 --> 00:00:02,756
+Here's a bill for printer paper.
+
+2
+00:00:02,756 --> 00:00:06,716
+It's made out to Sloth
+Security, it's for $5,000,
+
+3
+00:00:06,716 --> 00:00:08,596
+and somebody approved it.
+
+4
+00:00:08,596 --> 00:00:10,516
+So Sloth paid it.
+
+5
+00:00:10,516 --> 00:00:15,156
+You could look at this bill all day,
+and you wouldn't find anything wrong.
+
+6
+00:00:15,156 --> 00:00:20,036
+But nobody ever delivered any paper,
+because there's no such supplier.
+
+7
+00:00:20,276 --> 00:00:23,236
+Dale Burrow works in
+Sloth's accounting office.
+
+8
+00:00:23,236 --> 00:00:26,215
+He printed this at home,
+he approved it at work,
+
+9
+00:00:26,215 --> 00:00:28,116
+and the money went to him.
+
+10
+00:00:28,116 --> 00:00:30,516
+Why would somebody like Dale do that?
+
+11
+00:00:30,516 --> 00:00:33,316
+And how would an auditor ever find it?
+
+12
+00:00:33,476 --> 00:00:35,792
+That's what we'll look at in this video.
+
+13
+00:00:36,492 --> 00:00:39,203
+First, what makes it fraud?
+
+14
+00:00:39,363 --> 00:00:44,323
+If Dale had paid a real bill twice
+by accident, that would be an error.
+
+15
+00:00:44,483 --> 00:00:46,643
+Fraud is on purpose.
+
+16
+00:00:46,643 --> 00:00:48,323
+And there are two kinds.
+
+17
+00:00:48,323 --> 00:00:51,283
+One is fraudulent financial reporting.
+
+18
+00:00:51,283 --> 00:00:53,523
+You'd call it cooking the books.
+
+19
+00:00:53,523 --> 00:00:55,043
+It's usually management,
+
+20
+00:00:55,043 --> 00:00:58,803
+and it's things like recording
+sales that never happened.
+
+21
+00:00:58,803 --> 00:01:00,483
+Nobody takes any money.
+
+22
+00:01:00,483 --> 00:01:03,283
+They make the company
+look better than it is.
+
+23
+00:01:03,283 --> 00:01:08,403
+The other one is misappropriation of
+assets, and that's just stealing.
+
+24
+00:01:08,403 --> 00:01:10,483
+Anyone who works there can do it.
+
+25
+00:01:10,483 --> 00:01:11,603
+That's Dale.
+
+26
+00:01:11,843 --> 00:01:13,875
+When you get a question on fraud,
+
+27
+00:01:13,875 --> 00:01:18,042
+check which kind it's asking about
+before you do anything else.
+
+28
+00:01:18,742 --> 00:01:23,505
+When there's fraud, you'll generally
+find the same three things behind it.
+
+29
+00:01:23,505 --> 00:01:25,345
+Let's look for them in Dale.
+
+30
+00:01:25,345 --> 00:01:31,425
+He owes $38,000 on his credit
+cards, and he hasn't told anybody.
+
+31
+00:01:31,585 --> 00:01:34,705
+That's pressure, or an incentive.
+
+32
+00:01:34,705 --> 00:01:36,065
+It's his reason.
+
+33
+00:01:36,385 --> 00:01:39,826
+Then, at Sloth, the same
+person can add a new
+
+34
+00:01:39,826 --> 00:01:42,225
+supplier and approve its bills.
+
+35
+00:01:42,225 --> 00:01:46,945
+So Dale can make one up, and pay
+it, and nobody else has to look.
+
+36
+00:01:46,945 --> 00:01:48,625
+That's the opportunity.
+
+37
+00:01:48,625 --> 00:01:50,225
+It's his chance.
+
+38
+00:01:50,225 --> 00:01:53,185
+And Dale doesn't see himself as a thief.
+
+39
+00:01:53,185 --> 00:01:56,433
+He tells himself that they've
+underpaid him for years,
+
+40
+00:01:56,433 --> 00:01:58,465
+so this is what they owe him.
+
+41
+00:01:58,465 --> 00:02:02,785
+That's rationalization, and
+the exam may call it attitude.
+
+42
+00:02:02,785 --> 00:02:04,625
+It's his excuse.
+
+43
+00:02:04,625 --> 00:02:08,705
+So there's a reason, a
+chance, and an excuse.
+
+44
+00:02:08,705 --> 00:02:10,464
+That's the fraud triangle.
+
+45
+00:02:11,164 --> 00:02:13,244
+Say you run Sloth.
+
+46
+00:02:13,244 --> 00:02:15,804
+Which of these can you do something about?
+
+47
+00:02:15,804 --> 00:02:20,044
+You can't pay off his cards, and
+you can't get inside his head.
+
+48
+00:02:20,204 --> 00:02:23,644
+But you can have somebody
+else approve the bills.
+
+49
+00:02:23,644 --> 00:02:27,964
+Then Dale would need a partner,
+and his chance gets a lot smaller.
+
+50
+00:02:28,204 --> 00:02:31,484
+So controls work mainly on opportunity.
+
+51
+00:02:31,484 --> 00:02:33,404
+That's good to know for the exam.
+
+52
+00:02:33,404 --> 00:02:36,604
+It also tells you what controls can't do.
+
+53
+00:02:36,604 --> 00:02:40,124
+The pressure's still there,
+and so is the excuse.
+
+54
+00:02:40,124 --> 00:02:42,466
+And if it's the boss who wants to cheat,
+
+55
+00:02:42,466 --> 00:02:44,764
+the boss can go around the controls.
+
+56
+00:02:44,764 --> 00:02:48,821
+That's called management override,
+and it's the next video.
+
+57
+00:02:49,521 --> 00:02:54,106
+A lot of theft is small, and it
+never gets close to material.
+
+58
+00:02:54,106 --> 00:02:56,106
+But not always.
+
+59
+00:02:56,106 --> 00:02:58,186
+Koss makes headphones.
+
+60
+00:02:58,186 --> 00:03:01,946
+In 2010, the SEC filed a case about it.
+
+61
+00:03:01,946 --> 00:03:05,146
+It alleged that since at least 2004,
+
+62
+00:03:05,146 --> 00:03:10,706
+the company's own head of accounting
+had stolen more than $30 million.
+
+63
+00:03:10,706 --> 00:03:13,757
+It also alleged that a
+senior accountant made
+
+64
+00:03:13,757 --> 00:03:16,026
+false journal entries to hide it.
+
+65
+00:03:16,026 --> 00:03:20,995
+After Koss found out, it corrected two
+years of its financial statements,
+
+66
+00:03:20,995 --> 00:03:23,786
+and three quarters of the next one.
+
+67
+00:03:23,786 --> 00:03:27,466
+So don't think of theft as
+somebody else's problem.
+
+68
+00:03:27,466 --> 00:03:31,509
+If it's big enough, or if hiding
+it bends the numbers enough,
+
+69
+00:03:31,509 --> 00:03:33,540
+the statements are wrong.
+
+70
+00:03:34,240 --> 00:03:35,587
+Now you try it.
+
+71
+00:03:35,587 --> 00:03:39,107
+You're auditing Polar, and
+you hear three things.
+
+72
+00:03:39,107 --> 00:03:42,467
+The bank can call its
+loan if profit drops.
+
+73
+00:03:42,467 --> 00:03:45,747
+The board of directors
+hasn't met since March.
+
+74
+00:03:45,747 --> 00:03:50,147
+And the CEO likes to say that
+rules are for accountants.
+
+75
+00:03:50,147 --> 00:03:53,187
+Which side of the triangle
+does each one go on?
+
+76
+00:03:53,187 --> 00:03:55,816
+Stop the video here, and work it out.
+
+77
+00:04:03,416 --> 00:04:05,490
+Ask what the fact gives them.
+
+78
+00:04:05,490 --> 00:04:09,290
+The loan gives them a reason
+to make profit look better.
+
+79
+00:04:09,290 --> 00:04:10,810
+That's pressure.
+
+80
+00:04:10,810 --> 00:04:14,090
+If the board isn't meeting,
+nobody's watching.
+
+81
+00:04:14,090 --> 00:04:17,690
+That gives them a chance,
+so it's opportunity.
+
+82
+00:04:17,690 --> 00:04:21,690
+And a boss who laughs at the
+rules already has an excuse.
+
+83
+00:04:21,690 --> 00:04:23,140
+That's attitude.
+
+84
+00:04:23,839 --> 00:04:26,980
+So what do you do when
+you're auditing Sloth,
+
+85
+00:04:26,980 --> 00:04:29,176
+and you've never heard of Dale?
+
+86
+00:04:29,176 --> 00:04:31,176
+You start with doubt.
+
+87
+00:04:31,176 --> 00:04:34,136
+Maybe Sloth has been honest for ten years.
+
+88
+00:04:34,136 --> 00:04:35,816
+You don't lean on that.
+
+89
+00:04:35,816 --> 00:04:40,485
+Then your team sits down and talks
+about how somebody could steal here,
+
+90
+00:04:40,485 --> 00:04:42,056
+and how they'd hide it.
+
+91
+00:04:42,056 --> 00:04:43,709
+You ask around, too.
+
+92
+00:04:43,709 --> 00:04:47,736
+You ask management, the board,
+and the people who do the work.
+
+93
+00:04:47,736 --> 00:04:50,576
+And you look for numbers
+that don't make sense.
+
+94
+00:04:50,576 --> 00:04:52,216
+Like office supplies.
+
+95
+00:04:52,216 --> 00:04:59,656
+They went from $120,000 to $210,000,
+and nobody can tell you why.
+
+96
+00:04:59,656 --> 00:05:01,856
+So you name the risk.
+
+97
+00:05:01,856 --> 00:05:04,429
+Somebody may have made up a supplier.
+
+98
+00:05:04,429 --> 00:05:06,954
+And any fraud risk is a significant risk,
+
+99
+00:05:06,954 --> 00:05:09,999
+so you have to look at
+the controls over it.
+
+100
+00:05:10,699 --> 00:05:13,579
+Now you need a test that fits that risk.
+
+101
+00:05:13,579 --> 00:05:16,012
+You could count every
+box in the warehouse,
+
+102
+00:05:16,012 --> 00:05:18,459
+and you'd never find a fake supplier.
+
+103
+00:05:18,699 --> 00:05:21,259
+So think about it from Dale's side.
+
+104
+00:05:21,259 --> 00:05:24,139
+The money has to come to him somehow.
+
+105
+00:05:24,139 --> 00:05:28,859
+So you take the list of suppliers, with
+their addresses and bank accounts.
+
+106
+00:05:28,859 --> 00:05:30,939
+You take the list of employees.
+
+107
+00:05:30,939 --> 00:05:33,659
+And you have a computer look for matches.
+
+108
+00:05:33,659 --> 00:05:35,339
+And there it is.
+
+109
+00:05:35,339 --> 00:05:39,339
+Evergreen is at 12 Maple
+Lane, and so is Dale.
+
+110
+00:05:39,339 --> 00:05:43,162
+You pull every bill from
+Evergreen, and there
+
+111
+00:05:43,162 --> 00:05:45,819
+are 18 of them, at $5,000 each.
+
+112
+00:05:45,819 --> 00:05:48,283
+That's $90,000.
+
+113
+00:05:48,983 --> 00:05:55,694
+Materiality for Sloth is
+$400,000, and Dale took $90,000.
+
+114
+00:05:55,694 --> 00:05:57,934
+So can you let it go?
+
+115
+00:05:57,934 --> 00:05:58,894
+No.
+
+116
+00:05:58,894 --> 00:06:01,240
+Fraud usually doesn't happen just once,
+
+117
+00:06:01,240 --> 00:06:03,293
+so you'd ask what else he touched,
+
+118
+00:06:03,293 --> 00:06:06,974
+and whether you can still trust
+what people have told you.
+
+119
+00:06:06,974 --> 00:06:09,214
+And you have to tell somebody.
+
+120
+00:06:09,214 --> 00:06:13,534
+Any fraud goes to management,
+at the right level, and soon.
+
+121
+00:06:13,534 --> 00:06:17,726
+It also goes to the board or the
+audit committee if management's in on
+
+122
+00:06:17,726 --> 00:06:22,494
+it, if it's somebody with a big role
+in the controls, or if it's material.
+
+123
+00:06:22,654 --> 00:06:27,774
+Dale approves payments, and that's
+a key control, so tell them, too.
+
+124
+00:06:27,934 --> 00:06:29,854
+And outside the company?
+
+125
+00:06:29,854 --> 00:06:31,774
+Ordinarily, no one.
+
+126
+00:06:31,774 --> 00:06:34,553
+It's confidential, unless
+something like a law or
+
+127
+00:06:34,553 --> 00:06:36,954
+a court order says that you have to.
+
+128
+00:06:37,654 --> 00:06:42,132
+So, there are two kinds,
+cooking the books and stealing.
+
+129
+00:06:42,132 --> 00:06:46,932
+There are three sides, a reason,
+a chance, and an excuse.
+
+130
+00:06:47,092 --> 00:06:49,652
+Controls work on the chance.
+
+131
+00:06:49,652 --> 00:06:52,572
+Every fraud risk is a significant risk,
+
+132
+00:06:52,572 --> 00:06:57,195
+and any fraud that you find goes
+to management, even a small one.
+
+133
+00:06:57,895 --> 00:06:59,489
+Here's one from the book.
+
+134
+00:06:59,729 --> 00:07:02,212
+There are four facts about Grizzly Inc.,
+
+135
+00:07:02,212 --> 00:07:06,609
+and you want the one that gives
+somebody a chance to cook the books.
+
+136
+00:07:06,609 --> 00:07:09,218
+Stop the video here, and work it out.
+
+137
+00:07:17,918 --> 00:07:20,398
+Ask what each fact gives them.
+
+138
+00:07:20,398 --> 00:07:24,789
+If one executive runs everything,
+and the board isn't really watching,
+
+139
+00:07:24,789 --> 00:07:26,878
+nobody's there to stop it.
+
+140
+00:07:26,878 --> 00:07:30,158
+That's a chance, so
+that's the opportunity.
+
+141
+00:07:30,318 --> 00:07:34,078
+The bonuses give them a
+reason, and that's pressure.
+
+142
+00:07:34,238 --> 00:07:37,038
+So does an industry where
+companies are failing.
+
+143
+00:07:37,038 --> 00:07:39,038
+That's pressure from the outside.
+
+144
+00:07:39,038 --> 00:07:43,038
+And fighting with the auditor all the
+time tells you about their attitude.
+
+145
+00:07:43,198 --> 00:07:45,758
+All four are fraud risk factors.
+
+146
+00:07:45,758 --> 00:07:48,150
+Only one of them is an opportunity.
+
+147
+00:07:48,850 --> 00:07:54,239
+So when you hear something odd about
+a company, ask if it's a reason,
+
+148
+00:07:54,239 --> 00:07:56,290
+a chance, or an excuse.
+
+149
+00:07:56,290 --> 00:08:01,116
+The full chapter is free on cpabear.com,
+along with practice questions,
+
+150
+00:08:01,116 --> 00:08:04,130
+and a simulation on fraud risk factors.
+
+151
+00:08:04,290 --> 00:08:06,770
+Dale had to hide from the controls.
+
+152
+00:08:06,770 --> 00:08:08,450
+The boss doesn't.
+
+153
+00:08:08,450 --> 00:08:12,782
+In the next video, we'll follow one
+journal entry that was made late at
+
+154
+00:08:12,782 --> 00:08:15,570
+night, four days after
+the books were closed.
+
+155
+00:08:15,570 --> 00:08:16,568
+See you there.

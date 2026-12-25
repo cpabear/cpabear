@@ -47,24 +47,26 @@ Panda makes tents. [c1] Its crew counts the canvas and the poles, [c2] the finis
 
 ```screen
 # FOB names the place where title passes
-svg h=626
+svg h=718
 <g data-at="r1"><text x="0" y="32" text-anchor="start" font-weight="500">FOB shipping point</text></g>
-<g data-at="r1" data-fx="fade"><icon name="warehouse" x="70" y="92" size="140" /><icon name="warehouse" x="1610" y="92" size="140" /><text x="70" y="272" text-anchor="middle">Supplier</text><text x="1610" y="272" text-anchor="middle">Panda</text></g>
-<road y="162" from="170" to="1510" around="840" data-at="r1" />
-<road y="162" from="170" to="1510" around="840" class="green" data-at="g1" />
-<g data-at="r1+0.4" data-fx="left"><icon name="truck" x="840" y="87" size="150" /></g>
-<g data-at="r1+0.4"><text x="840.0" y="272" text-anchor="middle">$30,000 of canvas</text></g>
-<g data-at="m1" data-hide=""><circle cx="178" cy="162" r="17" style="fill:var(--text)" /><text x="161" y="120" text-anchor="start" font-weight="500">Title passes here</text></g>
-<g data-at="d1" data-hide=""><text x="161" y="224" text-anchor="start">December 29</text></g>
+<g data-at="r1" data-fx="fade"><icon name="warehouse" x="70" y="116" size="140" /><icon name="warehouse" x="1610" y="116" size="140" /><text x="70" y="308" text-anchor="middle">Supplier</text><text x="1610" y="308" text-anchor="middle">Panda</text></g>
+<road y="186" from="230" to="1450" around="840" data-at="r1" />
+<road y="186" from="230" to="1450" around="840" class="green" data-at="g1" />
+<g data-at="r1+0.4" data-fx="left"><icon name="truck" x="840" y="111" size="150" /></g>
+<g data-at="r1+0.4"><text x="840" y="308" text-anchor="middle">$30,000 of canvas</text></g>
+<g data-at="m1" data-hide=""><circle cx="230" cy="186" r="37" style="fill:#ffffff" /><circle cx="230" cy="186" r="22" style="fill:var(--green)" /><path aria-hidden="true" d="M221 187l6 6l12 -13" style="fill:none;stroke:#ffffff;stroke-width:4.4;stroke-linecap:round;stroke-linejoin:round" /></g>
+<g data-at="m1" data-hide=""><text x="208" y="118" text-anchor="start" font-weight="500">Title passes here</text></g>
+<g data-at="d1" data-hide=""><text x="208" y="308" text-anchor="start">December 29</text></g>
 <g data-at="y1" data-hide=""><text x="1680" y="32" text-anchor="end" font-weight="500">Panda's: add $30,000</text></g>
-<g data-at="r2"><text x="0" y="372" text-anchor="start" font-weight="500">FOB destination</text></g>
-<g data-at="r2" data-fx="fade"><icon name="warehouse" x="70" y="432" size="140" /><icon name="warehouse" x="1610" y="432" size="140" /><text x="70" y="612" text-anchor="middle">Supplier</text><text x="1610" y="612" text-anchor="middle">Panda</text></g>
-<road y="502" from="170" to="1510" around="840" data-at="r2" />
-<g data-at="r2+0.4" data-fx="left"><icon name="truck" x="840" y="427" size="150" /></g>
-<g data-at="r2+0.4"><text x="840.0" y="612" text-anchor="middle">$20,000 of poles</text></g>
-<g data-at="m2" data-hide=""><circle cx="1502" cy="502" r="17" style="fill:var(--text)" /><text x="1519" y="460" text-anchor="end" font-weight="500">Title passes here</text></g>
-<g data-at="d2" data-hide=""><text x="1519" y="564" text-anchor="end">January 3</text></g>
-<g data-at="y2" data-hide=""><text x="1680" y="372" text-anchor="end" font-weight="500">The supplier's: leave it out</text></g>
+<g data-at="r2"><text x="0" y="424" text-anchor="start" font-weight="500">FOB destination</text></g>
+<g data-at="r2" data-fx="fade"><icon name="warehouse" x="70" y="508" size="140" /><icon name="warehouse" x="1610" y="508" size="140" /><text x="70" y="700" text-anchor="middle">Supplier</text><text x="1610" y="700" text-anchor="middle">Panda</text></g>
+<road y="578" from="230" to="1450" around="840" data-at="r2" />
+<g data-at="r2+0.4" data-fx="left"><icon name="truck" x="840" y="503" size="150" /></g>
+<g data-at="r2+0.4"><text x="840" y="700" text-anchor="middle">$20,000 of poles</text></g>
+<g data-at="m2" data-hide=""><circle cx="1450" cy="578" r="37" style="fill:#ffffff" /><circle cx="1450" cy="578" r="22" style="fill:var(--green)" /><path aria-hidden="true" d="M1441 579l6 6l12 -13" style="fill:none;stroke:#ffffff;stroke-width:4.4;stroke-linecap:round;stroke-linejoin:round" /></g>
+<g data-at="m2" data-hide=""><text x="1472" y="510" text-anchor="end" font-weight="500">Title passes here</text></g>
+<g data-at="d2" data-hide=""><text x="1472" y="700" text-anchor="end">January 3</text></g>
+<g data-at="y2" data-hide=""><text x="1680" y="424" text-anchor="end" font-weight="500">The supplier's: leave it out</text></g>
 ```
 
 FOB stands for free on board, and the words after it name the place where title passes. [r1] Say the papers read FOB shipping point. The shipping point is where the trip starts. [m1] So title passes right there, at the supplier's dock, when the goods are handed to the trucking company. [g1] From then on, they're Panda's, for the whole trip. [d1] That truck left on December 29. So at midnight on the 31st, the canvas belongs to Panda, even though nobody at Panda has seen it yet. [y1] Add the $30,000. [r2] Now here's a second truck, with $20,000 of tent poles. These papers read FOB destination. The destination is where the trip ends. [m2] So title doesn't pass until the poles get to Panda's dock, [d2] and that won't be until January 3. [y2] On December 31, they still belong to the supplier. Leave them out.
@@ -81,13 +83,15 @@ table On the road at midnight | Whose is it? | The count
 note @cost Add the cost, not the price ;; The customer will pay $22,000 for tents that cost ==@hc $14,000==.
 --- @short
 # On the road, only the shipping terms matter
-svg h=214
-<g data-at="short" data-fx="fade"><icon name="warehouse" x="70" y="20" size="140" /><icon name="warehouse" x="1610" y="20" size="140" /><text x="70" y="200" text-anchor="middle">Seller</text><text x="1610" y="200" text-anchor="middle">Buyer</text></g>
-<road y="90" from="170" to="1510" around="840" data-at="short" />
-<g data-at="short+0.4" data-fx="left"><icon name="truck" x="840" y="15" size="150" /></g>
-<g data-at="short+0.4"><text x="840.0" y="200" text-anchor="middle">December 31</text></g>
-<g data-at="sp" data-hide=""><circle cx="178" cy="90" r="17" style="fill:var(--text)" /><text x="161" y="48" text-anchor="start" font-weight="500">FOB shipping point</text></g>
-<g data-at="de" data-hide=""><circle cx="1502" cy="90" r="17" style="fill:var(--text)" /><text x="1519" y="48" text-anchor="end" font-weight="500">FOB destination</text></g>
+svg h=234
+<g data-at="short" data-fx="fade"><icon name="warehouse" x="70" y="26" size="140" /><icon name="warehouse" x="1610" y="26" size="140" /><text x="70" y="218" text-anchor="middle">Seller</text><text x="1610" y="218" text-anchor="middle">Buyer</text></g>
+<road y="96" from="230" to="1450" around="840" data-at="short" />
+<g data-at="short+0.4" data-fx="left"><icon name="truck" x="840" y="21" size="150" /></g>
+<g data-at="short+0.4"><text x="840" y="218" text-anchor="middle">December 31</text></g>
+<g data-at="sp" data-hide=""><circle cx="230" cy="96" r="37" style="fill:#ffffff" /><circle cx="230" cy="96" r="22" style="fill:var(--green)" /><path aria-hidden="true" d="M221 97l6 6l12 -13" style="fill:none;stroke:#ffffff;stroke-width:4.4;stroke-linecap:round;stroke-linejoin:round" /></g>
+<g data-at="sp" data-hide=""><text x="208" y="32" text-anchor="start" font-weight="500">FOB shipping point</text></g>
+<g data-at="de" data-hide=""><circle cx="1450" cy="96" r="37" style="fill:#ffffff" /><circle cx="1450" cy="96" r="22" style="fill:var(--green)" /><path aria-hidden="true" d="M1441 97l6 6l12 -13" style="fill:none;stroke:#ffffff;stroke-width:4.4;stroke-linecap:round;stroke-linejoin:round" /></g>
+<g data-at="de" data-hide=""><text x="1472" y="32" text-anchor="end" font-weight="500">FOB destination</text></g>
 table Terms | Whose is it on the road?
 - @sp FOB shipping point | **The buyer's**
 - @de FOB destination | **The seller's**

@@ -43,7 +43,7 @@ table tight Kodiak's return for 2026 |
 - (total) @g Gross profit | $300,000
 stack max=300000 What it left out
 - @out green 260000 $260,000 ;; Cash sales
-- (mark) @line 250000 25% of sales
+- (mark) @line! 250000 25% of sales
 ```
 
 Three years were over in April of 2030. So is Kodiak safe? Not yet. If a return leaves out a lot of income, three years become six. And a lot means more than 25% of the gross income that's on the return. So here's what Kodiak reported. [s] A million dollars in sales, [c] $700,000 for the goods, [g] and $300,000 of gross profit. [out] And it left out $260,000 of cash sales. 25% of what, though? Is it the sales, or the gross profit? [pause 2] [base] For a business, it's the sales, before you take anything off for the goods. [line] So the line's at $250,000. And Kodiak left out $260,000. That's 26%. It went over the line by $10,000.
@@ -62,7 +62,7 @@ timeline 2027..2034 pad=120
 note @all Now the whole return is open ;; @all2 Not only the cash sales
 ```
 
-Now put it on a line. [due] The clock started on April 15, 2027. [three] [a] Three years took it to April of 2030. [letter] The letter came in June of 2031, and that would've been too late. [b] But at 26%, Kodiak gets six years, [six] until April 15, 2033. So the letter's in time, and Kodiak does have to answer. And there's something worse. [all] When you get six years, they're for the whole return. [all2] So the IRS can look at the cash sales, and also at the travel, and the truck, and everything else on it.
+Now put it on a line. [due] The clock started on April 15, 2027. [three] [a] Three years took it to April of 2030. [letter] The letter came in June of 2031, and that would've been too late. [b] But at 26%, the IRS gets six years, [six] until April 15, 2033. So the letter's in time, and Kodiak does have to answer. And there's something worse. [all] Those six years are for the whole return. [all2] So the IRS can look at the cash sales, and also at the travel, and the truck, and everything else on it.
 
 ## If Kodiak had said something (told)
 
@@ -145,7 +145,7 @@ answers
 - @x1 March 10, 2030 ;; Both parts wrong
 ```
 
-Take the length first. [s] Polar reported $800,000, [o] and it left out $240,000. [p] Divide, and that's [p1] 30%. It's more than 25%, so it's six years. Now the start. Polar filed on March 10, but the return wasn't due until April 15. The later one wins, [d] so it starts on [d1] April 15, 2027. [e] And six years from there is [e1] [ok] April 15, 2033. [x3] If you got March 10, 2033, you had the six years right, but you started on the day that Polar filed. [x2] April 15, 2030 has the right start, and you missed the 25%. [x1] And March 10, 2030 missed both. You'll see a question like this built the same way every time, with one wrong answer for each step.
+Take the length first. [s] Polar reported $800,000, [o] and it left out $240,000. [p] Divide, and that's [p1] 30%. It's more than 25%, so it's six years. Now the start. Polar filed on March 10, but the return wasn't due until April 15. The later one wins, [d] so it starts on [d1] April 15, 2027. [e] And six years from there is [e1] [ok] April 15, 2033. [x3] If you got March 10, 2033, you had the six years right, but you started on the day that Polar filed. [x2] April 15, 2030 has the right start, and you missed the 25%. [x1] And March 10, 2030 missed both. A lot of questions are built like this one, with a wrong answer for each step that you could miss.
 
 ## Where to go next (outro)
 

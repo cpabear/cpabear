@@ -69,7 +69,7 @@ list tight
 - @hour (x) An outside bookkeeper, paid by the hour
 ```
 
-So how does a florist get in? Because she isn't there as a professional. She's there as Mia's mother. [i] Anyone can represent themselves. And for a person like Mia, [i2] close family can do it, too: a spouse, a parent, a child, a brother or sister, a grandparent. So can somebody who works full-time for her. [pa] For a partnership, it's [pa2] a general partner, or a full-time employee. [co] For a corporation, it's [co2] an officer, or a full-time employee. And they don't have to stop after the exam. They can go to Appeals. But the relationship has to be the right one. Say that Mia owns a corporation. Its full-time controller can speak for the corporation. [ctl] He can't speak for Mia, because he doesn't work for her. [hour] And a bookkeeper who comes in on Fridays, and gets paid by the hour, isn't an employee at all.
+So how does a florist get in? Because she isn't there as a professional. She's there as Mia's mother. [i] Anyone can represent themselves. And for a person like Mia, [i2] close family can do it, too: a spouse, a parent, a child, a brother or sister, a grandparent. So can somebody who works full-time for her. [pa] For a partnership, it's [pa2] a general partner, or a full-time employee. [co] For a corporation, it's [co2] an officer, or a full-time employee. And they don't have to stop after the exam. They can go to Appeals. But the relationship has to be the right one. Say that Mia owns a corporation. Its full-time controller can speak for the corporation. [ctl] He can't speak for Mia, because he doesn't work for her. [hour] And an outside bookkeeper, who comes in on Fridays and gets paid by the hour, isn't a full-time employee.
 
 ## Four hands on one return (return)
 
@@ -163,7 +163,7 @@ answers
 - @x3 An executor who prepares... ;; Real work, but as a fiduciary
 ```
 
-Everybody in this one gets paid, so pay won't help you. [c] The clerk keys in forms. That's typing, so she's out. [k] The controller prepares a whole corporate return. But it's her own employer's, and that's her job. [e] The executor does it as a fiduciary, for the estate. [b] That leaves the banker. He's retired, he isn't a CPA, and it's only for a friend. [b2] None of that matters. [ok] He was paid $400 to prepare a Schedule C, so he's a preparer, and he needs a {PTIN|P tin}. [x1] If you picked the clerk, remember that you need more than a paycheck. [x2] The controller and [x3] the executor both do real tax work. It's the job that they do it in that lets them out. And if the banker had done it for free, he'd be out, too.
+Everybody in this one gets paid, so pay won't help you. [c] The clerk keys in forms. That's typing, so she's out. [k] The controller prepares a whole corporate return. But it's her own employer's, and that's her job. [e] The executor does it as a fiduciary, for the estate. [b] That leaves the banker. He's retired, nobody says that he's a CPA, and it's only for a friend. [b2] None of that matters. [ok] He was paid $400 to prepare a Schedule C, so he's a preparer, and he needs a {PTIN|P tin}. [x1] If you picked the clerk, remember that you need more than a paycheck. [x2] The controller and [x3] the executor both do real tax work. It's the job that they do it in that lets them out. And if the banker had done it for free, he'd be out, too.
 
 ## Where to go next (outro)
 

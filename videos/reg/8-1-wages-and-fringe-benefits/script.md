@@ -2,7 +2,7 @@
 number: 8.1
 title: Wages and // fringe benefits
 subtitle: Everything that ends up in box 1
-bear: coffee
+bear: jumping-for-joy
 ---
 
 ## A number that looks wrong (hook)

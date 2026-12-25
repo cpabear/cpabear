@@ -33,7 +33,7 @@ table Framework | Where the rules come from | Who uses it
 - @f5 Other basis | A definite set of logical rules | Not many
 ```
 
-GAAP is made for everybody. But sometimes, the reader needs something else. A set of rules like that is called a special-purpose framework, and there are five. [f1] The cash basis is what Sloth Bear uses. Most firms modify it a little, and record a few more things, like equipment and long-term debt. [f2] The tax basis uses the same rules as the tax return. [f3] With a regulatory basis, a government agency sets the rules. Insurance companies report that way to their states. [f4] With a contractual basis, the rules are in an agreement, like a bank loan. [f5] And the last one is any other definite, logical set of rules that covers everything material. You won't see it often.
+GAAP is made for everybody. But sometimes, the reader needs something else. A set of rules like that is called a special-purpose framework, and there are five. [f1] The cash basis is what Sloth Bear uses. Many firms modify it a little, and record a few more things, like equipment and long-term debt. [f2] The tax basis uses the same rules as the tax return. [f3] With a regulatory basis, a government agency sets the rules. Insurance companies report that way to their states. [f4] With a contractual basis, the rules are in an agreement, like a bank loan. [f5] And the last one is any other definite, logical set of rules that covers everything material. You won't see it often.
 
 ## Wrong by which rules? (ruler)
 
@@ -76,9 +76,9 @@ svg h=660
 <rect x="0" y="0" width="686" height="640" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <rect data-at="o1+1.6" data-fx="sweep" x="327.3" y="260.8" width="216.9" height="13.1" fill="var(--marker)" />
 <rect data-at="o1+2" data-fx="sweep" x="35.5" y="304.8" width="177.4" height="13.1" fill="var(--marker)" />
-<rect data-at="o2+0.6" data-fx="sweep" x="35.5" y="376.8" width="306.3" height="13.1" fill="var(--marker)" />
-<rect data-at="o2+5" data-fx="sweep" x="562.3" y="464.8" width="110.5" height="13.1" fill="var(--marker)" />
-<rect data-at="o2+5.4" data-fx="sweep" x="35.5" y="508.8" width="377.9" height="13.1" fill="var(--marker)" />
+<rect data-at="o2+2.6" data-fx="sweep" x="35.5" y="376.8" width="306.3" height="13.1" fill="var(--marker)" />
+<rect data-at="o2+7" data-fx="sweep" x="562.3" y="464.8" width="110.5" height="13.1" fill="var(--marker)" />
+<rect data-at="o2+7.4" data-fx="sweep" x="35.5" y="508.8" width="377.9" height="13.1" fill="var(--marker)" />
 <rect data-at="o3+2.6" data-fx="sweep" x="191.6" y="552.8" width="203.0" height="13.1" fill="var(--marker)" />
 <text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text><path class="gr" d="M40 68H646" />
 <text x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
@@ -100,7 +100,7 @@ note @o3 The opinion is still clean ;; It is an emphasis of matter
 note @o4 Management ;; Decides that the framework is acceptable
 ```
 
-Now our report. [o1] The opinion is that the statements are presented fairly, in accordance with the cash basis, as described in Note 1. It doesn't say GAAP. [o2] Then we add a section called Basis of Accounting. It says that the statements are on the cash basis, that Note 1 describes it, and that it isn't GAAP. [o3] That's an emphasis of matter, since it points to a note. So it also says that our opinion isn't modified. We have to write this one. It isn't our choice. [o4] There's a small change farther down, as well. Sloth Bear's management picked this framework, so the report says that it's responsible for deciding that it's acceptable.
+Now our report. [o1] The opinion is that the statements are presented fairly, in accordance with the cash basis, as described in Note 1. It doesn't say GAAP. [o2] Then, after the usual Basis for Opinion, we add a section called Basis of Accounting. It says that the statements are on the cash basis, that Note 1 describes it, and that it isn't GAAP. [o3] That's an emphasis of matter, since it points to a note. So it also says that our opinion isn't modified. We have to write this one. It isn't our choice. [o4] There's a small change farther down, as well. Sloth Bear's management picked this framework, so the report says that it's responsible for deciding that it's acceptable.
 
 ## Who can read it? (alert)
 
@@ -115,7 +115,7 @@ note @al! Restriction on Use ;; "...intended ==@al+4 solely== for..." and it nam
 text @why Anyone can look up the tax rules. Nobody else has Kodiak's loan agreement.
 ```
 
-For two of the five, that isn't enough. [c1] Say that Kodiak Corp. has a loan, and the agreement has its own rules for income. Kodiak knows those rules, and so does the bank. If a supplier picks up the statements, they could get everything wrong. [c2] A regulator's rules are like that, too. [al] So we add an other-matter paragraph, called Restriction on Use. It names who the report is for, and says that nobody else should use it. [why] Cash basis and tax basis reports don't need it, since those rules aren't private. Now, we don't have to stop Kodiak from passing a copy around. We just have to say who it was written for.
+For two of the five, that isn't enough. [c1] Say that Kodiak Corp. has a loan, and the agreement has its own rules for income. Kodiak knows those rules, and so does the bank. If a supplier picks up the statements, they could get everything wrong. [c2] A regulator's rules are like that, too. So the report says what these statements were prepared for. [al] And we add an other-matter paragraph, called Restriction on Use. It names who the report is for, and says that nobody else should use it. [why] Cash basis and tax basis reports don't need it, since those rules weren't written for just one or two readers. Now, we don't have to stop Kodiak from passing a copy around. We just have to say who it was written for.
 
 ## When everyone will read it (general)
 
@@ -205,4 +205,4 @@ answers
 
 ## Where to go next (outro)
 
-So a clean opinion doesn't always mean GAAP. Read which rules it names. [links] The full chapter is free on cpabear.com, along with practice questions on all of it. [next] So far, every report has given some assurance. In the next video, we'll prepare and compile statements, and give none at all. Sometimes we don't even write a report. [date] See you there.
+So a clean opinion doesn't always mean GAAP. Read which rules it names. [links] The full chapter is free on cpabear.com, along with practice questions on all of it. [next] So far, nearly every report has given some assurance. In the next video, we'll prepare and compile statements, and give none at all. Sometimes we don't even write a report. [date] See you there.

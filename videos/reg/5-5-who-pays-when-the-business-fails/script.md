@@ -19,7 +19,7 @@ table tight
 text @w Who has to ==@pay pay the rest==?
 ```
 
-Nina and Omar opened a bowling alley, and they each put in $50,000. Nina ran it, and Omar mostly bowled. Now it's closing. [a] It owes $300,000. [b] They sell the lanes, the pins, and all the shoes, and they get $180,000. [c] So there's $120,000 left to pay. [w] Can the creditors take Nina's house for it? What about [pay] Omar's? [title] Nothing you've heard so far can tell you. It depends on what kind of business it was, so in this video, we'll let it fail four times.
+Nina and Omar opened a bowling alley, and they each put in $50,000. Nina ran it, and Omar mostly bowled. Now it's closing. [a] It owes $300,000. [b] They sell the lanes, the pins, and all the shoes, and they get $180,000. [c] So there's $120,000 left to pay. [w] Can the creditors [pay] take Nina's house for it? What about Omar's? [title] Nothing you've heard so far can tell you. It depends on what kind of business it was, so in this video, we'll let it fail four times.
 
 ## With no papers (general)
 
@@ -69,7 +69,7 @@ table What Omar does | Is he taking part in control?
 - @a1 Votes to sell the whole business | @a2! No
 - @b1 Repairs the lanes, as a paid contractor | @b2! No
 - @c1 Orders the supplies, and hires the staff | @c2! Yes
-note @u He can owe a supplier who took him for a general partner ;; Under the older uniform act, called RULPA. Many newer laws drop this rule
+note @u He can owe a supplier who took him for a general partner ;; Under the older uniform act, called RULPA. Newer laws drop this rule
 ```
 
 So what if he doesn't stay out of it? The exam still asks about an older rule here. If a limited partner takes part in control of the business, he can lose his wall. So which of these is control? [a1] Omar votes to sell the whole business. [pause 1] [a2] That isn't control. An owner can vote on the big things. [b1] He fixes the lanes, and they pay him for it. [pause 1] [b2] That's fine, too. He can work there. [c1] He orders the supplies, and hires the staff. [pause 1] [c2] Now he's running it. [u] And if a supplier dealt with him, and had good reason to think that he was a general partner, then he can owe that supplier. This is from the older uniform act. Newer laws have dropped it, so read the question to see which law it gives you.
@@ -115,12 +115,12 @@ table What the CPA firm can't pay | Nina | Omar
 - @a0 The rent on its office | @a1 Protected | @a2 Protected
 - @b0 Omar's careless audit | @b1 Protected | @b2 Owes it
 - @c0 His assistant's bad audit, which he approved carelessly | @c1 Protected | @c2 Owes it
-text @firm The **firm's own assets** can go to any of them
+text @firm The **firm's own assets** are always exposed
 ```
 
 And the fourth time, it's an LLP. You'll mostly see these at law firms and accounting firms, so let's say that Nina and Omar are CPAs. An LLP is a general partnership that has registered, and both of them get a wall. [a0] If the firm can't pay its rent, [a1] neither of them owes it, [a2] at least in most states. [b0] But say that Omar does a careless audit, and a client sues. [b1] Nina had nothing to do with it, so her wall holds. [b2] His doesn't, because nobody gets a wall against their own mistakes. [c0] And what if his assistant did the bad work, and Omar signed off without really looking? [c2] Being careless about the people you supervise is your own mistake, too, [c1] and Nina's still safe. [firm] The firm itself always has to pay what it can, no matter who made the mistake.
 
-## Four times (four)
+## Four times (recap)
 
 ```screen
 # The same $120,000, four times

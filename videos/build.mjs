@@ -82,7 +82,9 @@ const icon = (id) => {
   if (EXTRA[id]) return `<svg class="icon" viewBox="0 0 24 24">${EXTRA[id]}</svg>`;
   const path = join(icons, `${id}.mjs`);
   if (!existsSync(path)) return fail(`there is no lucide icon "${id}"`), "";
-  const body = /node: (\[[\s\S]*?\n  \]|\[.*\]),?\n/.exec(readFileSync(path, "utf8"));
+  const file = readFileSync(path, "utf8"), renamed = /^export \{ default \} from '\.\/([\w-]+)\.mjs'/.exec(file);
+  if (renamed) return icon(renamed[1]); // an older name
+  const body = /node: (\[[\s\S]*?\n  \]|\[.*\]),?\n/.exec(file);
   const node = Function(`return ${body ? body[1] : "[]"}`)();
   if (!node.length) fail(`could not read the icon "${id}"`);
   return `<svg class="icon" viewBox="0 0 24 24">${node.map(([tag, { key, ...a }]) => `<${tag} ${Object.entries(a).map(([k, v]) => `${k}="${v}"`).join(" ")} />`).join("")}</svg>`;

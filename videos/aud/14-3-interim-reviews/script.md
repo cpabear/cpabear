@@ -49,7 +49,7 @@ list numbers
 note @oth! Another CPA, who isn't Kodiak's auditor ;; Would use other standards, the SSARSs
 ```
 
-But listening only helps if you know how the engine usually sounds. That's why this kind of review is for a company's own auditor. [u1] We audit Kodiak every year, so we know what 41% means. [u2] We understand its internal control, and we ask what's changed since the audit. [u3] And the quarter follows the same accounting rules as the year. We put the terms in writing first, so nobody at the bank thinks that this is an audit. [oth] If a {CPA|C P A} who isn't Kodiak's auditor did this, they'd use the review standards for accountants, and that's another video.
+But listening only helps if you know how the engine usually sounds. That's why this kind of review is for a company's own auditor. [u1] We audit Kodiak every year, so we know what 41% means. [u2] We understand its internal control, and we ask what's changed since the audit. [u3] And the quarter follows the same accounting rules as the year. We put the terms in writing first, so nobody at Kodiak thinks that this is an audit. [oth] If a {CPA|C P A} who isn't Kodiak's auditor did this, they'd use the review standards for accountants, and that's another video.
 
 ## Compare first (compare)
 
@@ -126,31 +126,31 @@ svg h=656
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="686" height="636" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <rect data-at="r1+0.4" data-fx="sweep" x="35.5" y="110.8" width="576.2" height="13.1" fill="var(--marker)" />
-<rect data-at="r2+1" data-fx="sweep" x="273.9" y="234.8" width="335.1" height="13.1" fill="var(--marker)" />
-<rect data-at="r2+1.6" data-fx="sweep" x="35.5" y="278.8" width="209.4" height="13.1" fill="var(--marker)" />
-<rect data-at="r2+4.5" data-fx="sweep" x="494.0" y="322.8" width="60.1" height="13.1" fill="var(--marker)" />
-<rect data-at="r2+4.9" data-fx="sweep" x="35.5" y="366.8" width="302.7" height="13.1" fill="var(--marker)" />
-<rect data-at="r3+1.4" data-fx="sweep" x="460.8" y="436.8" width="158.7" height="13.1" fill="var(--marker)" />
-<rect data-at="r3+1.8" data-fx="sweep" x="35.5" y="480.8" width="451.6" height="13.1" fill="var(--marker)" />
+<rect data-at="r3+2.8" data-fx="sweep" x="273.9" y="392.8" width="335.1" height="13.1" fill="var(--marker)" />
+<rect data-at="r3+3.4" data-fx="sweep" x="35.5" y="436.8" width="209.4" height="13.1" fill="var(--marker)" />
+<rect data-at="r3+6.5" data-fx="sweep" x="494.0" y="480.8" width="60.1" height="13.1" fill="var(--marker)" />
+<rect data-at="r3+6.9" data-fx="sweep" x="35.5" y="524.8" width="302.7" height="13.1" fill="var(--marker)" />
+<rect data-at="r2+1.8" data-fx="sweep" x="460.8" y="234.8" width="158.7" height="13.1" fill="var(--marker)" />
+<rect data-at="r2+2.2" data-fx="sweep" x="35.5" y="278.8" width="451.6" height="13.1" fill="var(--marker)" />
 <text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text><path class="gr" d="M40 68H646" />
 <text x="40" y="122" font-weight="500" style="font-size:32px">Independent Auditor's Review Report</text>
 <rect x="40" y="162" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="180" width="520" height="7" rx="3.5" fill="var(--line)" />
-<text x="40" y="246" style="font-size:32px">...principally of analytical procedures</text>
-<text x="40" y="290" style="font-size:32px">and inquiries... substantially less</text>
-<text x="40" y="334" style="font-size:32px">in scope than an audit... we do not</text>
-<text x="40" y="378" style="font-size:32px">express an opinion.</text>
-<text x="40" y="448" style="font-size:32px">Based on our review, we are not aware</text>
-<text x="40" y="492" style="font-size:32px">of any material modifications that should</text>
-<text x="40" y="536" style="font-size:32px">be made...</text>
+<text x="40" y="246" style="font-size:32px">Based on our review, we are not aware</text>
+<text x="40" y="290" style="font-size:32px">of any material modifications that should</text>
+<text x="40" y="334" style="font-size:32px">be made...</text>
+<text x="40" y="404" style="font-size:32px">...principally of analytical procedures</text>
+<text x="40" y="448" style="font-size:32px">and inquiries... substantially less</text>
+<text x="40" y="492" style="font-size:32px">in scope than an audit... we do not</text>
+<text x="40" y="536" style="font-size:32px">express an opinion.</text>
 <text x="40" y="604" style="font-size:32px">November 6, Year 2</text>
 </g>
 [right]
 note @r1 The title ;; Says "review"
-note @r2 Not an audit ;; Much less work, and no opinion
-note @r3 The conclusion ;; Not aware of any changes it needs
+note @r2 The conclusion comes first ;; Not aware of any material changes
+note @r3 Then, why it isn't an audit ;; Much less work, and no opinion
 ```
 
-Say that Kodiak fixes it. Here's our report. [r1] The title says "review," so nobody takes it for an audit. [r2] It says that a review is mostly analytical procedures and inquiries, that it's substantially less than an audit, and that we don't express an opinion. [r3] And then comes our conclusion. "We are not aware of any material modifications that should be made." Read that closely. We're not saying that the numbers are right. We're saying that nothing we heard tells us they're wrong. That's what we can honestly say by Friday.
+Say that Kodiak fixes it. Here's our report. [r1] The title says "review," so nobody takes it for an audit. [r2] Our conclusion comes first. "We are not aware of any material modifications that should be made." Read that closely. We're not saying that the numbers are right. We're saying that nothing we heard tells us they're wrong. [r3] Then the report says why we're so careful. A review is mostly analytical procedures and inquiries, it's substantially less than an audit, and we don't express an opinion. That's what we can honestly say by Friday.
 
 ## What would you do? (try)
 

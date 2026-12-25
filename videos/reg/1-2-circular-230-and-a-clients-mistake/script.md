@@ -23,7 +23,7 @@ list plain
 - @quit Walk away?
 ```
 
-Leo runs a bakery, and he does his own taxes. This year, he's had enough, and he hires Nora, who's a CPA. He gives her last year's return to look at. [a] There's the flour and the butter, [b] and there's the rent. [v1] There's a lease on the delivery van. [v2] And there's a lease on a second van. Nora's been to the bakery. There's only one van. So she asks him. [mark] And Leo says, "Oh, that's my son's car." It's $9,600 a year, and it isn't a business expense. This return went to the IRS nine months ago. So what does Nora have to do? [irs] Does she call the IRS? [fix] Does she fix the return herself? [quit] Or does she walk away? [title] In this video, you'll find out what a tax professional does about a client's mistake, and who gets to decide.
+Leo runs a bakery, and he does his own taxes. This year, he's had enough, and he hires Nora, who's a CPA. He gives her last year's return to look at. [a] There's the flour and the butter, [b] and there's the rent. [v1] There's a lease on the delivery van. [v2] And there's a lease on a second van. Nora's been to the bakery. There's only one van. So she asks him. [mark] And Leo says, "Oh, that's my son's car." It's $9,600 a year, and it isn't a business expense. This return went to the IRS last April. So what does Nora have to do? [irs] Does she call the IRS? [fix] Does she fix the return herself? [quit] Or does she walk away? [title] In this video, you'll find out what a tax professional does about a client's mistake, and who gets to decide.
 
 ## She had to ask (ask)
 
@@ -107,7 +107,7 @@ buckets
   - @k1 The return she prepared, and hasn't delivered
 ```
 
-It's April, and now they're fighting about her bill. Leo won't pay, and he wants his papers back. Can Nora keep them until he does? [g] Not the ones that are his. [g1] The receipts and the lease papers, [g2] the W-2s, the bank records, whatever he needs to file his taxes, she has to give back promptly. She can keep copies. [k] But what about the thing that she made? [k1] The new return's finished, and it's still on her desk. That's her own work, and she can hold it until he pays.
+It's April, and now they're fighting about her bill. Leo won't pay, and he wants his papers back. Can Nora keep them until he does? [g] Not the ones that are his. [g1] The receipts and the lease papers, [g2] the W-2s, the bank records, whatever he needs to file his taxes, she has to give back promptly. She can keep copies. [k] But what about the thing that she made? [k1] The new return's finished, and it's still on her desk. That's her own work, and she can hold it until he pays. Watch for one fact in a question, though. If the state's law lets her keep a client's records in a fight like this, she only has to give back what goes with his return, and let him look at the rest, and copy it.
 
 ## Two clients, one building (conflict)
 
@@ -139,7 +139,7 @@ So here it is on one screen. [r1] If something looks wrong, [r1b] you ask. [r2] 
 
 ## One from the book (question)
 
-Here's one from the book. It's another old mistake, but this time a different firm prepared the return, and it left out some income. The question is what has to happen first. [stop] Stop the video here, and work it out. [pause 8]
+Here's one from the book. It's another old mistake, but this time a different firm prepared the return, and it left out some income. The question is what the CPA has to do. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
@@ -156,10 +156,10 @@ answers
 - @ok Promptly advise Grizzly...
 - @x1 Report the omission to the IRS... ;; That is up to the client
 - @x2 Prepare and file an amended... ;; So is that
-- @x3 Withdraw from the engagement... ;; Not without telling Grizzly
+- @x3 Withdraw from the engagement... ;; Nothing requires it
 ```
 
-It doesn't matter that another firm made the mistake. The CPA knows about it now. [a1] So who hears about it? [a2] [ok] The client does, promptly, along with what can happen because of it. [b1] Did you pick reporting it to the IRS? [b2] [x1] There's no such duty, and there's no 30-day clock for it. [c1] Filing an amended return [c2] [x2] may be a good idea, but only Grizzly can say yes to it. [d1] And quitting on the spot [d2] [x3] would leave Grizzly without the one thing that it was owed, which was the news. Withdrawing comes later, if Grizzly won't fix it. And if Grizzly does say no? You still don't call the IRS.
+It doesn't matter that another firm made the mistake. The CPA knows about it now. [a1] So who hears about it? [a2] [ok] The client does, promptly, along with what can happen because of it. [b1] Did you pick reporting it to the IRS? [b2] [x1] There's no such duty, and there's no 30-day clock for it. [c1] Filing an amended return [c2] [x2] may be a good idea, but only Grizzly can say yes to it. [d1] And quitting on the spot [d2] [x3] would leave Grizzly without the one thing that it was owed, which was the news. The CPA can keep the job, as long as this year's return is right. And if Grizzly won't fix the old one? You still don't call the IRS.
 
 ## Where to go next (outro)
 

@@ -1,0 +1,713 @@
+1
+00:00:00,600 --> 00:00:05,160
+This is a small piece of the program
+that pays the bills at Ursa Security.
+
+2
+00:00:05,160 --> 00:00:09,400
+If a payment is over $5,000,
+it waits for a manager.
+
+3
+00:00:09,400 --> 00:00:12,440
+At least, that's what it said in January.
+
+4
+00:00:12,440 --> 00:00:16,240
+By October, it said $50,000.
+
+5
+00:00:16,240 --> 00:00:18,280
+Somebody added a zero.
+
+6
+00:00:18,280 --> 00:00:21,560
+Nothing broke, and nobody
+got an error message.
+
+7
+00:00:21,560 --> 00:00:26,547
+But for months, payments of
+$12,000 and $30,000 went out,
+
+8
+00:00:26,547 --> 00:00:29,400
+and no manager ever saw them.
+
+9
+00:00:29,400 --> 00:00:33,880
+How does a zero get into a
+program without anybody noticing?
+
+10
+00:00:33,880 --> 00:00:36,343
+In this video, we'll follow one change,
+
+11
+00:00:36,343 --> 00:00:39,975
+from the day somebody asks for
+it to the day it goes live,
+
+12
+00:00:39,975 --> 00:00:44,007
+and find the places where that
+zero should've been stopped.
+
+13
+00:00:44,707 --> 00:00:47,647
+There was nothing wrong
+with the approval itself.
+
+14
+00:00:47,647 --> 00:00:51,804
+It lives inside one program,
+and it works on every payment,
+
+15
+00:00:51,804 --> 00:00:54,687
+so we call it an application control.
+
+16
+00:00:54,687 --> 00:00:56,687
+The same program has others.
+
+17
+00:00:56,687 --> 00:00:58,687
+It matches the bill to the order.
+
+18
+00:00:58,687 --> 00:01:00,927
+It looks for the same bill twice.
+
+19
+00:01:00,927 --> 00:01:04,607
+And it prints a report that the
+controller reads every month.
+
+20
+00:01:04,607 --> 00:01:07,967
+But all four of them
+are just lines of code.
+
+21
+00:01:07,967 --> 00:01:11,807
+If somebody can change the code,
+they can change any of them.
+
+22
+00:01:11,807 --> 00:01:15,647
+So underneath, you need
+general IT controls.
+
+23
+00:01:15,647 --> 00:01:19,407
+The exam's blueprint calls
+them IT general controls.
+
+24
+00:01:19,407 --> 00:01:20,767
+It's the same thing.
+
+25
+00:01:20,767 --> 00:01:23,007
+They don't look at any one payment.
+
+26
+00:01:23,007 --> 00:01:25,459
+They look after the program itself.
+
+27
+00:01:26,159 --> 00:01:29,665
+So how should a change get into a program?
+
+28
+00:01:29,665 --> 00:01:31,585
+There are five stops.
+
+29
+00:01:31,585 --> 00:01:36,305
+First, somebody who needs the
+change asks for it, in writing.
+
+30
+00:01:36,305 --> 00:01:38,065
+A programmer writes it.
+
+31
+00:01:38,065 --> 00:01:41,825
+Then it gets tested, and
+not on the real thing.
+
+32
+00:01:41,825 --> 00:01:44,661
+The company keeps a separate
+copy of the system,
+
+33
+00:01:44,661 --> 00:01:47,665
+so that a mistake can't
+touch a real payment.
+
+34
+00:01:47,825 --> 00:01:51,425
+Next, it gets approved, and by two sides.
+
+35
+00:01:51,425 --> 00:01:53,265
+IT says that it works.
+
+36
+00:01:53,265 --> 00:01:56,156
+And the business owner, who
+might be the controller,
+
+37
+00:01:56,156 --> 00:01:58,305
+says that it's what they asked for.
+
+38
+00:01:58,305 --> 00:02:02,065
+And at the end, somebody moves
+it into the live system.
+
+39
+00:02:02,065 --> 00:02:03,985
+They call that production.
+
+40
+00:02:03,985 --> 00:02:07,505
+The person who does that can't
+be the person who wrote it.
+
+41
+00:02:07,505 --> 00:02:11,693
+If you remember one thing from
+this video, make it that one.
+
+42
+00:02:12,393 --> 00:02:13,747
+Now watch the zero.
+
+43
+00:02:13,747 --> 00:02:16,467
+Marlow is a programmer at Ursa.
+
+44
+00:02:16,467 --> 00:02:19,347
+Nobody asked for a new limit.
+
+45
+00:02:19,347 --> 00:02:22,495
+But in June, Marlow opened
+the payment program,
+
+46
+00:02:22,495 --> 00:02:27,027
+meaning to work on something else,
+and typed one zero too many.
+
+47
+00:02:27,187 --> 00:02:30,307
+Nobody tested it, and nobody approved it.
+
+48
+00:02:30,307 --> 00:02:33,507
+Then Marlow moved the
+program into production.
+
+49
+00:02:33,507 --> 00:02:34,627
+That was allowed.
+
+50
+00:02:34,627 --> 00:02:36,947
+Marlow had access to both ends.
+
+51
+00:02:36,947 --> 00:02:40,067
+So the zero went straight through.
+
+52
+00:02:40,067 --> 00:02:42,787
+In this story, it was an accident.
+
+53
+00:02:42,787 --> 00:02:44,707
+But it didn't have to be.
+
+54
+00:02:44,707 --> 00:02:47,998
+If one person can write the
+code and put it to work,
+
+55
+00:02:47,998 --> 00:02:51,267
+that person can turn off
+any control in the program.
+
+56
+00:02:51,267 --> 00:02:53,782
+It's the same problem
+as somebody who handles
+
+57
+00:02:53,782 --> 00:02:55,876
+the cash and keeps the records.
+
+58
+00:02:56,576 --> 00:02:58,896
+So what does the auditor do?
+
+59
+00:02:59,056 --> 00:03:02,113
+You get a list of every change
+that went live this year,
+
+60
+00:03:02,113 --> 00:03:04,176
+and you get it from the system.
+
+61
+00:03:04,336 --> 00:03:09,376
+If you asked for a stack of approved
+requests, the zero wouldn't be in it.
+
+62
+00:03:09,536 --> 00:03:12,336
+Then you pick some, and check the stops.
+
+63
+00:03:12,336 --> 00:03:15,776
+Here are four of them,
+and three have a problem.
+
+64
+00:03:15,776 --> 00:03:17,096
+Can you find them?
+
+65
+00:03:17,096 --> 00:03:19,514
+Stop the video here, and work it out.
+
+66
+00:03:27,114 --> 00:03:28,714
+The first one's fine.
+
+67
+00:03:28,714 --> 00:03:34,634
+On 2204, IT approved it, but
+nobody from the business did.
+
+68
+00:03:34,634 --> 00:03:38,901
+Maybe it works perfectly, and
+it isn't what anybody wanted.
+
+69
+00:03:38,901 --> 00:03:44,341
+2207 is our zero, and it
+missed almost everything.
+
+70
+00:03:44,341 --> 00:03:48,891
+And 2210 looks good, until
+you see that Perry wrote it,
+
+71
+00:03:48,891 --> 00:03:50,474
+and Perry moved it.
+
+72
+00:03:50,474 --> 00:03:52,474
+It had two approvals.
+
+73
+00:03:52,474 --> 00:03:55,422
+But Perry could've changed
+it again on the way in.
+
+74
+00:03:56,122 --> 00:03:57,882
+What if it can't wait?
+
+75
+00:03:57,882 --> 00:04:01,402
+It's Saturday night, and the
+payment program crashes.
+
+76
+00:04:01,402 --> 00:04:03,402
+Nobody's going to call a meeting.
+
+77
+00:04:03,882 --> 00:04:09,722
+So companies have an emergency path,
+and that's fine, if it's done right.
+
+78
+00:04:09,722 --> 00:04:13,915
+The programmer gets access to
+the live system, just for this,
+
+79
+00:04:13,915 --> 00:04:16,362
+and everything they do gets logged.
+
+80
+00:04:16,362 --> 00:04:19,242
+They fix it, and write
+down what they changed.
+
+81
+00:04:19,242 --> 00:04:21,322
+The access gets shut off.
+
+82
+00:04:21,322 --> 00:04:25,562
+And on Monday, the change goes back
+through the stops that it skipped.
+
+83
+00:04:25,562 --> 00:04:28,922
+Somebody tests it, and
+both sides approve it.
+
+84
+00:04:28,922 --> 00:04:31,562
+Then watch how often this happens.
+
+85
+00:04:31,562 --> 00:04:34,353
+If half of the changes
+at Ursa are emergencies,
+
+86
+00:04:34,353 --> 00:04:37,136
+people have found a way around the rules.
+
+87
+00:04:37,836 --> 00:04:40,796
+Changes are one kind of general control.
+
+88
+00:04:40,796 --> 00:04:42,556
+Access is another.
+
+89
+00:04:42,796 --> 00:04:46,956
+Who can get into the system at
+all, and what can they do there?
+
+90
+00:04:47,196 --> 00:04:50,796
+People should get what their
+job needs, and nothing more.
+
+91
+00:04:50,796 --> 00:04:53,116
+That's called least privilege.
+
+92
+00:04:53,116 --> 00:04:57,176
+When the job ends, so does the
+access, and every so often,
+
+93
+00:04:57,176 --> 00:05:02,236
+managers go down the list, and ask if
+everybody on it still belongs there.
+
+94
+00:05:02,876 --> 00:05:07,036
+Then there are the administrators,
+who can do nearly anything.
+
+95
+00:05:07,036 --> 00:05:11,516
+You can't take that away, because
+somebody has to keep the system running.
+
+96
+00:05:11,516 --> 00:05:15,620
+So you keep a log of what they
+do, one that they can't edit,
+
+97
+00:05:15,620 --> 00:05:17,516
+and somebody else reads it.
+
+98
+00:05:17,516 --> 00:05:20,547
+If they read their own
+log, that isn't a control.
+
+99
+00:05:21,247 --> 00:05:23,585
+And the third kind is about operations.
+
+100
+00:05:23,585 --> 00:05:28,801
+Every night, Ursa's system posts the
+day's work to the general ledger.
+
+101
+00:05:28,801 --> 00:05:30,881
+On Monday, it ran.
+
+102
+00:05:30,881 --> 00:05:33,281
+On Tuesday, it didn't.
+
+103
+00:05:33,441 --> 00:05:35,281
+What if nobody noticed?
+
+104
+00:05:35,281 --> 00:05:38,321
+Then a day of payments isn't in the books.
+
+105
+00:05:38,481 --> 00:05:40,521
+So the system sends an alert,
+
+106
+00:05:40,521 --> 00:05:45,841
+and IT confirms that the whole job
+ran again before anybody starts work.
+
+107
+00:05:45,841 --> 00:05:47,361
+Backups go here, too.
+
+108
+00:05:47,361 --> 00:05:50,401
+A company can make one
+every night for years,
+
+109
+00:05:50,401 --> 00:05:53,921
+and find out that it doesn't work
+on the day that it needs it.
+
+110
+00:05:53,921 --> 00:05:55,395
+So it tests them.
+
+111
+00:05:56,095 --> 00:05:58,702
+Why does an auditor care so much?
+
+112
+00:05:58,862 --> 00:06:01,182
+Because of how you test a computer.
+
+113
+00:06:01,342 --> 00:06:05,998
+In March, you follow one payment
+of $6,000 through Ursa's system,
+
+114
+00:06:05,998 --> 00:06:08,302
+and it waits for a manager.
+
+115
+00:06:08,462 --> 00:06:11,277
+A computer does the same thing every time,
+
+116
+00:06:11,277 --> 00:06:14,702
+so one test can be enough
+for the whole year.
+
+117
+00:06:14,702 --> 00:06:17,822
+But only if nobody changed the program.
+
+118
+00:06:17,822 --> 00:06:20,542
+And you know that from
+the general controls.
+
+119
+00:06:20,542 --> 00:06:23,462
+At Ursa, somebody did change it.
+
+120
+00:06:23,462 --> 00:06:27,222
+So your test in March says
+nothing about October.
+
+121
+00:06:27,222 --> 00:06:29,342
+And it isn't only the approval.
+
+122
+00:06:29,342 --> 00:06:33,702
+If Marlow could change one line,
+Marlow could change any of them.
+
+123
+00:06:33,702 --> 00:06:38,222
+So the match, the duplicate check,
+and the report are in doubt, too.
+
+124
+00:06:38,222 --> 00:06:41,182
+The exam's word for that is pervasive.
+
+125
+00:06:41,182 --> 00:06:46,104
+Now you'll have to test a lot more,
+or find your evidence somewhere else.
+
+126
+00:06:46,804 --> 00:06:51,004
+When a question gives you a
+weakness, ask which hole it is.
+
+127
+00:06:51,004 --> 00:06:54,524
+If a bad change got in,
+look at the five stops.
+
+128
+00:06:54,524 --> 00:06:57,964
+If the wrong person got
+in, look at access.
+
+129
+00:06:57,964 --> 00:07:01,004
+If something didn't run, it's operations.
+
+130
+00:07:01,004 --> 00:07:03,266
+And if the hole is in any of these,
+
+131
+00:07:03,266 --> 00:07:06,555
+everything that sits on
+top of it is in doubt.
+
+132
+00:07:07,255 --> 00:07:08,832
+Here's one from the book.
+
+133
+00:07:08,992 --> 00:07:13,472
+People have left Polar, and
+14 of them can still sign in.
+
+134
+00:07:13,632 --> 00:07:17,392
+All four choices are real
+controls, and good ones.
+
+135
+00:07:17,392 --> 00:07:20,432
+You want the one that fixes this hole.
+
+136
+00:07:20,432 --> 00:07:22,685
+Stop the video here, and work it out.
+
+137
+00:07:31,385 --> 00:07:33,782
+How did those accounts stay open?
+
+138
+00:07:33,782 --> 00:07:37,302
+At Polar, IT waits for the manager to ask.
+
+139
+00:07:37,302 --> 00:07:40,102
+Managers get busy, and they forget.
+
+140
+00:07:40,102 --> 00:07:45,222
+So IT never hears about it, and
+14 accounts are still open.
+
+141
+00:07:45,382 --> 00:07:48,582
+But somebody always knows
+when a person leaves.
+
+142
+00:07:48,582 --> 00:07:51,542
+HR does, because it stops paying them.
+
+143
+00:07:51,542 --> 00:07:54,736
+So let HR's records tell IT, every time,
+
+144
+00:07:54,736 --> 00:07:57,942
+and nobody has to remember anything.
+
+145
+00:07:58,102 --> 00:08:01,142
+New passwords every 90 days won't help.
+
+146
+00:08:01,142 --> 00:08:04,822
+If your account still works, you
+can change the password, too.
+
+147
+00:08:04,822 --> 00:08:08,313
+A locked server room keeps
+people away from the machines,
+
+148
+00:08:08,313 --> 00:08:11,382
+but nobody has to touch
+the machine to sign in.
+
+149
+00:08:11,382 --> 00:08:15,628
+And a stronger login for administrators
+does nothing about two clerks
+
+150
+00:08:15,628 --> 00:08:17,362
+from accounts payable.
+
+151
+00:08:18,062 --> 00:08:21,982
+So the zero didn't get in
+because the approval was bad.
+
+152
+00:08:21,982 --> 00:08:25,982
+It got in because one person
+could reach both ends.
+
+153
+00:08:25,982 --> 00:08:28,734
+The full chapter is free on cpabear.com,
+
+154
+00:08:28,734 --> 00:08:32,302
+along with practice questions
+on all three kinds.
+
+155
+00:08:32,302 --> 00:08:34,777
+In the next video, we'll go up a level,
+
+156
+00:08:34,777 --> 00:08:37,422
+to the controls inside the program.
+
+157
+00:08:37,422 --> 00:08:40,769
+We'll type in a batch of
+invoices with a mistake in it,
+
+158
+00:08:40,769 --> 00:08:42,702
+and see which total catches it.
+
+159
+00:08:42,702 --> 00:08:43,745
+See you there.

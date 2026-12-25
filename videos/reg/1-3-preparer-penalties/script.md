@@ -29,7 +29,7 @@ table Her position | It has to have
 note @k The penalty is for a position with less than that ;; And only if she knew, or should have known
 ```
 
-First, when is there a penalty at all? It isn't enough that the IRS said no. Good preparers lose arguments all the time. It's about how strong her position was when she took it. [q] If she says nothing about it to the IRS, she needs strong support, [q2] called substantial authority. [d] If she points it out on a form that goes with the return, [d2] a reasonable basis will do, and that's less. [s] And for a tax shelter, [s2] she has to believe that it'll probably win, whether she points it out or not. The next unit starts with that ladder. [k] For now, a position below the line is called unreasonable, and Vera pays if she knew that, or should have known.
+First, when is there a penalty at all? It isn't enough that the IRS said no. Good preparers lose arguments all the time. It's about how strong her position was when she took it. [q] If she says nothing about it to the IRS, she needs strong support, [q2] called substantial authority. [d] If she points it out on a form that goes with the return, [d2] a reasonable basis will do, and that's less. [s] And for a tax shelter, [s2] she has to believe that it'll probably win, whether she points it out or not. The next unit starts with that ladder. [k] For now, a position below the line is called unreasonable, and Vera pays if she knew that, or should have known. She's off the hook only if she can show reasonable cause, and good faith.
 
 ## She should have known (half)
 
@@ -89,7 +89,7 @@ table For returns filed in 2027 | Each time
 - (hl@ch2) @ch She endorsed a client's refund check | @ch1 $665
 ```
 
-The other penalties work in another way. The tax can be perfect, and she still owes them, because they're for not following the steps. [s] Say she forgot to sign a return. For returns filed in 2027, [s1] that's $65, each time. [n] It's the same if she leaves off her preparer number, [c] or doesn't give the client a copy, [k] or doesn't keep a copy or a list for three years. Those stop at $33,000 a year. [ch] But one of them's a lot more. If she endorses a client's refund check, [ch1] that's $665, every time. [ch2] It doesn't matter if she puts the money straight into the client's account. She can't touch the check. You don't have to know the $65 or the $665. They move with inflation, so a question will give them to you.
+The other penalties work in another way. The tax can be perfect, and she still owes them, because they're for not following the steps. [s] Say she forgot to sign a return. For returns filed in 2027, [s1] that's $65, each time. [n] It's the same if she leaves off her preparer number, [c] or doesn't give the client a copy, [k] or doesn't keep a copy or a list for three years. Each of those stops at $33,000 a year. [ch] But one of them's a lot more. If she endorses a client's refund check, [ch1] that's $665, every time. [ch2] It doesn't matter if the money goes into a trust account that she keeps for her clients. She can't cash that check, or sign it over. You don't have to know the $65 or the $665. They move with inflation, so a question will give them to you.
 
 ## Four things that need a checklist (credits)
 
@@ -106,7 +106,7 @@ note @each $665 for each one that she skips ;; Not for each return
 note @boys "I'm 22, and my sons are 10 and 11" ;; Ask, and write down the answer
 ```
 
-There's one more $665. Four things on a return get claimed wrong so often that a paid preparer has to do some extra work on them. [e] The earned income credit. [c] The child tax credit. [a] The American Opportunity credit, for college. [h] And head of household status. For each one, Vera has to fill in a checklist, called Form 8867, and keep her worksheets for three years. [boys] And she has to ask when an answer doesn't sound right. If a client's 22, and has sons who are 10 and 11, she can't just type that in. [each] If she skips the work, it's $665 for each item, and not for each return. So one return with three of these on it could cost her almost $2,000.
+There's one more $665. Four things on a return get claimed wrong so often that a paid preparer has to do some extra work on them. [e] The earned income credit. [c] The child tax credit. [a] The American Opportunity credit, for college. [h] And head of household status. If a return has any of them, Vera has to fill in a checklist, called Form 8867, send it in with the return, and keep her worksheets for three years. [boys] And she has to ask when an answer doesn't sound right. If a client's 22, and has sons who are 10 and 11, she can't just type that in. [each] If she skips the work, it's $665 for each item, and not for each return. So one return with three of these on it could cost her almost $2,000.
 
 ## Vera's whole season (season)
 
@@ -115,7 +115,7 @@ There's one more $665. Four things on a return get claimed wrong so often that a
 table | How many | Each | Total
 - @a Clients' returns she didn't sign | 5 | $65 | @a1! $325
 - @b Refund checks she endorsed | 1 | $665 | @b1! $665
-- @c Items with no checklist | @c0 2 | $665 | @c1! $1,330
+- @c Items with no checklist | @c0! 2 | $665 | @c1! $1,330
 - @d Her sister's free return, not signed | 1 | None | @d1! $0
 - (total) @t Total | | | @t1! $2,320
 ```

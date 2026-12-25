@@ -87,23 +87,31 @@ Now Social Security, and this one has nothing to do with what went in. It depend
 ```screen
 # Then see how far it goes past two lines
 svg h=250
-<g data-at="base" data-fx="sweep"><bar x="0" y="86" width="840" height="60" class="gray" /></g>
-<g data-at="mid" data-fx="sweep"><bar x="846" y="86" width="296" height="60" class="dark" /></g>
-<g data-at="top" data-fx="sweep"><bar x="1148" y="86" width="432" height="60" class="green" /></g>
+<g data-at="base" data-fx="sweep"><bar x="0" y="86" width="893" height="60" class="gray" /></g>
+<g data-at="mid" data-fx="sweep"><bar x="899" y="86" width="315" height="60" class="dark" /></g>
+<g data-at="top" data-fx="sweep"><bar x="1220" y="86" width="460" height="60" class="green" /></g>
 <text data-at="base" x="0" y="52">None of it taxed</text>
-<text data-at="l1" x="843" y="204" text-anchor="middle" font-weight="500">$25,000</text>
-<text data-at="l2" x="1145" y="204" text-anchor="middle" font-weight="500">$34,000</text>
-<text data-at="mid" x="994" y="52" text-anchor="middle">Up to 50%</text>
-<text data-at="top" x="1364" y="52" text-anchor="middle">Up to 85%</text>
-<text data-at="you" x="1580" y="204" text-anchor="end" font-weight="500">$47,000</text>
-table | Alma's benefits
-- @w1 85% of what is over $34,000 | $11,050
-- @w2 Plus, for the part in the middle | 4,500
-- (total) @w3 Taxable | $15,550
-- (quiet) @w4 The most it can be: 85% of $18,000 | $15,300
+<text data-at="l1" x="896" y="204" text-anchor="middle" font-weight="500">$25,000</text>
+<text data-at="l2" x="1217" y="204" text-anchor="middle" font-weight="500">$34,000</text>
+<text data-at="mid" x="1056" y="52" text-anchor="middle">Up to 50%</text>
+<text data-at="top" x="1450" y="52" text-anchor="middle">Up to 85%</text>
+<text data-at="you" x="1680" y="204" text-anchor="end" font-weight="500">$47,000</text>
+table If you are | First line | Second line
+- @sg Single, or head of household | $25,000 | $34,000
+- @mar Married, filing jointly | $32,000 | $44,000
+--- @work
+# $15,300 of her $18,000 is taxed
+table @w1
+- @w1 85% of the $13,000 over the second line | $11,050
+- @w2 Half of the $9,000 between the lines | 4,500
+- @w3 Together | $15,550
+- (total) @w4 But no more than 85% of $18,000 | $15,300
+stack @w5 max=18000 Alma's Social Security: $18,000
+- @w5 green 15300 $15,300 ;; Taxed
+- @w5 gray 2700 $2,700 ;; Not taxed
 ```
 
-Then compare it with two lines. For somebody who's single, [l1] the first line is at $25,000. [base] Under that, none of her benefits are taxed. [l2] The second is at $34,000. [mid] In between, up to half of them can be. [top] And past that, up to 85%. [you] Alma's at $47,000, so she's $13,000 over the second line. [w1] Take 85% of that $13,000, and it's $11,050. [w2] Then add $4,500 for the part in the middle. That's half of the $9,000 between the lines. [w3] That gives you $15,550. [w4] But no more than 85% of her benefits can ever be taxed, and that's $15,300. It's the smaller one, so $15,300 is the answer. If you're married, and you file jointly, the lines are at $32,000 and $44,000.
+Then compare it with two lines. [sg] For somebody who's single, [l1] the first line is at $25,000. [base] Under that, none of her benefits are taxed. [l2] The second is at $34,000. [mid] In between, up to half of them can be. [top] And past that, up to 85%. [mar] For a married couple who file jointly, the lines are higher. [you] Now, Alma's at $47,000, so she's $13,000 over the second line. [work] So [w1] take 85% of that $13,000, and it's $11,050. [w2] Then add $4,500 for the part in the middle. That's half of the $9,000 between the lines. [w3] That gives you $15,550. [w4] But no more than 85% of her benefits can ever be taxed, and that's $15,300. [w5] So $15,300 is taxed.
 
 ## Work it out for Bruno (try)
 
@@ -118,6 +126,8 @@ table tight
 - @e Second line | $34,000
 [right]
 countdown
+[full]
+note @h Between the lines, take the smaller ;; Half of what is over the first line, or half of the benefits
 --- @done
 # Bruno is in the middle, so take the smaller half
 eq @w1 $21,000 + $2,000 + $6,000 | @w2 **= $29,000**
@@ -127,7 +137,7 @@ table Take the smaller | Amount
 note @w5 $1,000, if you forget the bond interest ;; He would be only $2,000 over the first line
 ```
 
-Your turn. Alma's friend Bruno is single, too. [a] He has a pension of $21,000. [b] His city bonds pay $2,000. [c] And he gets $12,000 of Social Security. [d] [e] The two lines are the same. How much of his Social Security is taxed? Here's a hint. If he's between the lines, it's half of what's over the first one, or half of his benefits, whichever's smaller. [stop] Stop the video here, and work it out. [pause 8] [done] First, his provisional income. [w1] It's $21,000, plus the $2,000, plus half of his benefits. [w2] That's $29,000, so he's in the middle. [w3] He's $4,000 over the first line, and half of that is $2,000. [w4] Half of his benefits is $6,000. So $2,000 is taxed. [w5] If you got $1,000, you left out the interest from the bonds.
+Your turn. Alma's friend Bruno is single, too. [a] He has a pension of $21,000. [b] His city bonds pay $2,000. [c] And he gets $12,000 of Social Security. [d] [e] The two lines are the same. How much of his Social Security is taxed? [h] If he's between them, it's half of what's over the first line, or half of his benefits, whichever's smaller. [stop] Stop the video here, and work it out. [pause 8] [done] First, his provisional income. [w1] It's $21,000, plus the $2,000, plus half of his benefits. [w2] That's $29,000, so he's in the middle. [w3] He's $4,000 over the first line, and half of that is $2,000. [w4] Half of his benefits is $6,000. So $2,000 is taxed. [w5] If you got $1,000, you left out the interest from the bonds.
 
 ## Too early (early)
 
@@ -162,12 +172,12 @@ So let's put Alma's year together. [t] $66,000 came in. [p] The pension and the 
 ## The steps (recap)
 
 ```screen
-# Two questions for retirement money
+# Tax it once, and test Social Security
 recap
 - @r1 Was it taxed going in? | @r1b If not, all of it is taxed now
 - @r2 A Roth, after 5 years | @r2b Comes out free
 - @r3 An annuity | @r3b What she paid ÷ what she expects
-- @r4 Social Security | @r4b Other income + city bonds + half
+- @r4 Social Security | @r4b Count city bonds, and half of it
 - @r5 The most that can be taxed | @r5b 85% of the benefits
 ```
 

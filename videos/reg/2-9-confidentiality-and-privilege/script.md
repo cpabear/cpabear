@@ -44,7 +44,7 @@ svg h=640
 <text x="290" y="128" text-anchor="middle">Polar's tax return</text>
 <text x="290" y="328" text-anchor="middle">Hugo's worksheets</text>
 <text x="290" y="528" text-anchor="middle">The advice memo</text>
-<g data-at="yes!"><path d="M572 126V50H622V64H668V126ZM620 126V64M682 126V42H732V56H776V126" fill="#fff" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><path d="M545 100H800V196H545Z" fill="var(--tint)" stroke="var(--green)" stroke-width="5" stroke-linejoin="round" /><path d="M803 148H836" fill="none" stroke="var(--green)" stroke-width="12" /></g>
+<g data-at="yes!"><path d="M572 126V50H622V64H668V126ZM620 126V64M682 126V42H732V56H776V126" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><path d="M545 100H800V196H545Z" fill="var(--tint)" stroke="var(--green)" stroke-width="5" stroke-linejoin="round" /><path d="M803 148H836" fill="none" stroke="var(--green)" stroke-width="12" /></g>
 <text data-at="ask" x="910" y="106" font-weight="500">The insurance agent</text>
 <text data-at="shut!" x="910" y="158" class="ax">Shut, until Polar consents in writing</text>
 --- @ex
@@ -69,7 +69,7 @@ svg h=640
 <text x="290" y="128" text-anchor="middle">Polar's tax return</text>
 <text x="290" y="328" text-anchor="middle">Hugo's worksheets</text>
 <text x="290" y="528" text-anchor="middle">The advice memo</text>
-<g data-at="o!"><path d="M572 326V250H622V264H668V326ZM620 326V264M682 326V242H732V256H776V326" fill="#fff" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><path d="M545 300H800V396H545Z" fill="var(--tint)" stroke="var(--green)" stroke-width="5" stroke-linejoin="round" /><path d="M803 348H836" fill="none" stroke="var(--green)" stroke-width="12" /></g>
+<g data-at="o!"><path d="M572 326V250H622V264H668V326ZM620 326V264M682 326V242H732V256H776V326" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><path d="M545 300H800V396H545Z" fill="var(--tint)" stroke="var(--green)" stroke-width="5" stroke-linejoin="round" /><path d="M803 348H836" fill="none" stroke="var(--green)" stroke-width="12" /></g>
 <text data-at="w" x="910" y="306" font-weight="500">The IRS, in a civil exam</text>
 <text data-at="o!" x="910" y="358" style="fill:var(--green-text)">Open: it's return preparation</text>
 <text data-at="m" x="910" y="506" font-weight="500">The IRS, in a civil exam</text>
@@ -94,8 +94,8 @@ svg h=640
 <text x="290" y="128" text-anchor="middle">Polar's tax return</text>
 <text x="290" y="328" text-anchor="middle">Hugo's worksheets</text>
 <text x="290" y="528" text-anchor="middle">The advice memo</text>
-<g><path d="M572 326V250H622V264H668V326ZM620 326V264M682 326V242H732V256H776V326" fill="#fff" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><path d="M545 300H800V396H545Z" fill="var(--tint)" stroke="var(--green)" stroke-width="5" stroke-linejoin="round" /><path d="M803 348H836" fill="none" stroke="var(--green)" stroke-width="12" /></g>
-<g data-at="o2!"><path d="M572 526V450H622V464H668V526ZM620 526V464M682 526V442H732V456H776V526" fill="#fff" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><path d="M545 500H800V596H545Z" fill="var(--tint)" stroke="var(--green)" stroke-width="5" stroke-linejoin="round" /><path d="M803 548H836" fill="none" stroke="var(--green)" stroke-width="12" /></g>
+<g><path d="M572 326V250H622V264H668V326ZM620 326V264M682 326V242H732V256H776V326" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><path d="M545 300H800V396H545Z" fill="var(--tint)" stroke="var(--green)" stroke-width="5" stroke-linejoin="round" /><path d="M803 348H836" fill="none" stroke="var(--green)" stroke-width="12" /></g>
+<g data-at="o2!"><path d="M572 526V450H622V464H668V526ZM620 526V464M682 526V442H732V456H776V526" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><path d="M545 500H800V596H545Z" fill="var(--tint)" stroke="var(--green)" stroke-width="5" stroke-linejoin="round" /><path d="M803 548H836" fill="none" stroke="var(--green)" stroke-width="12" /></g>
 <text x="910" y="306" font-weight="500">The IRS, two months ago</text>
 <text x="910" y="358" class="ax">Open already</text>
 <text data-at="crim2" x="910" y="506" font-weight="500">The criminal investigators</text>
