@@ -3,9 +3,9 @@ import { useSyncExternalStore } from "react";
 // The side of the window the Ask AI panel sits on, on desktop: the right by
 // default, or the left, from the button in the panel's header. It goes on
 // <html> as data-ask-ai-side, which the stylesheets read, and into
-// localStorage, so it holds across pages and visits, on book pages and in
-// the exam view alike. The flashcards' study view keeps the panel on the
-// right, whatever the reader chose for the rest (fixAskSide).
+// localStorage, so it holds across the book's pages and visits. The exam view
+// and the flashcards' study view keep the panel on the right, whatever the
+// reader chose for the rest (fixAskSide).
 
 export type Side = "left" | "right";
 

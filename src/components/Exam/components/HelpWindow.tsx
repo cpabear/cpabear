@@ -445,9 +445,8 @@ const TOPICS: Topic[] = [
         <p>
           Ask AI, at the right of the toolbar, is a study assistant. It opens beside the test and
           reads the question on your screen, your answer to it and, for a simulation, its exhibits
-          and your responses so far. Pick a suggested question or type your own. The arrow at the
-          top of its panel moves it to the other side of the screen, and its inner edge drags to
-          make it wider or narrower.
+          and your responses so far. Pick a suggested question or type your own. Drag the
+          left edge of its panel to make it wider or narrower.
         </p>
         <p>
           It does not give away an answer unless you ask for it. The clock keeps running while it is

@@ -7,6 +7,7 @@ import { noteAskOpened } from "@site/src/components/SiteData/collect";
 import Launcher from "./Launcher";
 import CornerToggle from "./Toggle";
 import { watchQuestions } from "./page";
+import { useIsExam } from "./screen";
 import { applySavedAskSide, fixAskSide } from "./side";
 import { applySavedAskWidth } from "./width";
 import {
@@ -61,9 +62,10 @@ export default function AskAIRoot(): React.JSX.Element | null {
     return () => window.removeEventListener(ASK_AI_FLAG.event, onChange);
   }, []);
 
-  // The flashcards have their Ask AI button at the right, and the panel opens
-  // there.
-  useEffect(() => fixAskSide(onFlashcards), [onFlashcards]);
+  // The exam view and the flashcards have their Ask AI button at the right,
+  // and the panel opens there.
+  const fixedSide = useIsExam() || onFlashcards;
+  useEffect(() => fixAskSide(fixedSide), [fixedSide]);
 
   // Moving from chapter to chapter keeps the panel open and the chat going,
   // since the chat is often about where the reader goes next (an answer's
