@@ -157,6 +157,11 @@
     padding: 5px 0 0;
   }
 
+  /* With every tool hidden, the question gets their row. */
+  .tools:empty {
+    display: none;
+  }
+
   .tool {
     padding: 0 10px;
     color: #374151;

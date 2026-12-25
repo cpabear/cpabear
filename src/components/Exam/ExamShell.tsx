@@ -9,7 +9,7 @@ import {
   useState,
 } from "react";
 
-import { useExamLook } from "@site/src/components/Practice/settings";
+import { type ExamTool, useExamLook, useExamTools } from "@site/src/components/Practice/settings";
 import { noteAnswer } from "@site/src/components/SiteData/collect";
 import { Bar } from "./components/Bar";
 import { CardFoot, CardHead } from "./components/BookCard";
@@ -127,14 +127,21 @@ export default function ExamShell(props: ExamShellProps) {
     undefined,
     () => kept?.session ?? initialSession(exam, props.startAt),
   );
-  const [calculatorOpen, setCalculatorOpen] = useState(false);
-  const [helpOpen, setHelpOpen] = useState(false);
+  // A tool that the reader has hidden from the book look's bar has no window
+  // either. One left open comes back, as it was, with its button.
+  const isShown = useExamTools();
+  const hasTool = (tool: ExamTool) => !bookLook || isShown(tool);
+  const [calculator, setCalculatorOpen] = useState(false);
+  const calculatorOpen = calculator && hasTool("calculator");
+  const [help, setHelpOpen] = useState(false);
+  const helpOpen = help && hasTool("help");
   // The spreadsheet stays mounted once opened, so that closing it keeps its contents.
   const [spreadsheet, setSpreadsheet] = useState<"unused" | "open" | "closed">("unused");
   // A phone has no room for it beside a question. A window made that small only
   // hides it, contents and all.
   const small = useSmallScreen();
-  const spreadsheetOpen = spreadsheet === "open" && !small;
+  const hasSpreadsheet = !small && hasTool("spreadsheet");
+  const spreadsheetOpen = spreadsheet === "open" && hasSpreadsheet;
   // The floating windows, from back to front: the one pressed comes to the
   // front, and the others keep their order.
   const [stack, setStack] = useState<WindowKey[]>([]);
@@ -339,7 +346,7 @@ export default function ExamShell(props: ExamShellProps) {
         helpOpen={helpOpen}
         onToggleCalculator={toggleCalculator}
         onToggleSpreadsheet={toggleSpreadsheet}
-        hasSpreadsheet={!small}
+        hasSpreadsheet={hasSpreadsheet}
         onOpenOverview={() => setOverviewOpen(true)}
         onToggleHelp={toggleHelp}
       />
@@ -354,10 +361,16 @@ export default function ExamShell(props: ExamShellProps) {
         <Bar
           title={exam.title}
           tools={{
-            calculator: { pressed: calculatorOpen, onClick: toggleCalculator },
-            spreadsheet: small ? null : { pressed: spreadsheetOpen, onClick: toggleSpreadsheet },
-            overview: { pressed: overviewOpen, onClick: () => setOverviewOpen((open) => !open) },
-            help: { pressed: helpOpen, onClick: toggleHelp },
+            calculator: hasTool("calculator")
+              ? { pressed: calculatorOpen, onClick: toggleCalculator }
+              : null,
+            spreadsheet: hasSpreadsheet
+              ? { pressed: spreadsheetOpen, onClick: toggleSpreadsheet }
+              : null,
+            overview: hasTool("overview")
+              ? { pressed: overviewOpen, onClick: () => setOverviewOpen((open) => !open) }
+              : null,
+            help: hasTool("help") ? { pressed: helpOpen, onClick: toggleHelp } : null,
           }}
           settings={settings}
           onSwitchView={() => {

@@ -552,6 +552,10 @@ const topicsFor = (book: boolean): Topic[] => [
           The settings also change the size of the text in questions and exhibits, and hide or show
           Ask AI. Both choices carry over to the rest of the site.
         </p>
+        <p>
+          In the CPA Bear layout, you can hide any of the tools in the bar, this help included. Turn
+          a tool on again in the settings to bring it back.
+        </p>
       </>
     ),
   },
