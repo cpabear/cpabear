@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-not-for-profit-accounting.expenses-column.card-matters.v1",
+          "id": "far-not-for-profit-accounting.expenses-column.card-matters.v2",
           "preset": "card-matters",
           "text": "Picture the NFP recording the $25,000 expense but forgetting the release. The column without donor restrictions is then $25,000 too low, so the NFP seems to have run a shortfall. The restricted column is $25,000 too high, so the donor is told that scholarship money is still waiting when students already have it. Total net assets are right, so nothing flags the error.\n\nPutting the expense in the restricted column causes a different problem. The open column would no longer show the full cost of running the NFP, and a reader adding up its expenses there would come out short.",
           "followups": [
             "Does a release change total net assets?",
-            "What entry records the release?",
+            "Where do releases appear on the statement of activities?",
             "Does depreciation go in this column too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-not-for-profit-accounting.expenses-column.card-plain": 1,
         "far-not-for-profit-accounting.expenses-column.card-example": 1,
-        "far-not-for-profit-accounting.expenses-column.card-matters": 1
+        "far-not-for-profit-accounting.expenses-column.card-matters": 2
       }
     },
     {
@@ -1487,22 +1487,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-not-for-profit-accounting.underwater-endowment.card-matters.v1",
+          "id": "far-not-for-profit-accounting.underwater-endowment.card-matters.v2",
           "preset": "card-matters",
           "text": "If the loss went to net assets without donor restrictions, the restricted class would still show $400,000 while the investments behind it were worth $370,000. The open column would be $30,000 too low, and the NFP's daily operations would seem to have lost money when only the endowment did.\n\nDonors care about the shortfall itself. A fund that is underwater and still being spent may never climb back to what they gave. That is why the NFP discloses the fair value, the original gift, the gap, and the board's policy on spending from such funds.",
           "followups": [
             "How is investment return on an endowment classified?",
-            "Who decides the amount that must be maintained?",
+            "May the NFP still spend from an underwater fund?",
             "Does an underwater fund stop being perpetual?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-not-for-profit-accounting.underwater-endowment.card-plain": 1,
         "far-not-for-profit-accounting.underwater-endowment.card-steps": 1,
-        "far-not-for-profit-accounting.underwater-endowment.card-matters": 1
+        "far-not-for-profit-accounting.underwater-endowment.card-matters": 2
       }
     },
     {

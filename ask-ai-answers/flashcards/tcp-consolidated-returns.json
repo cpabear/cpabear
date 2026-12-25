@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-consolidated-returns.combined-member-ownership.card-matters.v1",
+          "id": "tcp-consolidated-returns.combined-member-ownership.card-matters.v2",
           "preset": "card-matters",
           "text": "Miss the combined ownership and Honey Supply gets left off the return, which is not a choice the group has. Once a group files a consolidated return, every includible corporation that meets the 80% test must be on it. If Honey Supply files by itself, its tax is still computed on a consolidated basis, so the separate return has to be undone.\n\nIt works in reverse too. If Honey Supply loses $200,000, a group that overlooks it pays tax on $200,000 it could have offset, or $42,000 at 21%.",
           "followups": [
-            "What happens if a member files its own return?",
+            "Must Honey Supply switch to Polar's tax year?",
             "When does Honey Supply become a member?",
             "Does the outside 15% owner get any say?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-consolidated-returns.combined-member-ownership.card-plain": 1,
         "tcp-consolidated-returns.combined-member-ownership.card-steps": 2,
-        "tcp-consolidated-returns.combined-member-ownership.card-matters": 1
+        "tcp-consolidated-returns.combined-member-ownership.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-consolidated-returns.separate-taxable-income-exclusions.card-matters.v1",
+          "id": "tcp-consolidated-returns.separate-taxable-income-exclusions.card-matters.v2",
           "preset": "card-matters",
           "text": "Leaving these items inside each member's figures gives the wrong tax in both directions. Trapping one member's $30,000 capital loss while taxing another's gain overpays $6,300. Letting each member take its own charitable deduction can claim too much or too little, because a member with a loss has no income to measure a limit against.\n\nIt also breaks the carryforwards. A capital loss or NOL that the group really used this year would still be sitting on a member's schedule, waiting to be deducted a second time.",
           "followups": [
             "How are the charitable limits measured for a group?",
             "Is the business interest limit computed for the group too?",
-            "What happens to a member's share when it leaves?"
+            "How much of a group loss leaves with a departing member?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-consolidated-returns.separate-taxable-income-exclusions.card-plain": 1,
         "tcp-consolidated-returns.separate-taxable-income-exclusions.card-example": 1,
-        "tcp-consolidated-returns.separate-taxable-income-exclusions.card-matters": 1
+        "tcp-consolidated-returns.separate-taxable-income-exclusions.card-matters": 2
       }
     },
     {

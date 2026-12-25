@@ -152,12 +152,13 @@
 .tabs {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.25rem 1.75rem;
+  gap: 0.25rem 2.75rem;
   margin: 0.5rem 0 1.25rem;
   font-size: 0.9375rem;
 }
 
-/* The one shown has a line under it, as wide as its code. */
+/* The one shown takes the link accent, with a line under it as wide as its
+   code. */
 .tab {
   padding: 0.45rem 0;
   border: 0;
@@ -178,8 +179,8 @@
 }
 
 .tab[aria-selected="true"] {
-  border-bottom-color: var(--cpab-link-accent);
-  color: var(--ifm-font-color-base);
+  border-bottom-color: currentcolor;
+  color: var(--cpab-link-accent);
 }
 
 .panelHead {
@@ -462,8 +463,11 @@
     grid-template-columns: minmax(0, 1fr);
   }
 
+  /* Spread over one row. */
   .tabs {
-    column-gap: 1.25rem;
+    column-gap: 0.5rem;
+    justify-content: space-between;
+    max-width: 26rem;
   }
 
   .facts {

@@ -20,7 +20,7 @@
   margin-bottom: 3rem;
 }
 
-/* Three columns: the logo and the book's name, then the link columns.
+/* Three columns: the logo and the wordmark, then the link columns.
    The link columns' own row (.footer__links) steps aside so they join this
    grid, so the tops of the three columns line up. */
 .grid {
@@ -59,16 +59,15 @@
   text-decoration: none;
 }
 
-/* The logo, with the book's name under it, a link to the home page. Its
+/* The logo, with the wordmark under it, a link to the home page. Its
    top lines up with the column titles. */
 .home {
   display: inline-flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 0.5rem;
+  gap: 1rem;
   color: var(--ifm-font-color-base);
   font-size: 1rem;
-  font-weight: 600;
   line-height: 1.5rem;
 }
 
@@ -103,7 +102,7 @@
   }
 }
 
-/* Phones: one column, the logo and name first, then each link column */
+/* Phones: one column, the logo and wordmark first, then each link column */
 @media (max-width: 996px) {
   .footer {
     padding-inline: 1rem;

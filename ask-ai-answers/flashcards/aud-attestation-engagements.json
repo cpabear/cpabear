@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-attestation-engagements.limited-criteria-alert.card-matters.v1",
+          "id": "aud-attestation-engagements.limited-criteria-alert.card-matters.v2",
           "preset": "card-matters",
-          "text": "Reports get forwarded. A lender to Panda who sees \"310 usable storage days, in our opinion fairly stated\" might take it to mean that the warehouse was open for 310 days. If the private formula counts a half-empty building as a full day, the lender has just valued the property wrongly on the strength of a CPA's opinion that was correct.\n\nNothing in the opinion was false. The reader simply lacked the key. The alert says so in advance, so the lender knows to ask for something else, and the CPA is not answerable for a use it warned against.",
+          "text": "Reports get forwarded. Say that a warehouse and its customer agree on a private formula that counts a half-empty building as a full day. A lender who sees \"310 usable storage days, in our opinion fairly stated\" may think that the building was full for 310 days, and value it wrongly on the strength of a CPA's opinion that was correct.\n\nNothing in the opinion was false. The reader simply lacked the key. The alert says so in advance, so the lender knows to ask for something else, and the CPA is not answerable for a use it warned against.",
           "followups": [
             "Can the CPA stop others from reading the report?",
             "What if the CPA forgets the alert?",
             "Which other reports carry a restriction on use?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-attestation-engagements.limited-criteria-alert.card-plain": 1,
         "aud-attestation-engagements.limited-criteria-alert.card-example": 1,
-        "aud-attestation-engagements.limited-criteria-alert.card-matters": 1
+        "aud-attestation-engagements.limited-criteria-alert.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-attestation-engagements.forecast-vs-projection.card-matters.v1",
+          "id": "aud-attestation-engagements.forecast-vs-projection.card-matters.v2",
           "preset": "card-matters",
-          "text": "Swap the labels and people lose money. An investor who sees $3.1 million called a forecast will take it for what management expects, and pay for ten stores that nobody has decided to build. When profit comes in at $2 million, the investor feels cheated, and with some reason.\n\nThe label tells the reader how much belief stands behind the number. It also decides who may see it and what the CPA evaluates: whether the assumptions are a reasonable basis for what management expects, or a reasonable basis given the \"what if\".",
+          "text": "Swap the labels and people lose money. Suppose profit would reach $3.1 million only with ten new stores. An investor who sees that called a forecast will pay for stores that nobody has decided to build. When profit comes in at $2 million, the investor feels cheated, with some reason.\n\nThe label tells the reader how much belief stands behind the number. It also decides who may see it and what the CPA evaluates: whether the assumptions are a reasonable basis for what management expects, or a reasonable basis given the \"what if\".",
           "followups": [
             "Why are projections limited in use?",
             "What services can a CPA offer on them?",
             "What does the report say about actual results?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-attestation-engagements.forecast-vs-projection.card-plain": 2,
         "aud-attestation-engagements.forecast-vs-projection.card-example": 1,
-        "aud-attestation-engagements.forecast-vs-projection.card-matters": 1
+        "aud-attestation-engagements.forecast-vs-projection.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-attestation-engagements.pro-forma-engagements.card-matters.v1",
+          "id": "aud-attestation-engagements.pro-forma-engagements.card-matters.v2",
           "preset": "card-matters",
           "text": "An investor deciding what a merged company is worth has no real year to look at. If management alone draws the \"as if\" picture, it can add the savings that it hopes for and leave out the interest on the loan that paid for the deal. The combined company then looks more profitable than the two ever were.\n\nA CPA who examines or reviews the picture asks whether each adjustment comes from the deal. Readers also have to know what they are looking at. The figures show what might have been, and taking them for actual results or a promise leads to paying too much.",
           "followups": [
             "What three things does the examination opinion cover?",
             "What warning does the report include?",
-            "Is a pro forma compilation an attestation service?"
+            "When may a CPA examine it rather than review it?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-attestation-engagements.pro-forma-engagements.card-plain": 1,
         "aud-attestation-engagements.pro-forma-engagements.card-example": 2,
-        "aud-attestation-engagements.pro-forma-engagements.card-matters": 1
+        "aud-attestation-engagements.pro-forma-engagements.card-matters": 2
       }
     },
     {

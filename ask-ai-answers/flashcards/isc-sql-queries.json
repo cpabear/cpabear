@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-queries.and-before-or.card-matters.v1",
+          "id": "isc-sql-queries.and-before-or.card-matters.v2",
           "preset": "card-matters",
           "text": "The result is close enough to right that nobody checks. The Texas orders are real, the California ones are over $5,000, and the list looks sensible.\n\nWhich way it goes wrong depends on the query. Here it returns too much, so an auditor wastes time on trivial Texas orders, or draws a sample in which they crowd out the large ones. In another query, a condition meant for every status attaches to only one, and \"approved orders over the limit\" includes orders **nobody approved**.\n\nSpotting an `AND` and an `OR` in one filter with no parentheses should make you stop and read it again, slowly.",
           "followups": [
             "How do I test which rows a filter really returns?",
-            "Is the query wrong or only irrelevant?",
+            "Does this mistake hurt relevance or completeness?",
             "Can this mistake also drop rows?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.and-before-or.card-plain": 1,
         "isc-sql-queries.and-before-or.card-example": 2,
-        "isc-sql-queries.and-before-or.card-matters": 1
+        "isc-sql-queries.and-before-or.card-matters": 2
       }
     },
     {
@@ -829,22 +829,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-queries.average-with-null.card-matters.v1",
+          "id": "isc-sql-queries.average-with-null.card-matters.v2",
           "preset": "card-matters",
           "text": "The first average is a third higher than the second, from the same four people. A manager who budgets next year's bonuses at $6,000 for each of 40 staff sets aside $240,000. At $4,500, it is $180,000. That is a **$60,000** gap caused by one blank box in the sample.\n\nIf the fourth person really gets no bonus, $6,000 is too high. If the bonus was simply never entered, $4,500 is too low, and someone is about to be underpaid.\n\nThe query cannot settle it. Someone has to find out what the blank stands for, and the report should say which way it was counted.",
           "followups": [
             "How should missing bonuses be recorded?",
             "How would I show both figures in one query?",
-            "Do other aggregates also ignore blanks?"
+            "Does COUNT(*) skip the blank too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.average-with-null.card-plain": 1,
         "isc-sql-queries.average-with-null.card-steps": 1,
-        "isc-sql-queries.average-with-null.card-matters": 1
+        "isc-sql-queries.average-with-null.card-matters": 2
       }
     },
     {
@@ -1017,22 +1017,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-queries.where-and-having-together.card-matters.v1",
+          "id": "isc-sql-queries.where-and-having-together.card-matters.v2",
           "preset": "card-matters",
           "text": "A reader sees one vendor on the list and may think that the company deals with nobody else of that size. The heading should say \"vendors with more than $1,000 of **open** bills\", because the first filter shaped every total.\n\nLeave out `WHERE`, and vendor A appears as owed $1,200 when it is owed $300. Someone paying from that list could pay a $900 bill twice.\n\nLeave out `HAVING`, and a report meant to show the large balances fills up with small ones.\n\nWorking the filters in order, on a few rows, is the quickest way to see whether a list means what its title says.",
           "followups": [
-            "How should the report's heading be worded?",
+            "Could the status test go in HAVING instead?",
             "What total should the open bills agree with?",
             "Which filter would I test first, and how?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-queries.where-and-having-together.card-plain": 1,
         "isc-sql-queries.where-and-having-together.card-example": 1,
-        "isc-sql-queries.where-and-having-together.card-matters": 1
+        "isc-sql-queries.where-and-having-together.card-matters": 2
       }
     },
     {

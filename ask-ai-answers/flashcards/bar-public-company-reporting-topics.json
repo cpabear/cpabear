@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-public-company-reporting-topics.xbrl-taxonomy.card-matters.v1",
+          "id": "bar-public-company-reporting-topics.xbrl-taxonomy.card-matters.v2",
           "preset": "card-matters",
           "text": "Every needless extension makes a company a little harder to find. An investor who screens for companies by research spending will miss one that tagged it with a home-made element, though the amount is right there on the page. The company loses attention, and the investor loses a choice.\n\nIt can also be used to blur. A company that would rather not have a weak figure compared with competitors' could give it a tag of its own. Requiring the standard element wherever one fits takes away that way out.",
           "followups": [
             "How does tagging help comparisons across companies?",
-            "Who maintains the taxonomy?",
+            "What does a taxonomy hold besides elements?",
             "What is a balance type?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-public-company-reporting-topics.xbrl-taxonomy.card-plain": 1,
         "bar-public-company-reporting-topics.xbrl-taxonomy.card-example": 1,
-        "bar-public-company-reporting-topics.xbrl-taxonomy.card-matters": 1
+        "bar-public-company-reporting-topics.xbrl-taxonomy.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-public-company-reporting-topics.operating-segment-characteristics.card-matters.v1",
+          "id": "bar-public-company-reporting-topics.operating-segment-characteristics.card-matters.v2",
           "preset": "card-matters",
-          "text": "Tying segments to what the CODM really reviews keeps a company from drawing the map to suit itself. If the CEO sees a losing division's results each month, management cannot fold it into a healthy one and tell shareholders that the lines \"do not exist.\"\n\nWithout that, one business can live off another for years unnoticed. Investors see an average result and have no reason to ask questions, while the losses eat money that could have gone into the part that works, or to the shareholders.",
+          "text": "Tying segments to what the CODM really reviews keeps a company from drawing the map to suit itself. If the CEO sees a losing division's results each month, management cannot quietly fold it into a healthy one and tell shareholders nothing.\n\nWithout that, one business can live off another for years unnoticed. Investors see an average result and have no reason to ask questions, while the losses eat money that could have gone into the part that works, or to the shareholders.",
           "followups": [
             "What tests make an operating segment reportable?",
             "When may two segments be combined?",
             "Does headquarters count as a segment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-public-company-reporting-topics.operating-segment-characteristics.card-plain": 1,
         "bar-public-company-reporting-topics.operating-segment-characteristics.card-example": 1,
-        "bar-public-company-reporting-topics.operating-segment-characteristics.card-matters": 1
+        "bar-public-company-reporting-topics.operating-segment-characteristics.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-public-company-reporting-topics.combining-small-segments.card-matters.v1",
+          "id": "bar-public-company-reporting-topics.combining-small-segments.card-matters.v2",
           "preset": "card-matters",
           "text": "Four small service businesses in one group tell an investor something: the company is building a line of services, and here is how it is doing. The same four in \"all other,\" mixed with a vineyard and a parking lot, tell an investor nothing.\n\nThe limit matters as well. If the looser standard were open to large segments, a company could blend a big failing unit with a small healthy one that is only roughly similar. Keeping it for segments below every threshold means that nothing important can be blurred this way.",
           "followups": [
-            "How does ordinary aggregation differ?",
+            "Must the combined segments have similar margins?",
             "What must be disclosed about \"all other\"?",
             "Are the tests repeated for the combined segment next year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-public-company-reporting-topics.combining-small-segments.card-plain": 1,
         "bar-public-company-reporting-topics.combining-small-segments.card-example": 1,
-        "bar-public-company-reporting-topics.combining-small-segments.card-matters": 1
+        "bar-public-company-reporting-topics.combining-small-segments.card-matters": 2
       }
     },
     {
@@ -1393,22 +1393,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-public-company-reporting-topics.major-customer.card-matters.v1",
+          "id": "bar-public-company-reporting-topics.major-customer.card-matters.v2",
           "preset": "card-matters",
           "text": "Losing a customer that buys 30% of your output can finish a business that looked healthy the week before. A bank deciding on a five-year loan, or a supplier deciding how much credit to give, needs to know that so much hangs on one buyer's decision.\n\nAdding up related buyers is what makes the warning honest. Listed separately, six stores with one owner at 5% each would raise no flag at all, and the company could tell itself, and its investors, that its customers are nicely spread out.",
           "followups": [
             "Would MD&A discuss losing such a customer?",
             "What are the other entity-wide disclosures?",
-            "Do segments that sell to the customer get named?"
+            "Are a state and its cities one customer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-public-company-reporting-topics.major-customer.card-plain": 1,
         "bar-public-company-reporting-topics.major-customer.card-example": 1,
-        "bar-public-company-reporting-topics.major-customer.card-matters": 1
+        "bar-public-company-reporting-topics.major-customer.card-matters": 2
       }
     },
     {
@@ -1440,22 +1440,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-public-company-reporting-topics.segment-measurement-basis.card-matters.v1",
+          "id": "bar-public-company-reporting-topics.segment-measurement-basis.card-matters.v2",
           "preset": "card-matters",
-          "text": "If a company converted the segment figures to match its consolidated statements, investors would see numbers that no one inside uses. A decision to close a segment might look baffling, because the report shows it earning a profit while the CODM's own report shows a loss.\n\nThere is a trap for the reader, though. When costs are rising, FIFO profit runs higher than LIFO profit, so adding up the segments gives a rosier total than the company reports. Anyone valuing the company from its segments has to follow the reconciliation all the way down.",
+          "text": "If a company converted the segment figures to match its consolidated statements, investors would see numbers that no one inside uses. A decision to expand a segment might look baffling, because the LIFO figures show a loss while the CODM's own FIFO report shows a profit.\n\nThere is a trap for the reader, though. When costs are rising, FIFO profit runs higher than LIFO profit, so adding up the segments gives a rosier total than the company reports. Anyone valuing the company from its segments has to follow the reconciliation all the way down.",
           "followups": [
             "When is an allocation included in segment profit?",
             "Which measure must be reported if there are several?",
             "How are segment assets decided?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-public-company-reporting-topics.segment-measurement-basis.card-plain": 1,
         "bar-public-company-reporting-topics.segment-measurement-basis.card-example": 1,
-        "bar-public-company-reporting-topics.segment-measurement-basis.card-matters": 1
+        "bar-public-company-reporting-topics.segment-measurement-basis.card-matters": 2
       }
     },
     {
@@ -1487,22 +1487,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-public-company-reporting-topics.segment-reconciliations.card-matters.v1",
+          "id": "bar-public-company-reporting-topics.segment-reconciliations.card-matters.v2",
           "preset": "card-matters",
-          "text": "Every segment can be profitable while the company loses money. If the segments earn $225,000 and the head office costs $300,000, the shareholders are losing $75,000, and only the reconciliation shows it. Someone who values each segment and adds them up, without looking at that line, will pay too much.\n\nIt also shows when something is being pushed out of view. If \"unallocated expenses\" doubles while segment profits stay smooth, costs may be moving from the segments to a line that no segment manager has to answer for.",
+          "text": "Every segment can be profitable while the company loses money. If the segments earn $225,000 and the head office costs $300,000, the shareholders are losing $75,000, and the reconciliation shows why. Someone who values each segment and adds them up, without looking at that line, will pay too much.\n\nIt also shows when something is being pushed out of view. If \"unallocated expenses\" doubles while segment profits stay smooth, costs may be moving from the segments to a line that no segment manager has to answer for.",
           "followups": [
             "Which corporate costs stay out of segment profit?",
             "How detailed must the reconciling items be?",
             "Are these reconciliations required in interim periods?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-public-company-reporting-topics.segment-reconciliations.card-plain": 1,
         "bar-public-company-reporting-topics.segment-reconciliations.card-example": 1,
-        "bar-public-company-reporting-topics.segment-reconciliations.card-matters": 1
+        "bar-public-company-reporting-topics.segment-reconciliations.card-matters": 2
       }
     }
   ]

@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-personal-financial-planning.sep-vs-simple.card-matters.v1",
+          "id": "tcp-personal-financial-planning.sep-vs-simple.card-matters.v2",
           "preset": "card-matters",
           "text": "The equal percentage rule sets the real price of the plan. An owner with no employees pays only for themselves. An owner whose staff earn $200,000 in total, and who wants 25% of pay for themselves, must put in 25% × $200,000 = $50,000 for the staff as well. A client who hears only about the high limit may find that out after opening the plan.\n\nOn the other side, the freedom to skip a year protects a business with uneven profits. A SIMPLE IRA takes that away, because its employer contribution is due every year.",
           "followups": [
             "When would a SIMPLE IRA cost the employer less?",
-            "Can employees defer their own pay into a SEP?",
+            "How soon do SEP contributions vest?",
             "Who bears the investment risk in a SEP?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-personal-financial-planning.sep-vs-simple.card-plain": 1,
         "tcp-personal-financial-planning.sep-vs-simple.card-example": 1,
-        "tcp-personal-financial-planning.sep-vs-simple.card-matters": 1
+        "tcp-personal-financial-planning.sep-vs-simple.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-personal-financial-planning.after-tax-return-with-niit.card-matters.v1",
+          "id": "tcp-personal-financial-planning.after-tax-return-with-niit.card-matters.v2",
           "preset": "card-matters",
-          "text": "Leave out the 3.8%, and the advice can come out backward. Suppose the alternative is a municipal bond at 3.15%. Against a corporate return worked out as 5% × 0.65 = 3.25%, it looks worse. Against the true 3.06%, it is better, and on $1,000,000 the difference is $900 a year.\n\nThe tax has no withholding on bond interest and does not show up in the bracket tables people look at, so clients over the $200,000 or $250,000 line are often surprised by it. The person who quoted them the after-tax return should not be.",
+          "text": "Leave out the 3.8%, and the advice can come out backward. Suppose the alternative is a municipal bond at 3.15%. Against a corporate return worked out as 5% × 0.65 = 3.25%, it looks worse. Against the true 3.06%, it is better, and on $1,000,000 the difference is $900 a year.\n\nThe tax has no withholding on bond interest and is missing from the bracket tables, so clients whose income passes $200,000, or $250,000 on a joint return, are often surprised by it. The person who quoted them the after-tax return should not be.",
           "followups": [
             "Is the $200,000 threshold indexed for inflation?",
             "Do capital gains bear the 3.8% tax too?",
             "Does an IRA withdrawal bear the 3.8% tax?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-personal-financial-planning.after-tax-return-with-niit.card-plain": 1,
         "tcp-personal-financial-planning.after-tax-return-with-niit.card-steps": 1,
-        "tcp-personal-financial-planning.after-tax-return-with-niit.card-matters": 1
+        "tcp-personal-financial-planning.after-tax-return-with-niit.card-matters": 2
       }
     },
     {
@@ -1205,22 +1205,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-personal-financial-planning.leftover-529-money.card-matters.v1",
+          "id": "tcp-personal-financial-planning.leftover-529-money.card-matters.v2",
           "preset": "card-matters",
-          "text": "Cashing out is the expensive choice. If $20,000 of a $50,000 balance is earnings, an owner in the 22% bracket pays 22% × $20,000 = $4,400, plus the $2,000 additional tax, or $6,400 in all. Any of the three uses brings that to zero.\n\nIt changes the decision at the start as well. Parents who know that extra money can go to another child, or start the first one's retirement, have less reason to save too little. And since the Roth path needs a 15-year-old account, opening one early has value even with a small deposit.",
+          "text": "Cashing out is the expensive choice. If $20,000 of a $50,000 balance is earnings, an owner in the 22% bracket pays 22% × $20,000 = $4,400, plus the $2,000 additional tax, or $6,400 in all. Money moved under the three uses bears neither tax.\n\nIt changes the decision at the start as well. Parents who know that extra money can go to another child, or start the first one's retirement, have less reason to save too little. And since the Roth path needs a 15-year-old account, opening one early has value even with a small deposit.",
           "followups": [
             "How much can move to the Roth each year?",
             "Do scholarships give another way out?",
             "Does changing the beneficiary count as a gift?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-personal-financial-planning.leftover-529-money.card-plain": 2,
         "tcp-personal-financial-planning.leftover-529-money.card-example": 1,
-        "tcp-personal-financial-planning.leftover-529-money.card-matters": 1
+        "tcp-personal-financial-planning.leftover-529-money.card-matters": 2
       }
     },
     {
@@ -1487,22 +1487,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-personal-financial-planning.scholarship-taxable-part.card-matters.v1",
+          "id": "tcp-personal-financial-planning.scholarship-taxable-part.card-matters.v2",
           "preset": "card-matters",
           "text": "Students rarely expect a grant to be taxed, and usually nothing is withheld from the room and board part. Someone who spends the whole award during the year can face a tax bill on $13,000 of income with an empty account. Knowing in the fall leaves time to set money aside.\n\nIt also affects the parents. The $22,000 that was tax-free cannot be used again for an education credit or a tax-free 529 withdrawal. The family can still pay the room and board from the 529 plan, if the student is enrolled at least half-time.",
           "followups": [
             "How do scholarships and 529 plans work together?",
-            "Are travel grants taxable?",
+            "Does this change for a student not seeking a degree?",
             "Why is pay for required teaching treated differently?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-personal-financial-planning.scholarship-taxable-part.card-plain": 1,
         "tcp-personal-financial-planning.scholarship-taxable-part.card-steps": 1,
-        "tcp-personal-financial-planning.scholarship-taxable-part.card-matters": 1
+        "tcp-personal-financial-planning.scholarship-taxable-part.card-matters": 2
       }
     },
     {
@@ -1957,22 +1957,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-personal-financial-planning.disability-benefits-taxed.card-matters.v1",
+          "id": "tcp-personal-financial-planning.disability-benefits-taxed.card-matters.v2",
           "preset": "card-matters",
           "text": "Disability coverage often replaces only 50% to 70% of pay, so tax on the benefit comes out of an income that has already shrunk. If the employer pays the whole premium and excludes it, a worker in the 22% bracket keeps $39,000 of a $50,000 benefit. If the premiums were paid with after-tax dollars, the worker keeps it all.\n\nThe price of that is small: tax on a premium of perhaps a few hundred dollars a year. Employees who tick the \"pretax\" box at enrollment to save that small amount are giving up $11,000 a year at the worst possible moment.",
           "followups": [
             "Can an employer let each employee choose?",
             "What if I switch to after-tax premiums later?",
-            "Why does the pretax box look attractive?"
+            "What if I buy my own disability policy?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-personal-financial-planning.disability-benefits-taxed.card-plain": 1,
         "tcp-personal-financial-planning.disability-benefits-taxed.card-steps": 1,
-        "tcp-personal-financial-planning.disability-benefits-taxed.card-matters": 1
+        "tcp-personal-financial-planning.disability-benefits-taxed.card-matters": 2
       }
     },
     {
@@ -2239,22 +2239,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-personal-financial-planning.eligible-designated-beneficiaries.card-matters.v1",
+          "id": "tcp-personal-financial-planning.eligible-designated-beneficiaries.card-matters.v2",
           "preset": "card-matters",
-          "text": "The label is worth years of tax deferral. A disabled heir who can spread a $400,000 traditional IRA over 30 years may pay tax at the lowest rates all along. Pushed into ten years, the same person would report at least $40,000 a year, taxed higher and gone sooner.\n\nFamilies get the grandchild wrong most often. A grandparent names an 8-year-old and assumes the \"minor child\" exception gives time until adulthood. It does not, and the account has to be empty when the grandchild is about 18, with a penalty for amounts taken late.",
+          "text": "The label is worth years of tax deferral. A disabled heir who can spread a $400,000 traditional IRA over 30 years may pay tax at the lowest rates all along. Pushed into ten years, the same person would average at least $40,000 a year, taxed higher and gone sooner.\n\nFamilies get the grandchild wrong most often. The \"minor child\" exception, which holds off the ten years until 21, covers only the owner's own child. A grandchild who inherits at 8 must empty the account by about 18, with a penalty for amounts taken late.",
           "followups": [
             "How are life expectancy payments figured?",
             "What happens when an eligible beneficiary dies?",
             "Would leaving a Roth IRA to a grandchild help?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-personal-financial-planning.eligible-designated-beneficiaries.card-plain": 2,
         "tcp-personal-financial-planning.eligible-designated-beneficiaries.card-example": 1,
-        "tcp-personal-financial-planning.eligible-designated-beneficiaries.card-matters": 1
+        "tcp-personal-financial-planning.eligible-designated-beneficiaries.card-matters": 2
       }
     },
     {
@@ -2286,22 +2286,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-personal-financial-planning.spouse-inherited-ira-choice.card-matters.v1",
+          "id": "tcp-personal-financial-planning.spouse-inherited-ira-choice.card-matters.v2",
           "preset": "card-matters",
-          "text": "A rollover is the usual suggestion, and for an older spouse it is often right. For a 50-year-old who will live on the account, it can cost $3,000 on every $30,000 withdrawn for more than nine years, in the hardest years of their life, and it cannot simply be reversed.\n\nThe choice depends on two facts: the survivor's age, and when the money will be needed. Someone past 59½ gives up nothing by rolling over and gains more years before required distributions. An adviser who asks both questions before the paperwork is signed has done the client a real service.",
+          "text": "A rollover is the usual suggestion, and for an older spouse it is often right. For a 50-year-old who will live on the account, it can cost $3,000 on every $30,000 withdrawn for more than nine years, in the hardest years of their life, and it cannot simply be reversed.\n\nThe choice depends on two facts: the survivor's age, and when the money will be needed. Someone past 59½ avoids the 10% tax either way, and a rollover can delay required distributions. An adviser who asks both questions before the paperwork is signed has done the client a real service.",
           "followups": [
             "At what age do the spouse's required distributions start?",
             "Does the spouse count as an eligible designated beneficiary?",
             "Is income tax due when the rollover is made?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-personal-financial-planning.spouse-inherited-ira-choice.card-plain": 2,
         "tcp-personal-financial-planning.spouse-inherited-ira-choice.card-example": 1,
-        "tcp-personal-financial-planning.spouse-inherited-ira-choice.card-matters": 1
+        "tcp-personal-financial-planning.spouse-inherited-ira-choice.card-matters": 2
       }
     }
   ]

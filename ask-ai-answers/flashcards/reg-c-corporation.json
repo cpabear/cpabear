@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-c-corporation.cash-method-c-corporation.card-matters.v1",
+          "id": "reg-c-corporation.cash-method-c-corporation.card-matters.v2",
           "preset": "card-matters",
           "text": "On the cash method, a corporation does not pay tax on a bill until the customer pays it. For a growing company with $2,000,000 of unpaid invoices, that can keep $420,000 of tax from coming due before the money arrives.\n\nA corporation that grows past the limit and does not notice files on a method it is no longer allowed to use. When the IRS finds it, the uncollected income can come in at once. It may also have deducted interest above the limit, since the same test switches on both rules.",
           "followups": [
             "How does the accrual method treat bad debts?",
             "What is the business interest limit?",
-            "Does the threshold change each year?"
+            "How high is the threshold in 2026?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-c-corporation.cash-method-c-corporation.card-plain": 1,
         "reg-c-corporation.cash-method-c-corporation.card-example": 1,
-        "reg-c-corporation.cash-method-c-corporation.card-matters": 1
+        "reg-c-corporation.cash-method-c-corporation.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-c-corporation.majority-owner-accrual.card-matters.v1",
+          "id": "reg-c-corporation.majority-owner-accrual.card-matters.v2",
           "preset": "card-matters",
           "text": "Owner-run corporations often set the owner's bonus at year end, once the profit is known, to bring taxable income down. If the check is not written by December 31, the plan fails. On a $200,000 bonus to a 60% owner, the corporation pays $42,000 more tax for the year than it expected.\n\nThe mistake is natural, because the other employees' bonuses, accrued the same day and paid the same week, are deductible. A preparer who applies the March 15 rule to everyone gives the client a refund it has to send back, with interest.",
           "followups": [
-            "How can the corporation deduct the bonus this year?",
+            "What if the owner uses the accrual method?",
             "What is the rule for a 40% shareholder?",
             "What if the salary is also unreasonably high?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-c-corporation.majority-owner-accrual.card-plain": 1,
         "reg-c-corporation.majority-owner-accrual.card-example": 1,
-        "reg-c-corporation.majority-owner-accrual.card-matters": 1
+        "reg-c-corporation.majority-owner-accrual.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-c-corporation.charitable-modified-taxable-income.card-matters.v1",
+          "id": "reg-c-corporation.charitable-modified-taxable-income.card-matters.v2",
           "preset": "card-matters",
-          "text": "For a corporation giving near the cap, each $100,000 of error in the base moves the deduction by up to $9,000. Forget to subtract a $1,000,000 NOL carryforward and the charitable deduction could be $90,000 too high, or $18,900 of tax that comes back with interest.\n\nSubtracting the dividends-received deduction does the reverse: the cap looks smaller than it is, and the corporation gives up deductions it was entitled to this year. Because the figure appears nowhere on the income statement, each corporation has to build it, and the preparer who grabs the nearest \"taxable income\" line usually has the wrong one.",
+          "text": "For a corporation giving near the cap, each $100,000 of error in the base moves the 10% cap by $10,000 and the 1% floor by $1,000, so the deduction moves by up to $9,000. Forget to subtract a $1,000,000 NOL carryforward and the charitable deduction could be $90,000 too high, or $18,900 of tax.\n\nSubtracting the dividends-received deduction does the reverse: the cap looks smaller than it is, and the corporation gives up deductions it was entitled to. The figure appears nowhere on the income statement, so the preparer who grabs the nearest \"taxable income\" line usually has the wrong one.",
           "followups": [
             "In what order are the special deductions taken?",
-            "Does this base change the floor as well?",
+            "What happens to gifts above the cap?",
             "What is the most a corporation can deduct?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-c-corporation.charitable-modified-taxable-income.card-plain": 1,
         "reg-c-corporation.charitable-modified-taxable-income.card-example": 1,
-        "reg-c-corporation.charitable-modified-taxable-income.card-matters": 1
+        "reg-c-corporation.charitable-modified-taxable-income.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-c-corporation.charitable-accrual-timing.card-matters.v1",
+          "id": "reg-c-corporation.charitable-accrual-timing.card-matters.v2",
           "preset": "card-matters",
-          "text": "The timing decides which year's limits the gift falls under. Suppose Year 1 was a good year and Year 2 is a loss. A $25,000 gift counted in Year 1 can save tax there. Pushed into Year 2, it is not deductible that year at all, because 10% of a negative income is nothing, and it has to wait for a better year.\n\nSo a check that goes out a week late, or a vote that was never written in the minutes, can delay or lose the saving. The preparer needs both dates before claiming it.",
+          "text": "The timing decides which year's limits the gift falls under. Suppose Year 1 was a good year and Year 2 is a loss. A $25,000 gift counted in Year 1 can save tax there. Pushed into Year 2, it must wait for a better year, because 10% of a negative income is nothing.\n\nThe board must also approve the gift before the year ends. So a check that goes out a week late, or a vote never written in the minutes, can delay or lose the saving. The preparer needs both dates before claiming it.",
           "followups": [
-            "What happens to gifts made in a loss year?",
-            "What is the deadline for accrued bonuses?",
+            "How long does an unused gift carry forward?",
+            "Can a cash-method corporation use this rule?",
             "Which corporate taxes are due on the same date?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-c-corporation.charitable-accrual-timing.card-plain": 1,
         "reg-c-corporation.charitable-accrual-timing.card-example": 1,
-        "reg-c-corporation.charitable-accrual-timing.card-matters": 1
+        "reg-c-corporation.charitable-accrual-timing.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-c-corporation.property-contribution-amount.card-matters.v1",
+          "id": "reg-c-corporation.property-contribution-amount.card-matters.v2",
           "preset": "card-matters",
-          "text": "What a corporation gives changes the cost of giving. With $15,000 of stock and a $9,000 basis, giving the shares can bring a $15,000 deduction and no tax on the $6,000 gain. Selling them first and giving the cash means paying $1,260 of tax on the gain.\n\nThe common error runs the other way: a retailer deducts donated inventory at its price tag. On goods marked $100,000 that cost $60,000, that is $40,000 too much, or $8,400 of tax. If the goods qualify for the enhanced rule, the charity's written statement has to be in the file.",
+          "text": "What a corporation gives changes the cost of giving. With $15,000 of stock and a $9,000 basis, giving the shares can bring a $15,000 deduction and no tax on the $6,000 gain. Selling them first costs $1,260 of tax on that gain.\n\nThe common error runs the other way: a retailer deducts inventory at its price tag. On goods marked $100,000 that cost $60,000, that is $40,000 too much, or $8,400 of tax. Goods given to care for the ill, the needy, or infants can count for more than basis, with a written statement from the charity.",
           "followups": [
-            "How is the enhanced inventory amount computed?",
+            "How is the larger amount for needy recipients computed?",
             "What makes a charity's use \"unrelated\"?",
-            "What if the donated goods are worth less than cost?"
+            "What if the stock was held for only eight months?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-c-corporation.property-contribution-amount.card-plain": 1,
         "reg-c-corporation.property-contribution-amount.card-example": 1,
-        "reg-c-corporation.property-contribution-amount.card-matters": 1
+        "reg-c-corporation.property-contribution-amount.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-c-corporation.drd-nol-exception.card-matters.v1",
+          "id": "reg-c-corporation.drd-nol-exception.card-matters.v2",
           "preset": "card-matters",
-          "text": "Applying the limit by mistake costs this corporation $8,820 now and a $10,000 loss it could have used later. The IRS has no reason to tell it so. The company losing money on its operations, and least able to spare the cash, is the one that overpays.\n\nSmall changes matter near the line. With $129,000 of income, the full $130,000 is allowed. With $131,000, the limit applies and the deduction falls to $85,150, so $2,000 more of income raises taxable income from zero to $45,850. Even a small late adjustment calls for running the test again.",
+          "text": "Applying the limit by mistake allows only 65% × $120,000 = $78,000. The corporation then pays 21% × $42,000 = $8,820 it does not owe and gives up a $10,000 loss it could have used later. The IRS has no reason to tell it so. The company least able to spare the cash is the one that overpays.\n\nSmall changes matter near the line. With $129,000 of income, the full $130,000 is allowed. With $131,000, the limit applies and the deduction falls to $85,150, so $2,000 more of income raises taxable income from zero to $45,850.",
           "followups": [
             "Why does the law have such a sharp cutoff?",
             "Does the DRD count in full when computing an NOL?",
             "Can the resulting loss be carried back?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-c-corporation.drd-nol-exception.card-plain": 1,
         "reg-c-corporation.drd-nol-exception.card-steps": 1,
-        "reg-c-corporation.drd-nol-exception.card-matters": 1
+        "reg-c-corporation.drd-nol-exception.card-matters": 2
       }
     },
     {
@@ -1111,22 +1111,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-c-corporation.nol-after-2017.card-matters.v1",
+          "id": "reg-c-corporation.nol-after-2017.card-matters.v2",
           "preset": "card-matters",
           "text": "Suppose a company loses $1,000,000 in its first year and earns $1,000,000 in its second. Over the two years it made nothing, but it owes 21% × $200,000 = $42,000 in the second. Founders who expect \"no tax until we have earned back our losses\" have often not set that money aside.\n\nThe lack of a carryback hurts in a downturn. A company that was profitable for years and then has a terrible one cannot get back tax it already paid. The loss helps only if the company survives to earn again.",
           "followups": [
             "Is the 80% taken before or after gifts?",
-            "What are the rules for a pre-2018 loss?",
+            "How do old and new losses combine in one year?",
             "Does the NOL affect the charitable limit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-c-corporation.nol-after-2017.card-plain": 1,
         "reg-c-corporation.nol-after-2017.card-example": 1,
-        "reg-c-corporation.nol-after-2017.card-matters": 1
+        "reg-c-corporation.nol-after-2017.card-matters": 2
       }
     },
     {
@@ -1205,22 +1205,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-c-corporation.nol-items-left-out.card-matters.v1",
+          "id": "reg-c-corporation.nol-items-left-out.card-matters.v2",
           "preset": "card-matters",
           "text": "An overstated NOL does its damage later. If $65,000 is carried forward instead of $40,000, a future return deducts $25,000 too much and underpays by $5,250. By then the loss year may be far in the past, and nobody remembers how the figure was built.\n\nIt also hides two separate assets. The $20,000 capital loss might bring a refund right away if there were capital gains in the last three years, and the gift expires after five years. Folded into the NOL, neither deadline is watched, and both can pass.",
           "followups": [
             "How does the capital loss carryback work?",
-            "Can a gift ever create an NOL?",
-            "When does the unused gift expire?"
+            "Can a dividends-received deduction add to an NOL?",
+            "How much of next year's income can the $40,000 offset?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-c-corporation.nol-items-left-out.card-plain": 1,
         "reg-c-corporation.nol-items-left-out.card-steps": 1,
-        "reg-c-corporation.nol-items-left-out.card-matters": 1
+        "reg-c-corporation.nol-items-left-out.card-matters": 2
       }
     },
     {
@@ -1252,22 +1252,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-c-corporation.deduction-order.card-matters.v1",
+          "id": "reg-c-corporation.deduction-order.card-matters.v2",
           "preset": "card-matters",
-          "text": "Out of order, the amounts come out wrong even when every rule is known. Test the gifts on income that ignores a $300,000 NOL carryforward, and up to $27,000 too much is deducted, or $5,670 of tax. Test the DRD before the gifts, and its limit is figured on income that is too high.\n\nA corporation with all three items is usually a company in transition: past losses, investments in others, and enough success to give again. Its return is where an old template fails, so the preparer should rebuild the steps rather than copy last year's.",
+          "text": "Out of order, the amounts are wrong even when every rule is known. Test the gifts on income that ignores a $300,000 NOL carryforward, and the 10% cap is $30,000 too high and the 1% floor $3,000. Up to $27,000 too much is deducted, or $5,670 of tax. Test the DRD before the gifts, and its limit uses income that is too high.\n\nA corporation with all three items is usually in transition: past losses, investments in others, and enough success to give again. An old template fails there, so the preparer should rebuild the steps.",
           "followups": [
             "When does the DRD's limit not apply?",
             "How are NOLs from before 2018 fitted in?",
             "What if the NOL limit and the gift limit both bind?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-c-corporation.deduction-order.card-plain": 1,
         "reg-c-corporation.deduction-order.card-example": 1,
-        "reg-c-corporation.deduction-order.card-matters": 1
+        "reg-c-corporation.deduction-order.card-matters": 2
       }
     },
     {
@@ -1487,22 +1487,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-c-corporation.foreign-tax-credit-limit.card-matters.v1",
+          "id": "reg-c-corporation.foreign-tax-credit-limit.card-matters.v2",
           "preset": "card-matters",
           "text": "The corporation pays $50,000 abroad and saves $42,000 here, so expanding into a country with a 25% rate costs $8,000 more than earning the same profit at home. That belongs in the decision before the office opens.\n\nThe excess expires, and it helps only in a year when the foreign rate is below 21% or the mix of income changes. If the same country keeps taxing at 25%, new excess piles up every year and the old amounts run out. Crediting the full $50,000 by mistake underpays U.S. tax by $8,000, plus interest.",
           "followups": [
             "When is deducting the foreign tax better?",
             "How does this credit differ from the general business credit?",
-            "How long can the excess credit be used?"
+            "What if the foreign rate were only 15%?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-c-corporation.foreign-tax-credit-limit.card-plain": 1,
         "reg-c-corporation.foreign-tax-credit-limit.card-steps": 1,
-        "reg-c-corporation.foreign-tax-credit-limit.card-matters": 1
+        "reg-c-corporation.foreign-tax-credit-limit.card-matters": 2
       }
     },
     {
@@ -1581,22 +1581,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-c-corporation.corporate-distribution-tiers.card-matters.v1",
+          "id": "reg-c-corporation.corporate-distribution-tiers.card-matters.v2",
           "preset": "card-matters",
           "text": "The same $100,000 check can be fully taxed, partly taxed, or tax free, and the check itself does not say which. A shareholder who reports it all as a dividend may pay tax on their own money coming back. One who calls it a \"return of my investment\" leaves out a dividend, and the IRS gets a copy of the corporation's Form 1099-DIV.\n\nThe corporation has to do its part by tracking earnings and profits, which is not the same as retained earnings on the books. If it has not kept the figure up, it must be rebuilt over the company's whole life.",
           "followups": [
             "Can the corporation deduct any of the three tiers?",
             "What happens to stock basis after a return of capital?",
-            "Why are a C corporation's profits taxed twice?"
+            "What if the corporation distributes appreciated property?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-c-corporation.corporate-distribution-tiers.card-plain": 1,
         "reg-c-corporation.corporate-distribution-tiers.card-example": 1,
-        "reg-c-corporation.corporate-distribution-tiers.card-matters": 1
+        "reg-c-corporation.corporate-distribution-tiers.card-matters": 2
       }
     }
   ]

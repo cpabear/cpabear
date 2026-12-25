@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-01327.mcq-concept.v1",
+      "id": "MCQ-FAR-01327.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how a downstream intercompany inventory sale is eliminated in consolidation.\n\nThe idea: a group cannot earn a profit selling to itself. Bear's sale to Polar only moves goods within the group, so the group earns its profit only when the goods are sold to outside customers. Profit on goods still inside the group at year-end is unrealized.\n\nThe rule: consolidation eliminates the intercompany sale and the related cost of goods sold, and eliminates the unrealized profit in ending inventory by increasing cost of goods sold and reducing inventory. In a downstream sale (parent to subsidiary), the parent recorded the profit, so the whole elimination reduces the parent's share of income.\n\nApplied here:\n\n- Eliminate the $160,000 sale and $160,000 of cost of goods sold.\n- Unrealized profit in Polar's ending inventory: 25% × ($160,000 - $120,000) = $10,000.\n- Combined gross profit of $40,000 (Bear) + $30,000 (Polar) = $70,000, less $10,000, is $60,000.\n\nThat matches the group's view: $150,000 of outside sales less the $90,000 the goods cost the group.\n\nSee [Downstream Sale (Parent to Subsidiary)](/far/special-topics-and-transactions/consolidated-financial-statements#downstream-sale-parent-to-subsidiary).",
+      "text": "The question tests how a downstream inventory sale is eliminated.\n\nThe idea: a group cannot earn a profit selling to itself. Bear's sale to Polar only moves goods within the group, so the group earns its profit only when they are sold to outside customers. Profit on goods still inside the group at year-end is unrealized.\n\nThe rule: consolidation eliminates the intercompany sale and the related cost of goods sold, and eliminates the unrealized profit in ending inventory by increasing cost of goods sold and reducing inventory. In a downstream sale (parent to subsidiary), the parent recorded the profit, so the whole elimination reduces the parent's share of income.\n\nApplied here:\n\n- Eliminate the $160,000 sale and $160,000 of cost of goods sold.\n- Unrealized profit in Polar's ending inventory: 25% × ($160,000 - $120,000) = $10,000.\n- Gross profit of $40,000 (Bear) + $30,000 (Polar: $150,000 - 75% × $160,000) = $70,000, less $10,000, is $60,000.\n\nThat matches the group's view: $150,000 of outside sales less 75% × $120,000 = $90,000 of cost.\n\nSee [Downstream Sale (Parent to Subsidiary)](/far/special-topics-and-transactions/consolidated-financial-statements#downstream-sale-parent-to-subsidiary).",
       "followups": [
         "What journal entries eliminate this intercompany sale?",
         "What amount of this inventory appears on the consolidated balance sheet?",
-        "Does the noncontrolling interest share in this deferral?"
+        "What if Polar had sold the goods to Bear instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01327.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-01327.mcq-explain-choices": 2,
-    "MCQ-FAR-01327.mcq-concept": 1,
+    "MCQ-FAR-01327.mcq-concept": 2,
     "MCQ-FAR-01327.mcq-steps": 1
   }
 }

@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-credit.card-matters.v1",
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-credit.card-matters.v2",
           "preset": "card-matters",
           "text": "A family that forgets the FSA claims 20% × $6,000 = $1,200, which is $800 too much. The IRS can see the problem, because the employer reports the excluded amount on the W-2, so the family usually gets a notice asking for the $800 back with interest.\n\nFor planning, it means that the two benefits cannot simply be added together. At a 24% tax rate, the $4,000 exclusion saves $960 of income tax plus FICA, and the credit adds $400. Knowing how they interact lets the family decide in the fall, when elections are made, whether to put more into the FSA.",
           "followups": [
             "When does the credit beat the FSA?",
             "Is it worth raising the FSA election to $7,500?",
-            "Does the FSA exclusion also save payroll tax?"
+            "How does the cap change with only one child?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-credit.card-plain": 1,
         "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-credit.card-steps": 1,
-        "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-credit.card-matters": 1
+        "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-credit.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-payroll-vs-direct.card-matters.v1",
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-payroll-vs-direct.card-matters.v2",
           "preset": "card-matters",
-          "text": "Choosing payroll is free money: $306 a year on a $4,000 contribution, every year, for filling out one form at work.\n\nThe direct route still has a use. Contributions for a year can be made until April 15 of the next year, long after the last paycheck, so it is the way to fill whatever room is left.\n\nOn the return, the two must not be confused. Payroll contributions are already missing from the wages on the W-2. A preparer who also deducts them gives the client the same break twice, and the IRS will want the tax back.",
+          "text": "Choosing payroll for $4,000 is free money: 7.65% × $4,000 = $306 of FICA each year, for one form at work.\n\nThe direct route still has a use. Contributions for a year can be made until April 15 of the next year, long after the last paycheck, so it is the way to fill whatever room is left.\n\nOn the return, the two must not be confused. Payroll contributions are already missing from the wages on the W-2. A preparer who also deducts them gives the client the same break twice, and the IRS will want the tax back.",
           "followups": [
             "How do I know what went through payroll?",
             "Do employer contributions count toward my limit?",
-            "How late can I contribute for last year?"
+            "Can I contribute more from age 55?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-health-accounts-deductions-and-estimated-tax.hsa-payroll-vs-direct.card-plain": 1,
         "tcp-health-accounts-deductions-and-estimated-tax.hsa-payroll-vs-direct.card-example": 1,
-        "tcp-health-accounts-deductions-and-estimated-tax.hsa-payroll-vs-direct.card-matters": 1
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-payroll-vs-direct.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-last-month-rule.card-matters.v1",
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-last-month-rule.card-matters.v2",
           "preset": "card-matters",
-          "text": "For a client who will keep the plan, the rule is worth real money: $3,750 of extra deduction saves $900 at a 24% rate.\n\nThe danger is that the promise starts just as many employers hold open enrollment. Someone who uses the rule for this year and then picks a different kind of plan starting January 1 has broken the promise a month after making it. The extra amount becomes income, with a 10% tax on top.\n\nSo before suggesting it, an adviser should ask what coverage the client expects next year, including a new job, Medicare, or a spouse's plan.",
+          "text": "For a client who will keep the plan, the rule is worth money: if it adds $3,750 of deduction, that saves $900 at 24%.\n\nThe danger is that the promise starts just as many employers hold open enrollment. Someone who uses the rule for this year and then picks a different kind of plan starting January 1 has broken the promise a month after making it. The extra amount becomes income, with a 10% tax on top.\n\nSo before suggesting it, an adviser should ask what coverage the client expects next year, including a new job, Medicare, or a spouse's plan.",
           "followups": [
-            "What exactly is taxed if the test is failed?",
+            "Are there exceptions if I lose eligibility early?",
             "Is it still worth using if I might switch?",
             "Does turning 65 break the testing period?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-health-accounts-deductions-and-estimated-tax.hsa-last-month-rule.card-plain": 1,
         "tcp-health-accounts-deductions-and-estimated-tax.hsa-last-month-rule.card-example": 1,
-        "tcp-health-accounts-deductions-and-estimated-tax.hsa-last-month-rule.card-matters": 1
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-last-month-rule.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-health-accounts-deductions-and-estimated-tax.car-loan-interest.card-matters.v1",
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.car-loan-interest.card-matters.v2",
           "preset": "card-matters",
-          "text": "Buyers hear \"car loan interest is deductible\" at the dealership and work it into what they can afford. If the car turns out to be used, leased, or assembled abroad, the deduction is zero. On $2,800 of interest at a 22% rate, that is $616 a year they were counting on.\n\nThe income limit catches others. The deduction shrinks by $200 for each $1,000 over the threshold, so a single buyer with MAGI of $150,000 gets nothing: 50 × $200 is the whole $10,000 maximum.\n\nAnd a preparer who leaves the VIN off the return can lose the client a deduction that was otherwise good.",
+          "text": "Buyers hear \"car loan interest is deductible\" at the dealership and work it into what they can afford. If the car turns out to be used, leased, or assembled abroad, the deduction is zero. On $2,800 of interest at a 22% rate, that is $616 a year they were counting on.\n\nThe income limit catches others. The deduction shrinks by $200 for each $1,000 over $100,000, so a single buyer with MAGI of $150,000 gets nothing: 50 × $200 is the whole $10,000 maximum.\n\nAnd a preparer who leaves the VIN off the return can lose the client a deduction that was otherwise good.",
           "followups": [
             "What is the threshold for a joint return?",
             "Does the deduction last for the whole loan?",
             "Is a home equity loan used for a car deductible?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-health-accounts-deductions-and-estimated-tax.car-loan-interest.card-plain": 1,
         "tcp-health-accounts-deductions-and-estimated-tax.car-loan-interest.card-example": 1,
-        "tcp-health-accounts-deductions-and-estimated-tax.car-loan-interest.card-matters": 1
+        "tcp-health-accounts-deductions-and-estimated-tax.car-loan-interest.card-matters": 2
       }
     },
     {
@@ -1534,22 +1534,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-health-accounts-deductions-and-estimated-tax.loss-property-gift.card-matters.v1",
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.loss-property-gift.card-matters.v2",
           "preset": "card-matters",
           "text": "Charities welcome gifts of stock, and \"give your stock, not your cash\" is good advice so often that people apply it to every holding. With this one, it throws away a $15,000 loss, worth $2,250 against gains taxed at 15%, and more against short-term gains. The charity gains nothing from the client's mistake.\n\nThe better approach is to look at the client's whole portfolio. Give away the shares that have grown the most, sell the ones that have fallen, and use the losses. The mistake cannot be undone once the shares have been transferred.",
           "followups": [
-            "Which holdings are best to give away?",
+            "Is stock held under a year deductible at full value?",
             "How much loss can offset ordinary income?",
             "Could the client buy the stock back afterward?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-health-accounts-deductions-and-estimated-tax.loss-property-gift.card-plain": 1,
         "tcp-health-accounts-deductions-and-estimated-tax.loss-property-gift.card-steps": 1,
-        "tcp-health-accounts-deductions-and-estimated-tax.loss-property-gift.card-matters": 1
+        "tcp-health-accounts-deductions-and-estimated-tax.loss-property-gift.card-matters": 2
       }
     },
     {

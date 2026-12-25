@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-filing-status.divorce-not-final.card-matters.v1",
+          "id": "reg-filing-status.divorce-not-final.card-matters.v2",
           "preset": "card-matters",
           "text": "Someone who files as single while still married has filed a wrong return, and it usually errs in their favor. As a married person filing separately, they lose the student loan interest deduction and education credits, get half the SALT cap, and must itemize if their spouse does. The IRS puts those limits back and bills for the difference.\n\nThe couple can also miss a cheaper choice. They could still have filed jointly for that year, often for less tax than two separate returns, but only if they realize that the law still sees them as married.",
           "followups": [
-            "What benefits does filing separately give up?",
+            "When is a separated parent considered unmarried?",
             "Can they switch to a joint return later?",
             "How does annulment affect returns already filed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-filing-status.divorce-not-final.card-plain": 1,
         "reg-filing-status.divorce-not-final.card-example": 1,
-        "reg-filing-status.divorce-not-final.card-matters": 1
+        "reg-filing-status.divorce-not-final.card-matters": 2
       }
     },
     {
@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-filing-status.remarriage-in-year-of-death.card-matters.v1",
+          "id": "reg-filing-status.remarriage-in-year-of-death.card-matters.v2",
           "preset": "card-matters",
           "text": "The late spouse's estate pays for the change. His income now goes on a return with the narrowest brackets and half of a joint standard deduction, so less passes to his heirs. The family often does not see it coming, because everyone has heard that the year of death is a joint return year.\n\nIt is also easy to file the wrong return. A survivor who joins with the late spouse after remarrying has filed a joint return the law does not allow, and three people's returns have to be redone: the survivor's, the new spouse's, and the final one.",
           "followups": [
-            "When is a joint return with a deceased spouse allowed?",
+            "Can a personal representative undo a joint return?",
             "Who decides whether the decedent joins a joint return?",
-            "What income does a joint return include after a death?"
+            "What status can a widowed parent use the next year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-filing-status.remarriage-in-year-of-death.card-plain": 1,
         "reg-filing-status.remarriage-in-year-of-death.card-example": 1,
-        "reg-filing-status.remarriage-in-year-of-death.card-matters": 1
+        "reg-filing-status.remarriage-in-year-of-death.card-matters": 2
       }
     },
     {
@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-filing-status.widowed-no-children.card-matters.v1",
+          "id": "reg-filing-status.widowed-no-children.card-matters.v2",
           "preset": "card-matters",
           "text": "Taxes go up in the first full year alone, and it catches people out. The survivor's pension and investment income may barely change, but they now go through brackets half as wide, with half the standard deduction. Withholding that was right for a couple is too low for one person, and April brings a balance due.\n\nA survivor who claims the better status because the name seems to fit only puts that bill off. Knowing that single applies from the start lets them adjust their withholding in time.",
           "followups": [
-            "Which year is the last for a joint return?",
+            "How long can a surviving parent use the better status?",
             "How does head of household compare with single?",
-            "What must a home include for surviving spouse status?"
+            "Would a dependent parent allow head of household?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-filing-status.widowed-no-children.card-plain": 1,
         "reg-filing-status.widowed-no-children.card-example": 1,
-        "reg-filing-status.widowed-no-children.card-matters": 1
+        "reg-filing-status.widowed-no-children.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-filing-status.qss-vs-hoh-person.card-matters.v1",
+          "id": "reg-filing-status.qss-vs-hoh-person.card-matters.v2",
           "preset": "card-matters",
-          "text": "A widowed person caring for a mother or a niece may claim surviving spouse status because someone depends on them. The claim fails, and the tax is refigured at the higher head of household rates.\n\nThe quieter loss runs the other way. A survivor learns that a grandchild does not count, gives up, and files as single, never noticing that the same grandchild opens head of household. With the 2026 amounts, that gives up $8,050 of standard deduction each year. Failing one test should send you to the next status, not to the bottom of the list.",
+          "text": "A widowed person caring for a mother or a niece may claim surviving spouse status because someone depends on them. The claim fails, and the tax is refigured at the higher head of household rates.\n\nThe quieter loss runs the other way. A survivor learns that a grandchild does not count, gives up, and files as single, never noticing that the same grandchild opens head of household. In 2026, that gives up $24,150 - $16,100 = $8,050 of standard deduction. Failing one test should send you to the next status, not to the bottom of the list.",
           "followups": [
             "Which dependents never support head of household?",
             "What share of home costs must I pay?",
             "What order should I test the statuses in?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-filing-status.qss-vs-hoh-person.card-plain": 1,
         "reg-filing-status.qss-vs-hoh-person.card-example": 1,
-        "reg-filing-status.qss-vs-hoh-person.card-matters": 1
+        "reg-filing-status.qss-vs-hoh-person.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-filing-status.hoh-parent-elsewhere.card-matters.v1",
+          "id": "reg-filing-status.hoh-parent-elsewhere.card-matters.v2",
           "preset": "card-matters",
-          "text": "Adult children who support a parent from a distance tend to file as single, because \"household\" sounds like the place where they live. With the 2026 amounts, that gives up $8,050 of standard deduction, worth $1,771 a year in a 22% bracket, to someone already paying two sets of bills.\n\nThere is a trap on the other side too. If the parent has a taxable pension above the gross income limit, the parent is not a dependent and the status fails, however much of the rent was paid. The parent's income has to be checked before the bills are added up.",
+          "text": "Adult children who support a parent from a distance tend to file as single, because \"household\" sounds like the place where they live. In 2026, that gives up $24,150 - $16,100 = $8,050 of standard deduction, worth $1,771 a year in a 22% bracket, to someone already paying two sets of bills.\n\nThere is a trap on the other side too. If the parent has a taxable pension above the gross income limit, the parent is not a dependent and the status fails, however much of the rent was paid. Check the parent's income before adding up the bills.",
           "followups": [
             "How much income can a dependent parent have?",
             "Does nontaxable Social Security count against my father?",
             "What records show that I paid more than half?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-filing-status.hoh-parent-elsewhere.card-plain": 1,
         "reg-filing-status.hoh-parent-elsewhere.card-example": 1,
-        "reg-filing-status.hoh-parent-elsewhere.card-matters": 1
+        "reg-filing-status.hoh-parent-elsewhere.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-filing-status.considered-unmarried.card-matters.v1",
+          "id": "reg-filing-status.considered-unmarried.card-matters.v2",
           "preset": "card-matters",
           "text": "Nineteen days in July decide which rates a parent pays for the whole year. Failing the test leaves the parent on a separate return: narrower brackets, a smaller standard deduction, half of the SALT cap, and no student loan interest deduction. The same last six months also decide whether a separate filer may claim the earned income credit, so a low-paid parent can lose a refund as well.\n\nA parent who claims the status anyway will be asked for evidence of when the spouse left. A lease or utility bill at the spouse's new address, dated before July, goes a long way.",
           "followups": [
             "Which credits return after six months apart?",
             "Would a legal separation in August help?",
-            "Can the couple still choose a joint return?"
+            "What else does the considered unmarried test require?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-filing-status.considered-unmarried.card-plain": 1,
         "reg-filing-status.considered-unmarried.card-example": 1,
-        "reg-filing-status.considered-unmarried.card-matters": 1
+        "reg-filing-status.considered-unmarried.card-matters": 2
       }
     },
     {
@@ -970,22 +970,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-filing-status.qualifying-child-relationship.card-matters.v1",
+          "id": "reg-filing-status.qualifying-child-relationship.card-matters.v2",
           "preset": "card-matters",
           "text": "A grandmother raising a grandchild on a small income may be owed the earned income credit, the child tax credit, and head of household rates. If she thinks those belong only to parents, she gives up all three, in a household that can least afford it.\n\nThe wrong claims tend to involve people who live together without marrying. A partner's child may call the taxpayer Dad, but without a marriage or an adoption the child is not on the list. The credits come back out of the return, however much of the child's support the taxpayer paid.",
           "followups": [
             "What if the child's parents live there too?",
-            "Does a foster child count?",
+            "What age limit applies to a niece or nephew?",
             "Can my partner's child be a qualifying relative?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-filing-status.qualifying-child-relationship.card-plain": 1,
         "reg-filing-status.qualifying-child-relationship.card-example": 1,
-        "reg-filing-status.qualifying-child-relationship.card-matters": 1
+        "reg-filing-status.qualifying-child-relationship.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-filing-status.form-8332-release.card-matters.v1",
+          "id": "reg-filing-status.form-8332-release.card-matters.v2",
           "preset": "card-matters",
           "text": "Both parents can get this wrong, in opposite directions.\n\nThe one who receives the form may read it as \"the child is mine for tax\" and claim head of household and the earned income credit as well. Those claims fail, and a refund that was already spent has to be repaid.\n\nThe one who signs may think that everything was given away and file as single. That parent overpays each year the form is in force. It matters when a settlement is negotiated, too: what changes hands is one credit, and it should be priced as one credit.",
           "followups": [
-            "Which benefits can never be released?",
-            "What does head of household require of Dana?",
+            "What else must the custodial parent do for head of household?",
+            "Which parent counts as the custodial parent?",
             "Who claims the child if no form is signed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-filing-status.form-8332-release.card-plain": 1,
         "reg-filing-status.form-8332-release.card-example": 1,
-        "reg-filing-status.form-8332-release.card-matters": 1
+        "reg-filing-status.form-8332-release.card-matters": 2
       }
     },
     {
@@ -1111,22 +1111,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-filing-status.child-born-during-year.card-matters.v1",
+          "id": "reg-filing-status.child-born-during-year.card-matters.v2",
           "preset": "card-matters",
           "text": "New parents sometimes assume that a December baby starts counting next year. They then skip a child tax credit that was theirs in full, since a birth late in the year does not shrink it. An unmarried parent can miss head of household status for the year as well.\n\nThe rule matters most to a family that has lost a baby. A child who was born alive and lived only briefly still counts for that year. Few grieving parents think to ask, so it falls to the preparer to raise it gently.",
           "followups": [
-            "How are hospital days counted?",
+            "Which other tests must the baby meet?",
             "What costs of the home must the parent pay?",
             "What if the baby lived in two homes?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-filing-status.child-born-during-year.card-plain": 1,
         "reg-filing-status.child-born-during-year.card-example": 1,
-        "reg-filing-status.child-born-during-year.card-matters": 1
+        "reg-filing-status.child-born-during-year.card-matters": 2
       }
     },
     {
@@ -1252,22 +1252,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-filing-status.multiple-support-agreement.card-matters.v1",
+          "id": "reg-filing-status.multiple-support-agreement.card-matters.v2",
           "preset": "card-matters",
           "text": "A family that supports a parent together would get nothing without this rule, and some still get nothing because they have never heard of it. The claim brings the $500 credit for other dependents to one of them each year.\n\nThe other mistake is to skip the paperwork. A brother who pays 45% and simply lists his mother does not meet the support test, and without the others' signed statements he loses the credit. He should not file as head of household on her account either: a parent claimed only through this agreement does not support that status.",
           "followups": [
             "What does head of household normally require for a parent?",
             "How is each person's share of support measured?",
-            "Can the member who pays 12% be chosen?"
+            "Which form does the one who claims her file?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-filing-status.multiple-support-agreement.card-plain": 1,
         "reg-filing-status.multiple-support-agreement.card-example": 1,
-        "reg-filing-status.multiple-support-agreement.card-matters": 1
+        "reg-filing-status.multiple-support-agreement.card-matters": 2
       }
     },
     {
@@ -1299,22 +1299,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-filing-status.relative-gross-income-test.card-matters.v1",
+          "id": "reg-filing-status.relative-gross-income-test.card-matters.v2",
           "preset": "card-matters",
           "text": "The uncle's own tax return shows $3,000 of net rental income, and a nephew who looks at that line will think that he qualifies. The nephew claims the $500 credit, and perhaps head of household if the uncle lives with him. Both are lost when the $7,000 of gross rent comes to light, and the nephew owes the tax they saved.\n\nThe number to ask for is what the tenants paid, not what the uncle kept. Here he is $1,700 over the limit, although he has less to live on than someone with $5,000 of wages.",
           "followups": [
             "What if the uncle rented for only part of the year?",
             "Does Social Security add to his gross income?",
-            "Would the uncle's support still matter if he passed?"
+            "Which other tests must the uncle meet?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-filing-status.relative-gross-income-test.card-plain": 1,
         "reg-filing-status.relative-gross-income-test.card-example": 1,
-        "reg-filing-status.relative-gross-income-test.card-matters": 1
+        "reg-filing-status.relative-gross-income-test.card-matters": 2
       }
     },
     {
@@ -1346,22 +1346,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-filing-status.adult-child-with-income.card-matters.v1",
+          "id": "reg-filing-status.adult-child-with-income.card-matters.v2",
           "preset": "card-matters",
-          "text": "A parent who has claimed a child since birth tends to go on doing it. For an unmarried parent, the claim carries head of household status with it, so when it fails, two things go: the $500 credit and, at the 2026 amounts, $8,050 of standard deduction. The parent owes the tax on both, with interest.\n\nThe son can be drawn in too, because his own return says that nobody can claim him. The two returns contradict each other, and one is wrong. The year a child starts a full-time job is the year to look again.",
+          "text": "A parent who has claimed a child since birth tends to go on doing it. For an unmarried parent, the claim carries head of household status, so when it fails, two things go: the $500 credit and, in 2026, $24,150 - $16,100 = $8,050 of standard deduction. The parent owes the tax they saved, with interest.\n\nThe son can be drawn in too, because his own return says that nobody can claim him. The two returns contradict each other, and one is wrong. The year a child starts a full-time job is the year to look again.",
           "followups": [
             "Which test fails first as children grow up?",
             "What if he started the job in December?",
             "Does paying his rent make him my dependent?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-filing-status.adult-child-with-income.card-plain": 1,
         "reg-filing-status.adult-child-with-income.card-example": 1,
-        "reg-filing-status.adult-child-with-income.card-matters": 1
+        "reg-filing-status.adult-child-with-income.card-matters": 2
       }
     },
     {

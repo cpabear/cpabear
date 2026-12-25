@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-internally-developed-software.three-stages.card-matters.v1",
+          "id": "bar-internally-developed-software.three-stages.card-matters.v2",
           "preset": "card-matters",
           "text": "Without the stages, a company could decide the answer first and find the reason later. In a weak year, it would call vendor research and maintenance part of the asset, and profit would rise by the full amount.\n\nMaintenance is where this does the most harm. Capitalize the yearly cost of keeping a system running, and the asset grows every year while the software gets older. Eventually it has to be written off, and the shareholders who bought in on those profits take the loss. The stages tie each cost to what was being done, which a reviewer can check against time sheets and invoices.",
           "followups": [
-            "Which stage does testing belong to?",
+            "How are the costs of a later upgrade treated?",
             "Do these stages apply to software to be sold?",
             "Is anyone changing the three-stage model?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-internally-developed-software.three-stages.card-plain": 1,
         "bar-internally-developed-software.three-stages.card-example": 1,
-        "bar-internally-developed-software.three-stages.card-matters": 1
+        "bar-internally-developed-software.three-stages.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-internally-developed-software.internal-use-impairment.card-matters.v1",
+          "id": "bar-internally-developed-software.internal-use-impairment.card-matters.v2",
           "preset": "card-matters",
-          "text": "Software can lose its purpose overnight, when a company changes strategy or switches vendors, and nothing physical shows it. If nobody tests the system, amortization goes on as planned and the balance sheet keeps claiming $300,000 for something worth $220,000. A lender counts on assets that would not cover the loan.\n\nStopping at $40,000 is the subtler failure. The company admits to a loss but leaves $40,000 of value that does not exist, and future years pay for it through amortization that is too high. Investors think that the bad news is over when half of it is still to come.",
+          "text": "Software can lose its purpose overnight, when a company changes strategy or switches vendors, and nothing physical shows it. If nobody tests the system, amortization goes on and the balance sheet keeps claiming $300,000 for something worth $220,000. A lender counts on assets that would not cover the loan.\n\nMeasuring the loss from the undiscounted $260,000 is the subtler failure. The company reports a $40,000 loss but leaves another $40,000 that does not exist, and future years pay for it through amortization that is too high. Investors think the bad news is over when half of it is still to come.",
           "followups": [
             "Why can't the loss be reversed?",
             "Who estimates the future cash flows?",
             "How does this differ from testing goodwill?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-internally-developed-software.internal-use-impairment.card-plain": 1,
         "bar-internally-developed-software.internal-use-impairment.card-steps": 1,
-        "bar-internally-developed-software.internal-use-impairment.card-matters": 1
+        "bar-internally-developed-software.internal-use-impairment.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-internally-developed-software.duplication-and-packaging.card-matters.v1",
+          "id": "bar-internally-developed-software.duplication-and-packaging.card-matters.v2",
           "preset": "card-matters",
-          "text": "Put the boxes in with the software asset, and their cost is spread over the product's life instead of being matched with the boxes sold. A company that sells most of its copies in the first year would report too much gross profit now and too little later.\n\nThe opposite error, treating the masters as inventory, is worse. The first batch of copies would carry the whole cost of development, and later batches almost none of it. Managers setting a price need the difference too: one more box costs $3, while the masters are paid for already.",
+          "text": "Put the boxes in with the software asset, and their cost follows the amortization schedule instead of the boxes sold. When sales start slowly, straight-line amortization charges this year for boxes that are still in the warehouse, and gross profit looks too low.\n\nThe opposite error, treating the masters as inventory, is worse. The first batch of copies would carry the whole cost of development, and later batches almost none of it. Managers setting a price need the difference too: one more box may cost $3, while the masters are paid for already.",
           "followups": [
             "Which cost matters when setting a minimum price?",
             "How is the software asset tested for impairment?",
             "Is customer support part of either one?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-internally-developed-software.duplication-and-packaging.card-plain": 1,
         "bar-internally-developed-software.duplication-and-packaging.card-example": 1,
-        "bar-internally-developed-software.duplication-and-packaging.card-matters": 1
+        "bar-internally-developed-software.duplication-and-packaging.card-matters": 2
       }
     },
     {
@@ -1111,22 +1111,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-internally-developed-software.second-year-software-amortization.card-matters.v1",
+          "id": "bar-internally-developed-software.second-year-software-amortization.card-matters.v2",
           "preset": "card-matters",
-          "text": "Working from what is left guarantees that the yearly charges add up to the cost, no more and no less. Mix in Year 1's revenue and the ratio comes out too small, so amortization falls short in every later year, and the product reaches the end of its life with cost still on the books.\n\nThat leftover becomes a loss in the last year, when sales are at their weakest. Shareholders see a sudden problem in a product that in fact sold just as expected. The mistake was made years earlier, in a denominator nobody checked.",
+          "text": "Working from what is left guarantees that the yearly charges add up to the cost, no more and no less. Mix in Year 1's revenue and the ratio comes out too small. If that revenue was $400,000, the ratio gives only about $43,000, and Year 2 is charged the $50,000 straight-line amount instead of $60,000.\n\nThe missing $10,000 is pushed into later years. Shareholders see better profit now and worse profit later, from a product that in fact sold just as expected. The mistake is in a denominator nobody checked.",
           "followups": [
             "How would I check the amounts across all years?",
             "What if both methods give the same amount?",
             "Is the balance also tested for impairment each year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-internally-developed-software.second-year-software-amortization.card-plain": 1,
         "bar-internally-developed-software.second-year-software-amortization.card-steps": 1,
-        "bar-internally-developed-software.second-year-software-amortization.card-matters": 1
+        "bar-internally-developed-software.second-year-software-amortization.card-matters": 2
       }
     },
     {

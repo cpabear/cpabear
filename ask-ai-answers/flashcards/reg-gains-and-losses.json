@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-gains-and-losses.nonbusiness-bad-debt.card-matters.v1",
+          "id": "reg-gains-and-losses.nonbusiness-bad-debt.card-matters.v2",
           "preset": "card-matters",
           "text": "Many people lend to family or friends on a handshake and learn at tax time that they cannot deduct the loss. If there was no real obligation to repay, the IRS sees a gift, and the lender gets nothing. A signed note, a repayment schedule, and some effort to collect are what turn a sad story into a deduction.\n\nEven a good claim is slow. With no capital gains, a $20,000 loss is used $3,000 at a time, so it takes seven years. A lender who calls it an ordinary loss, or claims it before the debt is wholly worthless, will have the deduction taken back.",
           "followups": [
             "Do short-term losses offset long-term gains?",
             "Can unpaid wages be a bad debt?",
-            "Can a partly worthless business debt be deducted?"
+            "Does a business bad debt face the $3,000 limit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gains-and-losses.nonbusiness-bad-debt.card-plain": 2,
         "reg-gains-and-losses.nonbusiness-bad-debt.card-example": 1,
-        "reg-gains-and-losses.nonbusiness-bad-debt.card-matters": 1
+        "reg-gains-and-losses.nonbusiness-bad-debt.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-gains-and-losses.special-rate-gains.card-matters.v1",
+          "id": "reg-gains-and-losses.special-rate-gains.card-matters.v2",
           "preset": "card-matters",
           "text": "Sellers tend to set aside tax at the rate they have heard about, usually 15%. On a $50,000 gain from a painting, that is $7,500. At the 28% maximum the bill is $14,000, and the seller is $6,500 short.\n\nLandlords meet the same surprise. Years of depreciation cut their tax a little at a time, and the sale collects some of it back at up to 25%, even when the rest of the gain is taxed at 15%. Sorting gains by type also decides which one a loss wipes out first, so a gain put in the wrong group can misstate the tax on all the others.",
           "followups": [
-            "What is unrecaptured Section 1250 gain?",
-            "Is an NFT ever taxed as a collectible?",
+            "What rate applies to a collectible held one year or less?",
+            "Which long-term gains does a net short-term loss offset first?",
             "How are gains grouped before netting?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gains-and-losses.special-rate-gains.card-plain": 1,
         "reg-gains-and-losses.special-rate-gains.card-example": 1,
-        "reg-gains-and-losses.special-rate-gains.card-matters": 1
+        "reg-gains-and-losses.special-rate-gains.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-gains-and-losses.home-sale-exclusion-tests.card-matters.v1",
+          "id": "reg-gains-and-losses.home-sale-exclusion-tests.card-matters.v2",
           "preset": "card-matters",
           "text": "A home is most families' largest asset, and a few months can decide whether a big part of the profit is taxed. Take a couple with a $400,000 gain where one spouse has lived in the house for 22 months. They can exclude $250,000 rather than all of it, so $150,000 is taxed. At 15%, selling two months too early costs $22,500.\n\nPeople also assume that both names must be on the deed, and may give up an exclusion they have. One owner is enough. It is the time each spouse actually lived there that has to be proved, with things like utility bills and tax returns.",
           "followups": [
             "How does nonqualified use reduce the exclusion?",
             "Is a loss on the home deductible?",
-            "What does a single homeowner have to meet?"
+            "Can a couple who moves early for work exclude anything?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gains-and-losses.home-sale-exclusion-tests.card-plain": 1,
         "reg-gains-and-losses.home-sale-exclusion-tests.card-example": 1,
-        "reg-gains-and-losses.home-sale-exclusion-tests.card-matters": 1
+        "reg-gains-and-losses.home-sale-exclusion-tests.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-gains-and-losses.partial-home-sale-exclusion.card-matters.v1",
+          "id": "reg-gains-and-losses.partial-home-sale-exclusion.card-matters.v2",
           "preset": "card-matters",
-          "text": "A person who moves early for work may read that the exclusion requires two years, give up, and report the whole $90,000. At 15%, that is $13,500 of tax they never owed, in a year when they are already paying to move.\n\nThe reason for the sale is what earns the relief, so it has to be real and provable: an offer letter, a transfer notice, a doctor's advice. Someone who sells after 12 months simply because prices went up gets no partial exclusion, and the full gain is taxed. Same house, same profit, and the difference is why they left.",
+          "text": "A person who moves early for work may read that the exclusion requires two years, give up, and report the whole $90,000. The gain is short-term after only 12 months, so at 24% that is $21,600 of tax they never owed, in a year when they are already paying to move.\n\nThe reason for the sale is what earns the relief, so it has to be real and provable: an offer letter, a transfer notice, a doctor's advice. Someone who sells after 12 months simply because prices went up gets no partial exclusion, and the full gain is taxed.",
           "followups": [
             "Does the one-sale-every-two-years limit matter here?",
             "Does home office depreciation change the result?",
             "How is the taxable part of a home gain taxed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gains-and-losses.partial-home-sale-exclusion.card-plain": 1,
         "reg-gains-and-losses.partial-home-sale-exclusion.card-steps": 1,
-        "reg-gains-and-losses.partial-home-sale-exclusion.card-matters": 1
+        "reg-gains-and-losses.partial-home-sale-exclusion.card-matters": 2
       }
     },
     {

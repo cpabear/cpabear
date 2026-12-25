@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-managements-discussion-and-analysis.acfr-sections.card-matters.v1",
+          "id": "bar-managements-discussion-and-analysis.acfr-sections.card-matters.v2",
           "preset": "card-matters",
-          "text": "Where something sits tells you how far to trust it. The letter of transmittal is the city speaking for itself, and may sound proud. MD&A is held to a standard: it must be objective, cover certain topics, and pass limited checks by the auditor. Someone who confuses the two could quote a mayor's hopes as if they were financial analysis.\n\nThe order also saves readers from looking in the wrong place. A lender who wants a long record of tax collections will not find it in MD&A, which compares only two years, and might wrongly conclude that the city never reports it.",
+          "text": "Where something sits tells you how far to trust it. The letter of transmittal, in the introductory section, is the city speaking for itself, and may sound proud. MD&A is held to a standard: it must be objective, cover certain topics, and pass limited checks by the auditor. Someone who confuses the two could quote a mayor's hopes as if they were financial analysis.\n\nThe order also saves readers from looking in the wrong place. A lender who wants a ten-year record of tax collections will not find it in MD&A, which compares only two years. It is in the statistical section.",
           "followups": [
             "Which MD&A topics should the letter not repeat?",
             "Who sets the rules for the statistical section?",
             "Is MD&A the only RSI before the statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-managements-discussion-and-analysis.acfr-sections.card-plain": 1,
         "bar-managements-discussion-and-analysis.acfr-sections.card-example": 1,
-        "bar-managements-discussion-and-analysis.acfr-sections.card-matters": 1
+        "bar-managements-discussion-and-analysis.acfr-sections.card-matters": 2
       }
     },
     {
@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-managements-discussion-and-analysis.five-mda-sections.card-matters.v1",
+          "id": "bar-managements-discussion-and-analysis.five-mda-sections.card-matters.v2",
           "preset": "card-matters",
           "text": "MD&A had a habit of growing stale. Governments filled it with paragraphs copied from the year before, changed the numbers, and left out the reasons. A resident could read 20 pages and still not know why the city was short of money.\n\nLimiting it to five topics, and asking for the \"why\" in one of them, takes away the padding. It also leaves less room to hide. If a city's fund balance collapsed, the detailed analyses must say what caused it. A lender who finds only percentages there knows that management either cannot explain the change or would prefer not to.",
           "followups": [
             "What is boilerplate, and why is it discouraged?",
             "What does the major fund analysis explain?",
-            "Which GASB statement set the older eight topics?"
+            "Which section would mention next year's new tax rate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-managements-discussion-and-analysis.five-mda-sections.card-plain": 1,
         "bar-managements-discussion-and-analysis.five-mda-sections.card-example": 1,
-        "bar-managements-discussion-and-analysis.five-mda-sections.card-matters": 1
+        "bar-managements-discussion-and-analysis.five-mda-sections.card-matters": 2
       }
     },
     {

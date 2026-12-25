@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-matters.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-matters.v2",
           "preset": "card-matters",
-          "text": "Reverse the entry, and the comparison that the budget exists for falls apart. Suppose someone credits Estimated Revenues for $900,000 and actual revenues of $700,000 are credits too. The report could show $1,600,000 where it should show $200,000 still to collect. A department might be told that there is plenty left when there is nothing.\n\nSeparate names matter as much as opposite signs. A plan to collect taxes is not money, and permission to spend is not a bill. Keeping the two sets of accounts apart means that nobody can mistake a hopeful budget for cash in the bank when it is time to meet the payroll.",
+          "text": "Reverse the entry, and the comparison that the budget exists for falls apart. Suppose someone credits Estimated Revenues for $900,000 and actual revenues of $700,000 are credits too. The report could show $1,600,000 where it should show $200,000 still to collect. The council could no longer tell how much money was still to come in.\n\nSeparate names matter as much as opposite signs. A plan to collect taxes is not money, and permission to spend is not a bill. Keeping the two sets of accounts apart means that nobody can mistake a hopeful budget for cash in the bank when it is time to meet the payroll.",
           "followups": [
             "What is budgetary integration?",
             "Where do budgetary accounts appear in the statements?",
             "What is the normal balance of Encumbrances?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-plain": 2,
         "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-example": 1,
-        "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-matters": 1
+        "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-matters": 2
       }
     },
     {

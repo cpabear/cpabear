@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-governmental-auditing.gagas-immaterial-noncompliance.card-matters.v1",
+          "id": "aud-governmental-auditing.gagas-immaterial-noncompliance.card-matters.v2",
           "preset": "card-matters",
-          "text": "Small breaches are often early signs. One late report to a grantor costs nothing. If nobody mentions it, the habit spreads, and in two years the city is late on a grant of $4 million, and the agency stops paying.\n\nPutting it in writing leaves a trail. If the officials did nothing, a later auditor or council can see that they had been told. And keeping it out of the main report protects the reader. A bondholder should be able to see the $1.8 million bidding failure without digging through a page of $900 ones.",
+          "text": "Small breaches are often early signs. One late report to a grantor costs nothing. If nobody mentions it, the habit spreads, and in two years the city is late on a grant of $4 million, and the agency stops paying.\n\nPutting it in writing leaves a trail. If the officials did nothing, a later auditor or council can see that they had been told. And keeping it out of the main report protects the reader. A bondholder should see that a $1.8 million contract skipped required bids without digging through a page of $900 breaches.",
           "followups": [
             "Must the auditor follow up next year?",
             "Are small matters reported to the grantor?",
             "How is immaterial noncompliance treated in a single audit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-governmental-auditing.gagas-immaterial-noncompliance.card-plain": 1,
         "aud-governmental-auditing.gagas-immaterial-noncompliance.card-example": 1,
-        "aud-governmental-auditing.gagas-immaterial-noncompliance.card-matters": 1
+        "aud-governmental-auditing.gagas-immaterial-noncompliance.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-governmental-auditing.elements-of-a-finding.card-matters.v1",
+          "id": "aud-governmental-auditing.elements-of-a-finding.card-matters.v2",
           "preset": "card-matters",
-          "text": "The cause is the part most often skimped on, and it is the part that fixes things. If the finding only says that receipts were missing, the county will tell everyone to be more careful, and the same finding will be back next year. If it says that the follow-up job had been empty since April, someone fills the job.\n\nThe effect decides whether anyone acts at all. A council hearing \"11 of 40\" may shrug. Hearing that $13,200 is unaccounted for, it asks for names. A finding without it wastes the money that was spent on discovering it.",
+          "text": "The cause is the part most often skimped on, and it is the part that fixes things. If the finding only says that 11 of 40 receipts were missing, the county will tell everyone to be more careful, and the same finding will be back next year. If it says that nobody has collected them since April, someone gets the job.\n\nThe effect decides whether anyone acts at all. A council hearing \"11 of 40\" may shrug. Hearing that they cover $13,200, it asks for names. A finding without it wastes the money that was spent on discovering it.",
           "followups": [
             "What are the views of responsible officials?",
             "What is the difference between condition and cause?",
             "What more does a single audit finding need?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-governmental-auditing.elements-of-a-finding.card-plain": 1,
         "aud-governmental-auditing.elements-of-a-finding.card-example": 1,
-        "aud-governmental-auditing.elements-of-a-finding.card-matters": 1
+        "aud-governmental-auditing.elements-of-a-finding.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-governmental-auditing.outside-reporting-funding-agency.card-matters.v1",
+          "id": "aud-governmental-auditing.outside-reporting-funding-agency.card-matters.v2",
           "preset": "card-matters",
-          "text": "If the auditor stayed silent, the agency would send the next $2 million to the same people. Patients would go without nurses that the state had paid for, twice.\n\nAn auditor who thinks first of confidentiality may believe that silence is the professional choice. In a company's audit it often is. Here it breaks the standards. Going too fast is a mistake as well: an auditor who calls the agency before the board has had a chance to act has broken a confidence that the rules still protect at that stage.",
+          "text": "If the auditor stayed silent, the agency would go on sending grant money to the same people, and those whom the grant was meant to help would go without.\n\nAn auditor who thinks first of confidentiality may believe that silence is the professional choice. In a company's audit it often is. Here it breaks the standards. Going too fast is a mistake as well: an auditor who calls the agency before the board has had a chance to act has broken a confidence that the rules still protect at that stage.",
           "followups": [
             "When must a legal reporting duty be escalated?",
             "Does the auditor need evidence that management reported?",
             "How does this differ from an ordinary audit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-governmental-auditing.outside-reporting-funding-agency.card-plain": 1,
         "aud-governmental-auditing.outside-reporting-funding-agency.card-example": 2,
-        "aud-governmental-auditing.outside-reporting-funding-agency.card-matters": 1
+        "aud-governmental-auditing.outside-reporting-funding-agency.card-matters": 2
       }
     },
     {

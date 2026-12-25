@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-enterprise-and-accounting-information-systems.master-data-segregation.card-matters.v1",
+          "id": "isc-enterprise-and-accounting-information-systems.master-data-segregation.card-matters.v2",
           "preset": "card-matters",
           "text": "A made-up vendor is hard to spot after the fact because the paperwork is perfect. The vendor is on the approved list, the invoice is in the system, and the payment matches. No customer complains and no supplier goes unpaid. The company simply spends a little more on supplies each year, and the money comes out of profit.\n\nThefts like this tend to be small and steady, so they can run for years. Separating the two jobs stops them at the start, and it protects honest clerks too: when money does go missing, nobody has to wonder about a person who never had the means.",
           "followups": [
             "How else can master data changes be abused?",
-            "What should the reviewer trace each change to?",
+            "How would a three-way match help here?",
             "What does the audit trail add here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-enterprise-and-accounting-information-systems.master-data-segregation.card-plain": 1,
         "isc-enterprise-and-accounting-information-systems.master-data-segregation.card-example": 1,
-        "isc-enterprise-and-accounting-information-systems.master-data-segregation.card-matters": 1
+        "isc-enterprise-and-accounting-information-systems.master-data-segregation.card-matters": 2
       }
     },
     {
@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-enterprise-and-accounting-information-systems.vendor-bank-account-change.card-matters.v1",
+          "id": "isc-enterprise-and-accounting-information-systems.vendor-bank-account-change.card-matters.v2",
           "preset": "card-matters",
           "text": "The company sends this money itself, willingly, from its own bank, so there may be nothing to reverse once it has moved on. And the real vendor has still not been paid. The company ends up paying the same bill twice, once to a thief and once to the supplier.\n\nIt can also go unnoticed for weeks. The records show the invoices as paid, and the first sign is a polite call from the vendor asking about an overdue balance. By then several payments may have gone out, because one changed record steers all of them.",
           "followups": [
-            "What makes master data changes so powerful?",
+            "Who should be allowed to change master data?",
             "Which other requests should be verified by phone?",
             "How would an independent reviewer catch the changed account?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-enterprise-and-accounting-information-systems.vendor-bank-account-change.card-plain": 1,
         "isc-enterprise-and-accounting-information-systems.vendor-bank-account-change.card-example": 1,
-        "isc-enterprise-and-accounting-information-systems.vendor-bank-account-change.card-matters": 1
+        "isc-enterprise-and-accounting-information-systems.vendor-bank-account-change.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-enterprise-and-accounting-information-systems.edi-risks.card-matters.v1",
+          "id": "isc-enterprise-and-accounting-information-systems.edi-risks.card-matters.v2",
           "preset": "card-matters",
-          "text": "In a paper system, a strange order sits on someone's desk before anything happens. With EDI it can be picked, packed, and on a truck within the hour. A false order means goods delivered to a thief. A repeated one means goods shipped and sales recorded twice, then returned and reversed. A lost one means a customer with empty shelves who blames the supplier.\n\nAll three also put the books out: receivables from a customer who never ordered, or sales that never took place. By the time a person looks at the month's figures, the goods have been gone for weeks.",
+          "text": "In a paper system, a strange order sits on someone's desk before anything happens. With EDI it can be picked, packed, and on a truck within the hour. A false order means goods delivered to a thief. A repeated one means goods shipped and sales recorded twice, then returned and reversed. A lost one means a customer with empty shelves who blames the supplier.\n\nThe first two put the books out: receivables from a customer who never ordered, or sales that never took place. By the time a person looks at the month's figures, the goods have been gone for weeks.",
           "followups": [
             "Which of these risks do input controls address?",
             "What makes up a trading partner agreement?",
             "How are EDI and blockchain different?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-enterprise-and-accounting-information-systems.edi-risks.card-plain": 1,
         "isc-enterprise-and-accounting-information-systems.edi-risks.card-example": 1,
-        "isc-enterprise-and-accounting-information-systems.edi-risks.card-matters": 1
+        "isc-enterprise-and-accounting-information-systems.edi-risks.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-enterprise-and-accounting-information-systems.hash-total.card-matters.v1",
+          "id": "isc-enterprise-and-accounting-information-systems.hash-total.card-matters.v2",
           "preset": "card-matters",
-          "text": "Some errors leave the money total untouched. Suppose someone changes the employee number on a time card, so that 40 hours of pay go to a different person. The number of cards is the same, and so are the hours and the dollars. Only the sum of the employee numbers moves.\n\nWithout that odd little sum, the wrong person is paid and the payroll balances. The employee who worked finds out on payday. With it, the difference shows before any money leaves, and its size often points to the record, so the correction takes minutes instead of a search through the whole batch.",
+          "text": "Some errors leave the money total untouched. Suppose someone changes the employee number on a time card, so that 40 hours of pay go to a different person with the same pay rate. The cards, the hours, and the dollars all still agree. Only the sum of the employee numbers moves.\n\nWithout that odd little sum, the wrong person is paid and the payroll balances. The employee who worked finds out on payday. With it, the difference shows before any money leaves, and its size often points to the record, so the correction takes minutes instead of a search through the whole batch.",
           "followups": [
             "What errors would a hash total miss?",
             "Can a hash total be carried between processing runs?",
             "Which other batch totals should be used with it?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-enterprise-and-accounting-information-systems.hash-total.card-plain": 1,
         "isc-enterprise-and-accounting-information-systems.hash-total.card-steps": 2,
-        "isc-enterprise-and-accounting-information-systems.hash-total.card-matters": 1
+        "isc-enterprise-and-accounting-information-systems.hash-total.card-matters": 2
       }
     },
     {
@@ -1252,22 +1252,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-enterprise-and-accounting-information-systems.sequence-check.card-matters.v1",
+          "id": "isc-enterprise-and-accounting-information-systems.sequence-check.card-matters.v2",
           "preset": "card-matters",
-          "text": "Customers call at once when they are charged too much. They seldom call to say that they were never charged. So an unbilled shipment tends to stay unbilled: the goods are gone, the sale is missing from revenue, no one is asked to pay, and the shortage may first show up as unexplained missing inventory.\n\nThe same check on a company's own checks can point to one that was stolen from the back of the book. Both depend on follow-up. A gap report that is printed, initialed, and filed gives the feeling of control while the loss goes on.",
+          "text": "Customers call at once when they are charged too much. They seldom call to say that they were never charged. So an unbilled shipment tends to stay unbilled: the goods are gone, the sale is missing from revenue, no one is asked to pay, and the shortage may first show up as unexplained missing inventory.\n\nA gap in the numbers of the company's own bank checks can point to one that was stolen. Both depend on follow-up. A gap report that is printed, initialed, and filed gives the feeling of control while the loss goes on.",
           "followups": [
             "What records link a shipment to its invoice?",
             "Is a gap report an output that needs review?",
             "How do run-to-run totals differ from sequence checks?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-enterprise-and-accounting-information-systems.sequence-check.card-plain": 1,
         "isc-enterprise-and-accounting-information-systems.sequence-check.card-example": 1,
-        "isc-enterprise-and-accounting-information-systems.sequence-check.card-matters": 1
+        "isc-enterprise-and-accounting-information-systems.sequence-check.card-matters": 2
       }
     },
     {
@@ -1299,22 +1299,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-enterprise-and-accounting-information-systems.sensitive-output.card-matters.v1",
+          "id": "isc-enterprise-and-accounting-information-systems.sensitive-output.card-matters.v2",
           "preset": "card-matters",
           "text": "A payroll register holds names, pay, and often bank accounts. Once a coworker has read it, it cannot be unread. The harm falls on the employees: embarrassment, resentment over pay, or a stranger with enough details to try to redirect their wages.\n\nThe company is in a poor position too. With a shared printer there is no record of who saw the pages, so it cannot say how far the information went and must assume the worst. Accurate processing is no defense to the people whose details were lying in the tray. A restricted folder with a log would have answered every question.",
           "followups": [
-            "What does an output log record?",
+            "Which SOC 2 criterion covers the delivery of output?",
             "How long should sensitive reports be kept?",
             "Which other reports need this protection?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-enterprise-and-accounting-information-systems.sensitive-output.card-plain": 1,
         "isc-enterprise-and-accounting-information-systems.sensitive-output.card-example": 1,
-        "isc-enterprise-and-accounting-information-systems.sensitive-output.card-matters": 1
+        "isc-enterprise-and-accounting-information-systems.sensitive-output.card-matters": 2
       }
     },
     {

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00077",
+  "hash": "deb37452c08d",
+  "answers": [
+    {
+      "id": "TBS-AUD-00077.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Audit sampling tests fewer than all the items in a population to reach a conclusion about the whole, so the sample must be expected to represent it.\n\n- **Population.** It must fit the objective and be complete. To find omitted items, sample from records that would contain them.\n- **Statistical sampling.** It needs both random selection and a statistical technique that measures sampling risk. If either is missing, the sample is nonstatistical, which is also acceptable.\n- **Sampling risk.** The sample may mislead because it is only a sample. A larger sample lowers this risk.\n- **Nonsampling risk.** The auditor may err for any other reason, such as misreading evidence. Supervision and review lower this risk, and sample size does not.\n\nOrlebar's plan mixes two samples, a test of every large balance, and a search for unrecorded bills. See [Sampling Risk and Nonsampling Risk](/aud/audit-sampling/audit-sampling-concepts#sampling-risk-and-nonsampling-risk).",
+      "followups": [
+        "Is a nonstatistical sample weaker evidence?",
+        "What are the four sampling risks?",
+        "When is haphazard selection acceptable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-AUD-00077.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"Because the start is random\".** Replace it with the version that calls the sample nonstatistical. The manager will not measure sampling risk, and a random start alone is not enough.\n2. **\"If a selected number is\".** Keep it. The control does not apply to a properly voided invoice, so another invoice takes its place.\n3. **\"If the approval page\".** Replace it with the version that counts a deviation. The control applied to this invoice, and nothing shows that it operated.\n4. **\"If the sample makes the control\".** Keep it. Relying too much on a weak control can lead to the wrong opinion.\n5. **\"We footed the listing of customer balances\".** Keep it. Agreeing its total to the general ledger shows that the listing is complete, which must come before selecting balances.\n6. **\"We will confirm all 14\".** Replace it with the version that relates any misstatement to those balances only. They were chosen for their size, so they are not a sample.\n7. **\"To lower the risk\".** Replace it with a senior's review of how each reply was evaluated. Misreading a reply is a nonsampling risk.\n8. **\"We will select vendor balances\".** Replace it with the version that starts from payments in January and February, Year 3. An omitted bill is not on the payables listing.\n9. **\"Our samples carry no sampling risk\".** Delete it. Any test of fewer than all the items carries some sampling risk, however the items are chosen.\n10. **Changes to the sample (first table, B2 to B5).** Higher assessed risk calls for a larger sample. Another test of the same assertion allows a smaller sample. The aging test concerns valuation, not existence, and 54 more balances hardly matter in a large population. Both make little or no change.\n11. **Fifth invoice (second table, B2).** The interval is 3,600 ÷ 60 = 60. The fifth invoice comes four intervals after number 17: 17 + 4 × 60 = 257.",
+      "followups": [
+        "What would make Orlebar's invoice sample statistical?",
+        "Why doesn't population size matter much?",
+        "When could systematic selection give a biased sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-AUD-00077.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Audit Manager's Decisions.** Check each passage of the plan against the decision it carries out. The second decision says how the results of the control test will be judged, which bears on what kind of sample it is. The third says how balances over $50,000 and the others will be chosen. The fourth states what the payables test must prove, so ask which records could prove it.\n\n**Records Available.** Use the paid invoice register for the systematic selection in the last table: you need its 3,600 invoices and the sample of 60. For the plan, compare the customer listing's total with the general ledger. Consider what each listing or file would and would not contain. The $1,940,000 and the 212 vendors are background.\n\n**Changes After the Plan.** These are the rows of the first table. For each, ask whether it changes the assessed risk or the other evidence about existence, which is what the confirmations test. For the last one, ask how much the number of items matters in a population this size.",
+      "followups": [
+        "What makes a population right for a test?",
+        "What drives the size of a sample?",
+        "How does systematic selection work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00077.tbs-concept": 1,
+    "TBS-AUD-00077.tbs-steps": 1,
+    "TBS-AUD-00077.tbs-exhibits": 1
+  }
+}

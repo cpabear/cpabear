@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-matters.v2",
           "preset": "card-matters",
           "text": "Companies often switch to S status after some bad years, so an unused loss is common. It is easy to forget, because it does nothing in the years when there is no built-in gain. Missing it here costs 21% × $50,000 = $10,500.\n\nIt can also change the plan. The usual advice is to wait five years before selling anything with built-in gain. But a company with a $50,000 loss from its C years can sell something with $100,000 of built-in gain now and pay tax on only half of it. Waiting out the full period for every asset would leave the loss with nothing to offset.",
           "followups": [
             "Which assets should be held until the period ends?",
-            "Where can C year losses not be used?",
+            "Does the taxable income limit still apply here?",
             "How do built-in losses differ from old NOLs?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-plain": 1,
         "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-steps": 1,
-        "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.capital-asset-sales-in-gross-receipts.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.capital-asset-sales-in-gross-receipts.card-matters.v2",
           "preset": "card-matters",
           "text": "A company that counts the full price thinks it has gained $150,000 of room, a quarter of $600,000. It has really gained $12,500, a quarter of the $50,000 gain. It then files without the passive income tax, and the IRS adds the tax and interest later. If it was the third year in a row, the S election is gone as well.\n\nThe sale may also have been made only for this purpose, so the company gave up land it wanted and got nothing for it. Paying out the old C year profits is what fixes the problem.",
           "followups": [
             "How is the 21% passive income tax computed?",
             "How do active rents affect the test?",
-            "What happens after three years above 25%?"
+            "Does this test matter without accumulated E&P?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.capital-asset-sales-in-gross-receipts.card-plain": 1,
         "tcp-tax-planning-for-s-corporations.capital-asset-sales-in-gross-receipts.card-example": 1,
-        "tcp-tax-planning-for-s-corporations.capital-asset-sales-in-gross-receipts.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.capital-asset-sales-in-gross-receipts.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-matters.v2",
           "preset": "card-matters",
           "text": "The owners get a tax bill without a payment to cover it: $6,000 each at a 20% rate. If nobody warned them in advance, the election feels like a trick, so a company that can spare a little cash may pay out enough to cover the tax.\n\nWhat they buy is lasting. With no old C year profits, the company can never again owe the passive income tax or lose its S status over rent and interest. The $30,000 of added basis is worth something too: it lets later distributions come out tax-free, supports loss deductions, or cuts the gain when the stock is sold.",
           "followups": [
             "When is this better than a cash distribution?",
-            "Who must consent to the election?",
+            "How does electing to pay E&P first differ?",
             "What if the company has no passive income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-plain": 1,
         "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-steps": 1,
-        "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-matters": 2
       }
     },
     {

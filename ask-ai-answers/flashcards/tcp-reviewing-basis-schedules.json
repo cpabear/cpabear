@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-reviewing-basis-schedules.section-734b-after-shortfall.card-matters.v1",
+          "id": "tcp-reviewing-basis-schedules.section-734b-after-shortfall.card-matters.v2",
           "preset": "card-matters",
           "text": "Miss the election and $15,000 of basis is gone for good. When the partnership sells its building or other capital property, the partners pay tax on $15,000 more gain, or $2,250 at a 15% rate, even though one of them already reported $6,000 of it. If the property is depreciable, the partners also lose the extra depreciation in the meantime.\n\nThere is a trade-off. The election stays in effect for later years, and some later events call for basis to go **down**. So the partnership should decide with the whole picture in view: the size of this adjustment, the likely future ones, and the record keeping.",
           "followups": [
             "When is a downward adjustment required without an election?",
-            "Does the partner who got the stock benefit too?",
+            "How does a Section 743(b) adjustment differ?",
             "Who makes the election, the partner or the partnership?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-reviewing-basis-schedules.section-734b-after-shortfall.card-plain": 1,
         "tcp-reviewing-basis-schedules.section-734b-after-shortfall.card-steps": 1,
-        "tcp-reviewing-basis-schedules.section-734b-after-shortfall.card-matters": 1
+        "tcp-reviewing-basis-schedules.section-734b-after-shortfall.card-matters": 2
       }
     },
     {

@@ -45,7 +45,7 @@ Before opening a pull request, run `npm run build && npm run typecheck`. The bui
 | `sidebars.ts` | Sidebar structure for each section |
 | `src/components/` | Custom components, including the `JournalEntry` table and the `MultipleChoice` practice question |
 | `practice/` | Practice sets: multiple-choice questions kept apart from the book, one file per chapter |
-| `simulations/` | Task-based simulations, 70 per exam section (see [its README](simulations/README.md)) |
+| `simulations/` | Task-based simulations, 80 per exam section (see [its README](simulations/README.md)) |
 | `flashcards/` | Flashcard decks, one per chapter |
 | `src/pages/` | The home page, the textbook's index (`/textbook`), the about page, the changelog (`/changelog`), the account and admin pages, and the 2027 blueprint guide (`/blueprint/2027`) |
 | `src/theme/` | Swizzled theme components: `CodeBlock` (journal entries), `Mermaid` (diagram rendering and click-to-enlarge), `SearchBar` (Pagefind), and `MDXComponents` (makes `<MultipleChoice>` available on every page) |

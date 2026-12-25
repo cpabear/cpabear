@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-foreign-currency-issues.three-dates.card-matters.v1",
+          "id": "far-foreign-currency-issues.three-dates.card-matters.v2",
           "preset": "card-matters",
           "text": "Skip the middle date, and the year-end balance sheet shows a debt or a receivable at a rate that no longer exists. The gain or loss from November and December then turns up in the next year, mixed with January's, and both years' net income is wrong.\n\nFor a company with large foreign balances the amounts are not small. If a currency falls sharply in December, waiting until the cash arrives would let the company publish its annual report without mentioning a loss that anybody could look up on the last day of the year.",
           "followups": [
-            "Which items are adjusted at the balance sheet date?",
+            "What counts as a monetary item?",
             "Does sales revenue change with the rate?",
-            "Is the gain or loss part of net income?"
+            "Why doesn't the loss go to other comprehensive income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-foreign-currency-issues.three-dates.card-plain": 1,
         "far-foreign-currency-issues.three-dates.card-example": 1,
-        "far-foreign-currency-issues.three-dates.card-matters": 1
+        "far-foreign-currency-issues.three-dates.card-matters": 2
       }
     },
     {
@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-foreign-currency-issues.monetary-vs-nonmonetary.card-matters.v1",
+          "id": "far-foreign-currency-issues.monetary-vs-nonmonetary.card-matters.v2",
           "preset": "card-matters",
-          "text": "If the $10,000 rise in a payable were added to the machine, the loss would vanish from net income and creep back over the years as extra depreciation. Income would be **overstated** now, and the asset would be carried at more than it cost.\n\nLeaving the payable at the old rate is the matching mistake: the debt is **understated**, and a lender does not see that the company now needs more dollars to pay it. Splitting items this way puts the effect of the currency where it really is, on the money that is still to be paid or received.",
+          "text": "Suppose a company buys a machine on credit in euros, and by year-end the payable has risen by $10,000. Add that $10,000 to the machine, and the loss vanishes from net income and creeps back over the years as extra depreciation. Income is **overstated** now, and the asset is carried at more than it cost.\n\nLeaving the payable at the old rate is the matching mistake: the debt is **understated**, and a lender does not see that the company now needs more dollars to pay it.",
           "followups": [
-            "Are these gains and losses part of net income?",
+            "What makes an item monetary?",
             "What if the inventory is sold before the bill is paid?",
             "How is accrued interest in euros treated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-foreign-currency-issues.monetary-vs-nonmonetary.card-plain": 1,
         "far-foreign-currency-issues.monetary-vs-nonmonetary.card-example": 1,
-        "far-foreign-currency-issues.monetary-vs-nonmonetary.card-matters": 1
+        "far-foreign-currency-issues.monetary-vs-nonmonetary.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-foreign-currency-issues.receivable-settlement.card-matters.v1",
+          "id": "far-foreign-currency-issues.receivable-settlement.card-matters.v2",
           "preset": "card-matters",
-          "text": "Measure from the sale date, and this year shows a $2,000 gain when the company lost $1,000, so net income is **overstated** by $3,000. That same $3,000 was already in last year's income, and it would be counted twice.\n\nThere is a trace, too. A credit of only $60,000 to receivables leaves $3,000 on the books for a customer who has paid in full. Someone may chase that customer for money it does not owe, or the balance may sit there as an asset that will never be collected.",
+          "text": "Suppose the sale was made at $1.20. Measure from that rate, and this year shows a $2,000 gain when the company lost $1,000, so net income is **overstated** by $3,000. That $3,000 was already in last year's income, so it is counted twice.\n\nA credit of only $60,000 to receivables also leaves $3,000 on the books for a customer who has paid in full. Someone may chase that customer for money it does not owe, or the balance may sit there as an asset that will never be collected.",
           "followups": [
-            "Can a loss this year follow a gain last year?",
+            "What if the rate at collection were $1.30?",
             "Is the $1,000 a credit loss?",
             "How could the company have protected itself?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-foreign-currency-issues.receivable-settlement.card-plain": 1,
         "far-foreign-currency-issues.receivable-settlement.card-steps": 1,
-        "far-foreign-currency-issues.receivable-settlement.card-matters": 1
+        "far-foreign-currency-issues.receivable-settlement.card-matters": 2
       }
     },
     {

@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00558.mcq-concept.v1",
+      "id": "MCQ-FAR-00558.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a lease liability is split in a classified balance sheet. A lease liability is split like any other debt: the current portion is the amount by which the liability will be reduced in the next 12 months, and the rest is noncurrent. Operating lease liabilities are split the same way.\n\nThe trap is that the next payment is not the current portion. Each payment covers interest and principal, and the interest in next year's payment has not accrued yet at the balance sheet date. Only the principal part reduces the liability that exists today.\n\n| Piece | Computation | Amount |\n|---|---|--:|\n| Liability, December 31, Year 1 | $126,371 + $7,582 - $30,000 | $103,953 |\n| Year 2 interest | $103,953 × 6% | $6,237 |\n| Current portion | $30,000 - $6,237 | $23,763 |\n| Noncurrent portion | $103,953 - $23,763 | $80,190 |\n\nThe $6,237 of Year 2 interest becomes a liability only as it accrues during Year 2. That is why the current portion is $23,763. See [Current and Noncurrent Portions](/far/special-topics-and-transactions/lease-accounting#current-and-noncurrent-portions).",
+      "text": "This question tests how a lease liability is split in a classified balance sheet. A lease liability is split like any other debt: the current portion is the amount by which the liability will be reduced in the next 12 months, and the rest is noncurrent. Operating lease liabilities are split the same way.\n\nThe trap is that the next payment is not the current portion. Each payment covers interest and principal, and the interest in next year's payment has not accrued yet at the balance sheet date. Only the principal part reduces the liability that exists today.\n\n| Piece | Computation | Amount |\n|---|---|--:|\n| Year 1 interest | $126,371 × 6% | $7,582 |\n| Liability, December 31, Year 1 | $126,371 + $7,582 - $30,000 | $103,953 |\n| Year 2 interest | $103,953 × 6% | $6,237 |\n| Current portion | $30,000 - $6,237 | $23,763 |\n| Noncurrent portion | $103,953 - $23,763 | $80,190 |\n\nThe current portion is $23,763. See [Current and Noncurrent Portions](/far/special-topics-and-transactions/lease-accounting#current-and-noncurrent-portions).",
       "followups": [
-        "Why isn't Year 2's interest a liability yet?",
+        "What is the current portion at the end of Year 2?",
         "How does the maturity analysis show these same payments?",
         "Where are finance lease ROU assets presented?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00558.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00558.mcq-explain-choices": 1,
-    "MCQ-FAR-00558.mcq-concept": 1,
+    "MCQ-FAR-00558.mcq-concept": 2,
     "MCQ-FAR-00558.mcq-steps": 1
   }
 }

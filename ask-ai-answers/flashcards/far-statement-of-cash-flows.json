@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-statement-of-cash-flows.investing-scope.card-matters.v1",
+          "id": "far-statement-of-cash-flows.investing-scope.card-matters.v2",
           "preset": "card-matters",
           "text": "This section shows what the company is building or selling off. A large outflow can be good news, such as new equipment for a growing business, and a large inflow can be a warning, such as a company selling its plants to cover its bills.\n\nThe boundary with operating is where the harm comes. If a retailer put $200,000 of inventory purchases here, its operating cash would be overstated by $200,000. Investors would believe that running the stores brings in far more cash than it does, and would take routine restocking for long-term growth.",
           "followups": [
             "Can a healthy company have negative investing cash flow?",
-            "Is buying a whole business reported here?",
+            "Where do payments on a seller's equipment note go?",
             "Are the gains on asset sales reported here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-statement-of-cash-flows.investing-scope.card-plain": 1,
         "far-statement-of-cash-flows.investing-scope.card-example": 1,
-        "far-statement-of-cash-flows.investing-scope.card-matters": 1
+        "far-statement-of-cash-flows.investing-scope.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-statement-of-cash-flows.dividends-paid-computation.card-matters.v1",
+          "id": "far-statement-of-cash-flows.dividends-paid-computation.card-matters.v2",
           "preset": "card-matters",
           "text": "Reporting $50,000 would overstate the financing outflow by $8,000. The three sections would then no longer add up to the actual change in cash, and someone hunting for the difference might push the $8,000 into operating activities, making a second number wrong.\n\nThe unpaid $8,000 is useful information in itself. It is a current liability that will take cash soon. A lender watching whether the company can afford its dividends needs to see both figures: what left this year and what is already promised for next year.",
           "followups": [
-            "Where is dividends payable on the balance sheet?",
+            "What if dividends payable had gone down instead?",
             "Can a company pay dividends without earning cash from operations?",
             "Are dividends received treated the same way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-statement-of-cash-flows.dividends-paid-computation.card-plain": 1,
         "far-statement-of-cash-flows.dividends-paid-computation.card-steps": 1,
-        "far-statement-of-cash-flows.dividends-paid-computation.card-matters": 1
+        "far-statement-of-cash-flows.dividends-paid-computation.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-statement-of-cash-flows.taxes-on-asset-sale.card-matters.v1",
+          "id": "far-statement-of-cash-flows.taxes-on-asset-sale.card-matters.v2",
           "preset": "card-matters",
           "text": "In a year with a big sale, operating cash flow takes a hit that has nothing to do with customers or suppliers. If the tax on a sale is $2 million, operating cash falls by $2 million, while the price that caused it sits in another section. A reader who does not know this may think the core business had a bad year.\n\nAn accountant who \"fixes\" it by netting the tax against the sale price understates investing and overstates operating by the same amount. The statement still balances, so nobody would notice.",
           "followups": [
             "Where does a company disclose income taxes paid?",
-            "Does this rule cover taxes on financing transactions too?",
+            "Where does the gain go under the indirect method?",
             "How do I compute income taxes paid?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-statement-of-cash-flows.taxes-on-asset-sale.card-plain": 1,
         "far-statement-of-cash-flows.taxes-on-asset-sale.card-example": 1,
-        "far-statement-of-cash-flows.taxes-on-asset-sale.card-matters": 1
+        "far-statement-of-cash-flows.taxes-on-asset-sale.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-statement-of-cash-flows.trading-securities.card-matters.v1",
+          "id": "far-statement-of-cash-flows.trading-securities.card-matters.v2",
           "preset": "card-matters",
           "text": "For a securities firm, trading is the business. If its purchases and sales sat in investing, the operating section would leave out most of what the firm does.\n\nThe rule also blocks a trick in the other direction. A manufacturer having a poor year could sell a portfolio it had held for years, call it trading, and report the $5 million as operating cash. Investors would believe the factories had earned money that really came from selling investments, and that cannot be repeated once the portfolio is gone.",
           "followups": [
             "Where do unrealized gains go under the indirect method?",
             "Can purchases and sales be shown net?",
-            "Is buying stock in another company ever operating?"
+            "Where do dividends received on securities go?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-statement-of-cash-flows.trading-securities.card-plain": 1,
         "far-statement-of-cash-flows.trading-securities.card-example": 1,
-        "far-statement-of-cash-flows.trading-securities.card-matters": 1
+        "far-statement-of-cash-flows.trading-securities.card-matters": 2
       }
     },
     {
@@ -1158,22 +1158,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-statement-of-cash-flows.cash-to-suppliers.card-matters.v1",
+          "id": "far-statement-of-cash-flows.cash-to-suppliers.card-matters.v2",
           "preset": "card-matters",
           "text": "The $300,000 of cost and the $295,000 of cash look close, but only because two larger movements nearly cancel out. The company saved $20,000 by letting its shelves run down and spent $15,000 catching up on bills. Neither can go on forever: the shelves must be refilled.\n\nA sign error hides this. Subtracting the drop in payables gives $265,000, which understates cash paid by $30,000 and overstates operating cash by the same amount. A bank would think the company had more room to repay a loan than it does.",
           "followups": [
             "Can a company raise operating cash by paying suppliers late?",
             "How does a LIFO or FIFO choice affect cash paid?",
-            "Which line of the direct method does this fill?"
+            "How would the indirect method show these two changes?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-statement-of-cash-flows.cash-to-suppliers.card-plain": 1,
         "far-statement-of-cash-flows.cash-to-suppliers.card-steps": 1,
-        "far-statement-of-cash-flows.cash-to-suppliers.card-matters": 1
+        "far-statement-of-cash-flows.cash-to-suppliers.card-matters": 2
       }
     },
     {
@@ -1205,22 +1205,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-statement-of-cash-flows.direct-method-reconciliation.card-matters.v1",
+          "id": "far-statement-of-cash-flows.direct-method-reconciliation.card-matters.v2",
           "preset": "card-matters",
           "text": "A list of receipts and payments shows that cash came in but not whether profit is turning into cash. Suppose a company reports net income of $300,000 and operating cash of $120,000. Only the reconciliation reveals why: perhaps receivables grew by $180,000 because customers have stopped paying. An investor who had the direct figures alone would have to guess.\n\nThe schedule also acts as a proof. Both routes must reach the same total, so an error in one of the direct method's lines tends to show up as a difference.",
           "followups": [
-            "Do the two methods ever give different totals?",
+            "Which method do most companies choose?",
             "Which lines does the direct method report?",
             "Where in the statements does the reconciliation go?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-statement-of-cash-flows.direct-method-reconciliation.card-plain": 1,
         "far-statement-of-cash-flows.direct-method-reconciliation.card-example": 1,
-        "far-statement-of-cash-flows.direct-method-reconciliation.card-matters": 1
+        "far-statement-of-cash-flows.direct-method-reconciliation.card-matters": 2
       }
     },
     {

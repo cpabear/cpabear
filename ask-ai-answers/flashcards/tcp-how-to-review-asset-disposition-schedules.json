@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.closing-statement-sales-price.card-matters.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.closing-statement-sales-price.card-matters.v2",
           "preset": "card-matters",
           "text": "Here, using cash to seller hides the $180,000 mortgage payoff, so the gain is $180,000 too low. At a 15% rate, that is $27,000 of tax the client will owe later, with interest.\n\nThe IRS can find this one easily, because the closing agent reported $500,000 on Form 1099-S. A computer match raises the question, and the client gets a notice about money that \"never reached\" them. A minute spent tying the sales price to the 1099-S prevents all of it. The commissions deserve the same care, since dropping them taxes the client on $30,000 that went to the broker.",
           "followups": [
-            "Which number on the closing statement ties to Form 1099-S?",
+            "How does a mortgage the buyer assumes affect the amount realized?",
             "What other documents show a property's sale?",
             "What if there is no Form 1099-S?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.closing-statement-sales-price.card-plain": 1,
         "tcp-how-to-review-asset-disposition-schedules.closing-statement-sales-price.card-example": 1,
-        "tcp-how-to-review-asset-disposition-schedules.closing-statement-sales-price.card-matters": 1
+        "tcp-how-to-review-asset-disposition-schedules.closing-statement-sales-price.card-matters": 2
       }
     },
     {

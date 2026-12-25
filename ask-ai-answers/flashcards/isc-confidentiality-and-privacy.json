@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-confidentiality-and-privacy.encrypting-to-a-recipient.card-matters.v1",
+          "id": "isc-confidentiality-and-privacy.encrypting-to-a-recipient.card-matters.v2",
           "preset": "card-matters",
-          "text": "Pick the wrong key and the file goes out looking encrypted while anybody can read it. That is worse than sending it in the open, because both sides treat the channel as safe and put more into it: bank details, offers, tax data.\n\nIt also shows what each company has to protect. Bear can print its public key on a billboard. If its private key is copied, though, the thief can read every file that was locked with the matching public key, including old ones captured long ago and saved.",
+          "text": "Use Polar's private key instead, and the file looks encrypted while anybody with Polar's public key can read it. That is worse than sending it in the open, because both sides treat the channel as safe and put more into it: bank details, offers, tax data.\n\nIt also shows what each company has to protect. Bear can print its public key on a billboard. If its private key is copied, though, the thief can read every file that was locked with the matching public key, including old ones captured long ago and saved.",
           "followups": [
             "What should Bear do if its private key leaks?",
             "Why not just share one key instead?",
             "Who vouches that a public key is genuine?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-confidentiality-and-privacy.encrypting-to-a-recipient.card-plain": 1,
         "isc-confidentiality-and-privacy.encrypting-to-a-recipient.card-example": 1,
-        "isc-confidentiality-and-privacy.encrypting-to-a-recipient.card-matters": 1
+        "isc-confidentiality-and-privacy.encrypting-to-a-recipient.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-confidentiality-and-privacy.digital-signature-limits.card-matters.v1",
+          "id": "isc-confidentiality-and-privacy.digital-signature-limits.card-matters.v2",
           "preset": "card-matters",
           "text": "The word \"secure\" gets attached to signed email, and people take it to mean private. An employee who believes that may send salaries or a merger offer that is signed and fully readable, and the leak happens while everyone feels careful.\n\nThe opposite mistake costs money too. Encryption alone hides a message but does not show who sent it, since anyone can use the recipient's public key. A clerk who pays on an encrypted but unsigned request may be paying a stranger.",
           "followups": [
             "When is a signature enough without encryption?",
             "How would a clerk check a signature?",
-            "Which matters more for a payment order?"
+            "Can one message be both signed and encrypted?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-confidentiality-and-privacy.digital-signature-limits.card-plain": 1,
         "isc-confidentiality-and-privacy.digital-signature-limits.card-example": 1,
-        "isc-confidentiality-and-privacy.digital-signature-limits.card-matters": 1
+        "isc-confidentiality-and-privacy.digital-signature-limits.card-matters": 2
       }
     },
     {
@@ -970,22 +970,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-confidentiality-and-privacy.static-vs-dynamic-masking.card-matters.v1",
+          "id": "isc-confidentiality-and-privacy.static-vs-dynamic-masking.card-matters.v2",
           "preset": "card-matters",
-          "text": "Swap them and something breaks. Give testers a copy of the live system that only masks the screen, and the real numbers travel with it, readable by anyone who goes around the screen. Statically mask the live database, and the real numbers are gone. The company can no longer file its payroll tax forms, and nothing undoes it.\n\nDynamic masking also invites overconfidence. It protects employees' numbers from a curious coworker at a screen, not from someone who copies the whole database.",
+          "text": "Swap them and something breaks. Give testers a copy of the live payroll system that only masks the screen, and employees' real Social Security numbers travel with it, readable by anyone who goes around the screen. Statically mask the live database, and those numbers are gone from it. The company can no longer file its payroll tax forms, and the masking cannot be undone.\n\nDynamic masking also invites overconfidence. It protects employees' numbers from a curious coworker at a screen, not from someone who copies the whole database.",
           "followups": [
             "What protects the stored values behind the mask?",
             "Is scrambling the same as static masking?",
             "Why not give testers real data under a contract?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-confidentiality-and-privacy.static-vs-dynamic-masking.card-plain": 1,
         "isc-confidentiality-and-privacy.static-vs-dynamic-masking.card-example": 1,
-        "isc-confidentiality-and-privacy.static-vs-dynamic-masking.card-matters": 1
+        "isc-confidentiality-and-privacy.static-vs-dynamic-masking.card-matters": 2
       }
     },
     {
@@ -1252,22 +1252,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-confidentiality-and-privacy.setting-up-dlp-rules.card-matters.v1",
+          "id": "isc-confidentiality-and-privacy.setting-up-dlp-rules.card-matters.v2",
           "preset": "card-matters",
-          "text": "A silent tool means one of two things: nothing sensitive left, or nobody told it what to look for. On a report, the two look identical. A company that skips the setup pays for the product, tells customers that their data is monitored, and learns otherwise when health records turn up somewhere.\n\nThat makes \"DLP is installed\" weak evidence for an auditor. The rules, compared with the list of sensitive data, and the results of the tests show what the tool can really stop.",
+          "text": "When a DLP tool raises no alerts, either no sensitive data went out or the tool did not recognize what did. On a report, the two look identical. A company that skips the setup pays for the product, tells customers that their data is monitored, and learns otherwise when health records turn up somewhere.\n\nThat makes \"DLP is installed\" weak evidence for an auditor. The rules, compared with the list of sensitive data, and the results of the tests show what the tool can really stop.",
           "followups": [
             "Who should own the list of sensitive data?",
-            "How does data classification feed these rules?",
+            "What can a DLP rule look for besides patterns?",
             "What should happen when a rule fails its test?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-confidentiality-and-privacy.setting-up-dlp-rules.card-plain": 1,
         "isc-confidentiality-and-privacy.setting-up-dlp-rules.card-example": 1,
-        "isc-confidentiality-and-privacy.setting-up-dlp-rules.card-matters": 1
+        "isc-confidentiality-and-privacy.setting-up-dlp-rules.card-matters": 2
       }
     },
     {

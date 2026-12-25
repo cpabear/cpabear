@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.cuecs-and-the-opinion.card-matters.v1",
+          "id": "isc-reporting-on-soc-engagements.cuecs-and-the-opinion.card-matters.v2",
           "preset": "card-matters",
           "text": "A reader who thinks that CUECs are bad news may turn down a sound provider. A reader who thinks that \"unmodified\" settles everything makes the more expensive mistake: it files the report and never does its own share.\n\nThen a dismissed bookkeeper signs in and changes bank details, and the company learns that the clean opinion had never covered that. The condition was in the opinion all along. Its purpose is to stop a customer from believing that security was handed over entirely when part of it stayed at home.",
           "followups": [
             "What does a user auditor do about CUECs?",
-            "Does the service auditor test any CUECs?",
+            "Where in the report are the CUECs listed?",
             "What are examples of common CUECs?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.cuecs-and-the-opinion.card-plain": 1,
         "isc-reporting-on-soc-engagements.cuecs-and-the-opinion.card-example": 1,
-        "isc-reporting-on-soc-engagements.cuecs-and-the-opinion.card-matters": 1
+        "isc-reporting-on-soc-engagements.cuecs-and-the-opinion.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.managements-response-location.card-matters.v1",
+          "id": "isc-reporting-on-soc-engagements.managements-response-location.card-matters.v2",
           "preset": "card-matters",
-          "text": "Place the response beside the result, and it borrows the auditor's credibility. A customer reads \"exception noted; issue corrected,\" assumes that a CPA verified the correction, and stops asking. If the tool was never switched on, that customer's data is still open to former employees, and it has a CPA's report that seems to say otherwise.\n\nKeeping it apart also leaves management free to speak for itself. It can explain and make its case, in its own words, without the auditor having to test or soften any of it.",
+          "text": "Place the response beside the result, and it borrows the auditor's credibility. Suppose the exception was that former employees kept their access. A customer reads \"issue corrected,\" assumes that a CPA verified the correction, and stops asking. If nothing was corrected, its data is still open to those people, and it has a CPA's report that seems to say otherwise.\n\nKeeping it apart also leaves management free to speak for itself. It can explain and make its case, in its own words, without the auditor having to test or soften any of it.",
           "followups": [
             "What does the auditor's report say about other information?",
             "How might a customer verify the claimed fix?",
             "Does a fix change the exception or the opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.managements-response-location.card-plain": 1,
         "isc-reporting-on-soc-engagements.managements-response-location.card-example": 1,
-        "isc-reporting-on-soc-engagements.managements-response-location.card-matters": 1
+        "isc-reporting-on-soc-engagements.managements-response-location.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.report-sections.card-matters.v1",
+          "id": "isc-reporting-on-soc-engagements.report-sections.card-matters.v2",
           "preset": "card-matters",
           "text": "A reader who does not know the layout mistakes one voice for another. The usual case is Section V. A line there, such as \"we plan to encrypt all backups by spring,\" sits inside a document with a CPA's name on the front, and a customer takes it as examined fact. It was not examined at all.\n\nThe other usual case is stopping after Section I. The opinion may be unmodified while Section III says that the company handling the backups was carved out, and Section IV lists three late access removals. A customer who never turned those pages has missed the parts that concern it.",
           "followups": [
-            "Which section lists carved-out vendors?",
+            "What does management state in its assertion?",
             "Whose words are in the system description?",
-            "Where are exceptions reported?"
+            "What does Section IV of a Type 1 contain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.report-sections.card-plain": 1,
         "isc-reporting-on-soc-engagements.report-sections.card-example": 1,
-        "isc-reporting-on-soc-engagements.report-sections.card-matters": 1
+        "isc-reporting-on-soc-engagements.report-sections.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-matters.v1",
+          "id": "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-matters.v2",
           "preset": "card-matters",
           "text": "Sales staff like to send whatever is at hand. A prospective customer who receives a SOC 1 report learns about controls over transaction amounts and may read the clean opinion as proof that its data will be secure, which is not what was examined. If a breach follows, the provider has handed out a report beyond its stated use, and the customer has relied on assurance that was never given.\n\nRefusing a serious prospect the SOC 2 report has a cost as well. It signs elsewhere, or signs without looking, though the report may properly be given to it.",
           "followups": [
             "Where does the report state its restriction?",
-            "How do the specified parties differ between SOC 1 and SOC 2?",
+            "Which SOC report may be posted on a website?",
             "What does a SOC 1 report actually cover?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-plain": 1,
         "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-example": 2,
-        "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-matters": 1
+        "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.soc-2-plus.card-matters.v1",
+          "id": "isc-reporting-on-soc-engagements.soc-2-plus.card-matters.v2",
           "preset": "card-matters",
           "text": "Without this option, a claims processor with hospital customers would go through one examination for SOC 2 and another for the health security rules, with the same staff showing the same access logs twice. The cost ends up in its prices.\n\nThe danger is in the plus sign. A customer may see \"SOC 2+ HIPAA\" on a website and assume that the added rules were examined, when the description merely mentions them. Unless the assertion, the tests, and the opinion all extend to the addition, nobody has given assurance on it, and a hospital relying on that label is relying on nothing.",
           "followups": [
-            "Which parts of the report must reflect the addition?",
+            "What other criteria can be added to a SOC 2?",
             "Who usually asks for a SOC 2+ report?",
-            "Do the Trust Services Criteria change in a SOC 2+?"
+            "What must be true of the added criteria?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.soc-2-plus.card-plain": 1,
         "isc-reporting-on-soc-engagements.soc-2-plus.card-example": 1,
-        "isc-reporting-on-soc-engagements.soc-2-plus.card-matters": 1
+        "isc-reporting-on-soc-engagements.soc-2-plus.card-matters": 2
       }
     },
     {
@@ -1017,22 +1017,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.type-1-on-operation.card-matters.v1",
+          "id": "isc-reporting-on-soc-engagements.type-1-on-operation.card-matters.v2",
           "preset": "card-matters",
           "text": "A customer who asks \"Do you have a SOC 2?\" and hears \"yes\" may not ask which type. If it is a Type 1, the access reviews and backups in it are arrangements that existed on one day. Whether anyone carried them out is unknown, and the report says so in a sentence that few people read.\n\nFor an auditor the cost is more direct. Reducing work on a client's balances on the strength of a Type 1 means relying on controls that no one has tested. If those controls were not working, a misstatement gets through with nothing left to catch it.",
           "followups": [
             "Which report shows that controls worked over time?",
             "How should the Type 2 period relate to the client's year?",
-            "What does Section IV of a Type 1 contain?"
+            "Can a Type 1 report help a user auditor at all?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.type-1-on-operation.card-plain": 1,
         "isc-reporting-on-soc-engagements.type-1-on-operation.card-example": 2,
-        "isc-reporting-on-soc-engagements.type-1-on-operation.card-matters": 1
+        "isc-reporting-on-soc-engagements.type-1-on-operation.card-matters": 2
       }
     },
     {

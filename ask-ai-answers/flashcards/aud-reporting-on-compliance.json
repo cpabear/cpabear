@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-reporting-on-compliance.three-compliance-settings.card-matters.v1",
+          "id": "aud-reporting-on-compliance.three-compliance-settings.card-matters.v2",
           "preset": "card-matters",
-          "text": "The three answers sound alike to someone outside the profession, and they rest on very different amounts of work. A bank that receives \"nothing came to our attention\" and treats it like an opinion is leaning on tests that nobody ran. It may renew a $5 million loan when one more question would have shown a broken term.\n\nThe CPA can stumble too. Taking on an examination and doing only a covenant letter's worth of work leaves a regulator with an opinion that has no evidence behind it. Settling the setting first tells everyone how much looking is being paid for.",
+          "text": "The three answers sound alike to someone outside the profession, and they rest on very different amounts of work. A bank that receives \"nothing came to our attention\" and treats it like an opinion is leaning on tests that nobody ran. It may renew a $5 million loan when one more question would have shown a broken loan term.\n\nThe CPA can stumble too. Taking on an examination and doing only the work behind negative assurance leaves a regulator with an opinion on too little evidence. Settling the setting first tells everyone how much looking is being paid for.",
           "followups": [
             "What work stands behind each kind of report?",
             "Which of these reports are restricted in use?",
             "When is a compliance audit required by law?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-compliance.three-compliance-settings.card-plain": 1,
         "aud-reporting-on-compliance.three-compliance-settings.card-example": 2,
-        "aud-reporting-on-compliance.three-compliance-settings.card-matters": 1
+        "aud-reporting-on-compliance.three-compliance-settings.card-matters": 2
       }
     },
     {
@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-reporting-on-compliance.nonaccounting-covenant.card-matters.v1",
+          "id": "aud-reporting-on-compliance.nonaccounting-covenant.card-matters.v2",
           "preset": "card-matters",
-          "text": "A letter that says \"nothing came to our attention about compliance with the loan agreement\", with no limit, sounds as if it covers everything. If the insurance had lapsed in June and the warehouse burned in August, the bank would point to that sentence and to the auditor.\n\nKeeping to accounting matters also helps the bank do its own job. When the report says plainly that it addresses net worth and dividends, somebody at the bank will notice that insurance is missing and ask for proof. An open-ended comfort letter would have put that question to sleep.",
+          "text": "A letter that says \"nothing came to our attention about compliance with the loan agreement\", with no limit, sounds as if it covers everything. If the insurance had lapsed in June and the warehouse burned in August, the bank would point to that sentence and to the auditor.\n\nKeeping to accounting matters also helps the bank do its own job. When the report says plainly that it addresses only the debt-to-equity ratio, somebody at the bank will notice that insurance is missing and ask for proof. An open-ended letter would have put that question to sleep.",
           "followups": [
             "What phrase limits the assurance to accounting matters?",
             "Does the report say what the audit was aimed at?",
             "What opinion is needed before this letter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-compliance.nonaccounting-covenant.card-plain": 2,
         "aud-reporting-on-compliance.nonaccounting-covenant.card-example": 2,
-        "aud-reporting-on-compliance.nonaccounting-covenant.card-matters": 1
+        "aud-reporting-on-compliance.nonaccounting-covenant.card-matters": 2
       }
     },
     {
@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-reporting-on-compliance.covenant-broken-report.card-matters.v1",
+          "id": "aud-reporting-on-compliance.covenant-broken-report.card-matters.v2",
           "preset": "card-matters",
-          "text": "A supplier looking at Polar's balance sheet with the $4 million still listed as long-term sees a company with years to pay. In fact, one letter from the bank could empty it next week. The supplier extends credit that it would never have given.\n\nFor the bank, a vague report is a lost chance. If the auditor wrote that nothing came to its attention, the bank would not learn that it may call the loan until things were worse. And an auditor who found the breach but forgot its effect on the statements has signed a clean opinion on a balance sheet that is $4 million wrong.",
+          "text": "Suppose that Polar broke a covenant on a $4 million loan, so the bank may demand it all. A supplier who sees the loan still listed as long-term thinks that Polar has years to pay, and extends credit that it would never have given.\n\nFor the bank, a vague report is a lost chance. If the auditor wrote that nothing came to its attention, the bank would not learn that it may call the loan until things were worse. And an auditor who found the breach but forgot its effect on the statements has signed a clean opinion on a balance sheet that is $4 million wrong.",
           "followups": [
             "How does an uncorrected classification change the opinion?",
             "Who must be told about the breach?",
-            "Why does the waiver have to last over a year?"
+            "How long must a waiver last to keep the debt long-term?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-compliance.covenant-broken-report.card-plain": 2,
         "aud-reporting-on-compliance.covenant-broken-report.card-example": 2,
-        "aud-reporting-on-compliance.covenant-broken-report.card-matters": 1
+        "aud-reporting-on-compliance.covenant-broken-report.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-reporting-on-compliance.compliance-attestation-services.card-matters.v1",
+          "id": "aud-reporting-on-compliance.compliance-attestation-services.card-matters.v2",
           "preset": "card-matters",
-          "text": "Imagine that the agency had got its \"review\". The CPA would ask Cub's director whether the hiring rules were followed, compare this year's payroll with last year's, and report that it was not aware of any problem. The agency would send another $500,000. Six of the people hired had never been checked for a criminal record, which nobody had asked about.\n\nA CPA who agrees to such a job breaks the attestation standards, whatever the fee and however kindly it was meant. The safer course is to explain the two services and let the agency choose how much certainty it needs.",
+          "text": "Suppose that an agency could get a \"review\" of whether a charity follows its hiring rules. The CPA would ask the charity's director whether the rules were followed, compare this year's payroll with last year's, and report no known problem. The agency would send another $500,000, never learning that six of those hired had not been checked for a criminal record.\n\nA CPA who agrees to such a job breaks the attestation standards, whatever the fee and however kindly it was meant. The safer course is to explain the two services and let the agency choose how much certainty it needs.",
           "followups": [
             "What other subjects cannot be reviewed?",
             "How does GAGAS affect these engagements?",
             "What must management accept before the work starts?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-compliance.compliance-attestation-services.card-plain": 2,
         "aud-reporting-on-compliance.compliance-attestation-services.card-example": 2,
-        "aud-reporting-on-compliance.compliance-attestation-services.card-matters": 1
+        "aud-reporting-on-compliance.compliance-attestation-services.card-matters": 2
       }
     },
     {
@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-reporting-on-compliance.compliance-assertion-refused.card-matters.v1",
+          "id": "aud-reporting-on-compliance.compliance-assertion-refused.card-matters.v2",
           "preset": "card-matters",
-          "text": "Carry on without the statement, and the state reads an opinion that Grizzly complied, with no sign that Grizzly itself would not say so. If chemicals turn up in a river, the president can say, truthfully, that he never claimed anything. The CPA did.\n\nThe request has a use even when nobody refuses. To sign, management has to check. More than one company has found its own missed deadline while preparing the sentence. A CPA who treats the assertion as a form to be collected at the end gives up both the check and an early warning.",
+          "text": "Suppose that Grizzly must show the state that it followed its waste rules, but will not say so in writing. If the CPA carries on, the state reads an opinion that Grizzly complied, with no sign that Grizzly itself would not say so. If chemicals turn up in a river, only the CPA ever claimed anything.\n\nThe request has a use even when nobody refuses. To sign, management has to check, and may find a missed deadline. A CPA who treats the assertion as a form to be collected at the end gives up that early warning.",
           "followups": [
             "What must management do before it can assert?",
             "Does the CPA report on the assertion or on compliance?",
             "How does this compare with a representation letter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-compliance.compliance-assertion-refused.card-plain": 2,
         "aud-reporting-on-compliance.compliance-assertion-refused.card-example": 1,
-        "aud-reporting-on-compliance.compliance-assertion-refused.card-matters": 1
+        "aud-reporting-on-compliance.compliance-assertion-refused.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-reporting-on-compliance.qualified-vs-adverse-compliance.card-matters.v1",
+          "id": "aud-reporting-on-compliance.qualified-vs-adverse-compliance.card-matters.v2",
           "preset": "card-matters",
-          "text": "The choice of word decides what the reader does next. With \"except for the strike weeks\", the city withholds payment for those days and keeps its supplier. With \"did not comply\", it ends the contract and asks for money back. An adverse opinion where a qualified one was due could put a decent company out of business.\n\nThe softer error costs the public. If the CPA wrote \"except for\" about a company that shorted most of its deliveries, the city would renew, and 400 people a day would go without lunch for another year.",
+          "text": "Suppose that a company delivering a city's school lunches fell short during a strike. If the opinion says \"except for the strike weeks\", the city withholds payment for those days and keeps its supplier. If it says \"did not comply\", it ends the contract. An adverse opinion where a qualified one was due could put a decent company out of business.\n\nThe softer error costs the public. If the CPA wrote \"except for\" about a company that shorted most of its deliveries, the city would renew, and children would miss lunch for another year.",
           "followups": [
             "Do major program opinions work the same way?",
             "How is materiality set for compliance?",
             "When is a disclaimer the right answer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-compliance.qualified-vs-adverse-compliance.card-plain": 1,
         "aud-reporting-on-compliance.qualified-vs-adverse-compliance.card-example": 2,
-        "aud-reporting-on-compliance.qualified-vs-adverse-compliance.card-matters": 1
+        "aud-reporting-on-compliance.qualified-vs-adverse-compliance.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-reporting-on-compliance.gagas-vs-major-program-report.card-matters.v1",
+          "id": "aud-reporting-on-compliance.gagas-vs-major-program-report.card-matters.v2",
           "preset": "card-matters",
-          "text": "A housing agency that picks up the GAGAS report sees \"no instances of noncompliance required to be reported\" and may think that its own program passed. That report never looked at the program for its own sake. The $90,000 paid to the wrong families is in the other one.\n\nThe city can fall into the same trap when it speaks to the public. If it announces that \"auditors gave an opinion that we follow all laws\", it has mixed the two. There is an opinion on two federal programs. On the rest, there is only a description of what the auditor's tests turned up.",
+          "text": "Suppose that a city's housing program paid $90,000 to families who did not qualify. A housing agency that picks up the GAGAS report sees \"no instances of noncompliance required to be reported\" and may think that the program passed. The $90,000 is in the major program report.\n\nThe city can fall into the same trap when it speaks to the public. If it announces that \"auditors gave an opinion that we follow all laws\", it has mixed the two. There is an opinion only on each major program. On the rest, there is only a description of what the auditor's tests turned up.",
           "followups": [
             "Who reads each of these reports?",
             "How is materiality different in the two?",
             "What other reports are in a single audit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-compliance.gagas-vs-major-program-report.card-plain": 1,
         "aud-reporting-on-compliance.gagas-vs-major-program-report.card-example": 2,
-        "aud-reporting-on-compliance.gagas-vs-major-program-report.card-matters": 1
+        "aud-reporting-on-compliance.gagas-vs-major-program-report.card-matters": 2
       }
     }
   ]

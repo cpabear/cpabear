@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-controls-in-business-processes.purchasing-segregation.card-matters.v1",
+          "id": "aud-controls-in-business-processes.purchasing-segregation.card-matters.v2",
           "preset": "card-matters",
-          "text": "The three-way match gets most of the credit in purchasing, and it depends on these splits. It compares three documents and assumes that three different people stand behind them. If one person can produce two, the match is comparing that person with themselves.\n\nThe company loses the cash, and the evidence is all in order, so the loss shows up only as office costs that are a little high. An auditor who tests the match and never asks who can do what may rely on it completely. The better question comes first: whose word is each document?",
+          "text": "The three-way match gets most of the credit in purchasing, and it depends on these splits. It compares three documents and assumes that three different people stand behind them. If one person can produce two, the match is comparing that person with themselves.\n\nA buyer who can also receive goods could sign for boxes that never came. The company loses the cash, and the evidence is all in order, so the loss shows up only as slightly high costs. An auditor who tests the match and never asks who can do what may rely on it completely.",
           "followups": [
             "How does the auditor check who has which access?",
             "Can two employees together still defeat this?",
             "Which assertion does a false purchase affect?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-controls-in-business-processes.purchasing-segregation.card-plain": 1,
         "aud-controls-in-business-processes.purchasing-segregation.card-example": 1,
-        "aud-controls-in-business-processes.purchasing-segregation.card-matters": 1
+        "aud-controls-in-business-processes.purchasing-segregation.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-controls-in-business-processes.opening-the-mail.card-matters.v1",
+          "id": "aud-controls-in-business-processes.opening-the-mail.card-matters.v2",
           "preset": "card-matters",
-          "text": "Everything later in the process compares one record with another. If a check disappears before the first record is made, there is nothing to compare, and the best controls downstream stay silent.\n\nThe company then tells itself a false story: this customer is slow to pay. Receivables include $2,250 that was collected and stolen, the customer is sent angry letters, and the balance may be written off as uncollectible, which buries the theft for good. For an auditor testing cash receipts, the list made at the mail desk is often the only evidence of what came in before anyone could interfere.",
+          "text": "Everything later in the process compares one record with another. If a check disappears before the first record is made, there is nothing to compare, and the best controls downstream stay silent.\n\nThe company then tells itself a false story: this customer is slow to pay. Receivables include a bill that is already paid, the customer is sent angry letters, and the balance may be written off as uncollectible, which buries the theft for good. For an auditor testing cash receipts, the list made at the mail desk is often the only evidence of what came in before anyone could interfere.",
           "followups": [
             "How does the auditor use the remittance list?",
             "Should two people open the mail together?",
             "Which control catches a check left off the list?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-controls-in-business-processes.opening-the-mail.card-plain": 1,
         "aud-controls-in-business-processes.opening-the-mail.card-example": 1,
-        "aud-controls-in-business-processes.opening-the-mail.card-matters": 1
+        "aud-controls-in-business-processes.opening-the-mail.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-controls-in-business-processes.payroll-functions.card-matters.v1",
+          "id": "aud-controls-in-business-processes.payroll-functions.card-matters.v2",
           "preset": "card-matters",
-          "text": "Payroll goes out on schedule whether or not anyone thinks about it. A false name that gets in once is paid every two weeks until someone takes it out:\n\n26 × $1,500 = $39,000 a year\n\nNo supplier is waiting to be paid and no customer is there to complain, so there may be no outside signal at all. Splitting the four functions is the main defense. Where one person holds two or more, wages expense may include pay for no work, and an auditor who only recalculates hours times rate will find that every paycheck is correct.",
+          "text": "Payroll goes out on schedule whether or not anyone thinks about it. A false name that gets in once is paid, say, $1,500 every two weeks until someone takes it out:\n\n26 × $1,500 = $39,000 a year\n\nNo supplier is waiting to be paid and no customer complains, so there may be no outside signal at all. Splitting the four functions is the main defense. Where one person holds two or more, wages expense may include pay for no work, and an auditor who only recalculates hours times rate will find that every paycheck is correct.",
           "followups": [
             "Which two functions are most dangerous to combine?",
             "Which assertion is affected by a false employee?",
             "What after-the-fact checks help here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-controls-in-business-processes.payroll-functions.card-plain": 1,
         "aud-controls-in-business-processes.payroll-functions.card-example": 1,
-        "aud-controls-in-business-processes.payroll-functions.card-matters": 1
+        "aud-controls-in-business-processes.payroll-functions.card-matters": 2
       }
     },
     {
@@ -970,22 +970,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-controls-in-business-processes.fixed-asset-direction.card-matters.v1",
+          "id": "aud-controls-in-business-processes.fixed-asset-direction.card-matters.v2",
           "preset": "card-matters",
-          "text": "A test in the wrong direction always succeeds, which is what makes it misleading. An auditor worried about unrecorded equipment who picks 40 items from the register will find all 40, write \"no exceptions,\" and have learned nothing about the worry.\n\nThe two errors also hurt in different ways. Assets that no longer exist make a company look richer, and a lender may accept them as collateral. Assets that were expensed make this year's profit too low and later years' too high. The company may even pay insurance and property tax on machines it no longer owns.",
+          "text": "A test in the wrong direction can succeed and prove nothing. An auditor worried about unrecorded equipment who picks 40 items from the register may find all 40, write \"no exceptions,\" and have learned nothing about the worry.\n\nThe two errors also hurt in different ways. Assets that no longer exist make a company look richer, and a lender may accept them as collateral. Assets that were expensed make this year's profit too low and later years' too high. The company may even pay insurance and property tax on machines it no longer owns.",
           "followups": [
             "Which direction addresses the risk of overstatement?",
             "Does the register's reconciliation help with either?",
             "What does tagging assets add?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-controls-in-business-processes.fixed-asset-direction.card-plain": 2,
         "aud-controls-in-business-processes.fixed-asset-direction.card-example": 1,
-        "aud-controls-in-business-processes.fixed-asset-direction.card-matters": 1
+        "aud-controls-in-business-processes.fixed-asset-direction.card-matters": 2
       }
     },
     {
@@ -1111,22 +1111,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-controls-in-business-processes.risk-control-matrix.card-matters.v1",
+          "id": "aud-controls-in-business-processes.risk-control-matrix.card-matters.v2",
           "preset": "card-matters",
-          "text": "A list of controls makes a company feel safe in proportion to its length. Kodiak might have 40 controls over billing and not one that would notice goods leaving without a bill. The list does not show that. A table that starts from the risks does.\n\nIf the gap is missed, revenue goes unrecorded and the company loses the cash, while the audit file describes a well-controlled process. The same thing happens when the matrix is copied from policy: the auditor evaluates a company that exists on paper. The one that issues the statements is the other one.",
+          "text": "A list of controls makes a company feel safe in proportion to its length. A company might have 40 controls over billing and not one that would notice goods leaving without a bill. The list does not show that. A table that starts from the risks does.\n\nIf the gap is missed, revenue goes unrecorded and the company loses the cash, while the audit file describes a well-controlled process. The same thing happens when the matrix is copied from policy: the auditor evaluates controls that exist on paper, while the statements come from what employees really do.",
           "followups": [
             "How does the auditor choose which controls to test?",
             "What if a control only partly addresses a risk?",
             "How do assertions help find the gaps?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-controls-in-business-processes.risk-control-matrix.card-plain": 1,
         "aud-controls-in-business-processes.risk-control-matrix.card-example": 1,
-        "aud-controls-in-business-processes.risk-control-matrix.card-matters": 1
+        "aud-controls-in-business-processes.risk-control-matrix.card-matters": 2
       }
     },
     {
@@ -1534,22 +1534,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-controls-in-business-processes.credit-check-coverage.card-matters.v1",
+          "id": "aud-controls-in-business-processes.credit-check-coverage.card-matters.v2",
           "preset": "card-matters",
-          "text": "Old customers feel safe, and their balances are often the largest. A business that has paid on time for ten years can fail in the eleventh, and no one is told, since the system was never asked to watch it.\n\nReceivables then look better than they are, the allowance is too small, and profit is overstated. A bank that lends against receivables finds out after the customer has collapsed. The auditor's trap is a test with a perfect score. \"The credit check works\" is a true statement about one sale in twenty, and it is easily read as a statement about all of them.",
+          "text": "Old customers feel safe, and their balances are often the largest. A business that has paid on time for ten years can fail in the eleventh, and no one is told, since the system was never asked to watch it.\n\nReceivables then look better than they are, the allowance is too small, and profit is overstated. A bank that lends against receivables finds out after the customer has collapsed. The auditor's trap is a test with a perfect score. \"The credit check works\" is a true statement about sales to new customers, and it is easily read as a statement about all sales.",
           "followups": [
             "How does this affect the allowance for credit losses?",
             "What if clerks can also change the limits?",
-            "Which design question does this control fail?"
+            "What does the auditor do about this deficient control?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-controls-in-business-processes.credit-check-coverage.card-plain": 1,
         "aud-controls-in-business-processes.credit-check-coverage.card-example": 1,
-        "aud-controls-in-business-processes.credit-check-coverage.card-matters": 1
+        "aud-controls-in-business-processes.credit-check-coverage.card-matters": 2
       }
     },
     {
@@ -1816,22 +1816,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-controls-in-business-processes.investigation-threshold.card-matters.v1",
+          "id": "aud-controls-in-business-processes.investigation-threshold.card-matters.v2",
           "preset": "card-matters",
           "text": "A senior person does this review every month and signs it, so everyone feels that revenue is being watched. Between $300,000 and $500,000, it is not. An error in that range goes into the statements, and investors rely on a figure that is wrong by an amount that could have changed their decisions.\n\nPeople inside the company know the number too. Someone who wants to lift a region's sales has only to keep the increase under $500,000. The auditor who notes that \"management reviews variances\" and does not ask about the threshold gives credit for protection where there is none.",
           "followups": [
-            "Which of the seven design questions does this fail?",
+            "What other questions test whether a control is well designed?",
             "What happens to control risk here?",
-            "Could the review still catch a very large error?"
+            "Could a more precise control make up for this review?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-controls-in-business-processes.investigation-threshold.card-plain": 1,
         "aud-controls-in-business-processes.investigation-threshold.card-example": 1,
-        "aud-controls-in-business-processes.investigation-threshold.card-matters": 1
+        "aud-controls-in-business-processes.investigation-threshold.card-matters": 2
       }
     },
     {

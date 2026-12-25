@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-audit-sampling-concepts.complete-listing.card-matters.v1",
+          "id": "aud-audit-sampling-concepts.complete-listing.card-matters.v2",
           "preset": "card-matters",
-          "text": "Sampling math assumes that every item had a chance to be picked. A listing with holes breaks that promise silently: the sample looks sound, the calculation runs, and the conclusion covers less than everyone believes.\n\nIt is also the simplest way to steer an auditor. A manager who knows which balances are bad can run the report without them and hand over a clean list. Two minutes of adding up a column would catch it. Without that step, the auditor's opinion covers the full $6,900,000 on the ledger while the testing covered only what the client chose to show, and lenders bear the difference.",
+          "text": "Sampling math assumes that every item had a chance to be picked. A listing with holes breaks that promise silently: the sample looks sound, the calculation runs, and the conclusion covers less than everyone believes.\n\nIt is also the simplest way to steer an auditor. A manager who knows which balances are bad can run the report without them and hand over a clean list. Two minutes of adding up a column would catch it. Without that step, the auditor's opinion covers the full balance on the ledger while the testing covered only what the client chose to show, and lenders bear the difference.",
           "followups": [
             "What if the listing totals more than the ledger?",
             "Do standards require this check?",
             "How can data analytics help test completeness?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-sampling-concepts.complete-listing.card-plain": 1,
         "aud-audit-sampling-concepts.complete-listing.card-example": 1,
-        "aud-audit-sampling-concepts.complete-listing.card-matters": 1
+        "aud-audit-sampling-concepts.complete-listing.card-matters": 2
       }
     },
     {
@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-audit-sampling-concepts.voided-vs-missing-item.card-matters.v1",
+          "id": "aud-audit-sampling-concepts.voided-vs-missing-item.card-matters.v2",
           "preset": "card-matters",
           "text": "Swapping out the awkward items is the easiest way to get a perfect sample. If each lost document is quietly replaced with a tidy one, the control looks as though it always works, and the auditor cuts back other testing on the strength of it.\n\nDocuments behind improper payments are the ones most likely to disappear. An employee who pays a friend's fake company will not file the approval form. Counting the gap as a failure keeps that payment in view, and it makes the auditor ask why the paper is missing before the owners lose more.",
           "followups": [
-            "Could missing documents point to fraud?",
+            "How do deviations affect reliance on the control?",
             "What suitable alternatives might the auditor try first?",
             "Is an unanswered confirmation treated like a lost document?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-sampling-concepts.voided-vs-missing-item.card-plain": 2,
         "aud-audit-sampling-concepts.voided-vs-missing-item.card-example": 1,
-        "aud-audit-sampling-concepts.voided-vs-missing-item.card-matters": 1
+        "aud-audit-sampling-concepts.voided-vs-missing-item.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-audit-sampling-concepts.statistical-vs-nonstatistical-evidence.card-matters.v1",
+          "id": "aud-audit-sampling-concepts.statistical-vs-nonstatistical-evidence.card-matters.v2",
           "preset": "card-matters",
           "text": "Two bad habits grow from thinking that one method is better. Some auditors trust a computed 95% too much, though the figure means nothing if the wrong population was sampled or an error was overlooked. Others use \"nonstatistical\" as permission to look at a dozen items and move on.\n\nThe second habit is the costlier. A tiny sample of a large balance can easily miss a material misstatement, and the lender reading the report has no way to know that the conclusion rests on twelve invoices. The standards leave the method to the auditor and hold both to the same amount of evidence.",
           "followups": [
-            "How do sample sizes compare between the two?",
+            "What makes a sample statistical?",
             "How is sampling risk considered without measuring it?",
             "Which parts of both methods depend on judgment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-sampling-concepts.statistical-vs-nonstatistical-evidence.card-plain": 1,
         "aud-audit-sampling-concepts.statistical-vs-nonstatistical-evidence.card-example": 1,
-        "aud-audit-sampling-concepts.statistical-vs-nonstatistical-evidence.card-matters": 1
+        "aud-audit-sampling-concepts.statistical-vs-nonstatistical-evidence.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-audit-sampling-concepts.systematic-selection.card-matters.v1",
+          "id": "aud-audit-sampling-concepts.systematic-selection.card-matters.v2",
           "preset": "card-matters",
-          "text": "A sample of 50 looks solid in the file whether or not it was drawn well. If every selected paycheck belongs to a supervisor, the auditor concludes that payroll is well controlled, while fake workers further down each team go unseen and the company keeps paying them.\n\nThe random start protects against something else: a client who knows the interval. If the auditor always begins with item 1, the payroll clerk can keep the trouble away from items 21 and 41. Both checks take a few minutes, and without them the calculated risk describes a sample that the auditor did not really have.",
+          "text": "Suppose payroll lists each supervisor, then a team of 19, and the auditor picks every 20th name. If every paycheck picked is a supervisor's, the auditor concludes that payroll is well controlled, while fake workers further down each team go unseen and the company keeps paying them.\n\nThe random start protects against something else: a client who knows the interval. If the auditor always begins with item 1, the payroll clerk can keep the trouble away from items 21 and 41. Both checks take a few minutes, and without them the calculated risk describes a sample that the auditor did not really have.",
           "followups": [
             "What is a fictitious employee?",
             "How does monetary unit selection use an interval?",
             "Is a random start enough for a statistical sample?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-sampling-concepts.systematic-selection.card-plain": 1,
         "aud-audit-sampling-concepts.systematic-selection.card-example": 1,
-        "aud-audit-sampling-concepts.systematic-selection.card-matters": 1
+        "aud-audit-sampling-concepts.systematic-selection.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-audit-sampling-concepts.sampling-vs-nonsampling-risk.card-matters.v1",
+          "id": "aud-audit-sampling-concepts.sampling-vs-nonsampling-risk.card-matters.v2",
           "preset": "card-matters",
-          "text": "The two failures look identical from outside: a clean result and a wrong opinion. If the auditor blames luck when the staff misread the forms, the response will be a bigger sample, and the same people will misread more forms. Money is spent and the unsigned shipments continue.\n\nFor the company's owners, the difference is whether the problem ever gets found. For the audit firm, it is about where to put effort. Sample size handles chance. Training, clear instructions, and careful review handle people. A firm that invests in only one of them leaves the other door open.",
+          "text": "The two failures look identical from outside: a clean result and a wrong opinion. If staff pass unsigned shipping forms and the auditor blames luck, the response will be a bigger sample, and the same people will misread more forms. Money is spent and the unsigned shipments continue.\n\nFor the company's owners, the difference is whether the problem ever gets found. For the audit firm, it is about where to put effort. Sample size handles chance. Training, clear instructions, and careful review handle people. A firm that invests in only one of them leaves the other door open.",
           "followups": [
-            "What reduces nonsampling risk?",
+            "Which sampling risks can lead to a wrong opinion?",
             "Does statistical sampling measure nonsampling risk?",
             "Is choosing the wrong population a sampling risk?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-sampling-concepts.sampling-vs-nonsampling-risk.card-plain": 1,
         "aud-audit-sampling-concepts.sampling-vs-nonsampling-risk.card-example": 1,
-        "aud-audit-sampling-concepts.sampling-vs-nonsampling-risk.card-matters": 1
+        "aud-audit-sampling-concepts.sampling-vs-nonsampling-risk.card-matters": 2
       }
     },
     {

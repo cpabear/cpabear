@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.attending-the-count.card-matters.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.attending-the-count.card-matters.v2",
           "preset": "card-matters",
           "text": "Inflated inventory is one of the oldest frauds because it is so convenient. Raising the count raises assets and lowers cost of sales in one stroke, and it needs no customer or bank to go along.\n\nAn auditor who works from the office sees tags, listings, and totals that agree with each other. Empty boxes, invented pallets, and spoiled goods all look the same on paper. When companies built on imaginary stock collapse, lenders who took that inventory as collateral find nothing to sell. A few hours in the warehouse is the most direct protection they have.",
           "followups": [
-            "How does overstated inventory raise profit?",
+            "What makes attendance at a count impracticable?",
             "What if the inventory is in many locations?",
             "How does the auditor test the final listing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.attending-the-count.card-plain": 1,
         "aud-auditing-inventory-and-cost-of-sales.attending-the-count.card-example": 1,
-        "aud-auditing-inventory-and-cost-of-sales.attending-the-count.card-matters": 1
+        "aud-auditing-inventory-and-cost-of-sales.attending-the-count.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-matters.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-matters.v2",
           "preset": "card-matters",
-          "text": "The $490,000 is what the client's own records ought to show. If they show $560,000, the auditor has a $70,000 question: goods that were stolen, never received, or invented during a month nobody watched.\n\nSubtract sales instead of cost and the expected figure becomes $400,000. The auditor then either raises a false alarm of $90,000 against a correct balance, or explains the gap away and misses a real one hiding inside it. Owners and lenders lose the value of the check in both cases. The rollforward works only when each piece is measured at cost.",
+          "text": "The $490,000 is what the client's own records ought to show. If they show $560,000, the auditor has a $70,000 question: goods invented, never received, or shipped but still listed, in a month nobody watched.\n\nSubtract sales instead of cost and the expected figure becomes $400,000. The auditor then either raises a false alarm of $90,000 against a correct balance, or explains the gap away and misses a real one hiding inside it. Owners and lenders lose the value of the check either way. The rollforward works only when each piece is measured at cost.",
           "followups": [
             "What documents support December's shipments?",
             "When is an early count a bad idea?",
             "How reliable is one gross margin for all products?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-plain": 1,
         "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-steps": 1,
-        "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-matters": 1
+        "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.nrv-evidence.card-matters.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.nrv-evidence.card-matters.v2",
           "preset": "card-matters",
-          "text": "Goods bought at a fair price can still be a bad asset, and invoices will never show it. An auditor who vouches costs and stops has confirmed what the company paid, not what it will get back.\n\nThe loss then stays hidden until the goods are sold, often next year, and lands on a different set of shareholders. Meanwhile a lender advances a percentage of a figure that no sale will reach. January's price list is one of the cheapest pieces of evidence in the audit, and it comes from customers rather than from management.",
+          "text": "Goods bought at a fair price can still be a bad asset, and invoices will never show it. An auditor who vouches costs and stops has confirmed what the company paid, not what it will get back.\n\nThe loss then stays hidden until the goods are sold, often next year, and lands on a different set of shareholders. Meanwhile a lender advances a percentage of a figure that no sale will reach. January's sales invoices are some of the cheapest evidence in the audit, and they show what customers paid, not what management hopes for.",
           "followups": [
             "How does the auditor find goods that will not sell?",
             "What is the risk with overhead in a slow year?",
             "Who decides on the amount of the write-down?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.nrv-evidence.card-plain": 1,
         "aud-auditing-inventory-and-cost-of-sales.nrv-evidence.card-example": 1,
-        "aud-auditing-inventory-and-cost-of-sales.nrv-evidence.card-matters": 1
+        "aud-auditing-inventory-and-cost-of-sales.nrv-evidence.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.transit-goods-cutoff.card-matters.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.transit-goods-cutoff.card-matters.v2",
           "preset": "card-matters",
           "text": "With both sides missing, profit is untouched, so this error raises no alarm and some would call it harmless. Lenders would not. Leaving out equal amounts of assets and debt makes a company look less indebted, and can lift a current ratio over a covenant's limit.\n\nA one-sided error is worse. If the goods get counted but the bill is not recorded, cost of sales is too low and profit too high by the full amount. An auditor who corrects one account and never asks about its partner can turn a harmless error into that one.",
           "followups": [
-            "What happens if the goods are counted but not the bill?",
+            "Would FOB destination terms change the answer?",
             "How do receiving report numbers help?",
-            "What is the partner of a sales cutoff error?"
+            "How does this error affect working capital?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.transit-goods-cutoff.card-plain": 1,
         "aud-auditing-inventory-and-cost-of-sales.transit-goods-cutoff.card-example": 1,
-        "aud-auditing-inventory-and-cost-of-sales.transit-goods-cutoff.card-matters": 1
+        "aud-auditing-inventory-and-cost-of-sales.transit-goods-cutoff.card-matters": 2
       }
     },
     {

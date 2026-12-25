@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-information-technology-controls.incompatible-access.card-matters.v1",
+          "id": "aud-information-technology-controls.incompatible-access.card-matters.v2",
           "preset": "card-matters",
           "text": "A theft of this kind leaves tidy records. The vendor exists in the system, the invoice was approved, and the payment agrees with both. Someone who tests payments one at a time can pass them all, while the company pays for goods that never came and reports expenses that bought nothing.\n\nA programmer who puts their own code into production is a quieter risk. No one has to intend harm: a mistake in one line can misprice a whole year's orders, and the first person to notice may be a customer. Asking who holds both halves finds the exposure before the loss does.",
           "followups": [
             "What does an independent review of new vendors do?",
             "How do administrators get around separated access?",
-            "Which principle does \"least privilege\" add?"
+            "What does least privilege mean for a user's access?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-information-technology-controls.incompatible-access.card-plain": 1,
         "aud-information-technology-controls.incompatible-access.card-example": 1,
-        "aud-information-technology-controls.incompatible-access.card-matters": 1
+        "aud-information-technology-controls.incompatible-access.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-information-technology-controls.privileged-activity-review.card-matters.v1",
+          "id": "aud-information-technology-controls.privileged-activity-review.card-matters.v2",
           "preset": "card-matters",
           "text": "On paper, this weakness looks like strength: a log exists, a review happens, and there is a signature. Check only for the signature, and the conclusion is that administrators are being watched and their systems can be trusted.\n\nMeanwhile, the one person able to alter any record in the ledger has no one looking over their shoulder. If they change a vendor's bank details or adjust a balance, the evidence goes straight to them and stops there. The company may learn of the loss from an unpaid vendor, months later.",
           "followups": [
             "What are the other controls over privileged access?",
-            "Can a self-review ever count as a control?",
+            "What can an administrator do that ordinary users cannot?",
             "How does this weakness affect automated controls?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-information-technology-controls.privileged-activity-review.card-plain": 1,
         "aud-information-technology-controls.privileged-activity-review.card-example": 1,
-        "aud-information-technology-controls.privileged-activity-review.card-matters": 1
+        "aud-information-technology-controls.privileged-activity-review.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-information-technology-controls.emergency-changes.card-matters.v1",
+          "id": "aud-information-technology-controls.emergency-changes.card-matters.v2",
           "preset": "card-matters",
           "text": "The emergency path is a door through every other control, so people in a hurry learn to use it. If a company had 4 emergency changes last year and 31 this year, its systems probably did not get eight times worse. Staff found a way to skip the queue.\n\nA sample picked from the ordinary change tickets will contain only the tidy ones, each tested and approved. The untested code is on the other list. If one of those changes altered how interest is computed, every loan balance since then is suspect, and the sample gave no hint of it.",
           "followups": [
             "How would the auditor get the full list?",
             "What should management do about a rising count?",
-            "Which normal controls are skipped in an emergency?"
+            "Why are testing and production environments kept separate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-information-technology-controls.emergency-changes.card-plain": 1,
         "aud-information-technology-controls.emergency-changes.card-example": 1,
-        "aud-information-technology-controls.emergency-changes.card-matters": 1
+        "aud-information-technology-controls.emergency-changes.card-matters": 2
       }
     },
     {
@@ -1205,22 +1205,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-information-technology-controls.one-test-of-automated-control.card-matters.v1",
+          "id": "aud-information-technology-controls.one-test-of-automated-control.card-matters.v2",
           "preset": "card-matters",
-          "text": "Used properly, this saves a great deal. A company may process 80,000 invoices, and one well-chosen test can replace a large sample, which the client would otherwise pay for.\n\nUsed carelessly, it stretches one day's evidence over a year. Suppose the match was turned off from March to May and the auditor tested it in October without looking at who could change the program. The auditor has now cut back on testing payments for exactly the months when anything could have been paid. False or duplicate bills from the spring stay in the expenses, and the working papers say that the control works.",
+          "text": "Used properly, this saves a great deal. A company may process 80,000 invoices, and one well-chosen test can replace a large sample, which the client would otherwise pay for.\n\nUsed carelessly, it stretches one day's evidence over a year. Suppose an automated invoice match was turned off from March to May and the auditor tested it in October without asking who could change the program. The auditor has cut back on testing payments for exactly the months when anything could have been paid. False or duplicate bills from the spring stay in the expenses, and the working papers say that the control works.",
           "followups": [
             "What are the alternatives when general controls are weak?",
             "Does this shortcut work for a manual review?",
             "Would testing in each quarter solve the problem?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-information-technology-controls.one-test-of-automated-control.card-plain": 2,
         "aud-information-technology-controls.one-test-of-automated-control.card-example": 1,
-        "aud-information-technology-controls.one-test-of-automated-control.card-matters": 1
+        "aud-information-technology-controls.one-test-of-automated-control.card-matters": 2
       }
     },
     {

@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-formation-and-liquidation.entity-tax-characteristics.card-matters.v1",
+          "id": "tcp-formation-and-liquidation.entity-tax-characteristics.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each row can cost the owners real money. A profitable C corporation that pays its earnings out is taxed twice. Startup losses trapped in one bring the founders no deduction in the years when they are putting in cash. And a shareholder who counts a bank loan as basis deducts losses that will be disallowed, with interest.\n\nOwners also need cash for the second row. In a pass-through they owe tax on their share of profit even when all of it stays in the business, so the agreement should require the entity to pay out at least enough to cover it.",
+          "text": "Each row can cost the owners real money. A profitable C corporation that pays its earnings out is taxed twice. Startup losses trapped in one bring the founders no deduction in the years when they are putting in cash. And a shareholder who counts a bank loan as basis deducts losses that will be disallowed, with interest.\n\nA pass-through has its own cost. Owners owe tax on their share of profit even when all of it stays in the business, so the agreement should require the entity to pay out at least enough to cover it.",
           "followups": [
             "When can a C corporation cost less overall?",
             "How are partnership debts shared for basis?",
             "Which entity lets owners split profits unevenly?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-formation-and-liquidation.entity-tax-characteristics.card-plain": 1,
         "tcp-formation-and-liquidation.entity-tax-characteristics.card-example": 1,
-        "tcp-formation-and-liquidation.entity-tax-characteristics.card-matters": 1
+        "tcp-formation-and-liquidation.entity-tax-characteristics.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-formation-and-liquidation.default-classification.card-matters.v1",
+          "id": "tcp-formation-and-liquidation.default-classification.card-matters.v2",
           "preset": "card-matters",
           "text": "Many owners believe that forming an LLC was itself a tax decision. It was not, and the gap shows up as missed returns and missed savings. A single owner who adds a second member and goes on filing Schedule C has skipped Form 1065, and the late-filing penalty is charged for each partner for each month.\n\nThe default also decides self-employment tax. A working owner of an LLC with no election pays it on their whole share of the profit, and often finds out years later that an election could have reduced it. The default is a starting point that somebody should look at on purpose.",
           "followups": [
             "When is electing corporate status worth it?",
             "How does an S election cut self-employment tax?",
-            "Which businesses are always corporations for tax?"
+            "How soon can an LLC change its tax classification again?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-formation-and-liquidation.default-classification.card-plain": 1,
         "tcp-formation-and-liquidation.default-classification.card-example": 1,
-        "tcp-formation-and-liquidation.default-classification.card-matters": 1
+        "tcp-formation-and-liquidation.default-classification.card-matters": 2
       }
     },
     {

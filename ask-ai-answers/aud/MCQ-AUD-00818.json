@@ -15,21 +15,21 @@
       "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00818.mcq-concept.v2",
+      "id": "MCQ-AUD-00818.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "After release, the auditor discusses the fact with management and those charged with governance, determines whether revision is needed, and asks how management will address it.\n\n- **Management revises:** the auditor audits the revision, issues a new report referring to the revision note and the earlier report, and assesses management's steps to inform recipients.\n- **Management neither revises nor informs users:** the auditor notifies management and those charged with governance that it will seek to prevent future reliance.\n- **Still nothing:** the auditor takes appropriate action, possibly notifying regulators and known users, usually after consulting counsel.\n\nPanda's management refuses both, so the auditor gives that notice next.\n\nSee [After the Report Is Released](/aud/completing-the-audit-and-reporting/subsequent-events#after-the-report-is-released).",
+      "text": "After release, the auditor discusses the fact with management and those charged with governance, determines whether revision is needed, and asks how management will address it.\n\n- **Management revises:** the auditor audits the revision, issues a new report that tells readers about the restatement and refers to the note on it, and assesses management's steps to inform recipients.\n- **Management neither revises nor informs users:** the auditor notifies management and those charged with governance that it will seek to prevent future reliance.\n- **Still nothing:** the auditor takes appropriate action, possibly notifying regulators and known users, usually after consulting counsel.\n\nPanda's management refuses both, so the auditor gives that notice next.\n\nSee [After the Report Is Released](/aud/completing-the-audit-and-reporting/subsequent-events#after-the-report-is-released).",
       "followups": [
         "How is this different from a refusal before release?",
         "What must the new report say if Panda restates?",
         "Does the auditor have to look for facts like this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00818.mcq-explain-choices": 2,
-    "MCQ-AUD-00818.mcq-concept": 2,
+    "MCQ-AUD-00818.mcq-concept": 3,
     "MCQ-AUD-00818.mcq-remember": 1
   }
 }

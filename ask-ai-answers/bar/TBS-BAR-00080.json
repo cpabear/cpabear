@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00080",
+  "hash": "927b948909ae",
+  "answers": [
+    {
+      "id": "TBS-BAR-00080.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A city's general capital assets appear only in its government-wide statements, because its governmental funds report current financial resources.\n\n- **Funds.** They report only what changes the money available to spend. A purchase is an expenditure, and a sale is only the cash received.\n- **Government-wide statements.** Record a bought asset at cost, including what it takes to put it in place, and a donated one at acquisition value. Depreciate it, and report a gain or loss when it is sold.\n- **Impairment.** Record a loss when service utility falls significantly and unexpectedly. The cause decides the method: restoration cost for physical damage, and service units for a change in law.\n\nEach of Mossdale's four events has to be looked at twice, once for each set of statements. See [Where Capital Assets Are Reported](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#where-capital-assets-are-reported).",
+      "followups": [
+        "What is acquisition value?",
+        "How is an asset impaired by physical damage measured?",
+        "What does the modified approach change for infrastructure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00080.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Snowplow cost (B2).** Cost includes delivery and installation but not driver training: $420,000 + $15,000 + $25,000 = $460,000.\n2. **Snowplow depreciation (B3).** It was in service for nine months of the year, and the city expects to sell it for $40,000 in the end: ($460,000 - $40,000) ÷ 10 × 9/12 = $31,500.\n3. **Sweeper (B4).** Six months of depreciation add $13,000, so accumulated depreciation is $156,000 + $13,000 = $169,000. The carrying amount is $260,000 - $169,000 = $91,000.\n4. **Civic Hall (B5).** A new law caused the loss of 300 of 1,200 seats, or 25%, so use service units. The carrying amount is $10,000,000 - $3,600,000 = $6,400,000, and 25% of it is $1,600,000.\n5. **Park land in the General Fund (entry 1).** The gift brought in no financial resources. No entry is required.\n6. **Sweeper in the General Fund (entry 2).** The fund never carried the sweeper, so it records only the cash. City policy calls it an other financing source.\n\n```journal\nDr. Cash[a] 70,000\nCr. Other financing sources: sale of capital assets[ofs] 70,000\n```\n\n7. **Sweeper in the government-wide statements (entry 3).** Remove the cost and the depreciation. The city received $21,000 less than the carrying amount, which is a loss.\n\n```journal\nDr. Cash[a] 70,000\nDr. Accumulated depreciation: equipment[ca] 169,000\nDr. Loss on sale of capital assets[lo] 21,000\nCr. Equipment[a] 260,000\n```\n\n8. **Impairment (entry 4).** The $1,600,000 loss reduces the hall's carrying amount, and city policy puts the credit in accumulated depreciation.\n\n```journal\nDr. Impairment loss[lo] 1,600,000\nCr. Accumulated depreciation: buildings[ca] 1,600,000\n```\n\n9. **Land and equipment cost (second table, B2, B3).** The gift is recorded at acquisition value: $5,000,000 + $900,000 = $5,900,000. Equipment adds the snowplow and drops the sweeper: $7,500,000 + $460,000 - $260,000 = $7,700,000.\n10. **Accumulated depreciation (second table, B4, B5).** Equipment adds the year's depreciation and drops the sweeper's: $3,900,000 + $690,000 + $31,500 + $13,000 - $169,000 = $4,465,500. Buildings add depreciation and the impairment: $9,600,000 + $480,000 + $1,600,000 = $11,680,000.\n11. **Net capital assets (second table, B6).** Cost with buildings is $37,600,000. Subtract both accumulated balances, $16,145,500 in all, to get $21,454,500.",
+      "followups": [
+        "Why is driver training left out of the snowplow's cost?",
+        "Where does the park land gift appear as revenue?",
+        "What if a fire had damaged the Civic Hall instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00080.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Capital Asset Records.** The January 1 balances are where each amount in the second table starts. The policies matter as much as the numbers. One sets the months to depreciate, one says how the General Fund reports a sale, and one says which account an impairment loss credits. Note which assets the $690,000 of depreciation leaves out.\n\n**Memo from Public Works.** For the snowplow, decide which of the four payments are part of its cost, and note the date it was placed in service. For the park land, two values are given: decide which one a city records for a gift, and whether the General Fund records it at all. For the street sweeper, depreciation did not stop on January 1, so bring it up to the date of the sale.\n\n**Building Official's Report.** Find the cause of the decline first, because it decides how the loss is measured. Then use either the seats or the two costs in the table, whichever suits that cause. The hall's original cost and accumulated depreciation give its carrying amount.",
+      "followups": [
+        "Which costs are part of a capital asset?",
+        "What signs suggest that a capital asset is impaired?",
+        "Do governmental funds report depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00080.tbs-concept": 1,
+    "TBS-BAR-00080.tbs-steps": 1,
+    "TBS-BAR-00080.tbs-exhibits": 1
+  }
+}

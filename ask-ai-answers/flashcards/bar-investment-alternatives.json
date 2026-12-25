@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-investment-alternatives.perpetuity-value.card-matters.v1",
+          "id": "bar-investment-alternatives.perpetuity-value.card-matters.v2",
           "preset": "card-matters",
-          "text": "A fixed preferred dividend is priced this way, and the formula shows how exposed the holder is. At 8%, a $6,000 dividend stream is worth $75,000. If investors start asking for 10%, it is worth $60,000. The company has not missed a payment, and the holder is down $15,000.\n\nAn investor who buys such a stock because \"the dividend is safe\" and overlooks the rate has missed the main risk. An owner selling land under an endless ground lease can lose in the other direction, by accepting ten years of rent, say, when the stream is worth more.",
+          "text": "A fixed preferred dividend is priced this way, and the formula shows how exposed the holder is. At 8%, a $6,000 dividend stream is worth $75,000. If investors start asking for 10%, it is worth $60,000. The company has not missed a payment, and the holder is down $15,000.\n\nAn investor who buys such a stock because \"the dividend is safe\" and overlooks the rate has missed the main risk. An owner selling land under an endless ground lease can lose the other way, by accepting ten times the yearly rent when the stream is worth 12.5 times.",
           "followups": [
             "Why does the value fall when rates rise?",
             "How is a perpetuity used to value a business?",
             "Why is a perpetuity more sensitive than a short annuity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-investment-alternatives.perpetuity-value.card-plain": 1,
         "bar-investment-alternatives.perpetuity-value.card-steps": 1,
-        "bar-investment-alternatives.perpetuity-value.card-matters": 1
+        "bar-investment-alternatives.perpetuity-value.card-matters": 2
       }
     },
     {
@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-investment-alternatives.growing-perpetuity.card-matters.v1",
+          "id": "bar-investment-alternatives.growing-perpetuity.card-matters.v2",
           "preset": "card-matters",
           "text": "In many business valuations, the terminal value is the largest single number, and it rests on two guesses. Here, raising growth from 2% to 4% lifts it from $2,040,000 to $2,600,000, though nothing about the business has changed.\n\nA seller can therefore talk the price up with a small, reasonable-sounding tweak, and a buyer who does not test it overpays. Forgetting to discount the Year 4 value is worse: at 12%, it overstates today's worth by more than half. Anyone who lends or invests on such a valuation should ask first about the growth rate and the date.",
           "followups": [
             "How far does the value drop at a 14% rate?",
             "Why must the discount rate exceed the growth rate?",
-            "How sensitive is the value to the discount rate?"
+            "What is the $2,040,000 worth today?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-investment-alternatives.growing-perpetuity.card-plain": 1,
         "bar-investment-alternatives.growing-perpetuity.card-steps": 1,
-        "bar-investment-alternatives.growing-perpetuity.card-matters": 1
+        "bar-investment-alternatives.growing-perpetuity.card-matters": 2
       }
     },
     {
@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-investment-alternatives.npv-computation.card-matters.v1",
+          "id": "bar-investment-alternatives.npv-computation.card-matters.v2",
           "preset": "card-matters",
           "text": "Total cash in minus total cash out says this machine makes $15,000. Its true advantage is under $3,000. A manager who quotes the first number will think there is a wide margin for error, when a small shortfall in the yearly inflows would wipe the gain out.\n\nOwners bear the cost of getting this wrong. Money tied up in a project that returns less than they require could have gone to a better project or back to them. A negative NPV puts a dollar figure on what they would lose, even for a project that shows a profit every year.",
           "followups": [
-            "Can a profitable project have a negative NPV?",
+            "How far could the yearly inflow fall before NPV hits zero?",
             "Why use cash flows instead of accounting income?",
             "How do taxes enter the cash flows?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-investment-alternatives.npv-computation.card-plain": 1,
         "bar-investment-alternatives.npv-computation.card-steps": 1,
-        "bar-investment-alternatives.npv-computation.card-matters": 1
+        "bar-investment-alternatives.npv-computation.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-investment-alternatives.irr-from-annuity-factor.card-matters.v1",
+          "id": "bar-investment-alternatives.irr-from-annuity-factor.card-matters.v2",
           "preset": "card-matters",
           "text": "This one division lets a manager test a supplier's claim on the spot. If a salesperson says that a $37,908 machine saving $10,000 a year for five years \"earns 26% a year\", because $10,000 is about 26% of the price, the factor shows the truth: 10%. The other sixteen points are the company's own money coming back.\n\nA company that believes the 26% would borrow at 14% to buy the machine and lose on every year it runs. Reading the table the wrong way round does similar damage, because a larger factor means a lower return.",
           "followups": [
-            "Why is yearly inflow divided by cost not the return?",
+            "What would the IRR be if the machine cost $36,048?",
             "How does payback relate to the annuity factor?",
             "How is IRR found when cash flows are uneven?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-investment-alternatives.irr-from-annuity-factor.card-plain": 1,
         "bar-investment-alternatives.irr-from-annuity-factor.card-steps": 1,
-        "bar-investment-alternatives.irr-from-annuity-factor.card-matters": 1
+        "bar-investment-alternatives.irr-from-annuity-factor.card-matters": 2
       }
     },
     {
@@ -1017,22 +1017,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-investment-alternatives.economic-value-added-computation.card-matters.v1",
+          "id": "bar-investment-alternatives.economic-value-added-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "An income statement never sends the shareholders a bill, so a division can report $600,000 of after-tax profit and look like a success no matter how much money it used to earn it. This measure presents the bill. The same $600,000 made with $7,000,000 of capital would be a loss of value: the charge would be $700,000.\n\nIt changes what managers do. Once extra inventory or an idle building costs them 10% a year on their own scorecard, they have a reason to run leaner. Leave the charge out, and capital seems free, so they ask for more of it than the business can repay.",
+          "text": "An income statement never bills a division for the shareholders' money, so the division can report $600,000 of after-tax profit and look like a success no matter how much capital it used. This measure presents the bill. The same $600,000 made with $7,000,000 of capital would be a loss of value: the charge would be $700,000.\n\nIt changes what managers do. Once extra inventory or an idle building costs them 10% a year on their own scorecard, they have a reason to run leaner. Leave the charge out, and capital seems free, so they ask for more of it than the business can repay.",
           "followups": [
             "How does EVA compare with return on investment?",
             "How can a manager raise EVA?",
             "When should NPV be used instead of EVA?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-investment-alternatives.economic-value-added-computation.card-plain": 1,
         "bar-investment-alternatives.economic-value-added-computation.card-steps": 1,
-        "bar-investment-alternatives.economic-value-added-computation.card-matters": 1
+        "bar-investment-alternatives.economic-value-added-computation.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-investment-alternatives.negative-economic-value-added.card-matters.v1",
+          "id": "bar-investment-alternatives.negative-economic-value-added.card-matters.v2",
           "preset": "card-matters",
           "text": "A profitable company that destroys value is easy to mistake for a healthy one. Net income may even grow each year, because a business can always earn a bit more by pouring in more capital. Managers with bonuses tied to profit have every reason to keep pouring.\n\nThe shareholders pay for it slowly, through a share price that lags while the reported numbers look fine. Spotting the negative figure early points to the real choices: earn more from the assets already there, sell the ones that do not cover their cost, or return the money to investors who can use it better.",
           "followups": [
-            "How does accounting profit hide the cost of equity?",
+            "How is economic value added computed?",
             "What should a company do with a value-destroying division?",
             "Is EVA the same as residual income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-investment-alternatives.negative-economic-value-added.card-plain": 1,
         "bar-investment-alternatives.negative-economic-value-added.card-example": 1,
-        "bar-investment-alternatives.negative-economic-value-added.card-matters": 1
+        "bar-investment-alternatives.negative-economic-value-added.card-matters": 2
       }
     },
     {
@@ -1440,22 +1440,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-investment-alternatives.lease-present-value.card-matters.v1",
+          "id": "bar-investment-alternatives.lease-present-value.card-matters.v2",
           "preset": "card-matters",
-          "text": "Leasing companies quote a payment, not a cost. \"$20,000 a year\" sounds easier than a large purchase price, and a manager with a yearly budget may sign without ever finding the total. Restating the lease as $63,185 today puts it in the same units as buying, and only then can the two be weighed.\n\nLeaving out the tax effect tilts the choice against leasing by about $21,000 here. The company would buy equipment it could have leased for less, tie up its cash or its credit line, and keep the risk that the equipment is out of date in three years.",
+          "text": "Leasing companies quote a payment, not a cost. \"$20,000 a year\" sounds easier than a large purchase price, and a manager with a yearly budget may sign without ever finding the total. Restating the lease as $63,185 today puts it in the same units as buying, and only then can the two be weighed.\n\nLeaving out the tax effect tilts the choice against leasing by $5,000 × 4.212364, about $21,000. The company might buy equipment it could have leased for less, tie up its cash or credit line, and keep the risk that it is out of date in three years.",
           "followups": [
             "What does ownership give that leasing does not?",
             "Who usually pays for maintenance under a lease?",
             "How does the borrowing rate affect this answer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-investment-alternatives.lease-present-value.card-plain": 1,
         "bar-investment-alternatives.lease-present-value.card-steps": 1,
-        "bar-investment-alternatives.lease-present-value.card-matters": 1
+        "bar-investment-alternatives.lease-present-value.card-matters": 2
       }
     },
     {
@@ -1534,22 +1534,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-investment-alternatives.black-scholes-call-inputs.card-matters.v1",
+          "id": "bar-investment-alternatives.black-scholes-call-inputs.card-matters.v2",
           "preset": "card-matters",
           "text": "The most common misjudgment is about volatility. People think risk makes a thing worth less, so they expect a wild stock to have cheap options. It is the reverse, and someone who sells calls on a jumpy stock at a calm stock's price is underpaid for the danger.\n\nCompanies meet the same inputs when they value options granted to employees. Choosing a low volatility or a short life brings the reported expense down and lifts profit. A reader who knows which way each input pushes can look at the assumptions a company discloses and tell whether they all happen to flatter it.",
           "followups": [
             "Why is the loss on a call limited?",
             "Why does a higher rate raise a call's value?",
-            "Do the same inputs apply to employee stock options?"
+            "Why do expected dividends lower a call's value?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-investment-alternatives.black-scholes-call-inputs.card-plain": 1,
         "bar-investment-alternatives.black-scholes-call-inputs.card-example": 1,
-        "bar-investment-alternatives.black-scholes-call-inputs.card-matters": 1
+        "bar-investment-alternatives.black-scholes-call-inputs.card-matters": 2
       }
     },
     {
@@ -1581,22 +1581,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-investment-alternatives.calls-vs-puts.card-matters.v1",
+          "id": "bar-investment-alternatives.calls-vs-puts.card-matters.v2",
           "preset": "card-matters",
           "text": "A treasurer who buys puts to protect a stock holding needs to know what moves the price of that protection. It gets dear when markets turn rough, which is just when everyone wants it. Waiting for trouble before buying means paying the highest price.\n\nRates catch people out as well. A fund that holds puts can watch them lose value because interest rates went up, with the stock price unchanged, and someone who assumes that calls and puts always move together will hedge the wrong way round. The hedge then adds to the loss it was meant to cover.",
           "followups": [
-            "How does Black-Scholes treat a change in rates?",
+            "Why does a higher rate lower a put's value?",
             "Which inputs move calls and puts in opposite directions?",
             "What does a put cost compared with its intrinsic value?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-investment-alternatives.calls-vs-puts.card-plain": 1,
         "bar-investment-alternatives.calls-vs-puts.card-example": 1,
-        "bar-investment-alternatives.calls-vs-puts.card-matters": 1
+        "bar-investment-alternatives.calls-vs-puts.card-matters": 2
       }
     },
     {

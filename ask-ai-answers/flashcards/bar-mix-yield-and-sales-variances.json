@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.sales-mix-computation.card-matters.v1",
+          "id": "bar-mix-yield-and-sales-variances.sales-mix-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "On a report of units sold, nothing seems wrong. The $20,000 went missing because of **which** units they were, and that is easy to overlook until someone asks why profit is short.\n\nOnce it is measured, the company can work out what $20,000 is worth fixing. Perhaps Deluxe was out of stock, or its price crept too far above Basic, or the sales staff found Basic easier to sell and were paid the same for either. Each has a different cure, and none of them is \"sell more.\"",
+          "text": "On a report of units sold, nothing seems wrong. The $20,000 went missing because of **which** units they were, and that is easy to overlook until someone asks why profit is short.\n\nOnce it is measured, the company can decide how much a fix is worth. Perhaps Deluxe was out of stock, or its price crept too far above Basic, or the sales staff found Basic easier to sell and were paid the same for either. Each has a different cure, and none of them is \"sell more.\"",
           "followups": [
             "How could sales commissions correct the mix?",
             "What if Basic and Deluxe share a scarce machine?",
             "When is a shift toward the cheaper model welcome?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.sales-mix-computation.card-plain": 1,
         "bar-mix-yield-and-sales-variances.sales-mix-computation.card-steps": 1,
-        "bar-mix-yield-and-sales-variances.sales-mix-computation.card-matters": 1
+        "bar-mix-yield-and-sales-variances.sales-mix-computation.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.market-variances-computation.card-matters.v1",
+          "id": "bar-mix-yield-and-sales-variances.market-variances-computation.card-matters.v2",
           "preset": "card-matters",
           "text": "A report that stops at \"$14,000 above plan\" ends the discussion. The split keeps it going: this company is being outsold. Its share fell from 20% to 19%, and at 60,000 units each point of share is worth 600 × $10 = $6,000.\n\nThat changes what managers do next. If they think that their own efforts brought the growth, they will keep the same prices, products, and sales force, and be surprised when the market levels off. If they see the 600 lost sales, they can ask while times are good what the competitors are offering that they are not.",
           "followups": [
-            "How much would it be worth to win the point back?",
+            "What would the quantity variance be at a 20% share?",
             "Could a price increase explain the lost share?",
             "What if capacity limited sales to 11,400?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.market-variances-computation.card-plain": 1,
         "bar-mix-yield-and-sales-variances.market-variances-computation.card-steps": 1,
-        "bar-mix-yield-and-sales-variances.market-variances-computation.card-matters": 1
+        "bar-mix-yield-and-sales-variances.market-variances-computation.card-matters": 2
       }
     },
     {

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00074",
+  "hash": "b7bd0f19444e",
+  "answers": [
+    {
+      "id": "TBS-AUD-00074.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Internal control gives only reasonable assurance, because even good controls can fail or be bypassed.\n\n- **Inherent limitations.** People make mistakes, two or more people can work together to defeat a control, and a control may cost more than it is worth.\n- **Override and intervention.** Management override is an improper departure from controls, often to change reported results. Intervention is a departure for a legitimate purpose, and it is usually documented and open.\n- **Required response.** Management can override controls at any entity. So in every audit, the auditor tests journal entries, reviews estimates for bias, and evaluates the business reason for significant unusual transactions. A higher risk may call for more.\n\nAt Hexworthy, ask who departed from the control, why, and whether they were open about it. See [Management Override: A Risk in Every Audit](/aud/internal-control/limitations-of-controls-and-management-override#management-override-a-risk-in-every-audit).",
+      "followups": [
+        "Why can't strong controls prevent management override?",
+        "What journal entries look suspicious to an auditor?",
+        "How does segregation of duties fail?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-AUD-00074.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **December repair invoices (first table, B2).** The CFO had $212,000 of invoices held back and hidden from the auditor. The purpose was improper, so this is management override.\n2. **Wire transfer (B3).** The CFO skipped the batch because of a court order, documented the reason, and told the audit committee. This is management intervention for a legitimate purpose.\n3. **Copper wire and bank reconciliation (B4, B5).** The buyer and the clerk worked together to defeat separated duties, which is collusion. The assistant controller misread one deposit, which is human error.\n4. **Ferrisburg depot (B6).** A salary would far exceed any loss on $4,000 of parts, so this is the cost of the control weighed against its benefit.\n5. **Estimates (second table, B2 to B5).** From Year 1 Estimates and Outcomes, subtract the recorded amount from the outcome. The allowance is $231,000 - $180,000 = $51,000, and the warranty liability is $292,800 - $240,000 = $52,800. The inventory write-down is $127,300 - $95,000 = $32,300. The refund liability proved too high, so it is negative: $58,500 - $60,000 = -$1,500.\n6. **Conclusion (B6).** Three estimates proved too low, as they had in the two years before, and each shortfall raised income. Management may be biased toward higher income, so the Year 2 estimates need a second look as a whole.\n7. **Entries and the showroom sale (third table, B2, B3).** Testing entries and evaluating significant unusual transactions are both required in every audit because of the risk of override.\n8. **More confirmations (B4).** These are not required in every audit. They are an added response to the higher risk that the officers' new bonuses create.\n9. **No testing of entries (B5).** This is not acceptable, because the CFO's letter would replace a required procedure with something weaker.",
+      "followups": [
+        "Do the estimate differences mean Year 1 must be restated?",
+        "What should the auditor do about the hidden invoices?",
+        "Why is the showroom sale unusual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-AUD-00074.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Event Notes.** Each numbered note is one row of the first table. For each, ask who departed from the control, and whether that person had authority over it. Then ask whether the reason was proper and whether the person was open about it. In the copper wire note, count the people involved. For the August reconciliation, look at the other months. For the depot, look at what the controller compared. The last paragraph, on the officers' bonuses, matters for the third table.\n\n**Year 1 Estimates and Outcomes.** The second table uses both amount columns. Subtract in the order that the task gives, and watch the sign. For the conclusion, look at which way each difference moves income, and read the paragraph below the table on reasonable ranges and earlier years.\n\n**Proposed Procedures.** For the third table, compare each proposal with the three procedures that every audit must include because of override. Then ask whether a proposal adds to them or takes one away.",
+      "followups": [
+        "What are the three required procedures for management override?",
+        "What is a retrospective review of estimates?",
+        "What makes a transaction significant and unusual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00074.tbs-concept": 1,
+    "TBS-AUD-00074.tbs-steps": 1,
+    "TBS-AUD-00074.tbs-exhibits": 1
+  }
+}

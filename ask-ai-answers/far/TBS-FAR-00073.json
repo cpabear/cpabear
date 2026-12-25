@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00073",
+  "hash": "16ad22ef2ca3",
+  "answers": [
+    {
+      "id": "TBS-FAR-00073.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A foreign currency transaction is first recorded in dollars at that day's spot rate, and any amount still to be paid or collected is remeasured until it is settled.\n\n- **Transaction date.** Use the rate on the day title or control passes, not the day of the order. The inventory or revenue recorded then never changes with later rates.\n- **Balance sheet date.** Restate receivables, payables, and loans that are due in a foreign currency at the year-end spot rate. The change is a gain or loss in net income.\n- **Settlement date.** Measure the cash at that day's rate. Only the change since the last balance sheet date is a new gain or loss.\n\nNetherby's four contracts are at different stages at December 31, so first decide what each has put on the books. See [A Foreign Currency Receivable](/far/special-topics-and-transactions/foreign-currency-issues#a-foreign-currency-receivable).",
+      "followups": [
+        "Why does inventory keep its original dollar cost?",
+        "How do direct and indirect quotes differ?",
+        "When does a strong foreign currency cause a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-FAR-00073.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Hayashida lenses (B2, B3).** The lenses were shipped FOB shipping point, so they were Netherby's on November 10. Yen are quoted per dollar, so divide: 31,200,000 ÷ 160.00 = $195,000. At year-end the payable is 31,200,000 ÷ 150.00 = $208,000. Netherby owes more dollars, which is a loss: $195,000 - $208,000 = -$13,000.\n2. **Penwarden revenue (B4).** Control passed on November 15, so use that day's rate: £180,000 × $1.25 = $225,000.\n3. **Penwarden gain or loss (B5).** The £60,000 collected in December rose in value: 60,000 × ($1.28 - $1.25) = $1,800. The £120,000 still owed fell: 120,000 × ($1.23 - $1.25) = -$2,400. The net is $1,800 - $2,400 = -$600.\n4. **Penwarden receivable (B6).** Restate the unpaid pounds at the year-end rate: £120,000 × $1.23 = $147,600.\n5. **Loan (entry 1).** Three months of interest is €500,000 × 6% × 3/12 = €7,500. Debit Interest expense at the average rate, €7,500 × $1.10 = $8,250. Credit Interest payable at the year-end rate, €7,500 × $1.12 = $8,400. Credit Note payable for the rise in the principal, €500,000 × ($1.12 - $1.08) = $20,000. Debit Foreign currency transaction loss for $20,000 + $150 = $20,150.\n6. **Zellweg order (entry 2).** The machine was shipped FOB destination and arrived in Year 3, so nothing was owed at year-end. Choose No Entry Required.\n7. **Payment to Hayashida (entry 3).** Debit Accounts payable for its $208,000 balance. Credit Cash for 31,200,000 ÷ 153.60 = $203,125, and credit Foreign currency transaction gain for the $4,875 difference.\n8. **Collection from Penwarden (entry 4).** Debit Cash for £120,000 × $1.27 = $152,400. Credit Accounts receivable for its $147,600 balance, and credit Foreign currency transaction gain for the $4,800 difference.",
+      "followups": [
+        "Why is the loan from a Boston bank remeasured?",
+        "Why isn't the Year 2 loss reversed in January?",
+        "What changes when the machine arrives in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-FAR-00073.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Foreign Currency Contract File.** Each contract gives several dates, so decide which one starts the accounting. Use the shipping terms for the Hayashida lenses (B2, B3, and entry 3) and the Zellweg machine (entry 2). For Penwarden, split the price into the part collected in December and the part collected in February (B5, B6, and entry 4). For the loan (entry 1), look for the currency it is repaid in, the interest rate, and the months since it began. The lack of a hedge means that no other gain or loss enters the answers. You can skip the share of sales made to foreign customers.\n\n**Exchange Rates.** Choose a row only after you know which date a response needs. Several rows are for dates that no response uses. Read the note under the table: yen are quoted the opposite way from the other currencies, so the arithmetic is different. The average euro rate is for the interest expense in entry 1.",
+      "followups": [
+        "How does FOB shipping point affect the purchase date?",
+        "Which accounts are remeasured at year-end?",
+        "Where do transaction gains and losses appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00073.tbs-concept": 1,
+    "TBS-FAR-00073.tbs-steps": 1,
+    "TBS-FAR-00073.tbs-exhibits": 1
+  }
+}

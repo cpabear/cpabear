@@ -62,11 +62,12 @@
 .tabs {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.25rem 1.75rem;
+  gap: 0.25rem 2.75rem;
   margin: 0 0 1.25rem;
 }
 
-/* The one shown has a line under it, as wide as its code. */
+/* The one shown takes the link accent, with a line under it as wide as its
+   code. */
 .tab {
   position: relative;
   padding: 0.45rem 0;
@@ -87,9 +88,10 @@
   text-decoration: none;
 }
 
-.tabCurrent {
-  border-bottom-color: var(--cpab-link-accent);
-  color: var(--ifm-font-color-base);
+.tabCurrent,
+.tabCurrent:hover {
+  border-bottom-color: currentcolor;
+  color: var(--cpab-link-accent);
 }
 
 /* A section with chapters ticked, so ones out of sight are not forgotten. */
@@ -444,8 +446,11 @@
     margin-bottom: 1.25rem;
   }
 
+  /* Spread over one row. */
   .tabs {
-    column-gap: 1.25rem;
+    column-gap: 0.5rem;
+    justify-content: space-between;
+    max-width: 26rem;
   }
 
   .chapters {
@@ -486,10 +491,6 @@
 }
 
 @media (max-width: 360px) {
-  .tabs {
-    column-gap: 0.8rem;
-  }
-
   .tabDot {
     right: -0.45rem;
   }

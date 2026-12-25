@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-revenue-recognition.not-separately-identifiable.card-matters.v1",
+          "id": "bar-revenue-recognition.not-separately-identifiable.card-matters.v2",
           "preset": "card-matters",
-          "text": "A construction or software contract can list dozens of deliverables, each with a price. If every line counted separately, a seller could price the early items high, deliver them first, and report most of the profit before the customer has anything that works.\n\nCombining tangled promises takes that lever away: revenue follows progress on the finished product. Investors in contractors and software firms are protected most, because a project that starts with a large profit and ends with a loss usually had its early pieces counted as complete too soon.",
+          "text": "A construction or software contract can list dozens of deliverables, each with a price. If every line counted separately, a seller could deliver the easy pieces first, record revenue on each, and report much of the profit before the customer has anything that works.\n\nCombining tangled promises takes that lever away: revenue follows progress on the finished product. Investors in contractors and software firms are protected most, because a project that starts with a large profit and ends with a loss usually had its early pieces counted as complete too soon.",
           "followups": [
             "How is progress measured on a combined obligation?",
             "Do separate prices prove items are distinct?",
             "What does highly interdependent look like?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-revenue-recognition.not-separately-identifiable.card-plain": 1,
         "bar-revenue-recognition.not-separately-identifiable.card-example": 1,
-        "bar-revenue-recognition.not-separately-identifiable.card-matters": 1
+        "bar-revenue-recognition.not-separately-identifiable.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-revenue-recognition.uninstalled-materials-computation.card-matters.v1",
+          "id": "bar-revenue-recognition.uninstalled-materials-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Ordering expensive equipment early is easy, and under plain cost-to-cost it would raise profit at once. A contractor short of its target could have the elevators delivered in December and, on this job, report $112,500 more revenue than the work supports.\n\nWhoever relies on percentage of completion gets hurt: a lender releasing construction loans, or an investor who sees a nearly finished project where there is only a crate. Allowing revenue at cost, with no margin, admits that the customer now controls the item but saves the profit for the building work.",
+          "text": "Ordering expensive equipment early is easy, and under plain cost-to-cost it would raise profit at once. A contractor short of its target could have the elevators delivered in December. That gives $1,062,500 of revenue ($850,000 ÷ $1,600,000 × $2,000,000), $112,500 more than the work supports.\n\nWhoever relies on percentage of completion gets hurt: a lender releasing construction loans, or an investor who sees progress where there is only a crate. Allowing revenue at cost, with no margin, admits that the customer now controls the item but saves the profit for the building work.",
           "followups": [
             "Which four conditions must the materials meet?",
             "How does this differ from wasted costs?",
             "Would an output method give the same answer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-revenue-recognition.uninstalled-materials-computation.card-plain": 1,
         "bar-revenue-recognition.uninstalled-materials-computation.card-steps": 1,
-        "bar-revenue-recognition.uninstalled-materials-computation.card-matters": 1
+        "bar-revenue-recognition.uninstalled-materials-computation.card-matters": 2
       }
     },
     {
@@ -1111,22 +1111,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-revenue-recognition.cost-to-cost-second-year.card-matters.v1",
+          "id": "bar-revenue-recognition.cost-to-cost-second-year.card-matters.v2",
           "preset": "card-matters",
-          "text": "Report the running total as the year's revenue, and Year 1's $500,000 is counted twice. Sales look 50% higher than they were, and next year has to disappoint, because only $500,000 is left to earn on the contract.\n\nThe method also keeps management honest about its estimates. Because every year starts from progress to date, a cost overrun shows up in full in the year it is discovered, not at the end. Shareholders and the bonding company behind the contractor learn of trouble while there is still time to act on it.",
+          "text": "Report the running total as the year's revenue, and Year 1's $500,000 is counted twice. Sales look 50% higher than they were, and next year has to disappoint, because only $500,000 is left to earn on the contract.\n\nThe method also keeps management honest about its estimates. Because every year starts from progress to date, a cost overrun starts to show in the year it is discovered, not at the end. Shareholders and the bonding company behind the contractor learn of trouble while there is still time to act on it.",
           "followups": [
             "Are earlier years restated when estimates change?",
             "What if costs exceed the contract price?",
             "How do investors use a contractor's backlog?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-revenue-recognition.cost-to-cost-second-year.card-plain": 1,
         "bar-revenue-recognition.cost-to-cost-second-year.card-steps": 1,
-        "bar-revenue-recognition.cost-to-cost-second-year.card-matters": 1
+        "bar-revenue-recognition.cost-to-cost-second-year.card-matters": 2
       }
     },
     {
@@ -2192,22 +2192,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-revenue-recognition.bonus-allocation-computation.card-matters.v1",
+          "id": "bar-revenue-recognition.bonus-allocation-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "A $20,000 difference in allocation is a difference in timing. If the equipment is delivered this year and the rest is service over three years, splitting the bonus across everything pushes earned income into later years, where it props up service margins that are weaker than they look.\n\nA manager deciding whether the service line pays its way would be reading the equipment's reward in the service line's results. The same number feeds cost-to-cost revenue on custom equipment, so an error here repeats in every period until the machine is finished.",
+          "text": "Split the bonus across everything, and the equipment gets 60% × $450,000 = $270,000, or $20,000 too little. If it arrives this year and the rest is service over three years, that pushes earned income into later years, where it props up service margins that are weaker than they look.\n\nA manager deciding whether the service line pays its way would be reading the equipment's reward in the service line's results. The same number feeds cost-to-cost revenue on custom equipment, so an error here repeats in every period until the machine is finished.",
           "followups": [
             "What evidence ties the bonus to the equipment?",
             "How would a missed bonus change the allocation?",
             "Do the other items' standalone prices matter here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-revenue-recognition.bonus-allocation-computation.card-plain": 1,
         "bar-revenue-recognition.bonus-allocation-computation.card-steps": 1,
-        "bar-revenue-recognition.bonus-allocation-computation.card-matters": 1
+        "bar-revenue-recognition.bonus-allocation-computation.card-matters": 2
       }
     }
   ]

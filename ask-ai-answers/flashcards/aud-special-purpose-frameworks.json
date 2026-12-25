@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-special-purpose-frameworks.ifrs-framework.card-matters.v1",
+          "id": "aud-special-purpose-frameworks.ifrs-framework.card-matters.v2",
           "preset": "card-matters",
-          "text": "A Basis of Accounting paragraph is a flag that says, \"These are not the usual rules, so read with care.\" Put it on IFRS statements, and foreign investors may think that something is unusual or second-rate about standards that major markets accept. A restricted-use alert would be worse: it would tell shareholders that the report was not written for them.\n\nGoing the other way does harm too. An auditor who reasons that a well-known body wrote the FRF for SMEs, so it must be like IFRS, leaves the flag off statements that really do need it.",
+          "text": "A Basis of Accounting paragraph is a flag that says, \"These are not the usual rules, so read with care.\" Put it on IFRS statements, and foreign investors may think that something is unusual or second-rate about standards that major markets accept. A restricted-use alert would be worse: it would tell shareholders that the report was not written for them.\n\nGoing the other way does harm too. The AICPA's framework for smaller businesses (the FRF for SMEs) is special-purpose. An auditor who treats it like IFRS leaves the flag off statements that do need it.",
           "followups": [
             "Which bodies set general-purpose frameworks?",
             "What report changes does the tax basis bring?",
             "Can one company report under both GAAP and IFRS?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-special-purpose-frameworks.ifrs-framework.card-plain": 1,
         "aud-special-purpose-frameworks.ifrs-framework.card-example": 1,
-        "aud-special-purpose-frameworks.ifrs-framework.card-matters": 1
+        "aud-special-purpose-frameworks.ifrs-framework.card-matters": 2
       }
     },
     {
@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-special-purpose-frameworks.describing-the-purpose.card-matters.v1",
+          "id": "aud-special-purpose-frameworks.describing-the-purpose.card-matters.v2",
           "preset": "card-matters",
-          "text": "Numbers made for one purpose cause trouble when they are used for another. Take a supplier who gets hold of Polar's loan-agreement statements and sees earnings far below what the newspaper reported. Without a word about purpose, it may think that profits have collapsed, and cut off Polar's credit.\n\nThe purpose also tells the regulator or the bank that the auditor understood the assignment. If a report on statutory statements never mentions the filing that they are for, the department has reason to wonder whether the auditor tested them against its rules or somebody else's.",
+          "text": "Numbers made for one purpose cause trouble when they are used for another. Take a supplier who gets hold of a company's loan-agreement statements and sees earnings far below what the newspaper reported. Without a word about purpose, it may think that profits have collapsed and cut off credit.\n\nThe purpose also tells the regulator or the bank that the auditor understood the assignment. If a report on regulatory statements never mentions the filing they are for, the regulator has reason to wonder whether the auditor tested them against its rules or somebody else's.",
           "followups": [
             "What does the auditor ask about purpose before accepting?",
             "How does general use change a regulatory report?",
             "Who are the intended users of contractual statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-special-purpose-frameworks.describing-the-purpose.card-plain": 2,
         "aud-special-purpose-frameworks.describing-the-purpose.card-example": 1,
-        "aud-special-purpose-frameworks.describing-the-purpose.card-matters": 1
+        "aud-special-purpose-frameworks.describing-the-purpose.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-special-purpose-frameworks.departure-from-tax-basis.card-matters.v1",
+          "id": "aud-special-purpose-frameworks.departure-from-tax-basis.card-matters.v2",
           "preset": "card-matters",
-          "text": "Partners and lenders pick up tax-basis statements expecting them to match the return. If one large item does not, they plan distributions or set loan limits on income that the return will never show. The qualified opinion tells them which figure to correct.\n\nAn auditor who thinks in GAAP can miss this completely. The allowance looks normal, even careful, so it passes without comment, and a clean opinion goes out on statements that break their own rules. The question to ask of each number is whether the return shows it, not whether it looks familiar.",
+          "text": "Partners and lenders pick up tax-basis statements expecting them to match the return. If one large item does not, they plan distributions or set loan limits on income that the return will never show. The qualified opinion tells them which figure to correct.\n\nAn auditor who thinks in GAAP can miss this. A bad debt allowance, which the tax basis does not use, looks normal, so it passes without comment, and a clean opinion goes out on statements that break their own rules. The question for each number is whether the return shows it.",
           "followups": [
             "How does the auditor compare statements with the return?",
             "When would the opinion be adverse instead?",
             "Can missing evidence lead to a disclaimer here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-special-purpose-frameworks.departure-from-tax-basis.card-plain": 1,
         "aud-special-purpose-frameworks.departure-from-tax-basis.card-example": 1,
-        "aud-special-purpose-frameworks.departure-from-tax-basis.card-matters": 1
+        "aud-special-purpose-frameworks.departure-from-tax-basis.card-matters": 2
       }
     }
   ]

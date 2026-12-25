@@ -65,16 +65,16 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-sole-proprietorship.barter-without-a-form.card-example.v1",
+          "id": "reg-sole-proprietorship.barter-without-a-form.card-example.v2",
           "preset": "card-example",
           "text": "Kai, a sole proprietor who does landscaping, had these receipts in 2026: $1,500 from one client, who sent no form because the amount is under $2,000; $5,000 from another, who sent a Form 1099-NEC; and a laptop worth $1,100 from a client in exchange for a garden design.\n\nKai's gross receipts are $1,500 + $5,000 + $1,100 = **$7,600**.\n\nReporting only the $5,000 that shows on a form would leave out $2,600. The laptop counts at its fair market value, whatever Kai would normally have charged for the design.",
           "followups": [
             "Can Kai depreciate the laptop if it is used for work?",
-            "What is the filing threshold for Form 1099-NEC?",
+            "Does Kai owe self-employment tax on the laptop's value?",
             "What records should Kai keep of the trade?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
           "id": "reg-sole-proprietorship.barter-without-a-form.card-matters.v1",
@@ -91,7 +91,7 @@
       ],
       "versions": {
         "reg-sole-proprietorship.barter-without-a-form.card-plain": 1,
-        "reg-sole-proprietorship.barter-without-a-form.card-example": 1,
+        "reg-sole-proprietorship.barter-without-a-form.card-example": 2,
         "reg-sole-proprietorship.barter-without-a-form.card-matters": 1
       }
     },
@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-sole-proprietorship.home-office-income-limit.card-matters.v1",
+          "id": "reg-sole-proprietorship.home-office-income-limit.card-matters.v2",
           "preset": "card-matters",
           "text": "The people hit by this limit are usually those with the least to spare: someone in the first year of a business, or in a slow one. If such an owner picks the simplified method for convenience, the disallowed part is gone. With the regular method, $600 pushed forward this year can lower both income tax and self-employment tax once the business earns money.\n\nThe carryover is also easy to lose by accident. If a new preparer does not ask for last year's Form 8829, the unused amount stays in an old file and the owner overpays.",
           "followups": [
             "Which costs count toward the income limit?",
-            "Which method is better in a loss year?",
+            "Can the owner switch methods from year to year?",
             "Can other Schedule C losses offset wages?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-sole-proprietorship.home-office-income-limit.card-plain": 1,
         "reg-sole-proprietorship.home-office-income-limit.card-example": 1,
-        "reg-sole-proprietorship.home-office-income-limit.card-matters": 1
+        "reg-sole-proprietorship.home-office-income-limit.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-sole-proprietorship.worthless-loans.card-matters.v1",
+          "id": "reg-sole-proprietorship.worthless-loans.card-matters.v2",
           "preset": "card-matters",
           "text": "The same $20,000 loss can be worth very different amounts. As a business bad debt, it lowers this year's income tax and self-employment tax in full. As a nonbusiness one, with no capital gains to absorb it, it may take seven years to use at $3,000 a year.\n\nSo people are tempted to call a favor to a friend a business loan. What protects an owner is proof made at the time: a signed note, a business reason, and efforts to collect. Without them, the IRS can move the loss to Schedule D, or treat the money as a gift and allow nothing.",
           "followups": [
             "What counts as a business reason for a loan?",
             "Why must a personal loan be wholly worthless?",
-            "Does the accounting method matter for loans?"
+            "How does an unpaid client bill differ from a loan?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-sole-proprietorship.worthless-loans.card-plain": 1,
         "reg-sole-proprietorship.worthless-loans.card-example": 1,
-        "reg-sole-proprietorship.worthless-loans.card-matters": 1
+        "reg-sole-proprietorship.worthless-loans.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-sole-proprietorship.se-tax-vs-s-corporation.card-matters.v1",
+          "id": "reg-sole-proprietorship.se-tax-vs-s-corporation.card-matters.v2",
           "preset": "card-matters",
-          "text": "About $5,000 a year on these numbers is why many owners think about an S corporation once profit is well above what their work would earn as pay. It is not free: there is a payroll to run and another return to file, so at lower profits the costs can eat the saving.\n\nThe wage is where it goes wrong. An owner who pays themselves $10,000 for full-time work to save more tax invites the IRS to treat distributions as wages. Then the corporation owes the unpaid payroll taxes with penalties and interest.",
+          "text": "The lower employment tax is why many owners think about an S corporation once profit is well above what their work would earn as pay. It is not free: there is a payroll to run and another return to file, so at lower profits the costs can eat the saving.\n\nThe wage is where it goes wrong. An owner who pays themselves $10,000 for full-time work to save more tax invites the IRS to treat distributions as wages. Then the corporation owes the unpaid payroll taxes with penalties and interest.",
           "followups": [
             "Does an S corporation change the owner's liability?",
             "What does a sole proprietorship cost to run by comparison?",
             "How does each choice affect the QBI deduction?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-sole-proprietorship.se-tax-vs-s-corporation.card-plain": 1,
         "reg-sole-proprietorship.se-tax-vs-s-corporation.card-steps": 1,
-        "reg-sole-proprietorship.se-tax-vs-s-corporation.card-matters": 1
+        "reg-sole-proprietorship.se-tax-vs-s-corporation.card-matters": 2
       }
     },
     {

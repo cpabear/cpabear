@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-financial-ratio-analysis.current-ratio-below-one.card-matters.v1",
+          "id": "far-financial-ratio-analysis.current-ratio-below-one.card-matters.v2",
           "preset": "card-matters",
-          "text": "For a company in trouble, this creates a bad incentive. Paying its suppliers on time makes the ratio worse, while piling on short-term debt makes it look better. A manager trying to hold on to a loan could be tempted to stall the suppliers and borrow at year-end.\n\nA banker who doesn't know how the ratio behaves below 1 may read 0.90 as a recovery from 0.80, when the company is as short of funds as before and owes twice as much.",
+          "text": "For a company in trouble, this creates a bad incentive. Paying its suppliers on time makes the ratio worse, while piling on short-term debt makes it look better. A manager trying to hold on to a loan could be tempted to stall the suppliers and borrow at year-end.\n\nWith $80,000 of current assets and $100,000 of current liabilities, borrowing $100,000 lifts the ratio from 0.80 to 0.90 ($180,000 ÷ $200,000). A banker may read that as a recovery, when the company is as short of funds as before and owes twice as much.",
           "followups": [
             "What shows a company's liquidity better here?",
             "What does the operating cash flow ratio add?",
             "Is a current ratio below 1 always bad?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-financial-ratio-analysis.current-ratio-below-one.card-plain": 1,
         "far-financial-ratio-analysis.current-ratio-below-one.card-example": 1,
-        "far-financial-ratio-analysis.current-ratio-below-one.card-matters": 1
+        "far-financial-ratio-analysis.current-ratio-below-one.card-matters": 2
       }
     },
     {
@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-financial-ratio-analysis.operating-cash-flow-ratio.card-matters.v1",
+          "id": "far-financial-ratio-analysis.operating-cash-flow-ratio.card-matters.v2",
           "preset": "card-matters",
           "text": "A company can report a healthy current ratio because its shelves are full and its customers haven't paid. Neither pays a bill. If little cash comes in from operations, the company has to borrow or sell something to cover its debts, and this ratio is where that shows.\n\nProfit is no substitute, either: a sale on credit adds to net income at once and to operating cash only when the customer pays. A lender who sees 0.3 here and 2.0 on the current ratio should ask why.",
           "followups": [
-            "What could cause 0.3 here and 2.0 there?",
+            "How does the quick ratio differ from this one?",
             "What would raise a company's operating cash flow?",
             "Which liquidity ratio is the strictest?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-financial-ratio-analysis.operating-cash-flow-ratio.card-plain": 1,
         "far-financial-ratio-analysis.operating-cash-flow-ratio.card-example": 1,
-        "far-financial-ratio-analysis.operating-cash-flow-ratio.card-matters": 1
+        "far-financial-ratio-analysis.operating-cash-flow-ratio.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-financial-ratio-analysis.asset-turnover-ratios.card-matters.v1",
+          "id": "far-financial-ratio-analysis.asset-turnover-ratios.card-matters.v2",
           "preset": "card-matters",
           "text": "A company can grow its profit every year and still waste its owners' money, if each new dollar of profit needs far more assets than the last. These ratios catch that. An investor looking only at income would cheer an expansion that never pays for itself.\n\nRead them with care, though. Net fixed assets shrink as they are depreciated, so a company with a worn-out plant can show a high fixed asset turnover, and one that has just modernized can show a low one. The better number may belong to the company that is about to need new machines.",
           "followups": [
             "How do these relate to return on assets?",
-            "What does underused capacity look like in the ratios?",
+            "Why do these ratios use average balances?",
             "Should I compare them across industries?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-financial-ratio-analysis.asset-turnover-ratios.card-plain": 1,
         "far-financial-ratio-analysis.asset-turnover-ratios.card-example": 1,
-        "far-financial-ratio-analysis.asset-turnover-ratios.card-matters": 1
+        "far-financial-ratio-analysis.asset-turnover-ratios.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-financial-ratio-analysis.debt-ratios.card-matters.v1",
+          "id": "far-financial-ratio-analysis.debt-ratios.card-matters.v2",
           "preset": "card-matters",
-          "text": "The owners' share is the cushion that protects everyone else. This company's cushion is 25% of its assets, so if they lost a quarter of their value, the owners would have nothing left and any further loss would fall on the lenders. At 0.40, the same loss would leave the lenders well covered.\n\nThat is why banks write these ratios into loan agreements. Leave accounts payable out of the calculation and the company looks safer than it is, and a breach of the agreement may go unnoticed until the lender finds it.",
+          "text": "The owners' share is the cushion that protects everyone else. This company's cushion is 25% of its assets, so if they lost a quarter of their value, the owners would have nothing left and any further loss would fall on the lenders. At a debt-to-assets ratio of 0.40, the same loss would leave the lenders well covered.\n\nThat is why banks write these ratios into loan agreements. Leave accounts payable out of the calculation and the company looks safer than it is, and a breach may go unnoticed until the lender finds it.",
           "followups": [
             "Which ratios do loan agreements usually limit?",
             "How does borrowing affect return on equity?",
             "Which ratio tells whether interest can be paid?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-financial-ratio-analysis.debt-ratios.card-plain": 1,
         "far-financial-ratio-analysis.debt-ratios.card-steps": 1,
-        "far-financial-ratio-analysis.debt-ratios.card-matters": 1
+        "far-financial-ratio-analysis.debt-ratios.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-financial-ratio-analysis.dupont-components.card-matters.v1",
+          "id": "far-financial-ratio-analysis.dupont-components.card-matters.v2",
           "preset": "card-matters",
-          "text": "A rising return on equity gets managers praised and stock prices lifted, so it matters where the rise came from. If a company borrows to buy back its shares, equity shrinks and the return goes up, although it sells nothing more and keeps no more of each sale.\n\nAn investor who sees only 12% become 18% might call that a turnaround. The three pieces show the same margin, the same turnover, and a larger multiplier: more debt, more interest to pay, and less protection if next year goes badly.",
+          "text": "A rising return on equity gets managers praised and stock prices lifted, so it matters where the rise came from. If a company borrows to buy back its shares, equity shrinks and the return goes up, although it sells nothing more and keeps no more of each sale.\n\nAn investor who sees only 12% become 18% might call that a turnaround. The three pieces show no gain in margin or turnover, only a larger multiplier: more debt, more interest to pay, and less protection if next year goes badly.",
           "followups": [
             "Can higher debt lower the profit margin?",
             "How do I compute each of the three?",
             "Which balances in the model are averages?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-financial-ratio-analysis.dupont-components.card-plain": 1,
         "far-financial-ratio-analysis.dupont-components.card-example": 1,
-        "far-financial-ratio-analysis.dupont-components.card-matters": 1
+        "far-financial-ratio-analysis.dupont-components.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-financial-ratio-analysis.debt-to-ebitda.card-matters.v1",
+          "id": "far-financial-ratio-analysis.debt-to-ebitda.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company can break this limit without borrowing a cent. Suppose that its loan agreement caps the ratio at 3.0. With $400,000 of debt and $200,000 of EBITDA it has room. If a bad year cuts EBITDA to $130,000, the ratio jumps to about 3.1, and the bank may demand its money at the worst moment.\n\nLeaving out the current portion hides how close that point is. Managers would report 1.75, plan a new loan on the strength of it, and find out too late that the bank counts the full $400,000.",
+          "text": "A company can break a limit on this ratio without borrowing a cent. Suppose its loan agreement caps it at 3.0. With $400,000 of debt and $200,000 of EBITDA it has room. If a bad year cuts EBITDA to $130,000, the ratio jumps to about 3.1, and the bank may demand its money at the worst moment.\n\nLeaving out the current portion hides how close that point is. Managers would report 1.75, plan a new loan on the strength of it, and find out too late that the bank counts the full $400,000.",
           "followups": [
             "Does the loan agreement's own definition of EBITDA matter?",
             "How is EBITDA computed from net income?",
             "What could the company do to lower the ratio?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-financial-ratio-analysis.debt-to-ebitda.card-plain": 1,
         "far-financial-ratio-analysis.debt-to-ebitda.card-steps": 1,
-        "far-financial-ratio-analysis.debt-to-ebitda.card-matters": 1
+        "far-financial-ratio-analysis.debt-to-ebitda.card-matters": 2
       }
     },
     {
@@ -1299,22 +1299,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-financial-ratio-analysis.variance-computation.card-matters.v1",
+          "id": "far-financial-ratio-analysis.variance-computation.card-matters.v2",
           "preset": "card-matters",
           "text": "Seen alone, the revenue line calls for a celebration. Sales beat the plan by 7.5%. But costs ran 12.5% over, so each extra dollar of sales came with $1.33 of extra cost. If those costs came with the extra sales, chasing even more of them would lower income further.\n\nThe single income figure would mislead in another way. A $10,000 shortfall sounds small. It hides a $40,000 overrun that needs an explanation: higher prices from suppliers, overtime, or waste.",
           "followups": [
             "When is a variance large enough to investigate?",
-            "Can offsetting variances hide problems?",
+            "Is a favorable cost variance always good news?",
             "Does the variance explain why costs rose?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-financial-ratio-analysis.variance-computation.card-plain": 1,
         "far-financial-ratio-analysis.variance-computation.card-steps": 1,
-        "far-financial-ratio-analysis.variance-computation.card-matters": 1
+        "far-financial-ratio-analysis.variance-computation.card-matters": 2
       }
     }
   ]

@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-leases.classify-by-present-value.card-matters.v1",
+          "id": "bar-leases.classify-by-present-value.card-matters.v2",
           "preset": "card-matters",
-          "text": "Call this one operating by mistake, and the lessor keeps depreciating a machine that its customer has almost fully paid for. Any selling profit is left out of the current year, and the balance sheet shows equipment where there should be a receivable.\n\nThat matters to whoever lends to the lessor. A bank would value a machine in a yard and a six-year stream of promised payments quite differently. The customer's side is affected too: it applies the same criteria, so it probably has a finance lease, and its own statements should show it.",
+          "text": "Call this one operating by mistake, and the lessor keeps depreciating a machine that its customer has all but bought. Any selling profit is left out of the current year, and the balance sheet shows equipment where there should be a receivable.\n\nThat matters to whoever lends to the lessor. A bank would value a machine in a yard and a six-year stream of promised payments quite differently. The customer's side is affected too: it applies the same criteria, so it probably has a finance lease, and its own statements should show it.",
           "followups": [
             "How does a sales-type lease affect later income?",
             "What is included in the net investment?",
             "Which rate is used for the present value?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-leases.classify-by-present-value.card-plain": 1,
         "bar-leases.classify-by-present-value.card-steps": 1,
-        "bar-leases.classify-by-present-value.card-matters": 1
+        "bar-leases.classify-by-present-value.card-matters": 2
       }
     },
     {
@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-leases.third-party-guarantee-classification.card-matters.v1",
+          "id": "bar-leases.third-party-guarantee-classification.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppose the lessor is a dealer with a profit built into the price. Count the insurer's guarantee in the first test, and the whole profit is booked on day one. Done correctly, it is spread over the lease. A dealer that insures every residual could pull years of profit into this one with that single mistake.\n\nLeave the insurer out of both tests, and the lease looks operating, so the asset stays on the books and is depreciated. One contract, three possible answers: someone has to read the guarantee and see who signed it.",
+          "text": "Suppose the lessor is a dealer with a profit built into the price. Count the insurer's guarantee in the sales-type test, and the whole profit is booked on day one. Done correctly, it is spread over the lease. A dealer that insures every residual could pull years of profit into this one with that single mistake.\n\nLeave the insurer out of both tests, and the lease looks operating, so the asset stays on the books and is depreciated. One contract, three possible answers: someone has to read the guarantee and see who signed it.",
           "followups": [
             "What does the lessor do with a selling loss?",
             "Who pays if the asset is worth less at the end?",
             "Does the guarantee affect the lessee's lease payments?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-leases.third-party-guarantee-classification.card-plain": 1,
         "bar-leases.third-party-guarantee-classification.card-example": 1,
-        "bar-leases.third-party-guarantee-classification.card-matters": 1
+        "bar-leases.third-party-guarantee-classification.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-leases.sales-type-doubtful-collection.card-matters.v1",
+          "id": "bar-leases.sales-type-doubtful-collection.card-matters.v2",
           "preset": "card-matters",
           "text": "Picture a manufacturer that cannot find enough good customers. It could \"lease\" machines to weak ones, book the full selling profit on day one, and report a record year. When the customers stopped paying, the write-offs would fall on shareholders who bought in on the strength of those sales.\n\nHolding the cash as a deposit closes that door. It has a side effect that managers should expect: money is coming in and the income statement shows nothing from it. A budget that counts those payments as revenue will be wrong.",
           "followups": [
             "How does a lessor judge whether collection is probable?",
-            "Where does the asset sit in the meantime?",
+            "What does the lessor record once collection becomes probable?",
             "Why does direct financing never have this problem?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-leases.sales-type-doubtful-collection.card-plain": 1,
         "bar-leases.sales-type-doubtful-collection.card-example": 1,
-        "bar-leases.sales-type-doubtful-collection.card-matters": 1
+        "bar-leases.sales-type-doubtful-collection.card-matters": 2
       }
     },
     {
@@ -1017,22 +1017,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-leases.operating-lease-margin.card-matters.v1",
+          "id": "bar-leases.operating-lease-margin.card-matters.v2",
           "preset": "card-matters",
-          "text": "A landlord uses this number to decide whether a tenant is worth having. With depreciation figured over the lease term, the deal seems to lose $55,000 a year, and a good tenant gets turned away.\n\nWith depreciation left out, it seems to earn $45,000, and the owner may spend all of it. In 25 years the building is worn out, and nothing was set aside to replace it. The $25,000 is the honest figure: 5% a year on the $500,000 the building cost, which the owner can compare with other uses of the money.",
+          "text": "A landlord uses this number to decide whether a tenant is worth having. With depreciation of $100,000, figured over the 5-year lease, the deal seems to lose $55,000 a year, and a good tenant gets turned away.\n\nWith depreciation left out, it seems to earn $45,000, and the owner may spend all of it. In 25 years the building is worn out, and nothing was set aside to replace it. The $25,000 is the honest figure: 5% a year on the $500,000 cost, which the owner can compare with other uses of the money.",
           "followups": [
             "How does margin change if the building sits empty?",
             "How would a sales-type lease report income instead?",
             "What if rent includes a share of sales?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-leases.operating-lease-margin.card-plain": 1,
         "bar-leases.operating-lease-margin.card-steps": 1,
-        "bar-leases.operating-lease-margin.card-matters": 1
+        "bar-leases.operating-lease-margin.card-matters": 2
       }
     },
     {
@@ -1299,22 +1299,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-leases.leaseback-gain-at-fair-value.card-matters.v1",
+          "id": "bar-leases.leaseback-gain-at-fair-value.card-matters.v2",
           "preset": "card-matters",
-          "text": "The $150,000 is real, but it comes once. An investor who reads it as a sign of a better business will be let down next year, when the gain is gone and a new rent bill has taken its place. Judging the company means setting the gain aside and asking why it needed the cash.\n\nThe $280,000 liability belongs in that picture too. Before this standard, an operating leaseback could leave no debt on the balance sheet at all. Now a lender sees both sides: cash today, and years of rent the company cannot easily escape.",
+          "text": "The $150,000 is real, but it comes once. An investor who reads it as a sign of a better business will be let down next year, when the gain is gone and a new rent bill has taken its place. Judging the company means setting the gain aside and asking why it needed the cash.\n\nThe $280,000 liability belongs in that picture too. Before ASC 842, an operating leaseback could leave no debt on the balance sheet at all. Now a lender sees both sides: cash today, and years of rent the company cannot easily escape.",
           "followups": [
             "How is the lease liability measured?",
             "When would there be no gain at all?",
             "What happens to depreciation after the sale?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-leases.leaseback-gain-at-fair-value.card-plain": 1,
         "bar-leases.leaseback-gain-at-fair-value.card-steps": 2,
-        "bar-leases.leaseback-gain-at-fair-value.card-matters": 1
+        "bar-leases.leaseback-gain-at-fair-value.card-matters": 2
       }
     },
     {
@@ -1393,22 +1393,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-leases.leaseback-price-below-fair-value.card-matters.v1",
+          "id": "bar-leases.leaseback-price-below-fair-value.card-matters.v2",
           "preset": "card-matters",
           "text": "Report an $80,000 gain, and two things are wrong for years. This year's profit is $20,000 too low, and every later year's rent expense is too low as well, because the $20,000 paid in advance never shows up as a cost.\n\nA manager deciding whether to keep the location when the lease ends would then see it as cheaper than it really was. And in the year of sale, an owner might be told that the building was sold cheaply, without learning what the company got in return: lower rent.",
           "followups": [
-            "Which comparison should always come first?",
+            "How do I tell whether the price is off market?",
             "Is this adjustment made when there is no sale?",
             "What does the buyer-lessor record as income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-leases.leaseback-price-below-fair-value.card-plain": 1,
         "bar-leases.leaseback-price-below-fair-value.card-steps": 1,
-        "bar-leases.leaseback-price-below-fair-value.card-matters": 1
+        "bar-leases.leaseback-price-below-fair-value.card-matters": 2
       }
     },
     {
@@ -1722,22 +1722,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-leases.lease-payments-included.card-matters.v1",
+          "id": "bar-leases.lease-payments-included.card-matters.v2",
           "preset": "card-matters",
-          "text": "Every item left off the list is a bill nobody planned for. If Bear ignores a residual guarantee it will probably have to pay, a charge arrives in the last month that never appeared in its debt or its cost of running the truck.\n\nReading it from outside, a lender should remember what the list excludes. Two trucking companies with the same routes can show very different lease liabilities if one pays a flat rent and the other pays by the mile. The second one's obligation is real as long as it keeps driving, but it is not on the balance sheet.",
+          "text": "Every item left off the list is a bill nobody planned for. If a company ignores a residual guarantee it will probably have to pay, a charge arrives in the last month that never appeared in its debt or its yearly costs.\n\nReading it from outside, a lender should remember what the list excludes. Two trucking companies with the same routes can show very different lease liabilities if one pays a flat rent and the other pays by the mile. The second one's obligation is real as long as it keeps driving, but it is not on the balance sheet.",
           "followups": [
             "Where are usage-based payments reported?",
             "When does a termination penalty count?",
             "How do maintenance charges fit in?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-leases.lease-payments-included.card-plain": 1,
         "bar-leases.lease-payments-included.card-example": 1,
-        "bar-leases.lease-payments-included.card-matters": 1
+        "bar-leases.lease-payments-included.card-matters": 2
       }
     },
     {
@@ -1816,22 +1816,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-leases.purchase-option-effects.card-matters.v1",
+          "id": "bar-leases.purchase-option-effects.card-matters.v2",
           "preset": "card-matters",
-          "text": "Overlook the option, and the company may report a four-year rental when it has bought a machine. The liability leaves out the final payment, so lenders see too little debt. And the lease may be treated as operating, with no interest shown at all.\n\nThe yearly cost can go wrong as well. Spread over 4 years in place of 12, the press seems to cost three times as much to use each year. A plant manager comparing it with an older machine might choose the wrong one, or price the products it makes too high to sell.",
+          "text": "Overlook the option, and the company may report a four-year rental when it has bought a machine. The liability leaves out the final payment, so lenders see too little debt. And the lease may be treated as operating, with no interest shown at all.\n\nThe yearly cost can go wrong as well. Spread over 4 years instead of a 12-year life, the machine seems to cost three times as much each year. A plant manager comparing it with an older machine might choose the wrong one, or price the products it makes too high to sell.",
           "followups": [
             "What if the lessee changes its mind later?",
             "Which other criteria make a finance lease?",
             "How is the lessee's expense reported each year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-leases.purchase-option-effects.card-plain": 1,
         "bar-leases.purchase-option-effects.card-example": 1,
-        "bar-leases.purchase-option-effects.card-matters": 1
+        "bar-leases.purchase-option-effects.card-matters": 2
       }
     },
     {

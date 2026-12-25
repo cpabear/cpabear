@@ -1,21 +1,21 @@
 {
   "question": "MCQ-AUD-00820",
-  "hash": "eef5e0b2be8c",
+  "hash": "8039fa877cdc",
   "answers": [
     {
-      "id": "MCQ-AUD-00820.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00820.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to assess whether the other tests still support the opinion. Under AU-C 585, the first step after learning of an omitted procedure is to assess its importance to the firm's present ability to support the opinion.\n\n**Assess whether the other tests still support the opinion.** This is the answer. Customers paying every large balance in January and February is strong evidence the receivables existed.\n\n**Send the confirmations now and dual date the report.** Dual dating is for revisions before release. An omitted procedure is performed only if the gap impairs support, which is not yet assessed.\n\n**Tell the bank not to rely on the report until confirmations are done.** Preventing reliance responds to an unaddressed misstatement. Here there is only a gap in the firm's work.\n\n**Take no action, since an auditor need not review released work.** There is no duty to look for omissions, but once one is known it must be assessed.",
+      "text": "The answer is to assess whether the other tests still support the opinion. Under AU-C 585, the first step after learning of an omitted procedure is to assess its importance to the firm's present ability to support the opinion.\n\n**Assess whether the other tests still support the opinion.** This is the answer. Customers paying every large balance in January and February is strong evidence the receivables existed.\n\n**Send the confirmations now and dual date the report.** Dual dating is for revised statements, and nothing here needs revising. An omitted procedure is performed only if the gap impairs support, which is not yet assessed.\n\n**Tell the bank not to rely on the report until confirmations are done.** Preventing reliance responds to an unaddressed misstatement. Here there is only a gap in the firm's work.\n\n**Take no action, since an auditor need not review released work.** There is no duty to look for omissions, but once one is known it must be assessed.",
       "followups": [
         "What if no other procedure had covered receivables?",
         "Why does tracing cash receipts support existence?",
         "What if the bank no longer relied on the report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00820.mcq-concept.v2",
+      "id": "MCQ-AUD-00820.mcq-concept.v3",
       "preset": "mcq-concept",
       "text": "Here nothing suggests the statements are wrong. The gap is in the auditor's own work, covered by AU-C 585 (AS 2901 for issuers). The auditor:\n\n1. **Assesses** how the omission affects its present ability to support the opinion, since other procedures may compensate.\n2. If it **impairs** that ability and people rely, or are likely to rely, on the report, **promptly performs** the omitted or alternative procedures.\n3. Follows the subsequently discovered facts requirements if that work reveals one.\n4. Consults legal counsel if the procedures cannot be performed.\n\nKodiak's team traced later receipts to every large account, which may compensate. So the firm starts with step 1.\n\nSee [Omitted Procedures Discovered After the Report Release Date](/aud/completing-the-audit-and-reporting/subsequent-events#omitted-procedures-discovered-after-the-report-release-date).",
       "followups": [
@@ -24,12 +24,12 @@
         "How is an omitted procedure different from a discovered fact?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00820.mcq-explain-choices": 2,
-    "MCQ-AUD-00820.mcq-concept": 2,
+    "MCQ-AUD-00820.mcq-explain-choices": 3,
+    "MCQ-AUD-00820.mcq-concept": 3,
     "MCQ-AUD-00820.mcq-remember": 1
   }
 }

@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-engagement-documentation.significant-findings-kinds.card-matters.v1",
+          "id": "aud-engagement-documentation.significant-findings-kinds.card-matters.v2",
           "preset": "card-matters",
-          "text": "A file can run to thousands of pages, and the trouble is usually on ten of them. Marking the hard calls lets the partner spend time where the opinion could be wrong. If the $180,000 of unrecorded bills is buried in a payables schedule, the partner may sign without knowing that the company's debts were understated.\n\nLater readers need the same map. A successor or an inspector who finds no significant matters in the audit of a troubled company will doubt that anyone was looking.",
+          "text": "A file can run to thousands of pages, and the trouble is usually on ten of them. Marking the hard calls lets the partner spend time where the opinion could be wrong. If a junior finds $180,000 of unrecorded bills and mentions them only deep in a payables schedule, the partner may sign without knowing that the company's debts were understated.\n\nLater readers need the same map. A successor or an inspector who finds no significant matters in the audit of a troubled company will doubt that anyone was looking.",
           "followups": [
             "What is an engagement completion document?",
             "What alternatives should the auditor record?",
             "Do discussions with management belong here too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-documentation.significant-findings-kinds.card-plain": 1,
         "aud-engagement-documentation.significant-findings-kinds.card-example": 1,
-        "aud-engagement-documentation.significant-findings-kinds.card-matters": 1
+        "aud-engagement-documentation.significant-findings-kinds.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-engagement-documentation.completion-and-retention-periods.card-matters.v1",
+          "id": "aud-engagement-documentation.completion-and-retention-periods.card-matters.v2",
           "preset": "card-matters",
           "text": "A file left open for months invites improvement. Someone notices a weak spot, adds a sentence, and dates nothing, and by the time an inspector arrives the file describes a better audit than the one that took place. A short deadline closes that door, and 14 days closes it faster than the 45 days the PCAOB once allowed.\n\nThe retention period protects people who find out late. Frauds often surface three or four years on. If the workpapers were already gone, investors could not learn whether the auditor missed the signs, and a careful auditor could not prove that it had looked.",
           "followups": [
             "What if a law requires a longer period?",
             "How must electronic files be protected?",
-            "Which date starts both clocks?"
+            "What must a late addition to the file show?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-documentation.completion-and-retention-periods.card-plain": 1,
         "aud-engagement-documentation.completion-and-retention-periods.card-example": 1,
-        "aud-engagement-documentation.completion-and-retention-periods.card-matters": 1
+        "aud-engagement-documentation.completion-and-retention-periods.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-engagement-documentation.assembly-period-limits.card-matters.v1",
+          "id": "aud-engagement-documentation.assembly-period-limits.card-matters.v2",
           "preset": "card-matters",
           "text": "The temptation is strongest when a team finds a hole just after the report is out. Quietly filling it feels responsible. But if the late test had shown a problem, the report would already be wrong and in a lender's hands, and hiding the timing hides that risk from everyone, the firm's own partner included.\n\nRegulators treat a backfilled file as dishonest, sometimes more seriously than the missed test. A firm can explain an oversight. It is far harder to explain a workpaper made to look two months older than it is.",
           "followups": [
             "What is a subsequently discovered fact?",
             "What changes are allowed after the completion date?",
-            "Are completion checklists signed during assembly?"
+            "What if new procedures are needed after the report date?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-documentation.assembly-period-limits.card-plain": 1,
         "aud-engagement-documentation.assembly-period-limits.card-example": 1,
-        "aud-engagement-documentation.assembly-period-limits.card-matters": 1
+        "aud-engagement-documentation.assembly-period-limits.card-matters": 2
       }
     },
     {

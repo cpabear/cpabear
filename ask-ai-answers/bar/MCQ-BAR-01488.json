@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01488.mcq-concept.v1",
+      "id": "MCQ-BAR-01488.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests how ASC 985-20 amortizes capitalized software to be sold. The idea: the cost should be expensed in step with the revenue the product earns, but never more slowly than evenly over its life.\n\nThe rule: amortization begins at general release. Each year it is the greater of:\n\n1. **Revenue-based:** the unamortized cost at the start of the year times current gross revenue divided by current plus expected future gross revenue.\n2. **Straight-line:** the unamortized cost at the start of the year divided by the remaining estimated economic life, including the current year.\n\nThe straight-line amount is a floor. Working from the unamortized balance each year keeps total amortization equal to the capitalized cost.\n\nApplying it to Grizzly: Year 1 revenue was slow, only 15% of the $2,000,000 expected, so the revenue-based $90,000 loses to the straight-line $120,000, and $480,000 remains. Year 2 revenue of $850,000 is half of the $1,700,000 still expected, so the revenue-based amount is $240,000, which beats the straight-line $480,000 ÷ 4 = $120,000. Unamortized cost at December 31, Year 2, is $240,000.\n\nThe winner can switch from year to year: the floor set Year 1's amount, and revenue drove Year 2's.\n\nSee [Amortization](/bar/technical-accounting-assets-and-revenue/internally-developed-software#amortization-1).",
       "followups": [
-        "Does the straight-line floor use remaining life or original life?",
+        "What if Grizzly cut its revenue estimate during Year 2?",
         "How is the amortization entry recorded?",
         "Where is this amortization reported on the income statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01488.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01488.mcq-explain-choices": 2,
-    "MCQ-BAR-01488.mcq-concept": 1,
+    "MCQ-BAR-01488.mcq-concept": 2,
     "MCQ-BAR-01488.mcq-steps": 1
   }
 }

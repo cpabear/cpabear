@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-substantive-procedures.purpose-of-substantive-procedures.card-matters.v1",
+          "id": "aud-substantive-procedures.purpose-of-substantive-procedures.card-matters.v2",
           "preset": "card-matters",
           "text": "Investors do not buy shares in a set of procedures. They rely on revenue, debt, and cash being right, and only substantive work looks at those figures. An auditor who has a full folder on how well the client's approvals work, and little on whether the balances are correct, cannot say whether receivables are overstated by $3 million.\n\nThe confusion runs the other way too. Someone who finds a wrong amount in a test of details and files it as \"a control issue\" may never correct the number, and it goes out in the statements.",
           "followups": [
             "Are substantive procedures required in every audit?",
-            "What are the two kinds?",
+            "What are the two kinds of substantive procedures?",
             "How does control risk change the amount of this work?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-substantive-procedures.purpose-of-substantive-procedures.card-plain": 2,
         "aud-substantive-procedures.purpose-of-substantive-procedures.card-example": 1,
-        "aud-substantive-procedures.purpose-of-substantive-procedures.card-matters": 1
+        "aud-substantive-procedures.purpose-of-substantive-procedures.card-matters": 2
       }
     },
     {

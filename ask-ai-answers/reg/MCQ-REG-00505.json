@@ -15,21 +15,21 @@
       "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00505.mcq-concept.v1",
+      "id": "MCQ-REG-00505.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests two rules about a tax-exempt item that passes through a K-1.\n\n**Character.** Each K-1 item keeps its character on the owner's return. Tax-exempt interest earned by Salmon Entertainment is tax-exempt to Dana. It goes on Form 1040, line 2a, where it is reported but not taxed, not on Schedule B with taxable interest.\n\n**Basis.** Tax-exempt income passed through from an entity does increase the owner's basis, just as taxable income does. Without the increase, the exemption would be undone later.\n\nA round-number example shows why. Suppose Dana's stock basis is $20,000, Salmon keeps the $4,000 of interest as cash, and her shares become worth $4,000 more because of it. If she sells for $24,000:\n\n| Dana's basis | Gain on sale |\n|---|---:|\n| $24,000, increased by the exempt interest | $0 |\n| $20,000, left unchanged | $4,000 |\n\nWith the increase, the exempt interest stays untaxed. Without it, the same $4,000 shows up as taxable gain on the sale.\n\nSo Dana reports the $4,000 on line 2a and increases her stock basis by $4,000. See [Where K-1 Items Go on Form 1040](/reg/taxation-of-individuals/pass-through-entity-reporting#where-k-1-items-go-on-form-1040).",
       "followups": [
         "What other K-1 items keep their character?",
-        "Does Dana's share of ordinary income also raise basis?",
+        "Would a cash distribution from Salmon be taxed to Dana?",
         "What reduces an S corporation shareholder's basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00505.mcq-explain-choices": 2,
-    "MCQ-REG-00505.mcq-concept": 1,
+    "MCQ-REG-00505.mcq-concept": 2,
     "MCQ-REG-00505.mcq-remember": 1
   }
 }

@@ -829,22 +829,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-long-term-liabilities-and-bonds.bond-interest-year-end-accrual.card-matters.v1",
+          "id": "far-long-term-liabilities-and-bonds.bond-interest-year-end-accrual.card-matters.v2",
           "preset": "card-matters",
           "text": "No invoice arrives in December to remind anyone, so this entry is easy to miss. Without it, the year's income is overstated by $12,000 before tax and liabilities are understated by $12,000.\n\nThe next year pays for the slip. When the $18,000 check goes out on March 1, all of it lands in the new year's expense, although only $6,000 belongs there. A lender comparing the two years would see interest costs jump and might ask what the company borrowed, when the debt has not changed at all.",
           "followups": [
-            "What if the bonds had a premium?",
+            "What entry is made on March 1?",
             "How much would accrue at a November 30 year-end?",
             "What if the bonds were issued on November 1?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-long-term-liabilities-and-bonds.bond-interest-year-end-accrual.card-plain": 1,
         "far-long-term-liabilities-and-bonds.bond-interest-year-end-accrual.card-steps": 1,
-        "far-long-term-liabilities-and-bonds.bond-interest-year-end-accrual.card-matters": 1
+        "far-long-term-liabilities-and-bonds.bond-interest-year-end-accrual.card-matters": 2
       }
     },
     {
@@ -1346,22 +1346,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-long-term-liabilities-and-bonds.ten-percent-computation.card-matters.v1",
+          "id": "far-long-term-liabilities-and-bonds.ten-percent-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Booking the $70,000 as a gain would raise this year's income by $70,000 on debt that has not been paid off, and cut the reported liability by the same amount. Later years would then carry more interest expense to bring it back.\n\nIt would also reward bad timing. A company short of its earnings target in December could call its bank, trim a rate, and report a profit. By making small changes flow through future interest instead, the rule lets investors see the benefit as it is earned, one lower interest charge at a time.",
+          "text": "Booking the $70,000 as a gain would raise this year's income by $70,000 on debt that has not been paid off, and cut the reported liability by the same amount. Later years would then carry more interest expense to bring it back.\n\nIt would also reward convenient timing. A company short of its earnings target in December could call its bank, trim a rate, and report a profit. By making small changes flow through future interest instead, the rule lets investors see the benefit as it is earned, one lower interest charge at a time.",
           "followups": [
             "How are legal fees treated in this modification?",
             "When does a debt change create a gain?",
             "Why are both amounts discounted at the original rate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-long-term-liabilities-and-bonds.ten-percent-computation.card-plain": 1,
         "far-long-term-liabilities-and-bonds.ten-percent-computation.card-steps": 2,
-        "far-long-term-liabilities-and-bonds.ten-percent-computation.card-matters": 1
+        "far-long-term-liabilities-and-bonds.ten-percent-computation.card-matters": 2
       }
     },
     {
@@ -1554,10 +1554,10 @@
     },
     {
       "question": "far-long-term-liabilities-and-bonds.in-substance-defeasance",
-      "hash": "f126baafd1b6",
+      "hash": "2b63a9b05b3f",
       "answers": [
         {
-          "id": "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-plain.v1",
+          "id": "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-plain.v2",
           "preset": "card-plain",
           "text": "Imagine putting enough money in a locked box to cover every remaining payment on your mortgage. You might feel debt-free, but the bank has not been paid and has not let you off. If something happened to the box, you would still owe the money.\n\nPolar did the same with its bonds. It set aside safe investments to make the payments, but the bondholders never agreed to look only to the box. So the debt is still Polar's, and the investments are still Polar's too. Nothing has ended, and with nothing ended there is no profit or loss to report.",
           "followups": [
@@ -1566,10 +1566,10 @@
             "How are the trust's securities classified?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-example.v1",
+          "id": "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-example.v2",
           "preset": "card-example",
           "text": "Cub Co. has $200,000 of bonds with a carrying amount of $198,000. It puts $210,000 of U.S. Treasury securities in an irrevocable trust that will make every remaining payment.\n\nCub still reports **$198,000 of bonds payable** and **$210,000 of securities**, and it records no gain or loss.\n\nNow suppose Cub used the $210,000 to buy the bonds back from their holders. The creditors would have been paid, so the debt would come off the books, with a loss of $210,000 - $198,000 = $12,000. The cost is the same. What differs is whether the bondholders were paid or gave up their claim.",
           "followups": [
@@ -1578,25 +1578,25 @@
             "What if the bondholders legally released Cub?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-matters.v1",
+          "id": "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-matters.v3",
           "preset": "card-matters",
-          "text": "Taking both off the balance sheet would make a heavily indebted company look nearly debt-free without the lenders' agreement. It could also create income on demand: when interest rates have risen, a trust that covers old low-rate bonds costs less than their carrying amount, and the difference would be reported as a gain.\n\nA bank thinking of lending to Polar needs to see the real position. The bonds are still Polar's obligation if the trust falls short, and the securities are tied up and cannot pay anyone else. Keeping both in view, with no netting, shows it exactly that.",
+          "text": "Here Polar puts securities in a trust that will pay its bonds. Taking both off the balance sheet would make a heavily indebted company look nearly debt-free without the lenders' agreement. It could also create income on demand: when interest rates have risen, a trust that covers old low-rate bonds costs less than their carrying amount, and the difference would be reported as a gain.\n\nA bank thinking of lending to Polar needs to see the real position. The bonds are still Polar's obligation if the trust falls short, and the securities cannot pay anyone else.",
           "followups": [
             "What counts as a legal release?",
             "When can a gain or loss be recognized?",
             "What if a buyer of the business takes over payments?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
-        "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-plain": 1,
-        "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-example": 1,
-        "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-matters": 1
+        "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-plain": 2,
+        "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-example": 2,
+        "far-long-term-liabilities-and-bonds.in-substance-defeasance.card-matters": 3
       }
     },
     {
@@ -1722,22 +1722,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-long-term-liabilities-and-bonds.induced-conversion-expense.card-matters.v1",
+          "id": "far-long-term-liabilities-and-bonds.induced-conversion-expense.card-matters.v2",
           "preset": "card-matters",
           "text": "No cash leaves the company, so the bonus is easy to overlook. Skip it, and income is overstated by $60,000 and shareholders never see what it cost to clear the bonds early. They paid it all the same, because 1,500 more shares now divide up the company.\n\nGoing too far does harm as well. Expensing all 16,500 shares would charge $660,000 for a conversion that was mostly promised from the start, and could turn a profitable year into a loss. Measuring only the sweetener tells investors what management gave away and lets them judge it against the interest saved.",
           "followups": [
             "Which offers qualify as an induced conversion?",
-            "What if a settlement fails the test?",
+            "What if the offer does not qualify as one?",
             "What happens to an unamortized discount here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-long-term-liabilities-and-bonds.induced-conversion-expense.card-plain": 2,
         "far-long-term-liabilities-and-bonds.induced-conversion-expense.card-steps": 1,
-        "far-long-term-liabilities-and-bonds.induced-conversion-expense.card-matters": 1
+        "far-long-term-liabilities-and-bonds.induced-conversion-expense.card-matters": 2
       }
     }
   ]

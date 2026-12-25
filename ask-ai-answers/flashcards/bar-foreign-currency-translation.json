@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-foreign-currency-translation.functional-currency-definition.card-matters.v1",
+          "id": "bar-foreign-currency-translation.functional-currency-definition.card-matters.v2",
           "preset": "card-matters",
-          "text": "Everything else follows from this choice. If the functional currency is local, exchange rate effects go to other comprehensive income. If it is the parent's, they go straight to net income.\n\nSo a $300,000 loss from a falling currency either lands in this year's earnings or bypasses them, depending on one judgment. A company that assumes the books' currency is the functional one can keep real losses out of net income, or put paper losses into it. Shareholders would then misread how the foreign business did.",
+          "text": "Everything else follows from this choice. If the functional currency is local, exchange rate effects go to other comprehensive income. If it is the parent's, they go straight to net income.\n\nSo a loss from a falling currency either lands in this year's earnings or bypasses them, depending on one judgment. A company that assumes the books' currency is the functional one can keep real losses out of net income. The opposite mistake puts paper losses into it. Either way, shareholders would misread how the foreign business did.",
           "followups": [
             "Which method goes with each functional currency?",
             "Can a company change its functional currency?",
             "What happens in a highly inflationary economy?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-foreign-currency-translation.functional-currency-definition.card-plain": 1,
         "bar-foreign-currency-translation.functional-currency-definition.card-example": 1,
-        "bar-foreign-currency-translation.functional-currency-definition.card-matters": 1
+        "bar-foreign-currency-translation.functional-currency-definition.card-matters": 2
       }
     },
     {
@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-foreign-currency-translation.functional-currency-scenario.card-matters.v1",
+          "id": "bar-foreign-currency-translation.functional-currency-scenario.card-matters.v2",
           "preset": "card-matters",
           "text": "Suppose the parent treated this subsidiary as a yen business. Its equipment, paid for with dollars, would be restated each year at the latest exchange rate. The dollar amount would rise and fall with the yen, although the cost in dollars never changed.\n\nThe exchange effects would also go to other comprehensive income instead of net income. Reported earnings would leave out a cost that the parent bears directly, and a lender comparing this year's profit with last year's would be looking at the wrong number.",
           "followups": [
             "Which rate is used for equipment under remeasurement?",
-            "What signs show a local functional currency?",
+            "Why doesn't keeping its books in yen settle the question?",
             "Who decides when the indicators conflict?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-foreign-currency-translation.functional-currency-scenario.card-plain": 1,
         "bar-foreign-currency-translation.functional-currency-scenario.card-example": 1,
-        "bar-foreign-currency-translation.functional-currency-scenario.card-matters": 1
+        "bar-foreign-currency-translation.functional-currency-scenario.card-matters": 2
       }
     },
     {
@@ -829,22 +829,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-foreign-currency-translation.parent-share-of-comprehensive-income.card-matters.v1",
+          "id": "bar-foreign-currency-translation.parent-share-of-comprehensive-income.card-matters.v2",
           "preset": "card-matters",
-          "text": "Three totals compete here: $760,000 for the group, $750,000 of net income for Bear Co., and $720,000 of comprehensive income for Bear Co. An investor who picks the wrong one misjudges the return on the shares.\n\nOnly $720,000 counts what belongs to Bear Co.'s shareholders and also what the falling currency took from them. Someone who stops at $750,000 will miss that this business earns in a currency that is losing value, and may pay too much for the next dollar of its foreign profit.",
+          "text": "Three totals compete here. The whole group's comprehensive income is $600,000 + $200,000 - $40,000 = $760,000. Bear Co.'s net income is $750,000, and its comprehensive income is $720,000. An investor who picks the wrong one misjudges the return on the shares.\n\nOnly $720,000 counts what belongs to Bear Co.'s shareholders and also what the falling currency took from them. Someone who stops at $750,000 will miss that this business earns in a currency that is losing value, and may pay too much for the next dollar of its foreign profit.",
           "followups": [
             "Why is the currency loss left out of net income?",
             "When would that $30,000 reach net income?",
             "What does the noncontrolling interest line include?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-foreign-currency-translation.parent-share-of-comprehensive-income.card-plain": 1,
         "bar-foreign-currency-translation.parent-share-of-comprehensive-income.card-steps": 1,
-        "bar-foreign-currency-translation.parent-share-of-comprehensive-income.card-matters": 1
+        "bar-foreign-currency-translation.parent-share-of-comprehensive-income.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-foreign-currency-translation.net-investment-hedge-instruments.card-matters.v1",
+          "id": "bar-foreign-currency-translation.net-investment-hedge-instruments.card-matters.v2",
           "preset": "card-matters",
           "text": "A company that borrows euros without the designation has protected its money but not its statements. The subsidiary's effect goes to OCI and the loan's to net income. If the euro rises, net income takes a loss on the loan, while the matching gain sits where few people look.\n\nInvestors would see earnings swing at a company that has, in fact, removed most of its risk. Managers might even drop a sensible hedge to stop the swings. A document signed on the first day keeps both halves in the same place.",
           "followups": [
-            "What must the documentation be in place for?",
+            "When do the hedge's gains and losses reach net income?",
             "Why does the interest stay in net income?",
             "Are other hedges reported in OCI too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-foreign-currency-translation.net-investment-hedge-instruments.card-plain": 1,
         "bar-foreign-currency-translation.net-investment-hedge-instruments.card-example": 1,
-        "bar-foreign-currency-translation.net-investment-hedge-instruments.card-matters": 1
+        "bar-foreign-currency-translation.net-investment-hedge-instruments.card-matters": 2
       }
     },
     {
@@ -970,22 +970,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-foreign-currency-translation.foreign-equity-method-investee.card-matters.v1",
+          "id": "bar-foreign-currency-translation.foreign-equity-method-investee.card-matters.v2",
           "preset": "card-matters",
-          "text": "Running the $10,000 through earnings would raise the investor's profit from this stake by a third, from $30,000 to $40,000. Shareholders would think that the foreign partner had done better, when in fact its currency had. Next year the currency could fall and take it all back.\n\nLeaving the $10,000 out altogether is wrong in the other direction. The investment would be carried too low, and a later sale would show a gain that had really built up over the years.",
+          "text": "Running the $10,000 through earnings would raise the investor's profit from this stake by a third, from $30,000 to $40,000. Shareholders would think that the foreign partner had done better, when in fact its currency had. Next year the currency could fall and take it all back.\n\nLeaving the $10,000 out altogether is wrong too. The investment and the investor's equity would both be $10,000 too low, and this year's comprehensive income would miss a gain that the stake really made.",
           "followups": [
             "What happens to the CTA on a partial sale?",
             "When does a stake use the equity method?",
             "Is an equity method investee ever consolidated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-foreign-currency-translation.foreign-equity-method-investee.card-plain": 1,
         "bar-foreign-currency-translation.foreign-equity-method-investee.card-steps": 1,
-        "bar-foreign-currency-translation.foreign-equity-method-investee.card-matters": 1
+        "bar-foreign-currency-translation.foreign-equity-method-investee.card-matters": 2
       }
     },
     {
@@ -1017,22 +1017,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-foreign-currency-translation.translated-cash-flows.card-matters.v1",
+          "id": "bar-foreign-currency-translation.translated-cash-flows.card-matters.v2",
           "preset": "card-matters",
-          "text": "Analysts value companies on operating cash flow because it is hard to dress up. If the fall in the dollar value of a foreign bank balance were mixed into it, a business that collected every bill would seem to be struggling. In a year when the currency rose, a weak one would seem to be thriving.\n\nA line of its own keeps the two apart. It also tells the reader how much of the group's cash is held in foreign money, and how much a swing in rates could take from it before the cash is brought home.",
+          "text": "Analysts value companies on operating cash flow because it is hard to dress up. If the fall in the dollar value of a foreign bank balance were mixed into it, a business that collected every bill would seem to be struggling. In a year when the currency rose, a weak one would seem to be thriving.\n\nA line of its own keeps the two apart. It also tells the reader how much the year's swing in rates added to the group's foreign cash, or took from it, before the cash is brought home.",
           "followups": [
-            "Is the exchange effect ever part of financing?",
+            "How is the exchange rate effect on cash computed?",
             "Where do changes in cash get reconciled?",
             "Is this effect part of net income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-foreign-currency-translation.translated-cash-flows.card-plain": 1,
         "bar-foreign-currency-translation.translated-cash-flows.card-example": 1,
-        "bar-foreign-currency-translation.translated-cash-flows.card-matters": 1
+        "bar-foreign-currency-translation.translated-cash-flows.card-matters": 2
       }
     },
     {
@@ -1111,22 +1111,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-foreign-currency-translation.cta-release-events.card-matters.v1",
+          "id": "bar-foreign-currency-translation.cta-release-events.card-matters.v2",
           "preset": "card-matters",
           "text": "If a dividend could release the CTA, a parent could bring stored-up currency gains into net income whenever it needed a better quarter. Tying the release to a real exit takes that choice away.\n\nIt also means that leaving a country can bring an unpleasant surprise. A company with years of accumulated losses in AOCI may sell the business for a fair price and still report a large loss. Shareholders who watched only net income will be startled, but the debit had been sitting in equity for anyone who looked.",
           "followups": [
             "How do I record a sale with a CTA?",
             "Do hedge gains get released at the same time?",
-            "What does the opposite effect in OCI do?"
+            "What happens in OCI when the CTA is released?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-foreign-currency-translation.cta-release-events.card-plain": 1,
         "bar-foreign-currency-translation.cta-release-events.card-example": 1,
-        "bar-foreign-currency-translation.cta-release-events.card-matters": 1
+        "bar-foreign-currency-translation.cta-release-events.card-matters": 2
       }
     },
     {

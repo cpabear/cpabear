@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00961.mcq-concept.v1",
+      "id": "MCQ-FAR-00961.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests how to true up an accrual when the invoice that settles it arrives after year-end. The answer turns on one date: when the financial statements are issued, or available to be issued.\n\nAn accrual is an estimate, and the invoice rarely matches it to the dollar. What happens to the difference depends on timing:\n\n| Invoice arrives | Treatment |\n|---|---|\n| After year-end, before the statements are issued | Recognized subsequent event: adjust the year-end accrual |\n| After the statements are issued, estimate was reasonable | Change in accounting estimate: record the difference in the new period |\n\nThe invoice here arrived on February 10 and the statements were issued on March 5, so it falls in the first row. It is better evidence of a liability that existed at December 31, so the accrual moves from the $25,000 estimate to the invoiced amount for December services.\n\nOnly the December services count. The $4,000 for January services is a Year 3 liability, because Bear had not received those services by year-end. So the accrued legal fees are $31,000, and Year 2 legal fees rise by $6,000. See [Truing Up Accruals](/far/accounting-basics/reconciling-inventory-ppe-and-payables#truing-up-accruals).",
       "followups": [
         "What if the attorneys' estimate had been $40,000?",
         "When would the difference be an error instead?",
-        "How did the chapter's electricity example work?"
+        "What entry raises the accrual to $31,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00961.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00961.mcq-explain-choices": 1,
-    "MCQ-FAR-00961.mcq-concept": 1,
+    "MCQ-FAR-00961.mcq-concept": 2,
     "MCQ-FAR-00961.mcq-steps": 1
   }
 }

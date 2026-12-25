@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-business-combinations.business-minimum-elements.card-matters.v1",
+          "id": "bar-business-combinations.business-minimum-elements.card-matters.v2",
           "preset": "card-matters",
           "text": "Goodwill is meant to capture what a running operation is worth beyond its parts. Idle machines have no such value. If a buyer could call them a business, an overpayment for used equipment would sit in goodwill, where most companies never amortize it, instead of being depreciated with the machines.\n\nReported income would be too high every year, and a lender looking at the balance sheet would see an asset called goodwill with no operation behind it. Asking for a real process keeps goodwill for deals in which a real business changed hands.",
           "followups": [
-            "What does goodwill represent, exactly?",
+            "Can the screen test settle the question first?",
             "How is an overpayment spread in an asset acquisition?",
             "Can an asset acquisition ever produce a gain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-business-combinations.business-minimum-elements.card-plain": 1,
         "bar-business-combinations.business-minimum-elements.card-example": 1,
-        "bar-business-combinations.business-minimum-elements.card-matters": 1
+        "bar-business-combinations.business-minimum-elements.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-business-combinations.vie-acquiree-acquirer.card-matters.v1",
+          "id": "bar-business-combinations.vie-acquiree-acquirer.card-matters.v2",
           "preset": "card-matters",
           "text": "Two share deals that were alike in every way that counts could get opposite accounting, only because one target happened to be a VIE. In one, the target was revalued; in the other, the issuer was. An investor comparing the two companies would have been misled by a technicality.\n\nPreparers who keep the old habit after adoption will revalue the wrong company, with the wrong goodwill and the wrong amortization to follow. The change is prospective, so deals completed before adoption stay as they were, and a reader may find both treatments in one set of statements.",
           "followups": [
             "What makes an entity a VIE's primary beneficiary?",
-            "Why will there be more reverse acquisitions now?",
+            "When does the new rule take effect?",
             "Which deals does the change leave out?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-business-combinations.vie-acquiree-acquirer.card-plain": 1,
         "bar-business-combinations.vie-acquiree-acquirer.card-example": 1,
-        "bar-business-combinations.vie-acquiree-acquirer.card-matters": 1
+        "bar-business-combinations.vie-acquiree-acquirer.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-business-combinations.deal-cost-treatment.card-matters.v1",
+          "id": "bar-business-combinations.deal-cost-treatment.card-matters.v2",
           "preset": "card-matters",
           "text": "Advisers on a large deal can cost millions. Added to goodwill, that money would sit on the balance sheet as if it were an asset, and shareholders would never see in income what the deal cost to arrange. Expensing it puts the cost in front of them in the year it was spent.\n\nOverdoing it is an error too. Expense the cost of issuing shares and income is too low, although raising money from owners is not a loss. Expense the bond costs at once and interest in later years understates what the borrowing really cost.",
           "followups": [
             "Why are the same fees capitalized in an asset purchase?",
             "What goes into goodwill instead?",
-            "Which period do advisory fees belong to?"
+            "What does count as consideration transferred?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-business-combinations.deal-cost-treatment.card-plain": 1,
         "bar-business-combinations.deal-cost-treatment.card-example": 1,
-        "bar-business-combinations.deal-cost-treatment.card-matters": 1
+        "bar-business-combinations.deal-cost-treatment.card-matters": 2
       }
     },
     {
@@ -1628,22 +1628,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-business-combinations.joint-venture-formation.card-matters.v1",
+          "id": "bar-business-combinations.joint-venture-formation.card-matters.v2",
           "preset": "card-matters",
           "text": "A bank lending to a new venture wants to know what stands behind the loan. If a plant worth $500,000 came in at its former owner's $300,000 book value, the venture would look poorer than it is, and its depreciation would be too low, so its profits would look too high.\n\nOne rule for all new ventures also makes them comparable; practice used to vary. And keeping a shortfall out of income matters to outside investors, because the venture would otherwise report a profit on its first day, before it had sold anything.",
           "followups": [
             "How does this differ from a bargain purchase?",
-            "What sets the venture's total net assets?",
+            "Why is forming a joint venture not a business combination?",
             "How do the partners account for their own shares?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-business-combinations.joint-venture-formation.card-plain": 1,
         "bar-business-combinations.joint-venture-formation.card-example": 1,
-        "bar-business-combinations.joint-venture-formation.card-matters": 1
+        "bar-business-combinations.joint-venture-formation.card-matters": 2
       }
     }
   ]

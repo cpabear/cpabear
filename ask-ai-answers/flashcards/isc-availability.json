@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-availability.recovery-plan-tests.card-matters.v1",
+          "id": "isc-availability.recovery-plan-tests.card-matters.v2",
           "preset": "card-matters",
-          "text": "Untested plans usually fail for dull reasons: a phone number that changed, a password nobody has, a system bought after the plan was written, a backup that cannot be read. None of them shows on paper, and all of them show in the first hour of a test.\n\nFound in a test, each is a small embarrassment. Found during a real outage, each adds hours while orders stop and customers wait. Worse, management has probably told customers and lenders that a plan exists, and has believed it. The company was relying on something that had never once worked.",
+          "text": "Untested plans usually fail for dull reasons: a phone number that changed, a password nobody has, a system bought after the plan was written, a backup that cannot be read. None of them shows on paper, and the unreadable backup shows only when a test actually uses it.\n\nFound in a test, each is a small embarrassment. Found during a real outage, each adds hours while orders stop and customers wait. Worse, management has probably told customers and lenders that a plan exists, and has believed it. The company was relying on something that had never once worked.",
           "followups": [
             "What makes a parallel test safer than full interruption?",
             "What if a required test is skipped?",
             "What should be updated after each test?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-availability.recovery-plan-tests.card-plain": 2,
         "isc-availability.recovery-plan-tests.card-example": 1,
-        "isc-availability.recovery-plan-tests.card-matters": 1
+        "isc-availability.recovery-plan-tests.card-matters": 2
       }
     },
     {
@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-availability.evaluating-recovery-plan.card-matters.v1",
+          "id": "isc-availability.evaluating-recovery-plan.card-matters.v2",
           "preset": "card-matters",
           "text": "When an outage starts, people do what is written down, and where nothing is written down they argue. \"IT will restore the system\" turns into an hour of phone calls about who has the password. Customers hear about the outage from one another. A regulator who should have been told finds out from the news.\n\nEach question points to one of those delays. A manager who asks them on a quiet day can repair the answers cheaply. A manager who sees only that a plan exists, and tells the board that the company is ready, has passed on a comfort that nobody checked.",
           "followups": [
             "What does a continuity plan cover beyond IT?",
             "How do recovery objectives shape the plan?",
-            "When should a plan be updated?"
+            "What kinds of test can a recovery plan go through?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-availability.evaluating-recovery-plan.card-plain": 1,
         "isc-availability.evaluating-recovery-plan.card-example": 1,
-        "isc-availability.evaluating-recovery-plan.card-matters": 1
+        "isc-availability.evaluating-recovery-plan.card-matters": 2
       }
     },
     {
@@ -1111,22 +1111,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-availability.backups-needed-to-restore.card-matters.v1",
+          "id": "isc-availability.backups-needed-to-restore.card-matters.v2",
           "preset": "card-matters",
-          "text": "Knowing the list beforehand tells a company what it must not lose. With incrementals, every set since the last full backup is essential, and one bad copy in the middle takes with it all the days that follow. With differentials, only two sets matter, but both must be good.\n\nIt also makes the recovery time realistic. A plan may allow an hour for \"restoring the backup\" when there are six to load in order. The staff who discover that during an outage then have to tell customers that the system will be back tonight, not this morning.",
+          "text": "Knowing the list beforehand tells a company what it must not lose. With incrementals, every set since the last full backup is essential, and one bad copy in the middle takes with it all the days that follow. With differentials, only two sets matter, but both must be good.\n\nIt also makes the recovery time realistic. A plan may allow an hour for \"restoring the backup\" when there are four to load in order. The staff who discover that during an outage then have to tell customers that the system will be back tonight, not this morning.",
           "followups": [
             "Why should restores be tested beforehand?",
             "Which method suits a short RTO better?",
             "How long should each backup set be kept?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-availability.backups-needed-to-restore.card-plain": 1,
         "isc-availability.backups-needed-to-restore.card-example": 1,
-        "isc-availability.backups-needed-to-restore.card-matters": 1
+        "isc-availability.backups-needed-to-restore.card-matters": 2
       }
     },
     {

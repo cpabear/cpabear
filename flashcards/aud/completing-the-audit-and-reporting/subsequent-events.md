@@ -161,13 +161,13 @@ Needed revision refused before report release: action
 title: Statements revised after release
 section: after-the-report-is-released
 
-Statements revised after release: what the new report adds
+Released statements restated for a material misstatement: what the new report adds
 
 ???
 
-An **emphasis-of-matter or other-matter paragraph** that refers to the note explaining the revision and to the auditor's **earlier report**.
+An **emphasis-of-matter paragraph** that says the statements were restated and refers to the note that explains the correction.
 
-The auditor also assesses whether management's steps are timely and appropriate to inform those who received the original statements.
+If the **opinion changed**, a paragraph also gives the earlier report's date, its opinion, and the main reasons for the change.
 
 ## refusal-after-release
 title: Management takes no steps after release

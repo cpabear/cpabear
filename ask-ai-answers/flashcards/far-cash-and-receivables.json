@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-cash-and-receivables.bank-overdraft.card-matters.v1",
+          "id": "far-cash-and-receivables.bank-overdraft.card-matters.v2",
           "preset": "card-matters",
           "text": "Netting an overdraft against cash at another bank makes a loan vanish. Cash and current liabilities are both **understated** by the same amount, so net assets look right and the error is easy to miss.\n\nThe ratios do move, though. Say the true figures are current assets of $400,000 and current liabilities of $300,000, a current ratio of about 1.33. Net a $100,000 overdraft that should stand alone, and the company reports $300,000 over $200,000, or 1.5. A lender would never learn that one of its accounts had been drawn below zero.",
           "followups": [
             "Is an overdraft a sign of poor liquidity?",
-            "What if both accounts are at the same bank?",
-            "How does this affect the current ratio?"
+            "Which other items are kept out of cash?",
+            "How is a compensating balance reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-cash-and-receivables.bank-overdraft.card-plain": 1,
         "far-cash-and-receivables.bank-overdraft.card-example": 1,
-        "far-cash-and-receivables.bank-overdraft.card-matters": 1
+        "far-cash-and-receivables.bank-overdraft.card-matters": 2
       }
     },
     {
@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-cash-and-receivables.cash-equivalents-policy-change.card-matters.v1",
+          "id": "far-cash-and-receivables.cash-equivalents-policy-change.card-matters.v2",
           "preset": "card-matters",
-          "text": "Imagine the change were made in Year 2 only. Cash would jump by the full amount of the bills, and an investor comparing the two years would see a company that had suddenly built up cash. Nothing happened except a relabeling.\n\nRestating Year 1 removes the false trend. Requiring a preferable reason also takes away a tempting shortcut: a company about to break a minimum cash covenant could otherwise widen its definition at year-end and appear to pass.",
+          "text": "Suppose a company starts to count its short Treasury bills as cash equivalents, but changes only Year 2. Cash would jump by the full amount of the bills, and an investor comparing the two years would see a company that had suddenly built up cash. Nothing happened except a relabeling.\n\nRestating Year 1 removes the false trend. Requiring a preferable reason also takes away a tempting shortcut: a company about to break a minimum cash covenant could otherwise widen its definition at year-end and appear to pass.",
           "followups": [
             "Which statements change when the policy changes?",
             "Who decides whether the new policy is preferable?",
             "What if the earlier years cannot be restated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-cash-and-receivables.cash-equivalents-policy-change.card-plain": 1,
         "far-cash-and-receivables.cash-equivalents-policy-change.card-example": 1,
-        "far-cash-and-receivables.cash-equivalents-policy-change.card-matters": 1
+        "far-cash-and-receivables.cash-equivalents-policy-change.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-cash-and-receivables.petty-cash-replenishment.card-matters.v1",
+          "id": "far-cash-and-receivables.petty-cash-replenishment.card-matters.v2",
           "preset": "card-matters",
           "text": "No entry is made when a custodian buys stamps, so the books know nothing about the spending until the fund is replenished. If that slips past year-end, $255 of expense is missing from this year, net income is **overstated**, and petty cash claims $300 when the box holds $50 of currency.\n\nThe amounts are small, but the check on people is real. Because receipts and currency must always total the fixed amount, a custodian who borrows from the box shows up as a shortage. Frequent entries to cash over and short tell a manager to look closer.",
           "followups": [
             "What if the fund is short at year-end?",
-            "When does the Petty Cash account itself change?",
+            "What entry sets up a petty cash fund?",
             "Where does cash over and short appear?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-cash-and-receivables.petty-cash-replenishment.card-plain": 1,
         "far-cash-and-receivables.petty-cash-replenishment.card-steps": 1,
-        "far-cash-and-receivables.petty-cash-replenishment.card-matters": 1
+        "far-cash-and-receivables.petty-cash-replenishment.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-cash-and-receivables.bank-side-vs-book-side.card-matters.v1",
+          "id": "far-cash-and-receivables.bank-side-vs-book-side.card-matters.v2",
           "preset": "card-matters",
           "text": "Put an item on the wrong side and the reconciliation may never balance, or worse, it leads to a false entry. Suppose a company treats $4,000 of outstanding checks as a book-side item and credits Cash for them. Those checks were already recorded when they were written, so cash is now **understated** by $4,000 and the expense or payable has been hit twice.\n\nThe reverse error is quieter. Leave a bank fee off the book side, and the ledger keeps claiming cash the bank has already taken. The company may then write checks its account cannot cover.",
           "followups": [
             "How do I spot an item recorded twice?",
-            "Which side does a bank error belong on?",
+            "What if the bank charges us for another customer's check?",
             "Why don't outstanding checks need an entry?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-cash-and-receivables.bank-side-vs-book-side.card-plain": 1,
         "far-cash-and-receivables.bank-side-vs-book-side.card-example": 1,
-        "far-cash-and-receivables.bank-side-vs-book-side.card-matters": 1
+        "far-cash-and-receivables.bank-side-vs-book-side.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-cash-and-receivables.adjusted-cash-balance.card-matters.v1",
+          "id": "far-cash-and-receivables.adjusted-cash-balance.card-matters.v2",
           "preset": "card-matters",
           "text": "Report the ledger's $44,300 and cash is **understated** by $2,200, while the note is still listed as a receivable that has in fact been paid. Report the bank's $48,000 and cash is **overstated** by $1,500, because checks already sent to suppliers have not been taken out.\n\nThe matching totals also protect the company. An employee who takes a deposit or alters a check leaves a difference that no honest reconciling item explains. That is why someone who does not handle cash should prepare the reconciliation.",
           "followups": [
             "What should I look for when the sides disagree?",
             "Why not book the difference as an expense?",
-            "Which side does the collected note go on?"
+            "Which of these items need journal entries?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-cash-and-receivables.adjusted-cash-balance.card-plain": 1,
         "far-cash-and-receivables.adjusted-cash-balance.card-steps": 1,
-        "far-cash-and-receivables.adjusted-cash-balance.card-matters": 1
+        "far-cash-and-receivables.adjusted-cash-balance.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-cash-and-receivables.deposits-in-transit-rollforward.card-matters.v1",
+          "id": "far-cash-and-receivables.deposits-in-transit-rollforward.card-matters.v2",
           "preset": "card-matters",
           "text": "Deposits in transit are added to the bank's balance, so an error here goes straight into reported cash. Forget to take out the note, and the company adds $6,000 instead of $8,000. Now the reconciliation is $2,000 out, and someone in a hurry may \"fix\" it with an entry that understates cash for good.\n\nThe rollforward is also a way to catch theft. Deposits that the books say were sent and that never reach the bank stay \"in transit\" month after month. A real deposit clears in a day or two, so an old one deserves questions.",
           "followups": [
-            "How long should a deposit stay in transit?",
+            "Which bank credits are not deposits?",
             "How can I check deposits in transit after month-end?",
             "What other rollforwards work this way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-cash-and-receivables.deposits-in-transit-rollforward.card-plain": 1,
         "far-cash-and-receivables.deposits-in-transit-rollforward.card-steps": 1,
-        "far-cash-and-receivables.deposits-in-transit-rollforward.card-matters": 1
+        "far-cash-and-receivables.deposits-in-transit-rollforward.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-cash-and-receivables.aging-computation.card-matters.v1",
+          "id": "far-cash-and-receivables.aging-computation.card-matters.v2",
           "preset": "card-matters",
           "text": "With the right entry, the balance sheet shows receivables of $120,000 less $3,000, or $117,000, which is what the company expects to collect. Book the full $3,000 instead, and net receivables and pretax income are both $500 too low.\n\nSplitting the accounts by age matters as much as the arithmetic. A flat 1% on the whole $120,000 would give an allowance of only $1,200 and hide the fact that $20,000 is late. A lender looking at that figure would lend more than the receivables can support.",
           "followups": [
-            "Why not use one rate for all receivables?",
+            "What if the allowance had a $500 debit balance?",
             "What if a past due customer files for bankruptcy?",
             "How would a forecast change these rates?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-cash-and-receivables.aging-computation.card-plain": 1,
         "far-cash-and-receivables.aging-computation.card-steps": 1,
-        "far-cash-and-receivables.aging-computation.card-matters": 1
+        "far-cash-and-receivables.aging-computation.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-cash-and-receivables.write-off-entry.card-matters.v1",
+          "id": "far-cash-and-receivables.write-off-entry.card-matters.v2",
           "preset": "card-matters",
           "text": "Debit credit loss expense here, and the loss is counted twice: once when the allowance was set up and again now. Expense is **overstated** by $2,000, net receivables are $2,000 too low, and both stay wrong until a careful year-end aging puts the allowance right.\n\nNever writing the account off has its own cost. The list of what customers owe fills up with names that will not pay, the aging gets harder to read, and staff keep chasing a business that no longer exists.",
           "followups": [
-            "Would the year-end adjustment correct this mistake?",
-            "What does this mistake do to net receivables?",
+            "What if the customer pays after the write-off?",
+            "How do write-offs affect next year's credit loss expense?",
             "When is an account judged uncollectible?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-cash-and-receivables.write-off-entry.card-plain": 1,
         "far-cash-and-receivables.write-off-entry.card-example": 1,
-        "far-cash-and-receivables.write-off-entry.card-matters": 1
+        "far-cash-and-receivables.write-off-entry.card-matters": 2
       }
     },
     {
@@ -1252,22 +1252,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-cash-and-receivables.non-interest-bearing-note.card-matters.v1",
+          "id": "far-cash-and-receivables.non-interest-bearing-note.card-matters.v2",
           "preset": "card-matters",
           "text": "A dealer that advertises \"no payments for three years\" could otherwise report the full note as revenue on the day of delivery. Sales, gross margin, and receivables would all be **overstated** at once, and later years would show no interest at all, even though the company is waiting for its money.\n\nInvestors would think the products earn more than they do. Splitting out the interest shows how much of the profit comes from selling and how much from financing the customer, and a competitor that sells for cash can then be compared fairly.",
           "followups": [
-            "Do below-market rates get the same treatment?",
+            "How is each year's interest income computed?",
             "Can the seller choose to skip discounting?",
             "Does total income over the note's life change?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-cash-and-receivables.non-interest-bearing-note.card-plain": 1,
         "far-cash-and-receivables.non-interest-bearing-note.card-example": 1,
-        "far-cash-and-receivables.non-interest-bearing-note.card-matters": 1
+        "far-cash-and-receivables.non-interest-bearing-note.card-matters": 2
       }
     },
     {
@@ -1393,22 +1393,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-cash-and-receivables.note-at-cash-price.card-matters.v1",
+          "id": "far-cash-and-receivables.note-at-cash-price.card-matters.v2",
           "preset": "card-matters",
           "text": "Record $24,200 of sales, and revenue and gross profit are **overstated** by $4,200 this year, more than a fifth of the real price. Interest income is missing from the next two years. A manager comparing stores would think the one that sells on long notes gets better prices, when it only waits longer for its money.\n\nUsing the cash price also closes a loophole. A seller that had to pick a market rate could pick a low one and book more of the note as revenue. A price that customers actually pay in cash leaves little to argue about.",
           "followups": [
-            "Does the choice change total income over two years?",
+            "What if the goods have no cash price?",
             "How is the discount shown on the balance sheet?",
             "What counts as evidence of a cash price?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-cash-and-receivables.note-at-cash-price.card-plain": 1,
         "far-cash-and-receivables.note-at-cash-price.card-steps": 1,
-        "far-cash-and-receivables.note-at-cash-price.card-matters": 1
+        "far-cash-and-receivables.note-at-cash-price.card-matters": 2
       }
     },
     {
@@ -1440,22 +1440,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-cash-and-receivables.sale-of-receivables-conditions.card-matters.v1",
+          "id": "far-cash-and-receivables.sale-of-receivables-conditions.card-matters.v2",
           "preset": "card-matters",
           "text": "Calling a loan a sale takes debt off the balance sheet. Receivables fall, no liability appears, and the company looks less indebted than it is, even though it must hand the money back. Companies in trouble have used repurchase deals in much this way around reporting dates.\n\nA lender reading such a balance sheet would **understate** the company's debt ratio and might lend more than it can carry. The conditions look at who controls the receivables, because the name on the contract is easy to change and control is not.",
           "followups": [
-            "How does a false sale affect the debt ratio?",
+            "Can a transfer with recourse still be a sale?",
             "Do the conditions apply to discounted notes too?",
             "What happens to the receivables in a borrowing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-cash-and-receivables.sale-of-receivables-conditions.card-plain": 1,
         "far-cash-and-receivables.sale-of-receivables-conditions.card-example": 1,
-        "far-cash-and-receivables.sale-of-receivables-conditions.card-matters": 1
+        "far-cash-and-receivables.sale-of-receivables-conditions.card-matters": 2
       }
     },
     {
@@ -1675,22 +1675,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-cash-and-receivables.factoring-with-recourse.card-matters.v1",
+          "id": "far-cash-and-receivables.factoring-with-recourse.card-matters.v2",
           "preset": "card-matters",
-          "text": "Leave out the recourse liability, and the company looks as if it has passed all its credit risk to the factor. Liabilities are **understated**, the loss on the sale is too small, and the bill arrives later as a surprise when customers fail to pay.\n\nHard times make it worse. In a downturn many customers default at once, and every factored account comes back for payment just when cash is short. A lender should see that exposure in advance, and the liability is where the balance sheet shows it.",
+          "text": "Leave out the recourse liability, and the company looks as if it has passed all its credit risk to the factor. Liabilities are **understated**, the loss on the sale is too small, and the bill arrives later as a surprise when customers fail to pay.\n\nHard times make it worse. In a downturn many customers default at once, and the company must make good on their accounts just when its own cash is short. A lender should see that exposure in advance, and the liability is where the balance sheet shows it.",
           "followups": [
             "What should the company disclose about recourse?",
             "Why accept recourse at all?",
             "How does an allowance differ from a recourse liability?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-cash-and-receivables.factoring-with-recourse.card-plain": 1,
         "far-cash-and-receivables.factoring-with-recourse.card-example": 1,
-        "far-cash-and-receivables.factoring-with-recourse.card-matters": 1
+        "far-cash-and-receivables.factoring-with-recourse.card-matters": 2
       }
     },
     {

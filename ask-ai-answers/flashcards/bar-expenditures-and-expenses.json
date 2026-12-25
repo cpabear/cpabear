@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-expenditures-and-expenses.interest-not-yet-due.card-matters.v1",
+          "id": "bar-expenditures-and-expenses.interest-not-yet-due.card-matters.v2",
           "preset": "card-matters",
           "text": "A city that borrows late in the year shows no interest at all in its debt service fund. Someone looking there for the cost of the new bonds would conclude that borrowing was free, and might support another issue.\n\nThe government-wide accrual prevents that. It also tells next year's budget writers something: on January 1 the city already owes $40,000 of a $60,000 payment for time that has passed. The fund's silence has its own purpose, since it keeps the council from raising taxes this year for a bill that next year's budget is supposed to cover.",
           "followups": [
-            "Why do governmental funds not accrue interest?",
+            "When may the debt service fund accrue interest early?",
             "Is accrued interest part of long-term debt?",
             "How does an enterprise fund treat bond interest?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-expenditures-and-expenses.interest-not-yet-due.card-plain": 1,
         "bar-expenditures-and-expenses.interest-not-yet-due.card-steps": 1,
-        "bar-expenditures-and-expenses.interest-not-yet-due.card-matters": 1
+        "bar-expenditures-and-expenses.interest-not-yet-due.card-matters": 2
       }
     },
     {

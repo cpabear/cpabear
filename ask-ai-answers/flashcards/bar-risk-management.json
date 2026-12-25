@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-risk-management.erm-vs-internal-control.card-matters.v1",
+          "id": "bar-risk-management.erm-vs-internal-control.card-matters.v2",
           "preset": "card-matters",
           "text": "Directors sometimes take a clean opinion on internal control over financial reporting as proof that risk is handled. It says the numbers can be trusted. It says nothing about whether the company is betting everything on one customer or a product that will soon be obsolete. Investors who draw the same comfort can be surprised by a collapse that was accurately reported all the way down.\n\nThe reverse confusion costs money too. If managers think the ERM framework is one more set of control checklists, they hand it to the compliance staff, and the strategy meetings where the big risks are taken go on without it.",
           "followups": [
             "What are the five components of COSO ERM?",
-            "What does COSO say ERM is not?",
+            "Does either framework aim to eliminate risk?",
             "How does ERM connect to performance measures?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-risk-management.erm-vs-internal-control.card-plain": 1,
         "bar-risk-management.erm-vs-internal-control.card-example": 1,
-        "bar-risk-management.erm-vs-internal-control.card-matters": 1
+        "bar-risk-management.erm-vs-internal-control.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-risk-management.naming-risk-responses.card-matters.v1",
+          "id": "bar-risk-management.naming-risk-responses.card-matters.v2",
           "preset": "card-matters",
-          "text": "The names tell a board what protection it really has. \"We have dealt with the fire risk\" could mean sprinklers or a policy. With sprinklers, a fire is less likely but would still cost the full amount. With a policy, a fire is just as likely but the money comes back, months later, and the customers may not.\n\nA board that hears only \"dealt with\" may assume both and approve a strategy that leans on protection the company does not own. The gap shows up on the worst possible day, and employees and lenders are the ones standing in it.",
+          "text": "The names tell a board what protection it really has. \"We have dealt with the fire risk\" could mean sprinklers or a policy. With sprinklers, a fire does less damage, but the company pays for it all. With a policy, the fire does its full damage and the money comes back, months later, but the customers may not.\n\nA board that hears only \"dealt with\" may assume both and approve a strategy that leans on protection the company does not own. The gap shows up on the worst possible day, and employees and lenders are the ones standing in it.",
           "followups": [
             "What residual risk is left after buying insurance?",
             "How does a hedge fit into these categories?",
             "How is a response's cost weighed against its benefit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-risk-management.naming-risk-responses.card-plain": 1,
         "bar-risk-management.naming-risk-responses.card-example": 1,
-        "bar-risk-management.naming-risk-responses.card-matters": 1
+        "bar-risk-management.naming-risk-responses.card-matters": 2
       }
     },
     {
@@ -1252,22 +1252,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-risk-management.interest-rate-collar.card-matters.v1",
+          "id": "bar-risk-management.interest-rate-collar.card-matters.v2",
           "preset": "card-matters",
-          "text": "\"Zero-cost\" is a tempting phrase, and it hides the risk that borrowers of this kind have been hurt by. When rates collapse, usually in a recession, sales are falling too. That is just when a company needs the relief of cheap interest, and the collar sends that relief to the bank.\n\nA treasurer who sold the floor without explaining it will have a hard meeting with the owners. The product is reasonable when the company has thought about both ends. What goes wrong is approving the ceiling and not noticing that something was sold to pay for it.",
+          "text": "When the floor pays for the whole cap, the collar is called \"zero-cost\", a phrase that hides a risk. When rates collapse, usually in a recession, sales are falling too. That is just when a company needs the relief of cheap interest, and the collar sends that relief to the bank.\n\nA treasurer who sold the floor without explaining it will have a hard meeting with the owners. The product is reasonable when the company has thought about both ends. What goes wrong is approving the ceiling and not noticing that something was sold to pay for it.",
           "followups": [
             "How does the floor's rate affect its premium?",
             "Who might want to buy the floor?",
             "What should a board ask before approving a collar?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-risk-management.interest-rate-collar.card-plain": 2,
         "bar-risk-management.interest-rate-collar.card-example": 1,
-        "bar-risk-management.interest-rate-collar.card-matters": 1
+        "bar-risk-management.interest-rate-collar.card-matters": 2
       }
     },
     {
@@ -1581,22 +1581,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-risk-management.buyback-effect-on-eps.card-matters.v1",
+          "id": "bar-risk-management.buyback-effect-on-eps.card-matters.v2",
           "preset": "card-matters",
-          "text": "When managers are paid on EPS, this is a way to hit the target without selling one more product. Borrow, buy shares, and the figure goes up. Investors who see EPS climb from $4.00 to $4.11 may pay more for the stock, believing that the business improved.\n\nWhat they have really received is the same business with more debt. In a good year it flatters the result; in a bad one the interest still falls due, and the drop per share is steeper than before. Reading EPS next to debt-to-equity shows which kind of growth it was.",
+          "text": "When managers are paid on EPS, this is a way to hit the target without selling one more product. Borrow, buy shares, and the figure goes up. Investors who see EPS climb may pay more for the stock, believing that the business improved.\n\nWhat they have really received is the same business with more debt. In a good year it flatters the result; in a bad one the interest still falls due, and the drop per share is steeper than before. Reading EPS next to debt-to-equity shows which kind of growth it was.",
           "followups": [
-            "How can EPS rise while shareholders are worse off?",
+            "Would EPS still rise at a stock price of $100?",
             "What does a high P/E ratio mean for this test?",
             "How would the same buyback affect return on assets?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-risk-management.buyback-effect-on-eps.card-plain": 1,
         "bar-risk-management.buyback-effect-on-eps.card-steps": 1,
-        "bar-risk-management.buyback-effect-on-eps.card-matters": 1
+        "bar-risk-management.buyback-effect-on-eps.card-matters": 2
       }
     }
   ]

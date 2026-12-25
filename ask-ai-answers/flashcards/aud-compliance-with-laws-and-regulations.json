@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-compliance-with-laws-and-regulations.after-noncompliance-discussion.card-matters.v1",
+          "id": "aud-compliance-with-laws-and-regulations.after-noncompliance-discussion.card-matters.v2",
           "preset": "card-matters",
-          "text": "The accrual settles one liability. It does nothing about the three factories nobody looked at, or about the answers already accepted from a CFO who left something out. Carry on with the original plan, and the same weakness can put a larger hole in the statements the bank receives.\n\nThe writing down protects the auditor and the public alike. If the matter ends in court, \"we discussed it and were satisfied\" is worth little without notes of what was said and why. It also helps next year's team, who would otherwise take the CFO's word all over again.",
+          "text": "Recording a fine settles one liability. It does nothing about other factories nobody looked at, or about answers already accepted from a CFO who left something out. Carry on with the original plan, and the same weakness can put a larger hole in the statements the bank receives.\n\nThe writing down protects the auditor and the public alike. If the matter ends in court, \"we discussed it and were satisfied\" is worth little without notes of what was said and why. It also helps next year's team, who would otherwise take the CFO's word all over again.",
           "followups": [
             "What are the first three steps in the response?",
             "How does noncompliance change the risk assessment?",
             "What does the predecessor tell a successor about this?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-compliance-with-laws-and-regulations.after-noncompliance-discussion.card-plain": 1,
         "aud-compliance-with-laws-and-regulations.after-noncompliance-discussion.card-example": 1,
-        "aud-compliance-with-laws-and-regulations.after-noncompliance-discussion.card-matters": 1
+        "aud-compliance-with-laws-and-regulations.after-noncompliance-discussion.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-compliance-with-laws-and-regulations.management-involved.card-matters.v1",
+          "id": "aud-compliance-with-laws-and-regulations.management-involved.card-matters.v2",
           "preset": "card-matters",
-          "text": "Every audit leans on people inside the company, because some facts exist only in their heads. When they turn out to have broken the law, that support gives way, and an auditor who keeps standing on it may sign an opinion with nothing underneath.\n\nThere is also the question of whose name is being borrowed. A dishonest owner gets value from a respected firm's report, and can use it to raise money from people who trust that firm. Staying on without rethinking lends out that trust. The investors lose their money, and the firm has to explain the emails it had already read.",
+          "text": "Every audit leans on people inside the company, because some facts exist only in their heads. When they turn out to have broken the law, that support gives way, and an auditor who keeps standing on it may sign an opinion with nothing underneath.\n\nThere is also the question of whose name is being borrowed. A dishonest owner gets value from a respected firm's report, and can use it to raise money from people who trust that firm. Staying on without rethinking lends out that trust. The investors lose their money, and the firm has to explain why it stayed.",
           "followups": [
-            "What is the next higher level of authority?",
+            "Whom does the auditor tell when management is involved?",
             "How does involvement affect the assessed fraud risk?",
             "What does the AICPA Code require about noncompliance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-compliance-with-laws-and-regulations.management-involved.card-plain": 2,
         "aud-compliance-with-laws-and-regulations.management-involved.card-example": 1,
-        "aud-compliance-with-laws-and-regulations.management-involved.card-matters": 1
+        "aud-compliance-with-laws-and-regulations.management-involved.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-compliance-with-laws-and-regulations.next-higher-level.card-matters.v1",
+          "id": "aud-compliance-with-laws-and-regulations.next-higher-level.card-matters.v2",
           "preset": "card-matters",
-          "text": "Telling the wrong person can do real damage. A CEO who learns that the auditor has found the payments has time to move money, coach witnesses, and lose files before any director hears of it. The auditor has technically \"communicated,\" and nothing good has come of it.\n\nGoing one level up puts the facts with someone who can hire investigators or fire the people involved. When there is no such level, acting alone is risky for the auditor, who might breach confidentiality by saying too much or fail a legal duty by saying too little. An hour with a lawyer costs far less than either mistake.",
+          "text": "Telling the wrong person can do real damage. A CEO who learns that the auditor has found illegal payments has time to move money, coach witnesses, and lose files before any director hears of it. The auditor has technically \"communicated,\" and nothing good has come of it.\n\nGoing one level up puts the facts with someone who can hire investigators or fire the people involved. When there is no such level, acting alone is risky for the auditor, who might breach confidentiality by saying too much or fail a legal duty by saying too little. An hour with a lawyer costs far less than either mistake.",
           "followups": [
             "Which matters must be communicated to governance?",
             "How does involvement affect management's representations?",
             "When can the auditor speak to outsiders?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-compliance-with-laws-and-regulations.next-higher-level.card-plain": 2,
         "aud-compliance-with-laws-and-regulations.next-higher-level.card-example": 1,
-        "aud-compliance-with-laws-and-regulations.next-higher-level.card-matters": 1
+        "aud-compliance-with-laws-and-regulations.next-higher-level.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-compliance-with-laws-and-regulations.reasonably-possible-fine.card-matters.v1",
+          "id": "aud-compliance-with-laws-and-regulations.reasonably-possible-fine.card-matters.v2",
           "preset": "card-matters",
-          "text": "Management has a reason to move each matter down one step. Calling a probable fine \"reasonably possible\" keeps $80,000 off the income statement. Calling a possible one \"remote\" keeps it out of the notes altogether.\n\nThat is why the auditor checks the label as well as the amount, by reading the regulator's letters and hearing from the company's lawyers. If the label is wrong, a lender who asks \"is there anything I should know?\" gets silence. An omitted note is a misstatement just as an omitted accrual is, and a material one that management will not fix leads to a modified opinion.",
+          "text": "Management has a reason to move each matter down one step. Calling a probable $80,000 fine \"reasonably possible\" keeps it off the income statement. Calling a possible one \"remote\" keeps it out of the notes.\n\nThat is why the auditor checks the label as well as the amount, by reading the regulator's letters and hearing from the company's lawyers. If the label is wrong, a lender who asks \"is there anything I should know?\" gets silence. An omitted note is a misstatement just as an omitted accrual is, and a material one that management will not fix leads to a modified opinion.",
           "followups": [
             "Which opinion fits an omitted material disclosure?",
             "What does probable mean under U.S. GAAP?",
             "How is the accrual chosen within a range?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-compliance-with-laws-and-regulations.reasonably-possible-fine.card-plain": 1,
         "aud-compliance-with-laws-and-regulations.reasonably-possible-fine.card-example": 1,
-        "aud-compliance-with-laws-and-regulations.reasonably-possible-fine.card-matters": 1
+        "aud-compliance-with-laws-and-regulations.reasonably-possible-fine.card-matters": 2
       }
     }
   ]

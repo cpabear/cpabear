@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-planning-techniques.nominal-vs-real-discounting.card-matters.v1",
+          "id": "bar-planning-techniques.nominal-vs-real-discounting.card-matters.v2",
           "preset": "card-matters",
           "text": "The error always leans the same way: against projects whose payoff comes later. Year 1 savings lose a little value, and Year 8 savings lose a lot. So a company that makes this mistake keeps turning down long-lived equipment that would have paid for itself, and keeps the old plant running at a higher labor cost.\n\nNobody sees the loss, because a rejected project leaves no trace in the accounts. A competitor that got the comparison right buys the machine, and a few years later its costs are lower. The opposite mix, inflated savings at a real rate, can approve projects that lose value.",
           "followups": [
             "Which cash flows should not be raised for inflation?",
-            "How large was the error in Bear Co.'s example?",
+            "How do I turn a nominal rate into a real rate?",
             "What if inflation is higher than expected?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-planning-techniques.nominal-vs-real-discounting.card-plain": 1,
         "bar-planning-techniques.nominal-vs-real-discounting.card-example": 1,
-        "bar-planning-techniques.nominal-vs-real-discounting.card-matters": 1
+        "bar-planning-techniques.nominal-vs-real-discounting.card-matters": 2
       }
     },
     {
@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-planning-techniques.intangible-benefit-threshold.card-matters.v1",
+          "id": "bar-planning-techniques.intangible-benefit-threshold.card-matters.v2",
           "preset": "card-matters",
           "text": "Without a threshold, projects like this are decided by whoever argues hardest. The supporter says that customer goodwill is priceless, the skeptic says that the numbers are negative, and neither can move the other. Safety equipment gets refused, or a pet project gets waved through as \"strategic\".\n\nA figure of $10,000 a year changes the conversation. If better service would keep three customers a year, each worth $5,000 after tax, the project clears the bar easily. If nobody can name benefits anywhere near that size, the owners are being asked to subsidize a nice idea, and they can at least see the price.",
           "followups": [
             "Which intangible costs should be weighed as well?",
-            "How did Bear Co. use a threshold for automation?",
+            "How do I state the threshold before tax?",
             "When should a benefit be measured instead of described?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-planning-techniques.intangible-benefit-threshold.card-plain": 1,
         "bar-planning-techniques.intangible-benefit-threshold.card-steps": 1,
-        "bar-planning-techniques.intangible-benefit-threshold.card-matters": 1
+        "bar-planning-techniques.intangible-benefit-threshold.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-planning-techniques.indifference-point-limit.card-matters.v1",
+          "id": "bar-planning-techniques.indifference-point-limit.card-matters.v2",
           "preset": "card-matters",
           "text": "A manager judged on operating income has every reason to stop at the indifference point: above it, next year's profit goes up. The owners' money may still be earning less than it would elsewhere. In the gap between the two volumes, the income statement applauds a purchase that lowers the value of the company.\n\nThe error grows with the size of the investment, the length of its life, and the required return. That is why boards ask for net present value on equipment decisions, and why a presentation that shows only \"profit rises at our expected volume\" deserves another question.",
           "followups": [
-            "At what volume do Bear Co.'s two plants tie?",
+            "How do I compute the indifference point?",
             "How do sensitivity and breakeven analysis fit together?",
             "Would a lower required return narrow the gap?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-planning-techniques.indifference-point-limit.card-plain": 1,
         "bar-planning-techniques.indifference-point-limit.card-example": 1,
-        "bar-planning-techniques.indifference-point-limit.card-matters": 1
+        "bar-planning-techniques.indifference-point-limit.card-matters": 2
       }
     },
     {

@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-reconciliations-and-rollforwards.two-sided-subledger-reconciliation.card-matters.v1",
+          "id": "far-reconciliations-and-rollforwards.two-sided-subledger-reconciliation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Do nothing, and receivables and revenue are both **overstated** by $2,000, and a customer who was promised a credit is still being billed for it.\n\nForce the ledger down to $80,000, and receivables are **understated** by $1,000. The customer list still lacks the $1,000 sale, so that customer may never be asked to pay. The two-sided form prevents both mistakes, because it makes you say whose error each item is before anybody writes an entry.",
+          "text": "Do nothing, and receivables and revenue are both **overstated** by $2,000. The customer's own account already shows the credit, so no complaint will ever point to the error.\n\nForce the ledger down to $80,000, and receivables are **understated** by $1,000. The customer list still lacks the $1,000 sale, so that customer may never be asked to pay. The two-sided form prevents both mistakes, because it makes you say whose error each item is before anybody writes an entry.",
           "followups": [
             "What can cause a posting to miss one record?",
             "How does this resemble a bank reconciliation?",
             "Should each customer's balance be checked too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-reconciliations-and-rollforwards.two-sided-subledger-reconciliation.card-plain": 1,
         "far-reconciliations-and-rollforwards.two-sided-subledger-reconciliation.card-steps": 1,
-        "far-reconciliations-and-rollforwards.two-sided-subledger-reconciliation.card-matters": 1
+        "far-reconciliations-and-rollforwards.two-sided-subledger-reconciliation.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-reconciliations-and-rollforwards.agreement-is-not-proof.card-matters.v1",
+          "id": "far-reconciliations-and-rollforwards.agreement-is-not-proof.card-matters.v2",
           "preset": "card-matters",
           "text": "A perfect match is the most convincing way to be wrong. A reviewer sees no difference, signs, and moves on, while a December purchase or sale sits in January.\n\nFor payables, the missing item usually means that liabilities are **understated** and the company looks healthier than it is, exactly the mistake a lender would most like to catch. For receivables, a December shipment left out means that revenue is **understated** this year and too high the next. No amount of comparing one internal record with another brings either to light.",
           "followups": [
             "Why are payables more likely to be understated?",
             "What is a cutoff error?",
-            "Which records around year-end should I check?"
+            "How does a search for unrecorded liabilities work?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-reconciliations-and-rollforwards.agreement-is-not-proof.card-plain": 1,
         "far-reconciliations-and-rollforwards.agreement-is-not-proof.card-example": 1,
-        "far-reconciliations-and-rollforwards.agreement-is-not-proof.card-matters": 1
+        "far-reconciliations-and-rollforwards.agreement-is-not-proof.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-reconciliations-and-rollforwards.difference-clues.card-matters.v1",
+          "id": "far-reconciliations-and-rollforwards.difference-clues.card-matters.v2",
           "preset": "card-matters",
-          "text": "Month-end is short, and a stubborn difference tempts people to stop looking and write it off. A clue can turn a day of checking every line into a ten-minute search, so the real error gets fixed instead of buried.\n\nThe clues also keep you from the wrong fix. A $360 difference looks like a missing $360 item. Record one, and the books agree, but cash is still wrong, a customer's payment is still misread, and there is now a made-up transaction as well. The same $360, read as swapped digits, leads to the payment that was typed wrong.",
+          "text": "Month-end is short, and a stubborn difference tempts people to stop looking and write it off. A clue can turn a day of checking every line into a ten-minute search, so the real error gets fixed instead of buried.\n\nThe clues also keep you from the wrong fix. A $640 payment typed as $460 leaves a $180 difference, which looks like a missing $180 item. Record one, and the totals agree, but the payment is still wrong and there is now a made-up transaction. Since 180 is divisible by 9, look for swapped digits first.",
           "followups": [
             "Where should I look first in the control account?",
             "Does a multiple of 9 always mean swapped digits?",
             "What if the reports were run on different dates?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-reconciliations-and-rollforwards.difference-clues.card-plain": 1,
         "far-reconciliations-and-rollforwards.difference-clues.card-example": 1,
-        "far-reconciliations-and-rollforwards.difference-clues.card-matters": 1
+        "far-reconciliations-and-rollforwards.difference-clues.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-reconciliations-and-rollforwards.intercompany-cash-in-transit.card-matters.v1",
+          "id": "far-reconciliations-and-rollforwards.intercompany-cash-in-transit.card-matters.v2",
           "preset": "card-matters",
           "text": "Leave the $8,000 alone, and the elimination does not work. The group's balance sheet would show an $8,000 receivable from itself, and its cash would be **understated** by $8,000, because the money is in neither company's books.\n\nForce the two together with a plug, and a real problem could hide there. If the check never arrives, or the subsidiary recorded a payment it did not send, the group is missing cash. Tracing the $8,000 to a deposit in early January is what proves that it was only in the mail.",
           "followups": [
-            "How do I confirm the payment was really in transit?",
+            "What if goods, not cash, were in transit?",
             "What if the difference isn't an item in transit?",
-            "Does the parent's ownership percentage ever matter here?"
+            "Are fees between the two companies eliminated too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-reconciliations-and-rollforwards.intercompany-cash-in-transit.card-plain": 1,
         "far-reconciliations-and-rollforwards.intercompany-cash-in-transit.card-example": 1,
-        "far-reconciliations-and-rollforwards.intercompany-cash-in-transit.card-matters": 1
+        "far-reconciliations-and-rollforwards.intercompany-cash-in-transit.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-reconciliations-and-rollforwards.ending-receivables-from-rollforward.card-matters.v1",
+          "id": "far-reconciliations-and-rollforwards.ending-receivables-from-rollforward.card-matters.v2",
           "preset": "card-matters",
           "text": "This figure is an independent check on the ledger. Suppose the ledger shows $104,000. The records of sales, payments, and write-offs support only $101,500, so $2,500 of what the balance sheet calls receivables has no transaction behind it. Assets, and perhaps revenue, may be **overstated**.\n\nThat is a reason to look, not to adjust. The $2,500 could be a manual entry nobody can support, a credit memo that was never posted, or a mistake in one of the sources. The rollforward shows how much is unexplained; it does not say who is wrong.",
           "followups": [
             "Where should the reviewer look for the $2,500?",
-            "Can I adjust the ledger to match the rollforward?",
+            "Why is a reinstated account added back?",
             "How do manual entries bypass the subledger?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-reconciliations-and-rollforwards.ending-receivables-from-rollforward.card-plain": 1,
         "far-reconciliations-and-rollforwards.ending-receivables-from-rollforward.card-steps": 1,
-        "far-reconciliations-and-rollforwards.ending-receivables-from-rollforward.card-matters": 1
+        "far-reconciliations-and-rollforwards.ending-receivables-from-rollforward.card-matters": 2
       }
     },
     {
@@ -829,22 +829,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-reconciliations-and-rollforwards.void-a-stale-check.card-matters.v1",
+          "id": "far-reconciliations-and-rollforwards.void-a-stale-check.card-matters.v2",
           "preset": "card-matters",
           "text": "Booking the $600 as income **overstates** profit and leaves a real debt off the balance sheet. One check hardly matters, but a large company can have thousands of uncashed checks, and taking them into income would turn other people's money into its own earnings.\n\nThere is a legal side as well. States claim unclaimed property and audit companies for it. A company that has already counted the money as profit has no liability on its books and no list of whom it owes, and the bill can come years later.",
           "followups": [
-            "When can a liability be removed from the books?",
+            "What if the supplier can no longer be found?",
             "Why shouldn't old checks stay on the list?",
             "Could an old outstanding check hide fraud?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-reconciliations-and-rollforwards.void-a-stale-check.card-plain": 1,
         "far-reconciliations-and-rollforwards.void-a-stale-check.card-example": 1,
-        "far-reconciliations-and-rollforwards.void-a-stale-check.card-matters": 1
+        "far-reconciliations-and-rollforwards.void-a-stale-check.card-matters": 2
       }
     },
     {
@@ -970,22 +970,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-reconciliations-and-rollforwards.sale-missing-from-both-records.card-matters.v1",
+          "id": "far-reconciliations-and-rollforwards.sale-missing-from-both-records.card-matters.v2",
           "preset": "card-matters",
           "text": "December's revenue is **understated** by $5,000 and cost of goods sold by $3,000, so gross profit is $2,000 too low. Receivables are too low, and inventory is too high by goods that are already on a truck. January then gets a sale that it did not earn.\n\nOne shipment is an oversight. A habit is a tool: a company that has already met its target can hold back December invoices to give next year a head start. Matching the shipping log with the invoices around year-end is how anyone finds out.",
           "followups": [
             "Which way would early invoicing misstate income?",
             "What records support a purchase cutoff test?",
-            "Why doesn't a reconciliation find this?"
+            "What if the terms were FOB destination?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-reconciliations-and-rollforwards.sale-missing-from-both-records.card-plain": 1,
         "far-reconciliations-and-rollforwards.sale-missing-from-both-records.card-example": 1,
-        "far-reconciliations-and-rollforwards.sale-missing-from-both-records.card-matters": 1
+        "far-reconciliations-and-rollforwards.sale-missing-from-both-records.card-matters": 2
       }
     },
     {

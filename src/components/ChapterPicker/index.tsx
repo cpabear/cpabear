@@ -60,7 +60,7 @@ export function SectionTabs({
         <Link
           key={tab.id}
           to={to(tab.id)}
-          className={clsx(styles.tab, tab.id === current && styles.tabCurrent)}
+          className={clsx("cpab-tap", styles.tab, tab.id === current && styles.tabCurrent)}
           aria-current={tab.id === current ? "page" : undefined}
           title={tab.name}
         >

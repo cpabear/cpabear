@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00078",
+  "hash": "72cad2cbbca4",
+  "answers": [
+    {
+      "id": "TBS-ISC-00078.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An incident response plan works only if people can follow it during a real attack, so an exercise should lead to changes in the plan.\n\n- **Roles.** Each key role needs a deputy, because incidents do not wait for one person.\n- **Containment and evidence.** Disconnect first, then capture memory and copy the disks before anything is erased.\n- **Communication.** The team needs channels and contact lists that do not depend on systems under attack. Contracts and insurance policies set deadlines for notice.\n- **Recovery.** Restore from a backup made before the break-in, after closing the way in.\n- **Lessons learned.** Each needs an owner and a date.\n\nNethercott's plan should keep what worked in the exercise and change what failed. See [The Incident Response Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#the-incident-response-plan).",
+      "followups": [
+        "What is a tabletop exercise?",
+        "What are the phases of incident response?",
+        "What does cyber insurance usually cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-ISC-00078.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"The CIO is the incident commander ...\"** The team lost 50 minutes because the plan names no deputy. Choose the version in which the IT security manager takes over if the CIO cannot be reached within 15 minutes.\n2. **\"The analyst on call may disconnect ...\"** This rule worked, because the ransomware spread no further. Keep the original text.\n3. **\"Affected servers are then shut down ...\"** A shutdown loses the memory, and reinstalling erases the disks. Choose the version that captures the memory and copies the disks first.\n4. **\"When the incident is over, team members edit ...\"** Mistakes are corrected by a new entry, as the sentence before it says. An edited log may not be believed, whoever edits it. Delete the text.\n5. **\"The team works through the company's own email ...\"** The attacker could read the chat, and the phone list was encrypted. Choose the messaging service outside the company's network, with a printed contact list for each member.\n6. **\"The risk manager notifies the insurer ...\"** The policy asks for a phone call within 24 hours and agreement before paying for outside help. Choose the version with both. The 48 hours is for grocery chains.\n7. **\"Only the chief executive officer ...\"** A payment may be illegal and may fail, so the decision needs legal advice and the top of the company. Keep the original text.\n8. **\"Systems are then restored ...\"** Backups made after the attacker got in may carry the attacker's tools. Choose the last one made before that, once it has been checked for malware.\n9. **\"The team meets to discuss ...\"** Last year's lesson had no owner, so nothing changed. Choose the version that gives each lesson an owner and a due date.",
+      "followups": [
+        "Why is memory captured before the disks are copied?",
+        "Why might paying a ransom be illegal?",
+        "How would the team know when the attacker got in?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-ISC-00078.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Exercise Scenario.** Use the dates to judge the passage on restoring systems: note when the attacker first signed in and how often backups run. Also note what the attacker could read on April 17, for the passage on how the team communicates.\n\n**Observers' Notes.** This is the main source. Match each passage to the note on the same subject: who takes charge, disconnecting servers, evidence, chat and the phone list, the ransom, the insurer, the backup, the log, and last year's lesson. For each one, decide whether the note reports something that worked or something that failed. A passage that worked may need no change. The forensic adviser's and general counsel's remarks give the reasons.\n\n**Outside Requirements.** Check the passage on the insurer against the policy's terms, both how soon and what must be agreed beforehand. The grocery chains have a deadline of their own, so do not mix the two.",
+      "followups": [
+        "Who should be on an incident response team?",
+        "What is a chain of custody?",
+        "How often should an incident response plan be updated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00078.tbs-concept": 1,
+    "TBS-ISC-00078.tbs-steps": 1,
+    "TBS-ISC-00078.tbs-exhibits": 1
+  }
+}

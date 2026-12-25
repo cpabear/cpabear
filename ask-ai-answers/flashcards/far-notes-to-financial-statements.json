@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-notes-to-financial-statements.fair-value-of-amortized-cost-items.card-matters.v1",
+          "id": "far-notes-to-financial-statements.fair-value-of-amortized-cost-items.card-matters.v2",
           "preset": "card-matters",
-          "text": "Book the $100,000 difference as a gain and net income rises because the company's debt became *less* valuable to investors, sometimes because they trust the company less. Profit would go up as its credit got worse, which would badly mislead anyone reading only the income statement.\n\nLeaving the fair value out does harm too. A buyer of the company, or a bank holding many fixed-rate loans, needs to know what those items would fetch today. When rates move sharply, the gap between the two numbers can be larger than the company's equity.",
+          "text": "Book the $100,000 difference as a gain and net income rises because the company's debt became *less* valuable to investors, sometimes because they trust the company less. Profit would go up as its credit got worse, which would badly mislead anyone reading only the income statement.\n\nLeaving the fair value out does harm too. For a bank with many fixed-rate loans at amortized cost, a sharp rise in rates can open a gap between the two numbers that is larger than its equity. Only the note would show it.",
           "followups": [
             "When would the company recognize a gain on its bonds?",
-            "Who is exempt from this disclosure?",
+            "Which other instruments need this disclosure?",
             "How is the fair value measured?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-notes-to-financial-statements.fair-value-of-amortized-cost-items.card-plain": 1,
         "far-notes-to-financial-statements.fair-value-of-amortized-cost-items.card-example": 1,
-        "far-notes-to-financial-statements.fair-value-of-amortized-cost-items.card-matters": 1
+        "far-notes-to-financial-statements.fair-value-of-amortized-cost-items.card-matters": 2
       }
     },
     {
@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-notes-to-financial-statements.income-tax-note-all-entities.card-matters.v1",
+          "id": "far-notes-to-financial-statements.income-tax-note-all-entities.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company can enjoy a low tax rate because most of its profit is booked in one low-tax country. If that country changes its law, the advantage disappears overnight. A single total for taxes would never warn investors that so much rests on one place.\n\nCash matters here too. Tax *expense* includes amounts that won't be paid for years, so a company might report $900,000 of expense and pay $300,000. An analyst estimating next year's cash needs the second figure, and before these rules had to dig for it.",
+          "text": "A company can enjoy a low tax rate because most of its profit is booked in one low-tax country. If that country changes its law, the advantage disappears overnight. A single total for taxes would never warn investors that so much rests on one place.\n\nCash matters here too. Tax *expense* includes amounts that won't be paid for years, so a company might report $900,000 of expense and pay $300,000. The total paid was already disclosed before these rules. The breakdown now shows which governments received it.",
           "followups": [
             "When did these disclosures take effect?",
             "How is the effective tax rate computed?",
             "What is the 5% test for the rate reconciliation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-notes-to-financial-statements.income-tax-note-all-entities.card-plain": 1,
         "far-notes-to-financial-statements.income-tax-note-all-entities.card-example": 1,
-        "far-notes-to-financial-statements.income-tax-note-all-entities.card-matters": 1
+        "far-notes-to-financial-statements.income-tax-note-all-entities.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-notes-to-financial-statements.remaining-performance-obligation.card-matters.v1",
+          "id": "far-notes-to-financial-statements.remaining-performance-obligation.card-matters.v2",
           "preset": "card-matters",
           "text": "This figure is as close as the notes come to showing future sales. An investor looking at a software or service company wants to know how much revenue is already under contract. The $200,000 says so. The $20,000 contract liability alone would make the company look as if it had almost nothing in hand.\n\nIt would also expose a company living off its past. If revenue is steady while the remaining obligation shrinks each year, old contracts are running out faster than new ones are signed, and a drop in revenue is on its way.",
           "followups": [
             "Do private companies have to disclose this?",
             "When must the company say it will be earned?",
-            "How is this different from a contract liability?"
+            "Which short contracts can be left out?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-notes-to-financial-statements.remaining-performance-obligation.card-plain": 1,
         "far-notes-to-financial-statements.remaining-performance-obligation.card-steps": 1,
-        "far-notes-to-financial-statements.remaining-performance-obligation.card-matters": 1
+        "far-notes-to-financial-statements.remaining-performance-obligation.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-notes-to-financial-statements.significant-estimate-test.card-matters.v1",
+          "id": "far-notes-to-financial-statements.significant-estimate-test.card-matters.v2",
           "preset": "card-matters",
           "text": "If a large write-down arrives six months after the statements come out, investors ask one question: did management see it coming? This disclosure is where it had to say so. Leave it out, and people who bought shares at a price built on the old number were denied a warning that the company had.\n\nThe two conditions protect readers from the opposite trouble. A company that warned about everything would be warning about nothing, and the one estimate that could wipe out a third of its profit would be lost in the list.",
           "followups": [
             "Is this the same as accruing a loss?",
             "Is the use-of-estimates statement still required?",
-            "What time frame counts as near term?"
+            "Which estimates often need this disclosure?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-notes-to-financial-statements.significant-estimate-test.card-plain": 1,
         "far-notes-to-financial-statements.significant-estimate-test.card-example": 1,
-        "far-notes-to-financial-statements.significant-estimate-test.card-matters": 1
+        "far-notes-to-financial-statements.significant-estimate-test.card-matters": 2
       }
     },
     {

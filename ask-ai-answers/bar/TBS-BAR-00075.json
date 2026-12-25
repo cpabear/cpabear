@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00075",
+  "hash": "76945f4c5081",
+  "answers": [
+    {
+      "id": "TBS-BAR-00075.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Revenue follows what the company has actually delivered, so read the contract for each separate promise before you accept a schedule.\n\n- **Material right.** An option that gives a customer a discount others cannot get is its own performance obligation. Part of the price is allocated to it, by relative standalone selling price, and waits until the option is used or expires.\n- **Licenses.** Functional intellectual property is recognized when the customer can first use it. Symbolic property, such as a brand, is recognized over time.\n- **Usage-based royalties.** Record them as the usage occurs, once the license is delivered. Never estimate them.\n- **Modifications.** Added goods are a separate contract only if they are distinct and priced at their standalone selling price.\n\nCotgrave's three contracts each turn on terms like these. See [Contract Modifications](/bar/technical-accounting-assets-and-revenue/revenue-recognition#contract-modifications).",
+      "followups": [
+        "When does a modification need a cumulative catch-up?",
+        "What makes intellectual property functional?",
+        "How is a standalone selling price estimated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00075.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Discount option (B2, B3).** Any owner gets 10% off, so Holbeach's added discount is 30%. Its standalone selling price is 30% × $800,000 × 50% = $120,000. All of the standalone prices total $1,220,000, and $976,000 is 80% of that. The option's share is 80% × $120,000 = $96,000.\n2. **Contract A (second table, B2; third table, B2, B3).** The staff gives none of the price to the discount option. The system should get 80% × $800,000 = $640,000, all earned on delivery. Support should get 80% × $300,000 = $240,000 over 24 months, and nine months are earned: $240,000 × 9/24 = $90,000.\n3. **License fee (second table, B3; third table, B4).** The staff treats functional software as symbolic intellectual property. No updates are promised, so the whole $180,000 is revenue on July 1.\n4. **Royalties (second table, B4; third table, B5).** The staff records royalties from an estimate, not from actual usage. December's images count in Year 2 although the report came in January: (26,000 + 5,000) × $3 = $93,000.\n5. **Scanners (second table, B5; third table, B6).** The staff treats the amendment as a separate contract, but $7,500 is below the $9,000 standalone price. The scanners still to come are distinct, so blend their prices: (40 × $9,000 + 60 × $7,500) ÷ 100 = $8,100. Revenue is 50 × $9,000 + 45 × $8,100 = $814,500.\n6. **Correct Contract A (entry 1).** The system was overstated by $700,000 - $640,000 and support by $103,500 - $90,000. Cotgrave still owes support and the option, so the total goes to the contract liability.\n\n```journal\nDr. System sales revenue[r] 60,000\nDr. Support revenue[r] 13,500\nCr. Contract liability[l] 73,500\n```\n\n7. **Correct the license fee (entry 2).** The staff recognized $30,000 of the $180,000 and left the rest as a liability. Cotgrave owes nothing more for the fee.\n\n```journal\nDr. Contract liability[l] 150,000\nCr. License revenue[r] 150,000\n```",
+      "followups": [
+        "What happens to the $96,000 if Holbeach never uses its offer?",
+        "What if the added scanners had been priced at $9,000?",
+        "When would a license fee be recognized over time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00075.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Contract Excerpts.** For Contract A, look at the offer on a second system as well as the two items sold. For Contract B, note what Cotgrave must do after the license begins, and how the fee and the royalties are set. For Contract C, find what the amendment adds and at what price.\n\n**Email from Sales Operations.** For Contract A, use the standalone selling prices, the discount that any owner gets, and the chance that the offer is used. For Contract B, compare actual usage with expected usage and decide which one counts, and in which year December's images belong. For Contract C, compare the usual price with the amended one. Note how many scanners were delivered before and after October 1. You can skip Holbeach's credit rating.\n\n**Staff Revenue Schedule.** Check each line's basis against the contract and the email. The entries need the difference between the staff's revenue and yours. The note under the table tells you which account holds the cash that was not recorded as revenue.",
+      "followups": [
+        "What makes a customer option a material right?",
+        "How are royalties on a license recognized?",
+        "When is a contract modification a separate contract?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00075.tbs-concept": 1,
+    "TBS-BAR-00075.tbs-steps": 1,
+    "TBS-BAR-00075.tbs-exhibits": 1
+  }
+}

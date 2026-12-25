@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-written-representations.who-provides-representations.card-matters.v1",
+          "id": "aud-written-representations.who-provides-representations.card-matters.v2",
           "preset": "card-matters",
           "text": "If a staff accountant signs, the letter fails at both of its jobs. The accountant may not know that the CEO promised a customer free returns, so the statement is worth little as evidence. And when the promise surfaces, the CEO can say, truthfully, \"I never signed anything.\"\n\nAsking the two top officers takes that way out. It also puts pressure on the right people: a CFO who has to sign personally tends to ask division managers some pointed questions first, and those questions sometimes bring out a problem before the statements reach a lender.",
           "followups": [
             "Can a new CFO sign for earlier years?",
             "What makes a signer knowledgeable enough?",
-            "Does the auditor ask those charged with governance to sign?"
+            "Can the board sign in place of management?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-written-representations.who-provides-representations.card-plain": 1,
         "aud-written-representations.who-provides-representations.card-example": 1,
-        "aud-written-representations.who-provides-representations.card-matters": 1
+        "aud-written-representations.who-provides-representations.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-written-representations.date-of-the-letter.card-matters.v1",
+          "id": "aud-written-representations.date-of-the-letter.card-matters.v2",
           "preset": "card-matters",
           "text": "Early letters are convenient, because officers travel and deadlines loom. The danger is in the gap. Weeks before a report are often when the worst news arrives: a covenant is broken, a big customer leaves, a regulator calls. If the letter stops before the report does, management can stay quiet about all of it and still have told no lie.\n\nThe reader sees one date on the auditor's report and assumes that it covers everything. A lender who relies on it should not have to wonder whether management's word ran out three weeks earlier.",
           "followups": [
-            "How do subsequent events procedures relate to this date?",
+            "Does a dual-dated report need another representation?",
             "Why not date the letter when the report is released?",
             "Does a single later report date require a new letter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-written-representations.date-of-the-letter.card-plain": 1,
         "aud-written-representations.date-of-the-letter.card-example": 1,
-        "aud-written-representations.date-of-the-letter.card-matters": 1
+        "aud-written-representations.date-of-the-letter.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-written-representations.periods-covered.card-matters.v1",
+          "id": "aud-written-representations.periods-covered.card-matters.v2",
           "preset": "card-matters",
-          "text": "A change of management is a moment of higher risk, since people sometimes leave because of what they did. If the letter could begin with the new team's first day, nobody would answer for the earlier year, and that is where an old problem would sit.\n\nReaders compare the two years to judge a trend. If Year 1 sales were inflated, Year 2 looks like a decline, or a false recovery. Requiring the new officers to cover both years makes them ask questions about the past, and those questions are how many inherited misstatements come to light.",
+          "text": "A change of management is a moment of higher risk, since people sometimes leave because of what they did. If the letter could begin with the new team's first day, nobody would answer for the earlier year, and that is where an old problem would sit.\n\nReaders compare the two years to judge a trend. If Year 1 sales were inflated, an ordinary Year 2 looks like a decline. Requiring the new officers to cover both years makes them ask questions about the past, and those questions are how many inherited misstatements come to light.",
           "followups": [
             "What if the new CFO finds a Year 1 error?",
             "Does this rule apply to private companies too?",
             "What if a different auditor audited Year 1?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-written-representations.periods-covered.card-plain": 1,
         "aud-written-representations.periods-covered.card-example": 1,
-        "aud-written-representations.periods-covered.card-matters": 1
+        "aud-written-representations.periods-covered.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-written-representations.conflict-with-other-evidence.card-matters.v1",
+          "id": "aud-written-representations.conflict-with-other-evidence.card-matters.v2",
           "preset": "card-matters",
-          "text": "The easy way out is to let the signature settle it: \"The customer must be confused, and the CFO has confirmed in writing.\" That uses the weaker evidence to dismiss the stronger, and it is how fake sales survive an audit in which someone actually saw the warning.\n\nThe wider question matters even more. If one signed statement was knowingly false, then answers about loans, lawsuits, and related parties came from the same source. An auditor who corrects one sale and moves on may leave investors exposed to all the others.",
+          "text": "Suppose that a customer denies a sale that the CFO has confirmed in writing. The easy way out is to let the signature settle it. That uses the weaker evidence to dismiss the stronger, and it is how fake sales survive an audit in which someone actually saw the warning.\n\nThe wider question matters even more. If one signed statement was knowingly false, then answers about loans, lawsuits, and related parties came from the same source. An auditor who corrects one sale and moves on may leave investors exposed to all the others.",
           "followups": [
             "When does this lead to withdrawal?",
             "What kinds of procedures could resolve a conflict?",
             "How does the auditor document the conflict?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-written-representations.conflict-with-other-evidence.card-plain": 1,
         "aud-written-representations.conflict-with-other-evidence.card-example": 1,
-        "aud-written-representations.conflict-with-other-evidence.card-matters": 1
+        "aud-written-representations.conflict-with-other-evidence.card-matters": 2
       }
     },
     {

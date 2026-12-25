@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-analytical-procedures.headcount-times-pay.card-matters.v1",
+          "id": "aud-analytical-procedures.headcount-times-pay.card-matters.v2",
           "preset": "card-matters",
-          "text": "Payroll is often a company's largest cost, spread over thousands of small payments. Checking them one by one takes days, and a single multiplication can show in minutes whether the total is in the right region. If payroll recorded 27 pay periods in place of 26, every individual paycheck would look perfect, and only the overall estimate would be off.\n\nIt has a blind side. One invented employee among 500 changes the total too little to notice. An auditor who relies on the estimate alone may miss a theft that the company pays for every month.",
+          "text": "Payroll is often a company's largest cost, spread over thousands of small payments. Checking them one by one takes days, and a single multiplication can show in minutes whether the total is in the right region. If payroll recorded 27 pay periods in place of 26, every individual paycheck would look perfect, and only the total would be too high.\n\nIt has a blind side. One invented employee among 500 changes the total too little to notice. An auditor who relies on the estimate alone may miss a theft that the company pays for every month.",
           "followups": [
             "What test would find an invented employee?",
             "When is this test enough as substantive evidence?",
             "Why is regression more precise?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-analytical-procedures.headcount-times-pay.card-plain": 1,
         "aud-analytical-procedures.headcount-times-pay.card-example": 1,
-        "aud-analytical-procedures.headcount-times-pay.card-matters": 1
+        "aud-analytical-procedures.headcount-times-pay.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-analytical-procedures.revenue-planning-analytics.card-matters.v1",
+          "id": "aud-analytical-procedures.revenue-planning-analytics.card-matters.v2",
           "preset": "card-matters",
           "text": "Revenue fraud is seldom clever in shape. It shows as a spike at the end of a quarter, sales beyond what the plant can make, or goods that come straight back. These are visible from a desk in an hour, provided that somebody looks. The rule exists so that somebody always does.\n\nAn auditor who studies costs in planning and leaves revenue as \"in line with budget\" may miss that it was made to be in line with budget. The investors who paid for that growth lose the difference when it turns out to be borrowed from January.",
           "followups": [
             "What does the auditor do after finding an odd pattern?",
-            "Do PCAOB rules require this too?",
+            "Can the auditor ever set aside the presumption about revenue?",
             "How does production capacity help test revenue?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-analytical-procedures.revenue-planning-analytics.card-plain": 1,
         "aud-analytical-procedures.revenue-planning-analytics.card-example": 1,
-        "aud-analytical-procedures.revenue-planning-analytics.card-matters": 1
+        "aud-analytical-procedures.revenue-planning-analytics.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-analytical-procedures.sales-above-capacity.card-matters.v1",
+          "id": "aud-analytical-procedures.sales-above-capacity.card-matters.v2",
           "preset": "card-matters",
           "text": "Whoever invents sales controls the invoices, the ledger, and perhaps some of the shipping papers. They seldom think of the factory. Comparing money with something physical, such as units, rooms, seats, or trucks, brings in a fact from outside the accounting records.\n\nWithout the comparison, revenue that is 20% above what the plant can make may look like an excellent year. Lenders finance an expansion of a plant that supposedly cannot keep up, and the owners pay bonuses on goods that nobody made. The check itself takes one phone call to the production manager and a division.",
           "followups": [
             "Which other businesses have a physical limit like this?",
-            "How should the auditor respond to the fraud risk?",
+            "Which other planning comparisons can reveal false revenue?",
             "Can capacity figures be manipulated too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-analytical-procedures.sales-above-capacity.card-plain": 2,
         "aud-analytical-procedures.sales-above-capacity.card-steps": 2,
-        "aud-analytical-procedures.sales-above-capacity.card-matters": 1
+        "aud-analytical-procedures.sales-above-capacity.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-analytical-procedures.absence-of-expected-change.card-matters.v1",
+          "id": "aud-analytical-procedures.absence-of-expected-change.card-matters.v2",
           "preset": "card-matters",
           "text": "Missing expenses make no noise. There is no strange entry to notice, no large variance on a report, only a quiet line that looks like last year. A screen that lists accounts by size of change puts this one at the bottom.\n\nIf the auditor passes over it, costs are understated, profit is too high, and the company owes bills that its balance sheet does not show. A buyer or lender comes to believe that the business doubled its fleet without paying more to run it, and prices the company accordingly.",
           "followups": [
             "What procedures test for unrecorded expenses?",
-            "Is this required even within the threshold?",
+            "Is management's explanation for the flat expense enough?",
             "What other pairs of accounts should move together?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-analytical-procedures.absence-of-expected-change.card-plain": 1,
         "aud-analytical-procedures.absence-of-expected-change.card-example": 1,
-        "aud-analytical-procedures.absence-of-expected-change.card-matters": 1
+        "aud-analytical-procedures.absence-of-expected-change.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-analytical-procedures.investigating-differences.card-matters.v1",
+          "id": "aud-analytical-procedures.investigating-differences.card-matters.v2",
           "preset": "card-matters",
           "text": "A smooth explanation ends more audit questions than evidence does. The person giving it knows the business better than the auditor, and it nearly always sounds right. If that is enough, then the test works only against people who cannot think of a reason.\n\nThe cost shows later. The file has a $180,000 gap, a sentence beginning \"per management\", and nothing else. The company's owners were losing money through that account, and the auditor had put a finger on the exact spot, then taken it away.",
           "followups": [
-            "What if the explanation cannot be corroborated?",
+            "How is a difference that stays unexplained treated?",
             "Whom besides management can the auditor ask?",
             "What documentation does the standard require?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-analytical-procedures.investigating-differences.card-plain": 2,
         "aud-analytical-procedures.investigating-differences.card-example": 1,
-        "aud-analytical-procedures.investigating-differences.card-matters": 1
+        "aud-analytical-procedures.investigating-differences.card-matters": 2
       }
     },
     {

@@ -3,16 +3,16 @@
   "hash": "cd7e83996cc2",
   "answers": [
     {
-      "id": "MCQ-BAR-01234.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01234.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $6,500,000; $6,300,000. The budgetary comparison schedule measures actual amounts the same way as the budget, which counts open orders as expenditures. The GAAP-basis statement never does.\n\n**$6,300,000; $6,300,000.** This ignores the budgetary basis. Because Bear City's budget treats outstanding encumbrances as expenditures, the budgetary comparison schedule includes them, so that actual amounts are measured the same way as the budget they are compared with.\n\n**$6,300,000; $6,500,000.** This reverses the two bases. The $200,000 of outstanding orders counts as expenditures only on the budgetary basis. In the GAAP statement, an open purchase order is never an expenditure.\n\n**$6,500,000; $6,300,000.** This is the answer. The schedule adds the outstanding encumbrances to GAAP expenditures: $6,300,000 + $200,000 = $6,500,000. The statement of revenues, expenditures, and changes in fund balances reports only the $6,300,000 of GAAP-basis expenditures.\n\n**$6,500,000; $6,500,000.** This treats the outstanding encumbrances as GAAP expenditures. An open purchase order is not an expenditure or a liability in the GAAP statements, because nothing has been received.\n\nThe fact that no encumbrances were outstanding at the beginning of the year keeps the adjustment simple: only the $200,000 at year-end needs adding. The $200,000 difference is one of the items in the reconciliation of budgetary amounts to GAAP.",
       "followups": [
         "How is the $200,000 shown in fund balance?",
-        "Is the $200,000 a liability in the GAAP balance sheet?",
-        "Why does the schedule use the budgetary basis at all?"
+        "What if $50,000 of encumbrances had been outstanding at the start?",
+        "What entry records an encumbrance when an order is placed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01234.mcq-concept.v2",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01234.mcq-explain-choices": 1,
+    "MCQ-BAR-01234.mcq-explain-choices": 2,
     "MCQ-BAR-01234.mcq-concept": 2,
     "MCQ-BAR-01234.mcq-steps": 1
   }

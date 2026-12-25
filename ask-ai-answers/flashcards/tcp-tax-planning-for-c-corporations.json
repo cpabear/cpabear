@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.built-in-loss-contribution.card-matters.v1",
+          "id": "tcp-tax-planning-for-c-corporations.built-in-loss-contribution.card-matters.v2",
           "preset": "card-matters",
-          "text": "A corporation that writes the land down at $100,000 and later sells it for $70,000 reports a $30,000 loss that is not its own. It underpays by 21% × $30,000 = $6,300, while the shareholder still holds the same loss in the stock.\n\nThe choice between the two matters just as much. Left alone, the loss sits in shares that a founder may not sell for decades. With the election, the corporation can use it as soon as it sells or depreciates the property. Nobody can make that election by themselves, so it has to come up when the property is transferred, not years later.",
+          "text": "A corporation that records the land at $100,000 and later sells it for $70,000 reports a $30,000 loss that is not its own. It underpays by 21% × $30,000 = $6,300, while the shareholder still holds the same loss in the stock.\n\nThe choice between the two matters just as much. Left alone, the loss sits in shares that a founder may not sell for decades. With the election, the corporation can use it as soon as it sells or depreciates the property. Nobody can make that election by themselves, so it has to come up when the property is transferred, not years later.",
           "followups": [
             "How could the owner deduct the loss right away?",
             "What happens when appreciated property is contributed?",
             "Does Section 351 defer losses as well as gains?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-c-corporations.built-in-loss-contribution.card-plain": 1,
         "tcp-tax-planning-for-c-corporations.built-in-loss-contribution.card-example": 1,
-        "tcp-tax-planning-for-c-corporations.built-in-loss-contribution.card-matters": 1
+        "tcp-tax-planning-for-c-corporations.built-in-loss-contribution.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.capital-contribution-and-section-1244.card-matters.v1",
+          "id": "tcp-tax-planning-for-c-corporations.capital-contribution-and-section-1244.card-matters.v2",
           "preset": "card-matters",
           "text": "With no capital gains, an individual can deduct only $3,000 of capital loss a year against other income. At a 24% rate, Morgan's extra $10,000 would have saved $2,400 at once as an ordinary loss. As a capital loss it saves $720 this year, and the rest trickles in over the next three.\n\nThe two choices looked the same on the day the money went in, and issuing shares would have cost almost nothing. Owners usually add money when a company is struggling, which is exactly when a loss is most likely, so that is the moment to ask for stock.",
           "followups": [
             "When does a corporation pass the $1,000,000 limit?",
             "How is a worthless loan to the corporation treated?",
-            "Does the contribution still increase stock basis?"
+            "Is there a yearly limit on the ordinary loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-c-corporations.capital-contribution-and-section-1244.card-plain": 1,
         "tcp-tax-planning-for-c-corporations.capital-contribution-and-section-1244.card-steps": 1,
-        "tcp-tax-planning-for-c-corporations.capital-contribution-and-section-1244.card-matters": 1
+        "tcp-tax-planning-for-c-corporations.capital-contribution-and-section-1244.card-matters": 2
       }
     },
     {

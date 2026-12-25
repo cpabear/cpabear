@@ -405,7 +405,7 @@ function SectionExplorer() {
             aria-selected={i === active}
             aria-controls="section-panel"
             tabIndex={i === active ? 0 : -1}
-            className={styles.tab}
+            className={clsx("cpab-tap", styles.tab)}
             title={name}
             onClick={() => setActive(i)}
           >

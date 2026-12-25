@@ -152,9 +152,12 @@ const config: Config = {
     "https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap",
     // Body text (see --cpab-font-body in src/css/custom.css)
     "https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap",
-    // The exam sections' codes (.cpab-code in src/css/custom.css): the font's
-    // widest cut, with the letters of the six codes alone, about 3 KB
-    "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,400..600&display=swap&text=ABCDEFGIPRSTU",
+    // The wordmark and the exam sections' codes (.cpab-wordmark and .cpab-code
+    // in src/css/custom.css).
+    // TODO: load only their letters, 8 KB (TODO.md has the link). For now, this
+    // is all of Archivo, to try it on other text: every width (62% to 125%),
+    // weight, and letter, about 90 KB for Latin.
+    "https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap",
     {
       href: "https://cdn.jsdelivr.net/npm/katex@0.16.47/dist/katex.min.css",
       type: "text/css",
@@ -314,12 +317,11 @@ const config: Config = {
       },
     },
     navbar: {
-      // A trial of the 3D logo bear (static/img/cpabear-logo-3d.webp, the
-      // beam diagram's bear on its broomstick), with the book's name beside
-      // it, as on the sign-in pages. The dark-mode copy gives its black hat
-      // a light rim, so the hat stands out from the dark page. The image has
-      // no alt text, since the name beside it already names the link.
-      title: "CPA Bear",
+      // The logo bear (static/img/cpabear-logo-3d.webp, the beam diagram's
+      // bear on its broomstick), with the wordmark beside it, as on the
+      // sign-in pages (src/theme/Navbar/Logo). The dark-mode copy gives its
+      // black hat a light rim, so the hat stands out from the dark page. The
+      // image has no alt text, since the link has a name of its own.
       logo: {
         alt: "",
         src: "img/cpabear-logo-3d.webp",
@@ -383,7 +385,7 @@ const config: Config = {
       hideOnScroll: true,
     },
     // Three columns (src/theme/Footer/Layout): the 3D logo bear and the
-    // book's name, then these two link columns.
+    // wordmark, then these two link columns.
     footer: {
       style: "light",
       logo: {

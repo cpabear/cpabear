@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-nontaxable-disposition-of-assets.boot-given.card-matters.v1",
+          "id": "tcp-nontaxable-disposition-of-assets.boot-given.card-matters.v2",
           "preset": "card-matters",
           "text": "An owner who throws in appreciated stock to even up an exchange may report no gain at all, on the idea that the whole deal is tax-deferred. The stock's gain belongs on that year's return, and leaving it off means back tax, interest, and perhaps a penalty.\n\nThere is a loss on the other side as well. If the preparer forgets to add boot given to the new basis, the owner depreciates too little and reports too much gain on a later sale, paying tax twice on the same money. Cash is the cleaner way to even up a trade, when the owner has it.",
           "followups": [
             "How does boot given affect realized gain?",
             "Can borrowed cash be used as boot given?",
-            "Does giving boot ever trigger the real estate gain?"
+            "Does assuming the other owner's mortgage count as boot given?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-nontaxable-disposition-of-assets.boot-given.card-plain": 1,
         "tcp-nontaxable-disposition-of-assets.boot-given.card-example": 1,
-        "tcp-nontaxable-disposition-of-assets.boot-given.card-matters": 1
+        "tcp-nontaxable-disposition-of-assets.boot-given.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-nontaxable-disposition-of-assets.like-kind-two-mortgages.card-matters.v1",
+          "id": "tcp-nontaxable-disposition-of-assets.like-kind-two-mortgages.card-matters.v2",
           "preset": "card-matters",
           "text": "Debt relief creates taxable gain with no cash to pay it. Priya leaves the closing with a new building and an empty envelope, yet owes tax on $50,000. Owners who are surprised by this may have to borrow to pay the bill.\n\nSomeone who sees it before closing has choices. If Priya pays $50,000 of cash toward the new building or takes on a new mortgage as large as the old one, there is no net relief and nothing to recognize. After closing, the choice is gone. That is why a preparer asks for the loan balances on both properties while the deal is still being drafted.",
           "followups": [
             "Which documents show the mortgage balances?",
-            "Does cash paid offset the debt relief?",
+            "How would $10,000 of cash received change Priya's gain?",
             "When will Priya's deferred gain be taxed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-nontaxable-disposition-of-assets.like-kind-two-mortgages.card-plain": 1,
         "tcp-nontaxable-disposition-of-assets.like-kind-two-mortgages.card-steps": 1,
-        "tcp-nontaxable-disposition-of-assets.like-kind-two-mortgages.card-matters": 1
+        "tcp-nontaxable-disposition-of-assets.like-kind-two-mortgages.card-matters": 2
       }
     },
     {
@@ -970,22 +970,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-nontaxable-disposition-of-assets.conversion-partial-reinvestment.card-matters.v1",
+          "id": "tcp-nontaxable-disposition-of-assets.conversion-partial-reinvestment.card-matters.v2",
           "preset": "card-matters",
-          "text": "A gain of $280,000 taxed at once could take a large bite out of the money needed to rebuild. The election cuts the taxable part to $40,000, but only down to what was really reinvested. An owner who spends the last $40,000 on inventory and reports no gain has underreported income.\n\nIt also puts a price on the last dollars. Each dollar spent on the replacement, up to $500,000, moves one dollar of gain from now to later. An owner planning a $40,000 addition to the new warehouse anyway may want to do it within the replacement period.",
+          "text": "A gain of $280,000 taxed at once could take a large bite out of the money needed to rebuild. The election cuts the taxable part to $40,000, but only down to what was really reinvested. An owner who spends the last $40,000 on inventory and reports no gain has underreported income.\n\nIt also puts a price on the last dollars. Each dollar of replacement cost from $220,000 to $500,000 moves one dollar of gain from now to later. An owner planning a $40,000 addition to the new warehouse anyway may want to do it within the replacement period.",
           "followups": [
             "What counts as the cost of the replacement?",
             "By what date must the money be reinvested?",
             "How is the lower basis recovered or taxed later?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-nontaxable-disposition-of-assets.conversion-partial-reinvestment.card-plain": 1,
         "tcp-nontaxable-disposition-of-assets.conversion-partial-reinvestment.card-steps": 1,
-        "tcp-nontaxable-disposition-of-assets.conversion-partial-reinvestment.card-matters": 1
+        "tcp-nontaxable-disposition-of-assets.conversion-partial-reinvestment.card-matters": 2
       }
     },
     {
@@ -1017,22 +1017,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-nontaxable-disposition-of-assets.conversion-with-mortgage.card-matters.v1",
+          "id": "tcp-nontaxable-disposition-of-assets.conversion-with-mortgage.card-matters.v2",
           "preset": "card-matters",
           "text": "An owner who gets a $300,000 check and buys a $300,000 building feels fully reinvested. The return says otherwise: up to $100,000 of gain is taxed, for money that went to the bank and never reached the owner. That is a painful surprise in the year after a fire.\n\nKnowing that loans count opens the way out. An owner whose cash is needed for wages and stock can still defer the entire gain by borrowing to buy a building that costs $400,000 or more. Someone who thinks the insurance money itself must go into the building may give up a deferral that was well within reach.",
           "followups": [
             "What document shows the payment to the lender?",
-            "Can the owner use the insurance cash for inventory?",
+            "How is the new building's basis figured?",
             "What if the insurer pays in two different years?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-nontaxable-disposition-of-assets.conversion-with-mortgage.card-plain": 1,
         "tcp-nontaxable-disposition-of-assets.conversion-with-mortgage.card-steps": 2,
-        "tcp-nontaxable-disposition-of-assets.conversion-with-mortgage.card-matters": 1
+        "tcp-nontaxable-disposition-of-assets.conversion-with-mortgage.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-nontaxable-disposition-of-assets.conversion-gain-cap.card-matters.v1",
+          "id": "tcp-nontaxable-disposition-of-assets.conversion-gain-cap.card-matters.v2",
           "preset": "card-matters",
           "text": "Skipping the comparison would have Morgan pay tax on $80,000, including $20,000 that is just the return of Morgan's own money. Most software will catch this only if someone enters the old basis correctly.\n\nThere is a planning point too. The first $140,000 spent on a replacement defers nothing, because it only puts back the old basis. A $120,000 purchase therefore gets Morgan no deferral at all, while a $200,000 one would defer the full $60,000. An owner choosing between a cheap replacement and a full one should see both tax bills before signing.",
           "followups": [
             "How much gain would a $180,000 replacement defer?",
-            "What must Morgan spend to defer the whole gain?",
+            "When does Morgan's replacement period end?",
             "Would Morgan's gain be capital or ordinary?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-nontaxable-disposition-of-assets.conversion-gain-cap.card-plain": 1,
         "tcp-nontaxable-disposition-of-assets.conversion-gain-cap.card-steps": 1,
-        "tcp-nontaxable-disposition-of-assets.conversion-gain-cap.card-matters": 1
+        "tcp-nontaxable-disposition-of-assets.conversion-gain-cap.card-matters": 2
       }
     },
     {

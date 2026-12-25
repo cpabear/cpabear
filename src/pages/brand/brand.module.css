@@ -179,6 +179,10 @@
   height: 11rem;
 }
 
+.logos .wordmark {
+  height: 4rem;
+}
+
 .logos,
 .pair {
   display: grid;
@@ -222,25 +226,6 @@
   line-height: 1.5;
 }
 
-.lockup {
-  display: inline-flex;
-  align-items: center;
-  /* 20% of the bear's height */
-  gap: 0.8rem;
-}
-
-.lockupLogo {
-  height: 4rem;
-}
-
-.lockupName {
-  /* 45% of the bear's height */
-  font-size: 1.8rem;
-  font-weight: 600;
-  letter-spacing: -0.025em;
-  line-height: 1;
-}
-
 /* The space to keep clear: a quarter of the bear's height, inside a dashed
    line */
 .clearSpace {
@@ -269,10 +254,6 @@
 
 .sizes .smallest3d {
   height: 32px;
-}
-
-.sizes .smallestFlat {
-  height: 24px;
 }
 
 .misuses {

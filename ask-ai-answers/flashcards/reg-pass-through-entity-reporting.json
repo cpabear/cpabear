@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-matters.v1",
+          "id": "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-matters.v2",
           "preset": "card-matters",
           "text": "Partners can owe tax on money they never received. At a 24% rate, tax on $50,000 is $12,000, so this partner's whole distribution goes to the IRS. With no distribution, the partner would have to find the $12,000 somewhere else, which is why many partnership agreements require a payout large enough to cover the tax.\n\nA partner who reports only the cash understates income by $38,000 here, and the IRS will notice, because it receives a copy of the K-1. A partner who also reports the distribution as income overpays, and gets no credit for it unless they amend the return.",
           "followups": [
             "How does the partnership agreement set each partner's share?",
-            "Would the answer change with no cash distributed?",
+            "Does the partner's basis rise by the $50,000?",
             "What happens if the partnership has a loss instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-plain": 1,
         "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-steps": 1,
-        "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-matters": 1
+        "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-matters": 2
       }
     },
     {
@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-matters.v1",
+          "id": "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-matters.v2",
           "preset": "card-matters",
           "text": "A seller can be taxed on profit earned after they left. Suppose that the whole $73,000 came from one contract signed in November. The seller, gone since April, still reports $2,000 and owes tax on it, usually with no distribution to pay it from.\n\nClosing the books on the sale date would move that income to the buyer, but it takes the agreement of the corporation and every affected shareholder, and the buyer has no reason to agree once the stock is sold. A careful seller therefore settles the point in the sale contract, before giving up any bargaining power.",
           "followups": [
             "When would a buyer prefer closing the books?",
             "Which shareholders count as affected?",
-            "Does the seller's share follow days or an agreement?"
+            "How is a midyear sale of a partnership interest treated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-plain": 1,
         "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-steps": 1,
-        "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-matters": 1
+        "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-matters": 2
       }
     },
     {
@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-matters.v1",
+          "id": "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-matters.v2",
           "preset": "card-matters",
           "text": "Each schedule applies its own rate or limit, so a misplaced item changes the tax. Put a $10,000 long-term capital gain on Schedule E with the business income, and an owner in the 24% bracket pays $2,400 instead of $1,500 at the 15% rate.\n\nMistakes run the other way too. A charitable gift subtracted from business income on Schedule E escapes the limits on Schedule A, and a capital loss put there escapes the $3,000 cap. Either one understates the tax. The IRS gets its own copy of every K-1, item by item, so the owner is likely to hear about it.",
           "followups": [
             "What are the most common separately stated items?",
             "Do passive activity rules apply to K-1 income?",
-            "How do guaranteed payments get reported?"
+            "Which K-1 items go on Form 4797?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-plain": 1,
         "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-example": 2,
-        "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-matters": 1
+        "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-matters": 2
       }
     },
     {

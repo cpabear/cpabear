@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00079",
+  "hash": "b2b5f613f01a",
+  "answers": [
+    {
+      "id": "TBS-TCP-00079.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A deferred exchange puts off gain on real property only if the owner never has the money and meets every deadline.\n\n- **45 days.** Name the replacement in writing. The list may have three properties of any value, or more if their total is within 200% of the value given up.\n- **180 days.** Receive the replacement by then, or by the due date of that year's return with extensions, whichever is earlier.\n- **Related parties.** An exchange fails if a relative sells the replacement for cash. In a direct swap, both sides must keep their property for two years.\n\nAn exchange that fails is an ordinary taxable sale. One that qualifies is taxed only on cash or other boot received. Test each of Corbinian's exchanges against all of the rules.\n\nSee [Deferred (Starker) Exchanges](/tcp/property-transactions/nontaxable-disposition-of-assets#deferred-starker-exchanges).",
+      "followups": [
+        "What if I find the replacement before I sell?",
+        "What counts as boot in an exchange?",
+        "Does a home or a vacation house qualify?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00079.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Warehouse (B2, C2).** The notice came on day 37 and the building on day 169. Three properties may have any total value, so the exchange qualifies, with no rule broken. The $50,000 of cash that Tilden returned is boot, and it is less than the $370,000 realized, so the gain recognized is $50,000.\n2. **Duplex (B3, C3).** Four properties are allowed only up to 200% × $500,000 = $1,000,000, and these total $1,250,000. The exchange fails, with too many properties identified. The whole gain is taxed: $500,000 - $260,000 = $240,000.\n3. **Farmland (B4, C4).** Day 180 was April 18, 2027, but the return was due on April 15 with no extension. The orchard came on April 16, so the exchange fails, with the replacement received too late. The gain is $640,000 - $210,000 = $430,000.\n4. **Office condominium (B5, C5).** Corbinian's sister sold the replacement and kept the money, so the exchange fails because a related party was paid cash. The gain is $420,000 - $180,000 = $240,000.\n5. **Parking lot (B6, C6).** The buyer's money went into Corbinian's own account, so the exchange fails because the owner received the proceeds. The gain is $350,000 - $140,000 = $210,000.\n6. **Retail building (second table, B2).** The gain put off is $370,000 - $50,000 = $320,000. Basis is value less that gain: $750,000 - $320,000 = $430,000.\n7. **Medical office (B3).** No gain was put off, so basis is the cost, $420,000.\n8. **The 2025 swap (B4).** Hesper sold within two years, so Corbinian's deferred gain is taxed in 2026: $240,000 - $95,000 = $145,000.\n9. **Saving exchange 3 (B5).** Corbinian should have requested an extension of time to file the 2026 return. The limit would then have been day 180, two days after the closing.",
+      "followups": [
+        "Can a taxpayer choose to report the gain instead?",
+        "When does the two-year rule for relatives not apply?",
+        "How does a mortgage on either property change the boot?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00079.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Properties Given Up.** The transfer date starts both clocks for each exchange. The net price is also the yardstick for the total value of the properties named. The price less the adjusted basis is the gain realized, which is the most that can be taxed. The selling costs are already out of the price.\n\n**Identification and Replacement.** For each exchange, count the days from the transfer to the notice and to the day the replacement was received. Then count the properties named, and use their total value only if the number calls for it. The price paid is for the basis questions and for finding any money left over.\n\n**File Notes.** Look for who held the money, who sold each replacement, and what happened to any cash left over. The filing date and the missing extension affect the end of an exchange period, so check them against exchange 3. The 2025 swap is for its own row in the second table: count the time until Hesper's sale.",
+      "followups": [
+        "What if I add my own cash to the purchase?",
+        "When does the 200% limit matter?",
+        "What must an intermediary do to keep the exchange valid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00079.tbs-concept": 1,
+    "TBS-TCP-00079.tbs-steps": 1,
+    "TBS-TCP-00079.tbs-exhibits": 1
+  }
+}

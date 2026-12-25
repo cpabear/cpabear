@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-derivatives-and-hedge-accounting.bifurcation-criteria.card-matters.v1",
+          "id": "bar-derivatives-and-hedge-accounting.bifurcation-criteria.card-matters.v2",
           "preset": "card-matters",
-          "text": "A missed split hides a bet inside a loan. The note sits at amortized cost while the gold feature grows, so the liability and the borrowing cost are both too low until the extra payment comes due, and lenders have relied on those figures in the meantime.\n\nA split that was not needed does harm too. If the hybrid is already at fair value through earnings, recording the feature again counts the same gain or loss twice. And the company pays for a valuation every period to produce a number nobody needed.",
+          "text": "A missed split hides a bet inside a loan. Say a note pays more when gold rises. It sits at amortized cost while that feature grows, so the liability and the borrowing cost are both too low until the extra payment comes due, and lenders rely on both meanwhile.\n\nA split that was not needed does harm too. If the hybrid is already at fair value through earnings, recording the feature again counts the same gain or loss twice. And the company pays each period for a valuation nobody needed.",
           "followups": [
             "Which condition is most often overlooked?",
             "What happens to the discount created by the split?",
             "What if the feature is not an option?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-derivatives-and-hedge-accounting.bifurcation-criteria.card-plain": 2,
         "bar-derivatives-and-hedge-accounting.bifurcation-criteria.card-example": 1,
-        "bar-derivatives-and-hedge-accounting.bifurcation-criteria.card-matters": 1
+        "bar-derivatives-and-hedge-accounting.bifurcation-criteria.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-derivatives-and-hedge-accounting.bifurcated-note-entry.card-matters.v1",
+          "id": "bar-derivatives-and-hedge-accounting.bifurcated-note-entry.card-matters.v2",
           "preset": "card-matters",
           "text": "Record the note at $3,000,000 and forget the feature, and two numbers go wrong. The balance sheet leaves out an obligation that grows with the price of gold. And interest expense is too low every year, because the $120,000 given to lenders in the form of the gold feature is part of what the borrowing costs.\n\nAnyone comparing the company's borrowing rate with that of a competitor that issued plain debt would think it got a better deal. If gold then climbs, the extra payment at maturity reaches shareholders as a shock instead of a loss reported along the way.",
           "followups": [
-            "Where are later changes in the feature reported?",
+            "Can the issuer avoid separating the feature?",
             "What makes a gold feature unrelated to debt?",
             "Is the host remeasured at fair value too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-derivatives-and-hedge-accounting.bifurcated-note-entry.card-plain": 1,
         "bar-derivatives-and-hedge-accounting.bifurcated-note-entry.card-steps": 1,
-        "bar-derivatives-and-hedge-accounting.bifurcated-note-entry.card-matters": 1
+        "bar-derivatives-and-hedge-accounting.bifurcated-note-entry.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-derivatives-and-hedge-accounting.hedge-documentation-timing.card-matters.v1",
+          "id": "bar-derivatives-and-hedge-accounting.hedge-documentation-timing.card-matters.v2",
           "preset": "card-matters",
           "text": "Two months of missing paperwork can put a swing in a public company's first-quarter profit that has nothing to do with its business, and nothing done later removes it. The swap protected the company the whole time. The reported results simply do not show it.\n\nIt is more serious when nobody notices. If the company used hedge accounting from January 1 and an auditor later finds that the file was completed in March, the gains and losses sent to OCI belonged in earnings. Investors who bought or sold on those results were working from the wrong number.",
           "followups": [
-            "What accounting applies before designation?",
+            "What must the hedge documentation include?",
             "Who counts as a public business entity here?",
-            "Can hedge accounting be applied retroactively?"
+            "How late may a private company finish its documentation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-derivatives-and-hedge-accounting.hedge-documentation-timing.card-plain": 1,
         "bar-derivatives-and-hedge-accounting.hedge-documentation-timing.card-example": 1,
-        "bar-derivatives-and-hedge-accounting.hedge-documentation-timing.card-matters": 1
+        "bar-derivatives-and-hedge-accounting.hedge-documentation-timing.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-derivatives-and-hedge-accounting.shortcut-method.card-matters.v1",
+          "id": "bar-derivatives-and-hedge-accounting.shortcut-method.card-matters.v2",
           "preset": "card-matters",
           "text": "For a company with one plain swap on one loan, the shortcut saves a valuation and a statistical test every quarter. That is a real cost for a small finance team.\n\nIt also tempts people to stretch it. If the terms do not truly match, perhaps because the loan can be prepaid or the swap had value on day one, the assumption of a perfect hedge was never allowed. Gains and losses may then have to be moved back into earnings for every period it was used, and a company that reported steady profits has to tell its lenders and investors otherwise.",
           "followups": [
             "How is effectiveness assessed without the shortcut?",
-            "Does the shortcut remove the need for documentation?",
+            "Must the swap expire when the hedged debt matures?",
             "What makes a swap's starting value zero?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-derivatives-and-hedge-accounting.shortcut-method.card-plain": 1,
         "bar-derivatives-and-hedge-accounting.shortcut-method.card-example": 1,
-        "bar-derivatives-and-hedge-accounting.shortcut-method.card-matters": 1
+        "bar-derivatives-and-hedge-accounting.shortcut-method.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-derivatives-and-hedge-accounting.three-hedge-types.card-matters.v1",
+          "id": "bar-derivatives-and-hedge-accounting.three-hedge-types.card-matters.v2",
           "preset": "card-matters",
-          "text": "Put a gain in the wrong place, and two years are wrong instead of one. A company that takes a fuel hedge's gain into earnings today looks more profitable this year. Next year, when the expensive fuel is used, there is nothing left to soften the cost, and profit drops for no reason a manager could explain.\n\nBonuses, earnings per share, and loan covenants are built on net income, not OCI. So whether $40,000 lands above or below that line can decide whether an executive is paid or a lender calls.",
+          "text": "Put a gain in the wrong place, and two years are wrong instead of one. A company that takes a fuel hedge's gain into earnings today looks more profitable this year. Next year, when the expensive fuel is used, there is nothing left to soften the cost, and profit drops for no reason a manager could explain.\n\nBonuses, earnings per share, and loan covenants are built on net income, not OCI. So whether a gain lands above or below that line can decide whether an executive is paid or a lender calls.",
           "followups": [
             "Where does AOCI appear on the balance sheet?",
             "What triggers a reclassification to earnings?",
             "Which hedge adjusts the hedged item's carrying amount?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-derivatives-and-hedge-accounting.three-hedge-types.card-plain": 1,
         "bar-derivatives-and-hedge-accounting.three-hedge-types.card-example": 1,
-        "bar-derivatives-and-hedge-accounting.three-hedge-types.card-matters": 1
+        "bar-derivatives-and-hedge-accounting.three-hedge-types.card-matters": 2
       }
     },
     {
@@ -1205,22 +1205,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-derivatives-and-hedge-accounting.cash-flow-hedge-entry.card-matters.v1",
+          "id": "bar-derivatives-and-hedge-accounting.cash-flow-hedge-entry.card-matters.v2",
           "preset": "card-matters",
           "text": "Suppose the $15,000 went to earnings. A company that did what it set out to do, lock in its interest cost, would report a loss for it, and shareholders might press management to stop hedging.\n\nKeeping it in OCI has a cost of its own: a reader who stops at net income never sees it. The $15,000 is still a liability on the balance sheet, and it lowers equity through AOCI. It says that the company will be paying more than the market rate for a while, which a lender or a buyer would want to know.",
           "followups": [
-            "Is ineffectiveness still reported in earnings?",
+            "Which components can be excluded from the assessment?",
             "What does the same rate drop do in a fair value hedge?",
             "How is AOCI reclassified over the loan's life?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-derivatives-and-hedge-accounting.cash-flow-hedge-entry.card-plain": 1,
         "bar-derivatives-and-hedge-accounting.cash-flow-hedge-entry.card-example": 1,
-        "bar-derivatives-and-hedge-accounting.cash-flow-hedge-entry.card-matters": 1
+        "bar-derivatives-and-hedge-accounting.cash-flow-hedge-entry.card-matters": 2
       }
     },
     {
@@ -1346,22 +1346,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-derivatives-and-hedge-accounting.cash-flow-hedge-settlement.card-matters.v1",
+          "id": "bar-derivatives-and-hedge-accounting.cash-flow-hedge-settlement.card-matters.v2",
           "preset": "card-matters",
           "text": "Forget the second entry, and the cash still balances, which is why the error survives. But interest expense stays $20,000 too high, net income is too low, and the gain sits in AOCI with nothing left to wait for. Management would look at the hedge and think it had done nothing.\n\nThe other mistake is to credit a gain when the cash arrives and also release the amount from AOCI. That counts the same $20,000 twice, and owners could draw a dividend or a bonus on profit that does not exist.",
           "followups": [
-            "What line should the reclassified gain appear in?",
+            "How would the entries change if the company paid instead?",
             "How do these entries spread over a longer loan?",
             "What is net interest expense after both entries?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-derivatives-and-hedge-accounting.cash-flow-hedge-settlement.card-plain": 1,
         "bar-derivatives-and-hedge-accounting.cash-flow-hedge-settlement.card-example": 1,
-        "bar-derivatives-and-hedge-accounting.cash-flow-hedge-settlement.card-matters": 1
+        "bar-derivatives-and-hedge-accounting.cash-flow-hedge-settlement.card-matters": 2
       }
     },
     {
@@ -1440,22 +1440,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-matters.v1",
+          "id": "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-matters.v2",
           "preset": "card-matters",
           "text": "Release the full $80,000 on the day the copper arrives, and that quarter shows $80,000 of profit before a single product is sold. Later quarters then carry copper at the full market price, with nothing to soften it, so margins look strong and then weak for no real reason.\n\nPeople act on those margins. A sales manager who sees the later figures might raise prices on products that are still profitable at the cost the company locked in, and lose customers to a competitor. Matching the gain to the sales keeps the reported cost close to the locked-in price.",
           "followups": [
             "Why does the gain not reduce inventory?",
             "What if the purchase is cancelled?",
-            "Where does the gain sit until then?"
+            "What would change if AOCI held a loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-plain": 1,
         "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-steps": 2,
-        "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-matters": 1
+        "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-matters": 2
       }
     },
     {
@@ -1722,22 +1722,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-derivatives-and-hedge-accounting.ending-fair-value-hedge.card-matters.v1",
+          "id": "bar-derivatives-and-hedge-accounting.ending-fair-value-hedge.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppose the $30,000 could be taken to earnings as soon as a hedge ended. A manager short of a profit target could end a hedge in the last week of the quarter and book $30,000 on the spot. Spreading it over the debt's remaining life takes away that lever.\n\nIgnoring the adjustment is a slower mistake. The note would still be on the books at $1,030,000 on the day the company repays $1,000,000, and an odd gain would appear in that final year. Interest expense in every year before it would have been too high, so the borrowing looked costlier than it was.",
+          "text": "Suppose a hedge has added $30,000 to a $1,000,000 note, and that amount could go to earnings as soon as the hedge ended. A manager short of a profit target could end it in the last week of the quarter and book $30,000 on the spot. Spreading it over the debt's remaining life takes away that lever.\n\nIgnoring the adjustment is a slower mistake. The note would still be on the books at $1,030,000 on the day the company repays $1,000,000, and an odd gain would appear in that final year. Interest expense in every year before it would have been too high.",
           "followups": [
             "Why are prior periods left unchanged?",
             "When does the amortization start?",
             "What ends a fair value hedge?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-derivatives-and-hedge-accounting.ending-fair-value-hedge.card-plain": 1,
         "bar-derivatives-and-hedge-accounting.ending-fair-value-hedge.card-example": 1,
-        "bar-derivatives-and-hedge-accounting.ending-fair-value-hedge.card-matters": 1
+        "bar-derivatives-and-hedge-accounting.ending-fair-value-hedge.card-matters": 2
       }
     },
     {

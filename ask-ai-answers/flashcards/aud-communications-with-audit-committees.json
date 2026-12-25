@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-communications-with-audit-committees.clearly-trivial-cutoff.card-matters.v1",
+          "id": "aud-communications-with-audit-committees.clearly-trivial-cutoff.card-matters.v2",
           "preset": "card-matters",
-          "text": "Use materiality as the cutoff and the board gets a blank page every year, however many errors management refuses to fix. Kodiak could carry $400,000 of known errors, all pushing income up, and its directors would sign off believing that there were none.\n\nA dishonest manager can use that gap by keeping each trick just under the line. A low cutoff shows the pattern: nine errors, all in the same direction, is a story that no single one tells. It also spares the board a list of coffee receipts, so what it does get is worth reading.",
+          "text": "Use materiality as the cutoff and the board gets a blank page every year, however many errors management refuses to fix. A company could carry $400,000 of known errors, all raising income, and its directors would sign off believing that there were none.\n\nA dishonest manager can use that gap by keeping each trick just under the line. A low cutoff shows the pattern: nine errors, all in the same direction, is a story that no single one tells. It also spares the board a list of coffee receipts, so what it does get is worth reading.",
           "followups": [
             "Can an error below materiality still be material?",
             "What does the auditor ask the board to do?",
             "How are uncorrected errors added up?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-communications-with-audit-committees.clearly-trivial-cutoff.card-plain": 1,
         "aud-communications-with-audit-committees.clearly-trivial-cutoff.card-example": 1,
-        "aud-communications-with-audit-committees.clearly-trivial-cutoff.card-matters": 1
+        "aud-communications-with-audit-committees.clearly-trivial-cutoff.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-communications-with-audit-committees.independence-nonissuers.card-matters.v1",
+          "id": "aud-communications-with-audit-committees.independence-nonissuers.card-matters.v2",
           "preset": "card-matters",
-          "text": "Taking the public company rule for a universal one wastes a private client's money and can put a firm in the odd position of \"correcting\" a file that had nothing wrong with it.\n\nThe other mistake is to hear \"not required\" as \"not relevant.\" A lender to a private company trusts its audited statements just as an investor trusts a public one's. If the firm designed the client's inventory system and nobody on the board was told, the lender may learn of it only after a loss, and will ask how the firm could judge its own system. A short conversation would have been cheap.",
+          "text": "Taking the public company rule for a universal one wastes a private client's money and can put a firm in the odd position of \"correcting\" a file that had nothing wrong with it.\n\nThe other mistake is to hear \"not required\" as \"not relevant.\" A lender to a private company trusts its audited statements just as an investor trusts a public one's. If the firm helps with the client's bookkeeping and nobody on the board was told, the lender may learn of it only after a loss, and will ask how the firm could judge its own work. A short conversation would have been cheap.",
           "followups": [
             "What does an issuer's auditor affirm each year?",
             "Is independence itself required for nonissuer audits?",
             "Which relationships must be described for issuers?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-communications-with-audit-committees.independence-nonissuers.card-plain": 1,
         "aud-communications-with-audit-committees.independence-nonissuers.card-example": 1,
-        "aud-communications-with-audit-committees.independence-nonissuers.card-matters": 1
+        "aud-communications-with-audit-committees.independence-nonissuers.card-matters": 2
       }
     },
     {

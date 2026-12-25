@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-fund-balances-and-components.nonspendable-amounts.card-matters.v1",
+          "id": "bar-fund-balances-and-components.nonspendable-amounts.card-matters.v2",
           "preset": "card-matters",
-          "text": "A General Fund can look healthy with very little cash. If $400,000 of a $500,000 balance is road salt, fuel, and prepaid insurance, only $100,000 can meet a payroll. Lumped together, the figure would tell the council that it has five times what it can use.\n\nFor a permanent fund, the label guards a promise. Report a donor's principal as spendable, and a later council may use it to close a budget gap. That breaks the terms of the gift, invites a lawsuit, and ends the income that was supposed to buy books for good.",
+          "text": "A General Fund can look healthy with very little cash. If $400,000 of a $500,000 balance is road salt, fuel, and prepaid insurance, only $100,000 can meet a payroll. Lumped together, the figure would tell the council that it has five times what it can use.\n\nFor a permanent fund, the label guards a promise. Report a donor's principal as spendable, and a later council may use it to close a budget gap. That breaks the terms of the gift, invites a lawsuit, and ends the income that the gift was meant to provide forever.",
           "followups": [
             "Which classification do I pull out first?",
             "Is property held for resale nonspendable?",
             "Can a debt service fund have nonspendable amounts?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-fund-balances-and-components.nonspendable-amounts.card-plain": 1,
         "bar-fund-balances-and-components.nonspendable-amounts.card-example": 1,
-        "bar-fund-balances-and-components.nonspendable-amounts.card-matters": 1
+        "bar-fund-balances-and-components.nonspendable-amounts.card-matters": 2
       }
     },
     {
@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-fund-balances-and-components.assigned-intent.card-matters.v1",
+          "id": "bar-fund-balances-and-components.assigned-intent.card-matters.v2",
           "preset": "card-matters",
           "text": "This category gives honest shape to money that is neither free nor locked. A county that plans to use $2,000,000 of savings to balance next year's budget should not show it as available to everyone, because it is about to be spent.\n\nIt is also the easiest label to stretch. Assigning takes no vote, so an official could make most of the fund balance look spoken for while bargaining over wages. That is why the authority must come from the governing body, and why the notes have to name who may assign and under what policy. A reader can then judge how firm the plans are.",
           "followups": [
-            "What do the notes disclose about assigned amounts?",
+            "Can an assignment push unassigned fund balance below zero?",
             "Is a rainy day amount assigned?",
             "Where do assigned amounts go in net position?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-fund-balances-and-components.assigned-intent.card-plain": 1,
         "bar-fund-balances-and-components.assigned-intent.card-example": 1,
-        "bar-fund-balances-and-components.assigned-intent.card-matters": 1
+        "bar-fund-balances-and-components.assigned-intent.card-matters": 2
       }
     },
     {

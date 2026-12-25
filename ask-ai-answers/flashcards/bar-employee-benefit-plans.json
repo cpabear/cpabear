@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-employee-benefit-plans.plan-cash-flow-statement.card-matters.v1",
+          "id": "bar-employee-benefit-plans.plan-cash-flow-statement.card-matters.v2",
           "preset": "card-matters",
           "text": "A statement that answers nobody's question still costs money to prepare and audit, and in a 401(k) plan the participants often pay that cost through fees. The exemption spares them.\n\nThe encouragement matters when the ordinary statements hide a danger. A plan can show plenty of net assets and still be forced to sell a building at a bad price to meet this month's pensions, or watch its rent go to a lender first. Participants who saw only the total would not know that. For them the danger is not the size of the fund but whether cash will be there when the checks are due.",
           "followups": [
-            "Which plans does the exemption cover?",
+            "How does a plan measure investments without a market price?",
             "What counts as an asset that is not highly liquid?",
             "What must a defined benefit plan present instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-employee-benefit-plans.plan-cash-flow-statement.card-plain": 2,
         "bar-employee-benefit-plans.plan-cash-flow-statement.card-example": 1,
-        "bar-employee-benefit-plans.plan-cash-flow-statement.card-matters": 1
+        "bar-employee-benefit-plans.plan-cash-flow-statement.card-matters": 2
       }
     },
     {
@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-employee-benefit-plans.contract-value-exception.card-matters.v1",
+          "id": "bar-employee-benefit-plans.contract-value-exception.card-matters.v2",
           "preset": "card-matters",
           "text": "Report the contract at a market price below what participants can take out, and the plan would show a loss that none of them will ever bear. Some might panic and move their savings out of the safest choice in the plan.\n\nThe general rule, fair value, exists because it tells people what their money is worth to them. Here contract value does that job better. The exception is narrow for the same reason: once a contract does not guarantee participants their full balance, its market value matters to them again, and hiding a decline would hurt whoever withdraws last.",
           "followups": [
-            "Why are plan investments generally at fair value?",
+            "How are loans to participants measured?",
             "What is a guaranteed investment contract?",
             "When may a plan use net asset value instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-employee-benefit-plans.contract-value-exception.card-plain": 1,
         "bar-employee-benefit-plans.contract-value-exception.card-example": 1,
-        "bar-employee-benefit-plans.contract-value-exception.card-matters": 1
+        "bar-employee-benefit-plans.contract-value-exception.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-employee-benefit-plans.net-assets-computation.card-matters.v1",
+          "id": "bar-employee-benefit-plans.net-assets-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "If the plan reported $300,000 instead of $5,100,000, retirees would think that their pension fund was nearly empty. Kept apart, the two figures can be compared, and the comparison is what tells people whether the plan can pay.\n\nThe small liabilities count as well. The securities behind the $120,000 due to the broker are already in investments. Leave the debt out, and the plan is counting something it has not paid for. Its net assets would look $120,000 larger than they are, and participants and the sponsor would think that the plan was better funded than it is.",
+          "text": "Subtract the benefits as a liability, and the plan would report $5,100,000 - $4,800,000 = $300,000. Retirees would think their pension fund was nearly empty. Kept apart, the two figures can be compared, and the comparison is what tells people whether the plan can pay.\n\nThe small liabilities count as well. The securities behind the $120,000 due to the broker are already in investments. Leave the debt out, and the plan is counting something it has not paid for. Its net assets would look $120,000 larger than they are, and it would seem better funded than it is.",
           "followups": [
-            "How do I compute the funded status from these figures?",
+            "Where is the benefit obligation reported instead?",
             "What other liabilities can a plan have?",
             "Why are benefits measured at present value?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-employee-benefit-plans.net-assets-computation.card-plain": 1,
         "bar-employee-benefit-plans.net-assets-computation.card-steps": 1,
-        "bar-employee-benefit-plans.net-assets-computation.card-matters": 1
+        "bar-employee-benefit-plans.net-assets-computation.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-employee-benefit-plans.net-appreciation-definition.card-matters.v1",
+          "id": "bar-employee-benefit-plans.net-appreciation-definition.card-matters.v2",
           "preset": "card-matters",
           "text": "If only realized gains counted, a manager could shape the year's result by choosing what to sell: cash in the winners, keep the losers, and report $40,000 when the portfolio really gained $15,000. Participants would think that their fund had done nearly three times as well as it did.\n\nOne combined line removes that trick, because it is the same whatever was sold. It also saves plans from sorting thousands of trades into realized and unrealized for readers who care about only one thing: how much the investments' value changed while the plan held them.",
           "followups": [
-            "What investment income goes on other lines?",
+            "How does net appreciation change ending net assets?",
             "Why are plan investments at fair value?",
             "Must gains be broken down by type of investment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-employee-benefit-plans.net-appreciation-definition.card-plain": 1,
         "bar-employee-benefit-plans.net-appreciation-definition.card-steps": 1,
-        "bar-employee-benefit-plans.net-appreciation-definition.card-matters": 1
+        "bar-employee-benefit-plans.net-appreciation-definition.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-employee-benefit-plans.disclosures-of-both-plans.card-matters.v1",
+          "id": "bar-employee-benefit-plans.disclosures-of-both-plans.card-matters.v2",
           "preset": "card-matters",
           "text": "The statements show one line for net assets, and a lot can hide behind it. A plan may hold most of its money in the employer's own stock. If the company fails, its workers can lose their jobs and their savings in the same week. The notes on investments, related parties, and risks are where they can see that coming.\n\nThe tax note protects people too. A plan's favorable treatment depends on following the tax rules, and losing it could be costly for the plan and its participants. Silence on that point would leave them unaware of a problem that they cannot see in the numbers.",
           "followups": [
             "What are the three fair value levels?",
-            "What does the plan description cover?",
+            "Who counts as a related party of a plan?",
             "Which notes are only for defined contribution plans?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-employee-benefit-plans.disclosures-of-both-plans.card-plain": 1,
         "bar-employee-benefit-plans.disclosures-of-both-plans.card-example": 1,
-        "bar-employee-benefit-plans.disclosures-of-both-plans.card-matters": 1
+        "bar-employee-benefit-plans.disclosures-of-both-plans.card-matters": 2
       }
     },
     {

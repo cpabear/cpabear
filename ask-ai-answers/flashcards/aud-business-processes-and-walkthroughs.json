@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-business-processes-and-walkthroughs.information-processing-controls.card-matters.v1",
+          "id": "aud-business-processes-and-walkthroughs.information-processing-controls.card-matters.v2",
           "preset": "card-matters",
           "text": "\"They are honest people\" is a comforting finding, and it does not detect a $70,000 invoice that was posted twice by accident. Giving credit for good tone at the level of a particular balance means relying on something that never touches the balance.\n\nThe reverse also happens. A company may own an excellent matching system in a culture where managers release blocked invoices whenever a supplier complains. Judged on its own, the match looks strong. The auditor needs both views: the controls that act on the data, and the setting that decides whether they are respected.",
           "followups": [
             "How do entity-level controls affect the audit plan?",
-            "What does SAS 145 call these controls?",
+            "What are examples of information-processing controls?",
             "How do overrides weaken an automated match?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-business-processes-and-walkthroughs.information-processing-controls.card-plain": 1,
         "aud-business-processes-and-walkthroughs.information-processing-controls.card-example": 1,
-        "aud-business-processes-and-walkthroughs.information-processing-controls.card-matters": 1
+        "aud-business-processes-and-walkthroughs.information-processing-controls.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-business-processes-and-walkthroughs.estimate-controls.card-matters.v1",
+          "id": "aud-business-processes-and-walkthroughs.estimate-controls.card-matters.v2",
           "preset": "card-matters",
           "text": "A signature on the final figure can hide a lot. If the CFO approves an allowance of $200,000 without knowing that the aging left out one branch, the approval covers the loss rates at best. Nobody stood guard over the data.\n\nThe reviewer matters as much as the review. A junior accountant is not going to tell the head of sales that the forecast is wishful. When last year's figure, and the one before, both turned out too low, the pattern suggests lean estimates that flatter each year's profit. The owners learn the truth later, when the losses arrive.",
           "followups": [
-            "What pattern suggests management bias?",
+            "Which of the three inputs is most open to bias?",
             "How does the auditor use a look-back?",
             "Which report supports the allowance for credit losses?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-business-processes-and-walkthroughs.estimate-controls.card-plain": 1,
         "aud-business-processes-and-walkthroughs.estimate-controls.card-example": 1,
-        "aud-business-processes-and-walkthroughs.estimate-controls.card-matters": 1
+        "aud-business-processes-and-walkthroughs.estimate-controls.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-business-processes-and-walkthroughs.probing-questions.card-matters.v1",
+          "id": "aud-business-processes-and-walkthroughs.probing-questions.card-matters.v2",
           "preset": "card-matters",
           "text": "Errors and fraud live in the exceptions: the invoice that did not match, the file that failed, the two weeks when the reviewer was on vacation. A walk with no questions passes over all of it and leaves the auditor with a neat file and a false sense of order.\n\n\"Who does this when you are away?\" may bring the answer \"Nobody, I catch up.\" That is a gap of two weeks in August, when payments went out unreviewed. The person asked was never hiding it. The question was simply not put to them, and the company's money was exposed the whole time.",
           "followups": [
             "How do these answers show a design deficiency?",
             "What if two employees give different answers?",
-            "Where in the process should these questions be asked?"
+            "What are some examples of probing questions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-business-processes-and-walkthroughs.probing-questions.card-plain": 1,
         "aud-business-processes-and-walkthroughs.probing-questions.card-example": 1,
-        "aud-business-processes-and-walkthroughs.probing-questions.card-matters": 1
+        "aud-business-processes-and-walkthroughs.probing-questions.card-matters": 2
       }
     },
     {
@@ -1111,22 +1111,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-business-processes-and-walkthroughs.conversion-controls.card-matters.v1",
+          "id": "aud-business-processes-and-walkthroughs.conversion-controls.card-matters.v2",
           "preset": "card-matters",
-          "text": "An invoice lost in the move is an invoice nobody will ever chase. The customer is not going to mention it, the new system has never heard of it, and the company has quietly given away $24,000. Any error here becomes the starting balance for everything that follows.\n\nA project team under a deadline has every reason to call a small difference \"timing\" and go live on Monday. That is why someone outside the team approves the result. Once the old system is gone, the comparison can no longer be made, and the auditor who arrives in January has nothing to hold the new balances against.",
+          "text": "An invoice lost in the move is one nobody will ever chase. The customer is not going to mention it, the new system has never heard of it, and the company has quietly given away its money. Any error here becomes the starting balance for everything that follows.\n\nA project team under a deadline has every reason to call a small difference \"timing\" and go live on Monday. That is why someone outside the team approves the result. Once the old system is gone, the comparison can no longer be made, and the auditor who arrives in January has nothing to hold the new balances against.",
           "followups": [
             "How long should the old system be kept?",
             "Which assertions does a bad conversion threaten?",
             "Can the auditor test the conversion after year-end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-business-processes-and-walkthroughs.conversion-controls.card-plain": 1,
         "aud-business-processes-and-walkthroughs.conversion-controls.card-example": 1,
-        "aud-business-processes-and-walkthroughs.conversion-controls.card-matters": 1
+        "aud-business-processes-and-walkthroughs.conversion-controls.card-matters": 2
       }
     },
     {
@@ -1299,22 +1299,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-business-processes-and-walkthroughs.incomplete-receipts-data.card-matters.v1",
+          "id": "aud-business-processes-and-walkthroughs.incomplete-receipts-data.card-matters.v2",
           "preset": "card-matters",
-          "text": "Two figures that agree are persuasive, and here they agree because they came from the same faulty source. Taking comfort from the match amounts to checking the company's list against itself.\n\nThe harm goes past one accrual. Managers use the report to plan cash, so they are surprised by bills they did not expect. The auditor's search for unrecorded liabilities, if it starts from the same report, is blind to the very thing it is looking for. Lenders see a company that owes less than it does. The question to ask before using any report is what would have to go right for it to be complete.",
+          "text": "An accrual that agrees with the report is persuasive, but both came from the same faulty source. Taking comfort from the match amounts to checking the company's list against itself.\n\nThe harm goes past one accrual. Managers use the report to plan cash, so they are surprised by bills they did not expect. The auditor's search for unrecorded liabilities, if it starts from the same report, is blind to the very thing it is looking for. Lenders see a company that owes less than it does. The question to ask before using any report is what would have to go right for it to be complete.",
           "followups": [
             "What is information produced by the entity?",
             "Which reports depend on the vendor master file?",
             "How do IT controls affect a report's reliability?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-business-processes-and-walkthroughs.incomplete-receipts-data.card-plain": 1,
         "aud-business-processes-and-walkthroughs.incomplete-receipts-data.card-example": 1,
-        "aud-business-processes-and-walkthroughs.incomplete-receipts-data.card-matters": 1
+        "aud-business-processes-and-walkthroughs.incomplete-receipts-data.card-matters": 2
       }
     },
     {

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00649.mcq-concept.v1",
+      "id": "MCQ-AUD-00649.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the decision rule in classical variables sampling. The sample gives a point estimate of the population's audited value, but that estimate could be off, so the auditor builds a confidence interval around it. The amount added to and subtracted from the estimate, called precision, is the allowance for sampling risk in classical sampling. It depends on the confidence level, the variability of the sample, and the sample size: a larger sample or a less variable population gives a tighter interval.\n\nThe rule is then a simple comparison:\n\n| Recorded amount | Conclusion |\n|---|---|\n| Inside the interval | Not materially misstated; accept |\n| Outside the interval | May be materially misstated; investigate further or propose an adjustment |\n\nFor Grizzly Industries, the interval is $3,600,000 ± $150,000, or $3,450,000 to $3,750,000. Any recorded balance in that range is accepted, so the highest is $3,750,000. The point estimate is the center of the range, not a limit, and the $250,000 tolerable misstatement is not part of the comparison. See [The Decision Rule](/aud/audit-sampling/sampling-for-substantive-tests#the-decision-rule).",
       "followups": [
         "How does a larger sample tighten the precision range?",
-        "Why is the point estimate not the acceptance limit?",
+        "When would the auditor choose mean-per-unit estimation?",
         "Does the same rule apply to ratio and difference estimates?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-00649.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-AUD-00649.mcq-explain-choices": 1,
-    "MCQ-AUD-00649.mcq-concept": 1,
+    "MCQ-AUD-00649.mcq-concept": 2,
     "MCQ-AUD-00649.mcq-steps": 2
   }
 }

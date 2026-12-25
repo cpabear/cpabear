@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-limited-liability-company.default-classification.card-matters.v1",
+          "id": "reg-limited-liability-company.default-classification.card-matters.v2",
           "preset": "card-matters",
           "text": "Owners often think that forming an LLC changed their taxes. A single owner who then files no Schedule C, or files a Form 1120 by mistake, has filed the wrong return, and the profit has not been reported where it belongs.\n\nWith two members, the mistake is usually to split the profit on two Schedules C. The partnership return that was due in March never gets filed, and the late penalty is charged for each member for each month. An owner who assumes that the LLC removes self-employment tax also gets a bill: for a single member, it is the same as for any sole proprietor.",
           "followups": [
             "Which form changes the default classification?",
-            "What return does a two-member LLC file?",
+            "Can a single-member LLC choose to be a corporation?",
             "Which tax rules apply after classification?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-limited-liability-company.default-classification.card-plain": 1,
         "reg-limited-liability-company.default-classification.card-example": 1,
-        "reg-limited-liability-company.default-classification.card-matters": 1
+        "reg-limited-liability-company.default-classification.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-limited-liability-company.into-vs-out-of-corporate-status.card-matters.v1",
+          "id": "reg-limited-liability-company.into-vs-out-of-corporate-status.card-matters.v2",
           "preset": "card-matters",
           "text": "It is a one-way door: free to enter and expensive to leave. Owners who elect corporate status when the business is small may want out ten years later, when a building or a brand is worth millions. Then the election alone triggers tax at both levels, with no sale and no cash.\n\nAn owner who files Form 8832 to \"go back\" without asking first can owe six figures for one signature. Putting property that is likely to grow in value, such as real estate, into an LLC taxed as a corporation is where this hurts most.",
           "followups": [
             "How soon could the LLC change again?",
             "What if the single member is a corporation?",
-            "Which form makes the change?"
+            "What gain do members recognize on leaving corporate status?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-limited-liability-company.into-vs-out-of-corporate-status.card-plain": 1,
         "reg-limited-liability-company.into-vs-out-of-corporate-status.card-example": 1,
-        "reg-limited-liability-company.into-vs-out-of-corporate-status.card-matters": 1
+        "reg-limited-liability-company.into-vs-out-of-corporate-status.card-matters": 2
       }
     },
     {

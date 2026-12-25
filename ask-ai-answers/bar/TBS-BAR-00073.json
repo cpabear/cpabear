@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00073",
+  "hash": "388920b6ee8c",
+  "answers": [
+    {
+      "id": "TBS-BAR-00073.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Projected financial statements turn a sales forecast into a balance sheet, and the balance sheet shows how much the company must borrow.\n\n- **Income statement.** Start from sales. Separate the costs that move with sales from those that stay fixed.\n- **Balance sheet.** Receivables follow sales. Inventory and payables follow cost of goods sold. Retained earnings grow by net income less dividends.\n- **The plug.** Assets must equal liabilities and equity. Borrowing on the credit line fills any gap.\n- **Scenarios.** A downside case changes a few drivers and shows whether the plan still meets its loan terms.\n\nInglewhite's bank limits both the amount it will lend and the ratio of debt to earnings, so its plan has to pass two tests. See [Projection Techniques: Pro Forma Financial Statements](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#projection-techniques-pro-forma-financial-statements).",
+      "followups": [
+        "What is a plug in a pro forma balance sheet?",
+        "How is a scenario analysis different from a sensitivity analysis?",
+        "Why does growth in sales often require new borrowing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00073.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Operating income (B2).** Sales are $36,500,000 × 1.08 = $39,420,000, and gross profit at 40% is $15,768,000. Selling and administrative expenses are $6,500,000 + 12% × $39,420,000 = $11,230,400. Depreciation is $900,000 plus half a year on the new line, $150,000. That leaves $3,487,600.\n2. **Net income (B3).** Interest is only on the term loan, $360,000. That leaves $3,127,600 before tax, and $2,345,700 after tax at 25%.\n3. **Receivables and inventory (B4, B5).** Sales are $108,000 a day, and 45 days are $4,860,000. Cost of goods sold is $64,800 a day, and 70 days are $4,536,000.\n4. **Property and retained earnings (B6, B7).** Property rises by the new line and falls by the year's depreciation: $9,000,000 + $3,000,000 - $1,050,000 = $10,950,000. Retained earnings add net income and lose dividends: $7,170,000 + $2,345,700 - $900,000 = $8,615,700.\n5. **Credit line (B8).** Assets, with $1,500,000 of cash, are $21,846,000. Payables of $2,268,000, accrued liabilities of $788,400, the term loan, common stock, and retained earnings supply $20,672,100. The line covers the other $1,173,900.\n6. **Downside net income (second table, B2).** Gross profit is 37% × $36,500,000 = $13,505,000. Selling and administrative expenses are $10,880,000 and depreciation is $1,050,000. Operating income is $1,575,000, and net income after $360,000 of interest and 25% tax is $911,250.\n7. **Downside credit line (second table, B3).** Receivables are 50 × $100,000 = $5,000,000, and inventory is 80 × $63,000 = $5,040,000. Total assets are $22,490,000. The other sources supply $19,116,250, so the line is $3,373,750.\n8. **Covenant ratio (second table, B4).** Total debt is $9,373,750. EBITDA is $1,575,000 + $1,050,000 = $2,625,000. The ratio is 3.57.\n9. **Largest cause (third table, B2).** The addition to retained earnings falls from $1,445,700 to $11,250. No other change is as large, so the answer is a smaller addition to retained earnings.\n10. **Remedy (third table, B3).** Debt must fall by about $1,500,000 to reach 3.00. Only one change is big enough: cancel the purchase of the cutting line, which brings the ratio to 2.44.",
+      "followups": [
+        "Why does the credit line add no interest in Year 3?",
+        "Why does inventory follow cost of goods sold, not sales?",
+        "Why isn't the bank's lending limit enough to protect it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00073.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Year 2 Financial Statements.** Year 2 sales are the base for both cases. The balance sheet gives the opening property and retained earnings and the amounts that stay the same, such as the term loan and common stock. Most other balances are replaced by the planning assumptions, so do not carry them forward.\n\n**Planning Assumptions for Year 3.** The first table has the drivers that differ between the cases. The list below it applies to both. Note which costs are fixed, when the cutting line goes into service, and whether each days measure is based on sales or on cost of goods sold. The last point tells you whether the credit line affects interest. You can skip the trade association's growth rate, because the budget committee has set its own.\n\n**Loan Agreement Excerpt.** The second paragraph is for the covenant ratio and for the last question. Use its own definitions of total debt and EBITDA. The first paragraph sets a separate limit on borrowing, so compare it with the credit line in each case. You can skip the reporting paragraph.",
+      "followups": [
+        "What is EBITDA meant to measure?",
+        "How do I turn days sales outstanding into a balance?",
+        "How can projected ratios warn of a covenant problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00073.tbs-concept": 1,
+    "TBS-BAR-00073.tbs-steps": 1,
+    "TBS-BAR-00073.tbs-exhibits": 1
+  }
+}

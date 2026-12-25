@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00074",
+  "hash": "83388e92551e",
+  "answers": [
+    {
+      "id": "TBS-FAR-00074.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Money is cash only if the company can use it now, and an investment is a cash equivalent only if it was close to maturity when it was bought.\n\n- **Checks.** A customer's check is cash once it can be deposited. A postdated or returned check is a receivable.\n- **Cash equivalents.** These are highly liquid investments with three months or less to run on the purchase date.\n- **Restricted cash.** Money legally tied to one use is reported apart from cash. It is current or noncurrent according to when it can be used.\n- **Overdrafts.** An overdraft is a current liability, unless it may be netted against another account at the same bank.\n\nUlverdale's bank agreements and purchase dates decide most of the items. See [Restricted Cash and Overdrafts](/far/assets/cash-and-receivables#restricted-cash-and-overdrafts).",
+      "followups": [
+        "Why does the purchase date decide what is a cash equivalent?",
+        "What if a compensating balance is not legally restricted?",
+        "How is a petty cash fund replenished?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-FAR-00074.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Hexworth accounts (B2).** Lockyer's $2,100 check is postdated and Tidewick's $1,450 check was returned unpaid, so both are receivables. Net the $12,300 payroll overdraft, because both accounts are at one bank with a right to set off. $186,400 - $2,100 - $1,450 - $12,300 = $170,550.\n2. **Savings account (B3).** The loan agreement restricts $40,000, so only the rest is cash: $100,000 - $40,000 = $60,000.\n3. **Disbursement account (B4).** Ulverdale has no other account at Delamere to net this overdraft against, so it is a current liability. Enter 0.\n4. **Petty cash (B5).** Only the $138 of currency and coins is cash, because the receipts show money already spent.\n5. **Treasury bill (B7).** It had less than three months to run when it was bought, so all $49,600 counts.\n6. **Certificate and trustee account (B8, B9).** The certificate had six months to run when it was bought. The trustee's money can only retire the bonds. Enter 0 for both.\n7. **Total (B10).** Add the four items that qualify to the $75,000 money market fund, which is given: $75,000 + $170,550 + $60,000 + $138 + $49,600 = $355,288.\n8. **\"Cash equivalents are highly liquid ...\"** The three months run from the purchase, so choose \"mature within three months after the Company buys them.\"\n9. **\"During Year 2, the Company changed ...\"** The treasury policy has not changed since the company was formed. Delete the text.\n10. **\"An overdraft of $9,500 ...\" and \"Restricted cash of $160,000 ...\"** Both agree with the exhibits, so keep the original text of each.\n11. **\"It is classified as a current asset ...\"** The loan matures in Year 5 and the bonds in Year 6. Choose \"a noncurrent asset because it will not be available within one year.\"\n12. **\"It is left out ...\"** The statement of cash flows explains the change in cash and restricted cash together. Choose \"included in the beginning and ending totals in the statement of cash flows.\"",
+      "followups": [
+        "Where does the $8 petty cash shortage go?",
+        "When would restricted cash be a current asset?",
+        "How is the postdated check recorded in January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-FAR-00074.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Treasurer's Schedule of Cash and Investments.** Start each row of the table here. Note which bank holds each account, because that matters for the two overdrafts (B2 and B4). Compare the dates of purchase and maturity for the Treasury bill and the certificate of deposit (B7 and B8). For the trustee account (B9), look at what the money may be used for and when.\n\n**Cash Count and Receipts Memo.** The petty cash paragraph is for B5, so separate the money in the box from the paper. The other two paragraphs are for B2. Every check is already in the ledger balance, so decide which ones were not usable as cash on December 31. You can skip the $8,600 total.\n\n**Loan Terms and Treasury Policy.** The loan agreement is for the savings account (B3) and for the note's sentences on restricted cash. The account agreement is for the payroll overdraft (B2). Check the note's first two sentences against the treasury policy, and its sentence on the overdraft against the policy on netting.",
+      "followups": [
+        "When may a company net an overdraft?",
+        "What makes cash restricted?",
+        "Is a money market fund a cash equivalent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00074.tbs-concept": 1,
+    "TBS-FAR-00074.tbs-steps": 1,
+    "TBS-FAR-00074.tbs-exhibits": 1
+  }
+}

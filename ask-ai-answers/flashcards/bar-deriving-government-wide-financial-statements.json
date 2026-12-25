@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-matters.v1",
+          "id": "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-matters.v2",
           "preset": "card-matters",
           "text": "A sign error here is doubled. Subtract $150,000 of unavailable taxes that should be added, and net position is wrong by $300,000. Flip the sign on bonds and a county that owes millions seems to own them.\n\nThe reconciliation is also the page where a reader sees why the two halves of the report disagree. A resident may ask how the county can have $3,000,000 in its funds and yet a deficit in net position. The subtracted lines answer: the bonds, the pension liability, and the interest already owed. If the lines point the wrong way, that explanation is lost along with the total.",
           "followups": [
-            "Can net position be negative while fund balances are positive?",
+            "How does an internal service fund enter this reconciliation?",
             "Where does this reconciliation appear in the report?",
             "Which deferred inflows are not reconciling items?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-plain": 2,
         "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-example": 1,
-        "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-matters": 1
+        "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-matters.v1",
+          "id": "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Unused leave is a favorite place for costs to hide. A city can hold down this year's spending by asking employees to save their vacation days, and its fund statements will look better for it. The bill arrives when those employees retire, and it is paid by taxpayers who never received their work.\n\nSubtracting the increase puts the cost in the year the work was done. Leave it out, and the change in net position is $50,000 too high, which might be read as proof that taxes are covering the cost of services when they are falling a little short each year.",
+          "text": "Unused leave is a favorite place for costs to hide. A city can hold down this year's spending by asking employees to save their vacation days, and its fund statements will look better for it. The bill arrives when those employees retire, and it is paid by taxpayers who never received their work.\n\nSubtracting the increase puts the cost in the year the work was done. Leave it out, and the change in net position is $40,000 too high, which might be read as proof that taxes are covering the cost of services when they are falling a little short each year.",
           "followups": [
             "How is the compensated absences liability measured?",
             "Which statement shows the full liability?",
             "Do claims and judgments work the same way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-plain": 1,
         "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-steps": 1,
-        "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-matters": 1
+        "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-matters.v1",
+          "id": "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each step stops a different distortion. Leave out the garage's assets, and its lifts, parts, and cash vanish from the city's balance sheet. Leave in the billings, and the city reports the same repair twice, once as the garage's costs and again as the police department's.\n\nThe allocation protects the most delicate number, the cost of each service. A garage that overcharges could make police protection look expensive while the garage itself shows a profit. A council might then cut patrols or hire an outside garage, when the only problem was the price the city was charging itself.",
+          "text": "Each step stops a different distortion. Take a garage that bills city departments. Leave out its assets, and its lifts, parts, and cash vanish from the city's balance sheet. Leave in the billings, and each repair is reported twice, once as the garage's costs and again as the police department's.\n\nThe allocation protects the cost of each service. A garage that overcharges could make police protection look expensive while the garage itself shows a profit. A council might then cut patrols or hire an outside garage, when the only problem was the price the city was charging itself.",
           "followups": [
             "Why is it a proprietary fund if it serves governmental departments?",
             "What is the look-back adjustment?",
             "Does the reconciliation show the fund on one line?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-plain": 2,
         "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-example": 1,
-        "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-matters": 1
+        "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-matters.v1",
+          "id": "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-matters.v2",
           "preset": "card-matters",
           "text": "The statement of activities is built to show what each service costs. If overcharges stay in, public safety's cost is $35,000 too high, and a citizen comparing it with a neighboring city's would be comparing prices the city invented for itself.\n\nLosses are the more dangerous case. An internal service fund that undercharges makes every department look cheap while its own deficit grows. The adjustment pushes that shortfall back to the functions that benefited, so the council sees the true cost of police and parks before the internal service fund runs out of cash and needs a rescue from the General Fund.",
           "followups": [
-            "What does a loss do to each function's expenses?",
+            "Where is the fund's own net position reported government-wide?",
             "Is the profit still shown in the proprietary fund statements?",
             "How are the internal billings themselves removed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-plain": 1,
         "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-steps": 1,
-        "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-matters": 1
+        "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-matters": 2
       }
     }
   ]

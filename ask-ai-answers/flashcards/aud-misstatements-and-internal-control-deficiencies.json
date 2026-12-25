@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-matters.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-matters.v2",
           "preset": "card-matters",
-          "text": "Knowing the type tells you how to argue about it. A CFO can't dispute a double-posted invoice. On an estimate, the CFO can bring new evidence. On a projection, the true figure may be larger than the auditor's best estimate, so a total just under materiality is less safe than it looks.\n\nAuditors who record only what is certain leave out the last two. In the list, $6,000 of actual sample errors would then stand for $45,000 of probable ones, and the lender would be told that the statements are fair on the strength of the smaller number.",
+          "text": "Knowing the type tells you how to argue about it. A CFO can't dispute a double-posted invoice. On an estimate, the CFO can bring new evidence. On a projection, the true figure may be larger than the auditor's best estimate, so a total just under materiality is less safe than it looks.\n\nAuditors who record only what is certain leave out the last two. If $6,000 of errors in a sample projects to $45,000 for the population, the list shows only the $6,000, and the lender is told that the statements are fair on the strength of that.",
           "followups": [
             "What happens as the total approaches materiality?",
             "When is an estimate inside the range still a concern?",
             "Is an inappropriate policy factual or judgmental?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-plain": 2,
         "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-example": 1,
-        "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-matters": 1
+        "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-matters.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-matters.v2",
           "preset": "card-matters",
-          "text": "The label decides who acts and how fast. \"Material weakness\" gets a board's attention, and at a public company with an integrated audit it means an adverse public opinion on internal control. Call the billing system problem a significant deficiency to spare feelings, and it goes on a list for next year, while wrong prices may be reaching thousands of invoices.\n\nCall everything a material weakness, and boards stop listening and public companies' shares may drop over missing receipts. Two questions, likelihood and size, keep the label tied to the harm that could be done.",
+          "text": "The label decides who acts and how fast. \"Material weakness\" gets a board's attention, and at a public company with an integrated audit it means an adverse public opinion on internal control. Call a billing flaw that may misprice thousands of invoices a significant deficiency to spare feelings, and it goes on a list for next year while invoices go out.\n\nCall everything a material weakness, and boards stop listening and public companies' shares may drop over missing receipts. Two questions, likelihood and size, keep the label tied to the harm that could be done.",
           "followups": [
             "What findings are indicators of a material weakness?",
             "Does a material weakness change the audit opinion?",
             "When is a deficiency neither of these?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-plain": 1,
         "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-example": 1,
-        "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-matters": 1
+        "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-matters": 2
       }
     },
     {

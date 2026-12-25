@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-income-statement.gross-vs-net-reporting.card-matters.v1",
+          "id": "far-income-statement.gross-vs-net-reporting.card-matters.v2",
           "preset": "card-matters",
           "text": "Report the proceeds of an equipment sale as revenue, and net income does not change, which is why the error is easy to excuse. But revenue does. Investors watch sales growth closely, and a company that sold off a few machines would seem to be winning customers.\n\nNetting in the wrong place hides just as much. If a company showed only sales less cost of goods sold, a reader could not tell a large business with thin margins from a small one with rich margins.",
           "followups": [
             "Which subtotal shows the margin on goods sold?",
-            "Are losses reported net as well?",
+            "Are sales returns reported as an expense?",
             "Is interest revenue reported gross?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-income-statement.gross-vs-net-reporting.card-plain": 1,
         "far-income-statement.gross-vs-net-reporting.card-example": 1,
-        "far-income-statement.gross-vs-net-reporting.card-matters": 1
+        "far-income-statement.gross-vs-net-reporting.card-matters": 2
       }
     },
     {
@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-income-statement.multiple-step-subtotals.card-matters.v1",
+          "id": "far-income-statement.multiple-step-subtotals.card-matters.v2",
           "preset": "card-matters",
-          "text": "Two companies can each earn $75,000 and be in very different shape. One makes good money on its goods but owes a great deal to the bank. The other has little debt and barely covers the cost of what it sells. A bare bottom line makes them look the same.\n\nA lender wants to know whether operations earn enough to pay the interest, and an owner wants to know whether prices or overhead are the problem. Both need the stops in between. With a single-step statement, they have to rebuild them, if the detail is even there.",
+          "text": "Two companies can each earn $75,000 and be in very different shape. One makes good money on its goods but owes a great deal to the bank. The other has little debt and barely covers the cost of what it sells. A bare bottom line makes them look the same.\n\nA lender wants to know whether operations earn enough to pay the interest, and an owner wants to know whether prices or overhead are the problem. Both need the subtotals in between. With a single-step statement, they have to rebuild them, if the detail is even there.",
           "followups": [
             "How is gross profit calculated?",
             "Which items sit below operating income?",
             "What does the expense disaggregation note add?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-income-statement.multiple-step-subtotals.card-plain": 1,
         "far-income-statement.multiple-step-subtotals.card-example": 1,
-        "far-income-statement.multiple-step-subtotals.card-matters": 1
+        "far-income-statement.multiple-step-subtotals.card-matters": 2
       }
     },
     {
@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-income-statement.unusual-or-infrequent-items.card-matters.v1",
+          "id": "far-income-statement.unusual-or-infrequent-items.card-matters.v2",
           "preset": "card-matters",
-          "text": "Every manager would like bad news set apart as a one-time event. If GAAP allowed it, the main result would stay smooth, and the losses would pile up in a section that readers are invited to skip. In a company with a \"one-time\" loss each year, that would hide a real cost of doing business.\n\nReporting the loss net of tax would make it look smaller as well: a $60,000 loss would appear as $45,000. An investor would underestimate both the damage and the ordinary tax bill.",
+          "text": "Every manager would like bad news set apart as a one-time event. If GAAP allowed it, the main result would stay smooth, and the losses would pile up in a section that readers are invited to skip. In a company with a \"one-time\" loss each year, that would hide a real cost of doing business.\n\nReporting the loss net of tax would make it look smaller as well. At a 25% tax rate, a $60,000 loss would appear as $45,000, and an investor would underestimate the damage.",
           "followups": [
             "What does income from continuing operations include?",
             "What kinds of events count as unusual?",
-            "What happened to extraordinary items?"
+            "How would an earthquake loss affect income tax expense?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-income-statement.unusual-or-infrequent-items.card-plain": 1,
         "far-income-statement.unusual-or-infrequent-items.card-example": 1,
-        "far-income-statement.unusual-or-infrequent-items.card-matters": 1
+        "far-income-statement.unusual-or-infrequent-items.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-income-statement.interest-allocated.card-matters.v1",
+          "id": "far-income-statement.interest-allocated.card-matters.v2",
           "preset": "card-matters",
           "text": "Leave required interest in continuing operations, and the business that remains is charged for a debt it is about to be rid of. An investor would carry that cost into next year's forecast and value the company too low.\n\nFor the division, the error flatters. Without its own interest, it looks like a better business than it was, and shareholders might ask why the company gave it up. Interest that leaves with the division has to be reported with the division.",
           "followups": [
             "Where does interest on continuing debt appear?",
             "What else counts in the division's operating results?",
-            "May a company allocate general interest as well?"
+            "How is general corporate overhead treated instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-income-statement.interest-allocated.card-plain": 1,
         "far-income-statement.interest-allocated.card-example": 1,
-        "far-income-statement.interest-allocated.card-matters": 1
+        "far-income-statement.interest-allocated.card-matters": 2
       }
     },
     {

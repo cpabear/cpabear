@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-investments.debt-security-categories.card-matters.v1",
+          "id": "far-investments.debt-security-categories.card-matters.v2",
           "preset": "card-matters",
-          "text": "The label decides whether a fall in value shows up in profit, in equity only, or nowhere on the face of the statements. If a company could choose after the fact, it would call every winning bond trading, to book the gain, and every losing bond held-to-maturity, to hide the loss.\n\nFixing the category at purchase takes away that choice. When a company calls bonds held-to-maturity that it will really have to sell, its balance sheet shows them at a cost it may never get back. Lenders learn about the loss only when the forced sale happens.",
+          "text": "The label decides whether a fall in value shows up in profit, in equity only, or nowhere on the face of the statements. If a company could choose after the fact, it would call every winning bond trading, to book the gain, and every losing bond held-to-maturity, to hide the loss.\n\nFixing the category at purchase takes away that choice. When a company calls bonds held-to-maturity that it will really have to sell, its balance sheet shows them at a cost it may never get back. A lender who skips the notes misses the loss.",
           "followups": [
             "What happens if an HTM bond is sold early?",
             "Where do unrealized losses on each category go?",
             "What does the fair value option change here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-investments.debt-security-categories.card-plain": 1,
         "far-investments.debt-security-categories.card-example": 1,
-        "far-investments.debt-security-categories.card-matters": 1
+        "far-investments.debt-security-categories.card-matters": 2
       }
     },
     {
@@ -1205,22 +1205,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-investments.investee-oci.card-matters.v1",
+          "id": "far-investments.investee-oci.card-matters.v2",
           "preset": "card-matters",
-          "text": "Running the $5,000 through equity in earnings would overstate the investor's net income by a gain that the investee itself did not count as profit. Two companies would report the same bond gain in two different places, and an investor adding up the group's earnings would be misled.\n\nIgnoring it is wrong in another way. The investment account and the investor's equity would both be $5,000 too low, and the investment would slowly drift away from the investor's share of the investee's net assets.",
+          "text": "Running the $5,000 through equity in earnings would overstate the investor's net income by a gain that the investee itself did not count as profit. Two companies would report the same gain in two different places, and an investor adding up the group's earnings would be misled.\n\nIgnoring it is wrong in another way. The investment account and the investor's equity would both be $5,000 too low, and the investment would slowly drift away from the investor's share of the investee's net assets.",
           "followups": [
             "Where does the investor's share sit on the balance sheet?",
             "Which investee items end up in OCI?",
             "Is the investor's share of OCI ever reclassified?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-investments.investee-oci.card-plain": 1,
         "far-investments.investee-oci.card-example": 1,
-        "far-investments.investee-oci.card-matters": 1
+        "far-investments.investee-oci.card-matters": 2
       }
     },
     {

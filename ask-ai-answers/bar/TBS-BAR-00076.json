@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00076",
+  "hash": "2deba525f220",
+  "answers": [
+    {
+      "id": "TBS-BAR-00076.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The accounting for a purchase depends first on whether the buyer acquired a business or only a group of assets.\n\n- **Screen test.** If substantially all of the fair value of the gross assets is in one asset, or in a group of similar assets, the set is not a business. If not, it is a business only when it has at least an input and a substantive process.\n- **Asset acquisition.** Record the total cost, transaction costs included, and share it among the assets by relative fair value. There is no goodwill and no gain.\n- **Business combination.** Record identifiable assets and liabilities at fair value, expense the transaction costs, and record goodwill for the excess. Contingent consideration counts at fair value from the start.\n\nLangwith must run the screen on each deal before recording either one. See [Business or Asset Acquisition?](/bar/technical-accounting-combinations-and-reporting/business-combinations#business-or-asset-acquisition).",
+      "followups": [
+        "What counts as a substantive process?",
+        "What happens if a business is bought for less than fair value?",
+        "How is an earn-out paid in shares treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00076.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Screen test (B2).** The Accounting Policy Memo treats land, building, and leases in place as one asset. From the Appraisal Summary, they are worth $9,400,000 of $10,000,000, or 94%.\n2. **Classify the deals (second table, B2, B3).** Deal 1 is an asset acquisition, because the screen test is met: 94% is above the 90% limit. In Deal 2, no single asset comes close. Its workforce runs a critical process and it has inputs, so it is a business combination, because there are inputs and a substantive process.\n3. **Workforce (second table, B4).** An assembled workforce is never recorded on its own. Include its value in goodwill.\n4. **Deal 1 amounts (third table, B2, B3, B4, B5).** The cost includes the fees: $9,500,000 + $250,000 = $9,750,000. That is 97.5% of fair value, so the building is 97.5% × $6,600,000 = $6,435,000. None of the fees is an expense, so enter 0. A 30% chance of approval is not probable, so the added payment is 0. An asset acquisition has no goodwill, so enter 0.\n5. **Deal 2 amounts (third table, C2, C3, C4, C5).** The land and building are recorded at fair value, $4,000,000. The $320,000 of fees is an expense. The earn-out is a liability at its fair value, $700,000. Goodwill is $11,500,000 + $700,000 - $10,200,000 = $2,000,000.\n6. **Record Deal 1 (entry 1).** Each asset gets 97.5% of its own fair value, and the credit is the total cost paid.\n\n```journal\nDr. Land[a] 2,340,000\nDr. Building[a] 6,435,000\nDr. In-place leases[a] 390,000\nDr. Equipment[a] 585,000\nCr. Cash[a] 9,750,000\n```\n\n7. **Remeasure the earn-out (entry 2).** A cash earn-out is a liability kept at fair value. It fell by $700,000 - $550,000 because of orders after closing, so the change is a gain, not an adjustment to goodwill.\n\n```journal\nDr. Contingent consideration liability[l] 150,000\nCr. Gain on contingent consideration[g] 150,000\n```",
+      "followups": [
+        "Why doesn't the earn-out's decline reduce goodwill?",
+        "What if Pickworth Point had come with a trained staff?",
+        "When would Langwith record the added payment in Deal 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00076.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Summary of the Two Deals.** For each deal, look for employees, systems, and processes, which help you decide whether it is a business. Then sort the money: cash to the seller, fees to other parties, and a payment that depends on a later event. For that payment, note the chance of it in Deal 1 and its fair value on two dates in Deal 2. The reason for the change matters for entry 2.\n\n**Appraisal Summary.** The first table gives the shares for the screen test and for allocating the cost in Deal 1. The second gives the net assets for Deal 2. Decide how the workforce estimate should be treated, since one response asks about it. You can skip the carrying amount on the sellers' books.\n\n**Accounting Policy Memo.** Use the second paragraph first, because it says which items to combine and what to leave out. Then compare your percentage with the limit in the first paragraph. The third paragraph is for a deal that does not meet the screen.",
+      "followups": [
+        "Why does the screen test look at gross assets?",
+        "Which intangible assets are recorded apart from goodwill?",
+        "What is a measurement period adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00076.tbs-concept": 1,
+    "TBS-BAR-00076.tbs-steps": 1,
+    "TBS-BAR-00076.tbs-exhibits": 1
+  }
+}

@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-incident-response.retention-sub-limit-waiting-period.card-matters.v1",
+          "id": "isc-incident-response.retention-sub-limit-waiting-period.card-matters.v2",
           "preset": "card-matters",
-          "text": "Owners remember the big number and plan around it. After an attack, the check is a fraction of what they expected, and the gap has to come out of cash on the day they have the least of it.\n\nThe terms also fit some businesses badly. A store that sells only online can lose its best night of the year inside a 12-hour waiting period, while an office that can work on paper for a day barely notices one. The time to compare the terms with the company's own likely losses is before it signs.",
+          "text": "Owners remember the policy's overall limit and plan around it. After an attack, these three terms can cut the check to a fraction of that, and the gap comes out of cash when they have the least of it.\n\nThe terms also fit some businesses badly. A store that sells only online can lose its best night of the year inside a 12-hour waiting period, while an office that can work on paper for a day barely notices one. The time to compare the terms with the company's own likely losses is before it signs.",
           "followups": [
             "How does a business impact analysis help here?",
             "How is a payment worked out step by step?",
             "Which losses do policies exclude entirely?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-incident-response.retention-sub-limit-waiting-period.card-plain": 1,
         "isc-incident-response.retention-sub-limit-waiting-period.card-example": 1,
-        "isc-incident-response.retention-sub-limit-waiting-period.card-matters": 1
+        "isc-incident-response.retention-sub-limit-waiting-period.card-matters": 2
       }
     },
     {
@@ -1299,22 +1299,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-incident-response.chain-of-custody.card-matters.v1",
+          "id": "isc-incident-response.chain-of-custody.card-matters.v2",
           "preset": "card-matters",
           "text": "A company can know exactly who robbed it and still lose the case. If the evidence is kept out or doubted, the thief keeps what was taken, and the company may not recover its losses or satisfy its insurer.\n\nThe record has to begin with the first person who touches the item, who may be a junior technician working at night with no idea that a court case lies ahead. Nobody can honestly fill in that first page six months later. So the plan should have the form ready, and everyone who responds should know to use it.",
           "followups": [
-            "What details should the form ask for?",
+            "How does hashing a disk image support this record?",
             "How would an auditor check evidence handling?",
             "What other steps preserve evidence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-incident-response.chain-of-custody.card-plain": 1,
         "isc-incident-response.chain-of-custody.card-example": 1,
-        "isc-incident-response.chain-of-custody.card-matters": 1
+        "isc-incident-response.chain-of-custody.card-matters": 2
       }
     },
     {
@@ -1487,22 +1487,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-incident-response.no-incidents-in-period.card-matters.v1",
+          "id": "isc-incident-response.no-incidents-in-period.card-matters.v2",
           "preset": "card-matters",
-          "text": "Write \"no exceptions noted,\" and customers believe that the notification control was tried and worked. They may count on a 24-hour warning that has never once been tested. Write it up as a deviation, and a company that had a quiet year looks as if it had failed, and may lose business over it.\n\nThe plain statement lets each reader decide. A customer who cares a great deal about fast notice can ask for the results of the last exercise, or look for an earlier report from a year in which the control did run.",
+          "text": "Say the control is a 24-hour warning to customers. Write \"no exceptions noted,\" and they count on a warning that has never once been tested. Write it up as a deviation, and a company that had a quiet year looks as if it had failed, and may lose business over it.\n\nThe plain statement lets each reader decide. A customer who cares a great deal about fast notice can ask for the results of the last exercise, or look for an earlier report from a year in which the control did run.",
           "followups": [
             "Where in the report does this statement appear?",
             "Which incident controls operate every day?",
             "What if management forgot to mention an incident?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-incident-response.no-incidents-in-period.card-plain": 1,
         "isc-incident-response.no-incidents-in-period.card-example": 1,
-        "isc-incident-response.no-incidents-in-period.card-matters": 1
+        "isc-incident-response.no-incidents-in-period.card-matters": 2
       }
     },
     {

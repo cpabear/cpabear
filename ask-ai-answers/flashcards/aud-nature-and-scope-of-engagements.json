@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.integrated-audit-required.card-matters.v1",
+          "id": "aud-nature-and-scope-of-engagements.integrated-audit-required.card-matters.v2",
           "preset": "card-matters",
           "text": "A company can end the year with correct statements because its auditor caught the errors, while the controls that let them in stay broken. The next quarterly report, which nobody audits, may then be wrong. The opinion on controls warns investors about that risk.\n\nThe size limit exists because the work costs money that comes out of shareholders' returns. For a small company the bill could outweigh the benefit. Misreading the rule is costly either way: a large filer that omits the control audit has not met its legal duty, and a private company told it \"must\" have one pays for something optional.",
           "followups": [
             "What is internal control over financial reporting?",
             "Who is responsible for a company's internal control?",
-            "Is a nonissuer ever engaged to have an integrated audit?"
+            "What does a non-accelerated filer report about internal control?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.integrated-audit-required.card-plain": 1,
         "aud-nature-and-scope-of-engagements.integrated-audit-required.card-example": 1,
-        "aud-nature-and-scope-of-engagements.integrated-audit-required.card-matters": 1
+        "aud-nature-and-scope-of-engagements.integrated-audit-required.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.gagas-engagement-types.card-matters.v1",
+          "id": "aud-nature-and-scope-of-engagements.gagas-engagement-types.card-matters.v2",
           "preset": "card-matters",
           "text": "Citizens cannot sell their shares in a city that wastes money. They depend on someone looking at how it was used, and a financial audit alone does not do that. A city can present its spending fairly and still run a clinic that treats almost nobody.\n\nThe categories also tell the auditor which requirements to follow. An auditor who treats a performance audit like a financial one hands the council an opinion on numbers when it asked whether the program works, and the council votes on next year's funding without an answer.",
           "followups": [
             "Which standards do GAGAS build on?",
-            "Are reviews of financial statements covered by GAGAS?",
+            "What makes GAGAS apply to an engagement?",
             "What is the Uniform Guidance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.gagas-engagement-types.card-plain": 1,
         "aud-nature-and-scope-of-engagements.gagas-engagement-types.card-example": 1,
-        "aud-nature-and-scope-of-engagements.gagas-engagement-types.card-matters": 1
+        "aud-nature-and-scope-of-engagements.gagas-engagement-types.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.compilation-vs-preparation.card-matters.v1",
+          "id": "aud-nature-and-scope-of-engagements.compilation-vs-preparation.card-matters.v2",
           "preset": "card-matters",
           "text": "A CPA's name carries weight even beside the words \"no assurance\". That is why a compilation report must reveal that the CPA owns part of the client or is related to its owner. A supplier deciding whether to ship $50,000 of goods on credit may read the numbers differently once it knows.\n\nThe legend does the same job where there is no report. Prepared statements get copied and passed along, and without the line on each page a stranger could take them for audited. The CPA could then face a claim from someone they never dealt with.",
           "followups": [
             "When does the preparation standard not apply?",
             "What does the accountant do in a compilation?",
-            "What does a compilation report say about assurance?"
+            "How does a review go further than a compilation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.compilation-vs-preparation.card-plain": 1,
         "aud-nature-and-scope-of-engagements.compilation-vs-preparation.card-example": 1,
-        "aud-nature-and-scope-of-engagements.compilation-vs-preparation.card-matters": 1
+        "aud-nature-and-scope-of-engagements.compilation-vs-preparation.card-matters": 2
       }
     },
     {
@@ -970,22 +970,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.independence-required.card-matters.v1",
+          "id": "aud-nature-and-scope-of-engagements.independence-required.card-matters.v2",
           "preset": "card-matters",
-          "text": "A firm that is not independent and accepts the wrong job has wasted everyone's time. The bank or agency can reject the report, the client pays another firm to start again, and the CPA faces discipline.\n\nAgreed-upon procedures are where this happens most easily, because \"no assurance\" sounds like \"no independence needed\". A bank could receive findings on a covenant from a CPA who is the borrower's business partner. If the ratio was nudged from 2.1 to 1.9, the bank would keep lending to a company that had already broken its promise.",
+          "text": "A firm that is not independent and accepts the wrong job has wasted everyone's time. The bank or agency can reject the report, the client pays another firm to start again, and the CPA faces discipline.\n\nAgreed-upon procedures are where this happens most easily, because \"no assurance\" sounds like \"no independence needed\". A bank could receive findings on a covenant from a CPA who is the borrower's business partner. If that CPA shaded the findings, the bank could keep lending to a company that had already broken its promise.",
           "followups": [
             "Why must a compilation disclose the lack of independence?",
             "Which standards cover agreed-upon procedures?",
             "Is an attestation review treated the same way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.independence-required.card-plain": 1,
         "aud-nature-and-scope-of-engagements.independence-required.card-example": 1,
-        "aud-nature-and-scope-of-engagements.independence-required.card-matters": 1
+        "aud-nature-and-scope-of-engagements.independence-required.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-nature-and-scope-of-engagements.agreed-upon-procedures-conclusion.card-matters.v1",
+          "id": "aud-nature-and-scope-of-engagements.agreed-upon-procedures-conclusion.card-matters.v2",
           "preset": "card-matters",
           "text": "A CPA who writes \"the covenant was met\" has given an opinion after doing a few narrow steps. The lender may stop asking questions, and if a side agreement changed how debt is defined, the CPA's sentence is what it blames when the loan goes bad.\n\nLeaving the conclusion out also reminds the lender that its own judgment is needed. The CPA did only what was on the list. If the list left out something important, such as looking for unrecorded debt, the lender is the one who has to notice, before it relies on the ratio.",
           "followups": [
             "Which standards govern agreed-upon procedures?",
             "How does this differ from an examination?",
-            "What must the report list?"
+            "Must the CPA be independent for this engagement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-nature-and-scope-of-engagements.agreed-upon-procedures-conclusion.card-plain": 1,
         "aud-nature-and-scope-of-engagements.agreed-upon-procedures-conclusion.card-example": 1,
-        "aud-nature-and-scope-of-engagements.agreed-upon-procedures-conclusion.card-matters": 1
+        "aud-nature-and-scope-of-engagements.agreed-upon-procedures-conclusion.card-matters": 2
       }
     }
   ]

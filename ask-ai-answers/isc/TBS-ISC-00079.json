@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00079",
+  "hash": "d1605426cacd",
+  "answers": [
+    {
+      "id": "TBS-ISC-00079.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A vendor's SOC 2 Type 2 report gives assurance only for the period, categories, and controls that it covers, so its customer must fill in the rest.\n\n- **Period.** The opinion stops when the period ends. A bridge letter covers later months, but it is the vendor's own statement, and no auditor has examined it.\n- **Scope.** Only the categories named in the report were examined. Under the carve-out method, a subservice organization's controls were not tested.\n- **Exceptions.** They may matter to a customer even when the opinion is unmodified.\n- **Complementary user entity controls.** The customer must perform them, and the service auditor does not test them.\n\nAldersyde's standard turns each of these limits into something the memo must say. See [Complementary User Entity Controls (CUECs)](/isc/soc-engagements/planning-and-performing-soc-engagements#complementary-user-entity-controls-cuecs).",
+      "followups": [
+        "How does a Type 1 report differ from a Type 2?",
+        "What is a subservice organization?",
+        "Who may receive a SOC 2 report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-ISC-00079.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"The report covers October 1 ...\"** A Type 2 report covers a period and gives an opinion on design and operation, as the extracts show. Keep the original text.\n2. **\"It covers every category ...\"** It covers only security and availability, but Copperfen holds health information. Choose the version that says confidentiality and privacy are missing and asks Copperfen what else it can show.\n3. **\"Arkwell Hexley's opinion extends ...\"** Copperfen's officer signed the letter, so it is management's word, not the auditor's. The standard accepts such a letter for up to 3 months and has Aldersyde follow up changes. Choose the version that says so and asks about the move of the backups.\n4. **\"The opinion is unmodified ...\"** The standard has Aldersyde assess every exception. Choose the version that says Copperfen was late to end access for two of its own former employees, and neither account was used afterward.\n5. **\"Copperfen's response to security incidents ...\"** No incident occurred, so the control was not tested. Choose the version that says the report does not show whether it works.\n6. **\"The yearly test of restoring data ...\"** The report shows no exceptions, and 8 hours is within the 12 that Aldersyde can wait. Keep the original text.\n7. **\"Thornquist's data centers were tested ...\"** Thornquist is carved out, so its controls were left out of the examination. Choose the version that gets Thornquist's own SOC 2 Type 2 report.\n8. **\"The auditor tested the controls that Copperfen expects ...\"** The service auditor does not test customers' controls. Choose the version that admits two missed reviews and 3 former employees still active, and promises to fix both.\n9. **\"To reassure residents' families ...\"** The report's use is restricted, and families are not among its users. Delete the text.",
+      "followups": [
+        "Why doesn't a carve-out modify the opinion?",
+        "What could Aldersyde ask about the new backup vendor?",
+        "When would a SOC 3 report be the better choice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-ISC-00079.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Vendor Review Standard.** This says what the memo must cover. Point 1 goes with the first section of the memo, point 2 with October to December, and point 3 with the exceptions and untested controls. Point 4 goes with Thornquist Hosting and point 5 with Aldersyde's own part.\n\n**SOC 2 Report Extracts.** Check the first section's passages against the type of report, its period, and its categories. For the third section, compare each passage with its row of tests and results. See how the subservice organization is presented and what the report expects of customers. The restricted use row is for the last passage.\n\n**Letter from Copperfen.** This is for the section on October to December. Note who signed it, which months it covers, and what it says changed.\n\n**Aldersyde's Own Records.** These show whether Aldersyde did its part, what the two late removals led to, and how long it can wait for its records. The first row tells you which categories matter for the data that Copperfen holds.",
+      "followups": [
+        "What does the carve-out method leave out?",
+        "What does an unmodified opinion tell a customer?",
+        "Why do vendors list controls for their customers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00079.tbs-concept": 1,
+    "TBS-ISC-00079.tbs-steps": 1,
+    "TBS-ISC-00079.tbs-exhibits": 1
+  }
+}

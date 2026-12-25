@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-code-of-professional-conduct.client-records-unpaid-fees.card-matters.v1",
+          "id": "aud-code-of-professional-conduct.client-records-unpaid-fees.card-matters.v2",
           "preset": "card-matters",
           "text": "A business without its invoices and bank statements cannot file its tax return, answer an auditor, or show a lender its figures. Holding them back over a bill gives the CPA leverage far beyond the size of the debt, and it uses property that belongs to the client.\n\nCPAs get into trouble here for understandable reasons: they are owed money and the box of records is right there. But an act discreditable can bring discipline over a few thousand dollars that ordinary collection could have handled. The rule still protects the firm, which can hold its own unpaid work product.",
           "followups": [
             "What makes an act discreditable?",
-            "Must the firm hand over its audit documentation?",
+            "What are examples of supporting records?",
             "What counts as an extenuating circumstance for lateness?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-code-of-professional-conduct.client-records-unpaid-fees.card-plain": 1,
         "aud-code-of-professional-conduct.client-records-unpaid-fees.card-example": 1,
-        "aud-code-of-professional-conduct.client-records-unpaid-fees.card-matters": 1
+        "aud-code-of-professional-conduct.client-records-unpaid-fees.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-code-of-professional-conduct.conceptual-framework-steps.card-matters.v1",
+          "id": "aud-code-of-professional-conduct.conceptual-framework-steps.card-matters.v2",
           "preset": "card-matters",
           "text": "Without a method, a firm facing an odd situation tends to reason, \"No rule forbids it, so it is fine.\" That is how a partner ends up auditing a company run by a lifelong friend, and how a generous estimate gets waved through.\n\nSkipping straight to safeguards is the other failure. A firm writes \"second partner review\" in the file without asking whether it truly weakens the threat. If it does not, independence is still impaired, and the lender who relied on the opinion is holding a report from a firm that was not independent.",
           "followups": [
             "What does an \"acceptable level\" of threat mean?",
             "Where do safeguards come from?",
-            "What happens to an audit if the threat remains?"
+            "When does the firm use the framework instead of a rule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-code-of-professional-conduct.conceptual-framework-steps.card-plain": 1,
         "aud-code-of-professional-conduct.conceptual-framework-steps.card-example": 1,
-        "aud-code-of-professional-conduct.conceptual-framework-steps.card-matters": 1
+        "aud-code-of-professional-conduct.conceptual-framework-steps.card-matters": 2
       }
     },
     {
@@ -829,22 +829,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-code-of-professional-conduct.adverse-interest-vs-advocacy.card-matters.v1",
+          "id": "aud-code-of-professional-conduct.adverse-interest-vs-advocacy.card-matters.v2",
           "preset": "card-matters",
-          "text": "The two do opposite damage, so watching for one can blind you to the other. When a client and its auditor are suing each other, managers stop volunteering bad news, and the auditor starts writing files to defend itself. Facts go missing.\n\nWhen the auditor has been promoting the client, the trouble is what it will overlook. Having told investors that Grizzly's shares are a fine buy, a firm will find it awkward to report that Grizzly's inventory is overstated. An investor who heard the pitch and then read the clean opinion was, without knowing it, hearing from the same salesperson twice.",
+          "text": "The two do opposite damage, so watching for one can blind you to the other. When a client and its auditor are suing each other, managers stop volunteering bad news, and the auditor starts writing files to defend itself. Facts go missing.\n\nWhen the auditor has been promoting the client, the trouble is what it will overlook. Having told investors that the client's shares are a fine buy, a firm will find it awkward to report that inventory is overstated. An investor who heard the pitch and then read the clean opinion was, without knowing it, hearing from the same salesperson twice.",
           "followups": [
             "When does threatened litigation impair independence?",
             "Which services put a firm on the client's side?",
             "How do the other five threats differ?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-code-of-professional-conduct.adverse-interest-vs-advocacy.card-plain": 1,
         "aud-code-of-professional-conduct.adverse-interest-vs-advocacy.card-example": 1,
-        "aud-code-of-professional-conduct.adverse-interest-vs-advocacy.card-matters": 1
+        "aud-code-of-professional-conduct.adverse-interest-vs-advocacy.card-matters": 2
       }
     },
     {
@@ -1581,22 +1581,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-code-of-professional-conduct.close-relative-investment.card-matters.v1",
+          "id": "aud-code-of-professional-conduct.close-relative-investment.card-matters.v2",
           "preset": "card-matters",
-          "text": "A team member whose brother's retirement money sits in the client has a painful reason to go easy on a write-down. Nobody else on the team would guess it. If the firm applies the gentler, two-test version to that person, it concludes that all is well, and the investors get an audit done by someone with a family stake in the answer.\n\nThe words \"knows or has reason to believe\" matter too. Deciding not to ask about a brother's portfolio, after years of hearing him talk about it, is no protection. Speaking up early lets the firm simply assign someone else.",
+          "text": "A team member whose brother's retirement money sits in the client has a painful reason to go easy on a write-down. Nobody else on the team would guess it. If the firm applies the gentler, two-test version to that person, it concludes that all is well, and the investors get an audit done by someone with a family stake in the answer.\n\nThe rule also covers what someone has reason to believe. Deciding not to ask about a brother's portfolio, after years of hearing him talk about it, is no protection. Speaking up early lets the firm simply assign someone else.",
           "followups": [
             "Why are the rules stricter for team members?",
             "How are a spouse's shares treated?",
             "Does a mutual fund held by a relative count?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-code-of-professional-conduct.close-relative-investment.card-plain": 1,
         "aud-code-of-professional-conduct.close-relative-investment.card-example": 1,
-        "aud-code-of-professional-conduct.close-relative-investment.card-matters": 1
+        "aud-code-of-professional-conduct.close-relative-investment.card-matters": 2
       }
     },
     {
@@ -1769,22 +1769,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-code-of-professional-conduct.nonattest-service-requirements.card-matters.v1",
+          "id": "aud-code-of-professional-conduct.nonattest-service-requirements.card-matters.v2",
           "preset": "card-matters",
           "text": "Small companies often need their auditor's help with taxes or bookkeeping, and these terms make that possible. They break down when the client's part becomes a rubber stamp: the owner signs whatever arrives, unread.\n\nFrom then on, the firm is choosing the accounting and later auditing its own choices. An error in the firm's thinking goes straight through, because the second look has disappeared. The bank believes that management prepared the numbers and an outsider checked them. If the loan goes bad, the firm will have to explain who at the client was really in charge.",
           "followups": [
             "Which threats do nonattest services create?",
-            "What must be true of the person the client names?",
+            "What are examples of management responsibilities?",
             "Does approving transactions ever fit these terms?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-code-of-professional-conduct.nonattest-service-requirements.card-plain": 1,
         "aud-code-of-professional-conduct.nonattest-service-requirements.card-example": 1,
-        "aud-code-of-professional-conduct.nonattest-service-requirements.card-matters": 1
+        "aud-code-of-professional-conduct.nonattest-service-requirements.card-matters": 2
       }
     },
     {
@@ -1816,22 +1816,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-code-of-professional-conduct.bookkeeper-approving-transactions.card-matters.v1",
+          "id": "aud-code-of-professional-conduct.bookkeeper-approving-transactions.card-matters.v2",
           "preset": "card-matters",
-          "text": "Say a dishonest vendor sends a fake invoice and the auditor's own bookkeeper approves it. At year-end, the firm that let it through is the one supposed to catch it. Admitting the mistake would mean admitting its own fault.\n\nThese violations usually begin as kindness. The controller is away, the bill is due, and saying yes is easier than waiting. But the owner loses the independent check they were paying for, the bank relies on an opinion the firm was not entitled to give, and the business may need a new audit over one payment.",
+          "text": "Say an audit firm also keeps a client's books, and the firm's bookkeeper approves a fake invoice. At year-end, the firm that let it through is the one supposed to catch it. Doing so means admitting its own mistake.\n\nThese violations usually begin as kindness. The controller is away, the bill is due, and saying yes is easier than waiting. But the owner loses the independent check they were paying for, the bank relies on an opinion the firm was not entitled to give, and the business may need a new audit over one payment.",
           "followups": [
             "What are the three requirements for nonattest services?",
             "Is choosing accounting policies a management responsibility?",
             "What other tasks give the firm custody of assets?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-code-of-professional-conduct.bookkeeper-approving-transactions.card-plain": 1,
         "aud-code-of-professional-conduct.bookkeeper-approving-transactions.card-example": 1,
-        "aud-code-of-professional-conduct.bookkeeper-approving-transactions.card-matters": 1
+        "aud-code-of-professional-conduct.bookkeeper-approving-transactions.card-matters": 2
       }
     },
     {
@@ -1863,22 +1863,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-code-of-professional-conduct.valuation-two-tests.card-matters.v1",
+          "id": "aud-code-of-professional-conduct.valuation-two-tests.card-matters.v2",
           "preset": "card-matters",
           "text": "A firm that told its client an investment was worth $5,000,000 will not be eager to conclude, a few months later, that the figure should have been $3,000,000. The write-down would be an admission. So the overstated asset stays, and an investor pays for value that is not there.\n\nFirms go wrong by looking at one test only. \"It is only an estimate\" and \"it is a big number\" are each half of the question. Another mistake is to rely on the client's careful oversight, which is needed for any nonattest service but does not save a valuation that meets both tests.",
           "followups": [
-            "Can the client's review cure a prohibited valuation?",
+            "Can the auditor value the client's pension liability?",
             "Who should perform the valuation instead?",
             "How does a business combination affect the answer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-code-of-professional-conduct.valuation-two-tests.card-plain": 1,
         "aud-code-of-professional-conduct.valuation-two-tests.card-example": 1,
-        "aud-code-of-professional-conduct.valuation-two-tests.card-matters": 1
+        "aud-code-of-professional-conduct.valuation-two-tests.card-matters": 2
       }
     },
     {
@@ -2098,22 +2098,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-code-of-professional-conduct.threatened-litigation.card-matters.v1",
+          "id": "aud-code-of-professional-conduct.threatened-litigation.card-matters.v2",
           "preset": "card-matters",
           "text": "An auditor about to be sued by its client has one eye on the financial statements and one on its own defense. Every problem it finds this year may be used against it for last year. Managers, for their part, will not hand candid explanations to a future opponent. Information dries up from both directions, and the lender gets a report built on less than it should be.\n\nWaiting for the lawsuit to be filed would be too late, because the damage starts when both sides expect it. That is why \"probable\" is the trigger, and why a firm should judge a threat when it is made.",
           "followups": [
             "Who decides whether a claim is probable?",
-            "Why does a class action get different treatment?",
+            "What if the lawsuit has nothing to do with the audit?",
             "What is an adverse interest threat?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-code-of-professional-conduct.threatened-litigation.card-plain": 1,
         "aud-code-of-professional-conduct.threatened-litigation.card-example": 1,
-        "aud-code-of-professional-conduct.threatened-litigation.card-matters": 1
+        "aud-code-of-professional-conduct.threatened-litigation.card-matters": 2
       }
     },
     {
@@ -2192,22 +2192,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-code-of-professional-conduct.noclar-steps.card-matters.v1",
+          "id": "aud-code-of-professional-conduct.noclar-steps.card-matters.v2",
           "preset": "card-matters",
           "text": "Illegal acts rarely stay small. A bribe leads to fines, a canceled permit, or a lost license, and the owners or lenders who were never told carry the loss. A CPA who spots it and says nothing has let their good name cover for it.\n\nActing in the wrong order hurts too. Accuse someone before understanding the facts and an innocent manager is damaged. Go outside without a legal basis and the CPA has broken a duty to the client. Raising it inside, at the right level, gives the company a chance to stop the harm early.",
           "followups": [
             "Whom should I tell if top management is involved?",
-            "How does the confidentiality rule limit reporting?",
+            "Do these steps apply to trivial matters?",
             "What other further action might be needed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-code-of-professional-conduct.noclar-steps.card-plain": 1,
         "aud-code-of-professional-conduct.noclar-steps.card-example": 1,
-        "aud-code-of-professional-conduct.noclar-steps.card-matters": 1
+        "aud-code-of-professional-conduct.noclar-steps.card-matters": 2
       }
     },
     {
@@ -2286,22 +2286,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-code-of-professional-conduct.confidentiality-exceptions.card-matters.v1",
+          "id": "aud-code-of-professional-conduct.confidentiality-exceptions.card-matters.v2",
           "preset": "card-matters",
           "text": "Clients show their CPA payroll, lawsuits, and shaky customers because they trust it will go no further. Tell the bank that a big customer is leaving, and the client may lose its loan before it can explain. After that it will share less, and its next audit or tax return will be worse for it.\n\nThere is a mistake in the other direction. A CPA who cites confidentiality to ignore an enforceable subpoena or a state board's inquiry is not protecting anyone. The rule never blocked those, and refusing puts the CPA's own license at risk.",
           "followups": [
             "How does the rule treat a client's illegal acts?",
-            "What if a professional standard requires disclosure?",
+            "What does the rule require before using an AI tool?",
             "Does the duty continue when a client changes accountants?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-code-of-professional-conduct.confidentiality-exceptions.card-plain": 1,
         "aud-code-of-professional-conduct.confidentiality-exceptions.card-example": 1,
-        "aud-code-of-professional-conduct.confidentiality-exceptions.card-matters": 1
+        "aud-code-of-professional-conduct.confidentiality-exceptions.card-matters": 2
       }
     },
     {

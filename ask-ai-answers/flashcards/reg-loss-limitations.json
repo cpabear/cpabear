@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-loss-limitations.rental-allowance-phase-out.card-matters.v1",
+          "id": "reg-loss-limitations.rental-allowance-phase-out.card-matters.v2",
           "preset": "card-matters",
-          "text": "Between $100,000 and $150,000, extra income costs more than the tax table suggests. A landlord in the 22% bracket who earns another $1,000 pays $220 on it and loses $500 of rental deduction, which costs another $110. The real rate on that $1,000 is 33%.\n\nThe thresholds are written into the statute and do not rise with inflation, so more landlords lose the break every year. Someone near the edge can plan around it, since a retirement contribution that lowers income can bring part of the allowance back. Someone who claims the full $25,000 without checking income repays the tax with interest.",
+          "text": "Between $100,000 and $150,000, extra income costs more than the tax table suggests. A landlord in the 22% bracket who earns another $1,000 pays $220 on it and loses $500 of rental deduction, which costs another $110. The real rate on that $1,000 is 33%.\n\nThe thresholds are written into the statute and do not rise with inflation, so more landlords lose the break every year. Someone near the edge can plan around it: a pretax 401(k) deferral lowers modified AGI, though an IRA deduction does not. Someone who claims the full $25,000 without checking income repays the tax with interest.",
           "followups": [
             "When are the suspended losses finally deductible?",
             "What must the owner do to qualify at all?",
             "Do real estate professionals face this phase-out?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-loss-limitations.rental-allowance-phase-out.card-plain": 1,
         "reg-loss-limitations.rental-allowance-phase-out.card-steps": 1,
-        "reg-loss-limitations.rental-allowance-phase-out.card-matters": 1
+        "reg-loss-limitations.rental-allowance-phase-out.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-loss-limitations.passive-disposition-release.card-matters.v1",
+          "id": "reg-loss-limitations.passive-disposition-release.card-matters.v2",
           "preset": "card-matters",
           "text": "Years of suspended losses can turn on one term of a sale. With $60,000 stored up, a clean sale to an outsider saves $14,400 in the 24% bracket. Keep a 5% stake for old times' sake, or sell to a daughter, and those losses do not come free with the sale.\n\nOwners who do not know the rule miss it in the other direction, too. They sell the property, report the gain, and forget the losses from years past, because nobody kept the list. A seller should ask for that total before signing, since it can decide both the timing and the buyer.",
           "followups": [
             "What does a gift do to the suspended losses?",
             "What happens to suspended losses at death?",
-            "Which condition fails when a relative buys?"
+            "Can released losses offset wages?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-loss-limitations.passive-disposition-release.card-plain": 1,
         "reg-loss-limitations.passive-disposition-release.card-example": 1,
-        "reg-loss-limitations.passive-disposition-release.card-matters": 1
+        "reg-loss-limitations.passive-disposition-release.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-loss-limitations.excess-business-loss.card-matters.v1",
+          "id": "reg-loss-limitations.excess-business-loss.card-matters.v2",
           "preset": "card-matters",
-          "text": "The cap is aimed at people with large income from other sources. Take a couple with $700,000 of investment income and a $600,000 loss from a business they run. Without a cap, they would pay tax on about $100,000. With it, they pay on about $180,000, so the $80,000 is taxed this year at high rates.\n\nWhat they lose is time, and a little more. Next year the $80,000 comes back as a net operating loss, and that deduction can't exceed 80% of taxable income. Owners who set aside no cash because \"the business lost money\" are surprised by the bill.",
+          "text": "The cap is aimed at people with large income from other sources. Take a couple with $700,000 of investment income and a $600,000 loss from a business they run. Without a cap, they would pay tax on about $100,000. With it, they pay on about $180,000, so the $80,000 is taxed this year.\n\nWhat they lose is time, and a little more. Next year the $80,000 comes back as a net operating loss, and that deduction can't exceed 80% of taxable income. Owners who set aside no cash because \"the business lost money\" are surprised by the bill.",
           "followups": [
             "How does the 80% limit work?",
             "Did the 2025 tax act change this limit?",
             "Are passive losses counted in the net business loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-loss-limitations.excess-business-loss.card-plain": 1,
         "reg-loss-limitations.excess-business-loss.card-steps": 1,
-        "reg-loss-limitations.excess-business-loss.card-matters": 1
+        "reg-loss-limitations.excess-business-loss.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-loss-limitations.hobby-profit-presumption.card-matters.v1",
+          "id": "reg-loss-limitations.hobby-profit-presumption.card-matters.v2",
           "preset": "card-matters",
           "text": "The presumption decides who has to do the persuading. With it, the IRS must show that a losing year was part of a pastime. Without it, the owner has to prove the opposite, often years later and from memory.\n\nThe stakes go past the losses. Suppose a sideline takes in $8,000 and spends $15,000. As a business, it gives a $7,000 loss that can offset wages. As a hobby, the $8,000 is fully taxed and none of the $15,000 is deductible. In the 22% bracket, the difference is $3,300 for that one year ($15,000 × 22%), and an audit may cover several.",
           "followups": [
-            "What are the nine factors?",
+            "Which nine factors help show a profit motive?",
             "Where is hobby income reported?",
             "Does having a high salary hurt the taxpayer's case?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-loss-limitations.hobby-profit-presumption.card-plain": 1,
         "reg-loss-limitations.hobby-profit-presumption.card-example": 1,
-        "reg-loss-limitations.hobby-profit-presumption.card-matters": 1
+        "reg-loss-limitations.hobby-profit-presumption.card-matters": 2
       }
     },
     {

@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-subsequent-events.duty-after-report-date.card-matters.v1",
+          "id": "aud-subsequent-events.duty-after-report-date.card-matters.v2",
           "preset": "card-matters",
-          "text": "If the duty to search never ended, an auditor would be answerable for everything that happened to every past client, and no one could price or finish an audit. The end date makes the promise a definite one.\n\nReaders need to know that promise has a limit. Someone who buys a private company in August on the strength of a report dated March 5 is relying on work that stopped five months earlier. Whatever happened from April on, the buyer has to find out alone, unless a fact reached the auditor and called for action.",
+          "text": "If the duty to search never ended, an auditor would be answerable for everything that happened to every past client, and no one could price or finish an audit. The end date makes the promise a definite one.\n\nReaders need to know that promise has a limit. Someone who buys a private company in August on the strength of a report dated March 5 is relying on work that stopped five months earlier. Whatever happened after March 5, the buyer has to find out alone, unless a fact reached the auditor and called for action.",
           "followups": [
             "Why does the 1933 Act extend the search?",
             "Do facts found by chance have to be investigated?",
             "Can the auditor choose a later report date?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-subsequent-events.duty-after-report-date.card-plain": 1,
         "aud-subsequent-events.duty-after-report-date.card-example": 1,
-        "aud-subsequent-events.duty-after-report-date.card-matters": 1
+        "aud-subsequent-events.duty-after-report-date.card-matters": 2
       }
     },
     {
@@ -614,34 +614,34 @@
     },
     {
       "question": "aud-subsequent-events.revision-after-release",
-      "hash": "0e12c7618c43",
+      "hash": "ce6713d56141",
       "answers": [
         {
-          "id": "aud-subsequent-events.revision-after-release.card-plain.v1",
+          "id": "aud-subsequent-events.revision-after-release.card-plain.v2",
           "preset": "card-plain",
-          "text": "Two versions of the same year's statements are now in circulation, each with an auditor's report. A reader holding the new one needs to know that it replaces an older one and why. The extra paragraph does that: it points to the note that explains what changed and mentions the earlier report.\n\nPeople still holding the old version need to hear about it as well. Telling them is management's job, and the auditor checks that it is done soon enough and reaches the right people.",
+          "text": "Two versions of the same year's statements are now in circulation, and the first one was wrong. A reader holding the new one needs to know that the numbers changed and where to read why. The extra paragraph does that: it says that the statements were restated and points to the note.\n\nUsually the opinion is the same as before, only on better numbers. If the opinion itself changed, readers also need to know what the auditor said the first time and why it is different now, so the report tells them.",
           "followups": [
             "Does the extra paragraph make the opinion modified?",
             "What does the auditor test before reissuing?",
             "What if management corrects the numbers but tells nobody?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.revision-after-release.card-example.v1",
+          "id": "aud-subsequent-events.revision-after-release.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co.'s audited statements went to its bank in March. In May, the company finds that a warehouse was counted twice, overstating inventory by $500,000. It corrects the statements and explains the change in Note 14.\n\nThe auditor tests the correction and issues a new report. Its opinion on the corrected statements is unmodified, with a paragraph that refers to Note 14 and to the original report dated March 10.\n\nThen the auditor asks how the bank will find out. Cub says it will \"mention it at year-end.\" That is not timely, so the auditor asks for the revised statements to go to the bank now.",
+          "text": "Cub Co.'s audited statements went to its bank in March. In May, the company finds that a warehouse was counted twice, which overstated inventory by $500,000, a material amount. It corrects the statements and explains the change in Note 14.\n\nThe auditor tests the correction and issues a new report. The opinion is unmodified, as it was in March, so the emphasis-of-matter paragraph has one job: it says that the statements were restated to correct a misstatement and refers to Note 14.\n\nSuppose instead that the March opinion had been qualified and the correction removed the reason for it. The new report would also give the March report's date, say that its opinion was qualified and why, and say that the new opinion is different.",
           "followups": [
-            "What if Cub still will not tell the bank?",
             "Which date goes on the new report?",
+            "What if Cub will not tell the bank?",
             "Is the double count a subsequently discovered fact?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.revision-after-release.card-matters.v1",
+          "id": "aud-subsequent-events.revision-after-release.card-matters.v2",
           "preset": "card-matters",
           "text": "A corrected set of statements helps no one who does not know it exists. If the bank keeps the March version in its file, it goes on lending against $500,000 of inventory that was never there, even though a correct version sits on the company's website.\n\nThe paragraph prevents a second kind of confusion. Someone who comes across both versions, each with a clean opinion and the same year-end, would otherwise have no way to tell which to believe, or might suspect that the auditor had signed two conflicting reports without noticing.",
           "followups": [
@@ -650,13 +650,13 @@
             "Is this paragraph used when nothing was released yet?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
-        "aud-subsequent-events.revision-after-release.card-plain": 1,
-        "aud-subsequent-events.revision-after-release.card-example": 1,
-        "aud-subsequent-events.revision-after-release.card-matters": 1
+        "aud-subsequent-events.revision-after-release.card-plain": 2,
+        "aud-subsequent-events.revision-after-release.card-example": 2,
+        "aud-subsequent-events.revision-after-release.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-subsequent-events.dual-dating.card-matters.v1",
+          "id": "aud-subsequent-events.dual-dating.card-matters.v2",
           "preset": "card-matters",
-          "text": "The date decides who answers for whatever went unnoticed. An auditor who retypes the later date because it looks tidier has promised twelve more days of searching. If a big lawsuit was filed in those days and nobody asked, investors can point to the date on the report and say the auditor should have known.\n\nReaders gain from the distinction as well. A dual date tells a lender exactly which part of the statements is fresher than the rest, so it does not assume that everything was checked again.",
+          "text": "The date decides who answers for whatever went unnoticed. An auditor who retypes the later date because it looks tidier has promised that the search ran through that day. If a big lawsuit was filed between the two dates and nobody asked, investors can point to the date on the report and say the auditor should have known.\n\nReaders gain from the distinction as well. A dual date tells a lender exactly which part of the statements is fresher than the rest, so it does not assume that everything was checked again.",
           "followups": [
             "Is a single later date ever the better choice?",
             "Does dual dating weaken the opinion?",
             "Can a report carry more than one later date?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-subsequent-events.dual-dating.card-plain": 1,
         "aud-subsequent-events.dual-dating.card-example": 1,
-        "aud-subsequent-events.dual-dating.card-matters": 1
+        "aud-subsequent-events.dual-dating.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-subsequent-events.registration-statement-date.card-matters.v1",
+          "id": "aud-subsequent-events.registration-statement-date.card-matters.v2",
           "preset": "card-matters",
           "text": "People who buy shares in an offering hand over money on the strength of one document, often having never followed the company before. If a major customer left in April and the audited statements inside are dated February, they pay a price that the company's own managers know is too high.\n\nThe law gives those buyers a claim against the auditor as well as the company. An auditor who let its work rest on the February date would have no reasonable investigation to point to, only a report that was true when signed and misleading when used.",
           "followups": [
-            "How close to the effective date must the work run?",
+            "Which law makes the auditor liable here?",
             "What is a reasonable investigation?",
             "Why does the report date not protect the auditor here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-subsequent-events.registration-statement-date.card-plain": 1,
         "aud-subsequent-events.registration-statement-date.card-example": 1,
-        "aud-subsequent-events.registration-statement-date.card-matters": 1
+        "aud-subsequent-events.registration-statement-date.card-matters": 2
       }
     }
   ]

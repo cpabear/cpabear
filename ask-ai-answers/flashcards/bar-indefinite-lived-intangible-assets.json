@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-indefinite-lived-intangible-assets.defensive-intangible.card-matters.v1",
+          "id": "bar-indefinite-lived-intangible-assets.defensive-intangible.card-matters.v2",
           "preset": "card-matters",
-          "text": "If Bear recorded the name at zero, the $360,000 would not vanish. It would end up in goodwill, which a public company does not amortize. The cost of keeping a rival's brand off the market would then stay out of income, and profit would be overstated by $90,000 in each of the 4 years.\n\nAnyone judging the deal would be misled too. Shutting down the other brand was part of what Bear paid for, and recording the name separately shows investors what that cost and when it was used up.",
+          "text": "If Bear bought the rival's whole business and recorded the name at zero, the $360,000 would end up in goodwill, which a public company does not amortize. The cost of keeping a rival's brand off the market would then stay out of income, and profit would be overstated by $90,000 in each of the 4 years.\n\nAnyone judging the deal would be misled too. Shutting down the other brand was part of what Bear paid for, and recording the name separately shows investors what that cost and when it was used up.",
           "followups": [
             "How does an identifiable intangible affect goodwill?",
             "How would market participants value a retired name?",
             "Would a private company treat this differently?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-indefinite-lived-intangible-assets.defensive-intangible.card-plain": 1,
         "bar-indefinite-lived-intangible-assets.defensive-intangible.card-steps": 1,
-        "bar-indefinite-lived-intangible-assets.defensive-intangible.card-matters": 1
+        "bar-indefinite-lived-intangible-assets.defensive-intangible.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-indefinite-lived-intangible-assets.no-indicators.card-matters.v1",
+          "id": "bar-indefinite-lived-intangible-assets.no-indicators.card-matters.v2",
           "preset": "card-matters",
-          "text": "\"We saw no indicators\" is a judgment made by the same managers who bought the business and would rather not admit that they overpaid. If it were enough, the test could be put off for as long as they liked.\n\nSlow declines are the other reason. A unit that loses 4% of its value each year never has a dramatic event, so no single year sets off an alarm, yet after ten years much of what was paid for is gone. A yearly test makes someone compare the two numbers, or explain in writing why there is no need to.",
+          "text": "\"We saw no indicators\" is a judgment made by the same managers who bought the business and would rather not admit that they overpaid. If it were enough, the test could be put off for as long as they liked.\n\nSlow declines are the other reason. A unit that loses 4% of its value each year never has a dramatic event, so no single year sets off an alarm, yet after ten years much of what was paid for is gone. A yearly test makes someone compare fair value with carrying amount, or explain in writing why not.",
           "followups": [
             "Who reviews management's qualitative conclusion?",
             "Why are private companies let off the annual test?",
             "When would a company skip the qualitative step?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-indefinite-lived-intangible-assets.no-indicators.card-plain": 1,
         "bar-indefinite-lived-intangible-assets.no-indicators.card-example": 1,
-        "bar-indefinite-lived-intangible-assets.no-indicators.card-matters": 1
+        "bar-indefinite-lived-intangible-assets.no-indicators.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-indefinite-lived-intangible-assets.qualitative-threshold.card-matters.v1",
+          "id": "bar-indefinite-lived-intangible-assets.qualitative-threshold.card-matters.v2",
           "preset": "card-matters",
           "text": "Valuing a brand means hiring specialists and building forecasts, and doing that every year for an asset that is plainly healthy spends the owners' money to learn nothing. The threshold lets a company stop when the evidence is on its side.\n\nThe danger is optimism. \"Probably fine\" is easy to write, and a brand that slips a little each year can pass on words alone while its fair value drops below the number on the books. When the evidence is mixed or the cushion was thin last time, measuring fair value is the honest course, and an auditor is likely to press for it.",
           "followups": [
             "How do auditors challenge a qualitative conclusion?",
-            "Is the threshold the same for goodwill?",
+            "Which indicators does the assessment weigh?",
             "How often should a company measure fair value anyway?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-indefinite-lived-intangible-assets.qualitative-threshold.card-plain": 1,
         "bar-indefinite-lived-intangible-assets.qualitative-threshold.card-example": 1,
-        "bar-indefinite-lived-intangible-assets.qualitative-threshold.card-matters": 1
+        "bar-indefinite-lived-intangible-assets.qualitative-threshold.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-matters.v1",
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-matters.v2",
           "preset": "card-matters",
           "text": "Leave goodwill out of the comparison and this unit appears healthy, with fair value above its net assets. The $150,000 loss goes unreported, and the balance sheet keeps claiming value that a buyer would not pay for.\n\nFor shareholders, the loss is the first official word that an acquisition is not earning what was paid for it. It uses no cash, but it tells them something about the price management agreed to. A company that misses it, or finds a way not to look, takes away their chance to question the next deal before the money is spent.",
           "followups": [
-            "Does a goodwill impairment use any cash?",
+            "What if fair value were $2,500,000 instead?",
             "How might it affect a loan covenant?",
             "Which valuation approaches are used for fair value?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-plain": 1,
         "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-steps": 1,
-        "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-matters": 1
+        "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-indefinite-lived-intangible-assets.impairment-test-order.card-matters.v1",
+          "id": "bar-indefinite-lived-intangible-assets.impairment-test-order.card-matters.v2",
           "preset": "card-matters",
-          "text": "In the wrong order, the company reports $160,000 of losses for a business that lost $100,000 of value. Earnings are understated by $60,000, and since these losses are never reversed, the mistake cannot be put right by a later recovery.\n\nA lender watching net worth might call a covenant breach that never happened. The split tells a story too. A trade name loss says that a brand is fading, while a goodwill loss says that the whole business is worth less than was paid for it. Managers need to know which problem they have.",
+          "text": "In the wrong order, the company reports $160,000 of losses for a business that lost $100,000 of value. Earnings are understated by $60,000, and since these losses are never reversed, the mistake cannot be put right by a later recovery.\n\nA lender watching net worth might call a covenant breach that never happened. The split tells a story too. A trade name loss says that a brand is fading, while a goodwill loss says that the whole unit is worth less than the books show. Managers need to know which problem they have.",
           "followups": [
             "Why is goodwill called a residual?",
             "Does this order apply at interim tests too?",
             "How are the two losses shown in the income statement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-indefinite-lived-intangible-assets.impairment-test-order.card-plain": 1,
         "bar-indefinite-lived-intangible-assets.impairment-test-order.card-steps": 1,
-        "bar-indefinite-lived-intangible-assets.impairment-test-order.card-matters": 1
+        "bar-indefinite-lived-intangible-assets.impairment-test-order.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-indefinite-lived-intangible-assets.private-goodwill-impairment-computation.card-matters.v1",
+          "id": "bar-indefinite-lived-intangible-assets.private-goodwill-impairment-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "A lender to a private company often watches its net worth. If the company takes the $100,000 loss but skips the amortization, it shows $400,000 of goodwill instead of $250,000, and net worth is overstated by $150,000, possibly enough to pass a covenant it should have failed.\n\nThe order also gives each number its meaning. The $150,000 of amortization is the planned cost of an old purchase. The $100,000 is news: something happened this year that made the company worth less. Mixing them hides from the owners how much of the decline was expected and how much was not.",
+          "text": "Skip the amortization, and the entity is carried at $2,150,000. The loss is then $2,150,000 - $1,900,000 = $250,000, 2.5 times the right one. Goodwill still ends at $250,000, but three years of ordinary cost land in one, and a lender may think the business has collapsed.\n\nThe order also gives each number its meaning. The $150,000 of amortization is the planned cost of an old purchase. The $100,000 is news: something happened this year that made the company worth less. Mixing them hides from the owners how much of the decline was expected and how much was not.",
           "followups": [
             "What events usually trigger the test?",
             "Can the $100,000 be recovered later?",
             "How does the company estimate its fair value?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-indefinite-lived-intangible-assets.private-goodwill-impairment-computation.card-plain": 1,
         "bar-indefinite-lived-intangible-assets.private-goodwill-impairment-computation.card-steps": 1,
-        "bar-indefinite-lived-intangible-assets.private-goodwill-impairment-computation.card-matters": 1
+        "bar-indefinite-lived-intangible-assets.private-goodwill-impairment-computation.card-matters": 2
       }
     },
     {

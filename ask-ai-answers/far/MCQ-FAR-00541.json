@@ -3,16 +3,16 @@
   "hash": "6fbb0060c297",
   "answers": [
     {
-      "id": "MCQ-FAR-00541.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00541.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $72,000. Two of Sloth's costs are capitalized contract costs: the $30,000 commission, a cost of obtaining the contract, and the $60,000 of data migration and testing, a cost of fulfilling it. The $90,000 is amortized evenly over the five-year contract, so $18,000 comes off in Year 1.\n\n**$72,000.** This is the answer: $90,000 - $90,000 ÷ 5 = $72,000.\n\n**$78,400.** This also capitalizes the $8,000 of legal fees: ($90,000 + $8,000) × 4/5. Sloth would have paid them whether or not it won the contract, so they are not incremental and are expensed as incurred.\n\n**$84,000.** This also capitalizes the $15,000 of cameras: ($90,000 + $15,000) × 4/5. The cameras are property, plant, and equipment that Sloth owns. Costs covered by another standard are accounted for under it, so the cameras are recorded as equipment and depreciated, not treated as costs to fulfill a contract.\n\n**$90,000.** This leaves out the Year 1 amortization. Capitalized contract costs are amortized as the related service is provided, one-fifth in Year 1.\n\nThe data work qualifies as a fulfillment cost because it relates directly to the contract, creates resources Sloth will use to provide the monitoring, and is expected to be recovered, even though it transfers nothing to the customer.",
       "followups": [
-        "How are the cameras accounted for instead?",
+        "When can a company expense a sales commission right away?",
         "What if the data work transferred a service to the customer?",
         "How would these costs be tested for impairment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00541.mcq-concept.v2",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00541.mcq-explain-choices": 1,
+    "MCQ-FAR-00541.mcq-explain-choices": 2,
     "MCQ-FAR-00541.mcq-concept": 2,
     "MCQ-FAR-00541.mcq-steps": 2
   }

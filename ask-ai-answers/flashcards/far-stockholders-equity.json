@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-stockholders-equity.lump-sum-stock-issuance.card-matters.v1",
+          "id": "far-stockholders-equity.lump-sum-stock-issuance.card-matters.v2",
           "preset": "card-matters",
           "text": "Total equity is $150,000 more however you split it. What changes is the story told to each class of owner. Credit the preferred with $40,000, and its line is $2,500 too high and the common's $2,500 too low, as if common stockholders alone had been given the discount.\n\nThe amount also follows the shares for as long as they exist. If the preferred is later converted, its carrying amount is what moves over to common stock. A wrong split on the first day turns up again in that entry, years later, when nobody remembers the package deal.",
           "followups": [
-            "How does a preferred conversion use this amount?",
+            "What entry records the package sale?",
             "Is any gain recorded on the package sale?",
             "Where do fair values come from here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-stockholders-equity.lump-sum-stock-issuance.card-plain": 1,
         "far-stockholders-equity.lump-sum-stock-issuance.card-steps": 1,
-        "far-stockholders-equity.lump-sum-stock-issuance.card-matters": 1
+        "far-stockholders-equity.lump-sum-stock-issuance.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-stockholders-equity.stock-rights.card-matters.v1",
+          "id": "far-stockholders-equity.stock-rights.card-matters.v2",
           "preset": "card-matters",
           "text": "Recording value when the rights go out would build up equity from nothing: paid-in capital would rise though no one had paid. A company short of cash could look better funded just by mailing certificates.\n\nThe memo matters all the same. Rights that are used bring in new shares, often below the market price, so a shareholder who ignores them ends up owning a smaller piece of the company. An investor who looks only at the equity accounts would not see that coming. The number of rights and their price are what tells them how many more shares there may be.",
           "followups": [
             "How do new shares affect ownership percentages?",
-            "What is recorded when the rights are exercised?",
-            "What entry is made when rights expire?"
+            "Does issuing rights change the shares outstanding?",
+            "How do rights differ from stock subscriptions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-stockholders-equity.stock-rights.card-plain": 1,
         "far-stockholders-equity.stock-rights.card-example": 1,
-        "far-stockholders-equity.stock-rights.card-matters": 1
+        "far-stockholders-equity.stock-rights.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-stockholders-equity.mandatorily-redeemable-preferred.card-matters.v1",
+          "id": "far-stockholders-equity.mandatorily-redeemable-preferred.card-matters.v2",
           "preset": "card-matters",
-          "text": "Call it equity and a heavily indebted company can look solid. Suppose a company has $1,000,000 of other debt and $1,000,000 of other equity, and issues $500,000 of stock it must redeem. Shown as equity, it owes 67 cents for each dollar of equity. Shown for what it is, it owes $1.50.\n\nNet income is flattered as well, because the yearly payments would skip the income statement. A lender who trusted those figures would not learn that $500,000 of cash has to go out on a fixed date, ahead of any chance to reduce dividends.",
+          "text": "Call it equity and a heavily indebted company can look solid. Suppose a company has $1,000,000 of other debt and $1,000,000 of other equity, and issues $500,000 of stock it must redeem. Shown as equity, it owes 67 cents for each dollar of equity. Shown for what it is, it owes $1.50.\n\nNet income is flattered as well, because the yearly payments would skip the income statement. A lender who trusted those figures would not learn that the company must pay out $500,000 of cash when the stock is redeemed.",
           "followups": [
-            "Which preferred stock features keep it in equity?",
+            "What entry records the yearly payments?",
             "What makes an obligation unconditional?",
             "How do SEC registrants report puttable preferred?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-stockholders-equity.mandatorily-redeemable-preferred.card-plain": 1,
         "far-stockholders-equity.mandatorily-redeemable-preferred.card-example": 1,
-        "far-stockholders-equity.mandatorily-redeemable-preferred.card-matters": 1
+        "far-stockholders-equity.mandatorily-redeemable-preferred.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-stockholders-equity.par-value-method-purchase.card-matters.v1",
+          "id": "far-stockholders-equity.par-value-method-purchase.card-matters.v2",
           "preset": "card-matters",
           "text": "Both methods lower total equity by $24,000, but they leave very different lines behind. Here Treasury Stock shows only $5,000. An investor who reads that line to see how much the company has spent on buybacks would miss $19,000 of it, now spread through APIC and retained earnings.\n\nRetained earnings also take the $4,000 at once, instead of only when the shares are resold at a loss or retired. So a company using this method can show a little less profit available for dividends than one that made the same purchase under the cost method. Know the method before you compare.",
           "followups": [
-            "Is total equity ever different between the methods?",
+            "How does this method record a reissue?",
             "Where is Treasury Stock deducted under each method?",
             "Does either method change the Common Stock account?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-stockholders-equity.par-value-method-purchase.card-plain": 1,
         "far-stockholders-equity.par-value-method-purchase.card-steps": 1,
-        "far-stockholders-equity.par-value-method-purchase.card-matters": 1
+        "far-stockholders-equity.par-value-method-purchase.card-matters": 2
       }
     },
     {
@@ -1205,22 +1205,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-stockholders-equity.stock-split.card-matters.v1",
+          "id": "far-stockholders-equity.stock-split.card-matters.v2",
           "preset": "card-matters",
           "text": "Every per-share number is cut by a split, and nothing in the accounts explains why. A company that earned $6.00 a share last year and the same profit this year reports $3.00 after a 2-for-1 split. An investor who lines up the two figures would think earnings had been halved. That is why the earlier years' share counts are adjusted as if the split had always been in place.\n\nRecording an entry would be a mistake of its own. Moving retained earnings into capital would suggest that the company had distributed something, when it only changed the size of the pieces.",
           "followups": [
             "Which is recorded at fair value, dividend or split?",
-            "What does effected in the form of a dividend mean?",
+            "Does a split also change the shares in treasury?",
             "Does a split change a shareholder's ownership percentage?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-stockholders-equity.stock-split.card-plain": 1,
         "far-stockholders-equity.stock-split.card-example": 1,
-        "far-stockholders-equity.stock-split.card-matters": 1
+        "far-stockholders-equity.stock-split.card-matters": 2
       }
     },
     {

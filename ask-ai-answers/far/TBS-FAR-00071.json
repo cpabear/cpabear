@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00071",
+  "hash": "de046a16088b",
+  "answers": [
+    {
+      "id": "TBS-FAR-00071.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The direct method lists operating cash by who paid it or received it, so each line turns an accrual amount into the cash that moved.\n\n- **Receipts and payments.** Start with the revenue or expense, then adjust for the change in its balance sheet accounts. A rise in receivables is sales not yet collected. A rise in a payable is expense not yet paid.\n- **Noncash items.** An expense that used no cash stays out of every line.\n- **Other sections.** Cash to buy or sell long-term assets is investing. Cash raised from lenders and owners, and most cash returned to them, is financing.\n- **Reconciliation.** The company also presents a schedule that reconciles net income to net cash from operating activities.\n\nSorrelby's ledger notes show which changes in its balance sheets belong to operations and which do not. See [The Direct Method](/far/financial-statement-presentation/statement-of-cash-flows#the-direct-method).",
+      "followups": [
+        "How does the indirect method reach the same total?",
+        "Where does interest paid belong, and why?",
+        "Which noncash transactions must be disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-FAR-00071.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Customers (B2).** Gross receivables rose $35,000, which is sales not yet collected. The $15,000 written off also reduced receivables without bringing in cash. Unearned revenue rose $14,000, which is cash received early. $4,200,000 - $35,000 - $15,000 + $14,000 = $4,164,000.\n2. **Suppliers (B4).** Inventory rose $45,000, so purchases were $2,520,000 + $45,000 = $2,565,000. Without the $40,000 owed for the Ruddock machine, accounts payable rose from $288,000 to $309,000, so $21,000 is unpaid. $2,565,000 - $21,000 = $2,544,000.\n3. **Employees (B5).** Salaries payable fell $7,000, so Sorrelby paid that much more than the expense: $690,000 + $7,000 = $697,000.\n4. **Other operating expenses (B6).** The $21,000 of credit loss expense used no cash. Prepaid expenses fell $8,000, which was paid in Year 1. Accrued expenses rose $6,000, which is unpaid. $318,000 - $21,000 - $8,000 - $6,000 = $283,000.\n5. **Interest (B7).** Take out the $5,000 of discount amortization, which used no cash, and the $4,000 rise in interest payable: $57,000 - $5,000 - $4,000 = $48,000.\n6. **Income taxes (B8).** Current tax is $112,000. Taxes payable fell $13,000, so that was paid too: $112,000 + $13,000 = $125,000.\n7. **Net cash (B9).** Add the two receipts, from customers and from interest, and subtract the five payments: $4,164,000 + $6,000 - $2,544,000 - $697,000 - $283,000 - $48,000 - $125,000 = $473,000.\n8. **Depreciation and the gain (second table, B2, B4).** Both changed net income, but neither is a cash flow of its own. Select \"Only the reconciliation of net income to net cash from operating activities\" for each.\n9. **Other items (second table).** The $44,000 of proceeds is in the investing section (B3), and dividends paid are in the financing section (B7). Interest paid is a line of the operating section (B6). The machine was unpaid at year-end, so it goes in the disclosure of noncash investing and financing activities (B5).",
+      "followups": [
+        "Why do write-offs reduce the cash received from customers?",
+        "Why leave the machine out of the change in payables?",
+        "How would the indirect method treat the gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-FAR-00071.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Income Statement.** Each expense line is the starting point for one payment row, and sales is the start of the row for customers. Look for amounts that affect net income without any cash of their own, because Part 2 asks about two of them. Interest income is already in the table.\n\n**Comparative Balance Sheets.** Pair each row with its own accounts: receivables and unearned revenue for customers, inventory and accounts payable for suppliers, and each other payable with its expense. For Part 1 you can skip equipment, common stock, and retained earnings.\n\n**Controller's Ledger Notes.** These say what the balances hide. Notes 1 and 2 are for the row for customers, and note 2 is also for other operating expenses. Note 3 tells you who is owed the accounts payable. Notes 6 and 7 break interest expense and income tax expense into parts to test for cash. Notes 3, 5, and 8 describe items in Part 2, where you decide the section for each. The new equipment for $260,000 and the bank note appear in no response.",
+      "followups": [
+        "Which balance sheet accounts go with cost of goods sold?",
+        "How do I tell an investing item from an operating one?",
+        "What does deferred tax expense do to cash paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00071.tbs-concept": 1,
+    "TBS-FAR-00071.tbs-steps": 1,
+    "TBS-FAR-00071.tbs-exhibits": 1
+  }
+}

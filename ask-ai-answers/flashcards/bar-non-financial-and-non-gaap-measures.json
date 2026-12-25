@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-non-financial-and-non-gaap-measures.ebitda-from-operating-income.card-matters.v1",
+          "id": "bar-non-financial-and-non-gaap-measures.ebitda-from-operating-income.card-matters.v2",
           "preset": "card-matters",
-          "text": "Businesses are often bought at a multiple of EBITDA, so a mistake gets multiplied as well. Suppose the price is set at 8 times. Using $650,000 instead of $520,000 adds 8 × $130,000 = $1,040,000 to the price, for earnings that do not exist, and the buyer pays it.\n\nA borrower making the same slip sees more distance from its loan covenants than it really has. It may take on another loan that the bank's own computation will not allow. In both cases the arithmetic was easy. The harm came from not noticing where on the income statement the starting number stood.",
+          "text": "Businesses are often bought at a multiple of EBITDA, so a mistake gets multiplied as well. Suppose the price is set at 8 times. Adding back the $50,000 and $80,000 gives $650,000, not $520,000. The buyer then pays 8 × $130,000 = $1,040,000 for earnings that do not exist.\n\nA borrower making the same slip sees more distance from its loan covenants than it really has. It may take on another loan that the bank's own computation will not allow. In both cases the arithmetic was easy. The harm came from not noticing where on the income statement the starting number stood.",
           "followups": [
             "How do lenders use debt-to-EBITDA?",
             "Why do companies define EBITDA differently?",
             "How is Adjusted EBITDA different?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-non-financial-and-non-gaap-measures.ebitda-from-operating-income.card-plain": 1,
         "bar-non-financial-and-non-gaap-measures.ebitda-from-operating-income.card-steps": 1,
-        "bar-non-financial-and-non-gaap-measures.ebitda-from-operating-income.card-matters": 1
+        "bar-non-financial-and-non-gaap-measures.ebitda-from-operating-income.card-matters": 2
       }
     },
     {
@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-non-financial-and-non-gaap-measures.adjusted-net-income.card-matters.v1",
+          "id": "bar-non-financial-and-non-gaap-measures.adjusted-net-income.card-matters.v2",
           "preset": "card-matters",
-          "text": "Here the shortcut costs only $4,000, but it grows with the item. Suppose a company takes a $1,000,000 charge and adds it all back. At a 20% tax rate, adjusted net income is $200,000 too high. If investors pay 15 times earnings, that single slip puts $3,000,000 of value into the share price that is not there.\n\nThe measure is worth getting right because reported net income misleads as well. A year flattered by selling a building looks like growth, and the buyer who takes it at face value expects the same again next year, with no building left to sell.",
+          "text": "Ignoring tax gives $180,000, only $4,000 off, but the error grows with the item. Suppose a company takes a $1,000,000 charge and adds it all back. At a 20% rate, adjusted net income is $200,000 too high. If investors pay 15 times earnings, that slip puts $3,000,000 of value into the share price that is not there.\n\nThe measure is worth getting right because reported net income misleads as well. A year flattered by selling a building looks like growth, and the buyer who takes it at face value expects the same again next year, with no building left to sell.",
           "followups": [
             "What must a public company disclose with this measure?",
             "How do I decide whether an item is nonrecurring?",
             "Why remove gains as well as losses?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-non-financial-and-non-gaap-measures.adjusted-net-income.card-plain": 1,
         "bar-non-financial-and-non-gaap-measures.adjusted-net-income.card-steps": 1,
-        "bar-non-financial-and-non-gaap-measures.adjusted-net-income.card-matters": 1
+        "bar-non-financial-and-non-gaap-measures.adjusted-net-income.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-non-financial-and-non-gaap-measures.employee-turnover-rate.card-matters.v1",
+          "id": "bar-non-financial-and-non-gaap-measures.employee-turnover-rate.card-matters.v2",
           "preset": "card-matters",
           "text": "A headcount of 210, up from 190, looks like a healthy, growing team. It hides 30 goodbyes, and each one has a price: advertising the job, training the newcomer, and living with slower work and more mistakes in the meantime. If that comes to $8,000 a person, the company spent 30 × $8,000 = $240,000, spread over so many lines of the income statement that nobody sees it.\n\nCustomers notice before the accountants do, when the person who knew their account is gone. A manager who tracks the rate can ask why people leave while it is still 30 of them.",
           "followups": [
             "How might turnover affect the defect rate?",
             "Which scorecard perspective covers turnover?",
-            "How could Year 2's rate be compared with peers?"
+            "How would I compare this rate with peers?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-non-financial-and-non-gaap-measures.employee-turnover-rate.card-plain": 1,
         "bar-non-financial-and-non-gaap-measures.employee-turnover-rate.card-steps": 1,
-        "bar-non-financial-and-non-gaap-measures.employee-turnover-rate.card-matters": 1
+        "bar-non-financial-and-non-gaap-measures.employee-turnover-rate.card-matters": 2
       }
     },
     {
@@ -1017,22 +1017,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-non-financial-and-non-gaap-measures.partial-vs-total-productivity.card-matters.v1",
+          "id": "bar-non-financial-and-non-gaap-measures.partial-vs-total-productivity.card-matters.v2",
           "preset": "card-matters",
-          "text": "A plant manager shows that units per hour rose 25% and asks for the same machine in the other three plants. If the machine wastes more material than it saves in labor, head office has just agreed to lose money four times over.\n\nPartial figures also shape how people are treated. Workers may be praised, or have their numbers cut, on account of a machine or a purchased part that did the work. Looking at every input together shows whether the business really uses less to make the same thing, and that is the improvement worth copying.",
+          "text": "A plant manager shows that a new machine raised units per hour 25% and wants one in the other three plants. If the machine wastes more material than it saves in labor, head office has just agreed to lose money four times over.\n\nPartial figures also shape how people are treated. Workers may be praised, or have their numbers cut, on account of a machine or a purchased part that did the work. Looking at every input together shows whether the business really uses less to make the same thing, and that is the improvement worth copying.",
           "followups": [
             "Which decisions suit a partial measure?",
             "How does outsourcing affect labor productivity?",
             "How does the defect rate fit with productivity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-non-financial-and-non-gaap-measures.partial-vs-total-productivity.card-plain": 1,
         "bar-non-financial-and-non-gaap-measures.partial-vs-total-productivity.card-example": 2,
-        "bar-non-financial-and-non-gaap-measures.partial-vs-total-productivity.card-matters": 1
+        "bar-non-financial-and-non-gaap-measures.partial-vs-total-productivity.card-matters": 2
       }
     },
     {

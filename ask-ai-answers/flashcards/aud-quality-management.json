@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-quality-management.eight-components.card-matters.v1",
+          "id": "aud-quality-management.eight-components.card-matters.v2",
           "preset": "card-matters",
           "text": "Audit failures seldom have a single cause. A firm may have fine training and still fail because its leaders reward partners for keeping clients happy, so staff learn not to raise problems. A list that covered only technical skills would miss that completely.\n\nEight components force a firm to look at the parts it would rather skip. Investors do not care which part broke. If a team was too small, or an independence form was never read, the result is the same: an opinion that they should not have relied on, and money invested because of it.",
           "followups": [
-            "Which two components are processes?",
+            "Which component covers audit software and AI tools?",
             "Does a small firm need all eight components?",
             "What does governance and leadership involve?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-quality-management.eight-components.card-plain": 1,
         "aud-quality-management.eight-components.card-example": 1,
-        "aud-quality-management.eight-components.card-matters": 1
+        "aud-quality-management.eight-components.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-quality-management.engagement-team-definition.card-matters.v1",
+          "id": "aud-quality-management.engagement-team-definition.card-matters.v2",
           "preset": "card-matters",
           "text": "A group's biggest problems often sit far from the head office. If the auditors of a foreign subsidiary are seen as \"those people over there\", nobody checks whether they are independent, and nobody reviews how they tested $40 million of sales. The group opinion then rests partly on work that the signing partner never looked at.\n\nCounting them as team members makes the partner responsible for directing and reviewing them. For the group's shareholders, a weak audit in one country is as costly as a weak audit at home, and this definition is how the partner comes to own both.",
           "followups": [
             "Which people are left out of the team, and why?",
             "What are the engagement partner's responsibilities for the team?",
-            "Does the definition cover staff at other offices?"
+            "Can the engagement quality reviewer be a team member?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-quality-management.engagement-team-definition.card-plain": 1,
         "aud-quality-management.engagement-team-definition.card-example": 1,
-        "aud-quality-management.engagement-team-definition.card-matters": 1
+        "aud-quality-management.engagement-team-definition.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-quality-management.differences-of-opinion.card-matters.v1",
+          "id": "aud-quality-management.differences-of-opinion.card-matters.v2",
           "preset": "card-matters",
-          "text": "The person who disagrees is often the one who has read the contract most recently, and often the more junior. If a deadline could overrule them, a $600,000 sale would land in the wrong year, and a lender would see a profit that belonged to the next one.\n\nThe rule makes silence impossible as well as unfair. A partner who dates the report over an open objection leaves a file showing that someone inside the firm said, \"This is wrong,\" two days before the opinion went out. No jury needs help understanding that.",
+          "text": "The person who disagrees is often the one who has read the contract most recently, and often the more junior. If a deadline could overrule them, a $600,000 sale would land in the wrong year, and a lender would see a profit that belonged to the next one.\n\nThe rule also keeps an objection from being buried. A partner who dates the report over an open one leaves a file showing that someone inside the firm said, \"This is wrong,\" two days before the opinion went out. No jury needs help understanding that.",
           "followups": [
             "What does the engagement partner have to document?",
             "Can the partner withdraw from the engagement?",
             "Is a dispute with the quality reviewer handled the same way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-quality-management.differences-of-opinion.card-plain": 1,
         "aud-quality-management.differences-of-opinion.card-example": 1,
-        "aud-quality-management.differences-of-opinion.card-matters": 1
+        "aud-quality-management.differences-of-opinion.card-matters": 2
       }
     },
     {
@@ -1111,22 +1111,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-quality-management.annual-evaluation-choices.card-matters.v1",
+          "id": "aud-quality-management.annual-evaluation-choices.card-matters.v2",
           "preset": "card-matters",
           "text": "A firm that could only say \"good\" or \"bad\" would nearly always say \"good\", and the office that ignored its independence rules would never be mentioned. The middle conclusion gives the managing partner an honest way to name a serious problem without condemning everyone.\n\nNaming it has consequences. The firm must act promptly and tell the teams whose work is affected. A partner who planned to rely on that office for a client's inventory count now knows not to. If the grade had been inflated, the partner would have relied on it, and so would the client's lender.",
           "followups": [
-            "How do these compare with audit opinions?",
+            "When is a deficiency pervasive?",
             "What if a severe deficiency has been fixed in time?",
-            "How often must the evaluation take place?"
+            "Who makes this evaluation for the firm?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-quality-management.annual-evaluation-choices.card-plain": 1,
         "aud-quality-management.annual-evaluation-choices.card-example": 1,
-        "aud-quality-management.annual-evaluation-choices.card-matters": 1
+        "aud-quality-management.annual-evaluation-choices.card-matters": 2
       }
     }
   ]

@@ -1,21 +1,21 @@
 {
   "question": "MCQ-AUD-00829",
-  "hash": "93e909e858e4",
+  "hash": "6e8e92d35190",
   "answers": [
     {
-      "id": "MCQ-AUD-00829.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00829.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to discuss it with management and decide whether revision is needed. The inquiry revealed a fact that existed at the report date, so the subsequently discovered facts requirements apply.\n\n**Discuss it with management and decide whether revision is needed.** This is the answer. The lawsuit was filed in November, Year 1, and will probably cause a material loss that was neither accrued nor disclosed.\n\n**Assess whether other procedures made up for the omitted inquiry.** The firm is past that step, and no other procedure covered litigation.\n\n**Notify the bank at once that it should stop relying on the report.** That comes only if management fails to revise or inform users. The firm has not yet talked to management.\n\n**Dual date the report for the lawsuit and send it to the bank again.** Dual dating is for revisions before release. After release, a revision leads to a new report.",
+      "text": "The answer is to discuss it with management and decide whether revision is needed. The inquiry revealed a fact that existed at the report date, so the subsequently discovered facts requirements apply.\n\n**Discuss it with management and decide whether revision is needed.** This is the answer. The lawsuit was filed in November, Year 1, and will probably cause a material loss that was neither accrued nor disclosed.\n\n**Assess whether other procedures made up for the omitted inquiry.** The firm is past that step, and no other procedure covered litigation.\n\n**Notify the bank at once that it should stop relying on the report.** That comes only if management fails to revise or inform users. The firm has not yet talked to management.\n\n**Dual date the report for the lawsuit and send it to the bank again.** A report's date is settled after management revises the statements and the firm audits the revision. Neither has happened yet.",
       "followups": [
         "What if Ursa's management agrees to revise the statements?",
         "What if management refuses to do anything?",
         "What if counsel had found no lawsuits?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00829.mcq-concept.v2",
+      "id": "MCQ-AUD-00829.mcq-concept.v3",
       "preset": "mcq-concept",
       "text": "The two rules start differently:\n\n- **Omitted procedure (AU-C 585):** first assess whether the omission impairs the present ability to support the opinion.\n- **Subsequently discovered fact (AU-C 560):** first discuss with management and decide whether revision is needed.\n\nThe bridge: if performing the omitted procedure reveals facts that existed at the report date and would have affected the report, the subsequently discovered facts requirements take over.\n\nUrsa's firm has finished the omitted procedure path. Counsel's reply reveals a November lawsuit, so it starts the second path: discuss with management and decide whether to revise.\n\nSee [Omitted Procedures Discovered After the Report Release Date](/aud/completing-the-audit-and-reporting/subsequent-events#omitted-procedures-discovered-after-the-report-release-date).",
       "followups": [
@@ -24,12 +24,12 @@
         "When would the firm consult legal counsel instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00829.mcq-explain-choices": 2,
-    "MCQ-AUD-00829.mcq-concept": 2,
+    "MCQ-AUD-00829.mcq-explain-choices": 3,
+    "MCQ-AUD-00829.mcq-concept": 3,
     "MCQ-AUD-00829.mcq-remember": 1
   }
 }

@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-auditing-receivables-and-revenue.sampling-for-fictitious-sales.card-matters.v1",
+          "id": "aud-auditing-receivables-and-revenue.sampling-for-fictitious-sales.card-matters.v2",
           "preset": "card-matters",
           "text": "An auditor can do a great deal of careful work in the wrong direction and learn nothing about the risk in front of them. The file shows a full sample with no exceptions, and the invented sales sit untouched because they could never have been selected.\n\nRevenue is then overstated, along with receivables nobody will pay. A bank lending against those receivables finds this out when it tries to collect. For the auditor, the sample itself becomes the problem: having chosen the wrong starting point is hard to explain when fraud was the suspicion that prompted the test.",
           "followups": [
-            "When is tracing the right choice?",
+            "What other procedures help uncover fictitious sales?",
             "Does this logic apply to inventory counts too?",
             "How does the presumed fraud risk shape this test?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-receivables-and-revenue.sampling-for-fictitious-sales.card-plain": 1,
         "aud-auditing-receivables-and-revenue.sampling-for-fictitious-sales.card-example": 1,
-        "aud-auditing-receivables-and-revenue.sampling-for-fictitious-sales.card-matters": 1
+        "aud-auditing-receivables-and-revenue.sampling-for-fictitious-sales.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-auditing-receivables-and-revenue.expectation-to-confirm-receivables.card-matters.v1",
+          "id": "aud-auditing-receivables-and-revenue.expectation-to-confirm-receivables.card-matters.v2",
           "preset": "card-matters",
           "text": "Fictitious receivables are supported by documents the client wrote, so an audit that never leaves the client's files can miss them completely. Some of the worst audit failures involved customers who, had anyone asked, would have said that they owed nothing.\n\nMixing up the two rules has a cost. An auditor of a public company who skips confirmation because \"risk is low\" has used a private-company exception and violated the PCAOB's standard. An auditor of a private company who skips it without writing down why has not overcome the presumption. In both cases, investors or lenders rely on balances no outsider verified.",
           "followups": [
             "What does direct access look like in practice?",
-            "What must the documentation say?",
+            "When may a nonissuer's auditor skip confirming receivables?",
             "Does the same rule apply to cash?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-receivables-and-revenue.expectation-to-confirm-receivables.card-plain": 1,
         "aud-auditing-receivables-and-revenue.expectation-to-confirm-receivables.card-example": 1,
-        "aud-auditing-receivables-and-revenue.expectation-to-confirm-receivables.card-matters": 1
+        "aud-auditing-receivables-and-revenue.expectation-to-confirm-receivables.card-matters": 2
       }
     },
     {

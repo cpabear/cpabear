@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00925.mcq-concept.v1",
+      "id": "MCQ-BAR-00925.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the accrual basis in a pension trust fund, applied to benefits owed at year-end.\n\nThe idea: a fiduciary fund records deductions when they are incurred, not when cash leaves. Retirees earned their June benefits by June 30, so the fund owes them at that date. Paying a few days later does not move the benefits into the next year.\n\nThe rule: fiduciary funds use the economic resources measurement focus and the accrual basis. A benefit owed at year-end is:\n\n- a **deduction** of the year, on the statement of changes in fiduciary net position, and\n- a **liability**, benefits payable, on the statement of fiduciary net position.\n\nBear City's pension trust fund owes $250,000 of June benefits at June 30, Year 2:\n\n```journal\nJun 30, Year 2\nDr. Benefit Payments[ded] 250,000\nCr. Benefits Payable[l] 250,000\n```\n\nIn July, it settles the liability:\n\n```journal\nJuly, Year 2\nDr. Benefits Payable[l] 250,000\nCr. Cash[a] 250,000\n```\n\nThe plan's own entries never touch pension expense or the net pension liability. Those are Bear City's accounts as employer, in its government-wide statements. See [Summary Journal Entries](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#summary-journal-entries).",
       "followups": [
         "Why is a benefit payment a deduction, not an expense?",
         "How are refunds owed at year-end recorded?",
-        "Where does the employer record its pension expense?"
+        "How does the fund record the employer's contributions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00925.mcq-explain-choices": 1,
-    "MCQ-BAR-00925.mcq-concept": 1,
+    "MCQ-BAR-00925.mcq-concept": 2,
     "MCQ-BAR-00925.mcq-remember": 1
   }
 }

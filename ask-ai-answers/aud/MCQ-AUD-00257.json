@@ -3,16 +3,16 @@
   "hash": "a10b7ce977c7",
   "answers": [
     {
-      "id": "MCQ-AUD-00257.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00257.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is a purchasing manager who approves invoices from a shell company she secretly owns. Misappropriation of assets is theft or misuse of the entity's assets, and paying a sham vendor moves Panda's cash to the manager.\n\n**A purchasing manager approves invoices from a shell company she secretly owns.** This is the answer. Paying fictitious vendors is one of the chapter's examples of misappropriation. The false invoices hide the loss, which is typical: misappropriation is often accompanied by false records.\n\n**The controller records January sales in December so Panda meets a loan covenant.** This is improper cutoff designed to mislead the lender. It misstates the statements, but it takes nothing from Panda, so it is fraudulent financial reporting.\n\n**The CFO leaves a pending lawsuit out of the notes to avoid alarming investors.** Intentionally omitting significant information is fraudulent financial reporting, aimed at the users of the statements.\n\n**Management keeps obsolete inventory at cost to avoid recording a write-down.** Intentionally misapplying accounting principles to overstate assets is fraudulent financial reporting.\n\nA quick sort is to ask who loses. In the three wrong choices, users of the statements are deceived, but Panda loses nothing. In the answer, Panda itself loses cash.",
       "followups": [
-        "Can a manager commit misappropriation, or only employees?",
+        "Which kinds of assets are most at risk of theft?",
         "When does misappropriation become material?",
         "How would an auditor find a shell company vendor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-00257.mcq-concept.v2",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00257.mcq-explain-choices": 1,
+    "MCQ-AUD-00257.mcq-explain-choices": 2,
     "MCQ-AUD-00257.mcq-concept": 2,
     "MCQ-AUD-00257.mcq-remember": 1
   }

@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-reviewing-a-depreciation-schedule.heavy-suv-first-year.card-matters.v1",
+          "id": "reg-reviewing-a-depreciation-schedule.heavy-suv-first-year.card-matters.v2",
           "preset": "card-matters",
-          "text": "A few hundred pounds can be worth tens of thousands of dollars of deductions. If the same $70,000 SUV were rated at 5,900 pounds and the first-year cap were $20,000, the deduction would be $20,000 × 80% = $16,000, not $56,000. The rating is on the manufacturer's label, and it is not the weight of the empty vehicle, so a guess can go wrong both ways.\n\nThe big deduction also comes with a condition. If business use falls to 50% or less in a later year, most of the $56,000 returns as ordinary income. The mileage log has to be kept every year, not only the first.",
+          "text": "A few hundred pounds can be worth tens of thousands of dollars of deductions. If the same $70,000 SUV were rated at 5,900 pounds and the first-year cap were $20,000, the deduction would be $20,000 × 80% = $16,000, not $56,000. The rating is on the manufacturer's label, and it is not the weight of the empty vehicle, so a guess can go wrong both ways.\n\nThe big deduction also comes with a condition. If business use falls to 50% or less in the second year, most of the $56,000 returns as ordinary income. The mileage log has to be kept every year, not only the first.",
           "followups": [
             "How is the recapture amount computed?",
             "Do commuting miles count as business use?",
             "What evidence supports the 80%?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-reviewing-a-depreciation-schedule.heavy-suv-first-year.card-plain": 1,
         "reg-reviewing-a-depreciation-schedule.heavy-suv-first-year.card-steps": 1,
-        "reg-reviewing-a-depreciation-schedule.heavy-suv-first-year.card-matters": 1
+        "reg-reviewing-a-depreciation-schedule.heavy-suv-first-year.card-matters": 2
       }
     },
     {

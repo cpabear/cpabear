@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00079",
+  "hash": "396951ca93b0",
+  "answers": [
+    {
+      "id": "TBS-BAR-00079.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Governmental funds report the flow of current financial resources, so their operating statement shows money that is available to spend now and how it was used.\n\n- **Revenues.** Property taxes count when they are levied for the year and collected during it or within 60 days after.\n- **Other financing sources.** Long-term borrowing, new leases, and transfers in go here, not in revenues. Short-term notes that the fund will repay are a fund liability.\n- **Reimbursements.** The fund that is repaid reduces its own expenditure.\n- **Major funds.** The general fund always is one. Another fund is major if the same element is at least 10% of all governmental funds and 5% of governmental and enterprise funds combined, or if management chooses it.\n\nEverleigh's staff recorded several items in the wrong place. See [Statement of Revenues, Expenditures, and Changes in Fund Balances](/bar/governmental-financial-statements/governmental-funds-financial-statements#statement-of-revenues-expenditures-and-changes-in-fund-balances).",
+      "followups": [
+        "What does modified accrual mean?",
+        "When are bond anticipation notes a fund liability?",
+        "Where do nonmajor funds appear in the statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00079.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Property taxes (B2).** Count the Year 2 taxes collected by June 30 or within 60 days after: $11,700,000 + $330,000 = $12,030,000. The $370,000 due in the spring is not available.\n2. **Public safety (B4).** The $210,000 repays a cost of the Grants Fund. It is a reimbursement, not a transfer, so take it out of the expenditure: $8,900,000 - $210,000 = $8,690,000.\n3. **Capital outlay and lease financing (B6, B10).** A new lease is both an expenditure and an other financing source, at its present value. Capital outlay is $760,000 + $520,000 = $1,280,000, and the financing source is $520,000.\n4. **Excess of revenues (B7).** Revenues are $12,030,000 + $8,450,000 = $20,480,000. Expenditures are $8,690,000 + $8,455,000 + $1,280,000 = $18,425,000. The excess, before any financing sources and uses, is $2,055,000.\n5. **Tax anticipation notes (B9).** The fund will repay them within months, so they are its liability, not a financing source. Enter 0.\n6. **Totals (B11, B12).** Transfers out are $1,600,000 + $900,000 = $2,500,000. The sale and the lease bring in $660,000, so net financing is -$1,840,000. The fund balance changes by $2,055,000 - $1,840,000 = $215,000.\n7. **Capital Projects Fund (second table, B2, B3).** The underwriter's fee is an expenditure, so the total is $5,600,000 + $110,000 = $5,710,000. Other financing sources are the bonds at face, the premium, and the transfer in: $8,000,000 + $240,000 + $900,000 = $9,140,000.\n8. **Debt Service Fund (third table, B2).** It is major, because its expenditures pass both parts of the size test, at 10.4% and 6.6%.\n9. **Street Improvement Fund (third table, B3).** It is major, because its revenues pass both parts of the size test, at 10.6% and 6.3%.\n10. **Grants Fund (third table, B4).** Assets pass only the 10% part and revenues only the 5% part. It is not major, because no single element passes both parts of the size test.\n11. **Library Fund (third table, B5).** It fails on size. It is major, because the city considers it particularly important to users.",
+      "followups": [
+        "What happens to the $370,000 of taxes not yet available?",
+        "Why doesn't the new lease change fund balance?",
+        "How would these bonds appear in the government-wide statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00079.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**General Fund Operating Accounts.** These are the staff's balances, and some need correcting. Check each amount against the notes before you use it in the first table. Look closely at the credits that are neither revenue nor opening fund balance, and decide where each one belongs.\n\n**Notes from the Finance Office.** Each note goes with one or two rows. For property taxes, compare the collection dates with the 60-day period. For the notes, ask when they will be repaid and from what. For the $210,000, ask whose cost the training was. For the patrol cars, ask what the fund reports when a lease begins. The last two notes give the amounts for the Capital Projects Fund. Separate the bonds' face amount, the premium, and the fee.\n\n**Fund Data for the Major Fund Test.** Divide each fund's elements by both totals, one element at a time. Then read the text under the table, which is for the Library Fund.",
+      "followups": [
+        "What makes a revenue available?",
+        "How is a reimbursement different from a transfer?",
+        "Which elements does the major fund test use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00079.tbs-concept": 1,
+    "TBS-BAR-00079.tbs-steps": 1,
+    "TBS-BAR-00079.tbs-exhibits": 1
+  }
+}

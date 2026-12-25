@@ -1,8 +1,8 @@
 # Task-based simulations
 
-The task-based simulations (TBSs) to practice with, 70 for each of the six exam sections, numbered `TBS-FAR-00001` and so on. Like the practice sets, they are apart from the textbook. `plugins/practice-pages.ts` gives each to the chapter it names in `reference`, and readers get them by picking chapters on a section's practice page (see "Practice Sessions" in AGENTS.md).
+The task-based simulations (TBSs) to practice with, 80 for each of the six exam sections, numbered `TBS-FAR-00001` and so on. Like the practice sets, they are apart from the textbook. `plugins/practice-pages.ts` gives each to the chapter it names in `reference`, and readers get them by picking chapters on a section's practice page (see "Practice Sessions" in AGENTS.md).
 
-They came from the test bank (github.com/cpabear/testbank, `app/data/tbs/`) at commit `32f523f`, with the screen that runs them. Its `docs/research/` holds the research behind them: `tbs-research.md` on what real simulations look like, and a note for each section with its blueprint areas and codes. Read both before writing one.
+The first 70 of each section came from the test bank (github.com/cpabear/testbank, `app/data/tbs/`) at commit `32f523f`, with the screen that runs them. The rest were written here, for topics and chapters the first 70 left out. The test bank's `docs/research/` holds the research behind them: `tbs-research.md` on what real simulations look like, and a note for each section with its blueprint areas and codes. Read both before writing one.
 
 ## Files
 

@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-matters.v2",
           "preset": "card-matters",
           "text": "Few year-end moves are as cheap as this one. An owner who has worked 470 hours by early December needs a few more weeks of real work, not a dollar of spending, to save $3,040. In January it is too late, because the test covers the whole year.\n\nThe saving depends on proof, though. If the IRS asks and the owner has no log or calendar, the income goes back to being passive, and the tax is due with interest. The advice can also turn around: an owner with passive losses from other activities may prefer this income to stay passive, so those losses can offset it.",
           "followups": [
             "What records show material participation?",
-            "Why might I want the income to stay passive?",
+            "Can fewer than 500 hours ever be enough?",
             "Does reviewing the financial statements count as work?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-plain": 1,
         "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-steps": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.high-earner-catch-up.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.high-earner-catch-up.card-matters.v2",
           "preset": "card-matters",
           "text": "A December projection built on the old habit will be wrong. A client in the 32% bracket who plans an $8,000 pretax catch-up expects to save $2,560. If last year's wages were over the line, the money goes in as Roth, and the April bill is $2,560 higher than the client was told.\n\nThe knock-on effects disappear as well. A Roth catch-up does not lower MAGI, so it will not reduce the NIIT or restore a deduction that phases out. A client who needs MAGI lower this year has to look elsewhere: a regular pretax deferral that is not yet at its limit, or an HSA contribution.",
           "followups": [
             "When is paying the tax now a good trade?",
-            "Which wages count toward the $150,000 test?",
+            "What if I changed employers last year?",
             "Do IRA catch-ups follow the same rule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.high-earner-catch-up.card-plain": 1,
         "tcp-year-end-planning-for-investments-and-retirement.high-earner-catch-up.card-example": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.high-earner-catch-up.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.high-earner-catch-up.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.roth-conversion-timing.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.roth-conversion-timing.card-matters.v2",
           "preset": "card-matters",
           "text": "A conversion's cost depends almost entirely on when it is done. Moving $50,000 in a peak earning year at 32% costs $16,000. In a low year at 12%, it costs $6,000.\n\nThe bracket is only part of the price. The added income raises MAGI, so it can bring dividends out of the 0% band, make more Social Security taxable, or expose other investment income to the 3.8% NIIT. A client who looks only at the bracket can pay far more than the quote. Since a conversion is final, an error found in February cannot be fixed, so the projection has to be right in December.",
           "followups": [
             "Can I convert only part of my IRA?",
             "What does the NIIT add to a conversion's cost?",
-            "Is the conversion itself investment income?"
+            "Is it better to convert over several years?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.roth-conversion-timing.card-plain": 1,
         "tcp-year-end-planning-for-investments-and-retirement.roth-conversion-timing.card-example": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.roth-conversion-timing.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.roth-conversion-timing.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.rmd-computation.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.rmd-computation.card-matters.v2",
           "preset": "card-matters",
           "text": "Two inputs carry the whole computation, and an error in either is expensive. An owner who uses today's balance after a market drop, or a factor from the wrong age, may withdraw too little, and the shortfall bears an excise tax of up to 25%.\n\nThe amount also belongs in every projection from then on. A $1,000,000 IRA at a factor of 25 forces out $40,000 of ordinary income, needed or not. That can raise the client's bracket and the tax on their Social Security. Clients who see it coming can shrink the account first, for example with conversions in earlier low-income years.",
           "followups": [
-            "What starting age applies to me?",
+            "Can the first RMD wait until the next year?",
             "How can I reduce future RMDs?",
-            "What happens if I miss one?"
+            "Can the excise tax on a shortfall be lowered?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.rmd-computation.card-plain": 1,
         "tcp-year-end-planning-for-investments-and-retirement.rmd-computation.card-example": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.rmd-computation.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.rmd-computation.card-matters": 2
       }
     },
     {

@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.four-impediments.card-matters.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.four-impediments.card-matters.v2",
           "preset": "card-matters",
-          "text": "Sorting the causes shows who has to act. A single auditor can catch a shortcut. A bias usually needs another person to see it. A threat may need a new partner on the job. Incentives belong to the firm, since no staff member can fix a budget that was too small from the start.\n\nLump them together as \"be more skeptical\" and nothing changes. The team attends a training session, the budget stays the same, and next year another credit memo is explained away. The misstatement it pointed to then reaches the shareholders under the firm's signature.",
+          "text": "Sorting the causes shows who has to act. A single auditor can catch a shortcut. A bias usually needs another person to see it. A threat may need a new partner on the job. Incentives belong to the firm, since no staff member can fix a budget that was too small from the start.\n\nLump them together as \"be more skeptical\" and nothing changes. The team attends a training session, the budget stays the same, and next year another warning sign is explained away. The misstatement it pointed to then reaches the shareholders under the firm's signature.",
           "followups": [
             "How does pay affect audit quality?",
             "Which measures counter unconscious bias?",
             "What does the firm's quality management system require?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-professional-skepticism-and-professional-judgment.four-impediments.card-plain": 1,
         "aud-professional-skepticism-and-professional-judgment.four-impediments.card-example": 1,
-        "aud-professional-skepticism-and-professional-judgment.four-impediments.card-matters": 1
+        "aud-professional-skepticism-and-professional-judgment.four-impediments.card-matters": 2
       }
     },
     {

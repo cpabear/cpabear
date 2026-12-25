@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-accounting-and-review-services.independence-by-service.card-matters.v1",
+          "id": "aud-accounting-and-review-services.independence-by-service.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppose that a CPA reviews a company in which it owns a tenth. It is asked to be skeptical about numbers that set the value of its own shares. Even if it does honest work, a lender who learns of it later will not believe a word of the report, and the company may have to pay for the whole review again elsewhere.\n\nThe step-down solution has a trap as well. A firm that compiles and forgets the disclosure leaves the reader thinking that a neutral party was involved. The one sentence is all that stands between an allowed service and a misleading one.",
+          "text": "Suppose that a CPA reviews a company in which it owns a tenth. It is asked to be skeptical about numbers that set the value of its own shares. Even if it does honest work, a lender who learns of it later will not believe a word of the report, and the company may have to pay for the whole review again elsewhere.\n\nCompiling instead has a trap as well. A firm that compiles and forgets the disclosure leaves the reader thinking that a neutral party was involved. The one sentence is all that stands between an allowed service and a misleading one.",
           "followups": [
             "What is the exact wording of the disclosure?",
             "Why is a preparation treated more leniently?",
-            "What should a firm do on finding this mid-review?"
+            "Must the report explain why the CPA is not independent?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-accounting-and-review-services.independence-by-service.card-plain": 2,
         "aud-accounting-and-review-services.independence-by-service.card-example": 1,
-        "aud-accounting-and-review-services.independence-by-service.card-matters": 1
+        "aud-accounting-and-review-services.independence-by-service.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-accounting-and-review-services.preparation-omitted-disclosures.card-matters.v1",
+          "id": "aud-accounting-and-review-services.preparation-omitted-disclosures.card-matters.v2",
           "preset": "card-matters",
-          "text": "Many small companies would never pay for monthly statements with full notes. Without this allowance, they would run the business on a bank balance and a guess. So the exception does a lot of good, as long as the reader knows what is absent.\n\nWhen the page does not say so, a lender may read \"Loans payable $500,000\" and not realize that the loan is due next month, since that would have been in a note. When the omission is deliberate, the CPA has helped to hide it. The first is a costly mistake, and the second can end a career.",
+          "text": "Many small companies would never pay for monthly statements with full notes. Without this allowance, they would run the business on a bank balance and a guess. So the exception does a lot of good, as long as the reader knows what is absent.\n\nWhen the page does not say so, a lender may read \"Loans payable $500,000\" and not realize that the loan is due next month, since that would have been in a note. When the omission is meant to mislead, the CPA has helped deceive. The first is a costly mistake, and the second can end a career.",
           "followups": [
             "Who decides that an omission is misleading?",
             "What other statements must appear on each page?",
             "How does this work in a review?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-accounting-and-review-services.preparation-omitted-disclosures.card-plain": 1,
         "aud-accounting-and-review-services.preparation-omitted-disclosures.card-example": 1,
-        "aud-accounting-and-review-services.preparation-omitted-disclosures.card-matters": 1
+        "aud-accounting-and-review-services.preparation-omitted-disclosures.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-accounting-and-review-services.review-going-concern-doubt.card-matters.v1",
+          "id": "aud-accounting-and-review-services.review-going-concern-doubt.card-matters.v2",
           "preset": "card-matters",
-          "text": "Modify the conclusion by mistake, and a lender thinks that the numbers are wrong. It starts looking for an accounting error that is not there, while Koala, which was honest about its trouble, is treated like a company that hid something. Next time it may choose to say less.\n\nLeave out the section, and a supplier who skims the report sees \"not aware of any material modifications\" and ships goods to a company that may not be there in the fall to pay for them. A clean conclusion with a separate warning tells both readers the truth.",
+          "text": "Modify the conclusion by mistake, and a lender thinks that the numbers are wrong. It starts looking for an accounting error that is not there, while the company, which was honest about its trouble, is treated like one that hid something. Next time it may choose to say less.\n\nLeave out the section, and a supplier who skims the report sees \"not aware of any material modifications\" and ships goods to a company that may not be there in the fall to pay for them. A clean conclusion with a separate warning tells both readers the truth.",
           "followups": [
             "How does an audit report handle this?",
             "What period does management have to look at?",
             "When is the conclusion qualified or adverse?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-accounting-and-review-services.review-going-concern-doubt.card-plain": 1,
         "aud-accounting-and-review-services.review-going-concern-doubt.card-example": 2,
-        "aud-accounting-and-review-services.review-going-concern-doubt.card-matters": 1
+        "aud-accounting-and-review-services.review-going-concern-doubt.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-accounting-and-review-services.uncorrected-departure.card-matters.v1",
+          "id": "aud-accounting-and-review-services.uncorrected-departure.card-matters.v2",
           "preset": "card-matters",
-          "text": "A lender working out loan-to-value on Polar's land would lend against $2.4 million and believe that GAAP allowed it. The paragraph hands it the $900,000 as well, and it can decide which figure to use.\n\nThe common slip is to think that a compilation, giving no assurance, has no duty here. \"We did not check anything\" is true, but it is no defense for something that the accountant did notice. If a compilation went out with a known $1.5 million overstatement and not a word about it, the disclaimer would read like a cover-up.",
+          "text": "Say that land bought for $900,000 is shown at $2.4 million. A lender would lend against that and believe that GAAP allowed it. The paragraph gives it the cost too, and it can decide which figure to use.\n\nThe common slip is to think that a compilation, giving no assurance, has no duty here. \"We did not check anything\" is true, but it is no defense for something that the accountant did notice. If a compilation went out with that $1.5 million overstatement and not a word, the disclaimer would read like a cover-up.",
           "followups": [
             "Do missing notes count as a departure?",
             "Can a compilation report be adverse?",
             "What comes first, asking management or changing the report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-accounting-and-review-services.uncorrected-departure.card-plain": 2,
         "aud-accounting-and-review-services.uncorrected-departure.card-example": 1,
-        "aud-accounting-and-review-services.uncorrected-departure.card-matters": 1
+        "aud-accounting-and-review-services.uncorrected-departure.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-accounting-and-review-services.subsequent-discovery-first-step.card-matters.v1",
+          "id": "aud-accounting-and-review-services.subsequent-discovery-first-step.card-matters.v2",
           "preset": "card-matters",
-          "text": "The bank may be about to renew a loan on statements that include $700,000 that nobody owes. Every week of silence raises the cost, and the report is still in the bank's file saying that the CPA knows of nothing wrong.\n\nGoing to the bank first has its own dangers. If the tip was false, the CPA has damaged a client on a rumor and broken its confidence. Talking to management first checks the facts, and it gives the company a chance to correct its own statements. If the company will not, the CPA moves on to stronger steps.",
+          "text": "The bank may be about to renew a loan on statements with $700,000 of false receivables. Every week of silence raises the cost, and the report is still in the bank's file saying that the CPA knows of nothing wrong.\n\nGoing to the bank first has its own dangers. If the new information was false, the CPA has damaged a client on a rumor and broken its confidence. Talking to management first checks the facts, and it gives the company a chance to correct its own statements. If the company will not, the CPA moves on to stronger steps.",
           "followups": [
             "What are the stronger steps?",
             "When should the accountant call a lawyer?",
             "Is the duty the same after an audit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-accounting-and-review-services.subsequent-discovery-first-step.card-plain": 2,
         "aud-accounting-and-review-services.subsequent-discovery-first-step.card-example": 1,
-        "aud-accounting-and-review-services.subsequent-discovery-first-step.card-matters": 1
+        "aud-accounting-and-review-services.subsequent-discovery-first-step.card-matters": 2
       }
     }
   ]

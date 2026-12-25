@@ -1111,22 +1111,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-normalization-and-database-review.orders-by-vendor-gap.card-matters.v1",
+          "id": "isc-normalization-and-database-review.orders-by-vendor-gap.card-matters.v2",
           "preset": "card-matters",
           "text": "Someone reading the report sees $43,500 of orders and has no reason to doubt it. Yet the largest problem is the one it leaves out: $8,000 ordered from a vendor that is not on file, which is just what a **fictitious vendor** would look like. The report hides the order from the people who would have questioned it.\n\nThe two errors also partly cancel. A $6,500 gap might be waved off as timing, when it is really an $8,000 omission and a $1,500 double count.\n\nComparing the report with the lines takes one query. Then explain the gap piece by piece, not as one net figure.",
           "followups": [
-            "Why look for causes separately and not net?",
+            "Which kind of join would show the missing order?",
             "What should happen to the $8,000 order now?",
             "Could a report agree and still be wrong?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-normalization-and-database-review.orders-by-vendor-gap.card-plain": 1,
         "isc-normalization-and-database-review.orders-by-vendor-gap.card-steps": 2,
-        "isc-normalization-and-database-review.orders-by-vendor-gap.card-matters": 1
+        "isc-normalization-and-database-review.orders-by-vendor-gap.card-matters": 2
       }
     }
   ]

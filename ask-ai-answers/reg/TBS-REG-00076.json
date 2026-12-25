@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00076",
+  "hash": "4ed4099537f9",
+  "answers": [
+    {
+      "id": "TBS-REG-00076.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Retirement income is taxed except for the part that returns money already taxed, and the total then decides how much of the Social Security benefits is taxed.\n\n- **Pensions and annuities.** Each payment is part return of after-tax cost and part income, split by the Simplified Method for an employer plan and by the exclusion ratio for a commercial annuity.\n- **Traditional IRAs.** Basis from nondeductible contributions is spread over all of the owner's traditional IRAs.\n- **Tax-free payments.** Qualified Roth distributions and direct gifts from an IRA to charity after age 70½ stay out of income.\n- **Social Security.** Provisional income adds tax-exempt interest and half of the benefits, then meets two base amounts.\n\nThe Pemberleys have every one of these, and Tobiah's withdrawals raise the 10% additional tax on payments before age 59½. See [Retirement Income and Social Security](/reg/taxation-of-individuals/gross-income#retirement-income-and-social-security).",
+      "followups": [
+        "How are benefits taxed when spouses file separately?",
+        "When does a rollover avoid tax?",
+        "What happens once an annuity's whole cost is recovered?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-REG-00076.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Westmere Mills pension (first table, B2).** Ottmar was 66 at the start, so divide by 210: $23,100 ÷ 210 = $110 of each payment is tax free. Eight payments give $20,800 - $880 = $19,920.\n2. **Summerlee annuity (B3).** The expected return is $7,500 × 20 = $150,000, so $90,000 ÷ $150,000 = 60% is tax free. The other 40% is $3,000.\n3. **Ottmar's traditional IRA (B4).** The ratio uses both traditional IRAs plus the distribution: $120,000 + $65,000 + $15,000 = $200,000. The tax-free part is $15,000 × $24,000 ÷ $200,000 = $1,800, so $13,200 is taxable.\n4. **Roth IRA (B5).** The account is over five years old and Ottmar is over 59½, so $0 is taxable.\n5. **Dorothea's IRA (B6).** The $5,000 sent straight to charity is excluded, because Dorothea was over 70½. The $9,000 of cash is taxable.\n6. **Income and provisional income (second table, B2, B3).** The taxable distributions and the $1,680 of taxable interest make AGI before the benefits $46,800. Add $2,400 of tax-exempt interest and half of the $36,000 of benefits: $67,200.\n7. **Taxable benefits (B4).** Provisional income is $23,200 above the $44,000 base amount, so take 85% × $23,200 = $19,720. Add the smaller of half the benefits or $6,000, which gives $25,720. That is under the ceiling of 85% × $36,000 = $30,600.\n8. **Adjusted gross income (B5).** The couple has no adjustments, so AGI is the amount before the benefits plus the taxable benefits: $46,800 + $25,720 = $72,520.\n9. **Tobiah's withdrawals (third table, B2 to B4).** All three are taxable. The Coldstream one escapes the 10% additional tax, because Tobiah left that employer at 56. The IRA one escapes it, because it paid for college. The Ingleton one does not: Tobiah left that job at 41, and a roof is no exception.",
+      "followups": [
+        "What if Tobiah had used the 401(k) for tuition?",
+        "How would tax be figured if Ottmar were 65 at the start?",
+        "Does tax-exempt interest ever raise a couple's tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-REG-00076.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**2026 Information Returns.** The gross distributions are the starting point for the first table, but most say that the taxable amount is not determined, so the next exhibit is needed. The interest and the net benefits feed the second table. Both kinds of interest are used there, though not in the same rows.\n\n**Retirement Account Records.** Each bullet supplies what one or two rows of the first table need: after-tax cost, ages, account values, and where the money went. Decide which accounts belong in the ratio for Ottmar's traditional IRA. The age table at the end is for the pension alone, and it goes by the age when payments began.\n\n**Email from Ottmar's Sibling.** This supports only the third table and does not affect the couple's return. For each withdrawal, note the kind of account, Tobiah's age on leaving that employer, and what the money was for. An exception may cover one kind of account and not the other.",
+      "followups": [
+        "Which exceptions to the 10% tax cover only IRAs?",
+        "What makes a Roth distribution qualified?",
+        "What is provisional income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00076.tbs-concept": 1,
+    "TBS-REG-00076.tbs-steps": 1,
+    "TBS-REG-00076.tbs-exhibits": 1
+  }
+}

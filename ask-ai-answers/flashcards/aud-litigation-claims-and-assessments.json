@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-matters.v1",
+          "id": "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-matters.v2",
           "preset": "card-matters",
-          "text": "Two different \"probables\" sit close together here, and mixing them up misstates the accounts. Treat a probable claim as a probable loss, and the company records an expense it may never pay. Read \"only reasonably possible\" as \"nothing to report\", and investors never hear about weak brakes that could cost $900,000.\n\nThe second is worse for them. A disclosure costs the company some embarrassment and lets a buyer adjust the price. Silence lets the buyer find out afterward, in court papers. The auditor keeps the two questions apart so that a warning does not get lost between them.",
+          "text": "Two different \"probables\" sit close together here, and mixing them up misstates the accounts. Treat a probable claim as a probable loss, and the company records an expense it may never pay. Read \"only reasonably possible\" as \"nothing to report\", and investors never hear about a defect that could cost $900,000.\n\nThe second is worse for them. A disclosure costs the company some embarrassment and lets a buyer adjust the price. Silence lets the buyer find out afterward, in court papers. The auditor keeps the two questions apart so that a warning does not get lost between them.",
           "followups": [
             "What does reasonably possible mean exactly?",
             "When is a remote loss disclosed?",
             "What does the auditor do if management omits the note?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-plain": 1,
         "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-example": 1,
-        "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-matters": 1
+        "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.unasserted-claims-listed.card-matters.v1",
+          "id": "aud-litigation-claims-and-assessments.unasserted-claims-listed.card-matters.v2",
           "preset": "card-matters",
-          "text": "A list that is too long does harm. Claims nobody would have made are put in writing and sent around, and one may find its way to the people who could make them. That costs the company and its owners for no reason.\n\nA list that is too short does harm the other way. If management leaves off the leaking tank, the lawyer is not asked to comment on it, and the notes may say nothing about a cleanup that investors will pay for. Two clear tests give the auditor something to hold management to when a known problem is missing.",
+          "text": "A list that is too long does harm. Claims nobody would have made are put in writing and sent around, and one may reach the people who could make them. That costs the company and its owners for no reason.\n\nA list that is too short does harm the other way. If management leaves off a leaking fuel tank, the lawyer is not asked to comment on it, and the notes may say nothing about a cleanup that investors will pay for. Two clear tests give the auditor something to hold management to when a known problem is missing.",
           "followups": [
             "How else could the auditor learn of the tank?",
             "Why is the lawyer not asked to list more?",
             "Who judges whether a claim is probable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-litigation-claims-and-assessments.unasserted-claims-listed.card-plain": 1,
         "aud-litigation-claims-and-assessments.unasserted-claims-listed.card-example": 1,
-        "aud-litigation-claims-and-assessments.unasserted-claims-listed.card-matters": 1
+        "aud-litigation-claims-and-assessments.unasserted-claims-listed.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.response-effective-date.card-matters.v1",
+          "id": "aud-litigation-claims-and-assessments.response-effective-date.card-matters.v2",
           "preset": "card-matters",
-          "text": "The gap is a natural place for bad news to disappear. Management may know of the March ruling and say nothing, or point to the February letter, which was true when it was written.\n\nInvestors read the auditor's report as covering everything up to its date, because that is what it says. If a judgment was handed down three weeks earlier and does not appear, those who bought shares on the statements have a grievance, and the auditor has an old letter as an answer. A short email to the lawyer at the end costs very little compared with that.",
+          "text": "The gap is a natural place for bad news to disappear. Suppose the lawyer replies in February and the company loses the case in March. Management may say nothing, or point to the letter, once true.\n\nInvestors read the auditor's report as covering everything up to its date, because that is what it says. If a judgment was handed down three weeks earlier and does not appear, those who bought shares on the statements have a grievance, and the auditor has an old letter as an answer. A short email to the lawyer at the end costs very little.",
           "followups": [
             "When should the first letter be sent?",
             "How do subsequent events procedures fit in?",
             "Is the effective date the same as the letter's date?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-litigation-claims-and-assessments.response-effective-date.card-plain": 1,
         "aud-litigation-claims-and-assessments.response-effective-date.card-example": 1,
-        "aud-litigation-claims-and-assessments.response-effective-date.card-matters": 1
+        "aud-litigation-claims-and-assessments.response-effective-date.card-matters": 2
       }
     },
     {

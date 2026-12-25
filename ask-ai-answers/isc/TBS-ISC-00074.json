@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00074",
+  "hash": "0b58d3cffade",
+  "answers": [
+    {
+      "id": "TBS-ISC-00074.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A query can run without an error and still answer the wrong question, so test which rows it keeps, repeats, or drops.\n\n- **Repeated rows.** Joining a header table to its lines repeats the header once for each line, so summing a header amount counts it many times.\n- **Dates with times.** `BETWEEN` a date and a later date stops at midnight as the last day begins, so records from later that day are left out.\n- **NULL.** A comparison with NULL is unknown, never true. Only `IS NULL` finds a missing value.\n- **WHERE and HAVING.** `WHERE` tests single rows, and `HAVING` tests groups after they are added up.\n- **Left joins.** A `WHERE` test on the right table drops the unmatched rows that the left join kept.\n\nEach draft query here breaks one of these rules. See [Examining a Query for Relevance and Completeness](/isc/data-management/sql-joins-and-query-review#examining-a-query-for-relevance-and-completeness).",
+      "followups": [
+        "When does a left join act like an inner join?",
+        "What does COUNT do with a NULL?",
+        "How can an auditor test that a query is complete?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-ISC-00074.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Query 1 (B2, C2).** Field Service filed reports 4002, 4004, 4006, and 4008 in Year 2. The join to ReportLines repeats each report's total for every line: $640 × 2 + $1,250 × 3 + $640 × 1 + $390 × 2 = $6,450. Replace SUM(r.ReportTotal) with SUM(l.Amount), because each line appears only once. `SUM(DISTINCT ...)` would drop one of the two $640 reports.\n2. **Query 1 changed (second table, B2).** Once each report counts only once, the Year 2 total is $640 + $1,250 + $640 + $390 = $2,920.\n3. **Query 2 (B3, C3).** The range ends at midnight as December 31 begins, so report 4009, posted that afternoon, is left out. The query adds $640 + $1,120 + $390 = $2,150. Test for PostedAt on or after October 1 and before January 1 of Year 3.\n4. **Query 2 changed (second table, B3).** The total now takes in report 4009 from the afternoon of December 31: $2,150 + $1,475 = $3,625.\n5. **Query 3 (B4, C4).** Reports 4006 and 4009 have the wrong approver, so the count is 2. The two unapproved reports hold NULL, and a comparison with NULL is never true. Add OR r.ApprovedBy IS NULL.\n6. **Query 3 changed (second table, B4).** Reports 4005 and 4008 are now counted too, which makes 4.\n7. **Query 4 (B5, C5).** `WHERE` tests single lines, and only the $565 line is over $500, so 1 row returns. The limit is for each employee's total, so move the test to HAVING SUM(l.Amount) > 500.\n8. **Query 4 changed (second table, B5).** Employee 203 has $260 + $420 = $680, and employee 204 has $165 + $565 = $730. That gives 2 rows.\n9. **Query 5 (B6, C6).** The date test in `WHERE` drops employee 206, whose date is NULL, and employee 205, whose only report is from Year 3. That leaves 4 rows. Move the PostedAt tests into the ON clause of the join, so all six employees stay.",
+      "followups": [
+        "Why is SUM(DISTINCT) risky for totals?",
+        "Why does the order of WHERE and HAVING matter?",
+        "Why count ReportID rather than rows after a left join?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-ISC-00074.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Expense Database Extract.** Every number comes from these three tables. For Query 1, note how many lines each report has. For Query 2, look at the dates and times near the end of Year 2. For Query 3, compare each ApprovedBy with the ManagerID of the employee who filed. For Query 4, add each employee's Year 2 meals lines. For Query 5, look for employees with no report, or none in Year 2.\n\n**Data Dictionary Excerpt.** Three definitions decide responses. PostedAt says what a date with no time means in a query. ReportTotal says how a report relates to its lines. ApprovedBy says what NULL stands for. The line on EmpID tells you that an inner join to Employees loses no report.\n\n**Analyst's Draft Queries.** Read what was wanted before the SQL. Then follow each query in order: which tables it joins, which rows `WHERE` keeps, how it groups them, and what it adds or counts. Compare the rows left with the rows that were wanted. You can skip checking for typing errors, because every query runs.",
+      "followups": [
+        "What does NULL mean in a database?",
+        "In what order does SQL process a query's clauses?",
+        "What is a one-to-many relationship?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00074.tbs-concept": 1,
+    "TBS-ISC-00074.tbs-steps": 1,
+    "TBS-ISC-00074.tbs-exhibits": 1
+  }
+}

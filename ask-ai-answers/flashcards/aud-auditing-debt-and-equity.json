@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-auditing-debt-and-equity.debt-authorization.card-matters.v1",
+          "id": "aud-auditing-debt-and-equity.debt-authorization.card-matters.v2",
           "preset": "card-matters",
-          "text": "Officers can sign for loans the owners never agreed to, sometimes for purposes the owners would not have approved. The debt still binds the company. Reading the minutes is how the auditor finds out that nobody said yes, and the board may learn it from the auditor.\n\nLeaving the agreement unread hurts too. A clause that lets the bank call the whole loan if a ratio slips can turn a safe company into one that owes everything at once. Shareholders and suppliers see only what the notes tell them, and the notes are only as complete as the auditor's reading.",
+          "text": "Officers can sign for loans the owners never agreed to, sometimes for purposes the owners would not have approved. The debt may bind the company. Reading the minutes is how the auditor finds out that nobody said yes, and the board may learn it from the auditor.\n\nLeaving the agreement unread hurts too. A clause that lets the bank call the whole loan if a ratio slips can turn a safe company into one that owes everything at once. Shareholders and suppliers see only what the notes tell them, and the notes are only as complete as the auditor's reading.",
           "followups": [
             "What happens to classification if a covenant is broken?",
             "Which other approvals appear in board minutes?",
             "Should early repayments be authorized too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-debt-and-equity.debt-authorization.card-plain": 1,
         "aud-auditing-debt-and-equity.debt-authorization.card-example": 1,
-        "aud-auditing-debt-and-equity.debt-authorization.card-matters": 1
+        "aud-auditing-debt-and-equity.debt-authorization.card-matters": 2
       }
     },
     {

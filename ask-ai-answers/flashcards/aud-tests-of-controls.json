@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-tests-of-controls.benchmarking-conditions.card-matters.v1",
+          "id": "aud-tests-of-controls.benchmarking-conditions.card-matters.v2",
           "preset": "card-matters",
           "text": "Large companies run hundreds of automated controls, and retesting each one yearly would use up hours that manual controls and estimates need more. Benchmarking frees that time. The saving holds only while both conditions are true.\n\nIf programmers can change live code without approval, \"it worked in Year 1\" means nothing: one altered line could miscalculate every invoice of the year, by the same error each time. An auditor who skipped the check on changes would have no evidence for the current year, and shareholders would be relying on a test of a program that no longer exists.",
           "followups": [
-            "What are the three areas of IT general controls named here?",
+            "How does the auditor verify that a program has not changed?",
             "How is this different from three-year rotation?",
             "How many operations of an automated control need testing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-tests-of-controls.benchmarking-conditions.card-plain": 2,
         "aud-tests-of-controls.benchmarking-conditions.card-example": 1,
-        "aud-tests-of-controls.benchmarking-conditions.card-matters": 1
+        "aud-tests-of-controls.benchmarking-conditions.card-matters": 2
       }
     },
     {

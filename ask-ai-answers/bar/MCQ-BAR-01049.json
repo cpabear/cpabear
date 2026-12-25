@@ -27,21 +27,21 @@
       "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01049.mcq-steps.v1",
+      "id": "MCQ-BAR-01049.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Start with total fund balances.** $6,500,000.\n2. **Add the items that raise net position.** Capital assets, net, $40,000,000 + deferred outflows related to pensions $1,500,000 + internal service fund net position $800,000 = $42,300,000.\n3. **Subtract the items that lower it.** Bonds $15,000,000 + unamortized premium $600,000 + net pension liability $7,000,000 + deferred inflows related to pensions $2,000,000 = $24,600,000.\n4. **Combine.** $6,500,000 + $42,300,000 - $24,600,000 = $24,200,000.\n5. **Set aside the billings.** The $1,200,000 billed to departments is eliminated in the statement of activities and is not a balance at June 30.\n\nThe answer is $24,200,000.\n\nOn the exam, treat deferred outflows like assets and deferred inflows like liabilities. A premium travels with the bonds and is subtracted with them; a discount reduces them.",
       "followups": [
         "What if the bonds had a $600,000 discount instead?",
-        "Why are the billings not a reconciling item?",
+        "Why do the funds leave out deferred outflows related to pensions?",
         "What makes a deferred inflow different from a liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01049.mcq-explain-choices": 1,
     "MCQ-BAR-01049.mcq-concept": 2,
-    "MCQ-BAR-01049.mcq-steps": 1
+    "MCQ-BAR-01049.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00548.mcq-remember.v1",
+      "id": "MCQ-FAR-00548.mcq-remember.v2",
       "preset": "mcq-remember",
       "text": "OWNES: if the lessee effectively owns the asset, it is a finance lease.\n\n- **O**wnership transfers\n- **W**ritten purchase option, reasonably certain to be exercised\n- **N**inety percent: PV of payments plus guaranteed residual ≥ 90% of fair value\n- **E**conomic life: term ≥ 75% of remaining life\n- **S**pecialized asset with no alternative use to the lessor\n\nAny one letter is enough.\n\nThe trap here is \"close enough.\" Seventy percent of the economic life and 85% of fair value sound large but miss the 75% and 90% thresholds, and a fair value purchase option sounds like the W but gives no reason to exercise. Only the specialized machine clears its test outright.",
       "followups": [
         "Why are 90% and 75% only commonly used thresholds?",
-        "Does a residual value guarantee count toward the 90%?",
+        "How does expense differ between finance and operating leases?",
         "What happens if a lease meets none of the criteria?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00548.mcq-explain-choices": 2,
     "MCQ-FAR-00548.mcq-concept": 2,
-    "MCQ-FAR-00548.mcq-remember": 1
+    "MCQ-FAR-00548.mcq-remember": 2
   }
 }

@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.fraud-elements.card-matters.v1",
+          "id": "reg-legal-duties-and-responsibilities.fraud-elements.card-matters.v2",
           "preset": "card-matters",
           "text": "Calling someone a fraud carries heavy results. Punitive damages become possible, a liability limit in the contract generally stops protecting the CPA, and strangers who relied on the work can sue. Courts ask for proof of a guilty state of mind before opening those doors.\n\nFor an injured client, the choice of claim matters. If the evidence shows carelessness but no lie, a suit built only on fraud fails and may leave the client with nothing. The same facts pleaded as negligence could recover the loss. The missing piece is almost always scienter, so that is where the evidence has to be strongest.",
           "followups": [
-            "What can stand in for actual knowledge?",
-            "Who besides the client can sue for fraud?",
+            "How does fraud differ from constructive fraud?",
+            "What must a client prove for negligence instead?",
             "What are punitive damages for?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.fraud-elements.card-plain": 1,
         "reg-legal-duties-and-responsibilities.fraud-elements.card-example": 1,
-        "reg-legal-duties-and-responsibilities.fraud-elements.card-matters": 1
+        "reg-legal-duties-and-responsibilities.fraud-elements.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.clients-own-fault.card-matters.v1",
+          "id": "reg-legal-duties-and-responsibilities.clients-own-fault.card-matters.v2",
           "preset": "card-matters",
           "text": "A client who leaves out an awkward fact often thinks the worst that can happen is a bigger tax bill. It can also cost the right to be repaid for the CPA's own mistake, in some states all of it.\n\nFor the CPA, the lesson is about proof. \"The client never told me\" is worth little without a record. Written questions, a signed organizer, and notes of what was asked turn a shouting match into a defense. A CPA who cannot show that the client was asked may end up paying for a loss the client largely caused.",
           "followups": [
-            "What are a CPA's other main defenses?",
+            "What must the client prove to show negligence?",
             "Which information can a preparer accept without checking?",
             "How does the statute of limitations protect a CPA?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.clients-own-fault.card-plain": 1,
         "reg-legal-duties-and-responsibilities.clients-own-fault.card-example": 1,
-        "reg-legal-duties-and-responsibilities.clients-own-fault.card-matters": 1
+        "reg-legal-duties-and-responsibilities.clients-own-fault.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.signs-of-theft.card-matters.v1",
+          "id": "reg-legal-duties-and-responsibilities.signs-of-theft.card-matters.v2",
           "preset": "card-matters",
           "text": "Theft usually goes on until someone speaks up. A CPA who spots the pattern in March and says nothing until the next return has let another year of money walk out, and the client can fairly say that a single phone call would have saved it.\n\nThat is how the accountants in 1136 Tenants' Corp. lost. Their own working papers listed the missing invoices, so they could not claim ignorance. Noting a problem in the file and staying silent is the worst position to be in: it proves that the CPA knew, and that the client did not.",
           "followups": [
-            "What did the court decide in that case?",
+            "What if there was no engagement letter?",
             "Who at the client should be told?",
             "Is silence here negligence or fraud?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.signs-of-theft.card-plain": 1,
         "reg-legal-duties-and-responsibilities.signs-of-theft.card-example": 1,
-        "reg-legal-duties-and-responsibilities.signs-of-theft.card-matters": 1
+        "reg-legal-duties-and-responsibilities.signs-of-theft.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.kovel-arrangement.card-matters.v1",
+          "id": "reg-legal-duties-and-responsibilities.kovel-arrangement.card-matters.v2",
           "preset": "card-matters",
           "text": "The order of two phone calls can decide what a prosecutor hears. A worried taxpayer often calls their CPA first, explains everything, and only then finds a lawyer. That first conversation has no protection in a criminal case, and the CPA can be made to describe it.\n\nHire the attorney first, let the attorney bring in the accountant, and the same explanation stays confidential. A CPA who senses criminal exposure therefore helps most by stopping the client in mid-sentence and sending them to an attorney. The facts are the same either way, but only one route keeps them private.",
           "followups": [
             "Why does the federal practitioner privilege end in criminal cases?",
-            "Which work falls outside a Kovel arrangement?",
+            "Can the IRS summon a CPA with no Kovel arrangement?",
             "Where does the name Kovel come from?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.kovel-arrangement.card-plain": 1,
         "reg-legal-duties-and-responsibilities.kovel-arrangement.card-example": 1,
-        "reg-legal-duties-and-responsibilities.kovel-arrangement.card-matters": 1
+        "reg-legal-duties-and-responsibilities.kovel-arrangement.card-matters": 2
       }
     },
     {

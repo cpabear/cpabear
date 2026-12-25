@@ -3,16 +3,16 @@
   "hash": "b508e16ec1b0",
   "answers": [
     {
-      "id": "MCQ-BAR-00921.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00921.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is \"In the fiduciary fund statements, with the city's own fiduciary funds.\" A fiduciary component unit is reported in the statement of fiduciary net position and the statement of changes in fiduciary net position, together with the primary government's own fiduciary funds.\n\n**In its own column in the government-wide statements, as a discretely presented unit.** Discrete presentation applies to component units that are not fiduciary. A fiduciary component unit is never included in the government-wide statements, because its resources belong to the plan's members.\n\n**In the fiduciary fund statements, with the city's own fiduciary funds.** This is the answer. The retirement system is part of Bear City's reporting entity, and it is fiduciary, so it joins the city's own fiduciary funds in the two fiduciary statements.\n\n**In the governmental fund statements, as a blended component unit.** Blending treats a component unit's resources as the primary government's own. The plan's resources are held for its members, so they are reported only in the fiduciary statements.\n\n**In the notes only, because the plan is legally separate from the city.** Legal separation does not keep a component unit out of the statements. The plan is part of the reporting entity, so it is reported in the statements, not just disclosed.",
       "followups": [
-        "Is the retirement system ever in the government-wide statements?",
+        "What if the plan were not administered through a qualifying trust?",
         "What columns do the fiduciary statements present?",
         "How is a non-fiduciary component unit reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00921.mcq-concept.v2",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00921.mcq-explain-choices": 1,
+    "MCQ-BAR-00921.mcq-explain-choices": 2,
     "MCQ-BAR-00921.mcq-concept": 2,
     "MCQ-BAR-00921.mcq-remember": 1
   }

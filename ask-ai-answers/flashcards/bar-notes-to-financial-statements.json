@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-notes-to-financial-statements.capital-asset-rollforward.card-matters.v1",
+          "id": "bar-notes-to-financial-statements.capital-asset-rollforward.card-matters.v2",
           "preset": "card-matters",
-          "text": "A city whose capital assets stay at $100 million looks steady. The rollforward may show otherwise: $1 million of additions a year against $5 million of depreciation, or accumulated depreciation that has reached 80% of cost. Its streets and pipes are nearly worn out, and residents will soon face a large bill or bad roads.\n\nNetting the changes would hide that. So would mixing land in with the rest. Land keeps its full cost forever, and a city that owns a lot of it would look as if its buildings were in far better shape than they are.",
+          "text": "A city with $100 million of capital assets looks well equipped. The rollforward may show otherwise: $1 million of additions a year against $5 million of depreciation, or accumulated depreciation that has reached 80% of cost. Its streets and pipes are nearly worn out, and residents will soon face a large bill or bad roads.\n\nNetting the changes would hide that. So would mixing land in with the rest. Land keeps its full cost forever, and a city that owns a lot of it would look as if its buildings were in far better shape than they are.",
           "followups": [
             "What did GASB 104 add to this note?",
             "How does the modified approach change the schedule?",
             "What does the note say about idle assets?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-notes-to-financial-statements.capital-asset-rollforward.card-plain": 1,
         "bar-notes-to-financial-statements.capital-asset-rollforward.card-example": 1,
-        "bar-notes-to-financial-statements.capital-asset-rollforward.card-matters": 1
+        "bar-notes-to-financial-statements.capital-asset-rollforward.card-matters": 2
       }
     },
     {

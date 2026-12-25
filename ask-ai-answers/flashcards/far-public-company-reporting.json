@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-public-company-reporting.filer-categories.card-matters.v1",
+          "id": "far-public-company-reporting.filer-categories.card-matters.v2",
           "preset": "card-matters",
-          "text": "The category drives real deadlines and real cost. A company that crosses $75 million generally becomes an accelerated filer: it loses 15 days on its 10-K and needs an auditor's report on internal control, which can add a great deal to the audit fee.\n\nGet the measure wrong, and the company may file late without knowing it. The tempting figure is total market value, but that includes insiders' shares, so it can put a company in a higher category than it belongs in. Using the year-end share price is just as risky, because the price in June is the one that counts.",
+          "text": "The category drives real deadlines and real cost. A company that crosses $75 million generally becomes an accelerated filer: it loses 15 days on its 10-K and needs an auditor's report on internal control, which can add a great deal to the audit fee.\n\nGet the measure wrong, and the company plans for the wrong deadline. The tempting figure is total market value, but that includes insiders' shares, so it can put a company in too high a category. The year-end share price is just as risky. For a calendar year, the price at the end of June counts.",
           "followups": [
             "Can a $75 million company be a non-accelerated filer?",
             "Which filers need an auditor's report on internal control?",
             "How do 10-Q deadlines differ by category?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-public-company-reporting.filer-categories.card-plain": 1,
         "far-public-company-reporting.filer-categories.card-example": 1,
-        "far-public-company-reporting.filer-categories.card-matters": 1
+        "far-public-company-reporting.filer-categories.card-matters": 2
       }
     },
     {
@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-public-company-reporting.form-10-k-items.card-matters.v1",
+          "id": "far-public-company-reporting.form-10-k-items.card-matters.v2",
           "preset": "card-matters",
           "text": "Numbers alone can mislead. A 10% rise in profit might come from selling more, or from selling a building once. Item 7 is where management has to say which, along with trends it already knows about, such as a contract that ends next spring.\n\nA reader who looks for trouble only in Item 8 sees mostly the past. Someone who bought shares in a heavily indebted company without reading 7A would learn how much it depends on interest rates only after they rose. And knowing where the audited part ends keeps readers from giving management's story the same trust as the audited statements.",
           "followups": [
             "What are known trends and uncertainties?",
-            "Who may leave out Item 7A?",
-            "What does Item 8 include besides the statements?"
+            "Which companies count as smaller reporting companies?",
+            "How many years of statements does Item 8 show?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-public-company-reporting.form-10-k-items.card-plain": 1,
         "far-public-company-reporting.form-10-k-items.card-example": 1,
-        "far-public-company-reporting.form-10-k-items.card-matters": 1
+        "far-public-company-reporting.form-10-k-items.card-matters": 2
       }
     },
     {
@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-public-company-reporting.form-10-q-quarters-and-review.card-matters.v1",
+          "id": "far-public-company-reporting.form-10-q-quarters-and-review.card-matters.v2",
           "preset": "card-matters",
           "text": "Someone looking for a fourth-quarter 10-Q will not find one, and may wrongly decide that the company failed to file. The fourth quarter has to be worked out as the year less the first three quarters.\n\nThat arithmetic has a weak spot. Adjustments that come out of the year-end audit often land in the fourth quarter, even when they relate partly to earlier ones, so that quarter can look oddly good or bad. A lender who relies on 10-Q figures should remember that they were only reviewed, and that the audit may still change the picture.",
           "followups": [
-            "Which quarter does the 10-K cover?",
+            "How soon after quarter-end is a 10-Q due?",
             "How does a review differ from an audit?",
             "How are quarterly income taxes estimated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-public-company-reporting.form-10-q-quarters-and-review.card-plain": 1,
         "far-public-company-reporting.form-10-q-quarters-and-review.card-example": 1,
-        "far-public-company-reporting.form-10-q-quarters-and-review.card-matters": 1
+        "far-public-company-reporting.form-10-q-quarters-and-review.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-public-company-reporting.interim-integral-view.card-matters.v1",
+          "id": "far-public-company-reporting.interim-integral-view.card-matters.v2",
           "preset": "card-matters",
           "text": "Investors use quarters to guess the year. If each one stood alone, a company with one big annual bill would show swings that say nothing about the business, and people would buy on a good quarter and sell on a bad one for no reason.\n\nThe idea has limits, though. It covers costs that truly benefit the whole year. A company that pushes an ordinary loss from the first quarter into later ones \"to smooth things out\" **overstates** first-quarter income and hides bad news from exactly the readers the 10-Q is for.",
           "followups": [
             "Must an inventory decline be recorded in its quarter?",
             "How do LIFO companies treat a temporary liquidation?",
-            "Which costs may be spread across quarters?"
+            "What if the estimated annual tax rate changes midyear?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-public-company-reporting.interim-integral-view.card-plain": 1,
         "far-public-company-reporting.interim-integral-view.card-example": 1,
-        "far-public-company-reporting.interim-integral-view.card-matters": 1
+        "far-public-company-reporting.interim-integral-view.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-public-company-reporting.form-8-k-deadline.card-matters.v1",
+          "id": "far-public-company-reporting.form-8-k-deadline.card-matters.v2",
           "preset": "card-matters",
           "text": "The gap between an event and the public learning of it is when insiders have their advantage. Four business days keeps it short.\n\nThe cybersecurity rule balances two harms. Report too early, and the company may frighten customers over nothing. Report too late, and investors who face the lawsuits and lost sales find out from someone else. The danger is stalling: a business that suspects a serious breach and puts off \"deciding\" whether it is material only delays the bad news, and it adds a disclosure problem of its own.",
           "followups": [
-            "Why doesn't the clock start at discovery?",
+            "How quickly must a company decide if an incident is material?",
             "Which form covers events that can wait?",
             "What does the 10-K say about cybersecurity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-public-company-reporting.form-8-k-deadline.card-plain": 1,
         "far-public-company-reporting.form-8-k-deadline.card-example": 1,
-        "far-public-company-reporting.form-8-k-deadline.card-matters": 1
+        "far-public-company-reporting.form-8-k-deadline.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-public-company-reporting.complex-capital-structure.card-matters.v1",
+          "id": "far-public-company-reporting.complex-capital-structure.card-matters.v2",
           "preset": "card-matters",
           "text": "A shareholder who sees only basic EPS may pay for a share of profit that is about to be divided among more people. A young company that pays its staff in options can have millions of shares waiting to appear, and its basic EPS gives no hint of them.\n\nEqual prominence is there because companies would rather feature the bigger number. If diluted EPS is missing or hidden, earnings per share look **higher** than a holder can count on, and so does the price an investor works out from them.",
           "followups": [
             "Which method is used for options?",
-            "What does \"potentially dilutive\" include?",
+            "When are contingent shares counted?",
             "What must be disclosed about excluded securities?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-public-company-reporting.complex-capital-structure.card-plain": 1,
         "far-public-company-reporting.complex-capital-structure.card-example": 1,
-        "far-public-company-reporting.complex-capital-structure.card-matters": 1
+        "far-public-company-reporting.complex-capital-structure.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-public-company-reporting.basic-eps-computation.card-matters.v1",
+          "id": "far-public-company-reporting.basic-eps-computation.card-matters.v2",
           "preset": "card-matters",
           "text": "Reporting $4.60 would **overstate** EPS by 15%. An investor who pays 20 times earnings would value the share at $92 rather than $80, counting $60,000 that preferred holders will collect first.\n\nIt also matters to anyone hoping for a common dividend. The skipped $60,000 has to be paid to the preferred holders before common shareholders receive anything. Someone who bought the common shares for income would find themselves behind a claim that an EPS of $4.60 had left out.",
           "followups": [
-            "What must be paid before common dividends resume?",
+            "Would last year's unpaid dividends change this EPS?",
             "Does skipping a dividend change net income?",
             "How would diluted EPS treat this preferred stock?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-public-company-reporting.basic-eps-computation.card-plain": 1,
         "far-public-company-reporting.basic-eps-computation.card-steps": 1,
-        "far-public-company-reporting.basic-eps-computation.card-matters": 1
+        "far-public-company-reporting.basic-eps-computation.card-matters": 2
       }
     },
     {
@@ -829,22 +829,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-public-company-reporting.weighted-average-shares.card-matters.v1",
+          "id": "far-public-company-reporting.weighted-average-shares.card-matters.v2",
           "preset": "card-matters",
           "text": "At year-end there are 230,000 shares. Divide the year's profit by that number, and EPS is **overstated**, because it ignores 30,000 shares that had a claim on eight months of that profit.\n\nWithout weighting, a company could also lift EPS at the last minute. Buying back a large block on December 30 would shrink the year-end count and raise EPS for the full year, although those shares were outstanding for nearly all of it. Weighting gives that trade about two days of credit, which is all it deserves.",
           "followups": [
             "Do buybacks always raise EPS?",
-            "What would the year-end count do to EPS here?",
+            "How would a stock split change this average?",
             "How does the average change for diluted EPS?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-public-company-reporting.weighted-average-shares.card-plain": 1,
         "far-public-company-reporting.weighted-average-shares.card-steps": 2,
-        "far-public-company-reporting.weighted-average-shares.card-matters": 1
+        "far-public-company-reporting.weighted-average-shares.card-matters": 2
       }
     },
     {
@@ -1252,22 +1252,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-public-company-reporting.control-number.card-matters.v1",
+          "id": "far-public-company-reporting.control-number.card-matters.v2",
           "preset": "card-matters",
           "text": "A business that loses money on what it still does, and sells a division at a gain, has good news only once. If its continuing loss were spread over extra shares, it would look **smaller**, exactly where readers most need the truth.\n\nOne control number also keeps the lines consistent. If options counted on the net income line and not on the loss line, the per-share amounts would rest on different share counts and would not add up. A reader checking that the lines sum to net income per share could never tie them together.",
           "followups": [
-            "Can diluted loss per share be smaller than basic?",
+            "What if preferred dividends turn the income into a loss?",
             "Which lines need EPS on the face?",
             "Does this apply to convertible bonds too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-public-company-reporting.control-number.card-plain": 1,
         "far-public-company-reporting.control-number.card-example": 1,
-        "far-public-company-reporting.control-number.card-matters": 1
+        "far-public-company-reporting.control-number.card-matters": 2
       }
     },
     {

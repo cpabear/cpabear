@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-licensing-and-disciplinary-systems.firm-ownership.card-matters.v1",
+          "id": "reg-licensing-and-disciplinary-systems.firm-ownership.card-matters.v2",
           "preset": "card-matters",
           "text": "An outside investor wants profit, and may press the firm to cut hours on an audit or to please a large client. Keeping control with licensed CPAs means that the people who decide can lose their licenses if the work is bad. Requiring other owners to work there keeps out money with no stake in how the job is done.\n\nFor a firm, the consequence is its permit. Selling even a small share to a relative or a friendly investor who does not work there can put the whole firm out of compliance.",
           "followups": [
             "When does a firm need a permit?",
-            "Can an owner work for an affiliated entity instead?",
+            "Must every CPA owner be licensed in this state?",
             "Which firms need peer review?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-licensing-and-disciplinary-systems.firm-ownership.card-plain": 1,
         "reg-licensing-and-disciplinary-systems.firm-ownership.card-example": 1,
-        "reg-licensing-and-disciplinary-systems.firm-ownership.card-matters": 1
+        "reg-licensing-and-disciplinary-systems.firm-ownership.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-licensing-and-disciplinary-systems.using-the-cpa-title.card-matters.v1",
+          "id": "reg-licensing-and-disciplinary-systems.using-the-cpa-title.card-matters.v2",
           "preset": "card-matters",
           "text": "Clients act on those three letters. They share private records, pay higher fees, and trust the advice, because the title tells them that a board has checked this person and can discipline them. If anyone could use it early, or keep using it after losing a license, it would tell them nothing.\n\nThe person who jumps the gun has the most to lose. In many states unlicensed use is a crime, a board can ask a court to stop it, and the board that receives the complaint is the same one that will decide the license application.",
           "followups": [
             "Which services are reserved for licensees?",
             "When may a firm call itself a CPA firm?",
-            "Can a board act against someone never licensed?"
+            "What must a CPA do to keep the license active?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-licensing-and-disciplinary-systems.using-the-cpa-title.card-plain": 1,
         "reg-licensing-and-disciplinary-systems.using-the-cpa-title.card-example": 1,
-        "reg-licensing-and-disciplinary-systems.using-the-cpa-title.card-matters": 1
+        "reg-licensing-and-disciplinary-systems.using-the-cpa-title.card-matters": 2
       }
     },
     {

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00627.mcq-concept.v1",
+      "id": "MCQ-REG-00627.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests what changes for an HSA once the account holder reaches 65, and what does not.\n\nAn HSA distribution is excluded to the extent it pays qualified medical expenses of the account holder, his or her spouse, or dependents. The rest is income, and it also bears a 20% additional tax unless the account holder is 65 or older, disabled, or has died.\n\nSo turning 65 removes only the additional tax:\n\n| Account holder | Distribution for qualified medical expenses | Distribution for anything else |\n|---|---|---|\n| Under 65, not disabled | Excluded | Income, plus the 20% additional tax |\n| 65 or older | Excluded | Income, with no additional tax |\n\nTed is 67. His $6,000 splits into $2,500 for his wife's dental bills, a spouse's qualified medical expenses, which are excluded, and $3,500 for the roof, which is income on Schedule 1. Because he is 65 or older, there is no additional tax. The draft's mistake was to treat age 65 as making the whole account tax free. See [HSA Distributions on Form 1099-SA](/reg/taxation-of-individuals/how-to-review-form-1040#hsa-distributions-on-form-1099-sa).",
       "followups": [
-        "What if Ted were disabled at 60?",
-        "Whose expenses can Ted's HSA pay tax free?",
+        "Could Ted also deduct the dental bills on Schedule A?",
+        "How does a reviewer check what an HSA distribution paid for?",
         "Does the HSA exception age match the IRA's 59½?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00627.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00627.mcq-explain-choices": 1,
-    "MCQ-REG-00627.mcq-concept": 1,
+    "MCQ-REG-00627.mcq-concept": 2,
     "MCQ-REG-00627.mcq-steps": 1
   }
 }

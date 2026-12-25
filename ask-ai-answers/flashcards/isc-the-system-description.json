@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-the-system-description.description-not-in-accordance.card-matters.v1",
+          "id": "isc-the-system-description.description-not-in-accordance.card-matters.v2",
           "preset": "card-matters",
-          "text": "Customers make decisions from these sentences. One that reads \"all data is encrypted at rest\" may store medical or payroll records with the provider on the strength of that line, and may skip its own encryption because the job seems done. If encryption is only planned, those records sit in readable form and nobody on either side knows it matters.\n\nAdvertising does a softer kind of damage. It crowds out facts and leaves the reader feeling safe for no stated reason. Inside a report that carries a CPA's opinion, the boast borrows a credibility it has not earned.",
+          "text": "Customers make decisions from these sentences. A customer that sees \"all data is encrypted at rest\" may store medical or payroll records with the provider on the strength of that line, and skip its own encryption because the job seems done. If encryption is only planned, those records sit in readable form and nobody on either side knows it matters.\n\nAdvertising does a softer kind of damage. It crowds out facts and leaves the reader feeling safe for no stated reason. Inside a report that carries a CPA's opinion, the boast borrows a credibility it has not earned.",
           "followups": [
             "What makes a statement objectively evaluable?",
             "How is the opinion changed if such statements stay?",
             "What does a complete description of a control include?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-the-system-description.description-not-in-accordance.card-plain": 1,
         "isc-the-system-description.description-not-in-accordance.card-example": 1,
-        "isc-the-system-description.description-not-in-accordance.card-matters": 1
+        "isc-the-system-description.description-not-in-accordance.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-the-system-description.describing-a-control.card-matters.v1",
+          "id": "isc-the-system-description.describing-a-control.card-matters.v2",
           "preset": "card-matters",
           "text": "A vague control hides a weak one. \"Management reviews security alerts\" could mean that an engineer checks them every hour or that someone glances at a summary in December. Customers read the kinder meaning and may drop a safeguard of their own because of it.\n\nIt also stalls the examination. The service auditor cannot test \"regularly\" or design a sample for \"management,\" so it either sends the draft back or ends up testing something other than what readers think was tested. Describing a control nobody performs is worse still, because then the description itself is misstated.",
           "followups": [
-            "What are the three kinds of failing statements?",
+            "What kinds of statements make a description fail?",
             "Which criteria must the controls be linked to?",
             "Can a description be too detailed about a control?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-the-system-description.describing-a-control.card-plain": 1,
         "isc-the-system-description.describing-a-control.card-example": 1,
-        "isc-the-system-description.describing-a-control.card-matters": 1
+        "isc-the-system-description.describing-a-control.card-matters": 2
       }
     },
     {
@@ -1158,22 +1158,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-the-system-description.significant-change-disclosure.card-matters.v1",
+          "id": "isc-the-system-description.significant-change-disclosure.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppose a customer's data was exposed in February, and the report describes only the strong login system installed in July. Reading it, the customer concludes that good controls were in place and looks elsewhere for the cause.\n\nThe date and the \"before\" keep the weaker months in view. They also keep the examination honest: the service auditor has to test the old controls for the first half of the period and the new ones for the second. If the change goes unmentioned, half a year of controls may be reported as if they had been the current ones all along.",
+          "text": "Suppose a customer's data was exposed in February, and the report describes only the strong login system installed in July. Reading it, the customer concludes that good controls were in place and looks elsewhere for the cause.\n\nThe date and the \"before\" keep the weaker months in view. They also keep the examination honest: the service auditor has to test the old controls for the first half of the period and the new ones for the second. If the change goes unmentioned, readers will assume that the new controls were in place all year.",
           "followups": [
             "Why does copying last year's description miss changes?",
             "Must minor changes be listed as well?",
-            "How does a Type 1 report treat the July system?"
+            "Which description criterion covers significant changes?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-the-system-description.significant-change-disclosure.card-plain": 1,
         "isc-the-system-description.significant-change-disclosure.card-example": 2,
-        "isc-the-system-description.significant-change-disclosure.card-matters": 1
+        "isc-the-system-description.significant-change-disclosure.card-matters": 2
       }
     },
     {
@@ -1346,22 +1346,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-the-system-description.records-that-reveal-gaps.card-matters.v1",
+          "id": "isc-the-system-description.records-that-reveal-gaps.card-matters.v2",
           "preset": "card-matters",
-          "text": "An auditor who checks the description only against the incident log and the vendor list is comparing management's story with management's own notes. An outage nobody logged is missing from both, so everything agrees and everything is wrong.\n\nThe customers of that hosting company's client lose the most. Their data sits with a business they have never heard of, whose controls nobody reviewed, and the report they rely on suggests that no such business exists. A few minutes with the payment file can bring it to light before the report is issued, rather than after a breach there.",
+          "text": "An auditor who checks the description only against the incident log and the vendor list is comparing management's story with management's own notes. An outage nobody logged is missing from both, so everything agrees and everything is wrong.\n\nThe service organization's customers lose the most. Their data sits with a business they have never heard of, whose controls nobody reviewed, and the report they rely on suggests that no such business exists. A few minutes with the payment file can bring it to light before the report is issued, rather than after a breach there.",
           "followups": [
             "How does the auditor follow up on an unlisted vendor?",
-            "What can customer complaints reveal?",
+            "What other records can test the description?",
             "What happens if management will not add the vendor?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-the-system-description.records-that-reveal-gaps.card-plain": 1,
         "isc-the-system-description.records-that-reveal-gaps.card-example": 1,
-        "isc-the-system-description.records-that-reveal-gaps.card-matters": 1
+        "isc-the-system-description.records-that-reveal-gaps.card-matters": 2
       }
     }
   ]

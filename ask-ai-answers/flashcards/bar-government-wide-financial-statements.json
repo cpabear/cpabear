@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-government-wide-financial-statements.government-wide-columns.card-matters.v1",
+          "id": "bar-government-wide-financial-statements.government-wide-columns.card-matters.v2",
           "preset": "card-matters",
           "text": "The fiduciary rule protects readers from a dangerous illusion. A city with $20 million of its own net position and $300 million in its pension trust could look enormously rich if the two were added. A lender might think the city had $300 million behind its bonds, when not a dollar of it could legally be used to pay them.\n\nKeeping fee-supported services apart from tax-supported ones matters as well. A profitable water utility could hide the fact that the tax-supported side is shrinking every year. With separate columns, taxpayers and ratepayers can each see how their part of the government is doing.",
           "followups": [
             "How are the government's internal balances shown?",
-            "Which fiduciary funds are left out?",
+            "What are the four types of fiduciary funds?",
             "What finances governmental activities?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-government-wide-financial-statements.government-wide-columns.card-plain": 1,
         "bar-government-wide-financial-statements.government-wide-columns.card-example": 1,
-        "bar-government-wide-financial-statements.government-wide-columns.card-matters": 1
+        "bar-government-wide-financial-statements.government-wide-columns.card-matters": 2
       }
     },
     {

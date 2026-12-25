@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.enterprise-fund-required.card-matters.v1",
+          "id": "bar-proprietary-funds-financial-statements.enterprise-fund-required.card-matters.v2",
           "preset": "card-matters",
-          "text": "Keep a self-supporting service in the general fund, and its true cost drops out of sight. That fund records no depreciation and leaves out long-term debt, so a water system whose pipes are wearing out can appear to break even while its rates are far too low. The bill arrives years later, when the pipes fail and customers face a sudden, steep increase.\n\nLenders are hurt sooner. Someone who bought bonds payable only from sewer fees needs to see those fees and costs by themselves. Mixed with property taxes and police pay, they could not tell whether they will be paid.",
+          "text": "Keep a self-supporting service in the general fund, and its true cost drops out of sight. That fund records no depreciation and leaves out long-term debt, so a water system whose pipes are wearing out can appear to break even while its rates are far too low. The bill arrives years later, when the pipes fail and customers face a sudden, steep increase.\n\nLenders are hurt sooner. Someone who bought bonds payable only from sewer fees needs to see those fees and costs by themselves. With property taxes and police pay mixed in, no bondholder could tell whether fees are enough.",
           "followups": [
             "What is segment information about?",
             "How does an enterprise fund report its bonds?",
             "Which column holds enterprise funds government-wide?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-proprietary-funds-financial-statements.enterprise-fund-required.card-plain": 1,
         "bar-proprietary-funds-financial-statements.enterprise-fund-required.card-example": 1,
-        "bar-proprietary-funds-financial-statements.enterprise-fund-required.card-matters": 1
+        "bar-proprietary-funds-financial-statements.enterprise-fund-required.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-matters.v1",
+          "id": "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-matters.v2",
           "preset": "card-matters",
-          "text": "Someone comparing a city's water utility with a private water company could conclude that the city's is far better run, because its operating cash flow is so much higher. Part of the gap may be nothing but interest that sits somewhere else on the statement. An analyst who misses this will compare two different things.\n\nWithin the government, the rule helps. Interest on the terminal's bonds sits beside the terminal's cost and the money borrowed for it, so a reader can see in one place what building cost the airport in cash this year, and what is still left from operations to pay for it.",
+          "text": "Someone comparing a city's water utility with a private water company could conclude that the city's is far better run, because its operating cash flow is so much higher. Part of the gap may be nothing but interest that sits somewhere else on the statement. An analyst who misses this will compare two different things.\n\nWithin the government, the rule helps. When an airport borrows for a terminal, interest sits beside the terminal's cost and the loan, so a reader can see in one place what building cost the airport in cash this year, and what is still left from operations to pay for it.",
           "followups": [
             "What else differs from a company's cash flow statement?",
             "Is interest expense operating on the income statement?",
             "Does accrued interest affect this statement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-plain": 1,
         "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-example": 1,
-        "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-matters": 1
+        "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-matters.v1",
+          "id": "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-matters.v2",
           "preset": "card-matters",
-          "text": "The two starting points give two different answers, and people act on them. If this fund seemed to bring in $720,000 and not $810,000, a lender could decide that it cannot carry another bond issue, or the council could raise rates without needing to.\n\nThe schedule also tells customers and managers why cash and income part ways. A utility that shows good operating income but little operating cash may have a stack of unpaid bills. Here receivables grew by $70,000. If that repeats each year, the fund has a collection problem that income alone would not reveal.",
+          "text": "The two starting points give two different answers, and people act on them. Subtract the $90,000 interest, and you get $720,000, not $810,000. A lender could decide that the fund cannot carry another bond issue, or the council could raise rates without needing to.\n\nThe schedule also tells customers and managers why cash and income part ways. A utility that shows good operating income but little operating cash may have a stack of unpaid bills. Here receivables grew by $70,000. If that repeats each year, the fund has a collection problem that income alone would not reveal.",
           "followups": [
             "Is this reconciliation required with the direct method?",
             "What kinds of accounts appear in the adjustments?",
             "How do I find cash received from customers?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-plain": 1,
         "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-steps": 1,
-        "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-matters": 1
+        "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-matters": 2
       }
     },
     {

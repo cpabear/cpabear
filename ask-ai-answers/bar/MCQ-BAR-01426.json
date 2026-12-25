@@ -27,21 +27,21 @@
       "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01426.mcq-steps.v1",
+      "id": "MCQ-BAR-01426.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Cost of goods sold per day.** $18,250,000 ÷ 365 = $50,000.\n2. **Cash freed.** 15 days × $50,000 = $750,000.\n3. **Interest saved.** Kodiak repays the 8% line: $750,000 × 8% = $60,000.\n4. **Subtract the lever's cost.** $60,000 - $40,000 = $20,000 before tax.\n5. **Apply tax.** $20,000 × (1 - 25%) = $15,000.\n\nNet income rises by $15,000. On the exam, check which daily figure goes with the balance you change, and finish with the lever's cost and tax.",
+      "text": "1. **Cost of goods sold per day.** $18,250,000 ÷ 365 = $50,000.\n2. **Cash freed.** 15 days × $50,000 = $750,000.\n3. **Interest saved.** Kodiak repays the 8% line: $750,000 × 8% = $60,000.\n4. **Subtract the added ordering and freight costs.** $60,000 - $40,000 = $20,000 before tax.\n5. **Apply tax.** $20,000 × (1 - 25%) = $15,000.\n\nNet income rises by $15,000. On the exam, check which daily figure goes with the balance you change, and then subtract the cost of making the change and the tax.",
       "followups": [
         "What if Kodiak would invest the cash at 4% instead?",
         "How many days must Kodiak cut to break even?",
         "What would a 15-day cut in DSO free?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01426.mcq-explain-choices": 2,
     "MCQ-BAR-01426.mcq-concept": 2,
-    "MCQ-BAR-01426.mcq-steps": 1
+    "MCQ-BAR-01426.mcq-steps": 2
   }
 }

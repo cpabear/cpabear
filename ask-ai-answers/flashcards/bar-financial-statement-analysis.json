@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-financial-statement-analysis.inventory-turnover-and-days.card-matters.v1",
+          "id": "bar-financial-statement-analysis.inventory-turnover-and-days.card-matters.v2",
           "preset": "card-matters",
-          "text": "A buyer who believes stock lasts 55 days, when it really lasts 91, reorders too soon. Goods arrive before the old ones have left, storage fills up, and cash that could have paid suppliers sits on the shelf. For fashion, food, or electronics, some of it ends up marked down or thrown out.\n\nThe wrong formula also flatters whoever charges the most. Between two stores that move the same goods at the same pace, the one with the higher markup would appear to manage its inventory better. Head office might copy its methods, when all it did was set higher prices.",
+          "text": "Divide sales by inventory instead, and turnover is 6.67, or 55 days (365 ÷ 6.67). A buyer who believes that, when stock really lasts 91 days, reorders too soon. Goods arrive before the old ones have left, storage fills up, and cash that could have paid suppliers sits on the shelf.\n\nUsing sales also flatters whoever charges the most. Between two stores that move the same goods at the same pace, the one with the higher markup would appear to manage its inventory better. Head office might copy its methods, when all it did was set higher prices.",
           "followups": [
             "What could cause inventory days to rise?",
             "How do slow goods affect the current ratio?",
             "How should I compare a LIFO and a FIFO company?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-financial-statement-analysis.inventory-turnover-and-days.card-plain": 1,
         "bar-financial-statement-analysis.inventory-turnover-and-days.card-steps": 1,
-        "bar-financial-statement-analysis.inventory-turnover-and-days.card-matters": 1
+        "bar-financial-statement-analysis.inventory-turnover-and-days.card-matters": 2
       }
     },
     {
@@ -1252,22 +1252,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-financial-statement-analysis.bond-issue-ratio-effects.card-matters.v1",
+          "id": "bar-financial-statement-analysis.bond-issue-ratio-effects.card-matters.v2",
           "preset": "card-matters",
-          "text": "A finance chief worried about a loan covenant on the current ratio might issue bonds to fix it, and it works. But if another covenant caps debt-to-equity or sets a minimum interest coverage, the cure for one breaks the other, and a lender may demand early repayment.\n\nThe improvement may also be brief. Once the cash is spent on a building, the current ratio falls back, while the debt and the interest stay for the full bond term. Anyone who judged the company by its year-end liquidity alone saw the one good day and missed the ten years of payments.",
+          "text": "A finance chief worried about a loan covenant on the current ratio might issue bonds to fix it, and it works. But if another covenant caps debt-to-equity or sets a minimum interest coverage, the cure for one breaks the other, and a lender may demand early repayment.\n\nThe improvement may also be brief. Once the cash is spent on a building, the current ratio falls back, while the debt and the interest stay for the full bond term. Anyone who judged the company by its year-end liquidity alone saw the one good day and missed the years of payments.",
           "followups": [
             "How do I test a planned transaction against covenants?",
             "Does it matter if the bonds sell at a discount?",
             "What note disclosures come with new bonds?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-financial-statement-analysis.bond-issue-ratio-effects.card-plain": 2,
         "bar-financial-statement-analysis.bond-issue-ratio-effects.card-example": 1,
-        "bar-financial-statement-analysis.bond-issue-ratio-effects.card-matters": 1
+        "bar-financial-statement-analysis.bond-issue-ratio-effects.card-matters": 2
       }
     },
     {

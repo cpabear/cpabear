@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-partnerships.contributed-asset-with-mortgage.card-matters.v1",
+          "id": "far-partnerships.contributed-asset-with-mortgage.card-matters.v2",
           "preset": "card-matters",
           "text": "Record the building at Panda's old cost, and Panda's capital is $60,000 too low. The harm becomes real when the building is sold for $150,000. The books would show a $60,000 gain, shared among all the partners, though the building gained that value while it was Panda's alone.\n\nLeaving out the mortgage hurts someone else. Liabilities are understated by $40,000 and capital overstated by the same amount, so a bank considering a loan would not see that another lender already has a claim on the building.",
           "followups": [
-            "Why are contributions recorded at fair value?",
+            "What if a partner contributes skill instead of property?",
             "How are gains shared when an asset is sold?",
             "Can assets be revalued when a new partner joins?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-partnerships.contributed-asset-with-mortgage.card-plain": 1,
         "far-partnerships.contributed-asset-with-mortgage.card-steps": 1,
-        "far-partnerships.contributed-asset-with-mortgage.card-matters": 1
+        "far-partnerships.contributed-asset-with-mortgage.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-partnerships.bonus-vs-goodwill-method.card-matters.v1",
+          "id": "far-partnerships.bonus-vs-goodwill-method.card-matters.v2",
           "preset": "card-matters",
-          "text": "The goodwill method makes the business look bigger without a single new customer. Assets and capital rise by an amount worked out from one person's price for a small share, and a lender who does not look closely may think that there is more behind the loan. GAAP does not otherwise let a business record goodwill that it built itself, which is why many accountants prefer the bonus method.\n\nFor the partners, the choice sets their opening balances. A newcomer who puts in $60,000 may see $45,000 or $60,000 beside their name, and should know which method the agreement uses before paying.",
+          "text": "The goodwill method makes the business look bigger without a single new customer. Assets and capital rise by an amount worked out from one person's price for a small share, and a lender who does not look closely may think that there is more behind the loan. GAAP does not otherwise let a business record goodwill that it built itself, which is why many accountants prefer the bonus method.\n\nFor the partners, the choice sets their opening balances. If capital is $120,000 and a newcomer pays $60,000 for 25%, the bonus method credits $45,000 (25% × $180,000). The goodwill method credits $60,000.",
           "followups": [
             "Who receives the goodwill when a newcomer overpays?",
             "Can assets be revalued instead?",
             "Are both methods used when a partner withdraws?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-partnerships.bonus-vs-goodwill-method.card-plain": 1,
         "far-partnerships.bonus-vs-goodwill-method.card-example": 1,
-        "far-partnerships.bonus-vs-goodwill-method.card-matters": 1
+        "far-partnerships.bonus-vs-goodwill-method.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-partnerships.bonus-method-computation.card-matters.v1",
+          "id": "far-partnerships.bonus-method-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Taking 25% of the wrong total would credit Cub with $37,500 instead of $60,000 and hand the other $22,500 to Bear and Polar. Cash and total capital would both be right, so the balance sheet would raise no alarm. Cub would find out on leaving the partnership, or when it was liquidated.\n\nEven the right answer deserves a careful look from Cub. A $90,000 payment becomes a $60,000 claim on the first day. It pays off only if the business really is worth more than its books show and the profits prove it.",
+          "text": "Taking 25% of the old $150,000 would credit Cub with $37,500 instead of $60,000 and hand the other $22,500 to Bear and Polar. Cash and total capital would both be right, so the balance sheet would raise no alarm. Cub would find out on leaving the partnership, or when it was liquidated.\n\nEven the right answer deserves a careful look from Cub. A $90,000 payment becomes a $60,000 claim on the first day. It pays off only if the business really is worth more than its books show and the profits prove it.",
           "followups": [
             "When would the new partner receive a bonus instead?",
             "Does Cub's 25% also set the profit share?",
             "What does Cub receive if the business is liquidated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-partnerships.bonus-method-computation.card-plain": 1,
         "far-partnerships.bonus-method-computation.card-steps": 1,
-        "far-partnerships.bonus-method-computation.card-matters": 1
+        "far-partnerships.bonus-method-computation.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-partnerships.goodwill-to-existing-partners.card-matters.v1",
+          "id": "far-partnerships.goodwill-to-existing-partners.card-matters.v2",
           "preset": "card-matters",
-          "text": "One person's price for a fifth of the business has just added $100,000 to its assets. If Panda was too hopeful, the whole balance sheet now shares that hope. A lender should ask what is behind the figure before counting it, since goodwill cannot be sold to repay a loan.\n\nGiving the goodwill to the wrong side is just as serious for the partners. Crediting it to Panda would double a newcomer's balance and leave the people who built the business with nothing for it. Whoever receives less than they paid for is showing that the others brought the value.",
+          "text": "One person's price for a fifth of the business has just added $100,000 to its assets. If Panda was too hopeful, the whole balance sheet now shares that hope. A lender should ask what is behind the figure before counting it, since goodwill cannot be sold to repay a loan.\n\nGiving the goodwill to the wrong side is just as serious. Crediting it to Panda would double a newcomer's balance and leave the people who built the business with nothing for it. Panda paid $100,000 for a fifth of $400,000, or $80,000, so the others brought the extra value.",
           "followups": [
             "Does GAAP normally allow internally built goodwill?",
             "Which method keeps total capital lower?",
             "What is an asset revaluation before admission?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-partnerships.goodwill-to-existing-partners.card-plain": 1,
         "far-partnerships.goodwill-to-existing-partners.card-steps": 1,
-        "far-partnerships.goodwill-to-existing-partners.card-matters": 1
+        "far-partnerships.goodwill-to-existing-partners.card-matters": 2
       }
     },
     {

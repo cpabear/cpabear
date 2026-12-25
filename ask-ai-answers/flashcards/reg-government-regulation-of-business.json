@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-government-regulation-of-business.additional-medicare-tax.card-matters.v1",
+          "id": "reg-government-regulation-of-business.additional-medicare-tax.card-matters.v2",
           "preset": "card-matters",
           "text": "The amount withheld and the amount owed often differ, and the surprise lands on the taxpayer. Suppose two spouses each earn $180,000. No employer withholds a cent of this tax, yet on their joint return they owe 0.9% × ($360,000 - $250,000) = $990.\n\nIt can go the other way. If one spouse earns $240,000 and the other earns nothing, the employer withholds 0.9% × $40,000 = $360, although the couple owes none of it. They get the money back only by claiming it on their return, so a preparer who overlooks it costs them $360.",
           "followups": [
             "Why does the employer ignore filing status?",
             "Who is liable if the employer fails to withhold?",
-            "Does the 0.9% apply to all wages or the excess?"
+            "Does the Social Security wage base limit this tax?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-government-regulation-of-business.additional-medicare-tax.card-plain": 1,
         "reg-government-regulation-of-business.additional-medicare-tax.card-example": 1,
-        "reg-government-regulation-of-business.additional-medicare-tax.card-matters": 1
+        "reg-government-regulation-of-business.additional-medicare-tax.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-government-regulation-of-business.employer-mandate-trigger.card-matters.v1",
+          "id": "reg-government-regulation-of-business.employer-mandate-trigger.card-matters.v2",
           "preset": "card-matters",
           "text": "One employee's choice can cost the employer a payment based on nearly its whole workforce. A company that offers nothing may go years without a bill and conclude that it is safe, then owe a large sum the first time a full-time worker receives a credit.\n\nThe employer may not see it coming, since the credit is claimed on the employee's own tax return. The IRS proposes the payment by letter, and it has six years to assess it. A growing business that crosses 50 without noticing is the one most often caught: nobody has priced a health plan or the payment.",
           "followups": [
-            "How long does the IRS have to assess the payment?",
+            "What if the employer offers coverage that is unaffordable?",
             "Which forms must a large employer file?",
             "Do individuals still pay a penalty for no coverage?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-government-regulation-of-business.employer-mandate-trigger.card-plain": 1,
         "reg-government-regulation-of-business.employer-mandate-trigger.card-example": 1,
-        "reg-government-regulation-of-business.employer-mandate-trigger.card-matters": 1
+        "reg-government-regulation-of-business.employer-mandate-trigger.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-government-regulation-of-business.employer-mandate-two-payments.card-matters.v1",
+          "id": "reg-government-regulation-of-business.employer-mandate-two-payments.card-matters.v2",
           "preset": "card-matters",
           "text": "The 95% line is where the money is. An employer that offers coverage to 96% of its full-time staff pays only for the few who receive credits. If it slips to 94%, perhaps because it treated some full-time workers as contractors or temps, a single credit makes it owe for every full-time employee past the first 30, including those it covered.\n\nSo good records of who averages 30 hours are worth real money. The same numbers guide a decision many owners face, whether to offer a plan at all, and comparing plan costs with the wrong payment leads them to the wrong choice.",
           "followups": [
             "How is a full-time employee defined for this rule?",
-            "Is there a cap on the second payment?",
+            "How long does the IRS have to assess the payment?",
             "How does the IRS learn who was offered coverage?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-government-regulation-of-business.employer-mandate-two-payments.card-plain": 1,
         "reg-government-regulation-of-business.employer-mandate-two-payments.card-example": 1,
-        "reg-government-regulation-of-business.employer-mandate-two-payments.card-matters": 1
+        "reg-government-regulation-of-business.employer-mandate-two-payments.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-government-regulation-of-business.ale-status-computation.card-matters.v1",
+          "id": "reg-government-regulation-of-business.ale-status-computation.card-matters.v2",
           "preset": "card-matters",
           "text": "An owner who looks around and sees 38 full-time employees will feel safely small. If they offer no coverage and one full-time worker receives a premium tax credit, the business owes for 38 - 30 = 8 employees. If the yearly amount were $3,000, that would be $24,000. A large employer also has to file Forms 1094-C and 1095-C, a duty that comes with status alone.\n\nBecause last year's workforce decides this year's status, the time to run the count is before the year begins, while there is still a chance to arrange coverage.",
           "followups": [
             "How long does the IRS have to assess a payment?",
-            "What triggers the payment for a large employer?",
+            "What does the employer owe if its offer is unaffordable?",
             "Is there a credit for very small employers?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-government-regulation-of-business.ale-status-computation.card-plain": 1,
         "reg-government-regulation-of-business.ale-status-computation.card-steps": 1,
-        "reg-government-regulation-of-business.ale-status-computation.card-matters": 1
+        "reg-government-regulation-of-business.ale-status-computation.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-government-regulation-of-business.premium-tax-credit.card-matters.v1",
+          "id": "reg-government-regulation-of-business.premium-tax-credit.card-matters.v2",
           "preset": "card-matters",
           "text": "For many households the credit decides whether insurance is within reach, and the rule about employer plans is the one that trips them. Someone who turns down an affordable plan at work and enrolls on an exchange with advance payments is not eligible at all. At filing, the whole amount paid to the insurer generally has to be paid back.\n\nRefundability matters most to those with the least income. Without it, a worker who owes $300 of tax would get only $300 of help, however large the premium.",
           "followups": [
             "Why must advance payments be reconciled?",
-            "Is the 400% of poverty ceiling back?",
+            "Is there an income limit for the credit?",
             "Can a credit trigger a payment by the employer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-government-regulation-of-business.premium-tax-credit.card-plain": 1,
         "reg-government-regulation-of-business.premium-tax-credit.card-example": 1,
-        "reg-government-regulation-of-business.premium-tax-credit.card-matters": 1
+        "reg-government-regulation-of-business.premium-tax-credit.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-government-regulation-of-business.excess-advance-premium-credit.card-matters.v1",
+          "id": "reg-government-regulation-of-business.excess-advance-premium-credit.card-matters.v2",
           "preset": "card-matters",
-          "text": "A good year can now bring a painful tax bill. Freelancers and people who change jobs are the most exposed, because their income is hard to predict, and the money went to an insurer, so they never had it in hand to save.\n\nThe ceiling at 400% of the poverty line makes it worse. A household just under it may owe back a little, while one slightly over it may owe back the entire year's advance payments. Telling the exchange about higher income as soon as it is known shrinks the later advance payments, and the bill with them.",
+          "text": "A good year can now bring a painful tax bill. Freelancers and people who change jobs are the most exposed, because their income is hard to predict, and the money went to an insurer, so they never had it in hand to save.\n\nAbove 400% of the poverty line, the credit is generally zero. A household just under it may owe back a little, while one slightly over it may owe back the entire year's advance payments. Telling the exchange about higher income as soon as it is known shrinks the later advance payments, and the bill with them.",
           "followups": [
             "Who had to repay less before 2026?",
             "Which other credit rules changed in 2026?",
             "What if I am offered coverage at work?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-government-regulation-of-business.excess-advance-premium-credit.card-plain": 1,
         "reg-government-regulation-of-business.excess-advance-premium-credit.card-example": 1,
-        "reg-government-regulation-of-business.excess-advance-premium-credit.card-matters": 1
+        "reg-government-regulation-of-business.excess-advance-premium-credit.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-government-regulation-of-business.fcpa-accounting-provisions.card-matters.v1",
+          "id": "reg-government-regulation-of-business.fcpa-accounting-provisions.card-matters.v2",
           "preset": "card-matters",
           "text": "Proving a bribe can mean finding out what was said in a private meeting abroad. Proving that a payment was booked as a \"consulting fee\" when it was nothing of the kind takes only the ledger. So a company that hides a bribe usually breaks this rule too, and that part can be the easier one to show.\n\nInvestors gain the most. They cannot see where the cash goes, so they rely on records that describe it truthfully and on controls that keep one manager from moving it alone. The accountant who enters a false description may share the blame.",
           "followups": [
-            "Do private companies face any FCPA rules?",
+            "What counts as a facilitating payment?",
             "Can individuals go to prison under the FCPA?",
             "How must a facilitating payment be recorded?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-government-regulation-of-business.fcpa-accounting-provisions.card-plain": 1,
         "reg-government-regulation-of-business.fcpa-accounting-provisions.card-example": 1,
-        "reg-government-regulation-of-business.fcpa-accounting-provisions.card-matters": 1
+        "reg-government-regulation-of-business.fcpa-accounting-provisions.card-matters": 2
       }
     }
   ]

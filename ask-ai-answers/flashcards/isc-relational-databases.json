@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-relational-databases.candidate-vs-alternate-key.card-matters.v1",
+          "id": "isc-relational-databases.candidate-vs-alternate-key.card-matters.v2",
           "preset": "card-matters",
           "text": "The primary key usually gets attention. The alternate keys are where duplicates slip in.\n\nA vendor table can have a flawless primary key and still list one vendor three times, because each entry got a fresh vendor number. The tax ID could have exposed the repeats, but only if someone declared it unique. An invoice can then be paid to each copy, and the company may never ask for the money back, because each payment matches a vendor that looks legitimate.\n\nSo when you examine a table, ask of every field that \"should\" be unique: **where is the constraint?**",
           "followups": [
-            "Why doesn't the primary key stop these duplicates?",
+            "What is a surrogate key?",
             "How do I find repeats in an alternate key?",
             "Does a plain index protect an alternate key?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-relational-databases.candidate-vs-alternate-key.card-plain": 1,
         "isc-relational-databases.candidate-vs-alternate-key.card-example": 1,
-        "isc-relational-databases.candidate-vs-alternate-key.card-matters": 1
+        "isc-relational-databases.candidate-vs-alternate-key.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-relational-databases.one-to-many-foreign-key.card-matters.v1",
+          "id": "isc-relational-databases.one-to-many-foreign-key.card-matters.v2",
           "preset": "card-matters",
           "text": "Put the link on the wrong side, and people find ways around it. They add fields named Order1, Order2, and Order3 to the vendor table. The fourth order has nowhere to go, so it is left out or written over the first. A report of what the company has committed to buy is then **too low**.\n\nSeeing the foreign key also tells you what the business rule is. VendorID inside purchase orders means that each order has one vendor. If buyers sometimes split an order between two vendors, the design cannot record it, and someone is keeping the truth in a spreadsheet on the side.",
           "followups": [
-            "What is wrong with fields like Order1 and Order2?",
+            "Which normal form do numbered order fields break?",
             "How do I read cardinality from a table design?",
             "When would a one-to-one link be used?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-relational-databases.one-to-many-foreign-key.card-plain": 1,
         "isc-relational-databases.one-to-many-foreign-key.card-example": 1,
-        "isc-relational-databases.one-to-many-foreign-key.card-matters": 1
+        "isc-relational-databases.one-to-many-foreign-key.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-relational-databases.junction-table.card-matters.v1",
+          "id": "isc-relational-databases.junction-table.card-matters.v2",
           "preset": "card-matters",
           "text": "Skip the junction table, and somebody will squeeze \"Tent, Stove, Lantern\" into one box on the invoice. A person can read it. The database cannot add up how many stoves were sold, check that \"Lantern\" is a real product, or charge a different price for each.\n\nSales by product then come from guesswork or retyping, and the company reorders the wrong stock.\n\nThere is an analysis trap on the other side too. A junction table repeats each invoice once per product, so adding up an invoice total after joining to it counts that total **several times** and overstates sales.",
           "followups": [
             "How do I avoid counting an invoice total twice?",
-            "What does \"bridge table\" mean?",
+            "What is a junction table's primary key?",
             "Which normal form does the list in one box break?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-relational-databases.junction-table.card-plain": 1,
         "isc-relational-databases.junction-table.card-example": 1,
-        "isc-relational-databases.junction-table.card-matters": 1
+        "isc-relational-databases.junction-table.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-relational-databases.classify-integrity-failures.card-matters.v1",
+          "id": "isc-relational-databases.classify-integrity-failures.card-matters.v2",
           "preset": "card-matters",
           "text": "Each kind calls for its own repair, and the wrong one leaves the hole open. A company that answers a run of orphan payments by adding a check on the status field will keep producing orphan payments.\n\nThe stakes differ too. A payment coded to a vendor nobody has on file is a serious lead: money left the company, and the books cannot say **to whom**. It could be a typing slip, a deleted vendor, or a fraud. \"Clrd\" for \"Cleared\" is far more likely to be a nuisance, though it still drops the payment from the list of cleared checks and throws off the bank reconciliation.",
           "followups": [
             "What query lists payments with no matching vendor?",
-            "Could a deleted vendor explain the orphan?",
+            "How can an orphan exist despite a foreign key?",
             "Which failure should be investigated first?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-relational-databases.classify-integrity-failures.card-plain": 1,
         "isc-relational-databases.classify-integrity-failures.card-example": 1,
-        "isc-relational-databases.classify-integrity-failures.card-matters": 1
+        "isc-relational-databases.classify-integrity-failures.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-relational-databases.plain-vs-unique-index.card-matters.v1",
+          "id": "isc-relational-databases.plain-vs-unique-index.card-matters.v2",
           "preset": "card-matters",
           "text": "A schema listing that shows an index on vendor tax ID looks reassuring. Someone skimming it can write \"duplicate vendors prevented\" in the workpapers when nothing of the kind is true.\n\nThe company then relies on a control that does not exist. Duplicate vendors build up, invoices are paid twice, and every report to management says that the risk is covered.\n\nThe fix is small, one word in the definition. But it can be applied only after the existing duplicates are found and merged, so the **longer** the mix-up lasts, the more work it leaves.",
           "followups": [
             "How do I list existing duplicate tax IDs?",
             "Why do databases build indexes for primary keys?",
-            "Which rule in the dictionary should I compare with?"
+            "How do I compare a schema with the data dictionary?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-relational-databases.plain-vs-unique-index.card-plain": 1,
         "isc-relational-databases.plain-vs-unique-index.card-example": 1,
-        "isc-relational-databases.plain-vs-unique-index.card-matters": 1
+        "isc-relational-databases.plain-vs-unique-index.card-matters": 2
       }
     },
     {

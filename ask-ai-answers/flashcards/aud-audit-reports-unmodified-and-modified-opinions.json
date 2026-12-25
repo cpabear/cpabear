@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.auditor-tenure.card-matters.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.auditor-tenure.card-matters.v2",
           "preset": "card-matters",
-          "text": "Shareholders of a public company are often asked to vote on keeping its auditor, usually with little to go on. Tenure is one fact that bears on the question. If a firm has signed the report for forty years and a scandal follows, investors can at least see that the relationship was long.\n\nGetting the year wrong does harm in a small but public way. Counting from a first stint that ended in Year 4 would make the relationship look longer than it is, and investors would weigh the auditor's familiarity on a false number.",
+          "text": "Shareholders of a public company are often asked to vote on keeping its auditor, usually with little to go on. Tenure is one fact that bears on the question. If a firm has signed the report for forty years and a scandal follows, investors can at least see that the relationship was long.\n\nGetting the year wrong does harm in a small but public way. If the firm left and was rehired, counting from its first year would make the relationship look too long, and investors would weigh the auditor's familiarity on a false number.",
           "followups": [
             "Which standard requires the tenure statement?",
             "What else goes near the signature?",
             "Is tenure the same as independence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.auditor-tenure.card-plain": 1,
         "aud-audit-reports-unmodified-and-modified-opinions.auditor-tenure.card-example": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.auditor-tenure.card-matters": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.auditor-tenure.card-matters": 2
       }
     },
     {
@@ -1017,22 +1017,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.uncertainty-opinion.card-matters.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.uncertainty-opinion.card-matters.v2",
           "preset": "card-matters",
           "text": "Almost every company faces something unresolved: a claim, a tax dispute, a contract that may fall through. If uncertainty by itself spoiled the opinion, hardly anyone would have a clean one, and lenders could not tell a company with an ordinary lawsuit from one with false statements.\n\nThe real danger is treating \"it's uncertain\" as an excuse. Management may use the word to avoid accruing a loss that is already probable. The auditor's question is not whether the outcome is known, but whether today's accounting and note say everything they should.",
           "followups": [
             "How is going concern doubt treated in the report?",
             "What if management's accrual is too low?",
-            "Is an emphasis paragraph required for every lawsuit?"
+            "Can an emphasis paragraph make up for a missing disclosure?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.uncertainty-opinion.card-plain": 1,
         "aud-audit-reports-unmodified-and-modified-opinions.uncertainty-opinion.card-example": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.uncertainty-opinion.card-matters": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.uncertainty-opinion.card-matters": 2
       }
     }
   ]

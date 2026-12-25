@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-tax-planning.long-term-gains-before-a-raise.card-matters.v1",
+          "id": "tcp-year-end-tax-planning.long-term-gains-before-a-raise.card-matters.v2",
           "preset": "card-matters",
           "text": "Clients who hear \"accelerate income before your raise\" may sell everything, including shares they have held for years. On long-term holdings, that means paying the 15% a year early, or years early, for no saving, and perhaps leaving an investment they wanted to keep.\n\nThere are two things to check before relying on \"it does not matter.\" If the raise takes MAGI over the net investment income tax threshold, next year's long-term gains cost 18.8% instead of 15%, and selling now does help. And a short-term gain close to its one-year date is usually worth waiting for, since 15% beats 24%.",
           "followups": [
             "What is the NIIT threshold?",
-            "Which gains should be realized first?",
+            "What other income is worth accelerating before the raise?",
             "How does an installment sale fit in?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-tax-planning.long-term-gains-before-a-raise.card-plain": 1,
         "tcp-year-end-tax-planning.long-term-gains-before-a-raise.card-example": 1,
-        "tcp-year-end-tax-planning.long-term-gains-before-a-raise.card-matters": 1
+        "tcp-year-end-tax-planning.long-term-gains-before-a-raise.card-matters": 2
       }
     },
     {
@@ -1111,22 +1111,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-tax-planning.itemized-total-in-a-bunching-year.card-matters.v1",
+          "id": "tcp-year-end-tax-planning.itemized-total-in-a-bunching-year.card-matters.v2",
           "preset": "card-matters",
           "text": "The total answers a yes-or-no question: is the big year big enough? The 2026 standard deduction for a couple is $32,200, so $39,000 beats it by $6,800, worth $1,496 at a 22% rate. With only one year's $10,000 of gifts, the list would be $29,000, and itemizing would be pointless.\n\nThe floor gives one more reason to bunch. It is charged in every year that a couple itemizes gifts. Giving $20,000 once loses $1,000. Giving $10,000 twice and itemizing both times would lose $2,000. A plan that ignores the floor overstates the deduction, by more the higher the income.",
           "followups": [
             "What do they deduct the following year?",
             "Can the amount lost to the floor carry forward?",
-            "What raises or lowers the floor?"
+            "Does the SALT cap limit the $14,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-year-end-tax-planning.itemized-total-in-a-bunching-year.card-plain": 1,
         "tcp-year-end-tax-planning.itemized-total-in-a-bunching-year.card-steps": 1,
-        "tcp-year-end-tax-planning.itemized-total-in-a-bunching-year.card-matters": 1
+        "tcp-year-end-tax-planning.itemized-total-in-a-bunching-year.card-matters": 2
       }
     },
     {

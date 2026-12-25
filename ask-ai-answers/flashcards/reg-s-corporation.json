@@ -65,34 +65,34 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-s-corporation.eligible-shareholders.card-example.v1",
+          "id": "reg-s-corporation.eligible-shareholders.card-example.v2",
           "preset": "card-example",
           "text": "Mira wants to sell her 10% of Kodiak Co., an S corporation. Three buyers are interested:\n\n- **Kai**, a Canadian citizen who lives in the U.S. as a permanent resident. Eligible, because a resident alien may own the stock.\n- **A partnership of two U.S. citizens.** Not eligible, even though each partner could buy shares in their own name.\n- **Panda Industries**, a C corporation. Not eligible.\n\nIf Mira sells to the partnership or to Panda, Kodiak's S election ends on the day of the sale, for every shareholder and not only for the buyer.",
           "followups": [
             "What if Kai later moves back to Canada?",
-            "Could the two partners buy the shares individually?",
+            "Which trusts may own S corporation stock?",
             "How is Kodiak's income split that year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-s-corporation.eligible-shareholders.card-matters.v1",
+          "id": "reg-s-corporation.eligible-shareholders.card-matters.v2",
           "preset": "card-matters",
           "text": "One shareholder can cost all the others their S status with a single transfer. Common ways it happens: an owner puts shares into an IRA, sells a block to a friend's partnership, or takes money from a venture capital fund, which is usually a partnership.\n\nFrom that day the corporation owes corporate tax. If it earns $200,000 a year, that is 21% × $200,000 = $42,000 a year, before any tax on dividends. The buyer may have had no idea that the purchase would do this, which is why a careful buyer and seller both check the buyer's status first.",
           "followups": [
-            "On what date does the election end?",
+            "How is income split in the year the election ends?",
             "Can the IRS waive an accidental termination?",
             "What kinds of trusts are safe owners?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-s-corporation.eligible-shareholders.card-plain": 1,
-        "reg-s-corporation.eligible-shareholders.card-example": 1,
-        "reg-s-corporation.eligible-shareholders.card-matters": 1
+        "reg-s-corporation.eligible-shareholders.card-example": 2,
+        "reg-s-corporation.eligible-shareholders.card-matters": 2
       }
     },
     {
@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-s-corporation.one-class-of-stock.card-matters.v1",
+          "id": "reg-s-corporation.one-class-of-stock.card-matters.v2",
           "preset": "card-matters",
           "text": "The rule leaves owners one useful freedom: a founder can hand most of the shares to family or key employees and keep control, by giving them nonvoting stock.\n\nIt also shuts a door. Outside investors often want preferred stock, which pays them first. An S corporation that agrees loses its election that day, and all of its income becomes subject to corporate tax. Careless paperwork can do the same: owners who \"lend\" money in proportion to their shares, with no fixed repayment terms, may find the IRS treating the loans as a second class of stock.",
           "followups": [
-            "What makes a shareholder loan look like equity?",
+            "Can an S corporation end its election on purpose?",
             "Which investors can an S corporation never admit?",
             "What terms keep a shareholder loan safe?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-s-corporation.one-class-of-stock.card-plain": 1,
         "reg-s-corporation.one-class-of-stock.card-example": 1,
-        "reg-s-corporation.one-class-of-stock.card-matters": 1
+        "reg-s-corporation.one-class-of-stock.card-matters": 2
       }
     },
     {
@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-s-corporation.counting-shareholders.card-matters.v1",
+          "id": "reg-s-corporation.counting-shareholders.card-matters.v2",
           "preset": "card-matters",
           "text": "A corporation close to the limit can cross it without noticing. Suppose it has 97 unrelated individual shareholders and one ESBT with five unrelated potential current beneficiaries. Someone who counts the trust as one owner sees 98. The true count is 102, and the S election ended the day the total passed 100.\n\nIf that comes to light years later, the corporation owes corporate tax for every year since, plus interest and penalties, and all 97 individuals share the cost. Counting through the trusts before accepting a new shareholder takes minutes.",
           "followups": [
-            "What happens on the day a 101st shareholder appears?",
+            "How does a grantor trust count toward the limit?",
             "How does the family rule help a large family?",
             "Can the IRS treat the termination as inadvertent?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-s-corporation.counting-shareholders.card-plain": 1,
         "reg-s-corporation.counting-shareholders.card-steps": 1,
-        "reg-s-corporation.counting-shareholders.card-matters": 1
+        "reg-s-corporation.counting-shareholders.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-s-corporation.termination-events.card-matters.v1",
+          "id": "reg-s-corporation.termination-events.card-matters.v2",
           "preset": "card-matters",
           "text": "Owners who do not know their election has ended keep acting as if it had not. They take distributions they believe are tax free, report profit on their own returns, and file Form 1120-S, while the corporation is running up unpaid corporate tax, interest, and penalties. On $500,000 of profit, the corporate tax alone is $105,000 a year.\n\nThe cause also decides what can be done. Holders of a majority chose a revocation, so they live with it. A broken rule that nobody meant to break, and that is fixed promptly, is the case in which the IRS may let the election continue.",
           "followups": [
-            "What does the IRS need to waive a termination?",
+            "What counts as passive investment income?",
             "How long before the corporation can elect again?",
-            "Who can vote to revoke?"
+            "When does a revocation take effect?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-s-corporation.termination-events.card-plain": 1,
         "reg-s-corporation.termination-events.card-example": 1,
-        "reg-s-corporation.termination-events.card-matters": 1
+        "reg-s-corporation.termination-events.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-s-corporation.short-year-income-split.card-matters.v1",
+          "id": "reg-s-corporation.short-year-income-split.card-matters.v2",
           "preset": "card-matters",
           "text": "The method moves income between two taxpayers. Suppose closing the books would shift $100,000 from the C year to the S year. The corporation saves $21,000, but shareholders in the 35% bracket would pay $35,000 on it between them. That is why one unwilling shareholder can hold everyone to the split by days.\n\nIn a large sale, the split by days could tax the old owners on profit earned after they left, or leave the new ones paying corporate tax on profit earned before they arrived. Closing the books keeps each side with its own results.",
           "followups": [
             "Does the split change the corporation's total income?",
-            "When must the books be closed without consent?",
+            "On which day does the S short year end?",
             "What ends an S election midyear?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-s-corporation.short-year-income-split.card-plain": 2,
         "reg-s-corporation.short-year-income-split.card-example": 1,
-        "reg-s-corporation.short-year-income-split.card-matters": 1
+        "reg-s-corporation.short-year-income-split.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-s-corporation.s-corporation-entity-tax.card-matters.v1",
+          "id": "reg-s-corporation.s-corporation-entity-tax.card-matters.v2",
           "preset": "card-matters",
           "text": "An owner who converts in order to sell may expect a single tax and find two. If $400,000 of appreciation existed at conversion and the assets are sold in the second year, the corporation can owe 21% of it, or $84,000. The shareholders bear that through smaller proceeds, and they are taxed on the gain themselves as well.\n\nThe date and the values at conversion therefore matter years later. Without an appraisal from that day, the corporation will struggle to show how much of a gain arose after the switch, and may pay corporate tax on growth that should have been taxed only once.",
           "followups": [
-            "How long is the recognition period?",
+            "Does the tax reach land bought after the conversion?",
             "What is excess net passive income?",
-            "What if the corporation was never a C corporation?"
+            "Why does the law tax gain from before the conversion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-s-corporation.s-corporation-entity-tax.card-plain": 1,
         "reg-s-corporation.s-corporation-entity-tax.card-example": 1,
-        "reg-s-corporation.s-corporation-entity-tax.card-matters": 1
+        "reg-s-corporation.s-corporation-entity-tax.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-s-corporation.fringe-benefits-shareholder.card-matters.v1",
+          "id": "reg-s-corporation.fringe-benefits-shareholder.card-matters.v2",
           "preset": "card-matters",
           "text": "Payroll departments get this wrong because it goes against habit: health premiums normally stay off the W-2. Leave $7,000 off a 5% owner's form, and the owner's wages are understated. The owner's deduction for the premiums rests on their having been reported as wages, so that can fall away too.\n\nThe surprise often lands on someone who owns nothing. The child of a 40% owner who works for the company is treated as owning the parent's shares, so that child's premiums are taxable wages as well.",
           "followups": [
             "Which relatives' shares count for the 2% test?",
-            "Do siblings' shares count?",
+            "Which other benefits are taxable to this shareholder?",
             "Is the test applied on one day or all year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-s-corporation.fringe-benefits-shareholder.card-plain": 1,
         "reg-s-corporation.fringe-benefits-shareholder.card-example": 1,
-        "reg-s-corporation.fringe-benefits-shareholder.card-matters": 1
+        "reg-s-corporation.fringe-benefits-shareholder.card-matters": 2
       }
     },
     {
@@ -829,22 +829,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-s-corporation.aaa-computation.card-matters.v1",
+          "id": "reg-s-corporation.aaa-computation.card-matters.v2",
           "preset": "card-matters",
           "text": "For a corporation that still holds E&P from C corporation years, AAA is the line between a tax-free payment and a taxable dividend. Count the $4,000 of exempt interest by mistake, and a payout that empties the account is reported as fully tax free, though its last $4,000 came from E&P and is a dividend. The shareholder underpays.\n\nUnderstate the account, and the reverse happens: profit already taxed once gets taxed again as a dividend. For a corporation with no such E&P the balance hardly matters, because only stock basis decides what is taxed.",
           "followups": [
             "What order do distributions follow?",
             "Is AAA kept for each shareholder?",
-            "What starts the account at zero?"
+            "What is AAA on the first day as an S corporation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-s-corporation.aaa-computation.card-plain": 1,
         "reg-s-corporation.aaa-computation.card-steps": 1,
-        "reg-s-corporation.aaa-computation.card-matters": 1
+        "reg-s-corporation.aaa-computation.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-s-corporation.distribution-order-with-ep.card-matters.v1",
+          "id": "reg-s-corporation.distribution-order-with-ep.card-matters.v2",
           "preset": "card-matters",
           "text": "Many owners believe that an S corporation never pays dividends. For a former C corporation that is false, and an owner who treats a $50,000 payment as tax free because basis covers it can leave a five-figure dividend off the return.\n\nThe order protects owners too. If E&P came out first, even a small payment would be a dividend while profit already taxed stayed locked inside. And since the dividend layer leaves basis alone, a preparer who subtracts it anyway understates basis and makes the owner pay too much gain when the stock is sold.",
           "followups": [
             "How is AAA computed each year?",
             "Where does accumulated E&P come from?",
-            "Which layers reduce stock basis?"
+            "Where does a distribution come from when AAA is negative?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-s-corporation.distribution-order-with-ep.card-plain": 1,
         "reg-s-corporation.distribution-order-with-ep.card-example": 1,
-        "reg-s-corporation.distribution-order-with-ep.card-matters": 1
+        "reg-s-corporation.distribution-order-with-ep.card-matters": 2
       }
     },
     {
@@ -1017,22 +1017,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-s-corporation.distribution-computation-with-ep.card-matters.v1",
+          "id": "reg-s-corporation.distribution-computation-with-ep.card-matters.v2",
           "preset": "card-matters",
           "text": "Suppose someone ignores the E&P and treats this company as if it had always been an S corporation: $45,000 tax free and $25,000 of capital gain. The total income is the same $25,000, but the label is wrong, and labels have consequences.\n\nIf the owner has $25,000 of capital losses, the wrong version wipes out the whole amount. In the right one, the losses absorb the $5,000 gain and at most $3,000 of other income, so most of the $20,000 dividend is still taxed. The IRS can spot it too, because Form 1120-S asks for the corporation's accumulated E&P.",
           "followups": [
-            "Which layers reduced the owner's basis?",
+            "How would a loss this year change the AAA layer?",
             "Why is E&P taken before remaining basis?",
             "What would a distribution next year look like?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-s-corporation.distribution-computation-with-ep.card-plain": 1,
         "reg-s-corporation.distribution-computation-with-ep.card-steps": 1,
-        "reg-s-corporation.distribution-computation-with-ep.card-matters": 1
+        "reg-s-corporation.distribution-computation-with-ep.card-matters": 2
       }
     },
     {
@@ -1299,22 +1299,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-s-corporation.payment-on-a-guarantee.card-matters.v1",
+          "id": "reg-s-corporation.payment-on-a-guarantee.card-matters.v2",
           "preset": "card-matters",
           "text": "When a company is failing, its losses pile up faster than its owner's basis. An owner with $30,000 of suspended losses who pays $5,000 on a guarantee frees only $5,000 of them. The rest have to wait for further payments, so the deduction follows the cash, not the promise.\n\nSomeone who claims basis for the whole $50,000 could deduct $45,000 too much, and an examiner needs only the loan papers and the bank records to disallow it. On the other side, an owner who forgets to count the payment misses a deduction they paid real money for.",
           "followups": [
-            "What if the shareholder never pays anything?",
+            "Is the corporation's later repayment of that $5,000 taxable?",
             "Which is used first, stock or debt basis?",
             "Is there a better way to structure the loan?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-s-corporation.payment-on-a-guarantee.card-plain": 1,
         "reg-s-corporation.payment-on-a-guarantee.card-steps": 1,
-        "reg-s-corporation.payment-on-a-guarantee.card-matters": 1
+        "reg-s-corporation.payment-on-a-guarantee.card-matters": 2
       }
     },
     {
@@ -1581,22 +1581,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-s-corporation.reasonable-compensation.card-matters.v1",
+          "id": "reg-s-corporation.reasonable-compensation.card-matters.v2",
           "preset": "card-matters",
           "text": "The bill usually arrives years late and covers several years at once: both halves of the payroll tax, plus interest and penalties, collected from the corporation. For an owner who does all the work, the saving that made the plan attractive becomes a debt.\n\nIt distorts other figures too. Reasonable pay is not qualified business income, so an owner who reports no wages overstates the QBI deduction. A preparer who sees large distributions and a zero on the line for officers' pay has a clear reason to ask questions before signing the return.",
           "followups": [
-            "Do distributions ever bear payroll taxes?",
+            "How does the salary affect the owner's stock basis?",
             "Why is the payroll tax saving a reason to choose S status?",
             "Do more-than-2% owners' benefits count as wages?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-s-corporation.reasonable-compensation.card-plain": 1,
         "reg-s-corporation.reasonable-compensation.card-example": 1,
-        "reg-s-corporation.reasonable-compensation.card-matters": 1
+        "reg-s-corporation.reasonable-compensation.card-matters": 2
       }
     }
   ]

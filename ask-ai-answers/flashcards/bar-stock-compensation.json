@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-stock-compensation.market-vs-performance-condition.card-matters.v1",
+          "id": "bar-stock-compensation.market-vs-performance-condition.card-matters.v2",
           "preset": "card-matters",
-          "text": "Reversals land in income, and they can be large. A company that wrongly reverses a missed share price award shows a sudden gain in a year when its shares disappointed, as if failure had saved money. Shareholders gave up something real for the work, and the books would say they had not.\n\nLeaving a missed revenue award on the books is wrong in the other direction: it charges income for pay that no one will receive. Executives' cost also shapes votes on pay, so investors reading the wrong total judge the plan on a number that never existed.",
+          "text": "Reversals land in income, and they can be large. A company that wrongly reverses a missed share price award shows a sudden gain in a year when its shares disappointed, as if failure had saved money. Shareholders gave up something real for the work, and the books would say they had not.\n\nLeaving a missed revenue award on the books is wrong in the other direction: it charges income for pay that no one will receive. Shareholders also vote on executive pay, and they would be judging the plan by a cost that never existed.",
           "followups": [
             "Why is a market condition's value lower at grant?",
             "Can probable targets be reassessed every quarter?",
             "How do these awards affect diluted earnings per share?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-stock-compensation.market-vs-performance-condition.card-plain": 1,
         "bar-stock-compensation.market-vs-performance-condition.card-example": 1,
-        "bar-stock-compensation.market-vs-performance-condition.card-matters": 1
+        "bar-stock-compensation.market-vs-performance-condition.card-matters": 2
       }
     },
     {
@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-stock-compensation.performance-condition-catch-up.card-matters.v1",
+          "id": "bar-stock-compensation.performance-condition-catch-up.card-matters.v2",
           "preset": "card-matters",
-          "text": "A manager reading Year 2 may think pay went out of control, when two thirds of the cost is a catch-up. Budgets and forecasts should expect such jumps as soon as a target comes within reach, because good news about sales brings a bill with it.\n\nJudging \"probable\" is also a place to be careful. A company that is slow to admit that a target is likely keeps earnings high, then drops the whole cost into a later quarter. Shareholders who bought in between paid for profit that was already spoken for.",
+          "text": "A manager reading Year 2 may think pay went out of control, when half the $40,000 is a catch-up for Year 1. Budgets and forecasts should expect such jumps as soon as a target comes within reach, because good news about sales brings a bill with it.\n\nJudging \"probable\" is also a place to be careful. A company that is slow to admit that a target is likely keeps earnings high, then drops the whole cost into a later quarter. Shareholders who bought in between paid for profit that was already spoken for.",
           "followups": [
             "What evidence shows that a target is probable?",
             "How should a budget handle this uncertainty?",
             "Do market conditions ever create a catch-up?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-stock-compensation.performance-condition-catch-up.card-plain": 1,
         "bar-stock-compensation.performance-condition-catch-up.card-steps": 1,
-        "bar-stock-compensation.performance-condition-catch-up.card-matters": 1
+        "bar-stock-compensation.performance-condition-catch-up.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-stock-compensation.option-expense-entry.card-matters.v1",
+          "id": "bar-stock-compensation.option-expense-entry.card-matters.v2",
           "preset": "card-matters",
-          "text": "For years, many companies gave out options and reported no cost, because no cash moved. Pay looked cheap, profit looked high, and shareholders found out through dilution. Recording $18,000 a year puts the price of the employees' work in the years they did it.\n\nFixing the value at the grant keeps the expense about the bargain struck. If it followed the share price, a good year in the market would cut this company's reported profit by $10,000 more, although it paid nobody anything extra. Investors would be reading market noise as pay.",
+          "text": "For years, many companies gave out options and reported no cost, because no cash moved. Pay looked cheap, profit looked high, and shareholders found out through dilution. Recording $18,000 a year puts the price of the employees' work in the years they did it.\n\nFixing the value at the grant keeps the expense about the bargain struck. If it followed the options' value up to $14, reported profit would fall another 6,000 × $5 ÷ 3 = $10,000, although the company paid nobody anything extra. Investors would be reading market noise as pay.",
           "followups": [
             "Why does expensing options leave total equity unchanged?",
             "How do analysts treat stock compensation in adjusted earnings?",
             "What if the options never pay off?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-stock-compensation.option-expense-entry.card-plain": 1,
         "bar-stock-compensation.option-expense-entry.card-steps": 1,
-        "bar-stock-compensation.option-expense-entry.card-matters": 1
+        "bar-stock-compensation.option-expense-entry.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-stock-compensation.restricted-stock-units.card-matters.v1",
+          "id": "bar-stock-compensation.restricted-stock-units.card-matters.v2",
           "preset": "card-matters",
           "text": "Restricted stock units have replaced options at many companies, partly because employees understand them: a share is worth something even if the price falls. For the reader of the statements, a $60,000 cost against $90,000 received is a fact worth knowing, not an error. It shows how much of the employees' gain came from the market.\n\nUsing the vesting price would make pay look 50% higher after a good run in the shares, and lower after a bad one. A board comparing pay between years would be measuring the stock market.",
           "followups": [
             "Which costs a company more, units or options?",
             "How do units affect the number of shares?",
-            "Why do units keep value when prices fall?"
+            "When is the cost of these units reversed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-stock-compensation.restricted-stock-units.card-plain": 1,
         "bar-stock-compensation.restricted-stock-units.card-steps": 1,
-        "bar-stock-compensation.restricted-stock-units.card-matters": 1
+        "bar-stock-compensation.restricted-stock-units.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-stock-compensation.excess-tax-benefit.card-matters.v1",
+          "id": "bar-stock-compensation.excess-tax-benefit.card-matters.v2",
           "preset": "card-matters",
           "text": "These benefits come when employees choose to exercise, often after a jump in the share price, and they can make net income swing with no change in the business. A company may beat its earnings target because its staff cashed in options in March.\n\nAn analyst who does not separate the $15,000 treats a one-time tax windfall as better performance, and forecasts a low tax rate that will not last. Management needs to see it coming as well: a falling share price turns the windfall into extra tax expense in an already weak year.",
           "followups": [
             "How do companies disclose the effect on tax rate?",
-            "What is a tax deficiency?",
+            "When is the deferred tax asset for the options removed?",
             "Do restricted stock units create the same effect?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-stock-compensation.excess-tax-benefit.card-plain": 1,
         "bar-stock-compensation.excess-tax-benefit.card-steps": 1,
-        "bar-stock-compensation.excess-tax-benefit.card-matters": 1
+        "bar-stock-compensation.excess-tax-benefit.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-stock-compensation.liability-award-cumulative-cost.card-matters.v1",
+          "id": "bar-stock-compensation.liability-award-cumulative-cost.card-matters.v2",
           "preset": "card-matters",
           "text": "The formula keeps the liability equal to what the company would say it owes today. A shortcut, such as charging a quarter of the grant value every year, would leave a gap that opens on the day employees are paid, and that quarter would absorb several years of price increases.\n\nManagers can use it for planning as well. Because the whole earned part is repriced at once, a $1 move in the share price hurts more each year as vesting gets closer. A treasurer who sees that can decide to hedge or set cash aside before the bill arrives.",
           "followups": [
             "How could a company hedge this exposure?",
-            "Why does sensitivity grow as vesting nears?",
+            "What happens to the liability after vesting?",
             "How should a budget include these awards?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-stock-compensation.liability-award-cumulative-cost.card-plain": 1,
         "bar-stock-compensation.liability-award-cumulative-cost.card-example": 1,
-        "bar-stock-compensation.liability-award-cumulative-cost.card-matters": 1
+        "bar-stock-compensation.liability-award-cumulative-cost.card-matters": 2
       }
     },
     {
@@ -1017,22 +1017,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-stock-compensation.sar-second-year.card-matters.v1",
+          "id": "bar-stock-compensation.sar-second-year.card-matters.v2",
           "preset": "card-matters",
-          "text": "Expense doubled, from $6,000 to $12,000, and nobody was promoted or hired. A department head who sees that in a report needs to know that the share price did it, or the wrong things will be cut.\n\nFor shareholders, the pattern has a sting: these plans cost the most when the shares rise fastest. Repricing the earlier work each year spreads that cost as it builds. Without it, the debt on the balance sheet would be $3,000 short after Year 2, and a buyer of the company would inherit the difference.",
+          "text": "Expense doubled, from $6,000 to $12,000, and nobody was promoted or hired. A department head who sees that in a report needs to know that the share price did it, or the wrong things will be cut.\n\nFor shareholders, the pattern has a sting: these plans cost the most when the shares rise fastest. Repricing the earlier work each year spreads that cost as it builds. Without it, the debt on the balance sheet would be too low after Year 2, and a buyer of the company would inherit the difference.",
           "followups": [
             "How would stock options have behaved instead?",
             "Can a company cap the payout on SARs?",
             "What disclosures help readers understand the change?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-stock-compensation.sar-second-year.card-plain": 1,
         "bar-stock-compensation.sar-second-year.card-steps": 1,
-        "bar-stock-compensation.sar-second-year.card-matters": 1
+        "bar-stock-compensation.sar-second-year.card-matters": 2
       }
     },
     {
@@ -1205,22 +1205,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-stock-compensation.share-withholding.card-matters.v1",
+          "id": "bar-stock-compensation.share-withholding.card-matters.v2",
           "preset": "card-matters",
-          "text": "One generous sentence in a plan document can change the accounting for every award under it. Allow a little too much withholding, and a cost that was fixed at the grant starts to move with the share price each quarter, with a debt to match. Companies usually learn this when it is expensive to fix.\n\nThe cash flow rule matters to analysts. Calling the $20,000 an operating outflow would make the business look less able to generate cash, when in substance it bought back its own shares from an employee.",
+          "text": "One generous sentence in a plan document can change the accounting for every award under it. Allow a little too much withholding, and a cost that was fixed at the grant starts to move with the share price each quarter, with a debt to match. Companies usually learn this when it is expensive to fix.\n\nThe cash flow rule matters to analysts. Calling the tax payment an operating outflow would make the business look less able to generate cash, when in substance it bought back its own shares from an employee.",
           "followups": [
             "Which department should review the plan's wording?",
             "Does withholding reduce dilution?",
             "How are ordinary share buybacks classified?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-stock-compensation.share-withholding.card-plain": 1,
         "bar-stock-compensation.share-withholding.card-example": 1,
-        "bar-stock-compensation.share-withholding.card-matters": 1
+        "bar-stock-compensation.share-withholding.card-matters": 2
       }
     },
     {
@@ -1440,22 +1440,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-stock-compensation.forfeiture-true-up.card-matters.v1",
+          "id": "bar-stock-compensation.forfeiture-true-up.card-matters.v2",
           "preset": "card-matters",
-          "text": "Turnover rarely matches the plan. If the company never adjusted, it would finish with cost recorded for people who left, and pay would be overstated to the owners by the value of awards that nobody received.\n\nCorrecting a little each year also avoids a jolt at vesting, when every leaver would otherwise have to be counted at once. For managers, the change is a signal worth reading for its own sake: 500 fewer options expected to vest means more people are leaving than planned, and replacing them will cost more than the $1,000 saved.",
+          "text": "Turnover rarely matches the plan. If the company never adjusted, it would finish with cost recorded for people who left, and pay would be overstated to the owners by the value of awards that nobody received.\n\nCorrecting a little each year also avoids a jolt at vesting, when every leaver would otherwise have to be counted at once. For managers, the change is a signal worth reading for its own sake: 500 fewer options expected to vest means more people are leaving than planned, and replacing them may cost more than the $3,000 saved.",
           "followups": [
             "How often should the estimate be reviewed?",
             "Does this adjustment affect diluted shares?",
             "What if one executive holds most of the options?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-stock-compensation.forfeiture-true-up.card-plain": 1,
         "bar-stock-compensation.forfeiture-true-up.card-steps": 1,
-        "bar-stock-compensation.forfeiture-true-up.card-matters": 1
+        "bar-stock-compensation.forfeiture-true-up.card-matters": 2
       }
     },
     {
@@ -1581,22 +1581,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-stock-compensation.canceled-options.card-matters.v1",
+          "id": "bar-stock-compensation.canceled-options.card-matters.v2",
           "preset": "card-matters",
-          "text": "Underwater options tempt managers: they motivate no one, and they cost $10,000 a year on the books. If canceling erased the rest, every fall in the share price would bring a round of cancellations and a boost to profit.\n\nBecause the full cost lands at once, there is nothing to gain from it on paper. A finance director who does not know this may promise the board a saving and deliver a $20,000 charge. The rule nudges the company toward a better question: what would actually keep these employees working hard?",
+          "text": "Underwater options tempt managers: they motivate no one, and they may still cost $10,000 a year for two more years. If canceling erased that, every fall in the share price would bring a round of cancellations and a boost to profit.\n\nBecause the full cost lands at once, there is nothing to gain from it on paper. A finance director who does not know this may promise the board a saving and deliver a $20,000 charge. The rule nudges the company toward a better question: what would actually keep these employees working hard?",
           "followups": [
             "Does cancellation ever make sense for a company?",
             "How would repricing compare in cost?",
             "What tax effect follows a cancellation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-stock-compensation.canceled-options.card-plain": 1,
         "bar-stock-compensation.canceled-options.card-example": 1,
-        "bar-stock-compensation.canceled-options.card-matters": 1
+        "bar-stock-compensation.canceled-options.card-matters": 2
       }
     },
     {

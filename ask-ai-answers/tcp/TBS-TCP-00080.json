@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00080",
+  "hash": "e2815fddb5cb",
+  "answers": [
+    {
+      "id": "TBS-TCP-00080.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The character of a gain or loss depends on what the property was to the person who sold it, not on what it is.\n\n- **Ordinary.** Property held for sale to customers, a creator's own copyright, and gain on business equipment up to its depreciation.\n- **Section 1231.** Property used in a business and held more than one year. A net loss is ordinary, and a net gain is usually long-term capital gain.\n- **Capital.** Almost everything else, including investments. Inherited property is always long-term.\n- **Personal use.** A gain is taxed, but a loss is not deductible.\n\nA home turned into a rental has a special basis for losses. Sort each of Ysolde's sales by use before you measure it.\n\nSee [Section 1231: Trade or Business Property](/tcp/property-transactions/gains-and-losses-on-asset-disposition#section-1231-trade-or-business-property).",
+      "followups": [
+        "How does the five-year lookback change a net gain?",
+        "What if business equipment sells for more than it cost?",
+        "How is the gain on a rental building taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00080.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Van (B2, C2).** Basis is $48,000 - $40,000 = $8,000, so the gain is $19,000 - $8,000 = $11,000. It is less than the depreciation taken, so all of it is ordinary.\n2. **Copyright (B3, C3).** Only the $3,000 of photograph costs is basis, so the gain is $25,000 - $3,000 = $22,000. Ysolde created the work, so the gain is ordinary.\n3. **Pickerel Lane lots (B4, C4).** Each lot's basis is $224,000 ÷ 14 = $16,000, or $144,000 for nine. The gain is $216,000 - $12,000 - $144,000 = $60,000. Ysolde improves, advertises, and sells lots regularly, so they are held for customers and the gain is ordinary.\n4. **House (B5, C5).** For a loss, basis starts at the $270,000 value on the day it became a rental, because that was less than cost. After depreciation, it is $270,000 - $28,000 = $242,000. The result is $225,000 - $242,000 = -$17,000. It was rental property held for more than one year, so it is a Section 1231 loss.\n5. **Mossgate shares (B6, C6).** Basis is the value at death, so the gain is $47,000 - $41,000 = $6,000. Inherited property is always long-term, so it is a long-term capital gain.\n6. **Sailboat (B7, C7).** The family used the boat, so this is a personal loss, which is not deductible. The amount is 0.\n7. **Ordinary income (second table, B2).** The house is the only Section 1231 item, so its net loss is ordinary: $11,000 + $22,000 + $60,000 - $17,000 = $76,000.\n8. **Capital loss (B3).** The $10,000 carried from 2025 absorbs the $6,000 gain and leaves $4,000. Only $3,000 of that can be deducted against ordinary income in 2026.",
+      "followups": [
+        "What if the house had sold for $300,000?",
+        "How would the lots be taxed if Ysolde were an investor?",
+        "How long does an individual's capital loss carry forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00080.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**2026 Sales.** Take the price and any selling costs from here. The buyers are unrelated and paid cash, so no related party or installment rule applies. You need the sale dates only to check how long each property was held.\n\n**Property History.** This has the basis and the use of each property, which decide the amount and the character. For the van, compare the gain with the depreciation. For the copyright, ask who created it. For Pickerel Lane, look at what Ysolde has done with the land since buying it, and spread the cost over all the lots. For the house, compare cost with value on the day it became a rental. For the shares, choose between the aunt's cost and the later value. For the boat, look at who used it.\n\n**Carryover Schedule.** The capital loss from 2025 is for the last row of the second table. Decide whether the 2023 loss matters, given how the section 1231 items come out this year. There are no suspended losses to consider.",
+      "followups": [
+        "What makes someone a dealer in land?",
+        "How do I set the basis of a converted home?",
+        "In what order are capital gains and losses netted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00080.tbs-concept": 1,
+    "TBS-TCP-00080.tbs-steps": 1,
+    "TBS-TCP-00080.tbs-exhibits": 1
+  }
+}

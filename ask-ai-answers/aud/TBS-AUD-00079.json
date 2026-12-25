@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00079",
+  "hash": "f6e518993149",
+  "answers": [
+    {
+      "id": "TBS-AUD-00079.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "After the report date, the auditor need not look for new information, but must respond to certain facts that come to light.\n\n- **Subsequently discovered fact.** It existed at the report date and might have changed the report. Before release, the auditor can still change the report. After release, the auditor looks to management to revise the statements and warn users. If management does not act, the auditor gives notice and then acts to prevent reliance.\n- **Omitted procedure.** The gap is in the auditor's own work. If the opinion can no longer be supported and people rely on the report, the auditor promptly does the work or an alternative.\n- **New event.** Something that first arises after the report date calls for no action on the report.\n\nFor each client, compare three dates: when the matter arose, the report date, and the release date. See [The Report Date Ends the Search](/aud/completing-the-audit-and-reporting/subsequent-events#the-report-date-ends-the-search).",
+      "followups": [
+        "What is dual dating?",
+        "How do Type 1 and Type 2 subsequent events differ?",
+        "What if the omitted procedure can't be performed now?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-AUD-00079.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Uffington (first table, B2, C2).** The receivable was false at the report date, March 8. The firm learned this on March 14, before the report's release. The owners will not revise the statements, so modify the opinion before releasing the report.\n2. **Rackheath (B3, C3).** The altered counts existed at the report date and were learned after the report's release. Management will revise the statements, so audit the revision and issue a new report on them.\n3. **Thurlestone (B4, C4).** The April 28 fire first arose after the report date, March 1. Take no action on the report.\n4. **Yoxford (B5, C5).** The team omitted a procedure, and the firm learned of it after the report's release. No other work covers the paper and the bank relies on the report, so promptly perform the procedure or an alternative to it.\n5. **Wadhurst (B6, C6).** The November guarantee existed at the report date and was learned after the report's release. Management and the board will neither revise the statements nor tell the bank. Tell them that the firm will seek to prevent reliance on the report.\n6. **Uffington's later date (second table, B2).** A single date of March 18 covers everything to that day. Extend the subsequent events work to March 18 and obtain written representations as of that date.\n7. **Rackheath's new report (B3).** Dual dating limits the added work to one matter. Use February 26, Year 3, except for Note 14, as to which the date is June 9, Year 3.\n8. **Yoxford's missing paper (B4).** This is now a fact that existed at the report date. Discuss it with management and determine whether the statements need revision.\n9. **Wadhurst's silence (B5).** Notice has failed, so act to prevent reliance, such as by telling the bank, after consulting legal counsel.",
+      "followups": [
+        "Why can't the firm just modify Wadhurst's opinion now?",
+        "Would the fire matter if it happened before March 1?",
+        "What opinion might Uffington's report carry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-AUD-00079.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Engagement Dates.** Use this for column B of the first table. For each client, set the report date and the release date beside the date when the firm learned of the matter. The original report dates also matter for the first two questions of the second table. The paragraph below the table says who is relying on each report, which affects what the firm must do.\n\n**Notes on New Matters.** For each client, find when the matter itself arose, which may differ from when the firm heard of it. Ask whether the matter is about the client's statements or about the firm's own work. Every amount is material, so the size of one against another decides nothing. Neither does the insurance on Thurlestone's boats.\n\n**Management's Replies.** Use this for column C. Look for whether management will revise the statements and whether it will tell the bank. The Rackheath reply also gives the dates and the note number for the second table.",
+      "followups": [
+        "What counts as a subsequently discovered fact?",
+        "What does the auditor do first about an omitted procedure?",
+        "How does a single later date affect the auditor's work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00079.tbs-concept": 1,
+    "TBS-AUD-00079.tbs-steps": 1,
+    "TBS-AUD-00079.tbs-exhibits": 1
+  }
+}

@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-matters.v1",
+          "id": "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-matters.v2",
           "preset": "card-matters",
-          "text": "Depreciation goes straight into what a service is said to cost. Depreciate land, and the parks department is charged every year for ground that will be there forever. Depreciate a half-built school, and today's budget debate includes the cost of rooms no child has sat in.\n\nThe mistake in the other direction does more harm. If a finished building is left in construction in progress, no depreciation starts, so services look cheaper and net position higher than they are. Residents then see no sign that the building is wearing out, until the roof does.",
+          "text": "Depreciation goes straight into what a service is said to cost. Depreciate land, and the parks department is charged every year for ground that will be there forever. Depreciate a half-built school, and today's budget debate includes the cost of rooms no child has sat in.\n\nThe mistake in the other direction does more harm. If a finished building is left in construction in progress, no depreciation starts, so services look cheaper and net position higher than they are. Residents then see no sign that the building is wearing out until its roof leaks.",
           "followups": [
             "Where is depreciation charged in the statement of activities?",
             "What does construction in progress include?",
             "Is a finite-term easement amortized?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-plain": 2,
         "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-example": 2,
-        "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-matters": 1
+        "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-matters": 2
       }
     },
     {

@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-nist-cis-and-cobit.privacy-vs-cybersecurity-risk.card-matters.v1",
+          "id": "isc-nist-cis-and-cobit.privacy-vs-cybersecurity-risk.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company that hears \"we have never been breached\" as \"privacy is fine\" stops looking. Meanwhile an app keeps recording, a program keeps guessing, and a partner keeps receiving data. The people affected find out by accident, trust goes, and the damage is hard to undo.\n\nIt also leads to the wrong repair. Encryption does nothing for a worker who is tracked after hours, because the company itself is the one looking. The remedy is to stop collecting, and no security tool is going to suggest that.",
+          "text": "A company that hears \"we have never been breached\" as \"privacy is fine\" stops looking. Meanwhile an app keeps recording where workers go, a program guesses which customers are pregnant, and a partner receives the data. The people affected find out by accident, trust goes, and the damage is hard to undo.\n\nIt also leads to the wrong repair. Encryption does nothing for a worker who is tracked after hours, because the company itself is the one looking. The remedy is to stop collecting, and no security tool is going to suggest that.",
           "followups": [
             "Who should review an app for privacy risk?",
             "What costs can privacy problems bring the company?",
             "Which framework covers the breach itself?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-nist-cis-and-cobit.privacy-vs-cybersecurity-risk.card-plain": 1,
         "isc-nist-cis-and-cobit.privacy-vs-cybersecurity-risk.card-example": 1,
-        "isc-nist-cis-and-cobit.privacy-vs-cybersecurity-risk.card-matters": 1
+        "isc-nist-cis-and-cobit.privacy-vs-cybersecurity-risk.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-nist-cis-and-cobit.privacy-control-vs-communicate.card-matters.v1",
+          "id": "isc-nist-cis-and-cobit.privacy-control-vs-communicate.card-matters.v2",
           "preset": "card-matters",
           "text": "A company can be good at one and fail at the other, and people are hurt either way. If it promises deletion in a well-written notice but has no means of doing it, every reply to a request is a false statement. If it builds the tools but tells no one, the people whose data is being used never learn that they had a choice.\n\nThe repairs also belong to different teams. Notices come from the people who write to customers, while deletion needs engineers who know where each person's data sits. Naming the right Function sends the problem to the right desk.",
           "followups": [
             "How could an auditor test a deletion process?",
-            "Which Function covers destroying old data under policy?",
+            "How does Protect-P differ from Control-P?",
             "What role does feedback play in Communicate-P?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-nist-cis-and-cobit.privacy-control-vs-communicate.card-plain": 1,
         "isc-nist-cis-and-cobit.privacy-control-vs-communicate.card-example": 1,
-        "isc-nist-cis-and-cobit.privacy-control-vs-communicate.card-matters": 1
+        "isc-nist-cis-and-cobit.privacy-control-vs-communicate.card-matters": 2
       }
     },
     {
@@ -1158,22 +1158,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-nist-cis-and-cobit.organization-defined-parameters.card-matters.v1",
+          "id": "isc-nist-cis-and-cobit.organization-defined-parameters.card-matters.v2",
           "preset": "card-matters",
           "text": "A policy that says accounts lock after \"a reasonable number\" of attempts sounds responsible and cannot be tested. Each administrator picks a number, and some pick none, so someone guessing passwords gets endless tries on that system.\n\nA blank filled in carelessly is little better. A company that copies another's numbers is then assessed against limits it never meant to keep, and it fails tests on settings that suited it well. Choosing the values forces a decision that someone has to make, write down, and be ready to defend.",
           "followups": [
             "What should drive the choice of a number?",
             "How does this relate to tailoring controls?",
-            "What does an auditor compare the setting with?"
+            "What is a control enhancement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-nist-cis-and-cobit.organization-defined-parameters.card-plain": 1,
         "isc-nist-cis-and-cobit.organization-defined-parameters.card-example": 1,
-        "isc-nist-cis-and-cobit.organization-defined-parameters.card-matters": 1
+        "isc-nist-cis-and-cobit.organization-defined-parameters.card-matters": 2
       }
     },
     {
@@ -1299,22 +1299,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-nist-cis-and-cobit.cis-implementation-groups.card-matters.v1",
+          "id": "isc-nist-cis-and-cobit.cis-implementation-groups.card-matters.v2",
           "preset": "card-matters",
           "text": "Faced with the whole list, the owner of a small firm either gives up or picks tasks at random. IG1 says which ones come first and are worth doing even if nothing else ever gets done.\n\nThe groups also expose a misleading claim. A company with thousands of medical records can say truthfully that it follows the CIS Controls while doing only IG1, and patients would come away with the wrong idea of how well their records are guarded. So a customer or an auditor who hears the claim should ask which group.",
           "followups": [
-            "Which group fits a company under regulatory oversight?",
+            "What is a safeguard in the CIS Controls?",
             "How can a customer verify which group was completed?",
-            "What does IG3 add that IG2 lacks?"
+            "How do the CIS Controls compare with SP 800-53?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-nist-cis-and-cobit.cis-implementation-groups.card-plain": 1,
         "isc-nist-cis-and-cobit.cis-implementation-groups.card-example": 1,
-        "isc-nist-cis-and-cobit.cis-implementation-groups.card-matters": 1
+        "isc-nist-cis-and-cobit.cis-implementation-groups.card-matters": 2
       }
     },
     {
@@ -1440,22 +1440,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-nist-cis-and-cobit.cis-passwords-vs-multifactor.card-matters.v1",
+          "id": "isc-nist-cis-and-cobit.cis-passwords-vs-multifactor.card-matters.v2",
           "preset": "card-matters",
-          "text": "Companies often fix one and believe they have done both. A strong password can still be stolen by a fake sign-in page, and with no second proof the thief walks straight in.\n\nMultifactor on a shared account has a different hole. The gate is sturdy, but the log shows only the shared name, so when a payment goes astray, nobody can say who made it. In the first case the company loses its data or its money. In the second it loses the evidence, and four honest employees fall under suspicion.",
+          "text": "Companies often fix one and believe they have done both. A strong password can still be stolen by a fake sign-in page, and with no second proof the thief walks straight in.\n\nMultifactor on a shared account has a different hole. The gate is sturdy, but the log shows only the shared name, so when a payment goes astray, nobody can say who made it. In the first case the company loses its data or its money. In the second it loses the evidence, and everyone who shares the account falls under suspicion.",
           "followups": [
             "How does training help with fake sign-in pages?",
             "Which Control covers the logs themselves?",
             "Why do attackers prefer real passwords to breaking in?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-nist-cis-and-cobit.cis-passwords-vs-multifactor.card-plain": 1,
         "isc-nist-cis-and-cobit.cis-passwords-vs-multifactor.card-example": 1,
-        "isc-nist-cis-and-cobit.cis-passwords-vs-multifactor.card-matters": 1
+        "isc-nist-cis-and-cobit.cis-passwords-vs-multifactor.card-matters": 2
       }
     },
     {

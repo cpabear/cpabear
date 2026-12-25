@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-required-supplementary-information.limited-procedures-on-rsi.card-matters.v1",
+          "id": "bar-required-supplementary-information.limited-procedures-on-rsi.card-matters.v2",
           "preset": "card-matters",
-          "text": "Some of RSI cannot be audited in the way a bank balance can. A bridge's condition rating or a trend from eight years ago rests on judgments and old records. Demanding a full opinion would cost taxpayers a great deal, and might still leave doubts.\n\nThe limited look still catches a good deal. A schedule that contradicts the audited figures will be noticed. What it will not catch is an error that fits neatly with everything else, so a bond buyer who treats a pension trend as audited is taking a risk that nobody mentioned to them. The report says \"no opinion\" so that they know.",
+          "text": "Some of RSI cannot be audited in the way a bank balance can. A bridge's condition rating or a trend from eight years ago rests on judgments and old records. Demanding a full opinion would cost taxpayers a great deal, and might still leave doubts.\n\nThe limited look still catches a good deal. A schedule that contradicts the audited figures will be noticed. What it will not catch is an error that fits neatly with everything else, so a bond buyer who treats a pension trend as audited is taking a risk. The report says \"no opinion\" to warn them.",
           "followups": [
             "Why does GASB require RSI at all?",
             "What is other supplementary information?",
-            "Where in the auditor's report is RSI mentioned?"
+            "What happens if required RSI is missing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-required-supplementary-information.limited-procedures-on-rsi.card-plain": 1,
         "bar-required-supplementary-information.limited-procedures-on-rsi.card-example": 1,
-        "bar-required-supplementary-information.limited-procedures-on-rsi.card-matters": 1
+        "bar-required-supplementary-information.limited-procedures-on-rsi.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-required-supplementary-information.modified-approach-schedules.card-matters.v1",
+          "id": "bar-required-supplementary-information.modified-approach-schedules.card-matters.v2",
           "preset": "card-matters",
-          "text": "With no depreciation, nothing in the statements would show that a road network was falling apart. A city could skip repairs for years, report better results because of it, and leave drivers with potholes and future taxpayers with a bill to rebuild from the ground up.\n\nThe schedules close that gap. A drop in the condition ratings, or spending that is always below the estimate, is the only early warning that readers get. If the numbers show that the promise has been broken, the city loses the right to the modified approach, and the cost of wear comes back into its results.",
+          "text": "The modified approach skips depreciation, so nothing in the statements would show that a road network was falling apart. A city could skip repairs for years, report better results because of it, and leave drivers with potholes and future taxpayers with a bill to rebuild from the ground up.\n\nThe schedules close that gap. A drop in the condition ratings, or spending that is always below the estimate, is the only early warning that readers get. If the network falls below the condition the city promised, the city must start depreciating it, and the cost of wear comes back into its results.",
           "followups": [
             "Which assets can use the modified approach?",
             "Who sets the condition level to be maintained?",
             "Does the auditor check the condition ratings?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-required-supplementary-information.modified-approach-schedules.card-plain": 1,
         "bar-required-supplementary-information.modified-approach-schedules.card-example": 1,
-        "bar-required-supplementary-information.modified-approach-schedules.card-matters": 1
+        "bar-required-supplementary-information.modified-approach-schedules.card-matters": 2
       }
     }
   ]

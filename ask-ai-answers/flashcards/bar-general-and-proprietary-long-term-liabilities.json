@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-matters.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-matters.v2",
           "preset": "card-matters",
           "text": "The choice changes fund balance by the full amount of the notes. Treated as long-term, the borrowed cash comes in as an other financing source and fund balance rises. Treated as a fund liability, the cash and the debt offset, and fund balance does not move.\n\nA city that calls its notes long-term with no bonds in sight looks as if it has $2,000,000 to spend, when a lender will want that money back within months. If the bond vote then fails, the General Fund may have to pay, and residents learn that the project was never really financed.",
           "followups": [
-            "Which notes are always fund liabilities?",
+            "How does the fund report interest on the notes?",
             "Where do long-term notes appear in the statements?",
             "What shows an ability to complete the refinancing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-plain": 2,
         "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-example": 1,
-        "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-matters": 1
+        "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-matters": 2
       }
     },
     {

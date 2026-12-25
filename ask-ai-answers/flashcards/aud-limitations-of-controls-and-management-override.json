@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-limitations-of-controls-and-management-override.journal-entry-unpredictability.card-matters.v1",
+          "id": "aud-limitations-of-controls-and-management-override.journal-entry-unpredictability.card-matters.v2",
           "preset": "card-matters",
-          "text": "Predictable testing can be worse than it looks, because it gives a dishonest manager confidence. Knowing the filter, they can split one false entry into six and be sure that none will be read.\n\nThe auditor then reports, in good faith, that entries were tested and no problems were found. The board relaxes, and the bank reads income that is $296,000 too high. Changing the criteria costs an hour of thought. It also has an effect on people who never get caught, since some will decide against it once they cannot tell what will be looked at.",
+          "text": "Predictable testing can be worse than it looks, because it gives a dishonest manager confidence. Knowing the dollar cutoff, they can split one false entry into six and be sure that none will be read.\n\nThe auditor then reports, in good faith, that entries were tested and no problems were found. The board relaxes, and the bank reads income that is too high. Changing the criteria costs an hour of thought. It also has an effect on people who never get caught, since some will decide against it once they cannot tell what will be looked at.",
           "followups": [
             "Which characteristics make good selection criteria?",
             "How does timing add to unpredictability?",
             "What role does data analytics play?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-limitations-of-controls-and-management-override.journal-entry-unpredictability.card-plain": 1,
         "aud-limitations-of-controls-and-management-override.journal-entry-unpredictability.card-example": 1,
-        "aud-limitations-of-controls-and-management-override.journal-entry-unpredictability.card-matters": 1
+        "aud-limitations-of-controls-and-management-override.journal-entry-unpredictability.card-matters": 2
       }
     },
     {
@@ -970,22 +970,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-limitations-of-controls-and-management-override.business-rationale.card-matters.v1",
+          "id": "aud-limitations-of-controls-and-management-override.business-rationale.card-matters.v2",
           "preset": "card-matters",
-          "text": "An auditor can check a contract, a signature, and a bank transfer, find them all genuine, and still be looking at a sham. Paper proves that something was signed. It does not show why.\n\nIf no one asks why, the $400,000 land sale becomes profit, an investor pays for the growth, and the buyback in February quietly undoes it. The cover-up version costs the owners twice, once for the stolen goods and again for the scheme to hide them. Asking for the reason is cheap, and an honest manager can answer it in a sentence. The trouble people have in answering is often the finding.",
+          "text": "An auditor can check a contract, a signature, and a bank transfer, find them all genuine, and still be looking at a sham. Paper proves that something was signed, not why.\n\nIf no one asks why, a $400,000 gain on land sold to a friend becomes profit, an investor pays for the growth, and a February buyback quietly undoes it. A deal that hides a theft costs the owners twice, for the goods and for the scheme. Asking for the reason is cheap, and an honest manager can answer it in a sentence. The trouble people have in answering is often the finding.",
           "followups": [
             "What warning signs mark unusual transactions?",
             "What procedures go beyond asking management?",
             "Is this step required when fraud risk is low?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-limitations-of-controls-and-management-override.business-rationale.card-plain": 1,
         "aud-limitations-of-controls-and-management-override.business-rationale.card-example": 1,
-        "aud-limitations-of-controls-and-management-override.business-rationale.card-matters": 1
+        "aud-limitations-of-controls-and-management-override.business-rationale.card-matters": 2
       }
     },
     {
@@ -1017,22 +1017,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-matters.v1",
+          "id": "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-matters.v2",
           "preset": "card-matters",
           "text": "Asking management about an unusual deal produces an answer that management prepared in advance. If that is the whole of the work, the file records the cover story in the auditor's own handwriting.\n\nThe check on the buyer is the one people forget. A note receivable looks like an asset, and $3,000,000 of it can make a weak balance sheet look sound. If the buyer cannot pay, the company has given up a property and holds a piece of paper. A lender who took comfort from that note finds out when the first payment is missed, by which time the bonuses for the \"gain\" have been spent.",
           "followups": [
-            "When does the counterparty's finances matter to the auditor?",
+            "When do the counterparty's finances matter to the auditor?",
             "What other parts of a contract deserve attention?",
             "Which standards spell out these procedures?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-plain": 2,
         "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-example": 1,
-        "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-matters": 1
+        "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-matters": 2
       }
     },
     {

@@ -3,16 +3,16 @@
   "hash": "13858a2ad0f2",
   "answers": [
     {
-      "id": "MCQ-FAR-01288.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01288.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $15,000. In a lease between entities under common control, the lessee amortizes leasehold improvements over their useful life to the common control group, regardless of the lease term.\n\n**$12,000.** This spreads the $300,000 over the building's 25-year remaining economic life. The improvements are a separate asset with their own useful life, 20 years to the group, and that is the period used.\n\n**$15,000.** This is the answer: $300,000 ÷ 20 years. Panda and Polar are owned by the same parent, so the common control exception applies, and the five-year lease term does not cut the period short as long as Panda controls the use of the building.\n\n**$30,000.** This amortizes over 10 years, the lease term plus the renewal period. The renewal is not reasonably certain, so it would not be part of the lease term anyway. In a common control lease, the lease term does not set the period at all.\n\n**$60,000.** This amortizes over the five-year lease term, which is the rule for a lease with an unrelated landlord: the shorter of the useful life and the remaining lease term. The common control exception replaces that rule here.\n\nIf Panda later stops controlling the use of the building, the improvements that remain are accounted for as a transfer between entities under common control, through equity.",
       "followups": [
-        "What happens to the improvements if Panda stops using the building?",
-        "How would an unrelated lessee amortize these improvements?",
+        "What if Polar paid part of the cost of the improvements?",
+        "What is the carrying amount of the improvements after Year 2?",
         "Can a private company rely on a common control lease's written terms?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01288.mcq-concept.v2",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01288.mcq-explain-choices": 1,
+    "MCQ-FAR-01288.mcq-explain-choices": 2,
     "MCQ-FAR-01288.mcq-concept": 2,
     "MCQ-FAR-01288.mcq-steps": 1
   }

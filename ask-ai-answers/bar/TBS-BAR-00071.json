@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00071",
+  "hash": "199b0f848890",
+  "answers": [
+    {
+      "id": "TBS-BAR-00071.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Every working capital choice weighs what the money tied up costs against what it earns or saves. Only the amounts that change with the choice count.\n\n- **Credit terms.** Compare the added contribution margin with the added bad debts, collection costs, and cost of carrying receivables. New terms apply to every customer, not only to new ones.\n- **Order size.** Small orders raise ordering costs, and large ones raise holding costs. The economic order quantity makes their total as low as possible.\n- **Safety stock.** Add more only while it saves more shortage cost than it costs to hold.\n- **Trade discounts.** Skipping one is a loan from the supplier. Compare its annual rate with the real cost of borrowing.\n\nKelbrook faces one decision of each kind for Year 3. See [Managing Receivables](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#managing-receivables).",
+      "followups": [
+        "Why is the investment in receivables measured at variable cost?",
+        "What does the economic order quantity assume about demand?",
+        "How does a compensating balance raise a loan's cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00071.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Contribution margin (B2).** Sales in the vice president's memo rise by 15% × $29,200,000 = $4,380,000. Variable costs take 75%, so $4,380,000 × 25% = $1,095,000.\n2. **Bad debts (B3).** The 2% applies to all sales of $33,580,000, which is $671,600. Today's 1% is $292,000. The increase is $379,600.\n3. **Carrying cost (B4).** Sales are $80,000 a day now and $92,000 under the proposal. Receivables rise from 40 × $80,000 = $3,200,000 to 65 × $92,000 = $5,980,000. The investment is the variable cost, so $2,780,000 × 75% × 12% = $250,200.\n4. **Pretax income (B5).** Collection costs also rise, from $210,000 to $300,000. Take all three added costs from the added margin: $1,095,000 - $379,600 - $250,200 - $90,000 = $375,200.\n5. **Breakeven period (B6).** Before carrying costs, the gain is $625,400, which pays for $625,400 ÷ 12% = $5,211,667 more investment. Today's investment at variable cost is $2,400,000, so the total is $7,611,667. That is 75% of receivables of $10,148,889. Divide by $92,000 a day to get 110 days.\n6. **Order quantity and saving (second table, B2, B3).** Holding a pump costs 20% × $100 = $20. The square root of (2 × 18,000 × $200 ÷ $20) is 600. Orders of 1,500 cost $2,400 + $15,000 = $17,400, and orders of 600 cost $6,000 + $6,000 = $12,000. The saving is $5,400.\n7. **Safety stock and reorder point (second table, B4, B5).** Each block of 60 costs $1,200 to hold. Over 30 orders at $8 a pump, shortages cost $8,640 with none, $2,880 with 60, $720 with 120, and nothing with 180. The third block saves only $720, so stop at 120. Demand while waiting is 60 × 8 = 480, so reorder at 480 + 120 = 600.\n8. **Bank line (third table, B2).** The bank keeps 10% of each loan on deposit, so Kelbrook pays 7.8% on all of it but can use only 90%: 7.8% ÷ 90% = 8.67%.\n9. **Axholme (fourth table, B2, C2).** Paying on day 40 gains 30 days: 2/98 × 365/30 = 24.83%. The bank is cheaper, so take the discount, borrowing on the bank line to pay early.\n10. **Fossdyke (fourth table, B3, C3).** Paying on day 60 gains 45 days: 1/99 × 365/45 = 8.19%. That is less than 8.67%, so skip the discount and pay on the net due date.",
+      "followups": [
+        "Why does the 2% bad debt rate cover existing customers too?",
+        "Why not compare the discount with the stated 7.8%?",
+        "Would a higher holding cost make the order quantity smaller?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00071.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Memo from Vice President of Sales.** The table is for the first part of the task. Read what each bad debt percentage applies to. The credit manager's doubt is why the last row asks for a collection period.\n\n**Treasury Department Notes.** The variable cost percentage is for both the contribution margin and the investment in receivables, which must earn 12%. Decide whether fixed costs matter. The bank line facts are for the third table: ask how much of a loan Kelbrook can really spend. For each supplier, count the days between the end of the discount period and the net due date. The purchase forecasts change no rate, so you can skip them.\n\n**Stock Record: Model 40 Pump.** The demand, order, and holding costs give the order quantity. The current order size is only for the saving. The probability table is for safety stock: weigh the cost of each block against the rush delivery it avoids. The selling days and delivery time set the reorder point.",
+      "followups": [
+        "What is an opportunity cost of carrying receivables?",
+        "How do I annualize the cost of skipping a discount?",
+        "How do shortage costs enter the safety stock decision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00071.tbs-concept": 1,
+    "TBS-BAR-00071.tbs-steps": 1,
+    "TBS-BAR-00071.tbs-exhibits": 1
+  }
+}

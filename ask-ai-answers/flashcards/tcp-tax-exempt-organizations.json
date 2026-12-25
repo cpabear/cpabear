@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-exempt-organizations.lobbying-vs-campaigning.card-matters.v1",
+          "id": "tcp-tax-exempt-organizations.lobbying-vs-campaigning.card-matters.v2",
           "preset": "card-matters",
-          "text": "Mixing the two up fails in both directions. A charity that thinks all politics is banned stays silent on a bill that affects the people it serves, giving up a right it has. One that thinks a little of everything is allowed prints an endorsement and puts its exemption at stake.\n\nThe vague word \"substantial\" worries careful boards, and there is a remedy. A public charity can elect a formula that tells it in dollars how much it may spend on lobbying. Going over costs a 25% tax on the excess rather than the exemption. No election or formula exists for campaigning.",
+          "text": "Mixing the two up fails in both directions. A charity that thinks all politics is banned stays silent on a bill that affects the people it serves, giving up a right it has. One that thinks a little of everything is allowed prints an endorsement and puts its exemption at stake.\n\nThe vague word \"substantial\" worries careful boards, and there is a remedy. A public charity can elect a formula that tells it in dollars how much it may spend on lobbying. Going over usually costs a 25% tax on the excess, not the exemption. No election or formula exists for campaigning.",
           "followups": [
             "How is the lobbying limit computed?",
             "Which charities cannot make the lobbying election?",
             "When does excess lobbying cost the exemption?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-exempt-organizations.lobbying-vs-campaigning.card-plain": 1,
         "tcp-tax-exempt-organizations.lobbying-vs-campaigning.card-example": 1,
-        "tcp-tax-exempt-organizations.lobbying-vs-campaigning.card-matters": 1
+        "tcp-tax-exempt-organizations.lobbying-vs-campaigning.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-exempt-organizations.mixed-leases.card-matters.v1",
+          "id": "tcp-tax-exempt-organizations.mixed-leases.card-matters.v2",
           "preset": "card-matters",
-          "text": "The steps in this table are cliffs. On $100,000 of rent, equipment at 50% means that $50,000 is taxed. At 51%, all $100,000 is. That extra 1% can cost about $49,000 × 21% = $10,290 before expenses.\n\nThe time to deal with it is when the lease is written. The charity can furnish less, have the tenant bring its own equipment, or set a fixed rent rather than a share of profits. After signing, the terms are what they are. A lease that looks like a generous partnership, with the charity earning more when the tenant does well, can turn tax-free rent into fully taxed income.",
+          "text": "The steps in this table are cliffs. On $100,000 of rent, equipment at 50% means that $50,000 is taxed. At 51%, all $100,000 is. That extra 1% can cost $50,000 × 21% = $10,500 before expenses.\n\nThe time to deal with it is when the lease is written. The charity can furnish less, have the tenant bring its own equipment, or set a fixed rent rather than a share of profits. After signing, the terms are what they are. A lease that looks like a generous partnership, with the charity earning more when the tenant does well, can turn tax-free rent into fully taxed income.",
           "followups": [
             "Why is real property rent normally excluded?",
             "Is the $1,000 deduction available against this rent?",
-            "What tax rate applies to the taxed rent?"
+            "Does a mortgage on the building change the result?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-tax-exempt-organizations.mixed-leases.card-plain": 2,
         "tcp-tax-exempt-organizations.mixed-leases.card-example": 1,
-        "tcp-tax-exempt-organizations.mixed-leases.card-matters": 1
+        "tcp-tax-exempt-organizations.mixed-leases.card-matters": 2
       }
     },
     {

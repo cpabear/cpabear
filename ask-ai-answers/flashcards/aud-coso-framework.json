@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-coso-framework.external-auditor-role.card-matters.v1",
+          "id": "aud-coso-framework.external-auditor-role.card-matters.v2",
           "preset": "card-matters",
-          "text": "Some small companies stop reconciling accounts in the fall because \"the auditors will find it.\" That leaves ten months of unchecked records and a yearly visit that looks at samples. Mistakes that fall outside the samples stay in the numbers the owner uses to set prices and pay bonuses.\n\nIt also puts the auditor in a bind. An auditor who becomes the client's safety net starts to do management's job, and cannot then judge that work with a fresh eye. A lender reading the report expects two separate lines of defense. If the client leans on the auditor, there is only one.",
+          "text": "Some small companies stop reconciling accounts during the year because \"the auditors will find it.\" That leaves months of unchecked records and a yearly visit that looks at samples. Mistakes that fall outside the samples stay in the numbers the owner uses to set prices and pay bonuses.\n\nIt also puts the auditor in a bind. An auditor who becomes the client's safety net starts to do management's job, and cannot then judge that work with a fresh eye. A lender reading the report expects two separate lines of defense. If the client leans on the auditor, there is only one.",
           "followups": [
             "Why does an auditor study controls at all?",
             "What role do regulators play in internal control?",
             "What makes a weakness material?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-coso-framework.external-auditor-role.card-plain": 1,
         "aud-coso-framework.external-auditor-role.card-example": 1,
-        "aud-coso-framework.external-auditor-role.card-matters": 1
+        "aud-coso-framework.external-auditor-role.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-coso-framework.analyzing-a-risk.card-matters.v1",
+          "id": "aud-coso-framework.analyzing-a-risk.card-matters.v2",
           "preset": "card-matters",
           "text": "Money and attention spent on one risk are taken from another. A company that weighs only size may build a bunker against a once-a-century flood while its billing system overcharges customers every day. One that weighs only frequency will chase coffee-machine thefts and ignore the wire transfer that could empty its account.\n\nLooking at both also gives managers a reason they can defend. When a loss does come, \"we judged it unlikely and insured it\" is a decision the board can examine. \"We never thought about it\" is what owners hear when the analysis was skipped, along with the size of the loss.",
           "followups": [
-            "When might no action be the right answer?",
+            "What are the four ways to respond to a risk?",
             "Which COSO principle covers analyzing risks?",
             "How does this link to control activities?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-coso-framework.analyzing-a-risk.card-plain": 1,
         "aud-coso-framework.analyzing-a-risk.card-example": 1,
-        "aud-coso-framework.analyzing-a-risk.card-matters": 1
+        "aud-coso-framework.analyzing-a-risk.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-coso-framework.more-incompatible-duties.card-matters.v1",
+          "id": "aud-coso-framework.more-incompatible-duties.card-matters.v2",
           "preset": "card-matters",
-          "text": "Purchasing is where money leaves a company, and both overlaps let it leave with complete paperwork. There is an order, a receiving form, an invoice, and a payment, all in agreement, because one person made sure they agreed.\n\nThat defeats the check many companies rely on most, matching documents before paying. A match means something only when different people prepared the documents. If the auditor accepts a neat set without asking who prepared it, $9,000 of laptops that are not there go on the books, and the company keeps paying to depreciate, insure, and replace them.",
+          "text": "Purchasing is where money leaves a company, and both overlaps let it leave with complete paperwork. There is an order, a receiving form, an invoice, and a payment, all in agreement, because one person made sure they agreed.\n\nThat defeats the check many companies rely on most, matching documents before paying. A match means something only when different people prepared the documents. If the auditor accepts a neat set without asking who prepared it, laptops that never arrived stay on the books as assets, and the company keeps depreciating and insuring them.",
           "followups": [
             "What is a three-way match?",
             "Are the same duties a conflict in payroll?",
             "What detective control would help here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-coso-framework.more-incompatible-duties.card-plain": 1,
         "aud-coso-framework.more-incompatible-duties.card-example": 1,
-        "aud-coso-framework.more-incompatible-duties.card-matters": 1
+        "aud-coso-framework.more-incompatible-duties.card-matters": 2
       }
     },
     {

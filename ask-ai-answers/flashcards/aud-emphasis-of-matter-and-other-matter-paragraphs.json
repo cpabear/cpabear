@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-by-choice.card-matters.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-by-choice.card-matters.v2",
           "preset": "card-matters",
-          "text": "Leaving it to judgment has a cost and a benefit. The cost is that silence tells you nothing. A lender who thinks \"no paragraph, so no big lawsuit\" is wrong: the auditor may simply have been satisfied with Note 10, and the lender still has to read it.\n\nThe benefit is that the paragraph keeps its weight. If every catastrophe, suit, and related party deal required one, they would become routine and readers would skim past. An auditor who chooses to add one is telling an investor, \"If you read a single note, read this.\"",
+          "text": "Leaving it to judgment has a cost and a benefit. The cost is that silence tells you nothing. A lender who thinks \"no paragraph, so no big lawsuit\" is wrong: the auditor may have been satisfied with the note on it, which the lender still has to read.\n\nThe benefit is that the paragraph keeps its weight. If every catastrophe, suit, and related party deal required one, they would become routine and readers would skim past. An auditor who chooses to add one is telling an investor, \"If you read a single note, read this.\"",
           "followups": [
             "Do public company auditors have the same choice?",
             "How is this different from a key audit matter?",
             "Can the paragraph warn about something not disclosed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-by-choice.card-plain": 1,
         "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-by-choice.card-example": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-by-choice.card-matters": 1
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-by-choice.card-matters": 2
       }
     },
     {

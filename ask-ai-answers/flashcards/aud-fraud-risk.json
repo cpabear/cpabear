@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-fraud-risk.fraudulent-reporting-methods.card-matters.v1",
+          "id": "aud-fraud-risk.fraudulent-reporting-methods.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each method leaves a different trace. Altered papers can be checked against what the other party holds. Omissions leave no paper at all, so the auditor has to ask questions, read minutes, and notice what is missing. A twisted accounting treatment can be seen only by someone who knows the rule well enough to challenge it.\n\nAuditors who think of fraud as forgery look at documents and stop. The hidden guarantee then never reaches the notes, and a lender finds out about it on the day the company is asked to pay.",
+          "text": "Each method leaves a different trace. Altered papers can be checked against what the other party holds. Omissions leave no paper at all, so the auditor has to ask questions, read minutes, and notice what is missing. A twisted accounting treatment can be seen only by someone who knows the rule well enough to challenge it.\n\nAuditors who think of fraud as forgery look at documents and stop. A secret loan guarantee then never reaches the notes, and a lender finds out about it on the day the company is asked to pay.",
           "followups": [
             "What should the auditor do about a suspicious document?",
             "Why look closely at management's accounting policies?",
             "Which entries most often carry fraudulent reporting?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-fraud-risk.fraudulent-reporting-methods.card-plain": 1,
         "aud-fraud-risk.fraudulent-reporting-methods.card-example": 1,
-        "aud-fraud-risk.fraudulent-reporting-methods.card-matters": 1
+        "aud-fraud-risk.fraudulent-reporting-methods.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-fraud-risk.sort-triangle-employee.card-matters.v1",
+          "id": "aud-fraud-risk.sort-triangle-employee.card-matters.v2",
           "preset": "card-matters",
-          "text": "Companies often react to a theft by firing the thief and hiring someone nicer. If the new clerk can still add vendors and pay them, the opening is as wide as before, and the next person with bills to pay will find it.\n\nFor an auditor, an overlap like this one is a fact that can be checked early, just by asking who can do what in the system. Missing it means that months of payments to a home address stay in expenses, and the owner pays for services nobody provided until someone notices by luck.",
+          "text": "Companies often react to a theft by firing the thief and hiring someone nicer. If the new clerk can still add vendors and pay them, the opening is as wide as before, and the next person with bills to pay will find it.\n\nFor an auditor, an overlap like this one is a fact that can be checked early, just by asking who can do what in the system. Missing it means that payments to the clerk's invented vendor stay in expenses, and the owner pays for services nobody provided until someone notices by luck.",
           "followups": [
             "What does matching vendors to employees show?",
             "How do mandatory vacations expose schemes like this?",
             "When does employee theft become material?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-fraud-risk.sort-triangle-employee.card-plain": 1,
         "aud-fraud-risk.sort-triangle-employee.card-example": 1,
-        "aud-fraud-risk.sort-triangle-employee.card-matters": 1
+        "aud-fraud-risk.sort-triangle-employee.card-matters": 2
       }
     },
     {
@@ -829,22 +829,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-fraud-risk.overall-vs-assertion-response.card-matters.v1",
+          "id": "aud-fraud-risk.overall-vs-assertion-response.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each level covers what the other misses. A better team running last year's procedures still sends letters that ask the wrong question. A sharp new procedure in the hands of an unsupervised beginner produces an odd reply that nobody understands.\n\nAuditors who answer a fraud risk only in general terms (\"we will be more skeptical\") have written down an attitude and changed nothing they do. The invented sale is still there, supported by a customer who was never asked about the terms. The investor sees revenue that can be returned in June, reported as earned.",
+          "text": "Each level covers what the other misses. A better team running last year's procedures still sends letters that ask the wrong question. A sharp new procedure in the hands of an unsupervised beginner produces an odd reply that nobody understands.\n\nAuditors who answer a fraud risk only in general terms (\"we will be more skeptical\") have written down an attitude and changed nothing they do. A sale with a secret right of return stays on the books, because nobody asked the customer about the terms. The investor sees revenue that may still be undone.",
           "followups": [
             "What are the three overall responses?",
             "How does the auditor link a response to a risk?",
             "Which response fits a risk of stolen inventory?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-fraud-risk.overall-vs-assertion-response.card-plain": 1,
         "aud-fraud-risk.overall-vs-assertion-response.card-example": 1,
-        "aud-fraud-risk.overall-vs-assertion-response.card-matters": 1
+        "aud-fraud-risk.overall-vs-assertion-response.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-fraud-risk.fictitious-payees-response.card-matters.v1",
+          "id": "aud-fraud-risk.fictitious-payees-response.card-matters.v2",
           "preset": "card-matters",
           "text": "Payments to a fake vendor look perfectly normal in the records. There is an invoice, an approval, and a check, and the amount sits in an ordinary expense account. Testing a sample of invoices could easily miss it, or pull one and find the paperwork complete.\n\nThe company pays the bill for as long as the scheme runs, and $5,000 a month becomes $60,000 a year. Profit is lower than it should be, and an owner may cut a real employee's hours to cover costs that were never real. A search of the full list looks at every vendor, where a sample would look at a few.",
           "followups": [
             "When is this theft material to the statements?",
             "What should management change to stop it?",
-            "Do these searches apply to ghost employees?"
+            "Why would recalculating pay miss a fictitious employee?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-fraud-risk.fictitious-payees-response.card-plain": 2,
         "aud-fraud-risk.fictitious-payees-response.card-example": 1,
-        "aud-fraud-risk.fictitious-payees-response.card-matters": 1
+        "aud-fraud-risk.fictitious-payees-response.card-matters": 2
       }
     },
     {
@@ -970,22 +970,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-fraud-risk.match-misappropriation-response.card-matters.v1",
+          "id": "aud-fraud-risk.match-misappropriation-response.card-matters.v2",
           "preset": "card-matters",
-          "text": "Using the wrong test gives a false sense of comfort. Counting cash in October says nothing about the money on hand at year-end. A total shortage figure can bury one bad store inside five good ones.\n\nExpense reports are often left alone because the amounts are small. They are worth reading for another reason: an executive who bills the company for a holiday is showing the auditor how they treat rules. If that person also approves the estimates and signs the representation letter, the $18,000 is the least of what the auditor needs to rethink, and the owners have been paying for more than a trip.",
+          "text": "Using the wrong test gives a false sense of comfort. Counting cash in October says nothing about the money on hand at year-end. A total shortage figure can bury one bad store inside five good ones.\n\nExpense reports are often left alone because the amounts are small. They are worth reading for another reason: an executive who bills the company for a holiday is showing the auditor how they treat rules. If that person also approves the estimates and signs the representation letter, the cost of the holiday is the least of it. The auditor has to rethink every figure that rests on that person's word.",
           "followups": [
             "Does fraud by an executive go to governance?",
             "Which goods are most open to theft?",
             "How does the auditor check recoveries of written-off accounts?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-fraud-risk.match-misappropriation-response.card-plain": 2,
         "aud-fraud-risk.match-misappropriation-response.card-example": 1,
-        "aud-fraud-risk.match-misappropriation-response.card-matters": 1
+        "aud-fraud-risk.match-misappropriation-response.card-matters": 2
       }
     },
     {
@@ -1158,22 +1158,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-fraud-risk.employee-warning-signs.card-matters.v1",
+          "id": "aud-fraud-risk.employee-warning-signs.card-matters.v2",
           "preset": "card-matters",
-          "text": "The most trusted employee is often the one with the most freedom to steal, and these signs tend to be read as virtues. \"Never takes a day off\" sounds like praise.\n\nIn a small company, a scheme like that can run for years and drain the cash that would have paid suppliers or the staff's raises. The owner is the one who loses, and sometimes loses the business. An auditor who hears the same praise and asks, \"Who does the job during a vacation?\" may find the weak spot with one question. The fix, a required week off, costs almost nothing.",
+          "text": "The most trusted employee is often the one with the most freedom to steal, and these signs tend to be read as virtues. \"Never takes a day off\" sounds like praise.\n\nIn a small company, a theft hidden by that habit can run for years and drain the cash that would have paid suppliers or the staff's raises. The owner is the one who loses, and sometimes loses the business. An auditor who asks, \"Who does the job during a vacation?\" may find the weak spot with one question. The fix, a required week off, costs almost nothing.",
           "followups": [
             "What other factors point to misappropriation?",
             "Is a missing vacation policy a control weakness?",
             "Should the auditor accuse an employee over these signs?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-fraud-risk.employee-warning-signs.card-plain": 1,
         "aud-fraud-risk.employee-warning-signs.card-example": 1,
-        "aud-fraud-risk.employee-warning-signs.card-matters": 1
+        "aud-fraud-risk.employee-warning-signs.card-matters": 2
       }
     },
     {
@@ -1205,22 +1205,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-fraud-risk.assets-susceptible-to-theft.card-matters.v1",
+          "id": "aud-fraud-risk.assets-susceptible-to-theft.card-matters.v2",
           "preset": "card-matters",
-          "text": "Dollar totals can send the auditor to the wrong place. If inventory work is shared out by value alone, the ovens and the batteries get equal attention, and the goods most likely to be gone are the ones checked least.\n\nMissing stock that nobody has written off stays on the balance sheet. A bank lending against $500,000 of batteries may be relying on $420,000 of them, and the company may promise customers goods it does not have. Asking which assets would tempt someone puts the counting where the shelves are most likely to be empty.",
+          "text": "Dollar totals can send the auditor to the wrong place. If inventory work is shared out by value alone, $500,000 of steel gets as much attention as $500,000 of chips, though the chips are far more likely to be gone.\n\nMissing stock that nobody has written off stays on the balance sheet. A bank lending against $500,000 of chips may find only $420,000 on the shelves, and the company may promise customers goods it does not have. Asking which assets would tempt someone puts the counting where the shelves are most likely to be empty.",
           "followups": [
             "Which assertion fails when inventory is stolen?",
             "How does poor supervision add to the risk?",
             "Why is cash counted near year-end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-fraud-risk.assets-susceptible-to-theft.card-plain": 2,
         "aud-fraud-risk.assets-susceptible-to-theft.card-example": 1,
-        "aud-fraud-risk.assets-susceptible-to-theft.card-matters": 1
+        "aud-fraud-risk.assets-susceptible-to-theft.card-matters": 2
       }
     },
     {
@@ -1252,22 +1252,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-fraud-risk.weak-controls-over-assets.card-matters.v1",
+          "id": "aud-fraud-risk.weak-controls-over-assets.card-matters.v2",
           "preset": "card-matters",
           "text": "Thefts that run for years nearly always pass through one of these gaps, and the fix is often dull and cheap: a second signature, a reference check, a reconciliation done by the tenth of the month.\n\nExecutives' expenses deserve special care. A company may audit a driver's $12 lunch and wave through a director's $12,000 weekend, and staff notice. It costs the owners money and tells everyone below that rules are for other people. For the auditor, each gap changes the work, since a control that is missing cannot be relied on and the assets have to be tested directly.",
           "followups": [
             "How should the auditor respond to these weaknesses?",
             "Does good segregation stop collusion?",
-            "Which side of the fraud triangle do these affect?"
+            "Which assets are most open to theft?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-fraud-risk.weak-controls-over-assets.card-plain": 1,
         "aud-fraud-risk.weak-controls-over-assets.card-example": 1,
-        "aud-fraud-risk.weak-controls-over-assets.card-matters": 1
+        "aud-fraud-risk.weak-controls-over-assets.card-matters": 2
       }
     },
     {
@@ -1487,22 +1487,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-fraud-risk.fraud-risk-that-remains.card-matters.v1",
+          "id": "aud-fraud-risk.fraud-risk-that-remains.card-matters.v2",
           "preset": "card-matters",
           "text": "A simple, friendly client is where this step is most likely to be skipped. Nothing looks risky, the fee is small, and the owner answers every question over coffee. Yet one person there may write the checks, post the entries, and set the estimates, with no one to object.\n\nIf the auditor treats the whole fraud section as closed once revenue is dealt with, a year-end entry that turns the owner's personal loan into a company expense goes unread. The lender receives an opinion on statements that the auditor never checked for the most basic kind of interference.",
           "followups": [
-            "Do these procedures depend on the assessed risk level?",
+            "Which journal entries should the auditor select for testing?",
             "Can strong controls remove the risk of override?",
-            "Is management override assessed as a significant risk?"
+            "How does the auditor review estimates for bias?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-fraud-risk.fraud-risk-that-remains.card-plain": 1,
         "aud-fraud-risk.fraud-risk-that-remains.card-example": 1,
-        "aud-fraud-risk.fraud-risk-that-remains.card-matters": 1
+        "aud-fraud-risk.fraud-risk-that-remains.card-matters": 2
       }
     }
   ]

@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-auditing-property-plant-and-equipment.unrecorded-disposals.card-matters.v1",
+          "id": "aud-auditing-property-plant-and-equipment.unrecorded-disposals.card-matters.v2",
           "preset": "card-matters",
           "text": "A client can hand over a perfectly accurate list of disposals and still be wrong, because the trouble is what is not on it. Testing the list tells the auditor nothing about the rest.\n\nPP&E then grows a layer of ghosts: machines that were scrapped years ago, still counted among the assets and perhaps still being depreciated. Buyers who price the company by its assets pay for them. Unreported sales are worse, since an employee who sells a truck and pockets the cash counts on nobody asking. A question to the plant manager costs almost nothing.",
           "followups": [
-            "Who at the client should be asked?",
+            "Which assertion does an unrecorded disposal violate?",
             "What happens to the gain or loss when found?",
             "Could missing disposals point to an impairment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-property-plant-and-equipment.unrecorded-disposals.card-plain": 1,
         "aud-auditing-property-plant-and-equipment.unrecorded-disposals.card-example": 1,
-        "aud-auditing-property-plant-and-equipment.unrecorded-disposals.card-matters": 1
+        "aud-auditing-property-plant-and-equipment.unrecorded-disposals.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-auditing-property-plant-and-equipment.searching-repairs-expense.card-matters.v1",
+          "id": "aud-auditing-property-plant-and-equipment.searching-repairs-expense.card-matters.v2",
           "preset": "card-matters",
-          "text": "A profitable private company may like expensing improvements, since it shrinks this year's income and perhaps its tax bill. Nothing in the PP&E schedule will look wrong, because the item is simply missing from it.\n\nAn auditor who tests only recorded additions would confirm them all and never notice. The owners then see profits that are too low this year and too high later, with no depreciation on equipment they plainly use. A partner bought out in that year is paid less than their share was worth. Looking in the expense account is the only way to find it.",
+          "text": "A profitable private company may like expensing improvements, since it shrinks this year's income and perhaps its tax bill. Nothing in the PP&E schedule will look wrong, because the item is simply missing from it.\n\nAn auditor who tests only recorded additions would confirm them all and never notice. The owners then see profits that are too low this year and too high later, with no depreciation on equipment they plainly use. A partner bought out in that year is paid less than their share was worth. The missing item was recorded in the expense account, so look there.",
           "followups": [
             "Which assertion does this search support?",
             "What about capital items hidden in other expenses?",
             "What if costs were wrongly capitalized instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-property-plant-and-equipment.searching-repairs-expense.card-plain": 1,
         "aud-auditing-property-plant-and-equipment.searching-repairs-expense.card-example": 1,
-        "aud-auditing-property-plant-and-equipment.searching-repairs-expense.card-matters": 1
+        "aud-auditing-property-plant-and-equipment.searching-repairs-expense.card-matters": 2
       }
     },
     {

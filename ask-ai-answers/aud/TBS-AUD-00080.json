@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00080",
+  "hash": "9716e25f90ad",
+  "answers": [
+    {
+      "id": "TBS-AUD-00080.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "In an integrated audit, the auditor gives an opinion on whether internal control over financial reporting was effective at year end. One material weakness means that it was not.\n\n- **Opinion.** With a material weakness, the opinion is adverse. A scope restriction leads to a disclaimer. There is no qualified opinion.\n- **Content.** An adverse report defines a material weakness and identifies the one found. Significant deficiencies go to the audit committee instead.\n- **Two opinions.** The opinion on the financial statements is separate and can still be unqualified. Both reports carry the same date.\n- **Later fixes.** The auditor disclaims an opinion on corrective action that management describes.\n\nFor Sedlescombe, ask what was true at December 31, and what happened only afterward. See [The Opinion on Internal Control](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#the-opinion-on-internal-control).",
+      "followups": [
+        "Which companies need an integrated audit?",
+        "What if management's report leaves out the weakness?",
+        "What are the indicators of a material weakness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-AUD-00080.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"We have audited the Company's internal control\".** Keep it. The opinion is as of December 31, and the criteria are COSO's, which management used.\n2. **\"In our opinion, except for\".** Replace it with the version that says the Company has not maintained effective internal control. One material weakness calls for an adverse opinion.\n3. **\"A material weakness is a deficiency\".** Keep it. The test is a reasonable possibility that a material misstatement will not be prevented or detected on a timely basis.\n4. **\"We identified the following material weakness\".** Replace it with the version that says the weakness is included in management's assessment. Management's Report describes it.\n5. **\"We also identified significant deficiencies\".** Delete it. These go to the audit committee, not into the public report.\n6. **\"Because of the material weakness, our report\".** Replace it with the version that says the weakness does not affect that report. The team examined every nonstandard contract and the $1,150,000 error was corrected, so the opinion on the statements is unqualified.\n7. **\"Our responsibility is to express\".** Replace it with an opinion on the Company's internal control, because the auditor does not give an opinion on management's assessment.\n8. **\"We conducted our audit in accordance\".** Replace it with the standards of the PCAOB, because Sedlescombe is an issuer.\n9. **\"Because of its inherent limitations\".** Keep it. Every report warns that internal control may not prevent or detect misstatements, because it gives only reasonable assurance.\n10. **\"In our opinion, this review\".** Replace it with the version that gives no opinion or other assurance on this statement. The review began in January, after the date the audit covers.\n11. **\"February 17, Year 3\".** Replace it with February 24, Year 3. Both reports carry the same date, and the audit of the statements ended that day.",
+      "followups": [
+        "When would the auditor disclaim an opinion on internal control?",
+        "Could next year's opinion be unqualified?",
+        "Can the two opinions go in one report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-AUD-00080.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Integrated Audit Summary.** Check most of the draft against this exhibit. The Engagement item tells you whose standards apply. The Financial statements item gives the opinion on the statements and the dates when the work ended. For the contract review, compare the description with the definition of a material weakness, then decide which kind of opinion follows. The Added work item bears on how the weakness affects the other audit. For the other deficiencies, ask who should hear about them and how. The Scope item says whether anything limited the work.\n\n**Management's Report.** Check three passages against this: the criteria used, whether management's assessment includes the weakness, and what the report may say about the January hire.\n\n**Email from CFO.** The CFO makes three requests, on the opinion, on the corrective action, and on the date. Test each one against PCAOB standards for an integrated audit. The CFO's preferences do not settle any wording.",
+      "followups": [
+        "What opinions can a report on internal control express?",
+        "What does a report on internal control contain?",
+        "What must management's own report include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00080.tbs-concept": 1,
+    "TBS-AUD-00080.tbs-steps": 1,
+    "TBS-AUD-00080.tbs-exhibits": 1
+  }
+}

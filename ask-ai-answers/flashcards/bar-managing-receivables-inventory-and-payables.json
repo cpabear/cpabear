@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-managing-receivables-inventory-and-payables.just-in-time-trade-off.card-matters.v1",
+          "id": "bar-managing-receivables-inventory-and-payables.just-in-time-trade-off.card-matters.v2",
           "preset": "card-matters",
-          "text": "The savings show up every month, and the danger shows up once. So a company can report five good years, cut its last spare stock, and then watch a flood at a single supplier shut down plants on three continents. Many learned this in the same season, all at once.\n\nIt is also a promise made on behalf of suppliers. If they simply hold the stock themselves, the cost comes back in their prices. Managers who count only the emptier warehouse will miss both effects, and customers waiting for goods will be the ones to point it out.",
+          "text": "The savings show up every month, and the danger shows up once. So a company can report five good years, cut its last spare stock, and then watch a flood at a single supplier shut down plants on three continents.\n\nIt is also a promise made on behalf of suppliers. If they simply hold the stock themselves, the cost comes back in their prices. Managers who count only the emptier warehouse will miss both effects, and customers waiting for goods will be the ones to point it out.",
           "followups": [
             "Which items are poor candidates for just-in-time?",
-            "Which estimate deserves the closest look?",
+            "How do I compare the savings with the added costs?",
             "How does information sharing with suppliers help?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-managing-receivables-inventory-and-payables.just-in-time-trade-off.card-plain": 1,
         "bar-managing-receivables-inventory-and-payables.just-in-time-trade-off.card-example": 1,
-        "bar-managing-receivables-inventory-and-payables.just-in-time-trade-off.card-matters": 1
+        "bar-managing-receivables-inventory-and-payables.just-in-time-trade-off.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-managing-receivables-inventory-and-payables.inventory-loan-types.card-matters.v1",
+          "id": "bar-managing-receivables-inventory-and-payables.inventory-loan-types.card-matters.v2",
           "preset": "card-matters",
           "text": "Choosing the wrong form can choke a business or leave a lender with nothing. A shop whose goods are locked in a warehouse cannot serve a customer without a phone call. A lender with only a floating claim on a dealer's boats may arrive to find an empty yard and the sales money spent.\n\nTrust receipts carry a particular danger. When a dealer sells an item and uses the cash to pay the rent instead of the loan, it is \"out of trust\". One slow month can turn into a debt with no goods behind it, and a quiet cash problem into an accusation of fraud.",
           "followups": [
-            "What happens when a floor-planned item sells?",
+            "Which of the three gives the lender the most control?",
             "What share of inventory value will lenders advance?",
             "How do inventory loans compare with pledging receivables?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-managing-receivables-inventory-and-payables.inventory-loan-types.card-plain": 2,
         "bar-managing-receivables-inventory-and-payables.inventory-loan-types.card-example": 2,
-        "bar-managing-receivables-inventory-and-payables.inventory-loan-types.card-matters": 1
+        "bar-managing-receivables-inventory-and-payables.inventory-loan-types.card-matters": 2
       }
     },
     {
@@ -970,22 +970,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-managing-receivables-inventory-and-payables.cost-of-skipping-discount.card-matters.v1",
+          "id": "bar-managing-receivables-inventory-and-payables.cost-of-skipping-discount.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company that prides itself on \"using all our credit days\" is often its supplier's best borrower. On $1,000,000 of purchases a year, skipping this discount costs $20,000. A bank loan to pay on day 10 instead, about $82,000 outstanding on average at 8%, would cost around $6,500.\n\nA pattern of skipped discounts also says something to outsiders. Since the arithmetic is so lopsided, a company that keeps passing them up probably cannot get a bank loan, and analysts and suppliers read it as a sign of strain. The owners pay the high rate and get the poor reputation with it.",
+          "text": "A company that prides itself on \"using all our credit days\" is often its supplier's best borrower. On $1,000,000 of purchases a year, skipping this discount costs $20,000. A bank loan to pay on day 10 instead would average $980,000 × 30/360 = $81,667, which at 8% costs around $6,500.\n\nA pattern of skipped discounts also says something to outsiders. Since the arithmetic is so lopsided, a company that keeps passing them up probably cannot get a loan, and analysts and suppliers read it as a sign of strain. The owners pay the high rate and get the poor reputation too.",
           "followups": [
             "What if the company cannot borrow at all?",
             "When should I borrow to take the discount?",
             "Why do suppliers offer such generous discounts?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-managing-receivables-inventory-and-payables.cost-of-skipping-discount.card-plain": 1,
         "bar-managing-receivables-inventory-and-payables.cost-of-skipping-discount.card-steps": 1,
-        "bar-managing-receivables-inventory-and-payables.cost-of-skipping-discount.card-matters": 1
+        "bar-managing-receivables-inventory-and-payables.cost-of-skipping-discount.card-matters": 2
       }
     },
     {
@@ -1111,22 +1111,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-managing-receivables-inventory-and-payables.stretching-payables-effect.card-matters.v1",
+          "id": "bar-managing-receivables-inventory-and-payables.stretching-payables-effect.card-matters.v2",
           "preset": "card-matters",
           "text": "A spreadsheet that ranks sources of cash will put \"pay suppliers late\" near the top, because the costs it can see are small. A manager who follows it gets one good quarter. Then goods run scarce, and the supplier fills other customers' orders first. The production line stops for lack of a part, over a bill the company could have paid.\n\nPeople on the other end are harmed as well. A small supplier waiting two extra months may miss its own payroll. That is why this is a question of keeping one's word, and not only of rates.",
           "followups": [
             "How does stretching raise the cost of other credit?",
-            "When is longer payment time legitimate?",
+            "How far does the rate fall if payment slips 30 days?",
             "Which cheaper sources of cash should come first?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-managing-receivables-inventory-and-payables.stretching-payables-effect.card-plain": 2,
         "bar-managing-receivables-inventory-and-payables.stretching-payables-effect.card-example": 1,
-        "bar-managing-receivables-inventory-and-payables.stretching-payables-effect.card-matters": 1
+        "bar-managing-receivables-inventory-and-payables.stretching-payables-effect.card-matters": 2
       }
     },
     {
@@ -1299,22 +1299,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-managing-receivables-inventory-and-payables.discount-or-bank-line.card-matters.v1",
+          "id": "bar-managing-receivables-inventory-and-payables.discount-or-bank-line.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each side of this choice hides its price. The supplier's terms never mention a rate, and the bank's quote leaves out the locked balance. A manager who sees \"1%\" on one paper and \"7%\" on the other will say that the supplier is cheaper and let the discount go, all year, on every purchase.\n\nWith $6,000,000 of purchases, that is $60,000 of discounts given up to save about $40,000 of interest. A gap this size also means that small changes matter: a larger required balance or a higher rate could reverse the answer, so it is worth checking again when the loan is renewed.",
+          "text": "Each side of this choice hides its price. The supplier's terms never mention a rate, and the bank's quote leaves out the locked balance. A manager who sees \"1%\" on one paper and \"7%\" on the other will say that the supplier is cheaper and let the discount go, all year.\n\nWith $6,000,000 of purchases, that is $60,000 of discounts given up to save $5,940,000 × 30/365 × 8.24%, or about $40,000, of interest. A gap this size also means that small changes matter: a larger required balance or a higher rate could reverse the answer, so check again when the loan is renewed.",
           "followups": [
             "What other financing sources belong in this comparison?",
             "What is the compounded cost of skipping here?",
             "When would factoring still beat skipping the discount?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-managing-receivables-inventory-and-payables.discount-or-bank-line.card-plain": 1,
         "bar-managing-receivables-inventory-and-payables.discount-or-bank-line.card-steps": 2,
-        "bar-managing-receivables-inventory-and-payables.discount-or-bank-line.card-matters": 1
+        "bar-managing-receivables-inventory-and-payables.discount-or-bank-line.card-matters": 2
       }
     }
   ]

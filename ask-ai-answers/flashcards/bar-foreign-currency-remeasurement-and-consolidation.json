@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-foreign-currency-remeasurement-and-consolidation.net-monetary-position.card-matters.v1",
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.net-monetary-position.card-matters.v2",
           "preset": "card-matters",
-          "text": "A treasurer who wants to protect the parent from exchange rates has to know what is exposed. For a remeasured subsidiary, that is only the net of its foreign cash, receivables, and debts. Hedge the whole business instead, buildings included, and the hedge is far too large. When the rate moves, it produces losses that nothing offsets, and they reach net income.\n\nKnowing the base also makes the fix cheap. If the subsidiary owes about as much local money as it holds, the exposure nearly disappears, with no contract to pay for.",
+          "text": "A treasurer who wants to protect the parent from exchange rates has to know what is exposed. For a remeasured subsidiary, that is only the net of its foreign cash, receivables, and debts. Hedge the whole business instead, buildings included, and the hedge is far too large. When the rate moves, it produces gains or losses that nothing offsets, in net income.\n\nKnowing the base also makes the fix cheap. If the subsidiary owes about as much local money as it holds, the exposure nearly disappears, with no contract to pay for.",
           "followups": [
             "How do I compute the gain or loss from this?",
             "Is inventory at fair value or NRV exposed?",
             "What is a net investment hedge?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-foreign-currency-remeasurement-and-consolidation.net-monetary-position.card-plain": 1,
         "bar-foreign-currency-remeasurement-and-consolidation.net-monetary-position.card-example": 1,
-        "bar-foreign-currency-remeasurement-and-consolidation.net-monetary-position.card-matters": 1
+        "bar-foreign-currency-remeasurement-and-consolidation.net-monetary-position.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-matters.v1",
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "A balancing figure tells you that currency added $7,600. This calculation tells you why, and what to do next. The debt earned $10,000 as the peso fell. The cash piling up from customers gave $2,400 of it back. A treasurer reading that would pay down peso bills with the cash, or send it home sooner.\n\nIt is also a test of the rest of the work. If the balancing figure says something other than $7,600, then a rate on inventory, depreciation, or equipment is wrong, and net income is wrong with it.",
+          "text": "A balancing figure tells you that currency added $7,600. This calculation tells you why, and what to do next. The debt earned $10,000 as the peso fell. The cash piling up from customers gave $2,400 of it back. A treasurer reading that would pay down peso bills with the cash, or send it home sooner.\n\nIt is also a test of the rest of the work. If the balancing figure is not $7,600, a wrong rate was used somewhere, perhaps on inventory, depreciation, or equipment, and the gain has absorbed the error.",
           "followups": [
             "Which items never appear in this calculation?",
             "How does a dividend to the parent enter it?",
             "Is this method used for translation as well?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-plain": 1,
         "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-steps": 2,
-        "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-matters": 1
+        "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-foreign-currency-remeasurement-and-consolidation.nonmonetary-at-fair-value.card-matters.v1",
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.nonmonetary-at-fair-value.card-matters.v2",
           "preset": "card-matters",
-          "text": "Use the purchase-date rate out of habit, and the balance sheet shows an investment at more than anyone would pay. When the local currency has fallen, the error always flatters: a real loss in dollars can be reported as a gain, in net income.\n\nThe parent's shareholders care about dollars. If the subsidiary's shares have gone up 20% in a currency that lost 20% of its value, the parent is slightly poorer, and the statements ought to say so. A manager praised for that \"gain\" might be encouraged to buy more.",
+          "text": "Suppose the local currency has fallen. Use the purchase-date rate out of habit, and the balance sheet shows the investment at more than anyone would pay. A real loss in dollars can even be reported as a gain, in net income.\n\nThe parent's shareholders care about dollars. If the subsidiary's shares have gone up 20% in a currency that lost 20% of its value, the parent is slightly poorer, and the statements ought to say so. A manager praised for that \"gain\" might be encouraged to buy more.",
           "followups": [
             "Which nonmonetary items keep historical rates?",
             "How is a write-down tested in dollars?",
             "Are bonds held at fair value treated this way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-foreign-currency-remeasurement-and-consolidation.nonmonetary-at-fair-value.card-plain": 1,
         "bar-foreign-currency-remeasurement-and-consolidation.nonmonetary-at-fair-value.card-example": 1,
-        "bar-foreign-currency-remeasurement-and-consolidation.nonmonetary-at-fair-value.card-matters": 1
+        "bar-foreign-currency-remeasurement-and-consolidation.nonmonetary-at-fair-value.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-foreign-currency-remeasurement-and-consolidation.nrv-test-in-dollars.card-matters.v1",
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.nrv-test-in-dollars.card-matters.v2",
           "preset": "card-matters",
-          "text": "A manager reading local reports may think that this stock is profitable and buy more of it. In dollars, each sale returns less than was spent. The longer that goes unseen, the more dollars the parent sinks into goods that cannot earn them back.\n\nOn the statements, skipping the test in dollars leaves inventory $3,800 too high and this year's income too high by the same amount. The loss then turns up next year as a poor margin on the sales, and someone else may be blamed for it.",
+          "text": "A manager reading local reports sees stock that will sell for 10% more than it cost, and nothing to worry about. In dollars, the goods cost $50,000 and will bring back only $46,200. The currency fell while they sat on the shelf, and the parent bears that loss.\n\nOn the statements, skipping the test in dollars leaves inventory $3,800 too high and this year's income too high by the same amount. The loss then turns up next year as a poor margin on the sales, and someone else may be blamed for it.",
           "followups": [
             "Would translation need a write-down here?",
             "Why does the cost keep its historical rate?",
             "What if the local books had recorded a write-down?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-foreign-currency-remeasurement-and-consolidation.nrv-test-in-dollars.card-plain": 1,
         "bar-foreign-currency-remeasurement-and-consolidation.nrv-test-in-dollars.card-steps": 1,
-        "bar-foreign-currency-remeasurement-and-consolidation.nrv-test-in-dollars.card-matters": 1
+        "bar-foreign-currency-remeasurement-and-consolidation.nrv-test-in-dollars.card-matters": 2
       }
     },
     {

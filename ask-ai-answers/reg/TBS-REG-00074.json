@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00074",
+  "hash": "05cb70f26864",
+  "answers": [
+    {
+      "id": "TBS-REG-00074.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The basis of stock starts at cost, including commissions, and later events either spread it, add to it, or reduce it.\n\n- **Splits and nontaxable stock dividends.** The old basis is spread over all of the shares, by number for the same class of stock and by relative value for a different class. The old holding period carries over.\n- **Taxable stock dividends and reinvested dividends.** The amount taxed becomes the basis of the new shares, which start their own holding period.\n- **Nondividend distributions.** Each is a return of capital that reduces basis to zero. Any more is capital gain.\n\nRainsford's holdings show each event at least once, and two have more than one purchase, so the shares sold must be matched to their own cost. See [Stock Dividends and Stock Splits](/reg/property-transactions/determination-of-basis#stock-dividends-and-stock-splits).",
+      "followups": [
+        "What is the basis of stock received as a gift?",
+        "How does a wash sale change the basis of new shares?",
+        "What is the holding period of inherited stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-REG-00074.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Calderbrook lots (first table, B2; second table, B2, B3).** The 2019 lot cost 400 × $24 + $40 = $9,640 and became 800 shares after the split. The 2022 lot cost 200 × $39 + $40 = $7,840 and became 400 shares, or $19.60 each. The oldest shares are sold first, so the 1,000 sold are the 800 plus 200 more: $9,640 + $3,920 = $13,560. The sale brought in 1,000 × $30 - $50 = $29,950 after the commission, so the gain is $29,950 - $13,560 = $16,390. The 200 shares kept have a basis of $3,920.\n2. **Pinemarten (first table, B3).** The shares cost 500 × $32.90 + $50 = $16,500, and the stock dividend leaves that total unchanged. The box 3 distribution reduces it: $16,500 - $825 = $15,675.\n3. **Brackendale (B4, B5).** Split the cost of 300 × $59.80 + $60 = $18,000 by value. The common was worth 300 × $55 = $16,500 and the preferred 50 × $110 = $5,500, so the common keeps 75%, or $13,500, and the preferred takes 25%, or $4,500.\n4. **Hawksworth's new shares (B6).** The choice of cash made the dividend taxable, so basis is the value: 40 × $26 = $1,040.\n5. **Owlsgate (first table, B7; second table, B6).** Basis before 2026 was $5,200 - $4,500 = $700. The $1,000 distribution takes it to $0, and the other $300 is capital gain.\n6. **Ravenscar (second table, B4, B5).** Reinvested dividends were taxed, so they add to basis: $12,000 + $4,310 + $190 + $195 = $16,695. The gain is $27,400 - $16,695 = $10,705.\n7. **Holding periods (third table, B2 to B4).** The preferred came tax free, so it includes the time the original shares were held. The Hawksworth and Ravenscar shares were bought with taxed dividends, so their holding periods start when they were received or bought.",
+      "followups": [
+        "What if Rainsford had named the 2022 lot for the sale?",
+        "Is part of the Ravenscar gain short-term?",
+        "Where does the $300 from Owlsgate go on the return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-REG-00074.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Trade Confirmations.** These give the cost of every lot, with commissions, for both number tables. They also give the 2026 sale. The two Calderbrook purchases must be kept apart, and the note at the bottom says which shares a sale uses.\n\n**Corporate Action Notices.** Apply each notice to the holding it names before you compute a basis. For Brackendale, the prices right after the distribution are what you need to divide the cost. The line at the end says which distributions were taxable, which matters for the basis of the new shares and for the holding period table.\n\n**Dividends and Direct Holdings.** Use the box 3 column for Pinemarten, and leave the ordinary dividends out of basis. The lower table has everything for Ravenscar Water and Owlsgate. Decide what each reinvested dividend does to basis, and how far earlier distributions had already reduced it. The transfer agent's note gives only the original cost. The dates of the reinvested dividends matter for the holding period table.",
+      "followups": [
+        "What does box 3 of Form 1099-DIV report?",
+        "When is a stock dividend taxable?",
+        "Are brokerage commissions part of basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00074.tbs-concept": 1,
+    "TBS-REG-00074.tbs-steps": 1,
+    "TBS-REG-00074.tbs-exhibits": 1
+  }
+}

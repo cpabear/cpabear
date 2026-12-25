@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-auditing-accounting-estimates.significant-risk-requirements.card-matters.v1",
+          "id": "aud-auditing-accounting-estimates.significant-risk-requirements.card-matters.v2",
           "preset": "card-matters",
           "text": "The number most likely to be wrong is also the one people find easiest to wave through, because it is hard to argue with. \"It came out close to last year\" sounds reasonable, and if last year's was too high, it proves nothing except that the error is steady.\n\nEach requirement blocks one shortcut: not asking who checks the model, relying on a control that stopped working, or accepting a total without opening it. When an inflated goodwill balance finally collapses, investors lose the money, and the auditor's file has to show more than a comparison.",
           "followups": [
             "How do ordinary risks differ in what they require?",
             "What if the control review finds a weakness?",
-            "Can the three approaches be combined here?"
+            "What are the ways to test an estimate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-accounting-estimates.significant-risk-requirements.card-plain": 1,
         "aud-auditing-accounting-estimates.significant-risk-requirements.card-example": 1,
-        "aud-auditing-accounting-estimates.significant-risk-requirements.card-matters": 1
+        "aud-auditing-accounting-estimates.significant-risk-requirements.card-matters": 2
       }
     },
     {
@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-auditing-accounting-estimates.three-approaches.card-matters.v1",
+          "id": "aud-auditing-accounting-estimates.three-approaches.card-matters.v2",
           "preset": "card-matters",
           "text": "An estimate cannot be confirmed with a bank or counted in a warehouse, so an auditor without a method tends to fall back on a conversation. Management explains, the auditor nods, and the file says \"appears reasonable\".\n\nChoosing the wrong approach is nearly as bad. Checking the arithmetic of a flawed model gives a precise wrong answer. Waiting for later events tells almost nothing about a pension. The estimate then reaches investors with an opinion attached and little behind it. Knowing the three lets the auditor match the evidence to the kind of guess being tested.",
           "followups": [
-            "When should approaches be combined?",
+            "What does testing management's process involve?",
             "How is a misstatement measured from a range?",
             "What evidence do events after year-end give?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-accounting-estimates.three-approaches.card-plain": 1,
         "aud-auditing-accounting-estimates.three-approaches.card-example": 1,
-        "aud-auditing-accounting-estimates.three-approaches.card-matters": 1
+        "aud-auditing-accounting-estimates.three-approaches.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-auditing-accounting-estimates.uncertainty-not-addressed.card-matters.v1",
+          "id": "aud-auditing-accounting-estimates.uncertainty-not-addressed.card-matters.v2",
           "preset": "card-matters",
           "text": "A single figure on the balance sheet looks certain. If the cost of a cleanup could be $400,000 or $700,000 and only the first appears, a buyer of the company learns about the second after the purchase.\n\nThe order of the steps matters too. An auditor who jumps in with their own number is doing management's job, and management never learns to do it. One who asks, gets a vague sentence back, and lets it go has reported a problem to the file and not to the reader. Asking first, then filling the gap, avoids both.",
           "followups": [
             "What procedures could management perform?",
             "When can the auditor not develop a range?",
-            "Who receives the report on the control deficiency?"
+            "Could management's failure be a deficiency in internal control?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-accounting-estimates.uncertainty-not-addressed.card-plain": 1,
         "aud-auditing-accounting-estimates.uncertainty-not-addressed.card-example": 1,
-        "aud-auditing-accounting-estimates.uncertainty-not-addressed.card-matters": 1
+        "aud-auditing-accounting-estimates.uncertainty-not-addressed.card-matters": 2
       }
     },
     {

@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-general-partnership.initial-outside-basis.card-matters.v1",
+          "id": "reg-general-partnership.initial-outside-basis.card-matters.v2",
           "preset": "card-matters",
-          "text": "This first number is the base for every later one. If Jordan's records say $50,000, the law's idea of the investment is overstated by $15,000 from day one. Jordan could then deduct $15,000 of losses too many, or take $15,000 of cash and call it tax free when it is taxable.\n\nThe debt can also cause tax on the spot. A partner who contributes property with a mortgage much larger than its basis may be relieved of more than the basis covers. The excess is gain, on a day when no cash changed hands, and people rarely expect it.",
+          "text": "This first number is the base for every later one. If Jordan's records say $50,000, they overstate basis by $15,000 from day one. Jordan could then deduct $15,000 too much in losses, or take $15,000 of cash and call it tax free when it is taxable.\n\nThe debt can also cause tax on the spot. A partner who contributes property with a mortgage much larger than its basis may be relieved of more than the basis covers. The excess is gain, on a day when no cash changed hands, and people rarely expect it.",
           "followups": [
             "How does a later repayment of the loan affect Jordan?",
-            "Does partnership debt help an S corporation shareholder?",
+            "Does an S corporation's debt give its shareholders basis?",
             "How does outside basis limit a loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-general-partnership.initial-outside-basis.card-plain": 1,
         "reg-general-partnership.initial-outside-basis.card-steps": 1,
-        "reg-general-partnership.initial-outside-basis.card-matters": 1
+        "reg-general-partnership.initial-outside-basis.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-general-partnership.ordinary-business-income.card-matters.v1",
+          "id": "reg-general-partnership.ordinary-business-income.card-matters.v2",
           "preset": "card-matters",
-          "text": "This figure drives more than income tax. For a general partner, a share of it bears self-employment tax, and for every partner it is usually the starting point for the QBI deduction.\n\nIf the $30,000 of §179 expense is wrongly deducted here, two equal general partners each show $15,000 too little business income. Each also deducts the amount without testing it against their own limit. Leaving in the guaranteed payment does the opposite: the partners are taxed on $40,000 the business already paid out, and the working partner is taxed on it again.",
+          "text": "This figure drives more than income tax. For a general partner, a share of it bears self-employment tax, and for every partner it is usually the starting point for the QBI deduction.\n\nIf the $30,000 of §179 expense is wrongly deducted here, two equal general partners each show $15,000 too little business income. Each also deducts the amount without testing it against their own limit. Leaving out the guaranteed payment does the opposite: the partners are taxed on $40,000 the business already paid out, and the working partner is taxed on it again.",
           "followups": [
             "Are guaranteed payments QBI to the partner?",
             "How does ordinary income affect outside basis?",
             "What does a draft return's review look for?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-general-partnership.ordinary-business-income.card-plain": 1,
         "reg-general-partnership.ordinary-business-income.card-steps": 1,
-        "reg-general-partnership.ordinary-business-income.card-matters": 1
+        "reg-general-partnership.ordinary-business-income.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-general-partnership.equipment-sale-split.card-matters.v1",
+          "id": "reg-general-partnership.equipment-sale-split.card-matters.v2",
           "preset": "card-matters",
-          "text": "The split decides the tax rate. For a partner in a 35% bracket, $25,000 of recapture reported as long-term gain at 15% saves $5,000 that is actually owed, and the IRS will want it back with interest.\n\nIt also affects two other numbers. The recapture sits in ordinary business income, yet it does not count as self-employment income, so a general partner who uses the K-1's ordinary income without adjusting it pays that tax on a gain it was never meant to reach. On $25,000, that can be about $3,500 too much.",
+          "text": "The split decides the tax rate. For a partner in a 35% bracket, $25,000 of recapture reported as long-term gain at 15% saves $5,000 that is actually owed, and the IRS will want it back with interest.\n\nIt also affects self-employment tax. The recapture sits in ordinary business income, yet it does not count as self-employment income, so a general partner who uses the K-1's ordinary income without adjusting it pays that tax on a gain it was never meant to reach. On $25,000, that can be about $3,500 too much.",
           "followups": [
             "Which other gains are outside self-employment income?",
             "What form does the partnership use for the sale?",
             "Would a building sale be split the same way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-general-partnership.equipment-sale-split.card-plain": 1,
         "reg-general-partnership.equipment-sale-split.card-steps": 1,
-        "reg-general-partnership.equipment-sale-split.card-matters": 1
+        "reg-general-partnership.equipment-sale-split.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-general-partnership.suspended-loss-on-sale.card-matters.v1",
+          "id": "reg-general-partnership.suspended-loss-on-sale.card-matters.v2",
           "preset": "card-matters",
           "text": "On $50,000 of suspended losses in a 24% bracket, selling at the wrong moment throws away $12,000 of tax savings, and no one sends a warning. The loss often sits in an old worksheet that the seller never sees.\n\nBefore a sale, someone should ask whether basis can be restored, for example by a contribution or by the partner's share of the year's income. Partners sometimes assume that these losses work like suspended *passive* losses, which generally are freed when the whole interest is sold. The two look alike on paper, and only one survives a sale.",
           "followups": [
             "How do I know which limit suspended my loss?",
-            "How long do these losses last if I keep the interest?",
+            "Does a cash distribution change how much loss is suspended?",
             "Does more partnership debt restore basis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-general-partnership.suspended-loss-on-sale.card-plain": 1,
         "reg-general-partnership.suspended-loss-on-sale.card-example": 1,
-        "reg-general-partnership.suspended-loss-on-sale.card-matters": 1
+        "reg-general-partnership.suspended-loss-on-sale.card-matters": 2
       }
     },
     {

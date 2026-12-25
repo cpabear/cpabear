@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00080",
+  "hash": "0a01547f9dd0",
+  "answers": [
+    {
+      "id": "TBS-ISC-00080.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The tests and results section tells readers exactly what the service auditor did and found, so they can judge what it means for them.\n\n- **Tests.** Inquiry alone never supports a result. Say what was inspected, observed, or reperformed, and how many items were tested. The auditor chooses them from a list shown to be complete.\n- **Exceptions.** Report every deviation with the number tested and its number and nature, even if the opinion does not change.\n- **Facts only.** Judgments such as \"minor\" stay out, and management's plans go in a separate section.\n- **No occasion to operate.** Say that the control was not tested. \"No exceptions noted\" would claim that it was.\n\nEach draft entry must match Tilbrook Renn's workpapers. See [Results With and Without Exceptions](/isc/soc-engagements/reporting-on-soc-engagements#results-with-and-without-exceptions).",
+      "followups": [
+        "When does an exception lead to a modified opinion?",
+        "How do auditors test an automated control?",
+        "How does an auditor check that a population is complete?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-ISC-00080.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"Asked the IT director ...\"** Inquiry is never enough by itself. The Workpaper Summary shows more, so choose the version that inspected the setting and observed a sign-in without a second factor being refused.\n2. **\"Inspected removal records for 25 employees ...\"** This matches the workpapers: 25 people, chosen by the team, from a list agreed to payroll. Keep the original text.\n3. **\"Minor exception noted ...\"** The guide wants numbers, not opinions. Choose the version that says 2 of the 25 employees selected, at 3 and 5 business days. Only 25 people were tested, so 2 of 143 is wrong.\n4. **\"Sandiford automated the removal ...\"** This is management's fix, made after the period. It may go in section 5, but not in the results. Delete the text.\n5. **\"Isolated exception noted ...\"** The team tested 25 + 15 = 40 days and confirmed the cause. Choose the version that says 1 of the 40 days selected, a holiday with no analyst on the schedule, had no evidence of review.\n6. **\"No exceptions noted\" for approved changes.** The 25 selected had been approved, but the release log shows 618 - 612 = 6 more. Choose the version that says those 6 releases had no ticket and no approval.\n7. **\"No exceptions noted\" for emergency changes.** No emergency changes were made, so there was nothing to test. Choose the version that says operating effectiveness was not tested.\n8. **\"Inspected the reviews for March and April ...\"** Sandiford chose those months, so the team set them aside. Choose the reviews for 2 of the 12 months, which the auditor selected.\n9. **\"No exceptions noted\" for the yearly restore.** The control operates once a year, and all the data came back in that one restore. Keep the original text.",
+      "followups": [
+        "Why must every deviation be reported?",
+        "Why did the team test 15 more days?",
+        "Does management's response change the opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-ISC-00080.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Firm's Writing Guide.** Test the wording of every passage against this. It says what a test description needs, when \"No exceptions noted\" may be used, and what an exception must state. It also says what to write when a control had no occasion to operate, and what belongs in section 5.\n\n**Workpaper Summary.** This holds the facts for each passage, control by control. For the test descriptions, compare how the work was done, how many items were tested, and who chose them. For the results, count the deviations and the items tested, including anything found outside the selection. Decide whether the control operated at all during the year. CC8.1 appears twice, so match each entry to its own row.\n\n**Email from the Client.** The client asks for two changes, one on late removals and one on the alert reviews. Decide whether the guide allows either one. The email adds no evidence about how the controls operated in Year 2.",
+      "followups": [
+        "What are the four kinds of tests of controls?",
+        "What goes in section 5 of a SOC 2 report?",
+        "Who reads the tests and results section?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00080.tbs-concept": 1,
+    "TBS-ISC-00080.tbs-steps": 1,
+    "TBS-ISC-00080.tbs-exhibits": 1
+  }
+}

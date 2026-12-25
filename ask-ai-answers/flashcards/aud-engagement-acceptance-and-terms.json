@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.special-purpose-framework-acceptable.card-matters.v1",
+          "id": "aud-engagement-acceptance-and-terms.special-purpose-framework-acceptable.card-matters.v2",
           "preset": "card-matters",
           "text": "Making every small partnership prepare full U.S. GAAP statements would cost money and tell its two owners little they wanted to know. Allowing other bases lets a small entity get audited numbers that its readers can use.\n\nThe condition protects people outside that circle. Cash-basis statements can leave out a $90,000 unpaid supplier bill entirely. A banker who asked for the cash basis knows to ask about it. A buyer who assumes the statements follow U.S. GAAP may purchase the business and then discover the bill.",
           "followups": [
-            "How does management decide that a framework is acceptable?",
+            "What factors decide whether a framework is acceptable?",
             "What is a contractual basis of accounting?",
-            "What factors decide whether a framework is acceptable?"
+            "Which frameworks are presumed acceptable for general purpose statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.special-purpose-framework-acceptable.card-plain": 1,
         "aud-engagement-acceptance-and-terms.special-purpose-framework-acceptable.card-example": 1,
-        "aud-engagement-acceptance-and-terms.special-purpose-framework-acceptable.card-matters": 1
+        "aud-engagement-acceptance-and-terms.special-purpose-framework-acceptable.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-process.card-matters.v1",
+          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-process.card-matters.v2",
           "preset": "card-matters",
-          "text": "The old auditor knows things that no one else will volunteer: that the CFO shouted down an adjustment, or that the board was told of a suspected fraud. A new firm that signs first and asks later has bound itself to a client it might have refused, and leaving is much harder than never starting.\n\nThe permission step protects the client, whose records the old firm must keep confidential. Skip it and the old auditor has to stay silent. The new one then either accepts without the warning or loses weeks while the client looks for another firm.",
+          "text": "The old auditor knows things that no one else will volunteer: that the CFO shouted down an adjustment, or that the board was told of a suspected fraud. A new firm that signs first and asks later has bound itself to a client it might have refused, and leaving is much harder than never starting.\n\nThe permission step protects the client, whose records the old firm must keep confidential. Skip it and the old auditor has to stay silent. The new firm then decides without the warning, and may accept a client it would have turned down.",
           "followups": [
             "Why is the predecessor's information confidential?",
             "What reasons might limit the predecessor's response?",
             "Who documents the inquiry?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.predecessor-inquiry-process.card-plain": 1,
         "aud-engagement-acceptance-and-terms.predecessor-inquiry-process.card-example": 1,
-        "aud-engagement-acceptance-and-terms.predecessor-inquiry-process.card-matters": 1
+        "aud-engagement-acceptance-and-terms.predecessor-inquiry-process.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.predecessor-response-refused.card-matters.v1",
+          "id": "aud-engagement-acceptance-and-terms.predecessor-response-refused.card-matters.v2",
           "preset": "card-matters",
           "text": "A refusal hides the one piece of information the new auditor most needs, and hides it on purpose. A firm eager for a $75,000 fee may tell itself the reason is harmless, sign up, and find out during fieldwork that the old auditor had resigned over false invoices.\n\nThe rule asks for heavy weight and not an automatic no because honest companies do have ugly disputes. But the firm has to be able to say why it was satisfied. If it cannot, the lenders who later rely on its opinion are carrying a risk that the firm saw and did not mention.",
           "followups": [
             "Who must authorize the predecessor to respond?",
-            "What should a predecessor with limits say?",
+            "What would the successor ask a predecessor who may respond?",
             "How does integrity affect the acceptance decision?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.predecessor-response-refused.card-plain": 1,
         "aud-engagement-acceptance-and-terms.predecessor-response-refused.card-example": 1,
-        "aud-engagement-acceptance-and-terms.predecessor-response-refused.card-matters": 1
+        "aud-engagement-acceptance-and-terms.predecessor-response-refused.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.reasonable-justification.card-matters.v1",
+          "id": "aud-engagement-acceptance-and-terms.reasonable-justification.card-matters.v2",
           "preset": "card-matters",
-          "text": "A review does not require testing the records, so a problem found in an audit might never appear in the review report. If clients could switch at will, a company could buy an audit, see what turned up, and trade down whenever the news was bad. Its lender would receive a tidy review report and no hint of the missing inventory.\n\nAn auditor who agrees to such a switch has helped to hide the problem. When the loan fails, the lender's lawyers will ask why the change came in the same week as the discovery.",
+          "text": "A review does not require testing the records, so a problem found in an audit might never appear in the review report. If clients could switch at will, a company could buy an audit, see what turned up, and trade down whenever the news was bad. Its lender would receive a tidy review report and no hint of what was found.\n\nAn auditor who agrees to such a switch has helped to hide the problem. When the loan fails, the lender's lawyers will ask why the change came in the same week as the discovery.",
           "followups": [
             "What should an auditor do after refusing?",
             "Can an audit be changed to agreed-upon procedures?",
             "Must the changed terms be in writing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.reasonable-justification.card-plain": 1,
         "aud-engagement-acceptance-and-terms.reasonable-justification.card-example": 1,
-        "aud-engagement-acceptance-and-terms.reasonable-justification.card-matters": 1
+        "aud-engagement-acceptance-and-terms.reasonable-justification.card-matters": 2
       }
     },
     {

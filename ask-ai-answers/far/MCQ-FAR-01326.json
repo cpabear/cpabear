@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-01326.mcq-concept.v1",
+      "id": "MCQ-FAR-01326.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how the parent's equity method bookkeeping relates to the consolidated statements.\n\nThe idea: a parent using the equity method already records its share of the subsidiary's income in one line, equity in the subsidiary's earnings. Consolidation replaces that one line with all of the subsidiary's revenues and expenses, then splits the total between the parent and the noncontrolling interest. The parent's share ends up the same either way.\n\nThe rule: the method the parent uses in its own books does not change the consolidated statements. The worksheet eliminates the equity in earnings, along with the investment account. When there are no intercompany profits to adjust for, the parent's own net income under the equity method equals the net income attributable to the parent, a useful check.\n\nApplied here: Bear's equity in earnings is 70% × ($300,000 - $40,000) = $182,000, so Bear's own operations earned $568,000. Consolidated net income is $568,000 + $300,000 - $40,000 = $828,000. The noncontrolling interest takes 30% × $260,000 = $78,000, leaving $750,000 for Bear, exactly Bear's separate net income.\n\nSee [When the Parent Uses the Equity Method](/far/special-topics-and-transactions/consolidated-financial-statements#when-the-parent-uses-the-equity-method).",
+      "text": "The question tests how the parent's equity method bookkeeping relates to the consolidated statements.\n\nThe idea: a parent using the equity method already records its share of the subsidiary's income in one line, equity in the subsidiary's earnings. Consolidation replaces that one line with all of the subsidiary's revenues and expenses, then splits the total between the parent and the noncontrolling interest.\n\nThe rule: the method the parent uses in its own books does not change the consolidated statements. The worksheet eliminates the equity in earnings, along with the investment account. When there are no intercompany profits to adjust for, the parent's own net income under the equity method equals the net income attributable to the parent, a useful check.\n\nApplied here: Bear's equity in earnings is 70% × ($300,000 - $40,000 of fair value depreciation) = $182,000, so Bear's own operations earned $750,000 - $182,000 = $568,000. Consolidated net income is $568,000 + $300,000 - $40,000 = $828,000. The noncontrolling interest takes 30% × $260,000 = $78,000, leaving $750,000 for Bear, exactly Bear's separate net income.\n\nSee [When the Parent Uses the Equity Method](/far/special-topics-and-transactions/consolidated-financial-statements#when-the-parent-uses-the-equity-method).",
       "followups": [
         "Why is the fair value depreciation shared with the noncontrolling interest?",
-        "What happens to Bear's investment account in the worksheet?",
+        "What if Bear had unrealized profit on sales to Polar?",
         "How do Polar's dividends affect Bear's investment account?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01326.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-01326.mcq-explain-choices": 2,
-    "MCQ-FAR-01326.mcq-concept": 1,
+    "MCQ-FAR-01326.mcq-concept": 2,
     "MCQ-FAR-01326.mcq-steps": 1
   }
 }

@@ -9,6 +9,7 @@ import { ArrowLeft, Eye, EyeOff, KeyRound, LogIn, Mail, UserPlus } from "lucide-
 import { ASK_AI_NAME } from "@site/src/components/AskAI/store";
 import type { Provider, Status } from "@site/src/components/AskAI/protocol";
 import ThemePill from "@site/src/components/SiteNav/ThemePill";
+import Wordmark from "@site/src/components/Wordmark";
 import { authPost, fetchStatus, nextPath, withNext } from "./api";
 import AuthGlobe from "./AuthGlobe";
 import { PROVIDER_NAMES, ProviderLogo } from "./ProviderLogo";
@@ -121,7 +122,7 @@ export default function AuthPage({ mode }: { mode: AuthMode }): React.JSX.Elemen
               width={32}
               height={32}
             />
-            <span className={styles.brandName}>CPA Bear</span>
+            <Wordmark className={styles.brandName} />
           </Link>
           <div className={styles.card}>
             <div className={styles.cardHeader}>

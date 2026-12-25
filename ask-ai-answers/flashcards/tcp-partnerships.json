@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-partnerships.partnership-contribution-rules.card-matters.v1",
+          "id": "tcp-partnerships.partnership-contribution-rules.card-matters.v2",
           "preset": "card-matters",
-          "text": "A new partner can usually join an existing business with appreciated property and owe nothing, at any percentage. Joining an existing corporation the same way can mean tax on the full growth, with no cash to pay it. On $70,000 of growth at 15%, that is $10,500, and it often decides which kind of entity a business chooses.\n\nThe price of deferral is the old basis. A partnership that records the land at its $100,000 value will depreciate or deduct too much and miss the gain when it sells.",
+          "text": "A new partner can usually join an existing business with appreciated property and owe nothing, at any percentage. Joining an existing corporation the same way can mean tax on the full growth, with no cash to pay it. On $70,000 of growth at 15%, that is $10,500, and it often decides which kind of entity a business chooses.\n\nThe price of deferral is the old basis. A partnership that records the property at its full value will depreciate too much and report too little gain when it sells.",
           "followups": [
             "When can a contribution be treated as a sale?",
             "How do book and tax capital accounts differ here?",
             "Does relief from debt break the no-gain rule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-partnerships.partnership-contribution-rules.card-plain": 1,
         "tcp-partnerships.partnership-contribution-rules.card-example": 1,
-        "tcp-partnerships.partnership-contribution-rules.card-matters": 1
+        "tcp-partnerships.partnership-contribution-rules.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-partnerships.divided-holding-period.card-matters.v1",
+          "id": "tcp-partnerships.divided-holding-period.card-matters.v2",
           "preset": "card-matters",
           "text": "Short-term gain is taxed at ordinary rates and long-term gain at lower ones. If Sam's rates are 32% and 15%, calling the $24,000 short-term costs 17% × $24,000 = $4,080 more than is owed.\n\nIt cuts the other way for someone who assumes that the land's age covers the entire interest. The $6,000 tied to the cash is short-term, and reporting it as long-term underpays. The only proof of the split is the value of what went in on the day of the contribution, so the appraisal belongs in the partner's own file.",
           "followups": [
-            "Which contributed assets start a new holding period?",
+            "Does the partnership take over Sam's basis in the land?",
             "What is the partnership's holding period in the land?",
             "How is the gain on the sale itself computed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-partnerships.divided-holding-period.card-plain": 1,
         "tcp-partnerships.divided-holding-period.card-steps": 1,
-        "tcp-partnerships.divided-holding-period.card-matters": 1
+        "tcp-partnerships.divided-holding-period.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-partnerships.liability-shares.card-matters.v1",
+          "id": "tcp-partnerships.liability-shares.card-matters.v2",
           "preset": "card-matters",
-          "text": "These shares decide how much of a bad year each partner can use. If the partnership loses money, Kim has $110,000 of extra room under the basis limit and Pat only $40,000. Give Pat $60,000 by mistake, and Pat may deduct $20,000 too much, then owe the tax and interest when it is caught.\n\nThe shares also come back as deemed cash when the debt is repaid. A partner whose share was overstated on the way up can be charged with a taxable distribution that never happened on the way down.",
+          "text": "These shares decide how much of a bad year each partner can use. If the partnership loses money, Kim has $110,000 of extra room under the basis limit and Pat only $40,000. Give Pat 40% of all the debt, $60,000, and Pat may deduct $20,000 too much, then owe tax and interest when it is caught.\n\nThe shares also come back as deemed cash when the debt is repaid. A partner whose share was overstated on the way up can be charged with a taxable distribution that never happened on the way down.",
           "followups": [
             "What is a deemed cash distribution?",
             "Which debt also counts for the at-risk limit?",
             "How would an S corporation treat these loans?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-partnerships.liability-shares.card-plain": 1,
         "tcp-partnerships.liability-shares.card-steps": 1,
-        "tcp-partnerships.liability-shares.card-matters": 1
+        "tcp-partnerships.liability-shares.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-partnerships.section-754-transfers-vs-distributions.card-matters.v1",
+          "id": "tcp-partnerships.section-754-transfers-vs-distributions.card-matters.v2",
           "preset": "card-matters",
-          "text": "Giving an adjustment to the wrong people moves tax from one partner to another. If Kai's $30,000 is spread over all the partners, the others deduct depreciation that Kai paid for, and Kai is taxed on gain already built into the price.\n\nThe records differ too. A buyer's adjustment has to be tracked separately for that one partner for as long as they own the interest, and it comes on top of the partnership's regular books. After several sales, a partnership may be running several sets, which is the main reason some hesitate to elect.",
+          "text": "Giving an adjustment to the wrong people moves tax from one partner to another. If a buyer's increase is spread over every partner, the others deduct depreciation the buyer paid for, and the buyer is taxed on gain already in the price.\n\nThe records differ too. A buyer's adjustment has to be tracked separately for that one partner for as long as they own the interest, and it comes on top of the partnership's regular books. After several sales, a partnership may be running several sets, which is the main reason some hesitate to elect.",
           "followups": [
             "How long does the election stay in effect?",
             "What happens to the adjustment if the buyer sells?",
             "When is an adjustment required without an election?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-partnerships.section-754-transfers-vs-distributions.card-plain": 1,
         "tcp-partnerships.section-754-transfers-vs-distributions.card-example": 1,
-        "tcp-partnerships.section-754-transfers-vs-distributions.card-matters": 1
+        "tcp-partnerships.section-754-transfers-vs-distributions.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-partnerships.section-754-duration.card-matters.v1",
+          "id": "tcp-partnerships.section-754-duration.card-matters.v2",
           "preset": "card-matters",
           "text": "The partner who asks for the election gets the benefit, and the partnership gets the obligation for good. Every later sale brings another calculation and another set of depreciation records, and a buyer in a weak market may pay more tax because of an election made for someone else years before.\n\nA purchaser should ask whether one is in effect. If the price is below the share of inside basis, it lowers their deductions, which is a reason to pay less. Forgetting to apply an old election is an error too, in either direction.",
           "followups": [
             "What are the costs and benefits of electing?",
-            "Does the election end when partners change?",
+            "When is a downward adjustment required without an election?",
             "How does the election apply when a partner dies?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-partnerships.section-754-duration.card-plain": 1,
         "tcp-partnerships.section-754-duration.card-example": 1,
-        "tcp-partnerships.section-754-duration.card-matters": 1
+        "tcp-partnerships.section-754-duration.card-matters": 2
       }
     },
     {
@@ -958,34 +958,34 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-partnerships.organization-cost-computation.card-steps.v1",
+          "id": "tcp-partnerships.organization-cost-computation.card-steps.v2",
           "preset": "card-steps",
           "text": "1. **Find the reduction.** $53,600 - $50,000 = $3,600.\n2. **Find the immediate deduction.** $5,000 - $3,600 = $1,400.\n3. **Find what is left to amortize.** $53,600 - $1,400 = $52,200.\n4. **Find the monthly amount.** $52,200 ÷ 180 = $290.\n5. **Count the months.** October, November, December: 3 × $290 = $870.\n6. **Add.** $1,400 + $870 = **$2,270**.\n\nWatch two things. The month business begins counts in full. And the base for amortization is the cost less the $1,400 actually deducted, not less the full $5,000.",
           "followups": [
-            "What if business began on October 20?",
+            "What if the costs had been $56,000?",
             "When does the amortization end?",
             "What happens to unamortized costs if it winds up?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.organization-cost-computation.card-matters.v1",
+          "id": "tcp-partnerships.organization-cost-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Taking the full $5,000 without the reduction overstates the first-year deduction by $3,600 and understates the later ones. The partners feel it, since their K-1 shares are wrong in opposite directions for years.\n\nThe date matters as much as the amount. Costs paid in the spring for a partnership that opens on October 1 give no deduction until it opens, and a partnership that never begins business gets none of this. Partners who expect a large write-off in the first year should see how small it is: $2,270 on $53,600 spent.",
+          "text": "Taking the full $5,000 without the reduction overstates the immediate deduction by $3,600 and understates the later ones. The partners feel it, since their K-1 shares are wrong in opposite directions for years.\n\nThe date matters as much as the amount. Costs paid in the spring for a partnership that opens on October 1 give no deduction until it opens, and a partnership that never begins business gets none of this. Partners who expect a large write-off in the first year should see how small it is: $2,270 on $53,600 spent.",
           "followups": [
             "How do syndication costs differ?",
             "Does the rule work the same for corporations?",
             "Can the partnership choose to capitalize the costs?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-partnerships.organization-cost-computation.card-plain": 1,
-        "tcp-partnerships.organization-cost-computation.card-steps": 1,
-        "tcp-partnerships.organization-cost-computation.card-matters": 1
+        "tcp-partnerships.organization-cost-computation.card-steps": 2,
+        "tcp-partnerships.organization-cost-computation.card-matters": 2
       }
     },
     {
@@ -1158,22 +1158,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-partnerships.capital-vs-profits-interest.card-matters.v1",
+          "id": "tcp-partnerships.capital-vs-profits-interest.card-matters.v2",
           "preset": "card-matters",
-          "text": "Riley's $50,000 is taxed in the year it is granted, although it cannot be spent. At a 32% rate, say, that is $16,000 to find elsewhere, plus self-employment tax. A key person who thought of the interest as a gift from grateful partners may have to borrow to keep it.\n\nThat is why growing businesses usually grant profits interests. The trade-off is real: the holder has no claim on what already exists. If the agreement is drafted loosely and gives a share of today's value, the tax follows what it says, not what the partners meant.",
+          "text": "A $50,000 capital interest is taxed when granted, although it cannot be spent. At a 32% rate, say, that is $16,000 to find elsewhere, plus self-employment tax. A key person who thought of the interest as a gift from grateful partners may have to borrow to keep it.\n\nThat is why growing businesses usually grant profits interests. The trade-off is real: the holder has no claim on what already exists. If the agreement is drafted loosely and gives a share of today's value, the tax follows what it says, not what the partners meant.",
           "followups": [
             "How does equity for services work in a corporation?",
             "What wording makes an interest a profits interest?",
             "Can a capital interest be subject to vesting?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-partnerships.capital-vs-profits-interest.card-plain": 1,
         "tcp-partnerships.capital-vs-profits-interest.card-example": 1,
-        "tcp-partnerships.capital-vs-profits-interest.card-matters": 1
+        "tcp-partnerships.capital-vs-profits-interest.card-matters": 2
       }
     },
     {
@@ -1393,22 +1393,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-partnerships.order-of-basis-to-property.card-matters.v1",
+          "id": "tcp-partnerships.order-of-basis-to-property.card-matters.v2",
           "preset": "card-matters",
-          "text": "The order decides what kind of income the partner has later. Suppose $30,000 of basis is left for inventory the partnership carried at $18,000 and land it carried at $25,000. Filling the land first would leave the inventory $13,000 short, and selling the inventory would add $13,000 of ordinary income: at 32%, say, $4,160, against $1,950 at a 15% capital gain rate.\n\nSpreading the basis evenly over everything is the natural guess, and it is wrong. The partnership's list of what it distributed may show only its own bases, so the partner needs the split worked out before selling the first item.",
+          "text": "The order decides what kind of income the partner has later. Suppose $30,000 of basis is left for inventory the partnership carried at $18,000 and land it carried at $25,000. The inventory takes its full $18,000, so the land gets $12,000 and is $13,000 short. That $13,000 is later capital gain, $1,950 of tax at 15%. Filling the land first would make it ordinary income from the inventory: $4,160 at 32%.\n\nSpreading the basis evenly over everything is the natural guess, and it is wrong. The partnership's list may show only its own bases, so work out the split before selling anything.",
           "followups": [
             "What character does later-sold inventory have?",
             "How does the order work in a liquidation?",
             "Does the partnership report this split to the partner?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-partnerships.order-of-basis-to-property.card-plain": 1,
         "tcp-partnerships.order-of-basis-to-property.card-example": 1,
-        "tcp-partnerships.order-of-basis-to-property.card-matters": 1
+        "tcp-partnerships.order-of-basis-to-property.card-matters": 2
       }
     },
     {
@@ -1487,22 +1487,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-partnerships.nonliquidating-vs-liquidating-partner.card-matters.v1",
+          "id": "tcp-partnerships.nonliquidating-vs-liquidating-partner.card-matters.v2",
           "preset": "card-matters",
-          "text": "Using the wrong rule loses basis or invents it. A departing partner who takes property at the partnership's $25,000, out of habit from earlier distributions, throws away $15,000 of cost and pays tax on it when the property is sold. At 20%, that is $3,000.\n\nA partner who is staying and claims a loss has the opposite problem: the deduction is disallowed. So the first question about any distribution is whether it ends the partner's **entire** interest. A payment that is one of a series meant to retire the partner may count as part of a liquidation.",
+          "text": "Using the wrong rule loses basis or invents it. A departing partner with $40,000 of basis who takes property at the partnership's $25,000, out of habit, throws away $15,000 of cost and pays tax on it when the property sells. At 20%, that is $3,000.\n\nA partner who is staying and claims a loss has the opposite problem: the deduction is disallowed. So the first question about any distribution is whether it ends the partner's **entire** interest. A payment that is one of a series meant to retire the partner may count as part of a liquidation.",
           "followups": [
             "How are payments to a retiring partner taxed?",
             "What triggers a loss in a liquidation?",
             "How is the holding period of the property figured?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-partnerships.nonliquidating-vs-liquidating-partner.card-plain": 1,
         "tcp-partnerships.nonliquidating-vs-liquidating-partner.card-example": 1,
-        "tcp-partnerships.nonliquidating-vs-liquidating-partner.card-matters": 1
+        "tcp-partnerships.nonliquidating-vs-liquidating-partner.card-matters": 2
       }
     },
     {
@@ -1534,22 +1534,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-partnerships.liquidating-loss-condition.card-matters.v1",
+          "id": "tcp-partnerships.liquidating-loss-condition.card-matters.v2",
           "preset": "card-matters",
-          "text": "One small asset can decide when a large loss is deducted. A partner owed $20,000 who also accepts a used computer has pushed a $30,000 loss into the future. Leaving the computer behind, or buying it separately, would have kept the loss available this year against capital gains.\n\nClaiming the loss anyway is an error the IRS can find easily, since the partnership's records list what was distributed. A departing partner needs that list and their own basis figure before agreeing to the final package, not after.",
+          "text": "One small asset can decide when a large loss is deducted. A partner with a $50,000 basis who takes $20,000 of cash and a used computer has pushed a $30,000 loss into the future. Leaving the computer behind, or buying it separately, would have kept the loss available this year against capital gains.\n\nClaiming the loss anyway is an error the IRS can find easily, since the partnership's records list what was distributed. A departing partner needs that list and their own basis figure before agreeing to the final package, not after.",
           "followups": [
             "Which assets count as unrealized receivables?",
             "Does a loss trigger an adjustment for the partnership?",
             "What if the partner sells the interest instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-partnerships.liquidating-loss-condition.card-plain": 1,
         "tcp-partnerships.liquidating-loss-condition.card-example": 1,
-        "tcp-partnerships.liquidating-loss-condition.card-matters": 1
+        "tcp-partnerships.liquidating-loss-condition.card-matters": 2
       }
     },
     {
@@ -1769,22 +1769,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-partnerships.interim-closing-vs-proration.card-matters.v1",
+          "id": "tcp-partnerships.interim-closing-vs-proration.card-matters.v2",
           "preset": "card-matters",
-          "text": "The method moves about $5,800 of income between two people who now have opposite interests. Proration would have Alex paying tax on profits earned after leaving, and Dana paying less. In a business with a strong season, the gap can be far wider.\n\nIt belongs in the sale contract, along with the price. If the parties say nothing, actual results are used, and the partnership has to be able to close its books at the sale date. A seller who assumes an even split may set aside the wrong amount for tax.",
+          "text": "Proration by day would give Alex 30% × $160,000 × 181/365, about $23,800 instead of $18,000. Alex would pay tax on profits earned after leaving, and Dana would pay less. In a business with a strong season, the gap can be far wider.\n\nIt belongs in the sale contract, along with the price. If the parties say nothing, actual results are used, and the partnership has to be able to close its books at the sale date. A seller who assumes an even split may set aside the wrong amount for tax.",
           "followups": [
             "How does closing the year affect the seller's basis?",
             "Why does an S corporation's default differ?",
             "How is a new partner's share handled?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-partnerships.interim-closing-vs-proration.card-plain": 1,
         "tcp-partnerships.interim-closing-vs-proration.card-steps": 1,
-        "tcp-partnerships.interim-closing-vs-proration.card-matters": 1
+        "tcp-partnerships.interim-closing-vs-proration.card-matters": 2
       }
     },
     {
@@ -1816,22 +1816,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-partnerships.retroactive-allocation.card-matters.v1",
+          "id": "tcp-partnerships.retroactive-allocation.card-matters.v2",
           "preset": "card-matters",
           "text": "Late-year investors are sometimes offered exactly this: put in cash in the fall and take a share of the whole year's loss. Pat would deduct $24,000, and the IRS would allow $6,000. At a 32% rate, the extra $18,000 is $5,760 of tax, plus interest and probably a penalty.\n\nThe earlier partners are hurt as well. They gave up $18,000 of loss on their own returns, and by the time the mistake is found, some may no longer be able to file a claim to get it back.",
           "followups": [
             "How can partners compensate a late investor instead?",
-            "Does the rule apply to income as well?",
+            "Could the partners use proration for Pat's year?",
             "What is the varying interests rule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-partnerships.retroactive-allocation.card-plain": 1,
         "tcp-partnerships.retroactive-allocation.card-steps": 1,
-        "tcp-partnerships.retroactive-allocation.card-matters": 1
+        "tcp-partnerships.retroactive-allocation.card-matters": 2
       }
     },
     {

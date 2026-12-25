@@ -505,7 +505,7 @@ In-substance defeasance of Polar's bonds: balance sheet effect
 
 ???
 
-**Both stay on Polar's balance sheet**, and no gain or loss is recognized. The bondholders have neither been paid nor released Polar, so an in-substance defeasance does not extinguish the debt.
+**The bonds and the trust's securities both stay on Polar's balance sheet**, and no gain or loss is recognized. The bondholders have neither been paid nor released Polar, so an in-substance defeasance does not extinguish the debt.
 
 ## equity-share-of-bond-proceeds
 title: Bond proceeds recorded in equity

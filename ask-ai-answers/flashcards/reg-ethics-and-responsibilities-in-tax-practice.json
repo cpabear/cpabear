@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-ethics-and-responsibilities-in-tax-practice.unlimited-representation.card-matters.v1",
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.unlimited-representation.card-matters.v2",
           "preset": "card-matters",
           "text": "A taxpayer in a dispute needs someone who can stay until it ends. If the representative has only limited rights, they may have to stop just as the case moves to Appeals, and the client pays a second professional to learn the file from the beginning.\n\nThe mistake also runs the other way. A client who believes that only a lawyer can handle an Appeals conference may pay a lawyer's rates for work that a CPA or an enrolled agent has every right to do.",
           "followups": [
             "What are the limits on AFSP participants?",
-            "Which matters can an enrolled actuary handle?",
+            "How does someone become an enrolled agent?",
             "What happens if a representative is suspended mid-case?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-ethics-and-responsibilities-in-tax-practice.unlimited-representation.card-plain": 1,
         "reg-ethics-and-responsibilities-in-tax-practice.unlimited-representation.card-example": 1,
-        "reg-ethics-and-responsibilities-in-tax-practice.unlimited-representation.card-matters": 1
+        "reg-ethics-and-responsibilities-in-tax-practice.unlimited-representation.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-original-return.card-matters.v1",
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-original-return.card-matters.v2",
           "preset": "card-matters",
           "text": "The taxpayer signs the return and answers for it. Suppose a preparer on a 20% fee invents deductions that raise the refund by $5,000. The preparer collects an extra 20% × $5,000 = $1,000 and moves on. When the IRS catches it, the taxpayer repays the whole $5,000 with interest, and perhaps a penalty.\n\nThe preparer who charged the fee has a problem even if the return was perfect. Circular 230 allows a monetary penalty of up to the gross income earned from the conduct, along with a suspension or worse.",
           "followups": [
             "What are the four sanctions under Circular 230?",
-            "Is the taxpayer liable if the preparer lied?",
+            "When is a contingent fee allowed?",
             "How should a preparer set a proper fee?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-original-return.card-plain": 1,
         "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-original-return.card-example": 1,
-        "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-original-return.card-matters": 1
+        "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-original-return.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-exceptions.card-matters.v1",
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-exceptions.card-matters.v2",
           "preset": "card-matters",
           "text": "Fighting the IRS costs money before it brings any back. A contingent fee lets a taxpayer with a good case and little cash still hire help, because the fee comes out of the win.\n\nThe trap is the amended return for a missed deduction. It feels like a dispute with the IRS, but nobody has challenged anything, so a percentage fee is barred. A CPA who earns $12,000 that way risks a monetary penalty of up to the full $12,000, plus suspension or another sanction, for work that a flat fee would have made perfectly proper.",
           "followups": [
             "How is the Circular 230 monetary penalty capped?",
             "Which court cases qualify for a contingent fee?",
-            "Can work on an original return ever qualify?"
+            "What does the rule against unconscionable fees add?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-exceptions.card-plain": 1,
         "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-exceptions.card-example": 1,
-        "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-exceptions.card-matters": 1
+        "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-exceptions.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-ethics-and-responsibilities-in-tax-practice.client-records-fee-dispute.card-matters.v1",
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.client-records-fee-dispute.card-matters.v2",
           "preset": "card-matters",
           "text": "Tax deadlines do not wait for a billing argument. A client without their records files late or guesses, and then owes penalties and interest that may be larger than the fee in dispute.\n\nThe practitioner has a fair remedy without causing that harm: keep the unpaid work product, and collect the bill the way any business would. Refusing to hand over the client's own papers turns an ordinary unpaid invoice into a Circular 230 violation. The practitioner could lose the right to practice over a few hundred dollars.",
           "followups": [
             "Who answers if the whole firm withholds records?",
-            "Which of the practitioner's papers may be withheld?",
-            "What changes when state law allows keeping records?"
+            "What counts as the client's own records?",
+            "May the practitioner keep copies of what goes back?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-ethics-and-responsibilities-in-tax-practice.client-records-fee-dispute.card-plain": 1,
         "reg-ethics-and-responsibilities-in-tax-practice.client-records-fee-dispute.card-example": 1,
-        "reg-ethics-and-responsibilities-in-tax-practice.client-records-fee-dispute.card-matters": 1
+        "reg-ethics-and-responsibilities-in-tax-practice.client-records-fee-dispute.card-matters": 2
       }
     },
     {
@@ -1440,22 +1440,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-ethics-and-responsibilities-in-tax-practice.penalties-without-understatement.card-matters.v1",
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.penalties-without-understatement.card-matters.v2",
           "preset": "card-matters",
           "text": "A client without a copy cannot answer an IRS letter about the return, or start next year's from the right figures. If the preparer also left off the signature and PTIN, the client has no proof that anyone else was involved and faces the problem alone.\n\nFor the preparer, small amounts multiply. Leaving the PTIN off 200 returns filed in 2027 costs 200 × $65 = **$13,000**, all from one setting in the software that nobody checked.",
           "followups": [
-            "How long must a copy or list be kept?",
+            "Is there a yearly cap on these penalties?",
             "What is a PTIN?",
             "Do these rules apply to unpaid helpers?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-ethics-and-responsibilities-in-tax-practice.penalties-without-understatement.card-plain": 1,
         "reg-ethics-and-responsibilities-in-tax-practice.penalties-without-understatement.card-example": 1,
-        "reg-ethics-and-responsibilities-in-tax-practice.penalties-without-understatement.card-matters": 1
+        "reg-ethics-and-responsibilities-in-tax-practice.penalties-without-understatement.card-matters": 2
       }
     },
     {
@@ -1581,22 +1581,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-requirements.card-matters.v1",
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-requirements.card-matters.v2",
           "preset": "card-matters",
           "text": "Asking one more question can save a client from a refund they would have to repay. People often misunderstand who counts as a qualifying child, and they learn it either at the preparer's desk or from an IRS letter after the money is gone.\n\nThe written record decides what happens to the preparer. Years later nobody remembers a conversation in March. With dated notes, the preparer can show that they asked. Without them, a careful preparer looks the same as a careless one, and pays the same penalty for each credit.",
           "followups": [
-            "How long are the records kept?",
+            "Which credits and filing status need these steps?",
             "What makes information appear incorrect?",
             "Can a preparer generally rely on the client's word?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-requirements.card-plain": 1,
         "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-requirements.card-example": 1,
-        "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-requirements.card-matters": 1
+        "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-requirements.card-matters": 2
       }
     },
     {
@@ -1722,22 +1722,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-ethics-and-responsibilities-in-tax-practice.unauthorized-disclosure.card-matters.v1",
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.unauthorized-disclosure.card-matters.v2",
           "preset": "card-matters",
           "text": "A tax file holds everything needed to steal an identity, or to aim a sales pitch at someone who just received a large sum. If clients thought preparers passed it around, they would leave things out, and their returns would be wrong.\n\nPreparers often slip while trying to be helpful, such as by sending a client's income to a mortgage broker who called to ask. The kind motive is no defense. One quick email without consent costs $250, and a knowing one can end in a criminal record.",
           "followups": [
             "What should the preparer say to the broker?",
-            "Is this a felony or a misdemeanor?",
+            "How serious a crime is aiding a false return?",
             "May a CPA report a client's error to the IRS?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-ethics-and-responsibilities-in-tax-practice.unauthorized-disclosure.card-plain": 1,
         "reg-ethics-and-responsibilities-in-tax-practice.unauthorized-disclosure.card-example": 1,
-        "reg-ethics-and-responsibilities-in-tax-practice.unauthorized-disclosure.card-matters": 1
+        "reg-ethics-and-responsibilities-in-tax-practice.unauthorized-disclosure.card-matters": 2
       }
     },
     {

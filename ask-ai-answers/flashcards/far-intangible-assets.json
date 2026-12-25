@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-intangible-assets.indefinite-life-definition.card-matters.v1",
+          "id": "far-intangible-assets.indefinite-life-definition.card-matters.v2",
           "preset": "card-matters",
           "text": "The label alone can swing profit. A trademark bought for $5,000,000 costs $250,000 a year if its life is 20 years, and nothing if its life is indefinite. A company that ignores a contract limit or a fading market to claim the second overstates its income by $250,000 every year, and its assets by more each time.\n\nThe opposite mistake understates income for a brand that is as strong as ever. Investors cannot see the judgment in the numbers themselves, so it has to rest on reasons, such as renewal terms and competition, that someone else could check.",
           "followups": [
             "What happens when the life becomes finite?",
-            "Which factors can limit an intangible's life?",
+            "How often must the indefinite label be reviewed?",
             "What replaces amortization for these assets?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-intangible-assets.indefinite-life-definition.card-plain": 1,
         "far-intangible-assets.indefinite-life-definition.card-example": 1,
-        "far-intangible-assets.indefinite-life-definition.card-matters": 1
+        "far-intangible-assets.indefinite-life-definition.card-matters": 2
       }
     },
     {
@@ -829,22 +829,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-intangible-assets.cloud-license-or-service.card-matters.v1",
+          "id": "far-intangible-assets.cloud-license-or-service.card-matters.v2",
           "preset": "card-matters",
           "text": "Calling a subscription a license puts an intangible asset on the books that the company does not have. Assets are overstated, and the cost reaches income as amortization rather than as an operating service.\n\nThe cash flow statement is affected too. Payments for a license are investing outflows, while fees for a service are operating ones. A company that mislabels its subscriptions would report stronger operating cash flow than it has, the very number a lender uses to judge whether the business can pay its bills from its own operations.",
           "followups": [
-            "Where do hosting fees go in cash flows?",
+            "Which implementation costs are capitalized?",
             "Where are capitalized setup costs reported?",
             "How is a purchased license amortized?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-intangible-assets.cloud-license-or-service.card-plain": 1,
         "far-intangible-assets.cloud-license-or-service.card-example": 1,
-        "far-intangible-assets.cloud-license-or-service.card-matters": 1
+        "far-intangible-assets.cloud-license-or-service.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-intangible-assets.cloud-implementation-stages.card-matters.v1",
+          "id": "far-intangible-assets.cloud-implementation-stages.card-matters.v2",
           "preset": "card-matters",
           "text": "Expense everything, and the year of the move looks far worse than the years that benefit from it. Capitalize everything, and vendor demonstrations and training courses become assets, so income and assets are overstated.\n\nThe rule also puts two kinds of buyers on the same footing. A company that installs software on its own servers capitalizes the cost of configuring and testing it. Without the same treatment for hosted software, choosing the cloud would hurt this year's profit for accounting reasons alone, and a manager might pick the wrong system because of it.",
           "followups": [
-            "What is an application development cost?",
+            "Where are the capitalized costs shown on the balance sheet?",
             "How do the rules for purchased software compare?",
             "Are capitalized implementation costs tested for impairment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-intangible-assets.cloud-implementation-stages.card-plain": 1,
         "far-intangible-assets.cloud-implementation-stages.card-example": 1,
-        "far-intangible-assets.cloud-implementation-stages.card-matters": 1
+        "far-intangible-assets.cloud-implementation-stages.card-matters": 2
       }
     },
     {
@@ -970,22 +970,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-intangible-assets.hosting-implementation-computation.card-matters.v1",
+          "id": "far-intangible-assets.hosting-implementation-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Say the service runs for a full first year. Its cost, apart from the fees, is $12,000 expensed at once plus $12,000 of amortization, $24,000 in all. Capitalizing everything would show $15,000, so income would be overstated by $9,000. The next three years would each carry $3,000 too much.\n\nThat flatters the manager who chose the system and penalizes whoever runs it later. It also leaves the balance sheet carrying old vendor meetings as if they were worth something to a creditor.",
+          "text": "Say the service runs for a full first year. Its cost, apart from the fees, is $12,000 expensed at once plus $12,000 of amortization, $24,000 in all. Capitalizing all $60,000 would show only $60,000 ÷ 4 = $15,000, so income would be overstated by $9,000. The next three years would each carry $3,000 too much.\n\nThat flatters the manager who chose the system and penalizes whoever runs it later. It also leaves the balance sheet carrying old vendor meetings as if they were worth something to a creditor.",
           "followups": [
             "Which line of the balance sheet holds the asset?",
             "How are these payments classified in cash flows?",
             "What would change under ASU 2025-06?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-intangible-assets.hosting-implementation-computation.card-plain": 1,
         "far-intangible-assets.hosting-implementation-computation.card-steps": 1,
-        "far-intangible-assets.hosting-implementation-computation.card-matters": 1
+        "far-intangible-assets.hosting-implementation-computation.card-matters": 2
       }
     },
     {

@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-understanding-the-entity-and-its-environment.federal-funds-rate.card-matters.v1",
+          "id": "aud-understanding-the-entity-and-its-environment.federal-funds-rate.card-matters.v2",
           "preset": "card-matters",
-          "text": "One announcement in Washington can make several of a client's numbers out of date on the same day. A company that still discounts its future cash at last year's rate will show assets worth more than any buyer would pay.\n\nHigher rates also hurt a borrower's ability to pay. A business that was comfortable at 4% may struggle to refinance at 8%, and that belongs in the auditor's thinking about going concern. If the auditor is not following rates, lenders and shareholders find out from a missed payment and not from the notes.",
+          "text": "One announcement in Washington can make several of a client's numbers out of date. After a rate increase, a company that still discounts its future cash at last year's rate will show assets worth more than any buyer would pay.\n\nHigher rates also hurt a borrower's ability to pay. A business that was comfortable at 4% may struggle to refinance at 8%, and that belongs in the auditor's thinking about going concern. If the auditor is not following rates, lenders and shareholders find out from a missed payment and not from the notes.",
           "followups": [
             "How do bond yields differ from this rate?",
             "Which clients are most sensitive to rates?",
             "How do rate changes affect fair values?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-understanding-the-entity-and-its-environment.federal-funds-rate.card-plain": 1,
         "aud-understanding-the-entity-and-its-environment.federal-funds-rate.card-example": 1,
-        "aud-understanding-the-entity-and-its-environment.federal-funds-rate.card-matters": 1
+        "aud-understanding-the-entity-and-its-environment.federal-funds-rate.card-matters": 2
       }
     },
     {

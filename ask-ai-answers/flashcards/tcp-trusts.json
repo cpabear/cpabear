@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-trusts.discretionary-payout.card-matters.v1",
+          "id": "tcp-trusts.discretionary-payout.card-matters.v2",
           "preset": "card-matters",
           "text": "In a year when everything is paid out, the mistake costs only $200 of exemption. It costs much more in a year when the trustee holds something back.\n\nTreat a \"may\" trust as simple, and the beneficiary is taxed on income that the trustee decided to keep and that they had no right to. Treat a \"must\" trust as complex, and income that was not paid by December gets taxed to the trust at up to 37%, when the beneficiary owes the tax at their own rate. Read the distribution clause itself; the payment history of a generous trustee proves nothing.",
           "followups": [
             "What if state law, not the instrument, requires payment?",
-            "Is income required to be paid taxed when unpaid?",
+            "What if the trustee pays the income in January?",
             "What else makes a trust complex?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-trusts.discretionary-payout.card-plain": 1,
         "tcp-trusts.discretionary-payout.card-example": 1,
-        "tcp-trusts.discretionary-payout.card-matters": 1
+        "tcp-trusts.discretionary-payout.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-trusts.fiduciary-exemptions.card-matters.v1",
+          "id": "tcp-trusts.fiduciary-exemptions.card-matters.v2",
           "preset": "card-matters",
           "text": "The money involved is small: at the 37% rate, the difference between $300 and $100 is worth $74. What the wrong number reveals is bigger. An exemption that does not fit the trust usually means that somebody misread its instrument, and the instrument decides whether beneficiaries are taxed on income they have not received.\n\nThe exemption also feeds the next step. It is added back in figuring distributable net income, so a preparer who enters $100 in one place and $300 in the other gets a DNI that is $200 off, and with it the cap on both the trust's deduction and the beneficiaries' income.",
           "followups": [
             "Why is the exemption added back for DNI?",
-            "Can a complex trust ever get $300?",
+            "What exemption fits a trust that may accumulate income?",
             "What gross income requires a trust to file?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-trusts.fiduciary-exemptions.card-plain": 1,
         "tcp-trusts.fiduciary-exemptions.card-example": 2,
-        "tcp-trusts.fiduciary-exemptions.card-matters": 1
+        "tcp-trusts.fiduciary-exemptions.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-trusts.grantor-trust-taxation.card-matters.v1",
+          "id": "tcp-trusts.grantor-trust-taxation.card-matters.v2",
           "preset": "card-matters",
           "text": "If the child reports the $30,000, two returns are wrong. At a 12% rate the child pays $3,600 they never owed. The grantor, at 35%, leaves out income that costs $10,500, and the IRS collects that later with interest, whether or not the child has asked for a refund.\n\nIt also changes how a family plans. A revocable trust does not shift income, however the money is paid out. A parent who wants a child taxed on the interest has to give up the property for good, and should first weigh what that means: no way to get the money back if circumstances change.",
           "followups": [
-            "What must a grantor give up to shift income?",
+            "Who is taxed on the interest after the grantor dies?",
             "Is the revocable trust included in the estate?",
             "Which other interests tax the grantor?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-trusts.grantor-trust-taxation.card-plain": 1,
         "tcp-trusts.grantor-trust-taxation.card-example": 1,
-        "tcp-trusts.grantor-trust-taxation.card-matters": 1
+        "tcp-trusts.grantor-trust-taxation.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-trusts.revocable-trust-stages.card-matters.v1",
+          "id": "tcp-trusts.revocable-trust-stages.card-matters.v2",
           "preset": "card-matters",
           "text": "Three things go wrong when the change at death is missed. Income earned after death stays on the decedent's return, though it belongs to a new taxpayer with its own number and its own filing date. The trust's first Form 1041 is not filed. And the old basis is used on a sale.\n\nThe last one costs the family most. Stock bought for $20,000 and worth $90,000 at death carries $70,000 of gain that nobody owes tax on. A trustee who sells and reports the original cost pays tax on it anyway: $14,000 at a 20% rate, for nothing.",
           "followups": [
-            "Is the $70,000 of growth ever taxed as income?",
+            "Which tax year must the trust use after death?",
             "Does an irrevocable gift trust get the same basis?",
             "Can the trust join the estate's return instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-trusts.revocable-trust-stages.card-plain": 1,
         "tcp-trusts.revocable-trust-stages.card-example": 1,
-        "tcp-trusts.revocable-trust-stages.card-matters": 1
+        "tcp-trusts.revocable-trust-stages.card-matters": 2
       }
     },
     {
@@ -993,16 +993,16 @@
       "hash": "83766718c7ba",
       "answers": [
         {
-          "id": "tcp-trusts.simple-trust-taxable-income.card-plain.v1",
+          "id": "tcp-trusts.simple-trust-taxable-income.card-plain.v2",
           "preset": "card-plain",
           "text": "The interest came in and went straight out to the beneficiary, so it is the beneficiary's to report. The gain stayed behind, so it is the trust's. The trust also gets a $300 allowance, and that leaves $4,700.\n\nPeople expect a simple trust to owe nothing, since it pays out all of its income. But \"income\" in that sentence means the interest, not the gain. A gain kept with the principal is taxed to the trust in the year of the sale, even though nobody received any cash from it.",
           "followups": [
-            "What does the beneficiary report?",
+            "What is the exemption for a complex trust?",
             "What if the gain were allocated to income?",
             "Could the trust pay out the gain instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
           "id": "tcp-trusts.simple-trust-taxable-income.card-steps.v1",
@@ -1030,7 +1030,7 @@
         }
       ],
       "versions": {
-        "tcp-trusts.simple-trust-taxable-income.card-plain": 1,
+        "tcp-trusts.simple-trust-taxable-income.card-plain": 2,
         "tcp-trusts.simple-trust-taxable-income.card-steps": 1,
         "tcp-trusts.simple-trust-taxable-income.card-matters": 1
       }
@@ -1225,22 +1225,22 @@
     },
     {
       "question": "tcp-trusts.tier-system",
-      "hash": "4e48aa6814db",
+      "hash": "f8160096275a",
       "answers": [
         {
-          "id": "tcp-trusts.tier-system.card-plain.v1",
+          "id": "tcp-trusts.tier-system.card-plain.v2",
           "preset": "card-plain",
-          "text": "There is $60,000 of taxable income to hand around and $80,000 of payments, so some people will get part of theirs tax-free. The question is who.\n\nDana has a right to the income, so Dana's payment is treated as income first, all $40,000 of it. Alex and Sam were paid because the trustee chose to, so they share whatever income is left. There is $20,000 left, and Alex got three times as much as Sam, so Alex takes three quarters of it. Everything beyond that came out of the principal, and nobody is taxed on it.",
+          "text": "There is $60,000 of taxable income to hand around and $80,000 of payments, so some people will get part of theirs tax-free. The question is who.\n\nDana has a right to the income, so Dana's payment is treated as income first, all $40,000 of it. Alex and Sam were paid because the trustee chose to, so they share whatever income is left. There is $20,000 left, and Alex got three times as much as Sam, so Alex takes three quarters of it. Nobody is taxed on the rest.",
           "followups": [
             "What if DNI were only $35,000?",
             "What if the payments did not exceed DNI?",
             "Is a payment to charity in a tier?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-trusts.tier-system.card-steps.v1",
+          "id": "tcp-trusts.tier-system.card-steps.v2",
           "preset": "card-steps",
           "text": "1. **Fill the first tier.** Dana's $40,000 is required income, so it takes $40,000 of DNI.\n2. **Find what is left:** $60,000 - $40,000 = $20,000.\n3. **Add the second tier:** $30,000 + $10,000 = $40,000 of discretionary payments. Alex has $30,000 ÷ $40,000 = 75%, and Sam has 25%.\n4. **Share the $20,000.** Alex: 75% × $20,000 = **$15,000**. Sam: 25% × $20,000 = **$5,000**.\n5. **Check:** $40,000 + $15,000 + $5,000 = $60,000, all of DNI.\n\nThe slip is to share DNI over all three payments. That would give Dana only $30,000, half of the $60,000, because Dana received half of the $80,000.",
           "followups": [
@@ -1249,10 +1249,10 @@
             "What if part of DNI were tax-exempt interest?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "tcp-trusts.tier-system.card-matters.v1",
+          "id": "tcp-trusts.tier-system.card-matters.v2",
           "preset": "card-matters",
           "text": "Three people's tax bills hang on the ranking. Share DNI evenly over all $80,000 of payments, and Dana reports $30,000 instead of $40,000, Alex reports $22,500 instead of $15,000, and Sam reports $7,500 instead of $5,000. Dana underpays, and the other two overpay, on the same trust return.\n\nIt also helps a trustee explain things. Alex and Sam received $40,000 between them and are taxed on half of it. In a year when Dana's required income uses up all of DNI, a discretionary payment would be entirely tax-free to them, though it would bring the trust no deduction either.",
           "followups": [
@@ -1261,13 +1261,13 @@
             "How does each beneficiary learn their share?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
-        "tcp-trusts.tier-system.card-plain": 1,
-        "tcp-trusts.tier-system.card-steps": 1,
-        "tcp-trusts.tier-system.card-matters": 1
+        "tcp-trusts.tier-system.card-plain": 2,
+        "tcp-trusts.tier-system.card-steps": 2,
+        "tcp-trusts.tier-system.card-matters": 2
       }
     },
     {
@@ -1346,22 +1346,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-trusts.trust-charitable-deduction.card-matters.v1",
+          "id": "tcp-trusts.trust-charitable-deduction.card-matters.v2",
           "preset": "card-matters",
-          "text": "The bigger risk is the authorization, not the percentage. If the instrument says nothing about charity and a trustee gives $8,000 anyway, the trust loses the whole deduction: $2,960 at the 37% rate. The trustee has also given away money they had no power to give, and the beneficiaries can hold them to account for it.\n\nThe split matters every year for a trust that holds municipal bonds. Deducting the full gift takes $2,000 too much off the trust's taxable income, and the taxable income on the beneficiaries' K-1s can come out too low as well, so several returns need correcting.",
+          "text": "The bigger risk is the authorization, not the percentage. If the instrument says nothing about charity and a trustee gives $8,000 anyway, the trust loses the $6,000 deduction: $2,220 at the 37% rate. The trustee has also given away money they had no power to give, and the beneficiaries can hold them to account for it.\n\nThe split matters every year for a trust that holds municipal bonds. Deducting the full gift takes $2,000 too much off the trust's taxable income, and the taxable income on the beneficiaries' K-1s can come out too low as well, so several returns need correcting.",
           "followups": [
             "Does a charitable gift carry out DNI?",
             "What makes a gift \"paid from gross income\"?",
             "Does giving to charity change the trust's type?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-trusts.trust-charitable-deduction.card-plain": 1,
         "tcp-trusts.trust-charitable-deduction.card-steps": 1,
-        "tcp-trusts.trust-charitable-deduction.card-matters": 1
+        "tcp-trusts.trust-charitable-deduction.card-matters": 2
       }
     },
     {

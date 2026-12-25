@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-soc-2-control-cases.legal-hold-evidence.card-matters.v1",
+          "id": "isc-soc-2-control-cases.legal-hold-evidence.card-matters.v2",
           "preset": "card-matters",
           "text": "Accept the explanation without the notice, and \"legal hold\" becomes the answer to every late deletion. Customers who were promised that their files would be gone in 90 days are told that the promise was kept, while the files sit there, ready to be stolen in the next breach.\n\nThe mistake the other way also does harm. If the auditor reported every hold as an exception, companies would look careless for obeying the law, and some might be tempted to delete data that a court has ordered them to keep. Looking at the notice, its approval, and its date gets both cases right.",
           "followups": [
             "What other explanations need the same corroboration?",
             "Why does keeping held data not count as a deviation?",
-            "Is a hold mentioned anywhere in the test description?"
+            "What if the hold is dated after the deletion deadline?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-soc-2-control-cases.legal-hold-evidence.card-plain": 1,
         "isc-soc-2-control-cases.legal-hold-evidence.card-example": 1,
-        "isc-soc-2-control-cases.legal-hold-evidence.card-matters": 1
+        "isc-soc-2-control-cases.legal-hold-evidence.card-matters": 2
       }
     },
     {

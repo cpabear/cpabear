@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.what-lowers-the-amount-at-risk.card-matters.v1",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.what-lowers-the-amount-at-risk.card-matters.v2",
           "preset": "card-matters",
-          "text": "The balance is measured at year end, so late moves count. Suppose an owner has exactly enough at risk for this year's $40,000 loss and then takes a $10,000 distribution on December 28. That pushes $10,000 of the loss into the future, which costs $3,200 of tax savings this year at a 32% rate. Taking the cash in January would have kept the deduction.\n\nThe fourth item catches people who feel safest. An investor with a promise that the promoter will buy the interest back for $40,000 is protected for that amount, so losses it was meant to support are not allowed.",
+          "text": "The balance is measured at year end, so late moves count. Suppose an owner has exactly enough at risk for this year's $40,000 loss and then takes a $10,000 distribution on December 28. That suspends $10,000 of the loss, which costs $3,200 this year at a 32% rate. Taking the cash in January would have kept the deduction, though the balance must then be rebuilt by the next year end.\n\nThe fourth item catches people who feel safest. An investor whose promoter promises to buy the interest back for $40,000 is protected for that amount, so it is not at risk.",
           "followups": [
             "What is a stop-loss agreement?",
             "Which of these also reduce basis?",
             "What if the balance drops after losses were deducted?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.what-lowers-the-amount-at-risk.card-plain": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.what-lowers-the-amount-at-risk.card-example": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.what-lowers-the-amount-at-risk.card-matters": 1
+        "tcp-passive-activity-and-at-risk-loss-limitations.what-lowers-the-amount-at-risk.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.portfolio-income-basket.card-matters.v1",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.portfolio-income-basket.card-matters.v2",
           "preset": "card-matters",
           "text": "An investor with $20,000 of dividends and a $20,000 partnership loss may expect to owe nothing on the two together. They owe tax on all $20,000 of dividends this year. At a 15% rate, that is $3,000 to find in April.\n\nMoving the money can change that. If the same capital earned $20,000 from a rental or a business the investor does not work in, the loss could absorb it. A preparer who nets the two by mistake understates income by $20,000, and the error is easy for the IRS to see, because dividends and K-1 items are both reported to it.",
           "followups": [
-            "Which basket do royalties go in?",
+            "Is gain on selling the partnership passive income?",
             "Does selling the partnership free the loss?",
             "How long can the loss be carried forward?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.portfolio-income-basket.card-plain": 1,
         "tcp-passive-activity-and-at-risk-loss-limitations.portfolio-income-basket.card-example": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.portfolio-income-basket.card-matters": 1
+        "tcp-passive-activity-and-at-risk-loss-limitations.portfolio-income-basket.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.hundred-hour-test.card-matters.v1",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.hundred-hour-test.card-matters.v2",
           "preset": "card-matters",
-          "text": "This test depends on other people's hours as well as your own, and owners often forget to keep track of those. An owner with a perfect log of 130 hours loses the test if payroll shows that one employee worked 131. A $40,000 loss that was going to offset wages, worth $12,800 at a 32% rate, becomes passive.\n\nIt also makes a staffing decision a tax decision. Giving one worker a few extra shifts in December can cost the owner the status for the whole year. Splitting the same work between two people would not.",
+          "text": "This test depends on other people's hours as well as your own, and owners often forget to keep track of those. An owner with a perfect log of 130 hours loses the test if payroll shows that one employee worked 131. A $40,000 loss that was going to offset wages, worth $12,800 at a 32% rate, becomes passive.\n\nIt also makes a staffing decision a tax decision. Giving the 125-hour employee one eight-hour shift in December can cost the owner the status for the whole year. Giving that shift to the 90-hour employee would not.",
           "followups": [
             "How should an owner track workers' hours?",
             "Would a management company's staff count?",
             "What can the owner do before December 31?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.hundred-hour-test.card-plain": 1,
         "tcp-passive-activity-and-at-risk-loss-limitations.hundred-hour-test.card-example": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.hundred-hour-test.card-matters": 1
+        "tcp-passive-activity-and-at-risk-loss-limitations.hundred-hour-test.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.limited-partner-participation.card-matters.v1",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.limited-partner-participation.card-matters.v2",
           "preset": "card-matters",
           "text": "Losses passed through to a limited partner usually wait for years. Someone who invests $100,000 in a partnership expecting its early losses to cut the tax on their salary will be disappointed, unless they plan to work there more than 500 hours a year.\n\nA former working partner faces the opposite surprise. After retiring to a limited interest, they may stay nonpassive for several more years because of their history. A share of profit they assumed was passive then cannot absorb their passive losses from other investments. The preparer needs the last ten years of the client's involvement, not only this year's hours.",
           "followups": [
-            "Which years should the preparer ask about?",
+            "What counts as a personal service activity?",
             "What frees a limited partner's suspended loss?",
             "Do hours from before I was a limited partner count?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.limited-partner-participation.card-plain": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.limited-partner-participation.card-example": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.limited-partner-participation.card-matters": 1
+        "tcp-passive-activity-and-at-risk-loss-limitations.limited-partner-participation.card-matters": 2
       }
     },
     {
@@ -1205,22 +1205,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.rental-allowance-filing-separately.card-matters.v1",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.rental-allowance-filing-separately.card-matters.v2",
           "preset": "card-matters",
-          "text": "Separated spouses often file separately to stay out of each other's tax problems, and the cost to a landlord is easy to miss. With a $20,000 rental loss and joint MAGI under $100,000, a joint return allows the entire loss. A separate return for a spouse who was still at home in January allows none of it, or $4,400 more tax at a 22% rate.\n\nThat may still be a price worth paying for separate liability. But the couple should see the number first, and software will not ask whether they lived together for two weeks. The preparer has to.",
+          "text": "Separated spouses often file separately to stay out of each other's tax problems, and the cost to a landlord is easy to miss. With a $20,000 rental loss and joint MAGI under $100,000, a joint return allows the entire loss. A separate return for a spouse who was still at home in January allows none of it, or $4,400 more tax at a 22% rate.\n\nThat may still be a price worth paying for separate liability. But the couple should see the number first, and the preparer has to ask whether they lived together for even two weeks.",
           "followups": [
             "Which other benefits shrink on a separate return?",
             "What if both spouses own the rental?",
             "Are the $50,000 and $75,000 limits indexed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.rental-allowance-filing-separately.card-plain": 1,
         "tcp-passive-activity-and-at-risk-loss-limitations.rental-allowance-filing-separately.card-example": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.rental-allowance-filing-separately.card-matters": 1
+        "tcp-passive-activity-and-at-risk-loss-limitations.rental-allowance-filing-separately.card-matters": 2
       }
     },
     {
@@ -1299,22 +1299,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-with-a-job.card-matters.v1",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-with-a-job.card-matters.v2",
           "preset": "card-matters",
           "text": "This is among the most tempting errors for well-paid people with rentals. Suppose the engineer has MAGI of $220,000 and a $40,000 rental loss. Claiming professional status would save $12,800 at a 32% rate, and it would be wrong. The IRS needs only the W-2 from the engineering job to question it.\n\nThe honest answer still leaves something. The $40,000 is suspended, not lost, and comes free against passive income or when the property is sold. If a spouse has no outside job, that spouse could qualify, and the couple's joint return would benefit. It is a question to ask before the year is over.",
           "followups": [
             "What would the spouse have to do?",
             "Does the $25,000 allowance help this engineer?",
-            "When would the suspended loss be released?"
+            "Would working part-time as an engineer change the answer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-with-a-job.card-plain": 1,
         "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-with-a-job.card-steps": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-with-a-job.card-matters": 1
+        "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-with-a-job.card-matters": 2
       }
     },
     {
@@ -1346,22 +1346,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-second-step.card-matters.v1",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-second-step.card-matters.v2",
           "preset": "card-matters",
           "text": "Plenty of people in real estate earn the status easily and still lose the deduction here. A broker with 1,800 hours of brokerage work and six rentals losing $60,000 in total may forget the election, fail the test for every house, and find the whole $60,000 suspended. At a 32% rate, that is $19,200 this year.\n\nThe election has a price. With all the rentals treated as one activity, selling a single house is no longer a sale of the entire interest, so older suspended losses may not come free. An owner with large old losses who is about to sell should weigh that first.",
           "followups": [
             "What happens to losses from before I qualified?",
-            "Can my spouse and I both work on the rentals?",
+            "What counts as a real property business?",
             "Is the excess business loss limit still a concern?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-second-step.card-plain": 1,
         "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-second-step.card-example": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-second-step.card-matters": 1
+        "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-second-step.card-matters": 2
       }
     },
     {
@@ -1440,22 +1440,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.former-passive-activity.card-matters.v1",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.former-passive-activity.card-matters.v2",
           "preset": "card-matters",
-          "text": "A client who leaves a job to run the business they invested in may expect a large refund, with years of trapped losses freed in one stroke. Here that would be $40,000 of deductions. The rule gives them $15,000 this year and the rest only as the business earns income. At a 22% rate, the gap between hope and fact is $5,500.\n\nIt is good news too, though. The business's future profits, up to $25,000, will be free of income tax. A client who understands that can plan cash for the first years, and will not give up the losses by assuming they are gone.",
+          "text": "A client who leaves a job to run the business they invested in may expect a large refund, with years of trapped losses freed at once. Here that would be $40,000 of deductions. The rule gives them $15,000 this year and the rest only against later LLC profit or passive income. At a 22% rate, the gap between hope and fact is $5,500.\n\nThere is good news too. The business's future profits, up to $25,000, will be free of income tax. A client who understands that can plan cash for the first years, and will not give up the losses by assuming they are gone.",
           "followups": [
             "Would selling the business release the rest at once?",
             "Does this apply to a new real estate professional?",
             "Must the old losses be tracked separately?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.former-passive-activity.card-plain": 1,
         "tcp-passive-activity-and-at-risk-loss-limitations.former-passive-activity.card-steps": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.former-passive-activity.card-matters": 1
+        "tcp-passive-activity-and-at-risk-loss-limitations.former-passive-activity.card-matters": 2
       }
     },
     {
@@ -1628,22 +1628,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.fully-taxable-disposition.card-matters.v1",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.fully-taxable-disposition.card-matters.v2",
           "preset": "card-matters",
-          "text": "A sale can be worth much more than its price. For a seller in the 32% bracket, the extra $35,000 of loss saves $11,200 on other income, on top of making the $25,000 gain tax-free. So a disappointing investment may be worth selling just to free what is trapped inside it.\n\nThe timing is in the seller's hands. Closing in a year with high wages gives the loss the most value. The structure matters as well: giving the interest to a child, selling to a sibling, or keeping 5% would each leave the $60,000 out of reach this year.",
+          "text": "A sale can be worth much more than its price. For a seller in the 32% bracket, the extra $35,000 of loss saves $11,200 on other income, on top of making the $25,000 gain tax-free. So a disappointing investment may be worth selling just to free what is trapped inside it.\n\nThe timing is in the seller's hands. Closing in a year with high wages gives the loss the most value. The structure matters as well: giving the interest to a child, selling to a sibling, or keeping 5% would each keep that $35,000 from offsetting wages this year.",
           "followups": [
             "What if the losses exceed my income this year?",
             "Can the excess business loss limit apply here?",
             "Is it worth selling at a loss to free them?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.fully-taxable-disposition.card-plain": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.fully-taxable-disposition.card-steps": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.fully-taxable-disposition.card-matters": 1
+        "tcp-passive-activity-and-at-risk-loss-limitations.fully-taxable-disposition.card-matters": 2
       }
     },
     {
