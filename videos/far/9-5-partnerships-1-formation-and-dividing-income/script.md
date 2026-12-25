@@ -35,7 +35,7 @@ buckets
 note @tax No income tax expense ;; The partners report the income on their own tax returns.
 ```
 
-A corporation doesn't track what each stockholder owns. [corp] It has common stock, APIC, and retained earnings, for all of them together. [part] A partnership is different. It has one capital account for each partner, [gc] and everything that belongs to Grizzly goes in Grizzly's account. [pc] The same for Panda. What they put in and what they earn makes it go up. What they take out makes it go down. [tax] There's one more difference. A partnership doesn't pay federal income tax. The income passes through to the partners, and they report it on their own returns. So a partnership has no income tax expense.
+A corporation's equity doesn't show what each stockholder has. [corp] It's common stock, APIC, and retained earnings, for all of them together. [part] A partnership is different. It has one capital account for each partner, [gc] and Grizzly's stake goes in Grizzly's account. [pc] The same for Panda. What they put in and what they earn makes it go up. What they take out makes it go down. [tax] There's one more difference. A partnership doesn't pay federal income tax. The income passes through to the partners, and they report it on their own returns. So a partnership has no income tax expense.
 
 ## Putting a building in (formation)
 
@@ -160,7 +160,7 @@ An agreement can add a twist or two. Here's the first. The interest might be on 
 
 ```screen
 # Two entries close out the year
-[left 56]
+[left 50]
 journal Divide the income
 - @j1 Dr Income summary | 140,000
 - @j2 Cr Grizzly, capital | 58,000

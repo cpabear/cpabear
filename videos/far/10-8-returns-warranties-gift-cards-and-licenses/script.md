@@ -52,11 +52,11 @@ Start with returns. [g1] Polar Co. sells 100 speakers for $200 each, and they co
 note @w1 Standard warranty, one year ;; If it breaks, Polar fixes it.
 list tight
 - @w2 All $200 is revenue today
-- @w4 The expected repairs are a liability
+- @w4 **Assurance-type:** accrue the repairs
 [right]
 note @x1 Extended warranty, sold for $48 ;; Two years, and it covers damage too.
 list tight
-- @x3 It is its own obligation
+- @x3 **Service-type:** its own obligation
 - @x4 Revenue over the two years
 [full]
 timeline 0..24 pad=130
@@ -64,7 +64,7 @@ timeline 0..24 pad=130
 - 24 Month 24
 - @x5 span green 0..24 50 customers × $48 = $2,400, or $100 a month
 --- @x6
-# Three signs that a warranty is a service
+# Three signs of a service-type warranty
 list numbers
 - @x7 The law does not require it
 - @x8 It lasts a long time

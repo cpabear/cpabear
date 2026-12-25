@@ -111,7 +111,7 @@ table End of Year 2 |
 [right]
 stack max=64 On the books, after two years
 - @i0 gray 64 $64,000
-stack @i4 max=64 What Bear can still recover
+stack @i4 max=64 How much of it Bear can recover
 - @i4 gray 40 $40,000 ;; Stays
 - @i5 green 24 $24,000 ;; Impairment
 [full]

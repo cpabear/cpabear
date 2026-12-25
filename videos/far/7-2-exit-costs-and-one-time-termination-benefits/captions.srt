@@ -1,0 +1,586 @@
+1
+00:00:00,600 --> 00:00:04,631
+On October 1, Polar's board
+votes to close a plant.
+
+2
+00:00:04,631 --> 00:00:07,031
+The plan has five costs in it.
+
+3
+00:00:07,031 --> 00:00:11,271
+Pay for workers who leave early, pay
+for the ones who stay to the end,
+
+4
+00:00:11,271 --> 00:00:15,111
+a contract to cancel, some
+maintenance to keep paying for,
+
+5
+00:00:15,111 --> 00:00:16,951
+and machines to move.
+
+6
+00:00:16,951 --> 00:00:20,311
+All together, $500,000.
+
+7
+00:00:20,311 --> 00:00:24,391
+It's approved, it's signed,
+and it's going to happen.
+
+8
+00:00:24,391 --> 00:00:27,671
+So how much does Polar put
+on its books that day?
+
+9
+00:00:28,311 --> 00:00:29,031
+Nothing.
+
+10
+00:00:29,031 --> 00:00:30,791
+Not one dollar.
+
+11
+00:00:30,791 --> 00:00:34,811
+In this video, you'll learn the date
+that each of these costs goes on the
+
+12
+00:00:34,811 --> 00:00:39,013
+books, and by the end, you'll have
+the December 31 balance worked out.
+
+13
+00:00:39,713 --> 00:00:40,993
+Why nothing?
+
+14
+00:00:41,153 --> 00:00:44,113
+Because a plan is only an intention.
+
+15
+00:00:44,113 --> 00:00:47,400
+The board could meet again
+next week and change its mind,
+
+16
+00:00:47,400 --> 00:00:49,953
+and Polar wouldn't owe anyone a thing.
+
+17
+00:00:50,193 --> 00:00:54,673
+So ASC 420 doesn't ask when
+the plan was approved.
+
+18
+00:00:54,673 --> 00:00:59,873
+It takes the costs one at a time,
+and asks when each one is incurred.
+
+19
+00:01:00,033 --> 00:01:04,433
+For one-time termination benefits,
+that starts when the workers are told.
+
+20
+00:01:04,433 --> 00:01:07,202
+For a contract, it's
+when Polar cancels it,
+
+21
+00:01:07,202 --> 00:01:09,553
+or when it stops being any use.
+
+22
+00:01:09,553 --> 00:01:12,348
+And for everything else,
+like moving machines,
+
+23
+00:01:12,348 --> 00:01:14,353
+it's when the work gets done.
+
+24
+00:01:14,353 --> 00:01:18,273
+Whatever the date, the liability
+goes on at fair value.
+
+25
+00:01:18,433 --> 00:01:19,934
+Let's take them in turn.
+
+26
+00:01:20,634 --> 00:01:22,458
+Start with the workers.
+
+27
+00:01:22,458 --> 00:01:24,858
+The board voted on October 1,
+
+28
+00:01:24,858 --> 00:01:28,618
+but Polar doesn't tell its
+people until November 1.
+
+29
+00:01:28,618 --> 00:01:31,018
+That's the first date that counts.
+
+30
+00:01:31,018 --> 00:01:33,338
+Then ask one question.
+
+31
+00:01:33,338 --> 00:01:35,738
+Do they have to stay to get the money?
+
+32
+00:01:35,978 --> 00:01:40,298
+Everybody stays a little while,
+so the rule draws a line.
+
+33
+00:01:40,298 --> 00:01:43,258
+It's called the minimum retention period.
+
+34
+00:01:43,258 --> 00:01:47,714
+It can't be longer than the
+notice the law makes Polar give,
+
+35
+00:01:47,714 --> 00:01:50,298
+or if no law sets one, 60 days.
+
+36
+00:01:50,298 --> 00:01:53,578
+Polar has packers who
+leave on December 15.
+
+37
+00:01:53,578 --> 00:01:56,058
+That's inside the 60 days.
+
+38
+00:01:56,058 --> 00:01:59,473
+They don't have to do anything
+more to earn the money,
+
+39
+00:01:59,473 --> 00:02:02,298
+so Polar records all of it on November 1.
+
+40
+00:02:02,298 --> 00:02:07,446
+But the machine operators only get
+paid if they stay until the plant
+
+41
+00:02:07,446 --> 00:02:09,018
+closes, on March 31.
+
+42
+00:02:09,018 --> 00:02:11,338
+That's well past 60 days.
+
+43
+00:02:11,338 --> 00:02:13,667
+They're earning the money by staying,
+
+44
+00:02:13,667 --> 00:02:17,438
+so Polar records it a month
+at a time, while they work.
+
+45
+00:02:18,138 --> 00:02:19,658
+Now the numbers.
+
+46
+00:02:19,818 --> 00:02:22,938
+The packers get $100,000.
+
+47
+00:02:22,938 --> 00:02:26,538
+It all goes on in one day, on November 1.
+
+48
+00:02:26,698 --> 00:02:31,498
+Debit restructuring expense, and
+credit restructuring liability.
+
+49
+00:02:31,498 --> 00:02:34,698
+They haven't left yet, and
+they haven't been paid.
+
+50
+00:02:34,698 --> 00:02:35,818
+It doesn't matter.
+
+51
+00:02:35,818 --> 00:02:37,178
+They've been told.
+
+52
+00:02:37,178 --> 00:02:43,498
+The operators get $300,000, and Polar
+measures that on November 1 too.
+
+53
+00:02:43,498 --> 00:02:48,070
+But it's spread over the five
+months from November to March,
+
+54
+00:02:48,070 --> 00:02:50,298
+so that's $60,000 a month.
+
+55
+00:02:50,298 --> 00:02:53,018
+On November 1 there's nothing yet.
+
+56
+00:02:53,018 --> 00:02:58,218
+By December 31, the packers'
+$100,000 is still there,
+
+57
+00:02:58,218 --> 00:03:01,498
+and two months of the
+operators' money has built up.
+
+58
+00:03:01,498 --> 00:03:04,510
+That's $120,000.
+
+59
+00:03:05,210 --> 00:03:08,330
+There's a question that
+comes before all of this.
+
+60
+00:03:08,330 --> 00:03:10,410
+Is it a one-time benefit?
+
+61
+00:03:10,410 --> 00:03:13,530
+ASC 420 is only for those.
+
+62
+00:03:13,530 --> 00:03:18,055
+But say Polar has always given two
+weeks' pay for each year of service
+
+63
+00:03:18,055 --> 00:03:21,170
+when it closes a plant,
+and its people know it.
+
+64
+00:03:21,170 --> 00:03:25,330
+That's an established practice,
+so it's not one-time.
+
+65
+00:03:25,330 --> 00:03:29,410
+A different standard takes over, ASC 712.
+
+66
+00:03:29,410 --> 00:03:33,905
+Polar accrues it as soon as it's
+probable and it can be estimated,
+
+67
+00:03:33,905 --> 00:03:36,010
+even if nobody has been told.
+
+68
+00:03:36,010 --> 00:03:40,566
+So if a question says "for many
+years" or "under its severance plan",
+
+69
+00:03:40,566 --> 00:03:43,210
+stop looking for the day they were told.
+
+70
+00:03:43,210 --> 00:03:47,249
+If it is one-time, ask whether
+they have to stay past the minimum
+
+71
+00:03:47,249 --> 00:03:48,330
+retention period.
+
+72
+00:03:48,330 --> 00:03:51,370
+If not, it all goes on
+the day they're told.
+
+73
+00:03:51,370 --> 00:03:54,661
+If so, spread it over the
+time they have to work.
+
+74
+00:03:55,361 --> 00:03:57,041
+Now the contracts.
+
+75
+00:03:57,041 --> 00:04:01,691
+On December 1, Polar cancels
+its supply contract,
+
+76
+00:04:01,691 --> 00:04:04,481
+and the penalty is $25,000.
+
+77
+00:04:04,481 --> 00:04:09,201
+The liability goes on that day, even
+if the check goes out in January.
+
+78
+00:04:09,441 --> 00:04:12,161
+The maintenance contract is trickier.
+
+79
+00:04:12,161 --> 00:04:13,781
+Polar can't get out of it,
+
+80
+00:04:13,781 --> 00:04:17,841
+and it has to keep paying for a
+while after the plant closes.
+
+81
+00:04:18,001 --> 00:04:20,937
+But until March 31, the plant is running,
+
+82
+00:04:20,937 --> 00:04:24,161
+and Polar is getting
+something for its money.
+
+83
+00:04:24,161 --> 00:04:27,041
+So it's an ordinary expense until then.
+
+84
+00:04:27,281 --> 00:04:30,321
+On March 31, the plant closes.
+
+85
+00:04:30,321 --> 00:04:32,881
+That's called the cease-use date.
+
+86
+00:04:32,881 --> 00:04:35,541
+From here on, the payments buy nothing,
+
+87
+00:04:35,541 --> 00:04:38,401
+so that's when the liability goes on.
+
+88
+00:04:38,561 --> 00:04:41,655
+It's the fair value of the
+payments that are left,
+
+89
+00:04:41,655 --> 00:04:44,401
+less anything Polar expects to get back.
+
+90
+00:04:44,401 --> 00:04:46,561
+A lease doesn't work this way.
+
+91
+00:04:46,561 --> 00:04:49,556
+Its liability is already
+on the balance sheet,
+
+92
+00:04:49,556 --> 00:04:53,841
+so Polar tests the right-of-use
+asset for impairment instead.
+
+93
+00:04:54,001 --> 00:04:55,761
+And moving the machines?
+
+94
+00:04:55,761 --> 00:05:00,663
+Polar owes for that when the machines
+are moved, in May, and not before.
+
+95
+00:05:01,363 --> 00:05:06,083
+So let's go back to that plan,
+and fill in December 31.
+
+96
+00:05:06,083 --> 00:05:07,843
+Try it yourself first.
+
+97
+00:05:07,843 --> 00:05:11,563
+Which of the five are on the
+books, and for how much?
+
+98
+00:05:13,663 --> 00:05:19,846
+The packers, all $100,000, because
+they were told on November 1.
+
+99
+00:05:19,846 --> 00:05:25,286
+The operators, $120,000,
+for two months out of five.
+
+100
+00:05:25,286 --> 00:05:31,286
+The supply contract, $25,000, because
+Polar canceled it in December.
+
+101
+00:05:31,286 --> 00:05:35,766
+The maintenance contract, nothing,
+because the plant's still using it.
+
+102
+00:05:35,766 --> 00:05:40,206
+And the move, nothing, because
+nobody's moved anything.
+
+103
+00:05:40,206 --> 00:05:46,086
+That's $245,000 out of a $500,000 plan.
+
+104
+00:05:46,086 --> 00:05:50,072
+The other $255,000 waits for Year 2.
+
+105
+00:05:50,772 --> 00:05:53,172
+Now you try one from the book.
+
+106
+00:05:53,172 --> 00:05:55,772
+Bear Co. is closing a plant, too.
+
+107
+00:05:55,772 --> 00:06:00,001
+There are termination benefits,
+a contract, and a move,
+
+108
+00:06:00,001 --> 00:06:03,292
+and you need the liability at December 31.
+
+109
+00:06:03,292 --> 00:06:07,412
+Write down the date when each one
+is incurred, and then add up.
+
+110
+00:06:07,412 --> 00:06:09,804
+Stop the video here, and work it out.
+
+111
+00:06:18,504 --> 00:06:20,184
+Start with the workers.
+
+112
+00:06:20,184 --> 00:06:23,984
+They have to stay from
+November 1 to April 30.
+
+113
+00:06:23,984 --> 00:06:29,144
+That's six months, well past
+the 60 days, so spread it.
+
+114
+00:06:29,144 --> 00:06:31,384
+Two months are done by year-end.
+
+115
+00:06:31,384 --> 00:06:36,584
+Two sixths of $600,000 is $200,000.
+
+116
+00:06:36,744 --> 00:06:39,723
+Bear canceled the contract on December 20,
+
+117
+00:06:39,723 --> 00:06:44,904
+so the $40,000 penalty is owed now,
+even though it's paid in January.
+
+118
+00:06:45,064 --> 00:06:48,424
+The move isn't until May, so it's zero.
+
+119
+00:06:48,424 --> 00:06:52,344
+The total is $240,000.
+
+120
+00:06:52,344 --> 00:06:54,184
+Now look at the wrong ones.
+
+121
+00:06:54,184 --> 00:06:57,464
+$200,000 forgets the contract.
+
+122
+00:06:57,464 --> 00:07:01,064
+$290,000 adds the move.
+
+123
+00:07:01,064 --> 00:07:06,984
+And $640,000 records all of the workers'
+money on the day they were told.
+
+124
+00:07:06,984 --> 00:07:09,838
+That's only right if
+they don't have to stay.
+
+125
+00:07:10,538 --> 00:07:13,418
+So don't look for the day the board voted.
+
+126
+00:07:13,418 --> 00:07:16,458
+Look for the day each cost was incurred.
+
+127
+00:07:16,458 --> 00:07:19,224
+The full chapter is free on cpabear.com,
+
+128
+00:07:19,224 --> 00:07:21,652
+along with practice questions and a
+
+129
+00:07:21,652 --> 00:07:24,698
+simulation that includes a plant closure.
+
+130
+00:07:24,698 --> 00:07:29,143
+In the next video, a company has to
+take something apart years from now,
+
+131
+00:07:29,143 --> 00:07:31,818
+and it puts the cost on the books today.
+
+132
+00:07:31,818 --> 00:07:32,892
+See you there.

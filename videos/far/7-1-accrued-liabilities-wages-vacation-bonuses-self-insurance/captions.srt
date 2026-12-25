@@ -1,0 +1,695 @@
+1
+00:00:00,600 --> 00:00:03,132
+It's December 31 at Panda Industries,
+
+2
+00:00:03,132 --> 00:00:06,411
+and there isn't a single bill in the mail.
+
+3
+00:00:06,411 --> 00:00:08,331
+But look at what's happened.
+
+4
+00:00:08,331 --> 00:00:11,891
+People have worked days that
+nobody has paid them for.
+
+5
+00:00:11,891 --> 00:00:14,171
+The managers have earned a bonus.
+
+6
+00:00:14,171 --> 00:00:17,651
+There are vacation days
+that nobody has taken yet.
+
+7
+00:00:17,651 --> 00:00:20,454
+And some employees have
+been to the doctor,
+
+8
+00:00:20,454 --> 00:00:22,971
+on a plan that Panda pays for itself.
+
+9
+00:00:22,971 --> 00:00:25,931
+Nobody has asked for any of that money.
+
+10
+00:00:25,931 --> 00:00:28,891
+So how much does Panda owe tonight?
+
+11
+00:00:28,891 --> 00:00:32,384
+In this video, you'll learn
+how to work out each piece,
+
+12
+00:00:32,384 --> 00:00:36,331
+and how to spot the costs that
+look the same but don't belong.
+
+13
+00:00:36,331 --> 00:00:38,572
+At the end, we'll add it all up.
+
+14
+00:00:39,272 --> 00:00:41,352
+One test covers all four.
+
+15
+00:00:41,352 --> 00:00:44,667
+A liability is an obligation
+that exists today,
+
+16
+00:00:44,667 --> 00:00:48,392
+because of something that
+has already happened.
+
+17
+00:00:48,392 --> 00:00:50,472
+So look for the event.
+
+18
+00:00:50,472 --> 00:00:54,952
+Somebody did the work, or earned
+the day off, or saw the doctor.
+
+19
+00:00:54,952 --> 00:00:58,472
+The cash goes out later, maybe much later.
+
+20
+00:00:58,472 --> 00:01:03,463
+In between, Panda owes the money,
+and that's an accrued liability:
+
+21
+00:01:03,463 --> 00:01:06,872
+a cost that's been incurred, but not paid.
+
+22
+00:01:06,872 --> 00:01:12,632
+So at year-end, Panda records the
+cost and the debt, even with no bill.
+
+23
+00:01:12,632 --> 00:01:14,552
+And it works the other way, too.
+
+24
+00:01:14,552 --> 00:01:17,960
+If the event hasn't happened
+yet, there's nothing to owe,
+
+25
+00:01:17,960 --> 00:01:20,472
+however sure you are that it's coming.
+
+26
+00:01:20,472 --> 00:01:21,832
+Hold on to that one.
+
+27
+00:01:21,832 --> 00:01:24,811
+It decides most of what
+the exam asks here.
+
+28
+00:01:25,511 --> 00:01:27,179
+Start with wages.
+
+29
+00:01:27,339 --> 00:01:30,067
+Panda pays its people every other Friday,
+
+30
+00:01:30,067 --> 00:01:32,939
+for the ten working
+days that end that day.
+
+31
+00:01:32,939 --> 00:01:38,379
+The next payday is January
+8, and it'll be $100,000.
+
+32
+00:01:38,379 --> 00:01:41,499
+But the year ends on Thursday, right here.
+
+33
+00:01:41,499 --> 00:01:45,179
+By then, everyone has worked
+four of the ten days.
+
+34
+00:01:45,179 --> 00:01:47,188
+Panda owes them for those four,
+
+35
+00:01:47,188 --> 00:01:50,259
+and it doesn't matter
+that payday is next year.
+
+36
+00:01:50,259 --> 00:01:54,726
+Four tenths of $100,000 is $40,000.
+
+37
+00:01:54,726 --> 00:01:57,330
+The other six days
+haven't been worked yet,
+
+38
+00:01:57,330 --> 00:01:59,499
+so nobody is owed anything for them.
+
+39
+00:01:59,499 --> 00:02:03,330
+Count the working days, not
+the days on the calendar,
+
+40
+00:02:03,330 --> 00:02:04,859
+and stop at year-end.
+
+41
+00:02:04,859 --> 00:02:11,419
+On December 31, debit wages expense
+for $40,000, and credit wages payable.
+
+42
+00:02:11,419 --> 00:02:17,259
+Then comes payday, when $100,000 leaves
+the bank, and it does two things.
+
+43
+00:02:17,259 --> 00:02:22,539
+$40,000 of it pays off the
+liability, so debit wages payable.
+
+44
+00:02:22,539 --> 00:02:26,256
+The other $60,000 is Year 2's expense.
+
+45
+00:02:26,956 --> 00:02:29,009
+Next, the bonus.
+
+46
+00:02:29,009 --> 00:02:33,089
+Panda's managers share
+25% of the year's income.
+
+47
+00:02:33,089 --> 00:02:36,779
+They'll be paid in March, but
+they earned it in Year 1,
+
+48
+00:02:36,779 --> 00:02:39,089
+so it's an expense of Year 1.
+
+49
+00:02:39,249 --> 00:02:40,929
+The accrual is easy.
+
+50
+00:02:40,929 --> 00:02:43,169
+The wording is what gets people.
+
+51
+00:02:43,409 --> 00:02:47,369
+Income before the bonus is $300,000.
+
+52
+00:02:47,369 --> 00:02:50,529
+So is the bonus just 25% of that?
+
+53
+00:02:50,689 --> 00:02:51,889
+Look at the plan.
+
+54
+00:02:51,889 --> 00:02:56,289
+It says 25% of income after the bonus.
+
+55
+00:02:56,289 --> 00:03:01,489
+So you need the bonus to find the
+bonus, and that takes a little algebra.
+
+56
+00:03:01,649 --> 00:03:03,329
+Call the bonus B.
+
+57
+00:03:03,329 --> 00:03:07,889
+It's 25% of $300,000 minus B.
+
+58
+00:03:07,889 --> 00:03:14,049
+Put the Bs together, and
+1.25 times B is $75,000.
+
+59
+00:03:14,049 --> 00:03:17,249
+So the bonus is $60,000.
+
+60
+00:03:17,249 --> 00:03:18,929
+Always check it.
+
+61
+00:03:19,089 --> 00:03:24,209
+Take $60,000 away, and $240,000 is left.
+
+62
+00:03:24,209 --> 00:03:28,929
+25% of that is $60,000, so it works.
+
+63
+00:03:29,089 --> 00:03:33,009
+The same 25% can give you three answers.
+
+64
+00:03:33,009 --> 00:03:38,369
+If the bonus is based on income
+before the bonus, it's $75,000.
+
+65
+00:03:38,369 --> 00:03:41,409
+After the bonus, it's $60,000.
+
+66
+00:03:41,409 --> 00:03:44,769
+And some plans take off
+income taxes as well.
+
+67
+00:03:44,769 --> 00:03:48,929
+The bonus is deductible,
+so with a 20% tax rate,
+
+68
+00:03:48,929 --> 00:03:53,329
+80% of what's left after the
+bonus is left after tax.
+
+69
+00:03:53,329 --> 00:03:57,249
+Put that in the formula,
+and you get $50,000.
+
+70
+00:03:57,249 --> 00:04:02,075
+A question can offer you all
+three, so read the plan twice.
+
+71
+00:04:02,775 --> 00:04:04,835
+Third, vacation.
+
+72
+00:04:04,995 --> 00:04:09,432
+Every time employees work, they
+earn a little time off with pay,
+
+73
+00:04:09,432 --> 00:04:11,555
+and Panda owes them for it.
+
+74
+00:04:11,555 --> 00:04:14,355
+It accrues that when four things are true.
+
+75
+00:04:14,515 --> 00:04:16,035
+The work has been done.
+
+76
+00:04:16,195 --> 00:04:19,315
+The days vest, or they accumulate.
+
+77
+00:04:19,315 --> 00:04:21,155
+Those two words matter.
+
+78
+00:04:21,155 --> 00:04:24,915
+Days vest when you're paid
+for them even if you leave.
+
+79
+00:04:24,915 --> 00:04:29,235
+They accumulate when the days you
+don't use carry into next year.
+
+80
+00:04:29,875 --> 00:04:32,355
+Third, payment is probable.
+
+81
+00:04:32,355 --> 00:04:35,395
+And fourth, you can estimate the amount.
+
+82
+00:04:35,395 --> 00:04:38,115
+Panda's vacation days vest.
+
+83
+00:04:38,115 --> 00:04:43,155
+This year, employees earned
+500 of them, and took 350.
+
+84
+00:04:43,155 --> 00:04:45,715
+Those were paid along with their wages.
+
+85
+00:04:45,715 --> 00:04:53,315
+That leaves 150, and at $200
+a day, Panda owes $30,000.
+
+86
+00:04:53,315 --> 00:04:57,315
+Now, the exception, and the exam loves it.
+
+87
+00:04:57,555 --> 00:05:00,595
+Employees also have 50
+sick days left over.
+
+88
+00:05:00,595 --> 00:05:05,715
+They accumulate, but they don't vest,
+so if you leave, you lose them.
+
+89
+00:05:05,715 --> 00:05:09,075
+For sick days like that,
+the accrual is optional.
+
+90
+00:05:09,075 --> 00:05:10,835
+Panda leaves them out.
+
+91
+00:05:10,835 --> 00:05:14,389
+But if sick days are paid in
+cash when you leave, they vest,
+
+92
+00:05:14,389 --> 00:05:17,878
+and then they have to be
+accrued, just like vacation.
+
+93
+00:05:18,578 --> 00:05:20,740
+Last, the medical care.
+
+94
+00:05:20,740 --> 00:05:24,700
+Panda doesn't buy health
+insurance for its employees.
+
+95
+00:05:24,700 --> 00:05:29,740
+It pays their medical costs itself,
+and that's called self-insurance.
+
+96
+00:05:29,740 --> 00:05:33,340
+At year-end, employees
+have filed $12,000 of
+
+97
+00:05:33,340 --> 00:05:36,220
+claims that Panda hasn't paid.
+
+98
+00:05:36,220 --> 00:05:37,660
+That one's easy.
+
+99
+00:05:37,660 --> 00:05:42,700
+But some people saw a doctor in
+December, and haven't sent anything in.
+
+100
+00:05:42,940 --> 00:05:47,500
+From past years, Panda estimates
+those claims at $8,000.
+
+101
+00:05:47,660 --> 00:05:52,940
+They're known as IBNR, for
+incurred but not reported.
+
+102
+00:05:53,260 --> 00:05:55,510
+Those visits have already happened,
+
+103
+00:05:55,510 --> 00:05:59,262
+so as long as the claims are
+probable and can be estimated,
+
+104
+00:05:59,262 --> 00:06:01,100
+Panda accrues them too.
+
+105
+00:06:01,260 --> 00:06:05,020
+So the liability is $20,000.
+
+106
+00:06:05,020 --> 00:06:07,260
+What about next year's visits?
+
+107
+00:06:07,260 --> 00:06:09,260
+There will be some, for sure.
+
+108
+00:06:09,420 --> 00:06:12,940
+But they haven't happened, so
+there's nothing to accrue.
+
+109
+00:06:13,340 --> 00:06:15,180
+Here are three cases.
+
+110
+00:06:15,180 --> 00:06:17,500
+Give your answer before I do.
+
+111
+00:06:17,500 --> 00:06:21,404
+A visit in December, with
+the claim filed in January.
+
+112
+00:06:22,504 --> 00:06:23,772
+Accrue it.
+
+113
+00:06:23,772 --> 00:06:26,972
+The visit is what counts,
+not the paperwork.
+
+114
+00:06:26,972 --> 00:06:30,137
+A visit that'll probably
+happen in January.
+
+115
+00:06:31,237 --> 00:06:32,650
+Leave it out.
+
+116
+00:06:32,650 --> 00:06:37,290
+And a fire, at a warehouse that
+Panda chose not to insure.
+
+117
+00:06:37,290 --> 00:06:40,496
+There hasn't been one
+yet, but there could be.
+
+118
+00:06:41,596 --> 00:06:42,956
+Leave it out.
+
+119
+00:06:42,956 --> 00:06:46,236
+Taking a risk isn't the
+same as owing money.
+
+120
+00:06:46,236 --> 00:06:50,805
+Self-insurance creates no
+liability until something happens.
+
+121
+00:06:51,505 --> 00:06:53,939
+And there's Panda's year-end list.
+
+122
+00:06:53,939 --> 00:06:57,699
+For wages, count the working
+days before year-end.
+
+123
+00:06:57,699 --> 00:07:01,299
+For the bonus, read what
+the plan takes off first.
+
+124
+00:07:01,299 --> 00:07:05,619
+For vacation, take the days
+earned, less the days taken.
+
+125
+00:07:05,619 --> 00:07:09,667
+For medical claims, include the
+care that people have already had,
+
+126
+00:07:09,667 --> 00:07:11,699
+whether they've filed or not.
+
+127
+00:07:11,699 --> 00:07:16,336
+That's $150,000, without a single bill.
+
+128
+00:07:17,036 --> 00:07:19,356
+Now you try one from the book.
+
+129
+00:07:19,356 --> 00:07:21,625
+Grizzly Inc. is in its first year,
+
+130
+00:07:21,625 --> 00:07:25,276
+and it gives its people
+vacation days and sick days.
+
+131
+00:07:25,276 --> 00:07:28,790
+You'll see how many were
+earned, how many were taken,
+
+132
+00:07:28,790 --> 00:07:30,556
+and what a day costs.
+
+133
+00:07:30,716 --> 00:07:33,596
+Read the part about the
+sick days with care.
+
+134
+00:07:33,596 --> 00:07:35,972
+Stop the video here, and work it out.
+
+135
+00:07:44,672 --> 00:07:45,943
+Start with vacation.
+
+136
+00:07:45,943 --> 00:07:51,463
+40 employees earned 12
+days each, so that's 480.
+
+137
+00:07:51,463 --> 00:07:53,463
+They took 300.
+
+138
+00:07:53,463 --> 00:07:59,183
+180 are left, and they vest,
+so Grizzly has to accrue them.
+
+139
+00:07:59,183 --> 00:08:03,943
+At $250 a day, that's $45,000.
+
+140
+00:08:03,943 --> 00:08:07,023
+There are sick days left too, 90 of them.
+
+141
+00:08:07,023 --> 00:08:08,863
+But they only accumulate.
+
+142
+00:08:08,863 --> 00:08:12,856
+They don't vest, and Grizzly's
+policy is to leave them out,
+
+143
+00:08:12,856 --> 00:08:14,583
+which it's allowed to do.
+
+144
+00:08:14,583 --> 00:08:16,503
+Now the wrong answers.
+
+145
+00:08:16,503 --> 00:08:21,063
+$67,500 adds the 90 sick days.
+
+146
+00:08:21,063 --> 00:08:25,543
+$75,000 prices the 300
+days that people took.
+
+147
+00:08:25,543 --> 00:08:26,983
+Those are paid already.
+
+148
+00:08:26,983 --> 00:08:30,187
+And $120,000 is every vacation day earned,
+
+149
+00:08:30,187 --> 00:08:33,790
+without taking off the
+ones that were used.
+
+150
+00:08:34,490 --> 00:08:37,930
+That's what a company owes
+before anyone sends a bill.
+
+151
+00:08:37,930 --> 00:08:40,623
+The full chapter is free on cpabear.com,
+
+152
+00:08:40,623 --> 00:08:45,482
+along with practice questions and a
+simulation where you fix a draft list
+
+153
+00:08:45,482 --> 00:08:47,130
+a lot like Panda's.
+
+154
+00:08:47,290 --> 00:08:50,755
+In the next video, a company
+decides to close a plant,
+
+155
+00:08:50,755 --> 00:08:55,770
+and you'll see why the decision alone
+puts nothing on the balance sheet.
+
+156
+00:08:55,770 --> 00:08:56,793
+See you there.

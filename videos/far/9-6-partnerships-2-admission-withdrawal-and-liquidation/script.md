@@ -53,10 +53,10 @@ This is Den Partners. Grizzly has $180,000 of capital, and Panda has $120,000. T
 # What if Cub pays the partnership instead?
 stack max=400 Total capital with Cub's $100,000: $400,000
 - @tot gray 320 $320,000 ;; Grizzly and Panda, 80%
-- @twenty green 80 $80,000 ;; Cub, 20%
-stack max=100 What Cub put in: $100,000
-- @put gray 80 $80,000 ;; Cub's capital
-- @extra dark 20 $20,000 ;; Bonus
+- @twenty dark 80 $80,000 ;; Cub, 20%
+stack max=400 What Cub put in: $100,000
+- @put dark 80 $80,000 ;; Cub's capital
+- @extra green 20 $20,000 ;; Bonus
 --- @entry
 # The bonus goes to the old partners
 [left 56]
