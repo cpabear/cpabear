@@ -39,7 +39,7 @@ The organizational test looks only at the governing documents. They must limit t
 
 ### Exempt Purposes {/* #exempt-purposes */}
 
-Section 501(c)(3) lists the qualifying purposes: **religious, charitable, scientific, testing for public safety, literary, educational, fostering national or international amateur sports competition, and preventing cruelty to children or animals.** "Charitable" is broad. It includes relieving the poor, advancing education or religion, and lessening the burdens of government.
+Section 501(c)(3) lists the qualifying purposes: **religious, charitable, scientific, testing for public safety, literary, educational, fostering national or international amateur sports competition, and preventing cruelty to children or animals.** "Charitable" is broad. It includes relieving the poor, advancing education or religion, and lessening the burdens of government. One purpose earns the exemption but not the deduction: gifts to a group that tests for public safety are not deductible, because §170 leaves that purpose out of its own list.
 
 <MultipleChoice id="MCQ-TCP-00469">
 

@@ -64,7 +64,7 @@ list numbers
 - @a1 Other income has a $12,000 gain on stock
 - @a2 Other deductions have an $8,000 gift
 - @a3 Depreciation has $25,000 of bonus
-- @a4 Schedule M-1 is $2,000 too high
+- @a4 Schedule M-1 is $2,000 above Schedule K
 - @a5 Schedule L is $130,000 out of balance
 countdown
 ```

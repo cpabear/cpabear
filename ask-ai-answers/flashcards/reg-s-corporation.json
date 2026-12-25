@@ -102,9 +102,9 @@
       "hash": "845cb924abb6",
       "answers": [
         {
-          "id": "reg-s-corporation.one-class-of-stock.card-detail.v1",
+          "id": "reg-s-corporation.one-class-of-stock.card-detail.v2",
           "preset": "card-detail",
-          "text": "\"One class\" is about money, not votes. The question is whether every outstanding share would receive the same amount from a distribution, and the same amount if the corporation closed down. If so, there is one class, even when some shares carry no vote and have a different name, such as Class A and Class B.\n\nThe reason is how S corporations divide income. Each shareholder is taxed on a pro rata share, counted by shares and days owned. That works only when a share is a share. If some stock had first claim on the cash, one owner would be taxed on profit that another owner had the right to receive.\n\nWhat decides each case:\n\n- **Voting rights.** They may differ freely.\n- **Dividend preference.** A right to be paid first, or to be paid more, creates a second class.\n- **Liquidation preference.** A right to more, or to be paid first, when the company closes does the same.\n- **Shareholder loans.** Real debt is not stock. But advances with no fixed repayment terms, made in proportion to shares owned, look like more equity. They can be treated as a second class.\n\nA second class ends the election on the day it appears. On the exam, ignore the label on the stock and look for the word \"preferred\" or for any difference in what the holders are paid.",
+          "text": "\"One class\" is about money, not votes. The question is whether every outstanding share would receive the same amount from a distribution, and the same amount if the corporation closed down. If so, there is one class, even when some shares carry no vote and have a different name, such as Class A and Class B.\n\nThe reason is how S corporations divide income. Each shareholder is taxed on a pro rata share, counted by shares and days owned. That works only when a share is a share. If some stock had first claim on the cash, one owner would be taxed on profit that another owner had the right to receive.\n\nWhat decides each case:\n\n- **Voting rights.** They may differ freely.\n- **Dividend preference.** A right to be paid first, or to be paid more, creates a second class.\n- **Liquidation preference.** A right to more, or to be paid first, when the company closes does the same.\n- **Shareholder loans.** Real debt is not stock. But advances that are really equity can be treated as a second class, if a main purpose is to change who shares in the profits or to get around the limits on who may own stock. Loans held in the same proportions as the stock are not.\n\nA second class ends the election on the day it appears. On the exam, ignore the label on the stock and look for the word \"preferred\" or for any difference in what the holders are paid.",
           "followups": [
             "How is income shared when stock changes hands midyear?",
             "How many shareholders may an S corporation have?",
@@ -142,7 +142,7 @@
         "reg-s-corporation.one-class-of-stock.card-plain": 1,
         "reg-s-corporation.one-class-of-stock.card-example": 2,
         "reg-s-corporation.one-class-of-stock.card-matters": 3,
-        "reg-s-corporation.one-class-of-stock.card-detail": 1
+        "reg-s-corporation.one-class-of-stock.card-detail": 2
       }
     },
     {

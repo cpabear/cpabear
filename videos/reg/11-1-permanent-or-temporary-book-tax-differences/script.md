@@ -132,7 +132,7 @@ table | Kind | On Schedule M-1
 text @way Start from the books, and **end at the return**
 ```
 
-[a] The return never allows a deduction for lobbying, so that's permanent. [b] For the lunches, it generally allows half. The other half is permanent. [c] Life insurance is income on the books, and the return never taxes it. Permanent. [d] But the rent is temporary. The return taxes it when it's received, and the books count it next year. [way] The exam also likes to ask which way each one goes. Schedule M-1 starts from the books, and ends at the return. [wa] So an expense that the return won't take gets added back. [wb] Half of the lunches, too. [wc] Income that the return won't tax gets subtracted. [wd] And the early rent gets added, because the return already counted it.
+[a] The return never allows a deduction for lobbying, so that's permanent. [b] For the lunches, it generally allows half. The other half is permanent. [c] Life insurance is income on the books, and the return normally doesn't tax it. Permanent. [d] But the rent is temporary. The return taxes it when it's received, and the books count it next year. [way] The exam also likes to ask which way each one goes. Schedule M-1 starts from the books, and ends at the return. [wa] So an expense that the return won't take gets added back. [wb] Half of the lunches, too. [wc] Income that the return won't tax gets subtracted. [wd] And the early rent gets added, because the return already counted it.
 
 ## One account, two answers (options)
 

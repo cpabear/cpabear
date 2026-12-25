@@ -243,12 +243,12 @@
     },
     {
       "question": "reg-book-tax-differences.corporate-owned-life-insurance",
-      "hash": "436e8486c802",
+      "hash": "0e58048d49a5",
       "answers": [
         {
-          "id": "reg-book-tax-differences.corporate-owned-life-insurance.card-detail.v1",
+          "id": "reg-book-tax-differences.corporate-owned-life-insurance.card-detail.v2",
           "preset": "card-detail",
-          "text": "The return leaves the whole arrangement out, so both the cost and the payout have to be removed from book income. That takes two adjustments in opposite directions.\n\n**Premiums.** The books expense them. The return allows no deduction when the corporation is the beneficiary, because it would be paying for a tax-free benefit. Add the expense back.\n\n**Proceeds.** When the insured person dies, the books record the payout as income. The return generally excludes it. Subtract it.\n\n**Both are permanent.** Neither is a timing gap, so there is no deferred tax. The proceeds do not reverse the premiums. They are separate items, each with its own rule, and they will rarely be equal.\n\n**The beneficiary decides.** The rule on premiums depends on who collects. A policy that pays the corporation protects the business, as when a company insures a key engineer. A policy that pays the employee's family is part of the employee's pay, and its premiums are generally deductible, so there may be no difference at all.\n\nOn the exam, watch for two mistakes. One is to call the premiums temporary because \"the money comes back\" when the policy pays. The other is to adjust only the premiums and leave a large payout in taxable income. When a question mentions life insurance on an officer, look for the beneficiary first, and then for which of the two amounts the facts give.",
+          "text": "The return leaves the whole arrangement out, so both the cost and the payout have to be removed from book income. That takes two adjustments in opposite directions.\n\n**Premiums.** The books expense them. The return allows no deduction when the corporation is the beneficiary, because it would be paying for a tax-free benefit. Add the expense back.\n\n**Proceeds.** When the insured person dies, the books record the payout as income. The return excludes it if the insured employee was told about the policy and consented in writing before it was issued. Subtract it. Without that notice and consent, only the premiums paid come back tax free, and the rest is generally taxable.\n\n**Both are permanent.** Neither is a timing gap, so there is no deferred tax. The proceeds do not reverse the premiums. They are separate items, each with its own rule, and they will rarely be equal.\n\n**The beneficiary decides.** The rule on premiums depends on who collects. A policy that pays the corporation protects the business, as when a company insures a key engineer. A policy that pays the employee's family is part of the employee's pay, and its premiums are generally deductible, so there may be no difference at all.\n\nOn the exam, watch for two mistakes. One is to call the premiums temporary because \"the money comes back\" when the policy pays. The other is to adjust only the premiums and leave a large payout in taxable income. When a question mentions life insurance on an officer, look for the beneficiary first, and then for which of the two amounts the facts give.",
           "followups": [
             "Which trial balance account should prompt this check?",
             "How does a payout affect the effective tax rate?",
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-book-tax-differences.corporate-owned-life-insurance.card-example.v2",
+          "id": "reg-book-tax-differences.corporate-owned-life-insurance.card-example.v3",
           "preset": "card-example",
-          "text": "Bear Co. pays $6,000 a year to insure its chief engineer, with Bear as the beneficiary.\n\n1. **Years 1 and 2.** The books expense $6,000 each year and the return allows nothing. Bear **adds back $6,000** each year.\n2. **Year 3.** The engineer dies in January, before that year's premium is due, and Bear collects $500,000. The books show $500,000 of income and the return excludes it. Bear **subtracts $500,000**.\n3. **Deferred tax.** None in any year. The Year 3 subtraction is not a reversal of the $12,000 added back before.\n\nIf Bear's book income before tax in Year 3 is $700,000 and there are no other differences, its taxable income is $700,000 - $500,000 = $200,000.\n\n**Change one fact.** The policy names the engineer's family as beneficiary, as part of the engineer's pay. The premiums are then generally a deductible cost of employing the engineer, so there is no add-back. The payout goes to the family, never reaches Bear's books, and needs no adjustment.",
+          "text": "Bear Co. pays $6,000 a year to insure its chief engineer, with Bear as the beneficiary. The engineer was told and consented in writing before the policy was issued.\n\n1. **Years 1 and 2.** The books expense $6,000 each year and the return allows nothing. Bear **adds back $6,000** each year.\n2. **Year 3.** The engineer dies in January, before that year's premium is due, and Bear collects $500,000. The books show $500,000 of income and the return excludes it. Bear **subtracts $500,000**.\n3. **Deferred tax.** None in any year. The Year 3 subtraction is not a reversal of the $12,000 added back before.\n\nIf Bear's book income before tax in Year 3 is $700,000 and there are no other differences, its taxable income is $700,000 - $500,000 = $200,000.\n\n**Change one fact.** The policy names the engineer's family as beneficiary, as part of the engineer's pay. The premiums are then generally a deductible cost of employing the engineer, so there is no add-back. The payout goes to the family, never reaches Bear's books, and needs no adjustment.",
           "followups": [
             "What is Bear's effective tax rate in Year 3?",
             "Where do the two amounts go on Schedule M-1?",
@@ -270,9 +270,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-book-tax-differences.corporate-owned-life-insurance.card-matters.v2",
+          "id": "reg-book-tax-differences.corporate-owned-life-insurance.card-matters.v3",
           "preset": "card-matters",
-          "text": "The payout is usually the larger and more damaging item to miss. Suppose Honey Security's founder dies and the company collects $1,000,000 on a policy it owned. The preparer starts from book income, sees the amount in \"other income,\" and leaves it there.\n\nTaxable income is overstated by $1,000,000, and the company pays 21% × $1,000,000 = $210,000 of tax it does not owe. This happens in the same year that it lost its founder and may need the cash to survive. The IRS is unlikely to point out that it received too much. The company gets the money back only if someone notices and files for a refund in time.\n\nMissing the premiums is a smaller error in the other direction, and it repeats. A $15,000 premium hides in \"insurance expense\" beside property and liability coverage, which are deductible. Deducting it understates tax by $3,150 a year.\n\nBoth errors come from reading account names and not policies. For each life insurance policy, ask who collects if the person dies. The answer settles the treatment of the premiums today and of the payout later, so it only has to be found once and kept in the file.",
+          "text": "The payout is usually the larger and more damaging item to miss. Suppose Honey Security's founder dies and the company collects $1,000,000 on a policy it owned, with the founder's written consent on file from before the policy was issued. The preparer starts from book income, sees the amount in \"other income,\" and leaves it there.\n\nTaxable income is overstated by $1,000,000, and the company pays 21% × $1,000,000 = $210,000 of tax it does not owe. This happens in the same year that it lost its founder and may need the cash to survive. The IRS is unlikely to point out that it received too much. The company gets the money back only if someone notices and files for a refund in time.\n\nMissing the premiums is a smaller error in the other direction, and it repeats. A $15,000 premium hides in \"insurance expense\" beside property and liability coverage, which are deductible. Deducting it understates tax by $3,150 a year.\n\nBoth errors come from reading account names and not policies. For each life insurance policy, ask who collects if the person dies, and whether the insured employee consented in writing beforehand. The answers settle the treatment of the premiums today and of the payout later, so they only have to be found once and kept in the file.",
           "followups": [
             "Why are premiums nondeductible when the payout is tax-free?",
             "Does either item create a deferred tax balance?",
@@ -284,9 +284,9 @@
       ],
       "versions": {
         "reg-book-tax-differences.corporate-owned-life-insurance.card-plain": 1,
-        "reg-book-tax-differences.corporate-owned-life-insurance.card-example": 2,
-        "reg-book-tax-differences.corporate-owned-life-insurance.card-matters": 2,
-        "reg-book-tax-differences.corporate-owned-life-insurance.card-detail": 1
+        "reg-book-tax-differences.corporate-owned-life-insurance.card-example": 3,
+        "reg-book-tax-differences.corporate-owned-life-insurance.card-matters": 3,
+        "reg-book-tax-differences.corporate-owned-life-insurance.card-detail": 2
       }
     },
     {

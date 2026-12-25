@@ -27,9 +27,9 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00577.mcq-steps.v2",
+      "id": "MCQ-REG-00577.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Separate the spouses.** Self-employment tax pays for each person's own Social Security and Medicare, so each spouse figures it alone, even on a joint return.\n2. **Lia.** A net loss gives her no self-employment income and no tax. The loss cannot reduce Nate's earnings for this tax.\n3. **Nate's net earnings.** The 92.35% factor stands in for the deduction an employer gets for its half of payroll taxes: $60,000 × 92.35% = $55,410.\n4. **Wage base.** Lia's wages use up only her own base. Nate has no wages, and $55,410 is below the $184,500 base, so the full 15.3% applies.\n5. **Total tax.** $55,410 × 15.3% = $8,478, and Lia adds nothing: **$8,478**.\n\nThe most common slip is to net Lia's loss against Nate's profit, which gives $6,782. Skipping the 92.35% factor gives $9,180. Half of the tax, $4,239, is what the couple deducts, not what they owe.",
+      "text": "1. **Separate the spouses.** Self-employment tax pays for each person's own Social Security and Medicare, so each spouse figures it alone, even on a joint return.\n2. **Lia.** A net loss gives her no self-employment income and no tax. The loss cannot reduce Nate's earnings for this tax.\n3. **Nate's net earnings.** An employee pays no payroll tax on the half the employer pays, and the 92.35% factor gives Nate the same treatment: $60,000 × 92.35% = $55,410.\n4. **Wage base.** Lia's wages use up only her own base. Nate has no wages, and $55,410 is below the $184,500 base, so the full 15.3% applies.\n5. **Total tax.** $55,410 × 15.3% = $8,478, and Lia adds nothing: **$8,478**.\n\nThe most common slip is to net Lia's loss against Nate's profit, which gives $6,782. Skipping the 92.35% factor gives $9,180. Half of the tax, $4,239, is what the couple deducts, not what they owe.",
       "followups": [
         "What if Nate ran a second business at a loss?",
         "What if Nate also earned $150,000 of wages?",
@@ -42,6 +42,6 @@
   "versions": {
     "MCQ-REG-00577.mcq-explain-choices": 1,
     "MCQ-REG-00577.mcq-concept": 1,
-    "MCQ-REG-00577.mcq-steps": 2
+    "MCQ-REG-00577.mcq-steps": 3
   }
 }

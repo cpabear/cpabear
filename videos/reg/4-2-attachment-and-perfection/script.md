@@ -65,7 +65,7 @@ flow
 - @f3 (end) No security interest
 ```
 
-What if nothing gets signed? [f1] If the debtor signed, [f1b] you're done. But say that Ben borrows some money, and all he does is hand over a painting. No paper. [f2] The lender has the painting on its own wall. [f2b] That's enough. Possession takes the place of a signature, and so does control, for things that you can't hold. [f3] But if there's no signature, and the lender isn't holding anything, there's no security interest at all. Just a loan.
+What if nothing gets signed? [f1] If the debtor signed, [f1b] you're done. But say that Ben borrows some money, and all he does is hand over a painting as collateral. No paper. [f2] The lender has the painting on its own wall. [f2b] That's enough. Possession takes the place of a signature, and so does control, for things that you can't hold. [f3] But if there's no signature, and the lender isn't holding anything, there's no security interest at all. Just a loan.
 
 ## What the claim can reach (reach)
 
@@ -89,14 +89,14 @@ timeline 0..30 pad=60
 - @t1 3 March 3 ;; Loan
 - @t2 10 March 10 ;; Koala signs
 - @t3 20 March 20 ;; The bank files
-- @s1 span gray 10..20 Only against Koala
+- @s1 span gray 10..20 Good against Koala
 - @s2 span green 20..30 Against others, too
 table If the bank files on | It is perfected on
 - @w1 March 20 | @w1b! March 20
 - @w2 March 1, before the loan | @w2b! March 10
 ```
 
-Now perfection. That's what makes the claim good against other people, like another lender, or the trustee in a bankruptcy. Here are the dates. [t1] The bank lends on March 3. [t2] Koala signs on March 10, and the interest attaches. [s1] From then on, it's good against Koala, and nobody else. [t3] Now suppose that the bank had filed, say, on March 20. [s2] From that day, it's good against others, too. [w1] So it's perfected [w1b] on March 20. [w2] What if the bank had filed early, on March 1, before anybody signed anything? It's allowed to do that. But there's nothing to perfect until the interest attaches. [w2b] So it's perfected on March 10, the moment it attaches.
+Now perfection. That's what makes the claim good against other people, like another lender, or the trustee in a bankruptcy. Here are the dates. [t1] The bank lends on March 3. [t2] Koala signs on March 10, and the interest attaches. [s1] From then on, it's good against Koala. [t3] Now suppose that the bank had filed, say, on March 20. [s2] From that day, it's good against others, too. [w1] So it's perfected [w1b] on March 20. [w2] What if the bank had filed early, on March 1, before anybody signed anything? It's allowed to do that. But there's nothing to perfect until the interest attaches. [w2b] So it's perfected on March 10, the moment it attaches.
 
 ## What the form was worth (pot)
 
@@ -202,4 +202,4 @@ answers
 
 ## Where to go next (outro)
 
-So a signature gets you a claim on the borrower. It takes one more step to get a claim that other people have to respect. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about a boat dealer and its lenders. [next] In the next video, two lenders have done everything right, on the same machine, and there isn't enough money for both. [date] See you there.
+So a signature gets you a claim that the borrower has to respect. It takes one more step to get one that other people have to respect, too. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about a boat dealer and its lenders. [next] In the next video, two lenders have done everything right, on the same machine, and there isn't enough money for both. [date] See you there.

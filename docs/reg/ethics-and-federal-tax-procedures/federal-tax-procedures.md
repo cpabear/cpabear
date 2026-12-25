@@ -150,6 +150,8 @@ A taxpayer who litigates chooses among three trial courts. The choice turns on w
 | **U.S. District Court** | **Yes** (pay, then sue for a refund) | **Yes**, the only forum with a jury | General jurisdiction; follows the law of its circuit |
 | **U.S. Court of Federal Claims** | **Yes** (pay, then sue for a refund) | **No** | Sits in Washington, D.C.; appeals go to the Federal Circuit |
 
+A refund suit has deadlines of its own (§6532(a)). The taxpayer first files a claim for refund with the IRS, and may sue once the IRS denies the claim or **6 months** pass without a decision. The suit must be filed within **2 years** after the IRS mails its notice denying the claim.
+
 For disputes of **\$50,000 or less** for a year, the taxpayer may elect the Tax Court's **small tax case** procedure. It is informal, but its decisions cannot be appealed.
 
 :::tip[Exam Tip]

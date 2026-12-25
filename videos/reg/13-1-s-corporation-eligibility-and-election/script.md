@@ -111,10 +111,10 @@ columns h=290 $
 - @b1 Preferred | 5
 - @b2 Common | 2
 [full]
-note @loan Look closely at the "loans" ;; With no date to repay them, they can be a second class
+note @loan Look closely at a "loan" ;; With no date to repay it, it can be a second class
 ```
 
-One class of stock is about money, not about votes. [ok] Some of Koala's shares can vote, and some can't. That's allowed, [a1] as long as every share gets the same distribution, [a2] and the same amount if Koala closes down. [bad] But what if an investor wants preferred stock? [b1] That gets paid first, or gets paid more. [b2] Now two shares aren't equal, so there are two classes, and that breaks the rule. [loan] The exam has a quieter version. The shareholders lend money to the company, each in proportion to their stock, and nobody says when it'll be paid back. That's not really a loan. It can count as a second class of stock.
+One class of stock is about money, not about votes. [ok] Some of Koala's shares can vote, and some can't. That's allowed, [a1] as long as every share gets the same distribution, [a2] and the same amount if Koala closes down. [bad] But what if an investor wants preferred stock? [b1] That gets paid first, or gets paid more. [b2] Now two shares aren't equal, so there are two classes, and that breaks the rule. [loan] The exam has a quieter version. One shareholder puts in money and calls it a loan, but nobody says when it'll be paid back. If it isn't really a loan, it can count as a second class of stock.
 
 ## Some trusts (trusts)
 
@@ -153,7 +153,7 @@ timeline 0..4 pad=130
 text @first It starts at the ==@first+1 first== of these: shareholders, assets, or business
 ```
 
-Now the list is clean, so Koala can file. It uses Form 2553. When is that due? [jan] Koala uses the calendar year, and it wants to be an S corporation for all of 2027. [two] It has 2 months and 15 days from the start of the year, [mar] so that's March 15. [ok] It could also file at any time in 2026. [late] If it files on March 16, the election waits for 2028, unless the IRS accepts a good reason for being late. [new] A brand-new corporation is different, because its year doesn't start on January 1. [inc] Say that a new gym is incorporated on March 3. [sh] It gets its first shareholders on April 1, [op] and it opens on May 10. When does the clock start? [first] It's the first day that it has shareholders, or has assets, or does business. Here, that's April 1. [win] Count 2 months and 15 days, [due] and the last day is June 15. The day that it was incorporated doesn't matter.
+Now the list is clean, so Koala can file. It uses Form 2553. When is that due? [jan] Koala uses the calendar year, and it wants to be an S corporation for all of 2027. [two] It has 2 months and 15 days from the start of the year, [mar] so that's March 15. [ok] A company can also file early, at any time in the year before. [late] If it files on March 16, the election waits for 2028, unless the IRS accepts a good reason for being late. [new] A brand-new corporation is different, because its year doesn't start on January 1. [inc] Say that a new gym is incorporated on March 3. [sh] It gets its first shareholders on April 1, [op] and it opens on May 10. When does the clock start? [first] It's the first day that it has shareholders, or has assets, or does business. Here, that's April 1. [win] Count 2 months and 15 days, [due] and the last day is June 15. The day that it was incorporated doesn't matter.
 
 ## Who has to sign (consent)
 
@@ -180,7 +180,7 @@ And one more thing. Everybody has to agree. A majority isn't enough. [s1] [w1] E
 # Before you elect, check these
 recap
 - @r1 Who can own it | @r1b U.S. people, estates, some trusts
-- @r2 Who cannot | @r2b Partnerships and corporations
+- @r2 Who cannot | @r2b Partnerships, corporations, nonresident aliens
 - @r3 How many | @r3b Up to 100, and a family is one
 - @r4 The stock | @r4b The same money for each share
 - @r5 When to file | @r5b By March 15, or the year before

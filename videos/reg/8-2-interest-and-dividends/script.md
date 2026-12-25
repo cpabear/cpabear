@@ -32,10 +32,10 @@ cards
 - @us :flag: The U.S. government ;; Taxed
 - @city :building: A state or a city ;; Not taxed
 note @flip At the state level, it runs the other way ;; Treasury interest is exempt from **state** income tax
-note @pab Some city bonds pay for private projects ;; Still tax exempt, but it can count for the AMT
+note @pab Some city bonds pay for private projects ;; Tax exempt if the project qualifies, but it can count for the AMT
 ```
 
-Start with the interest. When you earn interest, somebody borrowed your money, so ask who it was. [bank] If it was a bank, or a company, the interest is taxed. [us] If it was the U.S. government, it's still taxed. That surprises people. [city] But if it was a state, or a city, the federal return leaves it out. [flip] So why do people think that Treasury interest is tax free? Because their state doesn't tax it. Each government leaves the other one's interest alone. The exam gives you both, so read which return it's asking about. [pab] And some city bonds help to pay for a private project. That interest is left out, too, but it can come back for the alternative minimum tax.
+Start with the interest. When you earn interest, somebody borrowed your money, so ask who it was. [bank] If it was a bank, or a company, the interest is taxed. [us] If it was the U.S. government, it's still taxed. That surprises people. [city] But if it was a state, or a city, the federal return leaves it out. [flip] So why do people think that Treasury interest is tax free? Because their state doesn't tax it. Each government leaves the other one's interest alone. The exam gives you both, so read which return it's asking about. [pab] And some city bonds help to pay for a private project. If the project qualifies, that interest is left out, too, but it can come back for the alternative minimum tax.
 
 ## The first three forms (first)
 
@@ -175,7 +175,7 @@ recap
 - @r5 From a credit union? | @r5b Interest
 ```
 
-Here's what to ask. [r1] Who borrowed the money? If it's a state or a city, [r1b] the interest isn't taxed. [r2] If it's the Treasury, [r2b] it is, on the federal return. [r3] Was a bond bought between two payments? [r3b] Then take off what the buyer paid the seller for. [r4] For a dividend, how long did she own the stock? [r4b] It takes more than 60 days. [r5] And if it's from a credit union, [r5b] it's interest.
+Here's what to ask. [r1] Who borrowed the money? If it's a state or a city, [r1b] the interest isn't taxed. [r2] If it's the Treasury, [r2b] it is, on the federal return. [r3] Was a bond bought between two payments? [r3b] Then take off the interest that the buyer paid to the seller. [r4] For a dividend, how long did she own the stock? [r4b] It takes more than 60 days. [r5] And if it's from a credit union, [r5b] it's interest.
 
 ## Your turn (question)
 

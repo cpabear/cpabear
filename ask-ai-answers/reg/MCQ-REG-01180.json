@@ -27,9 +27,9 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01180.mcq-steps.v2",
+      "id": "MCQ-REG-01180.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **What counts.** A general partner's share of business income is self-employment income, and so is the result of a sole proprietorship. The $4,000 of dividends is investment income, so it stays out.\n2. **Combine the businesses.** Self-employment tax is figured per person, not per business, so the repair shop's loss offsets the partnership income: $72,000 - $18,000 = $54,000.\n3. **Net earnings.** The factor stands in for the deduction an employer gets for its half of payroll taxes: $54,000 × 92.35% = $49,869.\n4. **Rate.** Cole has no wages, and $49,869 is below the $184,500 wage base, so the full 15.3% applies.\n5. **Self-employment tax.** $49,869 × 15.3% = **$7,630**.\n\nThe most common slip is to tax the partnership income alone and ignore the shop's loss, which gives $10,173. Skipping the 92.35% factor gives $8,262, and adding the dividends gives $8,195.",
+      "text": "1. **What counts.** A general partner's share of business income is self-employment income, and so is the result of a sole proprietorship. The $4,000 of dividends is investment income, so it stays out.\n2. **Combine the businesses.** Self-employment tax is figured per person, not per business, so the repair shop's loss offsets the partnership income: $72,000 - $18,000 = $54,000.\n3. **Net earnings.** An employee pays no payroll tax on the half the employer pays, and the factor gives Cole the same treatment: $54,000 × 92.35% = $49,869.\n4. **Rate.** Cole has no wages, and $49,869 is below the $184,500 wage base, so the full 15.3% applies.\n5. **Self-employment tax.** $49,869 × 15.3% = **$7,630**.\n\nThe most common slip is to tax the partnership income alone and ignore the shop's loss, which gives $10,173. Skipping the 92.35% factor gives $8,262, and adding the dividends gives $8,195.",
       "followups": [
         "What is Cole's deduction for half of SE tax?",
         "What if Cole had $160,000 of wages too?",
@@ -42,6 +42,6 @@
   "versions": {
     "MCQ-REG-01180.mcq-explain-choices": 1,
     "MCQ-REG-01180.mcq-concept": 3,
-    "MCQ-REG-01180.mcq-steps": 2
+    "MCQ-REG-01180.mcq-steps": 3
   }
 }

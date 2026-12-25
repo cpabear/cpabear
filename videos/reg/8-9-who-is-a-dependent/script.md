@@ -64,9 +64,10 @@ table Who gets the child | <
 - @par+1 First | The one the child lived with longer
 - @hi If it's equal | The one with the higher income
 note @sign Divorced? The claim can be signed over ;; On **Form 8332**, to the other parent
+text @keep The one who signs can still be ==@keep+1.5 head of household==
 ```
 
-Now Tess, who's 11. She and her mother have lived with Grace all year. Tess is a niece, she's young enough, and she lives there, so she's Grace's qualifying child. But she's Nell's, too. They can't both have her, so there's a tie to break. [q1] A parent goes first. [n1] If Nell claims her, that's the end of it. [q2] If she doesn't, then Grace can, but only if her income's higher than Nell's. [n2] If it's lower, nobody gets Tess. But Grace makes $61,000, and Nell makes $22,000, [q3] so they get to choose. What if two parents want the same child? [par] Then it's the one that the child lived with longer. [hi] If it's equal, it's the one with the higher income. [sign] And if they're divorced, the parent that the child lives with can sign the claim over to the other one, on Form 8332.
+Now Tess, who's 11. She and her mother have lived with Grace all year. Tess is a niece, she's young enough, and she lives there, so she's Grace's qualifying child. But she's Nell's, too. They can't both have her, so there's a tie to break. [q1] A parent goes first. [n1] If Nell claims her, that's the end of it. [q2] If she doesn't, then Grace can, but only if her income's higher than Nell's. [n2] If it's lower, nobody gets Tess. But Grace makes $61,000, and Nell makes $22,000, [q3] so they get to choose. What if two parents want the same child? [par] Then it's the one that the child lived with longer. [hi] If it's equal, it's the one with the higher income. [sign] And if they're divorced, the parent that the child lives with can sign the claim over to the other one, on Form 8332. That moves the child tax credit. [keep] But the parent who signed can still be head of household.
 
 ## The rules for everybody else (relative)
 
@@ -143,7 +144,7 @@ svg h=550
 <g data-at="w"><circle cx="1186" cy="280" r="26" style="fill:var(--green);stroke:var(--text);stroke-width:4" /><text x="1276" y="272"  font-weight="500">Walter</text><text class="ax" x="1276" y="320" >Yes</text></g>
 ```
 
-So let's go around again. [o] Eli's a yes. He's in college, so his age is fine, and his job doesn't matter. [b] Bea and Nell are both a no. They're too old for one set, and they earn too much for the other. [i] Tess is a yes, if Nell lets Grace claim her. [f] Frank's a yes, because he lives there. [w] And Walter's a yes, because he has very little taxable income, and Grace pays for most of what he needs.
+So let's go around again. [o] Eli's a yes. He's in college, so his age is fine, and his job doesn't matter. [b] Bea and Nell are both a no. They're too old for one set, and they earn too much for the other. [i] Tess is a yes, if Nell lets Grace claim her. [f] Frank's a yes, because he lives there all year, with no income, and Grace supports him. [w] And Walter's a yes, because he has very little taxable income, and Grace pays for most of what he needs.
 
 ## Two sets of rules (recap)
 

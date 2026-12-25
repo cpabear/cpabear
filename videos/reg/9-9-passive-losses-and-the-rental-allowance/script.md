@@ -57,7 +57,7 @@ flow
 - @q3 (end) It is passive
 ```
 
-For a business, what counts as working there? There are seven tests, and you need only one. [t1] The famous one is more than 500 hours a year. [t2] Or you do nearly all of the work, however little that is. [t3] Or you put in more than 100 hours, and nobody else does more. [t4] It also counts if you passed in five of the last ten years. If you're a limited partner, only a few of these are open to you, and the main one is the 500 hours. So with 700 hours, June passes, right? [rent] [q1] Not for a rental. A rental is passive, no matter how many hours you put in. [q2] There's one way out, and it's for people whose main job is real estate. That takes more than half of all of your working hours, and more than 750 of them. June has a full-time job at a college, so that's not her. [q3] Her duplex is passive.
+For a business, what counts as working there? There are seven tests, and you need only one. [t1] The famous one is more than 500 hours a year. [t2] Or you do nearly all of the work, however little that is. [t3] Or you put in more than 100 hours, and nobody else does more. [t4] It also counts if you passed in five of the last ten years. If you're a limited partner, only a few of these are open to you, and the main one is the 500 hours. So with 700 hours, June passes, right? [rent] [q1] Not for a rental. A rental is passive, no matter how many hours you put in. [q2] There's one way out, and it's for people whose main job is real estate. That takes more than half of all of your working hours, and more than 750 of them. Even then, you have to pass one of the tests. June has a full-time job at a college, so that's not her. [q3] Her duplex is passive.
 
 ## The allowance (allowance)
 
@@ -70,7 +70,7 @@ cards
 --- @chart
 # The allowance fades from $100,000 to $150,000
 chart h=560 x=80..170 y=0..30000:5000 $ xt="80 $80, 100 $100, 130 $130, 150 $150, 170 $170"
-- @flat line green 80,25000 100,25000 at=81,26700 ;; The whole allowance
+- @flat line green 80,25000 100,25000 at=85,26700 ;; The whole allowance
 - @fall line green 100,25000 150,0 dur=2
 - @zero line green 150,0 170,0
 - @june dot dark 130,10000 at=131.5,11200 ;; June: $10,000

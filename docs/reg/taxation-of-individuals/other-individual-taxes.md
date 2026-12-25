@@ -21,7 +21,7 @@ This chapter covers them in that order: **self-employment tax**, the **additiona
 | Medicare (HI) | 2.9% | All earnings, with no cap |
 | **Total** | **15.3%** | |
 
-SE tax is computed on **92.35%** of net earnings from self-employment (for a sole proprietor, Schedule C net profit). The 92.35% factor stands in for the deduction an employer would get for its half of FICA. If the taxpayer also has W-2 wages, those wages use up part of the Social Security wage base first, so less SE income is exposed to the 12.4% portion. The 2.9% Medicare portion always applies in full. No SE tax is due if net earnings from self-employment (after the 92.35% factor) are less than \$400, a statutory amount that is not indexed.
+SE tax is computed on **92.35%** of net earnings from self-employment (for a sole proprietor, Schedule C net profit). The 92.35% factor (100% less 7.65%) leaves out the employer's half, because an employee pays no FICA tax on the half the employer pays. If the taxpayer also has W-2 wages, those wages use up part of the Social Security wage base first, so less SE income is exposed to the 12.4% portion. The 2.9% Medicare portion always applies in full. No SE tax is due if net earnings from self-employment (after the 92.35% factor) are less than \$400, a statutory amount that is not indexed.
 
 The taxpayer then deducts **half of the SE tax** as an adjustment to income on Schedule 1. That deduction lowers AGI but does not lower the earnings subject to SE tax.
 

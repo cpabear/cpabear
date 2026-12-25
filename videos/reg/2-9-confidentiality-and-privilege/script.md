@@ -32,7 +32,7 @@ table | Confidential | Privileged
 - @c Can a summons open it? | @c1 Yes | @c2 No
 ```
 
-First, two words that sound the same, and aren't. [a] Confidential is about [a1] what Hugo has to do. He can't go around talking about his clients. Privileged is about [a2] what Polar can do. It can refuse to hand something over, even in court. [b] Almost everything in that cabinet is confidential. [b1] That covers a lot. [b2] But very little of it is privileged, because federal law has no general privilege for what you tell your accountant. That surprises people, because they think it works like a lawyer. [c] And here's why it matters. If the IRS sends a valid summons, [c1] confidential isn't enough to say no. [c2] Privileged is.
+First, two words that sound the same, and aren't. [a] Confidential is about [a1] what Hugo has to do. He can't go around talking about his clients. Privileged is about [a2] what Polar can do. It can refuse to hand something over, even in court. [b] Almost everything in that cabinet is confidential. [b1] That covers a lot. [b2] But very little of it is privileged, because federal law has no general privilege for what you tell your accountant. That surprises people, because they think it works the way it does with a lawyer. [c] And here's why it matters. If the IRS sends a valid summons, [c1] confidential isn't enough to say no. [c2] Privileged is.
 
 ## The insurance agent (agent)
 

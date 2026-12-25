@@ -3,12 +3,12 @@
   "cards": [
     {
       "question": "reg-other-individual-taxes.self-employment-tax-rates",
-      "hash": "6b86cd6c75a6",
+      "hash": "3ad83e5b1a35",
       "answers": [
         {
-          "id": "reg-other-individual-taxes.self-employment-tax-rates.card-detail.v1",
+          "id": "reg-other-individual-taxes.self-employment-tax-rates.card-detail.v2",
           "preset": "card-detail",
-          "text": "An employee and an employer split Social Security and Medicare tax. A self-employed person has no employer, so that person pays both halves, and the rate is 15.3%. The two parts behave differently.\n\n- **Social Security, 12.4%.** It applies only up to a yearly wage base, which rises with inflation ($184,500 for 2026). Benefits are capped, so the tax is too. If the taxpayer also has a job, those wages use up the wage base first.\n- **Medicare, 2.9%.** It applies to every dollar, with no ceiling.\n\n**Why 92.35%?** An employer deducts its half of the tax, so an employee is never taxed on that half. The self-employed person gets matching treatment by leaving 7.65% of the profit out of the base: 100% - 7.65% = 92.35%.\n\n**The floor.** If earnings after the factor are under $400, no self-employment tax is due. The $400 is fixed by statute. The income is still subject to regular income tax.\n\nThe base is net profit, after business expenses, not gross receipts. A general partner's share of partnership income counts as well.\n\nTwo things are easily confused with this tax. Half of it is deductible as an adjustment to income, which is a second benefit and not the same as the 92.35% factor. And high earners may owe a separate 0.9% Medicare tax above a threshold.\n\nOn the exam, multiply by 92.35% before you compare earnings with the wage base or the $400 floor.",
+          "text": "An employee and an employer split Social Security and Medicare tax. A self-employed person has no employer, so that person pays both halves, and the rate is 15.3%. The two parts behave differently.\n\n- **Social Security, 12.4%.** It applies only up to a yearly wage base, which rises with inflation ($184,500 for 2026). Benefits are capped, so the tax is too. If the taxpayer also has a job, those wages use up the wage base first.\n- **Medicare, 2.9%.** It applies to every dollar, with no ceiling.\n\n**Why 92.35%?** The half an employer pays is not part of an employee's wages, so an employee pays no Social Security or Medicare tax on it. The self-employed person gets matching treatment by leaving 7.65% of the profit out of the base: 100% - 7.65% = 92.35%.\n\n**The floor.** If earnings after the factor are under $400, no self-employment tax is due. The $400 is fixed by statute. The income is still subject to regular income tax.\n\nThe base is net profit, after business expenses, not gross receipts. A general partner's share of partnership income counts as well.\n\nTwo things are easily confused with this tax. Half of it is deductible as an adjustment to income, which is a second benefit and not the same as the 92.35% factor. And high earners may owe a separate 0.9% Medicare tax above a threshold.\n\nOn the exam, multiply by 92.35% before you compare earnings with the wage base or the $400 floor.",
           "followups": [
             "How do wages from a job change the computation?",
             "Where is the deduction for half of the tax taken?",
@@ -18,7 +18,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-other-individual-taxes.self-employment-tax-rates.card-example.v2",
+          "id": "reg-other-individual-taxes.self-employment-tax-rates.card-example.v3",
           "preset": "card-example",
           "text": "Alex's dog-walking business has $20,000 of net profit. Alex has no other earnings.\n\n1. **Earnings subject to the tax.** $20,000 × 92.35% = $18,470. This is over $400 and far below the wage base.\n2. **Social Security.** $18,470 × 12.4% = $2,290.\n3. **Medicare.** $18,470 × 2.9% = $536.\n4. **Total.** $2,290 + $536 = **$2,826**.\n\nAlex's friend Kai made $420 at a weekend stall. $420 × 92.35% = $388, which is under $400, so Kai owes **no** self-employment tax. The $420 is still income for the regular income tax.\n\n**Change one fact.** Alex's business does very well and earns $300,000, and the wage base is $180,000. Earnings after the factor are $300,000 × 92.35% = $277,050. Social Security applies only to $180,000: $22,320. Medicare applies to all of it: $277,050 × 2.9% = $8,034. The total is $30,354, about 10% of the profit rather than 14%, because $97,050 of the earnings is above the ceiling for the larger part of the tax.",
           "followups": [
@@ -30,7 +30,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-other-individual-taxes.self-employment-tax-rates.card-matters.v2",
+          "id": "reg-other-individual-taxes.self-employment-tax-rates.card-matters.v3",
           "preset": "card-matters",
           "text": "Social Security and Medicare pay benefits based on work, so everyone who works has to pay in. For employees the system runs by itself. For the self-employed, nothing is withheld and nobody sends a reminder, and that is where the trouble starts.\n\nSuppose Dana leaves a job and earns $60,000 of net profit in the first year of consulting. Dana sets aside money for income tax at the old rate and thinks nothing more is due.\n\n- **Self-employment tax:** $60,000 × 92.35% × 15.3% = $8,478.\n- **Set aside for it:** $0.\n\nDana learns of it in April, when the money has been spent. There may be an underpayment penalty too, because this tax counts in the estimated payments due during the year.\n\nPrices suffer as well. If Dana matched the old hourly wage, the business is really paying Dana less, since an employer used to cover half of this tax.\n\nErrors in the other direction cost less but are common. A return that skips the 92.35% step overstates Dana's tax by 15.3% × $4,590 = $702. A return that applies Social Security above the wage base overpays 12.4 cents on each dollar over it.",
           "followups": [
@@ -44,9 +44,9 @@
       ],
       "versions": {
         "reg-other-individual-taxes.self-employment-tax-rates.card-plain": 1,
-        "reg-other-individual-taxes.self-employment-tax-rates.card-example": 2,
-        "reg-other-individual-taxes.self-employment-tax-rates.card-matters": 2,
-        "reg-other-individual-taxes.self-employment-tax-rates.card-detail": 1
+        "reg-other-individual-taxes.self-employment-tax-rates.card-example": 3,
+        "reg-other-individual-taxes.self-employment-tax-rates.card-matters": 3,
+        "reg-other-individual-taxes.self-employment-tax-rates.card-detail": 2
       }
     },
     {
@@ -54,9 +54,9 @@
       "hash": "308c93b926c3",
       "answers": [
         {
-          "id": "reg-other-individual-taxes.self-employment-tax-computation.card-detail.v2",
+          "id": "reg-other-individual-taxes.self-employment-tax-computation.card-detail.v3",
           "preset": "card-detail",
-          "text": "The computation has two parts that candidates often blend together: finding the tax, and then finding the deduction it produces.\n\n**The tax.** Net profit is first multiplied by 92.35%, because an employer would have deducted its half of these taxes. The 15.3% rate then covers Social Security (12.4%) and Medicare (2.9%). One combined rate works only because this owner's earnings are below the wage base and there are no wages from a job. If either fact changed, the two parts would have to be computed separately.\n\n**The deduction.** Half of the tax is an adjustment to income on Schedule 1. It matches the deduction an employer would take for its share. The owner gets it whether or not the owner itemizes, and it lowers AGI.\n\nThe deduction works in one direction only. It reduces income tax. It does not go back and reduce the net profit or the earnings that bear self-employment tax, so the $14,130 is final. It is also not a credit. The $7,065 reduces taxable income, and the tax saved depends on the owner's bracket.\n\nThe deduction is taken on Schedule 1 and not on Schedule C. The business profit stays at $100,000.\n\nOn the exam, check which amount is asked for. $14,130 is the tax, and $7,065 is the deduction. Both may appear among the choices, along with $15,300, the result of forgetting the factor.",
+          "text": "The computation has two parts that candidates often blend together: finding the tax, and then finding the deduction it produces.\n\n**The tax.** Net profit is first multiplied by 92.35%, because an employee pays no such tax on the half the employer pays. The 15.3% rate then covers Social Security (12.4%) and Medicare (2.9%). One combined rate works only because this owner's earnings are below the wage base and there are no wages from a job. If either fact changed, the two parts would have to be computed separately.\n\n**The deduction.** Half of the tax is an adjustment to income on Schedule 1. It matches the deduction an employer would take for its share. The owner gets it whether or not the owner itemizes, and it lowers AGI.\n\nThe deduction works in one direction only. It reduces income tax. It does not go back and reduce the net profit or the earnings that bear self-employment tax, so the $14,130 is final. It is also not a credit. The $7,065 reduces taxable income, and the tax saved depends on the owner's bracket.\n\nThe deduction is taken on Schedule 1 and not on Schedule C. The business profit stays at $100,000.\n\nOn the exam, check which amount is asked for. $14,130 is the tax, and $7,065 is the deduction. Both may appear among the choices, along with $15,300, the result of forgetting the factor.",
           "followups": [
             "What if the owner had wages from a job too?",
             "Is the 0.9% Medicare tax also half deductible?",
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-other-individual-taxes.self-employment-tax-computation.card-steps.v3",
+          "id": "reg-other-individual-taxes.self-employment-tax-computation.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the earnings subject to the tax.** $100,000 × 92.35% = **$92,350**. The factor stands in for the deduction an employer gets for its half.\n2. **Check the wage base.** The owner is below it and has no wages, so both parts of the rate apply to the full amount.\n3. **Apply the combined rate.** $92,350 × 15.3% = $14,129.55, or **$14,130**.\n4. **Find the deduction.** Half is an adjustment to income: $14,130 × 50% = **$7,065**.\n5. **Stop there.** The $7,065 lowers AGI. It does not lower the $92,350, so the tax is not computed again.\n\nThe parts can be checked separately: 12.4% × $92,350 = $11,451 and 2.9% × $92,350 = $2,678, which add up to $14,130 after rounding.\n\nAn easy mistake is to skip step 1: 15.3% × $100,000 = **$15,300**, which is $1,170 too much. The next is to subtract the deduction from the profit and compute the tax on $92,935, treating the deduction as a business expense.",
+          "text": "1. **Find the earnings subject to the tax.** $100,000 × 92.35% = **$92,350**. The factor leaves out the employer's half, which an employee is never taxed on.\n2. **Check the wage base.** The owner is below it and has no wages, so both parts of the rate apply to the full amount.\n3. **Apply the combined rate.** $92,350 × 15.3% = $14,129.55, or **$14,130**.\n4. **Find the deduction.** Half is an adjustment to income: $14,130 × 50% = **$7,065**.\n5. **Stop there.** The $7,065 lowers AGI. It does not lower the $92,350, so the tax is not computed again.\n\nThe parts can be checked separately: 12.4% × $92,350 = $11,451 and 2.9% × $92,350 = $2,678, which add up to $14,130 after rounding.\n\nAn easy mistake is to skip step 1: 15.3% × $100,000 = **$15,300**, which is $1,170 too much. The next is to subtract the deduction from the profit and compute the tax on $92,935, treating the deduction as a business expense.",
           "followups": [
             "What if net profit were $250,000?",
             "Which schedule reports the tax, and which the deduction?",
@@ -92,9 +92,9 @@
       ],
       "versions": {
         "reg-other-individual-taxes.self-employment-tax-computation.card-plain": 1,
-        "reg-other-individual-taxes.self-employment-tax-computation.card-steps": 3,
+        "reg-other-individual-taxes.self-employment-tax-computation.card-steps": 4,
         "reg-other-individual-taxes.self-employment-tax-computation.card-matters": 2,
-        "reg-other-individual-taxes.self-employment-tax-computation.card-detail": 2
+        "reg-other-individual-taxes.self-employment-tax-computation.card-detail": 3
       }
     },
     {
