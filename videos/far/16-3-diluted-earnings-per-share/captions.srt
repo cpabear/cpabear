@@ -543,128 +543,131 @@ Then add them one at a time, and stop
 when the next one would raise EPS.
 
 123
-00:07:00,938 --> 00:07:03,252
-Now you try one from the book.
+00:07:00,938 --> 00:07:05,818
+Now you try one from the book, and
+it's only the first step this time.
 
 124
-00:07:03,252 --> 00:07:06,267
-Bear Co. has stock options,
-convertible bonds,
+00:07:05,818 --> 00:07:09,258
+Cub Entertainment has stock
+options and warrants.
 
 125
-00:07:06,267 --> 00:07:09,812
-and some preferred stock
-that can't be converted.
+00:07:09,258 --> 00:07:11,898
+A warrant works just like an option.
 
 126
-00:07:09,972 --> 00:07:12,852
-There's one number in
-here that you don't need.
+00:07:11,898 --> 00:07:15,430
+You want the new shares, and
+you get two market prices,
 
 127
-00:07:12,852 --> 00:07:15,291
-Stop the video here, and work it out.
+00:07:15,430 --> 00:07:17,098
+so pick the right one.
 
 128
-00:07:23,991 --> 00:07:25,751
-Start with basic.
+00:07:17,098 --> 00:07:19,464
+Stop the video here, and work it out.
 
 129
-00:07:25,751 --> 00:07:35,111
-Net income of $750,000, minus $30,000
-of preferred dividends, is $720,000.
+00:07:28,164 --> 00:07:29,346
+Which price?
 
 130
-00:07:35,111 --> 00:07:39,871
-Over 300,000 shares, that's $2.40.
+00:07:29,346 --> 00:07:31,746
+The average, $50.
 
 131
-00:07:39,871 --> 00:07:43,591
-The preferred can't be converted,
-so we're done with it.
+00:07:31,746 --> 00:07:37,746
+Nobody would pay $55 for a $50
+share, so the warrants are out.
 
 132
-00:07:43,591 --> 00:07:46,231
-Next, the 20,000 options.
+00:07:37,746 --> 00:07:39,186
+Now the options.
 
 133
-00:07:46,231 --> 00:07:53,018
-At $30 each, they'd bring in $600,000,
-and at the average price of $40,
+00:07:39,186 --> 00:07:43,106
+That's 10,000 shares,
+if everybody uses them.
 
 134
-00:07:53,018 --> 00:07:55,871
-that buys back 15,000 shares.
+00:07:43,106 --> 00:07:49,426
+At $40 each, Cub would get
+$400,000, and at $50 a share,
 
 135
-00:07:55,871 --> 00:07:58,071
-So 5,000 are new.
+00:07:49,426 --> 00:07:51,546
+that buys back 8,000.
 
 136
-00:07:58,071 --> 00:08:00,631
-$2.36.
+00:07:51,546 --> 00:07:55,026
+Take those off, and only 2,000 are new.
 
 137
-00:08:00,631 --> 00:08:01,991
-Now the bonds.
+00:07:55,026 --> 00:07:56,786
+Now the wrong answers.
 
 138
-00:08:01,991 --> 00:08:10,071
-$50,000 of interest is $37,500 after
-tax, and they add 40,000 shares.
+00:07:56,786 --> 00:07:59,386
+1,500 puts the warrants in.
 
 139
-00:08:10,071 --> 00:08:17,431
-That's about 94 cents for each new
-share, well under $2.36, so they go in.
+00:07:59,386 --> 00:08:03,597
+They'd bring in enough cash to buy
+back more shares than they add,
 
 140
-00:08:17,431 --> 00:08:26,431
-$757,500, divided by
-345,000 shares, is $2.20.
+00:08:03,597 --> 00:08:05,186
+so they're antidilutive.
 
 141
-00:08:26,431 --> 00:08:31,351
-$2.09 adds the bond shares,
-but forgets the interest.
+00:08:05,186 --> 00:08:10,626
+3,750 uses $60, the price
+at the end of the year.
 
 142
-00:08:31,351 --> 00:08:37,031
-$2.10 adds all 20,000 option
-shares, with no buyback.
+00:08:10,626 --> 00:08:13,266
+At that price, the
+warrants look good, too.
 
 143
-00:08:37,031 --> 00:08:42,951
-And $2.18 buys back at
-$48, the year-end price.
+00:08:13,266 --> 00:08:15,906
+But the rule uses the average.
 
 144
-00:08:42,951 --> 00:08:45,126
-That was the number you didn't need.
+00:08:15,906 --> 00:08:19,316
+And 15,000 adds every
+option and every warrant,
 
 145
-00:08:45,826 --> 00:08:48,305
-That's diluted earnings per share.
+00:08:19,316 --> 00:08:23,907
+and forgets that Cub would use
+the cash to buy shares back.
 
 146
-00:08:48,305 --> 00:08:51,070
-The full chapter is free on cpabear.com,
+00:08:24,607 --> 00:08:27,086
+That's diluted earnings per share.
 
 147
-00:08:51,070 --> 00:08:55,425
+00:08:27,086 --> 00:08:29,851
+The full chapter is free on cpabear.com,
+
+148
+00:08:29,851 --> 00:08:34,206
 along with practice questions
 and a simulation on this topic.
 
-148
-00:08:55,425 --> 00:09:00,106
+149
+00:08:34,206 --> 00:08:38,887
 In the next video, we'll meet a business
 that only writes down cash as it
 
-149
-00:09:00,106 --> 00:09:03,825
+150
+00:08:38,887 --> 00:08:42,606
 comes and goes, and turn its
 books into accrual income.
 
-150
-00:09:03,825 --> 00:09:04,898
+151
+00:08:42,606 --> 00:08:43,678
 See you there.
