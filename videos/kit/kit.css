@@ -182,7 +182,7 @@ td .sub { display: block; }
 .plot .val { text-align: center; line-height: 1.2; font-weight: 500; white-space: nowrap; }
 .plot .lab { text-align: center; line-height: 1.2; }
 .legend { display: flex; gap: 1.6em; } .legend span { display: flex; align-items: center; gap: 0.4em; } .legend i { width: 0.8em; height: 0.8em; }
-svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; fill: var(--text); } svg.line .ax { fill: var(--quiet); } svg.line .sm { font-size: 0.9em; } svg.line .gr { stroke: var(--line); stroke-width: 2; }
+svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; } svg.line text:where(:not([fill])) { fill: var(--text); } svg.line .ax { fill: var(--quiet); } svg.line .sm { font-size: 0.9em; } svg.line .gr { stroke: var(--line); stroke-width: 2; }
 .tl { position: relative; }
 .tl > * { position: absolute; }
 .tl .axis { left: 0; right: 0; height: 4px; border-radius: 2px; background: var(--text); transform-origin: left center; }

@@ -149,7 +149,7 @@ columns h=370 $
 - @y Year 2 | 12500 | 15000
 - @y Year 3 | 12500 | 10000
 - @y Year 4 | 12500 | 5000
-note @s Four years of tax savings: $50,000 either way ;; @w But they are worth $1,883 more today
+note @s Four years of tax savings: $50,000 either way ;; @w But the faster savings are worth $1,883 more today
 ```
 
 One more thing about that tax shield. What if the tax law lets Kodiak take its depreciation faster? [y] It would save more tax in the first two years, and less in the last two. [s] Over four years, it's $50,000 either way. [w] But money that comes sooner is worth more, so the machine is worth about $1,900 more today. The total didn't change at all. The dates did.

@@ -181,4 +181,4 @@ Start with the margin. $45, minus $27, [a] is $18 a lantern. [b] The fixed costs
 
 ## Where to go next (outro)
 
-So the next time somebody wants to double a profit, find out how far past breakeven they are. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll go inside a workshop that has to put a price on a boat before it knows what the year will cost. [date] See you there.
+So the next time somebody wants to double a profit, find out how far past breakeven they are. [links] The full chapter is free on cpabear.com, along with its practice questions. [next] In the next video, we'll go inside a workshop that has to put a price on a boat before it knows what the year will cost. [date] See you there.

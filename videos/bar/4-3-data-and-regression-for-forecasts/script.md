@@ -4,6 +4,7 @@ title: Clean the data, // then read the regression
 subtitle: What a forecast can say, and what it can't
 bear: crystal-ball
 question: MCQ-BAR-00192
+links: Budgeting, Forecasting, and Projection: the chapter and its practice questions
 ---
 
 ## One mistyped month (hook)
@@ -68,7 +69,7 @@ chart h=620 x=0..20 y=0..1000:200 xt="0 0 days, 5 5, 10 10 days of rain, 15 15, 
 - @d+0.64 dot gray 15,480
 - @d+0.72 dot gray 16,600
 - @d+0.80 dot gray 17,570
-- @j dot green 5,910 ;; July: 910 umbrellas, 5 days of rain
+- @j dot green 5,910 at=5.6,880 ;; July: 910 umbrellas, 5 days of rain
 - @l line gray 0,355 20,527 at=13.2,680 ;; R square 0.04
 --- @f
 # Fixed, the dots line up
@@ -125,10 +126,10 @@ On the exam, you'll get a table that looks like this, and you'll have to know wh
 
 ```screen
 # Three ways to ask too much of it
-list
-- @a Too far out ;; Cub's months had 4 to 17 days of rain, so don't ask about 28
-- @b What caused what ;; They move together, and that's all it knows
-- @c Too many drivers ;; R square never goes down when you add one
+cards
+- @a :ruler: Too far out ;; Stay in 4 to 17 days
+- @b :umbrella: What caused what ;; It only sees them move together
+- @c :layers-plus: Too many drivers ;; R square never goes down
 ```
 
 So what can't it tell you? [a] First, don't go outside of the data. Cub's months had between 4 and 17 days of rain. What happens in a month with 28? The formula will give you a number, but maybe by then, everybody already has an umbrella. [b] Second, it doesn't know what caused what. It just sees two things moving together. You know that umbrellas don't make it rain. The regression doesn't. [c] And third, be careful when somebody adds more drivers. R square never goes down when you add one, even if it's useless. So a higher R square isn't always a better model.
@@ -147,10 +148,12 @@ table tight Cub's two models | Rain | Rain and posts
 countdown Which one, and why?
 --- @go
 # No, the posts add nothing
-list
-- @g1 The p-value is 0.559 ;; That's far above 0.05
-- @g2 Adjusted R square went down ;; It charges you for each driver you add
-- @g3 So use the simple one ;; It isn't proof that posts never work
+table Cub's two models | Rain | Rain and posts
+- R square | 0.899 | 0.903
+- (hl@g2) Adjusted R square | 0.889 | 0.882
+- P-value, rain | 0.000 | 0.000
+- (hl@g1) P-value, posts | | 0.559
+note @g3 Use the simple one ;; It isn't proof that posts never work
 ```
 
 That's your turn. Somebody at Cub adds a second driver, the number of posts it made online each month. [t1] R square was 0.899, [t1b] and now it's 0.903, so it went up. [t2] There's also a line called adjusted R square. It was 0.889, [t2b] and now it's 0.882. [t3] The p-value for rain [t3b] is the same. [t4] For the posts, it's 0.559. Should Cub use the new model? [stop] Stop the video here, and think about it. [pause 8] [go] It shouldn't. [g1] The p-value for the posts is way over 0.05, so there's no sign that they predict anything. [g2] And adjusted R square went down. It charges you for every driver, so it only goes up if the new one is worth it. When you compare models, that's the one to look at. [g3] So Cub should stay with the simple one. That doesn't prove that posts never sell an umbrella. This data just doesn't show it.
@@ -189,7 +192,7 @@ answers
 - @x3 A month with 9,000 orders... ;; Outside the data
 ```
 
-[r] R square is 0.64, so orders explain 64% of the variation in shipping cost. [ok] That's the first one, and it's almost word for word what we said about the rain. [x1] The correlation isn't 0.64. It's the square root, so it's 0.80. [x2] The other 36% isn't fixed cost. It's the part that orders don't explain. [i] The fixed part is the intercept, $6,000. [c] And the one with 9,000 orders does the math right, at $4.20 an order. [o] But the data only goes from 2,000 to 5,000. [x3] So that forecast is far outside anything it's ever seen.
+[r] R square is 0.64. [ok] So orders explain 64% of the variation in shipping cost, and that's the answer. It's almost word for word what we said about the rain. [x1] The correlation isn't 0.64. It's the square root, so it's 0.80. [x2] The other 36% isn't fixed cost. It's the part that orders don't explain. [i] The fixed part is the intercept, $6,000. [c] And the one with 9,000 orders does the math right, at $4.20 an order. [o] But the data only goes from 2,000 to 5,000. [x3] So that forecast is far outside anything it's ever seen.
 
 ## Where to go next (outro)
 

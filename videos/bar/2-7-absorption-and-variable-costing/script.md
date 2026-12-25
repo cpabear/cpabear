@@ -52,7 +52,7 @@ So what does one sled cost? The variable costs are $20. The factory's fixed over
 ## Inside the warehouse (sleds)
 
 ```screen
-# A third of the factory's cost never became an expense
+# A third of the factory's cost isn't an expense yet
 svg h=500
 <building x="980" y="10" width="700" height="330" green="s3" />
 <g data-at="s1" data-fx="fade"><icon name="package" x="106" y="116" size="100" /><icon name="package" x="228" y="116" size="100" /><icon name="package" x="350" y="116" size="100" /><icon name="package" x="472" y="116" size="100" /><icon name="package" x="594" y="116" size="100" /><icon name="package" x="106" y="236" size="100" /><icon name="package" x="228" y="236" size="100" /><icon name="package" x="350" y="236" size="100" /><icon name="package" x="472" y="236" size="100" /><icon name="package" x="594" y="236" size="100" /><text x="56" y="410" font-weight="500">10,000 sleds, sold</text><text x="56" y="458" class="ax">$80,000 is in cost of goods sold</text></g>
@@ -131,7 +131,7 @@ note @tot Each adds up to $540,000 ;; The chart is in thousands
 note @cash Year 2 had a real cost ;; 5,000 × $20 to build unsold sleds
 ```
 
-Put the three years next to each other. [y1] The same in Year 1. [y2] Absorption is ahead by $40,000 in Year 2, [y3] and behind by $40,000 in Year 3. [tot] Over all three, both come to $540,000. So building inventory didn't make any money. It borrowed some from Year 3. [cash] And it wasn't free. Bear spent another $100,000 on wood and labor, for sleds that nobody had ordered. So if you pay managers for absorption income, you're paying them to fill the warehouse. That's why a lot of companies judge them on variable costing income. It moves only when sales do.
+Put the three years next to each other. [y1] The same in Year 1. [y2] Absorption is ahead by $40,000 in Year 2, [y3] and behind by $40,000 in Year 3. [tot] Over all three, both come to $540,000. So building inventory didn't make any money. It borrowed some from Year 3. [cash] And it wasn't free. Bear spent another $100,000 to build sleds that nobody had ordered. So if you pay managers for absorption income, you're paying them to fill the warehouse. That's why a lot of companies judge them on variable costing income. It moves only when sales do.
 
 ## A very slow year (normal)
 

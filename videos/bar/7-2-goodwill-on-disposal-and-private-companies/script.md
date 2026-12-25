@@ -48,23 +48,19 @@ journal Bear sells the food trucks
 text @why Leave out the goodwill, and the gain is **$100,000 too high**
 ```
 
-That's where the missing $100,000 went. Here's the entry. [j1] Bear gets $500,000 in cash. [j2] The net assets come off the books at $360,000. [j3] And $100,000 of goodwill comes off with them. So what Bear gave up was really on the books at $460,000. [j4] And the gain is $40,000. It makes sense, if you think about it. When Bear bought these restaurants, part of the price was for things like the name and the staff. The trucks were earning some of their money from that. [why] On the exam, a wrong answer will usually leave the goodwill out, and the gain comes out too high.
+That's where the missing $100,000 went. Here's the entry. [j1] Bear gets $500,000 in cash. [j2] The net assets come off the books at $360,000. [j3] And $100,000 of goodwill comes off with them. So what Bear gave up was really on the books at $460,000. [j4] And the gain is $40,000. It makes sense, if you think about it. When Bear bought these restaurants, part of the price was for the staff, and for everything working together. The trucks were earning some of their money from that. [why] On the exam, a wrong answer will usually leave the goodwill out, and the gain comes out too high.
 
 ## When the slice is not 25% (which)
 
 ```screen
 # Two questions before you cut
 flow
-- @q1 Is it a business? | @n1 No > @n1b No goodwill leaves
-- @q2 Was it ever part of the unit? | @n2 No > @n2b It takes its own goodwill, all of it
+- @q1 Is it a business? ;; @w A warehouse is not | @n1 No > No goodwill leaves
+- @q2 Was it ever part of the unit? ;; @c Not a stand that ran by itself | @n2 No > @c2 It takes its own goodwill
 - @e (end) It takes a share, by fair value
-[left 50]
-note @w A warehouse ;; @w2 Just an asset
-[right]
-note @c A coffee stand that ran by itself ;; @c2 Its $80,000 of goodwill goes
 ```
 
-You don't always cut a slice. Ask two questions first. [q1] Is the thing that you sold a business? Say that Bear sells a warehouse. [w] It's in the same unit, and the unit has goodwill. But a warehouse isn't a business. [w2] It's one asset. [n1b] So no goodwill leaves with it. The gain is just the price, less what the warehouse was on the books for. [q2] If it is a business, was it ever really part of the unit? Say that Bear bought a coffee stand last year. [c] It paid for $80,000 of goodwill, and put it in the restaurant unit. But it never combined anything. The stand kept its own staff and its own suppliers. [n2] Then Bear sells it. The restaurants never got any use out of that goodwill. [c2] So all $80,000 goes with the stand, [n2b] and you don't need a percentage. [e] Everything else gets the slice.
+You don't always cut a slice. Ask two questions first. [q1] Is the thing that you sold a business? Say that Bear sells a warehouse. [w] It's in the same unit, and the unit has goodwill. But a warehouse isn't a business. It's one asset. [n1] So no goodwill leaves with it. The gain is just the price, less what the warehouse was on the books for. [q2] If it is a business, was it ever really part of the unit? Say that Bear bought a coffee stand last year. It paid for $80,000 of goodwill, and put it in the restaurant unit. [c] But it never combined anything. The stand kept its own staff and its own suppliers. Then [n2] Bear sells it. The restaurants never got any use out of that goodwill. [c2] So all $80,000 goes with the stand, and you don't need a percentage. [e] Everything else gets the slice.
 
 ## Try the catering business (try)
 
@@ -99,19 +95,18 @@ chart h=600 x=0..10 y=0..480000:120000 $ xt="0 Bought, 5 Year 5, 10 Year 10"
 - @pub line gray 0,480000 10,480000 at=6.2,440000 ;; Public company
 - @pri line green 0,480000 10,0 at=4.6,300000 ;; Grizzly
 [right]
-journal Each year
-- @j1 Dr Amortization expense | 48,000
-- @j2 Cr Goodwill | 48,000
+note @j1 Amortization expense ;; $48,000 a year
+note @j2 The credit ;; Straight to goodwill
 --- @rules
 # One choice makes the work much lighter
-table | Public | Private, if it chooses
-- @r1 Amortize? | No | Straight-line, 10 years or less
-- @r2 When to test | Every year, and on a sign | Only on a sign
-- @r3 What to test | The reporting unit | The unit, or the whole company
+table | Public | Private, by choice
+- @r1 Amortize? | No | 10 years or less
+- @r2 When to test | Every year, or a triggering event | Only a triggering event
+- @r3 What to test | The unit | The unit, or the whole company
 - @r4 The loss | @r4 The gap, up to goodwill | @r4 The same
 ```
 
-So that's one way for goodwill to leave. Here's another. Say that Grizzly Inc. buys a company, and it has $480,000 of goodwill. [pub] If Grizzly were public, that would sit on the books at $480,000 until something went wrong. But Grizzly is private, so it has a choice. [pri] It can amortize goodwill in a straight line, over 10 years. [j1] That's $48,000 a year, [j2] and the credit goes right to goodwill. It can use less than 10 years if it can show that a shorter life makes more sense. It can never use more. [rules] [r1] So that's the first difference. [r2] The second one saves even more work. A public company tests every year, no matter what. If Grizzly makes this choice, it only tests when there's a sign that something's wrong. [r3] And it can test the whole company at once, not one unit at a time. [r4] If it does find a loss, it works the way that you know. It's carrying amount less fair value, and never more than the goodwill.
+So that's one way for goodwill to leave. Here's another. Say that Grizzly Inc. buys a company, and it has $480,000 of goodwill. [pub] If Grizzly were public, that would sit on the books at $480,000 until something went wrong. But Grizzly is private, so it has a choice. [pri] It can amortize goodwill in a straight line, over 10 years. [j1] That's $48,000 a year, [j2] and the credit goes right to goodwill. It can use less than 10 years if it can show that a shorter life makes more sense. It can never use more. [rules] [r1] So that's the first difference. [r2] The second one saves even more work. A public company tests every year, no matter what. If Grizzly makes this choice, it only tests when there's a triggering event. That's a sign that something's wrong, like the ones that we saw in the last video. [r3] And it can test the whole company at once, not one unit at a time. [r4] If it does find a loss, it works the way that you know. It's carrying amount less fair value, and never more than the goodwill.
 
 ## The second choice (fold)
 
@@ -125,14 +120,15 @@ table What Grizzly bought | Kept apart | Folded in
 - (hl@t5b) @t5 Goodwill | $480,000 | @t5b $600,000
 --- @link
 # The second choice needs the first
-table Fold in the intangibles? | Amortize goodwill? | Allowed?
-- @c1 No | No | @c1 Yes
-- @c2 No | Yes | @c2 Yes
-- @c3 Yes | Yes | @c3 Yes
-- (hl@c4b) @c4 Yes | No | @c4b! No
+tree
+- @link Does it amortize goodwill?
+  - @c1 No ;; It keeps the intangibles apart
+  - @c2 Yes
+    - @c2 It keeps them apart
+    - @c3 ==@c4b It folds some of them in==
 ```
 
-There's a second choice, and the exam likes to mix up the two. When Grizzly buys a company, it has to put a value on things like customer contracts. That's slow, and it costs money. So a private company can skip some of it. [t1] Here's what Grizzly bought. [t3] Some of the contracts can't be sold apart from the business. [t3b] So they can go into goodwill. [t4] So can a noncompete agreement. [t4b] That's a promise from the old owner to stay out of the market. [t2] But look at the customer list. Grizzly could sell that by itself, [t2b] so it has to stay separate. [t5b] Goodwill goes up to $600,000. [link] Now, how do the two choices fit together? [c1] Grizzly can skip both. [c2] It can amortize goodwill, and still keep every intangible apart. [c3] It can do both. [c4] But can it fold in the intangibles, and not amortize? [c4b] No. It could hide those contracts in goodwill, and never charge a dollar of them to expense. So the second choice only comes with the first.
+There's a second choice, and the exam likes to mix up the two. When Grizzly buys a company, it has to put a value on things like customer contracts. That's slow, and it costs money. So a private company can skip some of it. [t1] Here's what Grizzly bought. [t3] Some of the contracts can't be sold apart from the business. [t3b] So they can go into goodwill. [t4] So can a noncompete agreement. [t4b] That's a promise from the old owner to stay out of the market. [t2] But look at the customer list. Grizzly could sell that by itself, [t2b] so it has to stay separate. [t5] So instead of $480,000 of goodwill, [t5b] Grizzly has $600,000. [link] Now, how do the two choices fit together? [c1] Grizzly can skip both. [c2] It can amortize goodwill, and still keep every intangible apart. [c3] Or it can do both. But can it fold in the intangibles, and not amortize? [c4b] No. Those contracts would have been amortized, and now they'd just sit there in goodwill. So the second choice only comes with the first.
 
 ## Before you answer (recap)
 

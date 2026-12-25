@@ -10,7 +10,8 @@ links: State and Local Taxation: the chapter, its practice questions, and a simu
 
 ```screen
 # Why would State A choose this?
-columns h=430 $ State A's part of a $1,000,000 profit
+cap State A's part of Kodiak's $1,000,000
+columns h=400 $
 - @h1 The old formula | 700000
 - @h2 green The new formula | 500000
 ```
@@ -83,7 +84,7 @@ svg h=440
 <text data-at="c1+0.8" x="835" y="50" text-anchor="middle">$500,000 of canoes</text>
 <text class="ax" data-at="c2" x="1560" y="264" text-anchor="middle">Protected</text>
 <road y="146" from="1400" to="270" class="green" data-at="c3" />
-<text data-at="c3" x="835" y="216" text-anchor="middle" fill="var(--green-text)" font-weight="500">Thrown back to State A</text>
+<text data-at="c3" x="835" y="216" text-anchor="middle" style="fill:var(--green-text)" font-weight="500">Thrown back to State A</text>
 <g data-at="c4"><text x="0" y="370">Everywhere stays at $5,000,000</text></g>
 <g data-at="c5"><text x="0" y="430">Only if State A has this rule</text></g>
 ```

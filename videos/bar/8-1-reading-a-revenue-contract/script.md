@@ -3,6 +3,7 @@ number: 8.1
 title: One contract, // read line by line
 subtitle: Seven lines, and which one decides what
 bear: books
+links: Revenue Recognition: the chapter, its practice questions, and a simulation
 ---
 
 ## Seven lines (hook)
@@ -28,7 +29,7 @@ This is a contract between Kodiak and Panda Industries. [lic] Kodiak supplies th
 
 ```screen
 # Two of the four promises are really one
-svg h=560
+svg h=580
 <g data-at="a1"><icon name="app-window" x="640" y="0" size="68" /><text x="640" y="124" text-anchor="middle" font-weight="500">Software</text></g>
 <g data-at="a2"><icon name="wrench" x="930" y="0" size="68" /><text x="930" y="124" text-anchor="middle" font-weight="500">Changes</text></g>
 <g data-at="a3"><icon name="graduation-cap" x="1220" y="0" size="68" /><text x="1220" y="124" text-anchor="middle" font-weight="500">Course</text></g>
@@ -41,17 +42,17 @@ svg h=560
 <text data-at="c" x="1220" y="330" text-anchor="middle">Yes</text>
 <text data-at="s" x="1510" y="330" text-anchor="middle">Yes</text>
 <g data-at="n"><text x="0" y="454">Obligations</text></g>
-<bar x="520" y="412" width="530" class="green" data-at="m2" /><text data-at="m2" x="785" y="520" text-anchor="middle" font-weight="500">1</text>
-<bar x="1110" y="412" width="220" class="gray" data-at="c" /><text data-at="c" x="1220" y="520" text-anchor="middle" font-weight="500">2</text>
-<bar x="1400" y="412" width="220" class="gray" data-at="s" /><text data-at="s" x="1510" y="520" text-anchor="middle" font-weight="500">3</text>
+<bar x="520" y="412" width="530" class="green" data-at="m2" /><text data-at="m2" x="785" y="546" text-anchor="middle" font-weight="500">1</text>
+<bar x="1110" y="412" width="220" class="gray" data-at="c" /><text data-at="c" x="1220" y="546" text-anchor="middle" font-weight="500">2</text>
+<bar x="1400" y="412" width="220" class="gray" data-at="s" /><text data-at="s" x="1510" y="546" text-anchor="middle" font-weight="500">3</text>
 --- @what
 # One word would make it four
 [left 46]
 image robots 4:3 ;; A programmer at a laptop on a warehouse floor, testing new code on a small wheeled robot that is carrying a box
 [right]
 table If the contract says | Obligations
-- @w1 Rewritten for Panda's robots | 3
-- @w2 Installed for Panda | @w3 4
+- @w1 "Rewritten" | 3
+- @w2 "Installed" | @w3 4
 ```
 
 In FAR, you learned the five steps. On BAR, nobody tells you which step you're on. So start by counting promises. [a1] There's the software, [a2] the changes, [a3] the course, [a4] and the support. Four promises. But a promise is a performance obligation only if it's distinct, and that takes two yeses. [t1] First, could Panda use it on its own, or with something it can easily get? [t1y] Yes, for all four. The software runs without the changes, and other firms could write them. [t2] The second test is the hard one. In this deal, is it separate from the other promises? [m] Look at the changes. They rewrite the very thing that Panda is buying. So those two are really one thing, [n] [m2] a system that runs Panda's robots. One obligation. [c] The course is a standard one that Kodiak sells separately. That's two. [s] So is the support, and that's three. [what] Now watch how much one word matters. [w1] This contract says "rewritten." [w2] Suppose it said "installed." Routine setup doesn't change the software, and any other firm could do it. [w3] Then all four would be distinct.
@@ -101,13 +102,13 @@ Now split it. For that, you need what Kodiak charges when it sells each one alon
 
 ```screen
 # The last line decides when
-[left 52]
-doc Agreement ;; Kodiak Corp. and Panda Industries
-- Changes | For Panda's robots
-- (hl@can) If canceled | Panda pays for work to date
+[left 60]
+doc Agreement
+- Rewritten to run Panda's robots
+- (hl@can) If canceled, Panda pays for work to date
 [right]
 list ticks
-- (v@no) @no No other use ;; It runs only Panda's robots
+- (v@no) @no No other use ;; Made for Panda's robots
 - (v@pay) @pay A right to payment ;; For the work done so far
 [full]
 eq @y $480,000 | @y2 × 75% | @y3 **= $360,000**

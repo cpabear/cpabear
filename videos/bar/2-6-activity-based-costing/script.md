@@ -43,14 +43,14 @@ svg h=500
 <g data-at="r1" data-fx="fade"><text x="0" y="44" font-weight="500">City bike</text><text x="0" y="92" class="ax">One run</text><icon name="wrench" x="400" y="10" size="80" /></g>
 <g data-at="r2" data-fx="fade"><bar x="480" y="12" width="1200" class="gray" /></g>
 <g data-at="r2" data-fx="fade"><text x="480" y="142" class="ax">450 bikes</text></g>
-<g data-at="r3" data-fx="fade"><text x="480" y="190" font-weight="500">$2,000 ÷ 450 = about $4 a bike</text></g>
+<g data-at="r3" data-fx="fade"><text x="480" y="190" font-weight="500">About $4 a bike</text></g>
 <g data-at="q1" data-fx="fade"><text x="0" y="314" font-weight="500">Racing bike</text><text x="0" y="362" class="ax">One run</text><icon name="wrench" x="400" y="280" size="80" /></g>
 <g data-at="q2" data-fx="fade"><rect x="480" y="282" width="45" height="76" fill="var(--tint)" /><rect x="480" y="282" width="45" height="5" fill="var(--green)" /></g>
-<g data-at="q2" data-fx="fade"><text x="480" y="412" class="ax">About 17 bikes</text></g>
-<g data-at="q3" data-fx="fade"><text x="480" y="460" font-weight="500">$2,000 ÷ 17 = about $120 a bike</text></g>
+<g data-at="q2" data-fx="fade"><text x="480" y="412" class="ax">16 or 17 bikes</text></g>
+<g data-at="q3" data-fx="fade"><text x="480" y="460" font-weight="500">About $120 a bike</text></g>
 ```
 
-Let's look at one piece of it. Before each run, somebody has to set up the machines. That costs $2,000, and it doesn't matter how many bikes come after it. [r1] The City bike is made in long runs. One setup, [r2] and then 450 bikes. [r3] That's about $4 a bike. [q1] The Racing bike is made to order, a few at a time. It needs the same setup, [q2] and then there are about 17 bikes. [q3] So each of those carries about $120. That's $120 for the setups alone, and Panda was charging it $60 for everything. An hour of labor can't tell you that, because the hour isn't what causes the cost.
+Let's look at one piece of it. Before each run, somebody has to set up the machines. That costs $2,000, and it doesn't matter how many bikes come after it. [r1] The City bike is made in long runs. One setup, [r2] and then 450 bikes. [r3] That's about $4 a bike. [q1] The Racing bike is made to order, a few at a time. It needs the same setup, [q2] and then there are only 16 or 17 bikes. [q3] So each of those carries about $120. That's $120 for the setups alone, and Panda was charging it $60 for everything. An hour of labor can't tell you that, because the hour isn't what causes the cost.
 
 ## Follow the activity (pools)
 
@@ -78,7 +78,7 @@ svg h=600
 <g data-at="s4" data-fx="fade"><text x="0" y="538" font-weight="500">Design changes</text><rect x="360" y="488" width="1140" height="72" fill="var(--track)" /></g><g data-at="s4+0.4" data-fx="fade"><rect x="360" y="488" width="665" height="72" fill="var(--tint)" /><rect x="1020" y="488" width="5" height="72" fill="var(--green)" /><text x="1680" y="538" text-anchor="end" font-weight="500">58%</text></g>
 ```
 
-Now ask how much of each activity the Racing bike used. [s0] It has 10% of the labor hours, so that's the share of overhead it was getting. [s1] It has 10% of the machine hours, too, so for the machining, the old rate wasn't bad. [s2] But look at the setups. 60 out of 80. That's 75%, for a tenth of the bikes. [s3] It takes a quarter of the material moves, [s4] and more than half of the design changes, because racers always want something new. So a rate based on hours sent most of those costs to the City bike, and the City bike didn't cause them.
+Now ask how much of each activity the Racing bike used. [s0] It has 10% of the labor hours, so that's the share of overhead it was getting. [s1] It has 10% of the machine hours, too, so for the machining, the old rate wasn't bad. [s2] But look at the setups. 60 out of 80. That's 75%, for a tenth of the bikes. [s3] It takes a quarter of the material moves, [s4] and more than half of the design changes, because racers always want something new. So a rate based on hours sent 90% of all of it to the City bike, and the City bike didn't cause nearly that much.
 
 ## Your turn (try)
 

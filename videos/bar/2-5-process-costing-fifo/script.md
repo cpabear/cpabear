@@ -123,16 +123,16 @@ So why are they different? Look at what conversion cost in each month. [w1] In M
 ```screen
 # Done, or still to do?
 [left 58]
-table tight Canning, in May | Gallons
+table tight Canning, in August | Gallons
 - @p1 At the start, 20% done | 500
 - @p2 Started and completed | 1,000
 - @p3 At the end, 40% done | 300
 - (total) @p4! FIFO units of conversion | 1,520
 [right]
-countdown How many equivalent units did May add?
+countdown How many equivalent units did August add?
 ```
 
-Try one yourself. It's May, and we're in the Canning Department. [p1] It starts with 500 gallons that are 20% done. [p2] It starts and completes another 1,000. [p3] And at the end, it has 300 that are 40% done. How many equivalent units of conversion are there, the FIFO way? [stop] Stop the video here, and work it out. [pause 8] The first 500 were 20% done, so May did the other 80%. That's 400. Then 1,000, and then 40% of 300, which is 120. [p4] 1,520. If you got 1,220, you used the 20%, and that's April's work. For the gallons at the start, you want what was left to do. For the gallons at the end, you want what's been done.
+Try one yourself. It's August now, and we're in the Canning Department. [p1] It starts with 500 gallons that are 20% done. [p2] It starts and completes another 1,000. [p3] And at the end, it has 300 that are 40% done. How many equivalent units of conversion are there, the FIFO way? [stop] Stop the video here, and work it out. [pause 8] The first 500 were 20% done, so August did the other 80%. That's 400. Then 1,000, and then 40% of 300, which is 120. [p4] 1,520. If you got 1,220, you used the 20%, and that's July's work. For the gallons at the start, you want what was left to do. For the gallons at the end, you want what's been done.
 
 ## Side by side (recap)
 

@@ -41,10 +41,10 @@ Cub builds every boat to order, so it uses job order costing. Each boat is a job
 columns h=470 $
 - @j gray January's boat: $35 an hour × 40 | 1400
 - @u gray June's boat: $15 an hour × 40 | 600
-note @w Same boat, same 40 hours ;; Only the heating bill and the calendar changed
+note @w Same boat, same 40 hours ;; Only the month changed
 ```
 
-Why not use the real overhead? Well, you'd have to wait for it. Cub could do it month by month, but look at what that does. [j] In January, the heat is on all day, and there aren't many orders. The overhead comes to $35 for every hour of work, so a boat that takes 40 hours gets $1,400. [u] In June, there's no heating bill, and the workshop is full. Now it's $15 an hour, and the boat gets $600. [w] But it's the same boat. The only difference is the weather. You can't set prices like that. So Cub uses one rate for the whole year, and it sets that rate before the year begins.
+Why not use the real overhead? Well, you'd have to wait for it. Cub could do it month by month, but look at what that does. [j] In January, the heat is on all day, and there aren't many orders. The overhead comes to $35 for every hour of work, so a boat that takes 40 hours gets $1,400. [u] In June, there's no heating bill, and the workshop is full. Now it's $15 an hour, and the boat gets $600. [w] But it's the same boat. The only difference is the month. You can't set prices like that. So Cub uses one rate for the whole year, and it sets that rate before the year begins.
 
 ## The rate (rate)
 
@@ -79,7 +79,7 @@ Back to the boat. [m] $1,500 of materials, [l] and 40 hours of labor, at $25. [o
 ## December (ledger)
 
 ```screen
-# Two sides of overhead that never agree
+# Two sides of overhead that rarely agree
 [left 68]
 tacct Manufacturing overhead
 - @g left Glue, varnish | 9,000
