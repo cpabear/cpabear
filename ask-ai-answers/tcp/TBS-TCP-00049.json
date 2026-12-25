@@ -3,45 +3,45 @@
   "hash": "a0cf4b6a406e",
   "answers": [
     {
-      "id": "TBS-TCP-00049.tbs-concept.v2",
+      "id": "TBS-TCP-00049.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A sale of a business is a separate sale of each asset, and each asset keeps its own character.\n\n- **Allocation.** Under the residual method, the price is assigned to the assets class by class up to fair value. Goodwill takes what is left.\n- **Ordinary items.** Cash-method receivables, inventory, §1245 recapture and a covenant not to compete give ordinary income.\n- **Building and land.** Business real property is §1231 property. Straight-line depreciation causes no §1250 recapture.\n- **Goodwill.** Self-created goodwill gives the seller capital gain.\n- **Buyer.** Goodwill and a covenant are both amortized over 15 years.\n\nHere the allocation in the agreement drives every gain. See [Character: Apply the Rules in Order](/tcp/property-transactions/how-to-review-asset-disposition-schedules#character-apply-the-rules-in-order).",
+      "text": "Selling a business is not one sale. The tax law sees a separate sale of each asset, so the single price has to be divided, and each gain is taxed by the kind of asset it came from.\n\n- **Dividing the price.** Section 1060 requires the residual method. The price fills seven classes in order, each only up to the fair market value of its assets: cash, actively traded securities, receivables, inventory, then equipment and real estate, then identifiable intangibles such as a covenant not to compete. Whatever is left is goodwill.\n- **Receivables and inventory.** An accrual-method seller has already reported the income in its receivables, so they have basis. A cash-method seller has not, so they have none, and the sale brings in income that was never taxed. Inventory is held for customers, so its profit is not capital gain.\n- **Equipment.** Under §1245, gain is ordinary up to all the depreciation taken. Only gain above that is §1231 gain.\n- **Buildings.** Section 1250 recaptures only depreciation beyond straight-line. The rest is §1231 gain. For an individual, the part that comes from straight-line depreciation can be taxed at up to 25%.\n- **Covenant and goodwill.** A covenant pays the seller to stay out of the business, which is closer to pay for work than to a sale of property. Goodwill the seller built is a capital asset. Goodwill the seller bought and amortized is §1231 property, and §1245 recaptures the amortization.\n- **The buyer.** A covenant and goodwill acquired with a business are both §197 intangibles, written off over 15 years whatever the covenant's own term.\n\nFor Odalys, the character of each gain turns on her accounting method, how each asset was depreciated, and who created the goodwill. See [Selling a Whole Business](/tcp/property-transactions/how-to-review-asset-disposition-schedules#selling-a-whole-business).",
       "followups": [
-        "Which asset classes come before goodwill?",
-        "Why is a covenant payment ordinary income?",
-        "Must the buyer and seller agree on the allocation?"
+        "Does a written allocation bind both buyer and seller?",
+        "How does the §1231 lookback rule work?",
+        "What if the buyer had taken over a mortgage?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00049.tbs-steps.v2",
+      "id": "TBS-TCP-00049.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Goodwill (first table, B2).** Under the residual method, goodwill takes what is left. First allocate to receivables $60,000, inventory $90,000, and the covenant $50,000. The equipment, building and land take $210,000 + $380,000 + $120,000 = $710,000. The total is $910,000, so goodwill gets $1,200,000 - $910,000 = $290,000.\n2. **Equipment and building gains (B3, B4).** Each gain is the Schedule A price minus adjusted basis. The equipment's is $210,000 - $140,000 = $70,000, and the building's is $380,000 - $255,000 = $125,000.\n3. **Ordinary income (B5).** The inventory gain is $90,000 - $70,000 = $20,000. Add receivables $60,000, that $20,000, equipment recapture $70,000 and the covenant $50,000, for $200,000.\n4. **Receivables (second table, B2).** They have no basis under the cash method, so choose ordinary income, not recapture.\n5. **Equipment (B3).** The gain is below the $160,000 depreciation, so choose §1245 recapture.\n6. **Building (B4).** It was depreciated straight-line, so there is no excess to recapture. Choose §1231 gain.\n7. **Covenant and goodwill (B5, B6).** The covenant pays Odalys to stay out of the business, much like pay for services, so it is ordinary income, not recapture. Goodwill she built since 2005 is a capital asset that was never amortized, so it is long-term capital gain.\n8. **Lattice's request (third table, B2).** Moving $150,000 turns capital gain into ordinary income. Choose that answer, since Lattice amortizes both over 15 years anyway.",
+      "text": "1. **Goodwill (first table, B2).** Fill the classes in order with the Schedule A values. Odalys keeps her cash, so that class is empty. Receivables take $60,000 and inventory $90,000. Equipment, building, and land take $210,000 + $380,000 + $120,000 = $710,000, and the agreement gives the covenant $50,000. That is $60,000 + $90,000 + $710,000 + $50,000 = $910,000, so goodwill gets $1,200,000 - $910,000 = **$290,000**. The customer relationships have no separate value, so they stay in goodwill.\n2. **Equipment gain (B3).** Take the Schedule A value less the adjusted basis in the tax records: $210,000 - $140,000 = **$70,000**.\n3. **Building gain (B4).** $380,000 - $255,000 = **$125,000**. The land is a separate asset with its own $20,000 gain, so leave that out.\n4. **Total ordinary income (B5).** Add the receivables ($60,000 with no basis), the inventory profit ($90,000 - $70,000 = $20,000), the equipment gain, and the covenant: $60,000 + $20,000 + $70,000 + $50,000 = **$200,000**.\n5. **Receivables (second table, B2).** Odalys uses the cash method, so she never reported this income. Choose **Ordinary income, not recapture**: receivables are not depreciated, so there is nothing to recapture.\n6. **Equipment (B3).** The $70,000 gain is less than the $160,000 of depreciation, so all of it is **Ordinary income from §1245 recapture**. None is left over as §1231 gain.\n7. **Building (B4).** It was depreciated straight-line, so §1250 has no excess to recapture. Choose **§1231 gain**. The $95,000 that comes from depreciation may be taxed at up to 25%, but that is a rate, not ordinary recapture.\n8. **Covenant (B5).** The $50,000 pays Odalys for staying out of the business: **Ordinary income, not recapture**.\n9. **Goodwill (B6).** She built it herself from 2005 and never amortized it, so it is a capital asset held more than a year: **Long-term capital gain**.\n10. **Lattice's request (third table, B2).** Choose the answer in which **$150,000 of long-term capital gain becomes ordinary income and Lattice still amortizes both amounts over 15 years**. The bookkeeper's $635,000 is the total gain: $1,200,000 less total basis of $565,000. That total would not change, but it is not all capital gain. Ordinary income would rise from $200,000 to $350,000, and Lattice's write-off would be no faster, because §197 ignores the covenant's 5-year term.",
       "followups": [
-        "How much of the building gain is taxed at 25%?",
-        "Why is there no recapture on the receivables?",
-        "What if the goodwill had been purchased?"
+        "What if the equipment had sold for more than it cost?",
+        "What if Odalys had net §1231 losses in earlier years?",
+        "What if Odalys had bought the goodwill and amortized it?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00049.tbs-exhibits.v1",
+      "id": "TBS-TCP-00049.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Asset Purchase Agreement Excerpts.** It shows what was sold, what Odalys keeps, the $50,000 covenant and the $1,200,000 price. Use the allocation clause for the goodwill row, and keep in mind the agreement was signed as drafted.\n\n**Schedule A: Appraised Values.** These are the prices allocated to each listed asset. The note on customer relationships tells you what belongs with goodwill.\n\n**Seller's Tax Basis Records.** Use adjusted basis for gains, and depreciation allowed to decide recapture. The elected-out bonus and lack of prior §1231 losses matter for character.\n\n**Email from Client.** It states the proposed $150,000 shift for the last table. Test the bookkeeper's capital gain figure yourself before accepting it.",
+      "text": "**Asset Purchase Agreement Excerpts.** This gives the total to divide and the rules for dividing it.\n\n- **Section 1.1.** List what is sold and what Odalys keeps. The cash she keeps tells you whether the first class has anything in it.\n- **Section 1.2.** Lattice takes over no liabilities, so the amount realized is only the cash price.\n- **Sections 2.1 and 2.3.** Use the price and the amount assigned to the covenant for the goodwill row. Keep the covenant's 5-year term in mind for the last question, and compare it with the period the tax law gives a buyer.\n- **Section 2.4.** It confirms the residual method and the appraised values.\n\n**Schedule A: Appraised Values.** Each value is the part of the price that goes to that asset. Use them twice: add them up to find what is left for goodwill, then set each one beside its basis to find the gain. The appraiser's note tells you where the customer relationships, telephone numbers, and website belong.\n\n**Seller's Tax Basis Records.** This decides both the size and the character of each gain.\n\n- **Adjusted basis.** This is the column to subtract, not cost.\n- **Depreciation allowed.** For the equipment, compare it with the gain. For the building, look at the method as well as the amount.\n- **The labels in the first column.** The accounting method behind the receivables and the origin of the goodwill each decide a row of the second table.\n- **The note below the table.** It rules out other §1231 items and a lookback. The election out of bonus depreciation only confirms that the depreciation shown is complete.\n\n**Email from Client.** This is for the last question. Ask how each side is taxed on goodwill and on a covenant, and compare the two. Check what the bookkeeper's $635,000 measures before you accept the word \"capital\". The closing agreement was signed as drafted, so the request changes no amount in the first table.",
       "followups": [
-        "How is the price allocated among the assets?",
-        "Which business assets produce ordinary income?",
-        "Why do the buyer and seller both file Form 8594?"
+        "What does Form 8594 report?",
+        "What else belongs in the class with a covenant?",
+        "How is gain figured on property used partly for business?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00049.tbs-concept": 2,
-    "TBS-TCP-00049.tbs-steps": 2,
-    "TBS-TCP-00049.tbs-exhibits": 1
+    "TBS-TCP-00049.tbs-concept": 3,
+    "TBS-TCP-00049.tbs-steps": 3,
+    "TBS-TCP-00049.tbs-exhibits": 2
   }
 }

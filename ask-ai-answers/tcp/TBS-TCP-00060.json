@@ -3,45 +3,45 @@
   "hash": "a202bc67c2d5",
   "answers": [
     {
-      "id": "TBS-TCP-00060.tbs-concept.v2",
+      "id": "TBS-TCP-00060.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Related parties get special rules: interest-free loans can create imputed interest and gifts, and sales to controlled corporations can turn gain into ordinary income.\n\n- **Gift loans.** If all loans from the lender to the borrower total $10,000 or less, they can be ignored, unless used to buy income-producing assets.\n- **$100,000 limit.** If those loans total $100,000 or less, with no main tax-avoidance purpose, imputed interest income is capped at the borrower's net investment income. That is treated as zero if $1,000 or less. The gift is not capped.\n- **§1239.** Gain on property depreciable by a related buyer is ordinary. Over 50% ownership, counting family, makes a corporation related.\n\nWalter's loans and sale are tested against these. See [Below-Market Loans (IRC §7872)](/tcp/property-transactions/related-party-transactions#below-market-loans-irc-7872).",
+      "text": "People who are close to each other can set terms that no stranger would accept, such as a loan with no interest or a sale to a company they control. The tax law answers by treating the deal as if it had been made on ordinary terms, or by taking away a tax advantage.\n\n- **Interest-free gift loans.** The lender is treated as giving the borrower the forgone interest and getting it back as interest income. For a demand loan, forgone interest is the principal times the applicable federal rate for the year.\n- **The $10,000 exception.** Add all loans between the same two people. If they total $10,000 or less, nothing is imputed, unless the money buys income-producing assets.\n- **The $100,000 limit.** If the loans total $100,000 or less and tax avoidance is not a principal purpose, the lender's interest income is limited to the borrower's net investment income. Net investment income of $1,000 or less counts as zero. This limit is for income tax only, so the gift is measured without it.\n- **Section 1239.** When a person sells to a related buyer, all gain on property that the buyer can depreciate is ordinary income. A corporation is related if the seller owns more than 50% of its stock by value, counting stock held by family.\n- **Section 1231 without §1239.** Business real estate held more than a year gives §1231 gain. The part equal to straight-line depreciation is unrecaptured §1250 gain, taxed at up to 25%. Section 1245 recapture on equipment is ordinary in either case.\n\nFor Walter, total the loans for each borrower and note what the money bought. For the sale, work out his ownership first, and then ask which assets the buyer can depreciate. See [De Minimis Exceptions](/tcp/property-transactions/related-party-transactions#de-minimis-exceptions).",
       "followups": [
-        "What is a below-market loan?",
-        "How does family attribution work?",
-        "Who else is a related person under §1239?"
+        "How is a loan from a corporation to a shareholder treated?",
+        "Can the borrower deduct the imputed interest?",
+        "Are two corporations with the same owner related under §1239?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00060.tbs-steps.v2",
+      "id": "TBS-TCP-00060.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Calvin (first table, B2, C2).** The loans total $98,000, over $10,000 but not over $100,000. His $800 net investment income is $1,000 or less, so interest is 0. That limit is only for income tax, so the gift is the full forgone interest: $98,000 × 4% = $3,920.\n2. **Petronella (B3, C3).** The stock purchase bars the $10,000 exception. Forgone interest is $9,500 × 4% = $380, within her $1,400 income. Enter $380 for both.\n3. **Lucan (B4, C4).** His loan is over $100,000, so his investment income does not limit the interest. Both columns are $150,000 × 4% = $6,000.\n4. **Building (second table, B2, C2).** Adjusted basis is $400,000 - $130,000 = $270,000. Walter is related to the buyer, so the whole gain, $420,000 - $270,000 = $150,000, is ordinary. §1231 gain is 0.\n5. **Land (B3, C3).** Land is not depreciable, so §1239 does not reach it. The gain, $110,000 - $80,000 = $30,000, is §1231 gain.\n6. **Equipment (B4, C4).** Basis is 0, so the $50,000 gain is all §1245 ordinary income, with no §1231 gain.\n7. **Why related (third table, B2).** Walter owns 30% and is treated as owning Calvin's 25%, so he owns over 50% of the stock.\n8. **Actual building gain (B3).** The building is depreciable to the related buyer, so §1239 makes the whole gain ordinary.\n9. **Unrelated 25% holder (B4).** Walter would own only 30%, so §1239 would not apply. Straight-line depreciation brings no ordinary recapture. Choose §1231 gain, with the $130,000 of depreciation as unrecaptured §1250 gain.",
+      "text": "1. **Calvin (first table, B2 and C2).** Add both loans: $8,000 + $90,000 = $98,000. That is over $10,000, so the small car loan gets no exception of its own. It is not over $100,000, so Walter's interest income is limited to Calvin's net investment income. That is $800, and $1,000 or less counts as zero: enter **0**. The limit does not apply to the gift, which is the full forgone interest: $98,000 × 4% = **$3,920**.\n2. **Petronella (B3 and C3).** The $9,500 loan is under $10,000, but it bought dividend-paying stock, so the exception is lost. Forgone interest is $9,500 × 4% = $380. Her net investment income of $1,400 is over $1,000 and more than $380, so it does not limit anything. Enter **$380** in both columns.\n3. **Lucan (B4 and C4).** The loan is more than $100,000, so Lucan's $2,500 of net investment income is not a limit. Both columns are $150,000 × 4% = **$6,000**. A nephew is outside the family group in §267, but a gift loan can be made to anyone.\n4. **Building (second table, B2 and C2).** Adjusted basis is $400,000 - $130,000 = $270,000, so the gain is $420,000 - $270,000 = $150,000. Brisbane Millwork is related to Walter (step 7) and will depreciate the building, so ordinary income is **$150,000** and §1231 gain is **$0**.\n5. **Land (B3 and C3).** Land is not depreciable, so §1239 does not reach it. Ordinary income is **$0**, and the §1231 gain is $110,000 - $80,000 = **$30,000**.\n6. **Equipment (B4 and C4).** Its basis is $90,000 - $90,000 = $0, so the gain is $50,000. That is less than the depreciation taken, so §1245 makes all of it ordinary: **$50,000**, with **$0** of §1231 gain. Section 1239 would give the same result.\n7. **Why they are related (third table, B2).** A parent is treated as owning a child's stock: 30% + 25% = 55%. Choose **Walter owns 30% directly and is treated as owning Calvin's 25%, so he owns more than 50% of the stock in value**. Being an officer is not the test, and there is no 20% threshold.\n8. **Character of the building gain (B3).** Choose **All ordinary income under §1239**. It covers the whole gain, not only the $130,000 of depreciation.\n9. **If an unrelated associate owned the 25% (B4).** Walter would own only 30%, so §1239 would not apply. Straight-line depreciation on an individual's building is not recaptured as ordinary income. Choose **Section 1231 gain, of which $130,000 is unrecaptured §1250 gain**.",
       "followups": [
-        "Why does Calvin's gift differ from the imputed interest?",
-        "What is unrecaptured §1250 gain?",
-        "Does §1239 apply if ownership is exactly 50%?"
+        "What if Calvin had $1,500 of net investment income?",
+        "What if Walter had charged Lucan 1% interest?",
+        "What if Walter had sold the building straight to Calvin?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00060.tbs-exhibits.v1",
+      "id": "TBS-TCP-00060.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Family Loans.** For each borrower, total the loans, check how the money was used, and note net investment income. These feed the first table, along with the 4% rate and the note that tax avoidance was not a principal purpose.\n\n**Sale to Brisbane Millwork.** The ownership percentages, including Calvin's, decide whether §1239 applies. The cost, depreciation, and price columns give each asset's basis and gain. Note which assets are depreciable and that Walter held them more than a year. The retirement date changes nothing here.",
+      "text": "**Family Loans.** Everything for the first table is here.\n\n- **The two rows for Calvin.** The limits are tested on all loans to one borrower, so start by adding them.\n- **Amount.** Compare each borrower's total with $10,000 and with $100,000.\n- **Use of the money.** One use matters to the $10,000 exception. Decide which purchase, if any, is an income-producing asset.\n- **Relationship.** Ask whether being a son, a daughter, or a nephew makes any difference for a gift loan.\n- **Net investment income.** Use it only for a borrower to whom the $100,000 limit applies. Compare it with $1,000 and with the forgone interest.\n- **The last paragraph.** Demand loans are measured year by year. The missing tax avoidance purpose keeps the $100,000 limit available, and the 4% rate for the full year means no part-year computation.\n\n**Sale to Brisbane Millwork.** This is for the second and third tables.\n\n- **The ownership percentages.** Start with Walter's own shares. Then decide whose shares are added, and compare the total with 50%.\n- **How the buyer will use the property.** Section 1239 looks at whether an asset is depreciable in the buyer's hands, so ask that about each of the three.\n- **Cost and depreciation.** The two give each asset's adjusted basis. For the equipment, also compare the gain with the depreciation taken.\n- **Straight-line depreciation on the building.** This matters for the last question, where the ownership changes.\n- **Held more than one year and used only in the shop.** These make §1231 possible for any gain that is not ordinary.\n- **Cash at fair market value, and Walter's retirement.** Neither changes an answer. A fair price does not stop the related party rules.",
       "followups": [
-        "When do de minimis loan exceptions apply?",
-        "Who counts as a related person under §1239?",
-        "How is adjusted basis found?"
+        "Which AFR applies to a five-year loan?",
+        "What would happen if the loans charged the AFR?",
+        "Can a sale to a controlled company use the installment method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00060.tbs-concept": 2,
-    "TBS-TCP-00060.tbs-steps": 2,
-    "TBS-TCP-00060.tbs-exhibits": 1
+    "TBS-TCP-00060.tbs-concept": 3,
+    "TBS-TCP-00060.tbs-steps": 3,
+    "TBS-TCP-00060.tbs-exhibits": 2
   }
 }

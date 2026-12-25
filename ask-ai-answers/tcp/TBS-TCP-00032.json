@@ -3,45 +3,45 @@
   "hash": "c0441c37ab09",
   "answers": [
     {
-      "id": "TBS-TCP-00032.tbs-concept.v1",
+      "id": "TBS-TCP-00032.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An S corporation passes its results to shareholders in proportion to stock ownership. Items that a shareholder treats individually are kept off page 1 and stated separately on Schedule K.\n\n- **Separately stated.** Interest income, the §179 deduction, charitable contributions, tax-exempt interest, and nondeductible expenses.\n- **More-than-2% shareholder-employees.** Health premiums the corporation pays for them are deducted as compensation and included in Form W-2 wages.\n- **Reasonable compensation.** It is required only for a shareholder who performs services.\n\nMarrowstone's draft needs each general ledger item placed on the correct line. See [Adjustments and Their Order](/tcp/entity-tax-compliance/s-corporations#adjustments-and-their-order).",
+      "text": "An S corporation generally pays no income tax. Its results go to the shareholders in proportion to their stock, and each reports them on a personal return. The return therefore has to separate what is the same for every shareholder from what depends on the shareholder's own situation.\n\n- **Page 1.** Ordinary business income is sales less the ordinary costs of running the business, including MACRS and bonus depreciation.\n- **Separately stated on Schedule K.** An item goes here if a shareholder applies a limit or a special rule to it. Investment income, charitable contributions, and the §179 deduction are the usual ones. Leaving one of them on page 1 would let it skip that limit or rule.\n- **Neither taxable nor deductible.** Tax-exempt interest and nondeductible expenses are also reported on Schedule K, because they change stock basis. Half of business meals is nondeductible. So are premiums on a life policy when the corporation is the beneficiary, since the proceeds will generally be tax-free.\n- **Health premiums for owners.** If a shareholder who owns more than 2% works for the corporation, premiums it pays for that person are deducted as compensation and included in Form W-2 wages.\n- **Reasonable pay.** A shareholder who performs services must be paid a reasonable wage before distributions can be accepted as distributions.\n- **One allocation.** Everything follows stock ownership. Special allocations are not allowed.\n\nFor Marrowstone, the ledger gives the facts, and the draft shows where each amount was put. Compare the two line by line, and for each software message ask what the person owns and whether that person works there. See [Adjustments and Their Order](/tcp/entity-tax-compliance/s-corporations#adjustments-and-their-order).",
       "followups": [
-        "Why can't an S corporation make special allocations?",
-        "Which premiums on a life policy are nondeductible?",
-        "When must an S corporation shareholder receive wages?"
+        "In what order do these items change stock basis?",
+        "What happens to losses that exceed a shareholder's basis?",
+        "How are items split if a shareholder sells midyear?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00032.tbs-steps.v1",
+      "id": "TBS-TCP-00032.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Ordinary business income (B2).** Start with the Draft Form 1120-S figure of $158,100. Remove the $6,800 of interest. Add back the $36,000 section 179 expense, the $3,200 life premiums, and the $7,500 contribution, because none is a page 1 deduction: $158,100 - $6,800 + $36,000 + $3,200 + $7,500 = $198,000.\n2. **Interest income (B3).** From the General Ledger Summary, only the $4,200 money market interest goes on line 4. The $2,600 municipal bond interest is tax-exempt.\n3. **Section 179 (B4).** The section 179 limits apply again to each shareholder, so state the ledger's $36,000 separately.\n4. **Contributions (B5).** The corporation takes no charitable deduction, so the $7,500 passes through on line 12a.\n5. **Nondeductible expenses (B6).** Half of the $4,000 meals, $2,000, is disallowed. So are the $3,200 of premiums on a life policy that benefits Marrowstone: $2,000 + $3,200 = $5,200.\n6. **Sorensen's share (B7).** Income passes through by stock ownership, and Sorensen owns 75%: 75% × $198,000 = $148,500.\n7. **Premiums message (second table, B2).** Sorensen owns more than 2% and works there. Move the $15,600 to compensation of officers and include it in Sorensen's Form W-2 wages.\n8. **Banks message (B3).** Clear the message; no change is needed. The task says Banks performs no services, and the ledger's $30,000 distribution matches Banks's 25% of $120,000.",
+      "text": "1. **Ordinary business income (first table, B2).** Start with the draft's $158,100 and undo each error.\n   - Interest of $6,800 is not business income here, so subtract it.\n   - Depreciation of $90,000 includes the kiln's §179 expense, so add back $90,000 - $54,000 = $36,000.\n   - Insurance of $15,200 includes the premiums on Liv Sorensen's life, so add back $15,200 - $12,000 = $3,200.\n   - The $7,500 contribution is not a page 1 deduction, so add it back.\n\n   $158,100 - $6,800 + $36,000 + $3,200 + $7,500 = **$198,000**. The $2,000 of meals is right, because half of $4,000 is deductible. Moving Sorensen's health premiums to another line changes no total.\n2. **Interest income (B3).** The draft's $6,800 combines two accounts. Only the money market interest is taxable: **$4,200**. The $2,600 from municipal bonds goes on line 16a as tax-exempt interest.\n3. **Section 179 deduction (B4).** The dollar and business income limits apply again to each shareholder, so state the **$36,000** separately. The other $54,000 of depreciation stays on page 1.\n4. **Charitable contributions (B5).** The corporation takes no deduction of its own. The **$7,500** passes through, and each shareholder applies the individual limits.\n5. **Nondeductible expenses (B6).** Add the other half of the meals and the life insurance premiums. Marrowstone is the policy's beneficiary, so it cannot deduct them: $2,000 + $3,200 = **$5,200**.\n6. **Sorensen's Schedule K-1 (B7).** Income follows stock: 75% × $198,000 = **$148,500**. Her health premiums do not change this share.\n7. **First message (second table, B2).** Sorensen owns 75%, which is more than 2%, and works as president. Choose **Move the amount to compensation of officers and include it in the shareholder's Form W-2 wages**. That line becomes $95,000 + $15,600 = $110,600. The premiums are pay for services, so they are neither a distribution nor a nondeductible expense.\n8. **Second message (B3).** Ezra Banks is an investor who performs no services, so there is no pay to report. The $30,000 is 25% of $120,000, which matches the stock Banks owns. Choose **Clear the message; no change is needed**.",
       "followups": [
-        "Why does moving the premiums leave business income unchanged?",
-        "Why is bonus depreciation kept on page 1?",
-        "What would change if Banks worked for Marrowstone?"
+        "How would these items change Sorensen's stock basis?",
+        "What if Banks were a nonresident alien?",
+        "What if Marrowstone had old C corporation earnings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00032.tbs-exhibits.v1",
+      "id": "TBS-TCP-00032.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**General Ledger Summary.** This supplies the correct amounts. Look at the notes on the premiums, life policy, contribution, interest accounts, and kiln. They decide page 1, Schedule K, or neither. The distributions bear on the second message.\n\n**Draft Form 1120-S.** Start ordinary business income from its page 1 figure. Compare each line with the ledger, including what is folded into depreciation, other income, and other deductions. Also check each Schedule K line that shows zero, because an item may belong there.\n\n**Software Messages.** These drive the second part. For each, test it against the person's ownership percentage and whether they work for the company, using the facts in the task.",
+      "text": "**General Ledger Summary.** This holds the facts. Take every corrected amount from here.\n\n- **The Notes column.** Read it before the amounts. It tells you who benefits from each policy, who receives the gift, and what the §179 expense was for.\n- **The two interest accounts.** They are different kinds of interest, so decide on each one separately.\n- **The two health insurance lines.** One is for employees and the other is for an owner.\n- **The three insurance costs.** Health, liability, and life premiums each follow their own rule.\n- **Meals.** The ledger shows the full cost, so work out how much is deductible.\n- **Distributions.** They are not an expense. Compare the split with the ownership percentages.\n\n**Draft Form 1120-S.** This shows where the staff member put each amount.\n\n- **Page 1.** Trace every line back to the ledger. Four lines combine more than one account: other income, depreciation, employee benefit programs, and other deductions.\n- **Employee benefit programs.** One of its two ledger accounts is what the first message is about.\n- **Ordinary business income.** It is quickest to start here and correct it, instead of rebuilding the page.\n- **Schedule K zeros.** Four lines show zero. Ask whether the ledger has something for each.\n- **Nondeductible expenses.** Check whether the draft's figure is complete.\n\n**Software Messages.** A message asks you to look. It does not say that something is wrong.\n\n- **Message 1.** Use the ownership percentage and the job described in the task. Then decide which line the premiums belong on and where the shareholder reports them.\n- **Message 2.** Look in the task for what Banks does for the company, and compare the distribution with the stock owned.",
       "followups": [
-        "Which items go on Schedule K instead of page 1?",
-        "How are health premiums for owners handled?",
-        "Does every shareholder need a salary?"
+        "How does tax-exempt interest affect a shareholder's basis?",
+        "What does Marrowstone's gift do to stock basis?",
+        "What counts as a second class of stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00032.tbs-concept": 1,
-    "TBS-TCP-00032.tbs-steps": 1,
-    "TBS-TCP-00032.tbs-exhibits": 1
+    "TBS-TCP-00032.tbs-concept": 2,
+    "TBS-TCP-00032.tbs-steps": 2,
+    "TBS-TCP-00032.tbs-exhibits": 2
   }
 }

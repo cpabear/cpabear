@@ -3,45 +3,45 @@
   "hash": "5eef8a466118",
   "answers": [
     {
-      "id": "TBS-TCP-00022.tbs-concept.v1",
+      "id": "TBS-TCP-00022.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An S corporation with old C corporation earnings and profits (E&P) takes its distributions from accounts in a set order, and the source decides the tax.\n\n- **AAA first.** The accumulated adjustments account holds taxed S earnings. A distribution from it is tax-free up to stock basis.\n- **Accumulated E&P next.** This part is a dividend, and it does not reduce stock basis.\n- **Year's adjustments.** When they net to an increase, AAA takes them before distributions.\n- **Other adjustments account (OAA).** It holds tax-exempt income and related expenses, which stay out of AAA.\n- **Election.** With shareholder consent, E&P can be distributed first.\n\nHere the draft's ordering and account entries need to be tested against these rules. See [Cash Distributions](/tcp/entity-tax-compliance/s-corporations#cash-distributions).",
+      "text": "An S corporation that used to be a C corporation can hold two kinds of earnings. One kind has already been taxed to the shareholders, and the other has not. Its accounts keep the two apart, so that a distribution is taxed only when it reaches the second kind.\n\n- **Accumulated adjustments account (AAA).** This holds income already taxed to shareholders in the S years. It rises with taxable income and falls with deductions and nondeductible expenses. Distributions can reduce it to zero but not below. Money that a shareholder puts in never enters it.\n- **Other adjustments account (OAA).** Tax-exempt income and the expenses related to it go here, not into AAA.\n- **Order of distributions.** AAA comes first, tax-free up to stock basis. Accumulated earnings and profits (E&P) come next, as a dividend. Then comes the remaining stock basis, and anything more is capital gain.\n- **Timing within the year.** When the year's items net to an increase, AAA takes in all of them, deductions included, before distributions are charged.\n- **Stock basis is separate.** It belongs to a shareholder, not to the corporation. It rises with every income item, tax-exempt income included, and then falls for distributions that are not dividends, for nondeductible expenses, and for deductions, in that order.\n- **The election.** If all shareholders who receive distributions agree, the corporation can distribute its accumulated E&P first.\n\nFor Copperline, rebuild AAA from the reviewed Schedule K and compare it with the total distribution. Only then can you split Nadia's share between the layers. Check the draft for items in the wrong account and lines in the wrong order. See [What AAA Leaves Out](/tcp/entity-tax-compliance/s-corporations#what-aaa-leaves-out).",
       "followups": [
-        "Why is tax-exempt income kept out of AAA?",
-        "How does AAA differ from a shareholder's stock basis?",
-        "Can a distribution make AAA negative?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-TCP-00022.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **AAA available (first table, C2).** Add the taxable income items and subtract the contributions and nondeductible expenses: $25,000 + $90,000 + $5,000 + $10,000 - $6,000 - $3,000 = $121,000. Tax-exempt interest and Owen's capital contribution stay out.\n2. **Charged to AAA (C3).** The $150,000 of distributions is more than AAA, so enter 121,000.\n3. **AAA at year-end (C4).** The distributions use up the account, and they cannot take it below zero, so enter 0.\n4. **OAA (C5).** Tax-exempt interest is added to this account instead of AAA: $3,000 + $5,000 = $8,000.\n5. **Accumulated E&P (C6).** The distributions that AAA cannot cover, $150,000 - $121,000 = $29,000, come out of E&P, so the balance left is $40,000 - $29,000 = $11,000.\n6. **Nadia's dividend and gain (C7, C8).** Nadia received 60% of the distributions, so 60% of the E&P layer is a dividend: 60% × $29,000 = $17,400. The other $90,000 - $17,400 = $72,600 comes from AAA. It is less than the $108,000 of basis worked out in the next step, so capital gain is 0.\n7. **Nadia's basis (C9).** Start at $42,000 and add $66,000 of income items, giving $108,000. Subtract $72,600 from AAA, $1,800 of nondeductible expenses, and $3,600 of contributions, leaving $30,000. The dividend does not reduce basis.\n8. **With the election (second table, B2).** The first $40,000 distributed is E&P, so Nadia's dividend is 60% × $40,000 = $24,000.",
-      "followups": [
-        "Why are distributions subtracted from basis before losses?",
-        "What happens when a distribution exceeds AAA and E&P?",
-        "Why might shareholders elect to distribute E&P first?"
+        "When can AAA go below zero?",
+        "Which accounts matter if there is no accumulated E&P?",
+        "How does a distribution of property affect AAA and basis?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00022.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Schedule K Summary.** Use these items to rebuild AAA, OAA, and Nadia's basis. Decide which account each income and expense item belongs in. The cash distribution line and the ownership percentages drive Nadia's share.\n\n**Draft Distribution Worksheet.** Take the January 1 balances as your starting point. Check each later line for whether it belongs in that account, and check the order in which the lines are applied. The staff note states a conclusion for you to test.\n\n**Draft Basis Worksheet.** Use the opening basis. Test each adjustment, especially which part of the distribution should reduce basis, and whether the two zero results at the bottom hold. The note about loans means only stock basis matters.\n\n**Email from Tax Manager.** This tells you the accumulated E&P comes from C corporation years and that no ordering election was made. Its last paragraph raises the election case for the second table.",
+      "id": "TBS-TCP-00022.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **AAA available (first table, C2).** Start with the $25,000 opening balance and the Schedule K items. Taxable income is $90,000 + $5,000 + $10,000 = $105,000, and the deductions and nondeductible expenses are $6,000 + $3,000 = $9,000. The year nets to an increase, so all of it counts before distributions: $25,000 + $105,000 - $9,000 = **$121,000**. The draft wrongly added $5,000 of tax-exempt interest and Owen's $20,000 contribution, and it left the $9,000 until after the distributions.\n2. **Charged to AAA (C3).** Distributions of $150,000 are more than the account holds, so they take all **$121,000**.\n3. **AAA at year-end (C4).** $121,000 - $121,000 = **$0**. A distribution cannot push it below zero, as the draft's (4,000) does.\n4. **OAA (C5).** The tax-exempt interest belongs here: $3,000 + $5,000 = **$8,000**. The distribution never reaches this account, because accumulated E&P comes before it and covers the rest.\n5. **Accumulated E&P (C6).** The rest of the distribution is $150,000 - $121,000 = $29,000, which leaves $40,000 - $29,000 = **$11,000**.\n6. **Nadia's dividend (C7).** Her $90,000 is 60% of the distribution, so she has 60% of each layer. From E&P she has 60% × $29,000 = **$17,400**, which is a dividend. From AAA she has 60% × $121,000 = $72,600.\n7. **Nadia's capital gain (C8).** Her basis before the distribution is $42,000 + 60% × $110,000 = $42,000 + $66,000 = $108,000. The $110,000 includes the tax-exempt interest, which does raise basis. The $72,600 is less than $108,000, so the gain is **$0**, and the draft is right here.\n8. **Nadia's stock basis (C9).** Only the AAA part reduces it, and then her $1,800 of nondeductible expenses and $3,600 of contributions: $108,000 - $72,600 - $1,800 - $3,600 = **$30,000**. The draft took off the whole $90,000, but a dividend is taxed to her, so it does not use up basis.\n9. **With the election (second table, B2).** The first $40,000 of the distribution would be accumulated E&P, and her share is 60% × $40,000 = **$24,000**. That is $6,600 more dividend than without the election.",
       "followups": [
-        "What is the order of S corporation distributions?",
-        "Which items increase a shareholder's stock basis?",
-        "Does a shareholder's capital contribution affect AAA?"
+        "What would Owen's dividend be for 2026?",
+        "What if Copperline had distributed only $100,000?",
+        "What if Nadia's opening basis had been just $1,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00022.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Schedule K Summary.** This one has been reviewed, so test the two drafts against it.\n\n- **Income items.** Decide which of the four are taxable. That sets which account each belongs in. Whether an item raises stock basis is a separate question.\n- **Contributions and nondeductible expenses.** They reduce both AAA and basis. What matters is whether they come before or after the distributions, and the two measures do not use the same order.\n- **Cash distributions.** Use the total for the accounts, and Nadia's part for her own rows.\n- **The ownership note.** It gives the 60% share. It also says that no expenses relate to the tax-exempt interest, so nothing else goes to OAA.\n\n**Draft Distribution Worksheet.** This is unreviewed work, except that its opening balances are where you start.\n\n- **The January 1 balances.** Take all three.\n- **Each line between the balance and the distributions.** Ask whether it belongs in AAA at all.\n- **The order of the last lines.** Compare it with the rule for a year that nets to an increase.\n- **The staff note.** It is a claim to test once you have a corrected AAA.\n\n**Draft Basis Worksheet.** This is also unreviewed.\n\n- **Opening basis and share of income.** Check whether tax-exempt interest belongs in the $110,000.\n- **Distribution received.** Ask whether every dollar of it reduces basis.\n- **The two zeros at the bottom.** Test each one separately.\n- **No loans.** There is no debt basis to consider.\n\n**Email from Tax Manager.** This gives the history and the second question.\n\n- **The years as a C corporation.** They explain where the accumulated E&P came from.\n- **No election for 2026.** The normal order applies to the first table.\n- **The adviser's question.** It sets up the second table, where E&P would come out first.",
+      "followups": [
+        "Where is AAA reported on the return?",
+        "Which nondeductible expenses go to OAA instead of AAA?",
+        "When must a shareholder attach Form 7203?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00022.tbs-concept": 1,
-    "TBS-TCP-00022.tbs-steps": 2,
-    "TBS-TCP-00022.tbs-exhibits": 1
+    "TBS-TCP-00022.tbs-concept": 2,
+    "TBS-TCP-00022.tbs-steps": 3,
+    "TBS-TCP-00022.tbs-exhibits": 2
   }
 }

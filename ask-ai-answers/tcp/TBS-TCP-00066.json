@@ -3,45 +3,45 @@
   "hash": "53dc975d60dd",
   "answers": [
     {
-      "id": "TBS-TCP-00066.tbs-concept.v1",
+      "id": "TBS-TCP-00066.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A sale of a partnership interest has two sides: the seller's gain or loss, and the buyer's basis.\n\n- **Seller.** Basis is updated for income to the sale date. The amount realized includes the debt relieved. Gain tied to hot assets, such as appreciated inventory, is ordinary under §751, and the rest is capital.\n- **Buyer.** Outside basis is cost, including the debt share taken on. A §743(b) adjustment moves the buyer's share of inside basis toward that cost.\n- **When required.** It is mandatory, even without a §754 election, if the partnership's basis exceeds value by more than $250,000.\n\nHere, a building worth far less than basis drives the buyer's side. See [Basis Adjustment for the Buyer (§743(b))](/tcp/entity-tax-compliance/partnerships#basis-adjustment-for-the-buyer-743b).",
+      "text": "When a member sells an interest, two people need numbers: the seller needs a gain or loss, and the buyer needs a basis. The rules try to give each of them only what belongs to the time that person owned the interest.\n\n- **Splitting the year.** The seller is taxed on income up to the sale, and it raises the seller's basis. An agreement may close the books on that date or spread the year's income by day.\n- **Amount realized.** It is cash plus the share of partnership debt that the buyer takes over.\n- **Section 751.** The seller's share of the gain built into inventory and unrealized receivables is ordinary. It is measured asset by asset, so it exists even when the sale as a whole is a loss. The rest is capital gain or loss.\n- **The buyer's outside basis.** It is cost, including the share of debt taken on.\n- **Section 743(b).** This adjusts the partnership's basis in its own property, for the buyer alone, by the buyer's outside basis less the buyer's share of inside basis. It can go down as well as up. It is spread by the buyer's share of the built-in gain or loss in each asset, ordinary income property first, then capital and §1231 property.\n- **When it applies.** Normally the partnership must have a §754 election. The adjustment is mandatory without one if there is a substantial built-in loss: basis above value by more than $250,000, or a loss of more than $250,000 that would be allocated to the buyer. Otherwise a buyer could deduct a loss that arose before the purchase.\n\nFor Tolliver, compare basis with value for each asset and in total, and check which months' income belongs to Ruairi. See [Basis Adjustment for the Buyer (§743(b))](/tcp/entity-tax-compliance/partnerships#basis-adjustment-for-the-buyer-743b).",
       "followups": [
-        "What are hot assets under section 751?",
-        "What does a section 754 election do?",
-        "How is a section 743(b) adjustment allocated?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-TCP-00066.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Income share (B2).** Sale Terms and Income closes the books at the sale, so Ruairi gets only first-half income: 25% × $180,000 = $45,000.\n2. **Outside basis (B3).** Allocated income raises basis, so add it to his January 1 basis of $480,000: $480,000 + $45,000 = $525,000.\n3. **Amount realized (B4).** Count the cash and his mortgage share that Esme takes over: $270,000 + $150,000 = $420,000.\n4. **Ordinary income (B5).** His share of the inventory's built-in gain is ordinary: 25% × ($320,000 - $200,000) = $30,000. The receivables have no gain, because their basis equals their value.\n5. **Capital loss (B6).** The total loss is $420,000 - $525,000 = -$105,000. Take out the $30,000 of ordinary income, which leaves a capital loss of -$135,000.\n6. **Esme's basis (B7).** Her cost is the cash plus the mortgage share she takes on, or $420,000.\n7. **Total adjustment (B8).** Her share of inside basis is 25% × $2,100,000 = $525,000. Her $420,000 outside basis less that share gives -$105,000.\n8. **Allocation (B9, B10).** Inventory gets her $30,000 share of its gain. Taking that from the total adjustment of -$105,000 leaves -$135,000 for the capital assets, the building and the land. The building's part is her share of its built-in loss: 25% × ($900,000 - $1,400,000) = -$125,000.\n9. **Why mandatory (second table, B2).** Partnership basis exceeds value by $420,000, which is more than the $250,000 threshold.\n10. **Building sale (B3).** Esme's share of the $500,000 loss is offset by her -$125,000 adjustment, so she reports no loss.",
-      "followups": [
-        "Why does debt relief count in the amount realized?",
-        "Why can Ruairi have ordinary income and a capital loss?",
-        "Why can't Esme deduct the building's built-in loss?"
+        "How would proration split the year's income?",
+        "Is a §743(b) adjustment required when a partner dies?",
+        "What does a §754 election commit the partnership to?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00066.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Balance Sheet at June 30, 2026.** Compare basis and value for each asset. Inventory and receivables matter for ordinary income. The totals decide whether an adjustment is required, and the gaps drive its allocation. The note below gives the mortgage, accounting method, and election status.\n\n**Sale Terms and Income.** Use Ruairi's percentage, the price, the debt taken over, and the closing date. Check how long Ruairi has been a member, for the character of the capital result. The operating agreement tells you which period's income is his.\n\n**Seller's Basis Record.** Start outside basis from the January 1 figure, which already includes the mortgage share. Check for any distributions that would change it. The tax capital account is not outside basis. The tax bracket and other gains change no amount in these tables.",
+      "id": "TBS-TCP-00066.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Ruairi's share of income (first table, B2).** The agreement closes the books on June 30, so only the first half counts: 25% × $180,000 = **$45,000**. A quarter of the full year would tax him on income earned after he left.\n2. **His outside basis (B3).** Add that income to the January 1 figure: $480,000 + $45,000 = **$525,000**. It already includes his $150,000 share of the mortgage.\n3. **His amount realized (B4).** Cash plus the mortgage share that Esme takes over: $270,000 + 25% × $600,000 = $270,000 + $150,000 = **$420,000**.\n4. **His ordinary income (B5).** From the balance sheet, inventory is worth $320,000 - $200,000 = $120,000 more than its basis: 25% × $120,000 = **$30,000**. The receivables add nothing, because an accrual-method business has already reported that income, and their basis equals their value.\n5. **His capital loss (B6).** The total result is $420,000 - $525,000 = -$105,000. It must equal $30,000 of ordinary income plus the capital part, so the capital part is -$105,000 - $30,000 = **-$135,000**. Stopping at -$105,000 hides the ordinary income.\n6. **Esme's outside basis (B7).** Her cost is $270,000 + $150,000 = **$420,000**.\n7. **Her total adjustment (B8).** Her share of inside basis is 25% × $2,100,000 = $525,000, so the adjustment is $420,000 - $525,000 = **-$105,000**.\n8. **The part for inventory (B9).** Ordinary income property comes first: 25% × $120,000 = **$30,000**, an increase even though the total is a decrease.\n9. **The part for the building (B10).** That leaves -$105,000 - $30,000 = -$135,000 for the building and the land. The building's share is 25% × ($900,000 - $1,400,000) = **-$125,000**. The land's is 25% × ($260,000 - $300,000) = -$10,000, and the two add up to -$135,000.\n10. **Why an adjustment is required (second table, B2).** Choose **Its adjusted basis in its property exceeds the property's value by more than $250,000**. The gap is $2,100,000 - $1,680,000 = $420,000. A sale below the seller's basis does not trigger the rule, and §751 is about the seller.\n11. **Selling the building in 2027 (B3).** Tolliver's loss is $900,000 - $1,400,000 = -$500,000, and Esme's 25% share is -$125,000. Her adjustment uses it up. Choose **No loss, because her -$125,000 adjustment for the building offsets her share of the loss**. The value had already fallen when she bought in, and her price reflected it.",
       "followups": [
-        "How is outside basis different from a capital account?",
-        "What does closing the books mean?",
-        "When is a built-in loss substantial?"
+        "What if the building's value had been $1,250,000?",
+        "What would Esme report when Tolliver sells the inventory?",
+        "What if Tolliver used the cash method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00066.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Balance Sheet at June 30, 2026.** Almost every row uses this table.\n\n- **Basis and value, asset by asset.** Find the built-in gain or loss in each. For Ruairi, look at the assets that would produce ordinary income. For Esme, you need all of them.\n- **The totals.** Total basis gives Esme's share of inside basis. The gap between the two totals is for the question about why an adjustment is required.\n- **Accounts receivable.** Read it with the note on the accrual method, and see whether there is any income still to be taxed.\n- **The mortgage.** It is shared by interest, so 25% of it matters on both sides of the sale.\n- **No §754 election.** Ask what else could require an adjustment.\n\n**Sale Terms and Income.** This sets who gets what, and from when.\n\n- **The closing date and the operating agreement.** They tell you which of the income figures belongs to Ruairi. The projected amounts for the second half and the full year are there to test that.\n- **The price and the mortgage share.** Use both for what Ruairi received and for what the interest cost Esme.\n- **Member since 2014.** This affects only whether his capital result is long-term.\n- **Esme is unrelated.** The related party loss rules do not come in.\n\n**Seller's Basis Record.** This is the starting point for Ruairi's basis.\n\n- **Outside basis at January 1.** Read what it includes before you add anything for the mortgage. Then bring it forward to the day of the sale.\n- **Distributions.** There were none, so nothing comes off.\n- **Tax capital account.** It leaves out his share of the debt, so do not use it as his basis.\n- **The 35% bracket and his other gains.** They change no answer.",
+      "followups": [
+        "What is the second test for a substantial built-in loss?",
+        "When does the partnership's year close for a seller?",
+        "Would recapture on equipment count as a hot asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00066.tbs-concept": 1,
-    "TBS-TCP-00066.tbs-steps": 2,
-    "TBS-TCP-00066.tbs-exhibits": 1
+    "TBS-TCP-00066.tbs-concept": 2,
+    "TBS-TCP-00066.tbs-steps": 3,
+    "TBS-TCP-00066.tbs-exhibits": 2
   }
 }

@@ -3,45 +3,45 @@
   "hash": "450655410f4f",
   "answers": [
     {
-      "id": "TBS-TCP-00029.tbs-concept.v1",
+      "id": "TBS-TCP-00029.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A consolidated return treats an affiliated group much like one company, so a deal between members counts only when its effect leaves the group.\n\n- **Membership.** The parent needs at least 80% of both voting power and value.\n- **Matching rule.** A seller member's gain is deferred until the buyer's related item, such as an outside sale or extra depreciation, occurs.\n- **Offsetting items.** Interest income and expense cancel on their own.\n- **Intercompany dividends.** They are excluded from income.\n- **Group totals.** Capital gains, charitable contributions, and the dividends-received deduction are figured for the whole group.\n\nHere ownership decides membership first. See [The Matching Rule](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#the-matching-rule).",
+      "text": "A consolidated return treats the members of a group as divisions of one corporation. A deal between two divisions creates no income by itself, so its profit waits until the group deals with an outsider or uses the asset up.\n\n- **Membership.** The parent must own at least 80% of a corporation's voting power and 80% of its value. A member's income is included in full, whoever owns the rest of the stock. A corporation below the line files its own return.\n- **Matching rule.** The selling member's gain counts when the buying member's related item does. For inventory or land, that is a sale outside the group. For depreciable property, it is each year's extra depreciation on the higher cost. The gain is deferred, not erased, and it keeps the character that one corporation would have had.\n- **Interest, rent, and fees.** The income and the deduction usually land in the same year. Check whether both are already in the starting figures before you adjust anything.\n- **Dividends.** A dividend between members is excluded from income, with no dividends-received deduction (DRD). A dividend from outside the group is income with the regular DRD: 65% at 20% to less than 80% ownership.\n- **Group totals.** Capital gains and losses are netted for the whole group. Contributions are also added together. The deduction is the part above 1% of income and not over 10%, with income figured before the contributions and the DRD.\n\nIn the Bramblewood group, start with the ownership percentages. Then ask of each item in the memo what had left the group by December 31, 2026. See [The Matching Rule](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#the-matching-rule).",
       "followups": [
-        "What is the acceleration rule?",
-        "Why are intercompany gains only deferred, not erased?",
-        "When is a dividends-received deduction 100%?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-TCP-00029.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Riverbend (first table, B2).** Holdings owns 85%, so it is a member and all of its income is included.\n2. **Tidewater (B3).** At 70% it is not a member, and its dividend gets a dividends-received deduction.\n3. **Inventory (second table, B2).** Foods' profit is $400,000 - $300,000 = $100,000. The 30% still on hand has not left the group, so $30,000 of the profit is deferred: enter -30,000.\n4. **Equipment (B3).** Holdings reports only $8,000 of its $40,000 gain this year, matching the extra depreciation. The other $40,000 - $8,000 = $32,000 is deferred, so enter -32,000.\n5. **Interest and dividend (B4, B5).** The $20,000 income and expense offset, so enter 0. Remove the Foods dividend, -150,000.\n6. **Capital gain (B6).** Add the deferred $50,000 and Holdings' own $30,000 land gain, less the $20,000 stock loss: $60,000.\n7. **Contributions (B7).** Income before this deduction and the dividends deduction is the three members' income plus the amounts above: $902,000 + $420,000 + $160,000 - $30,000 - $32,000 - $150,000 + $60,000 = $1,330,000. The $55,000 given, less the 1% floor of $13,300, is $41,700, within the 10% cap.\n8. **Dividends-received deduction (B8).** Holdings owns 70% of the payer, which gives a 65% deduction on its dividend: 65% × $80,000 = $52,000.\n9. **Consolidated taxable income (B9).** Start with the income before both deductions and subtract each one: $1,330,000 - $41,700 - $52,000 = $1,236,300.",
-      "followups": [
-        "When will Foods' deferred inventory profit be taxed?",
-        "Why does the land gain keep its character?",
-        "What happens if the equipment leaves the group?"
+        "What happens to a deferred gain when a member leaves?",
+        "Are losses between members disallowed or deferred?",
+        "How does a subsidiary's income change the parent's stock basis?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00029.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Group Structure.** Use the ownership percentages to decide who belongs on the return and how a nonmember's dividend is treated.\n\n**Separate Taxable Income.** This is your starting total. The note below the table says which items are missing from it and must be added, and that intercompany items are already inside, so adjust them rather than add them again.\n\n**Intercompany Transactions Memo.** Items 1 to 4 drive the adjustment rows: for the inventory, find what has been sold outside the group by year-end, and for the equipment, the yearly depreciation difference. Items 5 and 6 are for capital gain. Item 7 gives the contributions, and item 4 also covers Tidewater's dividend. The holding periods and bases help settle amounts and character.",
+      "id": "TBS-TCP-00029.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Riverbend (first table, B2).** Holdings owns 85% of its only class of stock, so it passes both 80% tests. Choose **Member: include all of its income**. The 15% owner does not reduce what goes on the return.\n2. **Tidewater (B3).** At 70% it is outside the group. Choose **Not a member: include dividends it pays, with a DRD**.\n3. **Inventory (second table, B2).** Foods' profit is $400,000 - $300,000 = $100,000. The memo says 30% of the goods were still in Holdings' inventory, so 30% × $100,000 is deferred: **-$30,000**. The profit on the 70% sold to customers stays in income.\n4. **Equipment (B3).** Holdings' gain is $100,000 - $60,000 = $40,000. Riverbend's extra depreciation for 2026 is $8,000, so $8,000 of the gain counts this year and the rest waits: $40,000 - $8,000 = $32,000, entered as **-$32,000**.\n5. **Interest (B4).** Holdings' $20,000 of income and Riverbend's $20,000 deduction are both in separate taxable income and cancel. Enter **0**. Removing one side alone would misstate the total.\n6. **Foods' dividend (B5).** A dividend between members is excluded, and Holdings' figure includes it: **-$150,000**.\n7. **Net capital gain (B6).** Holdings sold the land to an outsider in 2026, which brings in Riverbend's deferred $50,000. Holdings' own gain is $240,000 - $210,000 = $30,000. Foods lost $20,000 on stock. The group nets $50,000 + $30,000 - $20,000 = **$60,000**.\n8. **Charitable deduction (B7).** First find income before this deduction and the DRD: $902,000 + $420,000 + $160,000 - $30,000 - $32,000 - $150,000 + $60,000 = $1,330,000. The floor is 1%, or $13,300, and the cap is 10%, or $133,000. Total gifts are $30,000 + $25,000 = $55,000, under the cap, so deduct $55,000 - $13,300 = **$41,700**.\n9. **DRD (B8).** Holdings owns 70% of Tidewater, so the rate is 65%: 65% × $80,000 = **$52,000**. The taxable income limit, 65% × ($1,330,000 - $41,700), is far higher. A 100% deduction is for dividends within an affiliated group.\n10. **Consolidated taxable income (B9).** $1,330,000 - $41,700 - $52,000 = **$1,236,300**. The $80,000 dividend is already in Holdings' separate taxable income, so do not add it again.",
       "followups": [
-        "Which corporations can join a consolidated return?",
-        "How is intercompany interest handled?",
-        "Where are capital gains netted in consolidation?"
+        "When will the other $32,000 of equipment gain be taxed?",
+        "What if Holdings had sold the land at a loss?",
+        "Can the contributions below the 1% floor carry forward?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00029.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Group Structure.** This is for the first table and for how each dividend is treated.\n\n- **The ownership column.** Compare each percentage with the test for joining a consolidated return. Each company has only one class of stock, so one percentage serves for both votes and value.\n- **Other owners.** For each corporation that qualifies, decide whether outside owners change how much of its income goes on the return.\n- **The note below the table.** All four are domestic C corporations, so ownership is the only question. The 2018 date changes no answer.\n\n**Separate Taxable Income.** This is the starting total for the last row, and its note matters as much as its numbers.\n\n- **What is left out.** Capital gains and losses, contributions, and the DRD must still be brought in.\n- **What is already inside.** The intercompany items are, so your rows adjust them. Do not add them a second time.\n\n**Intercompany Transactions Memo.** Each numbered item feeds one or more rows.\n\n- **Item 1.** Find the total profit, then the part of the goods that had not been sold outside the group.\n- **Item 2.** Find Holdings' gain, then compare it with the extra depreciation for one year. The original $120,000 cost explains why the gain is ordinary and enters no computation.\n- **Item 3.** See which members' figures already hold each side of the interest.\n- **Item 4.** Take the two dividends separately, using your answers on membership.\n- **Item 5.** Two gains are involved: one deferred from 2025 and one on the 2026 sale. Ask what the outside sale does to the first.\n- **Item 6.** Bring this into the same netting as the land.\n- **Item 7.** Add both gifts, then test the total against the floor and the cap. You need the group's income before you can do that.",
+      "followups": [
+        "What if the land had been distributed instead of sold?",
+        "Why do group totals matter for charitable contributions?",
+        "What happens when a member capitalizes an intercompany fee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00029.tbs-concept": 1,
-    "TBS-TCP-00029.tbs-steps": 2,
-    "TBS-TCP-00029.tbs-exhibits": 1
+    "TBS-TCP-00029.tbs-concept": 2,
+    "TBS-TCP-00029.tbs-steps": 3,
+    "TBS-TCP-00029.tbs-exhibits": 2
   }
 }

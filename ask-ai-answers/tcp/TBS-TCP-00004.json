@@ -3,45 +3,45 @@
   "hash": "ad9b338d0305",
   "answers": [
     {
-      "id": "TBS-TCP-00004.tbs-concept.v2",
+      "id": "TBS-TCP-00004.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Section 121 lets a seller exclude gain on a principal residence, up to $250,000, or $500,000 on a joint return.\n\n- **Two-year tests.** The seller must own and use the home for 2 of the last 5 years. The $500,000 limit needs both spouses to meet the use test.\n- **Reduced limit.** A seller who falls short of the two years because of a job change, health, or unforeseen circumstances gets a fraction of the limit.\n- **Depreciation.** Gain equal to depreciation claimed after May 6, 1997, cannot be excluded.\n- **Nonqualified use.** Certain periods when the home was not a residence, such as rental before moving in, block a time-based share of the gain.\n\nEach client raises a different one of these. See [A Framework for Reviewing Transactions](/tcp/property-transactions/nontaxable-disposition-of-assets#a-framework-for-reviewing-transactions).",
+      "text": "A gain on selling a home is taxable unless something excludes it. Section 121 excludes up to $250,000 of gain on a principal residence, or $500,000 on a joint return. Its conditions are there so that the exclusion covers gain from living in the home, and not gain from renting it or using it for business.\n\n- **Ownership and use.** The seller must have owned the home and used it as a principal residence for at least 2 of the 5 years before the sale. For the $500,000 limit, either spouse may meet the ownership test, but both must meet the use test. If only one does, the limit is what each spouse would get alone, added together.\n- **Reduced limit.** A seller who misses the two years because of a change in place of employment, health, or unforeseen circumstances gets part of the limit: the months of ownership and use over 24. The fraction applies to the limit, not to the gain. Wanting a different home is not one of the reasons.\n- **Depreciation.** Gain equal to depreciation claimed after May 6, 1997, can never be excluded. It is taken out first.\n- **Nonqualified use.** Time after 2008 and before the home became the principal residence, such as years it was rented, blocks a share of the remaining gain: that time over the whole period of ownership.\n- **The gain itself.** Start with the price less selling costs. Subtract cost plus improvements less depreciation. Repairs keep a home in order and add nothing to basis.\n\nEach client here tests a different condition, so look for the one fact that is unusual: an office, a short stay, a rental period, or a recent marriage. See [A Framework for Reviewing Transactions](/tcp/property-transactions/nontaxable-disposition-of-assets#a-framework-for-reviewing-transactions).",
       "followups": [
-        "What counts as a change of place of employment?",
-        "How is nonqualified use allocated?",
-        "What is unrecaptured section 1250 gain?"
+        "What if a home is destroyed instead of sold?",
+        "Does renting a home after moving out reduce the exclusion?",
+        "Can a home acquired in a like-kind exchange qualify?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00004.tbs-steps.v2",
+      "id": "TBS-TCP-00004.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Marchettis (B2, C2).** The amount realized is $1,240,000 - $62,000 = $1,178,000. Basis is $520,000 + $85,000 - $9,000 = $596,000, ignoring repairs. Gain is $582,000. Both meet the tests, so exclude $500,000 and recognize $82,000, which includes the $9,000 depreciation.\n2. **Pereira (B3, C3).** Gain is $640,000 - $20,000 - $410,000 = $210,000. He owned and used the condominium for only 18 months, but he sold because of a job transfer, so he gets 18/24 of the limit. He excludes $250,000 × 18/24 = $187,500, leaving $22,500 recognized.\n3. **Abernathy (B4, C4).** Gain is $660,000 - $40,000 - ($300,000 - $18,000) = $338,000. The $18,000 of depreciation is taxed first, which leaves $338,000 - $18,000 = $320,000. Rental took 2 of 8 years owned, so $320,000 × 2/8 = $80,000 is also blocked. Exclude $240,000 and recognize $98,000.\n4. **Okoros (B5, C5).** Gain is $735,000 - $35,000 - $390,000 = $310,000, where $390,000 is cost plus improvements. Bettina used the home only 16 months and has no qualifying reason to move early, so the limit is Leopold's $250,000. Recognize $60,000.\n5. **Office depreciation (second table, B2).** A home office is part of a building, depreciated straight-line. Its gain is unrecaptured section 1250 gain, taxed at up to 25%.",
+      "text": "1. **Marchettis (first table, B2 and C2).** The settlement statement gives $1,240,000 - $62,000 = $1,178,000. Basis is $520,000 + $85,000 - $9,000 = $596,000, with the $6,000 of repairs left out. The gain is $1,178,000 - $596,000 = $582,000. The $9,000 of depreciation cannot be excluded, which leaves $573,000. That is more than the $500,000 limit, and both spouses owned and used the home long enough. They exclude **$500,000** and recognize $582,000 - $500,000 = **$82,000**. Because the office was a room inside the house, no other part of the gain is assigned to it.\n2. **Pereira (B3 and C3).** The gain is $640,000 - $20,000 - $410,000 = $210,000. March 1, 2025, to August 31, 2026, is only 18 months, so he misses the 2-year tests. His sale was caused by a job transfer: the new office is 340 miles away instead of 15, which is 325 miles farther. He gets a reduced limit of $250,000 × 18 ÷ 24 = **$187,500**, and recognizes $210,000 - $187,500 = **$22,500**. Applying 18/24 to his gain instead would give $157,500, which is wrong.\n3. **Abernathy (B4 and C4).** The gain is ($660,000 - $40,000) - ($300,000 - $18,000) = $338,000. Take out the $18,000 of depreciation, leaving $320,000. She rented the house for 2 years before moving in and owned it for 8, so $320,000 × 2 ÷ 8 = $80,000 belongs to nonqualified use. She excludes $320,000 - $80,000 = **$240,000**, which is under $250,000. She recognizes $18,000 + $80,000 = **$98,000**.\n4. **Okoros (B5 and C5).** Basis is $330,000 + $60,000 = $390,000, so the gain is $735,000 - $35,000 - $390,000 = $310,000. Title in Leopold's name alone does no harm, because one spouse may meet the ownership test. The use test is the problem: Bettina lived there only 16 months, and wanting a larger home closer to her parents does not earn a reduced limit. The limit is Leopold's $250,000 plus $0. They exclude **$250,000** and recognize $310,000 - $250,000 = **$60,000**.\n5. **Tax on the office depreciation (second table, B2).** The office was part of a building, which is §1250 property depreciated straight-line. Section 1245 covers equipment, not rooms, so there is no ordinary income. Choose **As unrecaptured section 1250 gain, at a rate of up to 25%**. The other $73,000 the Marchettis recognize is long-term capital gain at 0%, 15%, or 20%.",
       "followups": [
-        "Why isn't the Marchettis' gain split for the office?",
-        "Why is Abernathy's depreciation taxed first?",
-        "Could Bettina have qualified for a reduced limit?"
+        "What if Bettina had lived in the house for two years?",
+        "What if Abernathy had rented the house after moving out?",
+        "What if Jonah had moved for health reasons instead?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00004.tbs-exhibits.v1",
+      "id": "TBS-TCP-00004.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Client Notes.** For each client, check how long they owned and lived in the home, which sets the use test and any reduced limit. Also check why they moved, any rental or office use, and marital history. For Pereira, compare the two office distances. For the Okoros, decide whether their reason for moving counts.\n\n**Closing Statements.** For every client, take the sales price less commissions and closing costs. The closing dates help you count months and years.\n\n**Basis Records.** Build each adjusted basis from price, improvements, and depreciation, then compare it with the amount realized. Decide whether the repairs belong in basis. The depreciation also matters for what cannot be excluded. Note who holds title to the Okoro house.",
+      "text": "**Client Notes.** This decides how much of each gain can be excluded, before you look at any amounts.\n\n- **Marchettis.** Compare the time both spouses lived there with the 2-year test. For the office, note where it was and that depreciation was claimed. Then decide what each fact does to the gain.\n- **Pereira.** Count the months from purchase to sale. If they fall short, use the reason for the move and the two distances to test whether he earns a reduced limit.\n- **Abernathy.** Split her years of ownership into the time before and after she moved in. You need both parts, and the total.\n- **Okoros.** Test each spouse separately for ownership and for use. Bettina's move-in date and their reason for selling matter most. Their employment and health are mentioned for the same test as Pereira's transfer.\n- **Earlier exclusions.** None of the clients has one, so the once-every-two-years rule changes no answer.\n\n**Closing Statements.** This gives the top half of each gain.\n\n- **Sales price and closing costs.** Subtract the second from the first to get the amount realized.\n- **Closing date.** Use it to finish counting months for Pereira and years for Abernathy.\n\n**Basis Records.** This gives the bottom half of each gain, and one more test.\n\n- **Purchase price and improvements.** Add them.\n- **Depreciation claimed.** It lowers basis, so it raises the gain. Then ask whether that part of the gain can be excluded, and what kind of property produced it. The last question depends on the second point.\n- **The repairs.** Decide whether painting and repairs belong with the improvements.\n- **Title to the Okoro house.** Check it against the ownership test for a joint return, and see whether one spouse is enough.",
       "followups": [
-        "How is the amount realized figured?",
-        "Do repairs add to a home's basis?",
-        "Does title in one spouse's name matter?"
+        "How often can a homeowner use the exclusion?",
+        "Must the ownership and use years be the same?",
+        "Can a loss on selling a home be deducted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00004.tbs-concept": 2,
-    "TBS-TCP-00004.tbs-steps": 2,
-    "TBS-TCP-00004.tbs-exhibits": 1
+    "TBS-TCP-00004.tbs-concept": 3,
+    "TBS-TCP-00004.tbs-steps": 3,
+    "TBS-TCP-00004.tbs-exhibits": 2
   }
 }

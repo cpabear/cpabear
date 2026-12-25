@@ -1,47 +1,47 @@
 {
   "question": "TBS-TCP-00070",
-  "hash": "fe870244263b",
+  "hash": "92fc8c762fcf",
   "answers": [
     {
-      "id": "TBS-TCP-00070.tbs-concept.v2",
+      "id": "TBS-TCP-00070.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Some transactions let you defer or exclude gain, and each has its own limits.\n\n- **Like-kind exchange (§1031).** Only real property qualifies. Gain is recognized up to the boot received, including net debt relief, and the new basis preserves the deferred gain.\n- **Involuntary conversion (§1033).** Gain can be deferred to the extent proceeds are reinvested in property similar in service or use. The deadline is generally two years after the end of the first year with any gain. Condemned business or investment real property gets a like-kind test and three years.\n- **Home sale.** A single filer may exclude up to $250,000 after meeting the ownership and use tests, but not gain from nonqualified use.\n\nHere, check each memo sentence against the rule for its own transaction. See [Gain Recognition, Deferral, and Basis](/tcp/property-transactions/nontaxable-disposition-of-assets#gain-recognition-deferral-and-basis).",
+      "text": "A gain on property is normally taxed when the property is sold. Three rules soften that: one for an exchange of real estate, one for property lost against the owner's will, and one for the sale of a home. The first two postpone the tax. The third can remove it.\n\n- **Like-kind exchange (§1031).** Only real property held for business or investment qualifies. Gain is recognized up to the boot received: cash, other property, and net relief from debt. Mortgages on both sides are netted. The new basis is value less the deferred gain. Related parties must each keep what they received for two years.\n- **Character of the taxed gain.** Equipment depreciation comes back as ordinary income under §1245. A building's straight-line depreciation does not. Gain up to that depreciation is unrecaptured §1250 gain, taxed at no more than 25%.\n- **Involuntary conversion (§1033).** After a fire, the owner may elect to defer gain to the extent the proceeds go into property similar or related in service or use. The period ends two years after the close of the first year in which gain is realized. A broader like-kind test and a third year are only for condemned business or investment real property. Basis is cost less the deferred gain.\n- **Principal residence (§121).** A single owner who owned and used the home for two of the last five years may exclude up to $250,000. Gain that belongs to nonqualified use after 2008, such as years as a vacation home before moving in, stays taxable. The share is nonqualified time over total time owned.\n\nFor each sentence of the memo, first decide which of these rules governs it, then test every amount and date against the exhibit for that transaction. See [Gain Recognition, Deferral, and Basis](/tcp/property-transactions/nontaxable-disposition-of-assets#gain-recognition-deferral-and-basis).",
       "followups": [
-        "What counts as boot in a like-kind exchange?",
-        "What basis does replacement property take after an involuntary conversion?",
-        "What is nonqualified use of a home?"
+        "How do exchange expenses affect the gain?",
+        "Is a loss recognized in a like-kind exchange?",
+        "What if the owner received a new building instead of cash?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00070.tbs-steps.v2",
+      "id": "TBS-TCP-00070.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **\"You realized a gain.\"** Keep the text. Iolanthe received the $560,000 building, $10,000 of cash, the $20,000 van, and $250,000 - $200,000 = $50,000 of net debt relief, or $640,000. Subtract her basis: $640,000 - $310,000 = $330,000.\n2. **\"and must recognize.\"** Boot is the cash, the van, and the net debt relief: $10,000 + $20,000 + $50,000 = $80,000. She recognizes gain up to that amount, so choose $80,000.\n3. **\"That gain is ordinary.\"** Straight-line depreciation on a building gives no ordinary recapture. The $80,000 is within the $190,000 of depreciation, so choose unrecaptured §1250 gain, taxed at no more than 25%.\n4. **\"Your basis in the retail building.\"** The deferred gain is $330,000 - $80,000 = $250,000. Subtract it from the building's value, $560,000 - $250,000, and choose $310,000.\n5. **\"Because Craddock is unrelated.\"** Delete the text. The two-year rule applies only to related parties.\n6. **\"Because you reinvested.\"** Keep it. The full $450,000 went into the $520,000 warehouse, so none of the $270,000 gain is recognized.\n7. **\"Your basis in the new warehouse.\"** Choose $250,000. Reduce the $520,000 cost by the $270,000 of unrecognized gain.\n8. **\"To qualify, the replacement.\"** The like-kind test and the three-year period are only for condemned property, and this was a fire. Choose similar or related use, bought by December 31, 2028, two years after the end of the gain year.\n9. **\"Because you owned the house.\"** Five of her ten years of ownership were vacation use, which is nonqualified, so $400,000 × 5 ÷ 10 = $200,000 is taxable. Choose the passage that excludes only the other $200,000.\n10. **\"We will also report.\"** Delete the text. The vacation home was never depreciated.",
+      "text": "1. **\"You realized a gain of $330,000\".** Keep the original text. She received the building at $560,000, cash of $10,000, a van worth $20,000, and net debt relief of $250,000 - $200,000 = $50,000, or $640,000. Less her $310,000 basis, the gain is $330,000. The $280,000 choice leaves out the mortgages.\n2. **\"and must recognize $30,000 of it\".** Choose **$80,000**. The draft forgot the net debt relief: $10,000 + $20,000 + $50,000 = $80,000. The van is boot because only real property can be like-kind.\n3. **\"That gain is ordinary income\".** Choose **unrecaptured section 1250 gain, taxed at no more than 25%**. Section 1245 is for equipment. The duplex was depreciated straight-line, so §1250 recaptures nothing as ordinary income. All $80,000 is within the $190,000 of depreciation, so the 15% or 20% choice is wrong too.\n4. **\"Your basis in the retail building\".** Deferred gain is $330,000 - $80,000 = $250,000. Choose **$310,000**, which is $560,000 - $250,000. The $230,000 choice subtracts the boot but never adds back the gain recognized.\n5. **\"Because Craddock is unrelated to you\".** Delete it. The two-year rule is only for related parties, so every version describes a rule that does not exist.\n6. **\"Because you reinvested all $450,000\".** Keep it. The gain is $450,000 - $180,000 = $270,000. The new warehouse cost $520,000, more than the insurance, so she may elect to recognize none. A fire counts as well as a condemnation.\n7. **\"Your basis in the new warehouse\".** Choose **$250,000**: $520,000 - $270,000. Using full cost would make the deferred gain disappear.\n8. **\"To qualify, the replacement\".** Choose the version with similar use and **December 31, 2028**. The insurer paid in 2026, so the gain was realized in 2026, and two years run from the end of that year, not from the fire or the payment. The draft's like-kind test and third year are for condemned property.\n9. **\"Because you owned the house\".** Choose the version in which **$200,000 is excluded and $200,000 is taxable**. She meets the two-year tests, but the house was a vacation home for 5 of the 10 years: $400,000 × 5 ÷ 10 = $200,000 cannot be excluded. The other $200,000 is under the $250,000 limit.\n10. **\"We will also report $60,000\".** Delete it. The house was never rented or depreciated, so there is nothing to recapture in any amount.",
       "followups": [
-        "Why is net debt relief treated as boot?",
-        "Why is the van boot?",
-        "What if the replacement warehouse had cost only $400,000?"
+        "What if Iolanthe had paid cash instead of receiving it?",
+        "What if the replacement warehouse had cost only $400,000?",
+        "What if the city had condemned the warehouse?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00070.tbs-exhibits.v2",
+      "id": "TBS-TCP-00070.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Exchange Closing Summary.** Check every exchange sentence against it: values, both mortgages, cash, and the van. Note whether the parties are related, for the holding-period sentence. The original cost and depreciation matter for the sentence on the character of the gain. The building's rental use supports qualification, and the bakery rent amount affects nothing.\n\n**Warehouse Fire File.** Use the basis, insurance payment, replacement cost, and dates for the fire sentences. The fire was not a condemnation, which matters for the deadline and property standard.\n\n**House Sale Notes.** Compare how long the house was a vacation home with how long it was her main home, and use the gain, for the exclusion sentence. Check whether the vacation years had depreciation, for the recapture sentence.",
+      "text": "**Exchange Closing Summary.** This is for every sentence about the duplex.\n\n- **Fair market values.** Decide which column belongs in what Iolanthe received.\n- **The two mortgages.** They move in opposite directions. Work out the difference, and what a difference in that direction means for her.\n- **Other property.** Ask of the cash and the van whether each is real property.\n- **Cost, depreciation, and basis.** Basis is for the gain. The depreciation, and the method used, are for the sentence on what kind of gain it is.\n- **\"(unrelated)\" in the heading.** Test the sentence about keeping the building against this word.\n- **Closing costs and the bakery's rent.** Craddock paid the costs, so nothing comes off the amounts. The rent changes no answer.\n\n**Warehouse Fire File.** This is for the three sentences about the fire.\n\n- **Basis, insurance, and replacement cost.** The first two give the gain. Compare the last two to see how much was left unspent.\n- **The dates.** Decide which year the gain was realized in, then count from the right day.\n- **How both warehouses were used.** Compare them under the test that applies to a fire.\n- **The last note.** It says what the fire was not. Use it to decide which replacement standard and which period apply.\n\n**House Sale Notes.** This is for the two sentences about the Linden Cove house.\n\n- **The table.** Test the five years before the sale first. Then compare the years as a vacation home with all the years she owned it.\n- **The gain.** It is computed for you. Apply the time split to the gain, and only then look at the limit for a single filer.\n- **\"Never rented and never depreciated\".** Hold this against the sentence on recapture.\n- **Earlier exclusions.** There are none, so that condition is met.",
       "followups": [
-        "How is basis figured after a like-kind exchange?",
-        "What property qualifies to replace destroyed property?",
-        "What are the home sale ownership and use tests?"
+        "When must a like-kind exchange use a qualified intermediary?",
+        "Does an owner have to trace insurance money into the replacement?",
+        "Does the retail building's holding period include the duplex's?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00070.tbs-concept": 2,
-    "TBS-TCP-00070.tbs-steps": 2,
-    "TBS-TCP-00070.tbs-exhibits": 2
+    "TBS-TCP-00070.tbs-concept": 3,
+    "TBS-TCP-00070.tbs-steps": 3,
+    "TBS-TCP-00070.tbs-exhibits": 3
   }
 }
