@@ -428,13 +428,15 @@
 }
 
 /* More questions than the exam puts in a testlet: even rows as wide as the
-   card, with the current number no taller than the rest, so nothing moves. */
+   card, or as the room beside a simulation's workspace, with the current
+   number no taller than the rest, so nothing moves. */
 .exam-pager--rows {
   display: grid;
   grid-template-columns: repeat(auto-fill, 40px);
   justify-content: center;
   width: 1056px;
-  max-width: calc(100cqw - 24px);
+  max-width: min(100%, calc(100cqw - 24px));
+  margin: 0 auto;
   height: auto;
   padding: 8px 0 7px;
 }
@@ -454,7 +456,8 @@
    one that scrolls. */
 .exam-pager--long {
   width: 1056px;
-  max-width: calc(100cqw - 24px);
+  max-width: min(100%, calc(100cqw - 24px));
+  margin: 0 auto;
   height: 40px;
   align-items: center;
   overflow: auto hidden;
