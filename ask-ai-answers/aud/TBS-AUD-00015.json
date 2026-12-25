@@ -3,45 +3,45 @@
   "hash": "ad41c1935d19",
   "answers": [
     {
-      "id": "TBS-AUD-00015.tbs-concept.v1",
+      "id": "TBS-AUD-00015.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Materiality for the financial statements as a whole is a percentage of a benchmark that fits what users focus on. AU-C 320 sets no percentage, so this firm's policy supplies them.\n\n- **Stable for-profit entity.** Use 5% of income before income taxes, excluding unusual or infrequent items that are not expected to recur.\n- **Thin or loss-making business.** Use 0.5% of total revenue if pretax income is under 2% of revenue, or there was a pretax loss in either of the two preceding years.\n- **Asset-focused entity, such as an investment fund.** Use 0.5% of total assets.\n- **Not-for-profit.** Use 1% of total expenses.\n\nFor planning before year end, use a reasonable forecast, or annualize if there is none. See [Materiality for the Financial Statements as a Whole](/aud/audit-planning-and-risk-assessment/materiality#materiality-for-the-financial-statements-as-a-whole).",
+      "text": "Materiality puts a number on what would matter to the people who use the statements. The auditor picks a benchmark those users care about, finds the right figure for it, and applies a percentage. AU-C 320 prescribes no percentage, so this firm's policy supplies them.\n\n**The benchmark follows the entity.**\n\n- **For-profit with stable earnings.** Users look at profit, so the policy uses income before income taxes.\n- **For-profit with thin profits or losses.** The policy moves to total revenue when pretax income is less than 2% of revenue, or when there was a pretax loss in either of the two preceding years. One of the two is enough. A percentage of almost nothing would give an amount too small to plan an audit around.\n- **Investment funds and similar entities.** Users focus on the assets held, so the policy uses total assets.\n- **Not-for-profit entities.** They do not aim for profit. Users want to know how resources are spent, so the policy uses total expenses.\n\n**The figure needs care too.**\n\n- Take out a gain or loss that is unusual or infrequent and not expected to recur. It says little about what the business normally earns.\n- When planning before year end, use management's forecast if the team found it reasonable. With no such forecast, annualize the year to date, but only for a business that is not seasonal.\n\nFor each client, settle the type of entity first, then test its earnings against the policy, then ask whether the figure given covers a full, normal year. See [Materiality for the Financial Statements as a Whole](/aud/audit-planning-and-risk-assessment/materiality#materiality-for-the-financial-statements-as-a-whole).",
       "followups": [
-        "Why exclude unusual gains from the benchmark?",
-        "Why is pretax income poor when earnings are near zero?",
-        "When should materiality be revised?"
+        "What makes a small misstatement qualitatively material?",
+        "When would total equity be the better benchmark?",
+        "What if this year's results are unusually low?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00015.tbs-steps.v1",
+      "id": "TBS-AUD-00015.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "The data for each client come from Client Planning Data, and the percentages from the Firm Materiality Policy.\n\n1. **Oakhollow (B2, C2).** It is stably profitable, so choose Income before income taxes. Remove the warehouse gain, which is infrequent and not expected to recur: $4,860,000 - $1,260,000 = $3,600,000. Then $3,600,000 × 5% = $180,000 of materiality.\n2. **Lumenhall (B3, C3).** Pretax income of $85,000 is under 2% of revenue, and it lost money in Year 1, so choose Total revenue, because a percentage of near-zero earnings would mislead. Then $24,600,000 × 0.5% = $123,000.\n3. **Harrowgate (B4, C4).** It is an investment fund whose users focus on its assets, so choose Total assets, the benchmark the policy sets for such entities. Then $86,400,000 × 0.5% = $432,000.\n4. **Wrenbrook (B5, C5).** It is a not-for-profit, so choose Total expenses, not revenue and support. Then $7,840,000 × 1% = $78,400.\n5. **Corvina (B6, C6).** It is stable and profitable, so choose Income before income taxes. There is no forecast and sales are steady, so annualize nine months: $2,430,000 ÷ 9 × 12 = $3,240,000. Then $3,240,000 × 5% = $162,000.",
+      "text": "The figures come from the Client Planning Data and the percentages from the Firm Materiality Policy.\n\n1. **Oakhollow Machine Works Inc. (B2, C2).** It is a for-profit business, so test its earnings. The $1,260,000 gain on its only surplus warehouse will not recur, so take it out: $4,860,000 - $1,260,000 = $3,600,000. That is about 6% of the $61,200,000 of revenue, well over 2%, and it fits the $3,700,000 and $3,550,000 of the two years before. Choose Income before income taxes. Materiality is $3,600,000 × 5% = **$180,000**. Leaving the gain in would give $243,000, which is too high.\n2. **Lumenhall Analytics Inc. (B3, C3).** Two percent of revenue is $24,600,000 × 2% = $492,000, and forecast pretax income is only $85,000. Lumenhall also had a pretax loss of $410,000 in Year 1. Either fact sends it to Total revenue. Materiality is $24,600,000 × 0.5% = **$123,000**. Five percent of $85,000 would be $4,250, far too small to plan with.\n3. **Harrowgate Income Fund LP (B4, C4).** It is an investment fund, so choose Total assets. Materiality is $86,400,000 × 0.5% = **$432,000**. Net assets of $84,100,000 are tempting because fund investors watch them, but the policy names total assets. The $3,900,000 of net investment income is not used either.\n4. **Wrenbrook Literacy Foundation (B5, C5).** It is a not-for-profit entity, so choose Total expenses. Its budget was evaluated as reasonable and serves as the forecast. Materiality is $7,840,000 × 1% = **$78,400**. Using the $8,300,000 of revenue and support would give $83,000, from the wrong benchmark.\n5. **Corvina Packaging Co. (B6, C6).** Pretax income is $2,430,000 ÷ $40,500,000 = 6% of revenue, and there were no recent losses, so choose Income before income taxes. Management prepares no forecast, and the results cover nine months. Sales are steady through the year, so the policy allows annualizing: $2,430,000 ÷ 9 × 12 = $3,240,000, close to the $3,180,000 of Year 1. Materiality is $3,240,000 × 5% = **$162,000**. Stopping at nine months would give $121,500, which would lead to more testing than the policy calls for.",
       "followups": [
-        "Why not use net assets for the fund?",
-        "What if Corvina's sales were seasonal?",
-        "How does performance materiality relate to these amounts?"
+        "What if Corvina's business were seasonal?",
+        "How would performance materiality be set for these clients?",
+        "When would these planning amounts have to be revised?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00015.tbs-exhibits.v1",
+      "id": "TBS-AUD-00015.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Firm Materiality Policy.** The table gives the benchmark and percentage for column B. The bullets below it say what to remove from income, when to use a forecast or annualize, and not to round.\n\n**Client Planning Data.** For each client, note the type of entity first. For profitable businesses, check the pretax income against revenue, any losses in the past two years, any one-time gains or losses, and whether a forecast exists. Corvina's months and steady sales matter. Then use the figure that matches the benchmark you chose. Not every balance listed is needed.",
+      "text": "**Firm Materiality Policy.** This gives the rule for every cell, so read all of it before you look at the clients.\n\n- **The table.** Each row describes a kind of entity. The second row has two tests joined by \"or\", so check both for any for-profit client before you choose a row. The percentages differ from row to row, and a benchmark must be used with its own.\n- **The first bullet.** It tells you what to remove from income before you apply a percentage. Look for such an item in each for-profit client's data.\n- **The second bullet.** It tells you which figure to use before year end: a forecast if there is a reasonable one, and otherwise a computed amount under a stated condition.\n- **The third bullet.** Enter amounts without rounding.\n\n**Client Planning Data.** Each client's entry has the figures you need mixed with some you do not.\n\n- **Type of entity.** Read the first sentence of each entry. For some clients, that alone decides the row of the policy.\n- **Earnings tests.** For the for-profit clients, compare pretax income with revenue, and look back two years for a loss.\n- **Unusual items.** Look for a gain or loss described as a single event, and ask whether it could happen again next year.\n- **Period covered.** Check whether each figure is for a full year. If it is not, look for what the entry says about how sales run through the year, and compare your computed amount with earlier years as a check.\n- **What to ignore.** Once you have the benchmark, the other balances in that entry change nothing. Earlier years' income only helps you test the earnings and judge whether your figure is normal.",
       "followups": [
-        "How do I annualize year-to-date results?",
-        "What counts as an unusual or infrequent item?",
-        "Which benchmark suits a not-for-profit entity?"
+        "Do PCAOB standards set percentages for materiality?",
+        "Who decides on materiality, the auditor or management?",
+        "What must the auditor document about materiality?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00015.tbs-concept": 1,
-    "TBS-AUD-00015.tbs-steps": 1,
-    "TBS-AUD-00015.tbs-exhibits": 1
+    "TBS-AUD-00015.tbs-concept": 2,
+    "TBS-AUD-00015.tbs-steps": 2,
+    "TBS-AUD-00015.tbs-exhibits": 2
   }
 }

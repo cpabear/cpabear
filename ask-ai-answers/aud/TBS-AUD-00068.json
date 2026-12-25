@@ -3,45 +3,45 @@
   "hash": "ae9277683f5f",
   "answers": [
     {
-      "id": "TBS-AUD-00068.tbs-concept.v1",
+      "id": "TBS-AUD-00068.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The auditor needs evidence, partly from outside lawyers, that legal matters are complete and properly accounted for. A lawyer's letter must come directly, cover a date near the report, and address the matters.\n\n- **Accrual.** A probable loss with a range and no better estimate is accrued at the low end. The possible excess is disclosed.\n- **Limits.** Agreed materiality and substantive-attention limits are acceptable.\n- **Refusal.** With no other evidence, it limits the scope.\n- **Opinion.** A scope limit leads to a qualified opinion or disclaimer. A material misstatement leads to a qualified or adverse opinion. Pervasiveness decides.\n\nDurward's letters and accounts raise each of these. See [The Letter of Audit Inquiry](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#the-letter-of-audit-inquiry).",
+      "text": "Management knows the company's legal matters best and has the most reason to play them down. So the auditor seeks evidence from each outside lawyer the company consulted, and that evidence is worth something only if it is independent, current, and complete.\n\n- **Independent.** Management prepares the letter of audit inquiry. Under AU-C 501, the auditor sends it, and the lawyer replies directly to the auditor.\n- **Current.** A reply speaks only as of its effective date, which should be close to the date of the auditor's report. After a long gap, the auditor asks for an update.\n- **Complete.** Legal expense accounts show lawyers that management did not list.\n- **Acceptable limits.** A lawyer may answer only for matters given substantive attention, and only above an agreed materiality amount.\n- **Refusals.** A lawyer who will not furnish the information limits the scope of the audit when no other evidence is available.\n\nThe accounting is a separate question. A probable loss is accrued. When it is a range with no better estimate, the accrual is the minimum, and the possible excess is disclosed.\n\nThe opinion depends on two things: the kind of problem, and how far it reaches. Missing evidence leads to a qualified opinion if the possible effects are material, or a disclaimer if they are also pervasive. A known misstatement leads to a qualified opinion, or an adverse one if it is pervasive.\n\nFor Durward, check who replied, to whom, as of what date, and with what limits. For Ellenbrook, compare what counsel estimates with what is recorded. For the opinions, decide which kind of problem each situation describes. See [The Letter of Audit Inquiry](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#the-letter-of-audit-inquiry).",
       "followups": [
-        "What is an unasserted claim?",
-        "What goes in a letter of audit inquiry?",
-        "How do post year-end settlements affect litigation accruals?"
+        "What if management refuses to send the letter at all?",
+        "When is a letter sent to in-house counsel?",
+        "What if a lawyer says the outcome cannot be predicted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00068.tbs-steps.v1",
+      "id": "TBS-AUD-00068.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "In the first table:\n\n1. **Galbraith (B2).** It came directly, is effective March 2, and evaluates likelihood and amount. Acceptable as it stands.\n2. **Linacre (B3).** January 23 is too long before the March 12 report date, so request an updated response.\n3. **Tremaine (B4).** A refusal with no other evidence is a scope limitation; the opinion cannot be unmodified.\n4. **Quigg (B5).** Limits to substantive attention and agreed materiality are allowed. Acceptable as it stands.\n5. **CFO offer (B6).** The auditor sends the letter and the lawyer replies directly, so it is not acceptable.\n6. **Mottram (B7).** The payments reveal an unlisted firm. Ask management and send it a letter.\n\nFor Ellenbrook:\n\n7. **Liability (B2).** Accrue the low end of counsel's range, which is $420,000, since no amount in the range is better. The rejected offer is not an estimate of the loss.\n8. **Excess (B3).** Durward must disclose the further possible loss, from the accrual up to the top of the range: $960,000 - $420,000 = $540,000.\n9. **Entry.** The liability is short by $420,000 - $250,000 = $170,000. Debit Loss on litigation and credit Accrued litigation liability for $170,000. There is no insurance receivable, because coverage was denied.\n\nIn the third table:\n\n10. **Material only (B2).** A material, not pervasive, scope limit gives a qualified opinion because of inability to obtain evidence.\n11. **Pervasive (B3).** If the possible effects are both material and pervasive, the auditor issues a disclaimer of opinion.\n12. **Unrecorded adjustments (B4).** The two uncorrected errors total $170,000 + $110,000 = $280,000, which exceeds materiality of $250,000. Qualify because of a material misstatement.",
+      "text": "The first table follows the numbered items in the status exhibit.\n\n1. **Galbraith & Sole (B2).** The reply came directly, is effective March 2, ten days before the expected March 12 report date, and gives both likelihood and amount. It is acceptable as it stands.\n2. **Linacre & Fenchurch (B3).** The reply is effective January 23, seven weeks before the report date, and covers nothing after that. Request an updated response.\n3. **Tremaine & Cardew (B4).** The firm refused in writing and orally, and there is no in-house counsel or other evidence. That is a scope limitation, so the opinion cannot be unmodified. The CFO's representation cannot replace the lawyer, and a refusal under the firm's policy is not evidence of fraud.\n4. **Quigg & Peverell (B5).** Both limits are allowed: substantive attention, and the $100,000 agreed on and stated in the letter. It is acceptable as it stands.\n5. **The CFO's offer (B6).** The auditor sends the letter, and the lawyer replies directly to the auditor, so nothing passes through management's hands. Saving time is no excuse. It is not acceptable.\n6. **Mottram (B7).** Account 6420 shows payments to a firm that the schedule omits, about a state notice. Ask management about it and send that firm a letter too.\n\nThe second table uses item 1 and Durward's $250,000 liability.\n\n7. **Liability (B2).** A loss is probable, between $420,000 and $960,000, with no better estimate. Accrue the minimum: **$420,000**. The $250,000 was a rejected offer, not an estimate. Coverage was denied, so no recovery is recorded.\n8. **Possible excess (B3).** $960,000 - $420,000 = **$540,000**, to be disclosed.\n9. **Adjusting entry.** The liability is short by $420,000 - $250,000 = $170,000:\n\n```journal\nDr. Loss on litigation[lo] 170,000\nCr. Accrued litigation liability[l] 170,000\n```\n\nLegal fees expense is for the lawyers' services, not for damages.\n\nThe third table asks for opinions.\n\n10. **Refusal, not pervasive (B2).** The auditor lacks evidence about the Lockridge suit. Possible effects that are material but not pervasive call for a qualified opinion because of an inability to obtain sufficient appropriate audit evidence. A paragraph on the uncertainty would not fix missing evidence.\n11. **Refusal, pervasive (B3).** The problem is the same, but it reaches further: disclaimer of opinion. An adverse opinion needs evidence of a misstatement.\n12. **Adjustment not recorded (B4).** Now the evidence is there and the statements are wrong. Leaving out the $170,000 loss overstates income, as does the other error: $170,000 + $110,000 = $280,000, more than the $250,000 of materiality. The partner judges it not pervasive, so choose a qualified opinion because of a material misstatement.",
       "followups": [
-        "Why not accrue the middle of the range?",
-        "What if the insurer had agreed to pay?",
-        "Why can't a representation replace the lawyer's letter?"
+        "What if Durward settled with Ellenbrook before issuing its statements?",
+        "Could Tremaine's refusal be overcome by other evidence?",
+        "What if a lawyer resigned during the year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00068.tbs-exhibits.v2",
+      "id": "TBS-AUD-00068.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Management's Schedule of Legal Matters.** Note each firm and matter, management's evaluation, and what was recorded for Ellenbrook. Compare the firms listed with the other evidence.\n\n**Status of Letters of Audit Inquiry.** Each item is one row of the first table. Check who replied and to whom, who would send the letter, the effective date, the limits stated, and the March 12 expected report date. Item 1 gives the range and insurance facts for the second table and the entry. The third table turns on what each situation says, including the partner's judgments. Materiality at the end only helps you check the last one.",
+      "text": "**Management's Schedule of Legal Matters.** This is management's own list. Use it as something to check.\n\n- **Law firms.** List the four firms, then look for any other firm in the second exhibit. The CFO's statement under the table, that the list is complete, can be tested the same way.\n- **Ellenbrook.** This row has the amount Durward recorded and where it came from. You need it for the adjusting entry. Decide whether that source is a fair measure of the loss.\n- **Lockridge.** Note that the lawsuit is still open and who the lawyer is. The $3,200,000 is what the other side wants, not an estimate.\n- **The collection suits.** Note the size of each, which helps you read the fourth firm's reply.\n\n**Status of Letters of Audit Inquiry.** Each numbered item is one row of the first table. Ask the same questions of each.\n\n- **Route.** Who sent the request, and who received the reply?\n- **Date.** Compare each effective date with the expected report date at the top of the exhibit.\n- **Limits.** For item 4, check what kind of limits the lawyer set and who agreed to them.\n- **Other evidence.** For item 3, the last sentence tells you whether the team can turn elsewhere.\n- **Item 1.** It also gives counsel's likelihood, the range, and the position on insurance. All three feed the second table and the entry.\n- **Item 6.** Compare the firm's name and the description of its work with management's schedule.\n- **Materiality.** The amount at the end is for the last row of the third table. Add up the uncorrected misstatements, check that they push income the same way, and compare.\n\nThe third table takes the rest of its facts from the task. In each situation, look first at whether evidence is missing or the statements are wrong, then at what the partner says about how far the effects reach.",
       "followups": [
-        "How current must a lawyer's response be?",
-        "What limits may a lawyer place on a reply?",
-        "How does an auditor find unlisted litigation?"
+        "Which questions does the inquiry letter ask the lawyer?",
+        "Why isn't an agreed materiality limit a scope limitation?",
+        "When does a lawsuit raise a going concern question?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00068.tbs-concept": 1,
-    "TBS-AUD-00068.tbs-steps": 1,
-    "TBS-AUD-00068.tbs-exhibits": 2
+    "TBS-AUD-00068.tbs-concept": 2,
+    "TBS-AUD-00068.tbs-steps": 2,
+    "TBS-AUD-00068.tbs-exhibits": 3
   }
 }

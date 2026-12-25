@@ -3,45 +3,45 @@
   "hash": "f198f0e312da",
   "answers": [
     {
-      "id": "TBS-AUD-00016.tbs-concept.v2",
+      "id": "TBS-AUD-00016.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Overall materiality drives several smaller amounts, each with its own job. The percentages here come from the firm's policy.\n\n- **Performance materiality.** It is set below materiality to leave room for undetected errors. Here it is 75%, 60%, or 50% of materiality, depending on how many risk factors apply.\n- **Particular items.** A lower materiality may apply to sensitive items, with the same percentage.\n- **Clearly trivial.** 5% of materiality. Misstatements at or below it are not accumulated.\n- **Tolerable misstatement.** It drives sample sizes.\n- **Revision.** If new information would have changed the original amount, revise overall materiality. Then recompute performance materiality and the clearly trivial amount with the same percentages.\n\nBrightwick's new system and related party dealings shape these amounts. See [Performance Materiality](/aud/audit-planning-and-risk-assessment/materiality#performance-materiality).",
+      "text": "One materiality amount cannot do every job in an audit, so the auditor sets several, each tied to a different decision.\n\n- **Overall materiality.** The amount that would matter to users of the statements as a whole. It is the yardstick at the end, when the auditor weighs the uncorrected misstatements in total.\n- **Performance materiality.** A lower amount used to plan and perform the work. If every test looked only for misstatements as large as overall materiality, several smaller ones could slip through and add up. The gap is a cushion for what the audit does not find. The more misstatements the auditor expects, the larger the cushion. This firm sets the percentage by counting risk factors.\n- **Materiality for particular items.** Users may care about some transactions, balances, or disclosures at a smaller amount. Those items get their own materiality, and a performance materiality below it.\n- **Tolerable misstatement.** Performance materiality applied to one sample. It drives the sample size.\n- **Clearly trivial amount.** A much smaller amount. Misstatements at or below it are not accumulated.\n\nPlanning amounts rest on estimates. When the auditor learns something that would have led to a different amount at the start, materiality is revised, and the amounts that depend on it are recomputed. The auditor also reconsiders whether the procedures still to be performed are enough.\n\nFor Brightwick, test each of the firm's three factors against the planning memo, and use the partner's email for the revision. For each decision in the last table, ask what is being decided: how much to test, what to write down, or whether the statements are acceptable. See [Performance Materiality](/aud/audit-planning-and-risk-assessment/materiality#performance-materiality).",
       "followups": [
-        "How is tolerable misstatement related to performance materiality?",
-        "Why set lower materiality for related party transactions?",
-        "When must materiality be revised?"
+        "What do PCAOB standards call performance materiality?",
+        "Is clearly trivial the same as immaterial?",
+        "Can tolerable misstatement be lower than performance materiality?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00016.tbs-steps.v1",
+      "id": "TBS-AUD-00016.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Planning performance materiality (first table, B2).** Only the new accounting system factor applies, because this is the fourth audit and Year 1 misstatements were $62,000, under 25% of $380,000. One factor gives 60%: $400,000 × 60% = $240,000.\n2. **Clearly trivial (first table, B3).** The policy sets this at 5% of overall materiality, so it is $400,000 × 5% = $20,000.\n3. **Related party performance materiality (first table, B4).** The policy applies the same 60% to the partner's lower $50,000 amount, giving $50,000 × 60% = $30,000.\n4. **Revised materiality (second table, B2 and B3).** The email says the actual figure would have been used, so materiality is $5,600,000 × 5% = $280,000. Performance materiality keeps 60%: $280,000 × 60% = $168,000.\n5. **Sample size (third table, B2).** Choose Tolerable misstatement, which drives the sample size for a test.\n6. **Prepaid insurance (B3).** Choose Clearly trivial amount, because it decides what is accumulated.\n7. **Uncorrected total (B4).** Choose Overall materiality, since this is a judgment about the opinion on the statements as a whole.\n8. **Omitted purchase (B5).** Choose Materiality for related party transactions, the lower amount set for that disclosure.\n9. **Remaining procedures (B6).** Choose Increase, because lower materiality calls for more substantive testing.",
+      "text": "The first table uses the policy and the planning memo.\n\n1. **Performance materiality (B2).** Test the three factors. This is the fourth audit, so it is not a first-year engagement. Year 1 misstatements were $62,000 ÷ $380,000 = 16% of that year's materiality, under 25%. But the accounting system was replaced in July, and some conversion errors have not been corrected, so more misstatements are expected. The stable accounting staff does not cancel that. One factor means 60%: $400,000 × 60% = **$240,000**.\n2. **Clearly trivial amount (B3).** The policy sets it at 5% of overall materiality, not of performance materiality: $400,000 × 5% = **$20,000**.\n3. **Related party performance materiality (B4).** The partner set materiality for these items at $50,000, and the policy applies the same percentage: $50,000 × 60% = **$30,000**. The $50,000 is itself a materiality, so it still needs a cushion.\n\nThe second table uses the partner's email.\n\n4. **Revised overall materiality (B2).** Actual pretax income is $5,600,000, not the $8,000,000 forecast. The partner says that the actual figure would have been used in planning and that there are no unusual items to remove. Keep the 5% from the planning memo: $5,600,000 × 5% = **$280,000**.\n5. **Revised performance materiality (B3).** The factors have not changed, so the percentage stays: $280,000 × 60% = **$168,000**.\n\nThe third table asks which amount fits each decision.\n\n6. **Sample size for inventory pricing (B2).** Choose Tolerable misstatement. The policy sets it equal to performance materiality, but it is the amount a sampling plan uses.\n7. **The $12,500 prepaid overstatement (B3).** Choose Clearly trivial amount, since the question is whether to accumulate it. $12,500 is below both $20,000 and the revised $280,000 × 5% = $14,000, so it is left off the list.\n8. **Uncorrected misstatements in total (B4).** Choose Overall materiality, as revised. Performance materiality is for designing the work, not for judging the opinion.\n9. **The omitted $36,000 purchase (B5).** Choose Materiality for related party transactions. The CFO owns the seller, and the bank watches these dealings. Against $280,000 the amount would look small, which is why the item has its own $50,000.\n10. **Remaining substantive procedures (B6).** Choose Increase. With overall materiality down from $400,000 to $280,000, the tests must detect smaller misstatements, so samples grow.",
       "followups": [
-        "Would the $12,500 overstatement be accumulated after revision?",
-        "How does lower materiality change the extent of testing?",
-        "Which factors reduce the performance materiality percentage?"
+        "What would a second factor do to performance materiality?",
+        "Could the $36,000 omission matter even though it is under $50,000?",
+        "What must the file show about the revision?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00016.tbs-exhibits.v1",
+      "id": "TBS-AUD-00016.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Firm Materiality Policy.** This gives the percentages and factors for the first table, the revision rule for the second, and each amount's purpose for the third.\n\n**Planning Memo.** Use the $400,000 and test each factor: the audit's age, last year's misstatements, and the new system and staff. The related party paragraph gives the separate amount for that item. The distributor description and the bank's focus on the benchmark change no amount.\n\n**Email from Engagement Partner.** It supplies the actual pretax income, says it would have been used at planning, and rules out unusual items. Use it for the second table and for the last decision in the third.",
+      "text": "**Firm Materiality Policy.** Each numbered paragraph feeds a different part of the task.\n\n- **Paragraph 1.** List factors (a), (b), and (c), and count how many apply. Factor (b) needs a small computation. For factor (c), the policy gives examples, so read them beside the planning memo.\n- **Paragraph 2.** Use it for the related party row. It tells you which percentage goes with a lower materiality.\n- **Paragraph 3.** Note what the percentage is applied to, and what happens to a misstatement at or below the result.\n- **Paragraph 4.** Read which amount the team uses for a sampling application.\n- **Paragraph 5.** It says when to revise and which amounts to recompute. Note whether the percentages change.\n\n**Planning Memo.** This supplies the facts for the first table.\n\n- **The audit's history.** The number of audits, last year's misstatements, and last year's materiality are for factors (a) and (b).\n- **The new system and the staff.** Both are for factor (c). Decide whether each one points toward more misstatements this year.\n- **Overall materiality.** Start from $400,000, and note how it was computed. You need the same percentage again for the second table.\n- **Related party dealings.** Find the separate amount the partner set and the reason for it. The reason also helps with one decision in the third table.\n- **What to ignore.** What Brightwick sells changes no amount.\n\n**Email from Engagement Partner.** This is for the second table and the last row of the third.\n\n- **The two income figures.** Decide which one belongs in the revised computation.\n- **No unusual items.** This tells you whether the figure needs an adjustment first.\n- **\"Had we known this in planning\".** Compare these words with the test in paragraph 5 of the policy.\n- **The direction of the change.** Compare the new materiality with the old one, and think about what that asks of the work still to be done.",
       "followups": [
-        "Which amount is used to decide the opinion?",
-        "What happens to performance materiality after a revision?",
-        "How does materiality affect sample sizes?"
+        "Which other events can cause materiality to be revised?",
+        "What kinds of items deserve a lower materiality?",
+        "Does an integrated audit use two materiality amounts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00016.tbs-concept": 2,
-    "TBS-AUD-00016.tbs-steps": 1,
-    "TBS-AUD-00016.tbs-exhibits": 1
+    "TBS-AUD-00016.tbs-concept": 3,
+    "TBS-AUD-00016.tbs-steps": 2,
+    "TBS-AUD-00016.tbs-exhibits": 2
   }
 }

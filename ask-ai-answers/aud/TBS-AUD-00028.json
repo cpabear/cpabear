@@ -3,45 +3,45 @@
   "hash": "8fe7ff7345c8",
   "answers": [
     {
-      "id": "TBS-AUD-00028.tbs-concept.v2",
+      "id": "TBS-AUD-00028.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A confirmation is evidence only if the reply is reliable, and every exception or nonresponse must be followed up.\n\n- **Reliability.** A reply from an unexpected address needs checking directly with the customer through contact details the auditor obtains.\n- **Exceptions.** A timing difference is not a misstatement once verified. A cutoff or pricing error is.\n- **Nonresponses.** Alternative procedures, such as matching later cash receipts to open invoices, can support a balance.\n- **Undeliverable requests.** They raise the question of whether the customer exists, so the auditor looks for evidence from outside the company.\n\nThe overstatement is only the part that is wrong at year end. Quillfeather's six results each test one of these points. See [Evaluating Responses](/aud/audit-evidence-and-procedures/external-confirmations#evaluating-responses).",
+      "text": "A confirmation is strong evidence because it comes from outside the company and goes straight to the auditor. That strength depends on two things: the reply must really come from the customer, and the auditor must follow up everything that is not a clean agreement.\n\n- **Reliability.** Agreement is worth nothing if someone else wrote it. When a reply comes from an unexpected source, the auditor contacts the customer directly, through contact details found independently of the client.\n- **Exceptions.** A difference is not always a misstatement. A timing difference, such as a payment in transit at year end, leaves the balance correct once the auditor verifies it. A misstatement is a wrong amount or a sale recorded in the wrong period. It is accumulated, and the auditor asks what caused it and whether the same error affects other balances.\n- **Nonresponses.** After a second request, the auditor turns to alternative procedures. Cash received after year end and matched to the open invoices is the strongest. They do not suffice if the auditor judged a reply necessary.\n- **Undelivered requests.** These count as nonresponses, but they also raise the question of whether the customer exists. The auditor looks for a correct address and for evidence from outside the company.\n\nThe amount follows from the same reasoning. An overstatement is the recorded balance less what the customer owed at December 31. When the evidence does not yet settle what was owed, neither zero nor the full balance has been shown.\n\nFor each Quillfeather customer, look at when control of the goods passed, when cash arrived, who sent the reply, and what the contract says. See [Evaluating Responses](/aud/audit-evidence-and-procedures/external-confirmations#evaluating-responses).",
       "followups": [
-        "What counts as an alternative procedure for receivables?",
-        "How is a timing difference different from a misstatement?",
-        "Why must the auditor control the confirmation process?"
+        "When would a blank confirmation form be better?",
+        "What does a bank's disclaimer do to its reply?",
+        "Can a telephone reply count as a confirmation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00028.tbs-steps.v1",
+      "id": "TBS-AUD-00028.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Arbor Point (B2, C2).** Control passed at installation on January 6, Year 3, so billing on December 30 is a cutoff error: Misstatement. The customer does owe the other $25,000, so only the January invoice is overstated: $42,500 - $25,000 = $17,500.\n2. **Brookhollow (B3, C3).** The library's check was mailed before year end and deposited January 4, which the bank statement verifies. This is a Timing difference, so the overstatement is $0.\n3. **Cedar Lane (B4, C4).** No reply arrived, but receipts of $18,900 and $8,400 match the open invoices and total $27,300. The alternative procedures support the balance, with $0 overstated.\n4. **Dunlin (B5, C5).** A reply from free webmail may not come from Dunlin. Verify it through independently obtained contact details, and treat the overstatement as not yet determinable.\n5. **Eastmark (B6, C6).** An undelivered request, a new account, and no website raise doubt it exists. Resend to a verified address, consider fraud, and perform alternative procedures. The amount cannot yet be determined.\n6. **Fairhaven (B7, C7).** The contract and sales manager confirm overbilling: Misstatement, of 40 × ($890 - $650) = $9,600.",
+      "text": "1. **Arbor Point Dental Group (B2, C2).** The reply disputes invoice 8812, and the follow-up notes settle it: the customer obtains control when the workstations are installed, which was January 6, Year 3. Quillfeather recorded the sale on December 30, when it billed. That is a cutoff error, not a timing difference, because no receivable existed at year end. Choose Misstatement. The overstatement is $42,500 - $25,000 = **$17,500**. The other $25,000 is owed.\n2. **Brookhollow County Library (B3, C3).** The library says that it mailed check 20417 on December 29. The notes show the $31,800 deposited on January 4, Year 3, and the bank statement agrees. Until the check arrived, the library still owed the money, so the balance was right at December 31. Choose Timing difference, with an overstatement of **$0**.\n3. **Cedar Lane Architects (B4, C4).** Two requests brought no reply, and the team had not judged a reply necessary, so alternative procedures can settle the balance. January receipts of $18,900 + $8,400 = $27,300 equal the recorded balance, and the remittance advices match them to the three invoices open at year end. Choose Nonresponse, with an overstatement of **$0**. Silence is not evidence of an error.\n4. **Dunlin Logistics LLC (B5, C5).** The reply agrees with the $64,000, but it came from a free webmail address, while the request went to an address on Dunlin's own domain. Anyone could have sent it. Verify the reply directly with Dunlin through independently obtained contact details. Until then the amount **cannot be determined**. Choosing $0 would rely on the doubtful reply.\n5. **Eastmark Coworking Inc. (B6, C6).** The request was returned as undeliverable. The notes add three more warning signs: a sales representative added the customer on December 20, no website was found, and the only invoice is dated December 27 and unpaid. Resend to an independently verified address, consider whether the customer exists, and perform alternative procedures. Asking Quillfeather's controller to get a reply would give up control of the process. The amount **cannot be determined**, because the $48,200 has been neither supported nor disproved.\n6. **Fairhaven Medical Partners (B7, C7).** The contract price is $650 a chair, and the sales manager agrees that the invoice used the list price of $890 in error. Choose Misstatement. The overstatement is 40 × ($890 - $650) = **$9,600**, which matches $58,600 recorded - $49,000 owed. The $49,000 is the correct receivable, not the error.",
       "followups": [
-        "Why can't Dunlin's agreeing reply be accepted?",
-        "Why shouldn't Quillfeather's controller contact Eastmark?",
-        "What does a cutoff error tell the auditor to check?"
+        "What if Cedar Lane had confirmed only two of its invoices?",
+        "What happens if Eastmark turns out to be fictitious?",
+        "What if Arbor Point had made the mistake instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00028.tbs-exhibits.v1",
+      "id": "TBS-AUD-00028.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Confirmation Procedures.** Note how addresses were chosen and that replies come to the firm, which bears on each reply's reliability. Note also that second requests were sent, and the team's judgment about whether any reply was necessary. That judgment matters when a customer stayed silent and you weigh other evidence. The total receivables figure changes no response.\n\n**Confirmation Results.** Start each row here: what the customer said, the dates, the amounts, and how the reply or the returned request reached the team.\n\n**Follow-up Notes.** Test each result against Quillfeather's records: installation and contract dates, deposits, how Eastmark was added, and the contract price. Then decide what is still unproven.",
+      "text": "**Confirmation Procedures.** This tells you how far each result can be trusted.\n\n- **Addresses.** The team used independent sources where it could and Quillfeather's own customer master file otherwise. For each customer, find out which kind of address was used.\n- **Second requests.** These went out on January 20. They matter for any customer that never replied.\n- **The last bullet.** The team's judgment about whether any reply was necessary tells you whether other evidence may take the place of a missing reply.\n- **What to ignore.** The $3,940,000 total, the 412 customers, and the January 6 mailing date change no response.\n\n**Confirmation Results.** Start every row of the table here. Sort each result into one of four kinds: a reply that differs, a reply that agrees, no reply, and a request that never arrived.\n\n- **Replies that differ.** Write down the customer's reason, the date it depends on, and the amount the customer says it owes. Subtracting that from the recorded balance gives the size of the difference, not yet its cause.\n- **A reply that agrees.** Compare the address it came from with the address the request was sent to.\n- **No reply, or a returned request.** The result alone settles nothing, so go to the next exhibit.\n\n**Follow-up Notes.** These test what each customer said against Quillfeather's records and decide column C.\n\n- **Arbor Point.** Compare the date control passed with the date of the sale entry, and both with December 31.\n- **Brookhollow and Cedar Lane.** Find the dates and amounts of the deposits, and check whether they match the balances or invoices open at year end.\n- **Dunlin.** Note how much work has been done so far.\n- **Eastmark.** Look at who set up the customer and when, how old the balance is, and whether any fact here comes from outside Quillfeather.\n- **Fairhaven.** Work out the price difference for all 40 chairs, and compare it with the difference in the reply.",
       "followups": [
-        "What makes a confirmation reply unreliable?",
-        "When is a positive confirmation used?",
-        "How do later cash receipts support a receivable?"
+        "Who should receive a request about contract terms?",
+        "How does an auditor control electronic confirmations?",
+        "When is it better to confirm invoices than balances?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00028.tbs-concept": 2,
-    "TBS-AUD-00028.tbs-steps": 1,
-    "TBS-AUD-00028.tbs-exhibits": 1
+    "TBS-AUD-00028.tbs-concept": 3,
+    "TBS-AUD-00028.tbs-steps": 2,
+    "TBS-AUD-00028.tbs-exhibits": 2
   }
 }

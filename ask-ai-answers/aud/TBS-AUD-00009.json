@@ -3,45 +3,45 @@
   "hash": "23c3464e324c",
   "answers": [
     {
-      "id": "TBS-AUD-00009.tbs-concept.v1",
+      "id": "TBS-AUD-00009.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "General IT controls support automated controls by keeping programs and data unchanged except as authorized.\n\n- **General IT controls.** They manage access, program and other changes, and IT operations. Application controls, such as a credit check, work inside one business process.\n- **Deficiency in design.** A needed control is missing, or the control would not meet its objective even if followed.\n- **Deficiency in operation.** A sound control is not carried out as designed.\n- **Reliance.** One test of an automated control covers a year only if general IT controls show it was not changed or bypassed.\n\nFenwick's results decide whether one September test is enough. See [General IT Controls](/aud/internal-control/information-technology-controls#general-it-controls).",
+      "text": "A computer applies a rule the same way every time, so one good test of an automated control can cover a whole year. That is true only if nobody could have changed the program or gone around it in the meantime. General IT controls are what give the auditor that comfort.\n\n- **General IT controls.** They cover many applications at once and fall into three groups. Managing access decides who can use systems and data, including people with special privileges. Managing program and other changes makes sure that changes are requested, tested, approved, and moved into production by someone other than the person who wrote them. Managing IT operations keeps jobs, backups, and recovery working.\n- **Application controls.** These work inside one business process and check individual transactions. They are often automated.\n- **Deficiency in design.** A needed control is missing, or the control would not meet its objective even if everyone followed it.\n- **Deficiency in operation.** The control is sound on paper, but it was not carried out as designed.\n- **Effect on reliance.** If general IT controls are weak, the auditor cannot rest on one test. It tests the automated controls more, or gets the evidence another way.\n\nThe two kinds of deficiency call for two questions in order. Would this control work if everyone followed it? If so, did they? A sample of items answers the second question better than the first, because it shows what people did, not what they could have done.\n\nFor Fenwick, take each control through both questions, then ask what the results mean for the months after and before September. See [General IT Controls](/aud/internal-control/information-technology-controls#general-it-controls).",
       "followups": [
-        "How do design and operating deficiencies differ?",
-        "Why do automated controls depend on change controls?",
-        "What is an application control?"
+        "How should emergency program changes be controlled?",
+        "Which IT controls does a cloud provider take over?",
+        "Would packaged software lower the program change risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00009.tbs-steps.v1",
+      "id": "TBS-AUD-00009.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Terminated accounts (B2, C2).** Removing leavers' accounts is part of managing access. The IT Controls Testing Summary shows a sound design, but 6 of 25 accounts stayed active late, so this is a deficiency in operation.\n2. **Program changes (B3, C3).** Approving and moving changes is managing program and other changes. Programmers can move their own changes into production with no comparison to approvals, so this is a deficiency in design.\n3. **Backups (B4, C4).** Backups and restore tests are part of managing IT operations. The restore test was skipped in the third and fourth quarters, so this is a deficiency in operation.\n4. **Credit limit (B5, C5).** This check works inside order entry, so it is an application control, not a general IT control. The September test orders behaved correctly, so no deficiency is identified.\n5. **Database administrators (B6, C6).** Controlling direct data changes is part of managing access. The protected log and the controller's reviews worked, so no deficiency is identified.\n6. **Reliance on the automated controls (second table, B2).** Unapproved program changes could go unnoticed, so one September test says nothing about other months. Do not rely on one test of each automated control; test the controls more extensively or obtain the evidence substantively.",
+      "text": "1. **Accounts of employees who leave (B2, C2).** Removing access when someone leaves is part of managing access. The design is sound: disable the account on the last day of work. In the sample, 6 of 25 accounts stayed active 9 to 34 days, and two were used after the employees had gone. The control was not carried out as designed, so this is a deficiency in operation.\n2. **Program changes (B3, C3).** Approving changes and moving them into production is managing program and other changes. All 25 sampled changes had the right papers, which makes \"no deficiency\" tempting. But the three programmers can move their own changes into production, and no one compares what was moved with the approved requests. A change that skipped the process would never be noticed. A needed control is missing, so this is a deficiency in design.\n3. **Backups and restore tests (B4, C4).** Keeping data recoverable is managing IT operations. The design calls for a restore test each quarter. IT did it in the first two quarters and not in the last two, so this is a deficiency in operation. Backups that ran on schedule do not show that they can be restored.\n4. **Orders over the credit limit (B5, C5).** This check works on individual sales orders inside order entry, so it is an application control, not a general IT control. The September test orders were rejected or accepted as they should have been: no deficiency identified. Whether that held all year is a separate question, settled in the last step.\n5. **Database administrators (B6, C6).** Limiting and watching privileged users is part of managing access. Only two named people have the access, they cannot edit the log, and the controller, who is independent of them, reviews it weekly. The 15 reviews inspected were done, and the one change without a ticket was followed up. No deficiency identified.\n6. **Reliance on the two automated controls (second table, B2).** The team tested the credit-limit check and the three-way match once each, in September. One test covers the year only if general IT controls show that the programs did not change. The design gap in step 2 removes that support, and the gap affects every automated control in the ERP system. Choose not to rely on one test: test the controls more extensively, or obtain the evidence substantively. Approved sample changes do not help, since an unapproved change would not be in the files. Withdrawing goes too far, because the evidence can be gathered in other ways.",
       "followups": [
-        "Why don't approved sample changes settle program change risk?",
-        "How does late account removal create risk?",
-        "What substantive evidence could replace control reliance?"
+        "Does this weakness also affect reports the ERP system produces?",
+        "When are substantive procedures alone not enough?",
+        "Why can't administrators review their own activity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00009.tbs-exhibits.v1",
+      "id": "TBS-AUD-00009.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**IT Environment.** Note that Fenwick has heavily modified its ERP and has its own programmers. The two automated controls, the credit-limit check and the three-way match, were each tested once, in September. The plan to rely on general IT controls for the whole year drives the second table.\n\n**IT Controls Testing Summary.** For each row, read the description to choose the kind of control, then the results to evaluate it. Ask what each control is meant to prevent. Check whether it is designed to do that, and whether it was carried out as described, including how often and for how long. Also ask who can bypass it.",
+      "text": "**IT Environment.** This is for the second table. It explains what the team wants to rely on and what that reliance depends on.\n\n- **The heavily modified ERP system.** Fenwick's own programmers can change its programs. Decide which group of general IT controls matters most when that is so.\n- **The two automated controls.** Note that each was tested once, in September. Then ask what would have to be true for that test to speak for the other eleven months.\n- **The plan.** The last bullet names the support the team was counting on. Check whether the second exhibit bears it out before you accept the plan.\n\n**IT Controls Testing Summary.** This decides both columns of the first table. Each row has a description and a result, and they answer different questions.\n\n- **The description.** Use it for the kind of control. Ask whether it covers a whole system or one business process. If it covers a system, ask whether it is about who gets in, how programs change, or how the system runs from day to day.\n- **The result, for design.** Suppose that everyone did exactly what the description says. Look in the results for any way around the control, and for anything that would catch someone who used it.\n- **The result, for operation.** Compare what was done with what was promised: how soon, how often, and by whom. Dates and counts matter here.\n- **Samples.** A sample covers only the items that were submitted or reviewed. Read the whole row before you decide what its sample proves.\n- **Control 4.** Evaluate it on the September test alone in the first table. The rest of the year belongs in the second.",
       "followups": [
-        "What are the three kinds of general IT controls?",
-        "When can one test cover the whole year?",
-        "How does an auditor test an automated control?"
+        "What does a check digit catch that a validity check misses?",
+        "Do spreadsheets need change controls too?",
+        "What controls protect a data conversion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00009.tbs-concept": 1,
-    "TBS-AUD-00009.tbs-steps": 1,
-    "TBS-AUD-00009.tbs-exhibits": 1
+    "TBS-AUD-00009.tbs-concept": 2,
+    "TBS-AUD-00009.tbs-steps": 2,
+    "TBS-AUD-00009.tbs-exhibits": 2
   }
 }
