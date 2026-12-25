@@ -270,340 +270,341 @@ and charges the $40 to an account
 called cash over and short.
 
 60
-00:03:26,250 --> 00:03:28,170
+00:03:26,250 --> 00:03:28,090
 Now the bank accounts.
 
 61
-00:03:28,170 --> 00:03:32,090
+00:03:28,090 --> 00:03:32,090
 Checking at First Bank is
 cash, so that one's easy.
 
 62
-00:03:32,250 --> 00:03:37,130
+00:03:32,090 --> 00:03:36,970
 But Bear also has $15,000
 in a savings account there.
 
 63
-00:03:37,290 --> 00:03:41,014
+00:03:37,130 --> 00:03:40,738
 Its loan agreement says that
 the money has to stay put,
 
 64
-00:03:41,014 --> 00:03:42,890
+00:03:40,738 --> 00:03:42,570
 so Bear can't use it.
 
 65
-00:03:42,890 --> 00:03:44,890
+00:03:42,570 --> 00:03:44,650
 That's restricted cash.
 
 66
-00:03:44,890 --> 00:03:49,633
+00:03:44,810 --> 00:03:49,411
 If it's material, it goes on a line
 of its own, current or noncurrent,
 
 67
-00:03:49,633 --> 00:03:52,250
-depending on when it'll be used.
+00:03:49,411 --> 00:03:53,130
+depending on what it's for
+and when it'll be used.
 
 68
-00:03:52,250 --> 00:03:54,090
+00:03:53,130 --> 00:03:55,130
 Then there's Second Bank.
 
 69
-00:03:54,090 --> 00:03:57,267
+00:03:55,130 --> 00:03:58,325
 Bear's account there is
 overdrawn by $5,000,
 
 70
-00:03:57,267 --> 00:04:01,370
+00:03:58,325 --> 00:04:02,490
 and the list subtracts that
 from the money at First Bank.
 
 71
-00:04:01,370 --> 00:04:05,050
+00:04:02,490 --> 00:04:06,330
 But Second Bank doesn't care
 what Bear keeps somewhere else.
 
 72
-00:04:05,050 --> 00:04:09,530
+00:04:06,330 --> 00:04:10,730
 Bear owes it $5,000, and
 that's a current liability.
 
 73
-00:04:09,530 --> 00:04:14,334
+00:04:10,730 --> 00:04:15,456
 An overdraft can be netted only against
 another account at the same bank.
 
 74
-00:04:15,034 --> 00:04:16,702
+00:04:16,156 --> 00:04:17,823
 Now fix the list.
 
 75
-00:04:16,702 --> 00:04:19,262
+00:04:17,823 --> 00:04:20,383
 Start with $100,000.
 
 76
-00:04:19,262 --> 00:04:23,742
+00:04:20,383 --> 00:04:24,863
 Take out bill B, the restricted
 savings, and the customer's check.
 
 77
-00:04:23,742 --> 00:04:26,142
+00:04:24,863 --> 00:04:27,263
 And then something goes up.
 
 78
-00:04:26,142 --> 00:04:31,422
+00:04:27,263 --> 00:04:32,543
 The draft subtracted the overdraft,
 so add that $5,000 back.
 
 79
-00:04:31,422 --> 00:04:35,542
+00:04:32,543 --> 00:04:36,663
 Cash and cash equivalents are $73,000.
 
 80
-00:04:35,542 --> 00:04:37,502
+00:04:36,663 --> 00:04:38,623
 That's what the balance sheet shows.
 
 81
-00:04:37,502 --> 00:04:40,050
+00:04:38,623 --> 00:04:41,171
 But the statement of
 cash flows is different,
 
 82
-00:04:40,050 --> 00:04:42,622
+00:04:41,171 --> 00:04:43,743
 and the exam likes to
 check that you know it.
 
 83
-00:04:42,622 --> 00:04:46,542
+00:04:43,743 --> 00:04:47,663
 Its beginning and ending totals
 include restricted cash.
 
 84
-00:04:46,542 --> 00:04:50,130
+00:04:47,663 --> 00:04:51,251
 So the ending balance there is $88,000.
 
 85
-00:04:50,830 --> 00:04:53,709
+00:04:51,951 --> 00:04:54,830
 One last thing about
 that three-month test.
 
 86
-00:04:53,709 --> 00:04:56,429
+00:04:54,830 --> 00:04:57,550
 It's a limit, not an order.
 
 87
-00:04:56,589 --> 00:05:01,131
+00:04:57,710 --> 00:05:02,252
 Each company sets its own policy for
 which of these investments it calls
 
 88
-00:05:01,131 --> 00:05:05,309
+00:05:02,252 --> 00:05:06,430
 cash equivalents, and it tells
 its readers what the policy is.
 
 89
-00:05:05,309 --> 00:05:09,323
+00:05:06,430 --> 00:05:10,445
 Bear could decide to report every
 Treasury bill as a short-term
 
 90
-00:05:09,323 --> 00:05:11,309
+00:05:10,445 --> 00:05:12,430
 investment, even bill A.
 
 91
-00:05:11,309 --> 00:05:14,269
+00:05:12,430 --> 00:05:15,390
 That's allowed, because it
 makes the group smaller.
 
 92
-00:05:14,429 --> 00:05:17,469
+00:05:15,550 --> 00:05:18,590
 But no policy can bring in bill B.
 
 93
-00:05:17,469 --> 00:05:19,651
+00:05:18,590 --> 00:05:20,773
 And if Bear changes its policy later,
 
 94
-00:05:19,651 --> 00:05:22,429
+00:05:20,773 --> 00:05:23,550
 that's a change in accounting principle.
 
 95
-00:05:22,429 --> 00:05:26,315
+00:05:23,550 --> 00:05:27,437
 It has to be preferable, and
 it's applied retrospectively,
 
 96
-00:05:26,315 --> 00:05:30,141
+00:05:27,437 --> 00:05:31,262
 so the earlier years it
 shows are restated to match.
 
 97
-00:05:30,841 --> 00:05:32,500
+00:05:31,962 --> 00:05:33,622
 Here it is on one screen.
 
 98
-00:05:32,500 --> 00:05:36,260
+00:05:33,622 --> 00:05:37,382
 If the company can spend
 it today, it's cash.
 
 99
-00:05:36,260 --> 00:05:39,060
+00:05:37,382 --> 00:05:40,182
 If it was bought with three
 months or less to go,
 
 100
-00:05:39,060 --> 00:05:41,380
+00:05:40,182 --> 00:05:42,502
 it can be a cash equivalent.
 
 101
-00:05:41,380 --> 00:05:46,500
+00:05:42,502 --> 00:05:47,622
 A check that can't be cashed yet,
 or that came back, is a receivable.
 
 102
-00:05:46,500 --> 00:05:48,734
+00:05:47,622 --> 00:05:49,856
 Restricted cash is reported separately,
 
 103
-00:05:48,734 --> 00:05:52,420
+00:05:49,856 --> 00:05:53,542
 but it's part of the totals in
 the statement of cash flows.
 
 104
-00:05:52,420 --> 00:05:54,683
+00:05:53,542 --> 00:05:55,804
 And an overdraft is a liability,
 
 105
-00:05:54,683 --> 00:05:58,971
+00:05:55,804 --> 00:06:00,092
 unless there's another account at
 the same bank to net it against.
 
 106
-00:05:59,671 --> 00:06:01,991
+00:06:00,792 --> 00:06:03,112
 Now you try one from the book.
 
 107
-00:06:01,991 --> 00:06:05,831
+00:06:03,112 --> 00:06:06,952
 Polar Co. has six things
 that might be cash.
 
 108
-00:06:05,831 --> 00:06:07,418
+00:06:06,952 --> 00:06:08,539
 Two of them come with dates,
 
 109
-00:06:07,418 --> 00:06:10,391
+00:06:08,539 --> 00:06:11,512
 so be sure to start the
 clock on the right day.
 
 110
-00:06:10,551 --> 00:06:12,993
+00:06:11,672 --> 00:06:14,114
 Stop the video here, and work it out.
 
 111
-00:06:21,693 --> 00:06:23,053
+00:06:22,814 --> 00:06:24,174
 Go down the list.
 
 112
-00:06:23,213 --> 00:06:27,693
+00:06:24,334 --> 00:06:28,814
 Checking is cash, at the balance
 after the bank reconciliation.
 
 113
-00:06:27,693 --> 00:06:29,373
+00:06:28,814 --> 00:06:30,494
 So is petty cash.
 
 114
-00:06:29,373 --> 00:06:32,915
+00:06:30,494 --> 00:06:34,036
 The commercial paper was
 issued for nine months,
 
 115
-00:06:32,915 --> 00:06:37,693
+00:06:34,036 --> 00:06:38,814
 but Polar bought it on December
 15, and it's paid on February 15.
 
 116
-00:06:37,693 --> 00:06:40,173
+00:06:38,814 --> 00:06:41,294
 That's two months, so it's in.
 
 117
-00:06:40,173 --> 00:06:44,013
+00:06:41,294 --> 00:06:45,134
 The money market fund is in,
 because Polar's policy says so.
 
 118
-00:06:44,013 --> 00:06:48,493
+00:06:45,134 --> 00:06:49,614
 The compensating balance is
 restricted by a loan, so it's out.
 
 119
-00:06:48,493 --> 00:06:52,555
+00:06:49,614 --> 00:06:53,676
 And Polar bought the certificate
 of deposit for six months,
 
 120
-00:06:52,555 --> 00:06:53,853
+00:06:53,676 --> 00:06:54,974
 so that's out too.
 
 121
-00:06:53,853 --> 00:06:57,373
+00:06:54,974 --> 00:06:58,494
 That leaves $90,400.
 
 122
-00:06:57,373 --> 00:06:59,293
+00:06:58,494 --> 00:07:00,414
 Now the wrong answers.
 
 123
-00:06:59,293 --> 00:07:04,493
+00:07:00,414 --> 00:07:05,614
 $70,400 starts the clock when
 the commercial paper was issued.
 
 124
-00:07:04,493 --> 00:07:08,813
+00:07:05,614 --> 00:07:09,934
 $100,400 adds the restricted savings.
 
 125
-00:07:08,813 --> 00:07:12,838
+00:07:09,934 --> 00:07:13,959
 And $115,400 adds the
 certificate of deposit,
 
 126
-00:07:12,838 --> 00:07:17,333
+00:07:13,959 --> 00:07:18,454
 because it has only three
 months left at year-end.
 
 127
-00:07:17,333 --> 00:07:19,268
+00:07:18,454 --> 00:07:20,389
 That's the wrong clock again.
 
 128
-00:07:19,968 --> 00:07:21,968
+00:07:21,089 --> 00:07:23,089
 That's what counts as cash.
 
 129
-00:07:21,968 --> 00:07:24,769
+00:07:23,089 --> 00:07:25,890
 The full chapter is free on cpabear.com,
 
 130
-00:07:24,769 --> 00:07:29,687
+00:07:25,890 --> 00:07:30,808
 along with practice questions and a
 simulation with a whole schedule of
 
 131
-00:07:29,687 --> 00:07:31,088
+00:07:30,808 --> 00:07:32,209
 cash to sort out.
 
 132
-00:07:31,088 --> 00:07:33,552
+00:07:32,209 --> 00:07:34,673
 In the next video, we'll
 check that checking
 
 133
-00:07:33,552 --> 00:07:35,888
+00:07:34,673 --> 00:07:37,009
 account against the bank's own records.
 
 134
-00:07:35,888 --> 00:07:36,983
+00:07:37,009 --> 00:07:38,104
 See you there.

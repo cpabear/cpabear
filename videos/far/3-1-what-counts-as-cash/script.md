@@ -100,7 +100,7 @@ buckets
 note @same When an overdraft can be netted ;; Only against another account at the same bank
 ```
 
-[first] Now the bank accounts. Checking at First Bank is cash, so that one's easy. [loan] But Bear also has $15,000 in a savings account there. Its loan agreement says that the money has to stay put, so Bear can't use it. [loan2] That's restricted cash. If it's material, it goes on a line of its own, current or noncurrent, depending on when it'll be used. [second] Then there's Second Bank. [over] Bear's account there is overdrawn by $5,000, and the list subtracts that from the money at First Bank. But Second Bank doesn't care what Bear keeps somewhere else. [over2] Bear owes it $5,000, and that's a current liability. [same] An overdraft can be netted only against another account at the same bank.
+[first] Now the bank accounts. Checking at First Bank is cash, so that one's easy. [loan] But Bear also has $15,000 in a savings account there. Its loan agreement says that the money has to stay put, so Bear can't use it. [loan2] That's restricted cash. If it's material, it goes on a line of its own, current or noncurrent, depending on what it's for and when it'll be used. [second] Then there's Second Bank. [over] Bear's account there is overdrawn by $5,000, and the list subtracts that from the money at First Bank. But Second Bank doesn't care what Bear keeps somewhere else. [over2] Bear owes it $5,000, and that's a current liability. [same] An overdraft can be netted only against another account at the same bank.
 
 ## The right total (total)
 
