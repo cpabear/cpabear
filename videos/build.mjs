@@ -10,6 +10,7 @@ import { copyFileSync, cpSync, existsSync, mkdirSync, readFileSync, readdirSync,
 import { createRequire } from "node:module";
 import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { drawing } from "./kit/drawings.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const REPO = dirname(HERE);
@@ -76,7 +77,11 @@ const take = (text) => {
 const after = (time, gap) => (kept.has(time.toFixed(3)) && kept.add((time + gap).toFixed(3)), time + gap);
 const fx = (time, effect = "rise", duration) => ` data-t="${time.toFixed(3)}"${effect === "rise" ? "" : ` data-fx="${effect}"`}${duration ? ` data-d="${duration}"` : ""}${kept.has(time.toFixed(3)) ? " data-hide" : ""}`;
 const icons = join(REPO, "node_modules/lucide-react/dist/esm/icons");
-const icon = (id) => {
+const undrawn = new Set();
+const icon = (id, line = false) => { // one of the videos' own drawings, or else (or with `line`) lucide's line icon
+  const art = !line && drawing(id);
+  if (art) return `<svg class="icon drawn" viewBox="4 4 56 56">${art}</svg>`;
+  if (!line && !undrawn.has(id)) undrawn.add(id), console.log(`note: "${id}" has no drawing in kit/drawings.mjs yet, so it shows as a line icon`);
   const path = join(icons, `${id}.mjs`);
   if (!existsSync(path)) return fail(`there is no lucide icon "${id}"`), "";
   const body = /node: (\[[\s\S]*?\n  \]),?\n/.exec(readFileSync(path, "utf8"));
@@ -206,7 +211,7 @@ const image = (args, t, width) => {
   const file = ["webp", "png", "jpg", "jpeg", "svg"].map((ending) => `${name}.${ending}`).find((f) => existsSync(join(folder, f)));
   if (file) copyFileSync(join(folder, file), join(out, file));
   else console.log(`note: no picture yet for "${name}" (${w * 2} x ${h * 2} pixels): ${about ?? ""}`);
-  const inside = file ? `<img src="${file}" alt="" />` : `${icon("image")}<span>${inline(about ?? "")}</span><span class="q">${name}, ${across ?? 4}:${down ?? 3}</span>`;
+  const inside = file ? `<img src="${file}" alt="" />` : `${icon("image", true)}<span>${inline(about ?? "")}</span><span class="q">${name}, ${across ?? 4}:${down ?? 3}</span>`;
   return `<div class="picture${file ? "" : " empty"}" style="width:${px(w)};height:${px(h)}"${fx(t)}>${inside}</div>`;
 };
 // A bar of a column chart: a line where it ends, over a fill that fades toward where it starts.
@@ -636,7 +641,7 @@ const BLOCKS = {
     }).replace(/<icon\b([^>]*?)\/>/g, (_, attrs) => {
       const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]])), size = +(a.size ?? 52);
       if (![+a.x, +a.y, size].every(Number.isFinite) || !a.name) return fail(`${scene.id}: an icon needs name, x, and y`), "";
-      return icon(a.name).replace("<svg ", `<svg x="${+a.x - size / 2}" y="${a.y}" width="${size}" height="${size}"${a["data-at"] ? ` data-at="${a["data-at"]}"` : ""} `);
+      return icon(a.name).replace('drawn"', `drawn${a.class ? ` ${a.class}` : ""}"`).replace("<svg ", `<svg x="${+a.x - size / 2}" y="${a.y}" width="${size}" height="${size}"${a["data-at"] ? ` data-at="${a["data-at"]}"` : ""} `);
     }).replace(/<arrow\b([^>]*?)\/>/g, (_, attrs) => {
       const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
       const [x, y, w, tall, color, back] = [+a.x, +a.y, +a.width, +(a.height ?? 82), a.class ?? "gray", a.way === "back"];
@@ -859,7 +864,7 @@ for (const own of scenes) {
       const [, chapter, there] = /^(.*?): (the chapter.*)$/.exec(meta.links ?? `${entry.chapter}: the chapter and its practice questions`) ?? [, meta.links, ""];
       if (c.date !== undefined) seconds("date"); // the last words, which change nothing on screen
       const arrow = c.next !== undefined && next ? BLOCKS.svg("h=130", [], 0, 1680, `<arrow x="0" y="0" width="1680" height="130" size="44" class="green" data-at="next" text="Next ;; ${next.number} ${inline(next.title)}" />`) : "";
-      html = `<div class="board outro" id="b${boardCount}" data-start-at="${c.start}" data-end-at="${c.end}"><img class="logo" src="kit/cpa-bear-wordmark.webp" alt=""${fx(c.start + 0.3, "fade")} /><img class="art" src="kit/bears-building.webp" alt=""${fx(c.start + 0.5, "pop")} /><div class="links"${fx(seconds("links"))}><b>${inline(chapter)}</b>${there ? `<span>${inline(there[0].toUpperCase() + there.slice(1))}</span>` : ""}</div>${arrow ? `<div class="next">${arrow}</div>` : ""}<div class="footer"><span${fx(c.start + 0.5, "fade")}>Follows the CPA Exam Blueprints</span><b${fx(seconds("links"))}>${icon("globe")}cpabear.com</b></div></div>`;
+      html = `<div class="board outro" id="b${boardCount}" data-start-at="${c.start}" data-end-at="${c.end}"><img class="logo" src="kit/cpa-bear-wordmark.webp" alt=""${fx(c.start + 0.3, "fade")} /><img class="art" src="kit/bears-building.webp" alt=""${fx(c.start + 0.5, "pop")} /><div class="links"${fx(seconds("links"))}><b>${inline(chapter)}</b>${there ? `<span>${inline(there[0].toUpperCase() + there.slice(1))}</span>` : ""}</div>${arrow ? `<div class="next">${arrow}</div>` : ""}<div class="footer"><span${fx(c.start + 0.5, "fade")}>Follows the CPA Exam Blueprints</span><b${fx(seconds("links"))}>${icon("globe", true)}cpabear.com</b></div></div>`;
     }
   }
   sectionsHTML.push(`<section id="${scene.id}" class="clip" data-start="${c.start}" data-duration="${(c.end - c.start).toFixed(3)}">\n${html}\n</section>`);

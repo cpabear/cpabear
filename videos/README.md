@@ -124,7 +124,7 @@ A board is a heading and some blocks. Most scenes have one or two boards, and mo
 - `[left 55]` and `[right]` set columns (the number is the left one's share), and `[full]` ends them.
 - `@cue` at the start of a block, an item, or a table cell says when it wakes up. Until then it is gray, and readable. `@cue+1.2` is 1.2 seconds later. `@cue!` keeps it hidden until then: use it where a preview would give away an answer the viewer is working on. An item with no cue follows the one before it.
 - `;;` starts smaller text under the main text, `|` separates cells, and ` // ` breaks a line.
-- In any text: `**bold**`, `==highlight==`, `==@cue highlight==`, `~~struck out~~`, `[g:green]`, `[q:gray]`, and `:icon-name:` for a [lucide](https://lucide.dev/icons/) icon. In a table, bold is for the one figure to notice: a column with more than one bold cell comes out plain, apart from its heading and its total.
+- In any text: `**bold**`, `==highlight==`, `==@cue highlight==`, `~~struck out~~`, `[g:green]`, `[q:gray]`, and `:icon-name:` for an icon. The icons are the videos' own, in `kit/drawings.mjs`: flat blocks in three tones of one color, under [lucide](https://lucide.dev/icons/)'s names. One that is not drawn yet shows as lucide's line icon, and the build says so: draw it there, on the same 56-unit grid. In a table, bold is for the one figure to notice: a column with more than one bold cell comes out plain, apart from its heading and its total.
 - Colors for the part of a drawing: `gray` (which most parts take by themselves), `dark` (a deeper gray, or black for a line), and `green` for what matters. Columns and bridges end in a line, over a fill that fades: their colors are `EDGE` and `BODY` in `build.mjs`.
 
 | Block | What it draws |

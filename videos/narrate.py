@@ -53,11 +53,25 @@ SPOKEN = {
     "cpabear.com": "CPA bear dot com", "Co.'s": "Company's", "Co.": "Company", "Inc.'s": "Ink's", "Inc.": "Ink", "U.S.": "U S", "vs.": "versus",
     "GAAP": "gap", "FASB": "fazbee", "GASB": "gazbee", "GAGAS": "gay gas", "GAAS": "gas", "FAR": "far", "CECL": "Cecil", "OPEB": "oh-peb", "APIC": "A pick",
     "PP&E": "P P and E", "MD&A": "M D and A", "R&D": "R and D", "10-K": "ten K", "10-Q": "ten Q", "8-K": "eight K", "M-1": "M one", "M-3": "M three", "5a": "five A", "5c": "five C",
+    # AUD
+    "ICFR": "I C F R", "SOC": "sock", "SAS": "sass", "SSARS": "sars", "SSAE": "S S A E", "SQMS": "S Q M S", "SEFA": "see-fa", "NOCLAR": "no-clar", "CAM": "cam", "CAMs": "cams", "KAM": "kam",
+    "KAMs": "kams", "ERISA": "a-rissa", "AU-C": "A U C", "AR-C": "A R C", "AT-C": "A T C", "RMM": "R M M", "AUP": "A U P", "ERP": "E R P", "AI": "A I", "IT": "I T", "HR": "H R", "ID": "I D",
+    # REG and TCP
+    "MACRS": "makers", "MAGI": "modified A G I", "AGI": "A G I", "QBI": "Q B I", "E&P": "E and P", "AE&P": "A E and P", "AAA": "triple A", "FBAR": "eff-bar", "SALT": "salt", "FUTA": "foota",
+    "SE": "S E", "IRA": "I R A", "IRAs": "I R A's", "HSA": "H S A", "AMT": "A M T", "DRD": "D R D", "UCC": "U C C", "PMSI": "P M S I", "DNI": "D N I", "NIIT": "N I I T", "UBTI": "U B T I",
+    "REIT": "reet", "FCPA": "F C P A", "10b-5": "ten B five", "SRLY": "surly", "NUBIG": "new-big", "CNOL": "C N O L", "QTIP": "Q tip", "VAT": "vat", "S&P": "S and P", "ISO": "I S O", "ISOs": "I S O's",
+    "NQSO": "N Q S O", "NQSOs": "N Q S O's", "Schedule K-1": "Schedule K one", "K-1": "K one", "K-1s": "K ones", "W-2": "W two", "W-4": "W four",
+    # BAR
+    "SOFR": "so-fer", "EBIT": "ee-bit", "EBITDAR": "ee-bit-dar", "WACC": "whack", "NOPAT": "no-pat", "CAPM": "cap-em", "IPR&D": "I P R and D", "NPV": "N P V", "CODM": "C O D M",
+    # ISC
+    "NIST": "nist", "COBIT": "co-bit", "HIPAA": "hippa", "SIEM": "sim", "CISO": "see-so", "NULL": "null", "SQL": "S Q L", "I&T": "I and T", "PHI": "P H I", "DMZ": "D M Z",
 }
 # Short forms it reads well by itself, as a word (FIFO) or a letter at a time (AOCI).
 KNOWN = set(
     "ABO ACFR AFS AICPA ALS AOCI ARO ASC ASU AVCO CEO CFO CIP COGS COSO CPA DTA DTL EBITDA EPS FICA FIFO FOB FV HTM IFRS IPO IRS LCM LCNRV LIFO LLC LLP MCQ NAV "
-    "NCI NFP NOL NRV OCI PBO PCAOB PPS PV ROA ROE ROI ROU RSI SEC TBS TCJA US VIE WIP".split()
+    "NCI NFP NOL NRV OCI PBO PCAOB PPS PV ROA ROE ROI ROU RSI SEC TBS TCJA US VIE WIP "
+    "AS AUD DOL GAO GDPR IASB OMB QC SOX WMS LP SSTB AOTC QSST ESBT RUPA OPR AFSP QIP AFR FSA RMD CTI CFC QCD PTET DSUE QSBS TCP REG "
+    "BAR IRR DSO DIO DPO CTA EVA EOQ ERM XBRL ESG SAR CVP SWOT JIT ISC CSF DSS PCI CRM VPN TLS IDS IPS ETL CIO MTBF MFA DLP DFD BPMN RPA RAID CSP HHS EU CIS SP DC PO AIS PIN USB URL PDF CSV".split()
 )
 MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
 # After a dollar amount and one of these, "a $500 gain" is "a five hundred dollar gain".
@@ -98,6 +112,18 @@ def codification(m) -> str:
     return f"{m[1]} {said}" + (f" {num2words(int(m[3]))}" if m[3] else "")
 
 
+def code(m) -> str:
+    """A Code section, a tax form, or a standard by its number: Section 1231 as
+    "twelve thirty-one", Form 709 as "seven oh nine", 501(c)(3) as "five oh one C three"."""
+    number, letters = m[1], re.findall(r"\((\w+)\)", m[2] or "")
+    if len(number) > 2:
+        first, rest = int(number[:-2]), int(number[-2:])
+        said = f"{num2words(first)} {num2words(rest) if rest > 9 else 'oh ' + num2words(rest) if rest else 'hundred'}"
+    if len(number) < 3 or number.endswith("000"):
+        said = num2words(int(number))
+    return " ".join([said, *(num2words(int(x)) if x.isdigit() else x.upper() for x in letters)])
+
+
 def dollars(m) -> str:
     whole, cents, scale = m[1], m[2], m[3]
     if scale:
@@ -120,6 +146,11 @@ def say(text: str) -> str:
     text = re.sub(r"\b(ASC|ASU) (\d{3})(?:-(\d+))?", codification, text)
     for short in sorted(SPOKEN, key=len, reverse=True):
         text = re.sub(rf"(?<![\w.]){re.escape(short)}(?!\w)", SPOKEN[short], text)
+    # Section 1231, Sections 1245 and 1250, Form 1065, AS 2201, AU-C 700, SP 800-53, and 501(c)(3)
+    listed = r"\d{3,4}(?:\(\w+\))*(?!,?\d|\.\d|%)"
+    text = re.sub(rf"\b(?:[Ss]ections?|Forms?|AS|A U C|A R C|A T C|sass|sars|S S A E|SP) {listed}(?:(?:, and |, | and | or |-){listed}|-\d\d(?!\d))*",
+                  lambda m: re.sub(r"(?<=[ -])(\d+)((?:\(\w+\))*)", code, m[0]).replace(" hundred-", " hundred ").replace("AS ", "A S ").replace("SP ", "S P "), text)
+    text = re.sub(r"(?<![\w$.,-])(\d{2,4})((?:\([a-z]\d?\))+(?:\(\d+\))*)", code, text)
     number = r"(\d[\d,]*\d|\d)"
     text = re.sub(rf"\${number}(?:\.(\d+))?(?: (million|billion|trillion))?(?=[ -](?:{THINGS})\b)", lambda m: re.sub(r"dollars$", "dollar", dollars(m)), text)
     text = re.sub(rf"\${number}(?:\.(\d+))?(?: (million|billion|trillion))?", dollars, text)

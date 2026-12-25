@@ -50,6 +50,9 @@ em, i { font-style: normal; }
 .code { font-family: "Archivo", sans-serif; font-stretch: 125%; font-weight: 600; letter-spacing: 0; }
 .sub { color: var(--quiet); font-weight: 400; }
 .icon { width: 1.2em; height: 1.2em; vertical-align: -0.22em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.icon.drawn { stroke: none; fill: currentColor; --deep: #1c1e21; --mid: #7b828b; --pale: #c3c8ce; } /* kit/drawings.mjs: blocks in three tones */
+.icon.drawn.gray { --deep: #a4abb3; --mid: #c3c8ce; --pale: #e0e3e7; } .icon.drawn.green, .g > .icon.drawn { --deep: #00863f; --mid: #35bd70; --pale: #aeebc0; }
+.ta { fill: var(--deep); } .tb { fill: var(--mid); } .tc { fill: var(--pale); }
 .g { color: var(--green-text); font-weight: 500; } .q { color: var(--quiet); font-weight: 400; }
 .c-green { background: var(--tint); } .c-gray { background: #e4e7eb; } .c-dark { background: #c3c8ce; }
 mark { position: relative; display: inline-block; background: none; color: inherit; }
@@ -86,7 +89,7 @@ mark > span { position: relative; }
 .headless .big { font-size: calc(60em / 44); letter-spacing: -0.026em; text-align: center; } .headless .row .big { text-align: left; }
 .big .sub { display: block; margin-top: 0.4em; } .headless .big .sub { font-size: calc(44em / 60); letter-spacing: -0.0103em; }
 .eq { line-height: 1.25; }
-.eq > span { display: inline-block; margin-right: 0.28em; }
+.eq > span { display: inline-block; margin-right: 0.28em; } .eq > span:has(.strike) { margin-right: 0.8em; } /* so that two struck numbers do not look like one */
 .eq .sub { display: block; }
 .headless .eq { text-align: center; }
 .note > b { display: block; }

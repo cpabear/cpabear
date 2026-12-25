@@ -146,7 +146,7 @@ svg h=744
 [right]
 list
 - @prep Prepares the statements ;; And presents them fairly
-- @ic Runs internal control ;; Designs it, implements it, and maintains it
+- @ic Runs internal control ;; Designs, implements, and maintains it
 - @year Looks a year ahead ;; Can the company stay in business?
 ```
 
