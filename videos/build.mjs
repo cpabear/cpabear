@@ -679,14 +679,14 @@ const BLOCKS = {
       const X = (at) => +(back ? x + w - at : x + at).toFixed(1), points = (list) => `M${list.map(([at, down]) => `${X(at)} ${+(y + down).toFixed(1)}`).join("L")}Z`;
       const head = (at) => [[at - tip, 0], [at, tall / 2], [at - tip, tall]], hollow = (at) => head(at).reverse();
       const glow = tall * 3.4; // a chevron of deeper color, with a long tail, which passes along the arrow
-      const type = Number(a.size ?? 36), pad = type > 40 ? 40 : 28, up = a.under ? type * 0.64 : 0, words = (more) => (a.under ? `<text x="${X(pad)}" y="${+(y + tall / 2 + type * 0.36 + up).toFixed(1)}" text-anchor="${back ? "end" : "start"}" font-weight="500" style="font-size:${type}px${more ? "" : `;fill:var(--on-tint)`}"${more}>${a.under}</text>` : "") + (a.text ? `<text x="${X(pad)}" y="${+(y + tall / 2 + type * 0.36 - up).toFixed(1)}" text-anchor="${back ? "end" : "start"}" font-weight="500"${a.size ? ` style="font-size:${type}px"` : ""}${more}>${a.text.replace(/\s*;;\s*(.*)/, '<tspan dx="36" font-weight="400">$1</tspan>')}</text>` : "");
+      const type = Number(a.size ?? 36), pad = type > 40 ? 40 : 28, words = (more) => (a.text ? `<text x="${X(pad)}" y="${+(y + tall / 2 + type * 0.36).toFixed(1)}" text-anchor="${back ? "end" : "start"}" font-weight="500"${a.size ? ` style="font-size:${type}px"` : ""}${more}>${a.text.replace(/\s*;;\s*(.*)/, '<tspan dx="36" font-weight="400">$1</tspan>')}${a.date ? `<tspan dx="30"${more ? "" : ` style="fill:var(--on-tint)"`}>${a.date}</tspan>` : ""}</text>` : "");
       const whole = points([[0, 0], ...head(w), [0, tall]]), edge = points([...head(w), ...hollow(w - line)]);
       // Until its turn an arrow is light gray, like the line of a trail.
-      return `${waits ? "" : `<g class="unlit"><linearGradient id="${id}-gray" x1="${back ? 1 : 0}" x2="${back ? 0 : 1}"><stop offset="0" class="arrow ahead" stop-opacity="0.35" /><stop offset="1" class="arrow ahead" /></linearGradient><path d="${whole}" fill="url(#${id}-gray)" /><path d="${edge}" fill="#c3c8ce" />${words(' class="ax"')}</g>`}<g data-at="${a["data-at"]}"${waits ? ' data-cover=""' : ""} data-fx="flow" data-d="1.1" data-run="${back ? -w : w}">
+      return `${waits ? "" : `<g class="unlit"><linearGradient id="${id}-gray" x1="${back ? 1 : 0}" x2="${back ? 0 : 1}"><stop offset="0" class="arrow ahead" stop-opacity="0.35" /><stop offset="1" class="arrow ahead" /></linearGradient><path d="${whole}" fill="url(#${id}-gray)" />${a.tip === "plain" ? "" : `<path d="${edge}" fill="#c3c8ce" />`}${words(' class="ax"')}</g>`}<g data-at="${a["data-at"]}" data-fx="flow" data-d="1.1" data-run="${back ? -w : w}">
         <defs><linearGradient id="${id}-fill" x1="${back ? 1 : 0}" x2="${back ? 0 : 1}"><stop offset="0" class="arrow ${color}" stop-opacity="0.3" /><stop offset="1" class="arrow ${color}" /></linearGradient>
         <linearGradient id="${id}-glow" x1="${back ? 1 : 0}" x2="${back ? 0 : 1}"><stop offset="0" class="glow ${color}" stop-opacity="0" /><stop offset="1" class="glow ${color}" stop-opacity="0.36" /></linearGradient>
         <clipPath id="${id}-room"><rect x="${x}" y="${y}" width="${w}" height="${tall}" /></clipPath><clipPath id="${id}-shape"><path d="${whole}" /></clipPath></defs>
-        <g clip-path="url(#${id}-room)"><g class="runs"><path d="${whole}" fill="url(#${id}-fill)" /><path d="${edge}" fill="var(--${color === "green" ? "green" : "text"})" /></g></g>
+        <g clip-path="url(#${id}-room)"><g class="runs"><path d="${whole}" fill="url(#${id}-fill)" />${a.tip === "plain" ? "" : `<path d="${edge}" fill="var(--${color === "green" ? "green" : "text"})" />`}</g></g>
         <g clip-path="url(#${id}-shape)"><path class="glows" opacity="0" d="${points([...head(0), ...hollow(-glow)])}" fill="url(#${id}-glow)" /></g>
         ${words("")}</g>`;
     });
@@ -1059,7 +1059,7 @@ for (const b of boards) {
     for (const svg of document.getElementById(id)?.querySelectorAll("svg.line") ?? []) {
       const lines = [...svg.querySelectorAll("path[fill=none], path[stroke-dasharray]")].filter((l) => !l.matches(".gr, [aria-hidden]") && !l.closest(".icon"));
       for (const text of svg.querySelectorAll("text:not(.ax)")) {
-        if (text.closest("[aria-hidden], [data-cover]")) continue; // data-cover: words on a white patch that hides the line
+        if (text.closest("[aria-hidden]")) continue;
         const r = text.getBoundingClientRect();
         for (const line of lines) {
           const m = line.getScreenCTM(), length = line.getTotalLength();

@@ -69,7 +69,7 @@ table The larger of these two | The bakery | With new ovens
 - (total) @w5 The limit | $12,000 | @p5 $18,000
 ```
 
-So where does the $12,000 come from? The law wants to see a business that hires people, or buys things. There are two ways to figure the limit, and you get the larger one. [w1] The first is half of the wages. She paid $24,000, so that's $12,000. [w2] The second is a quarter of the wages, [w3] plus 2.5% of what her equipment cost. She rents all of it, so that's zero, [w4] and the second way gives $6,000. [w5] The larger one is $12,000. Now change one fact. Suppose that she bought her ovens for $480,000. [p1] [p2] The wages are the same. [p3] But 2.5% of the ovens is $12,000, [p4] so the second way gives $18,000. [p5] Now that's her limit. Use what they cost, before any depreciation. On the exam, that number is called UBIA. And wages here means what she pays employees, and not her own profit.
+So where does the $12,000 come from? The law wants to see a business that hires people, or buys things. There are two ways to figure the limit, and you get the larger one. [w1] The first is half of the wages. She paid $24,000, so that's $12,000. [w2] The second is a quarter of the wages, [w3] plus 2.5% of what her equipment cost. She rents all of it, so that's zero, [w4] and the second way gives $6,000. [w5] The larger one is $12,000. Now change one fact. Suppose that she bought her ovens for $480,000. [p1] [p2] The wages are the same. [p3] But 2.5% of the ovens is $12,000, [p4] so the second way gives $18,000. [p5] Now that's her limit. Use what they cost, before any depreciation. On the exam, that number is called {UBIA|U B I A}. And wages here means what she pays employees, and not her own profit.
 
 ## What do you do for a living? (service)
 

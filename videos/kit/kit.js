@@ -40,7 +40,7 @@
     flow: (el, t, d) => {
       const run = Number(el.dataset.run), glow = el.querySelector(".glows"), words = el.querySelectorAll("text"), board = el.closest(".board");
       tl.fromTo(el.querySelector(".runs"), { x: -run }, { x: 0, duration: d, ease: "power2.inOut" }, t);
-      if (words.length) tl.fromTo(words, { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "none" }, t + d * 0.35);
+      if (words.length) tl.fromTo(words, { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "none" }, t + d * 0.6);
       again(glow, t + d + 0.1, Number(board.dataset.endAt), run + Math.sign(run) * 290, 2.8);
     },
     pass: (el, t) => again(el, t, Number(el.closest(".board").dataset.endAt), Number(el.dataset.run), 3.4), // the wave along a road

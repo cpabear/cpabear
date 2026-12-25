@@ -27,12 +27,12 @@ It's a warm winter, and nobody comes to ski. Polar Partners LP owns a mountain i
 ```screen
 # Each loan goes to whoever carries it
 svg h=490
-<text x="640" y="40" text-anchor="end" font-weight="500">Otis, general</text><text x="1040" y="40" font-weight="500">Pearl, limited</text>
-<g data-at="c"><text x="840" y="128" text-anchor="middle">Cash</text></g><g data-at="c" data-fx="fade"><bar x="582" y="80" width="58" class="gray" /><text x="562" y="128" text-anchor="end">$20,000</text></g><g data-at="c" data-fx="fade"><bar x="1040" y="80" width="174" class="gray" /><text x="1234" y="128" text-anchor="start">$60,000</text></g>
-<g data-at="rec"><text x="840" y="238" text-anchor="middle">Recourse loan</text></g><g data-at="rec2" data-fx="fade"><bar x="524" y="190" width="116" class="green" /><text x="504" y="238" text-anchor="end">$40,000</text></g><g data-at="rec3"><text x="1040" y="238">None</text></g>
-<g data-at="non"><text x="840" y="348" text-anchor="middle">Mortgage</text></g><g data-at="non2" data-fx="fade"><bar x="495" y="300" width="145" class="green" /><text x="475" y="348" text-anchor="end">$50,000</text></g><g data-at="non2" data-fx="fade"><bar x="1040" y="300" width="435" class="green" /><text x="1495" y="348" text-anchor="start">$150,000</text></g>
-<path d="M280 410H1680" class="gr" />
-<g data-at="tot"><text x="840" y="470" text-anchor="middle" font-weight="500">Outside basis</text><text x="640" y="470" text-anchor="end" font-weight="500">$110,000</text><text x="1040" y="470" font-weight="500">$210,000</text></g>
+<text x="450" y="40" text-anchor="end" font-weight="500">Otis, general</text><text x="850" y="40" font-weight="500">Pearl, limited</text>
+<g data-at="c"><text x="650" y="128" text-anchor="middle">Cash</text></g><g data-at="c" data-fx="fade"><bar x="392" y="80" width="58" class="gray" /><text x="372" y="128" text-anchor="end">$20,000</text></g><g data-at="c" data-fx="fade"><bar x="850" y="80" width="174" class="gray" /><text x="1044" y="128" text-anchor="start">$60,000</text></g>
+<g data-at="rec"><text x="650" y="238" text-anchor="middle">Recourse loan</text></g><g data-at="rec2" data-fx="fade"><bar x="334" y="190" width="116" class="green" /><text x="314" y="238" text-anchor="end">$40,000</text></g><g data-at="rec3"><text x="850" y="238">None</text></g>
+<g data-at="non"><text x="650" y="348" text-anchor="middle">Mortgage</text></g><g data-at="non2" data-fx="fade"><bar x="305" y="300" width="145" class="green" /><text x="285" y="348" text-anchor="end">$50,000</text></g><g data-at="non2" data-fx="fade"><bar x="850" y="300" width="435" class="green" /><text x="1305" y="348" text-anchor="start">$150,000</text></g>
+<path d="M190 410H1470" class="gr" />
+<g data-at="tot"><text x="650" y="470" text-anchor="middle" font-weight="500">Outside basis</text><text x="450" y="470" text-anchor="end" font-weight="500">$110,000</text><text x="850" y="470" font-weight="500">$210,000</text></g>
 ```
 
 Start with basis. Otis has 25% of the inn, and he runs it. Pearl has the other 75%, and she only invested. [c] They put in $20,000, and $60,000. Now add their shares of the debt. But a limited partnership can owe two kinds of debt. [rec] The first is a recourse loan, for $40,000. If the inn can't pay it, the lender can come after somebody. [rec2] That's Otis. He's the general partner, so he'd have to pay it himself, and all of it counts for him. [rec3] Pearl can't lose more than she put in, so she gets none. [non] The second is the mortgage on the inn, for $200,000. It's nonrecourse. If they don't pay, the lender takes the building, and that's it. Nobody's personally liable, so everybody shares it, [non2] by their shares of the profits. That's $50,000 for Otis, and $150,000 for Pearl. [tot] So Otis has a basis of $110,000, and Pearl has $210,000.
@@ -55,13 +55,13 @@ Basis was the first limit. Pearl's $90,000 loss fits, easily. The second one is 
 
 ```screen
 # A limited partner gets only three of the tests
-table She materially participates if | A limited partner?
-- @t1 She worked more than 500 hours | @u1 ==Yes==
-- @t2 She did in any 5 of the last 10 years | @u2 ==Yes==
-- @t3 It's personal services, and she did in any 3 years | @u3 ==Yes==
-- @t4 She worked over 100 hours, and nobody worked more | @u4 No
-- @t5 She did nearly all of the work | @u5 No
-- @t6 Her work was regular, continuous, and substantial | @u6 No
+table Test | A limited partner can use it
+- @t1 More than 500 hours | @u1 ==Yes==
+- @t2 Material participation in any 5 of the last 10 years | @u2 ==Yes==
+- @t3 Any 3 earlier years, for personal services | @u3 ==Yes==
+- @t4 More than 100 hours, and nobody worked more | @u4 No
+- @t5 Nearly all of the work | @u5 No
+- @t6 Regular, continuous, and substantial work | @u6 No
 ```
 
 The third limit is the one that stops Pearl. A loss is passive if you don't materially participate in the business. Otis is there all day, every day, so his loss isn't passive. Most owners have seven ways to show that. A limited partner gets only three. [t1] The first one is working more than 500 hours in the year. [u1] [t2] The second is having done it already, in any 5 of the last 10 years. [u2] [t3] And the third is for personal services, like a law firm, with any 3 earlier years. [u3] The rest are closed, and those are the ones that you'll see as wrong answers. [t4] Working more than 100 hours, with nobody working more, [u4] isn't enough. [t5] Doing nearly all the work [u5] isn't enough. [t6] And being there regularly [u6] isn't enough. Pearl didn't work at the inn at all, so her loss is passive.
@@ -70,10 +70,10 @@ The third limit is the one that stops Pearl. A loss is passive if you don't mate
 
 ```screen
 # Only passive income can use up a passive loss
-svg h=330
-<g data-at="w"><icon name="briefcase" x="160" y="60" size="80" /><text x="160" y="170" text-anchor="middle" font-weight="500">Wages</text></g><g data-at="w2"><text x="160" y="222" text-anchor="middle" class="ax">No</text></g>
-<g data-at="i"><icon name="landmark" x="720" y="60" size="80" /><text x="720" y="170" text-anchor="middle" font-weight="500">Interest and dividends</text></g><g data-at="i2"><text x="720" y="222" text-anchor="middle" class="ax">No, even from the inn</text></g>
-<g data-at="p"><icon name="store" x="1360" y="60" size="80" class="green" /><text x="1360" y="170" text-anchor="middle" font-weight="500">A shop she only invests in</text></g><g data-at="p2"><text x="1360" y="222" text-anchor="middle" class="ax">Yes, it's passive income</text></g>
+svg h=250
+<g data-at="w"><icon name="briefcase" x="160" y="50" size="80" /><text x="160" y="166" text-anchor="middle" font-weight="500">Wages</text></g><g data-at="w2"><text x="160" y="216" text-anchor="middle" class="ax">No</text></g>
+<g data-at="i"><icon name="landmark" x="720" y="50" size="80" /><text x="720" y="166" text-anchor="middle" font-weight="500">Interest and dividends</text></g><g data-at="i2"><text x="720" y="216" text-anchor="middle" class="ax">No, even from the inn</text></g>
+<g data-at="p"><icon name="store" x="1360" y="50" size="80" class="green" /><text x="1360" y="166" text-anchor="middle" font-weight="500">A shop she only invests in</text></g><g data-at="p2"><text x="1360" y="216" text-anchor="middle" class="ax">Yes, it's passive income</text></g>
 text @wait The rest waits for passive income, or until she ==sells her interest==
 ```
 
@@ -84,7 +84,7 @@ So what can Pearl do with a passive loss? Only one thing. She can use it against
 ```screen
 # How much can Pearl deduct this year?
 [left 62]
-table Pearl's year, with the old owner's loan |
+table With the old owner's loan |
 - @a Cash that she put in | $60,000
 - @b Her share of the mortgage | $150,000
 - @c Her share of the loss | $90,000
@@ -99,8 +99,8 @@ Let's put it all together, with one change. The mortgage isn't from a bank this 
 ## Two limits stop most of it (worked)
 
 ```screen
-# She deducts $10,000, and the rest waits
-stack max=90000 Pearl's loss: $90,000
+# She deducts $10,000 of her $90,000 loss
+stack max=90000
 - @ded green 10000 $10,000 ;; Deducted
 - @pas gray 50000 $50,000 ;; Waits for passive income
 - @atr (hatch) 30000 $30,000 ;; Not at risk
@@ -136,11 +136,11 @@ Now you try one from the book. Four limited partners all worked in the same busi
 ```screen
 # Only the 500-hour test is open
 [left 50]
-table tight Hours | What else | Open?
-- @a 150 | More than anybody | @a1 No
-- (hl@b1) @b 520 | Nothing else needed | @b1 Yes
+table tight Hours | The test | Open?
+- @a 150 | Nobody did more | @a1 No
+- (hl@b1) @b 520 | More than 500 | @b1 Yes
 - @c 400 | Regular work | @c1 No
-- @d 90 | Nearly all of the work | @d1 No
+- @d 90 | Nearly all of it | @d1 No
 [right]
 answers
 - @x1 One who worked 150 hours...

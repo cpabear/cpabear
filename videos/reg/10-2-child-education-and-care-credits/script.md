@@ -85,7 +85,7 @@ chart h=400 left=110 x=0..240 y=20..50:15 % xt="0 $0, 73 $73, 150 $150, 206 $206
 - @line line gray 0,50 15,50 43,35 150,35 206,20 240,20
 - @them at=80,44 dot green 73,35 ;; Hazel and Cole: 35%
 eq @cap $3,000 limit × 35% | @cr **= $1,050 credit**
-small @small Joint income in 2026, in thousands. For two or more, the limit is $6,000.
+small @small Joint income in 2026, in thousands. For two or more children, the limit is $6,000.
 ```
 
 Next is the child and dependent care credit. It's for care that lets both of them work, for a child who's under 13, or for a spouse or dependent who's disabled. The twins are out, but Toby counts. [y1] His after-school program [y1a] is care. [y2] So is a day camp. [y3] Can they pay his grandmother? [y3a] Yes, as long as she isn't their dependent. [n1] But a camp where he sleeps over [n1a] doesn't count. [n2] School isn't care, either, [n2a] once a child is in kindergarten. [n3] And Ada? She'd be great at it, [n3a] but you can't count what you pay your own dependent. [rate] Now, the amount. They paid more than $3,000, [cap] but for one child, $3,000 is the limit. [line] Then you need a rate. It starts at 50% for the lowest incomes, and it ends at 20%. In between, there's a long flat part, at 35%. [them] That's where Hazel and Cole are, with adjusted gross income of $73,000. [cr] So the credit is $1,050. [small] And it's nonrefundable. It got bigger in 2026, but it still stops at zero.
@@ -101,11 +101,11 @@ eq @ad $2,000 + $500 | **= $2,500 for each twin**
 small @nob Not for room and board, or what a tax-free scholarship paid
 text @fo For both: $5,000, and ==@fo+0.8 40% of it can come back==
 --- @two
-# Whose tuition is it, and what kind of class?
+# How the two college credits differ
 table | American opportunity | Lifetime learning
 - @who Limit | $2,500 for each student | $2,000 for the whole return
 - @yr Years | The first four | Any year
-- @cl Classes | At least half time, for a degree | Any class for job skills
+- @cl Classes | At least half time, for a degree | Even one, for job skills
 - (hl@ref+0.6) @ref Can come back | 40% | Nothing
 small @ph Both phase out from $160,000 to $180,000 of joint income
 ```
@@ -120,14 +120,14 @@ Now college. The twins are in their first year, so they get the better credit, t
 table | Credit | Can come back
 - @a Care | $1,050 | Nothing
 - @b College | 5,000 | $2,000
-- @c Children | 3,200 | Up to 1,700
+- @c Children | 3,200 | Up to $1,700
 - (total) @d Total | $9,250 |
 text @e Tax before credits: $4,400
 [right]
 countdown
 ```
 
-You have everything you need now. [a] Here's the care credit, [b] the two college credits, [c] and the credits for the children. [d] That's the $9,250, [e] against $4,400 of tax. Use up the ones that can't come back first, and take the credits for the children last. [stop] Stop the video here, and work it out. [pause 8]
+You have everything you need now. [a] Here's the care credit, [b] the two college credits, [c] and the credits for the children. [d] That's the $9,250, [e] against $4,400 of tax. Use up the ones that can't come back first, and, as the form does, take the credits for the children last. And leave out whatever was withheld from their pay. [stop] Stop the video here, and work it out. [pause 8]
 
 ## Down to zero, and then below it (below)
 
@@ -205,7 +205,7 @@ table Pia's credit | Can come back
 - @a Other dependents | $0
 - @b Child and dependent care | $0
 - @c Lifetime learning | $0
-- (total) @d Adoption, at most | $5,120
+- @d Adoption, at most | $5,120
 [right]
 answers
 - @x1 The credit for other dependents ;; Stops at zero

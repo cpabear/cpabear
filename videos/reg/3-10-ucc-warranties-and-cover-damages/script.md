@@ -64,14 +64,14 @@ note @u1 Perfect tender ;; @u2 For services, almost perfect was enough
 --- @cure
 # But Kodiak may get a second chance
 timeline 0..10 pad=90
-- @d1 1 w=340 May 1 ;; Wrong heaters come
+- @d1 1 w=400 May 1 ;; Wrong heaters come
 - @d2 4 w=340 May 3 ;; Grizzly rejects them
 - @d3 9 w=340 May 20 ;; Delivery is due
 - @d4 span green 4..9 Kodiak can send the right ones
 note @late What if Grizzly already accepted them? ;; @late2 Then it takes a serious defect to give them back
 ```
 
-So what can Grizzly do? In video 3.6, a painter who did almost everything right still got paid. [u2] Goods are different. [u1] This is called perfect tender, and it means that if anything's wrong, even with one heater, the buyer has a choice. [k1] It can reject them all. [k2] It can keep them all. [k3] Or it can keep some, and send back the rest. That's tough on a seller, [cure] so there's a rule to soften it. [d3] Say that the heaters weren't due until May 20, [d1] and they came on May 1. [d2] Grizzly rejects them on May 3. [d4] Kodiak still has until the 20th to fix it, if it tells Grizzly that it's going to. That's the right to cure. [late] It's harder if Grizzly has already accepted them. [late2] Then the defect has to be serious, and either it was hard to find, or Kodiak promised to fix it and didn't.
+So what can Grizzly do? In video 3.6, [u2] a painter who did almost everything right still got paid. Goods are different. [u1] This is called perfect tender, and it means that if anything's wrong, even with one heater, the buyer has a choice. [k1] It can reject them all. [k2] It can keep them all. [k3] Or it can keep some, and send back the rest. That's tough on a seller, [cure] so there's a rule to soften it. [d3] Say that the heaters weren't due until May 20, [d1] and they came on May 1. [d2] Grizzly rejects them on May 3. [d4] Kodiak still has until the 20th to fix it, if it tells Grizzly that it's going to. That's the right to cure. [late] It's harder if Grizzly has already accepted them. [late2] Then the defect has to be serious, and either it was hard to find, or Kodiak promised to fix it and didn't.
 
 ## Buy them somewhere else (cover)
 

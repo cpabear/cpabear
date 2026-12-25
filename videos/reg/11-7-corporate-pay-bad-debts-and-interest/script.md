@@ -12,7 +12,7 @@ bear: scale
 stack max=370000 Polar's income before tax: $370,000
 - @tax green 210000 $210,000 ;; Federal income tax
 - @left gray 160000 $160,000 ;; What Polar keeps
-text @why The tax isn't on $370,000. It's on ==@why+1.6 $1,000,000==
+text @why It is 21% of ==@why+3 $1,000,000==
 ```
 
 Polar Inc. made $370,000 this year, before tax. The corporate tax rate is 21%. [tax] And Polar's tax bill is $210,000. [left] That's more than half of everything it made. Nobody made a mistake. [why] The rate really is 21%, but it isn't 21% of $370,000. On the tax return, Polar has a million dollars of income. [title] In this video, you'll find the rest of that million, in three expenses that Polar really had, and that the return won't take in full.
@@ -57,9 +57,10 @@ table A public company | Covered
 - @w1 The CEO and the CFO | Yes
 - @w2 The three other highest-paid officers | Yes
 - @w3 Anyone covered in a year after 2016 | Yes, for good
+- @w4 The next five highest-paid employees | After 2026
 ```
 
-[a] Polar's CEO got $1.5 million. A public company can deduct only the first million that it pays to certain people. [b] So a million comes off, [c] and the other $500,000 never does. Not this year, and not later. [who] So who are these people? [w1] The chief executive and the chief financial officer, [w2] and the three other officers who are paid the most. [w3] And once you're on the list, you never get off it. If Polar's old CEO retires and still gets paid, that pay has the same ceiling. The rule is only for public companies. But at any company, pay has to be reasonable for the work. If an owner takes a huge salary, the part that's too high is treated as a dividend, and a corporation can't deduct a dividend.
+[a] Polar's CEO got $1.5 million. A public company can deduct only the first million that it pays to certain people. [b] So a million comes off, [c] and the other $500,000 never does. Not this year, and not later. [who] So who are these people? [w1] The chief executive and the chief financial officer, [w2] and the three other officers who are paid the most. [w3] And once you're on the list, you never get off it. If Polar's old CEO retires and still gets paid, that pay has the same ceiling. [w4] For years after 2026, five more people join the list, the next highest-paid employees. The rule is only for public companies. But at any company, pay has to be reasonable for the work. If an owner takes a huge salary, the part that's too high is treated as a dividend, and a corporation can't deduct a dividend.
 
 ## When a bonus counts (bonus)
 
@@ -83,7 +84,7 @@ There's a question of when, too. [y] Say that Polar's books show a bonus on Dece
 tacct Allowance
 - @o right Start | 60,000
 - @x right Expense | 80,000
-- (hl@only) @w left Written off | 50,000
+- (hl@only) @w left Losses | 50,000
 - @e right (total) End | 90,000
 [right]
 table Bad debts | Amount
@@ -103,12 +104,11 @@ table Polar, 2026 | Amount
 - @b The CEO's pay, as deducted | (1,000,000)
 - @c Other operating expenses | (6,950,000)
 - @d Bad debts, as deducted | (50,000)
-- @e Depreciation | Left out
-- @f Interest | Left out
+- @e Depreciation and interest | Left out
 - (total) @g Adjusted taxable income | $2,000,000
 ```
 
-The last one is interest. A corporation can deduct interest up to 30% of its income, plus any interest that it earned. But it's a special kind of income, so let's build it. [a] Polar's gross profit is $10 million. [b] Take off the CEO's pay, but only the million that the return allows. [c] Take off the other operating expenses, [d] and the $50,000 of bad debts. [e] Now stop. Depreciation stays out of this. A few years ago, you had to take it off. For 2025 and later, you don't. [f] And the interest stays out, too, because that's what we're testing. [g] That leaves $2 million.
+The last one is interest. A corporation can deduct interest up to 30% of its income, plus any interest that it earned. But it's a special kind of income, so let's build it. [a] Polar's gross profit is $10 million. [b] Take off the CEO's pay, but only the million that the return allows. [c] Take off the other operating expenses, [d] and the $50,000 of bad debts. [e] Now stop. Depreciation stays out of this. A few years ago, you had to take it off. For 2025 and later, you don't. And the interest stays out, too, because that's what we're testing. [g] That leaves $2 million.
 
 ## What happens to the rest (cut)
 
@@ -129,12 +129,12 @@ note @d Small companies skip all of this ;; Average sales of $32 million or less
 
 ```screen
 # From $370,000 to $1,000,000
-bridge h=500 min=0 max=1000 $
-- @a (start) Before tax | 370
-- @b The CEO's pay | +500
-- @c Bad debts | +30
-- @d Interest | +100
-- @e (total) Taxable income | 1,000
+bridge h=500 min=0 max=1000000 $
+- @a (start) Before tax | 370,000
+- @b The CEO's pay | +500,000
+- @c Bad debts | +30,000
+- @d Interest | +100,000
+- @e (total) Taxable income | 1,000,000
 text @gone Only the pay is ==@gone+1 gone for good==
 ```
 

@@ -57,7 +57,7 @@ So how big is the new pile? AAA is a running total that starts at zero on the da
 ## The order it comes out (order)
 
 ```screen
-# The law picks the pile, and it starts with the new one
+# The new money comes out first
 table | Where it comes from | For Otto
 - @o1 1 | AAA | @o1b Tax free, and lowers his basis
 - @o2 2 | Old earnings and profits | @o2b Dividend, and basis stays the same
@@ -65,7 +65,7 @@ table | Where it comes from | For Otto
 - @o4 4 | Anything more | @o4b Capital gain
 ```
 
-Otto doesn't get to say which pile he's taking from. There's an order. [o1] The new money goes first, and that's good for him. [o1b] It's tax free, as long as he has the basis. [o2] When AAA is used up, the old earnings come out next. [o2b] That's a dividend. And notice that a dividend doesn't touch his basis. [o3] When that's gone, too, he gets back whatever basis is left, [o3b] and it's tax free. [o4] After that, there's nothing left to give back, [o4b] so the rest is a capital gain. Now you can see what happened at the start. He took out $60,000. The first $40,000 was AAA, and the other $20,000 was old earnings.
+So which pile is Otto taking from? There's an order. [o1] The new money goes first, and that's good for him. [o1b] It's tax free, as long as he has the basis. [o2] When AAA is used up, the old earnings come out next. [o2b] That's a dividend. And notice that a dividend doesn't touch his basis. [o3] When that's gone, too, he gets back whatever basis is left, [o3b] and it's tax free. [o4] After that, there's nothing left to give back, [o4b] so the rest is a capital gain. Now you can see what happened at the start. He took out $60,000. The first $40,000 was AAA, and the other $20,000 was old earnings.
 
 ## Now make it $100,000 (try)
 
@@ -110,15 +110,15 @@ Think of it as pouring the $100,000 down through the layers. [p1] The first $40,
 
 ```screen
 # Cash comes out before the loss does
-table A year with a loss | AAA
-- @l1 January 1 | $20,000
-- @l2 Cash to Otto, all from AAA | (15,000)
-- @l3 Loss for the year | (30,000)
-- (total) @l4 December 31 | ($25,000)
+bridge h=400 min=-30000 max=24000 $
+- @l1 (start) AAA, Jan 1 | 20000
+- @l2 Cash to Otto | -15000
+- @l3 Loss for the year | -30000
+- @l4 (total) AAA, Dec 31 | -25000
 note @l5 A loss can take AAA below zero ;; Cash never can
 ```
 
-One more case, and it's about timing. [l1] Say that AAA is $20,000 on January 1. In that year, Sun Bear loses $30,000, and it pays Otto $15,000. If you took the loss first, AAA would be gone, and the cash would be a dividend. But that's not how it works. In a year that ends with a loss, you look at AAA before the loss. [l2] So all $15,000 comes from AAA, and it's tax free if he has the basis. [l3] Then you take off the loss, [l4] and AAA is negative. [l5] That's allowed, but only a loss or an expense can do it. Cash can't. And until new income brings it back above zero, nothing can come out of AAA. The next cash that he takes will come from the old earnings.
+One more case, and it's about timing. [l1] Say that AAA is $20,000 when a year begins. In that year, Sun Bear loses $30,000, and it pays Otto $15,000. If you took the loss first, AAA would be gone, and the cash would come out of the old earnings. But that's not how it works. In a year that ends with a loss, you look at AAA before the loss. [l2] So all $15,000 comes from AAA, and it's tax free if he has the basis. [l3] Then you take off the loss, [l4] and AAA is negative. [l5] That's allowed, but only a loss or an expense can do it. Cash can't. And until new income brings it back above zero, nothing can come out of AAA. The next cash that he takes will come from the old earnings.
 
 ## All of it on one screen (recap)
 

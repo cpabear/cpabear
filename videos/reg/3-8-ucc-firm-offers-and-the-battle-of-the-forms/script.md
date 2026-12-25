@@ -111,7 +111,7 @@ All of that is between merchants. What if one of them isn't? [h1] Panda offers t
 ```screen
 # Panda didn't sign, but it didn't object
 timeline 0..10 pad=90
-- @p1 1 w=340 June 10 ;; 100 lamps, by phone
+- @p1 1 w=400 June 10 ;; 100 lamps, by phone
 - @p2 4 w=360 June 13 ;; Panda gets a letter
 - @p3 7.4 w=340 June 23 ;; The 10 days are up
 - @p4 span gray 4..7.4 Time to object
