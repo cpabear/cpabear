@@ -1,0 +1,668 @@
+1
+00:00:00,600 --> 00:00:03,275
+Here's a trade that looks like easy money.
+
+2
+00:00:03,275 --> 00:00:08,235
+Polar Co. buys 1,000 shares
+of stock at $35 each.
+
+3
+00:00:08,235 --> 00:00:12,755
+A few months later, it
+sells 400 of them at $40.
+
+4
+00:00:12,755 --> 00:00:18,275
+That's $5 better on every
+share, or $2,000 in all.
+
+5
+00:00:18,275 --> 00:00:22,435
+So how big is the gain on
+Polar's income statement?
+
+6
+00:00:22,435 --> 00:00:23,395
+Zero.
+
+7
+00:00:23,395 --> 00:00:26,675
+Because the stock it bought
+and sold was its own.
+
+8
+00:00:26,835 --> 00:00:30,560
+In this video, you'll see where
+that $2,000 goes instead,
+
+9
+00:00:30,560 --> 00:00:32,807
+what happens when the price falls,
+
+10
+00:00:32,807 --> 00:00:37,510
+and how a second method records the
+same shares in a different way.
+
+11
+00:00:38,210 --> 00:00:41,868
+When a company buys back its own
+shares and holds on to them,
+
+12
+00:00:41,868 --> 00:00:44,037
+they're called treasury stock.
+
+13
+00:00:44,277 --> 00:00:47,477
+Say Polar has issued 10,000 shares.
+
+14
+00:00:47,477 --> 00:00:51,473
+It buys back 1,000, so 9,000
+are still outstanding,
+
+15
+00:00:51,473 --> 00:00:53,717
+in the hands of stockholders.
+
+16
+00:00:53,877 --> 00:00:57,957
+The other 1,000 are issued,
+but they're not outstanding.
+
+17
+00:00:57,957 --> 00:01:00,837
+They don't vote, and they
+don't get dividends.
+
+18
+00:01:00,837 --> 00:01:03,957
+It's tempting to call them an investment.
+
+19
+00:01:03,957 --> 00:01:09,237
+But a company can't own itself,
+so treasury stock isn't an asset.
+
+20
+00:01:09,237 --> 00:01:11,437
+It's subtracted from equity.
+
+21
+00:01:11,437 --> 00:01:14,797
+And that's why there's
+never a gain or a loss.
+
+22
+00:01:14,797 --> 00:01:17,483
+When Polar buys or sells its own shares,
+
+23
+00:01:17,483 --> 00:01:20,117
+it's dealing with its own stockholders.
+
+24
+00:01:20,117 --> 00:01:23,896
+That can change equity, but
+it can't create income.
+
+25
+00:01:24,596 --> 00:01:26,340
+Here's the whole story.
+
+26
+00:01:26,500 --> 00:01:33,540
+Polar originally issued these shares
+at $25 each, and the par value is $5.
+
+27
+00:01:33,540 --> 00:01:37,940
+Later, it bought 1,000
+of them back at $35.
+
+28
+00:01:37,940 --> 00:01:44,580
+It sold 400 again at $40, and
+then the last 600 at $30.
+
+29
+00:01:44,580 --> 00:01:47,060
+There are two ways to record all that.
+
+30
+00:01:47,060 --> 00:01:51,620
+The cost method starts from
+the $35, what Polar paid.
+
+31
+00:01:51,620 --> 00:01:57,140
+The par value method goes back to the
+beginning, to the par and the $25.
+
+32
+00:01:57,140 --> 00:02:01,485
+The cost method is far more common,
+so let's do that one first.
+
+33
+00:02:02,185 --> 00:02:05,305
+Debit treasury stock for what Polar paid.
+
+34
+00:02:05,305 --> 00:02:10,345
+1,000 shares at $35 is $35,000.
+
+35
+00:02:10,345 --> 00:02:11,785
+Credit cash.
+
+36
+00:02:11,785 --> 00:02:13,465
+That's the whole entry.
+
+37
+00:02:13,465 --> 00:02:15,265
+Common stock doesn't change,
+
+38
+00:02:15,265 --> 00:02:18,985
+and neither does additional
+paid-in capital, or APIC.
+
+39
+00:02:19,225 --> 00:02:20,905
+Now the first sale.
+
+40
+00:02:20,905 --> 00:02:25,705
+400 shares at $40 bring in $16,000.
+
+41
+00:02:25,705 --> 00:02:28,614
+Credit treasury stock for
+what those shares cost,
+
+42
+00:02:28,614 --> 00:02:30,665
+not for what they sold for.
+
+43
+00:02:30,665 --> 00:02:35,785
+That's 400 times $35, or $14,000.
+
+44
+00:02:35,785 --> 00:02:41,225
+The extra $2,000 goes to APIC, in
+an account just for treasury stock.
+
+45
+00:02:41,225 --> 00:02:42,997
+It doesn't go to retained earnings,
+
+46
+00:02:42,997 --> 00:02:45,545
+and it never touches the income statement.
+
+47
+00:02:45,545 --> 00:02:49,465
+It came from stockholders, so
+it goes straight into equity.
+
+48
+00:02:50,165 --> 00:02:55,005
+Now the price falls, and this
+is the part to slow down for.
+
+49
+00:02:55,005 --> 00:03:00,125
+The other 600 shares cost Polar $21,000.
+
+50
+00:03:00,125 --> 00:03:04,885
+At $30 each, they bring in only $18,000.
+
+51
+00:03:04,885 --> 00:03:08,085
+So Polar is $3,000 short.
+
+52
+00:03:08,085 --> 00:03:12,664
+It can't call that a loss,
+so equity has to take it,
+
+53
+00:03:12,664 --> 00:03:14,805
+and the order matters.
+
+54
+00:03:14,805 --> 00:03:18,085
+First, use up the APIC
+from treasury stock.
+
+55
+00:03:18,085 --> 00:03:21,045
+There's $2,000 in there
+from the last sale.
+
+56
+00:03:21,045 --> 00:03:24,725
+The other $1,000 comes
+out of retained earnings.
+
+57
+00:03:24,725 --> 00:03:26,165
+Here's the entry.
+
+58
+00:03:26,165 --> 00:03:29,045
+Debit cash for $18,000.
+
+59
+00:03:29,045 --> 00:03:34,965
+Debit that APIC for $2,000, and
+retained earnings for $1,000.
+
+60
+00:03:34,965 --> 00:03:39,872
+Then credit treasury stock
+for the full cost, $21,000.
+
+61
+00:03:39,872 --> 00:03:46,045
+The treasury stock APIC went up by
+$2,000, and came back down by $2,000.
+
+62
+00:03:46,045 --> 00:03:49,765
+Now it's empty, and it
+can never go below zero.
+
+63
+00:03:49,765 --> 00:03:52,085
+But look at the other APIC account.
+
+64
+00:03:52,085 --> 00:03:56,245
+Polar has $200,000 in there
+from the original issue.
+
+65
+00:03:56,245 --> 00:03:59,205
+It's tempting, but you can't use it.
+
+66
+00:03:59,205 --> 00:04:03,679
+Only the APIC from earlier treasury
+stock sales can cover a shortfall.
+
+67
+00:04:04,379 --> 00:04:06,299
+Now the second method.
+
+68
+00:04:06,299 --> 00:04:11,244
+The par value method treats the buyback
+as if those shares were gone for
+
+69
+00:04:11,244 --> 00:04:14,219
+good, so it undoes the original issue.
+
+70
+00:04:14,379 --> 00:04:21,579
+When Polar issued a share for $25, $5
+of it was par, and $20 went to APIC.
+
+71
+00:04:21,579 --> 00:04:25,299
+Now Polar pays $35 to get it back.
+
+72
+00:04:25,299 --> 00:04:29,499
+$5 is par, and that's all that
+goes into treasury stock.
+
+73
+00:04:29,499 --> 00:04:32,819
+$20 takes the original APIC back out.
+
+74
+00:04:32,819 --> 00:04:36,578
+And the last $10 is more than
+the share ever brought in,
+
+75
+00:04:36,578 --> 00:04:39,139
+so it comes out of retained earnings.
+
+76
+00:04:39,139 --> 00:04:45,899
+For 1,000 shares, debit treasury
+stock for $5,000, APIC for $20,000,
+
+77
+00:04:45,899 --> 00:04:48,939
+and retained earnings for $10,000.
+
+78
+00:04:48,939 --> 00:04:52,139
+Credit cash for the $35,000.
+
+79
+00:04:52,139 --> 00:04:56,539
+When Polar sells the shares again,
+it's just like issuing new stock.
+
+80
+00:04:56,539 --> 00:04:59,659
+Take the cash, credit
+treasury stock for the par,
+
+81
+00:04:59,659 --> 00:05:01,739
+and put the rest in APIC.
+
+82
+00:05:01,739 --> 00:05:05,419
+Even at $30, there's no
+shortfall to deal with.
+
+83
+00:05:05,419 --> 00:05:07,646
+Retained earnings already took its charge,
+
+84
+00:05:07,646 --> 00:05:09,859
+on the day Polar bought the shares.
+
+85
+00:05:10,559 --> 00:05:14,231
+Let's put the two side by
+side, right after the buyback.
+
+86
+00:05:14,391 --> 00:05:19,911
+Common stock is $50,000 either way,
+because the shares are still issued.
+
+87
+00:05:19,911 --> 00:05:25,911
+The par value method takes $5,000 off
+right there, $20,000 out of APIC,
+
+88
+00:05:25,911 --> 00:05:29,111
+and $10,000 out of retained earnings.
+
+89
+00:05:29,111 --> 00:05:32,219
+The cost method leaves all of those alone,
+
+90
+00:05:32,219 --> 00:05:35,751
+and takes off $35,000
+in one line at the end.
+
+91
+00:05:35,751 --> 00:05:37,271
+But look at the total.
+
+92
+00:05:37,271 --> 00:05:43,551
+Equity went from $400,000
+to $365,000 under both.
+
+93
+00:05:43,551 --> 00:05:50,471
+Polar paid out $35,000 of cash,
+so equity has to fall by $35,000.
+
+94
+00:05:50,471 --> 00:05:53,911
+The method only decides
+which lines it comes from.
+
+95
+00:05:53,911 --> 00:05:57,289
+A question can ask about one
+line, or about the total,
+
+96
+00:05:57,289 --> 00:05:59,408
+so check which one it wants.
+
+97
+00:06:00,109 --> 00:06:03,100
+Polar doesn't have to
+sell its treasury shares.
+
+98
+00:06:03,100 --> 00:06:06,900
+It can retire them, and then
+they're not even issued anymore.
+
+99
+00:06:06,900 --> 00:06:11,780
+Say it retires 200, under the
+cost method, before it sells any.
+
+100
+00:06:11,780 --> 00:06:13,780
+You'll recognize the pieces.
+
+101
+00:06:13,780 --> 00:06:20,190
+$5 of par, $20 of original APIC,
+and the $10 above the issue price,
+
+102
+00:06:20,190 --> 00:06:22,140
+out of retained earnings.
+
+103
+00:06:22,140 --> 00:06:26,900
+Then credit treasury stock for
+the $7,000 those shares cost.
+
+104
+00:06:26,900 --> 00:06:29,404
+GAAP allows other ways to split that up,
+
+105
+00:06:29,404 --> 00:06:32,780
+but use this one unless the
+question says otherwise.
+
+106
+00:06:32,780 --> 00:06:37,900
+And what if the shares had cost less
+than the $25 they were issued for?
+
+107
+00:06:37,900 --> 00:06:40,633
+Here, and under the par value method too,
+
+108
+00:06:40,633 --> 00:06:43,380
+the difference would be a credit to APIC.
+
+109
+00:06:43,380 --> 00:06:45,105
+It's never income.
+
+110
+00:06:45,805 --> 00:06:47,480
+Here it is on one screen.
+
+111
+00:06:47,480 --> 00:06:52,080
+Under the cost method, record
+the shares at what you paid.
+
+112
+00:06:52,080 --> 00:06:56,520
+Sell above cost, and the extra
+goes to APIC from treasury stock.
+
+113
+00:06:56,520 --> 00:07:01,480
+Sell below cost, and use up that
+APIC first, then retained earnings.
+
+114
+00:07:01,720 --> 00:07:06,049
+Under the par value method, take
+out the par, the original APIC,
+
+115
+00:07:06,049 --> 00:07:09,560
+and then retained earnings,
+all on the day you buy.
+
+116
+00:07:09,560 --> 00:07:13,446
+And under both, total equity
+falls by the cash you paid,
+
+117
+00:07:13,446 --> 00:07:16,003
+and there's never a gain or a loss.
+
+118
+00:07:16,703 --> 00:07:18,222
+Now you try one.
+
+119
+00:07:18,222 --> 00:07:20,142
+This question is from the book.
+
+120
+00:07:20,382 --> 00:07:25,436
+Bear Co. buys back 3,000 of its
+shares and sells them again in two
+
+121
+00:07:25,436 --> 00:07:28,702
+batches, one above cost and one below.
+
+122
+00:07:28,862 --> 00:07:31,582
+How much comes out of retained earnings?
+
+123
+00:07:31,582 --> 00:07:34,062
+You won't need every number they give you.
+
+124
+00:07:34,062 --> 00:07:36,383
+Stop the video here, and work it out.
+
+125
+00:07:45,083 --> 00:07:50,900
+Bear uses the cost method, so the
+number that matters is the $40 it paid.
+
+126
+00:07:50,900 --> 00:07:56,580
+The $10 par and the $25 issue price
+are only there to distract you.
+
+127
+00:07:56,580 --> 00:08:00,620
+The first 1,000 shares sell at $46.
+
+128
+00:08:00,620 --> 00:08:06,900
+That's $6 above cost, so $6,000
+goes into APIC from treasury stock.
+
+129
+00:08:06,900 --> 00:08:10,300
+The other 2,000 sell at $35.
+
+130
+00:08:10,300 --> 00:08:15,860
+That's $5 below cost, so
+Bear is $10,000 short.
+
+131
+00:08:15,860 --> 00:08:20,340
+The APIC covers $6,000 of
+it, and then it's empty.
+
+132
+00:08:20,340 --> 00:08:24,260
+The last $4,000 comes out
+of retained earnings.
+
+133
+00:08:24,740 --> 00:08:26,500
+Now the wrong answers.
+
+134
+00:08:26,740 --> 00:08:30,426
+Zero takes the whole shortfall
+from the original APIC,
+
+135
+00:08:30,426 --> 00:08:32,180
+and that's off limits.
+
+136
+00:08:32,180 --> 00:08:35,084
+$10,000 goes straight to retained earnings
+
+137
+00:08:35,084 --> 00:08:37,700
+and skips the treasury stock APIC.
+
+138
+00:08:37,700 --> 00:08:43,684
+And $45,000 is the par value
+method: $15 above the issue price,
+
+139
+00:08:43,684 --> 00:08:45,700
+times 3,000 shares.
+
+140
+00:08:45,700 --> 00:08:48,900
+The math is fine, but
+it's the wrong method.
+
+141
+00:08:49,060 --> 00:08:52,567
+So before you touch a
+number, find the method.
+
+142
+00:08:53,267 --> 00:08:55,263
+That's treasury stock.
+
+143
+00:08:55,263 --> 00:08:58,022
+The full chapter is free on cpabear.com,
+
+144
+00:08:58,022 --> 00:09:02,598
+along with practice questions and
+a simulation that takes a company
+
+145
+00:09:02,598 --> 00:09:05,503
+through a whole year of equity entries.
+
+146
+00:09:05,503 --> 00:09:10,265
+In the next video, the company gives
+something back to its stockholders:
+
+147
+00:09:10,265 --> 00:09:12,703
+cash, property, or more stock.
+
+148
+00:09:12,703 --> 00:09:13,785
+See you there.

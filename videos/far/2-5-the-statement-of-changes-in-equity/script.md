@@ -41,6 +41,7 @@ table tight January 1 | Common | APIC | Retained | AOCI | Treasury | Total
 - @openrow As reported | @cs 90 | 490 | 400 | 20 | @ts 0 | @k 1,000
 - [q:Correction] | | | | | |
 - [q:As restated] | | | | | |
+small @k In thousands of dollars
 ```
 
 A balance sheet shows equity on one day. [one] There's one at the start of the year, [two] and one at the end. [mid] This statement fills in what happened in between. [each] If a company presents a balance sheet and an income statement, GAAP requires it to show the changes in each separate part of equity, [sh] and in the number of shares outstanding. [re] So retained earnings alone won't do. [grid] That's why the statement is a grid. Each column is a part of equity, and each row is something that happened. [openrow] The first row comes from last year's balance sheet. [cs] Grizzly has 90,000 shares of common stock, at $1 par, [ts] and no treasury stock yet. [k] Everything is in thousands.
@@ -59,6 +60,7 @@ table tight January 1 | Common | APIC | Retained | AOCI | Treasury | Total
 - As reported | 90 | 490 | 400 | 20 | 0 | 1,000
 - @row Correction |  |  | (30) |  |  | (30)
 - @rest (total) As restated | 90 | 490 | @rre 370 | 20 | 0 | @rtot 970
+small In thousands of dollars
 ```
 
 Before the year even starts, there's something to fix. Last year, Grizzly forgot to record $40,000 of depreciation. [not] It's tempting to just record it now, but it isn't this year's expense. It belongs to last year, and last year's net income is already sitting in retained earnings. [before] So the correction goes straight there, net of tax. That's $30,000, [tax] after 25% for tax. [row] On the grid, it's a row of its own, in the retained earnings column. [rest] Then you draw a line, and show the balances again, as restated. [rre] Retained earnings really started the year at $370,000, [rtot] and total equity at $970,000.
@@ -112,8 +114,8 @@ Now the stockholders. In March, Grizzly issues 12,000 new shares at $16 each. [p
 timeline 0..10
 - @dec 2 December 10 ;; Declares a $60,000 // cash dividend
 - @paid 5 ^ December 28 ;; Pays $45,000
-- @ye 6.2 December 31 ;; Still owes $15,000
-- @jan 9 ^ January 15 ;; Pays the rest
+- @ye 5.5 December 31 ;; Still owes $15,000
+- @jan 8 ^ January 15 ;; Pays the rest
 table What a dividend reduces | Retained earnings | Cash
 - @dec When it is declared | **$60,000** |
 - @paid When it is paid | | $45,000, then $15,000

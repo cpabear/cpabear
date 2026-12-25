@@ -16,12 +16,12 @@ svg h=400
 <g data-at="n1"><text x="860" y="128" style="font-size:44px">Raw materials</text><text x="1540" y="128" style="font-size:44px" text-anchor="end">$90,000</text></g>
 <g data-at="n2"><text x="860" y="194" style="font-size:44px">Work in process</text><text x="1540" y="194" style="font-size:44px" text-anchor="end">110,000</text></g>
 <g data-at="n3"><text x="860" y="260" style="font-size:44px">Finished goods</text><text x="1540" y="260" style="font-size:44px" text-anchor="end">180,000</text></g>
-<g data-at="n4"><line x1="1310" y1="282" x2="1540" y2="282" style="stroke:var(--text);stroke-width:3" /><text x="860" y="336" style="font-size:44px" font-weight="600">Total</text><text x="1540" y="336" style="font-size:44px" text-anchor="end" font-weight="600">$380,000</text></g>
-<g data-at="circ" data-hide="1"><ellipse cx="594" cy="112" rx="140" ry="46" fill="none" style="stroke:var(--text);stroke-width:5" /></g>
-<g data-at="circ" data-hide="1"><ellipse cx="1446" cy="320" rx="140" ry="46" fill="none" style="stroke:var(--text);stroke-width:5" /></g>
+<g data-at="n4"><line x1="1310" y1="282" x2="1540" y2="282" style="stroke:var(--text);stroke-width:3" /><text x="860" y="348" style="font-size:44px" font-weight="600">Total</text><text x="1540" y="348" style="font-size:44px" text-anchor="end" font-weight="600">$380,000</text></g>
+<g data-at="circ" data-hide="1"><ellipse cx="594" cy="114" rx="140" ry="40" fill="none" style="stroke:var(--text);stroke-width:5" /></g>
+<g data-at="circ" data-hide="1"><ellipse cx="1446" cy="333" rx="140" ry="40" fill="none" style="stroke:var(--text);stroke-width:5" /></g>
 ```
 
-Bruin Co. makes rocking chairs, and this is a draft of its financial statements. [bs] The balance sheet says it has $400,000 of inventory. Now turn to the note about inventory. [n1] Raw materials, $90,000. [n2] Work in process, $110,000. [n3] Finished goods, $180,000. [n4] The total is $380,000. [circ] It's the same company, the same date, and the same inventory. So one of these is wrong. [title] In this video, you'll learn what the notes have to say, and how to check them against the statements. And we'll find out where that $20,000 went.
+Bruin Co. makes rocking chairs, and this is a draft of its financial statements. [bs] The balance sheet says it has $400,000 of inventory. Now turn to the note about inventory. [n1] Raw materials, $90,000. [n2] Work in process, $110,000. [n3] Finished goods, $180,000. [n4] The total is $380,000. [circ] It's the same company, the same date, and the same inventory. So one of these is wrong. [title] In this video, you'll learn what the main notes have to say, and how to check them against the statements. And we'll find out where that $20,000 went.
 
 ## What notes are for (why)
 
@@ -63,7 +63,7 @@ Most companies put their notes in about the same order. [o1] The accounting poli
 ## Notes for the accounts (accts)
 
 ```screen
-# Each big account gets a note of its own
+# What the main notes have to show
 table The note | What it has to show
 - @n1 Inventory | Its parts, the method, and any write-down
 - @n2 Property and equipment | Classes, depreciation, and useful lives
@@ -108,7 +108,7 @@ list
 - @r4 Losing a customer is **always** at least reasonably possible
 ```
 
-Then there are the risks. [one] 40% of Bruin's sales go to one hotel chain. The income statement doesn't tell you that. It just says sales. [r1] Two disclosures are in every set of financial statements: what the company does, and that the numbers depend on estimates. [r2] If there's an estimate that could reasonably change within a year, and the change would be material, the notes have to say so. [r3] And if the company leans on one customer, one supplier, or one place, so that losing it would hurt badly, that's a concentration, and it's disclosed, too. You don't get to say that the hotel chain would never leave. [r4] GAAP always treats losing a customer as at least reasonably possible.
+Then there are the risks. [one] 40% of Bruin's sales go to one hotel chain. The income statement doesn't tell you that. It just says sales. [r1] Two disclosures are in every set of financial statements: what the company does, and that the numbers depend on estimates. [r2] If there's an estimate that could reasonably change within a year, and the change would be material, the notes have to say so. [r3] And if the company leans on one customer, one supplier, or one place, so that losing it would hurt badly, that's a concentration, and it's disclosed, too. [r4] You don't get to say that the hotel chain would never leave. GAAP always treats losing a customer as at least reasonably possible.
 
 ## Check the numbers (check)
 
@@ -131,7 +131,7 @@ svg h=470
 [left 46]
 doc Note 3 ;; Inventories
 - @fix Finished goods | $180,000
-- @doc2 (hl@dhl) After a write-down | $20,000
+- @doc2 (hl@dhl) After a write-down of | $20,000
 [right]
 journal Never recorded
 - @e1 Dr Cost of goods sold | 20,000
@@ -194,4 +194,4 @@ It's the last one. [t1] The debt note says $150,000 is due in Year 3. [t2] The b
 
 ## Where to go next (outro)
 
-Now you know what the notes have to say, and how to check them. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, we'll go back to cash flows and work through a whole simulation: a draft statement, with somebody else's mistakes in it. [date] See you there.
+That's what the main notes say, and how to check them. [links] The full chapter is free on cpabear.com, along with practice questions. It also covers what we left out, like going concern and fair value. [next] In the next video, we'll go back to cash flows and work through a whole simulation: a draft statement, with somebody else's mistakes in it. [date] See you there.

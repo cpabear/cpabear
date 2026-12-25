@@ -13,57 +13,58 @@ strip: Investing | Financing | Operating | Cash
 table Sun Bear Co. | Last year | This year
 - @eq Equipment | $300,000 | $380,000
 table
-- @guess Everyone's first guess | [q:$80,000]
+- @guess Everyone's first guess | [q:~~@wrong $80,000~~]
 - @real What it really spent | [g:**$130,000**]
 ```
 
-Sun Bear Co. rents out surfboards. [eq] Last year, its balance sheet had $300,000 of equipment. This year, it has $380,000. So how much did it spend on new equipment? [guess] It's tempting to say $80,000. [real] It really spent $130,000. So if you put $80,000 on the statement of cash flows, you'd be wrong, even though you read both balance sheets correctly. [title] In this video, we'll build a full statement of cash flows from two balance sheets and a few facts, and you'll see where numbers like that one come from.
+Sun Bear Co. rents out surfboards. [eq] Last year, its balance sheet had $300,000 of equipment. This year, it has $380,000. So how much did it spend on new equipment? [guess] It's tempting to say $80,000. [real] It really spent $130,000. So if you put $80,000 on the statement of cash flows, [wrong] you'd be wrong, even though you read both balance sheets correctly. [title] In this video, we'll build a full statement of cash flows from two balance sheets and a few facts, and you'll see where numbers like that one come from.
 
 ## Why it works (why)
 
 ```screen
 # The other accounts explain the cash
-eq @bal Cash + other assets | @bal = liabilities + equity
+eq @bal ==@all Cash== + other assets | @bal = liabilities + equity
 table When this goes up | Cash goes | Because
 - @a Another asset | **Down** | Cash is tied up in it
 - @l A liability | **Up** | Someone lent it, or is waiting
 - @e Equity | **Up** | It came from profit, or from owners
 ```
 
-Why can two balance sheets tell you about cash at all? [bal] Because a balance sheet always balances. If cash changed, something else on it changed, too. [a] When another asset goes up, cash went into it. [l] When a liability goes up, somebody lent the company money, or is still waiting to be paid. [e] And when equity goes up, the company earned money, or its owners put some in. So if you explain the change in every other account, you've explained the change in cash. That's the whole method.
+Why can two balance sheets tell you about cash at all? [bal] Because a balance sheet always balances. If cash changed, something else on it changed, too. [a] When another asset goes up, cash went into it. [l] When a liability goes up, somebody lent the company money, or is still waiting to be paid. [e] And when equity goes up, the company earned money, or its owners put some in. So if you explain the change in every other account, you've explained [all] the change in cash. That's the whole method.
 
 ## What we have (have)
 
 ```screen
 # Start with the change in every account
 [left 49]
-table tight Assets | Last | This | Change
+table tight Assets | Last // year | This // year | Change
 - @cash **Cash** | 40 | 66 | [g:**26**]
 - @one Receivables | 50 | 62 | 12
 - @one Inventory | 70 | 64 | (6)
 - @two Equipment | 300 | 380 | 80
 - @two Depreciation | (90) | (105) | (15)
 [right]
-table tight Claims | Last | This | Change
+table tight Liabilities // and equity | Last // year | This // year | Change
 - @three Accounts payable | 45 | 52 | 7
 - @three Dividends payable | 5 | 10 | 5
 - @four Note payable | 120 | 130 | 10
 - @four Stock and APIC | 150 | 170 | 20
 - @four Retained earnings | 50 | 105 | 55
 [full]
-small @cash In thousands, at the end of last year and this year. Depreciation is accumulated.
+small @cash In thousands of dollars. Depreciation is accumulated depreciation.
 --- @facts
 # A few facts fill the gaps
-doc Sun Bear Co. ;; Notes from the controller
+doc Notes from the controller
 - @f1 Net income | $80,000
 - @f1b Depreciation expense | $45,000
 - @f2 Cost of equipment sold | $50,000
 - @f2b Accumulated depreciation on it | $30,000
 - @f2c Cash from selling it | $26,000
 - @f3 Cash borrowed on the note | $40,000
+- @f4 New stock | All sold for cash
 ```
 
-Here are Sun Bear's two balance sheets, in thousands. The first thing to do is write down the change in every account. [cash] Cash went from $40,000 to $66,000. That's $26,000 more, and it's the number we have to end up with. [one] Receivables and inventory. [two] Equipment, and its depreciation. [three] Two payables. [four] Then the note, the stock, and retained earnings. [facts] We also get a few facts. [f1] Net income was $80,000, [f1b] after $45,000 of depreciation. [f2] Sun Bear sold some old equipment that cost $50,000 [f2b] and had $30,000 of depreciation on it. [f2c] It got $26,000 in cash. [f3] And it borrowed $40,000 more on its note. All of the new stock was sold for cash. We'll start with investing and financing, because that's where the missing numbers are.
+Here are Sun Bear's two balance sheets, in thousands. The first thing to do is write down the change in every account. [cash] Cash went from $40,000 to $66,000. That's $26,000 more, and it's the number we have to end up with. [one] Receivables and inventory. [two] Equipment, and its depreciation. [three] Two payables. [four] Then the note, the stock, and retained earnings. [facts] We also get a few facts. [f1] Net income was $80,000, [f1b] after $45,000 of depreciation. [f2] Sun Bear sold some old equipment that cost $50,000 [f2b] and had $30,000 of depreciation on it. [f2c] It got $26,000 in cash. [f3] And it borrowed $40,000 more on its note. [f4] All of the new stock was sold for cash. We'll start with investing and financing, because that's where the missing numbers are.
 
 ## Equipment (equip)
 
@@ -157,7 +158,7 @@ Dividends are the one that takes two steps. [beg] Retained earnings started at $
 strip 3
 strip done 3 @tot +$120,000
 # Everything left over is operating
-bridge h=400 max=135 $
+bridge h=350 max=135 $
 - @ni (start) Net income | 80
 - @dep gray Depre- // ciation | +45
 - @gain dark Gain | -6
@@ -166,9 +167,10 @@ bridge h=400 max=135 $
 - @ap gray Payables // up | +7
 - @tot (total) Operating | 120
 small @ni In thousands of dollars
+text @miss Not here: dividends payable, which is **financing**
 ```
 
-Operating is what you practiced in the last video, so this goes fast. [ni] Start with net income of $80,000. [dep] Add back $45,000 of depreciation. [gain] Take out the $6,000 gain, because all $26,000 of that sale is already in investing. [ar] Receivables went up by $12,000, so subtract. [inv] Inventory went down by $6,000, so add. [ap] Accounts payable went up by $7,000, so add. [tot] That's $120,000 of cash from operations. Did you notice what's missing? Dividends payable went up, too. But dividends are financing, and we've already used that account.
+Operating is what you practiced in the last video, so this goes fast. [ni] Start with net income of $80,000. [dep] Add back $45,000 of depreciation. [gain] Take out the $6,000 gain, because all $26,000 of that sale is already in investing. [ar] Receivables went up by $12,000, so subtract. [inv] Inventory went down by $6,000, so add. [ap] Accounts payable went up by $7,000, so add. [tot] That's $120,000 of cash from operations. Did you notice what's missing? [miss] Dividends payable went up, too. But dividends are financing, and we've already used that account.
 
 ## The statement (stmt)
 

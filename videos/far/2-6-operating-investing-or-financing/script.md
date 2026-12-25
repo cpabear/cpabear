@@ -86,10 +86,16 @@ journal Cub pays the bank $37,000
 stack max=37
 - @s1 gray 25 $25,000 ;; Principal: financing
 - @s2 green 12 $12,000 ;; Interest: operating
-
+--- @lease
+# A finance lease splits, and an operating lease does not
+stack max=37 A payment on a finance lease
+- @lease gray 25 Principal ;; Financing
+- @lease green 12 Interest ;; Operating
+stack max=37 A payment on an operating lease
+- @ol green 37 All of it ;; Operating
 ```
 
-If you're not sure, look at the journal entry. [j3] The credit to cash tells you how much. The other side tells you where it goes. Take Cub's payment to the bank, one check for $37,000. [j1] $25,000 of it pays down the note, [s1] so that's financing. [j2] The other $12,000 is interest, [s2] so that's operating. One check, two sections. A payment on a finance lease splits the same way: the principal is financing, and the interest is operating. An operating lease is simpler. The whole payment is operating.
+If you're not sure, look at the journal entry. [j3] The credit to cash tells you how much. The other side tells you where it goes. Take Cub's payment to the bank, one check for $37,000. [j1] $25,000 of it pays down the note, [s1] so that's financing. [j2] The other $12,000 is interest, [s2] so that's operating. One check, two sections. [lease] A payment on a finance lease splits the same way: the principal is financing, and the interest is operating. [ol] An operating lease is simpler. The whole payment is operating.
 
 ## Who owes the money? (owes)
 
@@ -125,7 +131,7 @@ small @b0 In thousands of dollars
 --- @non
 # No cash, no line on the statement
 cards join=for
-- @non :landmark: Land ;; Worth $100,000
+- @non :land-plot: Land ;; Worth $100,000
 - @non :scroll-text: Cub's own stock ;; Issued to the seller
 list
 - @n1 Not an investing outflow, and not a financing inflow

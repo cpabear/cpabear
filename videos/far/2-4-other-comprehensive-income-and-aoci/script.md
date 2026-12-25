@@ -59,7 +59,7 @@ table Polar Co. in Year 2 | Goes to
 - @a5 It improved its pension plan for past service | @b5! **OCI**
 ```
 
-The exam likes to put these next to items that look just like them. So here are five from Polar's second year. Say where each one goes before I do. [a1] Its stock went up. [b1] Net income. Stock isn't on the list, only debt. [a2] It has a subsidiary in France, and translated its statements into dollars. [b2] OCI. That's the F. [a3] It owes a supplier in yen, and the yen went up. [b3] Net income. That's a transaction loss, not translation. [a4] An available-for-sale bond went down, because the borrower is in trouble. [b4] Net income. The U covers changes in price, but a credit loss doesn't get to wait. [a5] And it gave its employees better pensions for years they've already worked. [b5] OCI. That's prior service cost, the P.
+The exam likes to put these next to items that look just like them. So here are five from Polar's second year. Say where each one goes before I do. [a1] Its stock went up. [b1] Net income. Stock isn't on the list, and neither are trading securities. [a2] It has a subsidiary in France, and translated its statements into dollars. [b2] OCI. That's the F. [a3] It owes a supplier in yen, and the yen went up. [b3] Net income. That's a transaction loss, not translation. [a4] An available-for-sale bond went down, because the borrower is in trouble. [b4] Net income. The U covers changes in price, but a credit loss doesn't get to wait. [a5] And it gave its employees better pensions for years they've already worked. [b5] OCI. That's prior service cost, the P.
 
 ## Net of its own tax (tax)
 
@@ -83,7 +83,8 @@ Now let's record Polar's bond. [j1] Its value goes up by $8,000, so debit the fa
 # When it is realized, it moves to net income
 svg h=440
 <g data-at="start+0.3"><text x="60" y="95" font-weight="600">Net income</text><path d="M360 80H1080M1064 66L1082 80L1064 94" fill="none" style="stroke:var(--text);stroke-width:3" /><text x="1115" y="95" font-weight="600">Retained earnings</text><text x="60" y="365" font-weight="600">OCI</text><path d="M360 350H1080M1064 336L1082 350L1064 364" fill="none" style="stroke:var(--text);stroke-width:3" /><text x="1115" y="365" font-weight="600">AOCI</text></g>
-<g data-at="up"><path d="M1140 312C1100 215 560 280 235 122M243 142L232 120L256 119" fill="none" style="stroke:var(--green);stroke-width:4" /><text x="850" y="205" text-anchor="middle" font-weight="600">Reclassification adjustment</text></g>
+<g data-at="up"><path d="M1140 312C1100 215 560 280 235 122M243 142L232 120L256 119" fill="none" style="stroke:var(--green);stroke-width:4" /></g>
+<g data-at="rec"><text x="850" y="205" text-anchor="middle" font-weight="600">Reclassification adjustment</text></g>
 </svg>
 timeline 0..18
 - @b0 0 Bought ;; $50,000
@@ -112,7 +113,7 @@ stack max=22000 Without it: $22,000
 text @slow A sale moves the whole gain at once. Pension amounts move over many years.
 ```
 
-AOCI is a waiting room. [up] When the gain is finally realized, it moves out of there, and into net income. That move is called a reclassification adjustment. Let's watch it happen to the bond, and leave out tax to keep the numbers simple. [b0] Polar paid $50,000. [b1] At the end of Year 1, it was worth $58,000. [b2] And in June of Year 2, Polar sells it for $61,000. [t] Year 1 puts $8,000 into AOCI. [t2] In Year 2, the bond goes up another $3,000 before the sale, and that goes in, too. [t3] Then the bond is sold, and the whole $11,000 comes out. [t4] Now the balance is zero. [n1] So net income shows nothing in Year 1, [n2] and an $11,000 gain in Year 2. [o1] OCI shows $8,000 in Year 1. [o2] In Year 2, it's up $3,000 and down $11,000, so it's minus $8,000. [c1] Comprehensive income is $8,000, [c2] and then $3,000. That's just how much the bond went up each year. [twice] What if you skip the adjustment? [y1] The bond really earned Polar $11,000. [n1x] But OCI has already counted that on the way up, [n2x] and net income counts it again on the sale. That's why it has to come out. [slow] A sale moves everything at once. Pension amounts leave AOCI a little at a time, as they become part of pension expense.
+AOCI is a waiting room. [up] When the gain is finally realized, it moves out of there, and into net income. That move is called [rec] a reclassification adjustment. Let's watch it happen to the bond, and leave out tax to keep the numbers simple. [b0] Polar paid $50,000. [b1] At the end of Year 1, it was worth $58,000. [b2] And in June of Year 2, Polar sells it for $61,000. [t] Year 1 puts $8,000 into AOCI. [t2] In Year 2, the bond goes up another $3,000 before the sale, and that goes in, too. [t3] Then the bond is sold, and the whole $11,000 comes out. [t4] Now the balance is zero. [n1] So net income shows nothing in Year 1, [n2] and an $11,000 gain in Year 2. [o1] OCI shows $8,000 in Year 1. [o2] In Year 2, it's up $3,000 and down $11,000, so it's minus $8,000. [c1] Comprehensive income is $8,000, [c2] and then $3,000. That's just how much the bond went up each year. [twice] What if you skip the adjustment? [y1] The bond really earned Polar $11,000. [n1x] But OCI has already counted that on the way up, [n2x] and net income counts it again on the sale. That's why it has to come out. [slow] A sale moves everything at once. Pension amounts leave AOCI a little at a time, as they become part of pension expense.
 
 ## Where readers see it (show)
 
@@ -137,12 +138,16 @@ table | Beginning // AOCI | This year's // OCI | Ending // AOCI
 # One statement or two, but always a statement
 [left]
 doc One statement
-- @f1 Net income | 200,000
+- @f1 Revenues | 900,000
+- Expenses | (700,000)
+- (total) Net income | 200,000
 - Other comprehensive income | 9,000
 - (total) Comprehensive income | 209,000
 [right]
 doc Income statement
-- @f2 (total) Net income | 200,000
+- @f2 Revenues | 900,000
+- Expenses | (700,000)
+- (total) Net income | 200,000
 doc Statement of comprehensive income
 - @f2 Net income | 200,000
 - Other comprehensive income | 9,000
@@ -194,4 +199,4 @@ Start with the easy one. [a1] The new security went from $50,000 to $70,000, so 
 
 ## Where to go next (outro)
 
-That's other comprehensive income. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on this topic. [next] In the next video, we'll put everything that moves equity into one grid: net income, OCI, dividends, and dealings with stockholders. [date] See you there.
+That's other comprehensive income. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on this topic. [next] In the next video, we'll put everything that moves equity into one grid: net income, OCI, dividends, and stock. [date] See you there.

@@ -50,17 +50,17 @@ You can't call something a discontinued operation just because it's losing money
 ```screen
 strip done 1 @oct Yes
 # The balance sheet date decides, not the issue date
-timeline 0..15
-- @oct 3 October 1 ;; Koala's cafes meet // the held-for-sale tests
-- @ye 6 ^ December 31, Year 2 ;; Year-end
-- @iss 13 March 15 ;; Statements are issued
-- @late 10 ^ February 10 ;; What if it had been here?
+timeline 0..7.5
+- @oct 1 October 1 ;; Koala's cafes meet // the held-for-sale tests
+- @ye 4 December 31, Year 2 ;; Year-end
+- @iss 6.5 March 15 ;; Statements are issued
+- @late 5.35 ^ w=460 February 10 ;; What if it had been here?
 buckets
-- @oct Met by year-end ;; Year 2 statements: **discontinued**
+- @oct Met ==@last by year-end== ;; Year 2 statements: **discontinued**
 - @late2 Met after year-end ;; Year 2 statements: **continuing**, and a note about the plan
 ```
 
-The third question has a trap in it, so look at the dates. [oct] Koala's cafes met the held-for-sale tests on October 1. [ye] That's before year-end, so they're discontinued operations in the Year 2 statements, even though they haven't been sold yet. [iss] Those statements come out on March 15. [late] Now, what if the cafes had met the tests on February 10? That's after year-end, but before the statements are issued. [late2] Then for Year 2, nothing gets split off. The cafes stay in continuing operations, and a note describes the plan to sell them. What counts is how things stood on the last day of the year.
+The third question has a trap in it, so look at the dates. [oct] Koala's cafes met the held-for-sale tests on October 1. [ye] That's before year-end, so they're discontinued operations in the Year 2 statements, even though they haven't been sold yet. [iss] Those statements come out on March 15. [late] Now, what if the cafes had met the tests on February 10? That's after year-end, but before the statements are issued. [late2] Then for Year 2, nothing gets split off. The cafes stay in continuing operations, and a note describes the plan to sell them. What counts is how things stood [last] on the last day of the year.
 
 ## The year's results (results)
 

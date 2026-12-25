@@ -22,8 +22,8 @@ Panda Industries makes furniture, and it's putting together its year-end balance
 ```screen
 # Can it pay what is coming due?
 table | Assets | Liabilities
-- Current | @ca Turned into cash, sold, // or used up soon ;; Cash, receivables, inventory | @cl Settled soon ;; Accounts payable, wages
-- Noncurrent | @nc Everything else ;; Land, buildings, patents | @nc Everything else ;; Bonds, long-term notes
+- @two Current | @ca Turned into cash, sold, // or used up soon ;; Cash, receivables, inventory | @cl Settled soon ;; Accounts payable, wages
+- @two Noncurrent | @nc Everything else ;; Land, buildings, patents | @nc Everything else ;; Bonds, long-term notes
 small @banks Banks often leave out the split. Theirs is an unclassified balance sheet.
 --- @soon
 # The line is one year, or one operating cycle
@@ -36,7 +36,7 @@ stack max=5 A winery: its cycle is four years
 - gray 1 Noncurrent
 ```
 
-A balance sheet is a snapshot of one day, but its readers are thinking about the year ahead. Will enough cash come in to cover what has to go out? So a classified balance sheet sorts assets and liabilities into two groups. [ca] Current assets are the ones the company expects to turn into cash, sell, or use up soon. [cl] Current liabilities are the ones it has to settle soon. [nc] Everything else is noncurrent. [banks] Banks often leave out the split, and just list everything in order of liquidity. That's an unclassified balance sheet. [soon] Now, "soon" has an exact meaning: one year from the balance sheet date, or the operating cycle, whichever is longer. [cycle] The operating cycle is the time it takes to turn cash into inventory, inventory into receivables, and receivables back into cash. [panda] Panda's cycle is shorter than a year, so its line is December 31, Year 3. [wine] But picture a winery that ages its wine, with a cycle of four years. Its line is four years out. So wine that it won't sell for three more years is still a current asset.
+A balance sheet is a snapshot of one day, but its readers are thinking about the year ahead. Will enough cash come in to cover what has to go out? So a classified balance sheet sorts assets and liabilities [two] into two groups. [ca] Current assets are the ones the company expects to turn into cash, sell, or use up soon. [cl] Current liabilities are the ones it has to settle soon. [nc] Everything else is noncurrent. [banks] Banks often leave out the split, and just list everything in order of liquidity. That's an unclassified balance sheet. [soon] Now, "soon" has an exact meaning: one year from the balance sheet date, or the operating cycle, whichever is longer. [cycle] The operating cycle is the time it takes to turn cash into inventory, inventory into receivables, and receivables back into cash. [panda] Panda's cycle is shorter than a year, so its line is December 31, Year 3. [wine] But picture a winery that ages its wine, with a cycle of four years. Its line is four years out. So wine that it won't sell for three more years is still a current asset.
 
 ## Assets (assets)
 
@@ -125,9 +125,10 @@ timeline 0..18
 list
 - @grace A grace period works too, if a cure is probable
 - @right The lender's rights decide it, not the borrower's plans
+- @demand So a note payable on demand is current
 ```
 
-The second is a broken covenant. Here's the bank loan from the start of this video: $120,000, due in Year 7. [limit] The agreement has a covenant, which is a condition that Panda has to keep. This one is a maximum debt-to-equity ratio. [cur] On December 31, Panda is over it, [call] and that gives the bank the right to demand all of its money. [all] So the whole loan is current, unless one of two things saves it. [waive] The first is a waiver, signed before the statements are issued. The bank gives up that right for more than one year from the balance sheet date. [short] Panda's bank signed a waiver until October 1. That's only nine months, so the loan is current. [long] A waiver until April 1 of Year 4 would have worked. [grace] The second is a grace period in the agreement, if Panda will probably fix the problem in time. [right] So look at what the lender has the right to do, not at what the borrower expects. A note that's payable on demand is current for the same reason, even if the bank has never asked for the money.
+The second is a broken covenant. Here's the bank loan from the start of this video: $120,000, due in Year 7. [limit] The agreement has a covenant, which is a condition that Panda has to keep. This one is a maximum debt-to-equity ratio. [cur] On December 31, Panda is over it, [call] and that gives the bank the right to demand all of its money. [all] So the whole loan is current, unless one of two things saves it. [waive] The first is a waiver, signed before the statements are issued. The bank gives up that right for more than one year from the balance sheet date. [short] Panda's bank signed a waiver until October 1. That's only nine months, so the loan is current. [long] A waiver until April 1 of Year 4 would have worked. [grace] The second is a grace period in the agreement, if Panda will probably fix the problem in time. [right] So look at what the lender has the right to do, not at what the borrower expects. [demand] A note that's payable on demand is current for the same reason, even if the bank has never asked for the money.
 
 ## Why it matters (matters)
 

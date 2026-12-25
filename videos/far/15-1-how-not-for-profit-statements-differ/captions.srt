@@ -1,0 +1,632 @@
+1
+00:00:00,600 --> 00:00:03,025
+Bear Haven is an animal shelter.
+
+2
+00:00:03,025 --> 00:00:09,225
+It has $90,000 in the bank, and
+Friday's payroll is $40,000.
+
+3
+00:00:09,225 --> 00:00:11,425
+So can it make payroll?
+
+4
+00:00:11,425 --> 00:00:17,105
+Well, $65,000 of that money came
+from a donor, for a new cat wing.
+
+5
+00:00:17,105 --> 00:00:20,865
+That leaves $25,000 for everything else.
+
+6
+00:00:20,865 --> 00:00:24,465
+So no, not with what it has today.
+
+7
+00:00:24,465 --> 00:00:28,545
+A not-for-profit's statements are
+built to show you things like that.
+
+8
+00:00:28,545 --> 00:00:32,176
+In this video, you'll see how
+they differ from a business's,
+
+9
+00:00:32,176 --> 00:00:34,779
+and which parts are exactly the same.
+
+10
+00:00:35,479 --> 00:00:37,799
+Start with who's reading.
+
+11
+00:00:37,799 --> 00:00:40,439
+A business belongs to its stockholders,
+
+12
+00:00:40,439 --> 00:00:43,959
+and what they mostly want to
+know is how much it earned.
+
+13
+00:00:44,199 --> 00:00:49,159
+A not-for-profit has no owners, and
+it isn't trying to make a profit.
+
+14
+00:00:49,159 --> 00:00:53,719
+Its readers are donors, grantors,
+creditors, and members.
+
+15
+00:00:53,879 --> 00:00:57,479
+They want to know what it has,
+what donors have restricted,
+
+16
+00:00:57,479 --> 00:01:00,279
+and how much of its spending
+goes to its mission.
+
+17
+00:01:00,519 --> 00:01:02,519
+A lot stays the same, though.
+
+18
+00:01:02,519 --> 00:01:07,495
+A private charity still follows the
+FASB's rules, mainly Topic 958,
+
+19
+00:01:07,495 --> 00:01:11,700
+and it uses the accrual
+basis, just like a business.
+
+20
+00:01:12,400 --> 00:01:14,632
+A business prepares four statements.
+
+21
+00:01:14,632 --> 00:01:17,592
+A balance sheet, an income statement,
+
+22
+00:01:17,592 --> 00:01:22,312
+a statement of stockholders' equity,
+and a statement of cash flows.
+
+23
+00:01:22,312 --> 00:01:24,872
+A not-for-profit prepares three.
+
+24
+00:01:24,872 --> 00:01:28,552
+The balance sheet is called the
+statement of financial position.
+
+25
+00:01:28,552 --> 00:01:30,392
+The next two become one.
+
+26
+00:01:30,392 --> 00:01:34,552
+With no stockholders, there's no
+statement of stockholders' equity.
+
+27
+00:01:34,552 --> 00:01:37,912
+So the statement of
+activities does both jobs.
+
+28
+00:01:37,912 --> 00:01:40,145
+It reports revenues and expenses,
+
+29
+00:01:40,145 --> 00:01:43,512
+and it explains the change
+in what's left over.
+
+30
+00:01:43,512 --> 00:01:46,467
+And the statement of cash
+flows keeps its name.
+
+31
+00:01:47,167 --> 00:01:51,215
+Let's put the shelter next to a
+kennel that's in it for profit.
+
+32
+00:01:51,215 --> 00:01:54,495
+To keep it simple, both
+have the same totals.
+
+33
+00:01:54,495 --> 00:01:59,855
+$400,000 of assets, and
+$100,000 of liabilities.
+
+34
+00:01:59,855 --> 00:02:02,895
+The kennel splits the rest
+by where it came from.
+
+35
+00:02:02,895 --> 00:02:05,685
+Stockholders put in $120,000,
+
+36
+00:02:05,685 --> 00:02:10,255
+and the business kept
+$180,000 of its earnings.
+
+37
+00:02:10,255 --> 00:02:13,775
+That's $300,000 of equity.
+
+38
+00:02:13,775 --> 00:02:17,055
+Nobody owns the shelter,
+so it doesn't have equity.
+
+39
+00:02:17,055 --> 00:02:18,895
+It has net assets.
+
+40
+00:02:18,895 --> 00:02:21,775
+And it splits those by
+what donors have said.
+
+41
+00:02:21,775 --> 00:02:28,335
+$235,000 has no donor
+restrictions, and $65,000 does.
+
+42
+00:02:28,335 --> 00:02:30,015
+There's the cat wing.
+
+43
+00:02:30,015 --> 00:02:32,989
+So where a business reports total equity,
+
+44
+00:02:32,989 --> 00:02:37,495
+a not-for-profit reports total
+net assets, in two classes.
+
+45
+00:02:38,195 --> 00:02:43,795
+There are two classes, and one
+word decides between them: donor.
+
+46
+00:02:43,795 --> 00:02:47,635
+Net assets with donor
+restrictions come in two kinds.
+
+47
+00:02:47,635 --> 00:02:51,635
+The donor can say how to
+use the money, or when.
+
+48
+00:02:51,635 --> 00:02:55,955
+Or the donor can make it
+perpetual, as in an endowment.
+
+49
+00:02:55,955 --> 00:03:00,515
+The shelter keeps the gift itself,
+and spends only the return.
+
+50
+00:03:00,515 --> 00:03:03,395
+Everything else is without
+donor restrictions.
+
+51
+00:03:03,395 --> 00:03:05,875
+Most of it is just undesignated.
+
+52
+00:03:05,875 --> 00:03:08,952
+But the board can set
+some aside for a purpose,
+
+53
+00:03:08,952 --> 00:03:11,315
+and that's called board-designated.
+
+54
+00:03:11,315 --> 00:03:15,955
+It stays in this class, because the
+board can change its mind at any time.
+
+55
+00:03:15,955 --> 00:03:19,395
+A donor's restriction
+isn't up to the board.
+
+56
+00:03:19,395 --> 00:03:21,235
+Try three what-ifs.
+
+57
+00:03:21,235 --> 00:03:25,121
+A donor gives $10,000 for
+next year's vet care.
+
+58
+00:03:26,221 --> 00:03:28,101
+With donor restrictions.
+
+59
+00:03:28,101 --> 00:03:30,393
+Another donor gives $50,000,
+
+60
+00:03:30,393 --> 00:03:34,861
+and the shelter has to keep
+it and invest it forever.
+
+61
+00:03:34,861 --> 00:03:36,621
+That's with, too.
+
+62
+00:03:36,861 --> 00:03:41,148
+And the board votes to set
+aside $20,000 for a new van.
+
+63
+00:03:42,248 --> 00:03:43,333
+Without.
+
+64
+00:03:43,333 --> 00:03:45,733
+The exam loves that one.
+
+65
+00:03:45,733 --> 00:03:48,453
+It doesn't matter how formal the vote was.
+
+66
+00:03:48,453 --> 00:03:50,598
+The board isn't a donor.
+
+67
+00:03:51,298 --> 00:03:52,939
+Remember payroll?
+
+68
+00:03:52,939 --> 00:03:57,739
+The statement of financial position
+doesn't quite answer that by itself.
+
+69
+00:03:57,739 --> 00:04:01,819
+So every not-for-profit has
+a note about its liquidity.
+
+70
+00:04:01,819 --> 00:04:05,379
+The shelter starts with
+its $90,000 of cash,
+
+71
+00:04:05,379 --> 00:04:08,539
+takes out the $65,000 for the cat wing,
+
+72
+00:04:08,539 --> 00:04:11,619
+and shows that $25,000
+is available for its
+
+73
+00:04:11,619 --> 00:04:14,459
+general spending over the next year.
+
+74
+00:04:14,459 --> 00:04:15,979
+Those are the numbers.
+
+75
+00:04:16,139 --> 00:04:19,214
+In the same note, it
+explains in words how it
+
+76
+00:04:19,214 --> 00:04:21,887
+manages its cash to pay its bills.
+
+77
+00:04:22,587 --> 00:04:24,987
+Now the statement of activities.
+
+78
+00:04:24,987 --> 00:04:28,187
+An income statement ends with net income.
+
+79
+00:04:28,187 --> 00:04:31,398
+This one ends with the
+change in net assets,
+
+80
+00:04:31,398 --> 00:04:34,747
+and it usually has a
+column for each class.
+
+81
+00:04:34,747 --> 00:04:37,547
+Contributions go in both columns.
+
+82
+00:04:37,547 --> 00:04:44,027
+$300,000 came with no strings,
+and $65,000 is for the cat wing.
+
+83
+00:04:44,027 --> 00:04:46,747
+Adoption fees go in the first column.
+
+84
+00:04:46,747 --> 00:04:50,667
+And so do the expenses,
+all of them, always.
+
+85
+00:04:50,907 --> 00:04:56,500
+At the bottom, net assets went up
+by $20,000 without restrictions,
+
+86
+00:04:56,500 --> 00:04:59,067
+and by $65,000 with them.
+
+87
+00:04:59,067 --> 00:05:04,987
+The shelter is $85,000 better off, but
+most of that is already spoken for.
+
+88
+00:05:05,387 --> 00:05:09,147
+One thing you won't find is
+other comprehensive income.
+
+89
+00:05:09,147 --> 00:05:11,627
+A not-for-profit doesn't have any.
+
+90
+00:05:11,627 --> 00:05:14,247
+Unrealized gains and
+losses on its investments
+
+91
+00:05:14,247 --> 00:05:16,542
+go in the statement of activities.
+
+92
+00:05:17,242 --> 00:05:20,079
+The last difference is about expenses.
+
+93
+00:05:20,079 --> 00:05:25,119
+A not-for-profit has to analyze
+its expenses in two ways at once.
+
+94
+00:05:25,119 --> 00:05:29,824
+Down the side is their nature, what
+kind of cost it was: salaries,
+
+95
+00:05:29,824 --> 00:05:31,919
+supplies, depreciation.
+
+96
+00:05:31,919 --> 00:05:35,999
+Across the top is their function,
+what the money was for.
+
+97
+00:05:36,159 --> 00:05:39,039
+Program services are the mission itself.
+
+98
+00:05:39,039 --> 00:05:41,599
+Here, that's caring for animals.
+
+99
+00:05:41,599 --> 00:05:44,559
+Management and general
+keeps the place running.
+
+100
+00:05:44,559 --> 00:05:47,119
+And fundraising brings in the money.
+
+101
+00:05:47,119 --> 00:05:51,119
+It's the same $370,000 either way.
+
+102
+00:05:51,279 --> 00:05:55,179
+The rule is that both views have
+to be together in one location,
+
+103
+00:05:55,179 --> 00:05:57,679
+and the shelter gets to pick which.
+
+104
+00:05:57,679 --> 00:06:00,439
+It can go on the face of the
+statement of activities,
+
+105
+00:06:00,439 --> 00:06:04,799
+in a separate statement of functional
+expenses, or in the notes.
+
+106
+00:06:04,799 --> 00:06:08,553
+Every not-for-profit has to do
+this, not just some of them.
+
+107
+00:06:09,253 --> 00:06:10,750
+Here they are, side by side.
+
+108
+00:06:10,750 --> 00:06:15,582
+A business has four statements,
+and a not-for-profit has three.
+
+109
+00:06:15,582 --> 00:06:20,613
+Equity becomes net assets, with
+donor restrictions and without.
+
+110
+00:06:20,613 --> 00:06:23,803
+Net income becomes the
+change in net assets.
+
+111
+00:06:23,803 --> 00:06:27,390
+A business puts some
+unrealized gains in OCI.
+
+112
+00:06:27,390 --> 00:06:31,270
+A not-for-profit puts them in
+the statement of activities.
+
+113
+00:06:31,270 --> 00:06:35,723
+And every not-for-profit
+shows its expenses both ways,
+
+114
+00:06:35,723 --> 00:06:39,605
+by function and by
+nature, in one location.
+
+115
+00:06:40,305 --> 00:06:42,538
+Now you try one from the book.
+
+116
+00:06:42,538 --> 00:06:46,826
+Bruin Community Foundation already
+reports its expenses by function,
+
+117
+00:06:46,826 --> 00:06:49,818
+on the face of its
+statement of activities.
+
+118
+00:06:49,818 --> 00:06:51,818
+What else does it have to report?
+
+119
+00:06:52,058 --> 00:06:54,679
+Stop the video here, and work it out.
+
+120
+00:07:03,379 --> 00:07:05,859
+Bruin has the function side already.
+
+121
+00:07:05,859 --> 00:07:06,979
+That's done.
+
+122
+00:07:06,979 --> 00:07:12,579
+What's missing is the nature side:
+salaries, rent, depreciation.
+
+123
+00:07:12,579 --> 00:07:16,499
+And the two have to be shown
+together, in one location.
+
+124
+00:07:16,499 --> 00:07:19,686
+So it needs an analysis
+by function and nature,
+
+125
+00:07:19,686 --> 00:07:23,139
+and a separate statement
+or the notes will do.
+
+126
+00:07:23,699 --> 00:07:25,939
+Now the wrong answers.
+
+127
+00:07:25,939 --> 00:07:30,179
+Nothing, because only voluntary
+health and welfare entities do this.
+
+128
+00:07:30,179 --> 00:07:31,939
+That was the old rule.
+
+129
+00:07:31,939 --> 00:07:34,259
+Now it's every not-for-profit.
+
+130
+00:07:34,259 --> 00:07:38,259
+A separate statement is
+allowed, but it isn't required.
+
+131
+00:07:38,259 --> 00:07:40,179
+Watch for the word must.
+
+132
+00:07:40,179 --> 00:07:42,739
+And nature doesn't replace function.
+
+133
+00:07:42,739 --> 00:07:44,705
+Bruin has to show both.
+
+134
+00:07:45,405 --> 00:07:47,325
+That's how the statements differ.
+
+135
+00:07:47,325 --> 00:07:50,077
+The full chapter is free on cpabear.com,
+
+136
+00:07:50,077 --> 00:07:53,645
+along with practice
+questions and simulations.
+
+137
+00:07:53,645 --> 00:07:58,039
+In the next video, three
+letters arrive at a museum,
+
+138
+00:07:58,039 --> 00:08:03,245
+each one offers $100,000, and
+only some of it is revenue.
+
+139
+00:08:03,245 --> 00:08:04,337
+See you there.

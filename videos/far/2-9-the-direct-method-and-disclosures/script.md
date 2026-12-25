@@ -11,20 +11,20 @@ strip: Customers | Suppliers | Expenses | Interest | Taxes
 ```screen
 # "How much did we pay our suppliers?"
 [left 50]
-statement The indirect method
+statement @have The indirect method
 - @in Net income | $45,000
 - @in2 Depreciation | 40,000
 - @in3 Other adjustments | (26,000)
 - @t1 (total) Cash from operations | $59,000
 [right]
-statement The direct method
+statement @d1 The direct method
 - @d1 From customers | $485,000
 - @d2 To suppliers | [g:**(320,000)**]
 - @d3 Everything else | (106,000)
 - @t1 (total) Cash from operations | $59,000
 ```
 
-The owner of a small eyeglass company asks a simple question. How much cash did we pay our suppliers this year? You have a perfectly good statement of cash flows, and it can't tell them. [in] It starts with net income, [in2] adds back depreciation, [in3] and makes some adjustments. Suppliers aren't in there anywhere. [d1] The direct method answers the question. It shows the cash that came in from customers, [d2] and the cash that went out to suppliers, [d3] and so on. [t1] Both end at the same $59,000. [title] In this video, you'll learn how to build the direct method one line at a time, and what has to be disclosed no matter which method you use.
+The owner of a small eyeglass company asks a simple question. How much cash did we pay our suppliers this year? [have] You have a perfectly good statement of cash flows, and it can't tell them. [in] It starts with net income, [in2] adds back depreciation, [in3] and makes some adjustments. Suppliers aren't in there anywhere. [d1] The direct method answers the question. It shows the cash that came in from customers, [d2] and the cash that went out to suppliers, [d3] and so on. [t1] Both end at the same $59,000. [title] In this video, you'll learn how to build the direct method one line at a time, and what has to be disclosed no matter which method you use.
 
 ## The idea (idea)
 
@@ -88,7 +88,7 @@ strip done 3 @tot $85,000
 # Depreciation gets no line at all
 stack max=130 Operating expenses and depreciation: $130,000
 - @w gray 90 $90,000 ;; Wages, rent, and so on
-- @dep (hatch) 40 $40,000 ;; Depreciation
+- @dep (hatch) 40 $40,000 ;; Depreciation: ==@out left out==
 table
 - @w2 Operating expenses, without depreciation | $90,000
 - @pre Prepaid expenses went down | (2,000)
@@ -96,7 +96,7 @@ table
 - @tot (total) Cash paid for operating expenses | $85,000
 ```
 
-Now operating expenses. [w] There's $90,000 for wages, rent, and so on. [dep] There's also $40,000 of depreciation. In the indirect method, you add it back. In the direct method, you just leave it out. Nobody was paid, so there's no line for it. A gain on selling equipment stays out, too. [w2] So start with the $90,000. [pre] Prepaid expenses went down by $2,000. The company used up something it had paid for last year, so this year's cash is lower. [acc] Accrued expenses went up by $3,000. That's a cost it hasn't paid yet, so take that off, too. [tot] It paid $85,000.
+Now operating expenses. [w] There's $90,000 for wages, rent, and so on. [dep] There's also $40,000 of depreciation. In the indirect method, you add it back. In the direct method, you just [out] leave it out. Nobody was paid, so there's no line for it. A gain on selling equipment stays out, too. [w2] So start with the $90,000. [pre] Prepaid expenses went down by $2,000. The company used up something it had paid for last year, so this year's cash is lower. [acc] Accrued expenses went up by $3,000. That's a cost it hasn't paid yet, so take that off, too. [tot] It paid $85,000.
 
 ## Interest and taxes (inte)
 
@@ -151,7 +151,7 @@ Here's the finished section. [d] $485,000 in from customers. [d2] Then the four 
 # What goes along with the statement
 table When you use | Also show
 - @m1 The direct method | A reconciliation of net income to operating cash
-- @m2 The indirect method | Interest paid, and income taxes paid
+- @m2 The indirect method | Interest paid, and income taxes paid ;; @cap Not interest added to the cost of an asset
 - @m3 Either one | Noncash investing and financing activities
 --- @non
 # No cash moved, but readers need to know
@@ -161,7 +161,7 @@ doc Spectacled Frame Co. ;; Noncash investing and financing activities
 note @n3 Neither one is on the statement itself ;; They go in a schedule or a note, because no cash changed hands.
 ```
 
-So what has to come with the statement? [m1] With the direct method, that reconciliation. [m2] With the indirect method, it's the two numbers you can't see: cash paid for interest, and cash paid for income taxes. You just learned how to find both. If a company added interest to the cost of a building, that part stays out of interest paid. It's an investing outflow. [m3] And with either method, you disclose the big investing and financing deals that didn't use cash. [non] Here are two. [n1] Spectacled leases new lab equipment with a finance lease. It has the equipment and it has the debt, but no cash moved. [n2] And some of its bondholders trade their bonds for stock. [n3] Leave them both off the statement, and put them in a schedule or a note.
+So what has to come with the statement? [m1] With the direct method, that reconciliation. [m2] With the indirect method, it's the two numbers you can't see: cash paid for interest, and cash paid for income taxes. You just learned how to find both. [cap] If a company added interest to the cost of a building, that part stays out of interest paid. It's an investing outflow. [m3] And with either method, you disclose the big investing and financing deals that didn't use cash. [non] Here are two. [n1] Spectacled leases new lab equipment with a finance lease. It has the equipment and it has the debt, but no cash moved. [n2] And some of its bondholders trade their bonds for stock. [n3] Leave them both off the statement, and put them in a schedule or a note.
 
 ## The whole thing on one screen (recap)
 

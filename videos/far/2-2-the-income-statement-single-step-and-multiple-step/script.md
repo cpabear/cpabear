@@ -11,11 +11,11 @@ bear: bicycle
 # What is Kodiak's operating income?
 table Kodiak Corp., Year 2 | One answer | Another
 - @main Sales, less the costs of running the shops | $95,000 | $95,000
-- @truck Gain on selling an old truck | @q! | @q! 20,000
-- (double) @q! Operating income | @q! $95,000 | @q! $115,000
+- @truck Gain on selling an old truck | @q! | @q2! 20,000
+- (double) @q! Operating income | @q! $95,000 | @q2! $115,000
 ```
 
-Kodiak Corp. sells bicycles. [main] This year, its sales covered the costs of running its shops, with $95,000 to spare. [truck] It also sold an old delivery truck, and made a $20,000 gain. [q] So what's its operating income? $95,000, or $115,000? Plenty of people say $95,000, because selling trucks isn't what a bicycle shop does. [title] In this video, we'll build Kodiak's income statement two different ways from the same numbers, and you'll see which answer is right.
+Kodiak Corp. sells bicycles. [main] This year, its sales covered the costs of running its shops, with $95,000 to spare. [truck] It also sold an old delivery truck, and made a $20,000 gain. [q] So what's its operating income? $95,000, [q2] or $115,000? Plenty of people say $95,000, because selling trucks isn't what a bicycle shop does. [title] In this video, we'll build Kodiak's income statement two different ways from the same numbers, and you'll see which answer is right.
 
 ## Four kinds of items (four)
 
@@ -76,9 +76,9 @@ Those two pairs also look different on the page. [bike] When Kodiak sells bicycl
 # Single-step: two totals and one subtraction
 [left 47]
 table tight Revenues and gains |
-- @s1 Sales revenue | $600,000
+- @s1 ==@m1 Sales revenue== | $600,000
 - Interest revenue | 5,000
-- Gain on sale of truck | 20,000
+- ==@m2 Gain on sale of truck== | 20,000
 - @t1 (total) Total | $625,000
 [right]
 table tight Expenses and losses |
@@ -88,11 +88,13 @@ table tight Expenses and losses |
 - Interest expense | 12,000
 - Loss on investments | 8,000
 - @t2 (total) Total | $525,000
-[full]
-eq $625,000 - $525,000 | @pre = $100,000 | @tax - $25,000 tax | @ni = [g:**$75,000**]
+[left 47]
+eq $625,000 - $525,000 | @pre = **$100,000**
+[right]
+eq @tax $100,000 - $25,000 tax | @ni = **$75,000**
 ```
 
-GAAP doesn't tell you which format to use, and two are common. The first is single-step. [s1] Put all the revenues and gains in one pile. [t1] That's $625,000. [s2] Put all the expenses and losses in another. [t2] That's $525,000. [pre] Subtract once, and you have income before income taxes, $100,000. That one subtraction is the single step. [tax] Then income tax gets a line of its own, $25,000, [ni] and there's our $75,000. It's simple, but it doesn't tell you much. Did Kodiak make its money on bicycles, or on a truck? You'd have to work that out yourself.
+GAAP doesn't tell you which format to use, and two are common. The first is single-step. [s1] Put all the revenues and gains in one pile. [t1] That's $625,000. [s2] Put all the expenses and losses in another. [t2] That's $525,000. [pre] Subtract once, and you have income before income taxes, $100,000. That one subtraction is the single step. [tax] Then income tax gets a line of its own, $25,000, [ni] and there's our $75,000. It's simple, but it doesn't tell you much. Did Kodiak make its money on [m1] bicycles, or on [m2] a truck? You'd have to work that out yourself.
 
 ## Multiple-step (multi)
 
@@ -112,7 +114,7 @@ statement Kodiak Corp. ;; Income statement, Year 2, continued
 - @half Operating income | $115,000
 - @o1 Interest revenue | 5,000
 - @o2 Interest expense | (12,000)
-- @o3 Loss on sale of investments | (8,000)
+- @o3 Loss on investments | (8,000)
 - @pre (total) Income before income taxes | 100,000
 - @tax Income tax expense | (25,000)
 - @ni (double) (hl@ni+0.6) Net income | $75,000
