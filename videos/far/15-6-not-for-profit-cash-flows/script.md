@@ -3,6 +3,7 @@ number: 15.6
 title: Not-for-profit cash flows
 subtitle: Same three sections, with one new sorting rule
 bear: coins
+question: MCQ-FAR-00716
 ---
 
 ## Two checks for one library (hook)
@@ -133,29 +134,27 @@ So back to our two checks. [r1] The second one had no donor restriction, [r1b] s
 
 ## Your turn (question)
 
-Now you try one from the book. Bruin got two gifts of cash, and only one of them has to come out. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Polar University receives cash in four different ways, and only one of them is financing. Look for what the donor said. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Only the donor's restriction comes out
+# The dividends that have to stay in the endowment
 [left 50]
-table Bruin's Year 1 |
-- @f1 Increase in total net assets | $600,000
-- @f2 Depreciation | 80,000
-- @f3 Increase in payables | 15,000
-- @f4 Endowment gift | (250,000)
-- @ok (total) Operating cash | $445,000
-text @bd The board's $100,000 stays in
+table fit Cash from | Meant for | Section
+- @t1 Dividends | Anything | Operating
+- @t2 Sold investments | | Investing
+- @t3 A gift | Tutoring | Operating
+- (hl@t4) @t4 Dividends | Endowment | Financing
 [right]
 answers
-- @x1 $345,000 ;; Takes out the board's gifts, too
-- @x2 $415,000 ;; Subtracts the payables
-- @ok $445,000
-- @x3 $695,000 ;; Leaves the endowment gift in
+- @x1 Dividends earned ... ;; Nobody restricted them
+- @x2 Proceeds from selling ... ;; A sale, as in any business
+- @x3 A cash gift restricted ... ;; Restricted, but for a program
+- @ok Dividends a donor requires ...
 ```
 
-[f1] Start with $600,000, the increase in total net assets. [f2] Add back $80,000 of depreciation, [f3] and the $15,000 increase in payables. [f4] Then the gifts. A donor restricted $250,000 to a permanent endowment, so that's financing. Subtract it. [bd] The other $100,000 had no donor restrictions. The board just has a plan for it, so leave it where it is. [ok] That's $445,000. Now the wrong answers. [x1] $345,000 takes out the board's $100,000, too. [x2] $415,000 subtracts the increase in payables, when it should be added. [x3] And $695,000 forgets to take out the endowment gift.
+[t1] [x1] Nobody restricted the first dividends, so they're operating, just as they'd be in a business. [t2] [x2] Selling investments is an investing inflow, even when the endowment owns them. [t3] [x3] The gift for tutoring is restricted, and that's the trap. Tutoring is a program. It isn't a building or an endowment, so the gift is operating. [t4] That leaves the last one. A donor says that these dividends have to be added to the endowment. It's a donor's restriction, for a long-term purpose, [ok] so they're financing.
 
 ## Where to go next (outro)
 

@@ -3,6 +3,7 @@ number: 15.4
 title: The statement of activities // and functional expenses
 subtitle: Two classes across, and every expense sorted twice
 bear: pie
+question: MCQ-FAR-01367
 ---
 
 ## 78 cents, or 71 (hook)
@@ -139,26 +140,27 @@ Here it is on one screen. [r1] Put each gift and each return [r1b] in the right 
 
 ## Your turn (question)
 
-Now you try one from the book. It's a mailing, it does two jobs, and there's a percentage in the question. Before you use the percentage, check the three tests. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. An animal shelter mails a brochure, and it wants to call part of the cost a program expense. One of these facts won't let it. Hold each one up against the three tests. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# The audience test fails
+# If it only asks for money, it is all fundraising
 [left 46]
-table Bruin's mailing | Passes?
-- @f1 Purpose ;; Read to your children every day | @f1y Yes
-- @f2 Audience ;; They gave to charities before | @f2n **No**
-- @f3 Content ;; It says what to do | @f3y Yes
+table fit Its only action is to give | Passes?
+- @p Purpose | No
+- @a Audience | Maybe
+- @c Content | No
+text @one One "No" is enough
 [right]
 answers
-- @ok $0 ;; All $90,000 is fundraising
-- @x1 $36,000 ;; Splits it by the 40%
-- @x2 $54,000 ;; Splits it by the other 60%
-- @x3 $90,000 ;; Forgets that it asks for money
+- @w1 The recipients were chosen... ;; They need the message
+- @w2 The brochure urges readers... ;; An action that helps the mission
+- @w3 The brochure includes a reply card... ;; It may ask, but not only ask
+- @ok The brochure's only call to action...
 ```
 
-Run the three tests. [f1] The letter asks parents to read to their children every day. [f1y] That can pass the purpose test, [f3] and the content test, [f3y] too. [f2] But look at the audience. Bruin picked these people only because they'd given to similar charities, not because they have young children. [f2n] That fails, and one failure is enough. [ok] So none of it is a program expense. All $90,000 is fundraising. Now the wrong answers. [x1] $36,000 takes 40% of the cost, and that's right only if the mailing passes. [x2] $54,000 takes the other 60%, which isn't even the educational part. [x3] And $90,000 calls the whole mailing a program, even though it asks for donations.
+Look for the fact that fails a test. [ok] It's the last one. If the only thing the brochure asks people to do is send money, then it never asks for anything that helps the animals. [p] That fails the purpose test, [c] and it fails the content test. [a] It doesn't matter who got the brochure, [one] because failing one test is enough. All of the cost is fundraising. The other three facts are fine. [w1] People who just adopted a pet can use advice about pets, so that's a good audience. [w2] Asking readers to have their pets spayed or neutered is an action that helps the mission. [w3] And a reply card for donations is allowed. A mailing that does two jobs always asks for money. It just can't be the only thing it asks for.
 
 ## Where to go next (outro)
 

@@ -4,6 +4,7 @@ title: Diluted earnings per share
 subtitle: Add each security in order, and know when to stop
 bear: idea
 links: Public Company Reporting: the chapter, practice questions, and a simulation
+question: MCQ-FAR-00835
 ---
 
 ## Who else could own it? (hook)
@@ -157,27 +158,28 @@ Let's put it on one screen. [a] Options add no income, and only the shares that 
 
 ## Your turn (question)
 
-Now you try one from the book. Bear Co. has stock options, convertible bonds, and some preferred stock that can't be converted. There's one number in here that you don't need. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book, and it's only the first step this time. Cub Entertainment has stock options and warrants. A warrant works just like an option. You want the new shares, and you get two market prices, so pick the right one. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Options first, then the bonds
+# Cub adds 2,000 shares
 [left 56]
-table | Income | Shares | EPS
-- @p1 Basic | $720,000 | 300,000 | @p1n $2.40
-- @p2 Options | 0 | @p2s 5,000 | @p2n $2.36
-- @p3 Bonds | 37,500 | @p3n 40,000
-- (double) @ok Diluted | $757,500 | 345,000 | $2.20
+bridge h=380
+- @i (start) Options | 10,000
+- @r Bought back | -8,000
+- @n (total) New shares | 2,000
+eq @buy 10,000 × $40 ÷ $50 | @buy2 **= 8,000**
+text @w Warrants at $55: left out
 [right]
 answers
-- @x1 $2.09 ;; No interest added back
-- @x2 $2.10 ;; No shares bought back
-- @x3 $2.18 ;; Year-end price, not average
-- @ok $2.20
+- @x1 1,500 ;; Includes the warrants
+- @n 2,000
+- @x2 3,750 ;; Uses the year-end price
+- @x3 15,000 ;; Buys nothing back
 ```
 
-Start with basic. [p1] Net income of $750,000, minus $30,000 of preferred dividends, is $720,000. Over 300,000 shares, [p1n] that's $2.40. The preferred can't be converted, so we're done with it. [p2] Next, the 20,000 options. At $30 each, they'd bring in $600,000, and at the average price of $40, that buys back 15,000 shares. So [p2s] 5,000 are new. [p2n] $2.36. [p3] Now the bonds. $50,000 of interest is $37,500 after tax, [p3n] and they add 40,000 shares. That's about 94 cents for each new share, well under $2.36, so they go in. [ok] $757,500, divided by 345,000 shares, is $2.20. [x1] $2.09 adds the bond shares, but forgets the interest. [x2] $2.10 adds all 20,000 option shares, with no buyback. [x3] And $2.18 buys back at $48, the year-end price. That was the number you didn't need.
+Which price? The average, $50. [w] Nobody would pay $55 for a $50 share, so the warrants are out. [i] Now the options. That's 10,000 shares, if everybody uses them. [buy] At $40 each, Cub would get $400,000, and at $50 a share, [buy2] that buys back 8,000. [r] Take those off, [n] and only 2,000 are new. Now the wrong answers. [x1] 1,500 puts the warrants in. They'd bring in enough cash to buy back more shares than they add, so they're antidilutive. [x2] 3,750 uses $60, the price at the end of the year. At that price, the warrants look good, too. But the rule uses the average. [x3] And 15,000 adds every option and every warrant, and forgets that Cub would use the cash to buy shares back.
 
 ## Where to go next (outro)
 

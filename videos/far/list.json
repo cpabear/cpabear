@@ -1047,6 +1047,21 @@
     ]
   },
   {
+    "number": "11.6",
+    "title": "Four lease questions after day one",
+    "folder": "11-6-four-lease-questions-after-day-one",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "The same leases a year later, one short problem for each",
+    "question": "MCQ-FAR-01287",
+    "chapter": "Lease Accounting",
+    "sources": [
+      "/far/special-topics-and-transactions/lease-accounting#current-and-noncurrent-portions",
+      "/far/special-topics-and-transactions/lease-accounting#uneven-payments-and-the-rou-asset",
+      "/far/special-topics-and-transactions/lease-accounting#leasehold-improvements-and-common-control-leases"
+    ]
+  },
+  {
     "number": "12.1",
     "title": "Permanent and temporary differences",
     "folder": "12-1-permanent-and-temporary-differences",

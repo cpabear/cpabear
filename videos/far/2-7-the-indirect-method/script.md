@@ -4,6 +4,7 @@ title: Cash flows 2: the indirect method
 subtitle: From net income to cash from operations
 bear: calculator
 strip: Net income | Noncash expenses | Gains and losses | Operating accounts
+question: MCQ-FAR-01057
 ---
 
 ## A company that made money and ran out of cash (hook)
@@ -198,32 +199,29 @@ Here's the method on one screen. [r1] Start with net income. [r2] Noncash expens
 
 ## Your turn (question)
 
-Now you try one. This question is from the book. Grizzly Inc. earned $400,000, and you have seven items to sort through. What's the net cash from operating activities? [stop] Stop the video here, and work it out. [pause 8]
+Now you try one. This question is from the book. Grizzly Inc. forgot to record some depreciation. Work out what happens to net income when it does, and then follow that down to cash. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Grizzly: $430,000
+# Grizzly: income falls, and cash does not move
 [left 52]
-table
-- @s0 Net income | $400,000
-- @s1 Depreciation | 70,000
-- @s2 Gain on sale of equipment | (25,000)
-- @s3 Increase in accounts receivable | (40,000)
-- @s4 Decrease in inventory | 30,000
-- @s5 Decrease in accounts payable | (15,000)
-- @s6 Increase in income taxes payable | 10,000
-- @s7 (quiet) Dividends paid | Financing
-- @s8 (double) Operating cash | $430,000
+journal Depreciation
+- @j Dr Depreciation expense | 15,000
+- @j Cr Accumulated depreciation | 15,000
+table The effect on |
+- @s1 Net income | ($15,000)
+- @s2 Depreciation, added back | 15,000
+- @s3 (total) Operating cash | $0
 [right]
 answers
-- @w1 $370,000 ;; Subtracts the decrease in inventory
-- @w2 $380,000 ;; Subtracts the dividends
-- @ok $430,000
-- @w3 $480,000 ;; Adds the gain instead of subtracting it
+- @w1 Decrease of $15,000; decrease of $15,000 ;; Treats it as a payment
+- @ok Decrease of $15,000; no effect
+- @w2 Decrease of $15,000; increase of $15,000 ;; Treats it as a source of cash
+- @w3 No effect; no effect ;; It is still an expense
 ```
 
-Let's work it. [s0] Start with $400,000. [s1] Add $70,000 of depreciation. [s2] Subtract the $25,000 gain. [s3] Receivables are up, so subtract $40,000. [s4] Inventory is down, so add $30,000. [s5] Accounts payable is down, so subtract $15,000. [s6] Taxes payable is up, so add $10,000. [s7] And the dividends? Financing. Leave them out. [s8] That's [ok] $430,000. Each wrong answer is one slip. [w1] $370,000 subtracts the drop in inventory instead of adding it. [w2] $380,000 subtracts the dividends. [w3] And $480,000 adds the gain. If you got one of those, you know exactly which rule to review.
+Start with the entry that Grizzly missed. [j] Debit depreciation expense, credit accumulated depreciation. There's no cash in it, so you could stop right there: cash from operations can't change. But let's see how the indirect method gets to the same place. [s1] The extra expense lowers net income by $15,000. [s2] Then you add back the same $15,000, because it used no cash. [s3] Together, that's zero. [ok] So net income goes down, and operating cash doesn't move. Now the wrong answers. [w1] The first one takes cash down with income, as if somebody had written a check. [w2] The third one sees the bigger number being added back, and thinks that cash went up. It forgets that the line it starts from is lower by the same amount. Depreciation is never a source of cash. [w3] And the last one says that nothing changes at all. It uses no cash, but it's still an expense, so net income goes down.
 
 ## Where to go next (outro)
 

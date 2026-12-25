@@ -180,7 +180,7 @@ table fit After one bad count | <Year 1 | <Year 2
 - @b2 Beginning inventory | < Right | < Low
 - @e1 Ending inventory | < Low | < @e2 Right
 - @c1 Cost of goods sold | < High | < @c2 Low
-- (hl@n1) @n1 Net income | < **Low** | < @n2 **High**
+- (hl@n1) @n1 Net income | < Low | < @n2 High
 [right]
 answers
 - @x1 Overstated; understated ;; Is backward

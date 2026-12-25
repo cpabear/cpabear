@@ -3,6 +3,7 @@ number: 6.7
 title: Purchased software // and cloud computing costs
 subtitle: Buy it or rent it, and what goes on the books
 bear: rocket
+question: MCQ-FAR-00310
 links: Intangible Assets: the chapter, practice questions, and a simulation
 ---
 
@@ -142,29 +143,26 @@ Here's the same project, both ways. [a] Buy it, and the $60,000 is software. Ren
 
 ## Your turn (question)
 
-Now try one from the book. Polar Co. rents software that runs on the vendor's servers, and it has five costs. Think about which stage each one belongs to. [stop] Stop the video here, and work it out. [pause 8]
+Now try one from the book. Grizzly Inc. pays by the year for software that runs on the vendor's computers. Is that a service, or did it get the software? Check what the contract says against the two questions from the start of this video. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Polar: $78,000 of setup
-[left 56]
-table Cost | Capitalize
-- @a1 Comparing vendors, $15,000 | @a1 No
-- @a2 Configuring | $60,000
-- @a3 Testing | 18,000
-- @a4 Training, $9,000 | @a4 No
-- @a5 Hosting fees, $36,000 | @a5 No
-- @ok (total) Implementation costs | $78,000
-[right]
+# Grizzly gets a yes both times
+flow
+- @q1 Can Grizzly take the software? ;; At any time, with no big penalty | @y1 No > A service contract
+- @q2 Could it run somewhere else? ;; Its own, or another company's | @y2 No > A service contract
+- @yes (end) A software license
+--- @ans
+# Grizzly: a software license
 answers
-- @ok $78,000
-- @x1 $87,000 ;; Adds the training
-- @x2 $93,000 ;; Adds the search
-- @x3 $114,000 ;; Adds the fees
+- @x1 As a service contract, with the fees expensed... ;; Only if either answer were no
+- @ok As a software license... ;; Yes to both questions
+- @x2 As a lease... ;; The lease rules leave out software like this
+- @x3 As a service contract, with the fees capitalized... ;; Not a service, and only setup is capitalized
 ```
 
-Polar has no right to take the software, so this is a service. Now go through the costs in order. [a1] Comparing vendors comes before the choice, so it's an expense. [a2] Configuring and integrating is building, so capitalize $60,000. [a3] Testing is building too. That's $18,000. [a4] Training gets the people ready, so it's an expense. [a5] And the hosting fees pay for the service itself. They're an expense as Polar uses it. [ok] So the answer is $78,000. Now the wrong ones. [x1] $87,000 adds the training. [x2] $93,000 adds the search for a vendor. [x3] And $114,000 adds a year of fees.
+Ask the two questions. [q1] Can Grizzly take the software, at any time, without a big penalty? The contract says that it can. [q2] And could it really run the software somewhere else? Yes, on its own servers, or with another company. [y1] A no to the first one would make this a service, [y2] and so would a no to the second. [yes] But both answers are yes, so Grizzly has a software license. [ans] Now the choices. [x1] The first one is what you'd say about Vendor B, back at the start. The yearly fee makes this look like the same deal. But how you pay doesn't decide it. What you can take does. [ok] The second one is the answer. Grizzly treats the license just like software that it bought to use itself. It's an intangible asset. [x2] The lease is there to tempt you, because Grizzly pays every year to use something. But the lease rules don't cover a license like this one. [x3] And the last one is wrong twice. It isn't a service contract. And even if it were, the yearly fees would be an expense. Only the setup would be a prepaid.
 
 ## Where to go next (outro)
 

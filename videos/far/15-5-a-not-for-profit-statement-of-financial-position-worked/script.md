@@ -3,6 +3,7 @@ number: 15.5
 title: A not-for-profit statement of // financial position, worked
 subtitle: Eight mistakes, three kinds
 bear: checklist
+question: MCQ-FAR-00765
 ---
 
 ## It balances, and it is wrong (hook)
@@ -189,27 +190,27 @@ Here's what to look for on a simulation. [r1] For a pledge that's paid over year
 
 ## Your turn (question)
 
-Now you try one from the book. It's a pledge again, but this one is paid in three installments, so you'll need an annuity factor. They give you two of them. Pick carefully. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Another bookkeeper made four errors, and you've seen all four kinds. This time, you only want to know which one changes the total. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Expected cash first, then the discount
+# Only the grant changes the total
 [left 50]
-table Grizzly's pledge |
-- @f1 Each installment | $80,000
-- @f2 It expects to collect 95% | @f2n $76,000
-- @f3 Ordinary annuity factor | @f3n 2.673012
-- @ok (total) Worth today | $203,149
+table fit The fix | Changes the | Total
+- @t1 Board's reserve | Class | Same
+- @t2 Endowment gift | Class | Same
+- @t3 Release | Class | Same
+- (hl@t4) @t4 Grant advance | Liabilities | **Lower**
 [right]
 answers
-- @x1 $201,841 ;; Takes out the 5% last
-- @ok $203,149
-- @x2 $213,841 ;; Forgets the 5%
-- @x3 $215,338 ;; First payment today
+- @x1 Recording a board-designated ... ;; Back to the first class
+- @x2 Recording a perpetual ... ;; Over to the second class
+- @x3 Omitting the release ... ;; Out of the second class
+- @ok Crediting a conditional ...
 ```
 
-[f1] Each installment is $80,000, [f2] but Grizzly expects to collect only 95% of it. [f2n] That's $76,000 a year. [f3] Now the factor. The first payment comes a year from now, so it's an ordinary annuity, [f3n] and the factor is {2.673012|two point six seven three}. [ok] Multiply, and you get $203,149. Now the wrong answers. [x1] $201,841 discounts the full payments first, and then takes off the whole $12,000 that it won't collect. That's the wrong order. [x2] $213,841 forgets about the 5% completely. [x3] And $215,338 uses the annuity due factor, as if the first payment came today.
+Moving money between classes can't change the total, so look for the error that isn't about a class. [t1] [x1] The board's reserve goes back to the class without donor restrictions. The total stays the same. [t2] [x2] The endowment gift goes to the class with donor restrictions. Again, the total stays the same. [t3] [x3] The release takes money out of one class, and puts it in the other. It's the same story. [t4] [ok] But the grant is conditional, so the money that came in early isn't revenue at all. It's a refundable advance. Liabilities go up, and total net assets go down.
 
 ## Where to go next (outro)
 

@@ -3,6 +3,7 @@ number: 15.2
 title: Contributions: conditional, unconditional, and restricted
 subtitle: One question for when, and one for where
 bear: piggy
+question: MCQ-FAR-00727
 ---
 
 ## Three letters (hook)
@@ -161,27 +162,27 @@ Let's go back to the three letters. [r1] Is there a condition? [r1p] Not for Pan
 
 ## Your turn (question)
 
-Now you try one from the book. Bruin Community Foundation gets a pledge, a promise with an "if" in it, and some cash. Read the last line closely, because it asks for only one class of net assets. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. In December, a donor gives Polar University some cash for scholarships, and they're for next year. Ask your two questions, and keep them apart. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Only the pledge has a restriction
-[left 47]
-table | With donor // restrictions
-- @f1 Pledge, due next March ;; $80,000 × 95% | @f1n $76,000
-- @f2 Promise, if Bruin raises a match | @f2n 0
-- @f3 Cash, for anything | @f3n 0
-- @ok (total) Year 1 | $76,000
+# Revenue in Year 1, with donor restrictions
+[left 48]
+table fit Two questions | Polar's gift
+- @q1 Is there a condition? | No
+- @when So when is it revenue? | Year 1
+- @q2 Is there a restriction? | Yes
+- @class So which class is it? | With
 [right]
 answers
-- @x1 $0 ;; Forgets the implied time restriction
-- @ok $76,000
-- @x2 $80,000 ;; Forgets the 5% it will not collect
-- @x3 $126,000 ;; Counts the conditional promise
+- @x1 As a liability, deferred... ;; Only a condition makes it wait
+- @x2 As a contribution without donor restrictions ;; The donor said how to use it
+- @ok As a contribution with donor restrictions
+- @x3 In the notes only... ;; The cash is already here
 ```
 
-[f1] The $80,000 pledge has no condition, so it's revenue now, less the 5% that Bruin doesn't expect to collect. [f1n] That's $76,000. And the cash isn't due until March of Year 2, so it's with donor restrictions. [f2] The next promise depends on a match, and the donor can walk away. [f2n] That's conditional, so it's zero for now. [f3] The $30,000 of cash is revenue, but the donor didn't restrict it. [f3n] So it goes in the other class. [ok] The answer is $76,000. Now the wrong answers. [x1] Zero says that a pledge with no stated purpose has no restriction. The wait is the restriction. [x2] $80,000 is the face amount, before the 5%. [x3] And $126,000 counts the matching promise before anybody has met the match.
+[q1] Is there a condition? No, the question says so. [when] So it's revenue now, in Year 1, even though the students don't enroll until Year 2. [q2] Is there a restriction? Yes. The money is for scholarships. [class] So it goes in the class with donor restrictions, [ok] and that's the answer. In Year 2, when Polar awards the scholarships, it releases the money. Now the wrong answers. [x1] A liability is for money that Polar might have to give back, and there's no condition here. [x2] Without donor restrictions ignores what the donor said. [x3] And in the notes only? That's for a conditional promise that nobody has met yet. This is cash, and there's nothing left to meet.
 
 ## Where to go next (outro)
 

@@ -3,6 +3,7 @@ number: 16.2
 title: Basic earnings per share
 subtitle: What each common share earned
 bear: coins
+question: MCQ-FAR-00831
 ---
 
 ## Last year changed (hook)
@@ -156,30 +157,28 @@ Here it is on one screen. [r1] The top is net income, minus preferred dividends.
 
 ## Your turn (question)
 
-Now you try one from the book. Panda Industries has two kinds of preferred stock, and it hasn't declared a dividend on either one for two years. The weighted average is given, so all of the work is on the top. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book, and all of the work is on the bottom. Grizzly Inc. issues some shares, distributes a stock dividend, and buys some shares back, in that order. For each one, ask how far back it reaches. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# One dividend comes off
-[left 54]
-table
-- @p1 Net income | $500,000
-- @p2 Cumulative, Year 2 | (60,000)
-- @p3 (quiet) Cumulative, Year 1 | Came off in Year 1
-- @p4 (quiet) Noncumulative | Not declared
-- (total) @p5 Available to common | $440,000
-- @p6 Weighted average shares | 100,000
-- (double) @ok Basic EPS | $4.40
+# The weighted average is 120,750 shares
+[left 60]
+table fit | Shares | Months | Weighted
+- @p1 January 1 | 99,000 | @p1m 12 | 99,000
+- @p2 April 1 | 33,000 | @p2m 9 | @p2n 24,750
+- @p3 October 1 | (12,000) | @p3m 3 | @p3n (3,000)
+- (double) @ok Average | | | 120,750
+text @re The first two rows include the 10% dividend
 [right]
 answers
-- @x1 $3.80 ;; Subtracts both years in arrears
-- @x2 $4.00 ;; Subtracts both kinds of dividend
-- @ok $4.40
-- @x3 $5.00 ;; Subtracts no dividend at all
+- @x1 115,500 ;; Dividend only from July
+- @x2 120,000 ;; The count at year-end
+- @ok 120,750
+- @x3 123,750 ;; Skips the buyback
 ```
 
-Let's work it. [p1] Start with net income of $500,000. [p2] The cumulative stock takes $60,000 for Year 2, even though nobody declared it. [p3] The $60,000 from Year 1 already came off Year 1's EPS, so leave it out. [p4] And the noncumulative dividend was never declared, so leave that out too. [p5] That leaves $440,000 for the common shareholders. [p6] Divide by 100,000 shares, [ok] and you get $4.40. Each wrong answer handles one of those dividends the wrong way. [x1] $3.80 subtracts both years in arrears. [x2] $4.00 subtracts the noncumulative dividend too. [x3] And $5.00 subtracts nothing, because nothing was declared. For cumulative stock, that doesn't matter.
+Start with the stock dividend, because it reaches back. [re] Multiply every share from before it by 1.1. [p1] So the first 90,000 shares become 99,000, [p1m] and they were there for all twelve months. [p2] The 30,000 from April become 33,000, [p2m] for nine months. [p2n] That's 24,750. [p3] The buyback came after the dividend, so leave it at 12,000. [p3m] Those shares were gone for three months, [p3n] so take off 3,000. [ok] The weighted average is 120,750. Now the wrong answers. [x1] 115,500 counts the dividend shares only from July. But nobody paid for them, so they count from the start. [x2] 120,000 is what's left on the last day, with no weighting at all. [x3] And 123,750 is right until October, and then it misses the buyback.
 
 ## Where to go next (outro)
 
