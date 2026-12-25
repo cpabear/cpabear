@@ -1,0 +1,676 @@
+1
+00:00:00,600 --> 00:00:05,297
+At the end of 2022, Silicon Valley
+Bank had a large pile of debt
+
+2
+00:00:05,297 --> 00:00:07,690
+securities on its balance sheet.
+
+3
+00:00:07,690 --> 00:00:11,930
+They were reported at $91.3 billion.
+
+4
+00:00:11,930 --> 00:00:16,730
+But their fair value
+was only $76.2 billion.
+
+5
+00:00:16,730 --> 00:00:23,170
+That's a gap of $15.1 billion, and
+the bank didn't have to subtract it.
+
+6
+00:00:23,170 --> 00:00:27,010
+Less than three months later,
+the bank had collapsed.
+
+7
+00:00:27,010 --> 00:00:29,530
+So why were they reported that way?
+
+8
+00:00:29,530 --> 00:00:33,450
+Because the bank had classified
+them as held to maturity.
+
+9
+00:00:33,450 --> 00:00:37,015
+In this video, you'll see why
+that label ignores the price,
+
+10
+00:00:37,015 --> 00:00:39,986
+where the number on the
+balance sheet comes from,
+
+11
+00:00:39,986 --> 00:00:43,119
+and the one kind of loss
+that it can't ignore.
+
+12
+00:00:43,819 --> 00:00:49,579
+Grizzly Inc. buys a bond that will
+pay back $100,000 in five years.
+
+13
+00:00:49,579 --> 00:00:53,339
+Along the way, the market
+price goes up and down.
+
+14
+00:00:53,339 --> 00:00:56,219
+That matters a lot if Grizzly might sell.
+
+15
+00:00:56,219 --> 00:00:58,059
+But suppose it won't.
+
+16
+00:00:58,059 --> 00:01:01,354
+Then on the last day,
+it collects $100,000,
+
+17
+00:01:01,354 --> 00:01:04,379
+whatever the price did in between.
+
+18
+00:01:04,379 --> 00:01:09,659
+So the balance sheet follows a
+steadier line, called amortized cost.
+
+19
+00:01:09,659 --> 00:01:11,754
+It starts at what Grizzly paid,
+
+20
+00:01:11,754 --> 00:01:15,659
+and it climbs to the $100,000
+that Grizzly will collect.
+
+21
+00:01:15,659 --> 00:01:19,703
+That only makes sense if Grizzly
+really does intend to hold the bond
+
+22
+00:01:19,703 --> 00:01:21,099
+until it matures.
+
+23
+00:01:21,099 --> 00:01:23,019
+And it has to be able to.
+
+24
+00:01:23,019 --> 00:01:26,856
+If it might need to sell for
+cash, the bond doesn't qualify.
+
+25
+00:01:27,556 --> 00:01:30,914
+So how does it get from
+one number to the other?
+
+26
+00:01:30,914 --> 00:01:32,434
+Look at the terms.
+
+27
+00:01:32,434 --> 00:01:35,954
+The face amount is $100,000.
+
+28
+00:01:35,954 --> 00:01:38,754
+The bond pays 6% a year.
+
+29
+00:01:38,754 --> 00:01:42,274
+But the market wants 7%
+on a bond like this.
+
+30
+00:01:42,274 --> 00:01:47,074
+Nobody pays full price for
+6% when 7% is on offer,
+
+31
+00:01:47,074 --> 00:01:52,354
+so the bond sells for less, $95,900.
+
+32
+00:01:52,354 --> 00:01:57,394
+Over five years, Grizzly collects
+$30,000 of cash interest.
+
+33
+00:01:57,394 --> 00:02:02,274
+And at maturity, it gets back
+$4,100 more than it paid.
+
+34
+00:02:02,274 --> 00:02:05,714
+That's the discount,
+and it's interest too.
+
+35
+00:02:05,714 --> 00:02:10,475
+The cash comes at the end, but
+Grizzly earns it over all five years.
+
+36
+00:02:11,175 --> 00:02:12,762
+Here's the first year.
+
+37
+00:02:12,762 --> 00:02:17,322
+There are two calculations, and
+the exam loves to mix them up.
+
+38
+00:02:17,322 --> 00:02:22,602
+Interest income starts from
+what's on the books, $95,900,
+
+39
+00:02:22,602 --> 00:02:25,322
+times the market rate, 7%.
+
+40
+00:02:25,322 --> 00:02:28,802
+That's $6,713.
+
+41
+00:02:28,802 --> 00:02:32,602
+The cash is what the bond
+promises: the face amount,
+
+42
+00:02:32,602 --> 00:02:35,242
+times the stated rate, 6%.
+
+43
+00:02:35,242 --> 00:02:37,242
+That's $6,000.
+
+44
+00:02:37,722 --> 00:02:39,002
+Now the entry.
+
+45
+00:02:39,002 --> 00:02:41,882
+Debit cash for $6,000.
+
+46
+00:02:41,882 --> 00:02:47,162
+Credit interest income for the
+$6,713 that Grizzly earned.
+
+47
+00:02:47,162 --> 00:02:50,602
+The other $713 hasn't come in as cash yet,
+
+48
+00:02:50,602 --> 00:02:53,242
+so it's added to the investment.
+
+49
+00:02:53,242 --> 00:02:55,705
+This is called the
+effective interest method,
+
+50
+00:02:55,705 --> 00:02:59,210
+and it's the same one the
+borrower uses on the other side.
+
+51
+00:02:59,910 --> 00:03:01,902
+Let's fill in the whole schedule.
+
+52
+00:03:01,902 --> 00:03:03,422
+Start with the price.
+
+53
+00:03:03,422 --> 00:03:05,902
+Year 1 is the row you just did.
+
+54
+00:03:05,902 --> 00:03:11,542
+Grizzly earned $6,713, collected $6,000,
+
+55
+00:03:11,542 --> 00:03:18,622
+and the investment went
+up by $713, to $96,613.
+
+56
+00:03:18,622 --> 00:03:22,382
+Now Year 2, and this is where people slip.
+
+57
+00:03:22,542 --> 00:03:26,382
+Don't start from the $95,900 again.
+
+58
+00:03:26,382 --> 00:03:32,222
+Start from $96,613, the
+end of the row above.
+
+59
+00:03:32,222 --> 00:03:36,862
+7% of that is $6,763.
+
+60
+00:03:36,862 --> 00:03:44,302
+So $763 is added, and you're at $97,376.
+
+61
+00:03:44,302 --> 00:03:46,302
+The other rows work the same way.
+
+62
+00:03:46,302 --> 00:03:48,462
+The cash never changes.
+
+63
+00:03:48,462 --> 00:03:52,542
+But the income grows a little each
+year, because the investment does.
+
+64
+00:03:52,542 --> 00:03:55,638
+And in Year 5, you land on $100,000,
+
+65
+00:03:55,638 --> 00:03:59,422
+exactly what Grizzly is about to collect.
+
+66
+00:03:59,582 --> 00:04:01,262
+Now look at the totals.
+
+67
+00:04:01,262 --> 00:04:06,862
+$30,000 came in as cash, and
+$4,100 was added along the way.
+
+68
+00:04:06,862 --> 00:04:10,216
+There's your discount,
+earned one year at a time.
+
+69
+00:04:10,916 --> 00:04:14,271
+What if the bond paid more
+than the market wanted?
+
+70
+00:04:14,271 --> 00:04:18,591
+Then buyers would bid it up, and
+Grizzly would pay a premium.
+
+71
+00:04:18,591 --> 00:04:20,671
+Everything turns around.
+
+72
+00:04:20,671 --> 00:04:23,071
+A discount climbs to face.
+
+73
+00:04:23,071 --> 00:04:25,391
+A premium comes down to it.
+
+74
+00:04:25,391 --> 00:04:29,471
+With a discount, Grizzly earns
+more than the cash it collects.
+
+75
+00:04:29,471 --> 00:04:31,593
+With a premium, it earns less,
+
+76
+00:04:31,593 --> 00:04:36,231
+because part of each payment is
+only giving back what it overpaid.
+
+77
+00:04:36,231 --> 00:04:40,591
+So one investment goes up every
+year, and the other goes down.
+
+78
+00:04:40,591 --> 00:04:44,871
+The math is the same: what's on
+the books, times the market rate.
+
+79
+00:04:44,871 --> 00:04:47,277
+And both end at the face amount.
+
+80
+00:04:47,977 --> 00:04:50,697
+So Grizzly ignores the price.
+
+81
+00:04:50,697 --> 00:04:54,182
+But there's one kind of loss
+that holding on won't fix,
+
+82
+00:04:54,182 --> 00:04:57,257
+and that's when the
+borrower might not pay.
+
+83
+00:04:57,817 --> 00:05:03,817
+Say amortized cost is $96,613
+at the end of Year 1,
+
+84
+00:05:03,817 --> 00:05:07,977
+and Grizzly now expects
+credit losses of $1,200.
+
+85
+00:05:07,977 --> 00:05:12,537
+It reports the bond at $95,413.
+
+86
+00:05:12,537 --> 00:05:16,937
+The expense goes in net income, and
+the credit goes to an allowance.
+
+87
+00:05:16,937 --> 00:05:20,777
+This is the same CECL model
+that trade receivables use.
+
+88
+00:05:20,777 --> 00:05:24,057
+So Grizzly doesn't wait
+for something to go wrong.
+
+89
+00:05:24,057 --> 00:05:27,934
+It estimates the losses it expects
+over the bond's whole life,
+
+90
+00:05:27,934 --> 00:05:29,977
+starting on the day it buys.
+
+91
+00:05:29,977 --> 00:05:33,936
+Then it updates that estimate
+at every balance sheet date,
+
+92
+00:05:33,936 --> 00:05:36,617
+and only the change is an expense.
+
+93
+00:05:36,777 --> 00:05:38,537
+Sometimes the answer is zero.
+
+94
+00:05:38,537 --> 00:05:40,441
+If the bond is a U.S. Treasury,
+
+95
+00:05:40,441 --> 00:05:43,399
+Grizzly might not expect
+any losses at all.
+
+96
+00:05:44,099 --> 00:05:47,857
+The whole method rests
+on a promise to hold.
+
+97
+00:05:47,857 --> 00:05:51,297
+So what if Grizzly sells
+one of these bonds early?
+
+98
+00:05:51,457 --> 00:05:53,697
+There are a few narrow exceptions,
+
+99
+00:05:53,697 --> 00:05:57,457
+like when the issuer's credit
+gets significantly worse.
+
+100
+00:05:57,457 --> 00:06:00,417
+Then its other bonds can
+stay where they are.
+
+101
+00:06:00,417 --> 00:06:02,335
+But without a good reason,
+
+102
+00:06:02,335 --> 00:06:06,017
+that one sale raises doubts
+about all the others.
+
+103
+00:06:06,017 --> 00:06:10,977
+It can taint the whole portfolio, and
+force it into available for sale.
+
+104
+00:06:10,977 --> 00:06:15,457
+Then the bonds go to fair value,
+and the difference goes to OCI.
+
+105
+00:06:15,777 --> 00:06:17,537
+That raises a question.
+
+106
+00:06:17,697 --> 00:06:21,217
+What if this bond had been
+available for sale from the start?
+
+107
+00:06:21,377 --> 00:06:25,297
+Say it's worth $98,000
+at the end of Year 1.
+
+108
+00:06:25,297 --> 00:06:29,440
+The interest works exactly the same way,
+
+109
+00:06:29,440 --> 00:06:33,217
+so amortized cost is still $96,613.
+
+110
+00:06:33,217 --> 00:06:38,097
+The gain in OCI is $1,387.
+
+111
+00:06:38,097 --> 00:06:41,782
+It isn't the full $2,100 above the price,
+
+112
+00:06:41,782 --> 00:06:46,337
+because $713 of that is
+already in interest income.
+
+113
+00:06:46,337 --> 00:06:48,715
+OCI gets only the rest.
+
+114
+00:06:49,415 --> 00:06:55,369
+An exam question will hand you a lot
+of numbers, so give each one its job.
+
+115
+00:06:55,369 --> 00:06:59,049
+Face amount times the
+stated rate is the cash.
+
+116
+00:06:59,049 --> 00:07:01,727
+Amortized cost, at the start of the year,
+
+117
+00:07:01,727 --> 00:07:04,889
+times the market rate
+is the interest income.
+
+118
+00:07:04,889 --> 00:07:09,289
+The difference between them moves
+amortized cost toward face.
+
+119
+00:07:09,289 --> 00:07:12,329
+Up for a discount, down for a premium.
+
+120
+00:07:12,329 --> 00:07:16,889
+Expected credit losses go in an
+allowance, through net income.
+
+121
+00:07:16,889 --> 00:07:18,329
+And the fair value?
+
+122
+00:07:18,329 --> 00:07:21,000
+For held to maturity, you don't use it.
+
+123
+00:07:21,700 --> 00:07:24,011
+Now you try one from the book.
+
+124
+00:07:24,011 --> 00:07:26,664
+Polar Co. pays a premium for some bonds,
+
+125
+00:07:26,664 --> 00:07:29,531
+and it's going to hold them to maturity.
+
+126
+00:07:29,531 --> 00:07:32,187
+You need the interest income for Year 2,
+
+127
+00:07:32,187 --> 00:07:35,291
+so you'll have to get
+through Year 1 first.
+
+128
+00:07:35,291 --> 00:07:37,849
+Stop the video here, and work it out.
+
+129
+00:07:46,549 --> 00:07:50,989
+Start with the price, $208,200.
+
+130
+00:07:50,989 --> 00:07:57,509
+Year 1's income is 7% of that, $14,574.
+
+131
+00:07:57,509 --> 00:08:03,509
+The cash is 8% of $200,000,
+which is $16,000.
+
+132
+00:08:03,509 --> 00:08:07,449
+Polar collects $1,426 more than it earns,
+
+133
+00:08:07,449 --> 00:08:11,509
+so that much of the premium is used up.
+
+134
+00:08:11,509 --> 00:08:13,829
+It's a premium, so subtract it.
+
+135
+00:08:13,989 --> 00:08:19,149
+Year 2 starts at $206,774.
+
+136
+00:08:19,149 --> 00:08:25,669
+7% of that is $14,474,
+and that's the answer.
+
+137
+00:08:25,669 --> 00:08:31,909
+The $205,000 fair value is there to
+tempt you, and you don't need it.
+
+138
+00:08:32,149 --> 00:08:33,989
+Now the wrong answers.
+
+139
+00:08:34,149 --> 00:08:39,029
+$14,574 is the income for Year 1.
+
+140
+00:08:39,029 --> 00:08:42,229
+It's the right math, one year too early.
+
+141
+00:08:42,229 --> 00:08:44,869
+$16,000 is the cash.
+
+142
+00:08:44,869 --> 00:08:52,816
+And $17,526 takes Year 2's premium
+of $1,526, and adds it to the cash,
+
+143
+00:08:52,816 --> 00:08:56,014
+as if it were a discount.
+
+144
+00:08:56,714 --> 00:08:59,594
+That's the last of the
+three plans for a bond.
+
+145
+00:08:59,594 --> 00:09:03,905
+The full chapter is free on cpabear.com,
+along with practice questions,
+
+146
+00:09:03,905 --> 00:09:06,839
+and a simulation where
+you build a schedule like
+
+147
+00:09:06,839 --> 00:09:09,514
+this one from a broker's confirmation.
+
+148
+00:09:09,674 --> 00:09:12,474
+In the next video, we'll turn to stock.
+
+149
+00:09:12,474 --> 00:09:15,652
+It has no maturity date,
+so the price counts,
+
+150
+00:09:15,652 --> 00:09:19,034
+and sometimes there's no price to look up.
+
+151
+00:09:19,034 --> 00:09:20,087
+See you there.
