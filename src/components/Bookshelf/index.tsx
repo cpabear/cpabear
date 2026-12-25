@@ -1,11 +1,9 @@
 import React from "react";
 import clsx from "clsx";
-import Layout from "@theme/Layout";
-import Link from "@docusaurus/Link";
 import { useBaseUrlUtils } from "@docusaurus/useBaseUrl";
 import { plural } from "@site/src/components/ChapterPicker/picks";
 import { useHomeContent } from "@site/src/components/Home/shared";
-import { EXAM_SECTIONS } from "@site/src/components/sections";
+import SectionIndex from "@site/src/components/SectionIndex";
 import CoverPattern from "./CoverPattern";
 import styles from "./styles.module.css";
 
@@ -14,16 +12,6 @@ import styles from "./styles.module.css";
 // pattern that is filled for a core section and outlined for a discipline. A
 // book opens a little under the mouse, or while it has the keyboard's focus or
 // a finger on it.
-
-const SHELVES = [
-  {
-    label: "Core sections",
-    note: "Everyone takes all three.",
-    exams: EXAM_SECTIONS.slice(0, 3),
-    outlined: false,
-  },
-  { label: "Disciplines", note: "You choose one.", exams: EXAM_SECTIONS.slice(3), outlined: true },
-];
 
 export default function Bookshelf({
   title,
@@ -40,57 +28,41 @@ export default function Bookshelf({
   const { counts } = useHomeContent();
   const { withBaseUrl } = useBaseUrlUtils();
   return (
-    <Layout title={tabTitle} description={description}>
-      <main className={styles.page}>
-        <h1 className={styles.title}>{title}</h1>
-        <p className={styles.lead}>{lead}</p>
-        <div className={styles.shelves}>
-          {SHELVES.map(({ label, note, exams, outlined }) => (
-            <section key={label} className={styles.shelf} aria-label={label}>
-              <h2 className={styles.label}>
-                {label} <span>{note}</span>
-              </h2>
-              <ul className={styles.books}>
-                {exams.map(({ id, code, name, textbook }) => (
-                  <li key={id}>
-                    <Link to={textbook} className={styles.link}>
-                      <span className={styles.book}>
-                        {/* From the back cover up; the cover and the first two
-                            leaves turn on the spine. */}
-                        <span className={styles.pages} />
-                        <span className={styles.leaf} />
-                        <span className={styles.leaf} />
-                        <span className={styles.cover}>
-                          <span className={styles.front}>
-                            <CoverPattern
-                              book={id}
-                              outlined={outlined}
-                              className={clsx(styles.pattern, outlined && styles.outlined)}
-                            />
-                            <span className={clsx("cpab-code", styles.code)}>{code}</span>
-                            <span className={styles.name}>{name}</span>
-                            <img
-                              className={styles.bear}
-                              src={withBaseUrl(`/img/home/sections/bear-${id}.webp`)}
-                              alt=""
-                              width={112}
-                              height={112}
-                            />
-                          </span>
-                          <span className={styles.inside} />
-                        </span>
-                      </span>
-                      {/* On phones, a cover is too small for the name. */}
-                      <span className={styles.caption}>{name}</span>
-                      <span className={styles.detail}>{plural(counts.chapters[id], "chapter")}</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          ))}
-        </div>
-      </main>
-    </Layout>
+    <SectionIndex
+      title={title}
+      tabTitle={tabTitle}
+      lead={lead}
+      description={description}
+      to={(exam) => exam.textbook}
+      detail={(exam) => [plural(counts.chapters[exam.id], "chapter")]}
+      picture={({ id, code, name }, outlined) => (
+        <span className={styles.book}>
+          {/* From the back cover up; the cover and the first two leaves turn
+              on the spine. */}
+          <span className={styles.pages} />
+          <span className={styles.leaf} />
+          <span className={styles.leaf} />
+          <span className={styles.cover}>
+            <span className={styles.front}>
+              <CoverPattern
+                book={id}
+                outlined={outlined}
+                className={clsx(styles.pattern, outlined && styles.outlined)}
+              />
+              <span className={clsx("cpab-code", styles.code)}>{code}</span>{" "}
+              <span className={styles.name}>{name}</span>
+              <img
+                className={styles.bear}
+                src={withBaseUrl(`/img/home/sections/bear-${id}.webp`)}
+                alt=""
+                width={112}
+                height={112}
+              />
+            </span>
+            <span className={styles.inside} />
+          </span>
+        </span>
+      )}
+    />
   );
 }

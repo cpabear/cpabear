@@ -1,8 +1,10 @@
-/* /practice: the six exam sections, each under its bear. Text on
-   the page, with no cards or fills. */
+/* /textbook and /practice: the core sections, and the disciplines on a shelf
+   under them. What stands on the shelves has styles of its own
+   (Bookshelf, Practice/clipboard.module.css), with sizes in em, one em being
+   a twelfth of its width, so it keeps its proportions at any size. */
 
 .page {
-  --index-quiet: var(--ifm-color-emphasis-700);
+  --shelf-quiet: var(--ifm-color-emphasis-700);
   box-sizing: border-box;
   width: 100%;
   max-width: 72rem;
@@ -14,7 +16,7 @@
 }
 
 :global([data-theme="dark"]) .page {
-  --index-quiet: var(--ifm-color-gray-600);
+  --shelf-quiet: var(--ifm-color-gray-600);
 }
 
 .title {
@@ -26,77 +28,136 @@
 .lead {
   max-width: 36rem;
   margin: 0;
-  color: var(--index-quiet);
+  color: var(--shelf-quiet);
   line-height: 1.6;
 }
 
-.sections {
+.shelves {
+  display: grid;
+  gap: 3.5rem;
+  margin-top: 3rem;
+}
+
+/* Each shelf is beside its label. */
+.shelf {
+  display: grid;
+  grid-template-columns: 15rem minmax(0, 44rem);
+  column-gap: 3rem;
+}
+
+.label {
+  margin: 0;
+  font-size: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+}
+
+.label span {
+  display: block;
+  color: var(--shelf-quiet);
+  font-weight: 400;
+}
+
+.items {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 3rem 2rem;
-  margin: 2.5rem 0 0;
+  gap: 2.5rem;
+  margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.sections li {
+.items li {
   margin: 0;
+  container-type: inline-size;
 }
 
-.section {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-  color: var(--ifm-font-color-base);
-  transition: color 120ms;
+.link {
+  display: block;
+  color: inherit;
 }
 
-.section:hover {
-  color: color-mix(in srgb, var(--ifm-link-color) 65%, var(--ifm-font-color-base));
+.link:hover {
+  color: inherit;
   text-decoration: none;
 }
 
-.bear {
-  flex: none;
-  width: 6rem;
-  height: 6rem;
-  object-fit: contain;
+.link:focus-visible {
+  outline: 0;
 }
 
-.name,
+.picture {
+  display: block;
+  border-radius: 0.5rem;
+  font-size: calc(100cqw / 12);
+}
+
+.link:focus-visible .picture {
+  outline: 2px solid var(--ifm-link-color);
+  outline-offset: 6px;
+}
+
+.caption {
+  display: none;
+}
+
 .detail {
+  display: block;
+  margin-top: 1.5rem;
+  color: var(--shelf-quiet);
+  transition: color 120ms;
+}
+
+.detail span {
   display: block;
 }
 
-.name {
-  font-weight: 600;
-}
-
-.detail {
-  color: var(--index-quiet);
+@media (hover: hover) {
+  .link:hover .detail {
+    color: var(--ifm-font-color-base);
+  }
 }
 
 @media (max-width: 996px) {
   .page {
     padding: 2rem 1rem 0;
   }
+
+  .shelves {
+    gap: 2.5rem;
+    margin-top: 2rem;
+  }
+
+  .shelf {
+    grid-template-columns: minmax(0, 44rem);
+    row-gap: 1.25rem;
+  }
+
+  .label span {
+    display: inline;
+    margin-left: 0.35rem;
+  }
+
+  .items {
+    gap: 2rem;
+  }
 }
 
 @media (max-width: 640px) {
-  .sections {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 1.25rem;
-    margin-top: 1.5rem;
+  .items {
+    gap: 0.9rem;
   }
 
-  .section {
-    flex-direction: row;
-    gap: 1rem;
-    align-items: center;
+  .caption {
+    display: block;
+    margin-top: 1rem;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    line-height: 1.35;
   }
 
-  .bear {
-    width: 4rem;
-    height: 4rem;
+  .detail {
+    margin-top: 0.4rem;
+    font-size: 0.8125rem;
   }
 }

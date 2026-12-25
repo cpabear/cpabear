@@ -1,108 +1,13 @@
-/* /textbook: six books on the page, bound in the page's own color
-   (--cpab-cover*, in custom.css), so what draws them is the line around the
-   cover, the groove along its spine, and the shadow. A book's sizes are in em,
-   one em being a twelfth of its width, so it keeps its proportions at any
-   size. */
-
-.page {
-  --shelf-quiet: var(--ifm-color-emphasis-700);
-  --shelf-groove: rgb(0 0 0 / 0.07);
-  --shelf-ridge: transparent;
-  --shelf-shadow: rgb(0 0 0 / 0.3);
-  box-sizing: border-box;
-  width: 100%;
-  max-width: 72rem;
-  margin: 0 auto;
-  padding: 3rem 2rem 0;
-  font-family: var(--ifm-font-family-base);
-  font-size: 0.9375rem;
-  line-height: 1.45;
-}
-
-:global([data-theme="dark"]) .page {
-  --shelf-quiet: var(--ifm-color-gray-600);
-  --shelf-groove: rgb(0 0 0 / 0.45);
-  --shelf-ridge: rgb(255 255 255 / 0.11);
-  --shelf-shadow: rgb(0 0 0 / 0.8);
-}
-
-.title {
-  margin: 0 0 0.5rem;
-  font-size: 2rem;
-  letter-spacing: -0.02em;
-}
-
-.lead {
-  max-width: 36rem;
-  margin: 0;
-  color: var(--shelf-quiet);
-  line-height: 1.6;
-}
-
-/* The core sections, and the disciplines on a shelf under them, each beside
-   its label. */
-.shelves {
-  display: grid;
-  gap: 3.5rem;
-  margin-top: 3rem;
-}
-
-.shelf {
-  display: grid;
-  grid-template-columns: 15rem minmax(0, 44rem);
-  column-gap: 3rem;
-}
-
-.label {
-  margin: 0;
-  font-size: inherit;
-  letter-spacing: inherit;
-  line-height: inherit;
-}
-
-.label span {
-  display: block;
-  color: var(--shelf-quiet);
-  font-weight: 400;
-}
-
-.books {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 2.5rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.books li {
-  margin: 0;
-  container-type: inline-size;
-}
-
-.link {
-  display: block;
-  color: inherit;
-}
-
-.link:hover {
-  color: inherit;
-  text-decoration: none;
-}
-
-.caption {
-  display: none;
-}
-
-.detail {
-  display: block;
-  margin-top: 1.5rem;
-  color: var(--shelf-quiet);
-  transition: color 120ms;
-}
+/* The books on /textbook (src/components/SectionIndex lays out the page),
+   bound in the page's own color (--cpab-cover*, in custom.css), so what draws
+   them is the line around the cover, the groove along its spine, and the
+   shadow. Sizes are in em, a twelfth of a book's width. */
 
 /* The back cover, with the shadow the book casts. */
 .book {
+  --shelf-groove: rgb(0 0 0 / 0.07);
+  --shelf-ridge: transparent;
+  --shelf-shadow: rgb(0 0 0 / 0.3);
   position: relative;
   display: block;
   aspect-ratio: 3 / 4;
@@ -111,8 +16,13 @@
   box-shadow:
     0 1px 2px rgb(0 0 0 / 0.1),
     0 0.8em 1.6em -0.7em var(--shelf-shadow);
-  font-size: calc(100cqw / 12);
   perspective: 70em;
+}
+
+:global([data-theme="dark"]) .book {
+  --shelf-groove: rgb(0 0 0 / 0.45);
+  --shelf-ridge: rgb(255 255 255 / 0.11);
+  --shelf-shadow: rgb(0 0 0 / 0.8);
 }
 
 .pages,
@@ -247,78 +157,36 @@
 }
 
 /* Open a little: the cover furthest, and the two leaves after it. */
-.link:focus-visible .cover,
-.link:active .cover {
+a:focus-visible .cover,
+a:active .cover {
   transform: rotateY(-32deg);
 }
 
-.link:focus-visible .leaf:nth-of-type(3),
-.link:active .leaf:nth-of-type(3) {
+a:focus-visible .leaf:nth-of-type(3),
+a:active .leaf:nth-of-type(3) {
   transform: rotateY(-22deg);
 }
 
-.link:focus-visible .leaf:nth-of-type(2),
-.link:active .leaf:nth-of-type(2) {
+a:focus-visible .leaf:nth-of-type(2),
+a:active .leaf:nth-of-type(2) {
   transform: rotateY(-11deg);
 }
 
 @media (hover: hover) {
-  .link:hover .cover {
+  a:hover .cover {
     transform: rotateY(-32deg);
   }
 
-  .link:hover .leaf:nth-of-type(3) {
+  a:hover .leaf:nth-of-type(3) {
     transform: rotateY(-22deg);
   }
 
-  .link:hover .leaf:nth-of-type(2) {
+  a:hover .leaf:nth-of-type(2) {
     transform: rotateY(-11deg);
-  }
-
-  .link:hover .detail {
-    color: var(--ifm-font-color-base);
-  }
-}
-
-.link:focus-visible {
-  outline: 0;
-}
-
-.link:focus-visible .book {
-  outline: 2px solid var(--ifm-link-color);
-  outline-offset: 6px;
-}
-
-@media (max-width: 996px) {
-  .page {
-    padding: 2rem 1rem 0;
-  }
-
-  .shelves {
-    gap: 2.5rem;
-    margin-top: 2rem;
-  }
-
-  .shelf {
-    grid-template-columns: minmax(0, 44rem);
-    row-gap: 1.25rem;
-  }
-
-  .label span {
-    display: inline;
-    margin-left: 0.35rem;
-  }
-
-  .books {
-    gap: 2rem;
   }
 }
 
 @media (max-width: 640px) {
-  .books {
-    gap: 0.9rem;
-  }
-
   .name {
     display: none;
   }
@@ -330,19 +198,6 @@
   .bear {
     width: 6.8em;
     height: 6.8em;
-  }
-
-  .caption {
-    display: block;
-    margin-top: 1rem;
-    font-size: 0.8125rem;
-    font-weight: 500;
-    line-height: 1.35;
-  }
-
-  .detail {
-    margin-top: 0.4rem;
-    font-size: 0.8125rem;
   }
 }
 

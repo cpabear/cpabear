@@ -87,7 +87,7 @@ In a multiple-choice question, the fills tint the right and wrong choice rows; t
 
 Text in the link, right, and wrong hues has to be deep in light mode to keep 4.5:1, so it looks duller there than in dark mode. Shapes that carry those hues (underlines, beams, check marks, badges, rails, borders on hover) need only 3:1, so they take brighter accents, close to their dark-mode look. Text and icons on green backgrounds take `--cpab-on-green`, white in both modes; so does an x on the wrong accent, with `--cpab-on-red`. Text on the wrong accent takes `--cpab-on-accent`, a near black in both modes, since white there falls short of 4.5:1. In dark mode the accents are the text colors.
 
-The home page and the book's components use them: the underline under a chapter link (in light mode; dark mode keeps half the link color, since the full accent there is as bright as the text), the active tab's underline, a practice question's label and end lines, its hovered ring, its picked mark, and its explanation bars, the reader settings slider and switches, Ask AI's send button, title icon, and spotlight beams, and the borders of the Mermaid and code block buttons on hover. Text in these hues and focus rings keep the deeper text colors.
+The home page and the book's components use them: the underline under a chapter link (in light mode; dark mode keeps half the link color, since the full accent there is as bright as the text), the active tab's underline, a practice question's label and end lines, its hovered ring, its picked mark, and its explanation bars, the reader settings slider and switches, Ask AI's send button, title icon, and spotlight beams, and the borders of the Mermaid and code block buttons on hover. Text in these hues and focus rings keep the deeper text colors, with one exception on purpose: the current section tab on the practice, flashcards, and blueprint pages (FAR, AUD, ...) is in the link accent, the same green as the line under it, which marks it too.
 
 | Role | Light | Dark | Variable |
 |---|---|---|---|
@@ -116,6 +116,8 @@ The six books on `/textbook` (`src/components/Bookshelf`) are bound in the page'
 | Edge line | black at 12% | white at 17% | `--cpab-cover-edge` |
 | Shade (the back cover) | `#e9ebee` | `#2b2c2f` | `--cpab-cover-shade` |
 | Ink | `#1c1e21` | `#f7f7f5` | `--cpab-cover-ink` |
+
+The clipboards on `/practice` (`src/components/Practice/Clipboard.tsx`) share these colors: the board takes the shade, the sheet the cover color inside its edge line, and the lettering the ink. The clip is a gray of its own (`#b9bec6`, or `#74787f` in dark mode), empty bubbles are the ink at 26% (32% in dark mode), and filled ones the ink at 45% (55%). Marked answers take the right accent with a white check.
 
 #### Diagram fills
 
@@ -187,7 +189,7 @@ Every pair below was measured with the WCAG 2 contrast formula. Keep these minim
 | Admonition titles on their own fill | 4.5:1 | 4.59 to 4.66:1 light, 6.5 to 7.1:1 dark |
 | Body text on admonition fills | 13:1 light, 11:1 dark | 15.5:1 or more light, 14.4:1 or more dark |
 | Right and wrong text on their fills | 4.5:1 | 4.6:1 light, 6.5:1 dark |
-| Accents on the page (shapes, not text) | 3:1 | 3.0:1 light, 7.0:1 or more dark |
+| Accents on the page (shapes, and the current section tab) | 3:1 | 3.0:1 light, 7.0:1 or more dark |
 | Text and marks on an accent | 4.5:1 | 5.5:1 or more light, 7.0:1 or more dark |
 | Text on the book covers | 4.5:1 | 15.0:1 light, 6.5:1 dark |
 | Dark text on the highlight | 4.5:1 | 14.9:1 light, 13.2:1 dark |

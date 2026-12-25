@@ -1,12 +1,59 @@
-import React, { useState } from "react";
+import React, { useState, type ReactNode } from "react";
+import Link from "@docusaurus/Link";
 import useBaseUrl from "@docusaurus/useBaseUrl";
 import { RotateCw } from "lucide-react";
 import type { SampleCard as Sample } from "@site/plugins/flashcards";
+import SectionCode from "@site/src/components/SectionCode";
+import type { ExamSection } from "@site/src/components/sections";
 import styles from "./sample.module.css";
 
+/** A small stack of cards with an exam section's bear looking out from behind
+ *  it. Its child is the card on top. */
+function Stack({ section, children }: { section: string; children: ReactNode }) {
+  return (
+    <div className={styles.deck}>
+      <img
+        className={styles.bear}
+        src={useBaseUrl(`/img/home/sections/bear-${section}.webp`)}
+        alt=""
+        width={96}
+        height={96}
+      />
+      <span className={styles.under} />
+      <span className={styles.under} />
+      {children}
+    </div>
+  );
+}
+
+/** An exam section as a stack of its flashcards, which leads to the section's
+ *  page. */
+export function SectionCard({
+  exam,
+  detail,
+}: {
+  exam: ExamSection;
+  /** How many cards it has: "938 cards". */
+  detail: string;
+}): React.JSX.Element {
+  return (
+    <Stack section={exam.id}>
+      <Link to={exam.flashcards} className={styles.card}>
+        <span className={styles.face}>
+          <span className={styles.code}>
+            <SectionCode>{exam.code}</SectionCode>
+          </span>{" "}
+          <span className={styles.text}>{exam.name}</span>{" "}
+          <span className={styles.hint}>{detail}</span>
+        </span>
+      </Link>
+    </Stack>
+  );
+}
+
 /** A card from an exam section (SAMPLES in plugins/flashcards.ts), on
- *  top of a small stack with the section's bear behind it. A click turns it
- *  over, as in the study view, and another turns it back. */
+ *  top of a stack. A click turns it over, as in the study view, and another
+ *  turns it back. */
 export default function SampleCard({
   section,
   card,
@@ -28,23 +75,14 @@ export default function SampleCard({
     </span>
   );
   return (
-    <div className={styles.deck}>
-      <img
-        className={styles.bear}
-        src={useBaseUrl(`/img/home/sections/bear-${section}.webp`)}
-        alt=""
-        width={96}
-        height={96}
-      />
-      <span className={styles.under} />
-      <span className={styles.under} />
+    <Stack section={section}>
       <button type="button" className={styles.card} onClick={() => setTurns(turns + 1)}>
         <span className={styles.flipper} style={{ "--turns": turns } as React.CSSProperties}>
           {side(card.front, false)}
           {side(card.back, true)}
         </span>
       </button>
-    </div>
+    </Stack>
   );
 }
 
