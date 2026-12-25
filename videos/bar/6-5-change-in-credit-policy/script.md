@@ -72,7 +72,7 @@ svg h=450
 <rect data-at="now" data-fx="fade" x="0" y="42" width="765" height="340" fill="var(--track)" /><rect data-at="now" data-fx="fade" x="0" y="42" width="765" height="5" fill="var(--quiet)" />
 <text data-at="now" data-fx="fade" x="30" y="190" font-weight="500">Today: $4,500,000</text><text data-at="now" data-fx="fade" class="ax" x="30" y="238">45 days × $100,000 a day</text>
 <rect data-at="old" data-fx="left" x="771" y="42" width="504" height="340" fill="var(--tint)" /><rect data-at="old" data-fx="left" x="771" y="42" width="504" height="5" fill="var(--green)" />
-<text data-at="old" data-fx="fade" x="801" y="190" font-weight="500">Old customers</text><text data-at="old" data-fx="fade" class="ax" x="801" y="238">30 more days: $3,000,000</text>
+<text data-at="old" data-fx="fade" x="801" y="190" font-weight="500">Old customers</text><text data-at="old" data-fx="fade" x="801" y="238">30 more days: $3,000,000</text>
 <rect data-at="new" data-fx="fade" x="0" y="4" width="1275" height="32" fill="var(--ahead)" />
 <text data-at="new" data-fx="fade" x="1305" y="34" font-weight="500">New sales: $750,000</text>
 <path d="M0 384H1275" stroke="var(--text)" stroke-width="4" />

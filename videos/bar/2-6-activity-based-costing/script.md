@@ -70,12 +70,17 @@ So let's take the $600,000 apart. Activity-based costing asks what people were d
 
 ```screen
 # The Racing bike's share of each driver
-svg h=600
-<g data-at="s0" data-fx="fade"><text x="0" y="58" font-weight="500">Labor hours</text><rect x="360" y="8" width="1140" height="72" fill="var(--track)" /></g><g data-at="s0+0.4" data-fx="fade"><rect x="360" y="8" width="114" height="72" fill="var(--tint)" /><rect x="469" y="8" width="5" height="72" fill="var(--green)" /><text x="1680" y="58" text-anchor="end" font-weight="500">10%</text></g>
-<g data-at="s1" data-fx="fade"><text x="0" y="178" font-weight="500">Machine hours</text><rect x="360" y="128" width="1140" height="72" fill="var(--track)" /></g><g data-at="s1+0.4" data-fx="fade"><rect x="360" y="128" width="114" height="72" fill="var(--tint)" /><rect x="469" y="128" width="5" height="72" fill="var(--green)" /><text x="1680" y="178" text-anchor="end" font-weight="500">10%</text></g>
-<g data-at="s2" data-fx="fade"><text x="0" y="298" font-weight="500">Setups</text><rect x="360" y="248" width="1140" height="72" fill="var(--track)" /></g><g data-at="s2+0.4" data-fx="fade"><rect x="360" y="248" width="855" height="72" fill="var(--tint)" /><rect x="1210" y="248" width="5" height="72" fill="var(--green)" /><text x="1680" y="298" text-anchor="end" font-weight="500">75%</text></g>
-<g data-at="s3" data-fx="fade"><text x="0" y="418" font-weight="500">Material moves</text><rect x="360" y="368" width="1140" height="72" fill="var(--track)" /></g><g data-at="s3+0.4" data-fx="fade"><rect x="360" y="368" width="285" height="72" fill="var(--tint)" /><rect x="640" y="368" width="5" height="72" fill="var(--green)" /><text x="1680" y="418" text-anchor="end" font-weight="500">25%</text></g>
-<g data-at="s4" data-fx="fade"><text x="0" y="538" font-weight="500">Design changes</text><rect x="360" y="488" width="1140" height="72" fill="var(--track)" /></g><g data-at="s4+0.4" data-fx="fade"><rect x="360" y="488" width="665" height="72" fill="var(--tint)" /><rect x="1020" y="488" width="5" height="72" fill="var(--green)" /><text x="1680" y="538" text-anchor="end" font-weight="500">58%</text></g>
+svg h=560
+<g data-at="s0"><text x="0" y="62" font-weight="500">Labor hours</text></g><bar x="360" y="8" width="110" height="72" class="green" data-at="s0+0.4" /><bar x="480" y="8" width="1020" height="72" class="gray" data-at="s0" />
+<text data-at="s0+0.4" x="1680" y="62" text-anchor="end" font-weight="500">10%</text>
+<g data-at="s1"><text x="0" y="182" font-weight="500">Machine hours</text></g><bar x="360" y="128" width="110" height="72" class="green" data-at="s1+0.4" /><bar x="480" y="128" width="1020" height="72" class="gray" data-at="s1" />
+<text data-at="s1+0.4" x="1680" y="182" text-anchor="end" font-weight="500">10%</text>
+<g data-at="s2"><text x="0" y="302" font-weight="500">Setups</text></g><bar x="360" y="248" width="860" height="72" class="green" data-at="s2+0.4" /><bar x="1230" y="248" width="270" height="72" class="gray" data-at="s2" />
+<text data-at="s2+0.4" x="1680" y="302" text-anchor="end" font-weight="500">75%</text>
+<g data-at="s3"><text x="0" y="422" font-weight="500">Material moves</text></g><bar x="360" y="368" width="280" height="72" class="green" data-at="s3+0.4" /><bar x="650" y="368" width="850" height="72" class="gray" data-at="s3" />
+<text data-at="s3+0.4" x="1680" y="422" text-anchor="end" font-weight="500">25%</text>
+<g data-at="s4"><text x="0" y="542" font-weight="500">Design changes</text></g><bar x="360" y="488" width="660" height="72" class="green" data-at="s4+0.4" /><bar x="1030" y="488" width="470" height="72" class="gray" data-at="s4" />
+<text data-at="s4+0.4" x="1680" y="542" text-anchor="end" font-weight="500">58%</text>
 ```
 
 Now ask how much of each activity the Racing bike used. [s0] It has 10% of the labor hours, so that's the share of overhead it was getting. [s1] It has 10% of the machine hours, too, so for the machining, the old rate wasn't bad. [s2] But look at the setups. 60 out of 80. That's 75%, for a tenth of the bikes. [s3] It takes a quarter of the material moves, [s4] and more than half of the design changes, because racers always want something new. So a rate based on hours sent 90% of all of it to the City bike, and the City bike didn't cause nearly that much.

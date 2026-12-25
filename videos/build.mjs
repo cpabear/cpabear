@@ -1019,7 +1019,17 @@ const sizes = await ruler.evaluate((ROOMY) => {
     // Two sizes of text for the boards, so that they match one another. A long question may go lower.
     const allowed = asked ? [1, 0.91, 0.82, 0.77, 0.73, 0.68] : [1, 0.82];
     const bottom = allowed.at(-1);
-    const k = allowed.find((size) => { body.style.setProperty("--k", size); return fits(); }) ?? 0;
+    let k = allowed.find((size) => { body.style.setProperty("--k", size); return fits(); }) ?? 0, columns = "";
+    if (asked && k < 0.8) { // a long question beside short choices reads larger with more of the width
+      const even = body.style.gridTemplateColumns;
+      for (const wide of ["1.25fr 1fr", "1.5fr 1fr"]) {
+        body.style.gridTemplateColumns = wide;
+        const larger = allowed.find((size) => { body.style.setProperty("--k", size); return fits(); }) ?? 0;
+        if (larger > k) [k, columns] = [larger, wide];
+      }
+      body.style.gridTemplateColumns = columns || even;
+      body.style.setProperty("--k", k);
+    }
     const head = box.querySelector(".head");
     const wraps = head && head.getBoundingClientRect().height > 90;
     let used = 0;
@@ -1041,7 +1051,7 @@ const sizes = await ruler.evaluate((ROOMY) => {
         if (why.length < 3 && ((r.width && (r.right > edge.right + 3 || r.left < edge.left - 14)) || (el.matches(".under > div") && crowds(el)) || (el.matches(".col, .card, .tb, .span, .bucket, .qbox, .out, .te, .ans, td, th, .doc") && el.scrollWidth > el.clientWidth + 2))) why.push(`too wide: "${el.textContent.trim().slice(0, 40)}"`);
       }
     }
-    result[box.id] = [Number(Math.max(k, bottom).toFixed(2)), k >= bottom, box.closest("section").id, wraps, asked || box.classList.contains("outro") ? 1 : used / body.clientHeight, why.join("; "), waved];
+    result[box.id] = [Number(Math.max(k, bottom).toFixed(2)), k >= bottom, box.closest("section").id, wraps, asked || box.classList.contains("outro") ? 1 : used / body.clientHeight, why.join("; "), waved, columns];
   }
   return result;
 }, ROOMY);
@@ -1054,12 +1064,13 @@ const room = await ruler.$$eval(".ans", (all) => all.map((a) => (a.querySelector
 let choice = 0;
 let final = html.replace(/<div class="ans\b(?!wers)/g, (m) => `${m.replace("<div", `<div data-room="${room[choice++]}"`)}`);
 const startOf = Object.fromEntries([...html.matchAll(/id="(b\d+)" data-start-at="([\d.]+)" data-end-at="([\d.]+)"/g)].map((m) => [m[1], [Number(m[2]), Number(m[3])]]));
-for (const [id, [k, ok, scene0, wraps, share, why, waved]] of Object.entries(sizes)) {
+for (const [id, [k, ok, scene0, wraps, share, why, waved, columns]] of Object.entries(sizes)) {
   const where = `${scene0} (${startOf[id].map((t) => t.toFixed(0)).join("-")} s)`;
   if (!ok) fail(`${where}: too much for one screen even at the smallest size; split it or cut it (${why})`);
   if (ok && k < 1 && share < 1 && id !== `b${boardCount}`) console.log(`note: ${where}: small text (${Math.round(44 * k)}px); with fewer words, or a second board, it would match the others`);
   if (wraps) fail(`${where}: the heading runs onto a second line; shorten it`);
   if (share < 0.34 && startOf[id][1] - startOf[id][0] > 9) fail(`${where}: a mostly empty screen for ${(startOf[id][1] - startOf[id][0]).toFixed(0)} seconds; add to it, or put it on the board before or after`);
+  if (columns) final = final.replace(new RegExp(`(id="${id}"[\\s\\S]*?class="qgrid" style="grid-template-columns:)[^"]*`), `$1${columns}`);
   final = final.replace(new RegExp(`(id="${id}"[\\s\\S]*?class="(?:body|qgrid)"(?: style=")?)`), (m) => (m.endsWith('style="') ? `${m}--k:${k};` : m.replace(/class="(body|qgrid)"$/, `class="$1${waved}" style="--k:${k}"`)));
 }
 if (nextSize < 44) final = final.replace(/(<div class="next">[\s\S]*?)(?=<div class="footer">)/, (part) => part.replaceAll("font-size:44px", `font-size:${nextSize}px`));
