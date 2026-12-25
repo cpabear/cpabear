@@ -507,123 +507,146 @@ And an old error changes the
 opening balance, net of tax.
 
 113
-00:06:49,851 --> 00:06:50,880
+00:06:49,851 --> 00:06:50,885
 Now you try one.
 
 114
-00:06:50,880 --> 00:06:53,280
-This question is from the book.
+00:06:50,885 --> 00:06:55,365
+This question is from the book,
+and there's nothing to add up.
 
 115
-00:06:53,520 --> 00:06:54,560
-Kodiak Corp.
+00:06:55,605 --> 00:06:58,208
+Bear Co. does four things in Year 2,
 
 116
-00:06:54,560 --> 00:07:01,040
-starts the year with $1,200,000
-of equity, and six things happen.
+00:06:58,208 --> 00:07:01,845
+and only one of them
+brings total equity down.
 
 117
-00:07:01,040 --> 00:07:03,040
-What's the total at the end?
+00:07:02,085 --> 00:07:05,765
+Picture a row on the grid for
+each one, and look at the total.
 
 118
-00:07:03,200 --> 00:07:07,920
-Before you add, ask whether each
-one changes the total at all.
-
-119
-00:07:07,920 --> 00:07:10,316
+00:07:05,925 --> 00:07:08,299
 Stop the video here, and work it out.
 
+119
+00:07:16,999 --> 00:07:19,319
+Let's fill in a row for each one.
+
 120
-00:07:19,016 --> 00:07:21,256
-Let's fill in the total column.
+00:07:19,319 --> 00:07:23,959
+The stock dividend is 40% this
+time, but it works the same way.
 
 121
-00:07:21,256 --> 00:07:24,776
-Start with $1,200,000.
+00:07:23,959 --> 00:07:28,159
+It moves an amount out of retained
+earnings and into the stock accounts,
 
 122
-00:07:24,936 --> 00:07:28,696
-Net income adds $250,000.
+00:07:28,159 --> 00:07:30,279
+so the total is zero.
 
 123
-00:07:28,696 --> 00:07:33,176
-The other comprehensive
-loss takes away $15,000.
+00:07:30,279 --> 00:07:34,039
+The split changes the number
+of shares, and nothing else.
 
 124
-00:07:33,176 --> 00:07:36,536
-The stock issued adds $90,000.
+00:07:34,199 --> 00:07:36,666
+The cash dividend was declared in Year 1,
 
 125
-00:07:36,536 --> 00:07:41,016
-The dividends take away all
-$70,000 that was declared.
+00:07:36,666 --> 00:07:39,319
+so that's when it came out of equity.
 
 126
-00:07:41,016 --> 00:07:43,576
-The stock dividend adds up to zero.
+00:07:39,319 --> 00:07:42,759
+Paying it in Year 2 only
+settles a liability.
 
 127
-00:07:43,576 --> 00:07:47,776
-And the treasury stock takes away $35,000.
+00:07:42,999 --> 00:07:44,679
+That leaves the land.
 
 128
-00:07:47,776 --> 00:07:51,816
-That's $1,420,000.
+00:07:44,679 --> 00:07:47,707
+Bear will give it to its
+stockholders instead of cash,
 
 129
-00:07:51,816 --> 00:07:53,736
-Now the wrong answers.
+00:07:47,707 --> 00:07:50,279
+and that's called a property dividend.
 
 130
-00:07:53,736 --> 00:08:01,016
-$1,360,000 subtracts the stock dividend,
-but that money never left equity.
+00:07:50,279 --> 00:07:53,519
+It still comes out of retained
+earnings on the day it's declared,
 
 131
-00:08:01,016 --> 00:08:06,536
-$1,435,000 forgets the loss in OCI.
+00:07:53,519 --> 00:07:55,319
+so the total goes down.
 
 132
-00:08:06,536 --> 00:08:13,016
-And $1,440,000 subtracts only
-the $50,000 that was paid.
+00:07:55,639 --> 00:07:57,159
+Here are the choices.
 
 133
-00:08:13,016 --> 00:08:16,672
-The $20,000 that Kodiak
-still owes is a liability,
+00:07:57,159 --> 00:08:01,479
+The stock dividend is a trap if you
+only look at retained earnings.
 
 134
-00:08:16,672 --> 00:08:19,223
-so it's already out of equity.
+00:08:01,479 --> 00:08:04,519
+That goes down, but total equity doesn't.
 
 135
-00:08:19,923 --> 00:08:22,563
-That's the statement of changes in equity.
+00:08:04,519 --> 00:08:08,839
+The split changes the shares
+and the par, not the dollars.
 
 136
-00:08:22,563 --> 00:08:25,539
-The full chapter is free on cpabear.com,
+00:08:08,839 --> 00:08:13,239
+Paying the cash dividend is the
+right idea in the wrong year.
 
 137
-00:08:25,539 --> 00:08:30,443
+00:08:13,239 --> 00:08:16,839
+And declaring the property
+dividend is the answer.
+
+138
+00:08:16,839 --> 00:08:20,554
+Cash or land, the date that
+counts is the declaration.
+
+139
+00:08:21,254 --> 00:08:23,894
+That's the statement of changes in equity.
+
+140
+00:08:23,894 --> 00:08:26,871
+The full chapter is free on cpabear.com,
+
+141
+00:08:26,871 --> 00:08:31,774
 along with practice questions and
 a simulation on this exact skill.
 
-138
-00:08:30,443 --> 00:08:34,674
+142
+00:08:31,774 --> 00:08:36,006
 In the next video, we'll start
 on the statement of cash flows,
 
-139
-00:08:34,674 --> 00:08:39,523
+143
+00:08:36,006 --> 00:08:40,854
 with one question for every dollar:
 operating, investing, or financing?
 
-140
-00:08:39,523 --> 00:08:40,596
+144
+00:08:40,854 --> 00:08:41,928
 See you there.

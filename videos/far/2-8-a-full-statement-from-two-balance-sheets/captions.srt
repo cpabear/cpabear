@@ -560,125 +560,137 @@ And at the end, it has to
 equal the change in cash.
 
 128
-00:07:15,240 --> 00:07:16,277
+00:07:15,240 --> 00:07:16,751
 Now you try one.
 
 129
-00:07:16,277 --> 00:07:18,677
+00:07:16,751 --> 00:07:18,911
 This question is from the book.
 
 130
-00:07:18,917 --> 00:07:19,837
-Kodiak Corp.
+00:07:18,911 --> 00:07:23,711
+Polar Inc. sold some equipment,
+and you want the gain or the loss.
 
 131
-00:07:19,837 --> 00:07:22,757
-sells its old delivery trucks at a loss.
+00:07:23,711 --> 00:07:25,002
+One number is missing,
 
 132
-00:07:22,757 --> 00:07:26,431
-You need two numbers: the
-adjustment to net income,
+00:07:25,002 --> 00:07:28,511
+so start by drawing the T
+account that it's hiding in.
 
 133
-00:07:26,431 --> 00:07:28,597
-and the investing inflow.
-
-134
-00:07:28,837 --> 00:07:34,117
-This time it's a loss and not a gain,
-so think about which way it goes.
-
-135
-00:07:34,277 --> 00:07:36,729
+00:07:28,511 --> 00:07:30,856
 Stop the video here, and work it out.
 
+134
+00:07:39,556 --> 00:07:44,046
+The missing number is the depreciation
+on the equipment that was sold.
+
+135
+00:07:44,046 --> 00:07:47,366
+So draw accumulated depreciation.
+
 136
-00:07:45,429 --> 00:07:46,926
-Here's how it works.
+00:07:47,366 --> 00:07:54,566
+It starts at $960,000, and this
+year's expense adds $180,000.
 
 137
-00:07:46,926 --> 00:07:53,966
-The trucks were carried at $22,000,
-and Kodiak sold them for $16,000.
+00:07:54,566 --> 00:07:58,486
+But it ends at only $990,000.
 
 138
-00:07:53,966 --> 00:07:56,526
-That's a $6,000 loss.
+00:07:58,486 --> 00:08:00,486
+So something came out.
 
 139
-00:07:56,526 --> 00:08:01,046
-The loss brought net income down,
-but it didn't use any cash.
+00:08:00,486 --> 00:08:06,966
+Add the first two, take away the
+ending balance, and that's $150,000.
 
 140
-00:08:01,046 --> 00:08:03,566
-So in operating, add it back.
+00:08:06,966 --> 00:08:08,246
+Now the sale.
 
 141
-00:08:03,566 --> 00:08:09,006
-The cash that came in was $16,000,
-and that's the investing inflow.
+00:08:08,246 --> 00:08:11,366
+The equipment cost $200,000.
 
 142
-00:08:09,006 --> 00:08:13,726
-So the answer is $6,000, and $16,000.
+00:08:11,366 --> 00:08:16,726
+Take off the $150,000, and
+it was carried at $50,000.
 
 143
-00:08:14,286 --> 00:08:15,806
-Now the wrong ones.
+00:08:16,726 --> 00:08:23,766
+Polar sold it for $65,000, so
+there's a gain of $15,000.
 
 144
-00:08:15,806 --> 00:08:19,566
-The first one subtracts the
-loss, as if it were a gain.
+00:08:23,766 --> 00:08:25,606
+Now the wrong answers.
 
 145
-00:08:19,566 --> 00:08:25,486
-The second one forgets the adjustment,
-so operating is $6,000 too low.
+00:08:25,606 --> 00:08:30,123
+A loss of $135,000 compares
+the cash with the full cost,
 
 146
-00:08:25,486 --> 00:08:29,261
-And the last one reports
-the carrying amount,
+00:08:30,123 --> 00:08:33,926
+as if the equipment had
+never been depreciated.
 
 147
-00:08:29,261 --> 00:08:31,886
-but nobody paid Kodiak $22,000.
+00:08:33,926 --> 00:08:38,886
+A loss of $105,000 takes off $30,000.
 
 148
-00:08:31,886 --> 00:08:35,326
-What about the $90,000
-it spent on new trucks?
+00:08:38,886 --> 00:08:42,486
+That's how much the account
+changed, not what came out of it.
 
 149
-00:08:35,326 --> 00:08:36,796
-That's a line of its own.
+00:08:42,486 --> 00:08:47,286
+It's the same mistake as saying
+that Sun Bear spent $80,000.
 
 150
-00:08:37,496 --> 00:08:40,182
-That's a full statement of cash flows.
+00:08:47,286 --> 00:08:53,526
+And a gain of $45,000 takes
+off the $180,000 of expense.
 
 151
-00:08:40,182 --> 00:08:43,173
-The full chapter is free on cpabear.com,
+00:08:53,526 --> 00:08:57,883
+But that's this year's depreciation
+on everything Polar owns.
 
 152
-00:08:43,173 --> 00:08:48,342
+00:08:58,583 --> 00:09:01,269
+That's a full statement of cash flows.
+
+153
+00:09:01,269 --> 00:09:04,261
+The full chapter is free on cpabear.com,
+
+154
+00:09:04,261 --> 00:09:09,429
 along with practice questions and
 a simulation on this exact skill.
 
-153
-00:08:48,342 --> 00:08:51,974
+155
+00:09:09,429 --> 00:09:13,061
 In the next video, we'll do the
 operating section the other way,
 
-154
-00:08:51,974 --> 00:08:56,022
+156
+00:09:13,061 --> 00:09:17,109
 with the direct method, and see what
 has to be disclosed along with it.
 
-155
-00:08:56,022 --> 00:08:57,056
+157
+00:09:17,109 --> 00:09:18,143
 See you there.

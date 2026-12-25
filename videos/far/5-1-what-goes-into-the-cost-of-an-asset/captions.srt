@@ -589,113 +589,142 @@ and a cost that keeps it
 the same is an expense.
 
 132
-00:07:37,646 --> 00:07:39,643
+00:07:37,646 --> 00:07:39,966
 Now you try one from the book.
 
 133
-00:07:39,963 --> 00:07:45,323
-Bear Co. bought a site for a new
-factory, and here are eight amounts.
+00:07:39,966 --> 00:07:43,724
+Grizzly Inc. has four charges
+sitting in its repairs expense,
 
 134
-00:07:45,323 --> 00:07:48,203
-You only want the ones
-that belong to the land.
+00:07:43,724 --> 00:07:46,366
+and one of them doesn't belong there.
 
 135
-00:07:48,363 --> 00:07:50,738
-Stop the video here, and work it out.
+00:07:46,526 --> 00:07:50,766
+For each one, ask what's better
+after the work than before it.
 
 136
-00:07:59,438 --> 00:08:02,871
-Start with the price, $400,000.
+00:07:50,926 --> 00:07:53,478
+Stop the video here, and work it out.
 
 137
-00:08:02,871 --> 00:08:07,191
-Add $6,000 for the title
-insurance and the legal fees.
+00:08:02,178 --> 00:08:06,714
+Look for a longer life, more
+capacity, or more efficiency.
 
 138
-00:08:07,191 --> 00:08:10,871
-Add the seller's back taxes, $9,000.
+00:08:06,954 --> 00:08:11,034
+Cleaning and oiling the ovens every
+year doesn't add any of those.
 
 139
-00:08:10,871 --> 00:08:15,963
-Razing the old building
-cost $30,000, but Bear
+00:08:11,034 --> 00:08:12,634
+It just keeps them running.
 
 140
-00:08:15,963 --> 00:08:19,671
-got $5,000 back, so add $25,000.
+00:08:12,874 --> 00:08:15,754
+New belts go on when
+the old ones wear out.
 
 141
-00:08:19,671 --> 00:08:22,911
-Grading and draining, $12,000.
+00:08:15,754 --> 00:08:19,194
+The mixers work the way
+they did before, no better.
 
 142
-00:08:22,911 --> 00:08:26,391
-That's $452,000.
+00:08:19,194 --> 00:08:21,514
+And the warehouse gets a coat of paint.
 
 143
-00:08:26,391 --> 00:08:28,751
-The architect's fees
-belong to the building,
+00:08:21,514 --> 00:08:24,554
+It's no bigger, and it
+won't last any longer.
 
 144
-00:08:28,751 --> 00:08:31,351
-and the parking lot is a land improvement.
+00:08:24,874 --> 00:08:28,474
+But the overhaul gives
+the oven four more years.
 
 145
-00:08:31,991 --> 00:08:33,911
-Now the wrong answers.
+00:08:28,474 --> 00:08:30,474
+So that's an asset.
 
 146
-00:08:33,911 --> 00:08:40,871
-$457,000 forgets the $5,000 that
-Bear got for the salvaged materials.
+00:08:30,474 --> 00:08:33,134
+Grizzly should take the
+overhaul out of expense,
 
 147
-00:08:40,871 --> 00:08:45,911
-$477,000 puts the architect's
-fees in the land.
+00:08:33,134 --> 00:08:35,514
+and put it in the cost of the oven.
 
 148
-00:08:45,911 --> 00:08:50,471
-And $497,000 puts the
-parking lot in there.
+00:08:35,514 --> 00:08:39,314
+Then it's depreciated over
+the years that are left.
 
 149
-00:08:50,471 --> 00:08:55,118
-That one matters, because in the land
-account, it'd never be depreciated.
+00:08:39,434 --> 00:08:41,514
+Now the wrong answers.
 
 150
-00:08:55,818 --> 00:08:58,253
+00:08:41,514 --> 00:08:45,514
+Cleaning is routine maintenance,
+and it comes around every year.
+
+151
+00:08:45,674 --> 00:08:49,194
+The belts can fool you, because
+Grizzly bought something new.
+
+152
+00:08:49,194 --> 00:08:53,514
+But replacing a worn part on
+schedule is an ordinary repair.
+
+153
+00:08:53,674 --> 00:08:55,891
+And paint makes the place look better,
+
+154
+00:08:55,891 --> 00:08:58,394
+but looking better isn't on the list.
+
+155
+00:08:58,554 --> 00:09:02,711
+All three of those stay in expense,
+right where Grizzly had them.
+
+156
+00:09:03,411 --> 00:09:05,846
 So that's what goes into
 the cost of an asset.
 
-151
-00:08:58,253 --> 00:09:01,284
+157
+00:09:05,846 --> 00:09:08,877
 The full chapter is free on cpabear.com,
 
-152
-00:09:01,284 --> 00:09:04,765
+158
+00:09:08,877 --> 00:09:12,358
 along with practice
 questions and simulations.
 
-153
-00:09:04,765 --> 00:09:07,531
+159
+00:09:12,358 --> 00:09:15,124
 There's one more cost that can go in,
 
-154
-00:09:07,531 --> 00:09:13,085
+160
+00:09:15,124 --> 00:09:20,678
 if a company builds the asset itself:
 the interest it pays along the way.
 
-155
-00:09:13,085 --> 00:09:14,525
+161
+00:09:20,678 --> 00:09:22,118
 That's the next video.
 
-156
-00:09:14,525 --> 00:09:15,521
+162
+00:09:22,118 --> 00:09:23,114
 See you there.

@@ -126,6 +126,10 @@ const px = (n) => `${Math.round(n * 10) / 10}px`;
 const TICK = '<path d="M20 6 9 17l-5-5" />';
 const CROSS = '<path d="M18 6 6 18M6 6l12 12" />';
 const WARN = '<path d="M12 5v8M12 18.5h.01" />';
+// The letters of the answer choices, drawn rather than typed: Inter at 600, each moved by eye-weight (three fifths of the way
+// from the middle of its ink to its center of mass), since a D or a B set by its own spacing looks too far left in a circle.
+const LETTERS = ["M31.7 68.8 45.4 29.5H54.4L68.4 68.8H60.6L53.7 48.4Q52.6 45.3 51.5 41.3Q50.4 37.3 49.1 32.2H50.5Q49.2 37.3 48.2 41.3Q47.1 45.4 46.1 48.4L39.4 68.8ZM39.7 59.1V53.4H60.4V59.1Z", "M36.3 69.6V30.3H51.3Q55.6 30.3 58.4 31.6Q61.2 33 62.6 35.3Q64 37.6 64 40.5Q64 42.9 63.1 44.6Q62.1 46.3 60.6 47.3Q59 48.4 57.1 48.9V49.2Q59.2 49.3 61.1 50.5Q63 51.7 64.3 53.8Q65.5 55.9 65.5 58.9Q65.5 61.9 64 64.3Q62.6 66.8 59.6 68.2Q56.6 69.6 52.1 69.6ZM43.3 63.7H51Q54.9 63.7 56.6 62.2Q58.4 60.7 58.4 58.3Q58.4 56.6 57.5 55.2Q56.6 53.8 55 52.9Q53.4 52.1 51.2 52.1H43.3ZM43.3 47H50.4Q52.3 47 53.8 46.3Q55.2 45.7 56.1 44.4Q57 43.1 57 41.4Q57 39.1 55.3 37.6Q53.7 36.1 50.6 36.1H43.3Z", "M51.7 70.2Q46.6 70.2 42.5 67.8Q38.4 65.4 36.1 60.9Q33.8 56.4 33.8 50Q33.8 43.7 36.1 39.2Q38.5 34.6 42.5 32.2Q46.6 29.8 51.7 29.8Q54.9 29.8 57.8 30.8Q60.6 31.7 62.8 33.4Q65 35.2 66.4 37.7Q67.8 40.2 68.3 43.4H61.2Q60.9 41.7 60 40.3Q59.2 39 57.9 38Q56.7 37.1 55.2 36.6Q53.6 36.1 51.8 36.1Q48.6 36.1 46.1 37.8Q43.6 39.4 42.2 42.5Q40.8 45.6 40.8 50Q40.8 54.5 42.2 57.6Q43.7 60.7 46.2 62.3Q48.6 63.9 51.8 63.9Q53.6 63.9 55.1 63.4Q56.7 62.9 57.9 62Q59.2 61 60 59.7Q60.9 58.3 61.2 56.6H68.3Q67.9 59.4 66.6 61.9Q65.2 64.3 63.1 66.2Q60.9 68.1 58.1 69.1Q55.2 70.2 51.7 70.2Z", "M48.6 69.7H38.7V63.6H48.3Q52.4 63.6 55.1 62.1Q57.9 60.5 59.3 57.5Q60.7 54.5 60.7 50Q60.7 45.5 59.3 42.5Q57.9 39.5 55.2 38Q52.5 36.5 48.4 36.5H38.5V30.4H48.9Q54.7 30.4 58.9 32.7Q63.1 35.1 65.4 39.5Q67.6 43.9 67.6 50Q67.6 56.1 65.4 60.5Q63.1 64.9 58.9 67.3Q54.6 69.7 48.6 69.7ZM42.4 30.4V69.7H35.3V30.4Z"];
+const letter = (n, on = "", attributes = "") => `<svg class="abc${on}" viewBox="0 0 100 100"${attributes}><circle cx="50" cy="50" r="50"/><path d="${LETTERS[n]}"/></svg>`;
 const symbol = (kind, attributes = "") => `<svg class="mk${kind === "x" ? " x" : kind === "!" ? " w" : ""}" viewBox="0 0 24 24"${attributes}>${kind === "x" ? CROSS : kind === "!" ? WARN : TICK}</svg>`;
 
 const table = (args, items, start, kind) => {
@@ -597,7 +601,7 @@ const BLOCKS = {
       if (!f) return fail(`${scene.id}: no answer line for the choice "${c.plain}"`), "";
       if (f.time === null) fail(`${scene.id}: the answer line for "${c.plain}" needs a cue`);
       const time = f.time ?? t;
-      return `<div class="ans${long ? " long" : ""}"${fx(t + n * 0.06, "fade")}><i class="ring"></i>${symbol(c.right ? "v" : "x", fx(time + 0.05, "pop"))}<b>${c.html}</b>${f.parts[1] ? `<span class="sub"${fx(time + 0.35, "fade")}>${inline(f.parts[1], time)}</span>` : ""}</div>`;
+      return `<div class="ans${long ? " long" : ""}"${fx(t + n * 0.06, "fade")}>${letter(n)}${c.right ? letter(n, " on", fx(time + 0.05, "pop")) : ""}<b>${c.html}</b>${f.parts[1] ? `<span class="sub"${fx(time + 0.35, "fade")}>${inline(f.parts[1], time)}</span>` : ""}</div>`;
     }).join("")}</div>`;
   },
 };
@@ -744,11 +748,12 @@ for (const own of scenes) {
   if (isQuestion(scene.id)) {
     const q = question();
     const long = q.choices.some((x) => x.plain.length > 34);
+    const beside = Math.max(520, Math.round(Math.max(...q.choices.map((x) => x.plain.length)) * 44 * 0.55) + 90); // short choices get the room to stay on one line
     boardStart = c.start;
     if (c.pause === undefined) fail(`${scene.id}: the narration needs [pause 8] after [stop]`);
     boardCount++;
     html = `<div class="board" id="b${boardCount}" data-start-at="${c.start}" data-end-at="${c.end}" data-out="${(c.end - 0.28).toFixed(3)}"><div class="qlabel"${fx(c.start + 0.35, "fade")}><b>${askedIDs.length > 1 ? `Question ${Number(scene.id.slice(8) || 1)} of ${askedIDs.length}` : "Practice question"}</b><span>${q.id}</span></div>
-      <div class="qgrid" style="grid-template-columns:${long ? "1fr 1fr" : "1040px 1fr"}"><div class="stem"${fx(c.start + 0.45)}>${q.stem}</div><div class="qright"><div class="choices${long ? "" : " short"}"${fx(c.start + 0.7)}>${q.choices.map((x) => `<div><i></i><span>${x.html}</span></div>`).join("")}</div>
+      <div class="qgrid" style="grid-template-columns:${long || beside > 780 ? "1fr 1fr" : `1fr ${beside}px`}"><div class="stem"${fx(c.start + 0.45)}>${q.stem}</div><div class="qright"><div class="choices${long ? "" : " short"}"${fx(c.start + 0.7)}>${q.choices.map((x, n) => `<div>${letter(n)}<span>${x.html}</span></div>`).join("")}</div>
       ${countdown()}</div></div></div>`;
   } else {
     const boards = [];

@@ -545,140 +545,145 @@ but you have to buy it back for the
 same price or more, it's still yours.
 
 121
-00:06:41,270 --> 00:06:43,263
+00:06:41,270 --> 00:06:43,590
 Now you try one from the book.
 
 122
-00:06:43,263 --> 00:06:47,303
-It has a count, and four
-shipments that the count missed.
+00:06:43,590 --> 00:06:45,910
+There's nothing on the road this time.
 
 123
-00:06:47,303 --> 00:06:51,503
-For each one, ask whose
-it is, not where it is.
+00:06:45,910 --> 00:06:49,746
+All four groups of goods are
+sitting in Panda's own warehouse,
 
 124
-00:06:51,503 --> 00:06:53,823
-And read the first sentence twice.
+00:06:49,746 --> 00:06:53,190
+but only one of them belongs
+in Panda's inventory.
 
 125
-00:06:53,823 --> 00:06:56,178
+00:06:53,430 --> 00:06:55,963
 Stop the video here, and work it out.
 
 126
-00:07:04,878 --> 00:07:08,791
-Start with the count, $500,000.
+00:07:04,663 --> 00:07:09,041
+A count would pick up all four,
+because they're all in the building.
 
 127
-00:07:08,791 --> 00:07:13,828
-That first sentence says that
-$35,000 of it is on consignment from
+00:07:09,041 --> 00:07:11,161
+So ask two questions.
 
 128
-00:07:13,828 --> 00:07:15,111
-another company.
+00:07:11,161 --> 00:07:14,201
+First, does somebody else own the goods?
 
 129
-00:07:15,111 --> 00:07:18,951
-Bear is only the
-consignee, so take it out.
+00:07:14,201 --> 00:07:17,401
+If so, they come out, wherever they are.
 
 130
-00:07:18,951 --> 00:07:22,679
-The $40,000 it bought
-FOB shipping point left
+00:07:17,401 --> 00:07:22,041
+Second, has Panda billed a
+customer, and held on to the goods?
 
 131
-00:07:22,679 --> 00:07:25,511
-on December 29, so it's Bear's.
+00:07:22,041 --> 00:07:24,361
+Then check the four conditions.
 
 132
-00:07:25,511 --> 00:07:26,471
-Add it.
+00:07:24,361 --> 00:07:27,521
+If they're all true, the
+goods are the customer's.
 
 133
-00:07:26,471 --> 00:07:31,496
-The $25,000 it bought FOB destination
-didn't arrive until January,
+00:07:27,521 --> 00:07:30,921
+If not, they're still
+in Panda's inventory.
 
 134
-00:07:31,496 --> 00:07:33,991
-so it's still the supplier's.
+00:07:30,921 --> 00:07:33,001
+Now take the choices in order.
 
 135
-00:07:33,991 --> 00:07:35,191
-Nothing to add.
+00:07:33,001 --> 00:07:36,294
+The first group is billed
+at the customer's request,
 
 136
-00:07:35,191 --> 00:07:39,991
-The $18,000 it sold FOB destination
-hasn't been delivered yet,
+00:07:36,294 --> 00:07:38,881
+set aside in its name, and ready to ship.
 
 137
-00:07:39,991 --> 00:07:41,991
-so it's still Bear's.
+00:07:38,881 --> 00:07:43,641
+That's a good bill-and-hold sale, so
+those goods belong to the customer.
 
 138
-00:07:41,991 --> 00:07:47,191
-And the $12,000 at the retailer hasn't
-been sold, so that's Bear's, too.
+00:07:43,641 --> 00:07:48,281
+The second group is on consignment,
+and Panda is only the consignee.
 
 139
-00:07:47,351 --> 00:07:51,511
-That comes to $535,000.
+00:07:48,281 --> 00:07:50,801
+Those belong to the other manufacturer.
 
 140
-00:07:51,511 --> 00:07:53,271
-Now the wrong answers.
+00:07:50,801 --> 00:07:53,321
+The third group came back for repairs.
 
 141
-00:07:53,271 --> 00:07:55,831
-Each one is missing one item.
+00:07:53,321 --> 00:07:57,374
+The customer bought those goods, and
+it's getting them back in January,
 
 142
-00:07:55,831 --> 00:08:00,711
-$495,000 leaves out the
-goods on their way in.
+00:07:57,374 --> 00:07:59,481
+so they were never Panda's to count.
 
 143
-00:08:00,711 --> 00:08:05,831
-$517,000 leaves out the goods
-on their way to a customer.
+00:07:59,481 --> 00:08:01,241
+That leaves the last one.
 
 144
-00:08:05,831 --> 00:08:10,951
-And $523,000 leaves out
-the goods at the retailer.
+00:08:01,241 --> 00:08:04,022
+These were billed at the
+customer's request, too,
 
 145
-00:08:10,951 --> 00:08:15,595
-So go through the list one line at a
-time, and give every line an answer,
+00:08:04,022 --> 00:08:07,161
+but Panda can still use them
+for somebody else's order.
 
 146
-00:08:15,595 --> 00:08:17,815
-even when the answer is zero.
+00:08:07,161 --> 00:08:11,081
+So the customer doesn't control
+them yet, and Panda does.
 
 147
-00:08:18,515 --> 00:08:21,075
-So that's whose inventory it is.
+00:08:11,081 --> 00:08:13,360
+One condition fails, and that's enough.
 
 148
-00:08:21,075 --> 00:08:25,770
+00:08:14,060 --> 00:08:16,620
+So that's whose inventory it is.
+
+149
+00:08:16,620 --> 00:08:21,315
 The full chapter is free on cpabear.com,
 along with practice questions,
 
-149
-00:08:25,770 --> 00:08:30,915
+150
+00:08:21,315 --> 00:08:26,460
 and a simulation with a year-end count
 to fix, trucks on the road and all.
 
-150
-00:08:30,915 --> 00:08:36,115
+151
+00:08:26,460 --> 00:08:31,660
 In the next video, we know what's
 ours, so we'll work out what it cost.
 
-151
-00:08:36,115 --> 00:08:37,161
+152
+00:08:31,660 --> 00:08:32,706
 See you there.

@@ -563,133 +563,147 @@ continuing operations, net of tax.
 And split the earlier years the same way.
 
 127
-00:07:15,333 --> 00:07:16,920
+00:07:15,333 --> 00:07:16,853
 Now you try one.
 
 128
-00:07:16,920 --> 00:07:18,840
+00:07:16,853 --> 00:07:18,773
 This question is from the book.
 
 129
-00:07:19,080 --> 00:07:22,200
-Bear Co. is selling its
-restaurant division.
+00:07:19,013 --> 00:07:21,809
+Grizzly Inc. is selling
+its printing division,
 
 130
-00:07:22,200 --> 00:07:26,375
-You have an operating loss, a
-carrying amount, a fair value,
+00:07:21,809 --> 00:07:24,133
+and there's nothing to compute.
 
 131
-00:07:26,375 --> 00:07:28,280
-and the costs to sell.
+00:07:24,133 --> 00:07:28,773
+You have four costs, and only one of
+them has to go with the division.
 
 132
-00:07:28,440 --> 00:07:32,920
-What's the loss from discontinued
-operations, net of tax?
+00:07:28,933 --> 00:07:32,293
+Watch the dates, and
+watch the word "must".
 
 133
-00:07:32,920 --> 00:07:35,880
-There's one number in
-there that you don't need.
-
-134
-00:07:35,880 --> 00:07:38,215
+00:07:32,293 --> 00:07:34,634
 Stop the video here, and work it out.
 
+134
+00:07:43,334 --> 00:07:45,779
+Let's put the costs on a timeline.
+
 135
-00:07:46,915 --> 00:07:48,747
-Start with the write-down.
+00:07:45,779 --> 00:07:49,139
+The division was held
+for sale on August 1.
 
 136
-00:07:48,747 --> 00:07:53,307
-Fair value is $1,350,000.
+00:07:49,139 --> 00:07:55,139
+So its depreciation runs from January
+through July, and there it stops.
 
 137
-00:07:53,307 --> 00:07:59,987
-Take off $50,000 of costs to
-sell, and that's $1,300,000.
+00:07:55,139 --> 00:07:56,899
+Interest doesn't stop.
 
 138
-00:07:59,987 --> 00:08:07,827
-The division is carried at $1,500,000,
-so the impairment loss is $200,000.
+00:07:56,899 --> 00:08:00,309
+If a loan has to be paid back
+when the division is sold,
 
 139
-00:08:07,827 --> 00:08:11,587
-Add the operating loss of $160,000.
+00:08:00,309 --> 00:08:03,939
+its interest goes with the
+division, for the whole year.
 
 140
-00:08:11,587 --> 00:08:15,414
-That's $360,000 before tax.
+00:08:03,939 --> 00:08:07,419
+And head office costs will
+still be there after the sale,
 
 141
-00:08:15,414 --> 00:08:19,947
-The tax benefit is 25% of that, $90,000.
+00:08:07,419 --> 00:08:10,099
+so they stay with the rest of Grizzly.
 
 142
-00:08:19,947 --> 00:08:24,987
-And the loss, net of tax, is $270,000.
+00:08:10,259 --> 00:08:12,099
+Now go down the list.
 
 143
-00:08:24,987 --> 00:08:26,907
-Now the wrong answers.
+00:08:12,099 --> 00:08:13,648
+Head office costs are out,
 
 144
-00:08:26,907 --> 00:08:31,907
-$120,000 is only the
-operating loss, after tax.
+00:08:13,648 --> 00:08:17,139
+even though Grizzly used to
+charge them to the division.
 
 145
-00:08:31,907 --> 00:08:33,787
-It forgets the write-down.
+00:08:17,139 --> 00:08:20,499
+The interest on the loan to
+be repaid is the answer.
 
 146
-00:08:33,787 --> 00:08:38,352
-$232,500 writes the division
-down to fair value,
+00:08:20,499 --> 00:08:23,619
+The depreciation is
+there to test the date.
 
 147
-00:08:38,352 --> 00:08:41,267
-and forgets the costs to sell.
+00:08:23,619 --> 00:08:25,658
+Grizzly has seven months of it,
 
 148
-00:08:41,267 --> 00:08:46,107
-$360,000 is the right
-loss, but before tax.
+00:08:25,658 --> 00:08:28,461
+but the choice asks for
+August to December,
 
 149
-00:08:46,107 --> 00:08:49,147
-And the $900,000 of continuing income?
+00:08:28,461 --> 00:08:30,899
+and there's none after August 1.
 
 150
-00:08:49,147 --> 00:08:50,325
-You didn't need it.
+00:08:30,899 --> 00:08:33,859
+And the bonds have nothing
+to do with the division.
 
 151
-00:08:51,025 --> 00:08:53,185
-That's discontinued operations.
+00:08:33,859 --> 00:08:37,108
+Grizzly is allowed to give
+it a share of that interest,
 
 152
-00:08:53,185 --> 00:08:56,176
-The full chapter is free on cpabear.com,
+00:08:37,108 --> 00:08:40,583
+but it doesn't have to, and
+the question says "must".
 
 153
-00:08:56,176 --> 00:09:00,865
+00:08:41,283 --> 00:08:43,443
+That's discontinued operations.
+
+154
+00:08:43,443 --> 00:08:46,434
+The full chapter is free on cpabear.com,
+
+155
+00:08:46,434 --> 00:08:51,123
 along with practice questions
 and a simulation on this topic.
 
-154
-00:09:00,865 --> 00:09:05,150
+156
+00:08:51,123 --> 00:08:55,408
 In the next video, we'll look at
 gains and losses that skip the income
 
-155
-00:09:05,150 --> 00:09:08,225
+157
+00:08:55,408 --> 00:08:58,483
 statement altogether,
 at least for a while.
 
-156
-00:09:08,225 --> 00:09:09,329
+158
+00:08:58,483 --> 00:08:59,586
 See you there.

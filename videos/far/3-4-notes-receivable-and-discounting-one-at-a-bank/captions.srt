@@ -410,107 +410,133 @@ And if there's recourse, its fair
 value makes the loss larger.
 
 91
-00:05:40,524 --> 00:05:42,518
+00:05:40,524 --> 00:05:42,515
 Now you try one from the book.
 
 92
-00:05:42,518 --> 00:05:47,078
-It's a nine-month note this time, so
+00:05:42,515 --> 00:05:47,315
+It's a six-month note this time, so
 count the months before you start.
 
 93
-00:05:47,078 --> 00:05:49,078
-And watch for the recourse.
+00:05:47,315 --> 00:05:51,040
+There's no recourse, but
+there are two interest rates,
 
 94
-00:05:49,078 --> 00:05:51,718
-Stop the video here, and work it out.
+00:05:51,040 --> 00:05:54,435
+so be sure to use each
+one in the right place.
 
 95
-00:06:00,418 --> 00:06:02,318
-Take the four steps.
+00:05:54,435 --> 00:05:56,815
+Stop the video here, and work it out.
 
 96
-00:06:02,318 --> 00:06:11,198
-Nine months of interest at 8% is $1,800,
-so the maturity value is $31,800.
+00:06:05,515 --> 00:06:07,114
+Take the four steps.
 
 97
-00:06:11,198 --> 00:06:17,798
-The bank takes 10% of that for the
-six months left, which is $1,590.
+00:06:07,114 --> 00:06:10,794
+The note earns 12% a year for six months.
 
 98
-00:06:17,798 --> 00:06:21,918
-The proceeds are $30,210.
+00:06:10,794 --> 00:06:18,554
+That's $3,600 of interest, so
+the maturity value is $63,600.
 
 99
-00:06:21,918 --> 00:06:26,798
-The recourse is a liability
-of $200, so take it off.
+00:06:18,554 --> 00:06:23,594
+Bear goes to the bank on October
+1, so the bank waits four months.
 
 100
-00:06:26,798 --> 00:06:29,819
-And the carrying amount is $30,600,
+00:06:23,594 --> 00:06:30,474
+It takes 9% of the maturity value
+for four months, which is $1,908.
 
 101
-00:06:29,819 --> 00:06:33,758
-the face amount plus
-three months of interest.
+00:06:30,474 --> 00:06:35,114
+The proceeds are $61,692.
 
 102
-00:06:33,758 --> 00:06:37,358
-The loss is $590.
+00:06:35,114 --> 00:06:37,874
+Now compare them with the carrying amount.
 
 103
-00:06:37,358 --> 00:06:39,358
-Now the wrong answers.
+00:06:37,874 --> 00:06:40,474
+That's the $60,000 face amount,
 
 104
-00:06:39,358 --> 00:06:43,038
-$390 forgets the recourse.
+00:06:40,474 --> 00:06:45,274
+plus two months of interest that
+Bear has already earned, $1,200.
 
 105
-00:06:43,038 --> 00:06:48,006
-$500 takes the bank's 10%
-on the $30,000 face amount,
+00:06:45,274 --> 00:06:50,994
+The proceeds are higher, so
+this one's a gain, of $492.
 
 106
-00:06:48,006 --> 00:06:50,478
-not on the maturity value.
+00:06:50,994 --> 00:06:56,714
+It's a gain because the bank wants
+only 9% on a note that pays 12%.
 
 107
-00:06:50,478 --> 00:06:56,238
-And $1,790 adds the recourse
-to the bank's whole charge.
+00:06:56,714 --> 00:06:58,714
+Now the wrong answers.
 
 108
-00:06:56,238 --> 00:06:58,259
-But most of that charge is covered by
+00:06:58,714 --> 00:07:03,598
+$600 takes the bank's 9% on
+the $60,000 face amount,
 
 109
-00:06:58,259 --> 00:07:00,680
-interest that Polar hadn't earned yet.
+00:07:03,598 --> 00:07:06,074
+not on the maturity value.
 
 110
-00:07:01,380 --> 00:07:03,377
-That's notes receivable.
+00:07:06,074 --> 00:07:11,674
+$1,692 compares the proceeds
+with the face amount alone.
 
 111
-00:07:03,377 --> 00:07:08,577
+00:07:11,674 --> 00:07:14,714
+It forgets the interest
+that's already on the books.
+
+112
+00:07:14,714 --> 00:07:19,194
+And $1,908 is the bank's whole charge.
+
+113
+00:07:19,194 --> 00:07:22,548
+But the note still has
+$2,400 of interest to come,
+
+114
+00:07:22,548 --> 00:07:24,856
+and that more than covers it.
+
+115
+00:07:25,556 --> 00:07:27,553
+That's notes receivable.
+
+116
+00:07:27,553 --> 00:07:32,753
 The full chapter is free on cpabear.com,
 along with practice questions.
 
-112
-00:07:08,577 --> 00:07:12,662
+117
+00:07:32,753 --> 00:07:36,838
 In the next video, we'll turn
 to whole groups of receivables,
 
-113
-00:07:12,662 --> 00:07:16,897
+118
+00:07:36,838 --> 00:07:41,073
 and the line in a contract
 that turns a sale into a loan.
 
-114
-00:07:16,897 --> 00:07:17,957
+119
+00:07:41,073 --> 00:07:42,133
 See you there.

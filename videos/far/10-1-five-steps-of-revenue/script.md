@@ -5,6 +5,7 @@ subtitle: With one contract
 bear: far
 strip: Contract | Obligations | Price | Allocate | Recognize
 links: Revenue Recognition: the chapter, practice questions, and simulations
+question: MCQ-FAR-00507
 ---
 
 ## The free phone (hook)
@@ -191,29 +192,28 @@ Here's the whole thing on one screen. [r1] One contract, which passed all five t
 
 ## Your turn (question)
 
-Now you try one. This question is from the book. Panda Industries sells a machine, installs it, and maintains it for two years. The question is how much revenue belongs in Year 1. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one. This question is from the book, and it's about step one. Panda Industries has an agreement to build some equipment. Run each choice past the five tests, and find the one that fails. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Panda Industries: $82,125 in Year 1
-[left 56]
-table | On its own | Share of $90,000 | Year 1
-- @given Machine | $80,000 | @alloc $72,000 | @s5 $72,000
-- @given Installation | 10,000 | @alloc 9,000 | @s5 9,000
-- @given Maintenance | 10,000 | @alloc 9,000 | @maint 1,125
-- (double) Total | @s4 $100,000 | @alloc $90,000 | @sum $82,125
-blocks @maint 24 ;; October 1 | 3 of 24 months in Year 1 | 24 months
-- @maint+1 green 3
+# If collection is not probable, there is no contract
+[left 48]
+table fit The five tests | Still met?
+- @t1 Both sides approve | Yes
+- @t2 Clear rights | Yes
+- @t3 Clear payment terms | Yes
+- @t4 Commercial substance | Yes
+- (hl@t5) @t5 Probable collection | **No**
 [right]
 answers
-- @w1 $81,000 ;; Leaves out three months of maintenance
-- @w2 $81,250 ;; Takes the whole discount off the machine
-- @sum $82,125
-- @w3 $91,250 ;; Skips step 4
+- @t5 Collection of substantially all ...
+- @w1 The customer has not paid ... ;; It is still clear when they will pay
+- @w2 The parties approved ... ;; A spoken yes counts
+- @w3 Part of the price is a bonus ... ;; It changes the price, in step 3
 ```
 
-Let's work it. [given] The contract, the three promises, and the $90,000 price are all given, so steps one to three are done for you. [s4] Step four. The standalone prices add up to $100,000, so each promise gets 90% of its own price. [alloc] That's $72,000 for the machine, $9,000 for the installation, and $9,000 for the maintenance. [s5] Step five. The machine and the installation are finished on October 1, so all of that is Year 1 revenue. [maint] The maintenance runs for 24 months, and only three of them fall in Year 1: October, November, and December. Three twenty-fourths of $9,000 is $1,125. [sum] Add the three amounts, and you get $82,125. Each wrong answer comes from missing one part of that. [w1] $81,000 leaves out the three months of maintenance. [w2] $81,250 takes the whole discount off the machine. [w3] And $91,250 skips step four. It's more than the customer is paying, so it can't be right.
+An agreement has to pass all five tests, so failing any one of them is enough. [t1] Both sides have to approve it. [t2] The rights have to be clear, [t3] and so do the payment terms. [t4] It needs commercial substance. [t5] And collection has to be probable. The last choice says that it isn't, so Panda has no contract yet. If any cash comes in, it's a liability. Now the wrong answers. [w1] Paying after delivery is fine. You can still tell when the customer will pay, and that's all the test asks for. [w2] A spoken agreement is fine, too, as long as both sides are committed to it. [w3] And a bonus for early delivery makes the price uncertain, but you deal with that in step three. It doesn't stop the agreement from being a contract.
 
 ## Where to go next (outro)
 

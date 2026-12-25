@@ -7,7 +7,7 @@
 (() => {
   if (window.MEASURING) return; // build.mjs sizes the boards with everything in its final place
   const FAINT = 0.22;
-  const SECRET = ".hl, mark > i, .struck > i, .mk, .bx, .blocks i, .strip *, .stop, .stop *, .ans .sub, .title, .title *";
+  const SECRET = ".hl, mark > i, .struck > i, .mk, .abc.on, .bx, .blocks i, .strip *, .stop, .stop *, .ans .sub, .title, .title *";
   const tl = gsap.timeline({ paused: true, defaults: { ease: "power3.out" } });
   const enter = {
     rise: (el, t, d) => tl.fromTo(el, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: d || 0.55 }, t),

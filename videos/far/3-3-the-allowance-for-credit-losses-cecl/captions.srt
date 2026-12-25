@@ -450,108 +450,154 @@ to go from the balance
 you have to the balance you need.
 
 101
-00:05:40,092 --> 00:05:42,003
-Now you try one from the book.
+00:05:40,092 --> 00:05:43,932
+Now you try one from the book,
+with no numbers this time.
 
 102
-00:05:42,003 --> 00:05:46,783
-It has everything we just used:
-a beginning balance, write-offs,
+00:05:43,932 --> 00:05:48,684
+It has two parts: when does
+Bear Co. first record a loss,
 
 103
-00:05:46,783 --> 00:05:49,603
-a recovery, and an aging schedule.
+00:05:48,684 --> 00:05:51,052
+and how much of the loss?
 
 104
-00:05:49,603 --> 00:05:51,443
-Draw the account first.
+00:05:51,052 --> 00:05:53,692
+Both parts of your
+answer have to be right.
 
 105
-00:05:51,443 --> 00:05:53,858
+00:05:53,852 --> 00:05:56,296
 Stop the video here, and work it out.
 
 106
-00:06:02,558 --> 00:06:04,385
-Put it all in the account.
+00:06:04,996 --> 00:06:09,422
+Each choice is really a moment
+in the life of one receivable,
 
 107
-00:06:04,385 --> 00:06:07,065
-It opens at $20,000.
+00:06:09,422 --> 00:06:11,353
+so put them on a line.
 
 108
-00:06:07,065 --> 00:06:13,425
-Write-offs take out $26,000,
-and recoveries put back $4,000.
+00:06:11,353 --> 00:06:14,713
+Bear makes a sale, and
+records a receivable.
 
 109
-00:06:13,425 --> 00:06:17,985
-Add those up, and you have
-a debit balance of $2,000.
+00:06:14,713 --> 00:06:19,033
+If the customer doesn't pay
+in 30 days, it's past due.
 
 110
-00:06:17,985 --> 00:06:22,905
-The aging schedule says that
-it has to end at $25,000.
+00:06:19,033 --> 00:06:22,393
+After a while, a loss looks probable.
 
 111
-00:06:22,905 --> 00:06:26,585
-So the expense is $27,000.
+00:06:22,393 --> 00:06:27,353
+And in the end, the customer fails,
+and Bear writes off the account.
 
 112
-00:06:26,585 --> 00:06:32,385
-That's $2,000 to get back
-to zero, and then $25,000.
+00:06:27,353 --> 00:06:30,073
+CECL doesn't wait for any of that.
 
 113
-00:06:32,385 --> 00:06:34,145
-Now the wrong answers.
+00:06:30,073 --> 00:06:31,533
+On the very first day,
 
 114
-00:06:34,385 --> 00:06:38,312
-$22,000 is just the write-offs
-less the recoveries,
+00:06:31,533 --> 00:06:36,233
+Bear records the losses that it expects
+over the receivable's whole life,
 
 115
-00:06:38,312 --> 00:06:41,185
-as if there were no allowance at all.
+00:06:36,233 --> 00:06:39,233
+so they land in the same year as the sale.
 
 116
-00:06:41,185 --> 00:06:45,745
-$25,000 mistakes the ending
-balance for the expense.
+00:06:39,233 --> 00:06:41,113
+So here are the choices.
 
 117
-00:06:45,905 --> 00:06:51,327
-And $31,000 forgets that the
-recoveries went back into the account.
+00:06:41,113 --> 00:06:44,793
+Waiting for a loss to become
+probable was the old rule.
 
 118
-00:06:52,027 --> 00:06:54,387
-That's the allowance for credit losses.
+00:06:44,793 --> 00:06:47,353
+CECL has no such test.
 
 119
-00:06:54,387 --> 00:06:57,171
-The full chapter is free on cpabear.com,
+00:06:47,353 --> 00:06:51,105
+Waiting for the customer to fail
+is the direct write-off method,
 
 120
-00:06:57,171 --> 00:07:01,993
+00:06:51,105 --> 00:06:53,513
+and that puts the loss in the wrong year.
+
+121
+00:06:53,513 --> 00:06:58,606
+The third one has the right amount,
+lifetime losses, but the wrong day.
+
+122
+00:06:58,606 --> 00:07:00,812
+By the time an account is past due,
+
+123
+00:07:00,812 --> 00:07:03,460
+Bear should have recorded a loss already.
+
+124
+00:07:03,460 --> 00:07:07,190
+And that leaves the last one:
+on the day it's recognized,
+
+125
+00:07:07,190 --> 00:07:09,353
+for the losses over its lifetime.
+
+126
+00:07:09,353 --> 00:07:12,793
+Even a receivable that isn't
+due yet gets an allowance.
+
+127
+00:07:12,793 --> 00:07:16,765
+That's why the first row of the
+aging schedule had a 1% rate.
+
+128
+00:07:17,465 --> 00:07:19,825
+That's the allowance for credit losses.
+
+129
+00:07:19,825 --> 00:07:22,610
+The full chapter is free on cpabear.com,
+
+130
+00:07:22,610 --> 00:07:27,432
 along with practice questions and a
 simulation with an aging schedule,
 
-121
-00:07:01,993 --> 00:07:04,107
+131
+00:07:27,432 --> 00:07:29,545
 write-offs, and a recovery.
 
-122
-00:07:04,107 --> 00:07:06,805
+132
+00:07:29,545 --> 00:07:32,244
 In the next video, a
 customer signs a note,
 
-123
-00:07:06,805 --> 00:07:09,867
+133
+00:07:32,244 --> 00:07:35,305
 and Bear takes it to the
 bank before it's due.
 
-124
-00:07:09,867 --> 00:07:10,963
+134
+00:07:35,305 --> 00:07:36,402
 See you there.

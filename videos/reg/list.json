@@ -801,8 +801,23 @@
   },
   {
     "number": "8.2",
+    "title": "Interest and dividends",
+    "folder": "8-2-interest-and-dividends",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Forms 1099 as documents, with each amount carried to its line of the return",
+    "question": "MCQ-REG-00392",
+    "chapter": "Gross Income",
+    "sources": [
+      "/reg/taxation-of-individuals/gross-income#interest",
+      "/reg/taxation-of-individuals/gross-income#bonds-bought-between-interest-dates",
+      "/reg/taxation-of-individuals/gross-income#dividends"
+    ]
+  },
+  {
+    "number": "8.3",
     "title": "Pensions, annuities, and Social Security",
-    "folder": "8-2-pensions-annuities-and-social-security",
+    "folder": "8-3-pensions-annuities-and-social-security",
     "type": "worked problem",
     "minutes": 10,
     "visual": "Each payment as a bar in parts, return of cost and income, then the Social Security steps filled in",
@@ -813,21 +828,6 @@
       "/reg/taxation-of-individuals/gross-income#retirement-income-and-social-security",
       "/reg/taxation-of-individuals/gross-income#annuities-and-the-exclusion-ratio",
       "/reg/taxation-of-individuals/gross-income#exceptions-to-the-10-additional-tax"
-    ]
-  },
-  {
-    "number": "8.3",
-    "title": "Interest and dividends",
-    "folder": "8-3-interest-and-dividends",
-    "type": "worked problem",
-    "minutes": 8,
-    "visual": "Forms 1099 as documents, with each amount carried to its line of the return",
-    "question": "MCQ-REG-00392",
-    "chapter": "Gross Income",
-    "sources": [
-      "/reg/taxation-of-individuals/gross-income#interest",
-      "/reg/taxation-of-individuals/gross-income#bonds-bought-between-interest-dates",
-      "/reg/taxation-of-individuals/gross-income#dividends"
     ]
   },
   {
@@ -848,8 +848,22 @@
   },
   {
     "number": "8.5",
+    "title": "Digital assets",
+    "folder": "8-5-digital-assets",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "One coin's life drawn as steps: earned, held, swapped, and spent, with its basis under it",
+    "question": "MCQ-REG-00403",
+    "chapter": "Gross Income",
+    "sources": [
+      "/reg/taxation-of-individuals/gross-income#digital-assets",
+      "/reg/property-transactions/gains-and-losses#digital-assets"
+    ]
+  },
+  {
+    "number": "8.6",
     "title": "Whose income, and when",
-    "folder": "8-5-whose-income-and-when",
+    "folder": "8-6-whose-income-and-when",
     "type": "lesson",
     "minutes": 9,
     "visual": "A tree with its fruit falling to one taxpayer, then a check on a timeline over New Year's Day",
@@ -863,9 +877,9 @@
     ]
   },
   {
-    "number": "8.6",
+    "number": "8.7",
     "title": "The final return: income in the year of death",
-    "folder": "8-6-income-in-the-year-of-death",
+    "folder": "8-7-income-in-the-year-of-death",
     "type": "worked problem",
     "minutes": 8,
     "visual": "Timeline cut at the date of death, with each receipt sent to the final return or the estate",
@@ -875,20 +889,6 @@
     "sources": [
       "/reg/taxation-of-individuals/gross-income#income-in-the-year-of-death",
       "/reg/taxation-of-individuals/filing-status#joint-returns-in-the-year-a-spouse-dies"
-    ]
-  },
-  {
-    "number": "8.7",
-    "title": "Digital assets",
-    "folder": "8-7-digital-assets",
-    "type": "worked problem",
-    "minutes": 8,
-    "visual": "One coin's life drawn as steps: earned, held, swapped, and spent, with its basis under it",
-    "question": "MCQ-REG-00403",
-    "chapter": "Gross Income",
-    "sources": [
-      "/reg/taxation-of-individuals/gross-income#digital-assets",
-      "/reg/property-transactions/gains-and-losses#digital-assets"
     ]
   },
   {

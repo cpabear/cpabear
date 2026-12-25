@@ -500,118 +500,132 @@ And for the conventional ratio,
 markups go in, and markdowns stay out.
 
 110
-00:07:05,593 --> 00:07:07,589
+00:07:05,593 --> 00:07:07,671
 Now you try one from the book.
 
 111
-00:07:07,589 --> 00:07:11,429
-It's a fire this time, and
-it's Polar's inventory.
+00:07:07,671 --> 00:07:11,831
+It's a store with two columns
+again, cost and retail.
 
 112
-00:07:11,669 --> 00:07:15,888
-Look carefully at how the
-question describes the 25%,
+00:07:12,071 --> 00:07:15,794
+The first sentence tells you which
+version of the method to use,
 
 113
-00:07:15,888 --> 00:07:18,709
-and at exactly what it asks for.
+00:07:15,794 --> 00:07:17,511
+so read that one twice.
 
 114
-00:07:18,709 --> 00:07:21,073
+00:07:17,671 --> 00:07:20,026
 Stop the video here, and work it out.
 
 115
-00:07:29,773 --> 00:07:31,980
-First, find what Polar had.
+00:07:28,726 --> 00:07:33,206
+Polar wants average cost, so
+the markdowns go in the ratio.
 
 116
-00:07:31,980 --> 00:07:37,405
-$80,000 to begin with, and
-$320,000 of purchases,
+00:07:33,206 --> 00:07:36,486
+Start with what it had,
+and add what it bought.
 
 117
-00:07:37,405 --> 00:07:41,180
-less the $6,000 that it sent back.
+00:07:36,486 --> 00:07:41,126
+Then the markups raise the retail
+column, and the markdowns lower it.
 
 118
-00:07:41,180 --> 00:07:45,580
-Freight-in is part of the
-cost, so add $10,000.
+00:07:41,126 --> 00:07:47,766
+That's $234,000 at cost,
+and $360,000 at retail.
 
 119
-00:07:45,580 --> 00:07:48,540
-That's $404,000.
+00:07:47,766 --> 00:07:52,806
+Divide one by the other,
+and cost is 65% of retail.
 
 120
-00:07:48,540 --> 00:07:52,340
-Now, the 25% is a markup on cost.
+00:07:52,806 --> 00:07:55,206
+Now find what's still on the shelves.
 
 121
-00:07:52,340 --> 00:07:57,221
-So divide the $450,000 of sales by 1.25,
+00:07:55,206 --> 00:07:59,606
+The $360,000 already has
+the markdowns taken off,
 
 122
-00:07:57,221 --> 00:08:02,340
-and the cost of what was sold is $360,000.
+00:07:59,606 --> 00:08:03,526
+so just take off the $280,000 of sales.
 
 123
-00:08:02,340 --> 00:08:05,660
-That leaves $44,000 in the building.
+00:08:03,526 --> 00:08:06,806
+That leaves $80,000, at retail.
 
 124
-00:08:05,660 --> 00:08:11,300
-But the question asks what the fire
-destroyed, and $8,000 was saved.
+00:08:06,806 --> 00:08:12,726
+Take 65% of that, and the
+inventory is $52,000 at cost.
 
 125
-00:08:11,300 --> 00:08:15,100
-So the answer is $36,000.
-
-126
-00:08:15,100 --> 00:08:17,020
+00:08:13,366 --> 00:08:15,206
 Now the wrong answers.
 
+126
+00:08:15,206 --> 00:08:21,686
+$44,087 forgets the markups, both
+in the ratio and on the shelves.
+
 127
-00:08:17,020 --> 00:08:20,860
-$42,000 leaves out the purchase returns.
+00:08:21,686 --> 00:08:24,782
+$49,263 is the conventional method,
 
 128
-00:08:20,860 --> 00:08:25,940
-$44,000 is everything that was
-in the building, saved or not.
+00:08:24,782 --> 00:08:28,646
+which leaves the markdowns
+out of the ratio.
 
 129
-00:08:25,940 --> 00:08:31,900
-And $58,500 treats the
-markup as 25% of sales.
+00:08:28,646 --> 00:08:32,646
+It's a real method, but it
+isn't the one that Polar uses.
 
 130
-00:08:31,900 --> 00:08:33,752
-That's the trap from earlier.
+00:08:32,646 --> 00:08:35,060
+And $65,000 has the right ratio,
 
 131
-00:08:34,452 --> 00:08:36,772
-That's how you estimate inventory.
+00:08:35,060 --> 00:08:38,726
+but it never takes the
+markdowns off the shelves.
 
 132
-00:08:36,772 --> 00:08:41,972
+00:08:38,726 --> 00:08:41,212
+They come off whichever version you use.
+
+133
+00:08:41,912 --> 00:08:44,232
+That's how you estimate inventory.
+
+134
+00:08:44,232 --> 00:08:49,432
 The full chapter is free on cpabear.com,
 along with practice questions.
 
-133
-00:08:41,972 --> 00:08:45,262
+135
+00:08:49,432 --> 00:08:52,721
 In the next video, we can
 count the goods again,
 
-134
-00:08:45,262 --> 00:08:47,852
+136
+00:08:52,721 --> 00:08:55,312
 and the count doesn't match the books.
 
-135
-00:08:47,852 --> 00:08:49,252
+137
+00:08:55,312 --> 00:08:56,712
 We'll find out why.
 
-136
-00:08:49,252 --> 00:08:50,262
+138
+00:08:56,712 --> 00:08:57,722
 See you there.

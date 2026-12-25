@@ -440,117 +440,142 @@ it yet, keep looking.
 Don't make up an entry to close the gap.
 
 99
-00:05:45,733 --> 00:05:47,893
+00:05:45,733 --> 00:05:47,718
 Now you try one from the book.
 
 100
-00:05:47,893 --> 00:05:52,453
-Panda has a ledger, a
-subledger, and three mistakes.
+00:05:47,958 --> 00:05:52,118
+Polar Co.'s ledger is higher
+than its subledger this time.
 
 101
-00:05:52,453 --> 00:05:57,093
-For each one, decide which side
-it's on before you touch a number.
+00:05:52,118 --> 00:05:54,438
+You have four possible mistakes.
 
 102
-00:05:57,253 --> 00:05:59,680
-Stop the video here, and work it out.
+00:05:54,438 --> 00:06:00,358
+For each one, ask which record it
+changes, which way, and by how much.
 
 103
-00:06:08,380 --> 00:06:10,380
-Do one side at a time.
+00:06:00,358 --> 00:06:02,719
+Stop the video here, and work it out.
 
 104
-00:06:10,540 --> 00:06:14,460
-The ledger starts at $87,600.
+00:06:11,419 --> 00:06:13,483
+Take them one at a time.
 
 105
-00:06:14,460 --> 00:06:19,044
-A customer paid $2,100, and the
-ledger put it in sales revenue,
+00:06:13,483 --> 00:06:16,283
+A credit memo brings receivables down.
 
 106
-00:06:19,044 --> 00:06:22,380
-so the receivable is still sitting there.
+00:06:16,283 --> 00:06:18,123
+If it only reached the ledger,
 
 107
-00:06:22,380 --> 00:06:23,500
-Take it out.
+00:06:18,123 --> 00:06:22,363
+the ledger would be
+$1,700 lower, not higher.
 
 108
-00:06:23,500 --> 00:06:27,260
-The $1,500 credit memo
-never got to the ledger.
+00:06:22,363 --> 00:06:28,838
+An invoice entered twice makes the
+subledger too high by $850, so again,
 
 109
-00:06:27,260 --> 00:06:28,700
-Take that out, too.
+00:06:28,838 --> 00:06:31,323
+the ledger is the lower one.
 
 110
-00:06:28,700 --> 00:06:31,180
-That's $84,000.
+00:06:31,323 --> 00:06:34,043
+A payment brings receivables down, too.
 
 111
-00:06:31,180 --> 00:06:36,300
-Now check it against the
-subledger, at $84,900.
+00:06:34,043 --> 00:06:39,003
+If it only reached the ledger,
+the ledger would be $850 lower.
 
 112
-00:06:36,300 --> 00:06:40,500
-One invoice is in there
-twice, so take out $900,
+00:06:39,243 --> 00:06:41,003
+That leaves the last one.
 
 113
-00:06:40,500 --> 00:06:43,100
-and you're at $84,000 again.
+00:06:41,003 --> 00:06:45,083
+This credit memo did get
+posted, but as a debit.
 
 114
-00:06:43,660 --> 00:06:45,580
-Now the wrong answers.
+00:06:45,083 --> 00:06:51,483
+The ledger should have gone down
+by $850, and it went up by $850.
 
 115
-00:06:45,580 --> 00:06:52,140
-$83,100 takes the $900 out of the
-ledger, where the invoice was right.
+00:06:51,483 --> 00:06:57,883
+That's off by twice the amount,
+so the ledger is $1,700 too high.
 
 116
-00:06:52,140 --> 00:06:57,580
-$84,900 trusts the subledger,
-duplicate and all.
+00:06:57,883 --> 00:07:00,043
+Now look at the wrong answers again.
 
 117
-00:06:57,580 --> 00:07:02,062
-And $85,500 takes the credit
-memo back from the customer,
+00:07:00,043 --> 00:07:05,403
+The first one is there to tempt you,
+because it has the same $1,700 in it.
 
 118
-00:07:02,062 --> 00:07:04,540
-so that the two records agree.
+00:07:05,403 --> 00:07:08,843
+The size is right, but
+the direction is wrong.
 
 119
-00:07:04,540 --> 00:07:07,197
-They would, and both would be wrong.
+00:07:08,843 --> 00:07:13,643
+The second one changes the subledger,
+and in the wrong direction for us.
 
 120
-00:07:07,897 --> 00:07:12,457
+00:07:13,643 --> 00:07:18,043
+The third one is the wrong way,
+too, and only half the size.
+
+121
+00:07:18,043 --> 00:07:21,483
+So it's the credit memo posted as a debit.
+
+122
+00:07:21,483 --> 00:07:24,845
+When a difference is an even
+number, cut it in half,
+
+123
+00:07:24,845 --> 00:07:27,163
+and look for an item of that size.
+
+124
+00:07:27,163 --> 00:07:29,444
+Somebody may have put
+it on the wrong side.
+
+125
+00:07:30,144 --> 00:07:34,704
 That's the receivables rollforward,
 and that's the end of this unit.
 
-121
-00:07:12,457 --> 00:07:17,737
+126
+00:07:34,704 --> 00:07:39,984
 The full chapter is free on cpabear.com,
 along with practice questions.
 
-122
-00:07:17,737 --> 00:07:20,351
+127
+00:07:39,984 --> 00:07:42,598
 In the next video, we'll
 start on inventory,
 
-123
-00:07:20,351 --> 00:07:22,857
+128
+00:07:42,598 --> 00:07:45,104
 with goods that are still on the truck.
 
-124
-00:07:22,857 --> 00:07:23,880
+129
+00:07:45,104 --> 00:07:46,127
 See you there.

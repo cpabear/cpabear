@@ -469,116 +469,149 @@ moved into cash equivalents,
 it isn't on the statement.
 
 105
-00:05:43,933 --> 00:05:44,962
+00:05:43,933 --> 00:05:45,364
 Now you try one.
 
 106
-00:05:44,962 --> 00:05:47,602
+00:05:45,364 --> 00:05:47,284
 This question is from the book.
 
 107
-00:05:47,602 --> 00:05:50,375
-Polar Co. has seven cash transactions,
+00:05:47,524 --> 00:05:51,201
+Panda Industries gets one check
+from its insurance company,
 
 108
-00:05:50,375 --> 00:05:54,402
-and you want net cash used
-in investing activities.
+00:05:51,201 --> 00:05:53,684
+and it's for two different things.
 
 109
-00:05:54,562 --> 00:05:59,682
-Put each one in a bucket first, and
-then add up only the bucket you need.
+00:05:53,844 --> 00:05:56,564
+Think about what each part replaces.
 
 110
-00:05:59,842 --> 00:06:02,275
+00:05:56,564 --> 00:05:58,913
 Stop the video here, and work it out.
 
 111
-00:06:10,975 --> 00:06:11,818
-Let's sort them.
+00:06:07,613 --> 00:06:11,853
+It's one check, but it doesn't
+have to go in one section.
 
 112
-00:06:11,818 --> 00:06:17,178
-The equipment is investing, $150,000 out.
+00:06:11,853 --> 00:06:14,013
+Ask what each part was for.
 
 113
-00:06:17,178 --> 00:06:22,483
-The land is investing too, and it's
-the $55,000 of cash that counts,
+00:06:14,013 --> 00:06:17,693
+$150,000 replaces inventory.
 
 114
-00:06:22,483 --> 00:06:25,498
-not the $40,000 it was carried at.
+00:06:17,693 --> 00:06:21,013
+Buying and selling that is
+Panda's everyday business,
 
 115
-00:06:25,498 --> 00:06:29,258
-The loan to the supplier is $30,000 out.
+00:06:21,013 --> 00:06:23,133
+so that part is operating.
 
 116
-00:06:29,258 --> 00:06:32,938
-The principal on the note is $20,000 in.
+00:06:23,133 --> 00:06:27,213
+The other $320,000 replaces a warehouse.
 
 117
-00:06:32,938 --> 00:06:35,738
-The interest on that note is operating.
+00:06:27,213 --> 00:06:28,709
+That's a long-term asset,
 
 118
-00:06:35,738 --> 00:06:40,167
-The Treasury bill is due in 60
-days, so it's a cash equivalent,
+00:06:28,709 --> 00:06:33,533
+so it goes where the cash from selling
+the warehouse would go: investing.
 
 119
-00:06:40,167 --> 00:06:42,378
-and it isn't a cash flow.
+00:06:33,533 --> 00:06:36,573
+What about the $260,000?
 
 120
-00:06:42,378 --> 00:06:44,618
-The dividends are financing.
+00:06:36,573 --> 00:06:41,333
+That's what the warehouse was carried
+at, so there's a $60,000 gain.
 
 121
-00:06:44,618 --> 00:06:53,338
-Out goes $180,000, in comes
-$75,000, and that's $105,000 used.
+00:06:41,333 --> 00:06:44,213
+But the statement doesn't
+care about either one.
 
 122
-00:06:53,818 --> 00:06:55,658
-Now the wrong answers.
+00:06:44,213 --> 00:06:49,213
+It shows the cash that
+came in, all $320,000.
 
 123
-00:06:55,658 --> 00:07:01,178
-$102,000 lets the $3,000 of
-interest into investing.
+00:06:49,213 --> 00:06:55,893
+So it's $150,000 operating,
+and $320,000 investing.
 
 124
-00:07:01,178 --> 00:07:05,658
-$120,000 uses the land's carrying amount.
+00:06:55,893 --> 00:06:57,693
+Now the wrong answers.
 
 125
-00:07:05,658 --> 00:07:10,491
-And $130,000 treats the
-Treasury bill as an investment.
+00:06:57,693 --> 00:07:00,510
+The first one puts the
+whole check in investing,
 
 126
-00:07:11,191 --> 00:07:14,551
+00:07:00,510 --> 00:07:02,920
+because the warehouse is the bigger part.
+
+127
+00:07:02,920 --> 00:07:06,704
+The second one splits it, but it
+stops at the carrying amount,
+
+128
+00:07:06,704 --> 00:07:08,200
+and leaves out the gain.
+
+129
+00:07:08,200 --> 00:07:11,293
+And the last one puts
+everything in operating.
+
+130
+00:07:11,293 --> 00:07:13,120
+Operating is the default,
+
+131
+00:07:13,120 --> 00:07:16,813
+but only for cash that isn't
+investing or financing.
+
+132
+00:07:16,813 --> 00:07:18,935
+The warehouse is investing.
+
+133
+00:07:19,635 --> 00:07:22,995
 Now you can put any cash
 flow in the right section.
 
-127
-00:07:14,551 --> 00:07:19,471
+134
+00:07:22,995 --> 00:07:27,915
 The full chapter is free on cpabear.com,
 along with practice questions.
 
-128
-00:07:19,471 --> 00:07:23,589
+135
+00:07:27,915 --> 00:07:32,033
 In the next video, we'll take the
 hardest of the three, operating,
 
-129
-00:07:23,589 --> 00:07:27,111
+136
+00:07:32,033 --> 00:07:35,555
 and get there from net income,
 with the indirect method.
 
-130
-00:07:27,111 --> 00:07:28,115
+137
+00:07:35,555 --> 00:07:36,559
 See you there.

@@ -31,7 +31,7 @@
     "type": "lesson",
     "minutes": 10,
     "visual": "Timeline of cash against the period earned or used",
-    "question": "MCQ-FAR-00894",
+    "question": "MCQ-FAR-00900",
     "simulation": "TBS-FAR-00072",
     "chapter": "Adjusting Journal Entries",
     "sources": [
@@ -85,7 +85,7 @@
     "type": "lesson",
     "minutes": 9,
     "visual": "Cards sorted into current and noncurrent as the rules are stated",
-    "question": "MCQ-FAR-00093",
+    "question": "MCQ-FAR-00314",
     "simulation": "TBS-FAR-00005",
     "chapter": "Balance Sheet",
     "sources": [
@@ -113,7 +113,7 @@
     "type": "worked problem",
     "minutes": 8,
     "visual": "Statement splits in two as a component is sold; net of tax worked",
-    "question": "MCQ-FAR-00053",
+    "question": "MCQ-FAR-01028",
     "simulation": "TBS-FAR-00003",
     "chapter": "Income Statement",
     "sources": [
@@ -127,7 +127,7 @@
     "type": "lesson",
     "minutes": 9,
     "visual": "Two paths from a gain: net income or OCI, then recycling",
-    "question": "MCQ-FAR-00077",
+    "question": "MCQ-FAR-00068",
     "simulation": "TBS-FAR-00004",
     "chapter": "Statement of Comprehensive Income",
     "sources": [
@@ -141,7 +141,7 @@
     "type": "worked problem",
     "minutes": 9,
     "visual": "Grid that fills one transaction at a time",
-    "question": "MCQ-FAR-00136",
+    "question": "MCQ-FAR-01065",
     "simulation": "TBS-FAR-00009",
     "chapter": "Statement of Changes in Stockholders' Equity",
     "sources": [
@@ -155,7 +155,7 @@
     "type": "lesson",
     "minutes": 9,
     "visual": "Three buckets with the tricky items dropped in last",
-    "question": "MCQ-FAR-00111",
+    "question": "MCQ-FAR-01054",
     "chapter": "Statement of Cash Flows",
     "sources": [
       "/far/financial-statement-presentation/statement-of-cash-flows#what-the-statement-explains"
@@ -168,7 +168,7 @@
     "type": "lesson",
     "minutes": 11,
     "visual": "Net income bridge to operating cash, bar by bar",
-    "question": "MCQ-FAR-00116",
+    "question": "MCQ-FAR-01057",
     "simulation": "TBS-FAR-00001",
     "chapter": "Statement of Cash Flows",
     "sources": [
@@ -182,7 +182,7 @@
     "type": "worked problem",
     "minutes": 14,
     "visual": "Spreadsheet with T-accounts for equipment, debt, and retained earnings",
-    "question": "MCQ-FAR-00120",
+    "question": "MCQ-FAR-00986",
     "simulation": "TBS-FAR-00002",
     "chapter": "Statement of Cash Flows",
     "sources": [
@@ -249,7 +249,7 @@
     "type": "lesson",
     "minutes": 7,
     "visual": "Items kept in or pushed out of one cash total",
-    "question": "MCQ-FAR-00175",
+    "question": "MCQ-FAR-01001",
     "simulation": "TBS-FAR-00074",
     "chapter": "Cash and Receivables",
     "sources": [
@@ -263,7 +263,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "Bank side and book side meet in the middle",
-    "question": "MCQ-FAR-00179",
+    "question": "MCQ-FAR-00200",
     "simulation": "TBS-FAR-00021",
     "chapter": "Cash and Receivables",
     "sources": [
@@ -278,7 +278,7 @@
     "type": "worked problem",
     "minutes": 11,
     "visual": "Aging schedule feeding an allowance T-account",
-    "question": "MCQ-FAR-00187",
+    "question": "MCQ-FAR-00185",
     "simulation": "TBS-FAR-00022",
     "chapter": "Cash and Receivables",
     "sources": [
@@ -292,7 +292,7 @@
     "type": "worked problem",
     "minutes": 8,
     "visual": "Timeline: issue, discount date, maturity",
-    "question": "MCQ-FAR-00193",
+    "question": "MCQ-FAR-01108",
     "chapter": "Cash and Receivables",
     "sources": [
       "/far/assets/cash-and-receivables#notes-receivable"
@@ -319,7 +319,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "Rollforward bridge from opening to closing balance",
-    "question": "MCQ-FAR-00904",
+    "question": "MCQ-FAR-00930",
     "chapter": "Reconciliations and Rollforwards",
     "sources": [
       "/far/accounting-basics/reconciliations-and-rollforwards#how-reconciliations-and-rollforwards-work"
@@ -332,7 +332,7 @@
     "type": "lesson",
     "minutes": 7,
     "visual": "A truck between seller and buyer at the cutoff date",
-    "question": "MCQ-FAR-00997",
+    "question": "MCQ-FAR-00210",
     "simulation": "TBS-FAR-00054",
     "chapter": "Inventory",
     "sources": [
@@ -387,7 +387,7 @@
     "type": "worked problem",
     "minutes": 8,
     "visual": "Goods available split into sold and left",
-    "question": "MCQ-FAR-00221",
+    "question": "MCQ-FAR-01122",
     "chapter": "Inventory",
     "sources": [
       "/far/assets/inventory#estimating-ending-inventory"
@@ -400,7 +400,7 @@
     "type": "worked problem",
     "minutes": 9,
     "visual": "Count sheet beside the ledger, each difference traced",
-    "question": "MCQ-FAR-00937",
+    "question": "MCQ-FAR-00935",
     "chapter": "Reconciling Inventory, PP&E, and Payables",
     "sources": [
       "/far/accounting-basics/reconciling-inventory-ppe-and-payables#exercise-3-kodiak-partners-inventory",
@@ -414,7 +414,7 @@
     "type": "lesson",
     "minutes": 9,
     "visual": "Invoice whose lines move to the asset or to expense",
-    "question": "MCQ-FAR-00233",
+    "question": "MCQ-FAR-01483",
     "chapter": "Property, Plant, and Equipment",
     "sources": [
       "/far/assets/property-plant-and-equipment#what-qualifies-as-ppe"
@@ -427,7 +427,7 @@
     "type": "worked problem",
     "minutes": 9,
     "visual": "Spending timeline with weights, avoidable against actual interest",
-    "question": "MCQ-FAR-00236",
+    "question": "MCQ-FAR-01129",
     "simulation": "TBS-FAR-00027",
     "chapter": "Property, Plant, and Equipment",
     "sources": [
@@ -468,7 +468,7 @@
     "type": "worked problem",
     "minutes": 9,
     "visual": "Six-criteria checklist, then the disposal entry built up",
-    "question": "MCQ-FAR-00249",
+    "question": "MCQ-FAR-00250",
     "simulation": "TBS-FAR-00029",
     "chapter": "Property, Plant, and Equipment",
     "sources": [
@@ -495,7 +495,7 @@
     "type": "lesson",
     "minutes": 7,
     "visual": "Flowchart the next videos return to",
-    "question": "MCQ-FAR-00262",
+    "question": "MCQ-FAR-00281",
     "chapter": "Investments",
     "sources": [
       "/far/assets/investments#financial-instruments"
@@ -508,7 +508,7 @@
     "type": "worked problem",
     "minutes": 11,
     "visual": "Fair value line; gains routed to income or OCI; credit loss split out",
-    "question": "MCQ-FAR-00264",
+    "question": "MCQ-FAR-00009",
     "simulation": "TBS-FAR-00055",
     "chapter": "Investments",
     "sources": [
@@ -522,7 +522,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "Amortization table filled a row at a time",
-    "question": "MCQ-FAR-00266",
+    "question": "MCQ-FAR-01142",
     "simulation": "TBS-FAR-00033",
     "chapter": "Investments",
     "sources": [
@@ -536,7 +536,7 @@
     "type": "lesson",
     "minutes": 8,
     "visual": "Decision tree with a price history for each branch",
-    "question": "MCQ-FAR-00272",
+    "question": "MCQ-FAR-01145",
     "simulation": "TBS-FAR-00031",
     "chapter": "Investments",
     "sources": [
@@ -550,7 +550,7 @@
     "type": "worked problem",
     "minutes": 12,
     "visual": "Investment T-account, one event at a time",
-    "question": "MCQ-FAR-00275",
+    "question": "MCQ-FAR-00071",
     "simulation": "TBS-FAR-00032",
     "chapter": "Investments",
     "sources": [
@@ -577,7 +577,7 @@
     "type": "worked problem",
     "minutes": 9,
     "visual": "Project timeline: expense, capitalize, expense",
-    "question": "MCQ-FAR-00299",
+    "question": "MCQ-FAR-00310",
     "simulation": "TBS-FAR-00034",
     "chapter": "Intangible Assets",
     "sources": [
@@ -591,7 +591,7 @@
     "type": "worked problem",
     "minutes": 11,
     "visual": "Pay calendar crossing year-end",
-    "question": "MCQ-FAR-00333",
+    "question": "MCQ-FAR-00327",
     "simulation": "TBS-FAR-00036",
     "chapter": "Current Liabilities",
     "sources": [
@@ -605,7 +605,7 @@
     "type": "worked problem",
     "minutes": 8,
     "visual": "Timeline: communicated, minimum retention period, last day",
-    "question": "MCQ-FAR-00337",
+    "question": "MCQ-FAR-00313",
     "simulation": "TBS-FAR-00065",
     "chapter": "Current Liabilities",
     "sources": [
@@ -619,7 +619,7 @@
     "type": "worked problem",
     "minutes": 9,
     "visual": "Liability climbing by accretion as the asset steps down",
-    "question": "MCQ-FAR-00340",
+    "question": "MCQ-FAR-00373",
     "simulation": "TBS-FAR-00035",
     "chapter": "Current Liabilities",
     "sources": [
@@ -633,7 +633,7 @@
     "type": "lesson",
     "minutes": 9,
     "visual": "Two-by-two: likelihood against whether it can be estimated",
-    "question": "MCQ-FAR-00360",
+    "question": "MCQ-FAR-01201",
     "chapter": "Contingencies",
     "sources": [
       "/far/liabilities/contingencies-and-commitments#three-likelihood-categories"
@@ -646,7 +646,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "Warranty liability T-account over two years",
-    "question": "MCQ-FAR-00398",
+    "question": "MCQ-FAR-01197",
     "simulation": "TBS-FAR-00048",
     "chapter": "Commitments and Warranties",
     "sources": [
@@ -661,7 +661,7 @@
     "type": "worked problem",
     "minutes": 9,
     "visual": "Vendor statement matched to the ledger",
-    "question": "MCQ-FAR-00955",
+    "question": "MCQ-FAR-00965",
     "chapter": "Reconciling Inventory, PP&E, and Payables",
     "sources": [
       "/far/accounting-basics/reconciling-inventory-ppe-and-payables#exercise-5-grizzly-inc-payables-and-accrued-liabilities"
@@ -687,7 +687,7 @@
     "type": "lesson",
     "minutes": 8,
     "visual": "Cash flow timeline folding back to today",
-    "question": "MCQ-FAR-00192",
+    "question": "MCQ-FAR-01217",
     "chapter": "Long-Term Liabilities and Bonds Payable",
     "sources": [
       "/far/liabilities/long-term-liabilities-and-bonds#time-value-of-money-review"
@@ -714,7 +714,7 @@
     "type": "lesson",
     "minutes": 9,
     "visual": "Seesaw of coupon rate against market rate",
-    "question": "MCQ-FAR-00422",
+    "question": "MCQ-FAR-01219",
     "chapter": "Long-Term Liabilities and Bonds Payable",
     "sources": [
       "/far/liabilities/long-term-liabilities-and-bonds#bonds-payable"
@@ -754,7 +754,7 @@
     "type": "lesson",
     "minutes": 11,
     "visual": "Flowchart with the 10% test",
-    "question": "MCQ-FAR-00435",
+    "question": "MCQ-FAR-00432",
     "simulation": "TBS-FAR-00038",
     "chapter": "Long-Term Liabilities and Bonds Payable",
     "sources": [
@@ -768,7 +768,7 @@
     "type": "worked problem",
     "minutes": 7,
     "visual": "Covenant certificate with a pass or fail for each line",
-    "question": "MCQ-FAR-00430",
+    "question": "MCQ-FAR-00857",
     "simulation": "TBS-FAR-00039",
     "chapter": "Long-Term Liabilities and Bonds Payable",
     "sources": [
@@ -808,7 +808,7 @@
     "type": "worked problem",
     "minutes": 8,
     "visual": "Cost method and par value method in parallel",
-    "question": "MCQ-FAR-00461",
+    "question": "MCQ-FAR-00463",
     "simulation": "TBS-FAR-00040",
     "chapter": "Stockholders' Equity",
     "sources": [
@@ -836,7 +836,7 @@
     "type": "worked problem",
     "minutes": 9,
     "visual": "Income allocated in layers: salary, interest, remainder",
-    "question": "MCQ-FAR-00489",
+    "question": "MCQ-FAR-00485",
     "chapter": "Partnership Accounting",
     "sources": [
       "/far/equity/partnerships#capital-accounts-and-taxation"
@@ -863,7 +863,7 @@
     "type": "lesson",
     "minutes": 9,
     "visual": "One phone-and-service contract carried through five panels",
-    "question": "MCQ-FAR-00522",
+    "question": "MCQ-FAR-00507",
     "chapter": "Revenue Recognition",
     "sources": [
       "/far/special-topics-and-transactions/revenue-recognition#step-1-identify-the-contract"
@@ -876,7 +876,7 @@
     "type": "lesson",
     "minutes": 10,
     "visual": "Bundle taken apart; modification flowchart",
-    "question": "MCQ-FAR-00508",
+    "question": "MCQ-FAR-00509",
     "simulation": "TBS-FAR-00057",
     "chapter": "Revenue Recognition",
     "sources": [
@@ -890,7 +890,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "Price tag adjusted one feature at a time",
-    "question": "MCQ-FAR-00510",
+    "question": "MCQ-FAR-00513",
     "simulation": "TBS-FAR-00058",
     "chapter": "Revenue Recognition",
     "sources": [
@@ -945,7 +945,7 @@
     "type": "lesson",
     "minutes": 9,
     "visual": "Who controls the goods? The same picture for each",
-    "question": "MCQ-FAR-00527",
+    "question": "MCQ-FAR-01274",
     "simulation": "TBS-FAR-00049",
     "chapter": "Revenue Recognition",
     "sources": [
@@ -959,7 +959,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "100 units sold, with the expected returns grayed out",
-    "question": "MCQ-FAR-00532",
+    "question": "MCQ-FAR-00545",
     "chapter": "Revenue Recognition",
     "sources": [
       "/far/special-topics-and-transactions/revenue-recognition#warranties"
@@ -998,7 +998,7 @@
     "type": "worked problem",
     "minutes": 9,
     "visual": "Payments sorted in or out, then discounted",
-    "question": "MCQ-FAR-00551",
+    "question": "MCQ-FAR-00562",
     "simulation": "TBS-FAR-00080",
     "chapter": "Lease Accounting",
     "sources": [
@@ -1012,7 +1012,7 @@
     "type": "worked problem",
     "minutes": 9,
     "visual": "Flat cost line with interest and the plug beneath it",
-    "question": "MCQ-FAR-00554",
+    "question": "MCQ-FAR-00566",
     "chapter": "Lease Accounting",
     "sources": [
       "/far/special-topics-and-transactions/lease-accounting#lessee-operating-lease-accounting"
@@ -1062,13 +1062,28 @@
     ]
   },
   {
+    "number": "11.7",
+    "title": "Simulation: index-based rent and a renewal",
+    "folder": "11-7-index-based-rent-and-a-renewal",
+    "type": "simulation",
+    "minutes": 12,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-FAR-00060",
+    "chapter": "Lease Accounting",
+    "sources": [
+      "/far/special-topics-and-transactions/lease-accounting#lease-payments",
+      "/far/special-topics-and-transactions/lease-accounting#lease-term",
+      "/far/special-topics-and-transactions/lease-accounting#short-term-lease-exception"
+    ]
+  },
+  {
     "number": "12.1",
     "title": "Permanent and temporary differences",
     "folder": "12-1-permanent-and-temporary-differences",
     "type": "lesson",
     "minutes": 9,
     "visual": "Book income to taxable income bridge",
-    "question": "MCQ-FAR-00570",
+    "question": "MCQ-FAR-00571",
     "chapter": "Accounting for Income Taxes",
     "sources": [
       "/far/special-topics-and-transactions/accounting-for-income-taxes#why-book-income-and-taxable-income-differ"
@@ -1081,7 +1096,7 @@
     "type": "worked problem",
     "minutes": 11,
     "visual": "Two depreciation curves; the gap is the deferred tax",
-    "question": "MCQ-FAR-00575",
+    "question": "MCQ-FAR-00591",
     "chapter": "Accounting for Income Taxes",
     "sources": [
       "/far/special-topics-and-transactions/accounting-for-income-taxes#dtl-and-dta-calculations"
@@ -1094,7 +1109,7 @@
     "type": "worked problem",
     "minutes": 12,
     "visual": "One worksheet leading to one entry",
-    "question": "MCQ-FAR-00578",
+    "question": "MCQ-FAR-01294",
     "simulation": "TBS-FAR-00079",
     "chapter": "Accounting for Income Taxes",
     "sources": [
@@ -1108,7 +1123,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "Deferred tax asset shrinking for each reason",
-    "question": "MCQ-FAR-00580",
+    "question": "MCQ-FAR-01298",
     "simulation": "TBS-FAR-00046",
     "chapter": "Accounting for Income Taxes",
     "sources": [
@@ -1136,7 +1151,7 @@
     "type": "lesson",
     "minutes": 9,
     "visual": "Timeline: which years change",
-    "question": "MCQ-FAR-00598",
+    "question": "MCQ-FAR-00614",
     "simulation": "TBS-FAR-00041",
     "chapter": "Accounting Changes and Error Corrections",
     "sources": [
@@ -1150,7 +1165,7 @@
     "type": "worked problem",
     "minutes": 12,
     "visual": "Two-year grid with the error traced through income and equity",
-    "question": "MCQ-FAR-00606",
+    "question": "MCQ-FAR-00225",
     "simulation": "TBS-FAR-00042",
     "chapter": "Accounting Changes and Error Corrections",
     "sources": [
@@ -1208,7 +1223,7 @@
     "type": "worked problem",
     "minutes": 11,
     "visual": "Goods moving inside one circle; only outside sales count",
-    "question": "MCQ-FAR-00639",
+    "question": "MCQ-FAR-01329",
     "simulation": "TBS-FAR-00007",
     "chapter": "Consolidated Financial Statements",
     "sources": [
@@ -1222,7 +1237,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "As recorded against as if never sold",
-    "question": "MCQ-FAR-00643",
+    "question": "MCQ-FAR-00642",
     "chapter": "Consolidated Financial Statements",
     "sources": [
       "/far/special-topics-and-transactions/consolidated-financial-statements#intercompany-land-and-depreciable-assets"
@@ -1235,7 +1250,7 @@
     "type": "worked problem",
     "minutes": 8,
     "visual": "Consolidated income split between two owners",
-    "question": "MCQ-FAR-00646",
+    "question": "MCQ-FAR-01324",
     "chapter": "Consolidated Financial Statements",
     "sources": [
       "/far/special-topics-and-transactions/consolidated-financial-statements#noncontrolling-interest-in-net-income"
@@ -1248,7 +1263,7 @@
     "type": "worked problem",
     "minutes": 9,
     "visual": "Exchange rate line with the three dates marked",
-    "question": "MCQ-FAR-00663",
+    "question": "MCQ-FAR-00672",
     "simulation": "TBS-FAR-00073",
     "chapter": "Foreign Currency Issues",
     "sources": [
@@ -1277,7 +1292,7 @@
     "type": "worked problem",
     "minutes": 11,
     "visual": "Pledge flowchart, then the release between columns",
-    "question": "MCQ-FAR-00721",
+    "question": "MCQ-FAR-00727",
     "simulation": "TBS-FAR-00012",
     "chapter": "Not-for-Profit Accounting",
     "sources": [
@@ -1305,7 +1320,7 @@
     "type": "worked problem",
     "minutes": 9,
     "visual": "Matrix of expenses by nature and by function",
-    "question": "MCQ-FAR-00715",
+    "question": "MCQ-FAR-01367",
     "simulation": "TBS-FAR-00013",
     "chapter": "Not-for-Profit Accounting",
     "sources": [
@@ -1319,7 +1334,7 @@
     "type": "worked problem",
     "minutes": 13,
     "visual": "Trial balance, eight adjustments, finished statement",
-    "question": "MCQ-FAR-00750",
+    "question": "MCQ-FAR-00765",
     "simulation": "TBS-FAR-00017",
     "chapter": "Worked Example: NFP Statement of Financial Position",
     "sources": [
@@ -1333,7 +1348,7 @@
     "type": "worked problem",
     "minutes": 7,
     "visual": "Restricted gifts routed to operating or financing",
-    "question": "MCQ-FAR-00717",
+    "question": "MCQ-FAR-00716",
     "simulation": "TBS-FAR-00014",
     "chapter": "Not-for-Profit Accounting",
     "sources": [
@@ -1389,7 +1404,7 @@
     "type": "worked problem",
     "minutes": 9,
     "visual": "Share count timeline with weights and a restated split",
-    "question": "MCQ-FAR-00829",
+    "question": "MCQ-FAR-00831",
     "chapter": "Public Company Reporting",
     "sources": [
       "/far/specialized-reporting/public-company-reporting#earnings-per-share-eps"
@@ -1402,7 +1417,7 @@
     "type": "worked problem",
     "minutes": 12,
     "visual": "Basic EPS with each security added in order",
-    "question": "MCQ-FAR-00838",
+    "question": "MCQ-FAR-00835",
     "simulation": "TBS-FAR-00010",
     "chapter": "Public Company Reporting",
     "sources": [

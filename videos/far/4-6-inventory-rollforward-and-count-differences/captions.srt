@@ -549,118 +549,142 @@ a document behind every line.
 Now you try one from the book.
 
 123
-00:06:58,121 --> 00:07:01,041
-Kodiak has a count, a set of records,
+00:06:58,121 --> 00:07:03,081
+Kodiak's count doesn't match its
+records, and there are four reasons.
 
 124
-00:07:01,041 --> 00:07:04,361
-and one amount to find: the shrinkage.
+00:07:03,081 --> 00:07:06,521
+For each one, ask which number is wrong.
 
 125
-00:07:04,521 --> 00:07:09,321
-Fix the count, fix the records,
-and only then subtract.
+00:07:06,521 --> 00:07:09,561
+Is it the count, or is it the books?
 
 126
-00:07:09,481 --> 00:07:11,985
+00:07:09,561 --> 00:07:11,930
 Stop the video here, and work it out.
 
 127
-00:07:20,685 --> 00:07:22,422
-Fix the count first.
+00:07:20,630 --> 00:07:25,800
+An entry fixes the books, so look for
+the item that the books got wrong.
 
 128
-00:07:22,422 --> 00:07:25,782
-It starts at $180,000.
+00:07:25,800 --> 00:07:27,800
+Start with the consignments.
 
 129
-00:07:25,782 --> 00:07:29,622
-$6,000 belongs to a
-supplier, so take it out.
+00:07:27,800 --> 00:07:31,880
+These goods belong to a supplier,
+but the staff counted them.
 
 130
-00:07:29,622 --> 00:07:34,891
-Add the $9,000 that's out at a
-retailer, and the $4,000 in transit,
+00:07:31,880 --> 00:07:34,840
+So the count is wrong, and it comes down.
 
 131
-00:07:34,891 --> 00:07:38,342
-because Kodiak bought
-it FOB shipping point.
+00:07:34,840 --> 00:07:36,840
+The books never had them.
 
 132
-00:07:38,342 --> 00:07:42,502
-Kodiak owns $187,000.
+00:07:36,840 --> 00:07:39,837
+These goods are Kodiak's,
+and nobody counted them,
 
 133
-00:07:42,502 --> 00:07:44,182
-Now fix the records.
+00:07:39,837 --> 00:07:41,800
+because they're at a retailer.
 
 134
-00:07:44,182 --> 00:07:48,302
-They say $191,300.
+00:07:41,800 --> 00:07:44,840
+The count is wrong again, and it goes up.
 
 135
-00:07:48,302 --> 00:07:53,262
-A $2,500 return was never
-recorded, so take it out.
+00:07:45,080 --> 00:07:49,400
+Next, the goods in transit,
+bought FOB shipping point.
 
 136
-00:07:53,262 --> 00:07:57,462
-They should say $188,800.
+00:07:49,400 --> 00:07:52,880
+They're Kodiak's already,
+and the invoice is recorded.
 
 137
-00:07:57,462 --> 00:08:02,342
-The difference is $1,800,
-and that's the shrinkage.
+00:07:52,880 --> 00:07:56,440
+So the books are right, and
+the count has to catch up.
 
 138
-00:08:02,342 --> 00:08:04,342
-Now the wrong answers.
+00:07:56,440 --> 00:07:59,960
+And the last one was
+bought FOB destination.
 
 139
-00:08:04,342 --> 00:08:08,542
-$4,300 fixes the count
-and forgets the records.
+00:07:59,960 --> 00:08:03,400
+It's still on the road,
+so it isn't Kodiak's yet.
 
 140
-00:08:08,542 --> 00:08:12,262
-It treats the return as if
-those goods had gone missing.
+00:08:03,400 --> 00:08:05,480
+The count is right to leave it out.
 
 141
-00:08:12,262 --> 00:08:15,862
-$5,800 leaves out the goods in transit.
+00:08:05,480 --> 00:08:11,080
+But Kodiak recorded the invoice on
+December 31, so the books are too high.
 
 142
-00:08:15,862 --> 00:08:20,422
-And $10,800 leaves out the
-goods at the retailer.
+00:08:11,080 --> 00:08:13,000
+That's the one that needs an entry.
 
 143
-00:08:20,422 --> 00:08:23,518
-Every one of those writes off
-something that isn't missing.
+00:08:13,000 --> 00:08:16,440
+Take it out of inventory,
+and out of accounts payable.
 
 144
-00:08:24,218 --> 00:08:28,618
+00:08:16,600 --> 00:08:20,360
+The other goods in transit are in
+the books, right where they belong.
+
+145
+00:08:20,360 --> 00:08:23,640
+The supplier's goods only need
+to come off the count sheet,
+
+146
+00:08:23,640 --> 00:08:26,760
+and the goods at the retailer
+only need to go on it.
+
+147
+00:08:26,760 --> 00:08:28,895
+If you made an entry for any of those,
+
+148
+00:08:28,895 --> 00:08:31,593
+you'd be breaking a ledger that was right.
+
+149
+00:08:32,293 --> 00:08:36,693
 That's the inventory rollforward,
 and that's the end of this unit.
 
-145
-00:08:28,618 --> 00:08:33,738
+150
+00:08:36,693 --> 00:08:41,813
 The full chapter is free on cpabear.com,
 along with practice questions.
 
-146
-00:08:33,738 --> 00:08:38,081
+151
+00:08:41,813 --> 00:08:46,157
 In the next video, we'll move on to
 the things a company buys to keep,
 
-147
-00:08:38,081 --> 00:08:40,218
+152
+00:08:46,157 --> 00:08:48,293
 and what belongs in their cost.
 
-148
-00:08:40,218 --> 00:08:41,293
+153
+00:08:48,293 --> 00:08:49,369
 See you there.

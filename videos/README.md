@@ -150,7 +150,7 @@ A board is a heading and some blocks. Most scenes have one or two boards, and mo
 | `flow` | Questions in order: `- @a Is it probable? ;; note \| No > Disclose it`, and a third part names the way on when it is not Yes or No. Last, `- @b (end) Record it` |
 | `tree` | `- @a Investments`, with branches indented two spaces a level |
 | `recap` | Numbered lines with results: `- @a Expense \| @a Carrying value × market rate` |
-| `answers` | The question's choices, one line each in any order: `- @a $82,125 ;; why it is right or what it missed`. A long choice can end in `...` |
+| `answers` | The question's choices, one line each in any order: `- @a $82,125 ;; why it is right or what it missed`. A long choice can end in `...`. Each keeps its letter in a pale circle, and the right one turns green at its cue. Letters are for the eye: the voice names a choice by its amount or wording |
 | `countdown` | "Stop the video", with the watch that counts down, for a problem told in a few facts of our own. The second line is "Work it out" unless the block gives another (`countdown Come back when you're done`). The narration needs `[stop]` and `[pause 8]`, as in `question` |
 | `image name 4:3 ;; What it shows` | A picture. Until `name.webp` (or `.png`, `.jpg`, `.svg`) is in the video's folder, a dashed frame keeps its place and says what goes there. `4:3` is the shape and `w=900` the width. In `buckets`, `  - image name 2:1 ;; ...` puts one over a column's heading |
 | `shot file.png` | A picture from the video's folder, with `- @a box 100,200,300,80` or `fill` to point at part of it (pixels of the picture) |

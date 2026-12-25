@@ -511,110 +511,135 @@ and correct the company's own errors.
 All of that does.
 
 113
-00:06:46,706 --> 00:06:48,546
+00:06:46,706 --> 00:06:48,857
 Now you try one from the book.
 
 114
-00:06:48,546 --> 00:06:54,066
-This time, Polar Co. only gives you
-its own balance, not the bank's.
+00:06:48,857 --> 00:06:50,997
+You know where Bear Co. ended up,
 
 115
-00:06:54,066 --> 00:06:58,306
-That tells you which side to work
-on, and which items to leave alone.
+00:06:50,997 --> 00:06:54,057
+but not where the bank statement started.
 
 116
-00:06:58,306 --> 00:07:00,763
-Stop the video here, and work it out.
+00:06:54,057 --> 00:06:56,617
+So this time, you're going backward.
 
 117
-00:07:09,463 --> 00:07:14,303
-Start with the books, at $65,210.
+00:06:56,617 --> 00:06:59,063
+Stop the video here, and work it out.
 
 118
-00:07:14,303 --> 00:07:19,903
-Subtract the $100 service charge,
-and the $1,800 check that came back.
+00:07:07,764 --> 00:07:13,476
+Start where the reconciliation
+ends, at $38,600.
 
 119
-00:07:19,903 --> 00:07:22,503
-Add the $300 of interest.
+00:07:13,476 --> 00:07:18,377
+All three items are ones that the
+bank didn't know about, or got wrong,
 
 120
-00:07:22,503 --> 00:07:23,943
-Now the error.
+00:07:18,377 --> 00:07:20,636
+so they're all on the bank side.
 
 121
-00:07:23,943 --> 00:07:31,623
-The check was really $2,450,
-but Polar recorded $2,540.
+00:07:20,636 --> 00:07:23,836
+Usually, you'd add the
+deposits in transit.
 
 122
-00:07:31,623 --> 00:07:35,303
-That's $90 too much, so add it back.
+00:07:23,836 --> 00:07:27,436
+Going backward, take $4,200 off.
 
 123
-00:07:35,303 --> 00:07:39,223
-And you're at $63,700.
+00:07:27,436 --> 00:07:30,076
+You'd subtract the outstanding checks.
 
 124
-00:07:39,223 --> 00:07:43,063
-You don't need the deposit in
-transit or the outstanding checks.
+00:07:30,076 --> 00:07:33,196
+So put $7,100 back.
 
 125
-00:07:43,063 --> 00:07:45,543
-Polar already recorded both of them.
+00:07:33,196 --> 00:07:36,876
+And the bank charged Bear
+for somebody else's check.
 
 126
-00:07:45,703 --> 00:07:47,623
-Now the wrong answers.
+00:07:36,876 --> 00:07:42,676
+Usually, you'd add that back,
+so here, subtract $350.
 
 127
-00:07:47,623 --> 00:07:53,303
-$58,500 uses them anyway,
-so it counts them twice.
+00:07:42,676 --> 00:07:46,156
+That's $41,150.
 
 128
-00:07:53,303 --> 00:07:57,223
-$63,400 leaves out the interest.
+00:07:46,156 --> 00:07:48,956
+You can check it by going forward again.
 
 129
-00:07:57,223 --> 00:08:02,663
-And $63,520 subtracts the $90.
+00:07:48,956 --> 00:07:50,636
+Now the wrong answers.
 
 130
-00:08:02,663 --> 00:08:07,270
-When you see an error, stop and ask
-what the books should have said.
+00:07:50,636 --> 00:07:54,621
+$35,350 still adds the
+deposits in transit,
 
 131
-00:08:07,970 --> 00:08:10,210
-That's the bank reconciliation.
+00:07:54,621 --> 00:07:58,636
+and still subtracts the
+outstanding checks.
 
 132
-00:08:10,210 --> 00:08:12,956
-The full chapter is free on cpabear.com,
+00:07:58,636 --> 00:08:01,356
+That's the way forward, not back.
 
 133
-00:08:12,956 --> 00:08:16,105
+00:08:01,356 --> 00:08:05,596
+$41,500 leaves out the bank's error.
+
+134
+00:08:05,596 --> 00:08:10,716
+And $41,850 adds the $350.
+
+135
+00:08:10,716 --> 00:08:13,666
+But the bank had already
+taken that money out,
+
+136
+00:08:13,666 --> 00:08:16,640
+so its balance was too low, not too high.
+
+137
+00:08:17,340 --> 00:08:19,580
+That's the bank reconciliation.
+
+138
+00:08:19,580 --> 00:08:22,326
+The full chapter is free on cpabear.com,
+
+139
+00:08:22,326 --> 00:08:25,475
 along with practice
 questions and a simulation
 
-134
-00:08:16,105 --> 00:08:18,690
+140
+00:08:25,475 --> 00:08:28,060
 with a bank statement to reconcile.
 
-135
-00:08:18,690 --> 00:08:21,348
+141
+00:08:28,060 --> 00:08:30,718
 In the next video, we'll leave the bank,
 
-136
-00:08:21,348 --> 00:08:24,610
+142
+00:08:30,718 --> 00:08:33,980
 and turn to the customers
 who might never pay.
 
-137
-00:08:24,610 --> 00:08:25,723
+143
+00:08:33,980 --> 00:08:35,093
 See you there.
