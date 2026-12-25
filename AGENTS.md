@@ -547,6 +547,7 @@ The site should read like a readable book, not a rulebook or a dry textbook. Wri
 - Open each chapter with a few sentences on what the topic is, why it matters, and how the chapter is organized.
 - Explain the idea in plain English, then state the precise rule, then show a short worked example with round numbers.
 - Prefer connected prose to long bullet lists. Keep lists for steps, criteria, and elements, and tables for comparisons.
+- Lay out a worked example with more than one computation on separate lines, never as one paragraph: the facts first, in a sentence or two, then a list with a line for each step (a bold label, the computation, and the result), or a table when it compares two or more cases or people. A "what if" goes in a paragraph of its own at the end. The step's result is bold when it is what the example is for. Keep table cells short, since a phone fits about three narrow columns.
 - Use admonitions (`:::tip`, `:::note`) sparingly, for real exam tips and common traps.
 - Cover what the blueprint tests and cut the rest. For REG and TCP, teach the mechanics rather than tables of inflation-indexed amounts, which the blueprint does not test.
 - Use the book's Bear-themed company names (Bear Co., Polar Inc., Grizzly Inc., Panda Industries, and so on).

@@ -447,7 +447,12 @@ An exchange often brings in more than one like-kind property: a building and the
 
 The split matters because land is not depreciable. Basis assigned to a building is recovered through depreciation; basis assigned to the land under it waits until the land is sold.
 
-> **Example:** Ursa Security exchanges a warehouse (adjusted basis \$300,000, FMV \$600,000) for an office building worth \$480,000 and the land under it, worth \$120,000. No boot changes hands, so Ursa defers its \$300,000 gain, and the total basis of the property received is \$300,000. The building takes \$300,000 × (\$480,000 ÷ \$600,000) = \$240,000, and the land takes \$300,000 × (\$120,000 ÷ \$600,000) = \$60,000. Only the \$240,000 is depreciable.
+> **Example:** Ursa Security exchanges a warehouse (adjusted basis \$300,000, FMV \$600,000) for an office building worth \$480,000 and the land under it, worth \$120,000. No boot changes hands, so Ursa defers its \$300,000 gain, and the total basis of the property received is \$300,000. Ursa splits it by value:
+>
+> - **Building:** \$300,000 × (\$480,000 ÷ \$600,000) = **\$240,000**
+> - **Land:** \$300,000 × (\$120,000 ÷ \$600,000) = **\$60,000**
+>
+> Only the \$240,000 is depreciable.
 
 <MultipleChoice id="MCQ-TCP-00649">
 
@@ -609,7 +614,11 @@ Converted property is often subject to a mortgage, and the insurer or condemning
 
 On the other side, §1033 compares the proceeds with the **cost** of the replacement property, not with the cash the owner happens to put into it. The owner does not have to trace the insurance money into the new property, and the cost includes money borrowed to buy it, such as a new mortgage. So the owner can use the proceeds for anything (paying debts, buying inventory) and still defer all of the gain, as long as the replacement costs at least as much as the total proceeds. Unlike a like-kind exchange, there is no netting of liabilities: the only question is whether total cost reached total proceeds.
 
-> **Example:** A fire destroys Grizzly Inc.'s warehouse (adjusted basis \$250,000), which is subject to a \$150,000 mortgage. The insurer pays \$600,000: \$150,000 to the lender and \$450,000 to Grizzly, which uses the cash to expand its inventory. Within the replacement period, Grizzly buys a new warehouse for \$620,000, paying \$120,000 down and borrowing \$500,000. Its realized gain is \$600,000 - \$250,000 = \$350,000. The replacement cost more than the \$600,000 of proceeds, so Grizzly recognizes no gain, and its basis in the new warehouse is \$620,000 - \$350,000 = \$270,000.
+> **Example:** A fire destroys Grizzly Inc.'s warehouse (adjusted basis \$250,000), which is subject to a \$150,000 mortgage. The insurer pays \$600,000: \$150,000 to the lender and \$450,000 to Grizzly, which uses the cash to expand its inventory. Within the replacement period, Grizzly buys a new warehouse for \$620,000, paying \$120,000 down and borrowing \$500,000.
+>
+> 1. **Realized gain:** \$600,000 - \$250,000 = \$350,000
+> 2. **Recognized gain:** **\$0**, because the replacement cost more than the \$600,000 of proceeds
+> 3. **Basis of the new warehouse:** \$620,000 - \$350,000 = **\$270,000**
 
 <MultipleChoice id="MCQ-TCP-00655">
 

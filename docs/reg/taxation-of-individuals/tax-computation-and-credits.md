@@ -408,7 +408,12 @@ Both education credits are based on the expenses the family actually bears. Qual
 
 Who claims the credit follows its own rule. If a student is claimed as someone else's dependent, only the person who claims the student can take a credit for the student's expenses, and expenses the student pays are treated as paid by that person. A student whom someone else claims as a dependent cannot claim either credit.
 
-> **Example:** In 2026, Jo, who files single with MAGI of \$60,000, pays \$9,000 of tuition for a graduate program. Her employer pays \$4,000 of it under an educational assistance program, which she excludes from income, and she pays the rest with a student loan. Her qualified expenses are \$9,000 - \$4,000 = \$5,000, so her lifetime learning credit is 20% × \$5,000 = \$1,000. The tuition paid with the loan counts in 2026, the year it is paid.
+> **Example:** In 2026, Jo, who files single with MAGI of \$60,000, has \$9,000 of tuition for a graduate program. Her employer pays \$4,000 of it under an educational assistance program, which she excludes from income, and she pays the rest with a student loan.
+>
+> 1. **Qualified expenses:** \$9,000 - \$4,000 = \$5,000
+> 2. **Lifetime learning credit:** 20% × \$5,000 = **\$1,000**
+>
+> The tuition paid with the loan counts in 2026, the year it is paid.
 
 <MultipleChoice id="MCQ-REG-00565">
 

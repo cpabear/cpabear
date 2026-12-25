@@ -488,7 +488,10 @@ First, the passenger automobile caps are set for a car used 100% for business, s
 
 Second, when business use falls to **50% or less** in a later year, the taxpayer must **recapture excess depreciation**: all the depreciation claimed on the property in earlier years, including bonus depreciation and Section 179, minus the ADS straight-line depreciation that would have been allowed for those years. The excess is ordinary income in the first year business use is 50% or less, and the property is depreciated under ADS from then on.
 
-> **Example:** In 2025, Taylor bought a \$40,000 SUV with a gross vehicle weight rating over 6,000 pounds, used it 75% for business, and claimed 100% bonus depreciation on the business portion, \$30,000. In 2026, her business use falls to 45%. ADS would have allowed \$30,000 × 10% = \$3,000 for 2025 (straight-line over 5 years, half a year), so Taylor includes \$30,000 - \$3,000 = **\$27,000** in ordinary income for 2026.
+> **Example:** In 2025, Taylor bought a \$40,000 SUV with a gross vehicle weight rating over 6,000 pounds and used it 75% for business. She claimed 100% bonus depreciation on the business portion, \$30,000. In 2026, her business use falls to 45%.
+>
+> - **What ADS would have allowed for 2025:** \$30,000 × 10% = \$3,000 (straight-line over 5 years, half a year)
+> - **Recapture:** \$30,000 - \$3,000 = **\$27,000** of ordinary income for 2026
 
 <MultipleChoice id="MCQ-REG-00329">
 

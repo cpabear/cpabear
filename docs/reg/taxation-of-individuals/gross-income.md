@@ -295,7 +295,19 @@ An MFS filer who lived with his or her spouse at any time during the year has a 
 
 **Computing the taxable amount.** Between the two base amounts, the taxable portion is the **lesser** of 50% of the benefits or 50% of provisional income above the first base amount. Above the second base amount, it is the lesser of 85% of the benefits or the sum of two pieces: 85% of provisional income above the second base amount, plus the smaller of 50% of the benefits or \$4,500 (\$6,000 MFJ). The worksheet in the Form 1040 instructions follows the same steps.
 
-> **Example:** Hector, who is single, has \$22,000 of pension and interest income, \$2,000 of tax-exempt interest, and \$14,000 of Social Security benefits. His provisional income is \$22,000 + \$2,000 + \$7,000 = \$31,000, between \$25,000 and \$34,000. The taxable amount is the lesser of \$7,000 (50% of the benefits) or 50% × (\$31,000 - \$25,000) = \$3,000, so **\$3,000**. If his pension and interest were \$40,000 instead, provisional income would be \$49,000. Then 85% × (\$49,000 - \$34,000) = \$12,750, plus the smaller of \$7,000 or \$4,500, gives \$17,250. That is more than 85% of his benefits (\$11,900), so **\$11,900** would be taxable.
+> **Example:** Hector, who is single, has \$22,000 of pension and interest income, \$2,000 of tax-exempt interest, and \$14,000 of Social Security benefits.
+>
+> 1. **Provisional income:** \$22,000 + \$2,000 + \$7,000 = \$31,000, between \$25,000 and \$34,000
+> 2. **Half of the benefits:** 50% × \$14,000 = \$7,000
+> 3. **Half of the excess over \$25,000:** 50% × (\$31,000 - \$25,000) = \$3,000
+> 4. **Taxable benefits:** the lesser, **\$3,000**
+>
+> If his pension and interest were \$40,000 instead, provisional income would be \$49,000, above \$34,000:
+>
+> 1. **85% of the excess over \$34,000:** 85% × (\$49,000 - \$34,000) = \$12,750
+> 2. **Plus the smaller of \$7,000 or \$4,500:** \$12,750 + \$4,500 = \$17,250
+> 3. **Cap, 85% of the benefits:** 85% × \$14,000 = \$11,900
+> 4. **Taxable benefits:** the lesser, **\$11,900**
 
 <MultipleChoice id="MCQ-REG-00396">
 
@@ -346,7 +358,14 @@ A commercial annuity bought with after-tax dollars pays the buyer's investment b
 
 The ratio stays fixed, with an adjustment at each end. Once the annuitant has recovered the entire investment tax free, by outliving the life expectancy, every later payment is fully taxable. If the annuitant dies before recovering it and nothing more is payable under the contract, the unrecovered investment is deductible on the annuitant's final return. Payments from a qualified employer plan that include after-tax contributions use a different computation, the simplified method, which divides the investment by a number of expected monthly payments set by the annuitant's age.
 
-> **Example:** Lou, 70, pays \$96,000 for an annuity that pays \$800 a month for life, starting in January. His life expectancy under the IRS tables is 16 years, so the expected return is \$800 × 12 × 16 = \$153,600, and the exclusion ratio is \$96,000 / \$153,600 = 62.5%. Of each year's \$9,600, \$6,000 is excluded and \$3,600 is taxable. After 16 years, when all \$96,000 has been recovered, the full \$9,600 is taxable each year.
+> **Example:** Lou, 70, pays \$96,000 for an annuity that pays \$800 a month for life, starting in January. His life expectancy under the IRS tables is 16 years.
+>
+> 1. **Expected return:** \$800 × 12 × 16 = \$153,600
+> 2. **Exclusion ratio:** \$96,000 ÷ \$153,600 = **62.5%**
+> 3. **Excluded each year:** 62.5% × \$9,600 = **\$6,000**
+> 4. **Taxable each year:** \$9,600 - \$6,000 = **\$3,600**
+>
+> After 16 years, when all \$96,000 has been recovered, the full \$9,600 is taxable each year.
 
 <MultipleChoice id="MCQ-REG-00398">
 

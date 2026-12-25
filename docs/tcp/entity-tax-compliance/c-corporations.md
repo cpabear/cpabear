@@ -491,7 +491,14 @@ For the corporation, §336(b) treats the FMV of distributed property as no less 
 
 For the shareholder, a liability assumed or taken subject to is part of the price of what the shareholder receives, so it reduces the amount realized: the cash plus the FMV of the property received, minus the liabilities assumed. The shareholder's basis in the property is still its full FMV (§334(a)).
 
-> **Example:** Polar Inc. liquidates. After paying its taxes, it distributes \$50,000 of cash and a building (FMV \$400,000, adjusted basis \$150,000, subject to a \$100,000 mortgage that the shareholder assumes) to its sole shareholder, Casey, whose stock basis is \$120,000. Polar recognizes a \$250,000 gain on the building. Casey's amount realized is \$50,000 + \$400,000 - \$100,000 = \$350,000, so she recognizes a **\$230,000** capital gain, and her basis in the building is **\$400,000**. If the mortgage had been \$450,000, more than the building's value, Polar's gain would have been \$450,000 - \$150,000 = \$300,000.
+> **Example:** Polar Inc. liquidates. After paying its taxes, it distributes \$50,000 of cash and a building to its sole shareholder, Casey, whose stock basis is \$120,000. The building has an FMV of \$400,000, an adjusted basis of \$150,000, and a \$100,000 mortgage that Casey assumes.
+>
+> - **Polar's gain on the building:** \$400,000 - \$150,000 = **\$250,000**
+> - **Casey's amount realized:** \$50,000 + \$400,000 - \$100,000 = \$350,000
+> - **Casey's capital gain:** \$350,000 - \$120,000 = **\$230,000**
+> - **Casey's basis in the building:** its FMV, **\$400,000**
+>
+> If the mortgage had been \$450,000, more than the building's value, Polar's gain would have been \$450,000 - \$150,000 = \$300,000.
 
 <MultipleChoice id="MCQ-TCP-00235">
 

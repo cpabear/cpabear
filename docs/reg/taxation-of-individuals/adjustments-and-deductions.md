@@ -983,9 +983,23 @@ Section 199A lets owners of sole proprietorships, partnerships, S corporations, 
 
 > **Example 2 (taxable income limit):** Cub Records, a sole proprietorship, produces \$200,000 of QBI, but its owner's taxable income before the deduction is only \$180,000. The deduction is the lesser of \$40,000 or \$36,000, so **\$36,000**.
 
-> **Example 3 (above the range):** In 2026, Alex and Jordan file jointly with taxable income of \$700,000, above the \$553,500 top of the joint phase-in range. Their manufacturing business (not an SSTB) has QBI of \$400,000, W-2 wages of \$60,000, and UBIA of \$2,000,000. The tentative deduction is 20% × \$400,000 = \$80,000. The wage and property limit is the greater of 50% × \$60,000 = \$30,000 or (25% × \$60,000) + (2.5% × \$2,000,000) = \$65,000. Their deduction is **\$65,000**, well under 20% of taxable income (\$140,000). If the business were an accounting practice, an SSTB, the deduction would be zero.
+> **Example 3 (above the range):** In 2026, Alex and Jordan file jointly with taxable income of \$700,000, above the \$553,500 top of the joint phase-in range. Their manufacturing business (not an SSTB) has QBI of \$400,000, W-2 wages of \$60,000, and UBIA of \$2,000,000.
+>
+> 1. **Tentative deduction:** 20% × \$400,000 = \$80,000
+> 2. **Limit on wages alone:** 50% × \$60,000 = \$30,000
+> 3. **Limit on wages and property:** (25% × \$60,000) + (2.5% × \$2,000,000) = \$65,000
+> 4. **Deduction:** the greater of the two limits, **\$65,000**, since it is below the tentative \$80,000. It is also well under 20% of taxable income (\$140,000)
+>
+> If the business were an accounting practice, an SSTB, the deduction would be zero.
 
-> **Example 4 (inside the range):** In 2026, Ursa, who files single, has taxable income of \$231,750 before the QBI deduction. That is \$30,000 into the \$75,000 single phase-in range, or 40% of the way through. Her furniture business, Bear Woodworks (not an SSTB), has QBI of \$150,000, W-2 wages of \$40,000, and no qualified property. Twenty percent of QBI is \$30,000, and the wage limit is 50% × \$40,000 = \$20,000, a shortfall of \$10,000. Only 40% of the shortfall applies, so the deduction is \$30,000 - (40% × \$10,000) = **\$26,000**, well under 20% of taxable income (\$46,350). If the business were an SSTB, only the remaining 60% of its QBI and wages would count (\$90,000 and \$24,000), and the same steps would give \$18,000 - 40% × (\$18,000 - \$12,000) = **\$15,600**.
+> **Example 4 (inside the range):** In 2026, Ursa, who files single, has taxable income of \$231,750 before the QBI deduction. That is \$30,000 into the \$75,000 single phase-in range, or 40% of the way through. Her furniture business, Bear Woodworks (not an SSTB), has QBI of \$150,000, W-2 wages of \$40,000, and no qualified property.
+>
+> 1. **Tentative deduction:** 20% × \$150,000 = \$30,000
+> 2. **Wage limit:** 50% × \$40,000 = \$20,000, a shortfall of \$10,000
+> 3. **Part of the shortfall that applies:** 40% × \$10,000 = \$4,000
+> 4. **Deduction:** \$30,000 - \$4,000 = **\$26,000**, well under 20% of taxable income (\$46,350)
+>
+> If the business were an SSTB, only the remaining 60% of its QBI and wages would count (\$90,000 and \$24,000). The same steps would give \$18,000 - 40% × (\$18,000 - \$12,000) = **\$15,600**.
 
 :::tip[CPA Exam Strategy]
 

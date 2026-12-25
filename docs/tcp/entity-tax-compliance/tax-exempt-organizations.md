@@ -95,7 +95,17 @@ Two rules decide most questions. First, gifts from any one donor count as public
 
 An organization below one-third can still be a public charity if its public support is at least 10% and the facts and circumstances, such as a continuing effort to attract new public support, show that it is publicly supported. One funded mainly by fees from its exempt activities, such as admissions to a theater, can qualify instead under a similar one-third test in §509(a)(2) that counts those fees as public support. An organization that passes no test is a private foundation.
 
-> **Example:** Over its five-year computation period, Bruin Literacy Fund receives \$800,000 of total support: \$300,000 from its founder, \$340,000 from hundreds of donors who each gave less than \$16,000, a \$60,000 grant from the city, and \$100,000 of interest and dividends. The 2% limit is 2% × \$800,000 = \$16,000, so only \$16,000 of the founder's gifts is public support. Public support is \$16,000 + \$340,000 + \$60,000 = **\$416,000**, or 52% of total support, so Bruin is a public charity.
+> **Example:** Over its five-year computation period, Bruin Literacy Fund receives \$800,000 of total support. The 2% limit is 2% × \$800,000 = \$16,000, so only \$16,000 of the founder's gifts is public support.
+>
+> | Source | Total support | Public support |
+> |---|---:|---:|
+> | Founder | \$300,000 | \$16,000 |
+> | Hundreds of donors who each gave less than \$16,000 | 340,000 | 340,000 |
+> | Grant from the city | 60,000 | 60,000 |
+> | Interest and dividends | 100,000 | 0 |
+> | Total | \$800,000 | **\$416,000** |
+>
+> Public support is \$416,000 ÷ \$800,000 = 52% of total support, so Bruin is a public charity.
 
 <MultipleChoice id="MCQ-TCP-00471">
 
@@ -177,7 +187,14 @@ An electing charity's **lobbying nontaxable amount** for a year is a sliding per
 
 The total can never exceed \$1,000,000. **Grassroots lobbying**, which urges the public to contact legislators, has a separate limit of one-quarter of the lobbying nontaxable amount. A charity that spends more than either limit in a year pays a **25% excise tax** (§4911) on the larger of the two excesses, and it keeps its exemption. It loses the exemption only if its lobbying, or its grassroots lobbying, **normally** exceeds **150%** of the limit, which is tested on the combined amounts for the current year and the three years before it.
 
-> **Example:** Bruin Literacy Fund has made the election. Its exempt purpose expenditures for 2026 are \$1,200,000, so its lobbying nontaxable amount is 20% × \$500,000 + 15% × \$500,000 + 10% × \$200,000 = **\$195,000**, and its grassroots limit is \$48,750. It spends \$235,000 on lobbying, \$30,000 of it on grassroots lobbying. The \$40,000 excess draws a tax of 25% × \$40,000 = **\$10,000**. Bruin keeps its exemption unless its lobbying for 2023 through 2026 exceeds 150% of its nontaxable amounts for those years.
+> **Example:** Bruin Literacy Fund has made the election. Its exempt purpose expenditures for 2026 are \$1,200,000. It spends \$235,000 on lobbying, \$30,000 of it on grassroots lobbying.
+>
+> 1. **Lobbying nontaxable amount:** 20% × \$500,000 + 15% × \$500,000 + 10% × \$200,000 = **\$195,000**
+> 2. **Grassroots limit:** 25% × \$195,000 = \$48,750, which the \$30,000 does not exceed
+> 3. **Excess lobbying:** \$235,000 - \$195,000 = \$40,000
+> 4. **Tax:** 25% × \$40,000 = **\$10,000**
+>
+> Bruin keeps its exemption unless its lobbying for 2023 through 2026 exceeds 150% of its nontaxable amounts for those years.
 
 <MultipleChoice id="MCQ-TCP-00473">
 
@@ -598,7 +615,11 @@ UBTI is gross unrelated business income less the deductions directly connected w
 
 When an exempt organization buys income-producing property with borrowed money, part of the income (and part of any gain on sale) becomes UBTI, even if it would otherwise be excluded as rent or a capital gain. The taxable share is the **debt-financed percentage**: average acquisition indebtedness for the year divided by the property's average adjusted basis. The same percentage of the property's deductions is allowed.
 
-> **Example:** Panda Charitable Foundation buys an office building for \$1,000,000, financing \$600,000 with a mortgage, and rents it out for \$100,000 a year. For the first year, the debt-financed percentage is about \$600,000 / \$1,000,000 = 60%, so about 60% × \$100,000 = **\$60,000** of the rent is gross UBTI, even though real property rent is normally excluded. Sixty percent of the building's depreciation and interest expense is deductible against it.
+> **Example:** Panda Charitable Foundation buys an office building for \$1,000,000, financing \$600,000 with a mortgage, and rents it out for \$100,000 a year.
+>
+> 1. **Debt-financed percentage for the first year:** about \$600,000 ÷ \$1,000,000 = 60%
+> 2. **Rent included in gross UBTI:** about 60% × \$100,000 = **\$60,000**, even though real property rent is normally excluded
+> 3. **Deductions against it:** 60% of the building's depreciation and interest expense
 
 <MultipleChoice id="MCQ-TCP-00487">
 

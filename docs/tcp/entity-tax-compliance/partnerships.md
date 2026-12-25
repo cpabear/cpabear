@@ -275,7 +275,14 @@ A partnership may elect out of the centralized audit regime, one year at a time 
 
 A new partnership spends money to come into existence and, often, to raise its capital, and §709 treats the two kinds of cost differently. **Organization costs** are the costs of creating the partnership: legal fees for drafting the partnership agreement, accounting fees for setting up its books, and state filing fees. The partnership may deduct up to \$5,000 of them in the year it begins business, reduced dollar for dollar by the amount by which the total exceeds \$50,000, and amortize the rest evenly over 180 months, starting with the month it begins business. It is treated as making this election unless it chooses on a timely return to capitalize the costs instead. **Syndication costs** are the costs of selling interests in the partnership, such as brokers' commissions, registration fees, and the cost of printing an offering memorandum. They are neither deducted nor amortized.
 
-> **Example:** Kodiak Partners begins business on July 1, 2026, after paying \$53,000 of organization costs and \$20,000 of commissions to a broker who sold interests in it. Its immediate deduction is \$5,000 - (\$53,000 - \$50,000) = \$2,000. The other \$51,000 is amortized over 180 months, \$51,000 × 6 / 180 = \$1,700 for July through December. Kodiak deducts \$3,700 for 2026 and never deducts the \$20,000 of commissions.
+> **Example:** Kodiak Partners begins business on July 1, 2026, after paying \$53,000 of organization costs and \$20,000 of commissions to a broker who sold interests in it.
+>
+> 1. **Immediate deduction:** \$5,000 - (\$53,000 - \$50,000) = \$2,000
+> 2. **Costs left to amortize over 180 months:** \$53,000 - \$2,000 = \$51,000
+> 3. **Amortization for July through December:** \$51,000 × 6 ÷ 180 = \$1,700
+> 4. **Deduction for 2026:** \$2,000 + \$1,700 = **\$3,700**
+>
+> Kodiak never deducts the \$20,000 of commissions.
 
 <MultipleChoice id="MCQ-TCP-00363">
 
@@ -621,7 +628,14 @@ Under §707(a)(2)(B), a contribution of property and a related distribution to t
 
 When a partner sells an interest during the year, the year's income must be split between the seller and the buyer. The default is the **interim closing of the books** method, which allocates actual results before and after the sale. The partners may agree to use the **proration** method instead, which spreads the full year's results evenly by day.
 
-> **Example:** Sam sells his 25% interest in Kodiak Partners to Pat on September 30. Kodiak earns \$80,000 in the first 9 months and \$40,000 in the last 3 months. Under an interim closing, Sam is allocated 25% × \$80,000 = **\$20,000** and Pat is allocated 25% × \$40,000 = **\$10,000**. Under proration, the \$30,000 annual share would be split by days: about \$22,438 to Sam (273 days) and \$7,562 to Pat (92 days).
+> **Example:** Sam sells his 25% interest in Kodiak Partners to Pat on September 30. Kodiak earns \$80,000 in the first 9 months and \$40,000 in the last 3 months.
+>
+> | Method | Sam | Pat |
+> |---|---:|---:|
+> | Interim closing | 25% × \$80,000 = **\$20,000** | 25% × \$40,000 = **\$10,000** |
+> | Proration | 273/365 × \$30,000 = **\$22,438** | 92/365 × \$30,000 = **\$7,562** |
+>
+> Proration ignores when the income was earned. It splits the 25% share of the whole year's income, \$30,000, by days.
 
 The partnership's tax year closes for the seller on the date of the sale, and the income allocated to the seller for the part of the year before the sale increases the seller's outside basis before the gain on the sale is figured. The buyer's outside basis starts at the price paid plus the buyer's share of partnership liabilities, and the buyer's share of income after the sale increases it.
 

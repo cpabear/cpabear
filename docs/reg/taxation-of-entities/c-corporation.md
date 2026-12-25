@@ -201,7 +201,13 @@ When a corporation gives property rather than cash, the first step is to measure
 
 C corporations get one more rule. Inventory given to a public charity that uses it solely for the care of the ill, the needy, or infants, with a written statement from the charity confirming that use, qualifies for an **enhanced** amount: basis plus half of the appreciation, but never more than twice the basis. Only C corporations may use this rule for general inventory.
 
-> **Example:** Panda Industries gives new blankets from its inventory, with a basis of \$12,000 and a fair market value of \$20,000, to a homeless shelter that is a public charity and gives them to people in need. Its contribution is \$12,000 + ½ × \$8,000 = \$16,000, under the ceiling of 2 × \$12,000 = \$24,000. Had Panda given the blankets to an art museum to sell in its gift shop, the contribution would be only the \$12,000 basis.
+> **Example:** Panda Industries gives new blankets from its inventory, with a basis of \$12,000 and a fair market value of \$20,000, to a homeless shelter that is a public charity and gives them to people in need.
+>
+> - **Basis plus half of the appreciation:** \$12,000 + ½ × \$8,000 = \$16,000
+> - **Ceiling, twice the basis:** 2 × \$12,000 = \$24,000
+> - **Contribution:** **\$16,000**, because it is under the ceiling
+>
+> Had Panda given the blankets to an art museum to sell in its gift shop, the contribution would be only the \$12,000 basis.
 
 <MultipleChoice id="MCQ-REG-00748">
 
@@ -459,7 +465,15 @@ An NOL carryforward does more than reduce taxable income. It also shrinks the ba
 
 The two deductions meet at the other end too, because the 80% limit on a post-2017 NOL is measured on taxable income **after** the charitable deduction. If the NOL is smaller than that limit, it is deducted in full, and the steps below work in order. If the limit binds, each deduction depends on the other, and the two amounts have to be solved for together, a job for tax software.
 
-> **Example:** In 2026, Bear Co. has taxable income of \$400,000 before the charitable and NOL deductions, and no dividends. It has a \$100,000 NOL carryforward from 2024 and gives \$40,000 of cash to public charities. The NOL is far below its 80% limit, so Bear deducts all of it, and the charitable base is \$300,000. The floor is \$3,000 and the cap is \$30,000, so Bear deducts \$30,000 - \$3,000 = **\$27,000** of contributions. Taxable income is \$400,000 - \$27,000 - \$100,000 = **\$273,000**. Measured on \$400,000 instead, the charitable deduction would come to \$36,000, which is \$9,000 too much.
+> **Example:** In 2026, Bear Co. has taxable income of \$400,000 before the charitable and NOL deductions, and no dividends. It has a \$100,000 NOL carryforward from 2024 and gives \$40,000 of cash to public charities.
+>
+> 1. **NOL deduction:** all \$100,000, which is far below the 80% limit
+> 2. **Charitable base:** \$400,000 - \$100,000 = \$300,000
+> 3. **Floor and cap:** 1% × \$300,000 = \$3,000, and 10% × \$300,000 = \$30,000
+> 4. **Contribution deduction:** \$30,000 - \$3,000 = **\$27,000**
+> 5. **Taxable income:** \$400,000 - \$27,000 - \$100,000 = **\$273,000**
+>
+> Measured on \$400,000 instead, the charitable deduction would come to \$36,000, which is \$9,000 too much.
 
 ### Putting it together {/* #putting-it-together */}
 
