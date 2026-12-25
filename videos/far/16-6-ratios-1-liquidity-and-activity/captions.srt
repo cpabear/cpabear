@@ -1,0 +1,660 @@
+1
+00:00:00,600 --> 00:00:03,160
+Panda Industries had a good year.
+
+2
+00:00:03,160 --> 00:00:06,360
+It made $220,000.
+
+3
+00:00:06,360 --> 00:00:10,440
+It has $1,200,000 of current assets,
+
+4
+00:00:10,440 --> 00:00:14,000
+and only $600,000 of bills coming due.
+
+5
+00:00:14,000 --> 00:00:17,400
+That's two dollars for
+every dollar it owes.
+
+6
+00:00:17,400 --> 00:00:21,360
+And yet, every month, when its
+suppliers want their money,
+
+7
+00:00:21,360 --> 00:00:23,240
+there isn't enough cash.
+
+8
+00:00:23,240 --> 00:00:26,120
+How does a company like that run short?
+
+9
+00:00:26,120 --> 00:00:29,987
+In this video, we'll take
+Panda apart with a few ratios.
+
+10
+00:00:29,987 --> 00:00:33,347
+The first ones ask what it
+could use to pay its bills.
+
+11
+00:00:33,347 --> 00:00:36,858
+The rest ask how long the
+cash takes to come back.
+
+12
+00:00:37,558 --> 00:00:39,783
+Start with the current assets.
+
+13
+00:00:39,783 --> 00:00:42,592
+The current ratio divides
+all of them by the
+
+14
+00:00:42,592 --> 00:00:45,223
+current liabilities, and that's two.
+
+15
+00:00:45,223 --> 00:00:46,623
+Looks safe.
+
+16
+00:00:46,623 --> 00:00:49,623
+But could Panda really spend all of that?
+
+17
+00:00:49,623 --> 00:00:53,783
+Half of it is inventory, and
+Panda has to sell that first.
+
+18
+00:00:53,783 --> 00:00:58,503
+There's a little prepaid expense
+too, and that never turns into cash.
+
+19
+00:00:58,503 --> 00:01:00,343
+So take both of them out.
+
+20
+00:01:00,343 --> 00:01:02,263
+That's the quick ratio.
+
+21
+00:01:02,263 --> 00:01:08,023
+What's left is $540,000,
+and the ratio is 0.90.
+
+22
+00:01:08,023 --> 00:01:11,863
+Now it's below one,
+which is a warning sign.
+
+23
+00:01:11,863 --> 00:01:15,383
+Panda can't cover its bills
+without selling inventory.
+
+24
+00:01:15,383 --> 00:01:17,143
+One detail for the exam.
+
+25
+00:01:17,143 --> 00:01:21,650
+Receivables go in net, after the
+allowance for credit losses.
+
+26
+00:01:21,650 --> 00:01:25,063
+You can go one step further,
+and take out the receivables.
+
+27
+00:01:25,063 --> 00:01:29,863
+Only cash and marketable
+securities are left, $90,000.
+
+28
+00:01:29,863 --> 00:01:33,853
+This is the cash ratio, and it's 0.15.
+
+29
+00:01:34,553 --> 00:01:37,169
+Here's a question that the exam likes.
+
+30
+00:01:37,169 --> 00:01:43,729
+Suppose that on December 31, Panda
+pays $120,000 to its suppliers.
+
+31
+00:01:43,729 --> 00:01:45,969
+What happens to the current ratio?
+
+32
+00:01:46,289 --> 00:01:49,969
+Current assets go down,
+because cash went out.
+
+33
+00:01:49,969 --> 00:01:53,089
+Current liabilities go
+down by the same amount.
+
+34
+00:01:53,089 --> 00:01:56,129
+So it feels like nothing should change.
+
+35
+00:01:56,129 --> 00:01:58,369
+And working capital doesn't.
+
+36
+00:01:58,369 --> 00:02:04,369
+That's current assets minus current
+liabilities, and it's still $600,000.
+
+37
+00:02:04,369 --> 00:02:07,009
+But the ratio isn't a difference.
+
+38
+00:02:07,009 --> 00:02:14,209
+It's $1,080,000 over
+$480,000, and that's 2.25.
+
+39
+00:02:14,209 --> 00:02:15,489
+It went up.
+
+40
+00:02:15,489 --> 00:02:17,655
+When a ratio starts above one,
+
+41
+00:02:17,655 --> 00:02:21,249
+taking the same amount
+off both sides raises it.
+
+42
+00:02:21,249 --> 00:02:24,609
+When it starts below one, the ratio falls.
+
+43
+00:02:24,609 --> 00:02:27,663
+So a company can make
+this ratio look better
+
+44
+00:02:27,663 --> 00:02:30,089
+just by paying a bill at year-end.
+
+45
+00:02:30,089 --> 00:02:32,960
+That's why you want more than one ratio.
+
+46
+00:02:33,660 --> 00:02:36,780
+So Panda is slow to get its cash.
+
+47
+00:02:36,780 --> 00:02:37,900
+How slow?
+
+48
+00:02:37,900 --> 00:02:39,660
+Take the customers first.
+
+49
+00:02:39,820 --> 00:02:45,180
+Panda sold $3,650,000 on credit this year.
+
+50
+00:02:45,180 --> 00:02:50,460
+Divide by 365, and that's $10,000 a day.
+
+51
+00:02:50,460 --> 00:02:57,660
+Receivables began the year at
+$350,000 and ended at $450,000,
+
+52
+00:02:57,660 --> 00:03:02,060
+so on average, customers owed $400,000.
+
+53
+00:03:02,060 --> 00:03:07,420
+At $10,000 a day, that's 40 days
+of sales waiting to be collected.
+
+54
+00:03:07,420 --> 00:03:11,980
+This is called days sales
+outstanding, or DSO.
+
+55
+00:03:11,980 --> 00:03:15,740
+The book gets there in two
+steps, and you should know both.
+
+56
+00:03:15,740 --> 00:03:18,140
+First, receivable turnover.
+
+57
+00:03:18,140 --> 00:03:22,220
+That's net credit sales, divided
+by average net receivables.
+
+58
+00:03:22,220 --> 00:03:24,780
+It's a little over nine times a year.
+
+59
+00:03:24,780 --> 00:03:29,660
+Then divide 365 by it, and
+you're back at 40 days.
+
+60
+00:03:29,660 --> 00:03:31,020
+Why the average?
+
+61
+00:03:31,020 --> 00:03:35,660
+Because sales happen all year,
+and a balance is only one day.
+
+62
+00:03:35,660 --> 00:03:37,981
+When you compare the two, use the average,
+
+63
+00:03:37,981 --> 00:03:40,380
+unless the question says something else.
+
+64
+00:03:40,380 --> 00:03:42,300
+And leave out cash sales.
+
+65
+00:03:42,300 --> 00:03:44,488
+They never became receivables.
+
+66
+00:03:45,188 --> 00:03:46,868
+Now the inventory.
+
+67
+00:03:47,028 --> 00:03:49,668
+How long does it sit
+there before it's sold?
+
+68
+00:03:49,908 --> 00:03:53,028
+The idea is the same, with one change.
+
+69
+00:03:53,028 --> 00:03:56,308
+Use cost of goods sold, not sales.
+
+70
+00:03:56,308 --> 00:04:00,868
+Inventory is on the books at
+cost, so compare it with cost.
+
+71
+00:04:00,868 --> 00:04:03,348
+That's $6,000 a day.
+
+72
+00:04:03,348 --> 00:04:11,708
+Inventory went from $480,000 to
+$600,000, so the average is $540,000,
+
+73
+00:04:11,708 --> 00:04:13,628
+and that's 90 days.
+
+74
+00:04:13,628 --> 00:04:16,788
+Panda's goods sit for three months.
+
+75
+00:04:16,948 --> 00:04:18,628
+Last, the suppliers.
+
+76
+00:04:18,628 --> 00:04:21,188
+How long does Panda take to pay them?
+
+77
+00:04:21,188 --> 00:04:25,108
+That's days payables outstanding, or DPO.
+
+78
+00:04:25,108 --> 00:04:32,228
+It owes $180,000 at year-end, and
+at $6,000 a day, that's 30 days.
+
+79
+00:04:32,228 --> 00:04:33,908
+Did you see what changed?
+
+80
+00:04:33,908 --> 00:04:38,548
+For DPO, the book uses the
+ending balance, not the average.
+
+81
+00:04:38,548 --> 00:04:41,108
+It's an exception, so watch for it.
+
+82
+00:04:41,108 --> 00:04:44,456
+But if a question gives you
+average payables, use them.
+
+83
+00:04:45,156 --> 00:04:47,316
+Now we can see what's wrong.
+
+84
+00:04:47,316 --> 00:04:49,236
+Follow one purchase.
+
+85
+00:04:49,236 --> 00:04:52,676
+On day 0, Panda buys goods on credit.
+
+86
+00:04:52,676 --> 00:04:55,396
+On day 30, it pays the supplier.
+
+87
+00:04:55,396 --> 00:04:57,236
+The cash is gone.
+
+88
+00:04:57,236 --> 00:05:02,476
+But the goods sit there until day
+90, when somebody finally buys them.
+
+89
+00:05:02,476 --> 00:05:07,236
+And that customer pays 40
+days later, on day 130.
+
+90
+00:05:07,236 --> 00:05:12,636
+So from day 30 to day 130,
+Panda is out of cash.
+
+91
+00:05:12,636 --> 00:05:14,996
+That's 100 days.
+
+92
+00:05:14,996 --> 00:05:19,756
+This is the cash conversion cycle,
+and the formula is just the picture.
+
+93
+00:05:19,756 --> 00:05:22,836
+Add the days in inventory
+and the days to collect.
+
+94
+00:05:22,836 --> 00:05:26,036
+Then subtract the days
+that the supplier waited.
+
+95
+00:05:26,036 --> 00:05:27,716
+100 days.
+
+96
+00:05:27,716 --> 00:05:29,356
+So that's the answer.
+
+97
+00:05:29,356 --> 00:05:31,876
+Panda makes money on every sale.
+
+98
+00:05:31,876 --> 00:05:35,372
+It just has to wait 100
+days to get its cash back,
+
+99
+00:05:35,372 --> 00:05:37,692
+and the next supplier won't.
+
+100
+00:05:38,392 --> 00:05:40,632
+So what could Panda do?
+
+101
+00:05:40,792 --> 00:05:41,992
+Four ideas.
+
+102
+00:05:41,992 --> 00:05:44,952
+You tell me which one
+makes the cycle shorter.
+
+103
+00:05:45,112 --> 00:05:47,832
+Give customers 60 days to pay.
+
+104
+00:05:47,832 --> 00:05:50,232
+No, that's more waiting.
+
+105
+00:05:50,232 --> 00:05:52,632
+Keep more inventory, to be safe.
+
+106
+00:05:52,632 --> 00:05:54,312
+That's longer too.
+
+107
+00:05:54,312 --> 00:05:57,112
+Pay suppliers early, to get a discount.
+
+108
+00:05:57,112 --> 00:06:00,941
+The discount may be worth it,
+but the cash leaves sooner,
+
+109
+00:06:00,941 --> 00:06:02,872
+so the cycle gets longer.
+
+110
+00:06:02,872 --> 00:06:05,992
+Take 45 days to pay instead of 30.
+
+111
+00:06:05,992 --> 00:06:07,592
+That one makes it shorter.
+
+112
+00:06:07,592 --> 00:06:11,992
+But push it too far, and the
+suppliers will stop being friendly.
+
+113
+00:06:12,152 --> 00:06:16,712
+And here's one last ratio, because
+it checks everything we've said.
+
+114
+00:06:16,712 --> 00:06:21,272
+Take the cash that operations
+brought in this year, $300,000,
+
+115
+00:06:21,272 --> 00:06:25,059
+and divide it by the current
+liabilities at the end of the year,
+
+116
+00:06:25,059 --> 00:06:26,232
+not the average.
+
+117
+00:06:26,232 --> 00:06:28,272
+That's 0.50.
+
+118
+00:06:28,272 --> 00:06:30,872
+It's the operating cash flow ratio.
+
+119
+00:06:30,872 --> 00:06:35,222
+The cash from a whole year covers
+only half of what's coming due.
+
+120
+00:06:35,922 --> 00:06:38,642
+Here's everything in one place.
+
+121
+00:06:38,642 --> 00:06:42,082
+The current ratio counts
+all of the current assets.
+
+122
+00:06:42,082 --> 00:06:45,762
+The quick ratio leaves out
+inventory and prepaids.
+
+123
+00:06:45,762 --> 00:06:49,842
+DSO is average receivables
+over sales a day.
+
+124
+00:06:49,842 --> 00:06:54,402
+Days in inventory is average
+inventory over cost a day.
+
+125
+00:06:54,402 --> 00:06:58,162
+DPO is ending payables over cost a day.
+
+126
+00:06:58,162 --> 00:07:01,422
+And the cash conversion cycle
+adds the first two of those,
+
+127
+00:07:01,422 --> 00:07:03,148
+and subtracts the third.
+
+128
+00:07:03,848 --> 00:07:05,909
+Now you try one from the book.
+
+129
+00:07:06,149 --> 00:07:09,509
+Kodiak Partners wants its
+cash conversion cycle.
+
+130
+00:07:09,669 --> 00:07:13,109
+DSO is given, so you need the other two.
+
+131
+00:07:13,109 --> 00:07:17,589
+Before you divide, stop and ask
+which number goes on the bottom.
+
+132
+00:07:17,589 --> 00:07:20,074
+Stop the video here, and work it out.
+
+133
+00:07:28,774 --> 00:07:33,301
+Cost of goods sold is $1,095,000.
+
+134
+00:07:33,301 --> 00:07:38,261
+Over 365 days, that's $3,000 a day.
+
+135
+00:07:38,261 --> 00:07:44,699
+Inventory began at $140,000
+and ended at $160,000,
+
+136
+00:07:44,699 --> 00:07:49,701
+so the average is $150,000, or 50 days.
+
+137
+00:07:49,701 --> 00:07:52,221
+DSO is 36.
+
+138
+00:07:52,221 --> 00:07:56,941
+Payables are $90,000 at
+year-end, and that's 30 days.
+
+139
+00:07:56,941 --> 00:08:02,181
+So 50 plus 36, minus 30, is 56 days.
+
+140
+00:08:02,181 --> 00:08:05,507
+If you got 51, you divided by sales a day,
+
+141
+00:08:05,507 --> 00:08:09,181
+but inventory and payables
+are carried at cost.
+
+142
+00:08:09,181 --> 00:08:13,861
+59.3 uses the ending inventory
+instead of the average.
+
+143
+00:08:13,861 --> 00:08:19,165
+And 86 forgets that Kodiak's suppliers
+wait 30 days for their money.
+
+144
+00:08:19,865 --> 00:08:22,105
+That's liquidity and activity.
+
+145
+00:08:22,105 --> 00:08:25,166
+The full chapter is free on cpabear.com,
+
+146
+00:08:25,166 --> 00:08:27,945
+along with its practice questions.
+
+147
+00:08:27,945 --> 00:08:32,489
+In the next video, we'll meet a
+company that earns less on every sale,
+
+148
+00:08:32,489 --> 00:08:34,265
+and more for its owners.
+
+149
+00:08:34,265 --> 00:08:36,745
+We'll use ratios to find out how.
+
+150
+00:08:36,745 --> 00:08:37,768
+See you there.
