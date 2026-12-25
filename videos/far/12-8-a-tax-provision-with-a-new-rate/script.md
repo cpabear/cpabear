@@ -47,10 +47,10 @@ Here it is in our practice exam view, and the link is below the video. [exh] The
 ```screen
 # Match each rate to its job
 timeline 0..5 pad=170 up=1
-- @now span gray 0..2.6 Year 2: 21%
-- @later span green 2.6..5 Year 3 and later: 25%
+- @now span gray 0..3 Year 2: 21%
+- @later span green 3..5 Year 3 and later: 25%
 - @law 1.95 November 18 ;; Signed
-- @ye 2.6 Year-end
+- @ye 3 Year-end
 table The amount | The rate
 - @t1 Tax on this year's income | 21%
 - @t2 Deferred taxes at year-end | 25%
@@ -120,7 +120,7 @@ text @l Deferred tax liability: **$105,000**
 text @a Deferred tax asset: $27,500 + $12,500 = **$40,000**
 ```
 
-Now the deferred taxes. Find each difference as it stands at year-end, and not only what changed this year. [d] Depreciation started at $300,000. [d1] This year adds $120,000, [d2] and that makes $420,000. [d3] At 25%, it's $105,000. [l] That's the deferred tax liability. [w] The warranty was $80,000, [w1] it grew by $30,000, [w2] and it's $110,000 now. [w3] That's worth $27,500. [r] And the rent is new. [r1] There's $50,000 of it, [r2] all still to come, [r3] and it's worth $12,500. [a] Add those two, and the deferred tax asset is $40,000. The most common mistake here is to use 25% on this year's part, and leave the old part at 21%.
+Now the deferred taxes. Find each difference as it stands at year-end, and not only what changed this year. [d] Depreciation started at $300,000. [d1] This year adds $120,000, [d2] and that makes $420,000. [d3] At 25%, it's $105,000. [l] That's the deferred tax liability. [w] The warranty was $80,000, [w1] it grew by $30,000, [w2] and it's $110,000 now. [w3] That's worth $27,500. [r] And the rent is new. [r1] There's $50,000 of it, [r2] all still to come, [r3] and it's worth $12,500. [a] Add those two, and the deferred tax asset is $40,000. An easy mistake here is to use 25% on this year's part, and leave the old part at 21%.
 
 ## Deferred tax expense (deferred)
 
@@ -184,4 +184,4 @@ So here's what to take with you. [z1] This year's income uses this year's rate. 
 
 ## Where to go next (outro)
 
-That's the end of income taxes. [links] This simulation is free on cpabear.com, along with more like it and the full chapter. [next] Next, we'll look at what happens when a company changes its mind, or finds a mistake, after the books are closed. [date] See you there.
+That's the end of income taxes. [links] This simulation is free on cpabear.com, along with more like it and the full chapter. [next] Next, we'll look at what happens when a company changes its accounting, and which years change with it. [date] See you there.

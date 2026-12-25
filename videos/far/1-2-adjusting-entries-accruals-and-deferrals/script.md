@@ -47,7 +47,7 @@ list numbers
 - @f3 It has one income statement account, // and one balance sheet account
 ```
 
-During the year, most entries happen because cash moved. But cash keeps its own calendar. [w] You might do the work in one year, [csh] and get paid in the next. [acc] Under accrual accounting, revenue goes in the year that you earn it, and an expense goes in the year that you incur it, no matter when the cash moves. [adj] So at the end of the year, you go back and fix the timing. Those fixes are adjusting entries. There are only four kinds, and you find the right one by asking a single question. [grid] Which came first: the cash, or the work? [d] If the cash came first, it's a deferral. [d1] Cub paid for its insurance before using it. [d2] And it sold annual passes before showing the movies. [ac] If the work came first, it's an accrual. [a1] The staff worked in December, and they'll be paid in January. [a2] And Cub hosted a party in December that it will bill in January. [three] All four have the same shape. [f1] They're made at the end of the period. [f2] They never touch cash. [f3] And each one has one account from the income statement, and one from the balance sheet.
+During the year, most entries happen because cash moved. But cash keeps its own calendar. [w] You might do the work in one year, [csh] and get paid in the next. [acc] Under accrual accounting, revenue goes in the year that you earn it, and an expense goes in the year that you incur it. That's when you use something up, or come to owe for it, no matter when the cash moves. [adj] So at the end of the year, you go back and fix the timing. Those fixes are adjusting entries. There are only four kinds, and you find the right one by asking a single question. [grid] Which came first: the cash, or the work? [d] If the cash came first, it's a deferral. [d1] Cub paid for its insurance before using it. [d2] And it sold annual passes before showing the movies. [ac] If the work came first, it's an accrual. [a1] The staff worked in December, and they'll be paid in January. [a2] And Cub hosted a party in December that it will bill in January. [three] All four have the same shape. [f1] They're made at the end of the period. [f2] They never touch cash. [f3] And each one has one account from the income statement, and one from the balance sheet.
 
 ## You paid first (prepaid)
 
@@ -155,7 +155,7 @@ Do these entries matter? Before any of them, Cub's income before taxes was $30,0
 ```screen
 # First find out where the $12,000 went
 cap Cub's prepaid insurance account
-table If the $12,000 was debited to | Prepaid insurance | Insurance expense
+table If first recorded as | An asset | An expense
 - @t1 September 1 | $12,000 | @t2 $0
 - @t3 Adjustment | (4,000) | @t4 [g:8,000]
 - @t5 (total) December 31 | $8,000 | $8,000

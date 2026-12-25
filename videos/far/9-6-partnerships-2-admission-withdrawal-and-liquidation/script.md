@@ -74,7 +74,7 @@ columns h=430 stacked bare
 - @e1 Cub // $80,000 | 80,000 | 0
 ```
 
-Now, say that Cub puts $100,000 into the partnership itself, for a 20% share. [tot] Add Cub's $100,000 to the $300,000 that was there, and total capital is $400,000. [twenty] Cub's 20% of that is $80,000. [put] But Cub paid $100,000, [extra] so that's $20,000 more than Cub gets. Under the bonus method, it's a bonus to the old partners. They built the business, and Cub is paying extra to get in. [entry] Debit cash for $100,000. [e1] Credit Cub for the $80,000. [e2] And the bonus goes to Grizzly and Panda, in their profit-and-loss ratio. That's 60% and 40%, so $12,000 and $8,000. Always use that ratio, and not their capital balances.
+Now, say that Cub puts $100,000 into the partnership itself, for a 20% share. [tot] Add Cub's $100,000 to the $300,000 that was there, and total capital is $400,000. [twenty] Cub's 20% of that is $80,000. [put] But Cub paid $100,000, [extra] so that's $20,000 more than Cub gets. Under the bonus method, it's a bonus to the old partners. They built the business, and Cub is paying extra to get in. [entry] Debit cash for $100,000. [e1] Credit Cub for the $80,000. [e2] And the bonus goes to Grizzly and Panda, in their profit-and-loss ratio. That's 60% and 40%, so $12,000 and $8,000. Their capital happens to be {60:40|sixty-forty} here, too, but it's the profit ratio that counts.
 
 ## Paying less than the share (less)
 
@@ -131,7 +131,7 @@ stack max=50 Who gets the gain?
 - @pa gray 20 $20,000 ;; Panda, 40%
 ```
 
-Before anyone joins, look for assets that are worth more than the books say. [fv] Say that the building is worth $270,000, [bk] and it's on the books at $220,000. [gain] That $50,000 gain happened before Cub got there, so Cub shouldn't get any of it. Write the building up first, [gr] and give the gain to Grizzly [pa] and Panda, in their profit-and-loss ratio. Then bring Cub in, using the new balances.
+Before anyone joins, the old partners often agree to update any asset whose value has changed. [fv] Say that the building is worth $270,000, [bk] and it's on the books at $220,000. [gain] That $50,000 gain happened before Cub got there, so Cub shouldn't get any of it. Write the building up first, [gr] and give the gain to Grizzly [pa] and Panda, in their profit-and-loss ratio. Then bring Cub in, using the new balances.
 
 ## When a partner leaves (leave)
 
@@ -187,7 +187,7 @@ table Partner | Capital | Loss | Cash
 note @trap The last step does not use 50:30:20 ;; The cash follows the capital balances.
 ```
 
-Now say that Cub stays, and all three decide to shut the partnership down. That's a liquidation, and it has four steps, always in the same order. [s1] Sell the assets. [s2] Share the gain or loss, in the profit-and-loss ratio. [s3] Pay the creditors. [s4] And last, pay the partners. [a1] Den Partners has $20,000 of cash, [a2] $460,000 of other assets, [a3] and $100,000 of debts. [a4] That leaves $380,000 of capital. [sold] Say that the assets sell for only $260,000. [r1] Here's where the capital accounts start. [l1] The $200,000 loss is split {50:30:20|fifty, thirty, twenty}. Now count the cash. $20,000, plus $260,000, minus $100,000 for the creditors, is $180,000. [c1] And that's what the capital balances add up to, so each partner gets exactly what's left in that partner's account. [trap] The exam's favorite mistake is to split the last $180,000 {50:30:20|fifty, thirty, twenty}, too. But that ratio was only for the loss. The cash follows the capital balances.
+Now say that Cub stays, and all three decide to shut the partnership down. That's a liquidation, and it has four steps, always in the same order. [s1] Sell the assets. [s2] Share the gain or loss, in the profit-and-loss ratio. [s3] Pay the creditors. [s4] And last, pay the partners. [a1] Den Partners has $20,000 of cash, [a2] $460,000 of other assets, [a3] and $100,000 of debts. [a4] That leaves $380,000 of capital. [sold] Say that the assets sell for only $260,000. [r1] Here's where the capital accounts start. [l1] The $200,000 loss is split {50:30:20|fifty, thirty, twenty}. Now count the cash. $20,000, plus $260,000, minus $100,000 for the creditors, is $180,000. [c1] And that's what the capital balances add up to, so each partner gets exactly what's left in that partner's account. [trap] The common mistake is to split the last $180,000 {50:30:20|fifty, thirty, twenty}, too. But that ratio was only for the loss. The cash follows the capital balances.
 
 ## When an account goes below zero (below)
 

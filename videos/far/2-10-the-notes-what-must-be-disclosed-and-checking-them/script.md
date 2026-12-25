@@ -108,7 +108,7 @@ list
 - @r4 Losing a customer is **always** at least reasonably possible
 ```
 
-Then there are the risks. [one] 40% of Bruin's sales go to one hotel chain. The income statement doesn't tell you that. It just says sales. [r1] Two disclosures are in every set of financial statements: what the company does, and that the numbers depend on estimates. [r2] If there's an estimate that could reasonably change within a year, and the change would be material, the notes have to say so. [r3] And if the company leans on one customer, one supplier, or one place, so that losing it would hurt badly, that's a concentration, and it's disclosed, too. [r4] You don't get to say that the hotel chain would never leave. GAAP always treats losing a customer as at least reasonably possible.
+Then there are the risks. [one] 40% of Bruin's sales go to one hotel chain. The income statement doesn't tell you that. It just says sales. [r1] Two disclosures are in every set of financial statements: what the company does, and that the numbers depend on estimates. [r2] If it's reasonably possible that an estimate will change within a year, and the change would be material, the notes have to say so. [r3] And if the company leans on one customer, one supplier, or one place, so that losing it would hurt badly, that's a concentration, and it's disclosed, too. [r4] You don't get to say that the hotel chain would never leave. GAAP always treats losing a customer as at least reasonably possible.
 
 ## Check the numbers (check)
 

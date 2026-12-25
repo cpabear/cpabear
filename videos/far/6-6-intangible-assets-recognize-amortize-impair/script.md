@@ -78,7 +78,7 @@ Now, how does it come off the books? That depends on how long it lasts. [leg] Be
 ## Same drop, two answers (test)
 
 ```screen
-# Step one asks if the cash covers the cost
+# Step one: does the cash cover the carrying amount?
 [left 62]
 chart h=600 x=0..12 y=0..120000:40000 $ xt="0 Now, 4 Four years, 12 Twelve years"
 - @bk hline gray 80000 On the books

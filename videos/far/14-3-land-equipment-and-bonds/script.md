@@ -14,7 +14,7 @@ question: MCQ-FAR-00642
 table On the day Grizzly sells it to Cub | Cub's books | The group
 - @k The machine | $60,000 | @gk $40,000
 - @d Depreciation each year, for 4 years | 15,000 | @gd 10,000
-big @q As if it had **never been sold**
+big @q As if it had never been sold
 ```
 
 Grizzly Inc. owns 80% of Cub Entertainment, and it sells Cub a machine. [k] Cub puts it on the books at what it paid, $60,000, [d] and takes $15,000 of depreciation a year. That's the right thing to do. [gk] But in the group's statements, the same machine is reported at $40,000, [gd] and its depreciation is $10,000 a year. [q] That's because the group reports it as if it had never been sold. That one sentence is most of this video. [title] In it, you'll learn how to get from what the books say to what the group reports: first for land, then for equipment, and then for bonds.
@@ -88,7 +88,7 @@ chart h=560 x=0..4 y=0..60000:20000 $ xt="0 Sale, 1 Year 1, 2 Year 2, 3 Year 3, 
 eq Still waiting: $20,000, | @still then $15,000 after Year 1, | @g1 **and $0 after Year 4**
 ```
 
-Look at it over the machine's whole life. [cub] Cub's books start at $60,000, and go down by $15,000 a year. [grp] The group starts at $40,000, and goes down by $10,000. [g0] At the start, the gap between them is $20,000, the whole gain. [still] After a year, it's $15,000. [g1] And after four years, both lines are at zero, and the gap is gone. That's how a gain on equipment gets earned: not when somebody outside buys it, but a little at a time, as the group uses it. So if a question asks what the group carries the machine at, [one] follow the lower line. After one year, it's $30,000.
+Look at it over the machine's whole life. [cub] Cub's books start at $60,000, and go down by $15,000 a year. [grp] The group starts at $40,000, and goes down by $10,000. [g0] At the start, the gap between them is $20,000, the whole gain. [still] After a year, it's $15,000. [g1] And after four years, both lines are at zero, and the gap is gone. That's how a gain on equipment gets earned. It doesn't wait for somebody outside to buy it. It comes a little at a time, as the group uses it. So if a question asks what the group carries the machine at, [one] follow the lower line. After one year, it's $30,000.
 
 ## Bonds: a debt to yourself (bonds)
 

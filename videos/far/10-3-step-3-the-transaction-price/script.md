@@ -73,7 +73,7 @@ timeline 0..12 pad=200
 - @pay 2 w=300 Payment ;; 60 days later
 - @year 12 One year
 - @exp! span green 0..12 No adjustment needed
-note @long What if the gap is longer than a year? ;; Part of the price may really be interest.
+note @long What if the gap is longer than a year? ;; Look for a **significant financing component**.
 --- @far
 # Whoever waits is the lender
 [left 50]
@@ -96,7 +96,7 @@ table
 - @b2 Interest expense | $10,250
 ```
 
-Next, timing. [ship] Panda delivers the blenders, [pay] and the chain pays 60 days later. In theory, there's a little interest hiding in that price. [year] But when delivery and payment are expected to be a year or less apart, [exp] Panda is allowed to ignore it. That's a practical expedient, [none] so nothing changes here. [long] What if the gap were longer? Then part of the price may really be interest, and it can run in either direction. [far] Say that Panda delivers a big oven today, and the customer pays $110,250 two years from now. That includes 5% interest. [l1] The cash price today would be $100,000, so that's the revenue. [l2] The rest is interest income, because Panda is the one waiting. It's the lender. [flip] Now turn it around. The customer pays $100,000 today, and Panda delivers in two years. The customer is waiting, so Panda is the borrower. What it owes grows at 5% a year. [b1] When the oven finally arrives, that has reached $110,250, and all of it is revenue. [b2] The $10,250 is interest expense. The numbers are the same, but they've switched places.
+Next, timing. [ship] Panda delivers the blenders, [pay] and the chain pays 60 days later. In theory, there's a little interest hiding in that price. [year] But when delivery and payment are expected to be a year or less apart, [exp] Panda is allowed to ignore it. That's a practical expedient, [none] so nothing changes here. [long] What if the gap were longer? Then part of the price may really be interest. If it's big enough to matter, that's a significant financing component, and it can run in either direction. [far] Say that Panda delivers a big oven today, and the customer pays $110,250 two years from now. That includes 5% interest. [l1] The cash price today would be $100,000, so that's the revenue. [l2] The rest is interest income, because Panda is the one waiting. It's the lender. [flip] Now turn it around. The customer pays $100,000 today, and Panda delivers in two years. The customer is waiting, so Panda is the borrower. What it owes grows at 5% a year. [b1] When the oven finally arrives, that has reached $110,250, and all of it is revenue. [b2] The $10,250 is interest expense. The numbers are the same, but they've switched places.
 
 ## Which day's price? (noncash)
 
@@ -164,12 +164,12 @@ small @go In thousands of dollars. The bars start at $400.
 # Four features, four rules
 recap
 - @r1 Uncertain amounts | @r1b Estimate, then test for a reversal
-- @r2 More than a year apart | @r2b Adjust for the interest
+- @r2 More than a year apart | @r2b Adjust, if the interest is significant
 - @r3 Paid in stock or goods | @r3b Fair value on the first day
 - @r4 Paid back to the customer | @r4b A discount, if it buys nothing
 ```
 
-Here's the whole contract. [go] Start at $500,000. [g1] Take off the expected rebate, [g2] and add the delivery bonus. [g3] Add the stock, [g4] and subtract what goes back to the customer. [g5] The transaction price is $510,000. [rules] And here are the rules. [r1] For an uncertain amount, [r1b] estimate it, then ask if you might have to give it back. [r2] For a gap of more than a year, [r2b] separate the price from the interest. [r3] For stock or goods, [r3b] use fair value on the first day. [r4] And money back to the customer [r4b] is a discount, unless it pays for something distinct.
+Here's the whole contract. [go] Start at $500,000. [g1] Take off the expected rebate, [g2] and add the delivery bonus. [g3] Add the stock, [g4] and subtract what goes back to the customer. [g5] The transaction price is $510,000. [rules] And here are the rules. [r1] For an uncertain amount, [r1b] estimate it, then ask if you might have to give it back. [r2] For a gap of more than a year, [r2b] separate the price from the interest, if it's significant. [r3] For stock or goods, [r3b] use fair value on the first day. [r4] And money back to the customer [r4b] is a discount, unless it pays for something distinct.
 
 ## Your turn (question)
 

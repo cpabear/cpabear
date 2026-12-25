@@ -89,7 +89,7 @@ Sloth's building passes all six tests on June 30. So what changes? First, bring 
 chart h=520 x=0..12.4 y=360..440:20 $ xt="0 January 1, 6 June 30, 12 December 31"
 - @line line dark 0,430 6,410 6,375 12,375 at=1.2,386 ;; On the books, in thousands
 - @up dot green 12,395 at=8.1,394 ;; After costs to sell: $395
-- @up2 dot gray 12,420 at=10.6,421 ;; Or $420
+- @up2 dot gray 12,420 at=10.6,425 ;; Or $420
 - @cap hline gray 410 at=0.3,404 ;; The limit: $410
 --- @gains
 # The gain stops at the loss you took

@@ -96,7 +96,7 @@ Go back to the end of Year 1, for the second question. Nobody knows yet whether 
 ```screen
 # The same loss, at a lower rate
 stack @r0 max=100000 A loss of $400,000
-- @r1 green 80000 $80,000 ;; Worth at 20%
+- @r1 green 80000 $80,000 ;; What it saves at 20%
 - @r2 (hatch) 20000 $20,000 ;; Gone
 journal When the law is enacted
 - @r3 Dr Income tax expense | 20,000
@@ -159,7 +159,7 @@ Now you try one from the book. It goes back to the second question, whether the 
 # Kodiak's bad sign is its recent losses
 answers
 - @x1 Taxable temporary differences reversing... ;; They bring in taxable income
-- @x2 A tax-planning strategy... ;; It keeps the benefit from expiring
+- @x2 A tax-planning strategy... ;; It uses the benefit in time
 - @x3 Taxable income in prior carryback years... ;; It can use up the deductions
 - @ok Cumulative pretax losses in recent years ;; They already happened
 ```

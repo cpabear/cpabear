@@ -5,6 +5,7 @@ subtitle: A cost that is five years away, on the books today
 bear: watering-can
 strip: Day one | Every year | The last day
 question: MCQ-FAR-00373
+links: Current Liabilities: the chapter, practice questions, and simulations
 ---
 
 ## A dock that has to come out (hook)
@@ -164,7 +165,7 @@ answers
 - @x3 Removing an offshore platform... ;; An ARO: a lease can create the duty
 ```
 
-All four are legal duties, so that won't help you. Look at where each one comes from. An ARO comes from using an asset the way it's meant to be used. [x1] A landfill fills up, and its permit says that it has to be capped. That's normal use. [ok] But a tank that leaks solvent is something going wrong. That's the one. [x2] A nuclear plant reaches the end of its license, and the law says to take it down. Normal use. [x3] And a lease ends, so the platform has to go. A contract can create the duty, too, and it's still normal use. So why does it matter? [b1] For an ARO, Panda adds the cost to the asset, and it turns into expense over the asset's life. [b2] The cost of a cleanup never goes on an asset. It's an expense, as soon as it's probable and Panda can estimate it.
+All four are legal duties, so that won't help you. Look at where each one comes from. An ARO comes from using an asset the way it's meant to be used. [x1] A landfill fills up, and its permit says that it has to be capped. That's normal use. [ok] But a tank that leaks solvent is something going wrong. That's the one. [x2] A nuclear plant reaches the end of its license, and the law says to take it down. Normal use. [x3] And a lease ends, so the platform has to go. A contract can create the duty, too, and it's still normal use. So why does it matter? [b1] For an ARO, Panda adds the cost to the asset, and it turns into expense over the asset's life. [b2] The cost of a cleanup like this one doesn't go on the asset. It's an expense, as soon as it's probable and Panda can estimate it.
 
 ## Where to go next (outro)
 

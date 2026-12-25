@@ -4,6 +4,7 @@ title: Not-for-profit cash flows
 subtitle: Same three sections, with one new sorting rule
 bear: coins
 question: MCQ-FAR-00716
+links: Not-for-Profit Accounting: the chapter, practice questions, and simulations
 ---
 
 ## Two checks for one library (hook)
@@ -71,7 +72,7 @@ bridge h=560 $
 - @b5 (total) So far | 1,000,000
 ```
 
-Now let's get to operating cash. A not-for-profit can use the direct method or the indirect method, just like a business. Let's do the indirect one. A business starts with net income. [b1] A not-for-profit starts with the change in total net assets, both classes together. For Kodiak College, that's $900,000, and both of those checks are in it. Then the usual steps. [b2] Add back $120,000 of depreciation, because it didn't take any cash. [b3] Receivables went up by $30,000. That's revenue the college hasn't collected, so take it out. [b4] Payables went up by $10,000. Those are bills it hasn't paid, so add it back. [b5] That's $1,000,000 so far.
+Now let's get to operating cash. A not-for-profit can use the direct method or the indirect method, just like a business. Let's do the indirect one. A business starts with net income. [b1] A not-for-profit starts with the change in total net assets, both classes together. For Kodiak College, that's $900,000, and both of those checks are in it. Then the usual steps. [b2] Add back $120,000 of depreciation, because it didn't take any cash. [b3] Receivables went up by $30,000. That's revenue the college hasn't collected, so take it out. [b4] Payables went up by $10,000. Those are bills it hasn't paid, so add them back. [b5] That's $1,000,000 so far.
 
 ## Then take out three things (take)
 
@@ -113,7 +114,7 @@ note @g4 Like cash only if ;; the college put no limits of its own on the sale.
 # Income on the endowment has a rule, too
 table $30,000 of dividends | Section
 - @i1 The college can spend them | @i1b **Operating**
-- @i2 The donor wants them added to the endowment | @i2b Financing
+- @i2 The donor says to add them to the endowment | @i2b Financing
 ```
 
 There's one more case the exam likes. Somebody gives the college stock, and the college sells it. [g1] If it sells the stock nearly immediately, it's as if the donor had given cash. [g3] So ask the same two questions. It's operating, unless the donor restricted it for something like a building or an endowment, and then it's financing. [g4] That works only if the college didn't put any limits of its own on the sale. [g2] But if it keeps the stock as an investment, and sells it later, [g2b] the cash is an investing inflow, like any other sale of investments. [i0] And one more. Say that the endowment's investments pay $30,000 of dividends. [i1] If the college can spend them, they're operating, [i1b] the same as in a business. [i2] But some donors want the income added to the endowment, so that it keeps growing. That's a donor's restriction for a long-term purpose, [i2b] so those dividends are financing.

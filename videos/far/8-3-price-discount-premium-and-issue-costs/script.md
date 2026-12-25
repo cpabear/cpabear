@@ -126,8 +126,8 @@ table On day one | Market rate 10% | Market rate 6%
 --- @cv
 # Either way, it ends at face value
 chart h=600 x=0..10 y=440..560:20 $ xt="0 Issued, 10 Maturity" right=60
-- @top line dark 0,542.651 10,500 at=1.2,549 ;; Premium
-- @bot line green 0,461.391 10,500 at=1.2,452 ;; Discount
+- @top line dark 0,542.7 1,538.9 2,535.1 3,531.2 4,527.1 5,522.9 6,518.6 7,514.1 8,509.6 9,504.9 10,500 at=1.2,549 ;; Premium
+- @bot line green 0,461.4 1,464.5 2,467.7 3,471.1 4,474.6 5,478.4 6,482.3 7,486.4 8,490.7 9,495.2 10,500 at=1.2,452 ;; Discount
 small @cv Carrying value, in thousands of dollars
 ```
 

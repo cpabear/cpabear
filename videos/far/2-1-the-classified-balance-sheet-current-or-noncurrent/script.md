@@ -4,6 +4,7 @@ title: The classified balance sheet: current or noncurrent?
 subtitle: Where the line falls, and what moves across it
 bear: scale
 question: MCQ-FAR-00314
+links: Balance Sheet: the chapter, practice questions, and a simulation
 ---
 
 ## Three items that look wrong (hook)
@@ -57,7 +58,7 @@ eq @y1 **$12,000** current | @rest [q:**$24,000** noncurrent]
 note @why Prepaid insurance never turns into cash ;; It is current because it saves cash that Panda would have spent.
 ```
 
-Start with the assets. Cash in checking and inventory are easy. They're current. These four are the ones to watch. [s1] First, that $50,000 of cash. It's in a sinking fund, set aside to pay off bonds in Year 9. Panda can't use it for next year's bills, so [s1n] it's a noncurrent investment, even though it's cash. [s2] Second, the installment receivables. Panda lets customers pay over 24 months, so [s2a] $35,000 comes in after Year 3. But those are its normal terms, and receivables on a company's normal trade terms [s2c] are current in full. [s3] Third, a loan to one of Panda's officers. That isn't ordinary business, so only the part due within 12 months would be current. [s3n] It's due in Year 5, so none of it is. [s4] And fourth, a deferred tax asset. [s4n] That's always noncurrent, and so is a deferred tax liability. There's no date to check. [ins] One more, and this one gets split. On December 31, Panda pays $36,000 for three years of insurance, starting the next day. [y1] Year 3 is inside the line, so $12,000 is current. [rest] The other two years are outside it, so $24,000 isn't. [why] Prepaid insurance will never turn into cash. But Panda has already paid for next year, so that's cash it won't have to spend.
+Start with the assets. Inventory is easy, and so is cash in checking. They're current. These four are the ones to watch. [s1] First, that $50,000 of cash. It's in a sinking fund, set aside to pay off bonds in Year 9. Panda can't use it for next year's bills, so [s1n] it's a noncurrent investment, even though it's cash. [s2] Second, the installment receivables. Panda lets customers pay over 24 months, so [s2a] $35,000 comes in after Year 3. But those are its normal terms, and receivables on a company's normal trade terms [s2c] are current in full. [s3] Third, a loan to one of Panda's officers. That isn't ordinary business, so only the part due within 12 months would be current. [s3n] It's due in Year 5, so none of it is. [s4] And fourth, a deferred tax asset. [s4n] That's always noncurrent, and so is a deferred tax liability. There's no date to check. [ins] One more, and this one gets split. On December 31, Panda pays $36,000 for three years of insurance, starting the next day. [y1] Year 3 is inside the line, so $12,000 is current. [rest] The other two years are outside it, so $24,000 isn't. [why] Prepaid insurance will never turn into cash. But Panda has already paid for next year, so that's cash it won't have to spend.
 
 ## Liabilities (liabs)
 

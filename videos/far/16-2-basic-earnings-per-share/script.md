@@ -22,7 +22,7 @@ doc Year 2 annual report ;; Kodiak Corp.
 big @why How can both be right?
 ```
 
-In Year 1, Kodiak Corp. [old] earned $600,000, [olds] or $5.50 for each common share. A year later, its next annual report shows Year 1 again. [new] Net income is still $600,000. [news] But now it comes to $2.75 a share. [why] Nobody made a mistake, and no money left the company. Both numbers are right. So what happened? [title] In this video, you'll build basic earnings per share one half at a time, and you'll meet the event that reaches back and changes a year that's already over.
+In Year 1, Kodiak {Corp.|Corporation} [old] earned $600,000, [olds] or $5.50 for each common share. A year later, its next annual report shows Year 1 again. [new] Net income is still $600,000. [news] But now it comes to $2.75 a share. [why] Nobody made a mistake, and no money left the company. Both numbers are right. So what happened? [title] In this video, you'll build basic earnings per share one half at a time, and you'll meet the event that reaches back and changes a year that's already over.
 
 ## Both halves need work (halves)
 

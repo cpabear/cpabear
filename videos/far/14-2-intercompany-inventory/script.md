@@ -33,7 +33,7 @@ svg h=360
 <text data-at="start+0.4" x="560" y="60" text-anchor="middle" style="fill:var(--quiet)">The group</text>
 <text x="210" y="193" text-anchor="middle" font-weight="500">Grizzly</text>
 <text x="910" y="193" text-anchor="middle" font-weight="500">Cub</text>
-<path data-at="start+0.6" data-fx="draw" d="M320 180H824" pathLength="1000" style="stroke-dasharray:1000 1000;stroke:var(--text);stroke-width:6;fill:none" /><path data-at="start+0.6+0.7" data-fx="fade" d="M802 160L830 180L802 200" fill="none" style="stroke:var(--text);stroke-width:6" />
+<path data-at="start+0.6" data-fx="draw" d="M320 180H824" pathLength="1000" style="stroke-dasharray:1000 1000;stroke:var(--text);stroke-width:6;fill:none" /><path data-at="start+1.3" data-fx="fade" d="M802 160L830 180L802 200" fill="none" style="stroke:var(--text);stroke-width:6" />
 <text data-at="start+0.6" x="575" y="153" text-anchor="middle">Price $100,000</text>
 <text data-at="start+0.6" x="575" y="235" text-anchor="middle">Cost $60,000</text>
 <text data-at="out" x="1560" y="193" text-anchor="middle" font-weight="500">Customers</text>

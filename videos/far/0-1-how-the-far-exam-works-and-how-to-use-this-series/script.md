@@ -38,7 +38,7 @@ tree
 text @job FAR asks: can you ==@prep prepare, review, and correct== statements under GAAP?
 ```
 
-First, where does FAR fit? [cpa] To pass the CPA exam, you pass four sections. [core] Three of them are Core sections, and everybody takes those. [far] FAR stands for Financial Accounting and Reporting. [aud] The other two are auditing, [reg] and taxation and regulation. [disc] The fourth is a Discipline, and you choose it [bar] from three. In most places, you have to pass all four within 30 months, so check the rule where you live. [job] FAR has one big question behind it. [prep] Can you prepare, review, and correct financial statements under GAAP, the accounting rules of the United States? It's the section with the most to learn, so it helps to have a plan.
+First, where does FAR fit? [cpa] To pass the CPA exam, you pass four sections. [core] Three of them are Core sections, and everybody takes those. [far] FAR stands for Financial Accounting and Reporting. [aud] The other two are auditing, [reg] and regulation, which is mostly tax. [disc] The fourth is a Discipline, and you choose it [bar] from three. In most places, you have to pass all four within 30 months, so check the rule where you live. [job] FAR has one big question behind it. [prep] Can you prepare, review, and correct financial statements under GAAP, the accounting rules of the United States? It's the section with the most to learn, so it helps to have a plan.
 
 ## Four hours, five testlets (hours)
 

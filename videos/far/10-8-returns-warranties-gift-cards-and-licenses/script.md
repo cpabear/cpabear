@@ -19,7 +19,7 @@ table Revenue recorded for that money | Fiscal 2025
 small @src Starbucks Corporation, Form 10-K for the fiscal year ended September 28, 2025, Note 1
 ```
 
-You know those gift cards that sit in a drawer for years? [h0] Starbucks doesn't expect some of that money to ever be spent. And in its 2025 fiscal year, it recorded revenue for it: [h1] $200.4 million in its own stores, [h2] and another $22 million in licensed stores. [h3] That's $222.4 million, [src] and it's in the company's annual report. So how can you record a sale for coffee that nobody picked up? And why wouldn't you do it on the day you sell the card? [title] In this video, we'll look at five deals where you've made the sale, but you may still owe something. Once you see what you owe, the revenue takes care of itself.
+You know those gift cards that sit in a drawer for years? [h0] Starbucks expects that some of that money will never be spent. And in its 2025 fiscal year, it recorded revenue for it: [h1] $200.4 million in its own stores, [h2] and another $22 million in licensed stores. [h3] That's $222.4 million, [src] and it's in the company's annual report. So how can you record a sale for coffee that nobody picked up? And why wouldn't you do it on the day you sell the card? [title] In this video, we'll look at five deals where you've made the sale, but you may still owe something. Once you see what you owe, the revenue takes care of itself.
 
 ## Some of them are coming back (returns)
 

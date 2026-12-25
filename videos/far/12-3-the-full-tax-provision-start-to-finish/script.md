@@ -42,7 +42,7 @@ Start with this year's tax return. [a1] Take the $400,000 from the books. [a2] I
 ## The other column (later)
 
 ```screen
-# What leaves this year comes back later
+# What is temporary comes back later
 table tight Bear Co., Year 3 | This year | Later
 - Book income | $400,000 | 
 - @b1 Municipal bond interest | (20,000) | @b1 never

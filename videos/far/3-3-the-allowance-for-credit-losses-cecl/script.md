@@ -130,7 +130,7 @@ svg h=470
 <g data-at="dr2" data-hide="1"><bar x="222" y="352" width="1404" class="green" /><text x="1626" y="330" text-anchor="end" font-weight="500">Expense: $9,000</text></g>
 ```
 
-Here's the trap. [cr] Bear had a $1,000 credit left before the adjustment, [cr2] so it needed $7,000 more to reach $8,000. But what if it had written off $2,000 more during the year? [dr] Then the account would start from a debit balance of $1,000, below zero, because the write-offs were larger than the allowance. How much is the expense now? [pause 1.5] [dr2] It's $9,000. It takes $1,000 to get back to zero, and then another $8,000. So before you subtract, check which side the balance is on.
+Here's the trap. [cr] Bear had a $1,000 credit left before the adjustment, [cr2] so it needed $7,000 more to reach $8,000. But what if it had written off $2,000 more during the year? [dr] Then the account would start from a debit balance of $1,000, below zero, because the write-offs were larger than the allowance. The aging schedule still says $8,000, so how much is the expense now? [pause 1.5] [dr2] It's $9,000. It takes $1,000 to get back to zero, and then another $8,000. So before you subtract, check which side the balance is on.
 
 ## The whole thing on one screen (recap)
 

@@ -198,7 +198,7 @@ doc Note 9: Cedar Hollow
 - @new! ==@new Purchases... were $1,860,000... and the Company owed... $148,000...==
 ```
 
-So what does the note have to say about Cedar Hollow? [w1] What the relationship is, and what the two companies did with each other. The draft has that. [w3] Then the dollar amount, [w4] and what's still owed at the end of the year. The draft gets both of those wrong. [inv] Cedar Hollow sent invoices for $1,860,000. That's what Ashgrove bought. [paid] It paid $1,712,000. [owe] So it still owes $148,000. [trap] The draft says that nothing was due, and it reports the payments. [true] They really were $1,712,000, and that's what makes this a good trap. The number is true, but it isn't the one that the note needs. [new] Put in what Ashgrove bought, and what it still owes.
+So what does the note have to say about Cedar Hollow? [w1] What the relationship is, and what the two companies did with each other. The draft has that. [w3] Then the dollar amount, [w4] and what's still owed at the end of the year. The draft gets both of those wrong. Ashgrove started the year owing Cedar Hollow nothing. [inv] Then Cedar Hollow sent invoices for $1,860,000. That's what Ashgrove bought. [paid] It paid $1,712,000. [owe] So it still owes $148,000. [trap] The draft says that nothing was due, and it reports the payments. [true] They really were $1,712,000, and that's what makes this a good trap. The number is true, but it isn't the one that the note needs. [new] Put in what Ashgrove bought, and what it still owes.
 
 ## Two sentences to cut (cuts)
 

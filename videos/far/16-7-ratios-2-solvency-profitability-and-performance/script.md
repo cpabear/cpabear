@@ -56,10 +56,10 @@ table | Panda | Polar
 eq Margin: | @w1 net income ÷ ~~@x net sales~~
 eq @w2 Turnover: | @w2 ~~@x+0.4 net sales~~ ÷ average total assets
 eq @y Return on assets: | @y **net income ÷ average total assets**
-text @z So neither company uses its assets better.
+text @z So neither company earns more on its assets.
 ```
 
-And there were a lot more. [s] With the same assets, Panda sold $2,000,000 of goods, and Polar sold $5,000,000. [a] Divide sales by average total assets. Neither company's assets changed this year, so that's easy. [t] Panda's turnover is 1.0. [t2] Polar's is 2.5. So each dollar of assets brings in two and a half dollars of sales. Now put the two together. [m] Multiply the margin by the turnover, [r] and you get return on assets. [r1] For Panda, 10% times one is 10%. [r2] For Polar, 4% times 2.5 is [same] 10%, too. [w] Why does that work? [w1] Margin has net sales on the bottom, [w2] and turnover has net sales on top. [x] So they cancel, [y] and you're left with net income over average total assets. You can go there directly, too. Now think about what this means. [z] Polar isn't better at using its assets, and it isn't worse. So the extra return for its owners has to come from somewhere else.
+And there were a lot more. [s] With the same assets, Panda sold $2,000,000 of goods, and Polar sold $5,000,000. [a] Divide sales by average total assets. Neither company's assets changed this year, so that's easy. [t] Panda's turnover is 1.0. [t2] Polar's is 2.5. So each dollar of assets brings in two and a half dollars of sales. Now put the two together. [m] Multiply the margin by the turnover, [r] and you get return on assets. [r1] For Panda, 10% times one is 10%. [r2] For Polar, 4% times 2.5 is [same] 10%, too. [w] Why does that work? [w1] Margin has net sales on the bottom, [w2] and turnover has net sales on top. [x] So they cancel, [y] and you're left with net income over average total assets. You can go there directly, too. Now think about what this means. [z] By this measure, Polar isn't better at using its assets, and it isn't worse. So the extra return for its owners has to come from somewhere else.
 
 ## Who paid for the assets? (solvency)
 
@@ -95,7 +95,7 @@ tree
 text @ans Margin and turnover come to the same 10%. ==@lev The rest is leverage.==
 ```
 
-Now we have all of the pieces, and we can put them in one picture. It's called DuPont analysis. [roe] At the top is return on equity, net income over average total equity. It splits into two branches. [roa] Return on assets is one, [e] and the equity multiplier is the other. Multiply them, and you're back at the top. [m] Return on assets splits again, into margin [t] and turnover. So there are three ways to raise return on equity. Keep more of each sale. Sell more with the same assets. Or use less of the owners' money. [ans] Now read it for our two companies. What they do with their assets comes to the same 10%. Times two, that's 20%. Times four, it's 40%. [lev] The whole difference is leverage. So if a company borrows to buy back its own stock, its return on equity goes up, and it isn't running any better than before.
+Now we have all of the pieces, and we can put them in one picture. It's called DuPont analysis. [roe] At the top is return on equity, net income over average total equity. It splits into two branches. [roa] Return on assets is one, [e] and the equity multiplier is the other. Multiply them, and you're back at the top. [m] Return on assets splits again, into margin [t] and turnover. So there are three ways to raise return on equity. Keep more of each sale. Sell more with the same assets. Or use less of the owners' money. [ans] Now read it for our two companies. What they do with their assets comes to the same 10%. Times two, that's 20%. Times four, it's 40%. [lev] The whole difference is leverage. So if a company borrows to buy back its own stock, its return on equity can go up, and it isn't running any better than before.
 
 ## What it costs (risk)
 
@@ -124,7 +124,7 @@ So why doesn't everybody borrow? Because interest has to be paid in bad years to
 ```screen
 # Three ratios for a stockholder
 [left 40]
-table Polar, for each share
+table Polar, per share
 - @p Market price | $32.00
 - @s Earnings (EPS) | $2.00
 - @d Dividends | $0.80
@@ -156,7 +156,7 @@ So, would you still pick Polar? Here's what to look at. [r1] Margin is the profi
 
 ## Your turn (question)
 
-Now you try one from the book. Kodiak Corp. gives you its margin and its turnover. For the third lever, it gives you something close to what you need, but not quite. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Kodiak {Corp.|Corporation} gives you its margin and its turnover. For the third lever, it gives you something close to what you need, but not quite. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 

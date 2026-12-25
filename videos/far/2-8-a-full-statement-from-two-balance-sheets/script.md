@@ -5,6 +5,7 @@ subtitle: Find the missing number in every account
 bear: journal
 strip: Investing | Financing | Operating | Cash
 question: MCQ-FAR-00986
+links: Statement of Cash Flows: the chapter, practice questions, and simulations
 ---
 
 ## An $80,000 question (hook)
@@ -151,7 +152,7 @@ statement Financing activities
 - @tot (total) Net cash provided | $10,000
 ```
 
-Dividends are the one that takes two steps. [beg] Retained earnings started at $50,000, [ni] and net income added $80,000. [endb] But it only got to $105,000. [dec] So something took money out. [dec2] $25,000 of dividends. Can we put that on the statement? Not yet. That's what was declared, and the statement wants what was paid. [dbeg] So go to dividends payable. Sun Bear owed $5,000 from last year, [ddec] and it declared $25,000 more. [dend] At the end, it still owed $10,000. [paid] So it paid [paid2] $20,000. That's our number. [fin] Now financing is done. [x1] $40,000 borrowed, [x2] $30,000 repaid, [x3] $20,000 from new stock, [x4] and $20,000 of dividends paid. [tot] That's $10,000 coming in.
+Dividends are the one that takes two steps. [beg] Retained earnings started at $50,000, [ni] and net income added $80,000. [endb] But it only got to $105,000. [dec] So something took it down. [dec2] $25,000 of dividends. Can we put that on the statement? Not yet. That's what was declared, and the statement wants what was paid. [dbeg] So go to dividends payable. Sun Bear owed $5,000 from last year, [ddec] and it declared $25,000 more. [dend] At the end, it still owed $10,000. [paid] So it paid [paid2] $20,000. That's our number. [fin] Now financing is done. [x1] $40,000 borrowed, [x2] $30,000 repaid, [x3] $20,000 from new stock, [x4] and $20,000 of dividends paid. [tot] That's $10,000 coming in.
 
 ## Operating (oper)
 

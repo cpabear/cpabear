@@ -3,6 +3,7 @@ number: 15.1
 title: How not-for-profit // statements differ
 subtitle: The same accounting, with different questions
 bear: books
+links: Not-for-Profit Accounting: the chapter, practice questions, and simulations
 ---
 
 ## Can it make payroll? (hook)

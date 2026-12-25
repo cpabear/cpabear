@@ -158,7 +158,7 @@ Last, what if all that Bear gets is a promise? An investor signs a contract to b
 recap
 - @r1 Cash | @r1b Par to common stock, the rest to APIC
 - @r2 Fees to sell the stock | @r2b Out of APIC
-- @r3 Property | @r3b The fair value easier to determine
+- @r3 Property | @r3b Whichever fair value is easier to find
 - @r4 Services | @r4b The fair value of the shares
 - @r5 A promise to pay | @r5b A deduction from equity until paid
 ```
