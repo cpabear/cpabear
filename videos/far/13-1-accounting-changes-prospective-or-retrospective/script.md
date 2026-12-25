@@ -122,7 +122,7 @@ buckets
   - @year **In the year of the change**
 ```
 
-What if a company can't go back? Cost and trouble aren't an excuse. It has to be impracticable, even after every reasonable effort. [q1] If it can work out each past year, [a1] it restates them all. [q2] If it can't do that, but it knows the total effect up to some date, [a2] it adjusts the balance sheet at that date, and leaves the earlier years alone. [fwd] And if it can't find even that, it goes forward only. [lifo] The case to remember is a change to LIFO. Nobody can rebuild the old layers, so the beginning inventory of that year becomes the first layer. But notice, that's a change to LIFO. A change from LIFO goes back like any other. [bonus] One more limit. [direct] Going back covers the direct effects: the inventory, its cost of goods sold, and the tax on them. [indirect] But say that Grizzly pays a bonus based on its profit. The new method would've changed the profit, so it would've changed the bonus, too. That's an indirect effect, [year] and it's never restated. It belongs in the year of the change.
+What if a company can't go back? Cost and trouble aren't an excuse. It has to be impracticable, even after every reasonable effort. [q1] If it can work out each past year, [a1] it restates them all. [q2] If it can't do that, but it knows the total effect up to some date, [a2] it adjusts the balance sheet at that date, and leaves the earlier years alone. [fwd] And if it can't find even that, it goes forward only. [lifo] The case to remember is a change to LIFO. The old layers usually can't be rebuilt, so the beginning inventory of that year becomes the first layer. But notice, that's a change to LIFO. A change from LIFO goes back like any other. [bonus] One more limit. [direct] Going back covers the direct effects: the inventory, its cost of goods sold, and the tax on them. [indirect] But say that Grizzly pays a bonus based on its profit. The new method would've changed the profit, so it would've changed the bonus, too. That's an indirect effect, [year] and it's never restated. It belongs in the year of the change.
 
 ## A different reporting entity (entity)
 
@@ -149,7 +149,7 @@ table The change | Direction
 - @s5 Cash basis to accrual basis | @m5! **Back, as an error**
 ```
 
-Your turn to sort them. Say forward or back before I do. [s1] A truck's salvage value goes down. [pause 1.5] [m1] Forward. It's an estimate. [s2] FIFO to LIFO. [pause 1.5] [m2] Forward. That's the exception. [s3] LIFO to FIFO. [pause 1.5] [m3] Back. [s4] Straight-line depreciation to double-declining balance. [pause 1.5] [m4] Forward. Any new depreciation method does. [s5] And the cash basis to the accrual basis. [pause 1.5] [m5] Back, but not as a change in principle. The cash basis isn't GAAP, so the old statements were wrong. That's an error, and errors get the next video.
+Your turn to sort them. Say forward or back before I do. [s1] A truck's salvage value goes down. [pause 1.5] [m1] Forward. It's an estimate. [s2] FIFO to LIFO. [pause 1.5] [m2] Forward. That's the exception. [s3] LIFO to FIFO. [pause 1.5] [m3] Back. [s4] Straight-line depreciation to double-declining balance. [pause 1.5] [m4] Forward, like any new depreciation method. [s5] And the cash basis to the accrual basis. [pause 1.5] [m5] Back, but not as a change in principle. The cash basis isn't GAAP, so the old statements were wrong. That's an error, and errors get the next video.
 
 ## The whole thing on one screen (recap)
 

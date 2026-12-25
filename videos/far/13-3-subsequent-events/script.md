@@ -35,7 +35,7 @@ text @ex An event on February 25 counts **only for the SEC filer**
 small @disclose The others also disclose the date they used
 ```
 
-These are called subsequent events, and they only count if they happen inside a window. [year] It opens at year-end. When does it close? That depends on the company. [sec] For one that files with the SEC, it stays open until the statements are [out] issued. For Kodiak, that's March 1. [other] For most other companies, it closes earlier, when the statements are [ready] available to be issued. [means] That means they're complete, they follow GAAP, and everyone who has to approve them has approved them. [ex] So say that something happens on February 25. If Kodiak files with the SEC, it counts. If it doesn't, the window closed on February 20. [disclose] And a company that isn't an SEC filer has to say which date it used.
+These are called subsequent events, and they only count if they happen inside a window. [year] It opens at year-end. When does it close? That depends on the company. [sec] For one that files with the SEC, it stays open until the statements are [out] issued. Here, that's March 1. [other] For most other companies, it closes earlier, when the statements are [ready] available to be issued. [means] That means they're complete, they follow GAAP, and everyone who has to approve them has approved them. [ex] So say that something happens on February 25. If Kodiak files with the SEC, it counts. If it doesn't, the window closed on February 20. [disclose] And a company that isn't an SEC filer has to say which date it used.
 
 ## Did it exist at year-end? (test)
 
