@@ -390,7 +390,7 @@ const BLOCKS = {
     const slot = width / data.length;
     const room = height - LINE - 8;
     const times = step(data, t + 0.35, 0.18);
-    // A part too short for its amount: the amounts of that part go beside the columns, all of them, so they match.
+    // A part too short for its amount: the amounts of that part go beside the columns, or over them if it is the top part, all of them, so they match.
     const beside = series.map((_, i) => stacked && values.some((v) => v[i]?.value && (v[i].value / high) * room < LINE + 4));
     let html = "";
     data.forEach((d, n) => {
@@ -405,7 +405,8 @@ const BLOCKS = {
         const when = v.tv ?? times[n] + s * 0.15;
         const color = d.color && !series[s] ? d.color : series[s]?.color ?? "gray";
         html += `<div class="colbar" style="left:${px(x)};width:${px(w)};top:${px(LINE + 8 + room - base - tall)};height:${px(tall)};background:${column(color)}"${fx(when, "up")}></div>`;
-        if (!quiet && beside[s]) html += `<div class="val" style="left:${px(x + w + 18)};width:${px((slot - wide) / 2 - 18)};text-align:left;top:${px(Math.min(LINE + 8 + room - base - tall / 2 - LINE / 2, height - LINE - 4))}"${fx(after(when, 0.35), "fade")}>${inline(/[^\d.,-]/.test(v.text) ? v.text : money(v.value, sign))}</div>`;
+        if (!quiet && beside[s] && s === series.length - 1) html += `<div class="val" style="left:${px(x - 60)};width:${px(w + 120)};top:${px(room - base - tall + 4)}"${fx(after(when, 0.35), "fade")}>${inline(/[^\d.,-]/.test(v.text) ? v.text : money(v.value, sign))}</div>`;
+        else if (!quiet && beside[s]) html += `<div class="val" style="left:${px(x + w + 18)};width:${px((slot - wide) / 2 - 18)};text-align:left;top:${px(Math.min(LINE + 8 + room - base - tall / 2 - LINE / 2, height - LINE - 4))}"${fx(after(when, 0.35), "fade")}>${inline(/[^\d.,-]/.test(v.text) ? v.text : money(v.value, sign))}</div>`;
         else if (!quiet) html += `<div class="val" style="left:${px(x - 60)};width:${px(w + 120)};top:${px(stacked ? LINE + 8 + room - base - tall / 2 - LINE / 2 : room - tall - 2)}"${fx(after(when, 0.35), "fade")}>${inline(/[^\d.,-]/.test(v.text) ? v.text : money(v.value, sign))}</div>`;
         if (stacked) base += tall;
       });

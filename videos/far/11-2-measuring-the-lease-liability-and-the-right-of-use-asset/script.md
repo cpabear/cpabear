@@ -25,19 +25,14 @@ Panda Industries leases truck 7 from Kodiak for five years. [pay] It'll pay $20,
 
 ```screen
 # The missing part is interest not yet owed
-svg h=556
-<g data-at="start+0.3" data-fx="fade"><rect x="0" y="4" width="30" height="30" rx="6" style="fill:var(--tint)" /><text x="46" y="32">Worth today, at 6%</text><rect x="420" y="4" width="30" height="30" rx="6" style="fill:var(--line)" /><text x="466" y="32">Interest</text></g>
-<g data-at="y1"><path d="M58 169V158a8 8 0 0 1 8 -8H270a8 8 0 0 1 8 8V169Z" style="fill:var(--line)" /><rect x="58" y="173" width="220" height="307" style="fill:var(--tint)" /><text x="168" y="134" text-anchor="middle">$1,132</text><text x="168" y="336" text-anchor="middle" font-weight="500">$18,868</text></g>
-<text data-at="start+0.3" data-fx="fade" x="168" y="532" text-anchor="middle">Year 1</text>
-<g data-at="y2"><path d="M394 186V158a8 8 0 0 1 8 -8H606a8 8 0 0 1 8 8V186Z" style="fill:var(--line)" /><rect x="394" y="190" width="220" height="290" style="fill:var(--tint)" /><text x="504" y="134" text-anchor="middle">$2,200</text><text x="504" y="345" text-anchor="middle" font-weight="500">$17,800</text></g>
-<text data-at="start+0.3" data-fx="fade" x="504" y="532" text-anchor="middle">Year 2</text>
-<g data-at="y2+0.4"><path d="M730 203V158a8 8 0 0 1 8 -8H942a8 8 0 0 1 8 8V203Z" style="fill:var(--line)" /><rect x="730" y="207" width="220" height="273" style="fill:var(--tint)" /><text x="840" y="134" text-anchor="middle">$3,208</text><text x="840" y="354" text-anchor="middle" font-weight="500">$16,792</text></g>
-<text data-at="start+0.3" data-fx="fade" x="840" y="532" text-anchor="middle">Year 3</text>
-<g data-at="y2+0.8"><path d="M1066 219V158a8 8 0 0 1 8 -8H1278a8 8 0 0 1 8 8V219Z" style="fill:var(--line)" /><rect x="1066" y="223" width="220" height="257" style="fill:var(--tint)" /><text x="1176" y="134" text-anchor="middle">$4,158</text><text x="1176" y="362" text-anchor="middle" font-weight="500">$15,842</text></g>
-<text data-at="start+0.3" data-fx="fade" x="1176" y="532" text-anchor="middle">Year 4</text>
-<g data-at="y5"><path d="M1402 233V158a8 8 0 0 1 8 -8H1614a8 8 0 0 1 8 8V233Z" style="fill:var(--line)" /><rect x="1402" y="237" width="220" height="243" style="fill:var(--tint)" /><text x="1512" y="134" text-anchor="middle">$5,055</text><text x="1512" y="368" text-anchor="middle" font-weight="500">$14,945</text></g>
-<text data-at="start+0.3" data-fx="fade" x="1512" y="532" text-anchor="middle">Year 5</text>
-<path data-at="start+0.2" data-fx="fade" d="M0 480H1680" fill="none" style="stroke:var(--text);stroke-width:3" />
+columns h=400 $ stacked
+- (legend) green Worth today, at 6%
+- (legend) gray Interest
+- @y1 Year 1 | 18,868 | 1,132
+- @y2 Year 2 | 17,800 | 2,200
+- @y2+0.4 Year 3 | 16,792 | 3,208
+- @y2+0.8 Year 4 | 15,842 | 4,158
+- @y5 Year 5 | 14,945 | 5,055
 eq @f $20,000 | @f × 4.212364 | @tot **= $84,247**
 ```
 
