@@ -48,17 +48,17 @@ svg h=580
 <g data-at="c1" data-fx="fade"><rect x="30" y="110" width="250" height="390" fill="var(--track)" /><rect x="30" y="110" width="250" height="4" fill="var(--quiet)" /></g>
 <g data-at="c1"><text x="308" y="128" font-weight="500">$48,000</text><text class="ax" x="308" y="174">60% of AGI</text></g>
 <g data-at="c1" data-fx="fade"><column x="30" y="459" width="250" height="41" class="green" /></g>
-<text data-at="c1" x="308" y="478" font-weight="500" fill="var(--green)">$5,000</text>
+<text data-at="c1" x="308" y="478" font-weight="500" fill="var(--green-text)">$5,000</text>
 <text x="30" y="558">Cash</text>
 <g data-at="c2" data-fx="fade"><rect x="600" y="175" width="250" height="325" fill="var(--track)" /><rect x="600" y="175" width="250" height="4" fill="var(--quiet)" /></g>
 <g data-at="c2"><text x="878" y="193" font-weight="500">$40,000</text><text class="ax" x="878" y="239">50% of AGI</text></g>
 <g data-at="c2" data-fx="fade"><column x="600" y="484" width="250" height="16" class="green" /></g>
-<text data-at="c2" x="878" y="478" font-weight="500" fill="var(--green)">$2,000</text>
+<text data-at="c2" x="878" y="478" font-weight="500" fill="var(--green-text)">$2,000</text>
 <text x="600" y="558">Toys from her shop</text>
 <g data-at="c3" data-fx="fade"><rect x="1170" y="305" width="250" height="195" fill="var(--track)" /><rect x="1170" y="305" width="250" height="4" fill="var(--quiet)" /></g>
 <g data-at="c3"><text x="1448" y="323" font-weight="500">$24,000</text><text class="ax" x="1448" y="369">30% of AGI</text></g>
 <g data-at="c3" data-fx="fade"><column x="1170" y="338" width="250" height="162" class="green" /></g>
-<text data-at="c3" x="1448" y="440" font-weight="500" fill="var(--green)">$20,000</text>
+<text data-at="c3" x="1448" y="440" font-weight="500" fill="var(--green-text)">$20,000</text>
 <text x="1170" y="558">Stock held 3 years</text>
 <rect x="0" y="500" width="1680" height="4" fill="var(--text)" />
 --- @over

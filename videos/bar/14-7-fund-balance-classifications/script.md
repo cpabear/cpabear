@@ -102,12 +102,12 @@ If you have to calculate these, don't try to find unassigned. It's whatever is l
 
 ```screen
 # The strictest money goes first
-svg h=610
+svg h=622
 <column x="0" y="20" width="300" height="258" class="gray" data-at="a" /><column x="0" y="284" width="300" height="172" class="gray" data-at="a" /><column x="0" y="462" width="300" height="86" class="gray" data-at="a" />
 <text x="330" y="64">$300,000 restricted</text><text x="330" y="328">$200,000 committed</text><text x="330" y="506">$100,000 assigned</text>
 <column x="1000" y="20" width="300" height="258" class="green" data-at="p1" /><column x="1000" y="284" width="300" height="172" class="green" data-at="p2" /><column x="1000" y="462" width="300" height="43" class="green" data-at="p3" />
 <g data-at="p1" data-fx="fade"><text x="1330" y="64">$300,000</text></g><g data-at="p2" data-fx="fade"><text x="1330" y="328">$200,000</text></g><g data-at="p3" data-fx="fade"><text x="1330" y="502">$50,000</text></g>
-<text x="0" y="596" class="sm" font-weight="500">Set aside for roads</text><text x="1000" y="596" class="sm" font-weight="500">The $550,000 bill</text>
+<text x="0" y="608" font-weight="500">Set aside for roads</text><text x="1000" y="608" font-weight="500">The $550,000 bill</text>
 ```
 
 Suppose that a different city gets a road bill for $550,000. [a] It has money for roads in three layers. Which one pays? First, look for the city's own policy. If the question gives you one, use it. If it doesn't, the money with the most strings usually goes first. [p1] So the restricted $300,000 goes first. Most cities do it that way, but it's their choice. [p2] Then there's a rule for the rest, when a city hasn't picked its own. Committed goes next, and that's $200,000. [p3] And the last $50,000 comes from assigned. Unassigned comes after that, but this bill never gets there. So the free money stays free for as long as it can.

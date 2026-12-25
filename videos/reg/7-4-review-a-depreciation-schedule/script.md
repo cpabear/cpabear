@@ -171,7 +171,7 @@ So far, the draft has mostly been too high. [d] For the paving, it's far too low
 ```screen
 strip done 3 @done Six lines
 # An old asset keeps its old convention
-timeline 0..36 pad=60
+timeline 0..36 pad=20
 - @a 3.5 April 2024 ;; In service
 - @h span gray 6..24 Half-year convention, from 2024
 - @y3 span green 24..30 Half of 2026

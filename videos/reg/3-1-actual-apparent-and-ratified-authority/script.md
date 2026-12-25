@@ -182,7 +182,7 @@ Here's one from the book. This time, the principal is Panda Industries, the sell
 timeline 0..10 pad=20
 - @j10 4 w=300 June 10 ;; Polar backs out
 - @j12 8 w=300 June 12 ;; Panda says yes
-- @free span gray 0..4 Not bound yet
+- @free span gray 0..4 Not bound
 text @no There is ==@none nothing left to ratify==
 [right]
 answers

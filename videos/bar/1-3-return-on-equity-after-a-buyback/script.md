@@ -59,7 +59,7 @@ In FAR, we split return on equity into three pieces: margin, turnover, and lever
 ```screen
 # The theaters did nothing new
 svg h=440
-<path class="gr" d="M0 330H1680" />
+<path d="M0 331.5H1680" stroke="var(--text)" stroke-width="3" />
 <g data-at="tax" data-fx="fade"><column x="24" y="200" width="86" height="130" class="gray" /><text x="67" y="184" text-anchor="middle">0.75</text><text x="120" y="386" text-anchor="middle" font-weight="500">Tax</text><text x="120" y="430" text-anchor="middle" font-weight="500">burden</text></g>
 <g data-at="tax2" data-fx="fade"><column x="130" y="200" width="86" height="130" class="gray" /><text x="173" y="184" text-anchor="middle">0.75</text></g>
 <text x="263" y="290" text-anchor="middle" class="ax">×</text>

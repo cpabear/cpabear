@@ -24,7 +24,7 @@ Here's everything that Finn sold in 2026. It's four stocks. [a] He made $5,000 o
 
 ```screen
 # Long-term means more than a year
-timeline 0..14 pad=110
+timeline 0..14 pad=36
 - @buy 0 March 10, 2025 ;; Finn buys
 - @one 12 March 10, 2026 ;; Exactly one year
 - @st span gray 0..12 Sell by here: short-term
