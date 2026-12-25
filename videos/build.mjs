@@ -352,7 +352,9 @@ const BLOCKS = {
       const upper = y(Math.max(b.from, b.to));
       const tall = Math.max(y(Math.min(b.from, b.to)) - upper, 4);
       const color = b.color ?? (b.whole ? "gray" : b.value < 0 ? "dark" : "green");
-      html += `<div class="brbar" style="left:${px(n * slot + slot * 0.13)};width:${px(slot * 0.74)};top:${px(upper)};height:${px(tall)};background:${FILLS[color]};transform-origin:center ${b.value < 0 && !b.whole ? "top" : "bottom"}"${fx(times[n], "up")}></div>`;
+      const axis = Math.max(low, 0); // a bar is square where it stands on the axis, or hangs from it
+      const corners = Math.min(b.from, b.to) <= axis && Math.max(b.from, b.to) > axis ? "8px 8px 0 0" : Math.max(b.from, b.to) === axis ? "0 0 8px 8px" : "8px";
+      html += `<div class="brbar" style="border-radius:${corners};left:${px(n * slot + slot * 0.13)};width:${px(slot * 0.74)};top:${px(upper)};height:${px(tall)};background:${FILLS[color]};transform-origin:center ${b.value < 0 && !b.whole ? "top" : "bottom"}"${fx(times[n], "up")}></div>`;
       html += `<div class="val" style="left:${px(n * slot)};width:${px(slot)};top:${px(upper - LINE - 2)}"${fx(times[n] + 0.3, "fade")}>${b.whole ? money(b.value, sign) : `${b.value < 0 ? "-" : "+"}${money(Math.abs(b.value), sign)}`}</div>`;
       html += `<div class="lab" style="left:${px(n * slot + 20)};width:${px(slot - 40)};top:${px(height + GAP)}"${fx(times[n], "fade")}>${inline(b.label)}</div>`;
     });
