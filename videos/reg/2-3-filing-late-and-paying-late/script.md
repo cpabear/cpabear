@@ -89,13 +89,14 @@ Filing late is the fast one. It's 5% a month, so ten times as fast. Now, Theo di
 ```screen
 # The first five months are the expensive ones
 cap The penalty, as a percent of the unpaid tax
-chart h=520 x=0..12 y=0..30:10 xt="0 April 15, 5 5 months, 12 12 months"
-- @theo line green 0,0 5,25 12,28.5 at=6.2,24.4 ;; Files nothing
+chart h=410 x=0..12 y=0..30:10 % xt="0 April 15, 5 5 months, 12 12 months"
+- @theo line green 0,0 5,25 12,28.5 at=6.6,22.7 ;; Files nothing
 - @nora line gray 0,0 12,6 at=8,8 ;; Files on time
 - @five vline gray 5
+text @adv No money yet? ==@adv+3 File anyway==
 ```
 
-Here are the two of them over a whole year, if nobody pays anything. The numbers are percentages of the unpaid tax. [nora] Nora's line hardly moves. After 12 months, she's at 6%. [theo] Theo's line shoots up. [five] After five months, it's at 25%, and that's where the filing penalty stops growing. From there, only the slow one goes on. So what would you tell a client who has the return ready but doesn't have the money? File it anyway. Sending it costs nothing, and it stops the penalty that really hurts.
+Here are the two of them over a whole year, if nobody pays anything. The numbers are percentages of the unpaid tax. [nora] Nora's line hardly moves. After 12 months, she's at 6%. [theo] Theo's line shoots up. [five] After five months, it's at 25%, and that's where the filing penalty stops growing. From there, only the slow one goes on. [adv] So what would you tell a client who has the return ready but doesn't have the money? File it anyway. Sending it costs nothing, and it stops the penalty that really hurts.
 
 ## A small debt, and a very late return (small)
 
@@ -142,7 +143,7 @@ table tight Ben has no extension |
 countdown
 --- @work
 # Two months, on $12,000
-table  | 
+table
 - @un Unpaid: $60,000 - $48,000 | $12,000
 - @mo April 15 to May 20 | 2 months
 - @p Paying late: 0.5% × 2 × $12,000 | $120

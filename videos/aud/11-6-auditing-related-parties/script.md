@@ -91,7 +91,7 @@ svg h=520
 note @legal It is legal ;; But the reader has a right to know.
 ```
 
-Here's what Cub showed us. [cub] There's a company, [jun] there's a buyer, [sale] and there's a sale between them. Now put in what we found. [rosa] Rosa runs Cub, and she owns 60% of it. [leo] Leo is her brother. [own] And when we get Juniper's ownership records, Leo owns all of it. So it wasn't two strangers after all. It was one family, on both sides. Is that illegal? [legal] No. A company can do business with the owner's brother. But they might not bargain the way that strangers would, so the people who read the financial statements have a right to know.
+Here's what Cub showed us. [cub] There's a company, [jun] there's a buyer, [sale] and there's a sale between them. Now put in what we found. [rosa] Rosa runs Cub, and she owns 60% of it. [leo] Leo is her brother. [own] And Juniper's ownership records say that Leo owns all of it. So it wasn't two strangers after all. It was one family, on both sides. Is that illegal? [legal] No. A company can do business with the owner's brother. But they might not bargain the way that strangers would, so the people who read the financial statements have a right to know.
 
 ## Who counts? (who)
 

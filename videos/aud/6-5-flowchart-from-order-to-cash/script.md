@@ -74,7 +74,7 @@ svg h=660
 <g data-at="j" data-fx="fade"><path d="M74.5 485.96V554.04A55.5 13 0 0 0 185.5 554.04V485.96" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="130" cy="485.96" rx="55.5" ry="13" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M294 520L192 520M203 531L192 520L203 509" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="130" y="614" text-anchor="middle">Ledger</text></g>
 ```
 
-Now the other four pages. [f] The warehouse prints a shipping document, and that goes with the truck. [g] Meanwhile, Rosa, in billing, opens the order file, and bills the shop. [h] So out comes an invoice. [i] The shop pays it. [j] And all of that gets posted to the ledger. That's where we can stop, because that's what we're auditing. The auditor started from a number, sales, and asked how it got there. Now here's the whole thing on one screen. Before I go on, look at it for a few seconds. Does anything bother you? [pause 3]
+Now the next three pages. [f] The warehouse prints a shipping document, and that goes with the truck. [g] Meanwhile, Rosa, in billing, opens the order file, and bills the shop. [h] So out comes an invoice. [i] The shop pays it. [j] And all of that gets posted to the ledger. That's where we can stop, because that's what we're auditing. The auditor started from a number, sales, and asked how it got there. Now here's the whole sale on one screen. Before I go on, look at it for a few seconds. Does anything bother you? [pause 3]
 
 ## Hole one (no)
 
@@ -90,11 +90,11 @@ svg h=470
 <text x="650" y="40" text-anchor="middle">Ship it</text>
 <g data-at="no" data-fx="fade" data-hide="1"><path d="M170 204L170 300" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="194" y="262" class="ax">No</text><text x="170" y="378" text-anchor="middle" font-weight="500" style="fill:var(--green);font-size:84px">?</text></g>
 [right]
-note @said What Ana said ;; @said2 "I ship it, and tell them later"
+note @said What Ana said ;; @said2 "I let it through, and tell the owner later"
 note @wrong What could go wrong? ;; A sale to a shop that can't pay
 ```
 
-Hole number one is the diamond. The client's pages say, "The system checks that the shop is within its limit, and then we ship." That sounds complete, doesn't it? But a diamond needs two ways out, [no] and we've only drawn one. What happens when the answer is no? The pages don't say. [said] So you ask Ana. [said2] And Ana says, "Oh, then I ship it anyway, and tell them later." [wrong] Now you know something that isn't in the six pages. Black Bear can sell to a shop that's never going to pay, and that receivable isn't worth what the books say.
+Hole number one is the diamond. The client's pages say, "The system checks that the shop is within its limit, and then we ship." That sounds complete, doesn't it? But a diamond needs two ways out, [no] and we've only drawn one. What happens when the answer is no? The pages don't say. [said] So you ask Ana. [said2] And Ana says, "Oh, then I let it through, and tell the owner later." [wrong] Now you know something that isn't in the six pages. Black Bear can sell to a shop that's never going to pay, and that receivable isn't worth what the books say.
 
 ## Hole two (drawer)
 
@@ -240,4 +240,4 @@ Let's draw all of it. [k1] The time sheets go in, [x1] so they're a parallelogra
 
 ## Where to go next (outro)
 
-So the six pages were all true, and the holes were in what they left out. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll take a flowchart out into a real company, pick one sale, and walk it all the way through. [date] See you there.
+So the six pages were all true, and the holes were in what they left out. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll go and see a company, pick one sale, and walk it all the way through. [date] See you there.

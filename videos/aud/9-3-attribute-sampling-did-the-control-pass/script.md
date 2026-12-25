@@ -11,7 +11,7 @@ links: Sampling for Tests of Controls: the chapter, practice questions, and simu
 ```screen
 # 2% is well under 6%, so does it pass?
 stack max=8 100 vendor invoices tested
-- @two green 2 2% ;; Not approved twice
+- @two green 2 2% ;; Missing an approval
 - (mark) @line 6 The most you can tolerate: 6%
 [left 50]
 note @yes It looks fine ;; Only 2 of 100 failed

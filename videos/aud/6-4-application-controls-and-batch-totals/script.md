@@ -5,6 +5,7 @@ subtitle: Five invoices, three totals, and one typing mistake
 bear: knitting
 strip: A lost invoice | A wrong amount | A wrong customer
 question: MCQ-AUD-00472
+links: Information Technology Controls: the chapter, the one on data, and practice questions
 ---
 
 ## The bill for somebody else's records (hook)
@@ -256,4 +257,4 @@ Change one customer number, and see what moves. [k1] There are still 12,500 invo
 
 ## Where to go next (outro)
 
-So the total that means nothing found the bill that went to the wrong person. [links] The chapter on data is free on cpabear.com, and so is the one on IT controls, along with practice questions on both. [next] In the next video, a client will tell us how it sells things, and we'll draw it, one shape at a time, until we find the hole. [date] See you there.
+So the total that means nothing found the bill that went to the wrong person. [links] The chapter on IT controls is free on cpabear.com, and so is the one on data, where that question came from. [next] In the next video, a client will tell us how it sells things, and we'll draw it, one shape at a time, until we find the hole. [date] See you there.

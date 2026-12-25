@@ -19,7 +19,7 @@ svg h=380
 note @six Six misstatements ;; Management corrected one of them
 ```
 
-Larchmont makes office furniture, and it owes $600,000 to Arden Bank. The loan comes with a condition. [need] Current assets have to be at least 1.25 times current liabilities. [def] If they aren't, it's a default. [has] In the draft statements, Larchmont is at 1.28. So it's fine, by a little. [six] But we've found six misstatements in those statements, and management has fixed only one of them. The others are small, it says. [title] In this simulation, you'll find out what those small errors add up to, and whether small is the right word.
+Larchmont makes office furniture, and it owes $600,000 to Arden Bank. The loan comes with a condition. [need] Current assets have to be at least 1.25 times current liabilities. [def] If they aren't, it's a default. [has] In the draft statements, Larchmont is at 1.28. So it's fine, by a little. [six] But we've found six misstatements in those statements, and management has fixed only one of them. The others look small. [title] In this simulation, you'll find out what those small errors add up to, and whether small is the right word.
 
 ## What is on the screen (view)
 
@@ -199,8 +199,8 @@ svg h=480
 <path d="M80 200H1600" fill="none" stroke="var(--text)" stroke-width="3" />
 <path d="M1087 90V230" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round" />
 <text x="1070" y="70" text-anchor="end" font-weight="500">The bank's limit, 1.25</text>
-<g data-at="each"><circle cx="1175" cy="200" r="16" fill="var(--quiet)" /><circle cx="1215" cy="200" r="16" fill="var(--quiet)" /><circle cx="1258" cy="200" r="16" fill="var(--quiet)" /><text x="1160" y="290">Inventory, roof, or warranty</text><text x="1160" y="336" class="ax">1.26 or 1.27, and still fine</text></g>
-<g data-at="note"><circle cx="828" cy="200" r="18" fill="var(--green)" /><text x="828" y="290" text-anchor="middle" font-weight="500">The note</text><text x="828" y="336" text-anchor="middle" class="ax">1.22</text></g>
+<g data-at="each!"><circle cx="1175" cy="200" r="16" fill="var(--quiet)" /><circle cx="1215" cy="200" r="16" fill="var(--quiet)" /><circle cx="1258" cy="200" r="16" fill="var(--quiet)" /><text x="1160" y="290">Inventory, roof, or warranty</text><text x="1160" y="336" class="ax">1.26 or 1.27, and still fine</text></g>
+<g data-at="note!"><circle cx="828" cy="200" r="18" fill="var(--green)" /><text x="828" y="290" text-anchor="middle" font-weight="500">The note</text><text x="828" y="336" text-anchor="middle" class="ax">1.22</text></g>
 note @next What happens now? ;; Ask for the corrections, tell the board, and modify the opinion if the answer is no
 ```
 

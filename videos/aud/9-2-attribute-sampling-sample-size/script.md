@@ -54,7 +54,7 @@ cards
 - @t :target: 5% ;; Tolerable deviation rate
 - @e :binoculars: None ;; Expected deviation rate
 - @c :shield-check: 95% ;; @conf Confidence level
-note @two Two different 5%s ;; One is how often it fails, and one is how often you are wrong
+note @two Two different 5%s ;; One is how often it can fail, and one is how often you can be wrong
 ```
 
 [t] At Polar, let's say that you can tolerate 5%. [e] The second one is the expected deviation rate. How often do you think that it really fails? Maybe you tested the same control last year, and it was clean. So let's say none. [c] The third one is confidence. In the last video, we talked about the risk of overreliance, where the sample says that a control works, and it doesn't. If you'll accept a 5% chance of that, [conf] you're working at 95% confidence. The two always add up to 100. [two] Be careful here, because that's two different 5%s. The tolerable rate is how often the control can fail. The other one is how often your sample can fool you.
@@ -91,7 +91,7 @@ svg h=650
 ```screen
 # A bigger population hardly changes the sample
 [left 40]
-image soup 4:3 ;; A bear cook tasting one spoonful from a huge steaming pot of soup, with a small pot of the same soup beside it
+image soup 4:3 ;; A cook tasting a spoonful from a huge pot of soup, with a small pot of it beside them
 [right]
 table  | Orders | Sample
 - @s1 Polar | 4,000 | 59
@@ -118,13 +118,13 @@ Before you size a sample, check that you need one. [q1] Do you plan to rely on t
 
 ```screen
 # Find the sample size for each plan
-[left 42]
+[left 40]
 table Company | Tolerate | Expect
 - @p1 Honey | 6% | 1%
 - @p2 Sloth | 8% | 2%
 countdown Two sizes
 [right]
-table You expect | Tolerate 5% | 6% | 8% | 10%
+table Expect | Tolerate 5% | 6% | 8% | 10%
 - None | 59 | 49 | 36 | 29
 - 1% | 93 | ==@h1 78== | 58 | 46
 - 2% | 181 | 127 | ==@h2 77== | 46

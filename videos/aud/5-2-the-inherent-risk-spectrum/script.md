@@ -67,7 +67,7 @@ table Koala's account | Amount | What we found
 - @p Payroll | $14 million | <Same people, same pay, every month
 ```
 
-Let's place them. [i] Koala paid $1.2 million for insurance that covers next year. There's one policy and one bill. Nothing's complex, nothing's new, and nobody has to guess. [ins] That goes near the lower end. [p] Now the $14 million of payroll. It's the same people, with the same pay, every month. There's nothing to judge, and nothing changed. [pay] So it goes down here, too. It's a lot of money, but size by itself doesn't make a number risky. We ask about size and likelihood together, and a big mistake here just isn't very likely.
+Let's place them. [i] Koala paid $1.2 million for insurance that covers next year. There's one policy and one bill. Nothing's complex, nothing's new, and nobody has to guess. [ins] That goes near the lower end. [p] Now the $14 million of payroll. It's the same people, with the same pay, every month. There's nothing to judge, and nothing changed. [pay] So it goes down here, too. It's a lot of money, but size by itself doesn't make a number risky. A mistake here isn't very likely, and if there is one, it's probably one paycheck, and not $14 million.
 
 ## One in the middle (mid)
 
@@ -153,7 +153,7 @@ list tight
 - @r3 Big related party deals outside normal business
 ```
 
-So why bother placing them? Because of what happens at this end. [zone] When inherent risk is close to the upper end, it's called a significant risk. For Koala, that's the city sale and the warranty. [rule] But there's a second way in, and the exam loves this one. Some risks are significant because a standard says so, and it doesn't matter where you'd put them. [r1] Every fraud risk is one, and that always includes the risk that management overrides the controls. [r2] So is the fraud risk that you presume in revenue, unless you conclude that it doesn't apply, and you write down why. [r3] And so are significant deals with related parties, when they're outside the normal course of business.
+So why bother placing them? Because of what happens at this end. [zone] When inherent risk is close to the upper end, it's called a significant risk. For Koala, that's the city sale and the warranty. [rule] But there's a second way in, and the exam loves this one. Some risks are significant because a standard says so, and it doesn't matter where you'd put them. [r1] Every fraud risk is one, and that always includes the risk that management overrides the controls. If you think that somebody could steal enough batteries to matter, that's one, too, right there in the middle. [r2] So is the fraud risk that you presume in revenue, unless you conclude that it doesn't apply, and you write down why. [r3] And so are significant deals with related parties, when they're outside the normal course of business.
 
 ## More work at the top (work)
 
@@ -182,7 +182,7 @@ note @ask Is that still right? ;; @new Deposits moved to a new system in October
 note @any Either way ;; @every Every material item gets some substantive work
 ```
 
-There's one last step, and it's easy to forget. You've decided which accounts are significant. Now stand back, and look at the big ones that you left off. Take each one, and ask again. [ask] Are we still sure? [l1] Payroll. Yes. [l2] Insurance. Yes. [l3] Customer deposits, $1.3 million. Hold on. [new] Koala moved those to a new system in October. That's change, and we walked right past it. So we take another look. [any] And even when the answer is yes, you aren't finished with an account. [every] Every material class of transactions, balance, and disclosure gets some substantive procedures, however low the risk is.
+There's one last step, and it's easy to forget. You've decided which accounts are significant. That's a lower bar than a significant risk. It only takes a reasonable chance of a material mistake. Now stand back, and look at the big ones that you left off. Take each one, and ask again. [ask] Are we still sure? [l1] Payroll. Yes. [l2] Insurance. Yes. [l3] Customer deposits, $1.3 million. Hold on. [new] Koala moved those to a new system in October. That's change, and we walked right past it. So we take another look. [any] And even when the answer is yes, you aren't finished with an account. [every] Every material class of transactions, balance, and disclosure gets some substantive procedures, however low the risk is.
 
 ## Before you answer (recap)
 

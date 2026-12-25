@@ -58,7 +58,7 @@ buckets
 note @why Corrected errors still matter ;; Panda's controls did not catch them
 ```
 
-Which errors go on the list? Nearly all of them. [a0] We only leave one off if it's clearly trivial, and that's a very low bar. Many firms use about 5% of materiality. [a1] We set ours at $8,000, so $2,000 of petty cash doesn't make the list. Don't mix that up with immaterial. An error can be far too small to change anybody's mind, and still have to go on. Then we ask Panda to correct every error on the list, not just the big ones. [b0] It did correct one: [b1] $45,000 of sales that were recorded twice. We keep that on a list of its own, [why] because it tells us that a control didn't work. [c0] That leaves the ones [c1] that Panda won't correct. When management says no, ask why. If it's happy to fix everything that raises its profit, and it says no to everything that lowers it, that may be bias.
+Which errors go on the list? Nearly all of them. [a0] We only leave one off if it's clearly trivial, and that's a very low bar. Many firms use 5% of materiality, or less. [a1] We set ours at $8,000, so $2,000 of petty cash doesn't make the list. Don't mix that up with immaterial. An error can be far too small to change anybody's mind, and still have to go on. Then we ask Panda to correct every error on the list, not just the big ones. [b0] It did correct one: [b1] $45,000 of sales that were recorded twice. We keep that on a list of its own, [why] because it tells us that a control didn't work. [c0] That leaves the ones [c1] that Panda won't correct. When management says no, ask why. If it's happy to fix everything that raises its profit, and it says no to everything that lowers it, that may be bias.
 
 ## Fill in the schedule (fill)
 
@@ -148,7 +148,7 @@ So where does that leave our report? [o1] We take the list to the board, tell th
 # Before you say that it is too small
 recap
 - @r1 Which errors count? | All but the clearly trivial
-- @r2 How big is each one? | Factual, judgmental, or projected
+- @r2 What does it do to income? | Too high, too low, or nothing
 - @r3 Where is the line? | Set it again, with real results
 - @r4 Is it material? | One by one, then together
 - @r5 Is it small? | Ask what else it changes

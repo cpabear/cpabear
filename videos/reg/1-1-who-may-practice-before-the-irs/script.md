@@ -13,9 +13,9 @@ question: MCQ-REG-00904
 [left 42]
 image hallway 4:3 ;; A preparer with a thick folder waits outside an office door, while a bear in a florist's apron goes in with her daughter
 [right]
-table | Can they go?
+table | May go?
 - @o Omar, who did her return | @o2! No
-- @n Nora, a CPA who never saw it | @n2! Yes
+- @n Nora, who never saw it | @n2! Yes
 - @r Ruth, her mother | @r2! Yes
 ```
 

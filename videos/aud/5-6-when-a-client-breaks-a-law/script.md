@@ -33,7 +33,7 @@ table  | Yes: direct effect | No: other laws
 text @n Noncompliance (AICPA) and illegal acts (PCAOB) are sorted the same way
 ```
 
-First, what kind of law is it? There are only two kinds, and there's one question that sorts them. [t] Does the law tell the company how much to record? [t1] Some do. [e] [e1] Pension rules are like that. So are the terms of a government contract, because they decide how much revenue you get. Those laws have a direct effect on the statements. [t2] Other laws only tell a company how to run its business. [e2] Don't dump this in the river. Don't open without a license. If nobody breaks them, they never touch the numbers at all. [j] And your job isn't the same for both. [j1] If the law sets a number, you test that number like any other. [j2] For the rest, you ask management and the board if they're following the law, and you read the letters from the regulators. That's how you found this one. [n] The AICPA calls all of this noncompliance, and the PCAOB calls it illegal acts, but they sort the laws the same way.
+First, what kind of law is it? There are only two kinds, and there's one question that sorts them. [t] Does the law tell the company how much to record, or what it has to disclose? [t1] Some do. [e] [e1] Pension rules are like that. So are the terms of a government contract, because they decide how much revenue you get. Those laws have a direct effect on the statements. [t2] Other laws only tell a company how to run its business. [e2] Don't dump this in the river. Don't open without a license. If nobody breaks them, they never touch the numbers at all. [j] And your job isn't the same for both. [j1] If the law sets a number, you test that number like any other. [j2] For the rest, you ask management and the board if they're following the law, and you read the letters from the regulators. That's how you found this one. [n] The AICPA calls all of this noncompliance, and the PCAOB calls it illegal acts, but they sort the laws the same way.
 
 ## The trap (trap)
 
@@ -124,14 +124,14 @@ So do you call the state about that river? Ordinarily, no. What you learn in an 
 # For an issuer, Section 10A starts a clock
 timeline 0..3 pad=210
 - @k1 0 Before Monday ;; Nobody fixes it
-- @k2 1 Monday ;; You report to the board
+- @k2 1 Monday ;; You tell the board
 - @k3 2 Tuesday ;; The board tells the SEC
 - @k4 3 Wednesday ;; If not, you do
 - @k3 span green 1..2 One business day
 note @k0 When does it start? ;; It is material, they won't act, and it would change your report or make you resign
 ```
 
-Say that Polar were a public company. Now there's a law called Section 10A. [k1] You've told management and the audit committee, and they've done nothing. [k0] It's material, and if they don't act, you'll have to change your report, or resign. [k2] So on Monday, you report it to the full board. [k3] The board has one business day to tell the {SEC|S E C}, and to send you a copy. That's Tuesday. [k4] If Tuesday ends, and you don't have your copy, then on Wednesday, you send your report to the {SEC|S E C} yourself. You can resign, too. But that doesn't get you out of sending it.
+Say that Polar were a public company. Now there's a law called Section 10A. [k1] You've told management and the audit committee, and nobody's fixed it, not even the board. [k0] It's material, and if they don't act, you'll have to change your report, or resign. [k2] So on Monday, you report it to the full board. [k3] The board has one business day to tell the {SEC|S E C}, and to send you a copy. That's Tuesday. [k4] If Tuesday ends, and you don't have your copy, then on Wednesday, you send your report to the {SEC|S E C} yourself. You can resign, too. But that doesn't get you out of sending it.
 
 ## From the letter to the report (recap)
 

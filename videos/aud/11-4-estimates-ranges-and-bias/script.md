@@ -126,7 +126,7 @@ flow
 note @fr Is it on purpose? ;; Then we have to consider fraud.
 ```
 
-That's called management bias. Now, be careful here, because it's easy to do too much, or too little. [f1] Is each one inside its range? [no1] If one weren't, we'd record the difference. But they all are, so none of them is misstated on its own, and we don't write up the distance to the middle. [f2] But we can't just accept all four and go home, because they do all lean the same way. [no2] If they were scattered, we'd leave it there. [f3] So we step back, and look at what all of them do to the financial statements together. Four small pushes can add up to something material. We also ask if our risk assessment still makes sense. [fr] Is it fraud? A pattern doesn't prove that. But if it looks like Polar is doing it on purpose, then we have to consider it.
+That's called management bias. Now, be careful here, because it's easy to do too much, or too little. [f1] Each estimate is inside its range. [no1] If one weren't, we'd record the difference. But since they all are, none of them is misstated on its own, and we don't write up the distance to the middle. [f2] But we can't just accept all four and go home, because they do all lean the same way. [no2] If they were scattered, we'd leave it there. [f3] So we step back, and look at what all of them do to the financial statements together. Four small pushes can add up to something material. We also ask if our risk assessment still makes sense. [fr] Is it fraud? A pattern doesn't prove that. But if it looks like Polar is doing it on purpose, then we have to consider it.
 
 ## Other ways to lean (signs)
 

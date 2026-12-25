@@ -63,25 +63,26 @@ svg h=640
 <g data-at="p2"><circle cx="1360" cy="120" r="16" fill="var(--green)" /><text x="1330" y="132" text-anchor="end">Vendors</text></g>
 <g data-at="p3"><circle cx="1130" cy="214" r="16" fill="var(--green)" /><text x="1100" y="226" text-anchor="end">Warranty</text></g>
 <g data-at="p4"><circle cx="380" cy="170" r="16" fill="var(--quiet)" /><text x="410" y="182">Leases</text></g>
+small Left to right is our judgment, not a measurement
 ```
 
-So how do you decide? You ask two questions. How likely is it that an error gets through? And how large could that error be? Here are four problems at Grizzly. [t1] The petty cash. [t2] The vendors. Grizzly paid them $2,400,000 this year. [t3] The warranty estimate, which nobody checks. [t4] And a kind of lease that Grizzly signs about once in ten years. If it comes up, there's no review for it. [mat] Materiality is $200,000. Which of these are material weaknesses? [stop] Stop the video here, and work it out. [pause 8] [map] Let's draw it. From left to right is how likely it is, and from bottom to top is how large it could be. [big] This is where it becomes material. [odds] And this is where it's more than remote. [mw] A material weakness needs both, so it's up here, in this corner. [p1] The cash box is likely, but it can never be large. [p4] The lease could be large, but the chance is remote. [p2] The vendors are both, [p3] and so is the warranty. The other two are still deficiencies. They just aren't in the corner.
+So how do you decide? You ask two questions. How likely is it that an error gets through? And how large could that error be? Here are four problems at Grizzly. [t1] The petty cash. [t2] The vendors. Grizzly paid them $2,400,000 this year. [t3] The warranty estimate, which nobody checks. [t4] And a kind of lease that Grizzly signs about once in ten years. If it comes up, there's no review for it. [mat] Materiality is $200,000. Which of these are material weaknesses? [stop] Stop the video here, and work it out. [pause 8] [map] Let's draw it. From left to right is how likely it is. Nobody can measure that, so it's our judgment. And from bottom to top is how large it could be. [big] This is where it becomes material. [odds] And this is where it's more than remote. [mw] A material weakness needs both, so it's up here, in this corner. [p1] The cash box is likely, but it can never be large. [p4] The lease could be large, but the chance is remote. [p2] The vendors are both, [p3] and so is the warranty. The other two are still deficiencies. They just aren't in the corner.
 
 ## What could happen (exposed)
 
 ```screen
 # Measure what is exposed, not what you found
 svg h=290
-<g data-at="f"><bar x="0" y="20" width="36" class="green" /><text x="70" y="62" font-weight="500">$3,000</text><text x="210" y="62" class="ax">The error we found</text></g>
+<g data-at="f"><bar x="0" y="20" width="9" lines="1" class="green" /><text x="40" y="62" font-weight="500">$3,000</text><text x="180" y="62" class="ax">The error we found</text></g>
 <bar x="0" y="150" width="1680" class="gray" data-at="e" />
-<g data-at="e+0.6"><text x="0" y="264" font-weight="500">$600,000</text><text x="190" y="264" class="ax">The whole estimate, which nobody checks</text></g>
+<g data-at="e+0.6"><text x="0" y="274" font-weight="500">$600,000</text><text x="190" y="274" class="ax">The whole estimate, which nobody checks</text></g>
 [left 50]
 note @no Not this ;; "We only found $3,000"
 [right]
 note @yes But this ;; "What could get through?"
 ```
 
-Here's the mistake that people make. [f] In that warranty estimate, we found one error, for $3,000. [no] So somebody says, "It's only $3,000. That's a small problem." But that's just the error that we happened to see. [e] Nobody checks the whole $600,000. [yes] So we ask what could get through next time, not what got through this time. And that's why the vendors are up there, too, with no error at all. An estimate like this one is more likely to go wrong, because it depends on judgment. And payments are more likely to go wrong, because cash is easy to steal.
+Here's the mistake that people make. [f] In that warranty estimate, we found one error, for $3,000. [no] So somebody says, "It's only $3,000. That's a small problem." But that's just the error that we happened to see. [e] The whole estimate is $600,000, and nobody checks any of it. [yes] So we ask what could get through next time, not what got through this time. And that's why the vendors are up there, too, with no error at all. An estimate like this one is more likely to go wrong, because it depends on judgment. And payments are more likely to go wrong, because cash is easy to steal.
 
 ## A second lock (move)
 
@@ -96,11 +97,11 @@ svg h=590
 <text x="250" y="552" class="ax">Remote</text><text x="720" y="552" text-anchor="middle">More than remote</text><text x="1640" y="552" text-anchor="end" class="ax">Likely</text>
 <circle cx="1360" cy="150" r="16" fill="var(--quiet)" /><text x="1390" y="162">Vendors</text>
 <arrow x="660" y="108" width="670" class="green" way="back" data-at="go" />
-<g data-at="land"><circle cx="490" cy="150" r="16" fill="var(--green)" /><text x="490" y="212" text-anchor="middle" font-weight="500">After her review</text></g>
+<g data-at="land"><circle cx="490" cy="150" r="16" fill="var(--green)" /><text x="490" y="112" text-anchor="middle" font-weight="500">After her review</text></g>
 text @still Not a material weakness, but still a **significant deficiency**
 ```
 
-Now go back to the vendors, and add one fact. Every month, the controller looks at each new vendor, and at every payment over $5,000, and she calls about anything strange. That's a compensating control. It's a second lock on the same door. [go] It doesn't change how much money goes through. But it makes it a lot less likely that something big gets past everybody, [land] so the dot moves to the left, out of the corner. Test that review first, though. It only counts if she really does it. [still] So is it over? No. One person still does both jobs, and the board should know. We call it a significant deficiency. The warranty has no second lock, so it stays where it is.
+Now go back to the vendors, and add one fact. Every month, the controller looks at each new vendor, and at every payment over $5,000, and she calls about anything strange. That's a compensating control. It's a second lock on the same door. [go] It doesn't change how much money goes through. But it makes it a lot less likely that something big gets past everybody, [land] so we move the dot to the left, out of the corner. Test that review first, though. It only counts if she really does it. [still] So is it over? No. One person still does both jobs, and the board should know. We call it a significant deficiency. The warranty has no second lock, so it stays where it is.
 
 ## Two small holes (combine)
 
@@ -131,7 +132,7 @@ table | Who | How
 note @when Grizzly is not public ;; No later than 60 days after the report is released
 ```
 
-And there are four signs that point straight at a material weakness. [i1] Fraud by senior management, and the amount doesn't matter. [i2] Last year's statements had to be restated for a material error. [i3] We found a material error, and the controls would've missed it. That's true even if it gets corrected. [i4] Or the board isn't doing its job. We still finish the analysis, but these are hard to explain away. [tell] So who do we tell? [w1] The top two levels go to the board, in writing, even if they've been fixed by now. Management gets it in writing, too, unless management is the problem. [w2] The smaller ones go to management, and we can just say it. [when] For a company like Grizzly, the letter goes out within 60 days after we release the report. For a public company, it's before the report is issued. And if we audit a public company's controls, one material weakness means an adverse opinion on them. One more trap: we never write that we found no significant deficiencies. We weren't looking for all of them.
+And there are four signs that point straight at a material weakness. [i1] Fraud by senior management, and the amount doesn't matter. [i2] Last year's statements had to be restated for a material error. [i3] We found a material error, and the controls would've missed it. That's true even if it gets corrected. [i4] Or the board isn't doing its job. We still finish the analysis, but these are hard to explain away. [tell] So who do we tell? [w1] The top two levels go to the board, in writing, even if they've been fixed by now. Management gets it in writing, too, unless management is the problem. [w2] If a smaller one deserves management's attention, we tell them, and we can just say it. [when] For a company like Grizzly, the letter goes out within 60 days after we release the report. For a public company, it's before the report is issued. And if we audit a public company's controls, one material weakness means an adverse opinion on them. One more trap: we never write that we found no significant deficiencies. We weren't looking for all of them.
 
 ## The whole thing (recap)
 
@@ -169,7 +170,7 @@ answers
 - @x3 Missed second approvals... ;; Another control would catch it
 ```
 
-[x1] The clerk stole $40,000. But a clerk isn't senior management, and Polar's own controls caught it. That's a control doing its job. [x2] The $90,000 error is closer. We found it, and the controls didn't, which is one of the four signs. But the sign is a material error, and materiality here is $350,000. [ok] Then there's the chief financial officer, and only $15,000. It's the smallest amount on the list, and it's the answer. This is the person who can tell everybody else to skip a control. If they'll do it for $15,000, you can't rely on much of anything. [x3] And the missed approvals have a second lock. A supervisor looks at a report every month, and would catch it.
+[x1] The clerk stole $40,000. But a clerk isn't senior management, and Polar's own controls caught it. That's a control doing its job. [x2] The $90,000 error is closer. We found it, and the controls didn't, which sounds like one of the four signs. But that sign is a material error, and materiality here is $350,000. [ok] Then there's the chief financial officer, and only $15,000. It's the smallest amount on the list, and it's the answer. This is the person who can tell everybody else to skip a control. If they'll do it for $15,000, you can't rely on much of anything. [x3] And the missed approvals have a second lock. A supervisor looks at a report every month, and would catch it.
 
 ## Where to go next (outro)
 

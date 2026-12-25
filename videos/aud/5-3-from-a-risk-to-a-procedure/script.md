@@ -1,7 +1,7 @@
 ---
 number: 5.3
 title: From a risk // to the right procedure
-subtitle: Which test would show you that you're wrong?
+subtitle: Which test would find what you're worried about?
 bear: idea
 question: MCQ-AUD-00523
 ---
@@ -15,9 +15,10 @@ doc Test of Panda's payables ;; The auditor's notes
 - @w Owed at year-end | $1,800,000
 - @a First 40 bills | All correct
 - @b Next 40 bills | All correct
-- (hl@c) @c Cedar Lumber | Not on the list
 [right]
 image drawer 4:3 ;; A cluttered desk in a furniture factory with one drawer half open, and an unopened envelope stuck at the back of it
+[full]
+text @c! Cedar Lumber's bill for $300,000 is not on the list
 ```
 
 [w] This is the list of what Panda Industries owes at year-end. The auditor is worried that some bills were left off it. [a] So they pick 40 bills from the list, and they check every one. All correct. They're still worried, [b] so they do 40 more. All correct again. And in a drawer at the factory, there's a bill from Cedar Lumber for $300,000. [c] It isn't on the list. The auditor could've checked every single line, and they'd never have found it. [title] So how do you pick a test that can find the thing you're worried about? That's what we'll do in this video, for four different worries at Panda.
@@ -100,7 +101,7 @@ table tight The worry | What to do | When | How much
 - @i1 Stock isn't there | <@i2 ? | <@i3 ? | <@i4 ?
 ```
 
-Let's put it together for four of Panda's accounts. [p1] Start with payroll. Could the total be off? The controls work, and the staff hardly changes, so the risk is low. [p2] You can estimate it. Take the number of people, and multiply by their average pay. [p3] You can do that early, as of October, [p4] and it's one estimate. [r1] Next, the receivables. Some of those sales might be made up, and the risk is high. [r2] So you write to the customers, [r3] at year-end, [r4] and you write to 60 of them. [b1] For missing bills, [b2] you look at what got paid later, [b3] in January and February, [b4] and you check every big payment. No two rows look alike, because the worry decides the row. [i1] And there's one left. Panda's inventory. [i2] [i3] [i4] That one's yours.
+Let's put it together for four of Panda's accounts. [p1] Start with payroll. Could the total be off? The controls work, and the staff hardly changes, so the risk is low. [p2] You can estimate it. Take the number of people, and multiply by their average pay. [p3] You can do that early, as of October, as long as you cover the last two months, [p4] and it's one estimate. [r1] Next, the receivables. Some of those sales might be made up, and the risk is high. [r2] So you write to the customers, [r3] at year-end, [r4] and you write to 60 of them. [b1] For missing bills, [b2] you look at what got paid later, [b3] in January and February, [b4] and you check every big payment. No two rows look alike, because the worry decides the row. [i1] And there's one left. Panda's inventory. [i2] [i3] [i4] That one's yours.
 
 ## Your row (try)
 
@@ -120,7 +121,7 @@ table  | Your answer | Why
 - @a1 What to do | <Watch the count, and test it | You see it yourself
 - @a2 When | <At or near December 31 | High risk
 - @a3 How much | <More items | High risk
-- (hl@a4) @a4 Not this | <Check its prices | A different worry
+- @a4 Not this | <Check its prices | A different worry
 ```
 
 [n1] Panda has $5 million of furniture on its books. [n2] The worry is that some of it isn't there. [n3] When you visited the warehouse, the door to the loading dock was open all day, and nobody was watching it. [n4] So the risk is high. What would you do, when would you do it, and how much? [stop] Stop the video here, and work it out. [pause 8] [done] The worry is whether it exists. So you go and look. [a1] You watch Panda's people count it, and you count some of it yourself. [a2] You do that at year-end, or close to it, [a3] and you test more items than you would if the risk were low. [a4] If you said that you'd check the prices against the suppliers' invoices, that's a real test. It just answers a different worry. It tells you what a chair cost, not whether the chair is there.
@@ -144,7 +145,7 @@ table  | The plan | Now
 - @t3 How much | <One estimate | <@u3 Both factories
 ```
 
-So you've got a plan. Now you start, and payroll goes first. [e1] Panda has 240 people. [e2] They make about $4,000 a month, [e3] and it's been ten months. [e4] So you expect $9,600,000. [e5] The books say $10,200,000. [e6] That's $600,000 more. You ask around, and you find that one of the factories has been paying overtime twice. You didn't see that coming, and that's the point. [t0] You called this low risk, and you were wrong. [u0] So you raise it, [t1] and then you change the plan. An estimate isn't enough now, [u1] so you recompute some actual paychecks. [t2] You can't stop at October, either, [u2] because the mistake may still be going on. [t3] [u3] And you look at both factories. When the evidence disagrees with the plan, the plan changes.
+So you've got a plan. Now you start, and payroll goes first. [e1] Panda has 240 people. [e2] They make about $4,000 a month, [e3] and it's been ten months. [e4] So you expect $9,600,000. [e5] The books say $10,200,000. [e6] That's $600,000 more. You ask around, and you find that one of the factories has been paying overtime twice. You didn't see that coming, and that's the point. [t0] You called this low risk, and you were wrong. [u0] So you raise it, [t1] and then you change the plan. An estimate isn't enough now, [u1] so you recompute some actual paychecks. [t2] You can't go easy on November and December, either, [u2] because the mistake may still be going on. [t3] [u3] And you look at both factories. When the evidence disagrees with the plan, the plan changes.
 
 ## When it isn't one account (whole)
 
