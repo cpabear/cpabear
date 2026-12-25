@@ -29,11 +29,11 @@ table A partnership's year | Her K-1
 --- @two
 # The same gift, on two returns
 table Each partner's share of the gift: $2,000 | Deducts
-- @p1 Imani itemizes | $2,000
+- @p1 Imani itemizes | Up to $2,000
 - @p2 Dev takes the standard deduction | $0
 ```
 
-A partnership files a return, but it doesn't pay the income tax. An S corporation usually works the same way. The income passes through to the owners, and they pay. So the K-1 is a message from the company's return to hers. Why not send just one number, the profit? [o] For most things, it does. Sales, wages, rent, and repairs are the same for everybody, so they're netted into one line, ordinary business income. [s] But if something could turn out differently for two owners, it gets its own line. [two] Take a gift to charity. The company gave to the lake cleanup, and each partner's share is $2,000. [p1] Imani itemizes, so it can help her. [p2] Dev takes the standard deduction, so it does nothing for him. If the company had just subtracted it, that would've been wrong for one of them. The same goes for a capital gain, because Dev might have losses of his own.
+A partnership files a return, but it doesn't pay the income tax. An S corporation usually works the same way. The income passes through to the owners, and they pay. So the K-1 is a message from the company's return to hers. Why not send just one number, the profit? [o] For most things, it does. Sales, wages, rent, and repairs are the same for everybody, so they're netted into one line, ordinary business income. [s] But if something could turn out differently for two owners, it gets its own line. [two] Take a gift to charity. The company gave some of its kayaks to a children's charity, and each partner's share of that is $2,000. [p1] Imani itemizes, so it can help her. [p2] Dev takes the standard deduction, so a gift that isn't cash does nothing for him. If the company had just subtracted it, that would've been wrong for one of them. The same goes for a capital gain, because Dev might have losses of his own.
 
 ## Send each one to its place (send)
 

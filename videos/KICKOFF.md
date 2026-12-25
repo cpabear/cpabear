@@ -11,7 +11,7 @@ How to write the rest of the ISC and TCP videos in Claude Code sessions of their
 
 ## What to do
 
-1. Start one session for ISC and one for TCP, in the same environment as the first. Pick `claude/ecstatic-volta-kj35v2` as the branch to start from: the videos are not on `main` until [pull request 99](https://github.com/cpabear/cpabear/pull/99) is merged. The prompts also handle a session that started from `main`.
+1. Merge [pull request 99](https://github.com/cpabear/cpabear/pull/99), which puts the videos on `main`. Then start one session for ISC and one for TCP, from `main`.
 2. Paste the prompt for its section, below.
 3. Look at the first unit's sheets before it goes on. That is the cheapest time to change something.
 
@@ -21,7 +21,7 @@ How to write the rest of the ISC and TCP videos in Claude Code sessions of their
 Write the rest of the ISC video series for CPA Bear: 73 scripts, in videos/isc.
 
 Set up:
-- If videos/WRITING.md does not exist, run: git fetch origin claude/ecstatic-volta-kj35v2 && git merge FETCH_HEAD
+- If videos/KICKOFF.md does not exist, this checkout is older than the videos. Run: git fetch origin main && git merge FETCH_HEAD
 - Read videos/KICKOFF.md, videos/README.md, and videos/WRITING.md in full, then videos/isc/plan.md. Follow the setup steps in KICKOFF.md.
 
 Then work unit by unit, in the order of videos/isc/list.json:
@@ -42,7 +42,7 @@ Limits:
 Write the rest of the TCP video series for CPA Bear: 74 scripts, in videos/tcp.
 
 Set up:
-- If videos/WRITING.md does not exist, run: git fetch origin claude/ecstatic-volta-kj35v2 && git merge FETCH_HEAD
+- If videos/KICKOFF.md does not exist, this checkout is older than the videos. Run: git fetch origin main && git merge FETCH_HEAD
 - Read videos/KICKOFF.md, videos/README.md, and videos/WRITING.md in full, then videos/tcp/plan.md. Follow the setup steps in KICKOFF.md.
 
 Then work unit by unit, in the order of videos/tcp/list.json:
@@ -138,4 +138,4 @@ The simulation videos also need the built site (`npm run build`), since their sc
 
 ## Bringing the work back
 
-Each session opens its own pull request. While pull request 99 is open, point theirs at its branch (`claude/ecstatic-volta-kj35v2`) rather than at `main`, so that they show their own videos alone. Each session writes only in its own section's folder, so the branches should merge without conflicts. The voice and the renders follow once the scripts are in one place.
+Each session opens its own pull request into `main`. Each writes only in its own section's folder, so they should merge in any order without conflicts. The voice and the renders follow once the scripts are in one place.

@@ -10,10 +10,10 @@ question: MCQ-BAR-00161
 
 ```screen
 # Sold 20% more, and made less
-[left 50]
+[left 46]
 image shop 4:3 ;; A busy winter sports shop: customers line up with snowshoes under their arms, and a wall of skis behind them is still full
 [right]
-table Polar, January | Budget | Actual
+table January | Budget | Actual
 - @u Units sold | 1,000 | 1,200
 - @m Contribution margin | $40,000 | $37,200
 ```
@@ -80,7 +80,7 @@ Now the other half. Forget which ones they were. Polar sold 200 more units than 
 
 ```screen
 # The market grew more than Polar did
-bridge h=430
+bridge h=400
 - @a (start) Planned units | 1,000
 - @b green Bigger market | +500
 - @c gray Lost share | -300
@@ -136,11 +136,11 @@ You try the next month. [t1] The whole market was supposed to buy 5,000 units, a
 ```screen
 # Which units, and which dollars?
 table  | Units | Dollars
-- @r1 Price | Sold | The change in price
-- @r2 Volume | Sold, less planned | Planned margin
-- @r3 Mix | Sold, less the planned mix of it | Planned margin
-- @r4 Quantity | Total sold, less total planned | Average planned margin
-- @r5 Market size and share | Split the quantity | Average planned margin
+- @r1 Price | Units sold | Change in price
+- @r2 Volume | Sold against planned | Planned margin
+- @r3 Mix | Sold against the planned mix | Planned margin
+- @r4 Quantity | Total against planned total | Average margin
+- @r5 Market | Splits the quantity | Average margin
 ```
 
 So for each one, ask two things. Which units, and which dollars? [r1] Price goes by the units that sold, and the change in price. [r2] Volume is the change in units, at the planned margin. [r3] Mix compares what sold with the same total, in the planned mix. [r4] Quantity is the change in the total, at the average margin. [r5] And market size and share split that one again.
@@ -152,11 +152,11 @@ Here's one from the book. It's one product this time, so there's no mix. You nee
 ## The answer (answer)
 
 ```screen
-# Sold units for price, planned margin for volume
+# Price on what sold, volume at the planned margin
 [left 55]
-table Moon Bear | Units | Dollars | Variance
-- @a Price | 11,000 sold | $3 more | $33,000 F
-- @b Volume | 1,000 fewer | $30 | $30,000 U
+table Moon Bear | Working | Variance
+- @a Price | 11,000 × $3 | $33,000 F
+- @b Volume | 1,000 × $30 | $30,000 U
 note @c The extra $1 of cost is neither ;; It's a cost variance
 [right]
 answers

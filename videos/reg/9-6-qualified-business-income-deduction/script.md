@@ -38,7 +38,7 @@ table Money from | QBI?
 - @n4 Interest, dividends, and capital gains | No
 ```
 
-A regular corporation pays a flat 21%. Most small businesses aren't taxed that way. The profit goes on the owner's own return, so Congress gave those owners a deduction instead. [q] You start with qualified business income, or QBI. That's the net profit from a business in the United States. [t] The deduction is 20% of it, so for Rita, it's $24,000. [cap] It also can't be more than 20% of her taxable income, not counting any net capital gain. If Rita's taxable income were only $100,000, she'd stop at $20,000. [not] Be careful about what goes in. [n1] It's the profit from running a business. [n2] It isn't a paycheck, not even one from your own S corporation. [n3] It isn't a guaranteed payment to a partner, [n4] and it isn't investment income. And it comes after AGI, so it doesn't change AGI. But you get it whether you itemize or not.
+A regular corporation pays a flat 21%. Most small businesses aren't taxed that way. The profit goes on the owner's own return, so Congress gave those owners a deduction instead. [q] You start with qualified business income, or QBI. That's the net profit from a business in the United States. On a real return, you'd first take off the adjustments that come from the business, like half of the self-employment tax. We'll leave those out, and use $120,000. [t] The deduction is 20% of it, so for Rita, it's $24,000. [cap] It also can't be more than 20% of her taxable income, not counting any net capital gain. If Rita's taxable income were only $100,000, she'd stop at $20,000. [not] Be careful about what goes in. [n1] It's the profit from running a business. [n2] It isn't a paycheck, not even one from your own S corporation. [n3] It isn't a guaranteed payment to a partner, [n4] and it isn't investment income. And it comes after AGI, so it doesn't change AGI. But you get it whether you itemize or not.
 
 ## Three zones (zones)
 
@@ -80,7 +80,7 @@ table An SSTB: nothing at the top
 - @s1 :heart-pulse: Doctors and nurses
 - @s2 :scale: Lawyers and accountants
 - @s3 :message-circle: Consultants
-- @s4 :landmark: Bankers and brokers
+- @s4 :trending-up: Financial advisers and brokers
 - @s5 :music: Performers and athletes
 [right]
 table Still counts
@@ -170,7 +170,7 @@ answers
 - @x3 $60,000 ;; No limit
 ```
 
-She's single, and $400,000 is past the second line. So if this is the wrong kind of work, she gets zero. Is it? No. Engineering isn't on the list. [x1] So $0 is out. [a] 20% of the income is $60,000, but up here, there's a limit. [b] Half of the wages is $40,000. [c] The other way, it's $20,000 for the wages, and $10,000 for the property. That's $30,000. [d] She gets the larger one, $40,000. [ok] It's well under 20% of her taxable income, so that's the answer. [x2] $30,000 picks the smaller limit. [x3] And $60,000 would be right if her taxable income were below the first line.
+She's single, and $400,000 is past the second line. So if this is the wrong kind of work, she gets zero. Is it? No. Engineering isn't on the list. [x1] So $0 is out. [a] 20% of the income is $60,000, but up here, there's a limit. [b] Half of the wages is $40,000. [c] The other way, it's $20,000 for the wages, and $10,000 for the property. That's $30,000. [d] She gets the larger one, $40,000. [ok] It's well under 20% of her taxable income, so that's the answer. [x2] $30,000 picks the smaller limit. [x3] And $60,000 forgets that there's a limit up here.
 
 ## Where to go next (outro)
 

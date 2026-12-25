@@ -51,7 +51,7 @@ columns h=470 $ stacked
 doc Kodiak's LIFO reserve
 - @n1 End of Year 1 | $40,000
 - (hl@k2) @n2 End of Year 2 | $60,000
-text @def What inventory would be under FIFO, ==@def2 minus what it is under LIFO==
+text @def Inventory under FIFO, ==@def2 minus inventory under LIFO==
 ```
 
 So how do you compare them? You can't make Grizzly use LIFO, because you don't have its old costs. But you can move Kodiak to FIFO, because Kodiak gives you the number. It's in the notes, and it's called the LIFO reserve. [def] It's what the inventory would be under FIFO, [def2] minus what it is under LIFO. [n1] It was $40,000 at the end of last year, [n2] and it's $60,000 now. [g1] So here's Grizzly's pile, at $160,000. [k1] Here's Kodiak's, at $100,000. [k2] Add the reserve, and they're the same height. That's the balance sheet done. Inventory under FIFO is inventory under LIFO, plus the reserve.

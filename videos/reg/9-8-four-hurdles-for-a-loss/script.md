@@ -81,7 +81,7 @@ table 2026 limit | The most you can deduct
 - @m2 A joint return | $512,000
 ```
 
-The last hurdle is for very large losses, and Dara's is nowhere near it. So take somebody else. Quincy is single, and he runs his own factory, full time. He loses $350,000. Basis is fine, he's at risk for all of it, and it isn't passive. But for 2026, [m1] a single person can deduct only $256,000 more in business losses than he has in business income. [m2] On a joint return, it's $512,000. You put all of his businesses together, and wages don't count as business income. [s1] So $256,000 comes off his other income this year, [s2] and $94,000 goes into a net operating loss for later years.
+The last hurdle is for very large losses, and Dara's is nowhere near it. So take somebody else. Quincy is single, and he has a lot of income from investments. He also runs his own factory, full time, and it loses $350,000. Basis is fine, he's at risk for all of it, and it isn't passive. But for 2026, [m1] a single person can deduct only $256,000 more in business losses than he has in business income. [m2] On a joint return, it's $512,000. You put all of his businesses together, and wages don't count as business income. [s1] So $256,000 comes off his investment income this year, [s2] and $94,000 goes into a net operating loss for later years.
 
 ## The whole race (race)
 
@@ -190,4 +190,4 @@ answers
 
 ## Where to go next (outro)
 
-So the next time you see a loss on a K-1, don't ask how big it is. Ask how far it gets. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you take somebody's losses over all four. [next] In the next video, we'll stop at the third hurdle, and look at the one rental loss that can come off your salary. [date] See you there.
+So the next time you see a loss on a K-1, don't ask how big it is. Ask how far it gets. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you take somebody's losses over the first three. [next] In the next video, we'll stop at the third hurdle, and look at the one rental loss that can come off your salary. [date] See you there.

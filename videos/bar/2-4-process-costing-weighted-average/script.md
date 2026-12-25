@@ -19,7 +19,7 @@ table A gallon in April | Cost
 - (hl) @c The right answer | ?
 ```
 
-Kodiak Inc. makes paint, and in April, its Mixing Department had $12,200 of costs. It worked on 1,000 gallons. So what did a gallon cost? [a] Divide, [a2] and you get $12.20. But 200 of those gallons aren't finished yet. They've had only half of the work, so they shouldn't count as whole gallons. [b] So should we divide by the 800 that are done? [b2] That's $15.25, and now those 200 gallons cost nothing at all. That can't be right, either. [c] The answer is somewhere in between. [title] In this video, we'll find it, and the trick is to stop counting gallons and start counting work.
+Kodiak Inc. makes paint. At the end of April, its Mixing Department has $12,200 of costs to explain, and it worked on 1,000 gallons. So what did a gallon cost? [a] Divide, [a2] and you get $12.20. But 200 of those gallons aren't finished yet. They've had only half of the work, so they shouldn't count as whole gallons. [b] So should we divide by the 800 that are done? [b2] That's $15.25, and now those 200 gallons cost nothing at all. That can't be right, either. [c] The answer is somewhere in between. [title] In this video, we'll find it, and the trick is to stop counting gallons and start counting work.
 
 ## Follow the department (dept)
 
@@ -83,7 +83,7 @@ svg h=540
 <g data-at="c1" data-fx="fade"><text x="340" y="498" class="ax">800 finished</text></g><g data-at="c2" data-fx="fade"><text x="1292" y="498" class="ax">200 × 50%</text></g>
 ```
 
-One more thing before we divide. Kodiak pours in all of the materials on the first day. The labor and the overhead, which we call conversion, go in little by little. So a tank that's half mixed has half of its conversion, but it has all of its materials. That means that we count twice. [m1] For materials, every tank is full, even the last two. [m2] That's 1,000 equivalent units. [c1] For conversion, the 800 finished gallons count as 800. [c2] The other 200 are half done, so they count as 100. [c3] Together, 900. This is the mistake to watch for. Don't use the 50% on the materials. If they go in at the start, they're in there, all of them.
+One more thing before we divide. Kodiak pours in all of the materials at the start. The labor and the overhead, which we call conversion, go in little by little. So a tank that's half mixed has half of its conversion, but it has all of its materials. That means that we count twice. [m1] For materials, every tank is full, even the last two. [m2] That's 1,000 equivalent units. [c1] For conversion, the 800 finished gallons count as 800. [c2] The other 200 are half done, so they count as 100. [c3] Together, 900. This is the mistake to watch for. Don't use the 50% on the materials. If they go in at the start, they're in there, all of them.
 
 ## Blend the two months (blend)
 

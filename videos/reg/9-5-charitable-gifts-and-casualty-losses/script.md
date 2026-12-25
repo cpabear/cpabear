@@ -146,7 +146,7 @@ Gus doesn't have to wait for that. When it's a federal disaster, he can choose t
 ## Gifts and storms (recap)
 
 ```screen
-# The last two parts of Schedule A
+# Two more parts of Schedule A
 recap
 - @r1 What does a gift count for? | @r1 Value, if it's a long-term gain
 - @r2 Does it fit this year? | @r2 60%, 50%, or 30% of AGI
@@ -155,7 +155,7 @@ recap
 - @r5 What comes off the loss? | @r5 Insurance, $100, and 10% of AGI
 ```
 
-So here's the end of Schedule A. [r1] For a gift, ask if selling it would be a long-term gain. If so, use its value. If not, use the smaller number. [r2] See if it fits, [r3] and take half a percent off the total. [r4] For a loss, make sure that it's a declared disaster. [r5] Then take off the insurance, $100, and 10% of AGI, in that order.
+So here are both of them, the gift and the storm. [r1] For a gift, ask if selling it would be a long-term gain. If so, use its value. If not, use the smaller number. [r2] See if it fits, [r3] and take half a percent off the total. [r4] For a loss, make sure that it's a declared disaster. [r5] Then take off the insurance, $100, and 10% of AGI, in that order.
 
 ## Your turn (question)
 
