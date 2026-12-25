@@ -3,45 +3,45 @@
   "hash": "e31757408432",
   "answers": [
     {
-      "id": "TBS-REG-00026.tbs-concept.v2",
+      "id": "TBS-REG-00026.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Adjustments to income are deductions subtracted from gross income to reach AGI. You can take them even with the standard deduction.\n\n- **Educator expenses.** Unreimbursed classroom costs of an eligible teacher, up to the cap.\n- **HSA.** Spouses with family coverage share one limit. Employer contributions reduce it, and each spouse 55 or older may add a catch-up to their own HSA. An excess bears a 6% excise tax while it remains.\n- **Self-employment tax.** Half of it is an adjustment.\n- **Others.** An early withdrawal penalty is deductible in full. Student loan interest is capped at $2,500 and phases out with income.\n\nBuild each Ashgrove adjustment separately, then subtract the total from gross income. See [Adjustments to Gross Income](/reg/taxation-of-individuals/adjustments-and-deductions#adjustments-to-gross-income).",
+      "text": "Adjustments to income are deductions subtracted from gross income on the way to adjusted gross income (AGI). They come before the choice between the standard deduction and itemizing, so a couple who takes the standard deduction still gets them. They also lower AGI, which many later limits are based on. Each one has its own test.\n\n- **Educator expenses.** A K-12 teacher who works at least 900 hours in the school year may deduct classroom costs, up to a cap. The deduction is for costs the teacher bore, so anything paid back comes off first.\n- **Health savings accounts.** Spouses with family coverage under a high-deductible plan share one limit and may agree on how to divide it. Money an employer puts in uses up part of that limit. Each spouse who is 55 or older may add a $1,000 catch-up to their own account. Going over the limit has a cost of its own, and so does spending the account on something other than medical care. The two penalties are different, so match each to its event.\n- **Self-employment tax.** A self-employed person pays both the employer's and the employee's share of Social Security and Medicare. The tax applies to 92.35% of net earnings. Half of it is an adjustment, because an employer would deduct its share.\n- **Early withdrawal penalty.** Interest given up by cashing in a deposit early is deductible with no cap.\n- **Student loan interest.** The deduction stops at $2,500 a year and phases out as income rises.\n\nFor the Ashgroves, the results turn on what the school paid back or paid in, on each spouse's age and coverage, and on Julian's net profit. Find each adjustment first, then subtract them all from gross income. See [Adjustments to Gross Income](/reg/taxation-of-individuals/adjustments-and-deductions#adjustments-to-gross-income).",
       "followups": [
-        "Who counts as an eligible educator?",
-        "How is self-employment tax computed?",
-        "Who is eligible to contribute to an HSA?"
+        "When is alimony an adjustment to income?",
+        "Who can still deduct moving expenses?",
+        "What is the SEP contribution limit for a self-employed owner?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00026.tbs-steps.v1",
+      "id": "TBS-REG-00026.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Educator (B2).** Mara works over 900 hours as a teacher. Subtract the reimbursement: $410 - $90 = $320, under the $350 cap.\n2. **HSA (B3).** Start with the family limit, subtract the school's contribution, and add Julian's catch-up: $8,750 - $2,000 + $1,000 = $7,750.\n3. **Self-employment tax (B4).** Schedule C profit is below the wage base. Apply 92.35%, then 15.3%: $66,500 × 92.35% × 15.3% = $9,396.\n4. **Half of the tax (B5).** Only one half of the self-employment tax is an adjustment to income: $9,396 × 50% = $4,698.\n5. **Penalty (B6).** The 1099-INT penalty of $180 is deductible in full.\n6. **Student loan (B7).** Julian paid $3,100 of interest, but the yearly deduction is capped at $2,500, so enter the cap.\n7. **AGI (B8).** Gross income is wages, profit, and interest: $71,800 + $66,500 + $1,150 = $139,450. Adjustments total $320 + $7,750 + $4,698 + $180 + $2,500 = $15,448. AGI is $139,450 - $15,448 = $124,002. Union dues are not deductible.\n8. **Employer HSA money (B2, second table).** It was already left out of wages, so it is excluded and not deducted again.\n9. **Excess contribution (B3).** Julian put in $7,900, more than $7,750. The excess bears the 6% excise tax each year unless it and its earnings are withdrawn by the return's due date.",
+      "text": "1. **Educator expenses (B2).** Mara's email says she teaches seventh grade and worked about 1,100 hours, more than the 900 required. Only what she paid herself counts: $410 - $90 reimbursed = **$320**. That is under the $350 cap, so all of it is deductible.\n2. **HSA deduction (B3).** The couple has family coverage, so one $8,750 limit covers both. The school's $2,000 (W-2, box 12, code W) uses part of it, which leaves $6,750. They give all of that to Julian, who at 56 adds his own $1,000 catch-up: $6,750 + $1,000 = **$7,750**. Entering the $7,900 on his Form 5498-SA ignores the limit.\n3. **Self-employment tax (B4).** Start with the net profit on the Schedule C Summary: $66,500 × 92.35% = $61,412.75. That is below the $184,500 wage base, and Julian has no wages, so the full rate applies: $61,412.75 × 15.3% = **$9,396**.\n4. **Half of the tax (B5).** $9,396 × 50% = **$4,698**. The other half is not deductible.\n5. **Early withdrawal penalty (B6).** Form 1099-INT, box 2, shows **$180**, deductible in full. Report all $1,150 of interest as income and deduct the penalty separately, rather than netting the two.\n6. **Student loan interest (B7).** Julian paid $3,100 (Form 1098-E). The loan paid only for his degree, and income is below the phase-out range, so only the yearly cap matters: **$2,500**.\n7. **Adjusted gross income (B8).** Gross income is wages, net profit, and interest: $71,800 + $66,500 + $1,150 = $139,450. The adjustments are $320 + $7,750 + $4,698 + $180 + $2,500 = $15,448. AGI is $139,450 - $15,448 = **$124,002**. Mara's union dues are left out, because employees' unreimbursed work expenses are not deductible.\n8. **The school's HSA money (second table, B2).** Choose **Excluded from gross income and not deducted**. The $2,000 never entered Mara's box 1 wages. Deducting it as well would give the same money two tax benefits.\n9. **Julian's excess (second table, B3).** He put in $7,900 - $7,750 = $150 too much. Choose **Subject to a 6% excise tax for each year it stays in the account, unless it and its earnings are withdrawn by the due date of the return**. The 20% additional tax is for money taken out and not spent on medical care. The catch-up does not cover the $150, because it is already in the $7,750.",
       "followups": [
-        "When does the 20% HSA additional tax apply?",
-        "Why aren't union dues deductible?",
-        "Why is the whole early withdrawal penalty deductible?"
+        "When does the 20% additional tax on HSA withdrawals stop applying?",
+        "What if Mara had spent more than the $350 cap?",
+        "How would wages change Julian's self-employment tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00026.tbs-exhibits.v1",
+      "id": "TBS-REG-00026.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Information Returns.** Use wages and interest income for AGI. Use the penalty and student loan interest for their rows. For the HSA rows, use the W-2 code W entry and each 5498-SA total. Decide whether the code DD coverage cost matters.\n\n**Schedule C Summary.** Use the net profit for Julian's self-employment tax and for gross income in AGI. The expense lines are already netted into it, so do not subtract them again.\n\n**Email from Mara Ashgrove.** Item 1 gives the facts for educator expenses. Item 2 gives coverage type, ages, contributions, and how the spouses divide the limit. Item 3 supports the student loan deduction. For item 4, decide whether union dues can be deducted.",
+      "text": "**Information Returns.** These forms supply most of gross income and the raw amounts for several adjustments.\n\n- **W-2.** Box 1 goes into gross income. Code W is the school's payment into Mara's HSA: use it for the HSA deduction and for the first row of the second table. The tax withheld in box 2 and the coverage cost under code DD change no answer.\n- **1099-INT.** The two boxes do different jobs. Decide where each belongs, and whether one should be netted against the other.\n- **1098-E.** Compare the interest paid with the yearly cap.\n- **5498-SA.** Julian's total is what you compare with his limit, for the deduction and for the last row of the task. Compare Mara's total with code W to see whether any of the money was her own.\n\n**Schedule C Summary.** This gives Julian's business result.\n\n- **Net profit.** It is the starting point for self-employment tax and also part of gross income. The expenses are already taken out of it, so do not subtract them again.\n- **The sentence below the table.** Set Julian's lack of wages beside the wage base given in the task to see whether the full rate applies.\n\n**Email from Mara Ashgrove.** This fills in the facts that the forms leave out.\n\n- **Item 1.** Test her hours first. Then find what she spent out of her own pocket and compare it with the cap.\n- **Item 2.** The type of coverage tells you which HSA limit to start from. The ages tell you who may add a catch-up contribution. The last sentence tells you how the couple divides the shared limit. The facts about other coverage and Medicare confirm that both spouses were eligible all year.\n- **Item 3.** It confirms that the loan qualifies and that no phase-out calculation is needed.\n- **Item 4.** Decide whether union dues belong anywhere in AGI. Then ask whether taking the standard deduction affects an adjustment at all.",
       "followups": [
-        "Can adjustments be claimed with the standard deduction?",
-        "How do spouses share a family HSA limit?",
-        "Which student loan interest is deductible?"
+        "What is the last-month rule for HSA eligibility?",
+        "Which loans count as qualified education loans?",
+        "What can HSA money be spent on tax free?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00026.tbs-concept": 2,
-    "TBS-REG-00026.tbs-steps": 1,
-    "TBS-REG-00026.tbs-exhibits": 1
+    "TBS-REG-00026.tbs-concept": 3,
+    "TBS-REG-00026.tbs-steps": 2,
+    "TBS-REG-00026.tbs-exhibits": 2
   }
 }

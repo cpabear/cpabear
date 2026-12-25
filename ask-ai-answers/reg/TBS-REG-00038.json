@@ -3,45 +3,45 @@
   "hash": "d8a421462393",
   "answers": [
     {
-      "id": "TBS-REG-00038.tbs-concept.v2",
+      "id": "TBS-REG-00038.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Corporate taxable income is figured in a set order: income and ordinary deductions, then charity, then the dividends-received deduction.\n\n- **Charitable deduction.** For 2026, only contributions above a 1% floor count, up to a 10% limit, both measured on taxable income before this deduction and the dividends-received deduction.\n- **Accrued gifts.** An accrual-method corporation may count a gift its board authorizes during the year and pays by the 15th day of the fourth month after year-end.\n- **Dividends-received deduction.** It is 50% below 20% ownership, 65% from 20% to below 80%, and 100% at 80% or more. The 50% and 65% deductions cannot exceed the same percentage of taxable income after the charitable deduction, unless the full deduction would create an NOL.\n- **No deduction.** REIT dividends and shares held too briefly do not qualify.\n\nApply these in order to Calloway. See [Dividends-received deduction](/reg/taxation-of-entities/c-corporation#dividends-received-deduction).",
+      "text": "A corporation's taxable income has to be built in order, because two of its deductions are limited by income figures that depend on the steps before them.\n\n1. **Income before both deductions.** Take gross profit and all dividends received, less ordinary deductions. Payments to the corporation's own shareholders are not among them.\n2. **Charitable contributions.** First decide which gifts belong to the year. An accrual-method corporation may count a gift its board authorized during the year if it is paid by the 15th day of the fourth month after year-end. Next, measure each gift. Inventory usually counts at basis. Inventory given to a public charity to care for the ill, the needy, or infants, with the charity's written statement, counts at basis plus half the appreciation, up to twice basis. Then apply the limits. From 2026, only the part above 1% and up to 10% of the income in step 1 is deductible.\n3. **Dividends-received deduction.** It keeps the same profit from being taxed again each time it moves between corporations. The rate rises with ownership: 50% below 20%, 65% from 20% to under 80%, and 100% from 80%. The dividend must come from income that a domestic corporation was taxed on, and the stock must be held long enough around the dividend date. The 50% and 65% deductions are also capped at that percentage of taxable income after the charitable deduction, unless the full deduction would create a net operating loss.\n\nContributions over the 10% limit carry forward five years. The part below the 1% floor carries forward only from a year when contributions are over the 10% limit too.\n\nFor Calloway, look at what kind of payer each dividend came from, how long each stock was held, and when each gift was authorized and paid. See [Putting it together](/reg/taxation-of-entities/c-corporation#putting-it-together).",
       "followups": [
-        "Why does the deduction get smaller as ownership falls?",
-        "How is donated inventory valued for the deduction?",
-        "How long must stock be held for this deduction?"
+        "How does an NOL carryforward change the charitable limit?",
+        "Do mutual fund dividends qualify for the deduction?",
+        "How is donated stock held over a year measured?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00038.tbs-steps.v2",
+      "id": "TBS-REG-00038.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Dividend percentages (B2, B3, B4 of the first table).** Calloway owns 30% of Brightwater, so choose 65%. Summit is a REIT, which deducts the dividends it pays, so choose 0%. Torvald stock was held about 30 days, short of the more than 45 required, so choose 0%.\n2. **Income before the two deductions (B2 of the second table).** Using the Income and Dividends Workpaper, add all dividends to gross profit and subtract expenses: $1,240,000 - $1,270,000 + $220,000 = $190,000.\n3. **Contributions (B3).** Count the cash paid, $7,000, and the $4,500 that the board authorized in 2026 and Calloway paid by April 15, 2027. The jackets went to homeless people through a charity, so they count at basis plus half the appreciation: $2,400 + 50% × ($6,400 - $2,400) = $4,400, below twice basis. The total is $7,000 + $4,500 + $4,400 = $15,900. The May payment belongs to 2027.\n4. **Deduction (B4).** The 1% floor is $1,900 and the 10% limit is $19,000, so deduct $15,900 - $1,900 = $14,000.\n5. **Carryforward (B5).** Contributions did not exceed the limit, so the $1,900 below the floor is lost. Enter 0.\n6. **Dividends-received deduction (B6).** The tentative 65% × $200,000 = $130,000 exceeds the limit of 65% × ($190,000 - $14,000) = $114,400. The full amount would create no NOL, so enter $114,400.\n7. **Taxable income (B7).** Subtract the charitable and dividends-received deductions from the income in step 2: $190,000 - $14,000 - $114,400 = $61,600.",
+      "text": "The first table:\n\n1. **Brightwater (B2).** This is a domestic corporation, and Calloway has held the stock since 2017, so the dividend qualifies. Ownership of 30%, between 20% and 80%, sets the rate: **65%**.\n2. **Summit (B3).** It is a real estate investment trust. A REIT deducts the dividends it pays, so its income was not taxed at the corporate level: **0%**.\n3. **Torvald (B4).** The stock was held about 12 + 18 = 30 days, and more than 45 are required: **0%**. The 50% rate for small holdings never comes into play.\n\nThe second table:\n\n4. **Income before the two deductions (B2).** All three dividends are income, whatever their deduction: $200,000 + $15,000 + $5,000 = $220,000. $1,240,000 - $1,270,000 + $220,000 = **$190,000**. The $60,000 that Calloway paid its own shareholders is not deductible, because it is a distribution of profit and not a cost of earning it.\n5. **Contributions (B3).** Take each gift on the schedule:\n   - Cash paid in 2026: $7,000.\n   - Youth league: authorized in 2026 and paid March 20, before April 15, 2027: $4,500.\n   - Library foundation: paid May 10, too late for 2026: $0.\n   - Jackets: the shelter's statement supports the enhanced amount, $2,400 + ½ × ($6,400 - $2,400) = $4,400, under the ceiling of 2 × $2,400 = $4,800.\n\n   $7,000 + $4,500 + $4,400 = **$15,900**.\n6. **Charitable deduction (B4).** The floor is 1% × $190,000 = $1,900, and the limit is 10% × $190,000 = $19,000. The $15,900 is under the limit, so only the floor cuts it: $15,900 - $1,900 = **$14,000**.\n7. **Carryforward (B5).** The $1,900 below the floor would carry forward only in a year when contributions are over the 10% limit. They are not, so it is lost: **$0**. The $3,000 paid in May is not a carryforward. It is a 2027 contribution.\n8. **Dividends-received deduction (B6).** The tentative amount is 65% × $200,000 = $130,000. The cap is 65% × ($190,000 - $14,000) = 65% × $176,000 = $114,400. The full $130,000 would still leave $46,000 of income, so it creates no NOL and the cap applies: **$114,400**.\n9. **Taxable income (B7).** $190,000 - $14,000 - $114,400 = **$61,600**.",
       "followups": [
-        "What if Calloway's contributions had exceeded 10%?",
-        "Why are dividends Calloway paid not deductible?",
-        "What if the full dividend deduction created an NOL?"
+        "What if operating expenses had been $80,000 higher?",
+        "What if the shelter had sold the jackets instead?",
+        "What if Calloway owned 85% of Brightwater?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00038.tbs-exhibits.v2",
+      "id": "TBS-REG-00038.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Income and Dividends Workpaper.** Use gross profit, expenses, and dividends received for taxable income. For each payer, check the type of entity, the ownership percentage, and the holding period. Dividends Calloway paid to its shareholders need a decision about deductibility. The note on capital losses and carryovers changes no answer.\n\n**Charitable Contributions Schedule.** For each gift, check the authorization and payment dates against Calloway's accrual method. For the jackets, use basis, value, and the shelter's statement of use. Note that the books expensed everything in 2026, but the tax year may differ.",
+      "text": "**Income and Dividends Workpaper.** This is for the first table and for the start of the income computation.\n\n- **Gross profit and expenses.** Combine them with dividends to get income before the two special deductions. Expenses are larger than gross profit, so the dividends decide whether there is any income at all.\n- **The dividend table.** Read three things for each payer: what kind of entity it is, how much of it Calloway owns, and how long the shares were held. A dividend must pass on the first and third before ownership sets the rate. All three amounts are still income.\n- **The note below.** Decide whether dividends paid to Calloway's own shareholders are deductible. The absence of gains and carryovers means that nothing else enters the computation.\n\n**Charitable Contributions Schedule.** This is for the contribution amount, the deduction, and the carryforward.\n\n- **The two board-authorized gifts.** Compare the dates of authorization and payment with the grace period for an accrual-method corporation. The two payment dates are different on purpose.\n- **The jackets.** Note what kind of property they are, who received them, how they are used, and the shelter's written statement. Those facts decide whether the gift counts at basis or at the enhanced amount. If enhanced, test it against twice the basis.\n- **The last note.** The books expensed every gift in 2026, but the tax rules decide the year for the return. The note on cost of goods sold confirms that the jackets' basis has not been deducted already.",
       "followups": [
-        "When can a corporation deduct an unpaid gift?",
-        "How does ownership affect the dividends-received deduction?",
-        "What is the charitable contribution floor and limit?"
+        "Which corporations count as an affiliated group for dividends?",
+        "How is a gift of short-term stock measured?",
+        "Can a corporation carry contributions back?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00038.tbs-concept": 2,
-    "TBS-REG-00038.tbs-steps": 2,
-    "TBS-REG-00038.tbs-exhibits": 2
+    "TBS-REG-00038.tbs-concept": 3,
+    "TBS-REG-00038.tbs-steps": 3,
+    "TBS-REG-00038.tbs-exhibits": 3
   }
 }

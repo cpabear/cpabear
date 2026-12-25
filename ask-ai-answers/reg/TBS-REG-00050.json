@@ -3,45 +3,45 @@
   "hash": "7e023014df0b",
   "answers": [
     {
-      "id": "TBS-REG-00050.tbs-concept.v2",
+      "id": "TBS-REG-00050.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Section 351 lets people transfer property to a corporation for its stock tax free if they control it right after. Control means the property transferors own at least 80%.\n\n- **Services.** Stock for services is ordinary income, and it does not count toward the transferors' 80%.\n- **Boot.** Cash received makes realized gain taxable, up to the cash.\n- **Debt.** Debt assumed for a business purpose is not boot, but any excess over the property's basis is gain.\n- **Basis.** Stock basis is property basis, less boot and debt assumed, plus gain. The corporation takes the property basis plus the gain.\n\nHere, check control first, then each person's boot, debt, or services. See [Formation](/reg/taxation-of-entities/c-corporation#formation).",
+      "text": "Moving property into a corporation you control changes the form of your ownership, not much else. So Section 351 does not tax the gain at that point. It puts it off, and carries it forward in the basis of the stock and of the property. The rule has a test to pass, and three ways that income can still appear.\n\n- **The control test.** The people who transfer property must together own at least 80% of the corporation right after the exchange. The test is applied to them as a group, so it matters who counts as a transferor of property and which shares are outstanding.\n- **Boot.** Cash or other property received along with stock is money taken out. Gain is recognized up to the boot, but never more than the gain actually realized.\n- **Liabilities.** Debt that the corporation assumes for a business purpose is not boot. But if the debt assumed is more than the basis of the property, the excess is gain, because basis cannot go below zero.\n- **Services.** Section 351 covers property, not work. Someone who is paid in stock is taxed as if paid in cash of the same value.\n\nBasis keeps the score. A shareholder starts with the basis of the property given up, subtracts boot received and debt assumed, and adds the gain recognized. The corporation takes the transferor's basis and adds the gain that the transferor recognized. Any gain not taxed now therefore stays in both places.\n\nFor Brightwater, start with who gave property and who gave work. Then look for cash, debt, and basis in each person's exchange, one person at a time. See [Formation](/reg/taxation-of-entities/c-corporation#formation).",
       "followups": [
-        "What counts as boot in a section 351 exchange?",
-        "Why can assumed debt create gain?",
-        "How does this differ from forming a partnership?"
+        "What happens if the transferors own less than 80%?",
+        "Why would a business choose to be a C corporation?",
+        "How are a C corporation's profits taxed when paid out?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00050.tbs-steps.v2",
+      "id": "TBS-REG-00050.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Control (third table, B2).** Under the Subscription Agreement Excerpt, Celia gives only services, so Celia's shares are counted in the shares outstanding but not toward the transferors' 80%. Alma and Bruno still hold 180 of 200 shares, 90%, so section 351 applies.\n2. **Alma's gain (first table, B2).** From Schedule 1: Transferred Property, Alma's realized gain is the $120,000 value minus the $55,000 basis, or $65,000. Only the $20,000 of cash received is taxed.\n3. **Alma's stock basis (C2).** Take basis, subtract the cash, and add the gain: $55,000 - $20,000 + $20,000 = $55,000.\n4. **Bruno's gain (B3).** The assumed mortgage is more than the lot's basis, so the excess is gain: $70,000 - $40,000 = $30,000.\n5. **Bruno's stock basis (C3).** For basis, the assumed debt counts like money received. Start with the lot's $40,000, subtract the $70,000 debt, and add the gain: $40,000 - $70,000 + $30,000 = 0.\n6. **Celia (B4, C4, and third table, B3).** Celia's shares pay for services: 20 × $1,000 = $20,000 of ordinary income, which is also Celia's basis.\n7. **Equipment (second table, B2).** A corporation takes the transferor's property basis and adds the gain the transferor recognized. For Alma's equipment, that is $55,000 + $20,000 = $75,000.\n8. **Lot (second table, B3).** The same rule applies to the lot: Bruno's $40,000 basis plus the $30,000 gain gives $70,000.",
+      "text": "Start with the control test, since every other answer rests on it.\n\n1. **Control (third table, B2).** The agreement says that Celia transfers no property. Her 20 shares are **Counted in the shares outstanding but not toward the transferors' 80%**. Alma and Bruno hold 100 + 80 = 180 of 200 shares, 90%, so Section 351 applies to them.\n2. **Alma's gain (first table, B2).** Schedule 1 gives a value of $120,000 and a basis of $55,000, so she realizes $65,000. She recognizes only as much as the cash she received: **$20,000**.\n3. **Alma's stock basis (C2).** $55,000 - $20,000 cash + $20,000 gain = **$55,000**. Her 100 shares are worth $100,000, so the $45,000 of gain not taxed now is still in the stock.\n4. **Bruno's gain (B3).** Bruno's email shows that the mortgage paid for the dock and boat ramp, a business purpose, so it is not boot. It is still more than the basis of the lot, and the excess is gain: $70,000 - $40,000 = **$30,000**. The attorney's view that control alone means no tax misses this, and Alma's cash as well.\n5. **Bruno's stock basis (C3).** Being freed from the debt counts like receiving money: $40,000 - $70,000 + $30,000 = **$0**.\n6. **Celia's income (B4).** She is paid in stock for design work: 20 × $1,000 = **$20,000**.\n7. **Celia's stock basis (C4).** It is the amount she was taxed on: **$20,000**.\n8. **The character of her income (third table, B3).** Pay for services is **Ordinary income**, whatever form it takes. She sold no asset, so it cannot be a capital gain, and Section 351 covers only stock received for property.\n9. **Brightwater's basis in the equipment (second table, B2).** Alma's basis plus the gain she recognized: $55,000 + $20,000 = **$75,000**. It is not the $120,000 value, because $45,000 of her gain has not been taxed.\n10. **Brightwater's basis in the lot (second table, B3).** The lot's old basis plus the gain Bruno recognized: $40,000 + $30,000 = **$70,000**.",
       "followups": [
-        "What if Celia also contributed cash?",
-        "What if Alma received more cash than the realized gain?",
-        "What would happen if control were only 75%?"
+        "What if Alma had received $80,000 in cash?",
+        "What if Celia had received 50 of the 200 shares?",
+        "What if the mortgage had been only $30,000?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00050.tbs-exhibits.v1",
+      "id": "TBS-REG-00050.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Subscription Agreement Excerpt.** Take the share counts and value, what each person gives and receives, and that everything closes as one transaction. Celia's paragraph says what the 20 shares are for. Decide how that affects control.\n\n**Schedule 1: Transferred Property.** Use adjusted basis, fair market value, and the assumed liability for gains and both sets of basis. The acquisition dates and the note on each person's prior use are not needed for any amount here.\n\n**Email from Bruno Saldana.** It confirms the mortgage was assumed and Bruno was released, and why it was taken out. The fishing boat loan stays with Bruno, so leave it out. Do not rely on the attorney's view: decide gain for each person yourself.",
+      "text": "**Subscription Agreement Excerpt.** This tells you what each person gave and what each received.\n\n- **Section 1.** The share value prices any stock that is given for something other than property.\n- **Sections 2 to 4.** For each person, list the property, cash, debt, and work. Then count the shares held by those who gave property, and compare that with all the shares issued.\n- **Section 5.** Because everything happens on one day as one transaction, you can apply the control test once to the group.\n\n**Schedule 1: Transferred Property.** This gives the numbers for gain and basis.\n\n- **Adjusted basis and fair market value.** The difference is the gain realized, which caps the gain from boot. Basis is also where the stock basis and the corporation's basis start.\n- **Liability assumed.** Compare it with the basis of the same property, not with its value.\n- **The note below the table.** The original cost and past depreciation are already in adjusted basis. The dates and earlier uses change no amount in the tables.\n\n**Email from Bruno Saldana.** This adds facts about the debt and raises two questions.\n\n- **The mortgage.** Note what the loan paid for and whether Bruno was released from it. The purpose decides whether the assumption could be treated as boot.\n- **The boat loan.** Brightwater did not take it over, so leave it out.\n- **The attorney's opinion.** Treat it as a claim to test. Ask whether passing the control test settles the tax on every item each person received.\n- **Celia's question.** Answer it by asking what she gave for her shares.",
       "followups": [
-        "What are the requirements of section 351?",
-        "How is a shareholder's stock basis computed?",
-        "How is stock received for services taxed?"
+        "What stock basis does a cash investor take?",
+        "How many shareholders may a C corporation have?",
+        "How is a corporation taxed on distributed appreciated property?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00050.tbs-concept": 2,
-    "TBS-REG-00050.tbs-steps": 2,
-    "TBS-REG-00050.tbs-exhibits": 1
+    "TBS-REG-00050.tbs-concept": 3,
+    "TBS-REG-00050.tbs-steps": 3,
+    "TBS-REG-00050.tbs-exhibits": 2
   }
 }

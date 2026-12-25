@@ -3,45 +3,45 @@
   "hash": "9073e849a5c2",
   "answers": [
     {
-      "id": "TBS-REG-00078.tbs-concept.v1",
+      "id": "TBS-REG-00078.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A C corporation's tax is built in a fixed order: limit the interest, apply the 21% rate, subtract the credits within their own limits, and then compare the result with what was paid.\n\n- **Interest.** The deduction is capped at business interest income plus 30% of adjusted taxable income, which adds back depreciation and amortization.\n- **Foreign tax credit.** It cannot exceed the U.S. tax on the foreign income.\n- **General business credit.** It cannot absorb all of the tax once that is above $25,000.\n- **Estimated tax.** A large corporation may use the prior year's tax only for its first installment, and makes up the difference in the second.\n\nSkelmere has to test each of these limits in 2026, and whatever it cannot use carries over under different rules. See [Tax credits](/reg/taxation-of-entities/c-corporation#tax-credits).",
+      "text": "A corporation's tax return is a chain, in which each result is the starting point for the next. Interest is limited first, because it changes taxable income. Taxable income sets the tax, the tax sets the limits on the credits, and the final tax sets the estimated payments.\n\n- **Business interest.** The deduction is held to business interest income plus 30% of adjusted taxable income (ATI). ATI is income before interest, depreciation, and amortization, so it is close to operating cash earnings. Companies under the gross receipts threshold are exempt.\n- **Foreign tax credit.** The credit prevents double tax on foreign income. It is not meant to refund a high foreign tax, so it cannot exceed the U.S. tax on that same income.\n- **Research credit.** The simplified method rewards growth: 14% of this year's research expenses above half the average of the last three years.\n- **General business credit.** The research credit is part of it. It cannot wipe out the tax of a larger company, because 25% of the tax above $25,000 is protected from it.\n- **Estimated tax.** A large corporation is one with taxable income of $1 million or more in any of the three preceding years. It may use last year's tax only for the first installment, and must then make up what it saved.\n- **Unused amounts.** Each has its own carryover. Disallowed interest is treated as paid in the following year. Unused credits may be carried back before they go forward, for a different number of years each.\n\nFor Skelmere, follow the chain in order and keep each unused amount for the last table. See [Tax credits](/reg/taxation-of-entities/c-corporation#tax-credits).",
       "followups": [
-        "Which corporations are exempt from the interest limit?",
-        "When can a corporation skip estimated tax payments?",
-        "How is the research credit figured with no earlier expenses?"
+        "How is the research credit figured without three years of expenses?",
+        "Can a corporation deduct foreign taxes instead of crediting them?",
+        "Which corporations face the 15% alternative minimum tax?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00078.tbs-steps.v1",
+      "id": "TBS-REG-00078.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Interest deducted (first table, B2).** Adjusted taxable income is $3,305,000 - $60,000 + $610,000 + $45,000 = $3,900,000. The limit is $60,000 + 30% × $3,900,000 = $1,230,000, less than the $1,400,000 available with the carryforward.\n2. **Taxable income and tax (B3, B4).** Subtract only the allowed interest from the income before interest: $3,305,000 - $1,230,000 = $2,075,000. The tax on it at 21% is $435,750.\n3. **Foreign tax credit (B5).** Foreign income is $415,000 ÷ $2,075,000 = 20% of the total, so the limit is 20% × $435,750 = $87,150. The $97,000 paid is more.\n4. **Research credit (B6).** The three earlier years average $1,000,000, and half of that is $500,000. The credit is 14% × ($1,450,000 - $500,000) = $133,000.\n5. **General business credit (B7).** Tax after the foreign tax credit is $348,600. The limit is $348,600 - 25% × ($348,600 - $25,000) = $267,700. The $293,000 available, with the 2025 carryforward, is more.\n6. **Total tax (B8).** The credit used comes off the tax left after the foreign tax credit: $348,600 - $267,700 = $80,900.\n7. **Installments (second table, B2, B3).** Income of $1,180,000 in 2024 makes Skelmere a large corporation. The first installment may use the 2025 tax: 25% × $70,000 = $17,500. The second is 25% × $80,900 = $20,225, plus the $2,725 saved on the first, or $22,950.\n8. **Tax due (B4).** The four estimated payments total $78,175, so the balance due with the return is $80,900 - $78,175 = $2,725.\n9. **Carryovers (third table, B2 to B4).** Disallowed interest goes forward without limit, and not back. Unused foreign tax goes back 1 year, then forward 10. Unused general business credit goes back 1 year, then forward 20.",
+      "text": "The first table:\n\n1. **Interest deducted (B2).** Gross receipts of $47 million are over the threshold, so the limit applies. Take interest income out and add depreciation and amortization back: $3,305,000 - $60,000 + $610,000 + $45,000 = $3,900,000 of ATI. The limit is $60,000 + 30% × $3,900,000 = $1,230,000. The interest available is $1,360,000 + $40,000 carried forward = $1,400,000, so deduct **$1,230,000**.\n2. **Taxable income (B3).** $3,305,000 - $1,230,000 = **$2,075,000**. Start from $3,305,000, not from ATI, which was only for the limit.\n3. **Tax before credits (B4).** 21% × $2,075,000 = **$435,750**.\n4. **Foreign tax credit (B5).** Foreign income is $415,000 ÷ $2,075,000 = 20% of the total, so the limit is 20% × $435,750 = **$87,150**. That is less than the $97,000 paid.\n5. **Research credit earned (B6).** The average for 2023 to 2025 is ($900,000 + $1,000,000 + $1,100,000) ÷ 3 = $1,000,000, and half is $500,000. 14% × ($1,450,000 - $500,000) = **$133,000**.\n6. **General business credit used (B7).** Tax after the foreign tax credit is $435,750 - $87,150 = $348,600. The limit is $348,600 - 25% × ($348,600 - $25,000) = $348,600 - $80,900 = $267,700. The credits available are $133,000 + $160,000 = $293,000, so use **$267,700**.\n7. **Total tax (B8).** $348,600 - $267,700 = **$80,900**.\n\nThe second table:\n\n8. **First installment (B2).** The $1,180,000 of income in 2024 makes Skelmere a large corporation. It may still use the 2025 tax for this one payment, and that is lower than a quarter of the 2026 tax: 25% × $70,000 = **$17,500**.\n9. **Second installment (B3).** Now it must use the 2026 tax, 25% × $80,900 = $20,225, and make up the first: $20,225 - $17,500 = $2,725. The total is **$22,950**. The $20,225 paid in June was too little.\n10. **Tax due (B4).** Payments were $17,500 + 3 × $20,225 = $78,175, so $80,900 - $78,175 = **$2,725** is due.\n\nThe third table:\n\n11. **Interest above the limit (B2).** The $1,400,000 - $1,230,000 = $170,000 goes **Forward without limit, and not back**.\n12. **Foreign tax above the limit (B3).** The $97,000 - $87,150 = $9,850 goes **Back 1 year, then forward 10 years**.\n13. **General business credit above the limit (B4).** The $293,000 - $267,700 = $25,300 goes **Back 1 year, then forward 20 years**.",
       "followups": [
-        "Which of Skelmere's payments was too small?",
-        "What if no earlier year had reached $1 million of income?",
-        "Would lower depreciation change the interest limit?"
+        "What if Skelmere's gross receipts had averaged $30 million?",
+        "What if 2024 taxable income had been $980,000?",
+        "What if the foreign tax paid had been $80,000?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00078.tbs-exhibits.v1",
+      "id": "TBS-REG-00078.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Tax Provision Workpaper.** Start the first table here. The bottom line is the income before interest, and the lines above it show what must be added back or taken out to reach adjusted taxable income. Include the interest carried forward in the amount available. The gross receipts settle whether the limit applies at all. Gross profit and operating expenses are already in the bottom line.\n\n**Credit Schedule.** Take the foreign income and the tax paid for the foreign tax credit, the four years of expenses for the research credit, and the carryforward for the general business credit. Each credit has its own limit, so compare the credit available with the limit before you use it.\n\n**Tax Payment History.** This supports the second table. Look at taxable income in each of the three earlier years to decide which kind of corporation Skelmere is. The latest year's tax may matter for an installment. The older years' tax does not. Add up the payments for the last row. The third table needs no exhibit, only the carryover rules.",
+      "text": "**Tax Provision Workpaper.** This starts the chain in the first table.\n\n- **The income table.** The last line is income before interest expense, so every line above it is already counted. Go back up to find the ones that adjusted taxable income leaves out: decide which to add back and which to remove.\n- **The interest table.** Add this year's interest to the amount carried in. Then compare the total with the limit.\n- **The notes.** Compare average gross receipts with the threshold to see whether the limit applies. The second note tells you that no other deduction comes between interest and taxable income. The third means that you need no adjustment for the research credit.\n\n**Credit Schedule.** This is for the two credits.\n\n- **Foreign tax credit.** Compare foreign income with the taxable income you computed, not with income before interest. Then set the result beside the tax actually paid.\n- **Research credit.** Keep the three earlier years apart from 2026, because they do different jobs in the formula.\n- **General business credit.** The 2025 carryforward joins this year's research credit before you test the limit.\n\n**Tax Payment History.** This is for the second table.\n\n- **Taxable income by year.** Check every one of the three years, not only the last, to decide what kind of corporation Skelmere is.\n- **Total tax by year.** Only the latest year can matter for an installment. The two older amounts change no answer.\n- **The payments.** Add them up for the tax due. They show what Skelmere paid, which may differ from what it had to pay.\n- **The closing note.** Full years and no special methods mean that the general installment rules apply.\n\nThe third table needs no exhibit, only the carryover rule for each kind of amount.",
       "followups": [
-        "What makes a corporation large for estimated tax?",
-        "What does adjusted taxable income leave out?",
-        "Which credit is applied first?"
+        "When does a corporation have to pay estimated tax?",
+        "Which expenses count as qualified research expenses?",
+        "What other credits belong to the general business credit?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00078.tbs-concept": 1,
-    "TBS-REG-00078.tbs-steps": 1,
-    "TBS-REG-00078.tbs-exhibits": 1
+    "TBS-REG-00078.tbs-concept": 2,
+    "TBS-REG-00078.tbs-steps": 2,
+    "TBS-REG-00078.tbs-exhibits": 2
   }
 }

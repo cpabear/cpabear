@@ -3,45 +3,45 @@
   "hash": "9bc23d3b5710",
   "answers": [
     {
-      "id": "TBS-REG-00054.tbs-concept.v2",
+      "id": "TBS-REG-00054.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Each question turns on who owes a duty, who was harmed, or who has authority to act.\n\n- **Directors.** The business judgment rule protects an informed, good-faith decision without a conflict, even if it loses money. A director who takes a business opportunity that belongs to the corporation, without first offering it to the corporation, breaches the duty of loyalty.\n- **Shareholders.** Inspecting records takes a written request with a proper purpose. A harm to the corporation needs a derivative suit. A harm to one shareholder supports a direct suit.\n- **LLCs.** In a manager-managed LLC, being a member gives no authority to bind it.\n- **Partners.** A new partner is not personally liable for earlier partnership debts.\n\nTeresa's six questions each fit one of these rules. See [Fiduciary Duties of Managers](/reg/business-law/business-structures#fiduciary-duties-of-managers).",
+      "text": "Owners who do not run a business have to trust the people who do. The law gives managers room to take risks, holds them to duties when their own interests get in the way, and gives owners ways to check. Each of Teresa's questions falls under one of these rules.\n\n- **Business judgment rule.** Directors are not liable for a decision made in good faith, on an informed basis, and without a conflict of interest, even if it turns out badly. Courts look at how the decision was made, not at how it ended.\n- **Duty of loyalty.** A director must put the corporation first. That includes offering it a business opportunity that belongs to it before taking the opportunity personally.\n- **Inspecting records.** A shareholder may inspect corporate records for a proper purpose, meaning one connected with their interest as a shareholder. For any other condition someone puts on the right, ask whether the law really sets it.\n- **Derivative or direct suit.** Ask who was injured. If the corporation was, the claim belongs to the corporation, and a shareholder must make a demand before suing for it. If one shareholder was, that shareholder sues in their own right.\n- **Binding an LLC.** In a member-managed LLC, every member can bind it. In a manager-managed one, that power belongs to the managers.\n- **Joining a partnership.** A new partner's personal liability covers debts incurred after joining. For earlier ones, only the partner's contribution is at risk.\n\nFor each passage, find the fact that triggers the rule: what the board reviewed, what Lyle heard and when, why Teresa wants the records, who lost money, who may sign, and when each debt arose. See [Fiduciary Duties of Managers](/reg/business-law/business-structures#fiduciary-duties-of-managers).",
       "followups": [
-        "What makes a shareholder suit derivative instead of direct?",
-        "When may a court pierce the corporate veil?",
-        "What does a partner's joint and several liability mean?"
+        "When can a court pierce the corporate veil?",
+        "What can shareholders vote on?",
+        "How long can a departed partner stay liable?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00054.tbs-steps.v2",
+      "id": "TBS-REG-00054.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **\"Because the board reviewed\".** The minutes show two meetings, expert reports, and no interested director. The business judgment rule applies, so keep the original text.\n2. **\"Lyle acted properly\".** Lyle learned of the need at a board meeting and bought the building himself. Choose that he likely breached loyalty by taking the opportunity.\n3. **\"Because you own only 3%\".** Inspection does not depend on share size. Choose that the written, good-faith request for a proper purpose entitles Teresa to those records.\n4. **\"You must also have held\".** No holding period or approval applies, so delete the text.\n5. **\"Before suing\".** A written demand and a 90-day wait, with its two exceptions, is right. Keep the original.\n6. **\"If you win\".** A derivative recovery goes to Juniper Ridge, though the court may order it to pay Teresa's reasonable expenses. Choose that version.\n7. **\"Your claim for the unpaid June dividend\".** The declared dividend went unpaid to Teresa alone, so choose a direct suit.\n8. **\"The LLC is bound\".** The LLC is manager-managed and Tomas is not a manager. Choose that signing alone does not bind it.\n9. **\"Ben Okoye is personally liable\".** The 2024 loan predates Ben's March 2026 admission. Choose no personal liability, though the $50,000 contribution is at risk.\n10. **\"For the $30,000 owed\".** This July 2026 debt came after Ben joined. Partnership assets come first, then any partner for the full amount. Keep the original.",
+      "text": "1. **\"Because the board reviewed\".** **Keep** it. The minutes show two meetings, a due diligence report, an independent valuation, and no director with an interest. That is an informed decision without a conflict, so the loss alone is no breach.\n2. **\"Lyle acted properly\".** Choose the version that says he **likely breached his duty of loyalty**. On May 13 he heard that Juniper Ridge urgently needed the building, and by June 30 his own company had bought it without a word to the board. A fair price to the seller does not cure that, and the business judgment rule does not cover a personal interest.\n3. **\"Because you own only 3%\".** Choose the version that says a **written request made in good faith for a proper purpose** entitles her to those records. The right does not depend on the size of her holding. It is not unlimited, and it does not wait for a court to find mismanagement.\n4. **\"You must also have held\".** **Delete** it. The Revised Model Business Corporation Act sets no holding period, and a right that needed the board's approval would be no check on the board.\n5. **\"Before suing\".** **Keep** it. The written demand, the 90 days, and the two exceptions are all correct. No other shareholder has to agree.\n6. **\"If you win\".** Choose **any recovery will be paid to Juniper Ridge**. The claim is the corporation's, so the money is too. The court may order it to pay her reasonable expenses.\n7. **\"Your claim for the unpaid June dividend\".** Choose **you may sue Juniper Ridge directly**. Once the board declared the dividend, it was owed to her. She alone was not paid, so the injury is hers.\n8. **\"The LLC is bound\".** Choose **not bound merely because Tomas Greer signed it**. Section 3.1 lets only the two managers sign, and section 3.2 says he is not one. Owning 20% gives him no authority, and signing does not make him liable for the LLC's debts.\n9. **\"Ben Okoye is personally liable\".** Choose **not personally liable for the 2024 loan**, although his $50,000 contribution may be used to pay it. The loan dates from May 2024, and he joined on March 1, 2026.\n10. **\"For the $30,000 owed\".** **Keep** it. This debt arose in July 2026, after Ben joined. The supplier looks to partnership assets first, and then to any partner for the full unpaid amount, not one-third each.",
       "followups": [
-        "Why is Ben's contribution still at risk?",
-        "Which shareholders may bring a derivative suit?",
-        "Who can bind a member-managed LLC?"
+        "What if Lyle had offered the building to the board first?",
+        "What if the court found that Teresa's suit brought no benefit?",
+        "What if the partners had formed an LLP?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00054.tbs-exhibits.v1",
+      "id": "TBS-REG-00054.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Email from Teresa Alvarez.** This gives the question behind each passage. Note the 3% holding since 2018, the written request to the CEO and its stated reason, and the unpaid dividend. You can skip that Teresa is out of the country.\n\n**Board Minutes (Excerpts).** Check the Copper Creek passage against the April meetings: what the board reviewed and who had an interest. Check the Lyle passage against May and July: what he heard and when he bought. The note at the end says which corporate law applies, for the records and lawsuit passages.\n\n**Entity Records.** Check the LLC passage against sections 3.1 and 3.2, which say who may sign. Check both partnership passages against Ben's admission date and contribution, and the dates of the two debts.",
+      "text": "**Email from Teresa Alvarez.** This raises every question in the letter and adds facts that the other exhibits lack.\n\n- **Her holding.** She has owned 3% since 2018. Use the date to ask whether she owned shares when each event happened, and ask whether the percentage matters at all.\n- **Item 2.** It asks two things: whether Lyle could buy the building, and who gets the money from a suit.\n- **Item 3.** Note that she asked in writing, which records she named, and the reason she gave.\n- **Item 4.** Note that the dividend was declared, and that only one shareholder went unpaid.\n- **The last line.** Her travel plans change no answer.\n\n**Board Minutes (Excerpts).** These test the first two passages.\n\n- **April 2025.** List what the board read, whom it questioned, and what it confirmed about conflicts.\n- **May and July 2025.** Put the events in order: what Lyle heard, when his company bought, and when the board found out.\n- **The closing note.** It names the act that governs the records and lawsuit passages. The number of shareholders changes no answer.\n\n**Entity Records.** These test the last three passages.\n\n- **Operating agreement.** Section 3.1 says who may sign for the LLC. Check Tomas's place in it with section 3.2.\n- **Partnership facts.** Compare the date Ben was admitted with the date of each debt. His contribution matters for one of them. Equal sharing sets what the partners owe one another, so ask whether it limits what a creditor may collect.",
       "followups": [
-        "What is a corporate opportunity?",
-        "What counts as a proper purpose to inspect records?",
-        "How is a manager-managed LLC different from member-managed?"
+        "What fiduciary duties do directors owe?",
+        "Who owes fiduciary duties in an LLC?",
+        "When may a corporation legally pay a dividend?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00054.tbs-concept": 2,
-    "TBS-REG-00054.tbs-steps": 2,
-    "TBS-REG-00054.tbs-exhibits": 1
+    "TBS-REG-00054.tbs-concept": 3,
+    "TBS-REG-00054.tbs-steps": 3,
+    "TBS-REG-00054.tbs-exhibits": 2
   }
 }

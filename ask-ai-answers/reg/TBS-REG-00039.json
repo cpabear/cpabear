@@ -3,45 +3,45 @@
   "hash": "e3b9d1452c87",
   "answers": [
     {
-      "id": "TBS-REG-00039.tbs-concept.v1",
+      "id": "TBS-REG-00039.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A corporate distribution is a dividend only to the extent of earnings and profits (E&P), a tax measure of what the corporation can pay from earnings.\n\n- **Current E&P.** It is spread over all of the year's distributions in proportion to their amounts.\n- **Accumulated E&P.** It then covers the rest, in date order.\n- **Beyond E&P.** The excess first reduces stock basis, and any amount past basis is capital gain.\n- **The corporation.** It deducts no dividends, and distributions never push E&P into a deficit.\n\nSo compute the dividend part of each Halvorsen payment first, then split it among that date's shareholders. See [Distributions](/reg/taxation-of-entities/c-corporation#distributions).",
+      "text": "The tax law treats money a corporation pays its shareholders as a dividend only when it comes from earnings. The measure is earnings and profits (E&P), a running record of the corporation's ability to pay from income. Anything more is a return of what the shareholder invested, and after that a gain.\n\n- **Current E&P first.** This year's E&P is shared among all of the year's distributions, in proportion to their amounts, because the year's income supports every payment made that year.\n- **Accumulated E&P next.** Earlier years' E&P covers whatever is left, but in the order the distributions were made. Early payments may use it up.\n- **Split each date by shares.** Every shareholder who received a distribution has the same mix of dividend and nondividend on each dollar of it. What counts is who held the stock on that date, not who holds it at year-end.\n- **The nondividend part.** For each shareholder, it reduces stock basis, tax free, until basis is zero. The rest is capital gain, long-term or short-term by holding period. A dividend leaves basis alone.\n- **The corporation's side.** Ask two questions of any sentence about Halvorsen itself. Is a payment to owners a cost of earning income? And how far can a distribution take E&P down?\n\nTwo shareholders can therefore receive the same dollars and report different things, because their basis and holding periods differ. For Halvorsen, work out the dividend part of each date first. Then use each person's shares, dates, and basis. See [Distributions](/reg/taxation-of-entities/c-corporation#distributions).",
       "followups": [
-        "What increases or decreases earnings and profits?",
-        "How is a distribution of property treated?",
-        "Does a dividend ever reduce stock basis?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-REG-00039.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **\"Because the distributions exceed current E&P.\"** The Research Note allocates $80,000 pro rata: $80,000 × $60,000 ÷ $160,000 = $30,000 to March and $50,000 to October. Keep the original text.\n2. **\"Accumulated E&P is also allocated.\"** It goes in date order instead. Current E&P left $30,000 of the March payment uncovered, so March takes $30,000 of the $36,000. October gets the remaining $6,000. Choose the date-order revision.\n3. **Ben, \"$17,400 is a dividend.\"** E&P covers the whole $60,000 March payment, so all of Ben's $24,000 is a dividend. His later sale changes nothing. Choose the revision that says so.\n4. **Ana, \"Her dividends total $69,600.\"** The October dividend is the E&P it was given, $50,000 + $6,000 = $56,000. Ana gets 60% of each dividend: $36,000 for March and 60% × $56,000 = $33,600 for October, or $69,600. Keep the original text.\n5. **Ana, \"The remaining $26,400.\"** It first reduces her $15,000 basis to zero. The other $11,400 is long-term gain, since she has held the stock since 2011. Choose that revision.\n6. **Cora, \"$22,400 is a dividend.\"** Her 40% of $56,000 is $22,400. The other $17,600 reduces her basis to $192,400. Keep the original text.\n7. **\"Halvorsen may deduct the $116,000.\"** A corporation cannot deduct its own dividends, so delete the text.\n8. **\"Because its distributions exceeded its E&P.\"** E&P falls only by the dividends paid, so the year-end balance is $36,000 + $80,000 - $116,000 = $0. Choose the revision showing $0.",
-      "followups": [
-        "What if current E&P had been negative?",
-        "Why does Ben's later sale not matter?",
-        "Does the corporation's E&P ever go negative?"
+        "What happens when a corporation distributes appreciated property?",
+        "Why are corporate profits said to be taxed twice?",
+        "When is excessive pay treated as a dividend?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00039.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Stock Records.** Use each shareholder's shares, acquisition date, and basis. Ownership on each payment date matters for splitting the distributions, and basis matters for any part that is not a dividend. Basis is shown before 2026 distributions.\n\n**Distributions and E&P.** Take the payment dates, amounts, and recipients from the first table. Use the two E&P balances to test how much of each payment is a dividend and what E&P remains for 2027.\n\n**Research Note.** Check the passages on allocation against its three points, especially how current and accumulated E&P are each applied. It does not cover basis, the corporation's deduction, or the year-end E&P balance, so judge those passages by the general distribution rules.",
+      "id": "TBS-REG-00039.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **\"Because the distributions exceed current E&P\".** **Keep** it. The Research Note allocates current E&P by amount: $80,000 × $60,000 ÷ $160,000 = $30,000 to March, and $80,000 × $100,000 ÷ $160,000 = $50,000 to October.\n2. **\"Accumulated E&P is also allocated\".** Choose the version that applies it **in date order**. March still needs $60,000 - $30,000 = $30,000, so it takes that much of the $36,000. The other $6,000 goes to October.\n3. **\"$17,400 is a dividend\".** Choose **the entire $24,000 is a dividend**. March is fully covered: $30,000 + $30,000 = $60,000. Ben held 400 of the 1,000 shares that day, and selling them on July 1 changes nothing about March.\n4. **\"Her dividends total $69,600\".** **Keep** it. Ana holds 60%. All $36,000 of her March payment is a dividend. October's dividend is $50,000 + $6,000 = $56,000, and 60% × $56,000 = $33,600. The total is $36,000 + $33,600 = $69,600.\n5. **\"The remaining $26,400\".** Choose the version that splits it: **$15,000 reduces her stock basis to zero, and $11,400 is a long-term capital gain**. The nondividend part is $60,000 - $33,600 = $26,400, and the Stock Records show a basis of only $15,000. She has held the stock since 2011. The March dividend did not touch her basis.\n6. **\"$22,400 is a dividend\".** **Keep** it. Cora's 40% of $56,000 is $22,400. The other $40,000 - $22,400 = $17,600 is well within her $210,000 basis, which falls to $192,400. Her short holding period would matter only if there were a gain.\n7. **\"Halvorsen may deduct the $116,000\".** **Delete** it. A corporation never deducts its own dividends. The 50% in one of the choices is a deduction for a corporation that receives dividends.\n8. **\"Because its distributions exceeded its E&P\".** Choose the version with accumulated E&P of **$0**. Distributions reduce E&P only by their dividend part, $60,000 + $56,000 = $116,000: $36,000 + $80,000 - $116,000 = $0. The $44,000 that was not a dividend cannot create a deficit.",
       "followups": [
-        "How is current E&P allocated among distributions?",
-        "What happens to a distribution exceeding E&P?",
-        "Can a corporation deduct the dividends it pays?"
+        "What if Halvorsen had made only the October distribution?",
+        "What if accumulated E&P had been $100,000?",
+        "What if Cora's basis had been only $10,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-REG-00039.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Stock Records.** This is for the passages about each shareholder.\n\n- **Shares.** Find who held stock on March 31 and on October 31, and what fraction each one held.\n- **Dates acquired and sold.** Use them to match each distribution to the right owner, and to decide whether any gain is long-term.\n- **Basis.** Compare it with the nondividend part of what each person received. It is shown before 2026 distributions, so ask which parts of a distribution reduce it.\n- **Cora's purchase price.** It is her basis. It has no effect on the corporation's E&P.\n\n**Distributions and E&P.** This gives the amounts to allocate.\n\n- **The payment table.** Total each date first. Then compare the year's total with current E&P to see whether the allocation rules are needed at all.\n- **The E&P table.** Keep the two balances apart, because they are applied in different ways. Together with the dividends paid, they also give the balance that opens 2027.\n\n**Research Note.** This is the authority for the allocation.\n\n- **Point 1.** It gives the order: current E&P, then accumulated.\n- **Point 2.** It gives a different method for each one. Compare both with the first two passages.\n- **Point 3.** It says how to divide the dividend part of a payment among the shareholders. Use it for Ben, Ana, and Cora.\n- **What it leaves out.** It says nothing about stock basis, the corporation's own deduction, or how low E&P can go. Judge those passages by the general rules on distributions.",
+      "followups": [
+        "What is the dividends-received deduction for?",
+        "What is the accumulated earnings tax?",
+        "Do a C corporation's losses ever pass to its shareholders?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00039.tbs-concept": 1,
-    "TBS-REG-00039.tbs-steps": 2,
-    "TBS-REG-00039.tbs-exhibits": 1
+    "TBS-REG-00039.tbs-concept": 2,
+    "TBS-REG-00039.tbs-steps": 3,
+    "TBS-REG-00039.tbs-exhibits": 2
   }
 }

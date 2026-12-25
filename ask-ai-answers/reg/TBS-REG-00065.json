@@ -3,45 +3,45 @@
   "hash": "da042d18bdef",
   "answers": [
     {
-      "id": "TBS-REG-00065.tbs-concept.v1",
+      "id": "TBS-REG-00065.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Each itemized deduction has its own limit, and some excess carries forward.\n\n- **Medical.** Only unreimbursed qualifying costs above 7.5% of AGI count.\n- **Investment interest.** It is limited to net investment income. Qualified dividends and net capital gain count only if elected. The excess carries forward.\n- **Casualty.** A personal loss counts only for a federally or state declared disaster, or up to casualty gains.\n- **Charity.** Capital gain stock to a public charity is limited to 30% of AGI, cash to 60%, and there is a 0.5% of AGI floor.\n\nHere, the Ketterings' exhibits feed each limit, then taxable income is AGI minus the total. See [Itemized Deductions](/reg/taxation-of-individuals/adjustments-and-deductions#itemized-deductions).",
+      "text": "Each itemized deduction has a limit that matches its purpose, and what happens to the part over the limit differs too. Some of it is lost, and some carries forward to later years.\n\n- **Medical.** Only unreimbursed care paid with after-tax money counts, and only above 7.5% of AGI. The floor keeps ordinary health costs out. Cosmetic work and general fitness are not medical care. The part under the floor is lost.\n- **Investment interest.** Borrowing to buy investments is deductible only up to net investment income, so the interest cannot shelter wages. Qualified dividends and net long-term capital gain are taxed at low rates, so they count only if the taxpayer elects to give those rates up. The excess carries forward with no time limit.\n- **Personal casualty.** A loss counts only if it comes from a federally declared disaster or a qualifying state-declared one, or to the extent of personal casualty gains. The $100 and 10%-of-AGI reductions come only after that test is met.\n- **Charity.** Cash to a public charity is limited to 60% of AGI. Long-term capital gain property is deducted at fair market value but limited to 30%. From 2026, the first 0.5% of AGI is not deductible. The excess over a percentage limit carries forward for five years. In a year with such an excess, the amount the floor takes away is added to the carryforward.\n\nThe Ketterings' results turn on how each health cost was paid and what it was for, on the kinds of investment income they have, on whether a disaster was declared, and on the size of the stock gift beside their AGI. See [Itemized Deductions](/reg/taxation-of-individuals/adjustments-and-deductions#itemized-deductions).",
       "followups": [
-        "How does the 0.5% charitable floor work?",
-        "Why are qualified dividends excluded from investment income?",
-        "Which medical costs never qualify?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-REG-00065.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Medical (B2).** From the Medical Expense Log, add $12,700 - $1,500 + $1,300 + $2,600 + $5,400 = $20,500. Premiums paid pretax, whitening, the gym, and nonprescription items do not qualify. Subtract the floor, 7.5% × $180,000 = $13,500: $7,000.\n2. **Investment interest (B3).** The deduction cannot exceed net investment income. Without the election, qualified dividends and capital gain are left out, so only taxable interest and nonqualified dividends count: $2,400 + $1,100 = $3,500. That is less than the $9,000 paid, so deduct $3,500.\n3. **Carryforward (B4).** The interest that could not be deducted this year carries forward: $9,000 - $3,500 = $5,500.\n4. **Casualty (B5).** No disaster was declared and there are no casualty gains, so enter 0.\n5. **Charity (B6).** Stock is limited to 30% × $180,000 = $54,000. Add $6,000 cash for $60,000, then subtract the 0.5% floor of $900: $59,100.\n6. **Charity carryforward (B7).** The stock excess is $60,000 - $54,000 = $6,000. Because the 30% limit was exceeded, the $900 floor amount carries too: $6,900.\n7. **Total (B8).** Add $7,000, the confirmed $15,200 taxes and $14,800 mortgage interest, $3,500, $0, and $59,100: $99,600. This beats the $32,200 standard deduction.\n8. **Taxable income (B9).** Subtract the total itemized deductions from adjusted gross income: $180,000 - $99,600 = $80,400.",
-      "followups": [
-        "Why doesn't Maeve's volunteer time count?",
-        "How long can the charitable carryforward last?",
-        "What would a disaster declaration change for the tornado?"
+        "What limits apply to gifts to a private foundation?",
+        "How is a deductible disaster loss computed?",
+        "When is electing to tax qualified dividends at ordinary rates worthwhile?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00065.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Income and Investment Summary.** Use AGI for the medical floor and charity limits, and for taxable income. For investment interest, decide which income items count, given that the couple makes no election, and use the margin interest.\n\n**Medical Expense Log.** This feeds the medical row. Decide for each item whether it qualifies, net of any reimbursement, and how premiums paid through the cafeteria plan are treated.\n\n**Other Deduction Records.** The first note has the confirmed taxes and mortgage interest. For the tornado, check whether any disaster was declared. For the gifts, note cash versus stock, the stock's value and basis, and how long it was held. Decide how the volunteer hours are treated.",
+      "id": "TBS-REG-00065.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Medical (B2).** From the Medical Expense Log, count the surgery less the insurance payment, the prescriptions, the dental work, and the braces: $12,700 - $1,500 + $1,300 + $2,600 + $5,400 = $20,500. The $6,000 of premiums came out of pay before tax. Whitening is cosmetic, a gym for general health is not medical care, and nonprescription items do not count. The floor is 7.5% × $180,000 = $13,500, so the deduction is $20,500 - $13,500 = **$7,000**.\n2. **Investment interest (B3).** The Income and Investment Summary says the couple makes no election, so the qualified dividends and long-term gain stay out of investment income. What is left is $2,400 of interest + $1,100 of other dividends = $3,500. That is less than the $9,000 paid, so deduct **$3,500**.\n3. **Investment interest carryforward (B4).** The rest is not lost: $9,000 - $3,500 = **$5,500**.\n4. **Casualty loss (B5).** The home fell in value by $520,000 - $474,000 = $46,000, and insurance paid $15,000, a loss of $31,000. But neither the President nor the governor declared a disaster, and there were no casualty gains, so the deduction is **$0**. Subtracting $100 and 10% of AGI would give $12,900, but those steps apply only to a loss that qualifies.\n5. **Charitable contributions (B6).** The stock was held four years and went to a public charity, so it counts at its $60,000 value, not its $15,000 basis. The 30% limit is $180,000 × 30% = $54,000. Add the $6,000 of cash, well within its own limit: $60,000. The floor is $180,000 × 0.5% = $900, so the deduction is $60,000 - $900 = **$59,100**. Maeve's hours add nothing, because donated time is not deductible.\n6. **Charitable carryforward (B7).** The stock over its limit is $60,000 - $54,000 = $6,000. Because the limit was exceeded this year, the $900 taken by the floor is added: $6,000 + $900 = **$6,900**. Entering $6,000 leaves the floor out.\n7. **Total itemized deductions (B8).** Add the confirmed taxes and mortgage interest: $7,000 + $15,200 + $14,800 + $3,500 + $0 + $59,100 = **$99,600**. That is more than the $32,200 standard deduction, so itemizing pays.\n8. **Taxable income (B9).** $180,000 - $99,600 = **$80,400**.",
       "followups": [
-        "What limit applies to gifts of appreciated stock?",
-        "When is investment interest deductible?",
-        "How is a personal casualty loss measured?"
+        "What if the governor had declared a disaster?",
+        "How long can the $6,900 be carried forward?",
+        "What if the couple had held the stock for six months?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-REG-00065.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Income and Investment Summary.** This is for the investment interest rows, and it gives the AGI that every percentage limit uses.\n\n- **AGI.** Use it for the medical floor, for the charitable limits and floor, and as the start of taxable income. Wages are already in it and have no other use here.\n- **Interest, dividends, and gain.** Four lines could be investment income. Decide which ones count, then compare their total with the margin interest.\n- **The notes below the table.** The first settles how to treat income taxed at capital gain rates. The second tells you that there are no expenses to subtract and nothing carried in. The ages confirm the basic standard deduction.\n\n**Medical Expense Log.** This is for the medical row.\n\n- **Each item.** Ask whether it is care for a condition, or serves appearance or general health. For medicines, ask whether they were prescribed.\n- **The two entries that are not simple costs.** One is a reimbursement. The other is premiums paid through the employer's plan, so ask whether that money was ever taxed.\n\n**Other Deduction Records.** This is for the remaining rows.\n\n- **Note 1.** The partner has confirmed both amounts, so take them straight to the total. The split between income tax and property tax changes no answer.\n- **Note 2.** Before you measure the damage, read what the note says about a disaster declaration and about other casualties. Only then decide whether the values, the basis, and the insurance matter.\n- **Note 3.** Treat the cash and the stock separately. For the stock, use the holding period and the type of charity to choose between value and basis, and then find its percentage limit. Keep track of anything over a limit for the carryforward row. The acknowledgments settle the records.\n- **Note 4.** Decide whether the time Maeve gave has a deductible value.",
+      "followups": [
+        "What counts as net investment income?",
+        "What does the 60% limit apply to?",
+        "Can a disaster loss be deducted in the prior year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00065.tbs-concept": 1,
-    "TBS-REG-00065.tbs-steps": 2,
-    "TBS-REG-00065.tbs-exhibits": 1
+    "TBS-REG-00065.tbs-concept": 2,
+    "TBS-REG-00065.tbs-steps": 3,
+    "TBS-REG-00065.tbs-exhibits": 2
   }
 }

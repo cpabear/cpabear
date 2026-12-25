@@ -3,45 +3,45 @@
   "hash": "393e76ff6023",
   "answers": [
     {
-      "id": "TBS-REG-00048.tbs-concept.v1",
+      "id": "TBS-REG-00048.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A C corporation's taxable income starts from its books and is adjusted wherever tax law differs from book accounting.\n\n- **Excluded or netted.** Municipal bond interest is left out. Capital gains and losses are netted.\n- **Timing.** Bad debts count when written off. Tax depreciation replaces book depreciation. A bonus owed to a more-than-50% owner on the cash method waits until that owner is taxed on it.\n- **Never deductible.** Federal income tax, entertainment, fines, political contributions, and premiums on insurance that benefits the corporation.\n- **Half.** Business meals are 50% deductible.\n\nHere, test each trial balance account against these rules before filling a line. See [Book-to-tax differences](/reg/taxation-of-entities/c-corporation#book-to-tax-differences).",
+      "text": "A trial balance is kept under GAAP, and the return follows the tax law, so an account goes onto Form 1120 only after one question: how much of this does the tax law count, and in which year? The answers fall into four groups.\n\n- **Counted as booked.** Most operating accounts, such as rent and wages, go straight to their lines.\n- **Left out for good.** Interest on state and local bonds is not taxed. Federal income tax, entertainment, fines paid to a government, political contributions, and premiums on life insurance that pays the corporation are not deductible. Business meals are generally deductible at 50%.\n- **Counted in a different year.** Bad debts are deducted when specific accounts become worthless, not when an allowance is built up. The return uses tax depreciation instead of book depreciation. A bonus accrued at year-end is deductible only if it is paid within 2½ months. When it is owed to a related person on the cash method, such as an owner of more than 50%, the deduction waits until that person reports the income. That rule stops a family company from deducting pay now that its owner will be taxed on later.\n- **Not income or expense at all.** Balance sheet accounts and dividends to shareholders are neither.\n\nCapital gains and losses get their own schedule. Net them first, since a corporation can use a capital loss only against capital gain.\n\nFor Quillfeather, most of the work is in deciding which accounts belong in the last three groups, and the controller's notes supply the facts for that. See [Computing taxable income](/reg/taxation-of-entities/c-corporation#computing-taxable-income).",
       "followups": [
-        "Which differences are permanent and which are temporary?",
-        "When can a corporation deduct an accrued bonus?",
-        "How are capital losses limited for a corporation?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-REG-00048.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Interest (C5).** On the Trial Balance, only the corporate bond interest is taxable, so enter $6,000. Municipal interest is excluded.\n2. **Capital gain (C6).** Net the long-term gain against the short-term loss: $9,000 - $2,000 = $7,000.\n3. **Total income (C7).** Total income is gross profit plus the taxable interest and net capital gain: $1,340,000 + $6,000 + $7,000 = $1,353,000.\n4. **Officers (C8).** The Notes from the Controller show Ruth owns 70%, and an owner of more than 50% is a related party. Ruth's bonus is therefore not deductible until 2027, when it is paid and Ruth reports it. Sam is unrelated and was paid within 2½ months: $240,000 - $30,000 = $210,000.\n5. **Bad debts (C11).** Tax uses actual write-offs, $15,000, not the book expense.\n6. **Taxes (C13).** Add payroll, state income, and property taxes: $52,000 + $18,000 + $9,000 = $79,000. Federal income tax is not deductible.\n7. **Depreciation (C15).** The return takes the tax depreciation on Form 4562, which is $112,000, in place of book depreciation.\n8. **Other deductions (C19).** Take half of meals, $6,000, plus office supplies $31,000, insurance $16,000, and legal and accounting $11,000: $64,000. Leave out entertainment, fines, life insurance, and the political gift.\n9. **Taxable income (C20).** All deductions, including the lines already filled, total $1,104,000. So $1,353,000 - $1,104,000 = $249,000. Dividends are not deducted.",
-      "followups": [
-        "Why is federal income tax not deductible?",
-        "What would change if Ruth owned 40%?",
-        "Why does the business interest limit not apply?"
+        "When must a corporation use the accrual method?",
+        "How does the $1 million limit on executive pay work?",
+        "What is the LIFO conformity rule?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00048.tbs-exhibits.v2",
-      "preset": "tbs-exhibits",
-      "text": "**Trial Balance.** This supplies most of the amounts, but some lines need an amount from the controller's notes instead. For each income and expense account, decide whether it is taxable or deductible and on which line it belongs. Decide whether balance sheet accounts and dividends declared affect any line.\n\n**Notes from the Controller.** Read each note with its account. Note 1 is for officers' compensation, note 2 for bad debts, note 3 for depreciation, and note 4 for capital gain. Note 5 covers interest expense, a line that is already filled in. Note 6 explains who benefits from the insurance, what the meals, entertainment, and fines were, and where the political money went. Note 7 is about the federal tax account.",
+      "id": "TBS-REG-00048.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Interest (C5).** Only the corporate bond interest is taxable: **$6,000**. The $4,000 from municipal bonds is excluded.\n2. **Capital gain net income (C6).** Net the two stock sales: $9,000 - $2,000 = **$7,000**. The holding periods in note 4 do not matter, because a corporation has no lower rate for long-term gain.\n3. **Total income (C7).** $1,340,000 + $6,000 + $7,000 = **$1,353,000**.\n4. **Compensation of officers (C8).** Ruth owns 70%, so she is related to Quillfeather. Her $30,000 bonus is deductible in 2027, when she is paid and reports it, although it was paid within 2½ months. Sam owns 5% and was paid on March 2, before March 15, so that $20,000 stays in: $240,000 - $30,000 = **$210,000**.\n5. **Bad debts (C11).** Note 2 gives the accounts written off: **$15,000**. The $22,000 on the trial balance is an addition to the allowance.\n6. **Taxes and licenses (C13).** Payroll, state income, and property taxes are deductible: $52,000 + $18,000 + $9,000 = **$79,000**. Federal income tax is not. It happens to be $52,000 too, so take care not to mix up the two accounts.\n7. **Depreciation (C15).** Use Form 4562 from note 3, $64,000 + $48,000 = **$112,000**, not the $85,000 on the books.\n8. **Other deductions (C19).** Collect the accounts with no line of their own:\n   - Half of the meals: $12,000 × 50% = $6,000\n   - Office supplies and utilities: $31,000\n   - Property and liability insurance: $16,000\n   - Legal and accounting: $11,000\n\n   The total is **$64,000**. Entertainment, fines, officer life insurance, and the political contribution are left out in full.\n9. **Taxable income before the NOL and special deductions (C20).** Add every deduction, with the lines already filled in: $210,000 + $410,000 + $18,000 + $15,000 + $96,000 + $79,000 + $14,000 + $112,000 + $27,000 + $21,000 + $38,000 + $64,000 = $1,104,000. Then $1,353,000 - $1,104,000 = **$249,000**. The $40,000 of dividends declared is a distribution, not a deduction.\n\nAs a check, start from the books. The trial balance shows net income of $168,000, after federal income tax. Add back that tax, $52,000, Ruth's bonus, $30,000, the extra bad debts, $7,000, half of the meals, $6,000, and the four accounts left out in full, $17,000. Subtract the municipal bond interest, $4,000, and the extra depreciation, $27,000. The result is $249,000.",
       "followups": [
-        "How does tax bad debt expense differ from book?",
-        "Which corporate expenses are never deductible?",
-        "How much of business meals is deductible?"
+        "What if Sam had been paid on March 20?",
+        "What if average gross receipts had been $50 million?",
+        "What tax does Quillfeather owe on this income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-REG-00048.tbs-exhibits.v3",
+      "preset": "tbs-exhibits",
+      "text": "**Trial Balance.** This supplies the book amount for every line.\n\n- **Balance sheet accounts and dividends declared.** Decide whether either belongs on page 1 of the return.\n- **Income accounts.** There are two kinds of interest, and a gain and a loss on investments. Decide which interest is taxable, and how the two sales reach line 8.\n- **Tax accounts.** There are four: payroll, state income, property, and federal income tax. Ask of each whether a federal return deducts it.\n- **Accounts with no line of their own.** Sort them into those that go to line 26 in full, in part, or not at all.\n- **Lines already filled in.** You need them again for the last line.\n\n**Notes from the Controller.** Each note goes with an account and may replace the amount on the trial balance.\n\n- **Note 1.** For each officer, note the ownership, the accounting method, and the date of payment. Test both the 2½-month rule and the related-party rule.\n- **Note 2.** It says how the books measure bad debts and what was written off. Decide which one the return uses.\n- **Note 3.** It gives tax depreciation, to set against the book figure.\n- **Note 4.** It gives the kind of asset and the holding periods. Ask whether holding periods matter to a corporation.\n- **Note 5.** It supports the interest line that is already filled in.\n- **Note 6.** It says who was entertained, who was paid, and who benefits. Use it to sort the accounts for line 26.\n- **Note 7.** It tells you what the federal tax account holds.",
+      "followups": [
+        "How does a corporation deduct a worthless stock investment?",
+        "When does the business interest limit apply?",
+        "How are start-up costs deducted?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00048.tbs-concept": 1,
-    "TBS-REG-00048.tbs-steps": 2,
-    "TBS-REG-00048.tbs-exhibits": 2
+    "TBS-REG-00048.tbs-concept": 2,
+    "TBS-REG-00048.tbs-steps": 3,
+    "TBS-REG-00048.tbs-exhibits": 3
   }
 }

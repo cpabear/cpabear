@@ -3,45 +3,45 @@
   "hash": "c68273cb4c9d",
   "answers": [
     {
-      "id": "TBS-REG-00012.tbs-concept.v1",
+      "id": "TBS-REG-00012.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Who pays a third party depends on whether the dealing was a contract or a tort.\n\n- **Contracts.** A disclosed principal is liable on an authorized contract, and the agent generally is not. With an undisclosed principal, both are liable. With no authority and no ratification, only the agent is liable.\n- **Torts.** A principal is liable for an employee's torts within the scope of employment. It generally is not liable for an independent contractor's torts. The wrongdoer is always liable.\n- **Misstatements.** A principal is liable for an agent's misrepresentations on a subject the agent is authorized to speak about.\n- **Between the two.** The principal reimburses authorized costs. The agent hands over secret profits and repays losses the agent's wrong caused.\n\nThe Quillan claims test each rule separately. See [Liability to Third Parties](/reg/business-law/agency#liability-to-third-parties).",
+      "text": "When an agent deals with an outsider, someone has to answer for the result. The law asks first whether the claim is a contract or a tort, because the reasons for holding the principal liable are different.\n\n- **Contracts rest on authority.** A disclosed principal is liable on an authorized contract, and the agent generally is not, since the outsider knew whose contract it was. If the outsider believed the agent was acting alone, the agent is liable too, and the outsider chooses which one to hold. An agent with no authority of any kind is liable for breaking the implied promise that there was some.\n- **Torts rest on control.** An employer answers for an employee's torts within the scope of employment, even when the employee broke a rule. A small side trip during the job stays within the scope. A substantial departure for personal reasons does not. A client generally does not answer for an independent contractor's torts, unless the work is inherently dangerous, the client keeps control, or the duty cannot be delegated. The person who did the wrong is always liable.\n- **False statements rest on authority again.** A principal answers for what an agent says on a subject the agent is authorized to speak about, whether or not the agent is an employee.\n- **Principal and agent then settle up.** The principal reimburses authorized expenses and covers authorized liabilities, but not losses from the agent's own carelessness. The agent hands over secret profits, and repays the principal for losses that the agent's own wrong caused.\n\nFor Quillan, ask of each claim what the outsider knew, whether the person was an employee, and what the person was doing at the time. See [Liability to Third Parties](/reg/business-law/agency#liability-to-third-parties).",
       "followups": [
-        "How is an undisclosed principal different from a disclosed one?",
-        "What is the difference between a detour and a frolic?",
-        "What does an agent's duty of loyalty require?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-REG-00012.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "The first table:\n\n1. **Arrowpoint (B2).** Velez signed in her own name, with authority, for a principal Arrowpoint did not know about. An undisclosed principal is bound by its agent's authorized contract, and the agent is liable because the third party dealt with her alone. Both are liable.\n2. **Northbay Linen (B3).** Okafor named Quillan and stayed within his authority, so only Quillan is liable.\n3. **Cyclist (B4).** A coffee stop on the route is a small detour within Lind's job, and Quillan's rule against stops does not change that. Quillan is liable for its employee's negligence, and Lind for her own. Both are liable.\n4. **Sunday move (B5).** Burris's personal 90-mile trip is a frolic, so only Burris is liable.\n5. **Florist van (B6).** Fairfield is an independent contractor, so Quillan is not liable. Mercer is, for his own negligence.\n6. **Spire Audio (B7).** Wilkes had no authority and Quillan refused approval, so only Wilkes is liable.\n7. **Ballroom (B8).** A principal answers for false statements on a subject its agent is authorized to speak about, and Faye was hired to book this space. Both are liable, although Faye is a contractor and Quillan did not know.\n\nThe second table, using the three exhibits:\n\n8. **Velez's claim (B2).** Quillan owes the authorized survey cost, $28,000, plus coach travel, $2,350: $28,000 + $2,350 = $30,350. It owes nothing for the $900 upgrades, which were barred, or the $1,200 fence repair, which her carelessness caused.\n9. **Finder's fee (B3).** The Seller's Closing Statement shows a secret $15,000 fee. Loyalty requires Velez to hand over all of it: $15,000.\n10. **Settlement (B4).** An agent must repay a principal for what the agent's own wrong made it pay. Lind's negligence cost Quillan the settlement, so it may recover the full $18,000.",
-      "followups": [
-        "Can Arrowpoint collect from both Velez and Quillan?",
-        "Why is Quillan liable for a contractor's lie but not negligence?",
-        "Must Quillan prove harm to recover the finder's fee?"
+        "What is a partially disclosed principal?",
+        "When is an employer liable for an intentional tort?",
+        "What factors separate employees from independent contractors?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00012.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Consulting Agreement.** Sections 1 and 2 show what Velez could do in her own name, and her cost limit. This drives the Arrowpoint claim. Sections 3 and 5 govern which expenses Quillan reimburses and what she may accept from others. You can skip the site's price limit and the fee terms in section 4.\n\n**Consultant's Claim for Payment.** Use this for the first amount in the second table. Test each of the four lines separately: was it authorized, and whose conduct caused it? Ignore the total until you have decided.\n\n**Seller's Closing Statement.** Look for any money that went to Velez, and compare it with section 5. The note below tells you when Quillan learned of it. The other deductions and the net proceeds affect nothing.",
+      "id": "TBS-REG-00012.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "The first table:\n\n1. **Arrowpoint (B2).** Section 2 of the agreement let Velez hire surveyors in her own name, and Arrowpoint knew of no principal. An undisclosed principal is bound by an authorized contract, and so is the agent it dealt with: **Both**. Arrowpoint must then choose which one to hold.\n2. **Northbay Linen (B3).** Okafor signed with his title and Quillan's name, within his authority. The principal was disclosed, so **Quillan** alone is liable.\n3. **Cyclist (B4).** Lind was driving her regular route. A coffee stop on it is a detour, still within the scope of employment, and breaking Quillan's rule does not change that. Lind also answers for her own negligence: **Both**.\n4. **Sunday move (B5).** Burris took the van on a day off for a family errand 90 miles away. That is a frolic, so only **the individual** is liable.\n5. **Florist's van (B6).** Fairfield chooses its own vans, drivers, and routes, so it is an independent contractor, and flower delivery is not inherently dangerous. **The individual**, Mercer, is liable, and Quillan is not.\n6. **Spire Audio (B7).** Wilkes had no authority, Quillan had never dealt with Spire, and it refused to approve. **The individual** is liable for implying an authority she lacked.\n7. **Ballroom (B8).** Faye was authorized to book the space and so to describe it. Quillan answers for that statement although he is not an employee and it did not know: **Both**.\n\nThe second table:\n\n8. **Velez's claim (B2).** Test each line of her claim. Coach travel of $2,350 is allowed by section 3. The $28,000 survey cost was authorized and under the $30,000 limit, and she paid it only because Quillan did not. Section 3 bars the $900 of upgrades, and her own carelessness caused the $1,200 fence repair. $28,000 + $2,350 = **$30,350**.\n9. **Finder's fee (B3).** The closing statement shows $15,000 paid to Velez by the seller, which section 5 forbids. An agent must hand over a secret profit in full, even if the principal lost nothing: **$15,000**.\n10. **Settlement (B4).** Quillan paid only because of Lind's negligence, so she must indemnify it for the whole amount: **$18,000**.",
       "followups": [
-        "When must a principal reimburse an agent's expenses?",
-        "What may an agent keep from a third party?",
-        "When is an independent contractor's principal liable?"
+        "What if Velez had told Arrowpoint she had an unnamed client?",
+        "What if Lind had hit the cyclist during a private quarrel?",
+        "Would Quillan be liable if a contractor demolished one of its buildings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-REG-00012.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Consulting Agreement.** This is the source of Velez's authority, so read it before the Arrowpoint row and the first two rows of the second table.\n\n- **Sections 1 and 2.** They say what she may do in her own name, and how much she may spend on surveys and studies. Compare that limit with the invoice. For Arrowpoint, add what the row says about what it knew.\n- **Section 3.** It separates travel costs that Quillan will reimburse from those it will not.\n- **Section 5.** Its second sentence is the rule to set beside the closing statement. The first sentence calls her an independent contractor, so ask whether that matters to an agent's duty of loyalty.\n- **The rest.** The price limit in section 1 and the $20,000 fee in section 4 change no answer.\n\n**Consultant's Claim for Payment.** This is for the first amount in the second table. Take the four lines one at a time and ask two questions: did the agreement authorize the cost, and did her own conduct cause it? The invoice line also tells you who paid Arrowpoint in the end. Leave the total alone until each line has passed or failed.\n\n**Seller's Closing Statement.** This is for the finder's fee row.\n\n- **The deductions.** Look for a payment to someone who was working for the buyer. The transfer tax, the mortgage payoff, and the net proceeds change no answer.\n- **The note below the table.** It tells you whether Quillan knew of the payment when it was made, and confirms that her own fee was already paid.\n\nThe rest of the first table and the last row of the second need no exhibit. The rows themselves say who the person worked for, what the outsider knew, and where and why the event happened.",
+      "followups": [
+        "What are the five duties an agent owes?",
+        "What must a principal do for its agent?",
+        "Can a minor act as an agent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00012.tbs-concept": 1,
-    "TBS-REG-00012.tbs-steps": 2,
-    "TBS-REG-00012.tbs-exhibits": 1
+    "TBS-REG-00012.tbs-concept": 2,
+    "TBS-REG-00012.tbs-steps": 3,
+    "TBS-REG-00012.tbs-exhibits": 2
   }
 }
