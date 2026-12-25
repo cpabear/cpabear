@@ -1,0 +1,1296 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+/* The book's palette (Glacier). Links are green, the logo is the body
+   text color, highlights are a bright lemon yellow with dark text in both
+   modes, and each admonition has its own hue: Note azure, Tip green, Info
+   teal, Warning and Caution orange, Danger red. Practice questions use the
+   right and wrong colors. Admonition fills are faint, so body text keeps at
+   least 13:1 on them in light mode and 11:1 in dark mode; every title and
+   colored text passes 4.5:1 on its own fill. Keep DESIGN.md in step.
+   The exam view (.exam-screen) stays light in dark mode, so it takes these
+   values again under it. */
+:root,
+.exam-screen {
+  --ifm-color-primary: #008940;
+  --ifm-color-primary-dark: #007b3a;
+  --ifm-color-primary-darker: #007436;
+  --ifm-color-primary-darkest: #00602d;
+  --ifm-color-primary-light: #009746;
+  --ifm-color-primary-lighter: #009e4a;
+  --ifm-color-primary-lightest: #00b253;
+  /* Links on a tinted fill (admonitions, collapsible blocks): the link
+     color is as bright as 4.5:1 on white allows, so on a tint it takes the
+     -dark step, which keeps 4.5:1 there. Dark mode keeps the link color. */
+  --cpab-link-on-fill: var(--ifm-color-primary-dark);
+
+  --cpab-highlight: #fef925;
+  --cpab-highlight-text: #1c1e21;
+
+  --cpab-note: #0075ba;
+  --cpab-note-fill: #f0f8ff;
+  --cpab-note-bar: #009ff9;
+  --cpab-tip: #00823a;
+  --cpab-tip-fill: #e9fdec;
+  --cpab-tip-bar: #00b754;
+  --cpab-info: #007f74;
+  --cpab-info-fill: #e7fcf9;
+  --cpab-info-bar: #00b0a2;
+  --cpab-warning: #ab5b00;
+  --cpab-warning-fill: #fff5ed;
+  --cpab-warning-bar: #e07a00;
+  --cpab-danger: #df071a;
+  --cpab-danger-fill: #fff4f2;
+  --cpab-danger-bar: #f75e54;
+
+  /* Practice questions: text on the fill, the fill, and the solid color
+     that carries white text (the verdict banner). */
+  --cpab-right: #007f38;
+  --cpab-right-fill: #ddfbe2;
+  --cpab-right-solid: #00843b;
+  --cpab-wrong: #db0017;
+  --cpab-wrong-fill: #ffedeb;
+  --cpab-wrong-solid: #e3121e;
+
+  /* Accents: the link, right, and wrong hues for shapes rather than text
+     (underlines, rules, rings, check marks, buttons, beams, sliders), as
+     bright as 3:1 on the page allows, near their dark-mode look. Text and
+     icons on green backgrounds take --cpab-on-green, and an x on the wrong
+     accent --cpab-on-red (both white in both modes); text on the wrong accent
+     takes --cpab-on-accent. Text itself keeps the deeper colors above, for
+     4.5:1, and so do focus rings. */
+  --cpab-link-accent: #00ab4f;
+  --cpab-right-accent: #00ab4f;
+  --cpab-wrong-accent: #ff5e55;
+  --cpab-on-green: #ffffff;
+  --cpab-on-red: #ffffff;
+  --cpab-on-accent: #1c1e21;
+  /* The underline under a link at rest: the link accent. It turns to the
+     link color on hover. */
+  --cpab-link-underline: var(--cpab-link-accent);
+  /* A tab's underline (Docusaurus tabs in chapters) */
+  --ifm-tabs-color-active-border: var(--cpab-link-accent);
+
+  /* The books' covers (/textbook): the page's own color, so a line along the
+     edge (--cpab-cover-edge) draws the book; then the back cover's shade, the
+     lettering, and the paper inside. */
+  --cpab-cover: var(--cpab-page-background);
+  --cpab-cover-edge: rgb(0 0 0 / 0.12);
+  --cpab-cover-shade: #e9ebee;
+  --cpab-cover-ink: #1c1e21;
+  --cpab-paper: #fbfaf7;
+
+  /* A question's ID under its label: pale on purpose, so it stays out of
+     the way of the label and the question (2.0:1 on the page). */
+  --cpab-question-id: #b4b9c1;
+}
+
+:root {
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+
+  --ifm-font-family-base: "Inter", system-ui, sans-serif;
+  --ifm-heading-font-family: "Inter", system-ui, sans-serif;
+  /* Body text in chapters. Headings and interface text stay in Inter. */
+  --cpab-font-body: "Source Serif 4", Georgia, Cambria, "Times New Roman",
+    Times, serif;
+  --ifm-letter-spacing-base: -0.01em; /* for body text: slightly tight, less than headings */
+  --ifm-letter-spacing-headings: -0.02em; /* for headings */
+  /* Bold is semibold everywhere, headings included (Infima sets heading
+     weight from this variable). Avoid 700 unless it is strictly necessary. */
+  --ifm-font-weight-bold: 600;
+
+  --doc-sidebar-width: 260px;
+  --ifm-menu-link-padding-vertical: 0.4rem;
+}
+
+/* An exam section's code (FAR, AUD, ...), wherever it stands on its own: in
+   Archivo Expanded, at the size, weight, and color of the text around it. The
+   chapters get it from plugins/rehype-section-codes.ts, and everything else
+   from src/components/SectionCode. The line height keeps it from pushing the
+   lines of a paragraph apart. */
+.cpab-code {
+  font-family: Archivo, var(--ifm-font-family-base);
+  font-stretch: 125%;
+  letter-spacing: 0;
+  line-height: 1;
+}
+
+/* The wordmark, "CPABEAR" with the logo (src/components/Wordmark), in the
+   navbar, the footer, and the sign-in pages: Archivo at its normal width.
+   Each place sets its own size. */
+.cpab-wordmark {
+  font-family: Archivo, var(--ifm-font-family-base);
+  font-weight: 500;
+  letter-spacing: 0.08rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 1440px) {
+  :root {
+    --doc-sidebar-width: 240px;
+  }
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme="dark"] {
+  --cpab-cover-edge: rgb(255 255 255 / 0.17);
+  --cpab-cover-shade: #2b2c2f;
+  --cpab-cover-ink: #f7f7f5;
+  /* Body text: nearer white than Infima's #e3e3e3. --land-ink and the
+     AuditReport ink use the same value. */
+  --ifm-color-content: #f0f0f0;
+
+  --ifm-color-primary: #30c162;
+  --ifm-color-primary-dark: #2bae58;
+  --ifm-color-primary-darker: #29a453;
+  --ifm-color-primary-darkest: #228745;
+  --ifm-color-primary-light: #3bce6e;
+  --ifm-color-primary-lighter: #45d175;
+  --ifm-color-primary-lightest: #61d88a;
+  --cpab-link-on-fill: var(--ifm-color-primary);
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+
+  --cpab-highlight: #f1eb00;
+
+  --cpab-note: #2ea9ff;
+  --cpab-note-fill: #092032;
+  --cpab-note-bar: #1da6ff;
+  --cpab-tip: #28bc5e;
+  --cpab-tip-fill: #0c2412;
+  --cpab-tip-bar: #0fbd59;
+  --cpab-info: #00beaf;
+  --cpab-info-fill: #002421;
+  --cpab-info-bar: #00b7a8;
+  --cpab-warning: #fd8a00;
+  --cpab-warning-fill: #2e1806;
+  --cpab-warning-bar: #e97f00;
+  --cpab-danger: #ff786d;
+  --cpab-danger-fill: #301512;
+  --cpab-danger-bar: #ff655a;
+
+  --cpab-right: #30c162;
+  --cpab-right-fill: #0b2a14;
+  --cpab-wrong: #ff7f73;
+  --cpab-wrong-fill: #391714;
+
+  --cpab-link-accent: #30c162;
+  --cpab-right-accent: #30c162;
+  --cpab-wrong-accent: #ff7f73;
+  --cpab-on-accent: #1b1b1d;
+  /* The link color is already bright here, so the underline at rest is
+     half of it. */
+  --cpab-link-underline: color-mix(in srgb, var(--ifm-color-primary) 50%, transparent);
+
+  --cpab-question-id: #575757; /* 2.4:1 on the page */
+}
+
+/* Highlights: the bright yellow with dark text, in both modes */
+mark {
+  background-color: var(--cpab-highlight);
+  color: var(--cpab-highlight-text);
+}
+
+body {
+  letter-spacing: var(--ifm-letter-spacing-base);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  letter-spacing: var(--ifm-letter-spacing-headings);
+}
+
+/* Site-wide rule: no all-caps labels. Docusaurus and Infima uppercase
+   admonition headings by default; show them in the casing they are written in,
+   with the same letter spacing as other text. The default admonition labels
+   are capitalized in i18n/en/code.json. */
+.theme-admonition [class*="admonitionHeading"],
+.alert__heading {
+  text-transform: none;
+  letter-spacing: inherit;
+}
+
+/* Admonitions in the book's palette: a faint tint of the type's hue, a bar
+   in the full hue on the left, the title and icon in a deeper shade, and
+   body text in the normal text color. No shadow. Links inside keep the
+   book's link color (Infima would color them like the text), at the step
+   that keeps 4.5:1 on a tint, and inline code gets a neutral wash that
+   works on every tint. */
+.theme-admonition {
+  --ifm-alert-foreground-color: var(--ifm-font-color-base);
+  --ifm-alert-shadow: none;
+  --ifm-alert-background-color-highlight: color-mix(
+    in srgb,
+    var(--ifm-font-color-base) 7%,
+    transparent
+  );
+  --ifm-link-color: var(--cpab-link-on-fill);
+  --ifm-link-hover-color: var(--cpab-link-on-fill);
+}
+
+.theme-admonition-note {
+  --ifm-alert-background-color: var(--cpab-note-fill);
+  --ifm-alert-border-color: var(--cpab-note-bar);
+  --cpab-admonition-title: var(--cpab-note);
+}
+
+.theme-admonition-tip {
+  --ifm-alert-background-color: var(--cpab-tip-fill);
+  --ifm-alert-border-color: var(--cpab-tip-bar);
+  --cpab-admonition-title: var(--cpab-tip);
+}
+
+.theme-admonition-info {
+  --ifm-alert-background-color: var(--cpab-info-fill);
+  --ifm-alert-border-color: var(--cpab-info-bar);
+  --cpab-admonition-title: var(--cpab-info);
+}
+
+.theme-admonition-warning,
+.theme-admonition-caution {
+  --ifm-alert-background-color: var(--cpab-warning-fill);
+  --ifm-alert-border-color: var(--cpab-warning-bar);
+  --cpab-admonition-title: var(--cpab-warning);
+}
+
+.theme-admonition-danger {
+  --ifm-alert-background-color: var(--cpab-danger-fill);
+  --ifm-alert-border-color: var(--cpab-danger-bar);
+  --cpab-admonition-title: var(--cpab-danger);
+}
+
+.theme-admonition [class*="admonitionHeading"] {
+  color: var(--cpab-admonition-title);
+}
+
+/* Collapsible blocks (<details>, such as worked solutions): a quiet neutral
+   box instead of Infima's info blue, so they do not read as an admonition. */
+.markdown details.alert {
+  --ifm-alert-background-color: var(--ifm-color-emphasis-100);
+  --ifm-alert-border-color: var(--ifm-color-emphasis-300);
+  --ifm-alert-foreground-color: var(--ifm-font-color-base);
+  --ifm-alert-background-color-highlight: color-mix(
+    in srgb,
+    var(--ifm-font-color-base) 7%,
+    transparent
+  );
+  --ifm-alert-shadow: none;
+  --ifm-link-color: var(--cpab-link-on-fill);
+  --ifm-link-hover-color: var(--cpab-link-on-fill);
+}
+
+/* Links in chapter text, and on the pages written in Markdown (the license,
+   changelog, terms, and privacy pages), are underlined, so they never depend on color
+   alone (green is also the hue of a right answer). The
+   underline rests in the link accent (half the link color in dark mode)
+   and takes the link's own color on hover. Heading anchors (#) are left
+   alone. */
+.markdown a:not(.hash-link),
+.mdx-page article a:not(.hash-link) {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+  text-decoration-color: var(--cpab-link-underline);
+}
+
+.markdown a:not(.hash-link):hover,
+.mdx-page article a:not(.hash-link):hover {
+  text-decoration-color: currentColor;
+}
+
+/* Admonitions: a little more space around them, a heading slightly larger
+   than Docusaurus's fixed 14px (in em, so it follows the reader's text size),
+   and an icon about the height of the heading text instead of 1.6 times it */
+.theme-admonition {
+  margin-top: 1.75em;
+  margin-bottom: 1.75em;
+}
+
+.theme-admonition [class*="admonitionHeading"] {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  font-size: 1em;
+}
+
+.theme-admonition [class*="admonitionHeading"]:not(:last-child) {
+  margin-bottom: 0.55em;
+}
+
+.theme-admonition [class*="admonitionIcon"] {
+  display: flex;
+  margin-right: 0;
+}
+
+/* Lucide outline icons (src/theme/Admonition/Icon) in the admonition's
+   text color. Docusaurus fills its own icons, so the fill is turned off. */
+.theme-admonition [class*="admonitionIcon"] svg {
+  width: 1.1em;
+  height: 1.1em;
+  fill: none;
+  stroke: currentColor;
+}
+
+/* Chapter text size. The base is 18px on every screen. Headings keep
+   Infima's sizes, except h4 (see below). Readers can scale it from 80% to
+   140% with the text size slider in the navbar
+   (src/components/ReaderSettings), which sets --cpab-text-scale inline on
+   <html>. Only chapter content scales: its text, headings, and components
+   sized in em. The navbar, sidebar, and table of contents keep their sizes. */
+:root {
+  --cpab-text-base: 1.125rem;
+  --cpab-text-scale: 1;
+}
+
+.markdown {
+  font-family: var(--cpab-font-body);
+  font-size: calc(var(--cpab-text-base) * var(--cpab-text-scale));
+}
+
+/* Readers can hide practice questions from the reader settings panel
+   (src/components/ReaderSettings), which sets data-questions="hidden" on
+   <html>. The question cards hide themselves (MultipleChoice styles); this
+   hides each chapter's Review Questions section, whose heading and opening
+   sentence would otherwise stand alone, the section break before it, and its
+   entry in the table of contents. */
+[data-questions="hidden"] .markdown hr:has(+ h2#review-questions),
+[data-questions="hidden"] .markdown h2#review-questions,
+[data-questions="hidden"] .markdown h2#review-questions + p,
+[data-questions="hidden"] .table-of-contents li:has(> a[href="#review-questions"]) {
+  display: none;
+}
+
+/* Question anchors (plugins/remark-question-ids.ts): a link to an open-ended
+   question or an exercise stops below the sticky navbar, as heading links
+   do. */
+.markdown :is([id^="MCQ-"], [id^="PRB-"], [id^="EX-"]) {
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 0.5rem);
+}
+
+/* Controls inside chapters (tabs, buttons) stay in the interface font.
+   Headings already use --ifm-heading-font-family. */
+.markdown .tabs,
+.markdown button {
+  font-family: var(--ifm-font-family-base);
+}
+
+/* Bold text, including table headers, is semibold in both fonts. This
+   matches --ifm-font-weight-bold and covers the browser's own bold defaults. */
+b,
+strong,
+th {
+  font-weight: 600;
+}
+
+/* Chapter tables: no fills or stripes. 1px rules in the text color
+   separate the rows and columns; the outer left and right edges have no rule.
+   Header cells use the interface font and sit on the header rule; body cells
+   align to the top so each row reads straight across. A cell given its own
+   background (to highlight it) still shows it. */
+.markdown {
+  --ifm-table-border-color: var(--ifm-font-color-base);
+  --ifm-table-stripe-background: transparent;
+  --ifm-table-head-background: transparent;
+}
+
+/* Tables stand a line and a half of text clear of what is above and below
+   them, in chapters and in practice questions alike, and take their natural
+   width (wrapping and scrolling when they do not fit), centered. Tables no wider than half the text
+   column get data-narrow from src/clientModules/tableLayout.ts and sit at the
+   list indent instead. */
+.markdown table {
+  width: fit-content;
+  max-width: 100%;
+  margin: 1.5em auto;
+}
+
+.markdown table[data-narrow] {
+  margin-left: var(--ifm-list-left-padding);
+  margin-right: 0;
+}
+
+/* Equal-width digits so amounts line up in right-aligned columns. Body cells
+   only: in Inter (the header font) this setting also widens hyphens. */
+.markdown table td {
+  font-variant-numeric: tabular-nums;
+}
+
+.markdown table th,
+.markdown table td {
+  padding: 0.55rem 0.75rem;
+  vertical-align: top;
+}
+
+/* Infima draws a 2px rule under the header; keep every rule at 1px. */
+.markdown table thead tr {
+  border-bottom-width: 1px;
+}
+
+/* Headers default to the left instead of the browser's centered default. A
+   column aligned in Markdown (|---:|) sets an inline style on its header,
+   which wins, so amount headers sit right-aligned over their numbers. */
+.markdown table th {
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.94em;
+  text-align: left;
+  vertical-align: bottom;
+}
+
+.markdown table th:first-child,
+.markdown table td:first-child {
+  border-left: none;
+}
+
+.markdown table th:last-child,
+.markdown table td:last-child {
+  border-right: none;
+}
+
+/* Phones: with no rules on the outer edges, the outer cells need no padding
+   there, so a table's text lines up with the text around it and its columns
+   keep the room. */
+@media (max-width: 996px) {
+  .markdown table th:first-child,
+  .markdown table td:first-child {
+    padding-left: 0;
+  }
+
+  .markdown table th:last-child,
+  .markdown table td:last-child {
+    padding-right: 0;
+  }
+}
+
+/* Section breaks (<hr>): three small centered dots in the text color, like
+   a printed section break, with generous space around them. The following
+   heading's top margin collapses into this space. */
+.markdown hr {
+  width: 2.25rem;
+  height: 4px;
+  margin: 3.5rem auto;
+  border: 0;
+  background: radial-gradient(
+      circle,
+      var(--ifm-font-color-base) 1.6px,
+      transparent 2.1px
+    )
+    0 0 / 0.75rem 4px repeat-x;
+}
+
+/* Mermaid diagrams. Labels use the body serif (docusaurus.config.ts passes
+   the same font to Mermaid, which sizes nodes with it). Nodes have no fill
+   and a 1px border in the text color, in both themes and in the enlarged
+   view. A node an author colors with `style X fill:...` keeps its fill,
+   which Mermaid writes inline with !important, and gets dark label text,
+   since those fills are light. Edge labels sit on the background color, with
+   a small halo, so the lines behind them stay hidden. */
+/* Infima's --ifm-background-color is transparent in light mode, so the
+   label background is set explicitly for each mode. The enlarged view
+   overrides it with its own surface color. */
+:root {
+  --cpab-diagram-background: #fff;
+}
+
+[data-theme="dark"] {
+  --cpab-diagram-background: var(--ifm-background-color);
+}
+
+svg[id^="mermaid-svg"] .node .label-container:not([style*="fill"]) {
+  fill: transparent !important;
+  stroke: var(--ifm-font-color-base) !important;
+  stroke-width: 1px !important;
+}
+
+svg[id^="mermaid-svg"] :is(.nodeLabel, .edgeLabel, .node .label) {
+  color: var(--ifm-font-color-base) !important;
+}
+
+svg[id^="mermaid-svg"] .node:has(.label-container[style*="fill"]) .nodeLabel {
+  color: #1c1e21 !important;
+}
+
+svg[id^="mermaid-svg"] :is(.edgeLabel, .edgeLabel p, .labelBkg) {
+  background-color: var(--cpab-diagram-background) !important;
+}
+
+svg[id^="mermaid-svg"] .edgeLabel rect {
+  fill: var(--cpab-diagram-background) !important;
+}
+
+/* A small halo in the background color, so a line passing close to a label
+   stops short of the letters. The label's foreignObject must not clip it. */
+svg[id^="mermaid-svg"] .labelBkg {
+  box-shadow: 0 0 0 4px var(--cpab-diagram-background);
+}
+
+svg[id^="mermaid-svg"] .edgeLabel foreignObject {
+  overflow: visible;
+}
+
+/* Long display formulas scroll sideways instead of being cut off at the edge
+   of narrow screens. The padding keeps tall fractions from being clipped, and
+   the smaller margin keeps the total spacing at KaTeX's default 1em. */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  margin: 0.5em 0;
+  padding: 0.5em 0;
+}
+
+/* Infima sizes headings with --ifm-hN-font-size, which .markdown overrides on
+   desktop; multiply whatever value applies. */
+.markdown h1 {
+  font-size: calc(var(--ifm-h1-font-size) * var(--cpab-text-scale));
+}
+
+/* The terms and the privacy policy (wrapperClassName in their front matter)
+   are long and made to be scanned, so their sections stand well apart. */
+.legal-page article h2 {
+  margin-top: 3.5rem;
+}
+
+.legal-page article h3 {
+  margin-top: 2.5rem;
+}
+
+.legal-page article h2 + h3 {
+  margin-top: 1.5rem;
+}
+
+.markdown h2 {
+  font-size: calc(var(--ifm-h2-font-size) * var(--cpab-text-scale));
+}
+
+.markdown h3 {
+  font-size: calc(var(--ifm-h3-font-size) * var(--cpab-text-scale));
+}
+
+/* Infima's h4 is 1rem, smaller than the 18px body text; 21px keeps it a
+   step above the text and below the 24px h3. */
+.markdown h4 {
+  --ifm-h4-font-size: 1.3125rem;
+  font-size: calc(var(--ifm-h4-font-size) * var(--cpab-text-scale));
+}
+
+.markdown h5 {
+  font-size: calc(var(--ifm-h5-font-size) * var(--cpab-text-scale));
+}
+
+.markdown h6 {
+  font-size: calc(var(--ifm-h6-font-size) * var(--cpab-text-scale));
+}
+
+/* Navbar: the page background in both modes (Infima gives it the raised
+   surface color, #242526, in dark mode), with no shadow and no rule under
+   it, so the page runs straight up into it. */
+:root {
+  --ifm-navbar-shadow: none;
+}
+
+[data-theme="dark"] {
+  --ifm-navbar-background-color: var(--ifm-background-color);
+}
+
+/* Hairline: the faint 1px line along the Ask AI panel's edge, the slid-out
+   sidebar, and the home page's popups. It is about as faint in both modes:
+   1.17:1 on white and 1.25:1 on the dark page. */
+:root {
+  --cpab-hairline: #ebedf0;
+}
+
+[data-theme="dark"] {
+  --cpab-hairline: #2c2d30;
+}
+
+/* Announcement bar: no rule under it. The lemon fill already sets it apart
+   from the navbar. Its close button is swizzled in
+   src/theme/AnnouncementBar/CloseButton. */
+.theme-announcement-bar {
+  border-bottom: none;
+}
+
+/* Navbar logo: the 3D bear on its broomstick, at 2.5rem, a step larger
+   than Infima's 2rem, with the wordmark beside it at 18px, as in the sign-in
+   pages' lockup (src/theme/Navbar/Logo). */
+.navbar__logo {
+  height: 2.5rem;
+  margin-right: 0.5rem;
+}
+
+.navbar__logo img {
+  width: auto;
+}
+
+.navbar__title {
+  color: var(--ifm-font-color-base);
+  font-size: 1.125rem;
+}
+
+/* The narrowest phones have no room for it beside the buttons, here and in
+   the drawer, so the bear stands alone. */
+@media (max-width: 349px) {
+  .navbar__title {
+    display: none;
+  }
+}
+
+/* Phone navbar: the drawer toggle is a 2rem round icon button like the
+   others, with lucide's menu icon at 20px (src/theme/Icon/Menu) in place of
+   Docusaurus's 30px one. Infima shows it only on phones. */
+.navbar__toggle {
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  color: var(--ifm-navbar-link-color);
+  transition: background-color var(--ifm-transition-fast);
+}
+
+.navbar__toggle:hover {
+  background: var(--ifm-color-emphasis-200);
+}
+
+/* The drawer's close button matches the toggle that opens it: lucide's X at
+   20px (src/theme/Icon/Close) in a 2rem round button in the navbar link
+   color. Docusaurus passes the icon a gray, which the stroke rule replaces. */
+.navbar-sidebar__close {
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  color: var(--ifm-navbar-link-color);
+  transition: background-color var(--ifm-transition-fast);
+}
+
+.navbar-sidebar__close svg {
+  stroke: currentColor;
+}
+
+.navbar-sidebar__close:hover {
+  background: var(--ifm-color-emphasis-200);
+}
+
+/* Touch screens: a control smaller than a fingertip keeps its look and takes
+   taps on 44px around its center. */
+@media (pointer: coarse) {
+  :where(.cpab-tap, .navbar__toggle, .navbar-sidebar__close) {
+    position: relative;
+  }
+
+  .cpab-tap::before,
+  .navbar__toggle::before,
+  .navbar-sidebar__close::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: max(100%, 44px);
+    height: max(100%, 44px);
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* Sidebar and mobile drawer menu items: a touch lighter than Infima's 500 */
+.menu__link {
+  font-weight: 450;
+}
+
+/* The phone drawer's main menu fills its panel, so the account, its last
+   item (src/components/SiteNav/Account.tsx), sits at the bottom edge and
+   stays there while the menus scroll. The panel scrolls rather than the
+   whole drawer, and its menus are 16px (Infima's) at 500, a step above the
+   section codes and the reader's name under them. */
+.navbar-sidebar__item:first-child {
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  padding-bottom: 0;
+}
+
+.navbar-sidebar__item:first-child > .menu__list {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+}
+
+.navbar-sidebar__item:first-child > .menu__list > .menu__list-item > .menu__link {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* Sidebar and breadcrumbs: no backgrounds. The current page is marked by
+   the link color alone. Other sidebar links rest in the menu gray and move
+   to the full text color on hover (white in dark mode), a quiet cue that
+   does not look like the current page. Breadcrumbs are in the body text
+   color: the library icon, the chevrons, and every crumb but the current
+   page. The two Infima variables cover every hover background in both: menu
+   links, carets, collapsible categories, and breadcrumb links. The
+   breadcrumbs' library icon and section crumb come from
+   src/theme/DocBreadcrumbs/Items/Home. */
+:root {
+  --ifm-menu-color-background-hover: transparent;
+  --ifm-breadcrumb-item-background-active: transparent;
+  --cpab-nav-hover-color: var(--ifm-font-color-base);
+}
+
+[data-theme="dark"] {
+  --cpab-nav-hover-color: var(--ifm-color-white);
+}
+
+.menu__link--active:not(.menu__link--sublist) {
+  background-color: transparent;
+}
+
+/* Infima is in a cascade layer, so this unlayered rule would beat its color
+   for the current crumb; leave that one out. The library icon draws in its
+   link's color. */
+.breadcrumbs__item:not(.breadcrumbs__item--active) .breadcrumbs__link {
+  color: var(--ifm-font-color-base);
+}
+
+/* Since crumbs already rest in the text color, hover underlines them. */
+.breadcrumbs__item:not(.breadcrumbs__item--active) .breadcrumbs__link:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* Infima draws the chevrons as a black image at half opacity (inverted in
+   dark mode). Use the same chevron as a mask over the text color instead. */
+.breadcrumbs__item:not(:last-child)::after {
+  background: var(--ifm-font-color-base);
+  -webkit-mask: var(--ifm-breadcrumb-separator) center / contain no-repeat;
+  mask: var(--ifm-breadcrumb-separator) center / contain no-repeat;
+  filter: none;
+  opacity: 1;
+}
+
+.menu__link:not(.menu__link--active):hover,
+.breadcrumbs__link:any-link:hover {
+  color: var(--cpab-nav-hover-color);
+}
+
+/* Breadcrumbs are set in the body serif at 14px, with less space around the
+   chevrons than Infima's. They are navigation, so they do not follow the
+   reader's text size. */
+.theme-doc-breadcrumbs {
+  --ifm-breadcrumb-padding-horizontal: 0.55rem;
+  --ifm-breadcrumb-spacing: 0.4rem;
+}
+
+.theme-doc-breadcrumbs .breadcrumbs__link {
+  font-family: var(--cpab-font-body);
+  font-size: 0.875rem;
+}
+
+/* Desktop sidebar: no rule between it and the page */
+@media (min-width: 997px) {
+  aside[class*="docSidebarContainer"] {
+    border-right: none;
+  }
+}
+
+/* When something above the reader's place grows, such as a diagram drawn after
+   the page loads, the browser scrolls to keep the text where it was. It takes
+   the first thing in view as its mark, though, which on desktop was the
+   sidebar's column, as tall as the page, so the text moved, and a link to a
+   heading ended up somewhere above it. Without the sidebar to pick, it marks
+   the text. */
+.theme-doc-sidebar-container {
+  overflow-anchor: none;
+}
+
+/* Desktop sidebar scrollbar: a thin rounded thumb in a quiet gray on a clear
+   track, with no arrow buttons. It widens and darkens while hovered or
+   dragged, and its 10px gutter stays the grab area. Infima's thin-scrollbar
+   sets scrollbar-width: thin, which makes Chromium ignore the
+   ::-webkit-scrollbar styles and draw its own thin scrollbar (with arrow
+   buttons on Windows), so browsers that support those styles get
+   scrollbar-width reset, and Firefox gets the standard properties. */
+.theme-doc-sidebar-container .thin-scrollbar {
+  --cpab-scrollbar-thumb: var(--ifm-color-gray-400);
+  --cpab-scrollbar-thumb-hover: var(--ifm-color-gray-600);
+}
+
+[data-theme="dark"] .theme-doc-sidebar-container .thin-scrollbar {
+  --cpab-scrollbar-thumb: var(--ifm-color-gray-700);
+  --cpab-scrollbar-thumb-hover: var(--ifm-color-gray-600);
+}
+
+@supports selector(::-webkit-scrollbar) {
+  .theme-doc-sidebar-container .thin-scrollbar {
+    scrollbar-width: auto;
+    scrollbar-color: auto;
+  }
+
+  .theme-doc-sidebar-container .thin-scrollbar::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  .theme-doc-sidebar-container .thin-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .theme-doc-sidebar-container .thin-scrollbar::-webkit-scrollbar-thumb {
+    border: 3px solid transparent;
+    border-radius: 10px;
+    background-color: var(--cpab-scrollbar-thumb);
+    background-clip: content-box;
+  }
+
+  .theme-doc-sidebar-container .thin-scrollbar::-webkit-scrollbar-thumb:hover,
+  .theme-doc-sidebar-container .thin-scrollbar::-webkit-scrollbar-thumb:active {
+    border-width: 2px;
+    background-color: var(--cpab-scrollbar-thumb-hover);
+  }
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  .theme-doc-sidebar-container .thin-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: var(--cpab-scrollbar-thumb) transparent;
+  }
+}
+
+/* Sidebar parts. The docs sidebars show the whole table of contents
+   (sidebarCollapsible: false in docusaurus.config.ts), so each category is a
+   part of the book that is always open. Its label is a quiet heading in the
+   text color, not a link: it keeps that color when it holds the current page
+   and on hover, and its chapters sit flush under it instead of indented. */
+.theme-doc-sidebar-item-category-level-1:not(:first-child) {
+  margin-top: 1rem;
+}
+
+.theme-doc-sidebar-item-category-level-1
+  > .menu__list-item-collapsible
+  > .menu__link,
+.theme-doc-sidebar-item-category-level-1
+  > .menu__list-item-collapsible
+  > .menu__link:hover {
+  color: var(--ifm-font-color-base);
+  font-weight: 600;
+  cursor: default;
+}
+
+.theme-doc-sidebar-item-category-level-1 > .menu__list {
+  margin-top: 0;
+  padding-left: 0;
+}
+
+/* Sidebar category chevrons: lucide's chevron-down, drawn as a mask so CSS
+   sets its color, at the menu text size (1em) instead of Infima's larger
+   Material icon. It points down when a category is open and right when it
+   is collapsed. The docs sidebars have no collapsible categories now; this
+   keeps the chevrons consistent if they come back. */
+.menu__link--sublist-caret::after,
+.menu__caret::before {
+  width: 1em;
+  min-width: 1em;
+  height: 1em;
+  background: var(--ifm-menu-color);
+  filter: none;
+  -webkit-mask: var(--cpab-chevron) center / contain no-repeat;
+  mask: var(--cpab-chevron) center / contain no-repeat;
+  transform: none;
+}
+
+.menu__list-item--collapsed .menu__link--sublist::after,
+.menu__list-item--collapsed .menu__caret::before {
+  transform: rotate(-90deg);
+}
+
+:root {
+  --cpab-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+}
+
+/* Desktop docs sidebar: 14px with slightly tighter item spacing. The mobile
+   drawer keeps Infima's 16px and the wider spacing, which suit tapping. */
+.theme-doc-sidebar-menu {
+  --ifm-menu-link-padding-vertical: 0.35rem;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+/* Desktop sidebar: room below the last item, so a long sidebar can scroll it
+   up off the bottom edge of the window. The padding is on the list rather
+   than the scrolling nav, so every browser counts it as scrollable. */
+.theme-doc-sidebar-container .theme-doc-sidebar-menu {
+  padding-bottom: 4rem;
+}
+
+/* Previous and Next links at the bottom of each page: plain text with no box,
+   padding, or hover background. The "Previous" and "Next" labels are Inter in
+   a quiet gray; the page names are the body serif in the link color, with an
+   underline on hover. Lucide chevrons replace Infima's << and >>
+   (src/theme/PaginatorNavLink). Navigation, so it does not follow the
+   reader's text size. */
+.pagination-nav__link,
+.pagination-nav__link:hover,
+.pagination-nav__link:active {
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  background: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.pagination-nav__sublabel {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.3rem;
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.9375rem;
+  font-weight: 450;
+  color: var(--ifm-color-gray-700);
+}
+
+[data-theme="dark"] .pagination-nav__sublabel {
+  color: var(--ifm-color-gray-600);
+}
+
+.pagination-nav__link--next .pagination-nav__sublabel {
+  justify-content: flex-end;
+}
+
+.pagination-nav__label {
+  font-family: var(--cpab-font-body);
+  font-size: 1.0625rem; /* 17px: navigation, which keeps its size */
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.pagination-nav__link--prev .pagination-nav__label::before,
+.pagination-nav__link--next .pagination-nav__label::after {
+  content: none;
+}
+
+.pagination-nav__link:hover .pagination-nav__label {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+/* "Last updated on ..." under each chapter, from git history: quiet
+   interface text like the Previous and Next labels below it, upright and
+   without Docusaurus's bold date. */
+.theme-doc-footer-edit-meta-row .col {
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.875rem;
+  font-style: normal;
+  font-weight: 450;
+  color: var(--ifm-color-gray-700);
+}
+
+[data-theme="dark"] .theme-doc-footer-edit-meta-row .col {
+  color: var(--ifm-color-gray-600);
+}
+
+.theme-last-updated b {
+  font-weight: inherit;
+}
+
+/* The short wave that sets the parts of a page apart, in place of a rule
+   across it: on the practice and flashcards pages, the About page, and the
+   blueprint guide. A mask over its color: five waves, and three on phones. */
+:root {
+  --cpab-wave-color: color-mix(in srgb, var(--ifm-font-color-base) 26%, transparent);
+  --cpab-wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 78.67 8' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round'%3E%3Cpath d='M1 4q3.83-6.5 7.667 0t7.667 0t7.667 0t7.667 0t7.667 0t7.667 0t7.667 0t7.667 0t7.667 0t7.667 0'/%3E%3C/svg%3E");
+  --cpab-wave-width: 4.917rem;
+}
+
+@media (max-width: 996px) {
+  :root {
+    --cpab-wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 8' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round'%3E%3Cpath d='M1 4q3.83-6.5 7.667 0t7.667 0t7.667 0t7.667 0t7.667 0t7.667 0'/%3E%3C/svg%3E");
+    --cpab-wave-width: 3rem;
+  }
+}
+
+/* Design tokens for the home page, which wraps its content in `.landing` and
+   reads every color from these variables. They follow the book's palette:
+   neutral grays, the lemon highlight for main buttons (with dark text), and
+   the link color for kickers and links. The highlight is the book's own
+   (--cpab-highlight and --cpab-highlight-text). The page sits on the page
+   background rather than --land-bg, and draws its outline bears in the text
+   color, or in --land-art, a quiet gray. */
+.landing {
+  --land-bg: #f5f6f7;
+  --land-surface: #ffffff;
+  --land-ink: #1c1e21;
+  --land-ink-2: #444950;
+  --land-ink-3: #606770;
+  /* Quiet captions, such as the beam diagram's chapter counts: a step paler
+     than --land-ink-3, still 4.5:1 on the page. */
+  --land-ink-4: #6e757e;
+  --land-line: #dadde1;
+  --land-art: #bfc4cb;
+
+  background: var(--land-bg);
+  color: var(--land-ink);
+  font-feature-settings: "cv11";
+}
+
+/* The page keeps type at weight 600 or lighter, emphasis included. */
+.landing strong,
+.landing b,
+.landing th {
+  font-weight: 600;
+}
+
+[data-theme="dark"] .landing {
+  --land-bg: #1b1b1d;
+  --land-surface: #242526;
+  --land-ink: #f0f0f0;
+  --land-ink-2: #b4b9c1;
+  --land-ink-3: #8d949e;
+  --land-ink-4: #7d848e;
+  --land-line: #3a3c40;
+  --land-art: #50555d;
+}
+
+/* Ask AI (src/components/AskAI). The panel sits on the page background,
+   which Infima leaves transparent in light mode. */
+:root {
+  --cpab-page-background: #ffffff;
+  /* The panel's default width. The reader can drag its edge wider or
+     narrower, which sets this inline on <html> (AskAI/width.ts). */
+  --ask-ai-width: clamp(22rem, 32vw, 28rem);
+  /* The room kept beside the panel, however wide the reader drags it
+     (AskAI/width.ts): for the chapter, and below for the exam. */
+  --ask-ai-room: 36rem;
+  /* The room the open panel takes at each side of the window: its width at
+     the side it is on, on desktop (below). */
+  --ask-ai-left: 0px;
+  --ask-ai-right: 0px;
+  /* And on phones, at the foot of the window (AskAI/sheet.ts sets it). */
+  --ask-ai-bottom: 0px;
+  /* Beside the open panel, the docs sidebar folds into a rail this wide
+     when the chapter would have too little room
+     (src/theme/DocRoot/Layout/Sidebar). */
+  --doc-sidebar-rail-width: 3rem;
+}
+
+[data-theme="dark"] {
+  --cpab-page-background: var(--ifm-background-color);
+}
+
+/* While the reader drags the Ask AI panel's edge (width.ts), the pointer
+   keeps the resize cursor wherever it goes, and nothing gets selected. */
+html[data-ask-ai-resizing],
+html[data-ask-ai-resizing] * {
+  cursor: col-resize !important;
+  user-select: none !important;
+}
+
+/* Turned off in the reader settings: every way into Ask AI is hidden. */
+html[data-ask-ai="off"] [data-ask-ai-control] {
+  display: none !important;
+}
+
+/* The mobile app (apps/mobile) shows a chapter in a web view, under its own
+   header, with ?docusaurus-data-app=1 in the address, which Docusaurus turns
+   into this attribute before the page paints. Only the chapter is left: its
+   heading, its text, and the links and date at its end. The app opens every
+   link itself, so its screens stand in for the navbar, the sidebar, and the
+   Previous and Next links. Ask AI needs an account, which the app does not
+   have yet. */
+html[data-app] {
+  --ifm-navbar-height: 0rem;
+}
+
+html[data-app] .navbar,
+html[data-app] .theme-announcement-bar,
+html[data-app] .theme-doc-sidebar-container,
+html[data-app] .theme-doc-breadcrumbs,
+html[data-app] .pagination-nav,
+html[data-app] .theme-layout-footer,
+html[data-app] [data-ask-ai-control] {
+  display: none !important;
+}
+
+/* On desktop, Docusaurus's back-to-top button stacks above the Ask AI
+   launcher in the bottom right corner, and moves left of the panel while it
+   is open. Phones have no launcher, so it keeps its place there. */
+@media (min-width: 997px) {
+  html:not([data-ask-ai="off"]) .theme-back-to-top-button {
+    bottom: 5rem;
+  }
+}
+
+/* Desktop, while the panel is open: the table of contents steps aside, the
+   page leaves room for the panel, on the right, and the chapter keeps its
+   usual column, centered in the space between the sidebar and the panel.
+   With the panel on the left (AskAI/side.ts), the page leaves the room there.
+   When the window is too narrow for all three, the docs sidebar folds into a
+   rail on the left with a button that slides it out over the page
+   (src/theme/DocRoot/Layout/Sidebar). The navbar still hides and returns
+   with scrolling, and the panel and the sidebar follow its bottom edge
+   (--ask-ai-top, from Panel.tsx). */
+@media (min-width: 997px) {
+  html[data-ask-ai-panel="open"] {
+    --ask-ai-right: var(--ask-ai-width);
+  }
+
+  html[data-ask-ai-panel="open"][data-ask-ai-side="left"] {
+    --ask-ai-left: var(--ask-ai-width);
+    --ask-ai-right: 0px;
+  }
+
+  html[data-ask-ai-panel="open"] .main-wrapper {
+    padding-right: var(--ask-ai-right);
+    padding-left: var(--ask-ai-left);
+  }
+
+  html[data-ask-ai-panel="open"] .footer {
+    padding-right: calc(var(--ask-ai-right) + var(--ifm-footer-padding-horizontal));
+    padding-left: calc(var(--ask-ai-left) + var(--ifm-footer-padding-horizontal));
+  }
+
+  html[data-ask-ai-panel="open"] .col:has(> .theme-doc-toc-desktop) {
+    display: none;
+  }
+
+  .theme-doc-sidebar-container[data-folded] + main[class*="docMainContainer"] {
+    max-width: calc(100% - var(--doc-sidebar-rail-width));
+  }
+
+  html[data-ask-ai-panel="open"] [class*="docItemCol"] {
+    margin: 0 auto;
+  }
+
+  html[data-ask-ai-panel="open"] .theme-back-to-top-button {
+    right: calc(var(--ask-ai-right) + 1.3rem);
+    bottom: 1.3rem;
+  }
+}
+
+/* The chapter's column beside the open panel: up to 860px, the width it has
+   with the table of contents. Docusaurus caps it at 75% (for the table of
+   contents beside it) with !important, from its docusaurus.theme-classic
+   cascade layer (the v4 flag puts theme CSS in layers). An !important outside
+   the layers loses to it, so this rule goes in docusaurus.infima, the first
+   layer, whose !important declarations win over later layers'. */
+@layer docusaurus.infima {
+  @media (min-width: 997px) {
+    html[data-ask-ai-panel="open"] [class*="docItemCol"] {
+      max-width: min(100%, 860px) !important;
+    }
+  }
+}
+
+/* A button that opens the reader's privacy choices
+   (src/components/SiteData/consent.ts) reads as a link: in the footer, like
+   the links around it, and in the privacy policy, like a link in the text. */
+button[data-privacy-choices] {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  letter-spacing: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.legal-page button[data-privacy-choices] {
+  color: var(--ifm-link-color);
+  text-decoration: underline;
+  text-decoration-color: var(--cpab-link-underline);
+  text-underline-offset: 0.15em;
+}
+
+.legal-page button[data-privacy-choices]:hover {
+  color: var(--ifm-link-hover-color);
+}
+
+/* The exam view of a practice set (src/components/Practice/settings.ts) fills the
+   window in place of the site. Until its code has loaded, the page shows the
+   bar at its top, over its hairline, and the gray behind the question. The
+   colors are the exam view's (src/components/Exam). */
+html[data-practice-view="exam"] {
+  color-scheme: light;
+  /* The bar's height (Exam/components/Bar.tsx), which is lower on a phone on
+     its side. The exam has the room under it. */
+  --exam-bar: 56px;
+}
+
+@media (max-height: 544px) {
+  html[data-practice-view="exam"] {
+    --exam-bar: 44px;
+  }
+}
+
+html[data-practice-view="exam"] body {
+  background: linear-gradient(
+      #ffffff calc(var(--exam-bar) - 1px),
+      #e3e6e8 calc(var(--exam-bar) - 1px) var(--exam-bar),
+      #f1f3f4 var(--exam-bar)
+    )
+    no-repeat #f1f3f4;
+}
+
+/* In the CPA exam's look: the ribbon, the toolbar over its rule, and a gray of
+   its own. */
+html[data-exam-look="exam"][data-practice-view="exam"] body {
+  background: linear-gradient(
+      #043a4e 38px,
+      #ffffff 38px 114px,
+      #d5440b 114px 115px,
+      #ececec 115px
+    )
+    no-repeat #ececec;
+}
+
+/* On a phone the two bands are other heights (exam.css). */
+@media (max-width: 700px) {
+  html[data-exam-look="exam"][data-practice-view="exam"] body {
+    background-image: linear-gradient(
+      #043a4e 40px,
+      #ffffff 40px 97px,
+      #d5440b 97px 98px,
+      #ececec 98px
+    );
+  }
+}
+
+html[data-practice-view="exam"] #__docusaurus {
+  display: none;
+}
+
+/* A chapter can scroll its last lines clear of the sheet. */
+html[data-ask-ai-half] .main-wrapper {
+  padding-bottom: var(--ask-ai-bottom);
+}
+
+/* The exam gives up a side of the window to the open Ask AI panel. Its own
+   stylesheets go by the room left (.exam-frame in exam.css). Where that would
+   be a phone's, Ask AI is a bottom sheet over the exam (AskAI/Panel.tsx), and
+   the exam keeps the window. */
+html[data-practice-view="exam"] {
+  --ask-ai-room: 44.75rem;
+}
+
+.exam-frame {
+  margin-right: var(--ask-ai-right);
+  margin-left: var(--ask-ai-left);
+}
+
+/* Beside the question's card, the panel is a card too, set in from the edge of
+   the window (AskAI/panel.module.css). */
+@media (min-width: 1080px) {
+  html[data-ask-ai-panel="open"]:not([data-exam-look="exam"]) .exam-frame {
+    margin-right: calc(var(--ask-ai-right) + 12px);
+  }
+}
+
+@media (max-width: 1079px) {
+  html[data-ask-ai-panel="open"][data-practice-view="exam"] {
+    --ask-ai-left: 0px;
+    --ask-ai-right: 0px;
+  }
+}

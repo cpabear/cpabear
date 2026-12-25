@@ -12,7 +12,7 @@ You write scripts for CPA Bear's video series: lessons of 7 to 10 minutes for so
 2. Three finished models, script and sheets (`.venv/bin/python videos/tools/check.py aud/7-2-vouching-and-tracing` builds a draft and saves `videos/build/<folder>/sheet-1.png` and `sheet-2.png`): `videos/aud/7-2-vouching-and-tracing`, `videos/bar/3-2-materials-and-labor-variances`, and one from your own section (`reg/6-2-gifts-and-the-dual-basis-rule`, `isc/2-2-backup-types-restore-thursday`, `tcp/5-4-dividend-or-return-of-capital`, `aud/9-4-monetary-unit-sampling`). For a simulation, `aud/10-2-bank-reconciliation-cutoff-statement-and-transfers` or `reg/11-3-review-a-draft-schedule-m-1` as well.
 3. In `AGENTS.md`: "Characters that read as AI-written" and "Writing Style". Both hold for narration and screens.
 4. For each video, its entry in `videos/<section>/list.json` (title, folder, visual idea, question, sources) and in `videos/<section>/plan.md`, which says what it covers.
-5. The chapter that teaches it (the `sources` give its path under `docs/`). Read the sections that the video teaches in full, and its question by ID (`grep -rn "MCQ-AUD-00103" docs practice`).
+5. The chapter that teaches it (the `sources` give its path under `apps/web/docs/`). Read the sections that the video teaches in full, and its question by ID (`grep -rn "MCQ-AUD-00103" apps/web/docs apps/web/practice`).
 6. The titles before and after yours, so you teach your part and leave theirs to them. The outro names the next video truly.
 
 ## The content
@@ -57,11 +57,11 @@ You write scripts for CPA Bear's video series: lessons of 7 to 10 minutes for so
 - When a drawing does the job, don't repeat it in a sentence under it.
 - `countdown` ("Stop the video") suits a small problem of your own: a few facts in a `table tight`, then `[stop]` and `[pause 8]`, then the working.
 - **What the build does not warn about:** `(hl)` does nothing on a `list` or `buckets` line, or as `(hl@cue)` inside a table's cell (use `==@cue word==`). An unknown word in a `stack` row prints as text. A chart's `xt` labels split at commas. `flow` runs only down the page. `columns` cannot go below zero.
-- The title breaks with ` // ` where it reads well. `bear:` names a picture that fits the topic (`ls static/img/*/bear-*`): look at what your neighbors use, and vary.
+- The title breaks with ` // ` where it reads well. `bear:` names a picture that fits the topic (`ls apps/web/static/img/*/bear-*`): look at what your neighbors use, and vary.
 
 ## Simulations
 
-The question is the simulation in the list. `videos/tools/sim.mjs` serves the built site (run `npm run build` first) and opens the simulation in the exam view, in the CPA exam's look: `import { open } from "<repository>/videos/tools/sim.mjs"; const { p, close } = await open("TBS-AUD-00078", "<chapter uid>", { width: 1480, height: 860, scale: 2 });`. Take one screenshot, `exam-view.png` in the video's folder, with an exhibit open beside the task, and point at its parts with `shot`. Then redraw what matters large, since nobody can read a screenshot in a video. Work the parts in the order the exam gives them, say how to use the exhibits, and check every answer against the simulation's own (`simulations/<section>/`). Its front matter says `links: This simulation, more like it, and the chapter`.
+The question is the simulation in the list. `videos/tools/sim.mjs` serves the built site (run `npm run build` first) and opens the simulation in the exam view, in the CPA exam's look: `import { open } from "<repository>/videos/tools/sim.mjs"; const { p, close } = await open("TBS-AUD-00078", "<chapter uid>", { width: 1480, height: 860, scale: 2 });`. Take one screenshot, `exam-view.png` in the video's folder, with an exhibit open beside the task, and point at its parts with `shot`. Then redraw what matters large, since nobody can read a screenshot in a video. Work the parts in the order the exam gives them, say how to use the exhibits, and check every answer against the simulation's own (`apps/web/simulations/<section>/`). Its front matter says `links: This simulation, more like it, and the chapter`.
 
 ## How to work
 

@@ -12,7 +12,7 @@ import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
-const REPO = dirname(HERE);
+const REPO = dirname(HERE), SITE = join(REPO, "apps/web");
 const folder = resolve(process.argv[2]);
 const sheet = process.argv.includes("--sheet");
 const name = basename(folder);
@@ -766,8 +766,8 @@ function question() {
   const n = Number(/\d*$/.exec(scene.id)[0] || 1), id = askedIDs[n - 1];
   if (asked[n]) return asked[n];
   if (!id) throw new Error(`${scene.id}: the list names ${askedIDs.length} question(s)`);
-  const file = ["docs", "practice"].flatMap((dir) => docs(join(REPO, dir))).find((path) => readFileSync(path, "utf8").includes(`id="${id}"`));
-  if (!file) throw new Error(`no question ${id} in docs/ or practice/`);
+  const file = ["docs", "practice"].flatMap((dir) => docs(join(SITE, dir))).find((path) => readFileSync(path, "utf8").includes(`id="${id}"`));
+  if (!file) throw new Error(`no question ${id} in apps/web/docs or apps/web/practice`);
   const body = new RegExp(`<MultipleChoice id="${id}">([\\s\\S]*?)</MultipleChoice>`).exec(readFileSync(file, "utf8"))[1];
   const text = (s) => escape(s.trim())
     .replace(/(?<!\\)\$([^$]+?)(?<!\\)\$/g, (math, inside) => { const power = /^([A-Za-z])\^(\d)$/.exec(inside); return power ? `${power[1]}<sup>${power[2]}</sup>` : (fail(`question ${id} has math this script cannot show: ${math}`), ""); }) // $R^2$
@@ -796,9 +796,9 @@ function question() {
 const images = ["auth", "home/marquee", "practice", "home/sections", "home", "flashcards", "about", "blueprint", "ask-ai"];
 function bear(id) {
   const file = id.startsWith("bear") ? id : `bear-${id}`;
-  const dir = images.find((d) => existsSync(join(REPO, "static/img", d, `${file}.webp`)));
+  const dir = images.find((d) => existsSync(join(SITE, "static/img", d, `${file}.webp`)));
   if (!dir) return fail(`there is no picture "${file}"`), "";
-  copyFileSync(join(REPO, "static/img", dir, `${file}.webp`), join(out, "kit", `${file}.webp`));
+  copyFileSync(join(SITE, "static/img", dir, `${file}.webp`), join(out, "kit", `${file}.webp`));
   return `kit/${file}.webp`;
 }
 

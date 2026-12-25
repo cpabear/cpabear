@@ -50,7 +50,7 @@ Six topics leave the book's order, each so that a viewer meets the idea it rests
 | III. Performing further procedures and obtaining evidence | 36% | 30-40% | 35% |
 | IV. Forming conclusions and reporting | 16% | 10-20% | 15% |
 
-Videos 0.1 and 1.3 (assertions, which every area uses) are left out of that split. Every content group and topic in the AUD blueprint has at least one video, checked against the 2026 blueprint in `content/`. The book's AUD introduction says that for 2027 four tasks in Area III are reworded and that QC 1000, SAS 149, and SSARS 27 become eligible. 3.7, 8.7, and 15.1 teach them as the chapters do.
+Videos 0.1 and 1.3 (assertions, which every area uses) are left out of that split. Every content group and topic in the AUD blueprint has at least one video, checked against the 2026 blueprint in `apps/web/content/`. The book's AUD introduction says that for 2027 four tasks in Area III are reworded and that QC 1000, SAS 149, and SSARS 27 become eligible. 3.7, 8.7, and 15.1 teach them as the chapters do.
 
 ## Make these five first
 

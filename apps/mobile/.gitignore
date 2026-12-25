@@ -1,0 +1,6 @@
+# Made by Expo
+.expo/
+dist/
+# The native projects, which Expo makes from app.json. Change that instead.
+/ios
+/android

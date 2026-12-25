@@ -63,7 +63,7 @@ FAR already has videos on many of these topics. A BAR video says in a sentence w
 | II. Technical accounting and reporting | 38% | 35-45% | 40% |
 | III. State and local governments | 17% | 10-20% | 15% |
 
-The first video is left out of that split. Every content group and topic in the BAR blueprint has at least one video, checked against the 2026 blueprint in `content/`. The one change for 2027, retiree health plans with and without a trust, has 14.4.
+The first video is left out of that split. Every content group and topic in the BAR blueprint has at least one video, checked against the 2026 blueprint in `apps/web/content/`. The one change for 2027, retiree health plans with and without a trust, has 14.4.
 
 ## Make these five first
 

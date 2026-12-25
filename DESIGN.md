@@ -2,7 +2,7 @@
 
 This file records the book's visual identity: the Glacier color palette, the logo and wordmark, and the typefaces. Use it for the website and for anything else that carries the CPA Bear name, such as videos, slides, and print.
 
-The website's design rules (how chapters, the sidebar, admonitions, and other components use these colors and fonts) are in the Design Rules section of [AGENTS.md](AGENTS.md). The color values themselves are defined once, as variables at the top of `src/css/custom.css`. When a color changes, change it in `custom.css`, in the other places listed under [Where the colors live](#where-the-colors-live), and in this file, in the same pull request.
+The website's design rules (how chapters, the sidebar, admonitions, and other components use these colors and fonts) are in the Design Rules section of [AGENTS.md](AGENTS.md). Paths in this file start from the site's folder, `apps/web`. The color values themselves are defined once, as variables at the top of `src/css/custom.css`. When a color changes, change it in `custom.css`, in the other places listed under [Where the colors live](#where-the-colors-live), and in this file, in the same pull request.
 
 ## Color palette: Glacier
 
@@ -223,6 +223,7 @@ A few rules of use go with the numbers:
 - `src/components/Home/shared.tsx` (`usePalette`): the link and right accents and the line color in both modes, for the home page's canvas and SVG drawing, which cannot read a CSS variable.
 - `worker/email.ts`: the light-mode link color, for the link in sign-in email.
 - `src/pages/brand/index.tsx`: the main colors in both modes, which the brand guidelines (`/brand`) show side by side and copy. Its stylesheet repeats the page and text colors for the light and dark panels, and the link accent for the clear space lines.
+- `apps/mobile/src/theme.ts`: the colors and typefaces of the mobile app, where CSS variables do not reach. Its right and wrong rows are the fills mixed as on the site, worked out ahead of time. The app's splash screen and Android icon repeat the page colors in `apps/mobile/app.json`.
 - Mermaid `style` lines in `docs/`: the diagram fills.
 
 The other way around, `custom.css` repeats the page and hairline colors of the exam view's two looks, and the teal and orange of the CPA exam's, in the bands it paints before that screen has loaded, and the practice pages' small pictures of the exam view (`src/components/Practice/thumbnails.tsx`) repeat several.

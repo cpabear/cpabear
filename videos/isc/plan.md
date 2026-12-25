@@ -63,7 +63,7 @@ AUD already has videos on controls and service organizations, from the auditor's
 | II. Security, confidentiality, and privacy | 41% | 35-45% | 40% |
 | III. Considerations for SOC engagements | 18% | 15-25% | 20% |
 
-The first video is left out of that split, and a video that covers tasks in two areas is divided between them. Testing controls in a SOC 2 engagement sits partly in Areas I and II of the blueprint, so Units 11 and 12 take 23% of the minutes while Area III has 18%. Every task in the ISC blueprint has at least one video. They were checked against the 2026 blueprint in `content/`, with the one change for 2027 that the book's introduction describes: COSO's blockchain guidance is out, and blockchain is now one of the systems that an ERP system works with (1.5).
+The first video is left out of that split, and a video that covers tasks in two areas is divided between them. Testing controls in a SOC 2 engagement sits partly in Areas I and II of the blueprint, so Units 11 and 12 take 23% of the minutes while Area III has 18%. Every task in the ISC blueprint has at least one video. They were checked against the 2026 blueprint in `apps/web/content/`, with the one change for 2027 that the book's introduction describes: COSO's blockchain guidance is out, and blockchain is now one of the systems that an ERP system works with (1.5).
 
 ## Make these five first
 

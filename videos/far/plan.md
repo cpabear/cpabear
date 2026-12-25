@@ -31,7 +31,7 @@ Every length is a target, not a measurement. `list.json` is the list the build u
 | 16. Public companies, other frameworks, and ratios | 8 | 73 |
 | **Total** | **106** | **1,002** |
 
-The minutes split 34% to Area I (Financial Reporting), 40% to Area II (Select Balance Sheet Accounts), and 26% to Area III (Select Transactions). The AICPA's ranges are 30-40%, 30-40%, and 25-35%. The foundations videos are left out of that split. Every content group and topic in the FAR blueprint has at least one video, checked against the 2026 blueprint in `content/`; the book's FAR introduction says the only 2027 change is an added reference.
+The minutes split 34% to Area I (Financial Reporting), 40% to Area II (Select Balance Sheet Accounts), and 26% to Area III (Select Transactions). The AICPA's ranges are 30-40%, 30-40%, and 25-35%. The foundations videos are left out of that split. Every content group and topic in the FAR blueprint has at least one video, checked against the 2026 blueprint in `apps/web/content/`; the book's FAR introduction says the only 2027 change is an added reference.
 
 ## Make these five first
 

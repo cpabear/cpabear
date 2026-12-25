@@ -1,0 +1,18 @@
+{
+  // Type checking for the scripts in TypeScript (npm run typecheck), which run
+  // in Node. write-ask-ai-answers.ts builds its requests with the Worker's own
+  // code, so it needs the Worker's types too.
+  "compilerOptions": {
+    "target": "es2023",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "lib": ["es2023"],
+    "types": ["node", "@cloudflare/workers-types"],
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true
+  },
+  "include": ["./write-ask-ai-answers.ts", "./write-app-content.ts"]
+}

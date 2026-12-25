@@ -1,0 +1,10 @@
+{
+  // The tests, checked apart from the code: Vitest brings Node.js's types,
+  // which the code itself must not use.
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "types": ["node"]
+  },
+  "include": ["src/**/*.test.ts"],
+  "exclude": []
+}

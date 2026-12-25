@@ -48,7 +48,7 @@ Four topics leave the book's order, each so that a viewer meets the idea it rest
 | IV. Individuals | 27% | 22-32% | 27% |
 | V. Entities | 27% | 23-33% | 28% |
 
-The first video is left out of that split. Every content group and topic in the REG blueprint has at least one video, checked against the 2026 blueprint in `content/`; the book's REG introduction says the only task that changes for 2027 adds digital assets, which 8.5 teaches. The exam does not test amounts that are indexed for inflation, so the videos teach the steps, and a script that needs such an amount gives it, as the exam does.
+The first video is left out of that split. Every content group and topic in the REG blueprint has at least one video, checked against the 2026 blueprint in `apps/web/content/`; the book's REG introduction says the only task that changes for 2027 adds digital assets, which 8.5 teaches. The exam does not test amounts that are indexed for inflation, so the videos teach the steps, and a script that needs such an amount gives it, as the exam does.
 
 ## Make these five first
 

@@ -1,0 +1,17 @@
+{
+  // This file is not used in compilation. It is here just for a nice editor experience.
+  "extends": "@docusaurus/tsconfig",
+  "compilerOptions": {
+    // TypeScript 7 removed `baseUrl`, which @docusaurus/tsconfig still sets.
+    // Unset it and resolve the `@site` alias relative to this file instead.
+    "baseUrl": null,
+    "paths": {
+      "@site/*": ["./*"]
+    }
+  },
+
+  // The Worker has its own settings, in worker/tsconfig.json, and so does
+  // the scripts, one of which runs the Worker's code, in
+  // scripts/tsconfig.json.
+  "exclude": [".docusaurus", "build", "worker", "scripts"]
+}

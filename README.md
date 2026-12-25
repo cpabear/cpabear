@@ -27,17 +27,31 @@ Most changes reload automatically while the dev server is running. Search is bui
 | Command | Purpose |
 |---|---|
 | `npm run start` | Start the local dev server on port 3030 |
-| `npm run build` | Build the production site into `build/` and generate the Pagefind search index |
+| `npm run build` | Build the production site into `apps/web/build/` and generate the Pagefind search index |
 | `npm run serve` | Serve the production build locally |
 | `npm run typecheck` | Run TypeScript type checking |
-| `npm test` | Run the unit tests of the exam view's calculator, spreadsheet, and session |
+| `npm test` | Run the unit tests of the site, the app, and the shared code |
 | `npm run check-questions` | Lint the practice questions and heading IDs |
+| `npm run mobile` | Start the mobile app's dev server (see [its README](apps/mobile/README.md)) |
 | `npm run clear` | Clear the Docusaurus cache |
-| `npx wrangler dev` | Serve `build/` locally with Cloudflare's routing, including redirects and 404 handling (run after a build) |
+| `npx wrangler dev` | Serve the build locally with Cloudflare's routing, including redirects and 404 handling (run after a build) |
 
 Before opening a pull request, run `npm run build && npm run typecheck`. The build fails on broken internal links and anchors, and on missing or repeated page and heading IDs.
 
 ## Project Layout
+
+The repository is a monorepo of npm workspaces. Run every command from its root.
+
+| Path | Contents |
+|---|---|
+| `apps/web/` | The site and its Worker |
+| `apps/mobile/` | The Android and iOS app, in React Native with Expo (see [its README](apps/mobile/README.md)) |
+| `packages/core/` | TypeScript that the site, the Worker, and the mobile apps share, free of React and browser APIs |
+| `wrangler.jsonc` | Cloudflare Workers configuration for production and preview deployments |
+| `AGENTS.md` | Conventions for contributors and AI agents, including the AI agent policy |
+| `DESIGN.md` | The colors, logo, wordmark, and typefaces |
+
+The site's folder, `apps/web/`. Other paths in this file start there too:
 
 | Path | Contents |
 |---|---|
@@ -45,7 +59,7 @@ Before opening a pull request, run `npm run build && npm run typecheck`. The bui
 | `sidebars.ts` | Sidebar structure for each section |
 | `src/components/` | Custom components, including the `JournalEntry` table and the `MultipleChoice` practice question |
 | `practice/` | Practice sets: multiple-choice questions kept apart from the book, one file per chapter |
-| `simulations/` | Task-based simulations, 80 per exam section (see [its README](simulations/README.md)) |
+| `simulations/` | Task-based simulations, 80 per exam section (see [its README](apps/web/simulations/README.md)) |
 | `flashcards/` | Flashcard decks, one per chapter |
 | `src/pages/` | The home page, the textbook's index (`/textbook`), the about page, the changelog (`/changelog`), the account and admin pages, and the 2027 blueprint guide (`/blueprint/2027`) |
 | `src/theme/` | Swizzled theme components: `CodeBlock` (journal entries), `Mermaid` (diagram rendering and click-to-enlarge), `SearchBar` (Pagefind), and `MDXComponents` (makes `<MultipleChoice>` available on every page) |
@@ -53,9 +67,8 @@ Before opening a pull request, run `npm run build && npm run typecheck`. The bui
 | `static/` | Images, the favicon, `_redirects` for pages that have moved, and `_headers` |
 | `retired-refs.json` | Page and heading IDs that were removed, each mapped to its replacement |
 | `content/` | Planning material, such as the AICPA blueprint and a topic checklist, and research notes in `content/research/` |
+| `worker/` | The Worker behind `/api/*`: sign-in, Ask AI, accounts, and history |
 | `docusaurus.config.ts` | Site configuration |
-| `wrangler.jsonc` | Cloudflare Workers configuration for production and preview deployments |
-| `AGENTS.md` | Conventions for contributors and AI agents, including the AI agent policy |
 
 ## Writing Content
 
@@ -80,7 +93,7 @@ AI coding agents should read [AGENTS.md](AGENTS.md) before making changes; most 
 
 ## Maintenance Notes
 
-- **Mermaid is pinned to version 11** through `overrides` in `package.json`. Mermaid 12 left many diagrams blank after a switch between light and dark mode. Before removing the pin, check that every diagram still renders in both modes.
+- **Mermaid is pinned to version 11** through `overrides` in the root `package.json`. Mermaid 12 left many diagrams blank after a switch between light and dark mode. Before removing the pin, check that every diagram still renders in both modes.
 - **Moved pages** need no redirect while the book is in development. After launch, each will need a 301 rule in `static/_redirects` so old links keep working. Until then the file has only comments, and `retired-refs.json` is empty.
 - **The version is a date.** The footer shows the date of the commit the site was built from, which on `main` is the latest merge, and each chapter shows when it last changed. Notable changes go on the What's new page (`src/pages/whats-new.md`). See "Versioning" in [AGENTS.md](AGENTS.md).
 
