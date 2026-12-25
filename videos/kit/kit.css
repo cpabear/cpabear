@@ -28,7 +28,7 @@ b, h1, h2, h3, th { font-weight: 600; }
 em, i { font-style: normal; }
 .clip, .board { position: absolute; inset: 0; } .board { isolation: isolate; } /* so that highlights sit under the text and over the page */
 .head { position: absolute; left: 120px; right: 120px; top: 84px; font-size: 60px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; }
-.body { position: absolute; left: 120px; right: 120px; top: 212px; bottom: 124px; display: flex; flex-direction: column; gap: 1.5em; font-size: calc(44px * var(--k, 1)); }
+.body { position: absolute; left: 120px; right: 120px; top: 212px; bottom: 124px; display: flex; flex-direction: column; gap: 1.5em; font-size: calc(44px * var(--k, 1)); text-wrap: pretty; } /* pretty: no last line of a single word where it can be helped */
 .body > *, .col > * { flex-shrink: 0; }
 .headless .body { top: 120px; }
 /* The room that is left goes a third above and two thirds below, and nothing is ever cut off at the top. */
