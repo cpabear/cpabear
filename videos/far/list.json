@@ -1,0 +1,1450 @@
+[
+  {
+    "number": "0.1",
+    "title": "How the FAR exam works and how to use this series",
+    "folder": "0-1-how-the-far-exam-works-and-how-to-use-this-series",
+    "type": "lesson",
+    "minutes": 6,
+    "visual": "Blueprint wheel: three areas and their weights",
+    "chapter": "Financial Accounting and Reporting",
+    "sources": [
+      "/far#what-the-2027-blueprint-covers"
+    ]
+  },
+  {
+    "number": "1.1",
+    "title": "Accounts, debits, and credits in one picture",
+    "folder": "1-1-accounts-debits-and-credits-in-one-picture",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Accounting equation that grows a T-account for each type",
+    "question": "MCQ-FAR-00882",
+    "chapter": "Types of Accounts",
+    "sources": [
+      "/far/accounting-basics/types-of-accounts#balance-sheet-accounts"
+    ]
+  },
+  {
+    "number": "1.2",
+    "title": "Adjusting entries: accruals and deferrals",
+    "folder": "1-2-adjusting-entries-accruals-and-deferrals",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Timeline of cash against the period earned or used",
+    "question": "MCQ-FAR-00894",
+    "simulation": "TBS-FAR-00072",
+    "chapter": "Adjusting Journal Entries",
+    "sources": [
+      "/far/accounting-basics/adjusting-journal-entries#the-four-types-of-adjustment"
+    ]
+  },
+  {
+    "number": "1.3",
+    "title": "How the financial statements connect",
+    "folder": "1-3-how-the-financial-statements-connect",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Five statements on one screen, linked numbers lit in turn",
+    "question": "MCQ-FAR-00004",
+    "chapter": "Financial Reporting Foundations",
+    "sources": [
+      "/far/introduction-and-conceptual-framework/introduction#a-complete-set-of-financial-statements",
+      "/far/financial-statement-presentation/sample-financial-statements#how-the-statements-tie-together"
+    ]
+  },
+  {
+    "number": "1.4",
+    "title": "The conceptual framework: what makes information useful",
+    "folder": "1-4-the-conceptual-framework-what-makes-information-useful",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Decision tree from relevance and faithful representation down",
+    "question": "MCQ-FAR-00017",
+    "chapter": "Conceptual Framework for Financial Reporting",
+    "sources": [
+      "/far/introduction-and-conceptual-framework/conceptual-framework#qualitative-characteristics-of-useful-information"
+    ]
+  },
+  {
+    "number": "1.5",
+    "title": "Reading real statements: Apple and Costco",
+    "folder": "1-5-reading-real-statements-apple-and-costco",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "The two income statements side by side, scaled to 100%",
+    "question": "MCQ-FAR-00988",
+    "chapter": "Sample Financial Statements",
+    "sources": [
+      "/far/financial-statement-presentation/sample-financial-statements#real-companies-statements"
+    ]
+  },
+  {
+    "number": "2.1",
+    "title": "The classified balance sheet: current or noncurrent?",
+    "folder": "2-1-the-classified-balance-sheet-current-or-noncurrent",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Cards sorted into current and noncurrent as the rules are stated",
+    "question": "MCQ-FAR-00093",
+    "simulation": "TBS-FAR-00005",
+    "chapter": "Balance Sheet",
+    "sources": [
+      "/far/financial-statement-presentation/balance-sheet#classified-and-unclassified-balance-sheets",
+      "/far/liabilities/current-liabilities-and-contingencies#current-vs-non-current-classification"
+    ]
+  },
+  {
+    "number": "2.2",
+    "title": "The income statement: single-step and multiple-step",
+    "folder": "2-2-the-income-statement-single-step-and-multiple-step",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "One trial balance rebuilt in both formats",
+    "question": "MCQ-FAR-00047",
+    "chapter": "Income Statement",
+    "sources": [
+      "/far/financial-statement-presentation/income-statement#elements-of-the-income-statement"
+    ]
+  },
+  {
+    "number": "2.3",
+    "title": "Discontinued operations",
+    "folder": "2-3-discontinued-operations",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Statement splits in two as a component is sold; net of tax worked",
+    "question": "MCQ-FAR-00053",
+    "simulation": "TBS-FAR-00003",
+    "chapter": "Income Statement",
+    "sources": [
+      "/far/financial-statement-presentation/income-statement#discontinued-operations"
+    ]
+  },
+  {
+    "number": "2.4",
+    "title": "Other comprehensive income and AOCI",
+    "folder": "2-4-other-comprehensive-income-and-aoci",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Two paths from a gain: net income or OCI, then recycling",
+    "question": "MCQ-FAR-00077",
+    "simulation": "TBS-FAR-00004",
+    "chapter": "Statement of Comprehensive Income",
+    "sources": [
+      "/far/financial-statement-presentation/comprehensive-income#what-goes-in-oci"
+    ]
+  },
+  {
+    "number": "2.5",
+    "title": "The statement of changes in equity",
+    "folder": "2-5-the-statement-of-changes-in-equity",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Grid that fills one transaction at a time",
+    "question": "MCQ-FAR-00136",
+    "simulation": "TBS-FAR-00009",
+    "chapter": "Statement of Changes in Stockholders' Equity",
+    "sources": [
+      "/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#what-the-statement-must-show"
+    ]
+  },
+  {
+    "number": "2.6",
+    "title": "Cash flows 1: operating, investing, or financing?",
+    "folder": "2-6-operating-investing-or-financing",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Three buckets with the tricky items dropped in last",
+    "question": "MCQ-FAR-00111",
+    "chapter": "Statement of Cash Flows",
+    "sources": [
+      "/far/financial-statement-presentation/statement-of-cash-flows#what-the-statement-explains"
+    ]
+  },
+  {
+    "number": "2.7",
+    "title": "Cash flows 2: the indirect method",
+    "folder": "2-7-the-indirect-method",
+    "type": "lesson",
+    "minutes": 11,
+    "visual": "Net income bridge to operating cash, bar by bar",
+    "question": "MCQ-FAR-00116",
+    "simulation": "TBS-FAR-00001",
+    "chapter": "Statement of Cash Flows",
+    "sources": [
+      "/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method"
+    ]
+  },
+  {
+    "number": "2.8",
+    "title": "Cash flows 3: a full statement from two balance sheets",
+    "folder": "2-8-a-full-statement-from-two-balance-sheets",
+    "type": "worked problem",
+    "minutes": 14,
+    "visual": "Spreadsheet with T-accounts for equipment, debt, and retained earnings",
+    "question": "MCQ-FAR-00120",
+    "simulation": "TBS-FAR-00002",
+    "chapter": "Statement of Cash Flows",
+    "sources": [
+      "/far/financial-statement-presentation/statement-of-cash-flows#a-complete-statement"
+    ]
+  },
+  {
+    "number": "2.9",
+    "title": "Cash flows 4: the direct method and disclosures",
+    "folder": "2-9-the-direct-method-and-disclosures",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Accrual figure to cash figure, one line at a time",
+    "question": "MCQ-FAR-00118",
+    "simulation": "TBS-FAR-00071",
+    "chapter": "Statement of Cash Flows",
+    "sources": [
+      "/far/financial-statement-presentation/statement-of-cash-flows#the-direct-method"
+    ]
+  },
+  {
+    "number": "2.10",
+    "title": "The notes: what must be disclosed, and checking them",
+    "folder": "2-10-the-notes-what-must-be-disclosed-and-checking-them",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Statement line beside its note, mismatches circled",
+    "question": "MCQ-FAR-00166",
+    "chapter": "Notes to Financial Statements",
+    "sources": [
+      "/far/financial-statement-presentation/notes-to-financial-statements#how-the-notes-are-organized"
+    ]
+  },
+  {
+    "number": "2.11",
+    "title": "Simulation: correct a draft statement of cash flows",
+    "folder": "2-11-correct-a-draft-statement-of-cash-flows",
+    "type": "simulation",
+    "minutes": 14,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-FAR-00061",
+    "chapter": "Statement of Cash Flows",
+    "sources": [
+      "/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method"
+    ]
+  },
+  {
+    "number": "2.12",
+    "title": "Simulation: find the errors in a note",
+    "folder": "2-12-find-the-errors-in-a-note",
+    "type": "simulation",
+    "minutes": 11,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-FAR-00008",
+    "chapter": "Notes to Financial Statements",
+    "sources": [
+      "/far/financial-statement-presentation/notes-to-financial-statements#reviewing-the-notes-against-the-statements"
+    ]
+  },
+  {
+    "number": "3.1",
+    "title": "What counts as cash",
+    "folder": "3-1-what-counts-as-cash",
+    "type": "lesson",
+    "minutes": 7,
+    "visual": "Items kept in or pushed out of one cash total",
+    "question": "MCQ-FAR-00175",
+    "simulation": "TBS-FAR-00074",
+    "chapter": "Cash and Receivables",
+    "sources": [
+      "/far/assets/cash-and-receivables#cash-and-cash-equivalents"
+    ]
+  },
+  {
+    "number": "3.2",
+    "title": "Bank reconciliations",
+    "folder": "3-2-bank-reconciliations",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Bank side and book side meet in the middle",
+    "question": "MCQ-FAR-00179",
+    "simulation": "TBS-FAR-00021",
+    "chapter": "Cash and Receivables",
+    "sources": [
+      "/far/assets/cash-and-receivables#bank-reconciliations",
+      "/far/accounting-basics/reconciliations-and-rollforwards#exercise-1-bear-co-bank-reconciliation"
+    ]
+  },
+  {
+    "number": "3.3",
+    "title": "The allowance for credit losses (CECL)",
+    "folder": "3-3-the-allowance-for-credit-losses-cecl",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Aging schedule feeding an allowance T-account",
+    "question": "MCQ-FAR-00187",
+    "simulation": "TBS-FAR-00022",
+    "chapter": "Cash and Receivables",
+    "sources": [
+      "/far/assets/cash-and-receivables#trade-receivables"
+    ]
+  },
+  {
+    "number": "3.4",
+    "title": "Notes receivable, and discounting one at a bank",
+    "folder": "3-4-notes-receivable-and-discounting-one-at-a-bank",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Timeline: issue, discount date, maturity",
+    "question": "MCQ-FAR-00193",
+    "chapter": "Cash and Receivables",
+    "sources": [
+      "/far/assets/cash-and-receivables#notes-receivable"
+    ]
+  },
+  {
+    "number": "3.5",
+    "title": "Factoring, assigning, and pledging receivables",
+    "folder": "3-5-factoring-assigning-and-pledging-receivables",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Sale or loan? Flowchart, then both entries side by side",
+    "question": "MCQ-FAR-00196",
+    "simulation": "TBS-FAR-00023",
+    "chapter": "Cash and Receivables",
+    "sources": [
+      "/far/assets/cash-and-receivables#transfers-of-receivables"
+    ]
+  },
+  {
+    "number": "3.6",
+    "title": "Receivables rollforward: ledger against subledger",
+    "folder": "3-6-receivables-rollforward-ledger-against-subledger",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Rollforward bridge from opening to closing balance",
+    "question": "MCQ-FAR-00904",
+    "chapter": "Reconciliations and Rollforwards",
+    "sources": [
+      "/far/accounting-basics/reconciliations-and-rollforwards#how-reconciliations-and-rollforwards-work"
+    ]
+  },
+  {
+    "number": "4.1",
+    "title": "Whose inventory is it? Shipping terms and consignment",
+    "folder": "4-1-whose-inventory-is-it-shipping-terms-and-consignment",
+    "type": "lesson",
+    "minutes": 7,
+    "visual": "A truck between seller and buyer at the cutoff date",
+    "question": "MCQ-FAR-00997",
+    "simulation": "TBS-FAR-00054",
+    "chapter": "Inventory",
+    "sources": [
+      "/far/assets/inventory#what-counts-as-inventory"
+    ]
+  },
+  {
+    "number": "4.2",
+    "title": "FIFO, LIFO, and average cost",
+    "folder": "4-2-fifo-lifo-and-average-cost",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Stacked cost layers taken from the bottom, the top, or blended",
+    "question": "MCQ-FAR-00212",
+    "simulation": "TBS-FAR-00024",
+    "chapter": "Inventory",
+    "sources": [
+      "/far/assets/inventory#cost-flow-assumptions"
+    ]
+  },
+  {
+    "number": "4.3",
+    "title": "Dollar-value LIFO",
+    "folder": "4-3-dollar-value-lifo",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Layers at base-year prices, then re-priced",
+    "question": "MCQ-FAR-00213",
+    "chapter": "Inventory",
+    "sources": [
+      "/far/assets/inventory#lifo-layers-and-dollar-value-lifo"
+    ]
+  },
+  {
+    "number": "4.4",
+    "title": "Lower of cost and NRV, and lower of cost or market",
+    "folder": "4-4-lower-of-cost-and-nrv-and-lower-of-cost-or-market",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Number line with ceiling and floor",
+    "question": "MCQ-FAR-00217",
+    "simulation": "TBS-FAR-00025",
+    "chapter": "Inventory",
+    "sources": [
+      "/far/assets/inventory#subsequent-measurement"
+    ]
+  },
+  {
+    "number": "4.5",
+    "title": "Estimating inventory: gross profit and retail methods",
+    "folder": "4-5-estimating-inventory-gross-profit-and-retail-methods",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Goods available split into sold and left",
+    "question": "MCQ-FAR-00221",
+    "chapter": "Inventory",
+    "sources": [
+      "/far/assets/inventory#estimating-ending-inventory"
+    ]
+  },
+  {
+    "number": "4.6",
+    "title": "Inventory rollforward and count differences",
+    "folder": "4-6-inventory-rollforward-and-count-differences",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Count sheet beside the ledger, each difference traced",
+    "question": "MCQ-FAR-00937",
+    "chapter": "Reconciling Inventory, PP&E, and Payables",
+    "sources": [
+      "/far/accounting-basics/reconciling-inventory-ppe-and-payables#exercise-3-kodiak-partners-inventory",
+      "/far/assets/inventory#rollforwards-and-count-reconciliations"
+    ]
+  },
+  {
+    "number": "5.1",
+    "title": "What goes into the cost of an asset",
+    "folder": "5-1-what-goes-into-the-cost-of-an-asset",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Invoice whose lines move to the asset or to expense",
+    "question": "MCQ-FAR-00233",
+    "chapter": "Property, Plant, and Equipment",
+    "sources": [
+      "/far/assets/property-plant-and-equipment#what-qualifies-as-ppe"
+    ]
+  },
+  {
+    "number": "5.2",
+    "title": "Capitalized interest",
+    "folder": "5-2-capitalized-interest",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Spending timeline with weights, avoidable against actual interest",
+    "question": "MCQ-FAR-00236",
+    "simulation": "TBS-FAR-00027",
+    "chapter": "Property, Plant, and Equipment",
+    "sources": [
+      "/far/assets/property-plant-and-equipment#constructed-assets-and-capitalized-interest"
+    ]
+  },
+  {
+    "number": "5.3",
+    "title": "Depreciation methods compared",
+    "folder": "5-3-depreciation-methods-compared",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Book value curves for each method on one chart",
+    "question": "MCQ-FAR-00243",
+    "simulation": "TBS-FAR-00028",
+    "chapter": "Property, Plant, and Equipment",
+    "sources": [
+      "/far/assets/property-plant-and-equipment#depreciation"
+    ]
+  },
+  {
+    "number": "5.4",
+    "title": "Impairment of assets you keep",
+    "folder": "5-4-impairment-of-assets-you-keep",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Two-step test: can it be recovered, then how much is lost",
+    "question": "MCQ-FAR-00246",
+    "chapter": "Property, Plant, and Equipment",
+    "sources": [
+      "/far/assets/property-plant-and-equipment#impairment-of-assets-held-for-use"
+    ]
+  },
+  {
+    "number": "5.5",
+    "title": "Held for sale, and disposals",
+    "folder": "5-5-held-for-sale-and-disposals",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Six-criteria checklist, then the disposal entry built up",
+    "question": "MCQ-FAR-00249",
+    "simulation": "TBS-FAR-00029",
+    "chapter": "Property, Plant, and Equipment",
+    "sources": [
+      "/far/assets/property-plant-and-equipment#assets-held-for-sale"
+    ]
+  },
+  {
+    "number": "5.6",
+    "title": "Simulation: reconcile the fixed asset register",
+    "folder": "5-6-reconcile-the-fixed-asset-register",
+    "type": "simulation",
+    "minutes": 14,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-FAR-00075",
+    "chapter": "Reconciling Inventory, PP&E, and Payables",
+    "sources": [
+      "/far/accounting-basics/reconciling-inventory-ppe-and-payables#exercise-4-grizzly-inc-property-plant-and-equipment"
+    ]
+  },
+  {
+    "number": "6.1",
+    "title": "Which method? A map of investments",
+    "folder": "6-1-which-method-a-map-of-investments",
+    "type": "lesson",
+    "minutes": 7,
+    "visual": "Flowchart the next videos return to",
+    "question": "MCQ-FAR-00262",
+    "chapter": "Investments",
+    "sources": [
+      "/far/assets/investments#financial-instruments"
+    ]
+  },
+  {
+    "number": "6.2",
+    "title": "Trading and available-for-sale debt securities",
+    "folder": "6-2-trading-and-available-for-sale-debt-securities",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Fair value line; gains routed to income or OCI; credit loss split out",
+    "question": "MCQ-FAR-00264",
+    "simulation": "TBS-FAR-00055",
+    "chapter": "Investments",
+    "sources": [
+      "/far/assets/investments#trading-securities"
+    ]
+  },
+  {
+    "number": "6.3",
+    "title": "Held-to-maturity bonds and amortized cost",
+    "folder": "6-3-held-to-maturity-bonds-and-amortized-cost",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Amortization table filled a row at a time",
+    "question": "MCQ-FAR-00266",
+    "simulation": "TBS-FAR-00033",
+    "chapter": "Investments",
+    "sources": [
+      "/far/assets/investments#held-to-maturity-securities"
+    ]
+  },
+  {
+    "number": "6.4",
+    "title": "Equity securities and the measurement alternative",
+    "folder": "6-4-equity-securities-and-the-measurement-alternative",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Decision tree with a price history for each branch",
+    "question": "MCQ-FAR-00272",
+    "simulation": "TBS-FAR-00031",
+    "chapter": "Investments",
+    "sources": [
+      "/far/assets/investments#equity-securities"
+    ]
+  },
+  {
+    "number": "6.5",
+    "title": "The equity method",
+    "folder": "6-5-the-equity-method",
+    "type": "worked problem",
+    "minutes": 12,
+    "visual": "Investment T-account, one event at a time",
+    "question": "MCQ-FAR-00275",
+    "simulation": "TBS-FAR-00032",
+    "chapter": "Investments",
+    "sources": [
+      "/far/assets/investments#equity-method-investments"
+    ]
+  },
+  {
+    "number": "6.6",
+    "title": "Intangible assets: recognize, amortize, impair",
+    "folder": "6-6-intangible-assets-recognize-amortize-impair",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Two columns, finite and indefinite, with the test for each",
+    "question": "MCQ-FAR-00288",
+    "chapter": "Intangible Assets",
+    "sources": [
+      "/far/assets/intangible-assets#recognizing-intangible-assets"
+    ]
+  },
+  {
+    "number": "6.7",
+    "title": "Purchased software and cloud computing costs",
+    "folder": "6-7-purchased-software-and-cloud-computing-costs",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Project timeline: expense, capitalize, expense",
+    "question": "MCQ-FAR-00299",
+    "simulation": "TBS-FAR-00034",
+    "chapter": "Intangible Assets",
+    "sources": [
+      "/far/assets/intangible-assets#purchased-software"
+    ]
+  },
+  {
+    "number": "7.1",
+    "title": "Accrued liabilities: wages, vacation, bonuses, self-insurance",
+    "folder": "7-1-accrued-liabilities-wages-vacation-bonuses-self-insurance",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Pay calendar crossing year-end",
+    "question": "MCQ-FAR-00333",
+    "simulation": "TBS-FAR-00036",
+    "chapter": "Current Liabilities",
+    "sources": [
+      "/far/liabilities/current-liabilities-and-contingencies#trade-accounts-payable"
+    ]
+  },
+  {
+    "number": "7.2",
+    "title": "Exit costs and one-time termination benefits",
+    "folder": "7-2-exit-costs-and-one-time-termination-benefits",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Timeline: communicated, minimum retention period, last day",
+    "question": "MCQ-FAR-00337",
+    "simulation": "TBS-FAR-00065",
+    "chapter": "Current Liabilities",
+    "sources": [
+      "/far/liabilities/current-liabilities-and-contingencies#exit-or-disposal-activities-asc-420"
+    ]
+  },
+  {
+    "number": "7.3",
+    "title": "Asset retirement obligations",
+    "folder": "7-3-asset-retirement-obligations",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Liability climbing by accretion as the asset steps down",
+    "question": "MCQ-FAR-00340",
+    "simulation": "TBS-FAR-00035",
+    "chapter": "Current Liabilities",
+    "sources": [
+      "/far/liabilities/current-liabilities-and-contingencies#asset-retirement-obligations-asc-410-20"
+    ]
+  },
+  {
+    "number": "7.4",
+    "title": "Loss and gain contingencies",
+    "folder": "7-4-loss-and-gain-contingencies",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Two-by-two: likelihood against whether it can be estimated",
+    "question": "MCQ-FAR-00360",
+    "chapter": "Contingencies",
+    "sources": [
+      "/far/liabilities/contingencies-and-commitments#three-likelihood-categories"
+    ]
+  },
+  {
+    "number": "7.5",
+    "title": "Commitments, guarantees, warranties, and premiums",
+    "folder": "7-5-commitments-guarantees-warranties-and-premiums",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Warranty liability T-account over two years",
+    "question": "MCQ-FAR-00398",
+    "simulation": "TBS-FAR-00048",
+    "chapter": "Commitments and Warranties",
+    "sources": [
+      "/far/liabilities/commitments-and-warranties#commitments",
+      "/far/liabilities/contingencies-and-commitments#guarantees"
+    ]
+  },
+  {
+    "number": "7.6",
+    "title": "Payables reconciliation and cutoff",
+    "folder": "7-6-payables-reconciliation-and-cutoff",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Vendor statement matched to the ledger",
+    "question": "MCQ-FAR-00955",
+    "chapter": "Reconciling Inventory, PP&E, and Payables",
+    "sources": [
+      "/far/accounting-basics/reconciling-inventory-ppe-and-payables#exercise-5-grizzly-inc-payables-and-accrued-liabilities"
+    ]
+  },
+  {
+    "number": "7.7",
+    "title": "Simulation: review a draft contingencies note",
+    "folder": "7-7-review-a-draft-contingencies-note",
+    "type": "simulation",
+    "minutes": 12,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-FAR-00067",
+    "chapter": "Contingencies",
+    "sources": [
+      "/far/liabilities/contingencies-and-commitments#decision-framework-for-loss-contingencies"
+    ]
+  },
+  {
+    "number": "8.1",
+    "title": "Present value for FAR, in one lesson",
+    "folder": "8-1-present-value-for-far-in-one-lesson",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Cash flow timeline folding back to today",
+    "chapter": "Long-Term Liabilities and Bonds Payable",
+    "sources": [
+      "/far/liabilities/long-term-liabilities-and-bonds#time-value-of-money-review"
+    ]
+  },
+  {
+    "number": "8.2",
+    "title": "Notes payable at present value",
+    "folder": "8-2-notes-payable-at-present-value",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Payment bar split into interest and principal, period by period",
+    "question": "MCQ-FAR-00419",
+    "simulation": "TBS-FAR-00076",
+    "chapter": "Long-Term Liabilities and Bonds Payable",
+    "sources": [
+      "/far/liabilities/long-term-liabilities-and-bonds#notes-payable-at-present-value"
+    ]
+  },
+  {
+    "number": "8.3",
+    "title": "Bonds 1: price, discount, premium, and issue costs",
+    "folder": "8-3-price-discount-premium-and-issue-costs",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Seesaw of coupon rate against market rate",
+    "question": "MCQ-FAR-00422",
+    "chapter": "Long-Term Liabilities and Bonds Payable",
+    "sources": [
+      "/far/liabilities/long-term-liabilities-and-bonds#bonds-payable"
+    ]
+  },
+  {
+    "number": "8.4",
+    "title": "Bonds 2: the effective interest method",
+    "folder": "8-4-the-effective-interest-method",
+    "type": "worked problem",
+    "minutes": 12,
+    "visual": "Amortization table beside carrying value moving to face",
+    "question": "MCQ-FAR-00424",
+    "simulation": "TBS-FAR-00037",
+    "chapter": "Long-Term Liabilities and Bonds Payable",
+    "sources": [
+      "/far/liabilities/long-term-liabilities-and-bonds#amortizing-a-discount-or-premium"
+    ]
+  },
+  {
+    "number": "8.5",
+    "title": "Bonds 3: between interest dates, warrants, and conversion",
+    "folder": "8-5-between-interest-dates-warrants-and-conversion",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Calendar with accrued interest shaded",
+    "question": "MCQ-FAR-00427",
+    "chapter": "Long-Term Liabilities and Bonds Payable",
+    "sources": [
+      "/far/liabilities/long-term-liabilities-and-bonds#bonds-issued-between-interest-dates"
+    ]
+  },
+  {
+    "number": "8.6",
+    "title": "Changing debt: modification, extinguishment, or TDR?",
+    "folder": "8-6-changing-debt-modification-extinguishment-or-tdr",
+    "type": "lesson",
+    "minutes": 11,
+    "visual": "Flowchart with the 10% test",
+    "question": "MCQ-FAR-00435",
+    "simulation": "TBS-FAR-00038",
+    "chapter": "Long-Term Liabilities and Bonds Payable",
+    "sources": [
+      "/far/liabilities/long-term-liabilities-and-bonds#changing-the-terms-of-debt"
+    ]
+  },
+  {
+    "number": "8.7",
+    "title": "Debt covenants",
+    "folder": "8-7-debt-covenants",
+    "type": "worked problem",
+    "minutes": 7,
+    "visual": "Covenant certificate with a pass or fail for each line",
+    "question": "MCQ-FAR-00430",
+    "simulation": "TBS-FAR-00039",
+    "chapter": "Long-Term Liabilities and Bonds Payable",
+    "sources": [
+      "/far/liabilities/long-term-liabilities-and-bonds#debt-covenants"
+    ]
+  },
+  {
+    "number": "9.1",
+    "title": "Issuing stock: cash, property, services, and subscriptions",
+    "folder": "9-1-issuing-stock-cash-property-services-and-subscriptions",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Par and additional paid-in capital as two stacked blocks",
+    "question": "MCQ-FAR-00452",
+    "chapter": "Stockholders' Equity",
+    "sources": [
+      "/far/equity/stockholders-equity#components-of-equity"
+    ]
+  },
+  {
+    "number": "9.2",
+    "title": "Preferred stock and splitting a dividend",
+    "folder": "9-2-preferred-stock-and-splitting-a-dividend",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Dividend poured through arrears, preferred, then common",
+    "question": "MCQ-FAR-00458",
+    "chapter": "Stockholders' Equity",
+    "sources": [
+      "/far/equity/stockholders-equity#allocating-dividends-between-preferred-and-common"
+    ]
+  },
+  {
+    "number": "9.3",
+    "title": "Treasury stock",
+    "folder": "9-3-treasury-stock",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Cost method and par value method in parallel",
+    "question": "MCQ-FAR-00461",
+    "simulation": "TBS-FAR-00040",
+    "chapter": "Stockholders' Equity",
+    "sources": [
+      "/far/equity/stockholders-equity#treasury-stock"
+    ]
+  },
+  {
+    "number": "9.4",
+    "title": "Cash, property, and stock dividends, and splits",
+    "folder": "9-4-cash-property-and-stock-dividends-and-splits",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Equity section before and after each one",
+    "question": "MCQ-FAR-00467",
+    "simulation": "TBS-FAR-00077",
+    "chapter": "Stockholders' Equity",
+    "sources": [
+      "/far/equity/stockholders-equity#distributions-to-shareholders"
+    ]
+  },
+  {
+    "number": "9.5",
+    "title": "Partnerships 1: formation and dividing income",
+    "folder": "9-5-partnerships-1-formation-and-dividing-income",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Income allocated in layers: salary, interest, remainder",
+    "question": "MCQ-FAR-00489",
+    "chapter": "Partnership Accounting",
+    "sources": [
+      "/far/equity/partnerships#capital-accounts-and-taxation"
+    ]
+  },
+  {
+    "number": "9.6",
+    "title": "Partnerships 2: admission, withdrawal, and liquidation",
+    "folder": "9-6-partnerships-2-admission-withdrawal-and-liquidation",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Capital accounts as columns that rise and fall",
+    "question": "MCQ-FAR-00493",
+    "simulation": "TBS-FAR-00056",
+    "chapter": "Partnership Accounting",
+    "sources": [
+      "/far/equity/partnerships#admitting-a-new-partner"
+    ]
+  },
+  {
+    "number": "10.1",
+    "title": "The five steps of revenue",
+    "folder": "10-1-five-steps-of-revenue",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "One phone-and-service contract carried through five panels",
+    "question": "MCQ-FAR-00522",
+    "chapter": "Revenue Recognition",
+    "sources": [
+      "/far/special-topics-and-transactions/revenue-recognition#step-1-identify-the-contract"
+    ]
+  },
+  {
+    "number": "10.2",
+    "title": "Steps 1 and 2: contracts, modifications, and obligations",
+    "folder": "10-2-steps-1-and-2-contracts-modifications-and-obligations",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Bundle taken apart; modification flowchart",
+    "question": "MCQ-FAR-00508",
+    "simulation": "TBS-FAR-00057",
+    "chapter": "Revenue Recognition",
+    "sources": [
+      "/far/special-topics-and-transactions/revenue-recognition#step-1-identify-the-contract"
+    ]
+  },
+  {
+    "number": "10.3",
+    "title": "Step 3: the transaction price",
+    "folder": "10-3-step-3-the-transaction-price",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Price tag adjusted one feature at a time",
+    "question": "MCQ-FAR-00510",
+    "simulation": "TBS-FAR-00058",
+    "chapter": "Revenue Recognition",
+    "sources": [
+      "/far/special-topics-and-transactions/revenue-recognition#step-3-determine-the-transaction-price"
+    ]
+  },
+  {
+    "number": "10.4",
+    "title": "Step 4: allocating the price",
+    "folder": "10-4-step-4-allocating-the-price",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "One bar split by standalone selling prices",
+    "question": "MCQ-FAR-00517",
+    "simulation": "TBS-FAR-00044",
+    "chapter": "Revenue Recognition",
+    "sources": [
+      "/far/special-topics-and-transactions/revenue-recognition#step-4-allocate-the-transaction-price"
+    ]
+  },
+  {
+    "number": "10.5",
+    "title": "Step 5: over time or at a point in time",
+    "folder": "10-5-step-5-over-time-or-at-a-point-in-time",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Construction progress with revenue and contract balance",
+    "question": "MCQ-FAR-00519",
+    "chapter": "Revenue Recognition",
+    "sources": [
+      "/far/special-topics-and-transactions/revenue-recognition#step-5-recognize-revenue"
+    ]
+  },
+  {
+    "number": "10.6",
+    "title": "Costs to obtain and fulfill a contract",
+    "folder": "10-6-costs-to-obtain-and-fulfill-a-contract",
+    "type": "worked problem",
+    "minutes": 7,
+    "visual": "Cost sorter: asset or expense, then amortization",
+    "question": "MCQ-FAR-00526",
+    "simulation": "TBS-FAR-00026",
+    "chapter": "Revenue Recognition",
+    "sources": [
+      "/far/special-topics-and-transactions/revenue-recognition#costs-to-obtain-and-fulfill-a-contract"
+    ]
+  },
+  {
+    "number": "10.7",
+    "title": "Principal or agent, consignment, bill-and-hold, and repurchase",
+    "folder": "10-7-principal-or-agent-consignment-bill-and-hold-and-repurchase",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Who controls the goods? The same picture for each",
+    "question": "MCQ-FAR-00527",
+    "simulation": "TBS-FAR-00049",
+    "chapter": "Revenue Recognition",
+    "sources": [
+      "/far/special-topics-and-transactions/revenue-recognition#principal-vs-agent"
+    ]
+  },
+  {
+    "number": "10.8",
+    "title": "Returns, warranties, gift cards, and licenses",
+    "folder": "10-8-returns-warranties-gift-cards-and-licenses",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "100 units sold, with the expected returns grayed out",
+    "question": "MCQ-FAR-00532",
+    "chapter": "Revenue Recognition",
+    "sources": [
+      "/far/special-topics-and-transactions/revenue-recognition#warranties"
+    ]
+  },
+  {
+    "number": "10.9",
+    "title": "Simulation: two long-term contracts and an expected loss",
+    "folder": "10-9-two-long-term-contracts-and-an-expected-loss",
+    "type": "simulation",
+    "minutes": 14,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-FAR-00078",
+    "chapter": "Revenue Recognition",
+    "sources": [
+      "/far/special-topics-and-transactions/revenue-recognition#step-5-recognize-revenue"
+    ]
+  },
+  {
+    "number": "11.1",
+    "title": "Is it a lease, and which kind?",
+    "folder": "11-1-is-it-a-lease-and-which-kind",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "OWNES tests as five gates",
+    "question": "MCQ-FAR-00548",
+    "chapter": "Lease Accounting",
+    "sources": [
+      "/far/special-topics-and-transactions/lease-accounting#what-is-a-lease"
+    ]
+  },
+  {
+    "number": "11.2",
+    "title": "Measuring the lease liability and the right-of-use asset",
+    "folder": "11-2-measuring-the-lease-liability-and-the-right-of-use-asset",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Payments sorted in or out, then discounted",
+    "question": "MCQ-FAR-00551",
+    "simulation": "TBS-FAR-00080",
+    "chapter": "Lease Accounting",
+    "sources": [
+      "/far/special-topics-and-transactions/lease-accounting#measuring-the-lease-liability-and-rou-asset"
+    ]
+  },
+  {
+    "number": "11.3",
+    "title": "The operating lease, year by year",
+    "folder": "11-3-the-operating-lease-year-by-year",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Flat cost line with interest and the plug beneath it",
+    "question": "MCQ-FAR-00554",
+    "chapter": "Lease Accounting",
+    "sources": [
+      "/far/special-topics-and-transactions/lease-accounting#lessee-operating-lease-accounting"
+    ]
+  },
+  {
+    "number": "11.4",
+    "title": "The finance lease, and the two compared",
+    "folder": "11-4-the-finance-lease-and-the-two-compared",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Same lease in both methods on one chart",
+    "question": "MCQ-FAR-00559",
+    "simulation": "TBS-FAR-00045",
+    "chapter": "Lease Accounting",
+    "sources": [
+      "/far/special-topics-and-transactions/lease-accounting#lessee-finance-lease-accounting"
+    ]
+  },
+  {
+    "number": "12.1",
+    "title": "Permanent and temporary differences",
+    "folder": "12-1-permanent-and-temporary-differences",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Book income to taxable income bridge",
+    "question": "MCQ-FAR-00570",
+    "chapter": "Accounting for Income Taxes",
+    "sources": [
+      "/far/special-topics-and-transactions/accounting-for-income-taxes#why-book-income-and-taxable-income-differ"
+    ]
+  },
+  {
+    "number": "12.2",
+    "title": "Deferred tax liabilities and assets",
+    "folder": "12-2-deferred-tax-liabilities-and-assets",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Two depreciation curves; the gap is the deferred tax",
+    "question": "MCQ-FAR-00575",
+    "chapter": "Accounting for Income Taxes",
+    "sources": [
+      "/far/special-topics-and-transactions/accounting-for-income-taxes#dtl-and-dta-calculations"
+    ]
+  },
+  {
+    "number": "12.3",
+    "title": "The full tax provision, start to finish",
+    "folder": "12-3-the-full-tax-provision-start-to-finish",
+    "type": "worked problem",
+    "minutes": 12,
+    "visual": "One worksheet leading to one entry",
+    "question": "MCQ-FAR-00578",
+    "simulation": "TBS-FAR-00079",
+    "chapter": "Accounting for Income Taxes",
+    "sources": [
+      "/far/special-topics-and-transactions/accounting-for-income-taxes#computing-tax-expense"
+    ]
+  },
+  {
+    "number": "12.4",
+    "title": "Valuation allowance, rate changes, and loss carryforwards",
+    "folder": "12-4-valuation-allowance-rate-changes-and-loss-carryforwards",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Deferred tax asset shrinking for each reason",
+    "question": "MCQ-FAR-00580",
+    "simulation": "TBS-FAR-00046",
+    "chapter": "Accounting for Income Taxes",
+    "sources": [
+      "/far/special-topics-and-transactions/accounting-for-income-taxes#valuation-allowance"
+    ]
+  },
+  {
+    "number": "12.5",
+    "title": "Uncertain tax positions",
+    "folder": "12-5-uncertain-tax-positions",
+    "type": "worked problem",
+    "minutes": 7,
+    "visual": "More likely than not, then the cumulative probability table",
+    "question": "MCQ-FAR-00584",
+    "simulation": "TBS-FAR-00059",
+    "chapter": "Accounting for Income Taxes",
+    "sources": [
+      "/far/special-topics-and-transactions/accounting-for-income-taxes#uncertain-tax-positions"
+    ]
+  },
+  {
+    "number": "13.1",
+    "title": "Accounting changes: prospective or retrospective?",
+    "folder": "13-1-accounting-changes-prospective-or-retrospective",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Timeline: which years change",
+    "question": "MCQ-FAR-00598",
+    "simulation": "TBS-FAR-00041",
+    "chapter": "Accounting Changes and Error Corrections",
+    "sources": [
+      "/far/special-topics-and-transactions/accounting-changes-and-error-corrections#the-four-types-at-a-glance"
+    ]
+  },
+  {
+    "number": "13.2",
+    "title": "Correcting errors",
+    "folder": "13-2-correcting-errors",
+    "type": "worked problem",
+    "minutes": 12,
+    "visual": "Two-year grid with the error traced through income and equity",
+    "question": "MCQ-FAR-00606",
+    "simulation": "TBS-FAR-00042",
+    "chapter": "Accounting Changes and Error Corrections",
+    "sources": [
+      "/far/special-topics-and-transactions/accounting-changes-and-error-corrections#error-corrections",
+      "/far/accounting-basics/adjusting-journal-entries#correcting-entries-are-different"
+    ]
+  },
+  {
+    "number": "13.3",
+    "title": "Subsequent events",
+    "folder": "13-3-subsequent-events",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "Timeline: did the condition exist at year-end?",
+    "question": "MCQ-FAR-00679",
+    "simulation": "TBS-FAR-00050",
+    "chapter": "Subsequent Events",
+    "sources": [
+      "/far/special-topics-and-transactions/subsequent-events#the-evaluation-period"
+    ]
+  },
+  {
+    "number": "13.4",
+    "title": "Fair value: markets, approaches, and the three levels",
+    "folder": "13-4-fair-value-markets-approaches-and-the-three-levels",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Two markets compared, then the hierarchy pyramid",
+    "question": "MCQ-FAR-00693",
+    "simulation": "TBS-FAR-00047",
+    "chapter": "Fair Value Measurement",
+    "sources": [
+      "/far/special-topics-and-transactions/fair-value-measurement#what-fair-value-means"
+    ]
+  },
+  {
+    "number": "14.1",
+    "title": "Consolidation 1: when, and the worksheet",
+    "folder": "14-1-when-and-the-worksheet",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Worksheet columns: parent, subsidiary, eliminations, total",
+    "question": "MCQ-FAR-00636",
+    "simulation": "TBS-FAR-00006",
+    "chapter": "Consolidated Financial Statements",
+    "sources": [
+      "/far/special-topics-and-transactions/consolidated-financial-statements#when-consolidation-is-required",
+      "/far/special-topics-and-transactions/business-combinations#the-acquisition-method"
+    ]
+  },
+  {
+    "number": "14.2",
+    "title": "Consolidation 2: intercompany inventory",
+    "folder": "14-2-intercompany-inventory",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Goods moving inside one circle; only outside sales count",
+    "question": "MCQ-FAR-00639",
+    "simulation": "TBS-FAR-00007",
+    "chapter": "Consolidated Financial Statements",
+    "sources": [
+      "/far/special-topics-and-transactions/consolidated-financial-statements#intercompany-balances-and-transactions"
+    ]
+  },
+  {
+    "number": "14.3",
+    "title": "Consolidation 3: land, equipment, and bonds",
+    "folder": "14-3-land-equipment-and-bonds",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "As recorded against as if never sold",
+    "question": "MCQ-FAR-00643",
+    "chapter": "Consolidated Financial Statements",
+    "sources": [
+      "/far/special-topics-and-transactions/consolidated-financial-statements#intercompany-land-and-depreciable-assets"
+    ]
+  },
+  {
+    "number": "14.4",
+    "title": "Consolidation 4: noncontrolling interest",
+    "folder": "14-4-noncontrolling-interest",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Consolidated income split between two owners",
+    "question": "MCQ-FAR-00646",
+    "chapter": "Consolidated Financial Statements",
+    "sources": [
+      "/far/special-topics-and-transactions/consolidated-financial-statements#noncontrolling-interest-in-net-income"
+    ]
+  },
+  {
+    "number": "14.5",
+    "title": "Foreign currency receivables and payables",
+    "folder": "14-5-foreign-currency-receivables-and-payables",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Exchange rate line with the three dates marked",
+    "question": "MCQ-FAR-00663",
+    "simulation": "TBS-FAR-00073",
+    "chapter": "Foreign Currency Issues",
+    "sources": [
+      "/far/special-topics-and-transactions/foreign-currency-issues#what-counts-as-a-foreign-currency-transaction",
+      "/far/financial-statement-presentation/income-statement#foreign-currency-transactions"
+    ]
+  },
+  {
+    "number": "15.1",
+    "title": "How not-for-profit statements differ",
+    "folder": "15-1-how-not-for-profit-statements-differ",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Business and not-for-profit statements side by side",
+    "question": "MCQ-FAR-00712",
+    "simulation": "TBS-FAR-00053",
+    "chapter": "Not-for-Profit Accounting",
+    "sources": [
+      "/far/specialized-reporting/not-for-profit-accounting#financial-statements-overview"
+    ]
+  },
+  {
+    "number": "15.2",
+    "title": "Contributions: conditional, unconditional, and restricted",
+    "folder": "15-2-contributions-conditional-unconditional-and-restricted",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Pledge flowchart, then the release between columns",
+    "question": "MCQ-FAR-00721",
+    "simulation": "TBS-FAR-00012",
+    "chapter": "Not-for-Profit Accounting",
+    "sources": [
+      "/far/specialized-reporting/not-for-profit-accounting#contributions-general-rules"
+    ]
+  },
+  {
+    "number": "15.3",
+    "title": "Contributed services, gifts in kind, and passing gifts through",
+    "folder": "15-3-contributed-services-gifts-in-kind-and-passing-gifts-through",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Donor, agent, and beneficiary as three figures",
+    "question": "MCQ-FAR-00731",
+    "simulation": "TBS-FAR-00068",
+    "chapter": "Not-for-Profit Accounting",
+    "sources": [
+      "/far/specialized-reporting/not-for-profit-accounting#contributed-services"
+    ]
+  },
+  {
+    "number": "15.4",
+    "title": "The statement of activities and functional expenses",
+    "folder": "15-4-the-statement-of-activities-and-functional-expenses",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Matrix of expenses by nature and by function",
+    "question": "MCQ-FAR-00715",
+    "simulation": "TBS-FAR-00013",
+    "chapter": "Not-for-Profit Accounting",
+    "sources": [
+      "/far/specialized-reporting/not-for-profit-accounting#statement-of-activities"
+    ]
+  },
+  {
+    "number": "15.5",
+    "title": "A not-for-profit statement of financial position, worked",
+    "folder": "15-5-a-not-for-profit-statement-of-financial-position-worked",
+    "type": "worked problem",
+    "minutes": 13,
+    "visual": "Trial balance, eight adjustments, finished statement",
+    "question": "MCQ-FAR-00750",
+    "simulation": "TBS-FAR-00017",
+    "chapter": "Worked Example: NFP Statement of Financial Position",
+    "sources": [
+      "/far/specialized-reporting/nfp-statement-of-financial-position#the-facts"
+    ]
+  },
+  {
+    "number": "15.6",
+    "title": "Not-for-profit cash flows",
+    "folder": "15-6-not-for-profit-cash-flows",
+    "type": "worked problem",
+    "minutes": 7,
+    "visual": "Restricted gifts routed to operating or financing",
+    "question": "MCQ-FAR-00717",
+    "simulation": "TBS-FAR-00014",
+    "chapter": "Not-for-Profit Accounting",
+    "sources": [
+      "/far/specialized-reporting/not-for-profit-accounting#statement-of-cash-flows"
+    ]
+  },
+  {
+    "number": "15.7",
+    "title": "Governments 1: measurement focus and basis of accounting",
+    "folder": "15-7-measurement-focus-and-basis-of-accounting",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "One truck purchase shown in both sets of statements",
+    "question": "MCQ-FAR-00778",
+    "simulation": "TBS-FAR-00015",
+    "chapter": "Governmental Accounting",
+    "sources": [
+      "/far/specialized-reporting/governmental-accounting#fund-accounting"
+    ]
+  },
+  {
+    "number": "15.8",
+    "title": "Governments 2: choosing the right fund",
+    "folder": "15-8-choosing-the-right-fund",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "A city map with each activity's fund",
+    "question": "MCQ-FAR-00789",
+    "simulation": "TBS-FAR-00062",
+    "chapter": "Governmental Accounting",
+    "sources": [
+      "/far/specialized-reporting/governmental-accounting#the-three-fund-categories"
+    ]
+  },
+  {
+    "number": "16.1",
+    "title": "Forms 10-K, 10-Q, and 8-K",
+    "folder": "16-1-forms-10-k-10-q-and-8-k",
+    "type": "lesson",
+    "minutes": 7,
+    "visual": "Pages of a real 10-K with its items labeled",
+    "question": "MCQ-FAR-00826",
+    "simulation": "TBS-FAR-00052",
+    "chapter": "Public Company Reporting",
+    "sources": [
+      "/far/specialized-reporting/public-company-reporting#the-secs-role"
+    ]
+  },
+  {
+    "number": "16.2",
+    "title": "Basic earnings per share",
+    "folder": "16-2-basic-earnings-per-share",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Share count timeline with weights and a restated split",
+    "question": "MCQ-FAR-00829",
+    "chapter": "Public Company Reporting",
+    "sources": [
+      "/far/specialized-reporting/public-company-reporting#earnings-per-share-eps"
+    ]
+  },
+  {
+    "number": "16.3",
+    "title": "Diluted earnings per share",
+    "folder": "16-3-diluted-earnings-per-share",
+    "type": "worked problem",
+    "minutes": 12,
+    "visual": "Basic EPS with each security added in order",
+    "question": "MCQ-FAR-00838",
+    "simulation": "TBS-FAR-00010",
+    "chapter": "Public Company Reporting",
+    "sources": [
+      "/far/specialized-reporting/public-company-reporting#diluted-eps"
+    ]
+  },
+  {
+    "number": "16.4",
+    "title": "Converting cash basis to accrual",
+    "folder": "16-4-converting-cash-basis-to-accrual",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "T-account solved for the missing figure",
+    "question": "MCQ-FAR-00804",
+    "simulation": "TBS-FAR-00018",
+    "chapter": "Modified Cash Basis and Other Special Purpose Frameworks",
+    "sources": [
+      "/far/specialized-reporting/modified-cash-basis#converting-cash-basis-to-accrual-basis"
+    ]
+  },
+  {
+    "number": "16.5",
+    "title": "Cash basis and income tax basis statements",
+    "folder": "16-5-cash-basis-and-income-tax-basis-statements",
+    "type": "lesson",
+    "minutes": 8,
+    "visual": "GAAP titles with their replacements",
+    "question": "MCQ-FAR-00800",
+    "simulation": "TBS-FAR-00019",
+    "chapter": "Modified Cash Basis and Other Special Purpose Frameworks",
+    "sources": [
+      "/far/specialized-reporting/modified-cash-basis#presentation-rules-and-statement-titles"
+    ]
+  },
+  {
+    "number": "16.6",
+    "title": "Ratios 1: liquidity and activity",
+    "folder": "16-6-ratios-1-liquidity-and-activity",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Cash conversion cycle as a timeline",
+    "question": "MCQ-FAR-00851",
+    "chapter": "Financial Ratio Analysis",
+    "sources": [
+      "/far/specialized-reporting/financial-ratio-analysis#liquidity-ratios"
+    ]
+  },
+  {
+    "number": "16.7",
+    "title": "Ratios 2: solvency, profitability, and performance",
+    "folder": "16-7-ratios-2-solvency-profitability-and-performance",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "DuPont tree",
+    "question": "MCQ-FAR-00861",
+    "chapter": "Financial Ratio Analysis",
+    "sources": [
+      "/far/specialized-reporting/financial-ratio-analysis#solvency-leverage-ratios"
+    ]
+  },
+  {
+    "number": "16.8",
+    "title": "Budget variances, and a full ratio analysis",
+    "folder": "16-8-budget-variances-and-a-full-ratio-analysis",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Budget to actual bridge",
+    "question": "MCQ-FAR-00870",
+    "simulation": "TBS-FAR-00020",
+    "chapter": "Financial Ratio Analysis",
+    "sources": [
+      "/far/specialized-reporting/financial-ratio-analysis#variance-analysis-actual-vs-plan"
+    ]
+  }
+]

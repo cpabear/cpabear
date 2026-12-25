@@ -18,6 +18,8 @@ content/illustration-styles/requests.jsonl
 /videos/**/*.mp4
 /videos/**/renders
 /videos/**/.hyperframes
+/videos/build
+/videos/__pycache__
 
 # Compiled JavaScript copies of the TypeScript sources. Webpack resolves .js
 # before .tsx, so a stray copy silently overrides the real component.

@@ -1,0 +1,782 @@
+/* Builds a video's HyperFrames composition from its script.
+
+       node videos/build.mjs videos/far/2-7-the-indirect-method [--sheet]
+
+   narrate.py runs this after it has voiced the script. It reads script.md and
+   the cue times, lays each board out, sizes it to fill its room, and checks it,
+   then writes videos/build/<name>/index.html. With --sheet it also saves a
+   contact sheet of every board. See videos/README.md for the script's format. */
+import { copyFileSync, cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { createRequire } from "node:module";
+import { basename, dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const HERE = dirname(fileURLToPath(import.meta.url));
+const REPO = dirname(HERE);
+const folder = resolve(process.argv[2]);
+const sheet = process.argv.includes("--sheet");
+const name = basename(folder);
+const section = basename(dirname(folder)).toUpperCase();
+const out = join(HERE, "build", name);
+const problems = [];
+const fail = (message) => problems.push(message);
+
+// ---------------------------------------------------------------- the script
+const source = readFileSync(join(folder, "script.md"), "utf8");
+const meta = Object.fromEntries([...source.split(/^---$/m)[1].matchAll(/^(\w+): *(.*)$/gm)].map((m) => [m[1], m[2].trim()]));
+const list = JSON.parse(readFileSync(join(dirname(folder), "list.json"), "utf8"));
+const place = list.findIndex((video) => video.number === meta.number);
+const entry = list[place] ?? {};
+const next = list[place + 1];
+const CUES = JSON.parse(readFileSync(join(out, "timing.json"), "utf8"));
+const total = CUES.total;
+const scenes = source.split(/^## /m).slice(1).map((block) => {
+  const id = /\((\w+)\)\s*$/.exec(block.split("\n", 1)[0])?.[1];
+  const screen = /```screen\n([\s\S]*?)```/.exec(block)?.[1] ?? "";
+  return { id, screen };
+});
+
+// ------------------------------------------------------------- cues and text
+const used = new Set();
+let scene = null; // the scene being built
+let boardStart = 0;
+const seconds = (cue, offset = 0) => {
+  const time = CUES.scenes[scene.id][cue];
+  if (time === undefined) {
+    fail(`${scene.id}: there is no [${cue}] in the narration`);
+    return boardStart;
+  }
+  used.add(`${scene.id}.${cue}`);
+  return time + Number(offset);
+};
+const CUE = /^@([a-z]\w*)([+-][\d.]+)?\s*/i;
+/** Takes a leading @cue off a text. */
+const takeCue = (text) => {
+  const m = CUE.exec(text);
+  return m ? [seconds(m[1], m[2]), text.slice(m[0].length)] : [null, text];
+};
+const COLORS = "blue|lemon|green|red|orange|gray|dark|white";
+/** Takes a cue, flags such as (total) or (hl@cue), and a color off an item. */
+const take = (text) => {
+  let [time, rest] = takeCue(text);
+  const flags = {};
+  for (let m; (m = /^\((\w+|[?!])(?:@(\w+)([+-][\d.]+)?)?\)\s*/.exec(rest)); rest = rest.slice(m[0].length))
+    flags[m[1]] = m[2] ? seconds(m[2], m[3]) : true;
+  const m = new RegExp(`^(${COLORS})(?: |$)`).exec(rest);
+  if (m) rest = rest.slice(m[0].length);
+  return { time, flags, color: m?.[1], rest: rest.trim() };
+};
+const fx = (time, effect = "rise", duration) => ` data-t="${time.toFixed(3)}"${effect === "rise" ? "" : ` data-fx="${effect}"`}${duration ? ` data-d="${duration}"` : ""}`;
+const icons = join(REPO, "node_modules/lucide-react/dist/esm/icons");
+const icon = (id) => {
+  const path = join(icons, `${id}.mjs`);
+  if (!existsSync(path)) return fail(`there is no lucide icon "${id}"`), "";
+  const body = /node: (\[[\s\S]*?\n  \])\n\};/.exec(readFileSync(path, "utf8"));
+  const node = Function(`return ${body ? body[1] : "[]"}`)();
+  if (!node.length) fail(`could not read the icon "${id}"`);
+  return `<svg class="icon" viewBox="0 0 24 24">${node.map(([tag, { key, ...a }]) => `<${tag} ${Object.entries(a).map(([k, v]) => `${k}="${v}"`).join(" ")} />`).join("")}</svg>`;
+};
+const escape = (text) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+/** Bold, highlights, strikes, colors, icons, and line breaks. */
+const inline = (text, time = null) => {
+  const mark = (tag) => (_, body) => {
+    const [t, rest] = takeCue(body);
+    const when = t ?? (time ?? boardStart + 0.35) + 0.5;
+    return tag === "mark" ? `<mark><i${fx(when, "grow", 0.45)}></i><span>${rest}</span></mark>` : `<span class="struck">${rest}<i${fx(when, "grow", 0.4)}></i></span>`;
+  };
+  return escape(text)
+    .replace(/==(.+?)==/g, mark("mark"))
+    .replace(/~~(.+?)~~/g, mark("strike"))
+    .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
+    .replace(/\[(g|r|q|o|bl):(.+?)\]/g, '<span class="$1">$2</span>')
+    .replace(/:([a-z][a-z0-9-]+):/g, (_, id) => icon(id))
+    .replace(/ \/\/ /g, "<br />");
+};
+/** "Text ;; smaller text", the first part bold unless it is told not to be. */
+const pair = (text, { bold = true, time = null } = {}) => {
+  const [main, ...subs] = text.split(/\s*;;\s*/);
+  const first = main ? (bold ? `<b>${inline(main, time)}</b>` : inline(main, time)) : "";
+  return first + subs.map((sub) => {
+    const [t, rest] = takeCue(sub);
+    return `<span class="sub"${t === null ? "" : fx(t)}>${inline(rest, t ?? time)}</span>`;
+  }).join("");
+};
+const cells = (row) => row.split(/\s*(?<!\\)\|\s*/);
+const options = (text) => {
+  const o = {};
+  const rest = text.replace(/(?:^|\s)([a-z]+)=("[^"]*"|\S+)/g, (_, k, v) => ((o[k] = v.replace(/^"|"$/g, "")), "")).trim();
+  return [o, rest];
+};
+const step = (items, start, gap = 0.12) => {
+  // An item with no cue of its own follows the one before it.
+  let last = start - gap;
+  return items.map((item) => (last = item.time ?? last + gap));
+};
+const px = (n) => `${Math.round(n * 10) / 10}px`;
+
+// --------------------------------------------------------------- the blocks
+const TICK = '<path d="M20 6 9 17l-5-5" />';
+const CROSS = '<path d="M18 6 6 18M6 6l12 12" />';
+const WARN = '<path d="M12 5v8M12 18.5h.01" />';
+const symbol = (kind, attributes = "") => `<svg class="mk${kind === "x" ? " x" : kind === "!" ? " w" : ""}" viewBox="0 0 24 24"${attributes}>${kind === "x" ? CROSS : kind === "!" ? WARN : TICK}</svg>`;
+
+const table = (args, items, start, kind) => {
+  const variant = /^(left|fit)\b/.exec(args)?.[1];
+  if (variant) args = args.slice(variant.length).trim();
+  const [caption, heads] = args.includes("|") ? [args.slice(0, args.indexOf("|")).trim(), args.slice(args.indexOf("|") + 1)] : [args, ""];
+  const head = heads && `<thead><tr${fx(start, "fade")}>${["", ...cells(heads)].slice(heads.startsWith("!") ? 1 : 0).map((c) => `<th${c.startsWith("<") ? ' class="l"' : ""}>${inline(c.replace(/^[!<]/, ""))}</th>`).join("")}</tr></thead>`;
+  const times = step(items, start + (heads ? 0.25 : 0));
+  const columns = Math.max(...items.map((i) => cells(i.rest).length), heads ? cells(heads).length + (heads.startsWith("!") ? 0 : 1) : 0);
+  const rows = items.map((item, n) => {
+    const own = cells(item.rest);
+    const f = item.flags;
+    const names = Object.keys(f).filter((k) => ["total", "double", "label", "quiet"].includes(k));
+    if (n === items.length - 1) names.push("last");
+    const hue = f.good ? "green" : f.bad ? "red" : "orange";
+    const lit = f.hl ?? f.good ?? f.bad ?? f.lemon;
+    const paint = lit === undefined ? "" : `<i class="hl c-${f.lemon ? "lemon" : hue}"${fx(lit === true ? times[n] + 0.45 : lit, "grow", 0.45)}></i>`;
+    const body = Array.from({ length: columns }, (_, c) => {
+      let raw = own[c] ?? "";
+      const indent = c === 0 ? /^>+/.exec(raw)?.[0].length ?? 0 : 0;
+      raw = raw.slice(indent).trim();
+      const left = raw.startsWith("<");
+      const [t, rest] = takeCue(left ? raw.slice(1).trim() : raw);
+      const inner = `<span${t === null ? "" : `${fx(t)} style="display:inline-block"`}>${pair(rest, { bold: false, time: t ?? times[n] })}</span>`;
+      return `<td${left ? ' class="l"' : ""}${indent ? ` style="padding-left:${0.2 + indent * 1.1}em"` : ""}>${c === 0 ? paint : ""}${rest || kind === "st" ? inner : ""}</td>`;
+    }).join("");
+    return `<tr class="${names.join(" ")}"${fx(times[n], kind === "st" ? "fade" : "left")}>${body}</tr>`;
+  });
+  const top = caption && `<div class="cap"${fx(start)}>${pair(caption, { bold: false })}</div>`;
+  return `<div class="${kind ?? "tb0"}">${top}<table class="${variant ?? ""}">${head}<tbody>${rows.join("")}</tbody></table></div>`;
+};
+
+const scaleOf = (text) => {
+  const [range, by] = text.split(":");
+  const [low, high] = range.split("..").map(Number);
+  return { low, high, by: Number(by) || (high - low) / 4 };
+};
+const money = (n, sign) => `${n < 0 ? "-" : ""}${sign ?? ""}${Math.abs(n).toLocaleString("en-US")}`;
+const HUES = { blue: "#009ff9", green: "#00ab4f", red: "#ff5e55", orange: "#e07a00", gray: "#8d949e", dark: "#1c1e21", lemon: "#e3d800" };
+const FILLS = { blue: "#c2e2ff", green: "#b4efbf", red: "#ffd2cc", orange: "#ffe3c4", gray: "#ebedf0", lemon: "#fef925", dark: "#1c1e21", white: "#ffffff" };
+
+const BLOCKS = {
+  big: (args, items, t) => `<div class="big"${fx(t)}>${pair(args, { bold: false, time: t })}</div>`,
+  text: (args, items, t) => `<div class="text"${fx(t)}>${pair(args, { bold: false, time: t })}</div>`,
+  small: (args, items, t) => `<div class="sub"${fx(t)}>${inline(args, t)}</div>`,
+  eq: (args, items, t) => {
+    const parts = cells(args).map((part) => takeCue(part));
+    return `<div class="eq">${parts.map(([time, rest], n) => `<span${fx(time ?? t + n * 0.15)}>${pair(rest, { bold: false, time: time ?? t })}</span>`).join("")}</div>`;
+  },
+  note: (args, items, t) => {
+    const { color, rest } = take(args);
+    return `<div class="note ${color ?? ""}"${fx(t)}>${pair(rest, { time: t }).replaceAll('class="sub"', 'class="t2"')}</div>`;
+  },
+  list: (args, items, t) => {
+    const kind = /^(ticks|numbers|plain|x)?\s*(tight)?/.exec(args);
+    const times = step(items, t, 0.15);
+    let count = Number(options(args)[0].from ?? 1) - 1;
+    return `<div class="list ${kind[2] ?? ""}">${items.map((item, n) => {
+      const f = item.flags;
+      const sign = f.x || f.v || f["!"] ? (f.x ? "x" : f["!"] ? "!" : "v") : kind[1] === "ticks" ? "v" : kind[1] === "x" ? "x" : null;
+      const when = f.x ?? f.v ?? f["!"];
+      const lead = sign ? symbol(sign, fx(typeof when === "number" ? when : times[n] + 0.25, "pop")) : kind[1] === "numbers" ? `<span class="num">${++count}</span>` : kind[1] === "plain" ? "" : '<i class="dot"></i>';
+      return `<div class="li"${fx(times[n])}>${lead}<div>${pair(item.rest, { bold: / ;; /.test(item.rest), time: times[n] })}</div></div>`;
+    }).join("")}</div>`;
+  },
+  recap: (args, items, t) => {
+    const wide = items.every((item) => cells(item.rest).length < 2);
+    return `<div class="recap${wide ? " wide" : ""}">${items.map((item, n) => {
+      const [label, result] = cells(item.rest);
+      const [time, rest] = takeCue(result ?? "");
+      return `<div${fx(item.time ?? t + n * 0.12)}><span class="n">${n + 1}</span><span>${pair(label, { bold: false })}</span>${wide ? "" : `<span class="res"${fx(time ?? t + 0.4 + n * 0.12, "left")}>${inline(rest, time)}</span>`}</div>`;
+    }).join("")}</div>`;
+  },
+  cards: (args, items, t) => {
+    const times = step(items, t, 0.2);
+    const joint = options(args)[0].join; // what stands between the cards, such as + or =
+    return `<div class="cards">${items.map((item, n) => {
+      const m = /^:([a-z0-9-]+):\s*/.exec(item.rest);
+      const body = m ? item.rest.slice(m[0].length) : item.rest;
+      return `${n && joint ? `<span class="joint"${fx(times[n], "fade")}>${escape(cells(joint)[Math.min(n - 1, cells(joint).length - 1)])}</span>` : ""}<div class="card c-${item.color ?? "gray"}"${fx(times[n], "pop")}>${m ? icon(m[1]) : ""}${pair(body, { time: times[n] })}</div>`;
+    }).join("")}</div>`;
+  },
+  buckets: (args, items, t) => {
+    const groups = [];
+    for (const item of items) item.depth ? groups.at(-1).inside.push(item) : groups.push({ ...item, inside: [] });
+    const [o] = options(args);
+    return `<div class="buckets" style="grid-template-columns:${o.widths ? o.widths.split(":").map((w) => `${w}fr`).join(" ") : `repeat(${groups.length}, minmax(0, 1fr))`}">${groups.map((group, n) => {
+      const start = group.time ?? t + n * 0.12;
+      const times = step(group.inside, start + 0.4);
+      return `<div class="bucket"><div class="top c-${group.color ?? "gray"}"${fx(start)}>${pair(group.rest)}</div>${group.inside.map((item, i) => `<div class="in${item.color ? ` c-${item.color}` : ""}"${fx(times[i], "drop")}>${pair(item.rest, { bold: / ;; /.test(item.rest), time: times[i] })}</div>`).join("")}</div>`;
+    }).join("")}</div>`;
+  },
+  blocks: (args, items, t) => {
+    // blocks 24 ;; Day one | Month 12 | Month 24, then fills: - @cue lemon 3
+    const [o, rest] = options(args);
+    const [count, labels] = rest.split(/\s*;;\s*/);
+    const fills = [];
+    for (const item of items) for (let i = 0; i < Number(item.rest); i++) fills.push([item.color ?? "lemon", (item.time ?? t + 0.6) + i * Number(o.pace ?? 0.12)]);
+    return `<div${fx(t)}><div class="blocks">${Array.from({ length: Number(count) }, (_, i) => `<div>${fills[i] ? `<i class="c-${fills[i][0]}"${fx(fills[i][1], "grow", 0.3)}></i>` : ""}</div>`).join("")}</div>${labels ? `<div class="blabels sub">${cells(labels).map((l) => `<span>${inline(l)}</span>`).join("")}</div>` : ""}</div>`;
+  },
+  table: (args, items, t) => table(args, items, t),
+  statement: (args, items, t) => table(args, items, t, "st"),
+  journal: (args, items, t) => {
+    const times = step(items, t + 0.3, 0.25);
+    return `<div class="jr"><table><thead><tr${fx(t, "fade")}><th>${inline(args)}</th><th>Debit</th><th>Credit</th></tr></thead><tbody>${items.map((item, n) => {
+      const m = /^(Dr|Cr)\.? (.*?)\s*\|\s*(.*)$/.exec(item.rest);
+      if (!m) return fail(`${scene.id}: a journal line should read "Dr Account | amount": ${item.rest}`), "";
+      const amount = `<td>${inline(m[3], times[n])}</td>`;
+      const lit = item.flags.hl;
+      return `<tr class="${m[1] === "Cr" ? "cr" : ""}${n === items.length - 1 ? " last" : ""}"${fx(times[n], "left")}><td>${lit ? `<i class="hl c-orange"${fx(lit === true ? times[n] + 0.5 : lit, "grow", 0.45)}></i>` : ""}${inline(m[2])}</td>${m[1] === "Dr" ? `${amount}<td></td>` : `<td></td>${amount}`}</tr>`;
+    }).join("")}</tbody></table></div>`;
+  },
+  tacct: (args, items, t) => {
+    // tacct Allowance, then: - left Write-offs | 300 and - right (total) Ending balance | 900
+    const times = step(items, t + 0.3, 0.25);
+    const side = (which) => items.map((item, n) => {
+      const m = /^(left|right)\s+(.*)$/.exec(item.rest);
+      if (!m) return fail(`${scene.id}: a T-account line should start with left or right: ${item.rest}`), "";
+      if (m[1] !== which) return "";
+      const { flags, rest } = take(m[2]);
+      const f = { ...item.flags, ...flags };
+      const [label, amount] = cells(rest);
+      const [ta, value] = takeCue(amount ?? "");
+      return `<div class="te${f.total ? " total" : ""}"${fx(times[n])}>${f.hl ? `<i class="hl c-orange"${fx(f.hl === true ? times[n] + 0.4 : f.hl, "grow", 0.4)}></i>` : ""}<span>${inline(label)}</span><span${ta === null ? "" : fx(ta)}>${inline(value, times[n])}</span></div>`;
+    }).join("");
+    return `<div class="ta"><div class="cap"${fx(t)}>${pair(args, { bold: false })}</div><div class="side">${side("left")}</div><div class="side">${side("right")}</div></div>`;
+  },
+  doc: (args, items, t) => {
+    const times = step(items, t + 0.3, 0.08);
+    const [title, sub] = args.split(/\s*;;\s*/);
+    return `<div class="doc"${fx(t)}>${title ? `<h3>${inline(title)}</h3>` : ""}${sub ? `<div class="sub">${inline(sub)}</div>` : ""}${items.map((item, n) => {
+      const f = item.flags;
+      const lit = f.hl ?? f.good ?? f.bad;
+      const own = cells(item.rest);
+      return `<div class="dl${f.total ? " total" : ""}${f.label ? " label" : ""}"${fx(times[n], "fade")}>${lit === undefined ? "" : `<i class="hl c-${f.good ? "green" : f.bad ? "red" : "lemon"}"${fx(lit === true ? times[n] + 0.4 : lit, "grow", 0.45)}></i>`}${own.map((c) => { const [tc, r] = takeCue(c); return `<span${tc === null ? "" : fx(tc)}>${inline(r, times[n])}</span>`; }).join("")}</div>`;
+    }).join("")}</div>`;
+  },
+  stack: (args, items, t, width) => {
+    // stack max=2000 Standalone prices: $2,000, then: - @a blue 800 $800 ;; Phone
+    const [o, label] = options(args);
+    const parts = items.map((item) => ({ ...item, value: Number(/^[\d.]+/.exec(item.rest)?.[0] ?? 0), body: item.rest.replace(/^[\d.]+\s*/, "") }));
+    const sum = parts.reduce((s, p) => s + p.value, 0);
+    const max = Number(o.max ?? sum);
+    if (sum > max * 1.001) fail(`${scene.id}: a stack's parts add up to ${sum}, over its max of ${max}`);
+    const times = step(parts, t + 0.3, 0.3);
+    return `<div class="stk">${label ? `<div class="cap"${fx(t)}>${pair(label, { bold: false })}</div>` : ""}<div class="bar">${parts.map((p, n) => `<div class="seg ${p.flags.hatch ? "hatch" : `c-${p.color ?? "blue"}`}" style="width:${px((p.value / max) * width - 3)}"${fx(times[n], "grow")}>${p.body ? `<div${fx(times[n] + 0.35, "fade")}>${pair(p.body)}</div>` : ""}</div>`).join("")}</div></div>`;
+  },
+  columns: (args, items, t, width) => {
+    // columns h=460 $ stacked, then a legend line and: - @a Year 1 | 400 | 200
+    const [o, words] = options(args);
+    const sign = words.includes("$") ? "$" : "";
+    const stacked = words.includes("stacked");
+    const quiet = words.includes("bare"); // no amounts over the columns
+    const legend = items.filter((i) => i.flags.legend);
+    const data = items.filter((i) => !i.flags.legend).map((i) => ({ ...i, own: cells(i.rest) }));
+    const series = legend.map((l) => ({ color: l.color ?? "blue", label: l.rest }));
+    const height = Number(o.h ?? 480);
+    const values = data.map((d) => d.own.slice(1).map((v) => { const [tv, r] = takeCue(v); return { tv, value: Number(r.replace(/[$,%]/g, "")), text: r }; }));
+    const high = Number(o.max ?? Math.max(...values.map((v) => (stacked ? v.reduce((s, x) => s + x.value, 0) : Math.max(...v.map((x) => x.value))))));
+    const slot = width / data.length;
+    const room = height - 46;
+    const times = step(data, t + 0.35, 0.18);
+    let html = "";
+    data.forEach((d, n) => {
+      const list = values[n];
+      const wide = Math.min(slot * 0.72, (stacked ? 1 : list.length) * 220);
+      const left = n * slot + (slot - wide) / 2;
+      let base = 0;
+      list.forEach((v, s) => {
+        const tall = Math.max((v.value / high) * room, v.value ? 3 : 0);
+        const w = stacked ? wide : wide / list.length - 6;
+        const x = stacked ? left : left + s * (wide / list.length) + 3;
+        const when = v.tv ?? times[n] + s * 0.15;
+        const color = d.color && !series[s] ? d.color : series[s]?.color ?? "blue";
+        html += `<div class="colbar" style="left:${px(x)};width:${px(w)};top:${px(46 + room - base - tall)};height:${px(tall)};background:${FILLS[color]}"${fx(when, "up")}></div>`;
+        if (!quiet) html += `<div class="val" style="left:${px(x - 60)};width:${px(w + 120)};top:${px(stacked ? 46 + room - base - tall / 2 - 20 : 46 + room - tall - 44)}"${fx(when + 0.35, "fade")}>${inline(/[^\d.,-]/.test(v.text) ? v.text : money(v.value, sign))}</div>`;
+        if (stacked) base += tall;
+      });
+      html += `<div class="lab" style="left:${px(n * slot)};width:${px(slot)};top:${px(height + 12)}"${fx(times[n], "fade")}>${inline(d.own[0])}</div>`;
+    });
+    return `${series.length ? `<div class="legend"${fx(t, "fade")}>${series.map((s) => `<span><i style="background:${FILLS[s.color]}"></i>${inline(s.label)}</span>`).join("")}</div>` : ""}<div class="plot" style="height:${height + 50}px;width:${px(width)}">${html}<div class="base" style="top:${height}px"${fx(t, "fade")}></div></div>`;
+  },
+  bridge: (args, items, t, width) => {
+    // bridge h=520 $, then: - @a (start) Net income | 500, - Depreciation | +80, - (total) Cash | 640
+    const [o, words] = options(args);
+    const sign = words.includes("$") ? "$" : "";
+    const height = Number(o.h ?? 500);
+    let level = 0;
+    const bars = items.map((item) => {
+      const [label, amount] = cells(item.rest);
+      const value = Number(amount.replace(/[$,+]/g, ""));
+      const whole = item.flags.start || item.flags.total;
+      const from = whole ? 0 : level;
+      if (item.flags.total && Math.abs(level - value) > 0.51) fail(`${scene.id}: the bridge reaches ${level}, not ${value}`);
+      level = whole ? value : level + value;
+      return { ...item, label, value, from, to: level, whole };
+    });
+    const high = Number(o.max ?? Math.max(...bars.flatMap((b) => [b.from, b.to])));
+    const low = Number(o.min ?? Math.min(0, ...bars.flatMap((b) => [b.from, b.to])));
+    const top = 48;
+    const y = (v) => top + ((high - Math.max(v, low)) / (high - low)) * (height - top);
+    const slot = width / bars.length;
+    const times = step(bars, t + 0.3, 0.3);
+    let html = "";
+    bars.forEach((b, n) => {
+      const upper = y(Math.max(b.from, b.to));
+      const tall = Math.max(y(Math.min(b.from, b.to)) - upper, 4);
+      const color = b.color ?? (b.whole ? "blue" : b.value < 0 ? "red" : "green");
+      html += `<div class="brbar" style="left:${px(n * slot + slot * 0.13)};width:${px(slot * 0.74)};top:${px(upper)};height:${px(tall)};background:${FILLS[color]};transform-origin:center ${b.value < 0 && !b.whole ? "top" : "bottom"}"${fx(times[n], "up")}></div>`;
+      html += `<div class="val" style="left:${px(n * slot)};width:${px(slot)};top:${px(upper - 44)}"${fx(times[n] + 0.3, "fade")}>${b.whole ? money(b.value, sign) : `${b.value < 0 ? "-" : "+"}${money(Math.abs(b.value), sign)}`}</div>`;
+      html += `<div class="lab" style="left:${px(n * slot + 6)};width:${px(slot - 12)};top:${px(height + 12)}"${fx(times[n], "fade")}>${inline(b.label)}</div>`;
+      if (n < bars.length - 1) html += `<div class="link" style="left:${px(n * slot + slot * 0.87)};width:${px(slot * 0.26)};top:${px(y(b.to))}"${fx(times[n + 1], "fade")}></div>`;
+    });
+    return `<div class="plot" style="height:${height + 12 + 36 * Number(o.lines ?? 2)}px;width:${px(width)}">${html}<div class="base" style="top:${px(y(Math.max(low, 0)))}"${fx(t, "fade")}></div></div>`;
+  },
+  chart: (args, items, t, width) => {
+    // chart h=560 x=0..24 y=0..1800:600 $ xt="0 Day one, 12 Month 12, 24 Month 24"
+    const [o, words] = options(args);
+    const sign = words.includes("$") ? "$" : "";
+    const H = Number(o.h ?? 580);
+    const X = scaleOf(o.x), Y = scaleOf(o.y);
+    const right = Number(o.right ?? 330), leftPad = Number(o.left ?? 150);
+    const x = (v) => leftPad + ((v - X.low) / (X.high - X.low)) * (width - leftPad - right);
+    const y = (v) => 16 + ((Y.high - v) / (Y.high - Y.low)) * (H - 80);
+    let html = "";
+    for (let v = Y.low; v <= Y.high + 1e-6; v += Y.by) html += `<path class="gr" d="M${x(X.low)} ${y(v)}H${x(X.high)}" /><text class="ax" x="${leftPad - 18}" y="${y(v) + 10}" text-anchor="end">${money(Math.round(v * 100) / 100, sign)}${words.includes("%") ? "%" : ""}</text>`;
+    const ticks = o.xt ? o.xt.split(/,\s*/).map((s) => [Number(/^[\d.]+/.exec(s)[0]), s.replace(/^[\d.]+\s*/, "")]) : [];
+    ticks.forEach(([v, label], n) => (html += `<text class="ax" x="${x(v)}" y="${H - 22}" text-anchor="${n === 0 ? "start" : n === ticks.length - 1 && right < 60 ? "end" : "middle"}">${escape(label)}</text>`));
+    html = `<g${fx(t, "fade")}>${html}</g>`;
+    const times = step(items, t + 0.4, 0.5);
+    items.forEach((item, n) => {
+      const [spec, text] = item.rest.split(/\s*;;\s*/);
+      const [oo, body] = options(spec);
+      const kind = /^(line|area|dot|hline|vline)\s*/.exec(body);
+      const color = item.color ?? kind?.color ?? "green";
+      if (!kind) return fail(`${scene.id}: a chart item should be a line, area, dot, hline, or vline: ${item.rest}`);
+      const m = new RegExp(`^(${COLORS})\\s+`).exec(body.slice(kind[0].length));
+      const hue = m?.[1] ?? color;
+      const tail = body.slice(kind[0].length + (m?.[0].length ?? 0)).trim();
+      const points = tail.split(/\s+/).map((p) => p.split(",").map(Number));
+      const time = times[n];
+      const path = points.map(([a, b], i) => `${i ? "L" : "M"}${x(a).toFixed(1)} ${y(b).toFixed(1)}`).join("");
+      const duration = Number(oo.dur ?? 1.6);
+      let at = oo.at?.split(",").map(Number);
+      let anchor = "start", dx = 0, dy = 11, later = 0.3;
+      if (kind[1] === "line") {
+        html += `<path d="${path}" fill="none" stroke="${HUES[hue]}" stroke-width="8" stroke-linejoin="round" stroke-linecap="${oo.dash ? "butt" : "round"}" pathLength="1000" ${oo.dash ? `stroke-dasharray="${oo.dash === "1" ? "14 10" : oo.dash}"${fx(time, "fade")}` : `style="stroke-dasharray:1000 1000"${fx(time, "draw", duration)}`} />`;
+        at ??= points.at(-1); if (!oo.at) dx = 20;
+        later = Math.max(duration - 0.4, 0.3);
+      } else if (kind[1] === "area") {
+        html = `<path d="${path}Z" fill="${FILLS[hue]}"${fx(time, "fade", 0.7)} />${html}`;
+        at ??= [points.reduce((s, p) => s + p[0], 0) / points.length, points.reduce((s, p) => s + p[1], 0) / points.length]; anchor = oo.at ? "start" : "middle";
+      } else if (kind[1] === "dot") {
+        html += `<circle cx="${x(points[0][0])}" cy="${y(points[0][1])}" r="13" fill="${HUES[hue]}" stroke="#ffffff" stroke-width="4"${fx(time, "fade")} />`;
+        at ??= points[0]; if (!oo.at) { dx = 24; dy = -20; }
+      } else if (kind[1] === "hline") {
+        html += `<path d="M${x(X.low)} ${y(points[0][0])}H${x(X.high)}" stroke="${HUES[hue]}" stroke-width="5" stroke-dasharray="16 12"${fx(time, "fade")} />`;
+        at ??= [X.high, points[0][0]]; if (!oo.at) dx = 20;
+      } else {
+        html += `<path d="M${x(points[0][0])} ${y(Y.high)}V${y(Y.low)}" stroke="${HUES[hue]}" stroke-width="5" stroke-dasharray="16 12"${fx(time, "fade")} />`;
+        at ??= [points[0][0], Y.high]; if (!oo.at) { dx = 16; dy = 30; }
+      }
+      if (text) html += `<g${fx(time + later, "fade")}>${kind[1] === "line" && oo.at ? `<rect x="${x(at[0]) - 40}" y="${y(at[1]) - 5}" width="30" height="8" rx="4" fill="${HUES[hue]}" />` : ""}${text.split(" // ").map((line, i) => `<text x="${x(at[0]) + dx}" y="${y(at[1]) + dy + i * 38}" text-anchor="${anchor}" font-weight="600">${escape(line)}</text>`).join("")}</g>`;
+    });
+    return `<svg class="line" viewBox="0 0 ${width} ${H}" width="${width}" height="${H}">${html}</svg>`;
+  },
+  timeline: (args, items, t, width) => {
+    // timeline 0..24, then: - @a 0 Day one ;; Contract signed, - @b span lemon 3..9 Service
+    const [o, words] = options(args);
+    const { low, high } = scaleOf(words.split(/\s/)[0]);
+    const pad = Number(o.pad ?? 130);
+    const at = (v) => pad + ((v - low) / (high - low)) * (width - 2 * pad);
+    const lines = { up: Number(o.up ?? 130), down: Number(o.down ?? 170) };
+    const spans = items.filter((i) => /^span\b/.test(i.rest));
+    const rows = Math.max(0, ...spans.map((s) => Number(options(s.rest)[0].row ?? 1)));
+    const bar = 64;
+    const axis = lines.up + rows * (bar + 10) + 16;
+    const times = step(items, t + 0.5, 0.25);
+    const own = Number(o.w ?? 300);
+    let html = `<div class="axis" style="top:${axis}px"${fx(t, "grow", 0.8)}></div>`;
+    items.forEach((item, n) => {
+      if (spans.includes(item)) {
+        const [oo, body] = options(item.rest.replace(/^span\s*/, ""));
+        const m = new RegExp(`^(?:(${COLORS})\\s+)?(-?[\\d.]+)\\.\\.(-?[\\d.]+)\\s*(.*)$`).exec(body);
+        if (!m) return fail(`${scene.id}: a span should read "span lemon 3..9 Label": ${item.rest}`);
+        const row = Number(oo.row ?? 1);
+        html += `<div class="span c-${m[1] ?? "lemon"}" style="left:${px(at(+m[2]))};width:${px(at(+m[3]) - at(+m[2]))};top:${axis - 8 - row * (bar + 10)}px;height:${bar}px"${fx(times[n], "grow", 0.7)}><span${fx(times[n] + 0.4, "fade")}>${inline(m[4])}</span></div>`;
+        return;
+      }
+      const m = /^(-?[\d.]+)\s*(\^)?\s*(.*)$/.exec(item.rest);
+      if (!m) return fail(`${scene.id}: a timeline event should start with its position: ${item.rest}`);
+      const [oo, body] = options(m[3]);
+      const w = Number(oo.w ?? own);
+      const x = at(+m[1]);
+      const left = Math.min(Math.max(x - w / 2, 0), width - w);
+      const align = left === 0 && x < w / 2 - 20 ? "left" : left === width - w && x > left + w / 2 + 20 ? "right" : "center";
+      html += `<div class="tick" style="left:${px(x - 2.5)};top:${axis - 13}px;height:31px"${fx(times[n], "fade")}></div>`;
+      html += `<div class="ev" style="left:${px(left)};width:${w}px;text-align:${align};${m[2] ? `bottom:${lines.down + 26 + 5 + rows * (bar + 10) + 6}px` : `top:${axis + 28}px`}"${fx(times[n])}>${pair(body, { time: times[n] })}</div>`;
+    });
+    return `<div class="tl" style="height:${axis + 26 + 5 + lines.down}px;width:${px(width)}">${html}</div>`;
+  },
+  flow: (args, items, t) => {
+    // - @q1 Is it probable? ;; note | No > Disclose it ;; note   and at the end   - (end) green Accrue it
+    const times = step(items, t, 0.4);
+    return `<div class="flow">${items.map((item, n) => {
+      const last = n === items.length - 1;
+      if (item.flags.end) return `<div class="gend c-${item.color ?? "green"}"${fx(times[n])}>${pair(item.rest)}</div>`;
+      const [question, side] = cells(item.rest);
+      const [ts, answer] = takeCue(side ?? "");
+      const m = /^(\w[\w ]*?)\s*>\s*(.*)$/.exec(answer);
+      const result = m && take(m[2]);
+      const when = ts ?? times[n] + 0.9;
+      const down = item.flags.down === undefined ? times[n + 1] : item.flags.down;
+      return `<div class="gate"><div class="qbox"${fx(times[n])}>${pair(question, { bold: false })}</div>${m ? `<div class="wire"${fx(when, "fade")}><span>${escape(m[1])}</span></div><div class="out c-${result.color ?? "gray"}"${fx(when + 0.15, "left")}>${pair(result.rest, { bold: false })}</div>` : ""}</div>${last ? "" : `<div class="down"${fx(typeof down === "number" ? down - 0.1 : when, "fade")}><span>${m ? (/^no/i.test(m[1]) ? "Yes" : "No") : ""}</span></div>`}`;
+    }).join("")}</div>`;
+  },
+  tree: (args, items, t) => {
+    // Nested by two spaces a level.
+    const times = step(items, t, 0.2);
+    const nodes = items.map((item, n) => ({ ...item, time: times[n], kids: [] }));
+    const roots = [];
+    const trail = [];
+    for (const node of nodes) {
+      (node.depth ? trail[node.depth - 1].kids : roots).push(node);
+      trail[node.depth] = node;
+    }
+    const draw = (node, top) => `<div class="tn">${top ? "" : `<i class="wh"${fx(node.time, "fade")}></i><i class="wv"${fx(node.time, "fade")}></i>`}<div class="tb c-${node.color ?? (top ? "dark" : "gray")}"${fx(node.time)}>${pair(node.rest, { bold: false })}</div>${node.kids.length ? `<div class="tk"><i class="stem"${fx(node.kids[0].time, "fade")}></i>${node.kids.map((kid) => draw(kid, false)).join("")}</div>` : ""}</div>`;
+    return `<div class="tree">${roots.map((root) => draw(root, true)).join("")}</div>`;
+  },
+  icon: (args, items, t) => `<div style="text-align:center;font-size:4em"${fx(t, "pop")}>${inline(args)}</div>`,
+  bear: (args, items, t) => {
+    const [o, id] = options(args);
+    return `<img class="art" src="${bear(id)}" style="height:${o.h ?? 420}px" alt=""${fx(t, "pop")} />`;
+  },
+  shot: (args, items, t, width) => {
+    // shot file.png w=1200 (its own pixels 1600x900), then: - @a box 100,200,300,80 and - @b fill ...
+    const [o, file] = options(args);
+    const [pw, ph] = pngSize(join(folder, file));
+    copyFileSync(join(folder, file), join(out, basename(file)));
+    const w = Number(o.w ?? Math.min(width, 1600));
+    const k = w / pw;
+    return `<div class="shot" style="width:${px(w)};height:${px(ph * k)}"${fx(t)}><img src="${basename(file)}" alt="" />${items.map((item) => {
+      const m = /^(box|fill)\s+([\d.]+),([\d.]+),([\d.]+),([\d.]+)/.exec(item.rest);
+      return `<div class="bx${m[1] === "fill" ? " fillbx" : ""}" style="left:${px(m[2] * k)};top:${px(m[3] * k)};width:${px(m[4] * k)};height:${px(m[5] * k)}"${fx(item.time ?? t + 1, "fade")}${item.flags.until ? ` data-out="${item.flags.until.toFixed(3)}"` : ""}></div>`;
+    }).join("")}</div>`;
+  },
+  svg: (args, items, t, width, raw) => {
+    // Any drawing, with data-at="cue+0.5" and data-fx on its parts.
+    const [o] = options(args);
+    const h = Number(o.h ?? 600);
+    return `<svg class="line" viewBox="0 0 ${o.w ?? width} ${h}" width="${width}" height="${h * (width / (o.w ?? width))}">${raw.replace(/data-at="(\w+)([+-][\d.]+)?"/g, (_, cue, off) => `data-t="${seconds(cue, off).toFixed(3)}"`)}</svg>`;
+  },
+  answers: (args, items, t) => {
+    const q = question();
+    const long = q.choices.some((c) => c.plain.length > 34);
+    const plain = (s) => s.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+    const found = items.map((item) => ({ ...item, parts: item.rest.split(/\s*;;\s*/) }));
+    for (const f of found) if (f.parts[0] !== "" && !q.choices.some((c) => c.plain === f.parts[0] || (f.parts[0].endsWith("...") && c.plain.startsWith(f.parts[0].slice(0, -3))))) fail(`${scene.id}: "${f.parts[0]}" is not a choice of ${meta.question ?? entry.question}`);
+    return `<div class="answers">${q.choices.map((c, n) => {
+      const f = found.find((x) => c.plain === x.parts[0] || (x.parts[0].endsWith("...") && c.plain.startsWith(x.parts[0].slice(0, -3))));
+      if (!f) return fail(`${scene.id}: no answer line for the choice "${c.plain}"`), "";
+      if (f.time === null) fail(`${scene.id}: the answer line for "${c.plain}" needs a cue`);
+      const time = f.time ?? t;
+      return `<div class="ans${long ? " long" : ""}"${fx(t + n * 0.06, "fade")}><i class="fill ${c.right ? "good" : "bad"}"${fx(time, "fade")}></i><i class="ring"></i>${symbol(c.right ? "v" : "x", fx(time + 0.05, "pop"))}<b>${c.html}</b>${f.parts[1] ? `<span class="sub"${fx(time + 0.2)}>${inline(f.parts[1], time)}</span>` : ""}</div>`;
+    }).join("")}</div>`;
+  },
+};
+const pngSize = (path) => { const b = readFileSync(path); return [b.readUInt32BE(16), b.readUInt32BE(20)]; };
+
+// ------------------------------------------------------ questions and bears
+const docs = (dir) => readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? docs(join(dir, e.name)) : /\.mdx?$/.test(e.name) ? [join(dir, e.name)] : []));
+let asked;
+/** The practice question, word for word from its chapter. */
+function question() {
+  if (asked) return asked;
+  const id = meta.question ?? entry.question;
+  const file = docs(join(REPO, "docs")).find((path) => readFileSync(path, "utf8").includes(`id="${id}"`));
+  if (!file) throw new Error(`no question ${id} in docs/`);
+  const body = new RegExp(`<MultipleChoice id="${id}">([\\s\\S]*?)</MultipleChoice>`).exec(readFileSync(file, "utf8"))[1];
+  const text = (s) => escape(s.trim()).replace(/\\([$%*_|])/g, "$1").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(?<!\w)\*(\S.*?)\*(?!\w)/g, "$1").replace(/&lt;br ?\/?&gt;/g, "<br />").replace(/`/g, "");
+  const first = body.search(/^- /m);
+  const stem = body.slice(0, first).trim().split(/\n\s*\n/).map((part) => {
+    if (part.startsWith("|")) {
+      const rows = part.split("\n").map((row) => row.trim().replace(/^\||\|$/g, "").split(/(?<!\\)\|/));
+      const align = rows[1].map((c) => (/-:$/.test(c.trim()) ? (c.trim().startsWith(":") ? "c" : "n") : "l"));
+      const tr = (row, tag) => `<tr>${row.map((c, i) => `<${tag} class="${align[i]}">${text(c)}</${tag}>`).join("")}</tr>`;
+      return `<table><thead>${tr(rows[0], "th")}</thead><tbody>${rows.slice(2).map((r) => tr(r, "td")).join("")}</tbody></table>`;
+    }
+    if (part.startsWith("```")) return fail(`question ${id} has a code fence, which this script cannot show`), "";
+    if (part.startsWith("- ") || part.startsWith("* ")) return `<ul>${part.split(/\n[-*] /).map((l) => `<li>${text(l.replace(/^[-*] /, ""))}</li>`).join("")}</ul>`;
+    return `<p>${text(part.replace(/\n/g, " "))}</p>`;
+  }).join("");
+  const choices = [...body.slice(first).matchAll(/^- (\[o\] )?(.+)$/gm)].map((m) => ({ right: Boolean(m[1]), html: text(m[2]), plain: m[2].replace(/\\([$%*_|])/g, "$1").replace(/\*\*/g, "").replace(/\s+/g, " ").trim() }));
+  asked = { id, stem, choices };
+  return asked;
+}
+const images = ["auth", "home/marquee", "practice", "home/sections", "home", "flashcards", "about", "blueprint", "ask-ai"];
+function bear(id) {
+  const file = id.startsWith("bear") ? id : `bear-${id}`;
+  const dir = images.find((d) => existsSync(join(REPO, "static/img", d, `${file}.webp`)));
+  if (!dir) return fail(`there is no picture "${file}"`), "";
+  copyFileSync(join(REPO, "static/img", dir, `${file}.webp`), join(out, "kit", `${file}.webp`));
+  return `kit/${file}.webp`;
+}
+
+// ------------------------------------------------------ boards and scenes
+/** Reads a board's lines into blocks, each with its items. */
+const parse = (lines) => {
+  const blocks = [];
+  let area = "full";
+  for (const line of lines) {
+    if (!line.trim()) continue;
+    let m;
+    if ((m = /^\[(left|right|full)(?: (\d+))?\]$/.exec(line.trim()))) { area = m[1]; blocks.push({ area, share: m[2] && Number(m[2]) }); continue; }
+    if ((m = /^# (.*)$/.exec(line))) { blocks.push({ kind: "head", args: m[1] }); continue; }
+    if (/^\s*- /.test(line) && blocks.at(-1)?.kind && blocks.at(-1).kind !== "svg") {
+      const depth = Math.floor(/^\s*/.exec(line)[0].length / 2);
+      blocks.at(-1).items.push({ ...take(line.trim().slice(2)), depth });
+      continue;
+    }
+    if (blocks.at(-1)?.kind === "svg" && /^\s*</.test(line)) { blocks.at(-1).raw += `${line}\n`; continue; }
+    if ((m = /^([a-z]+)\b[ ]?(.*)$/.exec(line)) && (BLOCKS[m[1]] || m[1] === "strip")) { blocks.push({ kind: m[1], args: m[2], items: [], area, raw: "" }); continue; }
+    fail(`${scene.id}: cannot read this line of the screen: ${line}`);
+  }
+  return blocks;
+};
+
+const strips = meta.strip ? cells(meta.strip) : null;
+const stripHTML = [];
+let boardCount = 0;
+const board = (lines, start, end, last) => {
+  boardStart = start;
+  const blocks = parse(lines);
+  const head = blocks.find((b) => b.kind === "head");
+  const begin = start + 0.35;
+  for (const b of blocks.filter((x) => x.kind === "strip")) {
+    // strip 2, and later strip done 2 @cue The result
+    const m = /^(done )?(\d)\s*(.*)$/.exec(b.args);
+    const [time, text] = takeCue(m[3]);
+    stripHTML.push({ step: Number(m[2]), done: Boolean(m[1]), time: time ?? begin, text });
+  }
+  const drawn = (list, width) => list.map((b) => {
+    const [time, args] = takeCue(b.args);
+    return BLOCKS[b.kind](args, b.items, time ?? begin + (head ? 0.15 : 0), width, b.raw);
+  }).join("\n");
+  let html = "";
+  let row = null;
+  const flush = () => {
+    if (!row) return;
+    const leftShare = row.left.share ?? (row.right.share ? 100 - row.right.share : 50);
+    const wl = Math.round((1760 - 80) * (leftShare / 100)), wr = 1760 - 80 - wl;
+    html += `<div class="row"><div class="col" style="width:${wl}px">${drawn(row.left.list, wl)}</div><div class="col" style="width:${wr}px">${drawn(row.right.list, wr)}</div></div>`;
+    row = null;
+  };
+  for (const b of blocks) {
+    if (b.kind === "head" || b.kind === "strip") continue;
+    if (!b.kind) {
+      if (b.area === "full") flush();
+      else {
+        if (b.area === "left" && row) flush();
+        row ??= { left: { list: [] }, right: { list: [] } };
+        if (b.share) row[b.area].share = b.share;
+      }
+    } else if (b.area === "full" || !b.area) { flush(); html += drawn([b], 1760); } else row[b.area].list.push(b);
+  }
+  flush();
+  const [ht, title] = head ? takeCue(head.args) : [null, ""];
+  const striped = strips && stripHTML.length && scene.id !== "hook";
+  boardCount++;
+  return `<div class="board${head ? "" : " headless"}${striped ? " striped" : ""}" id="b${boardCount}" data-start-at="${start.toFixed(2)}" data-end-at="${end.toFixed(2)}"${last && scene.keep ? "" : ` data-out="${(end - 0.28).toFixed(3)}"`}>${head ? `<div class="head"${fx(ht ?? begin)}>${inline(title)}</div>` : ""}<div class="body">${html}</div></div>`;
+};
+
+const sectionsHTML = [];
+rmSync(join(out, "kit"), { recursive: true, force: true });
+mkdirSync(join(out, "kit"), { recursive: true });
+cpSync(join(HERE, "kit"), join(out, "kit"), { recursive: true });
+const gsap = join(process.env.KOKORO_DIR ?? join(process.env.HOME, ".cache/cpabear-videos"), "gsap.min.js");
+copyFileSync(gsap, join(out, "kit/gsap.min.js"));
+
+for (const own of scenes) {
+  scene = own;
+  const c = CUES.scenes[scene.id];
+  let html = "";
+  if (scene.id === "question") {
+    const q = question();
+    const long = q.choices.some((x) => x.plain.length > 34);
+    const stopAt = seconds("stop"), pause = c.pause;
+    boardStart = c.start;
+    if (pause === undefined) fail("question: the narration needs [pause 8] after [stop]");
+    const count = Math.round(c.pauseLength ?? 8);
+    const digits = Array.from({ length: count }, (_, i) => `<div class="n" data-fx="set" data-t="${(i ? pause + i : stopAt + 0.4).toFixed(3)}" data-out="${(pause + i + 0.99).toFixed(3)}" data-outd="0.01">${count - i}</div>`).join("");
+    boardCount++;
+    html = `<div class="board" id="b${boardCount}" data-start-at="${c.start}" data-end-at="${c.end}" data-out="${(c.end - 0.28).toFixed(3)}"><div class="qlabel"${fx(c.start + 0.35, "fade")}><b>Practice question</b><span>${q.id}</span></div>
+      <div class="qgrid" style="grid-template-columns:${long ? "1fr 1fr" : "1180px 1fr"}"><div class="stem"${fx(c.start + 0.45)}>${q.stem}</div><div class="qright"><div class="choices${long ? "" : " short"}"${fx(c.start + 0.7)}>${q.choices.map((x) => `<div><i></i><span>${x.html}</span></div>`).join("")}</div>
+      <div class="stop"><div class="dial"${fx(stopAt + 0.2, "fade")}><svg viewBox="0 0 250 250"><circle cx="125" cy="125" r="112" stroke="#ebedf0" /><circle cx="125" cy="125" r="112" stroke="#00ab4f" stroke-linecap="round" pathLength="1000" style="stroke-dasharray:1000 1000"${fx(pause ?? stopAt, "undraw", count)} /></svg>${digits}</div><p${fx(stopAt)}><b>Stop the video here</b><span>and work it out</span></p></div></div></div></div>`;
+  } else {
+    const boards = [];
+    let lines = [];
+    let from = c.start;
+    for (const line of scene.screen.split("\n")) {
+      const m = /^---\s*(.*)$/.exec(line);
+      if (m) {
+        const [time] = takeCue(m[1]);
+        if (time === null) fail(`${scene.id}: a new board needs a cue: ${line}`);
+        const at = (time ?? from) - 0.2; // the old board is gone as the words begin
+        boards.push([lines, from, at]);
+        lines = [];
+        from = at;
+      } else lines.push(line);
+    }
+    const titled = scene.id === "hook" ? seconds("title") : null;
+    boards.push([lines, from, titled ?? c.end]);
+    html = boards.filter(([l]) => l.some((x) => x.trim())).map(([l, a, b], i, all) => board(l, a, b, i === all.length - 1)).join("\n");
+    if (titled) {
+      html += `<div class="title" data-t="${titled.toFixed(3)}" data-fx="fade" data-d="0.3" data-out="${(c.end - 0.28).toFixed(3)}"><img src="${bear(meta.bear ?? "far")}" alt=""${fx(titled + 0.15, "pop")} /><h1${fx(titled + 0.3)}>${inline(meta.title)}</h1>${meta.subtitle ? `<p${fx(titled + 0.5)}>${inline(meta.subtitle)}</p>` : ""}</div>`;
+    }
+    if (scene.id === "outro") {
+      copyFileSync(join(HERE, "kit/bears-building.webp"), join(out, "kit/bears-building.webp"));
+      boardCount++;
+      html = `<div class="board outro" id="b${boardCount}" data-start-at="${c.start}" data-end-at="${c.end}"><img class="logo" src="kit/cpa-bear-wordmark.webp" alt=""${fx(c.start + 0.3, "fade")} /><img class="art" src="kit/bears-building.webp" alt=""${fx(c.start + 0.5, "pop")} /><div class="links"${fx(seconds("links"))}><b>cpabear.com</b><span>${inline(meta.links ?? `${entry.chapter}: the chapter and its practice questions`)}</span></div>${c.next !== undefined && next ? `<div class="next"${fx(seconds("next"))}><span>Next</span><b>${next.number} ${inline(next.title)}</b></div>` : ""}<div class="date"${fx(c.date === undefined ? c.start + 1.5 : seconds("date"))}>Follows the 2027 CPA Exam Blueprints. Made in December 2026.</div></div>`;
+    }
+  }
+  sectionsHTML.push(`<section id="${scene.id}" class="clip" data-start="${c.start}" data-duration="${(c.end - c.start).toFixed(3)}">\n${html}\n</section>`);
+}
+for (const s of scenes) for (const cue of Object.keys(CUES.scenes[s.id])) if (!["start", "end", "pause", "pauseLength"].includes(cue) && !used.has(`${s.id}.${cue}`)) fail(`${s.id}: [${cue}] is in the narration but nothing on screen uses it`);
+
+const first = CUES.scenes[scenes[0].id], lastScene = CUES.scenes[scenes.at(-1).id];
+let strip = "";
+if (strips && stripHTML.length) {
+  const from = Math.min(...stripHTML.map((s) => s.time));
+  const until = CUES.scenes.question?.start ?? lastScene.start;
+  strip = `<div class="strip" style="grid-template-columns:repeat(${strips.length},1fr)"${fx(from - 0.3)} data-out="${(until - 0.28).toFixed(3)}">${strips.map((label, i) => {
+    const now = stripHTML.find((s) => s.step === i + 1 && !s.done), done = stripHTML.find((s) => s.step === i + 1 && s.done);
+    return `<div><div class="bar">${now ? `<i class="now"${fx(now.time, "grow")}></i>` : ""}${done ? `<i class="done"${fx(done.time, "grow")}></i>` : ""}</div><b${now || done ? fx((now ?? done).time, "ink") : ""}>${i + 1} ${inline(label)}</b>${done?.text ? `<span${fx(done.time + 0.15)}>${inline(done.text)}</span>` : ""}</div>`;
+  }).join("")}</div>`;
+}
+const footerFrom = first.end, footerTo = lastScene.start;
+const html = `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>${meta.number} ${escape(meta.title)}</title>
+    <script src="kit/gsap.min.js"></script>
+    <link rel="stylesheet" href="kit.css" />
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="${total}" data-width="1920" data-height="1080" data-fps="30">
+      <audio id="voice" src="narration.wav" data-start="0" data-duration="${total}" data-track-index="0"></audio>
+      ${strip}
+      <div class="footer"${fx(footerFrom + 0.3, "fade")} data-out="${(footerTo - 0.28).toFixed(3)}"><span><b class="code">${section}</b> ${meta.number} ${inline(meta.title)}</span><img src="kit/cpa-bear-wordmark.webp" alt="" /></div>
+${sectionsHTML.join("\n")}
+    </div>
+    <script src="kit.js"></script>
+  </body>
+</html>
+`;
+copyFileSync(join(HERE, "kit/kit.css"), join(out, "kit.css"));
+copyFileSync(join(HERE, "kit/kit.js"), join(out, "kit.js"));
+if (/[\u2014\u2013\u2192\u2190\u2026\u2212\u2018\u2019\u201c\u201d\u2022\u00a0]/.test(source)) fail("script.md has a character that AGENTS.md rules out");
+const page = join(out, "index.html");
+writeFileSync(page, html);
+
+// ------------------------------------------- fit each board, then check it
+const { chromium } = createRequire("/")("playwright");
+const browser = await chromium.launch();
+const tab = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
+tab.on("pageerror", (error) => fail(`script error: ${error.message}`));
+await tab.goto(`file://${page}`);
+await tab.evaluate(() => document.fonts.ready);
+const sizes = await tab.evaluate(() => {
+  gsap.globalTimeline.clear(); // measure everything in its final place
+  document.querySelectorAll("[data-t]").forEach((el) => gsap.set(el, { clearProps: "all" }));
+  const result = {};
+  for (const box of document.querySelectorAll(".board")) {
+    const body = box.querySelector(".body, .qgrid");
+    if (!body) continue;
+    const asked = body.classList.contains("qgrid");
+    const fits = () => {
+      if (body.scrollHeight > body.clientHeight + 1) return false;
+      const edge = body.getBoundingClientRect();
+      if (asked) {
+        const stop = body.querySelector(".stop").getBoundingClientRect(), choices = body.querySelector(".choices").getBoundingClientRect(), stem = body.querySelector(".stem");
+        if (choices.bottom > stop.top - 24 || stem.scrollWidth > stem.clientWidth + 1) return false;
+      }
+      for (const el of body.querySelectorAll("*")) {
+        const r = el.getBoundingClientRect();
+        if (r.width && (r.right > edge.right + 3 || r.left < edge.left - 14 || r.bottom > edge.bottom + 2)) return false;
+        if (el.matches(".col, .card, .seg, .tb, .span, .bucket, .qbox, .out, .te, .ans, td, th, .doc") && el.scrollWidth > el.clientWidth + 2) return false;
+      }
+      return true;
+    };
+    const top = asked ? 1.12 : 1.3, bottom = asked ? 0.88 : 0.8;
+    let k = top;
+    for (; k >= bottom; k -= 0.02) { body.style.setProperty("--k", k.toFixed(2)); if (fits()) break; }
+    result[box.id] = [Number(k.toFixed(2)), k >= bottom, box.closest("section").id];
+  }
+  return result;
+});
+let final = html;
+for (const [id, [k, ok, where]] of Object.entries(sizes)) {
+  if (!ok) fail(`${where} (${id}): too much for one screen even at the smallest size; split it or cut it`);
+  final = final.replace(new RegExp(`(id="${id}"[\\s\\S]*?class="(?:body|qgrid)"(?: style=")?)`), (m) => (m.endsWith('style="') ? `${m}--k:${k};` : m.replace(/class="(body|qgrid)"$/, `class="$1" style="--k:${k}"`)));
+}
+writeFileSync(page, final);
+await tab.goto(`file://${page}`);
+await tab.evaluate(() => document.fonts.ready);
+const boards = await tab.$$eval(".board, .title", (all) => all.map((b) => ({ id: b.id, scene: b.closest("section").id, start: Number(b.dataset.startAt ?? b.dataset.t), end: Number(b.dataset.endAt ?? Number(b.dataset.out) + 0.28) })));
+const show = (time) => tab.evaluate((t) => {
+  window.__timelines.main.seek(t, false);
+  for (const s of document.querySelectorAll("section.clip")) { const a = Number(s.dataset.start), b = a + Number(s.dataset.duration); s.style.visibility = t >= a && t < b ? "visible" : "hidden"; }
+}, time);
+const shots = [];
+for (const b of boards) {
+  const time = b.end - 0.4;
+  await show(time);
+  const found = await tab.evaluate((id) => {
+    const seen = [];
+    const visible = (el) => { let o = 1; for (let e = el; e; e = e.parentElement) { const s = getComputedStyle(e); if (s.visibility === "hidden") return 0; o *= Number(s.opacity); } return o; };
+    const walker = document.createTreeWalker(document.querySelector("#root"), NodeFilter.SHOW_TEXT);
+    for (let n; (n = walker.nextNode()); ) {
+      const text = n.textContent.trim();
+      if (!text || visible(n.parentElement) < 0.5) continue;
+      const range = document.createRange(); range.selectNodeContents(n);
+      for (const r of range.getClientRects()) if (r.width > 1) seen.push({ text: text.slice(0, 40), r: [r.left, r.top, r.right, r.bottom], size: parseFloat(getComputedStyle(n.parentElement).fontSize) * (n.parentElement.closest("svg")?.getScreenCTM?.()?.a ?? 1), n });
+    }
+    const notes = new Set();
+    for (const a of seen) {
+      if (a.size < 27.5) notes.add(`text under 28px (${a.size.toFixed(0)}px): "${a.text}"`);
+      if (a.r[0] < 40 || a.r[2] > 1885 || a.r[1] < 20 || a.r[3] > 1062) notes.add(`text runs off the screen: "${a.text}"`);
+    }
+    for (let i = 0; i < seen.length; i++) for (let j = i + 1; j < seen.length; j++) {
+      const a = seen[i], b = seen[j];
+      if (a.n === b.n || a.n.parentElement.closest(".stop") || b.n.parentElement.closest(".stop .n")) continue;
+      const w = Math.min(a.r[2], b.r[2]) - Math.max(a.r[0], b.r[0]), h = Math.min(a.r[3], b.r[3]) - Math.max(a.r[1], b.r[1]);
+      if (w > 4 && h > Math.min(a.size, b.size) * 0.42) notes.add(`"${a.text}" and "${b.text}" overlap`);
+    }
+    return [...notes];
+  }, b.id);
+  for (const note of found) fail(`${b.scene} at ${time.toFixed(1)} s: ${note}`);
+  if (sheet) shots.push([`${b.scene} ${b.start.toFixed(0)}-${b.end.toFixed(0)} s`, await tab.screenshot({ type: "jpeg", quality: 70 })]);
+}
+// A long stretch in which nothing changes loses the viewer.
+const times = [...final.matchAll(/data-t="([\d.]+)"/g)].map((m) => Number(m[1])).filter((t) => t >= 0).sort((a, b) => a - b);
+const pauseAt = CUES.scenes.question?.pause ?? -1;
+times.push(total);
+const slow = [];
+for (let i = 1; i < times.length; i++) if (times[i] - times[i - 1] > 13 && !(pauseAt >= times[i - 1] - 1 && pauseAt <= times[i])) slow.push(`${times[i - 1].toFixed(0)}-${times[i].toFixed(0)} s`);
+if (slow.length) console.log(`note: nothing changes on screen for over 13 s at ${slow.join(", ")}`);
+if (sheet) {
+  const per = 9;
+  for (let p = 0; p * per < shots.length; p++) {
+    await tab.setViewportSize({ width: 1620, height: 990 });
+    await tab.setContent(`<style>body{margin:0;background:#777;display:grid;grid-template-columns:repeat(3,534px);gap:6px 9px;font:15px sans-serif;color:#fff}img{width:534px;display:block}</style>${shots.slice(p * per, (p + 1) * per).map(([label, data]) => `<div><img src="data:image/jpeg;base64,${data.toString("base64")}">${label}</div>`).join("")}`);
+    await tab.screenshot({ path: join(out, `sheet-${p + 1}.png`) });
+  }
+  console.log(`sheets: ${Array.from({ length: Math.ceil(shots.length / per) }, (_, p) => join(out, `sheet-${p + 1}.png`)).join(" ")}`);
+}
+await browser.close();
+console.log(`${meta.number}: ${(total / 60).toFixed(1)} min, ${boards.length} boards`);
+for (const p of new Set(problems)) console.log(`problem: ${p}`);
+process.exitCode = problems.length ? 1 : 0;
