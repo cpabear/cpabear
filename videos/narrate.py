@@ -8,7 +8,7 @@ narration and the composition go to videos/build/, which git ignores.
 
 With --draft, a scene that has not been voiced yet is timed by its length and
 left silent, so the screens can be worked out before the voice, which costs
-credits, is asked for it.
+credits, is asked for it. A draft writes no captions.
 
 The voice is ElevenLabs's, and needs an API key in ELEVENLABS_API_KEY. See videos/README.md for the script's format and for the setup.
 """
@@ -386,7 +386,8 @@ def main(folder: Path, draft: bool):
         following = captions[i + 1][0] if i + 1 < len(captions) else end + 1
         captions[i] = (start, following if following - end < 0.5 else end + 0.4, text)
     srt = [f"{i}\n{stamp(a)} --> {stamp(b)}\n{two_lines(t)}\n" for i, (a, b, t) in enumerate(captions, 1)]
-    (folder / "captions.srt").write_text("\n".join(srt))
+    if not voice.guessed:  # a draft's times are guesses, so its captions are not kept
+        (folder / "captions.srt").write_text("\n".join(srt))
 
     print(" ".join(f"{name} {start:.0f}s" for name, (start, _) in timing.items()))
     print(f"total {total / 60:.2f} min, {len(captions)} captions" + (f" (a draft: {voice.guessed} passages not voiced yet)" if voice.guessed else "") + (f", {voice.credits} credits" if voice.credits else ""))
