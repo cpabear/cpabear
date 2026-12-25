@@ -49,7 +49,8 @@ What the app shares with the site (addresses, sessions, shuffling, and the shape
 ## Before the first release
 
 1. Settle this folder's license, and whether the app is paid.
-2. Check the ID in `app.json`, `com.cpabear.app`. It can never change once the app is in a store.
-3. Make an Expo account and run `npx eas-cli init` here, then `eas build` for each phone. Apple's developer program is $99 a year, and Google Play's fee is $25 once.
-4. Add `expo-updates` (`npx eas-cli update:configure`), so that a fix in the JavaScript reaches phones without a store review.
-5. Say in the privacy policy what the app does with readers' data, and fill in both stores' privacy forms to match. Today it collects nothing itself: its settings stay on the phone, and it downloads pages and files from cpabear.com.
+2. Try it on an iPhone and an Android phone. It has never run on iOS, and has run on Android only in an emulator whose web view could not show any page, so open a few chapters on each: one with diagrams, one with a statement, a link to a heading of another chapter, and light and dark mode.
+3. Check the ID in `app.json`, `com.cpabear.app`. It can never change once the app is in a store.
+4. Make an Expo account and run `npx eas-cli init` here, then `eas build` for each phone. Apple's developer program is $99 a year, and Google Play's fee is $25 once.
+5. Add `expo-updates` (`npx eas-cli update:configure`), so that a fix in the JavaScript reaches phones without a store review.
+6. Say in the privacy policy what the app does with readers' data, and fill in both stores' privacy forms to match. Today it collects nothing itself: its settings stay on the phone, and it downloads pages and files from cpabear.com.
