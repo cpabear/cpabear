@@ -562,120 +562,161 @@ If it is, use the equity method.
 And if there's control, consolidate.
 
 125
-00:06:49,049 --> 00:06:51,289
+00:06:49,049 --> 00:06:51,441
 Now you try one from the book.
 
 126
-00:06:51,289 --> 00:06:54,604
-Bear Co. buys some bonds,
-makes an election,
+00:06:51,441 --> 00:06:53,777
+Bear Co. has four investments,
 
 127
-00:06:54,604 --> 00:06:57,609
-and has second thoughts a year later.
+00:06:53,777 --> 00:06:58,001
+and only one of them can be
+reported at amortized cost.
 
 128
-00:06:57,609 --> 00:07:01,529
-Watch out, because some of the
-facts don't change the answer.
+00:06:58,001 --> 00:07:01,440
+The question takes care of the
+fair value option for you,
 
 129
-00:07:01,689 --> 00:07:04,028
-Stop the video here, and work it out.
+00:07:01,440 --> 00:07:03,121
+so use the rest of the map.
 
 130
-00:07:12,728 --> 00:07:14,800
-Look for the election first.
+00:07:03,121 --> 00:07:05,423
+Stop the video here, and work it out.
 
 131
-00:07:14,800 --> 00:07:17,116
-Bear made one when it bought the bonds,
+00:07:14,123 --> 00:07:17,510
+There's only one spot on the
+map with amortized cost,
 
 132
-00:07:17,116 --> 00:07:19,800
-so they're at fair value
-from the first day.
+00:07:17,510 --> 00:07:19,666
+and that's held to maturity.
 
 133
-00:07:19,800 --> 00:07:23,080
-It also intends to hold
-them until they mature.
+00:07:19,906 --> 00:07:23,026
+So take the four
+investments, one at a time.
 
 134
-00:07:23,080 --> 00:07:27,600
-That would matter for held to
-maturity, but not after the election.
+00:07:23,186 --> 00:07:25,186
+Treasury notes are debt.
 
 135
-00:07:27,600 --> 00:07:31,400
-And in Year 2, the board
-votes for amortized cost.
+00:07:25,186 --> 00:07:29,346
+Bear intends to hold them until
+they mature, and it's able to.
 
 136
-00:07:31,400 --> 00:07:35,240
-That changes nothing, because
-the election can't be reversed.
+00:07:29,346 --> 00:07:34,146
+That's both halves of held to maturity,
+so they're at amortized cost.
 
 137
-00:07:35,240 --> 00:07:39,680
-So the bonds stay at fair value,
-and the change goes in net income.
+00:07:34,146 --> 00:07:37,786
+The common stock is equity,
+so the plan doesn't matter.
 
 138
-00:07:40,320 --> 00:07:42,080
-Now the wrong answers.
+00:07:37,786 --> 00:07:40,466
+It's at fair value, in net income.
 
 139
-00:07:42,080 --> 00:07:46,800
-Amortized cost because of Bear's
-intent is the held-to-maturity answer.
+00:07:40,466 --> 00:07:42,386
+The corporate bonds are debt,
 
 140
-00:07:46,800 --> 00:07:48,560
-It skips the election.
+00:07:42,386 --> 00:07:45,146
+but Bear would sell them
+if it needed the cash.
 
 141
-00:07:48,560 --> 00:07:51,599
-Amortized cost because
-of the vote lets Bear
+00:07:45,146 --> 00:07:46,893
+So they're at fair value.
 
 142
-00:07:51,599 --> 00:07:53,840
-undo the election, and it can't.
+00:07:46,893 --> 00:07:51,186
+And the municipal bonds are debt,
+too, but Bear wants a quick profit.
 
 143
-00:07:53,840 --> 00:07:58,160
-And fair value through OCI is
-the available-for-sale answer.
+00:07:51,186 --> 00:07:52,786
+Fair value again.
 
 144
-00:07:58,160 --> 00:08:01,323
-Under the election, the
-change goes in net income.
+00:07:52,786 --> 00:07:55,666
+So the answer is the Treasury notes.
 
 145
-00:08:02,023 --> 00:08:03,023
-That's the map.
+00:07:55,666 --> 00:07:57,506
+Now the wrong answers.
 
 146
-00:08:03,023 --> 00:08:06,133
-The full chapter is free on cpabear.com,
+00:07:57,506 --> 00:08:00,989
+Ten years sounds like a
+long time to hold a stock,
 
 147
-00:08:06,133 --> 00:08:09,663
+00:08:00,989 --> 00:08:03,186
+but stock has no maturity date.
+
+148
+00:08:03,186 --> 00:08:05,533
+So it can't be held to maturity.
+
+149
+00:08:05,533 --> 00:08:07,850
+The corporate bonds are
+available for sale,
+
+150
+00:08:07,850 --> 00:08:09,853
+because Bear might need to sell them.
+
+151
+00:08:09,853 --> 00:08:12,813
+And the municipal bonds
+are trading securities.
+
+152
+00:08:12,813 --> 00:08:15,746
+Did you notice that three
+of the four were debt?
+
+153
+00:08:15,746 --> 00:08:18,306
+What it is only gets you halfway.
+
+154
+00:08:18,306 --> 00:08:20,097
+Then you need the plan.
+
+155
+00:08:20,797 --> 00:08:21,797
+That's the map.
+
+156
+00:08:21,797 --> 00:08:24,907
+The full chapter is free on cpabear.com,
+
+157
+00:08:24,907 --> 00:08:28,437
 along with practice
 questions and simulations.
 
-148
-00:08:09,663 --> 00:08:13,212
+158
+00:08:28,437 --> 00:08:31,986
 In the next video, we'll take
 the first two stops on it,
 
-149
-00:08:13,212 --> 00:08:16,903
+159
+00:08:31,986 --> 00:08:35,677
 trading and available for sale,
 with the entries for each.
 
-150
-00:08:16,903 --> 00:08:17,919
+160
+00:08:35,677 --> 00:08:36,693
 See you there.

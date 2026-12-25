@@ -1145,6 +1145,53 @@
     ]
   },
   {
+    "number": "12.6",
+    "title": "Four tax questions about one year",
+    "folder": "12-6-from-book-income-to-tax-expense",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One company's year, and four different tax numbers",
+    "question": "MCQ-FAR-00590",
+    "chapter": "Accounting for Income Taxes",
+    "sources": [
+      "/far/special-topics-and-transactions/accounting-for-income-taxes#computing-tax-expense",
+      "/far/special-topics-and-transactions/accounting-for-income-taxes#deferred-tax-asset",
+      "/far/special-topics-and-transactions/accounting-for-income-taxes#comprehensive-example",
+      "/far/special-topics-and-transactions/accounting-for-income-taxes#investee-undistributed-earnings"
+    ]
+  },
+  {
+    "number": "12.7",
+    "title": "Four tax questions when plans change",
+    "folder": "12-7-new-rates-losses-and-audits",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Four events, and what each does to the year's tax expense",
+    "question": "MCQ-FAR-00596",
+    "chapter": "Accounting for Income Taxes",
+    "sources": [
+      "/far/special-topics-and-transactions/accounting-for-income-taxes#enacted-tax-rate-changes",
+      "/far/special-topics-and-transactions/accounting-for-income-taxes#net-operating-losses",
+      "/far/special-topics-and-transactions/accounting-for-income-taxes#valuation-allowance",
+      "/far/special-topics-and-transactions/accounting-for-income-taxes#later-changes-in-uncertain-tax-positions",
+      "/far/special-topics-and-transactions/accounting-for-income-taxes#balance-sheet-presentation"
+    ]
+  },
+  {
+    "number": "12.8",
+    "title": "Simulation: a tax provision with a new rate",
+    "folder": "12-8-a-tax-provision-with-a-new-rate",
+    "type": "simulation",
+    "minutes": 12,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-FAR-00046",
+    "chapter": "Accounting for Income Taxes",
+    "sources": [
+      "/far/special-topics-and-transactions/accounting-for-income-taxes#computing-tax-expense",
+      "/far/special-topics-and-transactions/accounting-for-income-taxes#enacted-tax-rate-changes"
+    ]
+  },
+  {
     "number": "13.1",
     "title": "Accounting changes: prospective or retrospective?",
     "folder": "13-1-accounting-changes-prospective-or-retrospective",

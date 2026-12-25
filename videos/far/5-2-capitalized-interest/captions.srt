@@ -555,140 +555,147 @@ And stop when the asset is ready,
 not when somebody moves in.
 
 124
-00:07:19,291 --> 00:07:21,531
+00:07:19,291 --> 00:07:21,371
 Now you try one from the book.
 
 125
-00:07:21,531 --> 00:07:26,240
-Grizzly Inc. builds a plant, with
-three payments, one construction loan,
+00:07:21,371 --> 00:07:23,691
+You won't need a calculator for this one.
 
 126
-00:07:26,240 --> 00:07:27,931
-and two other debts.
+00:07:24,011 --> 00:07:27,285
+Work stops on Bear Co.'s
+warehouse four times,
 
 127
-00:07:28,091 --> 00:07:30,011
-Take the three steps in order.
+00:07:27,285 --> 00:07:30,891
+but the clock on the
+interest stops only once.
 
 128
-00:07:30,011 --> 00:07:31,691
-You'll want a calculator.
+00:07:31,131 --> 00:07:35,371
+Look at how long each break
+is, and at who decided on it.
 
 129
-00:07:31,691 --> 00:07:34,244
+00:07:35,371 --> 00:07:37,714
 Stop the video here, and work it out.
 
 130
-00:07:42,944 --> 00:07:44,304
-Step one.
+00:07:46,414 --> 00:07:48,468
+Take the four breaks in order.
 
 131
-00:07:44,304 --> 00:07:49,424
-The first payment was out
-all year, so it's $600,000.
+00:07:48,468 --> 00:07:52,228
+A city inspector stops
+the work for three weeks.
 
 132
-00:07:49,424 --> 00:07:56,144
-The $900,000 on May 1 was out for
-eight months, and that's $600,000 too.
+00:07:52,228 --> 00:07:56,348
+That comes from outside, and
+Bear can't do anything about it.
 
 133
-00:07:56,144 --> 00:08:04,384
-And the $480,000 on September 1 was
-out for four months, so it's $160,000.
+00:07:56,348 --> 00:07:59,588
+So the interest keeps
+going into the warehouse.
 
 134
-00:08:04,384 --> 00:08:09,424
-The average is $1,360,000.
+00:07:59,588 --> 00:08:03,108
+Then the concrete has
+to dry for two weeks.
 
 135
-00:08:09,424 --> 00:08:10,464
-Step two.
+00:08:03,108 --> 00:08:07,188
+Nobody's working, but you can't
+put up a frame until it's hard.
 
 136
-00:08:10,464 --> 00:08:15,664
-The construction loan covers
-the first $500,000, at 9%.
+00:08:07,188 --> 00:08:10,948
+That's part of building a
+warehouse, so nothing changes.
 
 137
-00:08:15,664 --> 00:08:18,144
-That's $45,000.
+00:08:10,948 --> 00:08:14,948
+The holiday is one week, and
+a short break doesn't count.
 
 138
-00:08:18,144 --> 00:08:23,024
-The other $860,000 gets the
-average rate on the other debt.
+00:08:14,948 --> 00:08:19,108
+The last one is four months,
+and nobody made Bear do it.
 
 139
-00:08:23,024 --> 00:08:32,544
-That's $240,000 of interest on $3
-million, or 8%, so it's $68,800.
+00:08:19,108 --> 00:08:21,668
+It decided to wait for cheaper steel.
 
 140
-00:08:32,864 --> 00:08:36,544
-Together, $113,800.
+00:08:21,668 --> 00:08:26,308
+So the clock stops, and those four
+months of interest are an expense.
 
 141
-00:08:36,544 --> 00:08:41,789
-And step three: Grizzly's
-actual interest was $285,000,
+00:08:26,308 --> 00:08:28,708
+It starts again when the work does.
 
 142
-00:08:41,789 --> 00:08:44,464
-so the cap doesn't matter.
+00:08:28,708 --> 00:08:30,468
+Here are the choices again.
 
 143
-00:08:44,464 --> 00:08:46,384
-Now the wrong answers.
+00:08:30,468 --> 00:08:33,188
+The inspector is an outside delay.
 
 144
-00:08:46,384 --> 00:08:53,904
-$118,100 uses 8.5%, the
-simple average of 7 and 10.
+00:08:33,188 --> 00:08:35,588
+The concrete is part of the job.
 
 145
-00:08:53,904 --> 00:08:59,504
-$122,400 puts the construction
-rate on everything.
+00:08:35,588 --> 00:08:38,308
+The holiday is too short to matter.
 
 146
-00:08:59,504 --> 00:09:03,920
-And $163,400 charges interest
-on all the spending,
+00:08:38,308 --> 00:08:42,708
+And the long wait for steel is the
+one that Bear chose for itself.
 
 147
-00:09:03,920 --> 00:09:07,869
-as if every dollar was paid on January 1.
+00:08:42,708 --> 00:08:45,188
+Waiting might even be a smart move.
 
 148
-00:09:08,569 --> 00:09:10,883
-That's capitalized interest.
+00:08:45,188 --> 00:08:49,564
+But while the project's on hold,
+nothing is getting the warehouse ready.
 
 149
-00:09:10,883 --> 00:09:15,637
+00:08:50,264 --> 00:08:52,578
+That's capitalized interest.
+
+150
+00:08:52,578 --> 00:08:57,332
 The full chapter is free on cpabear.com,
 along with practice questions,
 
-150
-00:09:15,637 --> 00:09:20,803
+151
+00:08:57,332 --> 00:09:02,498
 and a simulation where you build a
 bottling line and work out all of this.
 
-151
-00:09:20,803 --> 00:09:24,600
+152
+00:09:02,498 --> 00:09:06,294
 In the next video, the
 asset is finally in use,
 
-152
-00:09:24,600 --> 00:09:27,843
+153
+00:09:06,294 --> 00:09:09,538
 so its cost starts to turn into expense.
 
-153
-00:09:27,843 --> 00:09:31,683
+154
+00:09:09,538 --> 00:09:13,378
 There's more than one way to do that,
 and we'll put them side by side.
 
-154
-00:09:31,683 --> 00:09:32,670
+155
+00:09:13,378 --> 00:09:14,364
 See you there.

@@ -1,0 +1,695 @@
+1
+00:00:00,600 --> 00:00:05,631
+Bear Co. is opening a warehouse, and
+it leases almost everything in it.
+
+2
+00:00:05,631 --> 00:00:09,951
+That's four leases, and every
+one of them has a catch.
+
+3
+00:00:09,951 --> 00:00:12,911
+The rent on the forklifts
+includes repairs.
+
+4
+00:00:12,911 --> 00:00:15,791
+Bear can walk away from
+the warehouse early.
+
+5
+00:00:15,791 --> 00:00:18,831
+It promises what the truck
+will be worth at the end.
+
+6
+00:00:18,831 --> 00:00:22,831
+And it can buy the conveyor
+for much less than it's worth.
+
+7
+00:00:22,831 --> 00:00:27,071
+On the exam, the catch is what
+the question is really about.
+
+8
+00:00:27,071 --> 00:00:30,871
+In this video, you'll measure
+all four lease liabilities.
+
+9
+00:00:30,871 --> 00:00:34,733
+The steps never change, so
+each one should get easier.
+
+10
+00:00:35,433 --> 00:00:37,744
+Here's the plan for all four.
+
+11
+00:00:37,744 --> 00:00:39,824
+First, how many years?
+
+12
+00:00:39,824 --> 00:00:43,664
+Count the ones that Bear is
+reasonably certain to stay for.
+
+13
+00:00:43,664 --> 00:00:46,064
+Second, which payments?
+
+14
+00:00:46,064 --> 00:00:47,541
+The fixed rent goes in,
+
+15
+00:00:47,541 --> 00:00:51,784
+and so does anything else that Bear
+expects to owe under the lease.
+
+16
+00:00:51,784 --> 00:00:54,904
+And third, when is each payment made?
+
+17
+00:00:54,904 --> 00:00:57,384
+That tells you which factor to use.
+
+18
+00:00:57,384 --> 00:00:59,744
+Then you multiply, and add.
+
+19
+00:00:59,744 --> 00:01:02,160
+And a liability is what's still owed,
+
+20
+00:01:02,160 --> 00:01:05,676
+so leave out anything that
+Bear has already paid.
+
+21
+00:01:06,376 --> 00:01:08,363
+Start with the forklifts.
+
+22
+00:01:08,363 --> 00:01:11,550
+Bear pays $30,000 at
+the end of every year,
+
+23
+00:01:11,550 --> 00:01:15,163
+and that covers the
+forklifts and the repairs.
+
+24
+00:01:15,163 --> 00:01:19,363
+On their own, the forklifts
+would cost $27,000,
+
+25
+00:01:19,363 --> 00:01:22,443
+and the repairs would cost $9,000.
+
+26
+00:01:22,443 --> 00:01:24,843
+Bear hasn't chosen to combine them.
+
+27
+00:01:25,003 --> 00:01:29,003
+The lease runs for four
+years, and the rate is 6%.
+
+28
+00:01:29,163 --> 00:01:31,643
+What's the liability on day one?
+
+29
+00:01:31,643 --> 00:01:34,014
+Stop the video here, and work it out.
+
+30
+00:01:42,714 --> 00:01:44,946
+Only the forklifts are a lease.
+
+31
+00:01:44,946 --> 00:01:47,026
+The repairs are a service.
+
+32
+00:01:47,026 --> 00:01:50,466
+So split the payment, using
+the prices on their own.
+
+33
+00:01:50,466 --> 00:01:59,466
+$27,000 and $9,000 come to $36,000,
+and the forklifts are 75% of that.
+
+34
+00:01:59,466 --> 00:02:03,426
+So take 75% of the $30,000.
+
+35
+00:02:03,426 --> 00:02:06,866
+That's $22,500 of rent.
+
+36
+00:02:06,866 --> 00:02:11,506
+The other $7,500 is an expense,
+as the repairs get done.
+
+37
+00:02:11,506 --> 00:02:19,106
+Now multiply the rent by the factor,
+and the liability is $77,965.
+
+38
+00:02:19,106 --> 00:02:20,786
+Did you get something else?
+
+39
+00:02:20,786 --> 00:02:25,586
+$103,953 leaves the repairs in.
+
+40
+00:02:25,586 --> 00:02:29,266
+That's allowed only if Bear
+chooses to combine the two.
+
+41
+00:02:29,266 --> 00:02:34,946
+$93,558 uses the $27,000.
+
+42
+00:02:34,946 --> 00:02:36,706
+But Bear doesn't pay that.
+
+43
+00:02:36,706 --> 00:02:40,866
+It pays $30,000 for both,
+so it gets a discount,
+
+44
+00:02:40,866 --> 00:02:43,546
+and the discount belongs to both of them.
+
+45
+00:02:43,546 --> 00:02:49,660
+And $72,767 gives the whole
+discount to the forklifts.
+
+46
+00:02:50,360 --> 00:02:53,128
+Next, the warehouse itself.
+
+47
+00:02:53,128 --> 00:02:57,008
+The rent is $50,000 at
+the end of each year,
+
+48
+00:02:57,008 --> 00:02:59,448
+and the lease runs for eight years.
+
+49
+00:02:59,448 --> 00:03:05,528
+But after Year 5, Bear may leave,
+if it pays a $30,000 penalty.
+
+50
+00:03:05,528 --> 00:03:08,951
+Bear just spent a lot of money
+building shelves in there,
+
+51
+00:03:08,951 --> 00:03:11,928
+so it's reasonably
+certain that it'll stay.
+
+52
+00:03:11,928 --> 00:03:15,928
+You have a factor for five
+payments, and one for eight.
+
+53
+00:03:15,928 --> 00:03:17,608
+What's the liability?
+
+54
+00:03:17,608 --> 00:03:19,821
+Stop the video here, and work it out.
+
+55
+00:03:28,521 --> 00:03:31,161
+This one is about the first question.
+
+56
+00:03:31,161 --> 00:03:32,601
+How many years?
+
+57
+00:03:32,761 --> 00:03:35,481
+Bear could leave after Year 5.
+
+58
+00:03:35,481 --> 00:03:40,521
+But it's reasonably certain that it
+won't, so all eight years count.
+
+59
+00:03:40,521 --> 00:03:44,525
+And if it isn't leaving, it
+isn't paying the penalty,
+
+60
+00:03:44,525 --> 00:03:46,641
+so forget about the $30,000.
+
+61
+00:03:46,641 --> 00:03:54,521
+$50,000, times the factor for
+eight payments, is $310,490.
+
+62
+00:03:54,521 --> 00:03:56,441
+Now change one fact.
+
+63
+00:03:56,441 --> 00:04:00,041
+Suppose that Bear plans
+to leave after Year 5.
+
+64
+00:04:00,041 --> 00:04:04,666
+Then you count only five payments,
+but Bear will owe the penalty,
+
+65
+00:04:04,666 --> 00:04:07,801
+so that goes in, too,
+at its present value.
+
+66
+00:04:07,801 --> 00:04:11,841
+That one uses the factor for a
+single amount, five years away.
+
+67
+00:04:11,841 --> 00:04:16,761
+The liability would be $233,036.
+
+68
+00:04:16,761 --> 00:04:21,081
+So the penalty and the last three
+years never go in together.
+
+69
+00:04:21,081 --> 00:04:23,527
+Bear will pay for one, or the other.
+
+70
+00:04:24,227 --> 00:04:25,485
+Now, the truck.
+
+71
+00:04:25,485 --> 00:04:31,405
+The rent is $15,000 at the end
+of each year, for five years.
+
+72
+00:04:31,405 --> 00:04:36,365
+Bear guarantees that the truck will
+be worth $12,000 when it goes back.
+
+73
+00:04:36,525 --> 00:04:39,369
+But it's going to work that truck hard,
+
+74
+00:04:39,369 --> 00:04:42,685
+so it expects it to be worth only $8,000.
+
+75
+00:04:43,005 --> 00:04:45,805
+This time, the rate is 5%.
+
+76
+00:04:45,805 --> 00:04:49,702
+You have a factor for the five
+payments, and one for a single amount,
+
+77
+00:04:49,702 --> 00:04:51,245
+five years from now.
+
+78
+00:04:51,405 --> 00:04:52,845
+What's the liability?
+
+79
+00:04:53,085 --> 00:04:55,449
+Stop the video here, and work it out.
+
+80
+00:05:04,149 --> 00:05:07,905
+The rent is easy, so
+look at the guarantee.
+
+81
+00:05:07,905 --> 00:05:10,572
+Bear promised $12,000.
+
+82
+00:05:10,572 --> 00:05:13,345
+The truck will cover $8,000 of that.
+
+83
+00:05:13,345 --> 00:05:17,074
+So Bear expects to write a
+check for the other $4,000,
+
+84
+00:05:17,074 --> 00:05:19,825
+and that's what goes into the liability.
+
+85
+00:05:19,825 --> 00:05:26,332
+Five payments of $15,000
+are worth $64,942.
+
+86
+00:05:26,332 --> 00:05:34,625
+The $4,000 is one payment, five years
+away, so it's worth $3,134 today.
+
+87
+00:05:34,625 --> 00:05:38,305
+Together, that's $68,076.
+
+88
+00:05:38,305 --> 00:05:40,225
+Here's how people miss it.
+
+89
+00:05:40,225 --> 00:05:45,265
+$64,942 forgets the guarantee.
+
+90
+00:05:45,265 --> 00:05:52,305
+$68,942 adds the $4,000 as it
+stands, without discounting it.
+
+91
+00:05:52,305 --> 00:05:58,625
+And $74,344 counts the full $12,000.
+
+92
+00:05:58,625 --> 00:06:01,425
+Is there ever a time to
+use the full amount?
+
+93
+00:06:01,425 --> 00:06:02,225
+Yes.
+
+94
+00:06:02,225 --> 00:06:06,945
+It goes into the 90% test, when you
+decide what kind of lease it is.
+
+95
+00:06:06,945 --> 00:06:11,229
+But for the liability, use
+only what Bear expects to owe.
+
+96
+00:06:11,929 --> 00:06:16,527
+The last one is the conveyor,
+and it has two catches in it.
+
+97
+00:06:16,527 --> 00:06:21,253
+The rent is $20,000, and Bear
+pays it every January 1,
+
+98
+00:06:21,253 --> 00:06:23,567
+starting on the first day.
+
+99
+00:06:23,567 --> 00:06:25,967
+The lease runs for four years.
+
+100
+00:06:25,967 --> 00:06:30,127
+At the end, Bear can buy
+the conveyor for $6,000.
+
+101
+00:06:30,127 --> 00:06:34,327
+By then, it should still be worth $35,000.
+
+102
+00:06:34,327 --> 00:06:40,487
+Here are three factors at 6%: an
+ordinary annuity, an annuity due,
+
+103
+00:06:40,487 --> 00:06:43,647
+and a single payment, four years away.
+
+104
+00:06:43,647 --> 00:06:47,247
+What's the liability, right
+after the first payment?
+
+105
+00:06:47,247 --> 00:06:49,355
+Stop the video here, and work it out.
+
+106
+00:06:58,055 --> 00:07:03,298
+Would Bear buy something
+worth $35,000 for $6,000?
+
+107
+00:07:03,298 --> 00:07:05,138
+Of course it would.
+
+108
+00:07:05,138 --> 00:07:11,138
+So it's reasonably certain to buy, and
+the $6,000 is one of its payments.
+
+109
+00:07:11,138 --> 00:07:12,338
+Now the rent.
+
+110
+00:07:12,338 --> 00:07:16,818
+It's paid at the start of each year,
+so use the annuity due factor.
+
+111
+00:07:16,818 --> 00:07:21,778
+That's $73,460 for all four payments.
+
+112
+00:07:21,778 --> 00:07:26,178
+But the first $20,000 is
+already gone, so take it out.
+
+113
+00:07:26,178 --> 00:07:33,218
+The $6,000 is four years away,
+so it's worth $4,753 today.
+
+114
+00:07:33,218 --> 00:07:37,831
+That makes the liability $58,213.
+
+115
+00:07:37,831 --> 00:07:44,445
+If you got $78,213, you forgot that
+the first payment was already made.
+
+116
+00:07:44,445 --> 00:07:46,258
+That number isn't useless, though.
+
+117
+00:07:46,258 --> 00:07:48,418
+It's the right-of-use asset.
+
+118
+00:07:48,418 --> 00:07:52,098
+Take the liability, and add
+what Bear paid on day one.
+
+119
+00:07:52,098 --> 00:07:55,218
+$78,213.
+
+120
+00:07:55,218 --> 00:07:58,098
+And here's one more thing
+that the option changes.
+
+121
+00:07:58,098 --> 00:08:02,258
+The conveyor should last 10 years,
+and Bear is going to own it.
+
+122
+00:08:02,258 --> 00:08:05,778
+So it amortizes the
+asset over all 10 years,
+
+123
+00:08:05,778 --> 00:08:08,269
+and not over the four years of the lease.
+
+124
+00:08:08,969 --> 00:08:10,849
+So here are the catches.
+
+125
+00:08:10,849 --> 00:08:15,289
+When the rent includes a
+service, split it out by price.
+
+126
+00:08:15,289 --> 00:08:18,099
+When there's a way to
+leave early, count the
+
+127
+00:08:18,099 --> 00:08:20,889
+years or the penalty, but never both.
+
+128
+00:08:20,889 --> 00:08:24,809
+With a guarantee, count what
+Bear expects to make up.
+
+129
+00:08:24,809 --> 00:08:26,591
+If there's a price to buy,
+
+130
+00:08:26,591 --> 00:08:30,169
+it goes in when Bear is
+reasonably certain to use it.
+
+131
+00:08:30,169 --> 00:08:34,623
+And rent that's paid on the first day
+isn't part of the liability at all.
+
+132
+00:08:35,323 --> 00:08:37,797
+Here's a short one from
+the book to finish.
+
+133
+00:08:37,797 --> 00:08:40,328
+It's about the leases
+that never get this far,
+
+134
+00:08:40,328 --> 00:08:43,797
+because the company may leave
+them off its balance sheet.
+
+135
+00:08:43,957 --> 00:08:46,543
+Stop the video here, and work it out.
+
+136
+00:08:55,243 --> 00:08:58,436
+The exception is for a
+lease of 12 months or less,
+
+137
+00:08:58,436 --> 00:09:02,523
+and you count the months the same
+way you did for the warehouse.
+
+138
+00:09:02,523 --> 00:09:07,765
+The first one is only 10 months, but
+Kodiak is reasonably certain to buy,
+
+139
+00:09:07,765 --> 00:09:09,403
+and that rules it out.
+
+140
+00:09:09,403 --> 00:09:11,803
+The second one says nine months.
+
+141
+00:09:11,803 --> 00:09:16,401
+But Kodiak is reasonably certain
+to renew for another six,
+
+142
+00:09:16,401 --> 00:09:17,923
+so it's really 15.
+
+143
+00:09:17,923 --> 00:09:20,483
+The third one has 10 months left.
+
+144
+00:09:20,483 --> 00:09:24,834
+That doesn't matter, because you look
+at the term when the lease begins,
+
+145
+00:09:24,834 --> 00:09:26,523
+and it began at four years.
+
+146
+00:09:26,523 --> 00:09:31,563
+And the last one has an option to renew,
+but Kodiak probably won't use it.
+
+147
+00:09:31,563 --> 00:09:35,271
+So the term is 12 months,
+and that's short enough.
+
+148
+00:09:35,971 --> 00:09:40,188
+Four catches, and the same
+three questions every time.
+
+149
+00:09:40,188 --> 00:09:43,016
+The full chapter is free on cpabear.com,
+
+150
+00:09:43,016 --> 00:09:46,508
+along with practice
+questions and simulations.
+
+151
+00:09:46,508 --> 00:09:48,588
+That was all on day one.
+
+152
+00:09:48,588 --> 00:09:52,653
+In the next video, we'll take four
+problems from the years after that,
+
+153
+00:09:52,653 --> 00:09:54,668
+when the numbers start to move.
+
+154
+00:09:54,668 --> 00:09:55,708
+See you there.

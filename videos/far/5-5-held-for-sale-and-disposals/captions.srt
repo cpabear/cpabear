@@ -589,127 +589,142 @@ gain or loss is the cash,
 minus the book value.
 
 133
-00:07:35,782 --> 00:07:37,773
+00:07:35,782 --> 00:07:38,093
 Now you try one from the book.
 
 134
-00:07:38,013 --> 00:07:41,657
-Polar Co. decides to sell a
-warehouse on September 30,
+00:07:38,093 --> 00:07:41,053
+Polar Co. wants to sell its headquarters.
 
 135
-00:07:41,657 --> 00:07:44,973
-and it's still there at
-the end of the year.
+00:07:41,053 --> 00:07:44,653
+It's made a plan, and it has
+somebody looking for a buyer.
 
 136
-00:07:45,213 --> 00:07:48,493
-Start by bringing the
-depreciation up to September.
+00:07:44,893 --> 00:07:49,701
+You want the one fact that keeps the
+building from being held for sale,
 
 137
-00:07:48,653 --> 00:07:51,020
-Stop the video here, and work it out.
+00:07:49,701 --> 00:07:52,653
+so check each one against the six tests.
 
 138
-00:07:59,720 --> 00:08:02,431
-First, September 30.
+00:07:52,653 --> 00:07:55,015
+Stop the video here, and work it out.
 
 139
-00:08:02,431 --> 00:08:05,831
-The warehouse cost $900,000.
+00:08:03,715 --> 00:08:05,948
+Match each fact to its test.
 
 140
-00:08:05,831 --> 00:08:10,543
-It had $380,000 of
-depreciation in January,
+00:08:05,948 --> 00:08:10,748
+A price that's close to fair
+value is a reasonable price.
 
 141
-00:08:10,543 --> 00:08:16,351
-and nine more months is
-$30,000, so that's $410,000.
+00:08:10,748 --> 00:08:11,948
+That's a pass.
 
 142
-00:08:16,351 --> 00:08:19,791
-It's carried at $490,000.
+00:08:12,108 --> 00:08:14,588
+Nine months is less than a year.
 
 143
-00:08:19,791 --> 00:08:25,311
-A sale would bring $470,000, less $20,000.
+00:08:14,588 --> 00:08:15,948
+That's a pass, too.
 
 144
-00:08:25,311 --> 00:08:31,391
-That's $450,000, so
-there's a loss of $40,000.
+00:08:16,108 --> 00:08:20,428
+The next two are both about whether
+the building can be sold right now.
 
 145
-00:08:31,391 --> 00:08:33,551
-Now December 31.
+00:08:20,588 --> 00:08:25,148
+A few weeks to move out is normal,
+and any buyer would expect it.
 
 146
-00:08:33,551 --> 00:08:41,871
-A sale would bring $525,000, less
-$25,000, and that's $500,000.
+00:08:25,148 --> 00:08:26,188
+Pass.
 
 147
-00:08:41,871 --> 00:08:44,751
-It went up by $50,000.
+00:08:26,188 --> 00:08:29,948
+But if Polar is staying until
+its new headquarters is built,
 
 148
-00:08:44,751 --> 00:08:52,111
-But Polar only wrote off $40,000,
-so it can't go back above $490,000.
+00:08:29,948 --> 00:08:33,468
+then nobody can have this building
+yet, whatever they offer.
 
 149
-00:08:52,111 --> 00:08:53,231
-That's the answer.
+00:08:33,468 --> 00:08:36,668
+That's a fail, and one is enough.
 
 150
-00:08:53,791 --> 00:08:55,471
-Now the wrong ones.
+00:08:36,668 --> 00:08:41,548
+The building is still held for use,
+and Polar keeps depreciating it.
 
 151
-00:08:55,471 --> 00:08:58,792
-$450,000 leaves the write-down in place,
+00:08:41,548 --> 00:08:44,028
+So here's why the others are wrong.
 
 152
-00:08:58,792 --> 00:09:02,031
-as if Polar were keeping the warehouse.
+00:08:44,028 --> 00:08:48,908
+The question asks what would
+prevent it, and a fair price helps.
 
 153
-00:09:02,031 --> 00:09:07,071
-$480,000 keeps on
-depreciating until December.
+00:08:48,908 --> 00:08:51,228
+So does a sale in nine months.
 
 154
-00:09:07,071 --> 00:09:10,305
-And $500,000 forgets the limit.
+00:08:51,228 --> 00:08:54,748
+The few weeks to move out
+might make you stop and think.
 
 155
-00:09:11,005 --> 00:09:14,925
+00:08:54,748 --> 00:08:58,988
+But that comes after the sale,
+and it's what every seller needs.
+
+156
+00:08:58,988 --> 00:09:02,000
+Waiting for a new building
+is Polar's own delay,
+
+157
+00:09:02,000 --> 00:09:03,999
+and that's the difference.
+
+158
+00:09:04,699 --> 00:09:08,619
 That's held for sale, and that's
 how assets leave the books.
 
-156
-00:09:14,925 --> 00:09:19,922
+159
+00:09:08,619 --> 00:09:13,617
 The full chapter is free on cpabear.com,
 along with practice questions,
 
-157
-00:09:19,922 --> 00:09:24,605
+160
+00:09:13,617 --> 00:09:18,299
 and a simulation on impairment,
 sales, and assets held for sale.
 
-158
-00:09:24,605 --> 00:09:29,085
+161
+00:09:18,299 --> 00:09:22,779
 In the next video, we'll put this
 whole part to work in a simulation,
 
-159
-00:09:29,085 --> 00:09:33,325
+162
+00:09:22,779 --> 00:09:27,019
 and find out why a fixed asset
 register doesn't match the ledger.
 
-160
-00:09:33,325 --> 00:09:34,408
+163
+00:09:27,019 --> 00:09:28,102
 See you there.

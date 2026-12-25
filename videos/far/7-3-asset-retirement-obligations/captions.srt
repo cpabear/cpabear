@@ -532,120 +532,141 @@ the liability with the bill.
 The difference is a gain or a loss.
 
 120
-00:06:39,384 --> 00:06:41,542
+00:06:39,384 --> 00:06:41,381
 Now you try one from the book.
 
 121
-00:06:41,542 --> 00:06:42,662
-Kodiak Corp.
+00:06:41,701 --> 00:06:46,819
+Panda Industries has four duties to
+clean up or take something down,
 
 122
-00:06:42,662 --> 00:06:46,318
-opens a facility that it'll
-have to dismantle in 10 years,
+00:06:46,819 --> 00:06:49,061
+and three of them are AROs.
 
 123
-00:06:46,318 --> 00:06:49,382
-and they give you the
-present value factor.
+00:06:49,061 --> 00:06:50,821
+Find the one that isn't.
 
 124
-00:06:49,542 --> 00:06:54,422
-They want Year 1's total, so remember
-that there are two expenses.
+00:06:50,821 --> 00:06:53,221
+Ask where each duty comes from.
 
 125
-00:06:54,582 --> 00:06:57,037
+00:06:53,221 --> 00:06:55,591
 Stop the video here, and work it out.
 
 126
-00:07:05,737 --> 00:07:07,889
-Start with the present value.
+00:07:04,291 --> 00:07:08,131
+All four are legal duties,
+so that won't help you.
 
 127
-00:07:07,889 --> 00:07:14,769
-$800,000 times the factor is $370,554.
+00:07:08,371 --> 00:07:10,691
+Look at where each one comes from.
 
 128
-00:07:14,769 --> 00:07:19,489
-That's the liability, and it's
-also what gets added to the asset.
+00:07:10,691 --> 00:07:15,011
+An ARO comes from using an asset
+the way it's meant to be used.
 
 129
-00:07:19,489 --> 00:07:21,249
-Now the two expenses.
+00:07:15,011 --> 00:07:19,091
+A landfill fills up, and its permit
+says that it has to be capped.
 
 130
-00:07:21,249 --> 00:07:27,369
-Accretion is 8% of the liability, $29,644.
+00:07:19,091 --> 00:07:20,691
+That's normal use.
 
 131
-00:07:27,369 --> 00:07:34,449
-Depreciation is the asset retirement
-cost over 10 years, $37,055.
+00:07:20,691 --> 00:07:24,371
+But a tank that leaks solvent
+is something going wrong.
 
 132
-00:07:34,449 --> 00:07:38,769
-Together, $66,699.
+00:07:24,371 --> 00:07:25,571
+That's the one.
 
 133
-00:07:38,769 --> 00:07:42,009
-The $4,000,000 is there to distract you.
+00:07:25,571 --> 00:07:28,274
+A nuclear plant reaches
+the end of its license,
 
 134
-00:07:42,009 --> 00:07:45,809
-It has its own depreciation,
-and they didn't ask for that.
+00:07:28,274 --> 00:07:30,371
+and the law says to take it down.
 
 135
-00:07:45,809 --> 00:07:47,569
-Now the wrong answers.
+00:07:30,371 --> 00:07:31,651
+Normal use.
 
 136
-00:07:47,569 --> 00:07:52,369
-$29,644 is the accretion by itself.
+00:07:31,651 --> 00:07:34,851
+And a lease ends, so
+the platform has to go.
 
 137
-00:07:52,369 --> 00:07:57,142
-$37,055 is the depreciation by itself.
+00:07:34,851 --> 00:07:39,011
+A contract can create the duty,
+too, and it's still normal use.
 
 138
-00:07:57,142 --> 00:08:02,984
-And $80,000 just divides $800,000
-by 10, and never discounts it.
+00:07:39,171 --> 00:07:40,931
+So why does it matter?
 
 139
-00:08:03,684 --> 00:08:08,082
+00:07:40,931 --> 00:07:43,985
+For an ARO, Panda adds
+the cost to the asset,
+
+140
+00:07:43,985 --> 00:07:47,571
+and it turns into expense
+over the asset's life.
+
+141
+00:07:47,571 --> 00:07:50,771
+The cost of a cleanup
+never goes on an asset.
+
+142
+00:07:50,771 --> 00:07:54,983
+It's an expense, as soon as it's
+probable and Panda can estimate it.
+
+143
+00:07:55,683 --> 00:08:00,081
 So the end of an asset's life goes
 on the books at the start of it.
 
-140
-00:08:08,082 --> 00:08:10,823
+144
+00:08:00,081 --> 00:08:02,822
 The full chapter is free on cpabear.com,
 
-141
-00:08:10,823 --> 00:08:15,571
+145
+00:08:02,822 --> 00:08:07,570
 along with practice questions and a
 simulation that takes one ARO from
 
-142
-00:08:15,571 --> 00:08:17,282
+146
+00:08:07,570 --> 00:08:09,281
 day one to settlement.
 
-143
-00:08:17,282 --> 00:08:22,162
+147
+00:08:09,281 --> 00:08:14,161
 In the next video, somebody sues,
 and nobody knows who'll win.
 
-144
-00:08:22,162 --> 00:08:25,493
+148
+00:08:14,161 --> 00:08:17,492
 You'll see when that's a
 liability, when it's a note,
 
-145
-00:08:25,493 --> 00:08:27,522
+149
+00:08:17,492 --> 00:08:19,521
 and when it's nothing at all.
 
-146
-00:08:27,522 --> 00:08:28,616
+150
+00:08:19,521 --> 00:08:20,615
 See you there.

@@ -527,117 +527,170 @@ even the setup that you capitalized,
 because it follows the fees.
 
 119
-00:06:32,199 --> 00:06:34,246
+00:06:32,199 --> 00:06:34,039
 Now try one from the book.
 
 120
-00:06:34,246 --> 00:06:38,871
-Polar Co. rents software that
-runs on the vendor's servers,
+00:06:34,279 --> 00:06:36,957
+Grizzly Inc. pays by the year for software
 
 121
-00:06:38,871 --> 00:06:40,646
-and it has five costs.
+00:06:36,957 --> 00:06:39,479
+that runs on the vendor's computers.
 
 122
-00:06:40,646 --> 00:06:43,446
-Think about which stage
-each one belongs to.
+00:06:39,479 --> 00:06:42,919
+Is that a service, or
+did it get the software?
 
 123
-00:06:43,446 --> 00:06:45,834
-Stop the video here, and work it out.
+00:06:43,159 --> 00:06:45,430
+Check what the contract
+says against the two
 
 124
-00:06:54,534 --> 00:06:59,334
-Polar has no right to take the
-software, so this is a service.
+00:06:45,430 --> 00:06:47,879
+questions from the start of this video.
 
 125
-00:06:59,494 --> 00:07:01,894
-Now go through the costs in order.
+00:06:47,879 --> 00:06:50,486
+Stop the video here, and work it out.
 
 126
-00:07:01,894 --> 00:07:06,534
-Comparing vendors comes before
-the choice, so it's an expense.
+00:06:59,186 --> 00:07:01,076
+Ask the two questions.
 
 127
-00:07:06,534 --> 00:07:12,294
-Configuring and integrating is
-building, so capitalize $60,000.
+00:07:01,236 --> 00:07:05,956
+Can Grizzly take the software, at
+any time, without a big penalty?
 
 128
-00:07:12,294 --> 00:07:14,134
-Testing is building too.
+00:07:05,956 --> 00:07:08,036
+The contract says that it can.
 
 129
-00:07:14,134 --> 00:07:16,374
-That's $18,000.
+00:07:08,036 --> 00:07:11,636
+And could it really run the
+software somewhere else?
 
 130
-00:07:16,374 --> 00:07:19,894
-Training gets the people
-ready, so it's an expense.
+00:07:11,636 --> 00:07:15,156
+Yes, on its own servers,
+or with another company.
 
 131
-00:07:19,894 --> 00:07:22,854
-And the hosting fees pay
-for the service itself.
+00:07:15,396 --> 00:07:18,556
+A no to the first one
+would make this a service,
 
 132
-00:07:22,854 --> 00:07:25,414
-They're an expense as Polar uses it.
+00:07:18,556 --> 00:07:20,756
+and so would a no to the second.
 
 133
-00:07:25,414 --> 00:07:29,014
-So the answer is $78,000.
+00:07:20,756 --> 00:07:25,796
+But both answers are yes, so
+Grizzly has a software license.
 
 134
-00:07:29,254 --> 00:07:30,694
-Now the wrong ones.
+00:07:26,036 --> 00:07:27,556
+Now the choices.
 
 135
-00:07:30,854 --> 00:07:34,054
-$87,000 adds the training.
+00:07:27,556 --> 00:07:31,636
+The first one is what you'd say
+about Vendor B, back at the start.
 
 136
-00:07:34,054 --> 00:07:37,654
-$93,000 adds the search for a vendor.
+00:07:31,636 --> 00:07:34,916
+The yearly fee makes this
+look like the same deal.
 
 137
-00:07:37,654 --> 00:07:42,097
-And $114,000 adds a year of fees.
+00:07:34,916 --> 00:07:37,476
+But how you pay doesn't decide it.
 
 138
-00:07:42,797 --> 00:07:47,837
+00:07:37,476 --> 00:07:39,716
+What you can take does.
+
+139
+00:07:39,716 --> 00:07:41,796
+The second one is the answer.
+
+140
+00:07:41,796 --> 00:07:44,046
+Grizzly treats the license just like
+
+141
+00:07:44,046 --> 00:07:46,396
+software that it bought to use itself.
+
+142
+00:07:46,396 --> 00:07:48,676
+It's an intangible asset.
+
+143
+00:07:48,676 --> 00:07:50,704
+The lease is there to tempt you,
+
+144
+00:07:50,704 --> 00:07:53,756
+because Grizzly pays every
+year to use something.
+
+145
+00:07:53,756 --> 00:07:57,156
+But the lease rules don't
+cover a license like this one.
+
+146
+00:07:57,156 --> 00:07:59,796
+And the last one is wrong twice.
+
+147
+00:07:59,796 --> 00:08:02,036
+It isn't a service contract.
+
+148
+00:08:02,036 --> 00:08:05,956
+And even if it were, the yearly
+fees would be an expense.
+
+149
+00:08:05,956 --> 00:08:08,479
+Only the setup would be a prepaid.
+
+150
+00:08:09,179 --> 00:08:14,219
 That's software, bought and rented,
 and it's the end of this unit.
 
-139
-00:07:47,837 --> 00:07:52,394
+151
+00:08:14,219 --> 00:08:18,776
 The full chapter is free on cpabear.com,
 along with practice questions,
 
-140
-00:07:52,394 --> 00:07:56,444
+152
+00:08:18,776 --> 00:08:22,826
 and a simulation with a patent,
 a system that a company bought,
 
-141
-00:07:56,444 --> 00:07:58,317
+153
+00:08:22,826 --> 00:08:24,699
 and one that it rents.
 
-142
-00:07:58,317 --> 00:08:02,364
+154
+00:08:24,699 --> 00:08:28,746
 In the next video, we'll cross to
 the other side of the balance sheet,
 
-143
-00:08:02,364 --> 00:08:05,757
+155
+00:08:28,746 --> 00:08:32,139
 and look at what a company
 owes before any bill arrives.
 
-144
-00:08:05,757 --> 00:08:06,808
+156
+00:08:32,139 --> 00:08:33,190
 See you there.

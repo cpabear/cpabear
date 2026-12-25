@@ -547,126 +547,159 @@ Not the price, not OCI, and not dividends.
 Everything else does.
 
 124
-00:07:21,315 --> 00:07:23,155
+00:07:21,315 --> 00:07:23,153
 Now try one from the book.
 
 125
-00:07:23,395 --> 00:07:27,604
-Grizzly Inc. pays more than
-book value for 25% of Kodiak,
+00:07:23,393 --> 00:07:26,172
+Grizzly Inc. owns 25% of Kodiak,
 
 126
-00:07:27,604 --> 00:07:30,835
-and part of the extra is for equipment.
+00:07:26,172 --> 00:07:30,193
+and four things happen
+at Kodiak in Year 2.
 
 127
-00:07:30,995 --> 00:07:36,115
-Read carefully what they ask for:
-the income, not the investment.
+00:07:30,433 --> 00:07:35,233
+You want two amounts, one for
+net income and one for OCI.
 
 128
-00:07:36,355 --> 00:07:38,880
-Stop the video here, and work it out.
+00:07:35,393 --> 00:07:40,513
+For each fact, ask which of the two
+it goes in, if it goes in either one.
 
 129
-00:07:47,580 --> 00:07:50,380
-Start with Grizzly's share of net income.
+00:07:40,753 --> 00:07:43,125
+Stop the video here, and work it out.
 
 130
-00:07:50,380 --> 00:07:56,380
-25% of $500,000 is $125,000.
+00:07:51,825 --> 00:07:53,803
+Take the facts one at a time.
 
 131
-00:07:56,380 --> 00:07:57,900
-Now the equipment.
+00:07:53,803 --> 00:07:57,723
+Kodiak earned $400,000.
 
 132
-00:07:57,900 --> 00:08:01,811
-It was worth $400,000 more than its books,
+00:07:57,723 --> 00:08:03,563
+Grizzly's 25% of that is
+$100,000, and it's income.
 
 133
-00:08:01,811 --> 00:08:06,780
-and Grizzly paid for 25% of
-that, which is $100,000.
+00:08:03,563 --> 00:08:07,883
+Kodiak also has an $80,000 gain in OCI.
 
 134
-00:08:06,780 --> 00:08:10,500
-Over five years, that's $20,000 a year.
+00:08:08,043 --> 00:08:13,643
+Grizzly's share is $20,000, and
+it goes in Grizzly's own OCI.
 
 135
-00:08:10,500 --> 00:08:15,020
-So its equity in earnings is $105,000.
+00:08:13,643 --> 00:08:20,363
+Kodiak paid $100,000 of dividends,
+and $25,000 of that came to Grizzly.
 
 136
-00:08:15,020 --> 00:08:19,340
-The rest of the extra is goodwill,
-and it doesn't touch income.
+00:08:20,363 --> 00:08:23,403
+But that's just taking
+money out of the account.
 
 137
-00:08:19,340 --> 00:08:23,100
-Neither does the $980,000 fair value.
+00:08:23,403 --> 00:08:27,003
+It isn't income, and it isn't OCI.
 
 138
-00:08:23,100 --> 00:08:25,060
-Now the wrong answers.
+00:08:27,163 --> 00:08:32,603
+And the fair value of the stake,
+$1.5 million, isn't used at all.
 
 139
-00:08:25,060 --> 00:08:29,063
-$45,000 takes a fifth
-of the whole $400,000,
+00:08:32,603 --> 00:08:36,043
+The equity method doesn't
+follow the stock price.
 
 140
-00:08:29,063 --> 00:08:32,660
-but Grizzly bought only a quarter of it.
+00:08:36,043 --> 00:08:41,083
+So Grizzly reports $100,000 and $20,000.
 
 141
-00:08:32,660 --> 00:08:38,220
-$55,000 subtracts Grizzly's $50,000
-share of the dividends, too.
+00:08:41,563 --> 00:08:43,323
+Now the wrong answers.
 
 142
-00:08:38,220 --> 00:08:41,380
-That comes off the
-investment, not the income.
+00:08:43,563 --> 00:08:47,563
+$75,000 takes the
+dividends off the income.
 
 143
-00:08:41,380 --> 00:08:46,135
-And $125,000 forgets the
-equipment altogether.
+00:08:47,563 --> 00:08:49,803
+They come off the investment instead.
 
 144
-00:08:46,835 --> 00:08:52,107
+00:08:49,963 --> 00:08:52,345
+The second one has the income right,
+
+145
+00:08:52,345 --> 00:08:55,563
+but it leaves out Grizzly's
+share of the OCI.
+
+146
+00:08:55,563 --> 00:08:57,883
+The third one is the answer.
+
+147
+00:08:57,883 --> 00:09:01,549
+And $120,000 adds the two shares together,
+
+148
+00:09:01,549 --> 00:09:04,443
+and puts them both in net income.
+
+149
+00:09:04,443 --> 00:09:08,523
+The total is right for the investment
+account, before the dividends.
+
+150
+00:09:08,523 --> 00:09:13,483
+But a gain in Kodiak's OCI stays
+in OCI when it gets to Grizzly.
+
+151
+00:09:14,183 --> 00:09:19,456
 That's the equity method, and it
 leaves one stop on our map: control.
 
-145
-00:08:52,267 --> 00:08:55,627
+152
+00:09:19,616 --> 00:09:22,976
 That one gets its own
 videos, later in the series.
 
-146
-00:08:55,627 --> 00:09:00,243
+153
+00:09:22,976 --> 00:09:27,591
 The full chapter is free on cpabear.com,
 along with practice questions,
 
-147
-00:09:00,243 --> 00:09:03,961
+154
+00:09:27,591 --> 00:09:31,309
 and a simulation where somebody
 has drafted this account,
 
-148
-00:09:03,961 --> 00:09:05,947
+155
+00:09:31,309 --> 00:09:33,296
 and you find the mistakes.
 
-149
-00:09:05,947 --> 00:09:10,498
+156
+00:09:33,296 --> 00:09:37,846
 In the next video, we'll move on to
 things you can own but can't touch,
 
-150
-00:09:10,498 --> 00:09:12,507
+157
+00:09:37,846 --> 00:09:39,856
 like patents and trademarks.
 
-151
-00:09:12,507 --> 00:09:13,567
+158
+00:09:39,856 --> 00:09:40,915
 See you there.

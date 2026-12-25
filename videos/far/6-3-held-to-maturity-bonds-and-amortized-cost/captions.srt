@@ -551,126 +551,158 @@ And the fair value?
 For held to maturity, you don't use it.
 
 123
-00:07:21,700 --> 00:07:24,011
-Now you try one from the book.
+00:07:21,700 --> 00:07:25,860
+Now you try one from the book,
+and there's no math in it.
 
 124
-00:07:24,011 --> 00:07:26,664
-Polar Co. pays a premium for some bonds,
+00:07:25,860 --> 00:07:28,090
+Panda Industries sells one of its
 
 125
-00:07:26,664 --> 00:07:29,531
-and it's going to hold them to maturity.
+00:07:28,090 --> 00:07:31,060
+held-to-maturity bonds three years early.
 
 126
-00:07:29,531 --> 00:07:32,187
-You need the interest income for Year 2,
+00:07:31,060 --> 00:07:34,142
+Remember the promise that
+the whole method rests on,
 
 127
-00:07:32,187 --> 00:07:35,291
-so you'll have to get
-through Year 1 first.
+00:07:34,142 --> 00:07:36,980
+and look for a reason
+that doesn't break it.
 
 128
-00:07:35,291 --> 00:07:37,849
+00:07:36,980 --> 00:07:39,427
 Stop the video here, and work it out.
 
 129
-00:07:46,549 --> 00:07:50,989
-Start with the price, $208,200.
+00:07:48,127 --> 00:07:51,209
+For each reason, ask what changed.
 
 130
-00:07:50,989 --> 00:07:57,509
-Year 1's income is 7% of that, $14,574.
+00:07:51,209 --> 00:07:54,129
+Say that Panda sells to
+pay for a new plant.
 
 131
-00:07:57,509 --> 00:08:03,509
-The cash is 8% of $200,000,
-which is $16,000.
+00:07:54,129 --> 00:07:55,449
+The bond is fine.
 
 132
-00:08:03,509 --> 00:08:07,449
-Polar collects $1,426 more than it earns,
+00:07:55,449 --> 00:07:57,769
+It's Panda that needs the cash.
 
 133
-00:08:07,449 --> 00:08:11,509
-so that much of the premium is used up.
+00:07:57,769 --> 00:08:01,929
+So if it sells one bond for that,
+why wouldn't it sell the others?
 
 134
-00:08:11,509 --> 00:08:13,829
-It's a premium, so subtract it.
+00:08:01,929 --> 00:08:03,929
+Now they're all in doubt.
 
 135
-00:08:13,989 --> 00:08:19,149
-Year 2 starts at $206,774.
+00:08:03,929 --> 00:08:07,329
+Next, interest rates drop,
+and the price goes up.
 
 136
-00:08:19,149 --> 00:08:25,669
-7% of that is $14,474,
-and that's the answer.
+00:08:07,329 --> 00:08:09,049
+Panda takes the gain.
 
 137
-00:08:25,669 --> 00:08:31,909
-The $205,000 fair value is there to
-tempt you, and you don't need it.
+00:08:09,049 --> 00:08:11,649
+But it said that the price didn't matter.
 
 138
-00:08:32,149 --> 00:08:33,989
-Now the wrong answers.
+00:08:11,649 --> 00:08:15,129
+Or some other bond pays
+more, so Panda swaps.
 
 139
-00:08:34,149 --> 00:08:39,029
-$14,574 is the income for Year 1.
+00:08:15,129 --> 00:08:17,529
+It could do that with any of its bonds.
 
 140
-00:08:39,029 --> 00:08:42,229
-It's the right math, one year too early.
+00:08:17,529 --> 00:08:19,769
+The last one isn't like the rest.
 
 141
-00:08:42,229 --> 00:08:44,869
-$16,000 is the cash.
+00:08:19,769 --> 00:08:23,209
+The company that owes the
+money is in serious trouble.
 
 142
-00:08:44,869 --> 00:08:52,816
-And $17,526 takes Year 2's premium
-of $1,526, and adds it to the cash,
+00:08:23,209 --> 00:08:27,849
+Panda did mean to hold the bond,
+but it's not the same bond anymore.
 
 143
-00:08:52,816 --> 00:08:56,014
-as if it were a discount.
+00:08:27,849 --> 00:08:30,409
+So its other bonds stay where they are.
 
 144
-00:08:56,714 --> 00:08:59,594
+00:08:30,409 --> 00:08:35,249
+That's the answer, a significant decline
+in the issuer's creditworthiness.
+
+145
+00:08:35,249 --> 00:08:39,179
+A company that may need the cash
+should have called its bonds available
+
+146
+00:08:39,179 --> 00:08:40,529
+for sale from the start.
+
+147
+00:08:40,529 --> 00:08:43,769
+Selling because the price
+is up breaks the promise.
+
+148
+00:08:43,769 --> 00:08:46,089
+And so does selling for a better yield.
+
+149
+00:08:46,089 --> 00:08:51,082
+You could say all three of those about
+almost any bond, on almost any day.
+
+150
+00:08:51,782 --> 00:08:54,662
 That's the last of the
 three plans for a bond.
 
-145
-00:08:59,594 --> 00:09:03,905
+151
+00:08:54,662 --> 00:08:58,973
 The full chapter is free on cpabear.com,
 along with practice questions,
 
-146
-00:09:03,905 --> 00:09:06,839
+152
+00:08:58,973 --> 00:09:01,907
 and a simulation where
 you build a schedule like
 
-147
-00:09:06,839 --> 00:09:09,514
+153
+00:09:01,907 --> 00:09:04,582
 this one from a broker's confirmation.
 
-148
-00:09:09,674 --> 00:09:12,474
+154
+00:09:04,742 --> 00:09:07,542
 In the next video, we'll turn to stock.
 
-149
-00:09:12,474 --> 00:09:15,652
+155
+00:09:07,542 --> 00:09:10,720
 It has no maturity date,
 so the price counts,
 
-150
-00:09:15,652 --> 00:09:19,034
+156
+00:09:10,720 --> 00:09:14,102
 and sometimes there's no price to look up.
 
-151
-00:09:19,034 --> 00:09:20,087
+157
+00:09:14,102 --> 00:09:15,155
 See you there.

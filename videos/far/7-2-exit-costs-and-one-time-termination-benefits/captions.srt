@@ -466,121 +466,124 @@ That's $245,000 out of a $500,000 plan.
 The other $255,000 waits for Year 2.
 
 105
-00:05:50,772 --> 00:05:53,172
+00:05:50,772 --> 00:05:52,765
 Now you try one from the book.
 
 106
-00:05:53,172 --> 00:05:55,772
-Bear Co. is closing a plant, too.
+00:05:52,765 --> 00:05:55,485
+This time, there's nothing to compute.
 
 107
-00:05:55,772 --> 00:06:00,001
-There are termination benefits,
-a contract, and a move,
+00:05:55,485 --> 00:05:59,565
+A company has four costs or
+payments around year-end,
 
 108
-00:06:00,001 --> 00:06:03,292
-and you need the liability at December 31.
+00:05:59,565 --> 00:06:02,365
+and only one of them is a liability.
 
 109
-00:06:03,292 --> 00:06:07,412
-Write down the date when each one
-is incurred, and then add up.
+00:06:02,365 --> 00:06:05,725
+For each one, ask what's already happened.
 
 110
-00:06:07,412 --> 00:06:09,804
+00:06:05,725 --> 00:06:08,185
 Stop the video here, and work it out.
 
 111
-00:06:18,504 --> 00:06:20,184
-Start with the workers.
+00:06:16,885 --> 00:06:19,576
+Ask the same thing about all four.
 
 112
-00:06:20,184 --> 00:06:23,984
-They have to stay from
-November 1 to April 30.
+00:06:19,576 --> 00:06:22,136
+What's happened by December 31?
 
 113
-00:06:23,984 --> 00:06:29,144
-That's six months, well past
-the 60 days, so spread it.
+00:06:22,296 --> 00:06:25,496
+The first one is the plant
+that opened this video.
 
 114
-00:06:29,144 --> 00:06:31,384
-Two months are done by year-end.
+00:06:25,496 --> 00:06:29,330
+The board approved a plan, but
+nobody's told the workers,
 
 115
-00:06:31,384 --> 00:06:36,584
-Two sixths of $600,000 is $200,000.
+00:06:29,330 --> 00:06:31,896
+and nobody's canceled a contract.
 
 116
-00:06:36,744 --> 00:06:39,723
-Bear canceled the contract on December 20,
+00:06:31,896 --> 00:06:36,136
+So it's only an intention,
+and Polar owes nothing.
 
 117
-00:06:39,723 --> 00:06:44,904
-so the $40,000 penalty is owed now,
-even though it's paid in January.
+00:06:36,296 --> 00:06:41,176
+Polar expects to overhaul its
+trucks, but that work is in Year 2.
 
 118
-00:06:45,064 --> 00:06:48,424
-The move isn't until May, so it's zero.
+00:06:41,176 --> 00:06:44,696
+It could sell the trucks
+instead, and never pay for it.
 
 119
-00:06:48,424 --> 00:06:52,344
-The total is $240,000.
+00:06:44,696 --> 00:06:49,211
+The manager has signed a contract,
+but the salary is for work in Year 2,
 
 120
-00:06:52,344 --> 00:06:54,184
-Now look at the wrong ones.
+00:06:49,211 --> 00:06:51,336
+and none of it's been done.
 
 121
-00:06:54,184 --> 00:06:57,464
-$200,000 forgets the contract.
+00:06:51,336 --> 00:06:53,096
+That leaves the cash.
 
 122
-00:06:57,464 --> 00:07:01,064
-$290,000 adds the move.
+00:06:53,096 --> 00:06:57,256
+Customers paid in December, and
+they don't have their scooters yet.
 
 123
-00:07:01,064 --> 00:07:06,984
-And $640,000 records all of the workers'
-money on the day they were told.
+00:06:57,256 --> 00:07:00,696
+Polar has to deliver them,
+or give the money back.
 
 124
-00:07:06,984 --> 00:07:09,838
-That's only right if
-they don't have to stay.
+00:07:00,696 --> 00:07:06,162
+So it has a liability on December 31,
+and it's called unearned revenue.
 
 125
-00:07:10,538 --> 00:07:13,418
+00:07:06,862 --> 00:07:09,742
 So don't look for the day the board voted.
 
 126
-00:07:13,418 --> 00:07:16,458
+00:07:09,742 --> 00:07:12,782
 Look for the day each cost was incurred.
 
 127
-00:07:16,458 --> 00:07:19,224
+00:07:12,782 --> 00:07:15,547
 The full chapter is free on cpabear.com,
 
 128
-00:07:19,224 --> 00:07:21,652
+00:07:15,547 --> 00:07:17,976
 along with practice questions and a
 
 129
-00:07:21,652 --> 00:07:24,698
+00:07:17,976 --> 00:07:21,022
 simulation that includes a plant closure.
 
 130
-00:07:24,698 --> 00:07:29,143
+00:07:21,022 --> 00:07:25,466
 In the next video, a company has to
 take something apart years from now,
 
 131
-00:07:29,143 --> 00:07:31,818
+00:07:25,466 --> 00:07:28,142
 and it puts the cost on the books today.
 
 132
-00:07:31,818 --> 00:07:32,892
+00:07:28,142 --> 00:07:29,215
 See you there.

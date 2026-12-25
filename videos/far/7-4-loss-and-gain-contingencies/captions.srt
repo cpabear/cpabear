@@ -576,123 +576,131 @@ Nothing.
 It hasn't happened.
 
 131
-00:07:27,165 --> 00:07:29,405
+00:07:27,165 --> 00:07:29,222
 Now you try one from the book.
 
 132
-00:07:29,405 --> 00:07:32,045
-Bear Co. has two lawsuits.
+00:07:29,462 --> 00:07:31,254
+Bear Co. has four lawsuits,
 
 133
-00:07:32,045 --> 00:07:35,676
-You'll get what the plaintiff
-wants, what the lawyer thinks,
+00:07:31,254 --> 00:07:35,622
+and the question tells you what
+its lawyer thinks of each one.
 
 134
-00:07:35,676 --> 00:07:37,645
-and a range for each one.
+00:07:35,782 --> 00:07:40,502
+Put every suit through the two tests,
+and find the one that passes both.
 
 135
-00:07:37,645 --> 00:07:42,125
-Decide where each suit goes first,
-and only then pick a number.
-
-136
-00:07:42,125 --> 00:07:44,489
+00:07:40,662 --> 00:07:43,201
 Stop the video here, and work it out.
 
+136
+00:07:51,901 --> 00:07:53,777
+Take them one at a time.
+
 137
-00:07:53,189 --> 00:07:54,681
-Take the first suit.
+00:07:53,777 --> 00:07:57,057
+For the first suit, a loss is probable.
 
 138
-00:07:54,681 --> 00:07:59,481
-It's probable, and there's a
-range, with no best number in it.
+00:07:57,057 --> 00:08:00,617
+There's a range, and a range
+counts as an estimate.
 
 139
-00:07:59,481 --> 00:08:03,321
-So accrue the low end, $300,000.
+00:08:00,617 --> 00:08:02,817
+So it passes both tests.
 
 140
-00:08:03,321 --> 00:08:06,441
-The second suit is only
-reasonably possible,
+00:08:02,817 --> 00:08:09,191
+There's no best number in it, so
+Bear accrues the low end, $80,000,
 
 141
-00:08:06,441 --> 00:08:08,881
-so nothing gets recorded for it.
+00:08:09,191 --> 00:08:12,817
+and discloses up to $120,000 more.
 
 142
-00:08:08,881 --> 00:08:11,961
-The liability is $300,000.
+00:08:12,817 --> 00:08:15,177
+The second suit has a good estimate,
 
 143
-00:08:12,361 --> 00:08:18,095
-In the notes, Bear says the first
-suit could cost up to $600,000 more,
+00:08:15,177 --> 00:08:18,177
+but the loss is only reasonably possible.
 
 144
-00:08:18,095 --> 00:08:21,001
-and gives the range for the second.
+00:08:18,177 --> 00:08:20,097
+It fails the first test.
 
 145
-00:08:21,001 --> 00:08:22,921
-Now the wrong answers.
+00:08:20,097 --> 00:08:23,137
+So Bear discloses it, and records nothing.
 
 146
-00:08:22,921 --> 00:08:27,321
-$400,000 adds the low
-end of the second suit.
+00:08:23,457 --> 00:08:28,302
+In the third, the loss is probable,
+but nobody can put a number on it,
 
 147
-00:08:27,321 --> 00:08:31,321
-$600,000 is the middle of the first range.
+00:08:28,302 --> 00:08:30,577
+so it fails the second test.
 
 148
-00:08:31,321 --> 00:08:34,441
-$900,000 is the top of it.
+00:08:30,577 --> 00:08:34,257
+Bear discloses that one, too,
+and says there's no estimate.
 
 149
-00:08:34,441 --> 00:08:38,987
-And the $1,500,000 the plaintiff
-wants isn't even a choice,
+00:08:34,417 --> 00:08:36,577
+And the fourth is remote.
 
 150
-00:08:38,987 --> 00:08:41,584
-because it's not an estimate.
+00:08:36,577 --> 00:08:39,731
+The $2,000,000 is only
+what the plaintiff wants,
 
 151
-00:08:42,284 --> 00:08:47,557
+00:08:39,731 --> 00:08:42,257
+so don't let the size of it worry you.
+
+152
+00:08:42,257 --> 00:08:44,762
+Usually, Bear doesn't even disclose it.
+
+153
+00:08:45,462 --> 00:08:50,735
 So with a loss, ask how
 likely, and then ask how much.
 
-152
-00:08:47,557 --> 00:08:49,957
+154
+00:08:50,735 --> 00:08:53,135
 With a gain, wait.
 
-153
-00:08:49,957 --> 00:08:52,779
+155
+00:08:53,135 --> 00:08:55,957
 The full chapter is free on cpabear.com,
 
-154
-00:08:52,779 --> 00:08:55,917
+156
+00:08:55,957 --> 00:08:59,095
 along with practice
 questions on all of this.
 
-155
-00:08:55,917 --> 00:08:58,846
+157
+00:08:59,095 --> 00:09:02,024
 In the next video, we'll look at promises:
 
-156
-00:08:58,846 --> 00:09:01,230
+158
+00:09:02,024 --> 00:09:04,408
 the ones you usually don't record,
 
-157
-00:09:01,230 --> 00:09:05,397
+159
+00:09:04,408 --> 00:09:08,575
 and the ones you record even
 when you'll probably never pay.
 
-158
-00:09:05,397 --> 00:09:06,427
+160
+00:09:08,575 --> 00:09:09,605
 See you there.
