@@ -39,7 +39,7 @@ shot exam-view.png
 list numbers
 - @exh Two exhibits ;; A policies manual and an email
 - @task The draft ;; Notes 1 and 9
-- @pass A passage to check
+- @pass A passage to check ;; Underlined in the draft
 [full]
 small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
 --- @close
@@ -57,8 +57,8 @@ Here it is, in our practice exam view. It's linked below the video. [exh] There 
 ```screen
 # Ask two questions about every passage
 flow
-- @q1 Does it belong in this note? | No > @q1n Delete it
-- @q2 Is it right? ;; Check the exhibit, then the rule | No > @q2n Replace it
+- @q1 Does it belong in this note? | @q1n No > Delete it
+- @q2 Is it right? ;; Check the exhibit, then the rule | @q2n No > Replace it
 - (end) @q3 Keep the original text
 --- @where
 # Each note has its own exhibit
@@ -66,10 +66,10 @@ table Note | What it is for | Check it against
 - @n1 1. Policies | How the numbers were prepared | Policies manual
 - @n9 9. Related parties | Dealings with insiders | Controller's email
 doc From the email
-- @har ~~@harx Harlan Farms, an unrelated grower, supplied 45% of the tomatoes~~
+- @har ~~@harx Harlan Farms, ==@unr an unrelated grower,== supplied 45% of the tomatoes~~
 ```
 
-Read the whole draft first, both notes, before you change a word. Then ask two questions about each passage. [q1] Does it belong in this note? [q1n] If it doesn't, delete it, even if it's true. [q2] Is it right? Check it against the exhibit, and against the rule you learned. [q2n] If it isn't, replace it. [q3] And if it passes both, keep it. [where] The two notes have different jobs. [n1] Note 1 tells readers how the numbers were prepared, so the policies manual is where you check it. [n9] Note 9 tells readers about dealings with insiders, and for that, you need the email. [har] The email also has a farm that supplied 45% of the tomatoes. That's a lot of tomatoes. But doing a lot of business with somebody doesn't make them a related party. It might be a concentration, which is a different disclosure, [harx] and none of the ten passages is about it. So let it go.
+Read the whole draft first, both notes, before you change a word. Then ask two questions about each passage. [q1] Does it belong in this note? [q1n] If it doesn't, delete it, even if it's true. [q2] Is it right? Check it against the exhibit, and against the rule you learned. [q2n] If it isn't, replace it. [q3] And if it passes both, keep it. [where] The two notes have different jobs. [n1] Note 1 tells readers how the numbers were prepared, so the policies manual is where you check it. [n9] Note 9 tells readers about dealings with insiders, and for that, you need the email. [har] The email also has a farm that supplied 45% of the tomatoes. That's a lot of tomatoes. But doing a lot of business with somebody [unr] doesn't make them a related party. It might be a concentration, which is a different disclosure, [harx] and none of the ten passages is about it. So let it go.
 
 ## Your turn first (try)
 
@@ -132,7 +132,8 @@ table How the inventory is costed | Measured at the lower of
 - @fifo FIFO or average cost | Cost and **net realizable value**
 - @lifo LIFO or the retail method | Cost and **market**
 doc Note 1: inventories
-- Measured at the lower of cost and ~~@cut market~~ ==@new net realizable value== (FIFO)
+- ...measured at ~~@cut the lower of cost and market~~, with cost determined by... (FIFO)...
+- @new! ==@new ...the lower of cost and net realizable value...==
 --- @amt
 # True, and still in the wrong place
 doc Note 1: inventories
@@ -163,10 +164,10 @@ list tight
 - (v@r2) On delivery to the customer's distribution center
 [full]
 strip done 1 @tot 3 replaced, 1 deleted, 2 kept
-note @orig Choose [Original text] ;; A review is not a hunt for ten mistakes.
+note @orig Choose [Original text] ;; @dont A review is not a hunt for ten mistakes.
 ```
 
-The last two passages in Note 1 are about property and revenue. [prop] Check property one piece at a time. [p1] The draft says cost, and so does the manual. [p2] Straight-line, over 5 to 30 years. The same. [p3] Land isn't depreciated. The same. [rev] Now revenue. [r1] The draft recognizes it when control transfers, [r2] on delivery to the customer's distribution center. The manual agrees again. [orig] So keep both. You've just changed four passages in a row, so it's tempting to go on fixing things. Don't. If a passage agrees with the exhibit and with the rule, the original text is the answer. [tot] That's Note 1. Three replaced, one deleted, and two kept.
+The last two passages in Note 1 are about property and revenue. [prop] Check property one piece at a time. [p1] The draft says cost, and so does the manual. [p2] Straight-line, over 5 to 30 years. The same. [p3] Land isn't depreciated. The same. [rev] Now revenue. [r1] The draft recognizes it when control transfers, [r2] on delivery to the customer's distribution center. The manual agrees again. [orig] So keep both. You've just changed four passages in a row, so it's tempting to go on fixing things. [dont] Don't. If a passage agrees with the exhibit and with the rule, the original text is the answer. [tot] That's Note 1. Three replaced, one deleted, and two kept.
 
 ## Who counts as related? (related)
 
@@ -174,14 +175,14 @@ The last two passages in Note 1 are about property and revenue. [prop] Check pro
 strip 2
 # Start with who controls whom
 tree
-- @ceo The CEO
+- @ceo ==@both The CEO==
   - @ash Ashgrove ;; Owns 70%
     - @logi Ashgrove Logistics ;; Wholly owned
   - @ced Cedar Hollow ;; Owns 100%
   - @bro Brookfield Kitchens ;; Owns 85%
 ```
 
-Now Note 9. Before you check the passages, sort out who's who. [ceo] The email puts one person in the middle of everything: the CEO, [ash] who owns 70% of Ashgrove. [logi] Ashgrove has a delivery company of its own, Ashgrove Logistics. [ced] The CEO also owns all of Cedar Hollow, the company with the jars, [bro] and 85% of Brookfield Kitchens, a competitor. With the same person on both sides of a deal, you can't assume that the terms are fair. That's why this note exists.
+Now Note 9. Before you check the passages, sort out who's who. [ceo] The email puts one person in the middle of everything: the CEO, [ash] who owns 70% of Ashgrove. [logi] Ashgrove has a delivery company of its own, Ashgrove Logistics. [ced] The CEO also owns all of Cedar Hollow, the company with the jars, [bro] and 85% of Brookfield Kitchens, a competitor. [both] With the same person on both sides of a deal, you can't assume that the terms are fair. That's why this note exists.
 
 ## What was bought, not what was paid (purchases)
 
@@ -194,15 +195,16 @@ list tight
 - @w4 What is owed at year-end
 [right]
 tacct Payable to Cedar Hollow
-- @paid left Paid | 1,712,000
+- (hl@true) @paid left Paid | 1,712,000
 - @inv right Invoiced | 1,860,000
 - @owe right (total) Owed | 148,000
 [full]
 doc Note 9: Cedar Hollow
-- ~~@trap Payments~~ ==@new Purchases== were $1,860,000, and the Company owed $148,000.
+- @w3 ~~@new Payments... were $1,712,000...~~ ~~@trap and no amounts were due...~~
+- @new! ==@new Purchases... were $1,860,000... and the Company owed... $148,000...==
 ```
 
-So what does the note have to say about Cedar Hollow? [w1] What the relationship is, and what the two companies did with each other. The draft has that. [w3] Then the dollar amount, [w4] and what's still owed at the end of the year. The draft gets both of those wrong. [inv] Cedar Hollow sent invoices for $1,860,000. That's what Ashgrove bought. [paid] It paid $1,712,000. [owe] So it still owes $148,000. The draft says that nothing was due, [trap] and it reports the payments. They really were $1,712,000, and that's what makes this a good trap. The number is true, but it isn't the one that the note needs. [new] Put in what Ashgrove bought, and what it still owes.
+So what does the note have to say about Cedar Hollow? [w1] What the relationship is, and what the two companies did with each other. The draft has that. [w3] Then the dollar amount, [w4] and what's still owed at the end of the year. The draft gets both of those wrong. [inv] Cedar Hollow sent invoices for $1,860,000. That's what Ashgrove bought. [paid] It paid $1,712,000. [owe] So it still owes $148,000. [trap] The draft says that nothing was due, and it reports the payments. [true] They really were $1,712,000, and that's what makes this a good trap. The number is true, but it isn't the one that the note needs. [new] Put in what Ashgrove bought, and what it still owes.
 
 ## Two sentences to cut (cuts)
 
@@ -275,12 +277,12 @@ table tight The email says | Where it ended up
 - @k1 Bought $1,860,000, and owed $148,000 | Note 9
 - @k3 Paid $1,712,000 | @k3b Left out, but it ties
 - @k4 No one compared the prices | The sentence is gone
-- @k5 The CEO controls Brookfield | Note 9
+- (hl@miss) @k5 The CEO controls Brookfield | Note 9
 - @k6 Logistics charged $2,100,000 | Eliminated
 - @k7 Inventory amounts | Note 4
 ```
 
-[a1] So here are all ten. In Note 1, three replaced, one deleted, and two kept. [b1] In Note 9, two replaced, and two deleted. But there's no balance sheet to land on here, so how do you prove it? [turn] Turn it around. You went from the draft to the exhibits. Now go from the exhibits to the draft, and make sure that every fact has a place. [k1] The purchases and the amount owed are in Note 9. [k3] The payments are left out, [k3b] but they tie. $1,860,000, minus $148,000, is $1,712,000. [k4] Nobody compared the prices, and that sentence is gone. [k5] Brookfield is in. [k6] Logistics is eliminated. [k7] The inventory is in Note 4. And the farm, we let go. This is how you catch what's missing. The draft never mentioned Brookfield, and you could read it ten times without noticing.
+[a1] So here are all ten. In Note 1, three replaced, one deleted, and two kept. [b1] In Note 9, two replaced, and two deleted. But there's no balance sheet to land on here, so how do you prove it? [turn] Turn it around. You went from the draft to the exhibits. Now go from the exhibits to the draft, and make sure that every fact has a place. [k1] The purchases and the amount owed are in Note 9. [k3] The payments are left out, [k3b] but they tie. $1,860,000, minus $148,000, is $1,712,000. [k4] Nobody compared the prices, and that sentence is gone. [k5] Brookfield is in. [k6] Logistics is eliminated. [k7] The inventory is in Note 4. And the farm, we let go. This is how you catch what's missing. [miss] The draft never mentioned Brookfield, and you could read it ten times without noticing.
 
 ## The habits to keep (recap)
 

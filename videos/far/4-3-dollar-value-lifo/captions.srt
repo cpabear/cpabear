@@ -1,0 +1,645 @@
+1
+00:00:00,600 --> 00:00:05,457
+Polar Co. starts the year
+with $300,000 of inventory.
+
+2
+00:00:05,457 --> 00:00:11,743
+On December 31, it counts everything
+again, at that day's prices,
+
+3
+00:00:11,743 --> 00:00:13,537
+and gets $385,000.
+
+4
+00:00:13,537 --> 00:00:16,537
+That's $85,000 more.
+
+5
+00:00:16,537 --> 00:00:20,017
+So does Polar have more goods
+than it did a year ago?
+
+6
+00:00:20,017 --> 00:00:23,697
+Or does it have the same goods,
+and they just cost more?
+
+7
+00:00:23,857 --> 00:00:26,177
+It turns out to be some of each.
+
+8
+00:00:26,177 --> 00:00:29,556
+And under LIFO, you have
+to know how much of each,
+
+9
+00:00:29,556 --> 00:00:32,817
+because only more goods
+can make a new layer.
+
+10
+00:00:32,817 --> 00:00:36,665
+In this video, you'll learn to
+pull the two apart in three steps,
+
+11
+00:00:36,665 --> 00:00:40,854
+and you'll see what happens to the
+layers when inventory shrinks.
+
+12
+00:00:41,554 --> 00:00:44,809
+Let's start small, with one kind of lamp.
+
+13
+00:00:44,809 --> 00:00:49,049
+Polar begins with 500
+lamps that cost $10 each.
+
+14
+00:00:49,049 --> 00:00:50,569
+That's the base layer.
+
+15
+00:00:50,729 --> 00:00:54,009
+In Year 1, it buys more
+lamps than it sells.
+
+16
+00:00:54,169 --> 00:00:57,689
+Under LIFO, the extra
+ones become a new layer,
+
+17
+00:00:57,689 --> 00:01:01,209
+300 lamps at that year's cost, $12.
+
+18
+00:01:01,369 --> 00:01:06,089
+It happens again in Year
+2, with 100 more at $15.
+
+19
+00:01:06,329 --> 00:01:08,942
+Nothing disturbs the layers underneath,
+
+20
+00:01:08,942 --> 00:01:13,129
+so those $10 lamps can sit on
+the balance sheet for years.
+
+21
+00:01:13,369 --> 00:01:16,025
+But when Polar sells more than it buys,
+
+22
+00:01:16,025 --> 00:01:20,489
+it has to dig into the old
+layers, and it starts at the top.
+
+23
+00:01:20,489 --> 00:01:25,049
+Say that in Year 3, it sells
+200 more lamps than it buys.
+
+24
+00:01:25,049 --> 00:01:29,449
+The first 100 come from
+the Year 2 layer, at $15.
+
+25
+00:01:29,449 --> 00:01:33,769
+The next 100 come from
+the Year 1 layer, at $12.
+
+26
+00:01:33,769 --> 00:01:39,449
+So those 200 lamps put only
+$2,700 into cost of goods sold.
+
+27
+00:01:39,449 --> 00:01:44,729
+At today's cost of $20, they
+would have put in $4,000.
+
+28
+00:01:44,729 --> 00:01:47,289
+That's a LIFO liquidation.
+
+29
+00:01:47,289 --> 00:01:50,489
+Old, low costs flow into
+cost of goods sold,
+
+30
+00:01:50,489 --> 00:01:52,581
+and profit looks $1,300 better,
+
+31
+00:01:52,581 --> 00:01:56,249
+even though nothing about
+the business got better.
+
+32
+00:01:56,949 --> 00:01:59,078
+That's fine for one lamp.
+
+33
+00:01:59,078 --> 00:02:01,509
+But Polar sells thousands of products,
+
+34
+00:02:01,509 --> 00:02:04,758
+and it can't keep layers
+for every one of them.
+
+35
+00:02:04,758 --> 00:02:09,558
+So most LIFO companies measure
+their layers in dollars instead.
+
+36
+00:02:09,558 --> 00:02:13,878
+That's dollar-value LIFO, and
+it runs on a price index.
+
+37
+00:02:14,038 --> 00:02:18,758
+The index is 1.00 in the base year,
+when Polar started using the method.
+
+38
+00:02:18,758 --> 00:02:24,118
+By the end of Year 1, it's 1.10,
+because prices are up 10%.
+
+39
+00:02:24,358 --> 00:02:26,198
+So here's step one.
+
+40
+00:02:26,198 --> 00:02:33,398
+Take Polar's $385,000 at year-end
+prices, and divide it by 1.10.
+
+41
+00:02:33,398 --> 00:02:36,518
+You get $350,000.
+
+42
+00:02:36,518 --> 00:02:39,718
+That's what the same goods would
+have cost in the base year.
+
+43
+00:02:39,878 --> 00:02:43,238
+The other $35,000 isn't goods at all.
+
+44
+00:02:43,238 --> 00:02:45,037
+It's only prices.
+
+45
+00:02:45,737 --> 00:02:46,925
+Step two.
+
+46
+00:02:47,085 --> 00:02:53,445
+Polar started with $300,000, and that
+was already in base-year prices.
+
+47
+00:02:53,445 --> 00:02:56,205
+So now you're comparing like with like.
+
+48
+00:02:56,205 --> 00:03:02,325
+$350,000 less $300,000 is $50,000.
+
+49
+00:03:02,325 --> 00:03:05,636
+Those are goods that Polar
+didn't have a year ago,
+
+50
+00:03:05,636 --> 00:03:07,805
+and they're the new layer.
+
+51
+00:03:07,805 --> 00:03:10,445
+Step three is to price each layer.
+
+52
+00:03:10,445 --> 00:03:15,085
+The base layer stays at 1.00,
+so it's still $300,000.
+
+53
+00:03:15,085 --> 00:03:20,125
+The new layer was added in Year
+1, so it gets the Year 1 index.
+
+54
+00:03:20,125 --> 00:03:25,085
+$50,000 times 1.10 is $55,000.
+
+55
+00:03:25,085 --> 00:03:30,765
+Add them up, and Polar's
+inventory is $355,000.
+
+56
+00:03:30,765 --> 00:03:35,034
+Now, you might be wondering
+why you'd divide by 1.10,
+
+57
+00:03:35,034 --> 00:03:37,565
+only to multiply by 1.10 again.
+
+58
+00:03:37,565 --> 00:03:39,245
+Look at what you multiply.
+
+59
+00:03:39,245 --> 00:03:43,805
+You divide the whole inventory, to
+find out how much of it is new.
+
+60
+00:03:43,805 --> 00:03:46,042
+Then you multiply only the new part,
+
+61
+00:03:46,042 --> 00:03:50,312
+because that's the only part that
+Polar bought at Year 1 prices.
+
+62
+00:03:51,012 --> 00:03:53,172
+Same steps for Year 2.
+
+63
+00:03:53,172 --> 00:04:00,852
+At year-end prices, inventory is
+$456,000, and the index is up to 1.20.
+
+64
+00:04:00,852 --> 00:04:01,892
+Divide.
+
+65
+00:04:01,892 --> 00:04:06,052
+That's $380,000 in base-year prices.
+
+66
+00:04:06,052 --> 00:04:13,092
+Last year it was $350,000, so
+Polar has $30,000 more goods.
+
+67
+00:04:13,092 --> 00:04:15,012
+That makes a third layer.
+
+68
+00:04:15,012 --> 00:04:22,372
+Price it at the Year 2 index:
+$30,000 times 1.20 is $36,000.
+
+69
+00:04:22,372 --> 00:04:24,492
+The other two layers don't change.
+
+70
+00:04:24,492 --> 00:04:29,652
+The Year 1 layer keeps its 1.10
+forever, and the base keeps its 1.00.
+
+71
+00:04:29,652 --> 00:04:33,443
+The total is $391,000.
+
+72
+00:04:34,143 --> 00:04:37,411
+Year 3 is where the exam gets interesting.
+
+73
+00:04:37,411 --> 00:04:44,451
+At year-end prices, inventory is
+$459,000, a little more than last year.
+
+74
+00:04:44,451 --> 00:04:46,851
+So it looks like another layer.
+
+75
+00:04:46,851 --> 00:04:51,731
+But prices jumped, and
+the index is now 1.35.
+
+76
+00:04:51,731 --> 00:04:58,291
+Divide by it, and Polar has only
+$340,000 of goods in base-year prices.
+
+77
+00:04:58,291 --> 00:05:03,291
+It had $380,000, so inventory didn't grow.
+
+78
+00:05:03,291 --> 00:05:06,211
+It shrank by $40,000.
+
+79
+00:05:06,211 --> 00:05:09,091
+When that happens, there's no new layer.
+
+80
+00:05:09,091 --> 00:05:12,571
+You peel off the old ones,
+and the newest goes first.
+
+81
+00:05:12,571 --> 00:05:17,051
+The whole Year 2 layer
+goes, and that's $30,000.
+
+82
+00:05:17,051 --> 00:05:23,411
+The other $10,000 comes out of Year
+1, so $40,000 of that layer is left.
+
+83
+00:05:23,411 --> 00:05:25,171
+And what index does it get?
+
+84
+00:05:25,171 --> 00:05:29,051
+1.10, because that's still
+the year it was added.
+
+85
+00:05:29,051 --> 00:05:31,038
+$44,000.
+
+86
+00:05:31,038 --> 00:05:33,331
+The base layer hasn't been touched.
+
+87
+00:05:33,331 --> 00:05:37,598
+So inventory is $344,000.
+
+88
+00:05:37,598 --> 00:05:40,691
+Did you see what happened to the 1.35?
+
+89
+00:05:40,691 --> 00:05:45,251
+We used it to find out how much
+was left, and then we put it away.
+
+90
+00:05:45,251 --> 00:05:47,462
+If you use it to price an old layer,
+
+91
+00:05:47,462 --> 00:05:49,891
+you'll land on one of the wrong answers.
+
+92
+00:05:49,891 --> 00:05:52,999
+And if Polar builds its
+inventory back up next year,
+
+93
+00:05:52,999 --> 00:05:55,091
+it doesn't get the old layers back.
+
+94
+00:05:55,091 --> 00:05:58,273
+It starts a new one, at that year's index.
+
+95
+00:05:58,973 --> 00:06:02,013
+Two more terms, and they're quick ones.
+
+96
+00:06:02,013 --> 00:06:08,733
+The balance sheet says $344,000,
+but at today's prices,
+
+97
+00:06:08,733 --> 00:06:11,933
+those goods cost $459,000.
+
+98
+00:06:11,933 --> 00:06:17,373
+That gap, $115,000, is the LIFO reserve.
+
+99
+00:06:17,373 --> 00:06:23,293
+It's inventory at FIFO, or at current
+cost, less inventory at LIFO.
+
+100
+00:06:23,453 --> 00:06:25,612
+LIFO companies commonly disclose it,
+
+101
+00:06:25,612 --> 00:06:29,453
+so that you can see how far
+their costs are behind today's.
+
+102
+00:06:29,773 --> 00:06:33,053
+The other one is the LIFO conformity rule.
+
+103
+00:06:33,053 --> 00:06:36,736
+When prices are rising, LIFO
+reports the least income,
+
+104
+00:06:36,736 --> 00:06:39,693
+and that's nice to have on a tax return.
+
+105
+00:06:39,693 --> 00:06:44,433
+The catch is that a company that uses
+LIFO for its federal taxes has to
+
+106
+00:06:44,433 --> 00:06:47,053
+use it in its financial statements, too.
+
+107
+00:06:47,053 --> 00:06:51,258
+It can't show the IRS one story
+and its investors another.
+
+108
+00:06:51,958 --> 00:06:53,549
+Here it is on one screen.
+
+109
+00:06:53,549 --> 00:06:57,709
+Divide the year-end inventory
+by this year's index,
+
+110
+00:06:57,709 --> 00:07:00,669
+so that everything is in base-year prices.
+
+111
+00:07:00,829 --> 00:07:02,469
+Compare that with last year,
+
+112
+00:07:02,469 --> 00:07:05,549
+and see whether there are
+more goods, or fewer.
+
+113
+00:07:05,549 --> 00:07:10,509
+If there are more, the difference is
+a new layer, at this year's index.
+
+114
+00:07:10,509 --> 00:07:15,029
+If there are fewer, take the difference
+out of the newest layer first.
+
+115
+00:07:15,029 --> 00:07:18,861
+And every old layer keeps the
+index of the year it was added.
+
+116
+00:07:19,561 --> 00:07:21,785
+Now you try one from the book.
+
+117
+00:07:21,785 --> 00:07:25,245
+Grizzly has two years of
+inventory and two indexes,
+
+118
+00:07:25,245 --> 00:07:29,025
+and you need the balance at
+the end of the second year.
+
+119
+00:07:29,025 --> 00:07:32,345
+Work out both years, because
+you'll need the first one.
+
+120
+00:07:32,345 --> 00:07:34,709
+Stop the video here, and work it out.
+
+121
+00:07:43,409 --> 00:07:45,082
+Start with Year 1.
+
+122
+00:07:45,242 --> 00:07:52,762
+$231,000 divided by 1.05 is $220,000.
+
+123
+00:07:52,762 --> 00:07:59,762
+Grizzly started at $200,000, so
+the Year 1 layer is $20,000.
+
+124
+00:07:59,762 --> 00:08:08,322
+Year 2: $225,500 divided
+by 1.10 is $205,000.
+
+125
+00:08:08,322 --> 00:08:11,842
+So it went down by $15,000.
+
+126
+00:08:11,842 --> 00:08:16,990
+That comes out of the newest
+layer, the $20,000 from Year 1,
+
+127
+00:08:16,990 --> 00:08:18,842
+and it leaves $5,000.
+
+128
+00:08:18,842 --> 00:08:20,762
+Now price what's left.
+
+129
+00:08:20,762 --> 00:08:23,642
+The base is $200,000.
+
+130
+00:08:23,642 --> 00:08:29,322
+The $5,000 was added in
+Year 1, so it gets 1.05.
+
+131
+00:08:29,322 --> 00:08:32,682
+That's $5,250.
+
+132
+00:08:32,682 --> 00:08:37,242
+Together, $205,250.
+
+133
+00:08:37,242 --> 00:08:39,162
+Now the wrong answers.
+
+134
+00:08:39,162 --> 00:08:47,402
+$205,500 gets all the way to the end,
+and then prices the $5,000 at 1.10.
+
+135
+00:08:47,402 --> 00:08:51,322
+That's the Year 2 index,
+on a Year 1 layer.
+
+136
+00:08:51,322 --> 00:08:57,722
+$221,000 is the balance at the end of
+Year 1, as if nothing had changed.
+
+137
+00:08:57,722 --> 00:09:03,802
+And $225,500 is just the
+inventory at year-end prices.
+
+138
+00:09:03,802 --> 00:09:06,002
+It never gets to LIFO at all.
+
+139
+00:09:06,702 --> 00:09:09,022
+That's dollar-value LIFO.
+
+140
+00:09:09,022 --> 00:09:14,222
+The full chapter is free on cpabear.com,
+along with practice questions.
+
+141
+00:09:14,222 --> 00:09:17,742
+In the next video,
+prices go the other way.
+
+142
+00:09:17,742 --> 00:09:21,902
+We'll see what to do when inventory
+is worth less than it cost.
+
+143
+00:09:21,902 --> 00:09:22,985
+See you there.

@@ -1,0 +1,578 @@
+1
+00:00:00,600 --> 00:00:06,600
+Grizzly Inc. owns 80% of Cub
+Entertainment, and it sells Cub a machine.
+
+2
+00:00:06,600 --> 00:00:10,560
+Cub puts it on the books
+at what it paid, $60,000,
+
+3
+00:00:10,560 --> 00:00:14,200
+and takes $15,000 of depreciation a year.
+
+4
+00:00:14,200 --> 00:00:15,880
+That's the right thing to do.
+
+5
+00:00:16,040 --> 00:00:21,120
+But in the group's statements, the
+same machine is reported at $40,000,
+
+6
+00:00:21,120 --> 00:00:24,680
+and its depreciation is $10,000 a year.
+
+7
+00:00:24,680 --> 00:00:28,680
+That's because the group reports
+it as if it had never been sold.
+
+8
+00:00:28,920 --> 00:00:32,360
+That one sentence is most of this video.
+
+9
+00:00:32,360 --> 00:00:36,871
+In it, you'll learn how to get from
+what the books say to what the group
+
+10
+00:00:36,871 --> 00:00:41,225
+reports: first for land, then for
+equipment, and then for bonds.
+
+11
+00:00:41,925 --> 00:00:45,908
+Start with land, because
+it never depreciates.
+
+12
+00:00:45,908 --> 00:00:49,188
+Grizzly bought some land for $80,000.
+
+13
+00:00:49,188 --> 00:00:53,948
+In Year 1, it sells it
+to Cub for $110,000.
+
+14
+00:00:53,948 --> 00:01:00,788
+Grizzly records a $30,000 gain, and
+Cub records the land at $110,000.
+
+15
+00:01:00,788 --> 00:01:03,908
+Now, what if that sale had never happened?
+
+16
+00:01:03,908 --> 00:01:08,468
+There'd be no gain, and the land
+would still be there at $80,000.
+
+17
+00:01:08,468 --> 00:01:13,748
+The difference is $30,000 in
+each, so the entry writes itself.
+
+18
+00:01:13,748 --> 00:01:16,388
+Debit the gain, and credit the land.
+
+19
+00:01:16,388 --> 00:01:20,761
+As long as Cub keeps the land,
+you repeat this every year.
+
+20
+00:01:20,761 --> 00:01:25,061
+Only, by Year 2, last year's gain
+is already in Grizzly's retained
+
+21
+00:01:25,061 --> 00:01:27,348
+earnings, so that's what you debit.
+
+22
+00:01:27,348 --> 00:01:31,881
+Or, if Grizzly uses the equity
+method, you debit its investment.
+
+23
+00:01:31,881 --> 00:01:35,601
+Then comes Year 3, and
+Cub sells the land to
+
+24
+00:01:35,601 --> 00:01:38,948
+somebody outside the group for $125,000.
+
+25
+00:01:38,948 --> 00:01:45,535
+Cub's own books show a gain of
+$15,000, because Cub paid $110,000.
+
+26
+00:01:45,535 --> 00:01:48,388
+But the group paid $80,000.
+
+27
+00:01:48,388 --> 00:01:53,695
+So the $30,000 that's been waiting
+since Year 1 is finally earned.
+
+28
+00:01:53,695 --> 00:01:57,428
+For the group, the gain is $45,000.
+
+29
+00:01:57,428 --> 00:02:00,258
+If the question gives you
+a sale to an outsider,
+
+30
+00:02:00,258 --> 00:02:02,160
+go back to the first cost.
+
+31
+00:02:02,860 --> 00:02:06,909
+Equipment needs one more
+step, because it wears out.
+
+32
+00:02:06,909 --> 00:02:08,269
+Back to our machine.
+
+33
+00:02:08,269 --> 00:02:15,629
+It cost Grizzly $100,000, and Grizzly
+has taken $60,000 of depreciation.
+
+34
+00:02:15,629 --> 00:02:19,309
+So its book value is $40,000.
+
+35
+00:02:19,309 --> 00:02:23,465
+Then Cub buys it for
+$60,000, and starts over,
+
+36
+00:02:23,465 --> 00:02:26,109
+with no accumulated depreciation.
+
+37
+00:02:26,109 --> 00:02:29,749
+Grizzly has a gain of $20,000.
+
+38
+00:02:29,869 --> 00:02:33,069
+Step 1 puts the machine
+back the way it was.
+
+39
+00:02:33,069 --> 00:02:35,709
+Take out the $20,000 gain.
+
+40
+00:02:35,709 --> 00:02:41,709
+Bring the equipment up from $60,000
+to its first cost of $100,000.
+
+41
+00:02:41,709 --> 00:02:43,869
+That's $40,000.
+
+42
+00:02:43,869 --> 00:02:48,589
+And put back the $60,000 of
+accumulated depreciation.
+
+43
+00:02:48,589 --> 00:02:52,669
+It looks strange to raise the equipment
+when you're taking out a gain.
+
+44
+00:02:52,669 --> 00:02:58,149
+But net it out: up
+$40,000, and down $60,000.
+
+45
+00:02:58,149 --> 00:03:02,795
+The machine goes down by
+$20,000, exactly the gain.
+
+46
+00:03:03,495 --> 00:03:05,415
+Now a year goes by.
+
+47
+00:03:05,415 --> 00:03:09,655
+The machine has four years
+left, and no salvage value.
+
+48
+00:03:09,815 --> 00:03:13,175
+Cub depreciates the $60,000 it paid.
+
+49
+00:03:13,175 --> 00:03:15,895
+That's $15,000 a year.
+
+50
+00:03:15,895 --> 00:03:20,815
+The group depreciates
+$40,000, and that's $10,000.
+
+51
+00:03:20,815 --> 00:03:25,495
+So Cub's expense is $5,000
+too high for the group.
+
+52
+00:03:25,495 --> 00:03:30,375
+Debit accumulated depreciation,
+and credit depreciation expense.
+
+53
+00:03:30,375 --> 00:03:32,695
+There's a quicker way to the same number.
+
+54
+00:03:32,695 --> 00:03:36,692
+Take the gain, and divide it
+by the years that are left:
+
+55
+00:03:36,692 --> 00:03:38,775
+$20,000 over four years.
+
+56
+00:03:38,775 --> 00:03:40,455
+And here's the trap.
+
+57
+00:03:40,455 --> 00:03:43,495
+You take out the extra $5,000.
+
+58
+00:03:43,495 --> 00:03:46,855
+You don't take out all $15,000.
+
+59
+00:03:46,855 --> 00:03:50,604
+The group still owns this
+machine, and still uses it,
+
+60
+00:03:50,604 --> 00:03:53,017
+so it still has depreciation.
+
+61
+00:03:53,717 --> 00:03:56,588
+Look at it over the machine's whole life.
+
+62
+00:03:56,588 --> 00:04:02,828
+Cub's books start at $60,000,
+and go down by $15,000 a year.
+
+63
+00:04:02,828 --> 00:04:08,188
+The group starts at $40,000,
+and goes down by $10,000.
+
+64
+00:04:08,188 --> 00:04:13,468
+At the start, the gap between
+them is $20,000, the whole gain.
+
+65
+00:04:13,468 --> 00:04:16,748
+After a year, it's $15,000.
+
+66
+00:04:16,748 --> 00:04:22,028
+And after four years, both lines
+are at zero, and the gap is gone.
+
+67
+00:04:22,028 --> 00:04:24,810
+That's how a gain on
+equipment gets earned:
+
+68
+00:04:24,810 --> 00:04:28,540
+not when somebody outside buys
+it, but a little at a time,
+
+69
+00:04:28,540 --> 00:04:30,268
+as the group uses it.
+
+70
+00:04:30,428 --> 00:04:34,428
+So if a question asks what the
+group carries the machine at,
+
+71
+00:04:34,428 --> 00:04:36,268
+follow the lower line.
+
+72
+00:04:36,268 --> 00:04:39,417
+After one year, it's $30,000.
+
+73
+00:04:40,117 --> 00:04:43,698
+Bonds look different,
+but it's the same idea.
+
+74
+00:04:43,698 --> 00:04:45,938
+Grizzly has bonds outstanding,
+
+75
+00:04:45,938 --> 00:04:51,418
+with a face amount of $100,000
+and a discount of $4,000.
+
+76
+00:04:51,418 --> 00:04:55,138
+So it carries them at $96,000.
+
+77
+00:04:55,138 --> 00:04:58,978
+Then Cub buys all of them
+from outside investors.
+
+78
+00:04:58,978 --> 00:05:01,778
+It pays $91,000.
+
+79
+00:05:01,778 --> 00:05:05,578
+Grizzly still has a debt,
+and Cub has an investment.
+
+80
+00:05:05,578 --> 00:05:10,098
+But as one company, the group
+now owes that money to itself.
+
+81
+00:05:10,098 --> 00:05:13,938
+As far as outsiders are
+concerned, the debt is gone.
+
+82
+00:05:13,938 --> 00:05:22,098
+The group got rid of a $96,000 debt
+for $91,000, so it has a $5,000 gain.
+
+83
+00:05:22,098 --> 00:05:24,338
+It's called a constructive gain.
+
+84
+00:05:24,338 --> 00:05:28,338
+It counts for the group, even
+though neither company recorded it.
+
+85
+00:05:28,338 --> 00:05:32,898
+If Cub had paid more than
+$96,000, it would be a loss.
+
+86
+00:05:33,058 --> 00:05:35,538
+The entry takes out both sides.
+
+87
+00:05:35,538 --> 00:05:38,978
+Grizzly's bonds, at face,
+with their discount.
+
+88
+00:05:38,978 --> 00:05:40,418
+Cub's investment.
+
+89
+00:05:40,418 --> 00:05:42,898
+And the difference is the gain.
+
+90
+00:05:42,898 --> 00:05:45,058
+This one's backward from the others.
+
+91
+00:05:45,058 --> 00:05:49,138
+With land and equipment, you take
+out a gain that somebody recorded.
+
+92
+00:05:49,138 --> 00:05:52,978
+With bonds, you put in
+one that nobody recorded.
+
+93
+00:05:52,978 --> 00:05:54,898
+And watch how much was bought.
+
+94
+00:05:54,898 --> 00:05:58,227
+If Cub had bought only 40% of the bonds,
+
+95
+00:05:58,227 --> 00:06:02,525
+you'd compare its price
+with 40% of the $96,000.
+
+96
+00:06:03,225 --> 00:06:04,900
+Here it is on one screen.
+
+97
+00:06:04,900 --> 00:06:07,540
+Land goes back to its first cost.
+
+98
+00:06:07,540 --> 00:06:11,140
+The gain is earned when
+an outsider buys it.
+
+99
+00:06:11,140 --> 00:06:14,935
+For equipment, take out the
+gain, and then, each year,
+
+100
+00:06:14,935 --> 00:06:17,460
+take out the extra depreciation.
+
+101
+00:06:17,460 --> 00:06:20,340
+That gain is earned a little at a time.
+
+102
+00:06:20,340 --> 00:06:25,050
+And for bonds, put in the gain or
+the loss that nobody recorded.
+
+103
+00:06:25,750 --> 00:06:27,830
+Now you try one from the book.
+
+104
+00:06:28,150 --> 00:06:31,550
+Bear Co. sold equipment
+to Polar Co. a year ago,
+
+105
+00:06:31,550 --> 00:06:35,350
+and you want the group's
+depreciation for Year 2.
+
+106
+00:06:35,510 --> 00:06:37,030
+Start with the gain.
+
+107
+00:06:37,030 --> 00:06:39,595
+Stop the video here, and work it out.
+
+108
+00:06:48,295 --> 00:06:49,968
+First, the gain.
+
+109
+00:06:50,208 --> 00:06:58,768
+The equipment's book value was
+$150,000, less $60,000, so $90,000.
+
+110
+00:06:58,768 --> 00:07:05,168
+Bear sold it for $120,000,
+and that's a gain of $30,000.
+
+111
+00:07:05,168 --> 00:07:11,088
+There are five years left, so the
+extra depreciation is $6,000 a year.
+
+112
+00:07:11,648 --> 00:07:13,648
+Now add the two companies.
+
+113
+00:07:13,648 --> 00:07:19,648
+$200,000 and $90,000 is $290,000.
+
+114
+00:07:19,648 --> 00:07:25,568
+Take out the $6,000, and
+the group has $284,000.
+
+115
+00:07:25,568 --> 00:07:27,568
+Now the wrong answers.
+
+116
+00:07:27,568 --> 00:07:32,741
+$266,000 takes out all $24,000
+of Polar's depreciation,
+
+117
+00:07:32,741 --> 00:07:36,608
+as if the group didn't use the equipment.
+
+118
+00:07:36,608 --> 00:07:41,488
+$278,000 takes out two years of the extra.
+
+119
+00:07:41,488 --> 00:07:47,088
+But this is Year 2's income statement,
+so it gets Year 2's $6,000.
+
+120
+00:07:47,088 --> 00:07:50,288
+Year 1's is in opening retained earnings.
+
+121
+00:07:50,288 --> 00:07:53,989
+And $290,000 takes out nothing.
+
+122
+00:07:54,689 --> 00:07:57,550
+That's land, equipment, and bonds.
+
+123
+00:07:57,550 --> 00:08:00,459
+The full chapter is free on cpabear.com,
+
+124
+00:08:00,459 --> 00:08:03,790
+along with practice
+questions on all three.
+
+125
+00:08:03,790 --> 00:08:07,950
+In the next video, the group
+finally has its net income.
+
+126
+00:08:07,950 --> 00:08:10,910
+But some of it belongs
+to the other owners.
+
+127
+00:08:10,910 --> 00:08:12,030
+How much?
+
+128
+00:08:12,030 --> 00:08:13,133
+See you there.

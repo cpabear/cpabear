@@ -35,7 +35,7 @@ shot exam-view.png
 list numbers
 - @exh Three exhibits ;; Letter, memo, and entries
 - @task The draft ;; Note 12
-- @pass Passages to check
+- @pass Passages to check ;; Eight, all underlined
 [full]
 small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
 --- @close
@@ -57,7 +57,7 @@ table Part | What it asks for | How it fits
 - @p2 2 | Two entries that correct the books | Undo what should not have been
 --- @list
 # Make your own list before you look at the draft
-table tight Matter | How likely? | Can it be estimated?
+table tight Matter | ==@h1 How likely?== | ==@h2 Can it be estimated?==
 - @m1 Kessock, hull coating | @m1 Probable | @m1b $400,000 to $900,000
 - @m2 State fines | @m2 Probable | @m2b Not yet
 - @m3 Ollinger, former manager | @m3 Reasonably possible | @m3b $100,000 to $250,000
@@ -66,7 +66,7 @@ table tight Matter | How likely? | Can it be estimated?
 - @m6 Marrow Lane | @m6 A guarantee |
 ```
 
-Read both parts before you start. [p1] Part 1 asks what the note should say, so it makes you decide what should have been recorded. [p2] Part 2 corrects the books. So part 1 does most of the work. [list] Now, don't start with the draft. It sounds sure of itself, and it'll pull you along. Start with the lawyers' letter, and make a list. For each loss, ask the two questions: how likely is it, and can you estimate it? [m1] Kessock is probable, [m1b] with a range. [m2] The fines are probable, [m2b] but the lawyers can't estimate them. [m3] Ollinger is only reasonably possible, [m3b] with a range. [m4] Torrance is the company that the jury ruled against. That's a gain, so it gets a different rule. [m5] For the primer batch, nobody has made a claim, [m6] and Marrow Lane is a guarantee. One more thing to watch. There are a lot of dollar amounts in these exhibits. For each one, ask whose number it is.
+Read both parts before you start. [p1] Part 1 asks what the note should say, so it makes you decide what should have been recorded. [p2] Part 2 corrects the books. So part 1 does most of the work. [list] Now, don't start with the draft. It sounds sure of itself, and it'll pull you along. Start with the lawyers' letter, and make a list. For each loss, ask the two questions: [h1] how likely is it, [h2] and can you estimate it? [m1] Kessock is probable, [m1b] with a range. [m2] The fines are probable, [m2b] but the lawyers can't estimate them. [m3] Ollinger is only reasonably possible, [m3b] with a range. [m4] Torrance is the company that the jury ruled against. That's a gain, so it gets a different rule. [m5] For the primer batch, nobody has made a claim, [m6] and Marrow Lane is a guarantee. One more thing to watch. There are a lot of dollar amounts in these exhibits. For each one, ask whose number it is.
 
 ## Your turn first (try)
 
@@ -94,15 +94,15 @@ Now it's your turn. [go] Open the simulation from the link below. [time] Give yo
 ```screen
 strip 1
 # Kessock: accrue the low end, and disclose the rest
-stack max=900 Counsel's range goes up to $900,000
+stack @rng max=900 Counsel's range goes up to $900,000
 - @low green 400 Accrue $400,000
-- @rest gray 500 Disclose $500,000 more
+- @rest gray 500 Disclose ==@more $500,000== more
 doc Note 12: Kessock Marine
-- The Company has accrued ~~@cut $650,000, the midpoint~~ $400,000, the minimum
-- ...the loss will exceed the amount accrued by up to ==@keep $500,000==
+- ...has accrued ~~@cut $650,000, the midpoint...~~ | @fix! ==@fix+0.4 $400,000, the minimum...==
+- ==@keep ...the loss will exceed the amount accrued by up to $500,000==
 ```
 
-Welcome back. We'll start with Kessock. The lawyers call a loss probable, and their range is $400,000 to $900,000. No amount in there is a better estimate than any other. [low] So accrue the low end, $400,000. [cut] The draft took the middle, and there's no rule for that. That's your first correction. And the $2,500,000 that Kessock wants? That's Kessock's number, not the lawyers'. [rest] Now read the next sentence. It says that the loss could be more than the amount accrued, by up to $500,000. Is that right? [pause 1.5] [keep] It is, now. From $400,000 to $900,000 is $500,000. Next to $650,000, it looked wrong. So when you fix one sentence, read the next one again before you touch it.
+Welcome back. We'll start with Kessock. The lawyers call a loss probable, [rng] and their range is $400,000 to $900,000. No amount in there is a better estimate than any other. [low] So accrue the low end, $400,000. [cut] The draft took the middle, and there's no rule for that. [fix] That's your first correction. And the $2,500,000 that Kessock wants? That's Kessock's number, not the lawyers'. [rest] Now read the next sentence. It says that the loss could be more than the amount accrued, by up to $500,000. Is that right? [pause 1.5] [more] It is, now. From $400,000 to $900,000 is $500,000. Next to $650,000, it looked wrong. [keep] So when you fix one sentence, read the next one again before you touch it.
 
 ## Somebody else's fine (fines)
 
@@ -143,10 +143,10 @@ buckets
 - @v3b A probable gain ;; Wait until it is realized
 doc Note 12: patent suit
 - @v1 ~~@cut The Company recorded a receivable and a gain of $600,000 in Year 2.~~
-- @new! ==@new Torrance has appealed... will recognize the award only when... realized.==
+- @new! ==@app Torrance has appealed...== ==@only will recognize the award only when... realized.==
 ```
 
-Now the good news. [v1] In February, a jury awarded Loxley $600,000. Torrance appealed. The lawyers think that the appeal will fail, but nothing gets paid until it's over. [v3] If this were a loss, you'd be ready to accrue it. [v3b] But it's a gain, so you wait until it's realized, and a verdict under appeal isn't. [cut] So the receivable comes out, and so does the gain. [new] The note can say that there was an award, as long as it says that Torrance appealed. Two of the other choices sound careful: defer the gain, or record half of it. Don't. They both put a receivable on the books that isn't Loxley's to collect yet.
+Now the good news. [v1] In February, a jury awarded Loxley $600,000. Torrance appealed. The lawyers think that the appeal will fail, but nothing gets paid until it's over. [v3] If this were a loss, you'd be ready to accrue it. [v3b] But it's a gain, so you wait until it's realized, and a verdict under appeal isn't. [cut] So the receivable comes out, and so does the gain. [new] The note can say that there was an award, as long as it says that [app] Torrance appealed. Two of the other choices sound careful: defer the gain, or record half of it. Don't. [only] They both put a receivable on the books that isn't Loxley's to collect yet.
 
 ## The claim that nobody has made (primer)
 
@@ -155,7 +155,7 @@ strip done 2 @out No gain, no mention
 # An unasserted claim has a question of its own
 note @def Unasserted claim ;; The event has happened, but nobody has made a claim yet.
 flow
-- @q1 Is a claim probable? | No > @q1n Leave it out
+- @q1 Is a claim probable? | @q1n No > Leave it out
 - (end) @q2 Now ask the usual two questions
 text @pr ~~@out The paragraph about the primer batch~~
 ```
@@ -225,7 +225,7 @@ Now part 2, and most of the work is done. The first entry corrects the three los
 ## Prove it (check)
 
 ```screen
-strip done 4 @n4 The note and the books agree
+strip done 4 @n1 $400,000 in both
 # Does the note match the books?
 table | Note 12 says | On the books now
 - @n1 Kessock | $400,000 accrued | $400,000

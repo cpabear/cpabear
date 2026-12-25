@@ -33,7 +33,7 @@ shot exam-view.png
 list numbers
 - @exh Four exhibits ;; Two records, the documents, an email
 - @task Three parts ;; Scroll down for the others
-- @cells Answer cells
+- @cells Answer cells ;; Two for each machine
 [full]
 small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
 --- @close
@@ -58,8 +58,8 @@ table Part | What it asks for | Watch for
 # The document decides which record is wrong
 flow
 - @q1 What does the document say?
-- @q2 Does the ledger match it? | No > @q2n Fix it with an entry
-- @q3 Does the register match it? | No > @q3n Fix the register itself
+- @q2 Does the ledger match it? | @q2n No > Fix it with an entry | Then
+- @q3 Does the register match it? | @q3n No > Fix the register itself
 ```
 
 Read all three parts before you open an exhibit. [p1] Part 1 is only about cost, but for both records. [p2] Part 2 wants three balances after the corrections. [p3] And part 3 wants journal entries, if any. Those two words are a warning. One of them may not need an entry at all. [how] Then go one machine at a time, [q1] and start with its document. Don't start with the ledger, and don't start with the register. Either one could be wrong. [q2] Check the ledger against the document. If it's wrong, [q2n] fix it with an entry. [q3] Then check the register. If that's wrong, [q3n] fix the register itself. Every machine in part 1 goes through those same three questions.
@@ -155,16 +155,16 @@ svg h=150 w=1720
 <g font-size="42" fill="var(--text)">
 <g data-at="c1"><text x="0" y="44" font-weight="600">Cost, in the register</text><text x="0" y="104">$300,000</text></g>
 <g data-at="c2"><path d="M452 44H560M546 32L562 44L546 56" stroke="var(--text)" stroke-width="3" fill="none" /><text x="600" y="44" font-weight="600">Its depreciation</text><text x="600" y="104">$22,500</text></g>
-<path data-at="c4" d="M962 44H1070M1056 32L1072 44L1056 56" stroke="var(--text)" stroke-width="3" fill="none" /><g data-at="c3"><text x="1110" y="44" font-weight="600">The ledger's depreciation</text><text x="1110" y="104">$235,500 for all machines</text></g>
+<path data-at="c4" d="M962 44H1070M1056 32L1072 44L1056 56" stroke="var(--text)" stroke-width="3" fill="none" /><g data-at="c3"><text x="1110" y="44" font-weight="600">The ledger's depreciation</text><text data-at="c3v" x="1110" y="104">$235,500 for all machines</text></g>
 </g>
 table tight Press, over 10 years | A full year | 9 months
 - @d2 On the right cost, $336,000 | @d2 33,600 | @d2b 25,200
 - @d1 On the register's $300,000 | @d1 30,000 | @d1b 22,500
 - (total) @d3! Missing | | @d3 2,700
-- (hl@d4+0.4) @d4! The year's expense: 235,500 + 2,700 | | @d4 **238,200**
+- (hl@d4v+0.4) @d4! The year's expense: 235,500 + 2,700 | | @d4v **238,200**
 ```
 
-Next is depreciation expense. [c3] The ledger shows $235,500 for the year, and the ledger has the right cost for the press. So is its depreciation right? [pause 1.5] No. [c1] The register has the wrong cost. [c2] The register is also what works out the depreciation. [c4] And the ledger just records what the register says. So the register's mistake got into the ledger, too. [d2] On the right cost, over 10 years, that's $33,600 a year. The press went into service on April 1, [d2b] so nine months is $25,200. [d1] On the register's cost, [d1b] it was only $22,500. [d3] So the year is short by $2,700. [d4] Add that to what was recorded, and the expense is $238,200. The conveyors don't change it, because the register never had that servicing.
+Next is depreciation expense. [c3] The ledger shows [c3v] $235,500 for the year, and the ledger has the right cost for the press. So is its depreciation right? [pause 1.5] No. [c1] The register has the wrong cost. [c2] The register is also what works out the depreciation. [c4] And the ledger just records what the register says. So the register's mistake got into the ledger, too. [d2] On the right cost, over 10 years, that's $33,600 a year. The press went into service on April 1, [d2b] so nine months is $25,200. [d1] On the register's cost, [d1b] it was only $22,500. [d3] So the year is short by $2,700. [d4] Add that to what was recorded, and the expense is [d4v] $238,200. The conveyors don't change it, because the register never had that servicing.
 
 ## Roll it forward (roll)
 
@@ -229,7 +229,7 @@ table tight Accumulated depreciation | Ledger | Register
 - (hl@x3+0.5) @x3 **Net, on cost of 2,571,000** | **1,569,800** | **1,569,800**
 --- @what
 # So what was the $56,000?
-stack max=56 Difference in the net amounts: $56,000
+stack max=56 Difference in the net amounts: ==@bury $56,000==
 - @y1 gray 36 $36,000 ;; Press
 - @y2 gray 18 $18,000 ;; Conveyors
 - @y3 green 2 $2,000 ;; Die cutter
@@ -239,7 +239,7 @@ list
 - @z3 The right charge to income is **$22,700**
 ```
 
-Now prove it. You've already matched the cost, so do the same with accumulated depreciation. [x0] Start with what each record says. [x1] The ledger still has to lose the die cutter, and the register still has to lose the wrapper. [x2] They both need the $2,700. [x4] And they both come to $1,001,200. [x3] So the machinery is $1,569,800, in either record. [what] Now you can answer the staff accountant. What was the $56,000? [y1] $36,000 that the register was missing on the press. [y2] $18,000 of servicing in the ledger. [y3] And $2,000 left over from the die cutter. [z1] The wrapper was never in it. [z2] Neither was the missing depreciation, because both records had the same mistake. So charging off the $56,000 would have buried three mistakes, and left two that nobody knew about. [z3] What really belongs in this year's income is $22,700: the repairs, the loss, and the extra depreciation.
+Now prove it. You've already matched the cost, so do the same with accumulated depreciation. [x0] Start with what each record says. [x1] The ledger still has to lose the die cutter, and the register still has to lose the wrapper. [x2] They both need the $2,700. [x4] And they both come to $1,001,200. [x3] So the machinery is $1,569,800, in either record. [what] Now you can answer the staff accountant. What was the $56,000? [y1] $36,000 that the register was missing on the press. [y2] $18,000 of servicing in the ledger. [y3] And $2,000 left over from the die cutter. [z1] The wrapper was never in it. [z2] Neither was the missing depreciation, because both records had the same mistake. [bury] So charging off the $56,000 would have buried three mistakes, and left two that nobody knew about. [z3] What really belongs in this year's income is $22,700: the repairs, the loss, and the extra depreciation.
 
 ## The habits to keep (recap)
 
@@ -250,10 +250,10 @@ recap
 - @r2 Compare the gross amounts | @r2 The net hid the wrapper
 - @r3 Let the document decide | @r3 Then fix the record that is wrong
 - @r4 Ask where an error goes next | @r4 Cost, then depreciation
-- @r5 Prove the total | @r5 Both at $1,569,800
+- @r5 Prove the total | @land Both at $1,569,800
 ```
 
-Here's what to take with you. [r1] Read every part first. "If any" was a clue. [r2] Compare the gross amounts, because a net amount can hide a whole machine. [r3] Let the document decide, and then fix the record that's wrong. [r4] When you find an error, ask where it goes next. A wrong cost turned into wrong depreciation. [r5] And prove the total. Both records land on the same number, and there's a document behind every step. That's how you close a gap. Not with an entry to miscellaneous expense.
+Here's what to take with you. [r1] Read every part first. "If any" was a clue. [r2] Compare the gross amounts, because a net amount can hide a whole machine. [r3] Let the document decide, and then fix the record that's wrong. [r4] When you find an error, ask where it goes next. A wrong cost turned into wrong depreciation. [r5] And prove the total. [land] Both records land on the same number, and there's a document behind every step. That's how you close a gap. Not with an entry to miscellaneous expense.
 
 ## Where to go next (outro)
 

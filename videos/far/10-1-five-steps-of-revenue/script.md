@@ -11,8 +11,8 @@ links: Revenue Recognition: the chapter, practice questions, and simulations
 
 ```screen
 [left 46]
-cards
-- :smartphone: Free phone ;; @ad with 2 years of service, $75 a month
+image store 16:10 ;; A customer walks out of a phone store, happy, with a new phone
+note Free phone ;; @ad 2 years of service, $75 a month
 [right]
 big @customer Revenue on day one?
 list plain
@@ -28,13 +28,18 @@ Here's an ad you've probably seen. [ad] Free phone, when you sign up for two yea
 
 ```screen
 # ASC 606, Revenue from Contracts with Customers
+[left 46]
+image handover 4:3 ;; A clerk hands a phone across the counter, and the customer takes it
+[right]
 text @core Record revenue when the customer gets ==@control control== of what you promised, in the ==@amount amount== you expect to be entitled to in return.
-list numbers tight
-- @s1 Identify the contract
+--- @s1-2.5
+# Five steps, in order
+list numbers
+- @s1 Identify the contract ;; The deal with the customer
 - @s2 Identify the performance obligations ;; The separate promises
-- @s3 Determine the transaction price
-- @s4 Allocate that price to the promises
-- @s5 Recognize revenue as you keep each promise
+- @s3 Determine the transaction price ;; What you expect to be entitled to
+- @s4 Allocate the price ;; A share for each promise
+- @s5 Recognize revenue ;; As you keep each promise
 small @seller Our example: Polar Co. and the free phone
 ```
 
@@ -130,8 +135,10 @@ strip done 5 @gap Day one, then monthly
 # When does the customer get control?
 buckets
 - @phone The phone: $720 ;; At a point in time
+  - image phone-day-one 2:1 ;; The customer opens the box and holds up the phone
   - @phone+1.5 All of it on day one
 - @service The service: $1,080 ;; Over time
+  - image phone-in-use 2:1 ;; The customer on a call outdoors, with a cell tower behind
   - @month $1,080 ÷ 24 months = **$45 a month**
 --- @chart
 # Revenue and cash end in the same place
